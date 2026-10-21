@@ -1,0 +1,112 @@
+package net.milchmann77.milifi;
+
+import net.milchmann77.milifi.proxy.CommonProxy;
+import net.minecraft.client.resources.I18n;
+import net.minecraft.creativetab.CreativeTabs;
+import net.minecraft.init.Blocks;
+import net.minecraft.init.SoundEvents;
+import net.minecraft.item.Item.ToolMaterial;
+import net.minecraft.item.ItemArmor.ArmorMaterial;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.common.util.EnumHelper;
+import net.minecraftforge.fluids.FluidRegistry;
+import net.minecraftforge.fml.common.FMLCommonHandler;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.Mod.EventHandler;
+import net.minecraftforge.fml.common.SidedProxy;
+import net.minecraftforge.fml.common.event.FMLInitializationEvent;
+import net.minecraftforge.fml.common.event.FMLPostInitializationEvent;
+import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
+import net.minecraftforge.fml.common.event.FMLServerStartingEvent;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
+import static net.milchmann77.milifi.Milchmann77Constants.*;
+
+// after:* - milifi laedt nach allen anderen Mods. So haben die ihre Elemente
+// schon ins OreDict eingetragen, wenn milifi nachsieht, welche fehlen (ElementSetup).
+@Mod(modid = MODID, version = VERSION, acceptedMinecraftVersions = ACCEPTED_MINECRAFT_VERSIONS, dependencies = "after:*")
+public class Milifi
+{	
+	// Eimer fuer Gase und Fluessigkeiten der Elemente - der Forge-Eimer muss frueh eingeschaltet sein.
+	static {
+		FluidRegistry.enableUniversalBucket();
+	}
+	
+	@SidedProxy(serverSide = "net.milchmann77.milifi.proxy.CommonProxy", clientSide = "net.milchmann77.milifi.proxy.ClientProxy")
+	private static CommonProxy common_proxy;
+	//private static ClientProxy client_proxy;
+	
+	@SideOnly(Side.CLIENT)
+	public static String localize(String text)
+	{
+		return I18n.format(text, new Object[0]);
+	}
+	
+    /*
+     * Werkstoffe der Werkzeuge und Ruestungen - bewusst fest im Code.
+     *
+     * Frueher standen die Zahlen in der Config, kamen dort aber nie an: diese
+     * Felder werden beim Laden der Klasse gefuellt, und das geschieht, bevor
+     * Forge die Config-Datei einliest.
+     *
+     * Werkzeug: Abbaustufe, Haltbarkeit (0 = unzerstoerbar), Effizienz, Schaden, Verzauberbarkeit
+     * Ruestung: Haltbarkeitsfaktor, Schutz {Schuhe, Hose, Brust, Helm}, Verzauberbarkeit, Klang, Zaehigkeit
+     */
+    public static final float BEDROCK_EFFICIENCY = 6000.0F;   // auch fuer den Tooltip der Spitzhacke
+
+    public static final ToolMaterial bedrockToolMaterial = EnumHelper.addToolMaterial("bedrock", 4, 16384, BEDROCK_EFFICIENCY, 20.0F, 3);
+    public static final ToolMaterial flintToolMaterial = EnumHelper.addToolMaterial("flint", 1, 164, 5.0F, 1.25F, 6);
+    public static final ToolMaterial enderToolMaterial = EnumHelper.addToolMaterial("ender", 2, 1024, 7.0F, 2.5F, 12);
+    public static final ToolMaterial iridiumToolMaterial = EnumHelper.addToolMaterial("iridium", 4, 0, 10.0F, 40.0F, 1);
+    public static final ToolMaterial plasticToolMaterial = EnumHelper.addToolMaterial("hdpe", 0, 400, 2.0F, 0.5F, 6);
+
+    public static final ArmorMaterial woodArmorMaterial = EnumHelper.addArmorMaterial("wood", Milchmann77Constants.MODID + ":wood", 3, new int[]{1, 2, 3, 1}, 17, SoundEvents.BLOCK_WOOD_PLACE, 0.0F);
+    public static final ArmorMaterial stoneArmorMaterial = EnumHelper.addArmorMaterial("stone", Milchmann77Constants.MODID + ":stone", 4, new int[]{1, 2, 3, 1}, 19, SoundEvents.BLOCK_STONE_PLACE, 0.0F);
+    public static final ArmorMaterial bedrockArmorMaterial = EnumHelper.addArmorMaterial("bedrock", Milchmann77Constants.MODID + ":bedrock", 16384, new int[]{6, 12, 16, 6}, 5, SoundEvents.BLOCK_STONE_PLACE, 1024.0F);
+	
+    @EventHandler
+    public void preinit(FMLPreInitializationEvent event) {
+    	common_proxy.preinit(event);
+    	//client_proxy.preinit(event);
+    	Milchmann77Sounds.register();
+    	Milchmann77TileEntities.register();
+    }
+    
+    @EventHandler
+    public void init(FMLInitializationEvent event) {
+      common_proxy.init(event);
+      //client_proxy.init(event);
+      Milchmann77ClientEventHandler handler = new Milchmann77ClientEventHandler();
+      MinecraftForge.EVENT_BUS.register(handler);
+      FMLCommonHandler.instance().bus().register(handler);
+
+      // ComputerCraft ist optional. Die Abfrage steht hier und nicht in
+      // CCIntegration, damit jene Klasse mit ihren CC-Importen gar nicht
+      // erst geladen wird, wenn die Mod fehlt.
+      if (net.minecraftforge.fml.common.Loader.isModLoaded("computercraft")
+              || net.minecraftforge.fml.common.Loader.isModLoaded("cctweaked")) {
+          net.milchmann77.milifi.compat.cc.CCIntegration.register();
+      }
+
+      Blocks.COMMAND_BLOCK.setHardness(Milchmann77ConfigHandler.hardnessCommandBlocks).setCreativeTab(CreativeTabs.REDSTONE);
+      Blocks.REPEATING_COMMAND_BLOCK.setHardness(Milchmann77ConfigHandler.hardnessCommandBlocks).setCreativeTab(CreativeTabs.REDSTONE);
+      Blocks.CHAIN_COMMAND_BLOCK.setHardness(Milchmann77ConfigHandler.hardnessCommandBlocks).setCreativeTab(CreativeTabs.REDSTONE);
+    }
+    
+    @EventHandler
+    public void postinit(FMLPostInitializationEvent event) {
+    	common_proxy.postinit(event);
+    	//client_proxy.postinit(event);
+    }
+
+    // Erst beim Serverstart, weil ToughAsNails seine drink_stats.json vorher
+    // noch gar nicht geschrieben haben muss.
+    @EventHandler
+    public void serverStarting(FMLServerStartingEvent event) {
+    	net.milchmann77.milifi.needs.DrinkRegistry.reload();
+    	net.milchmann77.milifi.needs.FoodRegistry.reload();
+    	net.milchmann77.milifi.needs.ToiletRegistry.reload();
+    	net.milchmann77.milifi.needs.WipeRegistry.reload();
+    	event.registerServerCommand(new net.milchmann77.milifi.needs.CommandHarndrang());
+    }
+}

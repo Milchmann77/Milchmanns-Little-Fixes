@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_tools",
+  "pattern": [
+    "SAW",
+    "HMM",
+    "MMM"
+  ],
+  "key": {
+    "S": {
+      "item": "milifi:white_shears"
+    },
+    "A": {
+      "item": "milifi:white_axe"
+    },
+    "W": {
+      "item": "milifi:white_sword"
+    },
+    "H": {
+      "item": "milifi:white_hoe"
+    },
+    "M": {
+      "item": "projectex:matter",
+      "data": 10
+    }
+  },
+  "result": {
+    "item": "milifi:white_katar"
+  }
+}

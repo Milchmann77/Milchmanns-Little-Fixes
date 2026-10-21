@@ -1,0 +1,37 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_tools",
+  "pattern": [
+    "HPS",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "H": {
+      "item": "milifi:violet_hammer"
+    },
+    "P": {
+      "item": "milifi:violet_pickaxe"
+    },
+    "S": {
+      "item": "milifi:violet_shovel"
+    },
+    "M": {
+      "item": "projectex:matter",
+      "data": 3
+    }
+  },
+  "result": {
+    "item": "milifi:violet_morning_star"
+  }
+}

@@ -1,0 +1,46 @@
+# Milchmanns Little Fixes - was NICHT auf GitHub soll.
+# Alles andere in D:\MCP wird hochgeladen. Pruefen: git status
+
+# --- Gradle, Build, Entwicklungs-Client ---
+.gradle/
+/build/
+/out/
+/run/
+/logs/
+/mcmodsrepo/
+
+# --- Eclipse ---
+/bin/
+/eclipse/
+/.metadata/
+/.settings/
+.classpath
+.project
+*.launch
+
+# --- IntelliJ ---
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# --- Fremde Mods, nur zum Uebersetzen (ProjectE, Reforged) ---
+/libs/
+
+# --- Sicherungen, Exporte, Ablage ---
+/backup-*/
+/pzb-export*
+/Claude outputs/
+/python/resources/
+
+# --- Dateien aus dem Forge-MDK ---
+/changelog.txt
+/CREDITS.txt
+/LICENSE.txt
+/LICENSE-Paulscode*.txt
+/README.txt
+forge*changelog.txt
+
+# --- Windows ---
+Thumbs.db
+desktop.ini

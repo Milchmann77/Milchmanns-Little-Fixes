@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_tools",
+  "pattern": [
+    "CC",
+    "CT",
+    " P"
+  ],
+  "key": {
+    "C": {
+      "item": "projectex:matter",
+      "data": 2
+    },
+    "T": {
+      "item": "milifi:pink_axe"
+    },
+    "P": {
+      "item": "projectex:matter",
+      "data": 1
+    }
+  },
+  "result": {
+    "item": "milifi:purple_axe"
+  }
+}

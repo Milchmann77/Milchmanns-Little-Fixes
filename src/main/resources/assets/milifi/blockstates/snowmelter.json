@@ -1,0 +1,7 @@
+{
+  "variants": {
+	"lit=false": { "model": "milifi:snow_melter" },
+	"lit=true":  { "model": "milifi:snow_melter_on" },
+	"inventory": { "model": "milifi:snow_melter" }
+  }
+}

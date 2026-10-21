@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/door_top",
+    "textures": {
+        "bottom": "milifi:blocks/door_bedrock_lower",
+        "top": "milifi:blocks/door_bedrock_upper"
+    }
+}

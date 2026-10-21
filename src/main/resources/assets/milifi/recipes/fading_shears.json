@@ -1,0 +1,30 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_tools",
+  "pattern": [
+    " C",
+    "T "
+  ],
+  "key": {
+    "C": {
+      "item": "projectex:matter",
+      "data": 11
+    },
+    "T": {
+      "item": "milifi:white_shears"
+    }
+  },
+  "result": {
+    "item": "milifi:fading_shears"
+  }
+}

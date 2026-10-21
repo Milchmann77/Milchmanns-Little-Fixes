@@ -1,0 +1,386 @@
+{
+    "dog_farting": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "milifi:dog/fart1",
+                "stream": false
+            },
+            {
+                "name": "milifi:dog/fart2",
+                "stream": false
+            },
+            {
+                "name": "milifi:dog/fart3",
+                "stream": false
+            },
+            {
+                "name": "milifi:dog/fart4",
+                "stream": false
+            },
+            {
+                "name": "milifi:dog/fart5",
+                "stream": false
+            },
+            {
+                "name": "milifi:dog/fart6",
+                "stream": false
+            },
+            {
+                "name": "milifi:dog/fart7",
+                "stream": false
+            }
+        ]
+    },
+    "vomiting": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "matteroverdrive:entities/failed_animal_die_0",
+                "stream": false
+            }
+        ]
+    },
+    "knocking": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "milifi:bedrockdoor/knocking1",
+                "stream": true
+            },
+            {
+                "name": "milifi:bedrockdoor/knocking2",
+                "stream": true
+            }
+        ]
+    },
+    "pulse": {
+        "category": "block",
+        "sounds": [
+            {
+                "name": "milifi:misc/pulse",
+                "stream": false
+            }
+        ]
+    },
+    "toilet_flush": {
+        "category": "block",
+        "sounds": [
+            {
+                "name": "milifi:toilet/flush1",
+                "stream": false
+            },
+            {
+                "name": "milifi:toilet/flush2",
+                "stream": false
+            },
+            {
+                "name": "milifi:toilet/flush3",
+                "stream": false
+            },
+            {
+                "name": "milifi:toilet/flush4",
+                "stream": false
+            },
+            {
+                "name": "milifi:toilet/flush5",
+                "stream": false
+            }
+        ]
+    },
+    "peeing": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "milifi:toilet/pee",
+                "stream": false
+            }
+        ]
+    },
+    "pooping": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "milifi:toilet/poop",
+                "stream": false
+            }
+        ]
+    },
+    "music.default": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/calm1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/calm2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/calm3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal4",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/nuance1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/nuance2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/piano1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/piano2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/piano3",
+                "stream": true
+            }
+        ]
+    },
+    "music.plains": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/calm1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/calm2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal4",
+                "stream": true
+            }
+        ]
+    },
+    "music.forest": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/calm2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/nuance1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative1",
+                "stream": true
+            }
+        ]
+    },
+    "music.taiga": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/calm3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative6",
+                "stream": true
+            }
+        ]
+    },
+    "music.snow": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/calm3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/piano3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative2",
+                "stream": true
+            }
+        ]
+    },
+    "music.mountain": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/hal3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative4",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative6",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/menu/menu3",
+                "stream": true
+            }
+        ]
+    },
+    "music.desert": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "milifi:music/desert1",
+                "stream": true
+            },
+            {
+                "name": "milifi:music/desert2",
+                "stream": true
+            },
+            {
+                "name": "milifi:music/desert3",
+                "stream": true
+            }
+        ]
+    },
+    "music.savanna": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/calm1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/hal4",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/piano1",
+                "stream": true
+            }
+        ]
+    },
+    "music.jungle": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/creative/creative1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative4",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/menu/menu4",
+                "stream": true
+            }
+        ]
+    },
+    "music.ocean": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/hal1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/nuance1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/nuance2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/piano2",
+                "stream": true
+            }
+        ]
+    },
+    "music.swamp": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/hal1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/menu/menu1",
+                "stream": true
+            }
+        ]
+    },
+    "music.spooky": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/creative/creative3",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/menu/menu1",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/menu/menu2",
+                "stream": true
+            }
+        ]
+    },
+    "music.mushroom": {
+        "category": "music",
+        "sounds": [
+            {
+                "name": "minecraft:music/game/creative/creative2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative4",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/menu/menu2",
+                "stream": true
+            }
+        ]
+    }
+}

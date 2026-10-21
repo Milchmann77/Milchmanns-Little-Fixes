@@ -1,0 +1,31 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_armor",
+  "pattern": [
+    "MAM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "projectex:matter",
+      "data": 11
+    },
+    "A": {
+      "item": "milifi:white_chestplate"
+    }
+  },
+  "result": {
+    "item": "milifi:fading_chestplate"
+  }
+}

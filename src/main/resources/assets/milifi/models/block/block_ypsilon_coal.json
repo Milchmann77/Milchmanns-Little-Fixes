@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:block/cube",
+    "textures": {
+        "particle": "blocks/coal_block",
+        "down": "blocks/coal_block",
+        "up": "blocks/coal_block",
+        "north": "milifi:blocks/block_ypsilon_coal",
+        "east": "milifi:blocks/block_ypsilon_coal",
+        "south": "milifi:blocks/block_ypsilon_coal",
+        "west": "milifi:blocks/block_ypsilon_coal"
+    }
+}

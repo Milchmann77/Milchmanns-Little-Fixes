@@ -1,0 +1,835 @@
+# Milchmanns Little Fixes - Kryptowährungen
+#
+# Eine Zeile pro Münze:   KÜRZEL|Name|Farbe
+#   KÜRZEL  wie an der Börse, nur A-Z und 0-9. Klein geschrieben wird es zur
+#           Registry-ID: BTC -> milifi:btc
+#   Name    so heißt die Münze im Spiel, dahinter steht das Kürzel in Klammern
+#   Farbe   Minecraft-Farbcode 0-9 oder a-f für Name, Tooltip und neue Platzhalter
+#
+# Die Reihenfolge ist die Reihenfolge im Kreativ-Reiter (hier: nach Marktwert).
+# Zu jeder Münze gehören models/item/<id>.json und textures/items/crypto/<id>.png;
+# für neue Zeilen legt python/platzhalter.py beides als Platzhalter an.
+#
+# ACHTUNG: Wer eine Zeile löscht, löscht die Münze aus allen Welten. Neue
+# Münzen gehören ans Ende oder irgendwo dazwischen - beides ist unbedenklich.
+#
+# Kurse: zuerst Binance (Euro-Paar), sonst Bitpanda, sonst Binance über USDT.
+# Stand der Liste: Bitpanda-Angebot vom 22.09.2026, 818 Münzen.
+BTC|Bitcoin|6
+ETH|Ethereum|9
+USDT|Tether|3
+BNB|Binance|6
+XRP|Ripple|7
+USDC|USD Coin|9
+SOL|Solana|a
+TRX|Tron|4
+ZEC|ZCash|6
+HYPE|Hyperliquid|e
+DOGE|Dogecoin|e
+LINK|ChainLink|9
+ADA|Cardano|9
+XLM|Stellar Lumens|7
+UNI|Uniswap|d
+NEAR|NEAR Protocol|f
+BCH|Bitcoin Cash|a
+AVAX|Avalanche|4
+LTC|Litecoin|7
+CC|Canton|b
+SUI|Sui|b
+HBAR|Hedera|7
+SHIB|Shiba Inu|c
+TAO|Bittensor|b
+OKB|OKB|9
+USDG|Global Dollar|a
+AAVE|Aave|d
+ONDO|Ondo|d
+MNT|Mantle|a
+DOT|Polkadot|5
+PEPE|Pepe|2
+M|MemeCore|6
+ENA|Ethena|e
+ASTER|Aster|d
+WLFI|World Liberty Financial|7
+ICP|Internet Computer|8
+SKY|Sky|d
+FTM|Fantom|9
+HTX|HTX|5
+VVV|Venice Token|b
+WLD|Worldcoin|f
+RLUSD|Ripple USD|6
+PUMP|Pump.fun|e
+ETC|Ethereum Classic|a
+USDD|USDD|d
+ARB|Arbitrum|b
+GT|Gate Token|d
+POL|Polygon|d
+LIGHTER|Lighter|d
+KAS|Kaspa|c
+MORPHO|Morpho|c
+JUP|Jupiter|9
+ALGO|Algorand|7
+JST|JUST|5
+PI|Pi|a
+ATOM|Cosmos|9
+CAKE|PancakeSwap|b
+QNT|Quant|6
+VET|VeChain|b
+AGIX|SingularityNet|c
+INJ|Injective|c
+FIL|Filecoin|b
+DASH|Dash|9
+RENDER|Render|4
+AERO|Aerodrome Finance|6
+APT|Aptos|8
+BNX|BinaryX|9
+STX|Stacks|9
+XDC|XDC Network|5
+FLR|Flare|d
+ETHFI|ether.fi|9
+PENGU|Pudgy Penguins|a
+CRV|Curve DAO Token|6
+KLAY|Klaytn|a
+TRUMP|Official Trump|8
+RAY|Raydium|9
+VIRTUAL|Virtuals Protocol|6
+SPX|SPX6900|a
+FET|Fetch.ai|6
+BEST|Bitpanda Ecosystem Token|c
+PONS|Pons|9
+PENDLE|Pendle|9
+EURC|EURC|c
+SEI|Sei|a
+NIGHT|Midnight|6
+TIA|Celestia|5
+ZRO|LayerZero|6
+PIEVERSE|Pieverse|a
+PYTH|Pyth Network|e
+LDO|Lido DAO|a
+XTZ|Tezos|9
+BTT|BitTorrent|7
+SUN|Sun (New)|d
+DCR|Decred|d
+GNO|Gnosis|e
+ADI|Adi|d
+IMX|Immutable X|d
+MON|Monad|9
+AR|Arweave|9
+FF|Falcon Finance|a
+LUNC|Terra Classic|a
+BONK|Bonk|5
+EOS|EOS|7
+BR|Bedrock|e
+ANT|Aragon|9
+CFX|Conflux|a
+USELESS|Useless Coin|9
+FLOKI|FLOKI|9
+SYRUP|Maple Finance|9
+OP|Optimism|4
+ENS|Ethereum Name Service|e
+GRT|The Graph|9
+STRK|Starknet|c
+TWT|Trust Wallet Token|c
+WIF|Dogwifhat|c
+NFT|AINFT|b
+JTO|Jito|b
+RUNE|THORChain|9
+COMP|Compound|b
+THETA|Theta Network|b
+JASMY|JasmyCoin|a
+KITE|Kite|6
+IOTA|IOTA|c
+ZAMA|Zama|a
+EDGE|edgeX|b
+KAIA|Kaia|b
+ZBCN|Zebec Network|9
+B|BUILDon|b
+CVX|Convex Finance|c
+AKT|Akash|b
+FARTCOIN|Fartcoin|b
+H|Humanity Protocol|9
+NPC|Non-Playable Coin|d
+AXS|Axie Infinity Shard|9
+2Z|DoubleZero|9
+AIOZ|AIOZ Network|a
+TRAC|OriginTrail|6
+XEC|eCash|a
+NEO|NEO|a
+XPL|Plasma|9
+MANA|Decentraland|c
+EIGEN|EigenLayer|c
+MC|Merit Circle|a
+XCN|Onyxcoin|b
+CASHCAT|Cash Cat|d
+CHZ|Chiliz|c
+MINA|Mina|5
+VSN|Vision|9
+TEL|Telcoin|c
+SFP|SafePal|9
+A|Vaulta|6
+KMNO|Kamino|a
+DAR|Mines of Dalarnia|9
+MET|Meteora|d
+1INCH|1inch|d
+PLA|PlayDapp (Old)|c
+TOMO|TomoChain|d
+ZEN|Horizen|d
+SENT|Sentient|6
+FORM|Four|e
+WMT|World Mobile Token|c
+POLY|Polymath|c
+EGLD|MultiversX|b
+STPT|Standard Tokenization Protocol|6
+BAT|Basic Attention Token|6
+AWE|AWE Network|d
+GLM|Golem|d
+SAND|The Sandbox|9
+EURCV|EUR CoinVertible|c
+DYDX|dYdX|5
+ZKSYNC|zkSync|5
+DOG|Dog (Bitcoin)|c
+S|Sonic|f
+SKR|Seeker|c
+APE|ApeCoin|9
+MELANIA|Official Melania Meme|a
+OCEAN|Ocean Protocol|7
+ATH|Aethir|6
+IP|Story|d
+QTUM|Qtum|9
+RSR|Reserve Rights|c
+ORDI|Ordinals|a
+DEEP|DeepBook Protocol|c
+ZRX|0x|7
+GRASS|Grass|e
+EUROC|Euro Coin|9
+GALA|Gala|f
+BEAMX|Beam|b
+SUPER|SuperVerse|9
+UAI|UnifAI Network|d
+CHIP|USD.AI|d
+ORCA|Orca|c
+GAS|Gas|a
+SOSO|SoSoValue|d
+PROM|Prom|a
+WEMIX|WEMIX|b
+SOONSVM|Soon|6
+TAG|Tagger|9
+VELO|Velo|c
+HNT|Helium|d
+MIOTA|IOTA (Old)|b
+RIF|RSK Infrastructure Framework|a
+FTT|FTX Token|b
+COW|CoW Protocol|5
+LPT|Livepeer|9
+LSK|Lisk|9
+GMX|GMX|b
+KSM|Kusama|6
+KAITO|Kaito|e
+ONE|Harmony|d
+PLUME|Plume|d
+YFI|Yearn.Finance|9
+SNX|Synthetix|5
+DGB|DigiByte|9
+STG|Stargate Finance|b
+CFG|Centrifuge|a
+SAFE|Safe|d
+WAL|Walrus|9
+TFUEL|Theta Fuel|5
+KAVA|Kava|6
+PEAQ|peaq|e
+ZETA|ZetaChain|a
+RE|Re Protocol|b
+DATAIP|Data Network|d
+HOT|Holo|e
+SUSHI|SushiSwap|d
+BOME|BOOK OF MEME|6
+ZIL|Zilliqa|b
+TURBO|Turbo|a
+FXS|Frax Share|9
+HUMA|Huma Finance|a
+ZIG|ZIGChain|d
+NMR|Numeraire|9
+VTHO|VeThor Token|a
+W|Wormhole|b
+NXPC|NEXPACE|d
+ALLO|Allora|b
+G|Gravity|9
+NEX|Nexus|d
+TVK|Virtua|d
+CKB|Nervos Network|c
+PAN|Pantos|9
+AI16Z|ai16z|d
+BIO|Bio Protocol|b
+OMI|Ecomi|b
+ELF|aelf|d
+AXL|Axelar|a
+CTC|Creditcoin|b
+ASTR|Astar|5
+ACH|Alchemy Pay|5
+ROSE|Oasis Network|a
+BRETT|Brett|9
+QUICK|QuickSwap [Old]|a
+AB|AB|d
+TH|Threshold|a
+CELO|Celo|9
+SSV|ssv.network|b
+ONT|Ontology|9
+PNUT|Peanut the Squirrel|b
+BLUR|Blur|c
+BERA|Berachain|e
+SPK|Spark|c
+QUBIC|Qubic|6
+RED|RedStone|a
+ENJ|Enjin Coin|a
+FLOW|Flow|a
+POPCAT|Popcat|b
+SC|Siacoin|a
+XVS|Venus|e
+TOSHI|Toshi|c
+TRB|Tellor|6
+LOKA|League of Kingdoms Arena|e
+SYN|Synapse|5
+ID|SPACE ID|a
+XNO|Nano|5
+OMNI|Omni Network|6
+GPS|GoPlus Security|c
+CROSS|Cross|e
+0G|0G|e
+XYO|XYO|d
+ANKR|Ankr|d
+RONIN|Ronin|e
+ESP|Espresso|e
+MASK|Mask Network|5
+IO|IO.NET|a
+MOODENG|Moo Deng|d
+AZTEC|Aztec|9
+PEOPLE|ConstitutionDAO|9
+MOG|Mog Coin|d
+SOMI|Somnia|c
+DEGO|Dego Finance|5
+PROVE|Succinct|d
+REQ|Request|a
+POLYX|Polymesh|6
+ALT|Altlayer|5
+ALCH|Alchemist AI|c
+LINEA|Linea|d
+RPL|Rocket Pool|b
+CSPR|Casper|9
+MUBARAK|Mubarak|d
+DUSK|Dusk|a
+BARD|Lombard Protocol|c
+PHA|Phala Network|a
+MOCA|Moca Network|c
+HOLO|Holoworld AI|5
+MEW|cat in a dogs world|9
+COTI|COTI|c
+SNT|Status|a
+NEIROCTO|Neiro (First Neiro On Ethereum)|b
+WIN|WINkLink|9
+AT|APRO|5
+SNEK|SNEK|9
+LUNA|Terra 2.0|b
+MEME|Memecoin|a
+GIGGLE|Giggle Fund|a
+CCD|Concordium|a
+EDU|Open Campus|e
+ZORA|ZORA|6
+BAND|Band Protocol|9
+RVN|Ravencoin|d
+AVNT|Avantis|d
+BNT|Bancor|6
+UMA|UMA|c
+POWR|Powerledger|5
+WAVES|Waves|9
+ME|Magic Eden|6
+IOTX|IoTeX|d
+BABY|Babylon|6
+ORN|Orion|e
+MOVE|Movement|e
+MERL|Merlin Chain|d
+KGEN|KGeN|9
+MMT|Momentum|9
+ZEREBRO|Zerebro|a
+VANA|Vana|b
+BILL|Billions Network|b
+MANTA|Manta Network|a
+B2|BSquared Network|e
+ETHW|EthereumPoW|9
+DBR|deBridge|b
+REZ|Renzo|9
+LAYER|Solayer|a
+STEEM|Steem|a
+ORBS|Orbs|d
+OPEN|OpenLedger|9
+PUNDIX|Pundi X (New)|a
+ACX|Across Protocol|b
+MEGA|MegaETH|a
+BNKR|BankrCoin|b
+KNC|Kyber Network|b
+LAPTOP|Hunter Biden's Laptop|5
+HIVE|Hive|5
+RLC|iExec RLC|a
+SQD|Subsquid|d
+SAHARA|Sahara AI|a
+NIL|Nillion|b
+IOST|IOST|6
+ICE|Ice Open Network|9
+LISTA|Lista DAO|6
+MTL|Metal|a
+ARKM|Arkham|6
+SKL|SKALE Network|a
+OSMO|Osmosis|a
+GENSYN|Gensyn AI|a
+FRAX|Frax|e
+CPOOL|Clearpool|5
+SWFTC|SwftCoin|c
+CVC|Civic|b
+ILV|Illuvium|a
+C|Chainbase|a
+VELODROME|Velodrome Finance|a
+HT|Huobi Token|9
+ERG|Ergo|e
+CTSI|Cartesi|a
+ACU|Acurast|6
+METIS|MetisDAO|9
+GMT|Green Metaverse Token|e
+MBG|MultiBank Group|a
+CELR|Celer Network|c
+EV|Everything|d
+NOS|Nosana|d
+HOME|Defi App|6
+HYPER|Hyperlane|6
+WAXP|WAX|9
+DEGEN|Degen|d
+AUCTION|Bounce Token|a
+FLOCK|FLock.io|c
+FLUX|Flux|a
+CETUS|Cetus Protocol|e
+BSB|Block Street|9
+XCH|Chia|c
+SPACE|Spacecoin|6
+OPG|OpenGradient|9
+SLP|Smooth Love Potion|6
+ICNT|Impossible Cloud Network Token|a
+WOO|WOO Network|9
+CORE|Core Dao|d
+STRAX|Stratis|5
+BLAST|Blast|b
+SIGN|Sign|9
+AEVO|Aevo|a
+LQTY|Liquity|9
+MYX|MYX Finance|a
+API3|API3|b
+AIXBT|aixbt by Virtuals|a
+BICO|Biconomy|a
+MANTRA|MANTRA (New)|a
+CYBER|Cyber|b
+GIGA|Gigachad|b
+CARV|Carv|e
+CLOUD|Cloud|d
+BREV|Brevis|a
+FIDA|Solana Name Service|6
+ROBO|Fabric Protocol|a
+EPIC|Epic Chain|5
+ENSO|Enso|d
+XYM|Symbol|6
+PRL|Perle|9
+CTK|Shentu|a
+AITECH|Solidus Ai Tech|a
+USDCV|USD CoinVertible|c
+ICX|ICON|e
+CGPT|ChainGPT|c
+BIRB|Moonbirds|a
+SAPIEN|Sapien|6
+AUDIO|Audius|5
+AIC|AI Companions|d
+AGLD|Adventure Gold|c
+YGG|Yield Guild Games|e
+ADS|Alkimi|c
+TUT|Tutorial|a
+ANIME|Animecoin|9
+TNSR|Tensor|9
+DODO|DODO|a
+BIGTIME|Big Time|a
+PIXEL|Pixels|9
+GOAT|Goatseus Maximus|9
+BLESS|Bless|b
+TAIKO|Taiko|a
+AVA|AVA|d
+CHR|Chromia|a
+SONIC|Sonic SVM|6
+DIA|DIA|9
+HPOS10I|HarryPotterObamaSonic10Inu|9
+CAT|Simon's Cat|d
+BTR|Bitlayer|a
+ACE|Fusionist|6
+MAGIC|MAGIC|9
+C98|Coin98|d
+ARPA|ARPA Chain|d
+XAI|Xai|b
+SLX|Solstice|d
+MBL|MovieBloc|a
+WCT|WalletConnect Token|a
+PORTAL|Portal|5
+GRIFFAIN|GRIFFAIN|6
+XNY|Codatta|5
+INIT|Initia|9
+AERGO|Aergo|d
+WET|Humidifi|d
+SAGA|Saga|a
+JOE|JOE|9
+DOOD|Doodles|9
+ORDER|Orderly Network|c
+RAD|Radicle|e
+LA|Lagrange|d
+ALICE|MyNeighborAlice|9
+F|SynFutures|a
+MIRA|Mira|b
+PONKE|Ponke|9
+KERNEL|KernelDAO|b
+STORJ|Storj|c
+HEI|Heima|b
+PARTI|Particle Network|5
+STBL|STBL|b
+ZKP|zkPass|6
+CLANKER|Tokenbot|6
+PUFFER|Puffer|a
+OGN|Origin Protocol|b
+LRC|Loopring|9
+BMT|Bubblemaps|a
+SXT|Space and Time|c
+OM|MANTRA (Old)|b
+DOLO|Dolomite|d
+ZKC|Boundless|e
+GAL|Galxe|d
+LUMIA|Lumia|9
+WMTX|World Mobile Token|b
+WAN|Wanchain|a
+KAT|Katana|c
+FHE|Mind Network|6
+TGBP|Tokenised GBP|c
+VENOM|Venom|5
+EDEN|OpenEden|a
+TRUST|Intuition|c
+RARE|SuperRare|c
+IN|INFINIT|9
+MAV|Maverick Protocol|9
+DRIFT|Drift|5
+OXT|Orchid|e
+THE|THENA|c
+ACT|Act I : The AI Prophecy|9
+NEWT|Newton Protocol|6
+NAVX|Navi Protocol|d
+QI|BENQI|b
+AGI|Delysium|a
+MOVR|Moonriver|d
+OBT|Oobit (Old)|c
+BOBA|Boba Network|d
+BEL|Bella Protocol|d
+ERA|Caldera|a
+BB|BounceBit|d
+TLM|Alien Worlds|a
+COQ|Coq Inu|a
+EUROP|EUROP|b
+AI|Sleepless AI|5
+SHELL|MyShell|d
+STO|StakeStone|a
+DYM|Dymension|b
+ATM|Atletico De Madrid Fan Token|e
+KAIO|KAIO|9
+PROMPT|Wayfinder|a
+ADX|Ambire AdEx|c
+SOPH|Sophon|a
+BAL|Balancer|9
+TRIA|Tria|e
+COOKIE|Cookie DAO|9
+ZRC|Zircuit|d
+SD|Stader|b
+IAG|IAGON|e
+UP|Superform|9
+AVAIL|Avail|d
+SANTOS|Santos FC Fan Token|a
+PRIME|Echelon Prime|a
+NAKA|Nakamoto Games|6
+SWARMS|Swarms|a
+MAVIA|Heroes of Mavia|d
+VINE|Vine Coin|c
+USDQ|Quantoz USDQ|d
+LUNR|LunarCrush|a
+REP|Augur v2|7
+YB|YieldBasis|a
+BADGER|Badger DAO|5
+GTC|Gitcoin|6
+ACN|AITECH Cloud Network|d
+HAEDAL|Haedal Protocol|e
+ALPINE|Alpine F1 Team Fan Token|c
+PTB|Portal to Bitcoin|d
+POND|Marlin|b
+QUICKNEW|QuickSwap|a
+GLMR|Moonbeam|d
+AST|AirSwap|a
+ASR|AS Roma Fan Token|6
+SOLO|Sologenic|a
+XRD|Radix|a
+DENT|Dent|a
+TREE|Treehouse|d
+PSG|Paris Saint-Germain Fan Token|d
+OMG|OMG Network|9
+FRONT|Frontier|e
+LIT|Litentry|a
+SOIL|Soil|a
+ESE|Eesee|c
+TURTLE|Turtle|d
+POLS|Polkastarter|5
+LINGO|Lingo|a
+HONEY|Hivemapper|6
+APU|Apu Apustaja|a
+ORAI|Oraichain|6
+HEMI|Hemi|b
+FUEL|Fuel Network|6
+RBNT|Redbelly Network|d
+SOLV|Solv Protocol|d
+PORTO|FC Porto Fan Token|9
+LYX|LUKSO|d
+TOWNS|TOWNS|9
+FLIP|Chainflip|5
+MDT|Measurable Data Token|9
+EFI|Efinity Token|5
+OL|Open Loot|9
+HPP|House Party Protocol|a
+NKN|NKN|d
+GUN|GUNZ|a
+NOM|Nomina|d
+LAZIO|SS Lazio Fan Token|c
+XEM|NEM|b
+SYND|Syndicate|e
+OOB|OOBIT|6
+CITY|Manchester City Fan Token|9
+HFT|Hashflow|a
+TAC|TAC Protocol|c
+JUV|Juventus Fan Token|a
+FARM|Harvest Finance|a
+LMWR|LimeWire|6
+ESPORTS|Yooldo|b
+FWOG|FWOG|b
+UTK|xMoney|b
+COREUM|Coreum|b
+SCR|Scroll|d
+SPC|SPACE|5
+CLV|CLV|d
+MLN|Enzyme|a
+SWELL|Swell Network|6
+SUPRA|Supra|5
+NIM|Nimiq|e
+BLZ|Bluzelle|b
+ROAM|Roam|c
+MPC|Partisia Blockchain|c
+TX|TX|a
+FORTH|Ampleforth Governance Token|d
+ZK|Polyhedra Network|a
+ASP|Aspecta|a
+TAI|TARS AI|a
+AVL|Avalon Labs|5
+ACM|AC Milan Fan Token|9
+SMR|Shimmer|b
+LAVA|Lava Network|e
+GHST|Aavegotchi|5
+AIT|AIT Protocol|5
+L3|Layer 3|a
+RWA|RWA Inc. (Old)|5
+REN|REN|9
+MITO|Mitosis|6
+SUNDOG|SUNDOG|a
+SLERF2|SLERF v2|d
+SCRT|Secret|a
+A8|Ancient8|a
+REI|REI Network|9
+VFY|zkVerify|c
+HIGH|Highstreet|9
+KMD|Komodo|7
+TOKEN|TokenFi|9
+ZEUS|Zeus Network|c
+D|Dar Open Network|d
+ERN|Ethernity|d
+SWEAT|Sweat Economy|a
+CTXC|Cortex|6
+AZERO|Aleph Zero|d
+MYRO|Myro|b
+MLC|My Lovely Coin|e
+REEF|Reef|6
+SRM|Serum|d
+DOCK|Dock|9
+HGPT|HyperGPT|9
+BENDOG|Ben the Dog|b
+XSWAP|XSwap|a
+IMU|Immunefi|a
+DMC|DeLorean|9
+RIZE|RIZE|a
+WOD|World of Dypians|d
+VANRY|Vanar|9
+CREO|Creo Engine|5
+SAMO|Samoyedcoin|b
+PDA|PlayDapp|b
+ELIZAOS|ElizaOS|a
+OFC|OneFootball Credits|5
+CXT|Covalent X Token|a
+KDA|Kadena|d
+SLERF|SLERF (Old)|c
+XRT|Robonomics|d
+PERP|Perpetual Protocol|e
+CAGA|Crypto Asset Governance Alliance|6
+HIPPO|sudeng|c
+LIME|iMe Lab|e
+XDB|XDB CHAIN|9
+PYR|Vulcan Forged PYR|c
+HOOK|Hooked Protocol|9
+TRU|TrueFi|9
+TT|ThunderCore|a
+CVP|PowerPool|b
+EURAU|AllUnity EUR|d
+SYS|Syscoin|6
+VOXEL|Voxies|9
+HAI|Hacken Token|c
+AKITA|Akita|5
+ATR|Artrade|6
+IDEX|IDEX|a
+CAMP|Camp Network|e
+RWAINC|RWA Inc.|c
+PENGUIN|Nietzschean Penguin|c
+RFRM|Reform DAO|5
+BST|Blocksquare Token|9
+WIFI|WiFi Map|9
+SAROS|Saros|d
+RDNT|Radiant Capital|c
+LVLY|Lyvely|9
+LOOM|Loom Network|b
+CHEQ|cheqd|9
+ATA|Automata Network|d
+DESCI|SUI Desci Agents|9
+GOAL|TOPGOAL|a
+UXLINK|UXLINK|c
+WLTH|Common Wealth|9
+QBX|QBX|d
+LGCT|Legacy Token|b
+FCON|SpaceFalcon|a
+DEVVE|DevvE|a
+VRA|Verasity|9
+MAT|Matchain|5
+XFI|CrossFi|a
+HIFI|Hifi Finance|d
+DUEL|GameGPT|6
+VIC|Viction|a
+BAKE|Bakery Token|9
+HAPPY|Happy Cat|a
+GTAI|GT Protocol|a
+FIO|FIO Protocol|e
+ACA|Acala Token|b
+KIMA|Kima Network|b
+NULS|Nuls|b
+OBOL|Obol|6
+ZERO|ZeroLend|9
+ALPHA|Stella|d
+VC|VinuChain|d
+OAX|OAX|6
+DEFI|DeFi|a
+FLM|Flamingo|a
+WSI|WeSendit|9
+BEER|Beercoin|d
+DATA|Streamr|c
+NTRN|Neutron|c
+MBOX|MOBOX|b
+LINA|Linear|c
+DF|dForce|b
+GOATS|GOATS|d
+BCUT|bitsCrunch|b
+NEIRO|Neiro Ethereum|b
+FOMO|FOMO|9
+BUZ|Buz Economy|d
+PHIL|Phil|a
+ONDOAI|Ondo DeFAI|5
+PHB|Phoenix|b
+FIS|StaFi|a
+A2Z|Arena-Z|d
+LOOKS|LooksRare|5
+ALKIMI|Alkimi|6
+BOND|BarnBridge|e
+RITE|ritestream|a
+DEAI|Zero1 Labs|6
+ARTY|Artyfact|a
+INFRA|Bware|5
+MRSOON|Ton Station|6
+COMBO|COMBO|d
+RVV|Astra Nova|c
+SERSH|Serenity|d
+NFP|NFPrompt|d
+UNFI|Unifi Protocol DAO|d
+ES|Eclipse|a
+SXP|SXP|5
+J|Jambo|9
+AGENT|AgentLayer|d
+PIRATE|Pirate Nation|9
+STMX|StormX|a
+AAX|Academic Labs|d
+WOLF|LandWolf|e
+EGO|EGO|6
+MDX|Mdex|a
+FRBK|FreeBnk|9
+LL|LightLink|d
+IRIS|IRISnet|d
+LEVER|LeverFi|5
+MSN|Meson Network|a
+SIDUS|SIDUS|5
+SUIAI|SUI Agents|d
+WSDM|Wisdomise AI|a
+BLAZE|StoryFire|c
+KEY|SelfKey|d
+PIXFI|Pixelverse|5
+CAM|Camino Network|6
+VEXT|Veloce|a
+SDM|Shieldeum|d
+MKR|Maker|b
+REACH|/Reach|6
+SLF|Self Chain|e
+SYNT|Synternet|a
+F3|Friend3|9
+TRIO|Trio (OrdinalsBot)|5
+VDA|Verida|d
+BDXN|BONDEX|d
+ATWO|Arena Two|b
+LYNX|Lynex|d
+XCAD|XCAD Network|a
+SQR|Magic Square|d
+DCB|Decubate|a
+TROY|TROY|b
+CHESS|Tranchess|d
+SLN|Smart Layer Network|e
+EMT|EMAIL Token|c
+EYWA|EYWA|9
+GPT|QnA3.AI|a
+O4DX|OrangeDX|6
+BEFI|BeFi Labs|a
+INSP|Inspect|6
+FOR|ForTube|5
+FURY|Engines of Fury|c
+FPS|Web3War|9
+AKRO|Kaon|9
+UNIT0|UNIT0 Token|d
+NOTAI|NOTAI|9
+MXC|Moonchain|b
+LBR|Lybra Finance|e
+AIAGENT|Casper AI|9
+CHAPZ|Chappyz|a
+EXVG|Exverse|d
+LAND|Outlanders|a
+ORFY|Ordify|5
+IGU|IguVerse|c
+ZORO|ZoRobotics|9
+VIA|Octavia|6
+LOE|Legends of Elysium|9
+RWS|Real World Services|6
+GODS|Gods Unchained|5
+CTR|Citrea|d
+AIN|Infinity Ground|a
+GENIUS|Genius Terminal|a
+CAP|Cap|b
+NES|Nesa|d
+DRV|Derive|e

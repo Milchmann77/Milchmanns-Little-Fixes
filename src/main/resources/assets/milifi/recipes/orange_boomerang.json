@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "reforged"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_boomerangs",
+  "pattern": [
+    "CPP",
+    " BP",
+    "  C"
+  ],
+  "key": {
+    "C": {
+      "item": "projectex:matter",
+      "data": 9
+    },
+    "P": {
+      "item": "projectex:matter",
+      "data": 8
+    },
+    "B": {
+      "item": "milifi:yellow_boomerang"
+    }
+  },
+  "result": {
+    "item": "milifi:orange_boomerang"
+  }
+}

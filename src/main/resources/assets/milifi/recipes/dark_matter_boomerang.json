@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "reforged"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_boomerangs",
+  "pattern": [
+    "CPP",
+    " BP",
+    "  C"
+  ],
+  "key": {
+    "C": {
+      "item": "projecte:item.pe_matter",
+      "data": 0
+    },
+    "P": {
+      "type": "forge:ore_dict",
+      "ore": "gemDiamond"
+    },
+    "B": {
+      "item": "reforged:diamond_boomerang"
+    }
+  },
+  "result": {
+    "item": "milifi:dark_matter_boomerang"
+  }
+}

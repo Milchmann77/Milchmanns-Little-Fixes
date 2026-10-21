@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "milifi:plastic_pickaxe"
+    },
+    "title": {
+      "text": "HDPE wie »Hält Doch Praktisch Ewig«"
+    },
+    "description": {
+      "text": "Repariere ein Plastik-Werkzeug im Amboss."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+
+  "criteria": {
+    "repaired_plastic_tool": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+
+  "requirements": [
+    ["repaired_plastic_tool"]
+  ]
+}

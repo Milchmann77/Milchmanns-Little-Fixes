@@ -1,0 +1,88 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "minecraft:blocks/stone",
+    "stone": "minecraft:blocks/stone",
+    "grains": "milifi:blocks/element_ore"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#stone",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#stone",
+          "cullface": "up"
+        },
+        "north": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#stone",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#stone",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#stone",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#stone",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#grains",
+          "cullface": "down",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#grains",
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#grains",
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#grains",
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#grains",
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [0, 0, 16, 16],
+          "texture": "#grains",
+          "cullface": "east",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

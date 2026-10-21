@@ -1,0 +1,30 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_armor",
+  "pattern": [
+    "MMM",
+    "MAM"
+  ],
+  "key": {
+    "M": {
+      "item": "projectex:matter",
+      "data": 1
+    },
+    "A": {
+      "item": "milifi:magenta_helmet"
+    }
+  },
+  "result": {
+    "item": "milifi:pink_helmet"
+  }
+}

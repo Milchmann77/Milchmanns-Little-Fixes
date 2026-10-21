@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "thermalfoundation:blocks/storage/block_silver",
+    "up": "thermalfoundation:blocks/storage/block_silver",
+    "north": "milifi:blocks/spule",
+    "south": "milifi:blocks/spule",
+    "west": "milifi:blocks/spule",
+    "east": "milifi:blocks/spule"
+  }
+}

@@ -1,0 +1,195 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:3.+'
+    }
+}
+        
+apply plugin: 'net.minecraftforge.gradle'
+// Only edit below this line, the above code adds and enables the necessary things for Forge to be setup.
+apply plugin: 'eclipse'
+apply plugin: 'maven-publish'
+
+version = '26w43'
+group = 'com.milchmann77.milifi' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
+archivesBaseName = 'milifi'
+
+sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8' // Need this here so eclipse task generates correctly.
+
+minecraft {
+    // The mappings can be changed at any time, and must be in the following format.
+    // snapshot_YYYYMMDD   Snapshot are built nightly.
+    // stable_#            Stables are built at the discretion of the MCP team.
+    // Use non-default mappings at your own risk. they may not always work.
+    // Simply re-run your setup task after changing the mappings to update your workspace.
+    //mappings channel: 'snapshot', version: '20171003-1.12'
+    mappings channel: 'snapshot', version: '20171003-1.12'
+    // makeObfSourceJar = false // an Srg named sources jar is made by default. uncomment this to disable.
+    
+    // accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+
+    // Default run configurations.
+    // These can be tweaked, removed, or duplicated as needed.
+    runs {
+        client {
+            workingDirectory project.file('run')
+
+            // Recommended logging data for a userdev environment
+            property 'forge.logging.markers', 'SCAN,REGISTRIES,REGISTRYDUMP'
+
+            // Recommended logging level for the console
+            property 'forge.logging.console.level', 'debug'
+
+            // Den Kern von Milifi (core/MilifiLoadingPlugin) laedt Forge in der
+            // Entwicklungsumgebung nur, wenn man ihn hier nennt. Im fertigen Jar
+            // steht er im Manifest (siehe jar unten).
+            property 'fml.coreMods.load', 'net.milchmann77.milifi.core.MilifiLoadingPlugin'
+        }
+
+        server {
+
+            // Recommended logging data for a userdev environment
+            property 'forge.logging.markers', 'SCAN,REGISTRIES,REGISTRYDUMP'
+
+            // Recommended logging level for the console
+            property 'forge.logging.console.level', 'debug'
+
+            property 'fml.coreMods.load', 'net.milchmann77.milifi.core.MilifiLoadingPlugin'
+        }
+    }
+}
+
+// Klassen und Ressourcen in denselben Ordner. Sonst legt Gradle sie getrennt ab
+// (build/classes/java/main und build/resources/main), Forge sucht Texturen, Modelle
+// und Klaenge im Entwicklungs-Client (runClient) aber nur im Ordner der Klassen -
+// und findet dort keine. Aufs fertige Jar hat das keinen Einfluss.
+sourceSets.main.output.resourcesDir = sourceSets.main.java.outputDir
+
+// Repositories auf Projektebene - der buildscript-Block ganz oben gilt nur
+// fuer Gradle selbst, nicht fuer die Abhaengigkeiten der Mod.
+repositories {
+    // CC:Tweaked fuer 1.12.2 liegt in Maven Central.
+    mavenCentral()
+
+    // Zweitquelle, falls Central die gewuenschte Ausgabe mal nicht hat.
+    maven {
+        name = 'squiddev'
+        url  = 'https://squiddev.cc/maven/'
+    }
+}
+
+dependencies {
+    // Specify the version of Minecraft to use, If this is any group other then 'net.minecraft' it is assumed
+    // that the dep is a ForgeGradle 'patcher' dependency. And it's patches will be applied.
+    // The userdev artifact is a special name and will get all sorts of transformations applied to it.
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859'
+
+    // ComputerCraft / CC:Tweaked - nur zum Uebersetzen, zur Laufzeit optional.
+    //
+    // Bewusst OHNE fg.deobf: die Umschreibung braucht es nur, wenn man durch
+    // eine fremde Mod hindurch Minecraft-Methoden aufruft. Das tun wir nicht -
+    // alle benutzten Stellen (registerPeripheralProvider, getType, callMethod,
+    // executeMainThreadTask ...) tragen CC-eigene Namen, und Klassennamen sind
+    // in SRG und MCP gleich. fg.deobf hat hier nur den DeobfuscatingRepo zum
+    // Stolpern gebracht.
+    //
+    // compileOnly haelt die Mod aus dem Laufzeit-Klassenpfad heraus, wo ihre
+    // SRG-Namen in der Entwicklungsumgebung sonst Aerger machen wuerden.
+    compileOnly 'org.squiddev:cc-tweaked-1.12.2:1.89.2'
+
+    // ProjectE - die Materie-Werkzeuge erben von dessen Werkzeugklassen.
+    //
+    // Genau wie bei CC nur zum Uebersetzen und ohne fg.deobf: die Jar in libs
+    // traegt SRG-Namen, das stoert den Uebersetzer nicht. Beim reobfJar liegt
+    // sie mit auf dem Klassenpfad, dadurch bekommen die ueberschriebenen
+    // Methoden die richtigen SRG-Namen. Zur Laufzeit kommt ProjectE aus dem
+    // Modordner - im Entwicklungs-Client also aus run/mods; ohne ProjectE
+    // registriert milifi die Werkzeuge gar nicht erst.
+    compileOnly files('libs/ProjectE-1.12.2-PE1.4.1.jar')
+
+    // Reforged - die Materie-Bumerangs erben von dessen Bumerang (ItemBoomerang).
+    // Wie bei ProjectE nur zum Uebersetzen und ohne fg.deobf, die Jar liegt in libs.
+    // Fehlt Reforged im Modordner, registriert milifi die Bumerangs gar nicht erst.
+    compileOnly files('libs/Reforged-0.7.9-1.12+.jar')
+
+    // CoFH Core - nur fuer die Schnittstelle IDismantleable: Ueber sie baut der
+    // Rollgabelschluessel (Crescent Hammer) aus Thermal Foundation den
+    // Schneeschmelzer samt Energie ab. Wie oben nur zum Uebersetzen, die Jar
+    // liegt in libs. Fehlt CoFH Core im Modordner, nimmt FML die Schnittstelle
+    // wieder heraus (@Optional.Interface in BlockSnowMelter).
+    compileOnly files('libs/CoFHCore-1.12.2-4.6.6.1-universal.jar')
+
+    // Thermal Expansion - die chemischen Elemente bekommen ihre Rezepte im
+    // Pulverizer und Induction Smelter samt Nebenprodukten (compat/ThermalElements).
+    // Wie oben nur zum Uebersetzen, die Jar liegt in libs. Ohne Thermal Expansion
+    // im Modordner laedt milifi die Klasse gar nicht erst.
+    compileOnly files('libs/ThermalExpansion-1.12.2-5.5.7.1-universal.jar')
+
+    // You may put jars on which you depend on in ./libs or you may define them like so..
+    // compile "some.group:artifact:version:classifier"
+    // compile "some.group:artifact:version"
+    // Real examples
+    // compile 'com.mod-buildcraft:buildcraft:6.0.8:dev'  // adds buildcraft to the dev env
+    // compile 'com.googlecode.efficient-java-matrix-library:ejml:0.24' // adds ejml to the dev env
+
+    // The 'provided' configuration is for optional dependencies that exist at compile-time but might not at runtime.
+    // provided 'com.mod-buildcraft:buildcraft:6.0.8:dev'
+
+    // These dependencies get remapped to your current MCP mappings
+    // deobf 'com.mod-buildcraft:buildcraft:6.0.8:dev'
+
+    // For more info...
+    // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
+    // http://www.gradle.org/docs/current/userguide/dependency_management.html
+
+}
+
+// Example for how to get properties into the manifest for reading by the runtime..
+jar {
+    // Die beiden Thaumcraft-Schnittstellen in src/main/java/thaumcraft braucht
+    // nur der Uebersetzer (die Materie-Ruestung erbt von RMArmor aus ProjectE,
+    // und die traegt sie). Ins Jar duerfen sie nicht - sonst stuenden sie dem
+    // echten Thaumcraft im Weg.
+    exclude 'thaumcraft/**'
+
+    manifest {
+        attributes([
+            "Specification-Title": "milifi",
+            "Specification-Vendor": "milchmann77",
+            "Specification-Version": "1", // We are version 1 of ourselves
+            "Implementation-Title": project.name,
+            "Implementation-Version": "${version}",
+            "Implementation-Vendor" :"milchmann77",
+            "Implementation-Timestamp": new Date().format("dd-MM-yyyy'T'HH:mm:ssZ"),
+
+            // Milifi bringt einen kleinen Kern mit, der vor Minecraft geladen wird:
+            // Er sorgt dafuer, dass Items mit Nummern ueber 32767 heil uebers Netz
+            // gehen (LAN-Gaeste). Die zweite Zeile sagt Forge, dass in derselben
+            // Jar auch die eigentliche Mod steckt.
+            "FMLCorePlugin": "net.milchmann77.milifi.core.MilifiLoadingPlugin",
+            "FMLCorePluginContainsFMLMod": "true"
+        ])
+    }
+}
+
+// Example configuration to allow publishing using the maven-publish task
+// This is the preferred method to reobfuscate your jar file
+jar.finalizedBy('reobfJar') 
+// However if you are in a multi-project build, dev time needs unobfed jar files, so you can delay the obfuscation until publishing by doing
+//publish.dependsOn('reobfJar')
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifact jar
+        }
+    }
+    repositories {
+        maven {
+            url "file:///${project.projectDir}/mcmodsrepo"
+        }
+    }
+}

@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_tools",
+  "pattern": [
+    "CCC",
+    " T ",
+    " P "
+  ],
+  "key": {
+    "C": {
+      "item": "projectex:matter",
+      "data": 1
+    },
+    "T": {
+      "item": "milifi:magenta_pickaxe"
+    },
+    "P": {
+      "item": "projectex:matter",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "milifi:pink_pickaxe"
+  }
+}

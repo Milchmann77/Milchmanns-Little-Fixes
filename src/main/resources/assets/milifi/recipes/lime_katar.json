@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:matter_tools",
+  "pattern": [
+    "SAW",
+    "HMM",
+    "MMM"
+  ],
+  "key": {
+    "S": {
+      "item": "milifi:lime_shears"
+    },
+    "A": {
+      "item": "milifi:lime_axe"
+    },
+    "W": {
+      "item": "milifi:lime_sword"
+    },
+    "H": {
+      "item": "milifi:lime_hoe"
+    },
+    "M": {
+      "item": "projectex:matter",
+      "data": 7
+    }
+  },
+  "result": {
+    "item": "milifi:lime_katar"
+  }
+}
