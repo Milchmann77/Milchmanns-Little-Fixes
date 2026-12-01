@@ -1,52 +1,90 @@
 {
+  "forge_marker": 1,
+  "defaults": {
+    "model": "cube_all",
+    "textures": {
+      "all": "milifi:blocks/element_block"
+    },
+    "transform": "forge:default-block"
+  },
   "variants": {
-    "element=0": {
-      "model": "milifi:element_block"
-    },
-    "element=1": {
-      "model": "milifi:element_block"
-    },
-    "element=2": {
-      "model": "milifi:element_block"
-    },
-    "element=3": {
-      "model": "milifi:element_block"
-    },
-    "element=4": {
-      "model": "milifi:element_block"
-    },
-    "element=5": {
-      "model": "milifi:element_block"
-    },
-    "element=6": {
-      "model": "milifi:element_block"
-    },
-    "element=7": {
-      "model": "milifi:element_block"
-    },
-    "element=8": {
-      "model": "milifi:element_block"
-    },
-    "element=9": {
-      "model": "milifi:element_block"
-    },
-    "element=10": {
-      "model": "milifi:element_block"
-    },
-    "element=11": {
-      "model": "milifi:element_block"
-    },
-    "element=12": {
-      "model": "milifi:element_block"
-    },
-    "element=13": {
-      "model": "milifi:element_block"
-    },
-    "element=14": {
-      "model": "milifi:element_block"
-    },
-    "element=15": {
-      "model": "milifi:element_block"
+    "element": {
+      "0": {
+        "textures": {
+          "all": "milifi:blocks/element_block_gadolinium"
+        }
+      },
+      "1": {
+        "textures": {
+          "all": "milifi:blocks/element_block_terbium"
+        }
+      },
+      "2": {
+        "textures": {
+          "all": "milifi:blocks/element_block_dysprosium"
+        }
+      },
+      "3": {
+        "textures": {
+          "all": "milifi:blocks/element_block_holmium"
+        }
+      },
+      "4": {
+        "textures": {
+          "all": "milifi:blocks/element_block_erbium"
+        }
+      },
+      "5": {
+        "textures": {
+          "all": "milifi:blocks/element_block_thulium"
+        }
+      },
+      "6": {
+        "textures": {
+          "all": "milifi:blocks/element_block_ytterbium"
+        }
+      },
+      "7": {
+        "textures": {
+          "all": "milifi:blocks/element_block_lutetium"
+        }
+      },
+      "8": {
+        "textures": {
+          "all": "milifi:blocks/element_block_hafnium"
+        }
+      },
+      "9": {
+        "textures": {
+          "all": "milifi:blocks/element_block_tantalum"
+        }
+      },
+      "10": {
+        "textures": {
+          "all": "milifi:blocks/element_block_tungsten"
+        }
+      },
+      "11": {
+        "textures": {
+          "all": "milifi:blocks/element_block_rhenium"
+        }
+      },
+      "12": {
+        "textures": {
+          "all": "milifi:blocks/element_block_osmium"
+        }
+      },
+      "13": {
+        "textures": {
+          "all": "milifi:blocks/element_block_iridium"
+        }
+      },
+      "14": {
+        "textures": {
+          "all": "milifi:blocks/element_block_platinum"
+        }
+      },
+      "15": {}
     }
   }
 }

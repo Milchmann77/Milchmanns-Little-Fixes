@@ -1,0 +1,25 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "milifi:items/geiger_counter_08"
+  },
+  "overrides": [
+    { "predicate": { "milifi:angle": 0.000000 }, "model": "milifi:item/geiger_counter_00" },
+    { "predicate": { "milifi:angle": 0.031250 }, "model": "milifi:item/geiger_counter_01" },
+    { "predicate": { "milifi:angle": 0.093750 }, "model": "milifi:item/geiger_counter_02" },
+    { "predicate": { "milifi:angle": 0.156250 }, "model": "milifi:item/geiger_counter_03" },
+    { "predicate": { "milifi:angle": 0.218750 }, "model": "milifi:item/geiger_counter_04" },
+    { "predicate": { "milifi:angle": 0.281250 }, "model": "milifi:item/geiger_counter_05" },
+    { "predicate": { "milifi:angle": 0.343750 }, "model": "milifi:item/geiger_counter_06" },
+    { "predicate": { "milifi:angle": 0.406250 }, "model": "milifi:item/geiger_counter_07" },
+    { "predicate": { "milifi:angle": 0.468750 }, "model": "milifi:item/geiger_counter_08" },
+    { "predicate": { "milifi:angle": 0.531250 }, "model": "milifi:item/geiger_counter_09" },
+    { "predicate": { "milifi:angle": 0.593750 }, "model": "milifi:item/geiger_counter_10" },
+    { "predicate": { "milifi:angle": 0.656250 }, "model": "milifi:item/geiger_counter_11" },
+    { "predicate": { "milifi:angle": 0.718750 }, "model": "milifi:item/geiger_counter_12" },
+    { "predicate": { "milifi:angle": 0.781250 }, "model": "milifi:item/geiger_counter_13" },
+    { "predicate": { "milifi:angle": 0.843750 }, "model": "milifi:item/geiger_counter_14" },
+    { "predicate": { "milifi:angle": 0.906250 }, "model": "milifi:item/geiger_counter_15" },
+    { "predicate": { "milifi:angle": 0.968750 }, "model": "milifi:item/geiger_counter_00" }
+  ]
+}

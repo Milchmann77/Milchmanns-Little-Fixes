@@ -1,0 +1,316 @@
+# teslacorelib (tesla-core-lib-1.12.2-1.0.18.jar)
+
+# en: MJ
+gui.teslacorelib.energy.buildcraft_mj=MJ
+
+# en: %s MJ
+gui.teslacorelib.energy.buildcraft_mj_format=%s MJ
+
+# en: RF
+gui.teslacorelib.energy.redstone_flux=RF
+
+# en: %s RF
+gui.teslacorelib.energy.redstone_flux_format=%s RF
+
+# en: Stored Energy
+gui.teslacorelib.energy.stored_energy=Gespeicherte Energie
+
+# en: %s of
+gui.teslacorelib.energy.stored_line_1=%s von
+
+# en: Accepting fluid
+gui.teslacorelib.fluid_tank.accepting_fluid=Nimmt Flüssigkeit an
+
+# en: Can fill from container
+gui.teslacorelib.fluid_tank.can_fill_from_container=Kann aus Behältern befüllt werden
+
+# en: Fluid: %s
+gui.teslacorelib.fluid_tank.fluid=Flüssigkeit: %s
+
+# en: %s of %s
+gui.teslacorelib.fluid_tank.fluid_amount=%s von %s
+
+# en: %s mb
+gui.teslacorelib.fluid_tank.fluid_amount_format=%s mB
+
+# en: Empty
+gui.teslacorelib.fluid_tank.fluid_empty=Leer
+
+# en: Hovering with: %s
+gui.teslacorelib.fluid_tank.hovering_with=Am Mauszeiger: %s
+
+# en: Not accepting fluid
+gui.teslacorelib.fluid_tank.not_accepting_fluid=Nimmt keine Flüssigkeit an
+
+# en: Lock Inventory
+gui.teslacorelib.lockable_inventory.lock_inventory=Inventar sperren
+
+# en: Unlock Inventory
+gui.teslacorelib.lockable_inventory.unlock_inventory=Inventar entsperren
+
+# en: Active on Redstone Signal
+gui.teslacorelib.redstone.active_on_redstone_signal=Aktiv mit Redstone-Signal
+
+# en: Active without Redstone Signal
+gui.teslacorelib.redstone.active_without_redstone_signal=Aktiv ohne Redstone-Signal
+
+# en: Always Active
+gui.teslacorelib.redstone.always_active=Immer aktiv
+
+# en: Back
+gui.teslacorelib.side_config.back=Hinten
+
+# en: Charge Pad
+gui.teslacorelib.side_config.charge_pad=Ladefläche
+
+# en: Down
+gui.teslacorelib.side_config.down=Unten
+
+# en: Energy
+gui.teslacorelib.side_config.energy=Energie
+
+# en: Energy Items
+gui.teslacorelib.side_config.energy_items=Energie-Items
+
+# en: Fluid Containers
+gui.teslacorelib.side_config.fluid_containers=Flüssigkeitsbehälter
+
+# en: Front
+gui.teslacorelib.side_config.front=Vorne
+
+# en: Left
+gui.teslacorelib.side_config.left=Links
+
+# en: Right
+gui.teslacorelib.side_config.right=Rechts
+
+# en: Up
+gui.teslacorelib.side_config.up=Oben
+
+# en: Waiting For Work
+gui.teslacorelib.work_energy.waiting_for_work=Wartet auf Arbeit
+
+# en: Work Energy Buffer
+gui.teslacorelib.work_energy.work_energy_buffer=Arbeitsenergie-Puffer
+
+# en: %s of %s
+gui.teslacorelib.work_energy.work_energy_line_1=%s von %s
+
+# en: max: %s / tick
+gui.teslacorelib.work_energy.work_energy_line_2=max.: %s / Tick
+
+# en: ~ every %s ticks
+gui.teslacorelib.work_energy.work_energy_line_3=~ alle %s Ticks
+
+# en: Base Addon
+item.teslacorelib.base_addon.name=Basis-Erweiterung
+
+# en: Tesla Battery
+item.teslacorelib.battery.name=Tesla-Batterie
+
+# en: Energy Upgrade I
+item.teslacorelib.energy_tier1.name=Energie-Upgrade I
+
+# en: Energy Upgrade II
+item.teslacorelib.energy_tier2.name=Energie-Upgrade II
+
+# en: Diamond Gear
+item.teslacorelib.gear_diamond.name=Diamantzahnrad
+
+# en: Emerald Gear
+item.teslacorelib.gear_emerald.name=Smaragdzahnrad
+
+# en: Gold Gear
+item.teslacorelib.gear_gold.name=Goldzahnrad
+
+# en: Iron Gear
+item.teslacorelib.gear_iron.name=Eisenzahnrad
+
+# en: Lapis Gear
+item.teslacorelib.gear_lapis.name=Lapiszahnrad
+
+# en: Redstone Gear
+item.teslacorelib.gear_redstone.name=Redstonezahnrad
+
+# en: Stone Gear
+item.teslacorelib.gear_stone.name=Steinzahnrad
+
+# en: Wood Gear
+item.teslacorelib.gear_wood.name=Holzzahnrad
+
+# en: Machine Case
+item.teslacorelib.machine_case.name=Maschinengehäuse
+
+# en: Adamantine Powder
+item.teslacorelib.powder_adamantine.name=Adamantinpulver
+
+# en: Aluminium Powder
+item.teslacorelib.powder_aluminum.name=Aluminiumpulver
+
+# en: Aluminium Brass Powder
+item.teslacorelib.powder_aluminum_brass.name=Aluminiummessingpulver
+
+# en: Antimony Powder
+item.teslacorelib.powder_antimony.name=Antimonpulver
+
+# en: Aquarium Powder
+item.teslacorelib.powder_aquarium.name=Aquariumpulver
+
+# en: Bismuth Powder
+item.teslacorelib.powder_bismuth.name=Bismutpulver
+
+# en: Brass Powder
+item.teslacorelib.powder_brass.name=Messingpulver
+
+# en: Bronze Powder
+item.teslacorelib.powder_bronze.name=Bronzepulver
+
+# en: Cadmium Powder
+item.teslacorelib.powder_cadmium.name=Cadmiumpulver
+
+# en: Chromium Powder
+item.teslacorelib.powder_chromium.name=Chrompulver
+
+# en: Coal Powder
+item.teslacorelib.powder_coal.name=Kohlepulver
+
+# en: Coldiron Powder
+item.teslacorelib.powder_coldiron.name=Kalteisenpulver
+
+# en: Copper Powder
+item.teslacorelib.powder_copper.name=Kupferpulver
+
+# en: Cupronickel Powder
+item.teslacorelib.powder_cupronickel.name=Kupfernickelpulver
+
+# en: Diamond Powder
+item.teslacorelib.powder_diamond.name=Diamantpulver
+
+# en: Electrum Powder
+item.teslacorelib.powder_electrum.name=Elektrumpulver
+
+# en: Emerald Powder
+item.teslacorelib.powder_emerald.name=Smaragdpulver
+
+# en: Galvanized Steel Powder
+item.teslacorelib.powder_galvanized_steel.name=Pulver aus verzinktem Stahl
+
+# en: Gold Powder
+item.teslacorelib.powder_gold.name=Goldpulver
+
+# en: Invar Powder
+item.teslacorelib.powder_invar.name=Invarpulver
+
+# en: Iridium Powder
+item.teslacorelib.powder_iridium.name=Iridiumpulver
+
+# en: Iron Powder
+item.teslacorelib.powder_iron.name=Eisenpulver
+
+# en: Lead Powder
+item.teslacorelib.powder_lead.name=Bleipulver
+
+# en: Magnesium Powder
+item.teslacorelib.powder_magnesium.name=Magnesiumpulver
+
+# en: Manganese Powder
+item.teslacorelib.powder_manganese.name=Manganpulver
+
+# en: Mercury Powder
+item.teslacorelib.powder_mercury.name=Quecksilberpulver
+
+# en: Mithril Powder
+item.teslacorelib.powder_mithril.name=Mithrilpulver
+
+# en: Nichrome Powder
+item.teslacorelib.powder_nichrome.name=Nichrompulver
+
+# en: Nickel Powder
+item.teslacorelib.powder_nickel.name=Nickelpulver
+
+# en: Osmium Powder
+item.teslacorelib.powder_osmium.name=Osmiumpulver
+
+# en: Pewter Powder
+item.teslacorelib.powder_pewter.name=Hartzinnpulver
+
+# en: Platinum Powder
+item.teslacorelib.powder_platinum.name=Platinpulver
+
+# en: Plutonium Powder
+item.teslacorelib.powder_plutonium.name=Plutoniumpulver
+
+# en: Rutile Powder
+item.teslacorelib.powder_rutile.name=Rutilpulver
+
+# en: Silver Powder
+item.teslacorelib.powder_silver.name=Silberpulver
+
+# en: Stainless Steel Powder
+item.teslacorelib.powder_stainless_steel.name=Edelstahlpulver
+
+# en: Starsteel Powder
+item.teslacorelib.powder_starsteel.name=Sternenstahlpulver
+
+# en: Steel Powder
+item.teslacorelib.powder_steel.name=Stahlpulver
+
+# en: Tantalum Powder
+item.teslacorelib.powder_tantalum.name=Tantalpulver
+
+# en: Tin Powder
+item.teslacorelib.powder_tin.name=Zinnpulver
+
+# en: Titanium Powder
+item.teslacorelib.powder_titanium.name=Titanpulver
+
+# en: Tungsten Powder
+item.teslacorelib.powder_tungsten.name=Wolframpulver
+
+# en: Uranium Powder
+item.teslacorelib.powder_uranium.name=Uranpulver
+
+# en: Zinc Powder
+item.teslacorelib.powder_zinc.name=Zinkpulver
+
+# en: Zirconium Powder
+item.teslacorelib.powder_zirconium.name=Zirconiumpulver
+
+# en: Diamond Sheet
+item.teslacorelib.sheet_diamond.name=Diamantplatte
+
+# en: Emerald Sheet
+item.teslacorelib.sheet_emerald.name=Smaragdplatte
+
+# en: Gold Sheet
+item.teslacorelib.sheet_gold.name=Goldplatte
+
+# en: Iron Sheet
+item.teslacorelib.sheet_iron.name=Eisenplatte
+
+# en: Lapis Sheet
+item.teslacorelib.sheet_lapis.name=Lapisplatte
+
+# en: Redstone Sheet
+item.teslacorelib.sheet_redstone.name=Redstoneplatte
+
+# en: Speed Upgrade I
+item.teslacorelib.speed_tier1.name=Geschwindigkeits-Upgrade I
+
+# en: Speed Upgrade II
+item.teslacorelib.speed_tier2.name=Geschwindigkeits-Upgrade II
+
+# en: Tesla Wrench
+item.teslacorelib.wrench.name=Tesla-Schraubenschlüssel
+
+# en: Tesla Core Lib
+itemGroup.tesla_core_lib=Tesla Core Lib
+
+# en: Creative Generator
+tile.teslacorelib.creative_generator.name=Kreativ-Generator
+
+# en: Test All-in-One Machine
+tile.teslacorelib.test_machine.name=Test-Allzweckmaschine
+
+# en: Test Fluids Machine
+tile.teslacorelib.test_machine2.name=Test-Flüssigkeitsmaschine

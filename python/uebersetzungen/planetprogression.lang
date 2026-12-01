@@ -1,0 +1,151 @@
+# planetprogression (PlanetProgression-1.12.2-0.4.8.jar)
+
+# en: Satellite Builder
+container.satellite.builder.name=Satellitenbauer
+
+# en: Satellite Controller
+container.satellite.controller.name=Satellitensteuerung
+
+# en: Satellite Rocket Launch Module
+container.satellite_rocket_launcher.name=Startmodul für Satellitenraketen
+
+# en: Telescope
+container.telescope.name=Teleskop
+
+# en: Satellite Rocket
+entity.planetprogression.EntitySatelliteRocket.name=Satellitenrakete
+
+# en: Missing Communication Dish at Keycard Location
+gui.satellite.missing.dish.name=Kommunikationsschüssel an der Position der Schlüsselkarte fehlt
+
+# en: Missing Linked Communication Dish Keycard
+gui.satellite.missing.keycard.name=Schlüsselkarte einer verbundenen Kommunikationsschüssel fehlt
+
+# en: Player
+gui.satellite.player.name=Spieler
+
+# en: Player is not online!
+gui.satellite.player.online.name=Spieler ist nicht online!
+
+# en: Researching
+gui.satellite.research.name=Forschung läuft
+
+# en: Research Process
+gui.satellite.research.progress.name=Forschungsfortschritt
+
+# en: Satellite ID
+gui.satellite.satellite.id.name=Satelliten-ID
+
+# en: Disable Auto Launch System
+gui.satellite_launcher.auto_disable.name=Automatisches Startsystem abschalten
+
+# en: Enable Auto Launch System
+gui.satellite_launcher.auto_enable.name=Automatisches Startsystem einschalten
+
+# en: Delay Type
+gui.satellite_launcher.delay_type.name=Verzögerungsart
+
+# en: Satellite Rocket Launch Module & 
+gui.satellite_pad_extras.1.desc=Startmodul für Satellitenraketen &
+
+# en: Use Satellite Rocket Launch Pad to launch
+gui.satellite_pad_use.desc=Zum Starten das Startfeld für Satellitenraketen benutzen
+
+# en: Building Satellite
+gui.status.building.name=Satellit wird gebaut
+
+# en: Player is not online!
+gui.telescope.no_player.name=Spieler ist nicht online!
+
+# en: Already Researched Paper Detected!
+gui.telescope.status.already_researched.name=Schon erforschtes Papier erkannt!
+
+# en: Missing Research Paper!
+gui.telescope.status.missing.paper.name=Forschungspapier fehlt!
+
+# en: Missing Power!
+gui.telescope.status.missing.power.name=Energie fehlt!
+
+# en: Researching!
+gui.telescope.status.normal.name=Forschung läuft!
+
+# en: Communication Dish Keycard
+item.dish_keycard.name=Schlüsselkarte der Kommunikationsschüssel
+
+# en: Satellite Rocket
+item.item_satellite_rocket.rocket.name=Satellitenrakete
+
+# en: Research Paper
+item.research_paper.name=Forschungspapier
+
+# en: Basic Satellite
+item.satellite_basic.name=Einfacher Satellit
+
+# en: Basic Satellite Module
+item.satellite_module_basic.name=Einfaches Satellitenmodul
+
+# en: Planet Progression
+itemGroup.PlanetProgressionTab=Planet Progression
+
+# en: Unable to find a dish at this location!
+keycard.nodishfound.name=An dieser Stelle ist keine Schüssel!
+
+# en: Communication Dish coords have been set!
+keycard.setcoords.name=Koordinaten der Kommunikationsschüssel gesetzt!
+
+# en: You have discovered Earth!
+research.discovered.earth.name=Du hast die Erde entdeckt!
+
+# en: You have discovered 
+research.discovered.name=Du hast entdeckt: 
+
+# en: Obtain Research Papers to start discovering!
+research.howto.name=Besorge dir Forschungspapiere, um mit dem Entdecken zu beginnen!
+
+# en: Obtainable from Dungeon Loot
+research.paper.loot.desc=In Verliesbeute zu finden
+
+# en: Obtainable from Satellite Controller
+research.paper.satellite.controller.desc=Aus der Satellitensteuerung erhältlich
+
+# en: Use in the Telescope to discover
+research.paper.use.desc=Im Teleskop zum Entdecken benutzen
+
+# en: Obtainable from a World Gen Structure
+research.paper.woldgen.desc=In einem Bauwerk der Weltgenerierung zu finden
+
+# en: Used to Build Satellites
+satellite.builder.use.desc=Zum Bau von Satelliten
+
+# en: to use them for research
+satellite.controller.use.2.desc=um sie zur Forschung zu nutzen
+
+# en: Used to Control Satellites &
+satellite.controller.use.desc=Zum Steuern von Satelliten &
+
+# en: Requires a Linked Communication Dish Keycard
+satellite.controller.use.keycard.desc=Benötigt die Schlüsselkarte einer verbundenen Kommunikationsschüssel
+
+# en: Place in Cargo of Satellite Rocket
+satellite.use.desc=In den Frachtraum der Satellitenrakete legen
+
+# en: Used to discover space objects from Research Papers
+telescope.use.desc=Zum Entdecken von Himmelskörpern aus Forschungspapieren
+
+# en: Research Completed! You have discovered 
+telescope.use.unlocked.name=Forschung abgeschlossen! Du hast entdeckt: 
+
+# en: Satellite Rocket Launch Pad
+tile.advanced_launch_pad.satelliteLandingPad.name=Startfeld für Satellitenraketen
+
+# en: Satellite Builder
+tile.satellite_builder.name=Satellitenbauer
+
+# en: Satellite Controller
+tile.satellite_controller.name=Satellitensteuerung
+
+# en: Satellite Rocket Launch Module
+tile.satellite_launcher.name=Startmodul für Satellitenraketen
+
+# en: Telescope
+tile.telescope.name=Teleskop

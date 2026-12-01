@@ -1,0 +1,1708 @@
+# matteroverdrive (MatterOverdrive-1.12.2-0.7.1.0-universal.jar)
+
+# en: A new version is available!
+alert.new_update=Eine neue Version ist verfügbar!
+
+# en: Access denied to $0
+alert.no_access_default=Zugriff auf $0 verweigert
+
+# en: No Rights to Access the $0
+alert.no_rights=Keine Rechte für den Zugriff auf $0
+
+# en: Only the owner can break the $0
+alert.no_rights.break=Nur der Besitzer kann $0 abbauen
+
+# en: Only the owner can dismantle the $0
+alert.no_rights.dismantle=Nur der Besitzer kann $0 zerlegen
+
+# en: Biological Entity Detected! Access Denied!
+alert.not_android=Biologisches Lebewesen erkannt! Zugriff verweigert!
+
+# en: Battery Use
+attribute.name.android.batteryUse=Batterieverbrauch
+
+# en: Glitch Time
+attribute.name.android.glitchTime=Störungszeit
+
+# en: Arms
+biopart.arms.name=Arme
+
+# en: Battery
+biopart.battery.name=Batterie
+
+# en: Chest
+biopart.chest.name=Brust
+
+# en: Head
+biopart.head.name=Kopf
+
+# en: Legs
+biopart.legs.name=Beine
+
+# en: Other
+biopart.other.name=Sonstiges
+
+# en: Air Dash
+biotic_stat.air_dash.name=Luftsprint
+
+# en: Increases attack power by %1$s
+biotic_stat.attack.details=Erhöht die Angriffskraft um %1$s
+
+# en: Attack Boost
+biotic_stat.attack.name=Angriffsschub
+
+# en: Emergency Shields
+biotic_stat.auto_shield.name=Notschilde
+
+# en: Cloak
+biotic_stat.cloak.name=Tarnung
+
+# en: Space-Time Equalizer
+biotic_stat.equalizer.name=Raum-Zeit-Ausgleicher
+
+# en: Flash Cooling
+biotic_stat.flash_cooling.name=Schnellkühlung
+
+# en: Enables floating when in water
+biotic_stat.floatation.details=Ermöglicht Schweben im Wasser
+
+# en: Air Bags
+biotic_stat.floatation.name=Airbags
+
+# en: High Jump
+biotic_stat.high_jump.name=Hochsprung
+
+# en: Negate fall damage by %s
+biotic_stat.inertial_dampers.details=Hebt Fallschaden um %s auf
+
+# en: Inertial Dampers
+biotic_stat.inertial_dampers.name=Trägheitsdämpfer
+
+# en: Item Magnet
+biotic_stat.item_magnet.name=Gegenstandsmagnet
+
+# en: Adds a minimap to the HUD
+biotic_stat.minimap.details=Fügt dem HUD eine Minikarte hinzu
+
+# en: Minimap
+biotic_stat.minimap.name=Minikarte
+
+# en: Absorbs %1$s of incoming damage
+biotic_stat.nano_armor.details=Absorbiert %1$s des eingehenden Schadens
+
+# en: Nano Armor
+biotic_stat.nano_armor.name=Nano-Panzerung
+
+# en: Nanobots
+biotic_stat.nanobots.name=Naniten
+
+# en: Night Vision
+biotic_stat.nightvision.name=Nachtsicht
+
+# en: Removes the need for oxygen.
+biotic_stat.oxygen.details=Kein Sauerstoff mehr nötig.
+
+# en: Respirocytes
+biotic_stat.oxygen.name=Respirozyten
+
+# en: Protects the player from projectiles
+biotic_stat.shield.details=Schützt den Spieler vor Geschossen
+
+# en: Plasma Shield
+biotic_stat.shield.name=Plasmaschild
+
+# en: Sonic Shockwave
+biotic_stat.shockwave.name=Schallschockwelle
+
+# en: Increases movement by %1$s
+biotic_stat.speed.details=Erhöht die Bewegung um %1$s
+
+# en: Limb Overclocking
+biotic_stat.speed.name=Gliedmaßen-Übertaktung
+
+# en: Automatic step assistance/n/for steps 1 block high
+biotic_stat.step_assist.details=Automatische Stufenhilfe/n/für Stufen von 1 Block Höhe
+
+# en: Step Assist
+biotic_stat.step_assist.name=Stufenhilfe
+
+# en: Ender Teleporter
+biotic_stat.teleport.name=Ender-Teleporter
+
+# en: Wireless Charger
+biotic_stat.wireless_charger.name=Drahtloses Ladegerät
+
+# en: Removes nutritional requirements
+biotic_stat.zero_calories.details=Kein Nahrungsbedarf mehr
+
+# en: Zero Calories
+biotic_stat.zero_calories.name=Null Kalorien
+
+# en: Light Blue
+color.lightBlue=Hellblau
+
+# en: Android Abilities
+config.abilities.name=Android-Fähigkeiten
+
+# en: Bionic Abilities Position
+config.android_hud.bionicStats.position=Position der bionischen Fähigkeiten
+
+# en: HUD Color
+config.android_hud.color=HUD-Farbe
+
+# en: Hide Vanilla HUD elements
+config.android_hud.hide_vanilla=Vanilla-HUD-Elemente ausblenden
+
+# en: Minimap Position
+config.android_hud.minimap.position=Position der Minikarte
+
+# en: Android HUD
+config.android_hud.name=Android-HUD
+
+# en: HUD Opacity
+config.android_hud.opacity=HUD-Deckkraft
+
+# en: HUD Elements Background Opacity
+config.android_hud.opacity_background=Hintergrund-Deckkraft der HUD-Elemente
+
+# en: Stats Position
+config.android_hud.stats.position=Position der Werte
+
+# en: Client Options
+config.client.name=Client-Optionen
+
+# en: Compatibility
+config.compatibility.name=Kompatibilität
+
+# en: Debug
+config.debug.name=Debug
+
+# en: Entities
+config.entities.name=Lebewesen
+
+# en: Machines
+config.machine_options.name=Maschinen
+
+# en: Matter Network
+config.matter_network.name=Materie-Netzwerk
+
+# en: Blacklist
+config.matter_registry.item_blacklist.name=Sperrliste
+
+# en: Override
+config.matter_registry.item_overrides.name=Überschreiben
+
+# en: Matter Registry
+config.matter_registry.name=Materie-Register
+
+# en: New
+config.matter_registry.new_items.name=Neu
+
+# en: Ore Dimension Blacklist
+config.ore_gen_blacklist.name=Sperrliste der Dimensionen für Erze
+
+# en: Server Options
+config.server.name=Server-Optionen
+
+# en: Spawn Ores
+config.spawn_ores.name=Erze erzeugen
+
+# en: Star Map Options
+config.starmap.name=Optionen der Sternenkarte
+
+# en: World Generation
+config.world_gen.name=Weltgenerierung
+
+# en: Replicator
+container.replicator.name=Replikator
+
+# en: Tritanium Crate
+container.tritanium_crate=Tritanium-Kiste
+
+# en: %1$s has ended his biological existence
+death.attack.android_transformation=%1$s hat sein biologisches Dasein beendet
+
+# en: %1$s was crushed by a Gravitational Anomaly
+death.attack.blackHole=%1$s wurde von einer Gravitationsanomalie zerquetscht
+
+# en: %1$s was disintegrated by %2$s
+death.attack.phaser=%1$s wurde von %2$s desintegriert
+
+# en: %1$s was disintegrated by %2$s using %3$s
+death.attack.phaser.item=%1$s wurde von %2$s mit %3$s desintegriert
+
+# en: %1$s was shot by %2$s
+death.attack.plasmaBolt=%1$s wurde von %2$s erschossen
+
+# en: %1$s was shot by %2$s using %3$s
+death.attack.plasmaBolt.item=%1$s wurde von %2$s mit %3$s erschossen
+
+# en: Never mind.
+dialog.generic.back.0.question=Schon gut.
+
+# en: Let's talk about something else.
+dialog.generic.back.1.question=Reden wir über etwas anderes.
+
+# en: I don't care.
+dialog.generic.back.2.question=Ist mir egal.
+
+# en: See you later.
+dialog.generic.quit.0.question=Bis später.
+
+# en: I must go.
+dialog.generic.quit.1.question=Ich muss los.
+
+# en: I'm in a hurry.
+dialog.generic.quit.2.question=Ich hab's eilig.
+
+# en: Goodbye.
+dialog.generic.quit.3.question=Auf Wiedersehen.
+
+# en: Farewell.
+dialog.generic.quit.4.question=Lebwohl.
+
+# en: Bye.
+dialog.generic.quit.5.question=Tschüss.
+
+# en: I want to trade.
+dialog.generic.trade.0.question=Ich will handeln.
+
+# en: Let's trade.
+dialog.generic.trade.1.question=Lass uns handeln.
+
+# en: Let me see your goods.
+dialog.generic.trade.2.question=Zeig mir deine Waren.
+
+# en: What do you have for sale?
+dialog.generic.trade.3.question=Was hast du im Angebot?
+
+# en: I have all the parts!
+dialog.mad_scientist.convert.question=Ich habe alle Teile!
+
+# en: [scratch your ass]
+dialog.mad_scientist.junkie.cocktail_quest.4.question=[am Hintern kratzen]
+
+# en: sorry.
+dialog.mad_scientist.junkie.cocktail_quest.5.question=Entschuldigung.
+
+# en: A shovel ?
+dialog.mad_scientist.junkie.cocktail_quest.6.question=Eine Schaufel?
+
+# en: Now, go, buddy, quickly, buddy, go!
+dialog.mad_scientist.junkie.cocktail_quest.7.line=Jetzt geh, Kumpel, schnell, Kumpel, los!
+
+# en: Are you ok?
+dialog.mad_scientist.junkie.cocktail_quest.are_you_ok.question=Alles in Ordnung?
+
+# en: I have all the ingredients for your cocktail.
+dialog.mad_scientist.junkie.cocktail_quest.complete.question=Ich habe alle Zutaten für deinen Cocktail.
+
+# en: You said something about a cocktail?
+dialog.mad_scientist.junkie.cocktail_quest.question=Du hast was von einem Cocktail gesagt?
+
+# en: §aYes!
+dialog.mad_scientist.junkie.cocktail_quest.question.accept=§aJa!
+
+# en: §cNO!
+dialog.mad_scientist.junkie.cocktail_quest.question.decline=§cNEIN!
+
+# en: Hey there buddy [§6burp§r].
+dialog.mad_scientist.junkie.main.0.line=Hey, Kumpel [§6rülps§r].
+
+# en: What's going on buddy.
+dialog.mad_scientist.junkie.main.1.line=Was geht, Kumpel?
+
+# en: I don't deal with humans.
+dialog.mad_scientist.main.line.0.human=Mit Menschen mache ich keine Geschäfte.
+
+# en: Hello there. You look splendid today!
+dialog.mad_scientist.main.line.1.android=Hallo. Du siehst heute prächtig aus!
+
+# en: I want to become an android.
+dialog.mad_scientist.requirements.question=Ich will ein Android werden.
+
+# en: I noticed the price, what are you trading?
+dialog.mad_scientist.trade_route_quest.1.question=Ich habe den Preis gesehen, was bietest du an?
+
+# en: How do I reverse it!
+dialog.mad_scientist.undo.question=Wie mache ich das rückgängig?!
+
+# en: What did you do to me?
+dialog.mad_scientist.whatDidYouDo.question=Was hast du mit mir gemacht?
+
+# en: Overclock
+enchantment.matteroverdrive.weapon.damage=Übertakten
+
+# en: Failed Chicken
+entity.failed_chicken.name=Missratenes Huhn
+
+# en: Failed Cow
+entity.failed_cow.name=Missratene Kuh
+
+# en: Failed Pig
+entity.failed_pig.name=Missratenes Schwein
+
+# en: Failed Sheep
+entity.failed_sheep.name=Missratenes Schaf
+
+# en: Mad Scientist Junkie
+entity.mad_scientist.junkie.name=Junkie-Wissenschaftler
+
+# en: Mad Scientist
+entity.mad_scientist.name=Verrückter Wissenschaftler
+
+# en: Failed Chicken
+entity.matteroverdrive.failed_chicken.name=Missratenes Huhn
+
+# en: Failed Cow
+entity.matteroverdrive.failed_cow.name=Missratene Kuh
+
+# en: Failed Pig
+entity.matteroverdrive.failed_pig.name=Missratenes Schwein
+
+# en: Failed Sheep
+entity.matteroverdrive.failed_sheep.name=Missratenes Schaf
+
+# en: Mad Scientist Junkie
+entity.matteroverdrive.mad_scientist.junkie.name=Junkie-Wissenschaftler
+
+# en: Mad Scientist
+entity.matteroverdrive.mad_scientist.name=Verrückter Wissenschaftler
+
+# en: Mutant Scientist
+entity.matteroverdrive.mutant_scientist.name=Mutierter Wissenschaftler
+
+# en: Ranged Rogue Android
+entity.matteroverdrive.ranged_rogue_android.name=Abtrünniger Fernkampf-Android
+
+# en: Melee Rogue Android
+entity.matteroverdrive.rogue_android.name=Abtrünniger Nahkampf-Android
+
+# en: Mutant Scientist
+entity.mutant_scientist.name=Mutierter Wissenschaftler
+
+# en: Ranged Rogue Android
+entity.ranged_rogue_android.name=Abtrünniger Fernkampf-Android
+
+# en: Melee Rogue Android
+entity.rogue_android.name=Abtrünniger Nahkampf-Android
+
+# en: Mad Scientist
+entitymatteroverdrive..mad_scientist.name=Verrückter Wissenschaftler
+
+# en: Matter Plasma
+fluid.matter_plasma=Materieplasma
+
+# en: Molten Tritanium
+fluid.molten_tritanium=Geschmolzenes Tritanium
+
+# en: GRAVITATIONAL${newline}ANOMALY${newline}TOO${newline}FAR
+fusion_reactor.info.anomaly_too_far=GRAVITATIONS-${newline}ANOMALIE${newline}ZU${newline}WEIT
+
+# en: INVALID${newline}MATERIALS
+fusion_reactor.info.invalid_materials=UNGÜLTIGE${newline}MATERIALIEN
+
+# en: INVALID${newline}STRUCTURE
+fusion_reactor.info.invalid_structure=UNGÜLTIGE${newline}STRUKTUR
+
+# en: NEED${newline}MORE${newline}COILS
+fusion_reactor.info.need_coils=MEHR${newline}SPULEN${newline}NÖTIG
+
+# en: NO${newline}GRAVITATIONAL${newline}ANOMALY
+fusion_reactor.info.no_anomaly=KEINE${newline}GRAVITATIONS-${newline}ANOMALIE
+
+# en: POWER ${power}${newline}CHARGE ${charge}${newline}MATTER ${matter}
+fusion_reactor.info.ok=ENERGIE ${power}${newline}LADUNG ${charge}${newline}MATERIE ${matter}
+
+# en: Booting up System
+gui.android_hud.transforming.line.0=System wird hochgefahren
+
+# en: Constructing Neural Pathways
+gui.android_hud.transforming.line.1=Neuronale Bahnen werden aufgebaut
+
+# en: Neural Configurations in Progress
+gui.android_hud.transforming.line.2=Neuronale Konfiguration läuft
+
+# en: Installing Drivers
+gui.android_hud.transforming.line.3=Treiber werden installiert
+
+# en: Adjusting Artificial Limbs
+gui.android_hud.transforming.line.4=Künstliche Gliedmaßen werden justiert
+
+# en: Updating Privacy Policy
+gui.android_hud.transforming.line.5=Datenschutzrichtlinie wird aktualisiert
+
+# en: Transformation in Progress
+gui.android_hud.transforming.line.final=Umwandlung läuft
+
+# en: Charging Station
+gui.charging_station.name=Ladestation
+
+# en: Address
+gui.config.mnet.address=Adresse
+
+# en: Owner
+gui.config.owner=Besitzer
+
+# en: Redstone
+gui.config.redstone=Redstone
+
+# en: Contracts
+gui.contract_market.name=Aufträge
+
+# en: Matter Decomposer
+gui.decomposer.name=Materie-Zersetzer
+
+# en: Fusion Reactor
+gui.fusion_reactor.name=Fusionsreaktor
+
+# en: ACCESS DENIED
+gui.hologram.access_denied=ZUGRIFF VERWEIGERT
+
+# en: Molecular Inscriber
+gui.inscriber.name=Molekular-Graveur
+
+# en: Accept
+gui.label.accept=Annehmen
+
+# en: Auto Line Size
+gui.label.auto_line_size=Zeilengröße automatisch
+
+# en: Add
+gui.label.button.add=Hinzufügen
+
+# en: Import
+gui.label.button.import=Importieren
+
+# en: Destination Too Far
+gui.label.button.import.too_far=Ziel zu weit entfernt
+
+# en: New
+gui.label.button.new=Neu
+
+# en: Remove
+gui.label.button.remove=Entfernen
+
+# en: Reset
+gui.label.button.reset=Zurücksetzen
+
+# en: Save
+gui.label.button.save=Speichern
+
+# en: Send Scout
+gui.label.button.scout=Späher aussenden
+
+# en: Matter Analyzer
+gui.matter_analyzer.name=Materie-Analysator
+
+# en: Network Router
+gui.network_router.name=Netzwerk-Router
+
+# en: Network Switch
+gui.network_switch.name=Netzwerk-Switch
+
+# en: Network Pattern Monitor
+gui.pattern_monitor.name=Netzwerk-Mustermonitor
+
+# en: Pattern Storage
+gui.pattern_storage.name=Musterspeicher
+
+# en: Matter Recycler
+gui.recycler.name=Materie-Recycler
+
+# en: Disabled
+gui.redstone_mode.disabled=Deaktiviert
+
+# en: High
+gui.redstone_mode.high=Hoch
+
+# en: Low
+gui.redstone_mode.low=Niedrig
+
+# en: Pattern Replicator
+gui.replicator.name=Muster-Replikator
+
+# en: Solar Panel
+gui.solar_panel.name=Solarpanel
+
+# en: Next Quest in: %1$s
+gui.time_until_next_quest=Nächste Aufgabe in: %1$s
+
+# en: Refresh List
+gui.tooltip.button.refresh=Liste aktualisieren
+
+# en: Send Requests
+gui.tooltip.button.request=Anfragen senden
+
+# en: Close
+gui.tooltip.close=Schließen
+
+# en: Close Menu
+gui.tooltip.close_menu=Menü schließen
+
+# en: Input/Output
+gui.tooltip.energy.io=Ein-/Ausgabe
+
+# en: Locks
+gui.tooltip.locks=Sperren
+
+# en: Matter
+gui.tooltip.matter=Materie
+
+# en: None
+gui.tooltip.matter.none=Nichts
+
+# en: Open Menu
+gui.tooltip.open_menu=Menü öffnen
+
+# en: Configurations
+gui.tooltip.page.configurations=Einstellungen
+
+# en: Galaxy
+gui.tooltip.page.galaxy=Galaxie
+
+# en: Home
+gui.tooltip.page.home=Start
+
+# en: Planet
+gui.tooltip.page.planet=Planet
+
+# en: Quadrant
+gui.tooltip.page.quadrant=Quadrant
+
+# en: Scan Info
+gui.tooltip.page.scan_info=Scan-Info
+
+# en: Planetary System
+gui.tooltip.page.star=Planetensystem
+
+# en: Tasks
+gui.tooltip.page.tasks=Aufgaben
+
+# en: Upgrades
+gui.tooltip.page.upgrades=Upgrades
+
+# en: Parent
+gui.tooltip.parent=Übergeordnet
+
+# en: Abandon Selected Quest
+gui.tooltip.quest.abandon=Gewählte Aufgabe abbrechen
+
+# en: Accept Quest
+gui.tooltip.quest.accept=Aufgabe annehmen
+
+# en: Current Quests
+gui.tooltip.quest.active_quests=Aktuelle Aufgaben
+
+# en: Complete Quest
+gui.tooltip.quest.complete=Aufgabe abschließen
+
+# en: Requires
+gui.tooltip.requires=Erfordert
+
+# en: Arms
+gui.tooltip.slot.bionic.arms=Arme
+
+# en: Battery
+gui.tooltip.slot.bionic.battery=Batterie
+
+# en: Chest
+gui.tooltip.slot.bionic.chest=Brust
+
+# en: Head
+gui.tooltip.slot.bionic.head=Kopf
+
+# en: Legs
+gui.tooltip.slot.bionic.legs=Beine
+
+# en: Other
+gui.tooltip.slot.bionic.other=Sonstiges
+
+# en: Pattern Database
+gui.tooltip.slot.database=Musterdatenbank
+
+# en: FE Energy
+gui.tooltip.slot.energy=FE-Energie
+
+# en: Network Filter
+gui.tooltip.slot.filter=Netzwerkfilter
+
+# en: Matter
+gui.tooltip.slot.matter=Materie
+
+# en: Pattern Drive Slot
+gui.tooltip.slot.pattern_storage=Platz für Musterlaufwerk
+
+# en: Recyclable
+gui.tooltip.slot.recycle=Wiederverwertbar
+
+# en: Shielding
+gui.tooltip.slot.shielding=Abschirmung
+
+# en: Upgrade
+gui.tooltip.slot.upgrade=Upgrade
+
+# en: Weapon
+gui.tooltip.slot.weapon=Waffe
+
+# en: Weapon Station
+gui.weapon_station.name=Waffenstation
+
+# en: Android
+guide.category.android.name=Android
+
+# en: Basic
+guide.category.general.name=Einfach
+
+# en: Weapons
+guide.category.weapons.name=Waffen
+
+# en: Rogue Android Parts
+guide.entry.android.parts.name=Teile abtrünniger Androiden
+
+# en: Pills
+guide.entry.android.pills.name=Pillen
+
+# en: Batteries
+guide.entry.batteries.name=Batterien
+
+# en: Drinks
+guide.entry.drinks.name=Getränke
+
+# en: Food
+guide.entry.food.name=Essen
+
+# en: Fusion Reactor
+guide.entry.fusion_reactor.name=Fusionsreaktor
+
+# en: Matter Replication Failure
+guide.entry.matter_fail.name=Fehler bei der Materie-Replikation
+
+# en: Matter Plasma
+guide.entry.matter_plasma.name=Materieplasma
+
+# en: Matter Transport
+guide.entry.matter_transport.name=Materietransport
+
+# en: Tritanium Armor
+guide.entry.tritanium_armor.name=Tritanium-Rüstung
+
+# en: Tritanium Tools
+guide.entry.tritanium_tools.name=Tritanium-Werkzeuge
+
+# en: Upgrades
+guide.entry.upgrades.name=Upgrades
+
+# en: Weapon Barrels
+guide.entry.weapon.modules.barrels.name=Waffenläufe
+
+# en: Weapon Colors
+guide.entry.weapon.modules.colors.name=Waffenfarben
+
+# en: Armor
+guide.group.armor.name=Rüstung
+
+# en: Blocks
+guide.group.blocks.name=Blöcke
+
+# en: Drinks
+guide.group.drinks.name=Getränke
+
+# en: Food
+guide.group.food.name=Essen
+
+# en: Items
+guide.group.items.name=Gegenstände
+
+# en: Machines
+guide.group.machines.name=Maschinen
+
+# en: Matter
+guide.group.matter.name=Materie
+
+# en: Network
+guide.group.matter_network.name=Netzwerk
+
+# en: Parts
+guide.group.parts.name=Teile
+
+# en: Power
+guide.group.power.name=Energie
+
+# en: Resources
+guide.group.resources.name=Rohstoffe
+
+# en: Weapons
+guide.group.weapons.name=Waffen
+
+# en: download
+info.matteroverdrive.updater.download=Herunterladen
+
+# en: Click to download the latest version.
+info.matteroverdrive.updater.hover=Klicken, um die neueste Version herunterzuladen.
+
+# en: Blue Pill
+item.matteroverdrive.android_pill_blue.name=Blaue Pille
+
+# en: Red Pill
+item.matteroverdrive.android_pill_red.name=Rote Pille
+
+# en: Used to reset all unlocked Android Abilities
+item.matteroverdrive.android_pill_yellow.details=Setzt alle freigeschalteten Android-Fähigkeiten zurück
+
+# en: Yellow Pill
+item.matteroverdrive.android_pill_yellow.name=Gelbe Pille
+
+# en: Unknown Artifact
+item.matteroverdrive.artifact.name=Unbekanntes Artefakt
+
+# en: Battery
+item.matteroverdrive.battery.name=Batterie
+
+# en: Contract
+item.matteroverdrive.contract.name=Auftrag
+
+# en: Creative Battery
+item.matteroverdrive.creative_battery.name=Kreativ-Batterie
+
+# en: Creative Pattern Drive
+item.matteroverdrive.creative_pattern_drive.name=Kreativ-Musterlaufwerk
+
+# en: Holds information on all of MatterOverdrive Items
+item.matteroverdrive.data_pad.details=Enthält Infos zu allen Gegenständen von Matter Overdrive
+
+# en: Data Pad
+item.matteroverdrive.data_pad.name=Datenpad
+
+# en: Dilithium Crystal
+item.matteroverdrive.dilithium_crystal.name=Dilithiumkristall
+
+# en: Tea. Earl Grey. Hot.
+item.matteroverdrive.earl_gray_tea.name=Tee. Earl Grey. Heiß.
+
+# en: Emergency Ration
+item.matteroverdrive.emergency_ration.name=Notration
+
+# en: Used for rapid charging/nTo 'reload' energy weapons
+item.matteroverdrive.energy_pack.details=Zum Schnellladen/nZum „Nachladen“ von Energiewaffen
+
+# en: Energy Pack
+item.matteroverdrive.energy_pack.name=Energiepack
+
+# en: Force Field Emitter
+item.matteroverdrive.forcefield_emitter.name=Kraftfeld-Emitter
+
+# en: Heisenberg Compensator
+item.matteroverdrive.h_compensator.name=Heisenberg-Kompensator
+
+# en: High Capacity Battery
+item.matteroverdrive.hc_battery.name=Batterie mit hoher Kapazität
+
+# en: Integration Matrix
+item.matteroverdrive.integration_matrix.name=Integrationsmatrix
+
+# en: Ion Sniper
+item.matteroverdrive.ion_sniper.name=Ionen-Scharfschützengewehr
+
+# en: Isolinear Circuit Mk1
+item.matteroverdrive.isolinear_circuit.mk1.name=Isolinearer Schaltkreis Mk1
+
+# en: Isolinear Circuit Mk2
+item.matteroverdrive.isolinear_circuit.mk2.name=Isolinearer Schaltkreis Mk2
+
+# en: Isolinear Circuit Mk3
+item.matteroverdrive.isolinear_circuit.mk3.name=Isolinearer Schaltkreis Mk3
+
+# en: Isolinear Circuit Mk4
+item.matteroverdrive.isolinear_circuit.mk4.name=Isolinearer Schaltkreis Mk4
+
+# en: Machine Casing
+item.matteroverdrive.machine_casing.name=Maschinengehäuse
+
+# en: Empty Matter Container
+item.matteroverdrive.matter_container_empty.name=Leerer Materiebehälter
+
+# en: Matter Container
+item.matteroverdrive.matter_container_full.name=Materiebehälter
+
+# en: Put in a recycler to refine
+item.matteroverdrive.matter_dust.details=Zum Veredeln in einen Recycler legen
+
+# en: Matter Dust
+item.matteroverdrive.matter_dust.name=Materiestaub
+
+# en: Refined Matter Dust
+item.matteroverdrive.matter_dust_refined.name=Veredelter Materiestaub
+
+# en: Matter Scanner
+item.matteroverdrive.matter_scanner.name=Materie-Scanner
+
+# en: Matter-Energy Conversion Matrix
+item.matteroverdrive.me_conversion_matrix.name=Materie-Energie-Umwandlungsmatrix
+
+# en: Used as a filter in Matter Network devices
+item.matteroverdrive.network_flash_drive.details=Dient als Filter in Geräten des Materie-Netzwerks
+
+# en: Network Flash Drive
+item.matteroverdrive.network_flash_drive.name=Netzwerk-USB-Stick
+
+# en: Omni Tool
+item.matteroverdrive.omni_tool.name=Omni-Werkzeug
+
+# en: Stores 2 Item Patterns
+item.matteroverdrive.pattern_drive.details=Speichert 2 Gegenstandsmuster
+
+# en: Pattern Drive
+item.matteroverdrive.pattern_drive.name=Musterlaufwerk
+
+# en: Phaser
+item.matteroverdrive.phaser.name=Phaser
+
+# en: Phaser Rifle
+item.matteroverdrive.phaser_rifle.name=Phasergewehr
+
+# en: Plasma Core
+item.matteroverdrive.plasma_core.name=Plasmakern
+
+# en: Plasma Shotgun
+item.matteroverdrive.plasma_shotgun.name=Plasma-Schrotflinte
+
+# en: Decomposes picked up items into Matter Plasma
+item.matteroverdrive.portable_decomposer.details=Zersetzt aufgehobene Gegenstände zu Materieplasma
+
+# en: Portable Decomposer
+item.matteroverdrive.portable_decomposer.name=Tragbarer Zersetzer
+
+# en: Quantum Fold Manipulator
+item.matteroverdrive.quantum_fold_manipulator.name=Quantenfaltungs-Manipulator
+
+# en: BoxCat Games - Trace Route
+item.matteroverdrive.record.matteroverdrive.transformation.desc=BoxCat Games - Trace Route
+
+# en: Android Arm
+item.matteroverdrive.rogue_android_part.arms.name=Android-Arm
+
+# en: Android Torso
+item.matteroverdrive.rogue_android_part.chest.name=Android-Torso
+
+# en: Android Head
+item.matteroverdrive.rogue_android_part.head.name=Android-Kopf
+
+# en: Android Leg
+item.matteroverdrive.rogue_android_part.legs.name=Android-Bein
+
+# en: Melee Android
+item.matteroverdrive.rogue_android_part.melee=Nahkampf-Android
+
+# en: Range Android
+item.matteroverdrive.rogue_android_part.range=Fernkampf-Android
+
+# en: Highly intoxicating alcoholic beverage of Romulan origin
+item.matteroverdrive.romulan_ale.details=Stark berauschendes alkoholisches Getränk romulanischer Herkunft
+
+# en: Romulan Ale
+item.matteroverdrive.romulan_ale.name=Romulanisches Ale
+
+# en: Superconductor Magnet
+item.matteroverdrive.s_magnet.name=Supraleitender Magnet
+
+# en: Allows to access claimed Machines
+item.matteroverdrive.security_protocol.access.details=Gewährt Zugriff auf beanspruchte Maschinen
+
+# en: Security Protocol [Access]
+item.matteroverdrive.security_protocol.access.name=Sicherheitsprotokoll [Zugriff]
+
+# en: Claims Machines
+item.matteroverdrive.security_protocol.claim.details=Beansprucht Maschinen
+
+# en: Security Protocol [Claim]
+item.matteroverdrive.security_protocol.claim.name=Sicherheitsprotokoll [Beanspruchen]
+
+# en: Security Protocol
+item.matteroverdrive.security_protocol.empty.name=Sicherheitsprotokoll
+
+# en: Invalid Security Protocol
+item.matteroverdrive.security_protocol.invalid=Ungültiges Sicherheitsprotokoll
+
+# en: Removes Claim from Machines
+item.matteroverdrive.security_protocol.remove.details=Hebt die Beanspruchung von Maschinen auf
+
+# en: Security Protocol [Remove]
+item.matteroverdrive.security_protocol.remove.name=Sicherheitsprotokoll [Entfernen]
+
+# en: Sniper Scope
+item.matteroverdrive.sniper_scope.name=Zielfernrohr
+
+# en: Space-Time Equalizer
+item.matteroverdrive.spacetime_equalizer.name=Raum-Zeit-Ausgleicher
+
+# en: Transport Flash Drive
+item.matteroverdrive.transport_flash_drive.name=Transport-USB-Stick
+
+# en: Pure Trilithium Crystal
+item.matteroverdrive.trilithium_crystal.name=Reiner Trilithiumkristall
+
+# en: Tritanium Axe
+item.matteroverdrive.tritanium_axe.name=Tritaniumaxt
+
+# en: Tritanium Boots
+item.matteroverdrive.tritanium_boots.name=Tritaniumstiefel
+
+# en: Tritanium Chestplate
+item.matteroverdrive.tritanium_chestplate.name=Tritaniumharnisch
+
+# en: Tritanium Dust
+item.matteroverdrive.tritanium_dust.name=Tritaniumstaub
+
+# en: Tritanium Helmet
+item.matteroverdrive.tritanium_helmet.name=Tritaniumhelm
+
+# en: Tritanium Hoe
+item.matteroverdrive.tritanium_hoe.name=Tritaniumhacke
+
+# en: Tritanium Ingot
+item.matteroverdrive.tritanium_ingot.name=Tritaniumbarren
+
+# en: Tritanium Leggings
+item.matteroverdrive.tritanium_leggings.name=Tritaniumbeinschutz
+
+# en: Tritanium Nugget
+item.matteroverdrive.tritanium_nugget.name=Tritaniumklumpen
+
+# en: Tritanium Pickaxe
+item.matteroverdrive.tritanium_pickaxe.name=Tritaniumspitzhacke
+
+# en: Tritanium Plate
+item.matteroverdrive.tritanium_plate.name=Tritaniumplatte
+
+# en: Tritanium Shovel
+item.matteroverdrive.tritanium_shovel.name=Tritaniumschaufel
+
+# en: Tritanium Spine
+item.matteroverdrive.tritanium_spine.name=Tritaniumgerüst
+
+# en: Tritanium Sword
+item.matteroverdrive.tritanium_sword.name=Tritaniumschwert
+
+# en: Safely disassembles and rotates machines
+item.matteroverdrive.tritanium_wrench.details=Zerlegt und dreht Maschinen sicher
+
+# en: Tritanium Wrench
+item.matteroverdrive.tritanium_wrench.name=Tritanium-Schraubenschlüssel
+
+# en: Upgrade Shell
+item.matteroverdrive.upgrade.base.name=Upgrade-Hülle
+
+# en: Fail-Safe Upgrade
+item.matteroverdrive.upgrade.failsafe.name=Ausfallsicherungs-Upgrade
+
+# en: Hyper Speed Upgrade
+item.matteroverdrive.upgrade.hyper_speed.name=Hypergeschwindigkeits-Upgrade
+
+# en: Matter Storage Upgrade
+item.matteroverdrive.upgrade.matter_storage.name=Materiespeicher-Upgrade
+
+# en: Power Upgrade
+item.matteroverdrive.upgrade.power.name=Leistungs-Upgrade
+
+# en: Power Storage Upgrade
+item.matteroverdrive.upgrade.power_storage.name=Energiespeicher-Upgrade
+
+# en: Range Upgrade
+item.matteroverdrive.upgrade.range.name=Reichweiten-Upgrade
+
+# en: Speed Upgrade
+item.matteroverdrive.upgrade.speed.name=Geschwindigkeits-Upgrade
+
+# en: Weapon Handle
+item.matteroverdrive.weapon_handle.name=Waffengriff
+
+# en: Voxel Exaggerating Nullification Obliteration Matrix (VENOM)
+item.matteroverdrive.weapon_module_barrel.block.name=Voxel-Übersteigerungs-Annullierungs-Auslöschungsmatrix (VENOM)
+
+# en: Dilithium Focusing Matrix
+item.matteroverdrive.weapon_module_barrel.damage.name=Dilithium-Fokussiermatrix
+
+# en: Degenerative Explosive Focusing Matrix (Doomsday)
+item.matteroverdrive.weapon_module_barrel.doomsday.name=Degenerative Explosiv-Fokussiermatrix (Doomsday)
+
+# en: Burst Inductive Drum
+item.matteroverdrive.weapon_module_barrel.explosion.name=Induktive Feuerstoßtrommel
+
+# en: Incendiary Filter
+item.matteroverdrive.weapon_module_barrel.fire.name=Brandfilter
+
+# en: Regenerative Converter
+item.matteroverdrive.weapon_module_barrel.heal.name=Regenerativer Wandler
+
+# en: Color Module
+item.matteroverdrive.weapon_module_color.name=Farbmodul
+
+# en: Shot Rebound Module
+item.matteroverdrive.weapon_module_ricochet.name=Abprall-Modul
+
+# en: Weapon Receiver
+item.matteroverdrive.weapon_receiver.name=Waffengehäuse
+
+# en: Configured
+item.overdrivef.info.configured=Eingestellt
+
+# en: Matter Overdrive
+itemGroup.tabMO=Matter Overdrive
+
+# en: Matter Overdrive Android Parts
+itemGroup.tabMO_androidParts=Matter Overdrive: Android-Teile
+
+# en: Matter Overdrive Contracts
+itemGroup.tabMO_contracts=Matter Overdrive: Aufträge
+
+# en: Matter Overdrive Modules
+itemGroup.tabMO_modules=Matter Overdrive: Module
+
+# en: Charged
+machine.tooltip.energy=Geladen
+
+# en: Matter
+machine.tooltip.matter=Materie
+
+# en: Tritanium
+material.tritanium=Tritanium
+
+# en: Inscriber
+mo.jei.inscriber=Graveur
+
+# en: %d seconds
+mo.jei.time=%d Sekunden
+
+# en: Max Health
+modifier.bionic.max_health=Max. Gesundheit
+
+# en: Barrel Module
+module.barrel.name=Laufmodul
+
+# en: Battery Module
+module.battery.name=Batteriemodul
+
+# en: Black
+module.color.black=Schwarz
+
+# en: Blue
+module.color.blue=Blau
+
+# en: Brown
+module.color.brown=Braun
+
+# en: Gold
+module.color.gold=Gold
+
+# en: Green
+module.color.green=Grün
+
+# en: Gray
+module.color.grey=Grau
+
+# en: Lime Green
+module.color.lime_green=Hellgrün
+
+# en: Color Module
+module.color.name=Farbmodul
+
+# en: Pink
+module.color.pink=Rosa
+
+# en: Red
+module.color.red=Rot
+
+# en: Sky Blue
+module.color.sky_blue=Himmelblau
+
+# en: Other Module
+module.other.name=Sonstiges Modul
+
+# en: Sights Module
+module.sights.name=Visiermodul
+
+# en: Slot not set, please report to module author
+moduleslot.-1.name=Platz nicht festgelegt, bitte dem Modulautor melden
+
+# en: Applicable to Battery slot
+moduleslot.0.name=Für den Batterieplatz
+
+# en: Applicable to Color slot
+moduleslot.1.name=Für den Farbplatz
+
+# en: Applicable to Barrel slot
+moduleslot.2.name=Für den Laufplatz
+
+# en: Applicable to Sights slot
+moduleslot.3.name=Für den Visierplatz
+
+# en: Applicable to Misc slot
+moduleslot.4.name=Für den Sonstiges-Platz
+
+# en: Travel into an anomaly's horizon
+quest.beast_belly.objective.0=Reise in den Horizont einer Anomalie
+
+# en: The belly of the beast
+quest.beast_belly.title=Der Bauch der Bestie
+
+# en: Kill %2$s/%3$s creepers with a shovel
+quest.cocktail_of_ascension.objective.0=Töte %2$s/%3$s Creeper mit einer Schaufel
+
+# en: Pickup %2$s/%3$s gunpowder
+quest.cocktail_of_ascension.objective.1=Sammle %2$s/%3$s Schwarzpulver ein
+
+# en: Pickup %2$s/%3$s red mushrooms from the Nether
+quest.cocktail_of_ascension.objective.2=Sammle %2$s/%3$s rote Pilze aus dem Nether ein
+
+# en: Talk to the crazy scientist junkie
+quest.cocktail_of_ascension.objective.3=Sprich mit dem verrückten Junkie-Wissenschaftler
+
+# en: Cocktail of Ascension
+quest.cocktail_of_ascension.title=Cocktail des Aufstiegs
+
+# en: Crash Landing
+quest.crash_landing.title=Bruchlandung
+
+# en: Gather %2$s/%3$s %4$s
+quest.department_of_agriculture.objective.0=Sammle %2$s/%3$s %4$s
+
+# en: Department of Agriculture
+quest.department_of_agriculture.title=Landwirtschaftsministerium
+
+# en: Now scan $scanAmount/$maxScanAmount $block.
+quest.gmo.objective.1=Scanne jetzt $scanAmount/$maxScanAmount $block.
+
+# en: Use a Transporter
+quest.is_it_really_me.objective.0=Benutze einen Transporter
+
+# en: Is it really me ?
+quest.is_it_really_me.title=Bin das wirklich ich?
+
+# en: Kill $killCount/$maxKillCount Rogue Androids.
+quest.kill_androids.objective.0=Töte $killCount/$maxKillCount abtrünnige Androiden.
+
+# en: They will kill us all!
+quest.kill_androids.title=Sie werden uns alle töten!
+
+# en: Mine $mineAmount/$maxMineAmount Diamonds
+quest.one_true_love.objective.0=Baue $mineAmount/$maxMineAmount Diamanten ab
+
+# en: One true love
+quest.one_true_love.title=Die eine wahre Liebe
+
+# en: Collect a full set of android parts
+quest.puny_humans.objective.0=Sammle einen vollständigen Satz Android-Teile
+
+# en: Talk to the mad scientist
+quest.puny_humans.objective.1=Sprich mit dem verrückten Wissenschaftler
+
+# en: Puny Humans
+quest.puny_humans.title=Erbärmliche Menschen
+
+# en: Kill $killCount/$maxKillCount Babies
+quest.sacrifice.objective.0=Töte $killCount/$maxKillCount Babys
+
+# en: Sacrifice
+quest.sacrifice.title=Opfer
+
+# en: Read the $itemName
+quest.stem_bolts.objective.0=Lies $itemName
+
+# en: Return to the cargo ship
+quest.stem_bolts.objective.1=Kehre zum Frachtschiff zurück
+
+# en: Self-Sealing Stem Bolts
+quest.stem_bolts.title=Selbstdichtende Schaftbolzen
+
+# en: Create $craftAmount/$craftMaxAmount $craftItem
+quest.to_the_power_of.objective.0=Stelle $craftAmount/$craftMaxAmount $craftItem her
+
+# en: To the power of
+quest.to_the_power_of.title=Hoch hinaus
+
+# en: Find the captain's chest and open it
+quest.trade_route.objective.0=Finde die Truhe des Kapitäns und öffne sie
+
+# en: Read the $itemName
+quest.trade_route.objective.1=Lies $itemName
+
+# en: Talk to a $target
+quest.trade_route.objective.2=Sprich mit einem $target
+
+# en: Trading Routes
+quest.trade_route.title=Handelsrouten
+
+# en: We must know
+quest.we_must_know.title=Wir müssen es wissen
+
+# en: Craft $craftAmount/$craftMaxAmount $craftItem
+quest.weapons_of_war.objective.0=Stelle $craftAmount/$craftMaxAmount $craftItem her
+
+# en: Craft $craftAmount swords.
+quest.weapons_of_war.objective.1=Stelle $craftAmount Schwerter her.
+
+# en: Weapons of war
+quest.weapons_of_war.title=Kriegswaffen
+
+# en: Legendary
+rarity.legendary=Legendär
+
+# en: Searching for Available Replicators.
+task.replicate_pattern.state.WAITING.description=Suche verfügbare Replikatoren.
+
+# en: Task is Complete.
+task.state.FINISHED.description=Aufgabe erledigt.
+
+# en: Finished
+task.state.FINISHED.name=Beendet
+
+# en: Task is not a Valid.
+task.state.INVALID.description=Aufgabe ist ungültig.
+
+# en: Invalid
+task.state.INVALID.name=Ungültig
+
+# en: Waiting to finish Processing.
+task.state.PROCESSING.description=Warte auf Ende der Verarbeitung.
+
+# en: Processing
+task.state.PROCESSING.name=In Bearbeitung
+
+# en: Receiver Found.\nWaiting to process.
+task.state.QUEUED.description=Empfänger gefunden.\nWarte auf Verarbeitung.
+
+# en: Queued
+task.state.QUEUED.name=In Warteschlange
+
+# en: Unknown
+task.state.UNKNOWN.description=Unbekannt
+
+# en: Unknown
+task.state.UNKNOWN.name=Unbekannt
+
+# en: Waiting to find Receiver.
+task.state.WAITING.description=Warte auf einen Empfänger.
+
+# en: Waiting
+task.state.WAITING.name=Wartet
+
+# en: Item Pattern Successfully Stored.
+task.store_pattern.state.FINISHED.description=Gegenstandsmuster gespeichert.
+
+# en: Currently Storing Item Pattern.
+task.store_pattern.state.PROCESSING.description=Gegenstandsmuster wird gespeichert.
+
+# en: Queued in Machine.\n Waiting for Processing.
+task.store_pattern.state.QUEUED.description=In der Maschine eingereiht.\n Warte auf Verarbeitung.
+
+# en: Searching for Pattern Storage.
+task.store_pattern.state.WAITING.description=Suche Musterspeicher.
+
+# en: Rogue Android Spawner
+tile.android_spawner.name=Spawner für abtrünnige Androiden
+
+# en: Android Upgrade Management
+tile.android_station.details=Android-Upgrade-Verwaltung
+
+# en: Android Station
+tile.android_station.name=Android-Station
+
+# en: Bounding Block
+tile.bounding_box.name=Begrenzungsblock
+
+# en: Used to Charge Androids
+tile.charging_station.details=Zum Laden von Androiden
+
+# en: Charging Station
+tile.charging_station.name=Ladestation
+
+# en: Contract Market
+tile.contract_market.name=Auftragsbörse
+
+# en: Decomposing Cost
+tile.decomposer.config.cost.decompose=Zersetzungskosten
+
+# en: Decomposing Speed
+tile.decomposer.config.speed.decompose=Zersetzungstempo
+
+# en: Energy Storage
+tile.decomposer.config.storage.energy=Energiespeicher
+
+# en: Matter Storage
+tile.decomposer.config.storage.matter=Materiespeicher
+
+# en: Decomposes Items into Matter Plasma
+tile.decomposer.details=Zersetzt Gegenstände zu Materieplasma
+
+# en: Matter Decomposer
+tile.decomposer.name=Materie-Zersetzer
+
+# en: Tritanium Grate
+tile.decorative.beams.name=Tritaniumgitter
+
+# en: Carbon Fiber Plate
+tile.decorative.carbon_fiber_plate.name=Kohlefaserplatte
+
+# en: Tritanium Smooth Plate
+tile.decorative.clean.name=Glatte Tritaniumplatte
+
+# en: Coils
+tile.decorative.coils.name=Spulen
+
+# en: Engine Exhaust Plasma
+tile.decorative.engine_exhaust_plasma.name=Plasma-Triebwerksabgas
+
+# en: Linoleum Floor
+tile.decorative.floor_noise.name=Linoleumboden
+
+# en: White Floor Tiles
+tile.decorative.floor_tile_white.name=Weiße Bodenfliesen
+
+# en: Floor Tiles
+tile.decorative.floor_tiles.name=Bodenfliesen
+
+# en: Green Floor Tiles
+tile.decorative.floor_tiles_green.name=Grüne Bodenfliesen
+
+# en: Holographic Matrix
+tile.decorative.holo_matrix.name=Holografische Matrix
+
+# en: Matter Tube
+tile.decorative.matter_tube.name=Materierohr
+
+# en: Tritanium Rail
+tile.decorative.separator.name=Tritaniumschiene
+
+# en: Yellow Stripes
+tile.decorative.stripes.name=Gelbe Streifen
+
+# en: Tritanium Lamp
+tile.decorative.tritanium_lamp.name=Tritaniumlampe
+
+# en: Tritanium Plate
+tile.decorative.tritanium_plate.name=Tritaniumplatte
+
+# en: Colored Tritanium Plate
+tile.decorative.tritanium_plate_colored.name=Farbige Tritaniumplatte
+
+# en: Tritanium Plate Guided
+tile.decorative.tritanium_plate_stripe.name=Geführte Tritaniumplatte
+
+# en: Vent
+tile.decorative.vent.bright.name=Lüftung
+
+# en: Dark Vent
+tile.decorative.vent.dark.name=Dunkle Lüftung
+
+# en: Soft Wall Plates
+tile.decorative.white_plate.name=Weiche Wandplatten
+
+# en: Dilithium Ore
+tile.dilithium_ore.name=Dilithiumerz
+
+# en: Used to confine the Plasma in Fusion Reactors
+tile.fusion_reactor_coil.details=Hält das Plasma in Fusionsreaktoren fest
+
+# en: Fusion Reactor Coil
+tile.fusion_reactor_coil.name=Fusionsreaktorspule
+
+# en: Structure Check Delay
+tile.fusion_reactor_controller.config.check.delay=Verzögerung der Strukturprüfung
+
+# en: Max Anomaly Distance
+tile.fusion_reactor_controller.config.distance.anomaly=Max. Entfernung der Anomalie
+
+# en: Matter Drain
+tile.fusion_reactor_controller.config.drain.matter=Materieabfluss
+
+# en: Energy Output
+tile.fusion_reactor_controller.config.output.energy=Energieausgabe
+
+# en: Energy Storage
+tile.fusion_reactor_controller.config.storage.energy=Energiespeicher
+
+# en: Matter Storage
+tile.fusion_reactor_controller.config.storage.matter=Materiespeicher
+
+# en: Main Controller for Fusion Reactors
+tile.fusion_reactor_controller.details=Hauptsteuerung für Fusionsreaktoren
+
+# en: Fusion Reactor Controller
+tile.fusion_reactor_controller.name=Fusionsreaktor-Steuerung
+
+# en: Fusion Reactor IO
+tile.fusion_reactor_io.name=Fusionsreaktor-E/A
+
+# en: Gravitational Anomaly
+tile.gravitational_anomaly.name=Gravitationsanomalie
+
+# en: Used to suppress the effects of Gravitational Anomalies
+tile.gravitational_stabilizer.details=Unterdrückt die Wirkung von Gravitationsanomalien
+
+# en: Gravitational Stabilizer
+tile.gravitational_stabilizer.name=Gravitationsstabilisator
+
+# en: Transports Matter Plasma
+tile.heavy_matter_pipe.details=Transportiert Materieplasma
+
+# en: Heavy Duty Matter Transport Pipe
+tile.heavy_matter_pipe.name=Schwerlast-Materietransportrohr
+
+# en: Holographic Sign
+tile.holo_sign.name=Holografisches Schild
+
+# en: Industrial Glass
+tile.industrial_glass.name=Industrieglas
+
+# en: Molecular Inscriber
+tile.inscriber.name=Molekular-Graveur
+
+# en: Machine Hull
+tile.machine_hull.name=Maschinenhülle
+
+# en: Analyzes Items Patterns
+tile.matter_analyzer.details=Analysiert Gegenstandsmuster
+
+# en: Matter Analyzer
+tile.matter_analyzer.name=Materie-Analysator
+
+# en: Transports Matter Plasma
+tile.matter_pipe.details=Transportiert Materieplasma
+
+# en: Matter Transport Pipe
+tile.matter_pipe.name=Materietransportrohr
+
+# en: Matter Plasma
+tile.matter_plasma.name=Materieplasma
+
+# en: Used to recycle items, ready for decomposing
+tile.matter_recycler.details=Bereitet Gegenstände für die Zersetzung auf
+
+# en: Matter Recycler
+tile.matter_recycler.name=Materie-Recycler
+
+# en: Microwave
+tile.microwave.name=Mikrowelle
+
+# en: Molten Tritanium
+tile.molten_tritanium.name=Geschmolzenes Tritanium
+
+# en: Connects Devices to a Matter Network
+tile.network_pipe.details=Verbindet Geräte mit einem Materie-Netzwerk
+
+# en: Matter Network Cable
+tile.network_pipe.name=Materie-Netzwerkkabel
+
+# en: Matter Network Router
+tile.network_router.name=Materie-Netzwerk-Router
+
+# en: Used to connect Machines in a local Network
+tile.network_switch.details=Verbindet Maschinen in einem lokalen Netzwerk
+
+# en: Matter Network Switch
+tile.network_switch.name=Materie-Netzwerk-Switch
+
+# en: Used to Queue Replication Tasks
+tile.pattern_monitor.details=Reiht Replikationsaufträge ein
+
+# en: Pattern Monitor
+tile.pattern_monitor.name=Mustermonitor
+
+# en: Vent Particles
+tile.pattern_storage.config.particles.vent=Lüftungspartikel
+
+# en: Energy Storage
+tile.pattern_storage.config.storage.energy=Energiespeicher
+
+# en: Energy Transfer Speed
+tile.pattern_storage.config.transfer.energy=Energieübertragungsrate
+
+# en: Stores item patterns, for replication
+tile.pattern_storage.details=Speichert Gegenstandsmuster für die Replikation
+
+# en: Pattern Storage
+tile.pattern_storage.name=Musterspeicher
+
+# en: Dimensional Pylon
+tile.pylon.name=Dimensionspylon
+
+# en: Energy Cost per Matter
+tile.replicator.config.cost.replication.energy=Energiekosten je Materie
+
+# en: Fail Chance
+tile.replicator.config.fail=Fehlerwahrscheinlichkeit
+
+# en: Vent Particles
+tile.replicator.config.particles.vent=Lüftungspartikel
+
+# en: Speed per Matter
+tile.replicator.config.speed.replication=Tempo je Materie
+
+# en: Energy Storage
+tile.replicator.config.storage.energy=Energiespeicher
+
+# en: Matter Storage
+tile.replicator.config.storage.matter=Materiespeicher
+
+# en: Replication Volume
+tile.replicator.config.volume.replicate=Replikationslautstärke
+
+# en: Replicates Items and Blocks from Matter Plasma
+tile.replicator.details=Repliziert Gegenstände und Blöcke aus Materieplasma
+
+# en: Matter Replicator
+tile.replicator.name=Materie-Replikator
+
+# en: Matter Replicator
+tile.replicator_active.name=Materie-Replikator
+
+# en: Produces energy from Sunlight
+tile.solar_panel.details=Erzeugt Energie aus Sonnenlicht
+
+# en: Solar Panel
+tile.solar_panel.name=Solarpanel
+
+# en: Speeds up blocks and machines
+tile.spacetime_accelerator.details=Beschleunigt Blöcke und Maschinen
+
+# en: Space-Time Accelerator
+tile.spacetime_accelerator.name=Raum-Zeit-Beschleuniger
+
+# en: Purely Decoration
+tile.star_map.details=Reine Dekoration
+
+# en: Star Map
+tile.star_map.name=Sternenkarte
+
+# en: Teleports entities
+tile.transporter.details=Teleportiert Lebewesen
+
+# en: Transporter
+tile.transporter.name=Transporter
+
+# en: Tritanium Block
+tile.tritanium_block.name=Tritaniumblock
+
+# en: Tritanium Crate
+tile.tritanium_crate.name=Tritanium-Kiste
+
+# en: Black Tritanium Crate
+tile.tritanium_crate_black.name=Schwarze Tritanium-Kiste
+
+# en: Blue Tritanium Crate
+tile.tritanium_crate_blue.name=Blaue Tritanium-Kiste
+
+# en: Brown Tritanium Crate
+tile.tritanium_crate_brown.name=Braune Tritanium-Kiste
+
+# en: Cyan Tritanium Crate
+tile.tritanium_crate_cyan.name=Türkise Tritanium-Kiste
+
+# en: Gray Tritanium Crate
+tile.tritanium_crate_gray.name=Graue Tritanium-Kiste
+
+# en: Green Tritanium Crate
+tile.tritanium_crate_green.name=Grüne Tritanium-Kiste
+
+# en: Light Blue Tritanium Crate
+tile.tritanium_crate_light_blue.name=Hellblaue Tritanium-Kiste
+
+# en: Lime Tritanium Crate
+tile.tritanium_crate_lime.name=Hellgrüne Tritanium-Kiste
+
+# en: Magenta Tritanium Crate
+tile.tritanium_crate_magenta.name=Magenta Tritanium-Kiste
+
+# en: Orange Tritanium Crate
+tile.tritanium_crate_orange.name=Orange Tritanium-Kiste
+
+# en: Pink Tritanium Crate
+tile.tritanium_crate_pink.name=Rosa Tritanium-Kiste
+
+# en: Purple Tritanium Crate
+tile.tritanium_crate_purple.name=Violette Tritanium-Kiste
+
+# en: Red Tritanium Crate
+tile.tritanium_crate_red.name=Rote Tritanium-Kiste
+
+# en: Light Gray Tritanium Crate
+tile.tritanium_crate_silver.name=Hellgraue Tritanium-Kiste
+
+# en: White Tritanium Crate
+tile.tritanium_crate_white.name=Weiße Tritanium-Kiste
+
+# en: Yellow Tritanium Crate
+tile.tritanium_crate_yellow.name=Gelbe Tritanium-Kiste
+
+# en: Tritanium Ore
+tile.tritanium_ore.name=Tritaniumerz
+
+# en: Used to upgrade and charge weapons
+tile.weapon_station.details=Zum Aufrüsten und Laden von Waffen
+
+# en: Weapon Station
+tile.weapon_station.name=Waffenstation
+
+# en: Failure
+upgradetype.Fail.name=Fehlschlag
+
+# en: Matter Storage
+upgradetype.MatterStorage.name=Materiespeicher
+
+# en: Matter Usage
+upgradetype.MatterUsage.name=Materieverbrauch
+
+# en: Output
+upgradetype.Output.name=Ausgabe
+
+# en: Power Storage
+upgradetype.PowerStorage.name=Energiespeicher
+
+# en: Power Usage
+upgradetype.PowerUsage.name=Energieverbrauch
+
+# en: Range
+upgradetype.Range.name=Reichweite
+
+# en: Secondary Output
+upgradetype.SecondOutput.name=Zweite Ausgabe
+
+# en: Time
+upgradetype.Speed.name=Zeit
+
+# en: Accuracy
+weaponstat.accuracy.name=Genauigkeit
+
+# en: Ammo
+weaponstat.ammo.name=Munition
+
+# en: Block Damage
+weaponstat.block_damage.name=Blockschaden
+
+# en: Damage
+weaponstat.damage.name=Schaden
+
+# en: Effect
+weaponstat.effect.name=Effekt
+
+# en: Explosion Damage
+weaponstat.explosion_damage.name=Explosionsschaden
+
+# en: Fire Damage
+weaponstat.fire_damage.name=Feuerschaden
+
+# en: Fire Rate
+weaponstat.fire_rate.name=Feuerrate
+
+# en: Heal
+weaponstat.heal.name=Heilen
+
+# en: Max Heat
+weaponstat.max_heat.name=Max. Hitze
+
+# en: Range
+weaponstat.range.name=Reichweite
+
+# en: Ricochet
+weaponstat.ricochet.name=Abpraller

@@ -1,0 +1,82 @@
+# advanced_machines (Advanced+Machines-61.0.1.jar)
+
+# en: Pressure:
+advanced_machines.gui.pressure=Druck:
+
+# en: Gibbl
+advanced_machines.gui.pressure.unit=Gibbl
+
+# en: Speed:
+advanced_machines.gui.speed=Geschwindigkeit:
+
+# en: RPM
+advanced_machines.gui.speed.rot_unit=U/min
+
+# en: cm/s
+advanced_machines.gui.speed.vel_unit=cm/s
+
+# en: Heat:
+advanced_machines.gui.temp=Hitze:
+
+# en: Centrifuge Extractor
+advanced_machines.machines.centrifuge_extractor=Zentrifugen-Extraktor
+
+# en: Compacting Recycler
+advanced_machines.machines.compacting_recycler=Verdichtender Recycler
+
+# en: Impellerized Roller
+advanced_machines.machines.impellerized_roller=Laufrad-Walze
+
+# en: Liquescent Extruder
+advanced_machines.machines.liquescent_extruder=Verflüssigender Extruder
+
+# en: Rotary Macerator
+advanced_machines.machines.rotary_macerator=Rotations-Zerkleinerer
+
+# en: Singularity Compressor
+advanced_machines.machines.singularity_compressor=Singularitätskompressor
+
+# en: Thermal Washer
+advanced_machines.machines.thermal_washer=Thermowäscher
+
+# en: Water-Jet Cutter
+advanced_machines.machines.water_jet_cutter=Wasserstrahlschneider
+
+# en: Sharpened Iron Plate
+advanced_machines.sharp_plate=Geschärfte Eisenplatte
+
+# en: --- ARRAY CONTROLLER ---
+advmachine.arraycontroller.rclick01=--- ANLAGENSTEUERUNG ---
+
+# en: Current production: %s EU/t
+advmachine.arraycontroller.rclickCP=Aktuelle Erzeugung: %s EU/t
+
+# en: Refresh rate: every %s ticks (checking %s blocks)
+advmachine.arraycontroller.rclickRR=Aktualisierung: alle %s Ticks (prüft %s Blöcke)
+
+# en: %s unobstructed solar panels
+advmachine.arraycontroller.rclickSP=%s unverdeckte Solarmodule
+
+# en: %s EU/t from watermills
+advmachine.arraycontroller.rclickWA=%s EU/t aus Wassermühlen
+
+# en: %s EU/t from windmills (right now)
+advmachine.arraycontroller.rclickWI=%s EU/t aus Windmühlen (gerade)
+
+# en: Array Cable
+tile.advmachine.arraycable.name=Anlagenkabel
+
+# en: Array Controller
+tile.advmachine.arraycontroller.name=Anlagensteuerung
+
+# en: Array Solar Panel
+tile.advmachine.arraysolar.name=Anlagen-Solarmodul
+
+# en: Array Watermill
+tile.advmachine.arraywater.name=Anlagen-Wassermühle
+
+# en: Array Windmill
+tile.advmachine.arraywind.name=Anlagen-Windmühle
+
+# en: Vacuum Canner
+tile.advmachine.canner.name=Vakuum-Konservierer

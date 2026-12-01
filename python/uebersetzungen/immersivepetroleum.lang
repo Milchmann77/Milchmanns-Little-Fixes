@@ -1,0 +1,157 @@
+# immersivepetroleum (immersivepetroleum-1.12.2-1.1.10.jar)
+
+# en: Reservoir override (%1$s) cleared.
+chat.immersivepetroleum.command.reservoir.set.clear=Reservoir-Vorgabe (%1$s) entfernt.
+
+# en: Reservoir override set to '%1$s'
+chat.immersivepetroleum.command.reservoir.set.sucess=Reservoir-Vorgabe auf „%1$s“ gesetzt
+
+# en: Error, '%1$s' is not a valid number
+chat.immersivepetroleum.command.reservoir.setAmount.NFE=Fehler: „%1$s“ ist keine gültige Zahl
+
+# en: Reservoir amount set to '%1$s'
+chat.immersivepetroleum.command.reservoir.setAmount.sucess=Reservoirmenge auf „%1$s“ gesetzt
+
+# en: Error, '%1$s' is not a valid number
+chat.immersivepetroleum.command.reservoir.setCapacity.NFE=Fehler: „%1$s“ ist keine gültige Zahl
+
+# en: Reservoir capacity set to '%1$s'
+chat.immersivepetroleum.command.reservoir.setCapacity.sucess=Reservoirkapazität auf „%1$s“ gesetzt
+
+# en: Up to %d mB/tick of trace %s
+chat.immersivepetroleum.info.coresample.oilRep=Bis zu %d mB/Tick Spuren von %s
+
+# en: Displays instructions
+chat.immersivepetroleum.info.schematic.build0=Zeigt Anleitungen
+
+# en: for making a %s
+chat.immersivepetroleum.info.schematic.build1=zum Herstellen von %s
+
+# en: Centered at (%d, %d, %d)
+chat.immersivepetroleum.info.schematic.center=Mittelpunkt bei (%d, %d, %d)
+
+# en: %s to rotate, %s + %s to mirror
+chat.immersivepetroleum.info.schematic.controls=%s zum Drehen, %s + %s zum Spiegeln
+
+# en: Craft with Engineer's Manual
+chat.immersivepetroleum.info.schematic.noMultiblock=Mit dem Ingenieurshandbuch herstellen
+
+# en: Pumpjack
+desc.immersiveengineering.info.multiblock.IP:Pumpjack=Tiefpumpe
+
+# en: Allows Motorboat to destroy ice and harm mobs
+desc.immersivepetroleum.flavour.upgrades.icebreaker=Lässt das Motorboot Eis brechen und Kreaturen verletzen
+
+# en: Can paddle Motorboat when out of fuel
+desc.immersivepetroleum.flavour.upgrades.paddles=Ohne Kraftstoff kann man das Motorboot paddeln
+
+# en: Makes Motorboat fire resistant and increases its health
+desc.immersivepetroleum.flavour.upgrades.reinforced_hull=Macht das Motorboot feuerfest und robuster
+
+# en: Allows for tighter turns in the Motorboat
+desc.immersivepetroleum.flavour.upgrades.rudders=Erlaubt engere Kurven mit dem Motorboot
+
+# en: Increases fuel tank capacity for Motorboat
+desc.immersivepetroleum.flavour.upgrades.tank=Vergrößert den Kraftstofftank des Motorboots
+
+# en: Aquifer
+desc.immersivepetroleum.info.reservoir.aquifer=Grundwasserleiter
+
+# en: Magma Chamber
+desc.immersivepetroleum.info.reservoir.lava=Magmakammer
+
+# en: Oil Reservoir
+desc.immersivepetroleum.info.reservoir.oil=Ölreservoir
+
+# en: Gasoline
+fluid.gasoline=Benzin
+
+# en: Lubricant
+fluid.lubricant=Schmiermittel
+
+# en: Napalm
+fluid.napalm=Napalm
+
+# en: Automatic Lubricator
+ie.manual.entry.automaticLubricator.name=Automatischer Schmierer
+
+# en: Hands free
+ie.manual.entry.automaticLubricator.subtext=Freihändig
+
+# en: Lubricant
+ie.manual.entry.lubricant.name=Schmiermittel
+
+# en: Slip and slide
+ie.manual.entry.lubricant.subtext=Rutschpartie
+
+# en: Napalm
+ie.manual.entry.napalm.name=Napalm
+
+# en: Beware the River God
+ie.manual.entry.napalm.subtext=Hüte dich vor dem Flussgott
+
+# en: This reservoir will generate in any Biome.
+ie.manual.entry.oilBiomeAny=Dieses Reservoir entsteht in jedem Biom.
+
+# en: This reservoir will generate in %s Biomes.
+ie.manual.entry.oilBiomeValid=Dieses Reservoir entsteht in %s-Biomen.
+
+# en: An
+ie.manual.entry.oilVowel=Ein
+
+# en: Portable Generator
+ie.manual.entry.portableGenerator.name=Tragbarer Generator
+
+# en: Gassed up
+ie.manual.entry.portableGenerator.subtext=Vollgetankt
+
+# en: Multiblock Projector
+ie.manual.entry.schematics.name=Multiblock-Projektor
+
+# en: Invaluable instructions
+ie.manual.entry.schematics.subtext=Unschätzbare Anleitungen
+
+# en: Motorboat
+ie.manual.entry.speedboat.name=Motorboot
+
+# en: Wave rider
+ie.manual.entry.speedboat.subtext=Wellenreiter
+
+# en: Lubricant Can
+item.immersivepetroleum.oil_can.name=Schmiermitteldose
+
+# en: %s Projector
+item.immersivepetroleum.schematic.name=%s-Projektor
+
+# en: Motorboat
+item.immersivepetroleum.speedboat.name=Motorboot
+
+# en: Icebreaker Bow
+item.immersivepetroleum.upgrades.icebreaker.name=Eisbrecherbug
+
+# en: Emergency Paddles
+item.immersivepetroleum.upgrades.paddles.name=Notpaddel
+
+# en: Reinforced Hull
+item.immersivepetroleum.upgrades.reinforced_hull.name=Verstärkter Rumpf
+
+# en: Maneuvering Rudders
+item.immersivepetroleum.upgrades.rudders.name=Manövrierruder
+
+# en: Expanded Fuel Tank
+item.immersivepetroleum.upgrades.tank.name=Vergrößerter Kraftstofftank
+
+# en: Gasoline
+tile.immersivepetroleum.fluid_gasoline.name=Benzin
+
+# en: Lubricant
+tile.immersivepetroleum.fluid_lubricant.name=Schmiermittel
+
+# en: Napalm
+tile.immersivepetroleum.fluid_napalm.name=Napalm
+
+# en: Automatic Lubricator
+tile.immersivepetroleum.metal_device.automatic_lubricator.name=Automatischer Schmierer
+
+# en: Portable Generator
+tile.immersivepetroleum.metal_device.gas_generator.name=Tragbarer Generator

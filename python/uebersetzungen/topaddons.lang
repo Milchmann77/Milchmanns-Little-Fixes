@@ -1,0 +1,352 @@
+# topaddons (topaddons-1.12.2-1.13.0.jar)
+
+# en: Carbon
+topaddons.advgenerators:carbon=Kohlenstoff
+
+# en: Fluid consumption
+topaddons.advgenerators:fluid_consumption=Flüssigkeitsverbrauch
+
+# en: Fluid production
+topaddons.advgenerators:fluid_production=Flüssigkeitsproduktion
+
+# en: Fuel
+topaddons.advgenerators:fuel=Brennstoff
+
+# en: Heat
+topaddons.advgenerators:heat=Wärme
+
+# en: Max. heat transfer
+topaddons.advgenerators:max_heat_transfer=Max. Wärmeübertragung
+
+# en: Max. output
+topaddons.advgenerators:max_output=Max. Ausgabe
+
+# en: Production
+topaddons.advgenerators:production=Produktion
+
+# en: Speed
+topaddons.advgenerators:speed=Geschwindigkeit
+
+# en: Steam
+topaddons.advgenerators:steam=Dampf
+
+# en: Turbines
+topaddons.advgenerators:turbines=Turbinen
+
+# en: Bonus
+topaddons.bloodmagic:bonus=Bonus
+
+# en: Consumption
+topaddons.bloodmagic:consumption=Verbrauch
+
+# en: Filling network
+topaddons.bloodmagic:filling=Füllt Netzwerk
+
+# en: Tier
+topaddons.bloodmagic:tier=Stufe
+
+# en: Tranquility
+topaddons.bloodmagic:tranquility=Ruhe
+
+# en: Orb is unbound
+topaddons.bloodmagic:unbound_orb=Blutkugel ist nicht gebunden
+
+# en: Reveal mimick with Seer sigil
+topaddons.config:bloodmagic_mimick_sigil=Mimikblöcke mit dem Siegel des Sehers enthüllen
+
+# en: Show the type of Mimick block in the HUD's tooltip when holding a Seer sigil
+topaddons.config:bloodmagic_mimick_sigil.tooltip=Zeigt im HUD, welcher Mimikblock es ist, wenn man ein Siegel des Sehers hält
+
+# en: Need sigil for altar info
+topaddons.config:bloodmagic_sigil=Siegel für Altar-Infos nötig
+
+# en: Is a Divination or Seer sigil required to see info about the Blood Altar
+topaddons.config:bloodmagic_sigil.tooltip=Braucht man ein Siegel der Weissagung oder des Sehers, um Infos zum Blutaltar zu sehen?
+
+# en: TOP Addons Client Config
+topaddons.config:category_client=TOP Addons – Client-Einstellungen
+
+# en: Client-specific options (visuals)
+topaddons.config:category_client.tooltip=Nur für den Client (Darstellung)
+
+# en: TOP Addons Config
+topaddons.config:category_server=TOP Addons – Einstellungen
+
+# en: Blood Magic
+topaddons.config:category_server_bloodmagic=Blood Magic
+
+# en: Customize sigil necessity for revealing certain info with the probe
+topaddons.config:category_server_bloodmagic.tooltip=Legt fest, für welche Infos der Sonde man ein Siegel braucht
+
+# en: Helmets
+topaddons.config:category_server_helmets=Helme
+
+# en: Customize which helmets can get crafted together with a probe
+topaddons.config:category_server_helmets.tooltip=Legt fest, welche Helme sich mit einer Sonde kombinieren lassen
+
+# en: Lycanite's Mobs
+topaddons.config:category_server_lycanitesmobs=Lycanite's Mobs
+
+# en: Steve's Carts 2
+topaddons.config:category_server_stevescarts=Steve's Carts 2
+
+# en: Storage Drawers
+topaddons.config:category_server_storagedrawers=Storage Drawers
+
+# en: Vanilla
+topaddons.config:category_server_vanilla=Vanilla
+
+# en: Helmets that shouldn't be combinable
+topaddons.config:helmets_blacklist=Helme, die sich nicht kombinieren lassen sollen
+
+# en: All helmets can be probified
+topaddons.config:helmets_probable=Alle Helme lassen sich mit der Sonde kombinieren
+
+# en: When true, any helmet in the game can be combined with a probe, allowing you to see the HUD without holding a probe.
+topaddons.config:helmets_probable.tooltip=Wenn an, lässt sich jeder Helm im Spiel mit einer Sonde kombinieren – dann sieht man das HUD, ohne eine Sonde zu halten.
+
+# en: Show cart inventory
+topaddons.config:stevescarts_chest_contents=Inventar der Lore zeigen
+
+# en: Show contents of all chest modules
+topaddons.config:stevescarts_chest_contents.tooltip=Inhalt aller Truhenmodule zeigen
+
+# en: Replace extended info
+topaddons.config:storagedrawers_extended=Erweiterte Infos ersetzen
+
+# en: Replace default extended info on storage drawers
+topaddons.config:storagedrawers_extended.tooltip=Die erweiterten Standard-Infos von Storage Drawers ersetzen
+
+# en: TOP Addons
+topaddons.config:title=TOP Addons
+
+# en: Show animal breeding cooldown
+topaddons.config:vanilla_breeding_cooldown=Abklingzeit der Tierzucht zeigen
+
+# en: Show how long until an animal can breed again when sneaking or holding the breeding item
+topaddons.config:vanilla_breeding_cooldown.tooltip=Zeigt beim Schleichen oder mit dem Zuchtfutter in der Hand, wie lange es dauert, bis sich ein Tier wieder paaren kann
+
+# en: Show animal age timer
+topaddons.config:vanilla_growup_timer=Wachstumszeit von Tieren zeigen
+
+# en: Show how long until an animal grows up when sneaking or holding the breeding item
+topaddons.config:vanilla_growup_timer.tooltip=Zeigt beim Schleichen oder mit dem Zuchtfutter in der Hand, wie lange es dauert, bis ein Tier erwachsen ist
+
+# en: Heat
+topaddons.forestry:engine_heat=Wärme
+
+# en: Stored
+topaddons.forestry:engine_stored=Gespeichert
+
+# en: Can't Work
+topaddons.forestry:errors_nowork=Kann nicht arbeiten
+
+# en: Fruit
+topaddons.forestry:fruit=Frucht
+
+# en: Maturity
+topaddons.forestry:maturity=Reife
+
+# en: Speed
+topaddons.forestry:moistener_speed=Geschwindigkeit
+
+# en: Pollinated
+topaddons.forestry:pollinated=Bestäubt
+
+# en: Ripe
+topaddons.forestry:ripe=Reif
+
+# en: Unripe
+topaddons.forestry:unripe=Unreif
+
+# en: Blueprint
+topaddons.ic2:blueprint=Bauplan
+
+# en: Buffer
+topaddons.ic2:buffer=Puffer
+
+# en: Growth points
+topaddons.ic2:crop_growth=Wachstumspunkte
+
+# en: Crop name
+topaddons.ic2:crop_name=Pflanze
+
+# en: Nutrient storage
+topaddons.ic2:crop_nutrient=Nährstoffvorrat
+
+# en: Water storage
+topaddons.ic2:crop_water=Wasservorrat
+
+# en: Weed-Ex storage
+topaddons.ic2:crop_weedex=Weed-Ex-Vorrat
+
+# en: Destination
+topaddons.ic2:destination=Ziel
+
+# en: Heat production
+topaddons.ic2:heat_production=Wärmeerzeugung
+
+# en: Max. output
+topaddons.ic2:max_output=Max. Ausgabe
+
+# en: Max transfer
+topaddons.ic2:max_transfer=Max. Übertragung
+
+# en: Rate
+topaddons.ic2:mb_rate=Rate
+
+# en: Drill
+topaddons.ic2:miner_drill=Bohrer
+
+# en: No drill
+topaddons.ic2:miner_no_drill=Kein Bohrer
+
+# en: Out of pipes
+topaddons.ic2:miner_no_pipes=Keine Rohre mehr
+
+# en: No scanner
+topaddons.ic2:miner_no_scanner=Kein Scanner
+
+# en: Pipes
+topaddons.ic2:miner_pipes=Rohre
+
+# en: Scanner
+topaddons.ic2:miner_scanner=Scanner
+
+# en: Mode
+topaddons.ic2:mode=Modus
+
+# en: Sky Obstructed/Too Dark
+topaddons.ic2:no_sky=Himmel verdeckt/zu dunkel
+
+# en: Owner
+topaddons.ic2:owner=Besitzer
+
+# en: Power tier
+topaddons.ic2:power_tier=Energiestufe
+
+# en: Transmitting
+topaddons.ic2:transmitting=Überträgt
+
+# en: Amplifier
+topaddons.ic2:uu_amplifier=Verstärker
+
+# en: Replicating
+topaddons.ic2:uu_replicating=Repliziert
+
+# en: Scanning
+topaddons.ic2:uu_scanning=Scannt
+
+# en: Stored patterns
+topaddons.ic2:uu_stored_patterns=Gespeicherte Muster
+
+# en: Discovered
+topaddons.lycanites:discovered=Entdeckt
+
+# en: Soulbound
+topaddons.lycanites:soulbound=Seelengebunden
+
+# en: Summonable
+topaddons.lycanites:summonable=Beschwörbar
+
+# en: Tameable
+topaddons.lycanites:tameable=Zähmbar
+
+# en: Undiscovered
+topaddons.lycanites:undiscovered=Unentdeckt
+
+# en: Durability
+topaddons.neotech:durability=Haltbarkeit
+
+# en: Charge speed
+topaddons.opencomputers:charge_speed=Ladegeschwindigkeit
+
+# en: Connected components
+topaddons.opencomputers:connected_components=Verbundene Komponenten
+
+# en: Label
+topaddons.opencomputers:label=Beschriftung
+
+# en: Last error
+topaddons.opencomputers:last_error=Letzter Fehler
+
+# en: Space used/total
+topaddons.opencomputers:raid_space=Belegt/gesamt
+
+# en: Server
+topaddons.opencomputers:server=Server
+
+# en: Side
+topaddons.opencomputers:side=Seite
+
+# en: Assembly Time
+topaddons.stevescarts2:assembly_time=Bauzeit
+
+# en: Out of Fuel
+topaddons.stevescarts2:engine_outoffuel=Kein Brennstoff
+
+# en: Out of Lava
+topaddons.stevescarts2:engine_outoflava=Keine Lava
+
+# en: Out of Power
+topaddons.stevescarts2:engine_outofpower=Keine Energie
+
+# en: Out of Water
+topaddons.stevescarts2:engine_outofwater=Kein Wasser
+
+# en: Powered
+topaddons.stevescarts2:engine_powered=Angetrieben
+
+# en: Disabled
+topaddons.stevescarts2:priority_disabled=Deaktiviert
+
+# en: High
+topaddons.stevescarts2:priority_high=Hoch
+
+# en: Low
+topaddons.stevescarts2:priority_low=Niedrig
+
+# en: Medium
+topaddons.stevescarts2:priority_medium=Mittel
+
+# en: Shrouded
+topaddons.storage_drawers:shrouded=Verhüllt
+
+# en: Adult in
+topaddons.vanilla:adultin=Erwachsen in
+
+# en: Piano/Harp
+topaddons.vanilla:else=Klavier/Harfe
+
+# en: Clicks and sticks
+topaddons.vanilla:glass=Klicks und Stöcke
+
+# en: Instrument
+topaddons.vanilla:instrument=Instrument
+
+# en: Can't breed
+topaddons.vanilla:nobreed=Kann sich nicht paaren
+
+# en: Pitch
+topaddons.vanilla:pitch=Tonhöhe
+
+# en: Bass drum
+topaddons.vanilla:rock=Basstrommel
+
+# en: Snare drum
+topaddons.vanilla:sand=Kleine Trommel
+
+# en: Bass guitar
+topaddons.vanilla:wood=Bassgitarre
+
+# en: Consumption
+topaddons:consumption=Verbrauch
+
+# en: Generating
+topaddons:generating=Erzeugt
+
+# en: None
+topaddons:none=Keine
+
+# en: Empty
+topaddons:tank_empty=Leer

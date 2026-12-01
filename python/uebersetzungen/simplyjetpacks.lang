@@ -1,0 +1,859 @@
+# simplyjetpacks (SimplyJetpacks2-1.12.2-2.2.20.0.jar)
+
+# en: Enable EnderIO Integration
+advancement.simplyjetpacks.eio.desc=EnderIO-Einbindung aktivieren
+
+# en: EnderIO Jetpacks
+advancement.simplyjetpacks.eio.title=EnderIO-Jetpacks
+
+# en: Enable Immersive Engineering Integration
+advancement.simplyjetpacks.ie.desc=Immersive-Engineering-Einbindung aktivieren
+
+# en: Immersive Engineering Jetpacks
+advancement.simplyjetpacks.ie.title=Immersive-Engineering-Jetpacks
+
+# en: Obtain a Conductive Iron Jetpack
+advancement.simplyjetpacks.jetpack_eio1.desc=Besorge dir einen Jetpack aus leitfähigem Eisen
+
+# en: Obtain an Electrical Steel Jetpack
+advancement.simplyjetpacks.jetpack_eio2.desc=Besorge dir einen Elektrostahl-Jetpack
+
+# en: Obtain an Energetic Jetpack
+advancement.simplyjetpacks.jetpack_eio3.desc=Besorge dir einen energetischen Jetpack
+
+# en: Obtain a Vibrant Jetpack
+advancement.simplyjetpacks.jetpack_eio4.desc=Besorge dir einen vibrierenden Jetpack
+
+# en: Obtain a Dark Soularium JetPlate
+advancement.simplyjetpacks.jetpack_eio5.desc=Besorge dir eine dunkle Soularium-Jetplatte
+
+# en: Obtain a Low Voltage Jetpack
+advancement.simplyjetpacks.jetpack_ie1.desc=Besorge dir einen Niederspannungs-Jetpack
+
+# en: Obtain a Medium Voltage Jetpack
+advancement.simplyjetpacks.jetpack_ie2.desc=Besorge dir einen Mittelspannungs-Jetpack
+
+# en: Obtain a High Voltage Jetpack
+advancement.simplyjetpacks.jetpack_ie3.desc=Besorge dir einen Hochspannungs-Jetpack
+
+# en: Obtain a Basic Jetpack
+advancement.simplyjetpacks.jetpack_mek1.desc=Besorge dir einen einfachen Jetpack
+
+# en: Obtain an Advanced Jetpack
+advancement.simplyjetpacks.jetpack_mek2.desc=Besorge dir einen fortgeschrittenen Jetpack
+
+# en: Obtain an Elite Jetpack
+advancement.simplyjetpacks.jetpack_mek3.desc=Besorge dir einen Elite-Jetpack
+
+# en: Obtain an Ultimate Jetpack
+advancement.simplyjetpacks.jetpack_mek4.desc=Besorge dir einen ultimativen Jetpack
+
+# en: Obtain a Leadstone Jetpack
+advancement.simplyjetpacks.jetpack_te1.desc=Besorge dir einen Bleistein-Jetpack
+
+# en: Obtain a Hardened Jetpack
+advancement.simplyjetpacks.jetpack_te2.desc=Besorge dir einen gehärteten Jetpack
+
+# en: Obtain a Reinforced Jetpack
+advancement.simplyjetpacks.jetpack_te3.desc=Besorge dir einen verstärkten Jetpack
+
+# en: Obtain a Resonant JetPlate
+advancement.simplyjetpacks.jetpack_te4.desc=Besorge dir eine resonante Jetplatte
+
+# en: Obtain a Flux-Infused JetPlate
+advancement.simplyjetpacks.jetpack_te5.desc=Besorge dir eine fluxdurchdrungene Jetplatte
+
+# en: Obtain an Enderium Flux-Infused JetPlate
+advancement.simplyjetpacks.jetpack_te5_enderium.desc=Besorge dir eine fluxdurchdrungene Enderium-Jetplatte
+
+# en: Obtain an Iron Jetpack
+advancement.simplyjetpacks.jetpack_vanilla1.desc=Besorge dir einen Eisen-Jetpack
+
+# en: Obtain a Gold Jetpack
+advancement.simplyjetpacks.jetpack_vanilla2.desc=Besorge dir einen Gold-Jetpack
+
+# en: Obtain a Diamond Jetpack
+advancement.simplyjetpacks.jetpack_vanilla3.desc=Besorge dir einen Diamant-Jetpack
+
+# en: Enable Mekanism Integration
+advancement.simplyjetpacks.mek.desc=Mekanism-Einbindung aktivieren
+
+# en: Mekanism Jetpacks
+advancement.simplyjetpacks.mek.title=Mekanism-Jetpacks
+
+# en: Install Simply Jetpacks 2
+advancement.simplyjetpacks.root.desc=Installiere Simply Jetpacks 2
+
+# en: Simply Jetpacks 2
+advancement.simplyjetpacks.root.title=Simply Jetpacks 2
+
+# en: Enable Thermal Expansion Integration
+advancement.simplyjetpacks.te.desc=Thermal-Expansion-Einbindung aktivieren
+
+# en: Thermal Expansion Jetpacks
+advancement.simplyjetpacks.te.title=Thermal-Expansion-Jetpacks
+
+# en: Enable Vanilla Integration
+advancement.simplyjetpacks.vanilla.desc=Vanilla-Einbindung aktivieren
+
+# en: Vanilla Jetpacks
+advancement.simplyjetpacks.vanilla.title=Vanilla-Jetpacks
+
+# en: disabled
+chat.simplyjetpacks.disabled=aus
+
+# en: enabled
+chat.simplyjetpacks.enabled=an
+
+# en: Fluxpack Engine %s
+chat.simplyjetpacks.fluxpack.engine_mode=Fluxpack-Antrieb %s
+
+# en: Charger Mode %s
+chat.simplyjetpacks.jetpack.charger_mode=Lademodus %s
+
+# en: Emergency Hover Mode %s
+chat.simplyjetpacks.jetpack.emergency_hover_mode=Notschwebemodus %s
+
+# en: WARNING: User about to die, Emergency Hover Activated!
+chat.simplyjetpacks.jetpack.emergency_hover_mode.msg=WARNUNG: Spieler stirbt gleich, Notschweben aktiviert!
+
+# en: Jetpack Engine %s
+chat.simplyjetpacks.jetpack.engine_mode=Jetpack-Antrieb %s
+
+# en: Hover Mode %s
+chat.simplyjetpacks.jetpack.hover_mode=Schwebemodus %s
+
+# en: not available
+chat.simplyjetpacks.not_available=nicht verfügbar
+
+# en: Aesthetics Settings
+config.simplyjetpacks.aesthetics=Aussehen
+
+# en: Enable Armor 3D Models
+config.simplyjetpacks.aesthetics.enableArmor3DModels=3D-Modelle für Rüstung aktivieren
+
+# en: Adjust Aesthetics Settings.
+config.simplyjetpacks.aesthetics.tooltip=Einstellungen zum Aussehen.
+
+# en: Controls Settings
+config.simplyjetpacks.controls=Steuerung
+
+# en: Custom Controls
+config.simplyjetpacks.controls.customControls=Eigene Steuerung
+
+# en: Custom Descend key
+config.simplyjetpacks.controls.descendKey=Eigene Taste zum Sinken
+
+# en: Allow double-tap sprinting while flying
+config.simplyjetpacks.controls.doubleTapSprintInAir=Sprinten per Doppeltipp beim Fliegen erlauben
+
+# en: Custom Fly key
+config.simplyjetpacks.controls.flyKey=Eigene Taste zum Fliegen
+
+# en: Invert Hover Mode Sneaking Behavior
+config.simplyjetpacks.controls.invertHoverSneakingBehavior=Schleichen im Schwebemodus umkehren
+
+# en: Invert Hover Mode sneaking behavior.
+config.simplyjetpacks.controls.invertHoverSneakingBehavior.tooltip=Verhalten beim Schleichen im Schwebemodus umkehren.
+
+# en: Adjust Controls Settings.
+config.simplyjetpacks.controls.tooltip=Einstellungen zur Steuerung.
+
+# en: Crafting Settings
+config.simplyjetpacks.crafting=Rezepte
+
+# en: Adjust Crafting Settings.
+config.simplyjetpacks.crafting.tooltip=Einstellungen zu den Rezepten.
+
+# en: GUI Settings
+config.simplyjetpacks.gui=Oberfläche
+
+# en: HUD Offset - X
+config.simplyjetpacks.gui.HUDOffsetX=HUD-Versatz X
+
+# en: HUD Offset - Y
+config.simplyjetpacks.gui.HUDOffsetY=HUD-Versatz Y
+
+# en: HUD Scale
+config.simplyjetpacks.gui.HUDScale=HUD-Größe
+
+# en: How large the HUD will be rendered.
+config.simplyjetpacks.gui.HUDScale.tooltip=Wie groß das HUD angezeigt wird.
+
+# en: HUD Text Color
+config.simplyjetpacks.gui.HUDTextColor=HUD-Textfarbe
+
+# en: Enable Energy HUD
+config.simplyjetpacks.gui.enableEnergyHUD=Energie-HUD aktivieren
+
+# en: Enable State HUD
+config.simplyjetpacks.gui.enableStateHUD=Status-HUD aktivieren
+
+# en: Enable State Messages
+config.simplyjetpacks.gui.enableStateMessages=Statusmeldungen aktivieren
+
+# en: Hold Shift for Details
+config.simplyjetpacks.gui.holdShiftForDetails=Umschalt halten für Details
+
+# en: HUD Position
+config.simplyjetpacks.gui.hudPosition=HUD-Position
+
+# en: Change the position of the HUD.
+config.simplyjetpacks.gui.hudPosition.tooltip=Ändert die Position des HUD.
+
+# en: Minimal Energy HUD
+config.simplyjetpacks.gui.minimalEnergyHUD=Knappes Energie-HUD
+
+# en: Exact Energy HUD
+config.simplyjetpacks.gui.showExactEnergyInHUD=Genaues Energie-HUD
+
+# en: Show HUD While Chatting
+config.simplyjetpacks.gui.showHUDWhileChatting=HUD beim Chatten anzeigen
+
+# en: Adjust GUI Settings
+config.simplyjetpacks.gui.tooltip=Einstellungen zur Oberfläche
+
+# en: Integration Settings
+config.simplyjetpacks.integration=Einbindung anderer Mods
+
+# en: EnderIO Integration
+config.simplyjetpacks.integration.enableIntegrationEIO=EnderIO-Einbindung
+
+# en: Immersive Engineering Integration
+config.simplyjetpacks.integration.enableIntegrationIE=Immersive-Engineering-Einbindung
+
+# en: Mekanism Integration
+config.simplyjetpacks.integration.enableIntegrationMek=Mekanism-Einbindung
+
+# en: Redstone Arsenal Integration
+config.simplyjetpacks.integration.enableIntegrationRA=Redstone-Arsenal-Einbindung
+
+# en: Redstone Repository Integration
+config.simplyjetpacks.integration.enableIntegrationRR=Redstone-Repository-Einbindung
+
+# en: Thermal Dynamics Integration
+config.simplyjetpacks.integration.enableIntegrationTD=Thermal-Dynamics-Einbindung
+
+# en: Thermal Expansion Integration
+config.simplyjetpacks.integration.enableIntegrationTE=Thermal-Expansion-Einbindung
+
+# en: Vanilla Integration
+config.simplyjetpacks.integration.enableIntegrationVanilla=Vanilla-Einbindung
+
+# en: Redstone Repository Enderium Energy Efficiency Bonus
+config.simplyjetpacks.integration.gelidEnderiumEnergyUsageBonus=Energieeffizienz-Bonus von Enderium (Redstone Repository)
+
+# en: Item Settings
+config.simplyjetpacks.items=Gegenstände
+
+# en: Add Redstone Arsenal items if not installed
+config.simplyjetpacks.items.addRAItemsIfNotInstalled=Gegenstände von Redstone Arsenal hinzufügen, wenn es fehlt
+
+# en: Enable Fuel Efficiency Enchantment
+config.simplyjetpacks.items.enableFuelEfficiencyEnchantment=Verzauberung Brennstoffeffizienz aktivieren
+
+# en: Enable the Fuel Efficiency enchantment.
+config.simplyjetpacks.items.enableFuelEfficiencyEnchantment.tooltip=Aktiviert die Verzauberung Brennstoffeffizienz.
+
+# en: Adjust Item Settings.
+config.simplyjetpacks.items.tooltip=Einstellungen zu den Gegenständen.
+
+# en: Misc
+config.simplyjetpacks.misc=Sonstiges
+
+# en: Join Advancements
+config.simplyjetpacks.misc.joinAdvancements=Fortschritte beim Beitreten
+
+# en: Adjust various variables
+config.simplyjetpacks.misc.tooltip=Verschiedene Werte anpassen
+
+# en: Sound Settings
+config.simplyjetpacks.sounds=Geräusche
+
+# en: Jetpack Sounds
+config.simplyjetpacks.sounds.jetpackSounds=Jetpack-Geräusche
+
+# en: When enabled, jetpacks will make sounds when used.
+config.simplyjetpacks.sounds.jetpackSounds.tooltip=Wenn aktiviert, machen Jetpacks beim Benutzen Geräusche.
+
+# en: Adjust Sound Settings.
+config.simplyjetpacks.sounds.tooltip=Einstellungen zu den Geräuschen.
+
+# en: Simply Jetpacks Configuration
+config.simplyjetpacks.title=Simply-Jetpacks-Konfiguration
+
+# en: Tuning Settings
+config.simplyjetpacks.tuning=Feinabstimmung
+
+# en: Vertical Acceleration
+config.simplyjetpacks.tuning.accelVertical=Senkrechte Beschleunigung
+
+# en: Armor Energy Per Hit
+config.simplyjetpacks.tuning.armorEnergyPerHit=Energie je Treffer (Rüstung)
+
+# en: Armor Reduction
+config.simplyjetpacks.tuning.armorReduction=Schadensminderung
+
+# en: Charger Mode
+config.simplyjetpacks.tuning.chargerMode=Lademodus
+
+# en: Emergency Hover Mode
+config.simplyjetpacks.tuning.emergencyHoverMode=Notschwebemodus
+
+# en: Enchantability
+config.simplyjetpacks.tuning.enchantability=Verzauberbarkeit
+
+# en: Energy Capacity
+config.simplyjetpacks.tuning.energyCapacity=Energiekapazität
+
+# en: Energy Per Tick In
+config.simplyjetpacks.tuning.energyPerTickIn=Energie pro Tick rein
+
+# en: Energy Per Tick Out
+config.simplyjetpacks.tuning.energyPerTickOut=Energie pro Tick raus
+
+# en: Energy Usage
+config.simplyjetpacks.tuning.energyUsage=Energieverbrauch
+
+# en: Sideways Speed
+config.simplyjetpacks.tuning.speedSideways=Seitwärtstempo
+
+# en: Vertical Speed
+config.simplyjetpacks.tuning.speedVertical=Senkrechtes Tempo
+
+# en: Vertical Speed (Hover Mode)
+config.simplyjetpacks.tuning.speedVerticalHover=Senkrechtes Tempo (Schwebemodus)
+
+# en: Vertical Speed (Hover Mode / Slow Descent)
+config.simplyjetpacks.tuning.speedVerticalHoverSlow=Senkrechtes Tempo (Schwebemodus / langsames Sinken)
+
+# en: Sprint Energy Usage Multiplier
+config.simplyjetpacks.tuning.sprintEnergyModifier=Energieverbrauch-Faktor beim Sprinten
+
+# en: Sprint Speed Multiplier
+config.simplyjetpacks.tuning.sprintSpeedModifier=Tempofaktor beim Sprinten
+
+# en: Tune Jetpack and Fluxpack values.
+config.simplyjetpacks.tuning.tooltip=Werte für Jetpacks und Fluxpacks einstellen.
+
+# en: %1$s spontaneously detonated
+death.attack.jetpack_explode.player=%1$s ist spontan explodiert
+
+# en: %1$s attempted to fly a potato
+death.attack.jetpack_potato.player=%1$s wollte mit einer Kartoffel fliegen
+
+# en: Fuel Efficiency
+enchantment.simplyjetpacks.fuel_efficiency=Brennstoffeffizienz
+
+# en: Toggle Charger
+gui.simplyjetpacks.button.toggleCharger=Ladegerät umschalten
+
+# en: Toggle Emergency Hover Mode
+gui.simplyjetpacks.button.toggleEHover=Notschwebemodus umschalten
+
+# en: Toggle Engine
+gui.simplyjetpacks.button.toggleEngine=Antrieb umschalten
+
+# en: Toggle Hover Mode
+gui.simplyjetpacks.button.toggleHover=Schwebemodus umschalten
+
+# en: Depleted
+gui.simplyjetpacks.hud.energy.depleted=Leer
+
+# en: Fluxpack Energy
+gui.simplyjetpacks.hud.fluxpack.energy=Fluxpack-Energie
+
+# en: Jetpack Energy
+gui.simplyjetpacks.hud.jetpack.energy=Jetpack-Energie
+
+# en: Charger
+gui.simplyjetpacks.hud.state.charger=Ladegerät
+
+# en: Emergency Hover
+gui.simplyjetpacks.hud.state.eHover=Notschweben
+
+# en: Engine
+gui.simplyjetpacks.hud.state.engine=Antrieb
+
+# en: Hover
+gui.simplyjetpacks.hud.state.hover=Schweben
+
+# en: Silicon Armor Plating
+item.simplyjetpacks.armorplating_eio1.name=Silizium-Panzerplatten
+
+# en: Conductive Iron Armor Plating
+item.simplyjetpacks.armorplating_eio2.name=Panzerplatten aus leitfähigem Eisen
+
+# en: Electrical Steel Armor Plating
+item.simplyjetpacks.armorplating_eio3.name=Elektrostahl-Panzerplatten
+
+# en: Dark Steel Armor Plating
+item.simplyjetpacks.armorplating_eio4.name=Dunkelstahl-Panzerplatten
+
+# en: Tough Fabric Padding
+item.simplyjetpacks.armorplating_ie1.name=Polster aus zähem Stoff
+
+# en: Iron Armor Plating
+item.simplyjetpacks.armorplating_ie2.name=Eisen-Panzerplatten
+
+# en: Steel Armor Plating
+item.simplyjetpacks.armorplating_ie3.name=Stahl-Panzerplatten
+
+# en: Basic Armor Plating
+item.simplyjetpacks.armorplating_mek1.name=Einfache Panzerplatten
+
+# en: Advanced Armor Plating
+item.simplyjetpacks.armorplating_mek2.name=Fortgeschrittene Panzerplatten
+
+# en: Elite Armor Plating
+item.simplyjetpacks.armorplating_mek3.name=Elite-Panzerplatten
+
+# en: Ultimate Armor Plating
+item.simplyjetpacks.armorplating_mek4.name=Ultimative Panzerplatten
+
+# en: Iron Armor Plating
+item.simplyjetpacks.armorplating_te1.name=Eisen-Panzerplatten
+
+# en: Bronze Armor Plating
+item.simplyjetpacks.armorplating_te2.name=Bronze-Panzerplatten
+
+# en: Invar Armor Plating
+item.simplyjetpacks.armorplating_te3.name=Invar-Panzerplatten
+
+# en: Enderium Armor Plating
+item.simplyjetpacks.armorplating_te4.name=Enderium-Panzerplatten
+
+# en: Fluxed Armor Plating
+item.simplyjetpacks.flux_armorplating.name=Flux-Panzerplatten
+
+# en: Flux-Infused Chestplate Assembly
+item.simplyjetpacks.flux_plate.name=Fluxdurchdrungene Harnisch-Baugruppe
+
+# en: Creative Fluxpack
+item.simplyjetpacks.fluxpack_creative.name=Kreativ-Fluxpack
+
+# en: Basic Capacitor Pack
+item.simplyjetpacks.fluxpack_eio1.name=Einfaches Kondensatorpack
+
+# en: Basic Capacitor Pack (Armored)
+item.simplyjetpacks.fluxpack_eio1_armored.name=Einfaches Kondensatorpack (gepanzert)
+
+# en: Double-Layer Capacitor Pack
+item.simplyjetpacks.fluxpack_eio2.name=Doppelschicht-Kondensatorpack
+
+# en: Double-Layer Capacitor Pack (Armored)
+item.simplyjetpacks.fluxpack_eio2_armored.name=Doppelschicht-Kondensatorpack (gepanzert)
+
+# en: Octadic Capacitor Pack
+item.simplyjetpacks.fluxpack_eio3.name=Oktadisches Kondensatorpack
+
+# en: Octadic Capacitor Pack (Armored)
+item.simplyjetpacks.fluxpack_eio3_armored.name=Oktadisches Kondensatorpack (gepanzert)
+
+# en: Leadstone Fluxpack
+item.simplyjetpacks.fluxpack_te1.name=Bleistein-Fluxpack
+
+# en: Leadstone Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te1_armored.name=Bleistein-Fluxpack (gepanzert)
+
+# en: Hardened Fluxpack
+item.simplyjetpacks.fluxpack_te2.name=Gehärtetes Fluxpack
+
+# en: Hardened Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te2_armored.name=Gehärtetes Fluxpack (gepanzert)
+
+# en: Reinforced Fluxpack
+item.simplyjetpacks.fluxpack_te3.name=Verstärktes Fluxpack
+
+# en: Reinforced Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te3_armored.name=Verstärktes Fluxpack (gepanzert)
+
+# en: Resonant Fluxpack
+item.simplyjetpacks.fluxpack_te4.name=Resonantes Fluxpack
+
+# en: Resonant Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te4_armored.name=Resonantes Fluxpack (gepanzert)
+
+# en: Dark Soularium Ingot
+item.simplyjetpacks.ingot_dark_soularium.name=Dunkler Soulariumbarren
+
+# en: Creative Jetpack
+item.simplyjetpacks.jetpack_creative.name=Kreativ-Jetpack
+
+# en: Conductive Iron Jetpack
+item.simplyjetpacks.jetpack_eio1.name=Jetpack aus leitfähigem Eisen
+
+# en: Conductive Iron Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio1_armored.name=Jetpack aus leitfähigem Eisen (gepanzert)
+
+# en: Electrical Steel Jetpack
+item.simplyjetpacks.jetpack_eio2.name=Elektrostahl-Jetpack
+
+# en: Electrical Steel Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio2_armored.name=Elektrostahl-Jetpack (gepanzert)
+
+# en: Energetic Jetpack
+item.simplyjetpacks.jetpack_eio3.name=Energetischer Jetpack
+
+# en: Energetic Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio3_armored.name=Energetischer Jetpack (gepanzert)
+
+# en: Vibrant Jetpack
+item.simplyjetpacks.jetpack_eio4.name=Vibrierender Jetpack
+
+# en: Vibrant Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio4_armored.name=Vibrierender Jetpack (gepanzert)
+
+# en: Dark Soularium JetPlate
+item.simplyjetpacks.jetpack_eio5.name=Dunkle Soularium-Jetplatte
+
+# en: Low Voltage Jetpack
+item.simplyjetpacks.jetpack_ie1.name=Niederspannungs-Jetpack
+
+# en: Low Voltage Jetpack (Armored)
+item.simplyjetpacks.jetpack_ie1_armored.name=Niederspannungs-Jetpack (gepanzert)
+
+# en: Medium Voltage Jetpack
+item.simplyjetpacks.jetpack_ie2.name=Mittelspannungs-Jetpack
+
+# en: Medium Voltage Jetpack (Armored)
+item.simplyjetpacks.jetpack_ie2_armored.name=Mittelspannungs-Jetpack (gepanzert)
+
+# en: High Voltage Jetpack
+item.simplyjetpacks.jetpack_ie3.name=Hochspannungs-Jetpack
+
+# en: High Voltage Jetpack (Armored)
+item.simplyjetpacks.jetpack_ie3_armored.name=Hochspannungs-Jetpack (gepanzert)
+
+# en: Basic Jetpack
+item.simplyjetpacks.jetpack_mek1.name=Einfacher Jetpack
+
+# en: Basic Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek1_armored.name=Einfacher Jetpack (gepanzert)
+
+# en: Advanced Jetpack
+item.simplyjetpacks.jetpack_mek2.name=Fortgeschrittener Jetpack
+
+# en: Advanced Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek2_armored.name=Fortgeschrittener Jetpack (gepanzert)
+
+# en: Elite Jetpack
+item.simplyjetpacks.jetpack_mek3.name=Elite-Jetpack
+
+# en: Elite Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek3_armored.name=Elite-Jetpack (gepanzert)
+
+# en: Ultimate Jetpack
+item.simplyjetpacks.jetpack_mek4.name=Ultimativer Jetpack
+
+# en: Ultimate Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek4_armored.name=Ultimativer Jetpack (gepanzert)
+
+# en: Potato Jetpack
+item.simplyjetpacks.jetpack_potato.name=Kartoffel-Jetpack
+
+# en: Leadstone Jetpack
+item.simplyjetpacks.jetpack_te1.name=Bleistein-Jetpack
+
+# en: Leadstone Jetpack (Armored)
+item.simplyjetpacks.jetpack_te1_armored.name=Bleistein-Jetpack (gepanzert)
+
+# en: Hardened Jetpack
+item.simplyjetpacks.jetpack_te2.name=Gehärteter Jetpack
+
+# en: Hardened Jetpack (Armored)
+item.simplyjetpacks.jetpack_te2_armored.name=Gehärteter Jetpack (gepanzert)
+
+# en: Reinforced Jetpack
+item.simplyjetpacks.jetpack_te3.name=Verstärkter Jetpack
+
+# en: Reinforced Jetpack (Armored)
+item.simplyjetpacks.jetpack_te3_armored.name=Verstärkter Jetpack (gepanzert)
+
+# en: Resonant Jetpack
+item.simplyjetpacks.jetpack_te4.name=Resonanter Jetpack
+
+# en: Resonant Jetpack (Armored)
+item.simplyjetpacks.jetpack_te4_armored.name=Resonanter Jetpack (gepanzert)
+
+# en: Flux-Infused JetPlate
+item.simplyjetpacks.jetpack_te5.name=Fluxdurchdrungene Jetplatte
+
+# en: Enderium Flux-Infused JetPlate
+item.simplyjetpacks.jetpack_te5_enderium.name=Fluxdurchdrungene Enderium-Jetplatte
+
+# en: Iron Jetpack
+item.simplyjetpacks.jetpack_vanilla1.name=Eisen-Jetpack
+
+# en: Iron Jetpack (Armored)
+item.simplyjetpacks.jetpack_vanilla1_armored.name=Eisen-Jetpack (gepanzert)
+
+# en: Gold Jetpack
+item.simplyjetpacks.jetpack_vanilla2.name=Gold-Jetpack
+
+# en: Gold Jetpack (Armored)
+item.simplyjetpacks.jetpack_vanilla2_armored.name=Gold-Jetpack (gepanzert)
+
+# en: Diamond Jetpack
+item.simplyjetpacks.jetpack_vanilla3.name=Diamant-Jetpack
+
+# en: Diamond Jetpack (Armored)
+item.simplyjetpacks.jetpack_vanilla3_armored.name=Diamant-Jetpack (gepanzert)
+
+# en: Leather Strap
+item.simplyjetpacks.leather_strap.name=Lederriemen
+
+# en: Mysterious Potato
+item.simplyjetpacks.mysterious_potato.name=Geheimnisvolle Kartoffel
+
+# en: Particle Customizer (Default)
+item.simplyjetpacks.particle_default.name=Partikelgestalter (Standard)
+
+# en: Particle Customizer (None)
+item.simplyjetpacks.particle_none.name=Partikelgestalter (keine)
+
+# en: Particle Customizer (Rainbow)
+item.simplyjetpacks.particle_rainbow.name=Partikelgestalter (Regenbogen)
+
+# en: Particle Customizer (Smoke)
+item.simplyjetpacks.particle_smoke.name=Partikelgestalter (Rauch)
+
+# en: Pilot Goggles
+item.simplyjetpacks.pilot_goggles.name=Pilotenbrille
+
+# en: Reinforced Glider Wing
+item.simplyjetpacks.reinforced_glider_wing.name=Verstärkter Gleiterflügel
+
+# en: Conductive Iron Thruster
+item.simplyjetpacks.thruster_eio1.name=Triebwerk aus leitfähigem Eisen
+
+# en: Electrical Steel Thruster
+item.simplyjetpacks.thruster_eio2.name=Elektrostahl-Triebwerk
+
+# en: Energetic Thruster
+item.simplyjetpacks.thruster_eio3.name=Energetisches Triebwerk
+
+# en: Vibrant Thruster
+item.simplyjetpacks.thruster_eio4.name=Vibrierendes Triebwerk
+
+# en: Dark Soularium Thruster
+item.simplyjetpacks.thruster_eio5.name=Dunkles Soularium-Triebwerk
+
+# en: Low Voltage Thruster
+item.simplyjetpacks.thruster_ie1.name=Niederspannungs-Triebwerk
+
+# en: Medium Voltage Thruster
+item.simplyjetpacks.thruster_ie2.name=Mittelspannungs-Triebwerk
+
+# en: High Voltage Thruster
+item.simplyjetpacks.thruster_ie3.name=Hochspannungs-Triebwerk
+
+# en: Basic Thruster
+item.simplyjetpacks.thruster_mek1.name=Einfaches Triebwerk
+
+# en: Advanced Thruster
+item.simplyjetpacks.thruster_mek2.name=Fortgeschrittenes Triebwerk
+
+# en: Elite Thruster
+item.simplyjetpacks.thruster_mek3.name=Elite-Triebwerk
+
+# en: Ultimate Thruster
+item.simplyjetpacks.thruster_mek4.name=Ultimatives Triebwerk
+
+# en: Leadstone Thruster
+item.simplyjetpacks.thruster_te1.name=Bleistein-Triebwerk
+
+# en: Hardened Thruster
+item.simplyjetpacks.thruster_te2.name=Gehärtetes Triebwerk
+
+# en: Reinforced Thruster
+item.simplyjetpacks.thruster_te3.name=Verstärktes Triebwerk
+
+# en: Resonant Thruster
+item.simplyjetpacks.thruster_te4.name=Resonantes Triebwerk
+
+# en: Fluxed Thruster
+item.simplyjetpacks.thruster_te5.name=Flux-Triebwerk
+
+# en: Iron Thruster
+item.simplyjetpacks.thruster_vanilla1.name=Eisen-Triebwerk
+
+# en: Gold Thruster
+item.simplyjetpacks.thruster_vanilla2.name=Gold-Triebwerk
+
+# en: Diamond Thruster
+item.simplyjetpacks.thruster_vanilla3.name=Diamant-Triebwerk
+
+# en: Cryotheum Coolant Unit
+item.simplyjetpacks.unit_cryotheum.name=Cryotheum-Kühleinheit
+
+# en: Cryotheum Coolant Unit (Empty)
+item.simplyjetpacks.unit_cryotheum_empty.name=Cryotheum-Kühleinheit (leer)
+
+# en: Flight Control Unit
+item.simplyjetpacks.unit_flight_control.name=Flugsteuereinheit
+
+# en: Flight Control Unit (Empty)
+item.simplyjetpacks.unit_flight_control_empty.name=Flugsteuereinheit (leer)
+
+# en: Glowstone Elevation Unit
+item.simplyjetpacks.unit_glowstone.name=Glowstone-Höheneinheit
+
+# en: Glowstone Elevation Unit (Empty)
+item.simplyjetpacks.unit_glowstone_empty.name=Glowstone-Höheneinheit (leer)
+
+# en: Simply Jetpacks 2
+itemGroup.simplyjetpacks.main=Simply Jetpacks 2
+
+# en: Simply Jetpacks 2
+keybind.simplyjetpacks.category=Simply Jetpacks 2
+
+# en: Toggle Jetpack Charger
+keybind.simplyjetpacks.charger=Jetpack-Ladegerät umschalten
+
+# en: Toggle Emergency Hover Mode
+keybind.simplyjetpacks.emergency_hover=Notschwebemodus umschalten
+
+# en: Toggle Jetpack/Fluxpack Engine
+keybind.simplyjetpacks.engine=Antrieb von Jetpack/Fluxpack umschalten
+
+# en: Toggle Jetpack/Fluxpack GUI
+keybind.simplyjetpacks.gui=Oberfläche von Jetpack/Fluxpack umschalten
+
+# en: Toggle Hover Mode
+keybind.simplyjetpacks.hover=Schwebemodus umschalten
+
+# en: *Jetpack Noises*
+subtitle.simplyjetpacks.jetpack=*Jetpack-Geräusche*
+
+# en: *Jetpack Other Noises*
+subtitle.simplyjetpacks.jetpack_other=*Andere Jetpack-Geräusche*
+
+# en: *Rocket Noises*
+subtitle.simplyjetpacks.rocket=*Raketengeräusche*
+
+# en: Charger Rate
+tooltip.simplyjetpacks.chargerRate=Laderate
+
+# en: Charger Mode
+tooltip.simplyjetpacks.charger_mode=Lademodus
+
+# en: Disabled
+tooltip.simplyjetpacks.disabled=Deaktiviert
+
+# en: Emergency Hover Mode
+tooltip.simplyjetpacks.emergency_hover_mode=Notschwebemodus
+
+# en: Enabled
+tooltip.simplyjetpacks.enabled=Aktiviert
+
+# en: Supercooled! Energy Usage Rate %s%%
+tooltip.simplyjetpacks.enderium_energy_bonus=Unterkühlt! Energieverbrauch %s%%
+
+# en: an Enderium Flux armor piece.
+tooltip.simplyjetpacks.enderium_upgrade.description.2=ein Teil der Enderium-Fluxrüstung.
+
+# en: Infinite Energy
+tooltip.simplyjetpacks.energy.infinite=Unendliche Energie
+
+# en: None
+tooltip.simplyjetpacks.energy.none=Nichts
+
+# en: %s RF/t
+tooltip.simplyjetpacks.energyPerTick=%s RF/t
+
+# en: Receive
+tooltip.simplyjetpacks.energyReceive=Empfangen
+
+# en: Send
+tooltip.simplyjetpacks.energySend=Senden
+
+# en: Energy Usage
+tooltip.simplyjetpacks.energyUsage=Energieverbrauch
+
+# en: %s/%s RF
+tooltip.simplyjetpacks.energyWithMax=%s/%s RF
+
+# en: Charges armor and held items when active.
+tooltip.simplyjetpacks.fluxpack.description.1=Lädt Rüstung und gehaltene Gegenstände, wenn aktiv.
+
+# en: Must be worn as a chestplate.
+tooltip.simplyjetpacks.fluxpack.description.2=Muss als Brustpanzer getragen werden.
+
+# en: Hold %s for Details
+tooltip.simplyjetpacks.holdShift=%s halten für Details
+
+# en: Shift
+tooltip.simplyjetpacks.holdShift.shift=Umschalt
+
+# en: Hover Mode
+tooltip.simplyjetpacks.hover_mode=Schwebemodus
+
+# en: Allows flight when active.
+tooltip.simplyjetpacks.jetpack.description.1=Ermöglicht das Fliegen, wenn aktiv.
+
+# en: Must be worn as a chestplate.
+tooltip.simplyjetpacks.jetpack.description.2=Muss als Brustpanzer getragen werden.
+
+# en: Clever! But not survivable.
+tooltip.simplyjetpacks.jetpack_potato.warning=Schlau! Aber nicht zum Überleben.
+
+# en: Allows flight and can charge items when active.
+tooltip.simplyjetpacks.jetplate.description.1=Ermöglicht das Fliegen und lädt Gegenstände, wenn aktiv.
+
+# en: Must be worn as a chestplate.
+tooltip.simplyjetpacks.jetplate.description.2=Muss als Brustpanzer getragen werden.
+
+# en: Can do the thing...
+tooltip.simplyjetpacks.mysterious_potato.description=Kann das Ding machen ...
+
+# en: No
+tooltip.simplyjetpacks.no=Nein
+
+# en: Off
+tooltip.simplyjetpacks.off=Aus
+
+# en: On
+tooltip.simplyjetpacks.on=An
+
+# en: Used to customize a Jetpack's particles.
+tooltip.simplyjetpacks.particle_customizers.description.1=Zum Gestalten der Partikel eines Jetpacks.
+
+# en: Craft with a Jetpack to apply.
+tooltip.simplyjetpacks.particle_customizers.description.2=Mit einem Jetpack herstellen, um es anzuwenden.
+
+# en: Particles
+tooltip.simplyjetpacks.particles=Partikel
+
+# en: Default
+tooltip.simplyjetpacks.particles.0=Standard
+
+# en: None
+tooltip.simplyjetpacks.particles.1=Nichts
+
+# en: Smoke
+tooltip.simplyjetpacks.particles.2=Rauch
+
+# en: Rainbow
+tooltip.simplyjetpacks.particles.3=Regenbogen
+
+# en: Only the best goggles for the best pilot!
+tooltip.simplyjetpacks.pilot_goggles.description.1=Nur die beste Brille für den besten Piloten!
+
+# en: Redstone Arsenal is not installed.
+tooltip.simplyjetpacks.ra_replacement.description.1=Redstone Arsenal ist nicht installiert.
+
+# en: So instead, have this blatant rip-off
+tooltip.simplyjetpacks.ra_replacement.description.2=Also gibt es stattdessen diese dreiste Kopie
+
+# en: of one if its items.
+tooltip.simplyjetpacks.ra_replacement.description.3=eines seiner Gegenstände.
+
+# en: State
+tooltip.simplyjetpacks.state=Status
+
+# en: Tier %d
+tooltip.simplyjetpacks.tier=Stufe %d
+
+# en: Yes
+tooltip.simplyjetpacks.yes=Ja

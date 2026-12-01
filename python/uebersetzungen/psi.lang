@@ -1,0 +1,85 @@
+# psi (Psi-r1.1-78.2.jar)
+
+# en: '%s' is not a valid Psi piece group
+command.psi.learn.not_a_group=„%s“ ist keine gültige Psi-Bausteingruppe
+
+# en: %s already knows %s
+command.psi.learn.should_not=%s kennt %s bereits
+
+# en: Successfully taught %s %s
+command.psi.learn.success=%s hat %s gelernt
+
+# en: Successfully taught %s all of Psi
+command.psi.learn.success.all=%s hat alles über Psi gelernt
+
+# en: /psi-learn <group> [player]
+command.psi.learn.usage=/psi-learn <group> [player]
+
+# en: '%s' is not a valid Psi piece group
+command.psi.unlearn.not_a_group=„%s“ ist keine gültige Psi-Bausteingruppe
+
+# en: %s doesn't know %s
+command.psi.unlearn.should_not=%s kennt %s nicht
+
+# en: Successfully made %s forget %s
+command.psi.unlearn.success=%s hat %s vergessen
+
+# en: Successfully made %s forget all of Psi
+command.psi.unlearn.success.all=%s hat alles über Psi vergessen
+
+# en: /psi-unlearn <group> [player]
+command.psi.unlearn.usage=/psi-unlearn <group> [player]
+
+# en: Damaged Psimetal Axe
+item.psi:psimetal_axe.broken.name=Beschädigte Psimetallaxt
+
+# en: Damaged Psimetal Exosuit Boots
+item.psi:psimetal_exosuit_boots.broken.name=Beschädigte Psimetall-Exoskelettstiefel
+
+# en: Damaged Psimetal Exosuit Chestplate
+item.psi:psimetal_exosuit_chestplate.broken.name=Beschädigter Psimetall-Exoskelettbrustpanzer
+
+# en: Damaged Psimetal Exosuit Helmet
+item.psi:psimetal_exosuit_helmet.broken.name=Beschädigter Psimetall-Exoskeletthelm
+
+# en: Damaged Psimetal Exosuit Leggings
+item.psi:psimetal_exosuit_leggings.broken.name=Beschädigter Psimetall-Exoskelettbeinschutz
+
+# en: Damaged Psimetal Pickaxe
+item.psi:psimetal_pickaxe.broken.name=Beschädigte Psimetallspitzhacke
+
+# en: Damaged Psimetal Shovel
+item.psi:psimetal_shovel.broken.name=Beschädigte Psimetallschaufel
+
+# en: Damaged Psimetal Sword
+item.psi:psimetal_sword.broken.name=Beschädigtes Psimetallschwert
+
+# en: Spell Infusion
+jei.psi.category.trick=Spruch-Durchtränkung
+
+# en: Sockets
+psi.container.socketable=Stecker
+
+# en:   Name Begins With: &b(name)_
+psi.programmerReference20=  Name beginnt mit: &b(name)_
+
+# en:   Name Ends With: &b_(name)
+psi.programmerReference21=  Name endet mit: &b_(name)
+
+# en:   From Mod: &b@(name)
+psi.programmerReference22=  Aus Mod: &b@(name)
+
+# en: Something prevented you from casting that Spell.
+psimisc.canceledSpell=Etwas hat dich daran gehindert, diesen Spruch zu wirken.
+
+# en: Something prevented you from crafting the CAD.
+psimisc.cancelledCADTake=Etwas hat dich daran gehindert, das CAD herzustellen.
+
+# en: Psidust Infusion
+psimisc.fakeLevel.psidust=Psistaub-Durchtränkung
+
+# en: Bright Psimetal Plate
+tile.psi:psimetal_plate_white.name=Helle Psimetallplatte
+
+# en: Bright Psimetal Flow Plate
+tile.psi:psimetal_plate_white_light.name=Helle Psimetall-Flussplatte

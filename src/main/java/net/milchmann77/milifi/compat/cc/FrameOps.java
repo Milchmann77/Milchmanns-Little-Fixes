@@ -13,6 +13,9 @@ import net.minecraft.world.World;
  * unterschiedlicher Herkunft der Welt. Damit es die Logik nur einmal gibt,
  * steht sie hier.
  *
+ * Schreiben duerfen nur Computer desselben Besitzers wie der Rahmen (siehe
+ * FrameGuard) - und nur in echte Bilderrahmen.
+ *
  * ACHTUNG: alles in dieser Klasse gehoert auf den SERVERTHREAD. Der Aufrufer
  * verpackt es in context.executeMainThreadTask.
  */
@@ -29,9 +32,15 @@ final class FrameOps {
      * Rueckgabe folgt der CC-Gewohnheit: bei Erfolg der Wert bzw. true, bei
      * Misserfolg false und ein Grund als zweiter Wert.
      */
-    static Object[] run(World world, BlockPos target, Op op, String key, String value) {
+    static Object[] run(World world, BlockPos target, Op op, String key, String value, int computerId) {
         if (!world.isBlockLoaded(target)) {
             return new Object[] { Boolean.FALSE, "chunk is not loaded" };
+        }
+        if (op == Op.SET_URL || op == Op.SET_TAG) {
+            String denied = FrameGuard.mayWrite(world, target, computerId);
+            if (denied != null) {
+                return new Object[] { Boolean.FALSE, denied };
+            }
         }
 
         switch (op) {

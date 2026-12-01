@@ -1,0 +1,1471 @@
+# galaxyspace (GalaxySpace-1.12.2-2.0.19.jar)
+
+# en: Back
+book.button.back.name=Zurück
+
+# en: Blocks
+book.category.blocks.name=Blöcke
+
+# en: Celestial bodies
+book.category.bodies.name=Himmelskörper
+
+# en: General
+book.category.general.name=Allgemein
+
+# en: Items
+book.category.items.name=Gegenstände
+
+# en: Mechanics
+book.category.mechanics.name=Mechanik
+
+# en: About Galaxy Space
+book.page.about_addon.name=Über Galaxy Space
+
+# en: Actual Update
+book.page.actual_update.name=Aktuelles Update
+
+# en: Atmosphere Pressure
+book.page.atmosphere_pressure.name=Atmosphärendruck
+
+# en: Solar Radiation
+book.page.solar_radiation.name=Sonnenstrahlung
+
+# en: Planet's ring, consisting of many tiny stones.
+book.page.solarsystem.barnards.barnarda_b1=Planetenring aus vielen winzigen Steinen.
+
+# en: Barnarda C2 - Undiscovered moon.
+book.page.solarsystem.barnards.barnarda_c2=Barnarda C2 - unentdeckter Mond.
+
+# en: Barnarda E - Distant gas giant.
+book.page.solarsystem.barnards.barnarda_e=Barnarda E - ferner Gasriese.
+
+# en: Callisto - The farthest moon of Jupiter.
+book.page.solarsystem.sol.callisto=Kallisto - der fernste Mond des Jupiter.
+
+# en: Temperature
+book.page.temp_on_planet.name=Temperatur
+
+# en: Astro Wolf
+entity.astro_wolf.name=Astro-Wolf
+
+# en: Evolved Blaze Boss
+entity.evolved_boss_blaze.name=Entwickelter Lohen-Boss
+
+# en: Evolved Ghast Boss
+entity.evolved_boss_ghast.name=Entwickelter Ghast-Boss
+
+# en: Evolved Ice Blaze
+entity.evolved_coldblaze.name=Entwickelte Eislohe
+
+# en: Tier 4 Rocket
+entity.rocket_tier_4.name=Rakete Stufe 4
+
+# en: Tier 5 Rocket
+entity.rocket_tier_5.name=Rakete Stufe 5
+
+# en: Tier 6 Rocket
+entity.rocket_tier_6.name=Rakete Stufe 6
+
+# en: Ethane
+fluid.ethane=Ethan
+
+# en: Helium-3
+fluid.helium3=Helium-3
+
+# en: Liquid Helium-Hydrogen
+fluid.heliumhydrogen=Flüssiges Helium-Wasserstoff
+
+# en: Liquid Ethane-Methane
+fluid.liquidethanemethane=Flüssiges Ethan-Methan
+
+# en: Nature Gas
+fluid.naturegas=Erdgas
+
+# en: Available version:
+gs.success.name=Verfügbare Version:
+
+# en: New version available!
+gs.update.available=Neue Version verfügbar!
+
+# en: Changelog
+gs.update.changelog=Änderungen
+
+# en: Download
+gs.update.download=Herunterladen
+
+# en: Stored Animal:
+gui.animal_cage_stored.desc=Gespeichertes Tier:
+
+# en: Attached:
+gui.attached.desc=Angebracht:
+
+# en: Available modules:
+gui.available_modules.desc=Verfügbare Module:
+
+# en: Charge:
+gui.charge=Ladung:
+
+# en: Enabled
+gui.enabled.desc=Aktiviert
+
+# en: With module "Stabilization" installed
+gui.gravitation_module_stabilisation_1.desc=Mit dem Modul „Stabilisierung“
+
+# en: it will stabilize atmospheric pressure.
+gui.gravitation_module_stabilisation_2.desc=stabilisiert er den Atmosphärendruck.
+
+# en: Working area:
+gui.gravity.radius.name=Arbeitsbereich:
+
+# en: Atm. pressure shield is currently active.
+gui.message.active_pressure_shield.name=Atmosphärendruck-Schild ist gerade aktiv.
+
+# en: Can be found in dungeons.
+gui.message.can_find_in_dungeon=Findet man in Verliesen.
+
+# en: Can't place here.
+gui.message.cant_place=Kann hier nicht gesetzt werden.
+
+# en: Show border
+gui.message.effect_visible.name=Rand anzeigen
+
+# en: Emergency teleport successfully used. Coordinates:
+gui.message.emergency_teleport=Notfallteleport benutzt. Koordinaten:
+
+# en: Engine Type:
+gui.message.engine_type.name=Triebwerkstyp:
+
+# en: Incompatible with:
+gui.message.forrbiden_modules.name=Nicht vereinbar mit:
+
+# en: Helium-3
+gui.message.helium.name=Helium-3
+
+# en: Invalid teleport configuration or no energy.
+gui.message.invalid_teleport_conf=Ungültige Teleport-Einstellung oder keine Energie.
+
+# en: Lava
+gui.message.lava.name=Lava
+
+# en: Can only place on Advanced Landing Pad.
+gui.message.need_advanced_lp.desc=Nur auf ein fortgeschrittenes Landefeld setzbar.
+
+# en: Oxygen is required to perform this action.
+gui.message.needoxygen=Dafür wird Sauerstoff benötigt.
+
+# en: Thermal control are required to perform this action.
+gui.message.needthermal=Dafür wird Temperaturregelung benötigt.
+
+# en: Your shield controller broke!
+gui.message.now_noshield=Deine Schildsteuerung ist kaputt!
+
+# en: Water
+gui.message.water.name=Wasser
+
+# en: Active module
+gui.module.active=Aktives Modul
+
+# en: Available modules:
+gui.module.available_modules=Verfügbare Module:
+
+# en: Can install modules in Modification Table.
+gui.module.caninstall=Module lassen sich am Modifikationstisch einbauen.
+
+# en: Rocket Module
+gui.module.desc=Raketenmodul
+
+# en: Empty slot. Place item in slot.
+gui.module.empty_slot=Leerer Platz. Gegenstand hineinlegen.
+
+# en: Advanced Battery
+gui.module.energy=Fortgeschrittene Batterie
+
+# en: Doubles the maximum energy supply limit.
+gui.module.energy.desc=Verdoppelt die maximale Energieversorgung.
+
+# en: Gravity Force
+gui.module.gravity=Schwerkraft
+
+# en: Electric Jetpack
+gui.module.jetpack=Elektrischer Jetpack
+
+# en: High Jump
+gui.module.jump=Hochsprung
+
+# en: List of modules:
+gui.module.list=Liste der Module:
+
+# en: Night Vision
+gui.module.nightvision=Nachtsicht
+
+# en: Passive module
+gui.module.passive=Passives Modul
+
+# en: Protection
+gui.module.protection=Schutz
+
+# en: Sensor Glasses
+gui.module.sensor=Sensorbrille
+
+# en: Speed Boosters
+gui.module.speed=Tempo-Booster
+
+# en: Bigger Step
+gui.module.stepassist=Größere Schritte
+
+# en: Sublight Engine
+gui.module.sublight_engine=Unterlicht-Triebwerk
+
+# en: Water Breathing
+gui.module.water_breathing=Unterwasseratmung
+
+# en: Not attached
+gui.not_attached.desc=Nicht angebracht
+
+# en: With module "Stabilization" the shield
+gui.planet_shield_stability_1.desc=Mit dem Modul „Stabilisierung“ sammelt
+
+# en: will collect meteorite fragments in this slot.
+gui.planet_shield_stability_2.desc=der Schild in diesem Platz Meteoritenbruchstücke.
+
+# en: Rotor slot, place rotor here.
+gui.rotor_slot_desc.0=Rotorplatz, Rotor hier einsetzen.
+
+# en: Oxygen EPP Tank
+gui.schematic_oxtanks.desc=Sauerstofftank mit Umweltschutz
+
+# en: Light spacesuit provides protection from solar radiation.
+gui.spacesuit.desc.light=Ein leichter Raumanzug schützt vor Sonnenstrahlung.
+
+# en: Space suit type:
+gui.spacesuit.type=Raumanzug-Typ:
+
+# en: Light
+gui.spacesuit.type.1=Leicht
+
+# en: Heavy
+gui.spacesuit.type.2=Schwer
+
+# en: Energy store is full!
+gui.status.energy_storage_is_full.name=Energiespeicher ist voll!
+
+# en: Heat
+gui.status.heat.name=Wärme
+
+# en: No Fuel
+gui.status.nofuelgenerator.name=Kein Brennstoff
+
+# en: No Lava
+gui.status.nolava.name=Keine Lava
+
+# en: No Water
+gui.status.nowater.name=Kein Wasser
+
+# en: No Wind
+gui.status.nowind.name=Kein Wind
+
+# en: Wind
+gui.status.wind.name=Wind
+
+# en: Passively generates oxygen
+gui.tank.passive_oxygen_regen.desc1=Erzeugt passiv Sauerstoff
+
+# en: Tier 1
+gui.tier1.desc=Stufe 1
+
+# en: Tier 2
+gui.tier2.desc=Stufe 2
+
+# en: Tier 3
+gui.tier3.desc=Stufe 3
+
+# en: Tier 4
+gui.tier4.desc=Stufe 4
+
+# en: Tier 5
+gui.tier5.desc=Stufe 5
+
+# en: Tier 6
+gui.tier6.desc=Stufe 6
+
+# en: Advanced Emergency Kit
+item.advanced_emergency_kit.name=Fortgeschrittenes Notfallset
+
+# en: Animal Cage
+item.animal_cage.name=Tierkäfig
+
+# en: Antiradiation Tablets
+item.antiradiation_tablets.name=Strahlenschutz-Tabletten
+
+# en: [WIP] Black Hole Engine
+item.blackhole_engine.name=[WIP] Schwarzes-Loch-Triebwerk
+
+# en: Blank Schematic
+item.blank_schematic.name=Leerer Bauplan
+
+# en: Carbon Fan
+item.carbon_fan.name=Kohlefaser-Ventilator
+
+# en: Cobalt Axe
+item.cobalt_axe.name=Kobaltaxt
+
+# en: Cobalt Boots
+item.cobalt_boots.name=Kobaltstiefel
+
+# en: Cobalt Chestplate
+item.cobalt_chest.name=Kobaltharnisch
+
+# en: Cobalt Helmet
+item.cobalt_helmet.name=Kobalthelm
+
+# en: Cobalt Hoe
+item.cobalt_hoe.name=Kobalthacke
+
+# en: Cobalt Leggings
+item.cobalt_legs.name=Kobaltbeinschutz
+
+# en: Cobalt Pickaxe
+item.cobalt_pickaxe.name=Kobaltspitzhacke
+
+# en: Cobalt Spade
+item.cobalt_spade.name=Kobaltschaufel
+
+# en: Cobalt Sword
+item.cobalt_sword.name=Kobaltschwert
+
+# en: Cobalt Ingot
+item.cobaltum_ingot.name=Kobaltbarren
+
+# en: Cobalt Nugget
+item.cobaltum_nugget.name=Kobaltklumpen
+
+# en: Colonist's Kit
+item.colonist_kit.name=Kolonistenset
+
+# en: Compressed Coal
+item.compressed_coal.name=Gepresste Kohle
+
+# en: Compressed Cobalt
+item.compressed_cobaltum.name=Gepresstes Kobalt
+
+# en: Compressed Magnesium
+item.compressed_magnesium.name=Gepresstes Magnesium
+
+# en: Compressed Nickel
+item.compressed_nickel.name=Gepresstes Nickel
+
+# en: Compressed "SDHC-120" Alloy
+item.compressed_sdhd120.name=Gepresste Legierung „SDHC-120“
+
+# en: Dolomite Crystal
+item.dolomite_crystal.name=Dolomitkristall
+
+# en: Dolomite Meal
+item.dolomite_meal.name=Dolomitmehl
+
+# en: Dry Ice Shard
+item.dry_ice_crystal.name=Trockeneissplitter
+
+# en: Dungeon Key
+item.dungeon_keys.name=Verliesschlüssel
+
+# en: Ethane-Methane Canister
+item.em_canister.name=Ethan-Methan-Kanister
+
+# en: Portable Emergency Teleport
+item.emergency_portable_teleport.name=Tragbarer Notfallteleporter
+
+# en: Empty Plasma Cell
+item.empty_plasma_cell.name=Leere Plasmazelle
+
+# en: Ethane Canister
+item.ethane_canister.name=Ethan-Kanister
+
+# en: Extra Battery
+item.extra_battery.name=Zusatzbatterie
+
+# en: Filled Plasma Cell
+item.filled_plasma_cell.name=Gefüllte Plasmazelle
+
+# en: Gas Extractor
+item.gas_extractor.name=Gasextraktor
+
+# en: Geological Scanner
+item.geo_scanner.name=Geologischer Scanner
+
+# en: [WIP] Info-Pad
+item.guide_book.name=[WIP] Info-Pad
+
+# en: Heavy Duty Plate
+item.hdp.name=Schwerlastplatte
+
+# en: Helium-3 Canister
+item.helium_canister.name=Helium-3-Kanister
+
+# en: Hematite
+item.hematite.name=Hämatit
+
+# en: Helium-Hydrogen Canister
+item.hh_canister.name=Helium-Wasserstoff-Kanister
+
+# en: Hydrogen Canister
+item.hydrogen_canister.name=Wasserstoffkanister
+
+# en: Hydrogen Ice Shard
+item.hydrogen_ice_crystal.name=Wasserstoffeis-Splitter
+
+# en: Ice Bucket
+item.ice_bucket.name=Eiseimer
+
+# en: Ion Engine
+item.ion_engine.name=Ionentriebwerk
+
+# en: Iron Fan
+item.iron_fan.name=Eisenventilator
+
+# en: Electric Jetpack
+item.jetpack.name=Elektrischer Jetpack
+
+# en: Rocket License
+item.license_t4.name=Raketenführerschein
+
+# en: Rocket License
+item.license_t5.name=Raketenführerschein
+
+# en: Rocket License
+item.license_t6.name=Raketenführerschein
+
+# en: Magnesium Ingot
+item.magnesium_ingot.name=Magnesiumbarren
+
+# en: Magnesium Nugget
+item.magnesium_nugget.name=Magnesiumklumpen
+
+# en: Meteoric Iron Fragments
+item.meteoric_iron_fragments.name=Meteoreisen-Bruchstücke
+
+# en: Methane Ice Shard
+item.methane_ice_crystal.name=Methaneis-Splitter
+
+# en: Modern Battery
+item.modern_battery.name=Moderne Batterie
+
+# en: Blank Module
+item.module_base.name=Leeres Modul
+
+# en: Module "Electrolyser"
+item.module_electrolyse.name=Modul „Elektrolyseur“
+
+# en: Module "Energy"
+item.module_energy.name=Modul „Energie“
+
+# en: Module "Expander"
+item.module_expander.name=Modul „Erweiterung“
+
+# en: Tier 1 Lander
+item.module_lander_1.name=Landekapsel Stufe 1
+
+# en: Tier 2 Lander
+item.module_lander_2.name=Landekapsel Stufe 2
+
+# en: Tier 3 Lander
+item.module_lander_3.name=Landekapsel Stufe 3
+
+# en: Small Fuel Canister
+item.module_small_fuelcanister.name=Kleiner Treibstoffkanister
+
+# en: Blank Fuel Tank
+item.module_smallcanister.name=Leerer Treibstofftank
+
+# en: Module "Speed"
+item.module_speed.name=Modul „Tempo“
+
+# en: Module "Stabilization"
+item.module_stabiliser.name=Modul „Stabilisierung“
+
+# en: Nature Gas Canister
+item.naturegas_canister.name=Erdgaskanister
+
+# en: Nickel Ingot
+item.nickel_ingot.name=Nickelbarren
+
+# en: Nickel Nugget
+item.nickel_nugget.name=Nickelklumpen
+
+# en: Nitrogen Ice Shard
+item.nitrogen_ice_crystal.name=Stickstoffeis-Splitter
+
+# en: Oxygen Ice Shard
+item.oxygen_ice_crystal.name=Sauerstoffeis-Splitter
+
+# en: Very Heavy Oxygen Tank
+item.oxygen_tank_4.name=Sehr schwerer Sauerstofftank
+
+# en: Extremely Heavy Oxygen Tank
+item.oxygen_tank_5.name=Extrem schwerer Sauerstofftank
+
+# en: Ultimate Oxygen Tank
+item.oxygen_tank_6.name=Ultimativer Sauerstofftank
+
+# en: Environmental Protection Oxygen Tank
+item.oxygen_tank_epp_1.name=Sauerstofftank mit Umweltschutz
+
+# en: Solar Flare Module
+item.part_solarflares.name=Sonneneruptions-Modul
+
+# en: Plasma Axe
+item.plasma_axe.name=Plasmaaxt
+
+# en: [WIP] Plasma Engine
+item.plasma_engine.name=[WIP] Plasmatriebwerk
+
+# en: Plasma Pickaxe
+item.plasma_pickaxe.name=Plasmaspitzhacke
+
+# en: Plasma Sword
+item.plasma_sword.name=Plasmaschwert
+
+# en: Plastic Fragment
+item.plastic.name=Plastikbruchstück
+
+# en: Plastic Fan
+item.plastic_fan.name=Plastikventilator
+
+# en: Raw Plastic
+item.raw_plastic.name=Rohplastik
+
+# en: Durable Rocket Body
+item.rocket_body.name=Robuster Raketenrumpf
+
+# en: Heavy Booster
+item.rocket_booster.name=Schwerer Booster
+
+# en: Durable Nose Cone
+item.rocket_cone.name=Robuste Raketenspitze
+
+# en: Durable Rocket Engine
+item.rocket_engine.name=Robustes Raketentriebwerk
+
+# en: Durable Rocket Vane
+item.rocket_stabiliser.name=Robuste Raketenflosse
+
+# en: Tier 4 Rocket
+item.rocket_tier_4.name=Rakete Stufe 4
+
+# en: Tier 5 Rocket
+item.rocket_tier_5.name=Rakete Stufe 5
+
+# en: Tier 6 Rocket
+item.rocket_tier_6.name=Rakete Stufe 6
+
+# en: Schematics Box
+item.schematic_box.name=Bauplankiste
+
+# en: NASA Workbench Schematic
+item.schematics.name=Bauplan: NASA-Werkbank
+
+# en: Solar Flare
+item.solarflares.name=Sonneneruption
+
+# en: SpaceSuit Chestplate
+item.space_suit_chest.name=Raumanzug-Harnisch
+
+# en: SpaceSuit Boots
+item.space_suit_feet.name=Raumanzug-Stiefel
+
+# en: SpaceSuit Helmet
+item.space_suit_head.name=Raumanzug-Helm
+
+# en: SpaceSuit Leggings
+item.space_suit_legs.name=Raumanzug-Beinschutz
+
+# en: Light SpaceSuit Chestplate
+item.space_suit_light_chest.name=Leichter Raumanzug-Harnisch
+
+# en: Light SpaceSuit Boots
+item.space_suit_light_feet.name=Leichte Raumanzug-Stiefel
+
+# en: Light SpaceSuit Helmet
+item.space_suit_light_head.name=Leichter Raumanzug-Helm
+
+# en: Light SpaceSuit Leggings
+item.space_suit_light_legs.name=Leichter Raumanzug-Beinschutz
+
+# en: Steel Fan
+item.steel_fan.name=Stahlventilator
+
+# en: Sublight Engine
+item.sublight_engine.name=Unterlicht-Triebwerk
+
+# en: Sulfur
+item.sulfur.name=Schwefel
+
+# en: Prototype Controller Shield
+item.temp_shield_control.name=Prototyp-Steuerschild
+
+# en: Tree Juice
+item.tree_juice.name=Baumsaft
+
+# en: Unknown Crystal Shard
+item.unknow_crystal.name=Unbekannte Kristallscherbe
+
+# en: Uranium
+item.uranium_fragments.name=Uran
+
+# en: Uranium Ingot
+item.uranium_ingot.name=Uranbarren
+
+# en: Violet Reeds
+item.violet_reeds.name=Violettes Schilf
+
+# en: Volcanic Shard
+item.volcanic_stone.name=Vulkansplitter
+
+# en: Modern Wafer
+item.wafer_modern.name=Moderner Wafer
+
+# en: Lichen
+item.water_grass.name=Flechte
+
+# en: Wolf Thermal Suit
+item.wolf_thermal_suit.name=Wolfs-Thermoanzug
+
+# en: Yellow Fruits
+item.yellow_fruits.name=Gelbe Früchte
+
+# en: GalaxySpace: Armor
+item_group.galaxyspace_armor=GalaxySpace: Rüstung
+
+# en: GalaxySpace: Blocks
+item_group.galaxyspace_blocks=GalaxySpace: Blöcke
+
+# en: GalaxySpace: Items
+item_group.galaxyspace_items=GalaxySpace: Gegenstände
+
+# en: GalaxySpace: Rockets
+item_group.galaxyspace_rocket=GalaxySpace: Raketen
+
+# en: Update Galaxy Space!
+menu.update=Aktualisiere Galaxy Space!
+
+# en: Ariel
+moon.ariel=Ariel
+
+# en: Planet Ring
+moon.barnarda_b1=Planetenring
+
+# en: Barnarda C1
+moon.barnarda_c1=Barnarda C1
+
+# en: Barnarda C2
+moon.barnarda_c2=Barnarda C2
+
+# en: Dione
+moon.dione=Dione
+
+# en: Enceladus
+moon.enceladus=Enceladus
+
+# en: Mimas
+moon.mimas=Mimas
+
+# en: Miranda
+moon.miranda=Miranda
+
+# en: Proteus
+moon.proteus=Proteus
+
+# en: Rhea
+moon.rheya=Rhea
+
+# en: Tethys
+moon.tethys=Tethys
+
+# en: Umbriel
+moon.umbriel=Umbriel
+
+# en: Barnarda B
+planet.barnarda_b=Barnarda B
+
+# en: Barnarda C
+planet.barnarda_c=Barnarda C
+
+# en: Asteroids Belt
+planet.barnarda_d=Asteroidengürtel
+
+# en: Barnarda E
+planet.barnarda_e=Barnarda E
+
+# en: α Centauri B
+planet.centauri_b=α Centauri B
+
+# en: Ceres
+planet.ceres=Ceres
+
+# en: Kuiper Belt
+planet.kuiperbelt=Kuipergürtel
+
+# en: Pluto
+planet.pluto=Pluto
+
+# en: Proxima B
+planet.proxima_b=Proxima B
+
+# en: Proxima C
+planet.proxima_c=Proxima C
+
+# en: Proxima D
+planet.proxima_d=Proxima D
+
+# en: Tau Ceti E
+planet.tauceti_e=Tau Ceti E
+
+# en: Tau Ceti F
+planet.tauceti_f=Tau Ceti F
+
+# en: Tau Ceti G
+planet.tauceti_g=Tau Ceti G
+
+# en: Tau Ceti H
+planet.tauceti_h=Tau Ceti H
+
+# en: Antiradiation Effect
+potion.antiradiation=Strahlenschutz
+
+# en: Mars Space Station
+satellite.spacestation.mars=Mars-Raumstation
+
+# en: Venus Atmospheric Space Station
+satellite.spacestation.venus=Raumstation in der Venusatmosphäre
+
+# en: α Centauri
+solarsystem.acentauri=α Centauri
+
+# en: Barnard's System
+solarsystem.barnards=Barnards System
+
+# en: Proxima Centauri
+solarsystem.proxima=Proxima Centauri
+
+# en: Tau Ceti
+solarsystem.tauceti=Tau Ceti
+
+# en: Barnarda A
+star.barnarda_a=Barnarda A
+
+# en: α Centauri A
+star.centauri_a=α Centauri A
+
+# en: Proxima Centauri
+star.proxima=Proxima Centauri
+
+# en: Tau Ceti A
+star.tauceti=Tau Ceti A
+
+# en: Advanced Circuit Fabricator
+tile.adv_circuit_fabricator.name=Fortgeschrittener Schaltkreisfabrikator
+
+# en: Advanced Electric Compressor
+tile.adv_electric_compressor.name=Fortgeschrittener elektrischer Kompressor
+
+# en: Advanced Machine Frame
+tile.advance_frame.name=Fortgeschrittener Maschinenrahmen
+
+# en: Advanced Launch Pad
+tile.advanced_landing_pad.name=Fortgeschrittene Startrampe
+
+# en: Aluminum Ore
+tile.aluminum_ore.name=Aluminiumerz
+
+# en: Assembly Machine
+tile.assembly_machine.name=Montagemaschine
+
+# en: Barnarda C Cobblestone
+tile.barnarda_c_cobblestone.name=Barnarda-C-Bruchstein
+
+# en: Barnarda C Desert Flower
+tile.barnarda_c_desert_down.name=Barnarda-C-Wüstenblume
+
+# en: Barnarda C Desert Flower
+tile.barnarda_c_desert_up.name=Barnarda-C-Wüstenblume
+
+# en: Barnarda C Dirt
+tile.barnarda_c_dirt.name=Barnarda-C-Erde
+
+# en: [WIP] Barnarda C Dirt
+tile.barnarda_c_dirt_1.name=[WIP] Barnarda-C-Erde
+
+# en: Barnarda C Farmland
+tile.barnarda_c_farmland.name=Barnarda-C-Ackerboden
+
+# en: Barnarda C Grass
+tile.barnarda_c_grass.name=Barnarda-C-Gras
+
+# en: Barnarda C Green Fern
+tile.barnarda_c_green_fern.name=Grüner Barnarda-C-Farn
+
+# en: Barnarda C Hopper Flower
+tile.barnarda_c_hopper_flower.name=Barnarda-C-Trichterblume
+
+# en: Barnarda C Leaves
+tile.barnarda_c_leaves_1.name=Barnarda-C-Laub
+
+# en: Barnarda C Leaves Balls
+tile.barnarda_c_leaves_balls.name=Barnarda-C-Laubkugeln
+
+# en: Barnarda C Light Balls
+tile.barnarda_c_light_balls.name=Barnarda-C-Lichtkugeln
+
+# en: Barnarda C Wood Planks
+tile.barnarda_c_oak_planks.name=Barnarda-C-Holzbretter
+
+# en: Barnarda C Red Fern
+tile.barnarda_c_red_fern.name=Roter Barnarda-C-Farn
+
+# en: Barnarda C Sand
+tile.barnarda_c_sand.name=Barnarda-C-Sand
+
+# en: [WIP] Barnarda C Sandstone
+tile.barnarda_c_sandstone.name=[WIP] Barnarda-C-Sandstein
+
+# en: Barnarda C Stone
+tile.barnarda_c_stone.name=Barnarda-C-Stein
+
+# en: Barnarda C Stone Bricks
+tile.barnarda_c_stone_bricks.name=Barnarda-C-Steinziegel
+
+# en: Barnarda C Grass
+tile.barnarda_c_tall_grass.name=Barnarda-C-Gras
+
+# en: Barnarda C Glowing Violet Log
+tile.barnarda_c_test_glow_log.name=Leuchtender violetter Barnarda-C-Stamm
+
+# en: Barnarda C Violet Log
+tile.barnarda_c_test_log.name=Violetter Barnarda-C-Stamm
+
+# en: Violet Tree Sapling
+tile.barnarda_c_violet_sapling.name=Violetter Baumsetzling
+
+# en: Barnarda C Yellow Grass
+tile.barnarda_c_yellow_grass_down.name=Gelbes Barnarda-C-Gras
+
+# en: Barnarda C Yellow Grass
+tile.barnarda_c_yellow_grass_up.name=Gelbes Barnarda-C-Gras
+
+# en: Basic Machine Frame
+tile.basic_frame.name=Einfacher Maschinenrahmen
+
+# en: Brain Coral
+tile.brain_coral.name=Hirnkoralle
+
+# en: Brain Coral Fan
+tile.brain_coral_fan.name=Hirnkorallenfächer
+
+# en: Bubble Coral
+tile.bubble_coral.name=Blasenkoralle
+
+# en: Bubble Coral Fan
+tile.bubble_coral_fan.name=Blasenkorallenfächer
+
+# en: Callisto Surface Rock
+tile.callisto_grunt.name=Kallisto-Oberflächengestein
+
+# en: Callisto Stone
+tile.callisto_stone.name=Kallisto-Stein
+
+# en: Ceres Dungeon Brick
+tile.ceres_bricks.name=Ceres-Verliesziegel
+
+# en: Dolomite Ore
+tile.ceres_dolomite_ore.name=Dolomiterz
+
+# en: Ceres Dungeon Floor
+tile.ceres_dungeon_floor.name=Ceres-Verliesboden
+
+# en: Ceres Dungeon Top
+tile.ceres_dungeon_top.name=Ceres-Verliesdecke
+
+# en: Ceres Surface Rock
+tile.ceres_grunt.name=Ceres-Oberflächengestein
+
+# en: Meteoric Iron Ore
+tile.ceres_meteoriciron_ore.name=Meteoreisenerz
+
+# en: Ceres Subsurface Rock
+tile.ceres_subgrunt.name=Ceres-Untergrundgestein
+
+# en: Coal Ore
+tile.coal_ore.name=Steinkohle
+
+# en: Cobalt Block
+tile.cobalt_block.name=Kobaltblock
+
+# en: Cobalt Ore
+tile.cobaltum_ore.name=Kobalterz
+
+# en: Generation modifier
+tile.coefficient.desc=Erzeugungsfaktor
+
+# en: Crafting speed modifier
+tile.coefficientcraft.desc=Herstellungstempo-Faktor
+
+# en: Copper Ore
+tile.copper_ore.name=Kupfererz
+
+# en: Cobalt Decoration Block
+tile.deco_cobaltum.name=Kobalt-Dekorationsblock
+
+# en: Copper Decoration Block
+tile.deco_copper.name=Kupfer-Dekorationsblock
+
+# en: Magnesium Decoration Block
+tile.deco_magnesium.name=Magnesium-Dekorationsblock
+
+# en: Nickel Decoration Block
+tile.deco_nickel.name=Nickel-Dekorationsblock
+
+# en: Diamond Ore
+tile.diamond_ore.name=Diamanterz
+
+# en: Dry Ice
+tile.dry_ice.name=Trockeneis
+
+# en: Dead Leaves
+tile.dry_leaves.name=Totes Laub
+
+# en: Coal Ore
+tile.enceladus_coal_ore.name=Steinkohle
+
+# en: Unknown Crystal Cluster
+tile.enceladus_crystal.name=Unbekannte Kristallgruppe
+
+# en: Enceladus Subsurface Rock
+tile.enceladus_grunt.name=Enceladus-Untergrundgestein
+
+# en: Enceladus Ice
+tile.enceladus_snow.name=Enceladus-Eis
+
+# en: Energy Pad
+tile.energy_pad.name=Energiefeld
+
+# en: Aluminum Ore
+tile.europa_aluminum_ore.name=Aluminiumerz
+
+# en: Brown Europa Ice
+tile.europa_brown_ice.name=Braunes Europa-Eis
+
+# en: Emerald Ore
+tile.europa_emerald_ore.name=Smaragderz
+
+# en: Europa Geyser
+tile.europa_geyser.name=Europa-Geysir
+
+# en: Europa Surface Ice
+tile.europa_grunt.name=Europa-Oberflächeneis
+
+# en: Silicon Ore
+tile.europa_silicon_ore.name=Siliziumerz
+
+# en: Europa Stone
+tile.europa_stone.name=Europa-Stein
+
+# en: Europa Geyser
+tile.europa_uwgeyser.name=Europa-Geysir
+
+# en: Fire Coral
+tile.fire_coral.name=Feuerkoralle
+
+# en: Fire Coral Fan
+tile.fire_coral_fan.name=Feuerkorallenfächer
+
+# en: Fuel Generator
+tile.fuel_generator.name=Brennstoffgenerator
+
+# en: Black Futuristic Glass
+tile.futureglass_black.name=Schwarzes futuristisches Glas
+
+# en: Blue Futuristic Glass
+tile.futureglass_blue.name=Blaues futuristisches Glas
+
+# en: Brown Futuristic Glass
+tile.futureglass_brown.name=Braunes futuristisches Glas
+
+# en: Cyan Futuristic Glass
+tile.futureglass_cyan.name=Türkises futuristisches Glas
+
+# en: Gray Futuristic Glass
+tile.futureglass_gray.name=Graues futuristisches Glas
+
+# en: Green Futuristic Glass
+tile.futureglass_green.name=Grünes futuristisches Glas
+
+# en: Light Blue Futuristic Glass
+tile.futureglass_lightblue.name=Hellblaues futuristisches Glas
+
+# en: Light Gray Futuristic Glass
+tile.futureglass_lightgray.name=Hellgraues futuristisches Glas
+
+# en: Lime Futuristic Glass
+tile.futureglass_lime.name=Hellgrünes futuristisches Glas
+
+# en: Magneta Futuristic Glass
+tile.futureglass_magneta.name=Magenta futuristisches Glas
+
+# en: Futuristic Glass
+tile.futureglass_none.name=Futuristisches Glas
+
+# en: Orange Futuristic Glass
+tile.futureglass_orange.name=Oranges futuristisches Glas
+
+# en: Pink Futuristic Glass
+tile.futureglass_pink.name=Rosa futuristisches Glas
+
+# en: Purple Futuristic Glass
+tile.futureglass_purple.name=Violettes futuristisches Glas
+
+# en: Red Futuristic Glass
+tile.futureglass_red.name=Rotes futuristisches Glas
+
+# en: White Futuristic Glass
+tile.futureglass_white.name=Weißes futuristisches Glas
+
+# en: Yellow Futuristic Glass
+tile.futureglass_yellow.name=Gelbes futuristisches Glas
+
+# en: Ganymede Surface Rock
+tile.ganymede_grunt.name=Ganymed-Oberflächengestein
+
+# en: Magnesium Ore
+tile.ganymede_magnesium_ore.name=Magnesiumerz
+
+# en: Ganymede Stone
+tile.ganymede_stone.name=Ganymed-Stein
+
+# en: Ilmenite Ore
+tile.ganymede_titanium_ore.name=Ilmeniterz
+
+# en: Burns supplied gases.
+tile.gas_burner.desc=Verbrennt zugeführte Gase.
+
+# en: Gas Burner
+tile.gas_burner.name=Gasbrenner
+
+# en: Gas Collector
+tile.gas_collector.name=Gassammler
+
+# en: Generates energy by burning gases.
+tile.gas_generator.desc=Erzeugt Energie durch Verbrennen von Gasen.
+
+# en: Gas Generator
+tile.gas_generator.name=Gasgenerator
+
+# en: Gold Ore
+tile.gold_ore.name=Golderz
+
+# en: Gravity Module
+tile.gravitation_module.name=Schwerkraftmodul
+
+# en: Aluminum Ore
+tile.haumea_aluminum_ore.name=Aluminiumerz
+
+# en: Haumea Cobblestone
+tile.haumea_cobblestone.name=Haumea-Bruchstein
+
+# en: Haumea Surface Rock
+tile.haumea_ground.name=Haumea-Oberflächengestein
+
+# en: Haumea Stone
+tile.haumea_stone.name=Haumea-Stein
+
+# en: Horn Coral
+tile.horn_coral.name=Hornkoralle
+
+# en: Horn Coral Fan
+tile.horn_coral_fan.name=Hornkorallenfächer
+
+# en: Hydrogen Ice
+tile.hydrogen_ice.name=Wasserstoffeis
+
+# en: Hydroponic Base
+tile.hydroponic_base.name=Hydrokultur-Basis
+
+# en: Hydroponic Farm Block
+tile.hydroponic_farm.name=Hydrokultur-Farmblock
+
+# en: Io Ash
+tile.io_ash.name=Io-Asche
+
+# en: Io Dungeon Brick
+tile.io_bricks.name=Io-Verliesziegel
+
+# en: Copper Ore
+tile.io_copper_ore.name=Kupfererz
+
+# en: Io Dungeon Bricks
+tile.io_dungeon_bricks.name=Io-Verliesziegelsteine
+
+# en: Io Dungeon Floor
+tile.io_floor.name=Io-Verliesboden
+
+# en: Io Surface Rock
+tile.io_grunt.name=Io-Oberflächengestein
+
+# en: Io Lava Geyser
+tile.io_lava_geyser.name=Io-Lavageysir
+
+# en: Io Stone
+tile.io_stone.name=Io-Stein
+
+# en: Io Sulfur Geyser
+tile.io_sulfur_geyser.name=Io-Schwefelgeysir
+
+# en: Sulfur Ore
+tile.io_sulfur_ore.name=Schwefelerz
+
+# en: Io Dungeon Top
+tile.io_top.name=Io-Verliesdecke
+
+# en: Volcanic Ore
+tile.io_volcanic_ore.name=Vulkanerz
+
+# en: Iron Ore
+tile.iron_ore.name=Eisenerz
+
+# en: Small Kelp
+tile.kelp.name=Kleiner Seetang
+
+# en: Lapis Ore
+tile.lapis_ore.name=Lapislazulierz
+
+# en: Gathers liquid below.
+tile.liquid_extractor.desc=Sammelt Flüssigkeit von unten.
+
+# en: Liquid Collector
+tile.liquid_extractor.name=Flüssigkeitssammler
+
+# en: Separates liquids into elements or combines them.
+tile.liquid_separator.desc=Trennt Flüssigkeiten in Elemente oder verbindet sie.
+
+# en: Liquid Separator
+tile.liquid_separator.name=Flüssigkeitstrenner
+
+# en: Magnesium Block
+tile.magnesium_block.name=Magnesiumblock
+
+# en: Aluminum Ore
+tile.mars_aluminum.name=Aluminiumerz
+
+# en: Coal Ore
+tile.mars_coal.name=Steinkohle
+
+# en: Diamond Ore
+tile.mars_diamond.name=Diamanterz
+
+# en: Gold Ore
+tile.mars_gold.name=Golderz
+
+# en: Redstone Ore
+tile.mars_redstone.name=Redstone-Erz
+
+# en: Silicon Ore
+tile.mars_silicon.name=Siliziumerz
+
+# en: Iron Ore
+tile.mercury_iron_ore.name=Eisenerz
+
+# en: Magnesium Ore
+tile.mercury_magnesium_ore.name=Magnesiumerz
+
+# en: Nickel Ore
+tile.mercury_nickel_ore.name=Nickelerz
+
+# en: Mercury Stone
+tile.mercury_stone.name=Merkur-Stein
+
+# en: Mercury Subsurface Rock
+tile.mercury_subsurface.name=Merkur-Untergrundgestein
+
+# en: Mercury Surface Rock
+tile.mercury_surface.name=Merkur-Oberflächengestein
+
+# en: Methane Ice
+tile.methane_ice.name=Methaneis
+
+# en: Cobalt Ore
+tile.miranda_cobalt_ore.name=Kobalterz
+
+# en: Diamond Ore
+tile.miranda_diamond_ore.name=Diamanterz
+
+# en: Dolomite Ore
+tile.miranda_dolomite_ore.name=Dolomiterz
+
+# en: Miranda Surface Rock
+tile.miranda_grunt.name=Miranda-Oberflächengestein
+
+# en: Miranda Ice
+tile.miranda_ice.name=Miranda-Eis
+
+# en: Iron Ore
+tile.miranda_iron_ore.name=Eisenerz
+
+# en: Nickel Ore
+tile.miranda_nickel_ore.name=Nickelerz
+
+# en: Quartz Ore
+tile.miranda_quartz_ore.name=Quarzerz
+
+# en: Miranda Stone
+tile.miranda_stone.name=Miranda-Stein
+
+# en: Miranda Subsurface Rock
+tile.miranda_subgrunt.name=Miranda-Untergrundgestein
+
+# en: Modern Machine Frame
+tile.modern_frame.name=Moderner Maschinenrahmen
+
+# en: Modern Solar Mini-Panel
+tile.modern_single_solarpanel.name=Modernes Solar-Minipanel
+
+# en: Hybrid Solar Panel
+tile.modern_solarpanel.name=Hybrid-Solarpanel
+
+# en: Modern Energy Cluster
+tile.modern_storage_module.name=Moderner Energiecluster
+
+# en: Modification Table
+tile.modification_table.name=Modifikationstisch
+
+# en: Nickel Block
+tile.nickel_block.name=Nickelblock
+
+# en: Nickel Ore
+tile.nickel_ore.name=Nickelerz
+
+# en: Oxygen Ice
+tile.oxygen_ice.name=Sauerstoffeis
+
+# en: Oxygen Storage Cluster
+tile.oxygen_module_storage.name=Sauerstoff-Speichercluster
+
+# en: Mini-Panels Controller
+tile.panel_controller.name=Minipanel-Steuerung
+
+# en: Desh Ore
+tile.phobos_desh_ore.name=Desh-Erz
+
+# en: Iron Ore
+tile.phobos_iron_ore.name=Eisenerz
+
+# en: Meteoric Iron Ore
+tile.phobos_meteoriciron_ore.name=Meteoreisenerz
+
+# en: Nickel Ore
+tile.phobos_nickel_ore.name=Nickelerz
+
+# en: Phobos Regolite
+tile.phobos_regolite.name=Phobos-Regolith
+
+# en: Phobos Stone
+tile.phobos_stone.name=Phobos-Stein
+
+# en: Protects the area from falling meteorites.
+tile.planet_shield.desc=Schützt das Gebiet vor herabfallenden Meteoriten.
+
+# en: Planetary Shield
+tile.planet_shield.name=Planetenschild
+
+# en: Pluto Surface Rock
+tile.pluto_grunt.name=Pluto-Oberflächengestein
+
+# en: Pluto Stone
+tile.pluto_stone.name=Pluto-Stein
+
+# en: Pluto Subsurface Rock
+tile.pluto_subgrunt.name=Pluto-Untergrundgestein
+
+# en: [WIP] Portable Nuclear Reactor
+tile.port_nuclear_reactor.name=[WIP] Tragbarer Kernreaktor
+
+# en: Ash Rock
+tile.proxima_b_ash_rock.name=Aschegestein
+
+# en: Coal Ore
+tile.proxima_b_coal_ore.name=Steinkohle
+
+# en: Copper Ore
+tile.proxima_b_copper_ore.name=Kupfererz
+
+# en: Diamond Ore
+tile.proxima_b_diamond_ore.name=Diamanterz
+
+# en: Gold Ore
+tile.proxima_b_gold_ore.name=Golderz
+
+# en: Grass
+tile.proxima_b_grasses.name=Gras
+
+# en: Ice Surface
+tile.proxima_b_ice_surface.name=Eisoberfläche
+
+# en: Burnt Wood
+tile.proxima_b_log_1.name=Verbranntes Holz
+
+# en: Frozen Wood
+tile.proxima_b_log_2.name=Gefrorenes Holz
+
+# en: Mud
+tile.proxima_b_mud.name=Schlamm
+
+# en: Mushroom Geyser
+tile.proxima_b_mushroom_geyser.name=Pilzgeysir
+
+# en: Mushroom Stem
+tile.proxima_b_mushroom_log.name=Pilzstiel
+
+# en: Mushroom Skin
+tile.proxima_b_mushroom_skin.name=Pilzhaut
+
+# en: Rocky Surface
+tile.proxima_b_rocky_surface.name=Felsige Oberfläche
+
+# en: Silicon Ore
+tile.proxima_b_silicon_ore.name=Siliziumerz
+
+# en: Stone
+tile.proxima_b_stone.name=Stein
+
+# en: Subsurface
+tile.proxima_b_subsurface.name=Untergrund
+
+# en: Surface
+tile.proxima_b_surface.name=Oberfläche
+
+# en: Red Tallgrass
+tile.proxima_b_tallgrass.name=Hohes rotes Gras
+
+# en: Red Tallgrass
+tile.proxima_b_tallgrass_2.name=Hohes rotes Gras
+
+# en: Tin Ore
+tile.proxima_b_tin_ore.name=Zinnerz
+
+# en: Quartz Ore
+tile.quartz_ore.name=Quarzerz
+
+# en: Magnetic Field Generator
+tile.radiation_stabiliser.name=Magnetfeldgenerator
+
+# en: Redstone Ore
+tile.redstone_ore.name=Redstone-Erz
+
+# en: Rocket Assembly
+tile.rocket_assembler.name=Raketenmontage
+
+# en: Silicon Ore
+tile.silicon_ore.name=Siliziumerz
+
+# en: Solar Mini-Panel
+tile.single_solarpanel.name=Solar-Minipanel
+
+# en: Solar Wind Panel
+tile.solarwind_panel.name=Sonnenwind-Panel
+
+# en: Sponge Coral
+tile.sponge_coral.name=Schwammkoralle
+
+# en: Tau Ceti F Dirt
+tile.tauceti_f_dirt.name=Tau-Ceti-F-Erde
+
+# en: Tau Ceti F Grass
+tile.tauceti_f_grass.name=Tau-Ceti-F-Gras
+
+# en: Tau Ceti F Stone
+tile.tauceti_f_stone.name=Tau-Ceti-F-Stein
+
+# en: Tin Ore
+tile.tin_ore.name=Zinnerz
+
+# en: Coal Ore
+tile.titan_coal_ore.name=Steinkohle
+
+# en: Diamond Ore
+tile.titan_diamond_ore.name=Diamanterz
+
+# en: Emerald Ore
+tile.titan_emerald_ore.name=Smaragderz
+
+# en: Titan Surface Rock
+tile.titan_grunt.name=Titan-Oberflächengestein
+
+# en: Lapis Ore
+tile.titan_lapis_ore.name=Lapislazulierz
+
+# en: Redstone Ore
+tile.titan_redstone_ore.name=Redstone-Erz
+
+# en: Sapphire Ore
+tile.titan_sapphire_ore.name=Saphirerz
+
+# en: Titan Stone
+tile.titan_stone.name=Titan-Stein
+
+# en: Titan Subsurface Rock
+tile.titan_subgrunt.name=Titan-Untergrundgestein
+
+# en: Treasure Chest Tier 4
+tile.treasure_t4.name=Schatztruhe Stufe 4
+
+# en: Treasure Chest Tier 5
+tile.treasure_t5.name=Schatztruhe Stufe 5
+
+# en: Triton Geyser
+tile.triton_geyser.name=Triton-Geysir
+
+# en: Triton Small Geyser
+tile.triton_geyser_2.name=Kleiner Triton-Geysir
+
+# en: Triton Surface Rock
+tile.triton_grunt.name=Triton-Oberflächengestein
+
+# en: Triton Stone
+tile.triton_stone.name=Triton-Stein
+
+# en: Triton Subsurface Rock
+tile.triton_subgrunt.name=Triton-Untergrundgestein
+
+# en: Tube Coral
+tile.tube_coral.name=Röhrenkoralle
+
+# en: Tube Coral Fan
+tile.tube_coral_fan.name=Röhrenkorallenfächer
+
+# en: Universal Recycler
+tile.universal_recycler.name=Universal-Recycler
+
+# en: Uranium Ore
+tile.uranium_ore.name=Uranerz
+
+# en: Red Algae
+tile.watergrass_red.name=Rotalgen
+
+# en: Slime Algae Base
+tile.watergrass_slime_bottom.name=Schleimalgen-Basis
+
+# en: Slime Algae Top
+tile.watergrass_slime_top.name=Schleimalgen-Spitze
+
+# en: Algae Base
+tile.watergrass_standart_bottom.name=Algen-Basis
+
+# en: Algae
+tile.watergrass_standart_middle.name=Algen
+
+# en: Algae Top
+tile.watergrass_standart_top.name=Algen-Spitze
+
+# en: Thick Algae 
+tile.watergrass_thick_green.name=Dicke Algen
+
+# en: Wind Turbine
+tile.wind_generator.name=Windturbine

@@ -1,0 +1,2533 @@
+# mysticalagriculture (MysticalAgriculture-1.12.2-1.7.5.jar)
+
+# en: Inferium Furnace
+container.ma.inferium_furnace.name=Inferium-Ofen
+
+# en: Intermedium Furnace
+container.ma.intermedium_furnace.name=Intermedium-Ofen
+
+# en: Prudentium Furnace
+container.ma.prudentium_furnace.name=Prudentium-Ofen
+
+# en: Seed Reprocessor
+container.ma.seed_reprocessor.name=Samenaufbereiter
+
+# en: Superium Furnace
+container.ma.superium_furnace.name=Superium-Ofen
+
+# en: Supremium Furnace
+container.ma.supremium_furnace.name=Supremium-Ofen
+
+# en: Tinkering Table
+container.ma.tinkering_table.name=Bastlertisch
+
+# en: Ultimate Furnace
+container.ma.ultimate_furnace.name=Ultimativer Ofen
+
+# en: Gives 10 Absorption hearts every 8 minutes.
+desc.ma.charm_absorption=Gibt alle 8 Minuten 10 Absorptionsherzen.
+
+# en: Prevents you from getting the Poison effect.
+desc.ma.charm_antivenom=Schützt dich vor Vergiftung.
+
+# en: Increases your sword's attack radius to 5x5.
+desc.ma.charm_attack_aoe=Vergrößert den Angriffsbereich deines Schwerts auf 5x5.
+
+# en: Prevents you from taking fire/lava damage.
+desc.ma.charm_fire=Schützt dich vor Feuer- und Lavaschaden.
+
+# en: Increases your jump height.
+desc.ma.charm_jump=Du springst höher.
+
+# en: Allows your tool to place unlimited light sources.
+desc.ma.charm_miners_vision=Dein Werkzeug kann unbegrenzt Lichtquellen setzen.
+
+# en: Increases your tool's mining radius to 3x3.
+desc.ma.charm_mining_aoe=Vergrößert den Abbaubereich deines Werkzeugs auf 3x3.
+
+# en: Allows you to see in the dark.
+desc.ma.charm_nightvision=Du siehst im Dunkeln.
+
+# en: Increases your bow's draw speed.
+desc.ma.charm_quick_draw=Dein Bogen spannt schneller.
+
+# en: Gives wool a random color.
+desc.ma.charm_rainbow=Gibt Wolle eine zufällige Farbe.
+
+# en: Lowers damage taken by 20 percent.
+desc.ma.charm_resistance=Verringert erlittenen Schaden um 20 Prozent.
+
+# en: Increases your movement speed.
+desc.ma.charm_speed=Du bewegst dich schneller.
+
+# en: Increases your attack damage.
+desc.ma.charm_strength=Erhöht deinen Angriffsschaden.
+
+# en: Increases your attack damage.
+desc.ma.charm_strength2=Erhöht deinen Angriffsschaden.
+
+# en: Increases your hoe's tilling radius to 7x7.
+desc.ma.charm_tilling_aoe=Vergrößert den Pflügebereich deiner Hacke auf 7x7.
+
+# en: Makes your bow shoot 3 arrows.
+desc.ma.charm_triple_shot=Dein Bogen schießt 3 Pfeile.
+
+# en: Prevents you from getting the Wither effect.
+desc.ma.charm_wither=Schützt dich vor Ausdörrung.
+
+# en: Abyssalnite Essence
+item.ma.abyssalnite_essence.name=Abyssalnitessenz
+
+# en: Abyssalnite Seeds
+item.ma.abyssalnite_seeds.name=Abyssalnitsamen
+
+# en: Adamantine Essence
+item.ma.adamantine_essence.name=Adamantinessenz
+
+# en: Adamantine Seeds
+item.ma.adamantine_seeds.name=Adamantinsamen
+
+# en: Aluminum Brass Essence
+item.ma.aluminum_brass_essence.name=Aluminiummessingessenz
+
+# en: Aluminum Brass Seeds
+item.ma.aluminum_brass_seeds.name=Aluminiummessingsamen
+
+# en: Aluminum Essence
+item.ma.aluminum_essence.name=Aluminiumessenz
+
+# en: Aluminum Seeds
+item.ma.aluminum_seeds.name=Aluminiumsamen
+
+# en: Alumite Essence
+item.ma.alumite_essence.name=Alumitessenz
+
+# en: Alumite Seeds
+item.ma.alumite_seeds.name=Alumitsamen
+
+# en: Amber Essence
+item.ma.amber_essence.name=Bernsteinessenz
+
+# en: Amber Seeds
+item.ma.amber_seeds.name=Bernsteinsamen
+
+# en: Apatite Essence
+item.ma.apatite_essence.name=Apatitessenz
+
+# en: Apatite Seeds
+item.ma.apatite_seeds.name=Apatitsamen
+
+# en: Aquamarine Essence
+item.ma.aquamarine_essence.name=Aquamarinessenz
+
+# en: Aquamarine Seeds
+item.ma.aquamarine_seeds.name=Aquamarinsamen
+
+# en: Aquarium Essence
+item.ma.aquarium_essence.name=Aquariumessenz
+
+# en: Aquarium Seeds
+item.ma.aquarium_seeds.name=Aquariumsamen
+
+# en: Ardite Essence
+item.ma.ardite_essence.name=Arditessenz
+
+# en: Ardite Seeds
+item.ma.ardite_seeds.name=Arditsamen
+
+# en: Basalt Essence
+item.ma.basalt_essence.name=Basaltessenz
+
+# en: Basalt Seeds
+item.ma.basalt_seeds.name=Basaltsamen
+
+# en: Basalz Essence
+item.ma.basalz_essence.name=Basalzessenz
+
+# en: Basalz Seeds
+item.ma.basalz_seeds.name=Basalzsamen
+
+# en: Black Quartz Essence
+item.ma.black_quartz_essence.name=Schwarzquarzessenz
+
+# en: Black Quartz Seeds
+item.ma.black_quartz_seeds.name=Schwarzquarzsamen
+
+# en: Blaze Essence
+item.ma.blaze_essence.name=Lohenessenz
+
+# en: Blaze Seeds
+item.ma.blaze_seeds.name=Lohensamen
+
+# en: Blitz Essence
+item.ma.blitz_essence.name=Blitzessenz
+
+# en: Blitz Seeds
+item.ma.blitz_seeds.name=Blitzsamen
+
+# en: Blizz Essence
+item.ma.blizz_essence.name=Blizzessenz
+
+# en: Blizz Seeds
+item.ma.blizz_seeds.name=Blizzsamen
+
+# en: Blue Topaz Essence
+item.ma.blue_topaz_essence.name=Blautopasessenz
+
+# en: Blue Topaz Seeds
+item.ma.blue_topaz_seeds.name=Blautopassamen
+
+# en: Boron Essence
+item.ma.boron_essence.name=Boressenz
+
+# en: Boron Seeds
+item.ma.boron_seeds.name=Borsamen
+
+# en: Brass Essence
+item.ma.brass_essence.name=Messingessenz
+
+# en: Brass Seeds
+item.ma.brass_seeds.name=Messingsamen
+
+# en: Bronze Essence
+item.ma.bronze_essence.name=Bronzeessenz
+
+# en: Bronze Seeds
+item.ma.bronze_seeds.name=Bronzesamen
+
+# en: Certus Quartz Essence
+item.ma.certus_quartz_essence.name=Certusquarzessenz
+
+# en: Certus Quartz Seeds
+item.ma.certus_quartz_seeds.name=Certusquarzsamen
+
+# en: Charm: Absorption
+item.ma.charm_absorption.name=Talisman: Absorption
+
+# en: Charm: Antivenom
+item.ma.charm_antivenom.name=Talisman: Gegengift
+
+# en: Charm: Attack AOE
+item.ma.charm_attack_aoe.name=Talisman: Flächenangriff
+
+# en: Blank Charm
+item.ma.charm_blank.name=Leerer Talisman
+
+# en: Charm: Fire Resistance
+item.ma.charm_fire.name=Talisman: Feuerresistenz
+
+# en: Charm: Jump Boost
+item.ma.charm_jump.name=Talisman: Sprungkraft
+
+# en: Charm: Miner's Vision
+item.ma.charm_miners_vision.name=Talisman: Bergmannsblick
+
+# en: Charm: Mining AOE
+item.ma.charm_mining_aoe.name=Talisman: Flächenabbau
+
+# en: Charm: Night Vision
+item.ma.charm_nightvision.name=Talisman: Nachtsicht
+
+# en: Charm: Quick Draw
+item.ma.charm_quick_draw.name=Talisman: Schnellspannen
+
+# en: Charm: Rainbow
+item.ma.charm_rainbow.name=Talisman: Regenbogen
+
+# en: Charm: Reaping AOE
+item.ma.charm_reaping_aoe.name=Talisman: Flächenernte
+
+# en: Charm: Resistance
+item.ma.charm_resistance.name=Talisman: Resistenz
+
+# en: Charm: Scything AOE
+item.ma.charm_scything_aoe.name=Talisman: Flächenmähen
+
+# en: Charm: Shearing AOE
+item.ma.charm_shearing_aoe.name=Talisman: Flächenscheren
+
+# en: Charm: Speed
+item.ma.charm_speed.name=Talisman: Tempo
+
+# en: Charm: Strength
+item.ma.charm_strength.name=Talisman: Stärke
+
+# en: Charm: Strength 2
+item.ma.charm_strength2.name=Talisman: Stärke 2
+
+# en: Charm: Tilling AOE
+item.ma.charm_tilling_aoe.name=Talisman: Flächenpflügen
+
+# en: Charm: Triple Shot
+item.ma.charm_triple_shot.name=Talisman: Dreifachschuss
+
+# en: Charm: Wither Resistance
+item.ma.charm_wither.name=Talisman: Wither-Resistenz
+
+# en: Chicken Essence
+item.ma.chicken_essence.name=Hühneressenz
+
+# en: Chicken Seeds
+item.ma.chicken_seeds.name=Hühnersamen
+
+# en: Chimerite Essence
+item.ma.chimerite_essence.name=Chimeritessenz
+
+# en: Chimerite Seeds
+item.ma.chimerite_seeds.name=Chimeritsamen
+
+# en: Chrome Essence
+item.ma.chrome_essence.name=Chromessenz
+
+# en: Chrome Seeds
+item.ma.chrome_seeds.name=Chromsamen
+
+# en: Basalz Chunk
+item.ma.chunk_basalz_chunk.name=Basalzbrocken
+
+# en: Blaze Chunk
+item.ma.chunk_blaze_chunk.name=Lohenbrocken
+
+# en: Blitz Chunk
+item.ma.chunk_blitz_chunk.name=Blitzbrocken
+
+# en: Blizz Chunk
+item.ma.chunk_blizz_chunk.name=Blizzbrocken
+
+# en: Chicken Chunk
+item.ma.chunk_chicken_chunk.name=Hühnerbrocken
+
+# en: Cow Chunk
+item.ma.chunk_cow_chunk.name=Kuhbrocken
+
+# en: Creeper Chunk
+item.ma.chunk_creeper_chunk.name=Creeperbrocken
+
+# en: Enderman Chunk
+item.ma.chunk_enderman_chunk.name=Endermanbrocken
+
+# en: Experience Chunk
+item.ma.chunk_experience_chunk.name=Erfahrungsbrocken
+
+# en: Ghast Chunk
+item.ma.chunk_ghast_chunk.name=Ghastbrocken
+
+# en: Guardian Chunk
+item.ma.chunk_guardian_chunk.name=Wächterbrocken
+
+# en: Pig Chunk
+item.ma.chunk_pig_chunk.name=Schweinebrocken
+
+# en: Rabbit Chunk
+item.ma.chunk_rabbit_chunk.name=Kaninchenbrocken
+
+# en: Sheep Chunk
+item.ma.chunk_sheep_chunk.name=Schafbrocken
+
+# en: Skeleton Chunk
+item.ma.chunk_skeleton_chunk.name=Skelettbrocken
+
+# en: Slime Chunk
+item.ma.chunk_slime_chunk.name=Schleimbrocken
+
+# en: Spider Chunk
+item.ma.chunk_spider_chunk.name=Spinnenbrocken
+
+# en: Tier 1 Mob Chunk
+item.ma.chunk_tier1_mob_chunk.name=Kreaturenbrocken Stufe 1
+
+# en: Tier 2 Mob Chunk
+item.ma.chunk_tier2_mob_chunk.name=Kreaturenbrocken Stufe 2
+
+# en: Tier 3 Mob Chunk
+item.ma.chunk_tier3_mob_chunk.name=Kreaturenbrocken Stufe 3
+
+# en: Tier 4 Mob Chunk
+item.ma.chunk_tier4_mob_chunk.name=Kreaturenbrocken Stufe 4
+
+# en: Tier 5 Mob Chunk
+item.ma.chunk_tier5_mob_chunk.name=Kreaturenbrocken Stufe 5
+
+# en: Wither Skeleton Chunk
+item.ma.chunk_wither_skeleton_chunk.name=Witherskelettbrocken
+
+# en: Zombie Chunk
+item.ma.chunk_zombie_chunk.name=Zombiebrocken
+
+# en: Coal Essence
+item.ma.coal_essence.name=Kohleessenz
+
+# en: §eInferium Coal
+item.ma.coal_inferium.name=§eInferium-Kohle
+
+# en: §6Intermedium Coal
+item.ma.coal_intermedium.name=§6Intermedium-Kohle
+
+# en: §aPrudentium Coal
+item.ma.coal_prudentium.name=§aPrudentium-Kohle
+
+# en: Coal Seeds
+item.ma.coal_seeds.name=Kohlesamen
+
+# en: §bSuperium Coal
+item.ma.coal_superium.name=§bSuperium-Kohle
+
+# en: §cSupremium Coal
+item.ma.coal_supremium.name=§cSupremium-Kohle
+
+# en: Cobalt Essence
+item.ma.cobalt_essence.name=Kobaltessenz
+
+# en: Cobalt Seeds
+item.ma.cobalt_seeds.name=Kobaltsamen
+
+# en: Cold-Iron Essence
+item.ma.cold_iron_essence.name=Kalteisenessenz
+
+# en: Cold-Iron Seeds
+item.ma.cold_iron_seeds.name=Kalteisensamen
+
+# en: Compressed Iron Essence
+item.ma.compressed_iron_essence.name=Presseisenessenz
+
+# en: Compressed Iron Seeds
+item.ma.compressed_iron_seeds.name=Presseisensamen
+
+# en: Conductive Iron Essence
+item.ma.conductive_iron_essence.name=Leitfähiges-Eisen-Essenz
+
+# en: Conductive Iron Seeds
+item.ma.conductive_iron_seeds.name=Leitfähiges-Eisen-Samen
+
+# en: Constantan Essence
+item.ma.constantan_essence.name=Konstantanessenz
+
+# en: Constantan Seeds
+item.ma.constantan_seeds.name=Konstantansamen
+
+# en: Copper Essence
+item.ma.copper_essence.name=Kupferessenz
+
+# en: Copper Seeds
+item.ma.copper_seeds.name=Kupfersamen
+
+# en: Coralium Essence
+item.ma.coralium_essence.name=Coraliumessenz
+
+# en: Coralium Seeds
+item.ma.coralium_seeds.name=Coraliumsamen
+
+# en: §cCore Remover
+item.ma.core_remover.name=§cKernentferner
+
+# en: Cow Essence
+item.ma.cow_essence.name=Kuhessenz
+
+# en: Cow Seeds
+item.ma.cow_seeds.name=Kuhsamen
+
+# en: Base Crafting Seed
+item.ma.crafting_base_crafting_seed.name=Basis-Handwerkssamen
+
+# en: Base Essence Ingot
+item.ma.crafting_base_essence_ingot.name=Basis-Essenzbarren
+
+# en: Base Essence Nugget
+item.ma.crafting_base_essence_nugget.name=Basis-Essenzklumpen
+
+# en: Blank Record
+item.ma.crafting_blank_record.name=Leere Schallplatte
+
+# en: Blank Skull
+item.ma.crafting_blank_skull.name=Leerer Schädel
+
+# en: Dye Cluster
+item.ma.crafting_dye_cluster.name=Farbstoffbündel
+
+# en: End Cluster
+item.ma.crafting_end_cluster.name=Endbündel
+
+# en: §eInferium Essence
+item.ma.crafting_inferium_essence.name=§eInferium-Essenz
+
+# en: §eInferium Fertilization Core
+item.ma.crafting_inferium_fert_core.name=§eInferium-Düngekern
+
+# en: §eInferium Ingot
+item.ma.crafting_inferium_ingot.name=§eInferium-Barren
+
+# en: §eInferium Nugget
+item.ma.crafting_inferium_nugget.name=§eInferium-Klumpen
+
+# en: §6Intermedium Essence
+item.ma.crafting_intermedium_essence.name=§6Intermedium-Essenz
+
+# en: §6Intermedium Fertilization Core
+item.ma.crafting_intermedium_fert_core.name=§6Intermedium-Düngekern
+
+# en: §6Intermedium Ingot
+item.ma.crafting_intermedium_ingot.name=§6Intermedium-Barren
+
+# en: §6Intermedium Nugget
+item.ma.crafting_intermedium_nugget.name=§6Intermedium-Klumpen
+
+# en: Mystical Feather
+item.ma.crafting_mystical_feather.name=Mystische Feder
+
+# en: Mystical Flower Cluster
+item.ma.crafting_mystical_flower_cluster.name=Mystisches Blumenbündel
+
+# en: Mystical Stick
+item.ma.crafting_mystical_stick.name=Mystischer Stock
+
+# en: Mystical String
+item.ma.crafting_mystical_string.name=Mystischer Faden
+
+# en: Nature Cluster
+item.ma.crafting_nature_cluster.name=Naturbündel
+
+# en: Nether Cluster
+item.ma.crafting_nether_cluster.name=Netherbündel
+
+# en: Prosperity Shard
+item.ma.crafting_prosperity_shard.name=Wohlstandssplitter
+
+# en: §aPrudentium Essence
+item.ma.crafting_prudentium_essence.name=§aPrudentium-Essenz
+
+# en: §aPrudentium Fertilization Core
+item.ma.crafting_prudentium_fert_core.name=§aPrudentium-Düngekern
+
+# en: §aPrudentium Ingot
+item.ma.crafting_prudentium_ingot.name=§aPrudentium-Barren
+
+# en: §aPrudentium Nugget
+item.ma.crafting_prudentium_nugget.name=§aPrudentium-Klumpen
+
+# en: Soul Dust
+item.ma.crafting_soul_dust.name=Seelenstaub
+
+# en: §dSoulium Dust
+item.ma.crafting_soulium_dust.name=§dSoulium-Staub
+
+# en: §dSoulium Ingot
+item.ma.crafting_soulium_ingot.name=§dSoulium-Barren
+
+# en: §dSoulium Nugget
+item.ma.crafting_soulium_nugget.name=§dSoulium-Klumpen
+
+# en: §bSuperium Essence
+item.ma.crafting_superium_essence.name=§bSuperium-Essenz
+
+# en: §bSuperium Fertilization Core
+item.ma.crafting_superium_fert_core.name=§bSuperium-Düngekern
+
+# en: §bSuperium Ingot
+item.ma.crafting_superium_ingot.name=§bSuperium-Barren
+
+# en: §bSuperium Nugget
+item.ma.crafting_superium_nugget.name=§bSuperium-Klumpen
+
+# en: §cSupremium Essence
+item.ma.crafting_supremium_essence.name=§cSupremium-Essenz
+
+# en: §cSupremium Fertilization Core
+item.ma.crafting_supremium_fert_core.name=§cSupremium-Düngekern
+
+# en: §cSupremium Ingot
+item.ma.crafting_supremium_ingot.name=§cSupremium-Barren
+
+# en: §cSupremium Nugget
+item.ma.crafting_supremium_nugget.name=§cSupremium-Klumpen
+
+# en: Theoretical Infinite Water Source
+item.ma.crafting_theoretical_water.name=Theoretische unendliche Wasserquelle
+
+# en: Tier 1 Crafting Seed
+item.ma.crafting_tier1_crafting_seed.name=Handwerkssamen Stufe 1
+
+# en: Tier 2 Crafting Seed
+item.ma.crafting_tier2_crafting_seed.name=Handwerkssamen Stufe 2
+
+# en: Tier 3 Crafting Seed
+item.ma.crafting_tier3_crafting_seed.name=Handwerkssamen Stufe 3
+
+# en: Tier 4 Crafting Seed
+item.ma.crafting_tier4_crafting_seed.name=Handwerkssamen Stufe 4
+
+# en: Tier 5 Crafting Seed
+item.ma.crafting_tier5_crafting_seed.name=Handwerkssamen Stufe 5
+
+# en: Creeper Essence
+item.ma.creeper_essence.name=Creeperessenz
+
+# en: Creeper Seeds
+item.ma.creeper_seeds.name=Creepersamen
+
+# en: Dark Gem Essence
+item.ma.dark_gem_essence.name=Dunkeljuwelessenz
+
+# en: Dark Gem Seeds
+item.ma.dark_gem_seeds.name=Dunkeljuwelsamen
+
+# en: Dark Steel Essence
+item.ma.dark_steel_essence.name=Dunkelstahlessenz
+
+# en: Dark Steel Seeds
+item.ma.dark_steel_seeds.name=Dunkelstahlsamen
+
+# en: Dawnstone Essence
+item.ma.dawnstone_essence.name=Dawnstoneessenz
+
+# en: Dawnstone Seeds
+item.ma.dawnstone_seeds.name=Dawnstonesamen
+
+# en: Desh Essence
+item.ma.desh_essence.name=Desh-Essenz
+
+# en: Desh Seeds
+item.ma.desh_seeds.name=Desh-Samen
+
+# en: Diamond Essence
+item.ma.diamond_essence.name=Diamantessenz
+
+# en: Diamond Seeds
+item.ma.diamond_seeds.name=Diamantsamen
+
+# en: Dilithium Essence
+item.ma.dilithium_essence.name=Dilithiumessenz
+
+# en: Dilithium Seeds
+item.ma.dilithium_seeds.name=Dilithiumsamen
+
+# en: Dirt Essence
+item.ma.dirt_essence.name=Erdessenz
+
+# en: Dirt Seeds
+item.ma.dirt_seeds.name=Erdsamen
+
+# en: Draconium Essence
+item.ma.draconium_essence.name=Draconiumessenz
+
+# en: Draconium Seeds
+item.ma.draconium_seeds.name=Draconiumsamen
+
+# en: Dreadium Essence
+item.ma.dreadium_essence.name=Dreadiumessenz
+
+# en: Dreadium Seeds
+item.ma.dreadium_seeds.name=Dreadiumsamen
+
+# en: Dye Essence
+item.ma.dye_essence.name=Farbstoffessenz
+
+# en: Dye Seeds
+item.ma.dye_seeds.name=Farbstoffsamen
+
+# en: Electrical Steel Essence
+item.ma.electrical_steel_essence.name=Elektrostahlessenz
+
+# en: Electrical Steel Seeds
+item.ma.electrical_steel_seeds.name=Elektrostahlsamen
+
+# en: Electrotine Essence
+item.ma.electrotine_essence.name=Electrotinessenz
+
+# en: Electrotine Seeds
+item.ma.electrotine_seeds.name=Electrotinsamen
+
+# en: Electrum Essence
+item.ma.electrum_essence.name=Elektrumessenz
+
+# en: Electrum Seeds
+item.ma.electrum_seeds.name=Elektrumsamen
+
+# en: Elementium Essence
+item.ma.elementium_essence.name=Elementiumessenz
+
+# en: Elementium Seeds
+item.ma.elementium_seeds.name=Elementiumsamen
+
+# en: Emerald Essence
+item.ma.emerald_essence.name=Smaragdessenz
+
+# en: Emerald Seeds
+item.ma.emerald_seeds.name=Smaragdsamen
+
+# en: End Essence
+item.ma.end_essence.name=Endessenz
+
+# en: End Seeds
+item.ma.end_seeds.name=Endsamen
+
+# en: End Steel Essence
+item.ma.end_steel_essence.name=Endstahlessenz
+
+# en: End Steel Seeds
+item.ma.end_steel_seeds.name=Endstahlsamen
+
+# en: Ender Amethyst Essence
+item.ma.ender_amethyst_essence.name=Enderamethystessenz
+
+# en: Ender Amethyst Seeds
+item.ma.ender_amethyst_seeds.name=Enderamethystsamen
+
+# en: Ender Biotite Essence
+item.ma.ender_biotite_essence.name=Enderbiotitessenz
+
+# en: Ender Biotite Seeds
+item.ma.ender_biotite_seeds.name=Enderbiotitsamen
+
+# en: Enderium Essence
+item.ma.enderium_essence.name=Enderiumessenz
+
+# en: Enderium Seeds
+item.ma.enderium_seeds.name=Enderiumsamen
+
+# en: Enderman Essence
+item.ma.enderman_essence.name=Endermanessenz
+
+# en: Enderman Seeds
+item.ma.enderman_seeds.name=Endermansamen
+
+# en: Energetic Alloy Essence
+item.ma.energetic_alloy_essence.name=Energetische-Legierung-Essenz
+
+# en: Energetic Alloy Seeds
+item.ma.energetic_alloy_seeds.name=Energetische-Legierung-Samen
+
+# en: Experience Essence
+item.ma.experience_essence.name=Erfahrungsessenz
+
+# en: Experience Seeds
+item.ma.experience_seeds.name=Erfahrungssamen
+
+# en: §dFertilized Essence
+item.ma.fertilized_essence.name=§dDüngeessenz
+
+# en: Fiery Ingot Essence
+item.ma.fiery_ingot_essence.name=Feuerbarrenessenz
+
+# en: Fiery Ingot Seeds
+item.ma.fiery_ingot_seeds.name=Feuerbarrensamen
+
+# en: Fire Essence
+item.ma.fire_essence.name=Feueressenz
+
+# en: Fire Seeds
+item.ma.fire_seeds.name=Feuersamen
+
+# en: Fluix Essence
+item.ma.fluix_essence.name=Fluixessenz
+
+# en: Fluix Seeds
+item.ma.fluix_seeds.name=Fluixsamen
+
+# en: Fluxed Electrum Essence
+item.ma.fluxed_electrum_essence.name=Fluxelektrumessenz
+
+# en: Fluxed Electrum Seeds
+item.ma.fluxed_electrum_seeds.name=Fluxelektrumsamen
+
+# en: §eInferium Armor Core
+item.ma.gear_inferium_armor_core.name=§eInferium-Rüstungskern
+
+# en: §eInferium Arrow Head
+item.ma.gear_inferium_arrow_head.name=§eInferium-Pfeilspitze
+
+# en: §eInferium Tool Core
+item.ma.gear_inferium_tool_core.name=§eInferium-Werkzeugkern
+
+# en: §6Intermedium Armor Core
+item.ma.gear_intermedium_armor_core.name=§6Intermedium-Rüstungskern
+
+# en: §6Intermedium Arrow Head
+item.ma.gear_intermedium_arrow_head.name=§6Intermedium-Pfeilspitze
+
+# en: §6Intermedium Tool Core
+item.ma.gear_intermedium_tool_core.name=§6Intermedium-Werkzeugkern
+
+# en: §aPrudentium Armor Core
+item.ma.gear_prudentium_armor_core.name=§aPrudentium-Rüstungskern
+
+# en: §aPrudentium Arrow Head
+item.ma.gear_prudentium_arrow_head.name=§aPrudentium-Pfeilspitze
+
+# en: §aPrudentium Tool Core
+item.ma.gear_prudentium_tool_core.name=§aPrudentium-Werkzeugkern
+
+# en: §bSuperium Armor Core
+item.ma.gear_superium_armor_core.name=§bSuperium-Rüstungskern
+
+# en: §bSuperium Arrow Head
+item.ma.gear_superium_arrow_head.name=§bSuperium-Pfeilspitze
+
+# en: §bSuperium Tool Core
+item.ma.gear_superium_tool_core.name=§bSuperium-Werkzeugkern
+
+# en: §cSupremium Armor Core
+item.ma.gear_supremium_armor_core.name=§cSupremium-Rüstungskern
+
+# en: §cSupremium Arrow Head
+item.ma.gear_supremium_arrow_head.name=§cSupremium-Pfeilspitze
+
+# en: §cSupremium Tool Core
+item.ma.gear_supremium_tool_core.name=§cSupremium-Werkzeugkern
+
+# en: Ghast Essence
+item.ma.ghast_essence.name=Ghastessenz
+
+# en: Ghast Seeds
+item.ma.ghast_seeds.name=Ghastsamen
+
+# en: Glowstone Essence
+item.ma.glowstone_essence.name=Glowstoneessenz
+
+# en: Glowstone Ingot Essence
+item.ma.glowstone_ingot_essence.name=Glowstonebarrenessenz
+
+# en: Glowstone Ingot Seeds
+item.ma.glowstone_ingot_seeds.name=Glowstonebarrensamen
+
+# en: Glowstone Seeds
+item.ma.glowstone_seeds.name=Glowstonesamen
+
+# en: Gold Essence
+item.ma.gold_essence.name=Goldessenz
+
+# en: Gold Seeds
+item.ma.gold_seeds.name=Goldsamen
+
+# en: Grains of Infinity Essence
+item.ma.grains_of_infinity_essence.name=Körner-der-Unendlichkeit-Essenz
+
+# en: Grains of Infinity Seeds
+item.ma.grains_of_infinity_seeds.name=Körner-der-Unendlichkeit-Samen
+
+# en: Graphite Essence
+item.ma.graphite_essence.name=Graphitessenz
+
+# en: Graphite Seeds
+item.ma.graphite_seeds.name=Graphitsamen
+
+# en: Guardian Essence
+item.ma.guardian_essence.name=Wächteressenz
+
+# en: Guardian Seeds
+item.ma.guardian_seeds.name=Wächtersamen
+
+# en: HOP Graphite Essence
+item.ma.hop_graphite_essence.name=HOP-Graphitessenz
+
+# en: HOP Graphite Seeds
+item.ma.hop_graphite_seeds.name=HOP-Graphitsamen
+
+# en: Ice Essence
+item.ma.ice_essence.name=Eisessenz
+
+# en: Ice Seeds
+item.ma.ice_seeds.name=Eissamen
+
+# en: §eInferium Apple
+item.ma.inferium_apple.name=§eInferium-Apfel
+
+# en: §eInferium Arrow
+item.ma.inferium_arrow.name=§eInferium-Pfeil
+
+# en: §eInferium Axe
+item.ma.inferium_axe.name=§eInferium-Axt
+
+# en: §eInferium Boots
+item.ma.inferium_boots.name=§eInferium-Stiefel
+
+# en: §eInferium Bow
+item.ma.inferium_bow.name=§eInferium-Bogen
+
+# en: §eInferium Chestplate
+item.ma.inferium_chestplate.name=§eInferium-Harnisch
+
+# en: §eInferium Fishing Rod
+item.ma.inferium_fishing_rod.name=§eInferium-Angel
+
+# en: §eInferium Helmet
+item.ma.inferium_helmet.name=§eInferium-Helm
+
+# en: §eInferium Hoe
+item.ma.inferium_hoe.name=§eInferium-Hacke
+
+# en: §eInferium Leggings
+item.ma.inferium_leggings.name=§eInferium-Beinschutz
+
+# en: §eInferium Pickaxe
+item.ma.inferium_pickaxe.name=§eInferium-Spitzhacke
+
+# en: §eInferium Scythe
+item.ma.inferium_scythe.name=§eInferium-Sense
+
+# en: §eInferium Shears
+item.ma.inferium_shears.name=§eInferium-Schere
+
+# en: §eInferium Shovel
+item.ma.inferium_shovel.name=§eInferium-Schaufel
+
+# en: §eInferium Sickle
+item.ma.inferium_sickle.name=§eInferium-Sichel
+
+# en: §eInferium Sword
+item.ma.inferium_sword.name=§eInferium-Schwert
+
+# en: Infusion Crystal
+item.ma.infusion_crystal.name=Infusionskristall
+
+# en: §6Intermedium Apple
+item.ma.intermedium_apple.name=§6Intermedium-Apfel
+
+# en: §6Intermedium Arrow
+item.ma.intermedium_arrow.name=§6Intermedium-Pfeil
+
+# en: §6Intermedium Axe
+item.ma.intermedium_axe.name=§6Intermedium-Axt
+
+# en: §6Intermedium Boots
+item.ma.intermedium_boots.name=§6Intermedium-Stiefel
+
+# en: §6Intermedium Bow
+item.ma.intermedium_bow.name=§6Intermedium-Bogen
+
+# en: §6Intermedium Chestplate
+item.ma.intermedium_chestplate.name=§6Intermedium-Harnisch
+
+# en: §6Intermedium Fishing Rod
+item.ma.intermedium_fishing_rod.name=§6Intermedium-Angel
+
+# en: §6Intermedium Helmet
+item.ma.intermedium_helmet.name=§6Intermedium-Helm
+
+# en: §6Intermedium Hoe
+item.ma.intermedium_hoe.name=§6Intermedium-Hacke
+
+# en: §6Intermedium Leggings
+item.ma.intermedium_leggings.name=§6Intermedium-Beinschutz
+
+# en: §6Intermedium Pickaxe
+item.ma.intermedium_pickaxe.name=§6Intermedium-Spitzhacke
+
+# en: §6Intermedium Scythe
+item.ma.intermedium_scythe.name=§6Intermedium-Sense
+
+# en: §6Intermedium Shears
+item.ma.intermedium_shears.name=§6Intermedium-Schere
+
+# en: §6Intermedium Shovel
+item.ma.intermedium_shovel.name=§6Intermedium-Schaufel
+
+# en: §6Intermedium Sickle
+item.ma.intermedium_sickle.name=§6Intermedium-Sichel
+
+# en: §6Intermedium Sword
+item.ma.intermedium_sword.name=§6Intermedium-Schwert
+
+# en: Invar Essence
+item.ma.invar_essence.name=Invaressenz
+
+# en: Invar Seeds
+item.ma.invar_seeds.name=Invarsamen
+
+# en: Iridium Essence
+item.ma.iridium_essence.name=Iridiumessenz
+
+# en: Iridium Ore Essence
+item.ma.iridium_ore_essence.name=Iridiumerzessenz
+
+# en: Iridium Ore Seeds
+item.ma.iridium_ore_seeds.name=Iridiumerzsamen
+
+# en: Iridium Seeds
+item.ma.iridium_seeds.name=Iridiumsamen
+
+# en: Iron Essence
+item.ma.iron_essence.name=Eisenessenz
+
+# en: Iron Seeds
+item.ma.iron_seeds.name=Eisensamen
+
+# en: Ironwood Essence
+item.ma.ironwood_essence.name=Eisenholzessenz
+
+# en: Ironwood Seeds
+item.ma.ironwood_seeds.name=Eisenholzsamen
+
+# en: Jade Essence
+item.ma.jade_essence.name=Jadeessenz
+
+# en: Jade Seeds
+item.ma.jade_seeds.name=Jadesamen
+
+# en: Knightmetal Essence
+item.ma.knightmetal_essence.name=Rittermetallessenz
+
+# en: Knightmetal Seeds
+item.ma.knightmetal_seeds.name=Rittermetallsamen
+
+# en: Knightslime Essence
+item.ma.knightslime_essence.name=Knightslimeessenz
+
+# en: Knightslime Seeds
+item.ma.knightslime_seeds.name=Knightslimesamen
+
+# en: Lapis Lazuli Essence
+item.ma.lapis_lazuli_essence.name=Lapislazuliessenz
+
+# en: Lapis Lazuli Seeds
+item.ma.lapis_lazuli_seeds.name=Lapislazulisamen
+
+# en: Lead Essence
+item.ma.lead_essence.name=Bleiessenz
+
+# en: Lead Seeds
+item.ma.lead_seeds.name=Bleisamen
+
+# en: Limestone Essence
+item.ma.limestone_essence.name=Kalksteinessenz
+
+# en: Limestone Seeds
+item.ma.limestone_seeds.name=Kalksteinsamen
+
+# en: Lithium Essence
+item.ma.lithium_essence.name=Lithiumessenz
+
+# en: Lithium Seeds
+item.ma.lithium_seeds.name=Lithiumsamen
+
+# en: Lumium Essence
+item.ma.lumium_essence.name=Lumiumessenz
+
+# en: Lumium Seeds
+item.ma.lumium_seeds.name=Lumiumsamen
+
+# en: Magnesium Essence
+item.ma.magnesium_essence.name=Magnesiumessenz
+
+# en: Magnesium Seeds
+item.ma.magnesium_seeds.name=Magnesiumsamen
+
+# en: Malachite Essence
+item.ma.malachite_essence.name=Malachitessenz
+
+# en: Malachite Seeds
+item.ma.malachite_seeds.name=Malachitsamen
+
+# en: Manasteel Essence
+item.ma.manasteel_essence.name=Manastahlessenz
+
+# en: Manasteel Seeds
+item.ma.manasteel_seeds.name=Manastahlsamen
+
+# en: Manyullyn Essence
+item.ma.manyullyn_essence.name=Manyullynessenz
+
+# en: Manyullyn Seeds
+item.ma.manyullyn_seeds.name=Manyullynsamen
+
+# en: Marble Essence
+item.ma.marble_essence.name=Marmoressenz
+
+# en: Marble Seeds
+item.ma.marble_seeds.name=Marmorsamen
+
+# en: §cMaster Infusion Crystal
+item.ma.master_infusion_crystal.name=§cMeister-Infusionskristall
+
+# en: Menril Essence
+item.ma.menril_essence.name=Menrilessenz
+
+# en: Menril Seeds
+item.ma.menril_seeds.name=Menrilsamen
+
+# en: Meteoric Iron Essence
+item.ma.meteoric_iron_essence.name=Meteoreisenessenz
+
+# en: Meteoric Iron Seeds
+item.ma.meteoric_iron_seeds.name=Meteoreisensamen
+
+# en: Mithril Essence
+item.ma.mithril_essence.name=Mithrilessenz
+
+# en: Mithril Seeds
+item.ma.mithril_seeds.name=Mithrilsamen
+
+# en: Moonstone Essence
+item.ma.moonstone_essence.name=Mondsteinessenz
+
+# en: Moonstone Seeds
+item.ma.moonstone_seeds.name=Mondsteinsamen
+
+# en: §dMystical Fertilizer
+item.ma.mystical_fertilizer.name=§dMystischer Dünger
+
+# en: Mystical Flower Essence
+item.ma.mystical_flower_essence.name=Mystische Blumenessenz
+
+# en: Mystical Flower Seeds
+item.ma.mystical_flower_seeds.name=Mystische Blumensamen
+
+# en: Nature Essence
+item.ma.nature_essence.name=Naturessenz
+
+# en: Nature Seeds
+item.ma.nature_seeds.name=Natursamen
+
+# en: Nether Essence
+item.ma.nether_essence.name=Netheressenz
+
+# en: Nether Quartz Essence
+item.ma.nether_quartz_essence.name=Netherquarzessenz
+
+# en: Nether Quartz Seeds
+item.ma.nether_quartz_seeds.name=Netherquarzsamen
+
+# en: Nether Seeds
+item.ma.nether_seeds.name=Nethersamen
+
+# en: Nickel Essence
+item.ma.nickel_essence.name=Nickelessenz
+
+# en: Nickel Seeds
+item.ma.nickel_seeds.name=Nickelsamen
+
+# en: Obsidian Essence
+item.ma.obsidian_essence.name=Obsidianessenz
+
+# en: Obsidian Seeds
+item.ma.obsidian_seeds.name=Obsidiansamen
+
+# en: Octine Essence
+item.ma.octine_essence.name=Octinessenz
+
+# en: Octine Seeds
+item.ma.octine_seeds.name=Octinsamen
+
+# en: Osmium Essence
+item.ma.osmium_essence.name=Osmiumessenz
+
+# en: Osmium Seeds
+item.ma.osmium_seeds.name=Osmiumsamen
+
+# en: Peridot Essence
+item.ma.peridot_essence.name=Peridotessenz
+
+# en: Peridot Seeds
+item.ma.peridot_seeds.name=Peridotsamen
+
+# en: Pig Essence
+item.ma.pig_essence.name=Schweineessenz
+
+# en: Pig Seeds
+item.ma.pig_seeds.name=Schweinesamen
+
+# en: Platinum Essence
+item.ma.platinum_essence.name=Platinessenz
+
+# en: Platinum Seeds
+item.ma.platinum_seeds.name=Platinsamen
+
+# en: §aPrudentium Apple
+item.ma.prudentium_apple.name=§aPrudentium-Apfel
+
+# en: §aPrudentium Arrow
+item.ma.prudentium_arrow.name=§aPrudentium-Pfeil
+
+# en: §aPrudentium Axe
+item.ma.prudentium_axe.name=§aPrudentium-Axt
+
+# en: §aPrudentium Boots
+item.ma.prudentium_boots.name=§aPrudentium-Stiefel
+
+# en: §aPrudentium Bow
+item.ma.prudentium_bow.name=§aPrudentium-Bogen
+
+# en: §aPrudentium Chestplate
+item.ma.prudentium_chestplate.name=§aPrudentium-Harnisch
+
+# en: §aPrudentium Fishing Rod
+item.ma.prudentium_fishing_rod.name=§aPrudentium-Angel
+
+# en: §aPrudentium Helmet
+item.ma.prudentium_helmet.name=§aPrudentium-Helm
+
+# en: §aPrudentium Hoe
+item.ma.prudentium_hoe.name=§aPrudentium-Hacke
+
+# en: §aPrudentium Leggings
+item.ma.prudentium_leggings.name=§aPrudentium-Beinschutz
+
+# en: §aPrudentium Pickaxe
+item.ma.prudentium_pickaxe.name=§aPrudentium-Spitzhacke
+
+# en: §aPrudentium Scythe
+item.ma.prudentium_scythe.name=§aPrudentium-Sense
+
+# en: §aPrudentium Shears
+item.ma.prudentium_shears.name=§aPrudentium-Schere
+
+# en: §aPrudentium Shovel
+item.ma.prudentium_shovel.name=§aPrudentium-Schaufel
+
+# en: §aPrudentium Sickle
+item.ma.prudentium_sickle.name=§aPrudentium-Sichel
+
+# en: §aPrudentium Sword
+item.ma.prudentium_sword.name=§aPrudentium-Schwert
+
+# en: Pulsating Iron Essence
+item.ma.pulsating_iron_essence.name=Pulsierendes-Eisen-Essenz
+
+# en: Pulsating Iron Seeds
+item.ma.pulsating_iron_seeds.name=Pulsierendes-Eisen-Samen
+
+# en: Quartz Enriched Iron Essence
+item.ma.quartz_enriched_iron_essence.name=Quarzangereichertes-Eisen-Essenz
+
+# en: Quartz Enriched Iron Seeds
+item.ma.quartz_enriched_iron_seeds.name=Quarzangereichertes-Eisen-Samen
+
+# en: Quicksilver Essence
+item.ma.quicksilver_essence.name=Quecksilberessenz
+
+# en: Quicksilver Seeds
+item.ma.quicksilver_seeds.name=Quecksilbersamen
+
+# en: Rabbit Essence
+item.ma.rabbit_essence.name=Kaninchenessenz
+
+# en: Rabbit Seeds
+item.ma.rabbit_seeds.name=Kaninchensamen
+
+# en: Redstone Alloy Essence
+item.ma.redstone_alloy_essence.name=Redstone-Legierungsessenz
+
+# en: Redstone Alloy Seeds
+item.ma.redstone_alloy_seeds.name=Redstone-Legierungssamen
+
+# en: Redstone Essence
+item.ma.redstone_essence.name=Redstoneessenz
+
+# en: Redstone Seeds
+item.ma.redstone_seeds.name=Redstonesamen
+
+# en: Refined Obsidian Essence
+item.ma.refined_obsidian_essence.name=Raffiniertes-Obsidian-Essenz
+
+# en: Refined Obsidian Seeds
+item.ma.refined_obsidian_seeds.name=Raffiniertes-Obsidian-Samen
+
+# en: Rock Crystal Essence
+item.ma.rock_crystal_essence.name=Bergkristallessenz
+
+# en: Rock Crystal Seeds
+item.ma.rock_crystal_seeds.name=Bergkristallsamen
+
+# en: Rubber Essence
+item.ma.rubber_essence.name=Gummiessenz
+
+# en: Rubber Seeds
+item.ma.rubber_seeds.name=Gummisamen
+
+# en: Ruby Essence
+item.ma.ruby_essence.name=Rubinessenz
+
+# en: Ruby Seeds
+item.ma.ruby_seeds.name=Rubinsamen
+
+# en: Saltpeter Essence
+item.ma.saltpeter_essence.name=Salpeteressenz
+
+# en: Saltpeter Seeds
+item.ma.saltpeter_seeds.name=Salpetersamen
+
+# en: Sapphire Essence
+item.ma.sapphire_essence.name=Saphiressenz
+
+# en: Sapphire Seeds
+item.ma.sapphire_seeds.name=Saphirsamen
+
+# en: Sheep Essence
+item.ma.sheep_essence.name=Schafessenz
+
+# en: Sheep Seeds
+item.ma.sheep_seeds.name=Schafsamen
+
+# en: Signalum Essence
+item.ma.signalum_essence.name=Signalumessenz
+
+# en: Signalum Seeds
+item.ma.signalum_seeds.name=Signalumsamen
+
+# en: Silicon Essence
+item.ma.silicon_essence.name=Siliziumessenz
+
+# en: Silicon Seeds
+item.ma.silicon_seeds.name=Siliziumsamen
+
+# en: Silver Essence
+item.ma.silver_essence.name=Silberessenz
+
+# en: Silver Seeds
+item.ma.silver_seeds.name=Silbersamen
+
+# en: Skeleton Essence
+item.ma.skeleton_essence.name=Skelettessenz
+
+# en: Skeleton Seeds
+item.ma.skeleton_seeds.name=Skelettsamen
+
+# en: Sky Stone Essence
+item.ma.sky_stone_essence.name=Himmelssteinessenz
+
+# en: Sky Stone Seeds
+item.ma.sky_stone_seeds.name=Himmelssteinsamen
+
+# en: Slate Essence
+item.ma.slate_essence.name=Schieferessenz
+
+# en: Slate Seeds
+item.ma.slate_seeds.name=Schiefersamen
+
+# en: Slime Essence
+item.ma.slime_essence.name=Schleimessenz
+
+# en: Slime Seeds
+item.ma.slime_seeds.name=Schleimsamen
+
+# en: Slimy Bone Essence
+item.ma.slimy_bone_essence.name=Schleimknochenessenz
+
+# en: Slimy Bone Seeds
+item.ma.slimy_bone_seeds.name=Schleimknochensamen
+
+# en: Soularium Essence
+item.ma.soularium_essence.name=Soulariumessenz
+
+# en: Soularium Seeds
+item.ma.soularium_seeds.name=Soulariumsamen
+
+# en: §dSoulium Dagger
+item.ma.soulium_dagger.name=§dSoulium-Dolch
+
+# en: Spider Essence
+item.ma.spider_essence.name=Spinnenessenz
+
+# en: Spider Seeds
+item.ma.spider_seeds.name=Spinnensamen
+
+# en: Star-Steel Essence
+item.ma.star_steel_essence.name=Sternenstahlessenz
+
+# en: Star-Steel Seeds
+item.ma.star_steel_seeds.name=Sternenstahlsamen
+
+# en: Starmetal Essence
+item.ma.starmetal_essence.name=Sternenmetallessenz
+
+# en: Starmetal Seeds
+item.ma.starmetal_seeds.name=Sternenmetallsamen
+
+# en: Steel Essence
+item.ma.steel_essence.name=Stahlessenz
+
+# en: Steel Seeds
+item.ma.steel_seeds.name=Stahlsamen
+
+# en: Steeleaf Essence
+item.ma.steeleaf_essence.name=Stahlblattessenz
+
+# en: Steeleaf Seeds
+item.ma.steeleaf_seeds.name=Stahlblattsamen
+
+# en: Stone Essence
+item.ma.stone_essence.name=Steinessenz
+
+# en: Stone Seeds
+item.ma.stone_seeds.name=Steinsamen
+
+# en: Sulfur Essence
+item.ma.sulfur_essence.name=Schwefelessenz
+
+# en: Sulfur Seeds
+item.ma.sulfur_seeds.name=Schwefelsamen
+
+# en: Sunstone Essence
+item.ma.sunstone_essence.name=Sonnensteinessenz
+
+# en: Sunstone Seeds
+item.ma.sunstone_seeds.name=Sonnensteinsamen
+
+# en: §bSuperium Apple
+item.ma.superium_apple.name=§bSuperium-Apfel
+
+# en: §bSuperium Arrow
+item.ma.superium_arrow.name=§bSuperium-Pfeil
+
+# en: §bSuperium Axe
+item.ma.superium_axe.name=§bSuperium-Axt
+
+# en: §bSuperium Boots
+item.ma.superium_boots.name=§bSuperium-Stiefel
+
+# en: §bSuperium Bow
+item.ma.superium_bow.name=§bSuperium-Bogen
+
+# en: §bSuperium Chestplate
+item.ma.superium_chestplate.name=§bSuperium-Harnisch
+
+# en: §bSuperium Fishing Rod
+item.ma.superium_fishing_rod.name=§bSuperium-Angel
+
+# en: §bSuperium Helmet
+item.ma.superium_helmet.name=§bSuperium-Helm
+
+# en: §bSuperium Hoe
+item.ma.superium_hoe.name=§bSuperium-Hacke
+
+# en: §bSuperium Leggings
+item.ma.superium_leggings.name=§bSuperium-Beinschutz
+
+# en: §bSuperium Pickaxe
+item.ma.superium_pickaxe.name=§bSuperium-Spitzhacke
+
+# en: §bSuperium Scythe
+item.ma.superium_scythe.name=§bSuperium-Sense
+
+# en: §bSuperium Shears
+item.ma.superium_shears.name=§bSuperium-Schere
+
+# en: §bSuperium Shovel
+item.ma.superium_shovel.name=§bSuperium-Schaufel
+
+# en: §bSuperium Sickle
+item.ma.superium_sickle.name=§bSuperium-Sichel
+
+# en: §bSuperium Sword
+item.ma.superium_sword.name=§bSuperium-Schwert
+
+# en: §cSupremium Apple
+item.ma.supremium_apple.name=§cSupremium-Apfel
+
+# en: §cSupremium Arrow
+item.ma.supremium_arrow.name=§cSupremium-Pfeil
+
+# en: §cSupremium Axe
+item.ma.supremium_axe.name=§cSupremium-Axt
+
+# en: §cSupremium Boots
+item.ma.supremium_boots.name=§cSupremium-Stiefel
+
+# en: §cSupremium Bow
+item.ma.supremium_bow.name=§cSupremium-Bogen
+
+# en: §cSupremium Chestplate
+item.ma.supremium_chestplate.name=§cSupremium-Harnisch
+
+# en: §cSupremium Fishing Rod
+item.ma.supremium_fishing_rod.name=§cSupremium-Angel
+
+# en: §cSupremium Helmet
+item.ma.supremium_helmet.name=§cSupremium-Helm
+
+# en: §cSupremium Hoe
+item.ma.supremium_hoe.name=§cSupremium-Hacke
+
+# en: §cSupremium Leggings
+item.ma.supremium_leggings.name=§cSupremium-Beinschutz
+
+# en: §cSupremium Pickaxe
+item.ma.supremium_pickaxe.name=§cSupremium-Spitzhacke
+
+# en: §cSupremium Scythe
+item.ma.supremium_scythe.name=§cSupremium-Sense
+
+# en: §cSupremium Shears
+item.ma.supremium_shears.name=§cSupremium-Schere
+
+# en: §cSupremium Shovel
+item.ma.supremium_shovel.name=§cSupremium-Schaufel
+
+# en: §cSupremium Sickle
+item.ma.supremium_sickle.name=§cSupremium-Sichel
+
+# en: §cSupremium Sword
+item.ma.supremium_sword.name=§cSupremium-Schwert
+
+# en: Syrmorite Essence
+item.ma.syrmorite_essence.name=Syrmoritessenz
+
+# en: Syrmorite Seeds
+item.ma.syrmorite_seeds.name=Syrmoritsamen
+
+# en: Tanzanite Essence
+item.ma.tanzanite_essence.name=Tansanitessenz
+
+# en: Tanzanite Seeds
+item.ma.tanzanite_seeds.name=Tansanitsamen
+
+# en: Terrasteel Essence
+item.ma.terrasteel_essence.name=Terrastahlessenz
+
+# en: Terrasteel Seeds
+item.ma.terrasteel_seeds.name=Terrastahlsamen
+
+# en: Thaumium Essence
+item.ma.thaumium_essence.name=Thaumiumessenz
+
+# en: Thaumium Seeds
+item.ma.thaumium_seeds.name=Thaumiumsamen
+
+# en: Thorium Essence
+item.ma.thorium_essence.name=Thoriumessenz
+
+# en: Thorium Seeds
+item.ma.thorium_seeds.name=Thoriumsamen
+
+# en: Inferium Seeds
+item.ma.tier1_inferium_seeds.name=Inferium-Samen
+
+# en: Inferium Seeds
+item.ma.tier2_inferium_seeds.name=Inferium-Samen
+
+# en: Inferium Seeds
+item.ma.tier3_inferium_seeds.name=Inferium-Samen
+
+# en: Inferium Seeds
+item.ma.tier4_inferium_seeds.name=Inferium-Samen
+
+# en: Inferium Seeds
+item.ma.tier5_inferium_seeds.name=Inferium-Samen
+
+# en: Tin Essence
+item.ma.tin_essence.name=Zinnessenz
+
+# en: Tin Seeds
+item.ma.tin_seeds.name=Zinnsamen
+
+# en: Titanium Essence
+item.ma.titanium_essence.name=Titanessenz
+
+# en: Titanium Seeds
+item.ma.titanium_seeds.name=Titansamen
+
+# en: Topaz Essence
+item.ma.topaz_essence.name=Topasessenz
+
+# en: Topaz Seeds
+item.ma.topaz_seeds.name=Topassamen
+
+# en: Tritanium Essence
+item.ma.tritanium_essence.name=Tritaniumessenz
+
+# en: Tritanium Seeds
+item.ma.tritanium_seeds.name=Tritaniumsamen
+
+# en: Tungsten Essence
+item.ma.tungsten_essence.name=Wolframessenz
+
+# en: Tungsten Seeds
+item.ma.tungsten_seeds.name=Wolframsamen
+
+# en: Uranium 238 Essence
+item.ma.uranium_238_essence.name=Uran-238-Essenz
+
+# en: Uranium 238 Seeds
+item.ma.uranium_238_seeds.name=Uran-238-Samen
+
+# en: Uranium Essence
+item.ma.uranium_essence.name=Uranessenz
+
+# en: Uranium Seeds
+item.ma.uranium_seeds.name=Uransamen
+
+# en: Valonite Essence
+item.ma.valonite_essence.name=Valonitessenz
+
+# en: Valonite Seeds
+item.ma.valonite_seeds.name=Valonitsamen
+
+# en: Vibrant Alloy Essence
+item.ma.vibrant_alloy_essence.name=Vibrierende-Legierung-Essenz
+
+# en: Vibrant Alloy Seeds
+item.ma.vibrant_alloy_seeds.name=Vibrierende-Legierung-Samen
+
+# en: Vinteum Essence
+item.ma.vinteum_essence.name=Vinteumessenz
+
+# en: Vinteum Seeds
+item.ma.vinteum_seeds.name=Vinteumsamen
+
+# en: Void Metal Essence
+item.ma.void_metal_essence.name=Leermetallessenz
+
+# en: Void Metal Seeds
+item.ma.void_metal_seeds.name=Leermetallsamen
+
+# en: Water Essence
+item.ma.water_essence.name=Wasseressenz
+
+# en: Water Seeds
+item.ma.water_seeds.name=Wassersamen
+
+# en: §eInferium Watering Can
+item.ma.watering_can_inferium.name=§eInferium-Gießkanne
+
+# en: §6Intermedium Watering Can
+item.ma.watering_can_intermedium.name=§6Intermedium-Gießkanne
+
+# en: §aPrudentium Watering Can
+item.ma.watering_can_prudentium.name=§aPrudentium-Gießkanne
+
+# en: §bSuperium Watering Can
+item.ma.watering_can_superium.name=§bSuperium-Gießkanne
+
+# en: §cSupremium Watering Can
+item.ma.watering_can_supremium.name=§cSupremium-Gießkanne
+
+# en: Wither Skeleton Essence
+item.ma.wither_skeleton_essence.name=Witherskelettessenz
+
+# en: Wither Skeleton Seeds
+item.ma.wither_skeleton_seeds.name=Witherskelettsamen
+
+# en: Wood Essence
+item.ma.wood_essence.name=Holzessenz
+
+# en: Wood Seeds
+item.ma.wood_seeds.name=Holzsamen
+
+# en: Experience Droplet
+item.ma.xp_droplet.name=Erfahrungstropfen
+
+# en: Yellorium Essence
+item.ma.yellorium_essence.name=Yelloriumessenz
+
+# en: Yellorium Seeds
+item.ma.yellorium_seeds.name=Yelloriumsamen
+
+# en: Zinc Essence
+item.ma.zinc_essence.name=Zinkessenz
+
+# en: Zinc Seeds
+item.ma.zinc_seeds.name=Zinksamen
+
+# en: Zombie Essence
+item.ma.zombie_essence.name=Zombieessenz
+
+# en: Zombie Seeds
+item.ma.zombie_seeds.name=Zombiesamen
+
+# en: Mystical Agriculture
+itemGroup.mysticalagriculture=Mystical Agriculture
+
+# en: Seed Reprocessor
+jei.ma.seed_reprocessor=Samenaufbereiter
+
+# en: Tinkering Table
+jei.ma.tinkering_table=Bastlertisch
+
+# en: Abyssalnite Crop
+tile.ma.abyssalnite_crop.name=Abyssalnitpflanze
+
+# en: Adamantine Crop
+tile.ma.adamantine_crop.name=Adamantinpflanze
+
+# en: Aluminum Brass Crop
+tile.ma.aluminum_brass_crop.name=Aluminiummessingpflanze
+
+# en: Aluminum Crop
+tile.ma.aluminum_crop.name=Aluminiumpflanze
+
+# en: Alumite Crop
+tile.ma.alumite_crop.name=Alumitpflanze
+
+# en: Amber Crop
+tile.ma.amber_crop.name=Bernsteinpflanze
+
+# en: Apatite Crop
+tile.ma.apatite_crop.name=Apatitpflanze
+
+# en: Aquamarine Crop
+tile.ma.aquamarine_crop.name=Aquamarinpflanze
+
+# en: Aquarium Crop
+tile.ma.aquarium_crop.name=Aquariumpflanze
+
+# en: Ardite Crop
+tile.ma.ardite_crop.name=Arditpflanze
+
+# en: Basalt Crop
+tile.ma.basalt_crop.name=Basaltpflanze
+
+# en: Basalz Crop
+tile.ma.basalz_crop.name=Basalzpflanze
+
+# en: Black Quartz Crop
+tile.ma.black_quartz_crop.name=Schwarzquarzpflanze
+
+# en: Blaze Crop
+tile.ma.blaze_crop.name=Lohenpflanze
+
+# en: Blitz Crop
+tile.ma.blitz_crop.name=Blitzpflanze
+
+# en: Blizz Crop
+tile.ma.blizz_crop.name=Blizzpflanze
+
+# en: Blue Topaz Crop
+tile.ma.blue_topaz_crop.name=Blautopaspflanze
+
+# en: Boron Crop
+tile.ma.boron_crop.name=Borpflanze
+
+# en: Brass Crop
+tile.ma.brass_crop.name=Messingpflanze
+
+# en: Bronze Crop
+tile.ma.bronze_crop.name=Bronzepflanze
+
+# en: Certus Quartz Crop
+tile.ma.certus_quartz_crop.name=Certusquarzpflanze
+
+# en: Chicken Crop
+tile.ma.chicken_crop.name=Hühnerpflanze
+
+# en: Chimerite Crop
+tile.ma.chimerite_crop.name=Chimeritpflanze
+
+# en: Chrome Crop
+tile.ma.chrome_crop.name=Chrompflanze
+
+# en: §eBlock of Inferium Coal
+tile.ma.coal_block_inferium.name=§eInferium-Kohleblock
+
+# en: §6Block of Intermedium Coal
+tile.ma.coal_block_intermedium.name=§6Intermedium-Kohleblock
+
+# en: §aBlock of Prudentium Coal
+tile.ma.coal_block_prudentium.name=§aPrudentium-Kohleblock
+
+# en: §bBlock of Superium Coal
+tile.ma.coal_block_superium.name=§bSuperium-Kohleblock
+
+# en: §cBlock of Supremium Coal
+tile.ma.coal_block_supremium.name=§cSupremium-Kohleblock
+
+# en: Coal Crop
+tile.ma.coal_crop.name=Kohlepflanze
+
+# en: Cobalt Crop
+tile.ma.cobalt_crop.name=Kobaltpflanze
+
+# en: Cobbled Soulstone Slab
+tile.ma.cobbled_soulstone_slab.name=Seelenbruchsteinstufe
+
+# en: Cobbled Soulstone Stairs
+tile.ma.cobbled_soulstone_stairs.name=Seelenbruchsteintreppe
+
+# en: Cobbled Soulstone Wall
+tile.ma.cobbled_soulstone_wall.name=Seelenbruchsteinmauer
+
+# en: Cold-Iron Crop
+tile.ma.cold_iron_crop.name=Kalteisenpflanze
+
+# en: Compressed Iron Crop
+tile.ma.compressed_iron_crop.name=Presseisenpflanze
+
+# en: Conductive Iron Crop
+tile.ma.conductive_iron_crop.name=Leitfähiges-Eisen-Pflanze
+
+# en: Constantan Crop
+tile.ma.constantan_crop.name=Konstantanpflanze
+
+# en: Copper Crop
+tile.ma.copper_crop.name=Kupferpflanze
+
+# en: Coralium Crop
+tile.ma.coralium_crop.name=Coraliumpflanze
+
+# en: Cow Crop
+tile.ma.cow_crop.name=Kuhpflanze
+
+# en: Creeper Crop
+tile.ma.creeper_crop.name=Creeperpflanze
+
+# en: Dark Gem Crop
+tile.ma.dark_gem_crop.name=Dunkeljuwelpflanze
+
+# en: Dark Steel Crop
+tile.ma.dark_steel_crop.name=Dunkelstahlpflanze
+
+# en: Dawnstone Crop
+tile.ma.dawnstone_crop.name=Dawnstonepflanze
+
+# en: Desh Crop
+tile.ma.desh_crop.name=Desh-Pflanze
+
+# en: Diamond Crop
+tile.ma.diamond_crop.name=Diamantpflanze
+
+# en: Dilithium Crop
+tile.ma.dilithium_crop.name=Dilithiumpflanze
+
+# en: Dirt Crop
+tile.ma.dirt_crop.name=Erdpflanze
+
+# en: Draconium Crop
+tile.ma.draconium_crop.name=Draconiumpflanze
+
+# en: Dreadium Crop
+tile.ma.dreadium_crop.name=Dreadiumpflanze
+
+# en: Dye Crop
+tile.ma.dye_crop.name=Farbstoffpflanze
+
+# en: Electrical Steel Crop
+tile.ma.electrical_steel_crop.name=Elektrostahlpflanze
+
+# en: Electrotine Crop
+tile.ma.electrotine_crop.name=Electrotinpflanze
+
+# en: Electrum Crop
+tile.ma.electrum_crop.name=Elektrumpflanze
+
+# en: Elementium Crop
+tile.ma.elementium_crop.name=Elementiumpflanze
+
+# en: Emerald Crop
+tile.ma.emerald_crop.name=Smaragdpflanze
+
+# en: End Crop
+tile.ma.end_crop.name=Endpflanze
+
+# en: §eEnd Inferium Ore
+tile.ma.end_inferium_ore.name=§eEnd-Inferium-Erz
+
+# en: End Prosperity Ore
+tile.ma.end_prosperity_ore.name=End-Wohlstandserz
+
+# en: End Steel Crop
+tile.ma.end_steel_crop.name=Endstahlpflanze
+
+# en: Ender Amethyst Crop
+tile.ma.ender_amethyst_crop.name=Enderamethystpflanze
+
+# en: Ender Biotite Crop
+tile.ma.ender_biotite_crop.name=Enderbiotitpflanze
+
+# en: Enderium Crop
+tile.ma.enderium_crop.name=Enderiumpflanze
+
+# en: Enderman Crop
+tile.ma.enderman_crop.name=Endermanpflanze
+
+# en: Energetic Alloy Crop
+tile.ma.energetic_alloy_crop.name=Energetische-Legierung-Pflanze
+
+# en: Experience Crop
+tile.ma.experience_crop.name=Erfahrungspflanze
+
+# en: Fiery Ingot Crop
+tile.ma.fiery_ingot_crop.name=Feuerbarrenpflanze
+
+# en: Fire Crop
+tile.ma.fire_crop.name=Feuerpflanze
+
+# en: Fluix Crop
+tile.ma.fluix_crop.name=Fluixpflanze
+
+# en: Fluxed Electrum Crop
+tile.ma.fluxed_electrum_crop.name=Fluxelektrumpflanze
+
+# en: Ghast Crop
+tile.ma.ghast_crop.name=Ghastpflanze
+
+# en: Glowstone Crop
+tile.ma.glowstone_crop.name=Glowstonepflanze
+
+# en: Glowstone Ingot Crop
+tile.ma.glowstone_ingot_crop.name=Glowstonebarrenpflanze
+
+# en: Glowstone Lamp
+tile.ma.glowstone_lamp.name=Glowstonelampe
+
+# en: Gold Crop
+tile.ma.gold_crop.name=Goldpflanze
+
+# en: Grains of Infinity Crop
+tile.ma.grains_of_infinity_crop.name=Körner-der-Unendlichkeit-Pflanze
+
+# en: Graphite Crop
+tile.ma.graphite_crop.name=Graphitpflanze
+
+# en: §eGrowth Accelerator
+tile.ma.growth_accelerator.name=§eWachstumsbeschleuniger
+
+# en: Guardian Crop
+tile.ma.guardian_crop.name=Wächterpflanze
+
+# en: HOP Graphite Crop
+tile.ma.hop_graphite_crop.name=HOP-Graphitpflanze
+
+# en: Ice Crop
+tile.ma.ice_crop.name=Eispflanze
+
+# en: §eInferium Furnace
+tile.ma.inferium_furnace.name=§eInferium-Ofen
+
+# en: §eInferium Furnace
+tile.ma.inferium_furnace_active.name=§eInferium-Ofen
+
+# en: §eInferium Ore
+tile.ma.inferium_ore.name=§eInferium-Erz
+
+# en: §eInferium Seed Reprocessor
+tile.ma.inferium_reprocessor.name=§eInferium-Samenaufbereiter
+
+# en: Block of Base Essence
+tile.ma.ingot_storage_base_essence.name=Basis-Essenzblock
+
+# en: §eBlock of Inferium
+tile.ma.ingot_storage_inferium.name=§eInferium-Block
+
+# en: §6Block of Intermedium
+tile.ma.ingot_storage_intermedium.name=§6Intermedium-Block
+
+# en: §aBlock of Prudentium
+tile.ma.ingot_storage_prudentium.name=§aPrudentium-Block
+
+# en: §dBlock of Soulium
+tile.ma.ingot_storage_soulium.name=§dSoulium-Block
+
+# en: §bBlock of Superium
+tile.ma.ingot_storage_superium.name=§bSuperium-Block
+
+# en: §cBlock of Supremium
+tile.ma.ingot_storage_supremium.name=§cSupremium-Block
+
+# en: §6Intermedium Furnace
+tile.ma.intermedium_furnace.name=§6Intermedium-Ofen
+
+# en: §6Intermedium Furnace
+tile.ma.intermedium_furnace_active.name=§6Intermedium-Ofen
+
+# en: §6Intermedium Seed Reprocessor
+tile.ma.intermedium_reprocessor.name=§6Intermedium-Samenaufbereiter
+
+# en: Invar Crop
+tile.ma.invar_crop.name=Invarpflanze
+
+# en: Iridium Crop
+tile.ma.iridium_crop.name=Iridiumpflanze
+
+# en: Iridium Ore Crop
+tile.ma.iridium_ore_crop.name=Iridiumerzpflanze
+
+# en: Iron Crop
+tile.ma.iron_crop.name=Eisenpflanze
+
+# en: Ironwood Crop
+tile.ma.ironwood_crop.name=Eisenholzpflanze
+
+# en: Jade Crop
+tile.ma.jade_crop.name=Jadepflanze
+
+# en: Knightmetal Crop
+tile.ma.knightmetal_crop.name=Rittermetallpflanze
+
+# en: Knightslime Crop
+tile.ma.knightslime_crop.name=Knightslimepflanze
+
+# en: Lapis Lazuli Crop
+tile.ma.lapis_lazuli_crop.name=Lapislazulipflanze
+
+# en: Lead Crop
+tile.ma.lead_crop.name=Bleipflanze
+
+# en: Limestone Crop
+tile.ma.limestone_crop.name=Kalksteinpflanze
+
+# en: Lithium Crop
+tile.ma.lithium_crop.name=Lithiumpflanze
+
+# en: Lumium Crop
+tile.ma.lumium_crop.name=Lumiumpflanze
+
+# en: Magnesium Crop
+tile.ma.magnesium_crop.name=Magnesiumpflanze
+
+# en: Malachite Crop
+tile.ma.malachite_crop.name=Malachitpflanze
+
+# en: Manasteel Crop
+tile.ma.manasteel_crop.name=Manastahlpflanze
+
+# en: Manyullyn Crop
+tile.ma.manyullyn_crop.name=Manyullynpflanze
+
+# en: Marble Crop
+tile.ma.marble_crop.name=Marmorpflanze
+
+# en: Menril Crop
+tile.ma.menril_crop.name=Menrilpflanze
+
+# en: Meteoric Iron Crop
+tile.ma.meteoric_iron_crop.name=Meteoreisenpflanze
+
+# en: Miner's Torch
+tile.ma.miners_torch.name=Bergmannsfackel
+
+# en: Mithril Crop
+tile.ma.mithril_crop.name=Mithrilpflanze
+
+# en: Moonstone Crop
+tile.ma.moonstone_crop.name=Mondsteinpflanze
+
+# en: Mystical Flower Crop
+tile.ma.mystical_flower_crop.name=Mystische Blumenpflanze
+
+# en: Mystical Machine Frame
+tile.ma.mystical_machine_frame.name=Mystischer Maschinenrahmen
+
+# en: Nature Crop
+tile.ma.nature_crop.name=Naturpflanze
+
+# en: Nether Crop
+tile.ma.nether_crop.name=Netherpflanze
+
+# en: §eNether Inferium Ore
+tile.ma.nether_inferium_ore.name=§eNether-Inferium-Erz
+
+# en: Nether Prosperity Ore
+tile.ma.nether_prosperity_ore.name=Nether-Wohlstandserz
+
+# en: Nether Quartz Crop
+tile.ma.nether_quartz_crop.name=Netherquarzpflanze
+
+# en: Nickel Crop
+tile.ma.nickel_crop.name=Nickelpflanze
+
+# en: Obsidian Crop
+tile.ma.obsidian_crop.name=Obsidianpflanze
+
+# en: Octine Crop
+tile.ma.octine_crop.name=Octinpflanze
+
+# en: Osmium Crop
+tile.ma.osmium_crop.name=Osmiumpflanze
+
+# en: Peridot Crop
+tile.ma.peridot_crop.name=Peridotpflanze
+
+# en: Pig Crop
+tile.ma.pig_crop.name=Schweinepflanze
+
+# en: Platinum Crop
+tile.ma.platinum_crop.name=Platinpflanze
+
+# en: Prosperity Ore
+tile.ma.prosperity_ore.name=Wohlstandserz
+
+# en: §aPrudentium Furnace
+tile.ma.prudentium_furnace.name=§aPrudentium-Ofen
+
+# en: §aPrudentium Furnace
+tile.ma.prudentium_furnace_active.name=§aPrudentium-Ofen
+
+# en: §aPrudentium Seed Reprocessor
+tile.ma.prudentium_reprocessor.name=§aPrudentium-Samenaufbereiter
+
+# en: Pulsating Iron Crop
+tile.ma.pulsating_iron_crop.name=Pulsierendes-Eisen-Pflanze
+
+# en: Quartz Enriched Iron Crop
+tile.ma.quartz_enriched_iron_crop.name=Quarzangereichertes-Eisen-Pflanze
+
+# en: Quicksilver Crop
+tile.ma.quicksilver_crop.name=Quecksilberpflanze
+
+# en: Rabbit Crop
+tile.ma.rabbit_crop.name=Kaninchenpflanze
+
+# en: Redstone Alloy Crop
+tile.ma.redstone_alloy_crop.name=Redstone-Legierungspflanze
+
+# en: Redstone Crop
+tile.ma.redstone_crop.name=Redstonepflanze
+
+# en: Refined Obsidian Crop
+tile.ma.refined_obsidian_crop.name=Raffiniertes-Obsidian-Pflanze
+
+# en: Rock Crystal Crop
+tile.ma.rock_crystal_crop.name=Bergkristallpflanze
+
+# en: Rubber Crop
+tile.ma.rubber_crop.name=Gummipflanze
+
+# en: Ruby Crop
+tile.ma.ruby_crop.name=Rubinpflanze
+
+# en: Saltpeter Crop
+tile.ma.saltpeter_crop.name=Salpeterpflanze
+
+# en: Sapphire Crop
+tile.ma.sapphire_crop.name=Saphirpflanze
+
+# en: Seed Reprocessor
+tile.ma.seed_reprocessor.name=Samenaufbereiter
+
+# en: Sheep Crop
+tile.ma.sheep_crop.name=Schafpflanze
+
+# en: Signalum Crop
+tile.ma.signalum_crop.name=Signalumpflanze
+
+# en: Silicon Crop
+tile.ma.silicon_crop.name=Siliziumpflanze
+
+# en: Silver Crop
+tile.ma.silver_crop.name=Silberpflanze
+
+# en: Skeleton Crop
+tile.ma.skeleton_crop.name=Skelettpflanze
+
+# en: Sky Stone Crop
+tile.ma.sky_stone_crop.name=Himmelssteinpflanze
+
+# en: Slate Crop
+tile.ma.slate_crop.name=Schieferpflanze
+
+# en: Slime Crop
+tile.ma.slime_crop.name=Schleimpflanze
+
+# en: Slimy Bone Crop
+tile.ma.slimy_bone_crop.name=Schleimknochenpflanze
+
+# en: Soul Glass
+tile.ma.soul_glass.name=Seelenglas
+
+# en: Soul Glass Pane
+tile.ma.soul_glass_pane.name=Seelenglasscheibe
+
+# en: Soularium Crop
+tile.ma.soularium_crop.name=Soulariumpflanze
+
+# en: Soulstone Bricks
+tile.ma.soulstone_brick.name=Seelensteinziegel
+
+# en: Soulstone Brick Slab
+tile.ma.soulstone_brick_slab.name=Seelensteinziegelstufe
+
+# en: Soulstone Brick Stairs
+tile.ma.soulstone_brick_stairs.name=Seelensteinziegeltreppe
+
+# en: Soulstone Brick Wall
+tile.ma.soulstone_brick_wall.name=Seelensteinziegelmauer
+
+# en: Chiseled Soulstone
+tile.ma.soulstone_chiseled.name=Gemeißelter Seelenstein
+
+# en: Cobbled Soulstone
+tile.ma.soulstone_cobbled.name=Seelenbruchstein
+
+# en: Cracked Soulstone Bricks
+tile.ma.soulstone_cracked.name=Rissige Seelensteinziegel
+
+# en: Polished Soulstone
+tile.ma.soulstone_polished.name=Polierter Seelenstein
+
+# en: Soulstone Slab
+tile.ma.soulstone_slab.name=Seelensteinstufe
+
+# en: Soulstone Slab Block
+tile.ma.soulstone_slab_block.name=Doppelte Seelensteinstufe
+
+# en: Soulstone
+tile.ma.soulstone_smooth.name=Seelenstein
+
+# en: Spider Crop
+tile.ma.spider_crop.name=Spinnenpflanze
+
+# en: Star-Steel Crop
+tile.ma.star_steel_crop.name=Sternenstahlpflanze
+
+# en: Starmetal Crop
+tile.ma.starmetal_crop.name=Sternenmetallpflanze
+
+# en: Steel Crop
+tile.ma.steel_crop.name=Stahlpflanze
+
+# en: Steeleaf Crop
+tile.ma.steeleaf_crop.name=Stahlblattpflanze
+
+# en: Stone Crop
+tile.ma.stone_crop.name=Steinpflanze
+
+# en: §eBlock of Inferium Essence
+tile.ma.storage_inferium.name=§eInferium-Essenzblock
+
+# en: §6Block of Intermedium Essence
+tile.ma.storage_intermedium.name=§6Intermedium-Essenzblock
+
+# en: Block of Prosperity
+tile.ma.storage_prosperity.name=Wohlstandsblock
+
+# en: §aBlock of Prudentium Essence
+tile.ma.storage_prudentium.name=§aPrudentium-Essenzblock
+
+# en: §bBlock of Superium Essence
+tile.ma.storage_superium.name=§bSuperium-Essenzblock
+
+# en: §cBlock of Supremium Essence
+tile.ma.storage_supremium.name=§cSupremium-Essenzblock
+
+# en: Sulfur Crop
+tile.ma.sulfur_crop.name=Schwefelpflanze
+
+# en: Sunstone Crop
+tile.ma.sunstone_crop.name=Sonnensteinpflanze
+
+# en: §bSuperium Furnace
+tile.ma.superium_furnace.name=§bSuperium-Ofen
+
+# en: §bSuperium Furnace
+tile.ma.superium_furnace_active.name=§bSuperium-Ofen
+
+# en: §bSuperium Seed Reprocessor
+tile.ma.superium_reprocessor.name=§bSuperium-Samenaufbereiter
+
+# en: §cSupremium Furnace
+tile.ma.supremium_furnace.name=§cSupremium-Ofen
+
+# en: §cSupremium Furnace
+tile.ma.supremium_furnace_active.name=§cSupremium-Ofen
+
+# en: §cSupremium Seed Reprocessor
+tile.ma.supremium_reprocessor.name=§cSupremium-Samenaufbereiter
+
+# en: Syrmorite Crop
+tile.ma.syrmorite_crop.name=Syrmoritpflanze
+
+# en: Tanzanite Crop
+tile.ma.tanzanite_crop.name=Tansanitpflanze
+
+# en: Terrasteel Crop
+tile.ma.terrasteel_crop.name=Terrastahlpflanze
+
+# en: Thaumium Crop
+tile.ma.thaumium_crop.name=Thaumiumpflanze
+
+# en: Thorium Crop
+tile.ma.thorium_crop.name=Thoriumpflanze
+
+# en: Tier 1 Inferium Crop
+tile.ma.tier1_inferium_crop.name=Inferium-Pflanze Stufe 1
+
+# en: Tier 2 Inferium Crop
+tile.ma.tier2_inferium_crop.name=Inferium-Pflanze Stufe 2
+
+# en: Tier 3 Inferium Crop
+tile.ma.tier3_inferium_crop.name=Inferium-Pflanze Stufe 3
+
+# en: Tier 4 Inferium Crop
+tile.ma.tier4_inferium_crop.name=Inferium-Pflanze Stufe 4
+
+# en: Tier 5 Inferium Crop
+tile.ma.tier5_inferium_crop.name=Inferium-Pflanze Stufe 5
+
+# en: Tin Crop
+tile.ma.tin_crop.name=Zinnpflanze
+
+# en: Tinkering Table
+tile.ma.tinkering_table.name=Bastlertisch
+
+# en: Titanium Crop
+tile.ma.titanium_crop.name=Titanpflanze
+
+# en: Topaz Crop
+tile.ma.topaz_crop.name=Topaspflanze
+
+# en: Tritanium Crop
+tile.ma.tritanium_crop.name=Tritaniumpflanze
+
+# en: Tungsten Crop
+tile.ma.tungsten_crop.name=Wolframpflanze
+
+# en: §8Ultimate Furnace
+tile.ma.ultimate_furnace.name=§8Ultimativer Ofen
+
+# en: §8Ultimate Furnace
+tile.ma.ultimate_furnace_active.name=§8Ultimativer Ofen
+
+# en: §8Ultimate Seed Reprocessor
+tile.ma.ultimate_reprocessor.name=§8Ultimativer Samenaufbereiter
+
+# en: Uranium 238 Crop
+tile.ma.uranium_238_crop.name=Uran-238-Pflanze
+
+# en: Uranium Crop
+tile.ma.uranium_crop.name=Uranpflanze
+
+# en: Valonite Crop
+tile.ma.valonite_crop.name=Valonitpflanze
+
+# en: Vibrant Alloy Crop
+tile.ma.vibrant_alloy_crop.name=Vibrierende-Legierung-Pflanze
+
+# en: Vinteum Crop
+tile.ma.vinteum_crop.name=Vinteumpflanze
+
+# en: Void Metal Crop
+tile.ma.void_metal_crop.name=Leermetallpflanze
+
+# en: Water Crop
+tile.ma.water_crop.name=Wasserpflanze
+
+# en: Wither Skeleton Crop
+tile.ma.wither_skeleton_crop.name=Witherskelettpflanze
+
+# en: Witherproof Block
+tile.ma.witherproof_block.name=Witherfester Block
+
+# en: Witherproof Glass
+tile.ma.witherproof_glass.name=Witherfestes Glas
+
+# en: Wood Crop
+tile.ma.wood_crop.name=Holzpflanze
+
+# en: Yellorium Crop
+tile.ma.yellorium_crop.name=Yelloriumpflanze
+
+# en: Zinc Crop
+tile.ma.zinc_crop.name=Zinkpflanze
+
+# en: Zombie Crop
+tile.ma.zombie_crop.name=Zombiepflanze
+
+# en: Absorption
+tooltip.ma.absorption=Absorption
+
+# en: Antivenom
+tooltip.ma.antivenom=Gegengift
+
+# en: Applicable To
+tooltip.ma.applicable_to=Anwendbar auf
+
+# en: Attack AOE
+tooltip.ma.attack_aoe=Flächenangriff
+
+# en: Axe
+tooltip.ma.axe=Axt
+
+# en: Blast Resistant
+tooltip.ma.blast_resistant=Explosionsfest
+
+# en: Boots
+tooltip.ma.boots=Stiefel
+
+# en: Bow
+tooltip.ma.bow=Bogen
+
+# en: Burn Time
+tooltip.ma.burn_time=Brenndauer
+
+# en: Charm Slot
+tooltip.ma.charm_slot=Talismanplatz
+
+# en: Chestplate
+tooltip.ma.chestplate=Harnisch
+
+# en: Can be re-claimed using a §cCore Remover§7.
+tooltip.ma.core_removal=Lässt sich mit einem §cKernentferner§7 zurückgewinnen.
+
+# en: Craftable
+tooltip.ma.craftable=Herstellbar
+
+# en: Used for crafting, not planting.
+tooltip.ma.crafting_seed=Zum Herstellen, nicht zum Pflanzen.
+
+# en: Damage
+tooltip.ma.damage=Schaden
+
+# en: Description
+tooltip.ma.description=Beschreibung
+
+# en: Draw Speed
+tooltip.ma.draw_speed=Spanngeschwindigkeit
+
+# en: Drop Chance
+tooltip.ma.drop_chance=Dropchance
+
+# en: Durability
+tooltip.ma.durability=Haltbarkeit
+
+# en: Efficiency
+tooltip.ma.efficiency=Effizienz
+
+# en: Empty
+tooltip.ma.empty=Leer
+
+# en: Bonemeal that works on Resource Crops.
+tooltip.ma.fertilized_essence=Knochenmehl für Rohstoffpflanzen.
+
+# en: Fire Resistance
+tooltip.ma.fire_resistance=Feuerresistenz
+
+# en: Flight
+tooltip.ma.flight=Fliegen
+
+# en: for
+tooltip.ma.for=für
+
+# en: Gives Buffs
+tooltip.ma.gives_buffs=Gibt Vorteile
+
+# en: Gives Debuffs
+tooltip.ma.gives_debuffs=Gibt Nachteile
+
+# en: Grows plants above it faster.
+tooltip.ma.growth_accelerator=Pflanzen darüber wachsen schneller.
+
+# en: Helmet
+tooltip.ma.helmet=Helm
+
+# en: Hoe
+tooltip.ma.hoe=Hacke
+
+# en: Hold
+tooltip.ma.hold=Halte
+
+# en: Hold §e§oSHIFT §r§7for info.
+tooltip.ma.hold_shift_for_info=§e§oUMSCHALT §r§7halten für Infos.
+
+# en: Inferium
+tooltip.ma.inferium=Inferium
+
+# en: Intermedium
+tooltip.ma.intermedium=Intermedium
+
+# en: Jump Boost
+tooltip.ma.jump_boost=Sprungkraft
+
+# en: Leggings
+tooltip.ma.leggings=Beinschutz
+
+# en: Material
+tooltip.ma.material=Material
+
+# en: Miner's Vision
+tooltip.ma.miners_vision=Bergmannsblick
+
+# en: Mining AOE
+tooltip.ma.mining_aoe=Flächenabbau
+
+# en: Instantly grows a crop.
+tooltip.ma.mystical_fertilizer=Lässt eine Pflanze sofort wachsen.
+
+# en: Night Vision
+tooltip.ma.night_vision=Nachtsicht
+
+# en: No Fall Damage
+tooltip.ma.no_fall_damage=Kein Fallschaden
+
+# en: Pickaxe
+tooltip.ma.pickaxe=Spitzhacke
+
+# en: Prudentium
+tooltip.ma.prudentium=Prudentium
+
+# en: Quick Draw
+tooltip.ma.quick_draw=Schnellspannen
+
+# en: Rainbow
+tooltip.ma.rainbow=Regenbogen
+
+# en: Range
+tooltip.ma.range=Reichweite
+
+# en: Reaping AOE
+tooltip.ma.reaping_aoe=Flächenernte
+
+# en: Fuel Capacity: %s
+tooltip.ma.reprocessor_fuel_capacity=Brennstoffkapazität: %s
+
+# en: Fuel Usage: %s/t
+tooltip.ma.reprocessor_fuel_rate=Brennstoffverbrauch: %s/t
+
+# en: Operation Speed: %st
+tooltip.ma.reprocessor_speed=Arbeitstempo: %st
+
+# en: Resistance
+tooltip.ma.resistance=Resistenz
+
+# en: Scythe
+tooltip.ma.scythe=Sense
+
+# en: Scything AOE
+tooltip.ma.scything_aoe=Flächenmähen
+
+# en: Set Bonus
+tooltip.ma.set_bonus=Setbonus
+
+# en: Shearing AOE
+tooltip.ma.shearing_aoe=Flächenscheren
+
+# en: Shears
+tooltip.ma.shears=Schere
+
+# en: Shovel
+tooltip.ma.shovel=Schaufel
+
+# en: Sickle
+tooltip.ma.sickle=Sichel
+
+# en: Used to obtain §cMob Chunks§7.
+tooltip.ma.soulium_dagger=Damit erhält man §cKreaturenbrocken§7.
+
+# en: Speed
+tooltip.ma.speed=Tempo
+
+# en: Step Assist
+tooltip.ma.step_assist=Stufenhilfe
+
+# en: Strength
+tooltip.ma.strength=Stärke
+
+# en: Strength 2
+tooltip.ma.strength2=Stärke 2
+
+# en: Superium
+tooltip.ma.superium=Superium
+
+# en: Supremium
+tooltip.ma.supremium=Supremium
+
+# en: Sword
+tooltip.ma.sword=Schwert
+
+# en: Tier
+tooltip.ma.tier=Stufe
+
+# en: Tilling AOE
+tooltip.ma.tilling_aoe=Flächenpflügen
+
+# en: Triple Shot
+tooltip.ma.triple_shot=Dreifachschuss
+
+# en: Unlimited
+tooltip.ma.unlimited=Unbegrenzt
+
+# en: Uses Left
+tooltip.ma.uses_left=Verbleibende Nutzungen
+
+# en: Water Breathing
+tooltip.ma.water_breathing=Unterwasseratmung
+
+# en: Wither Resistance
+tooltip.ma.wither_resistance=Wither-Resistenz

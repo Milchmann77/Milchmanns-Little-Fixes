@@ -1,0 +1,94 @@
+# bloodmagic (BloodMagic-1.12.2-2.4.3-105.jar)
+
+# en: /bloodmagic network add [player] [amount]
+commands.bloodmagic.network.add.usage=/bloodmagic network add [player] [amount]
+
+# en: /bloodmagic network cap [player]
+commands.bloodmagic.network.cap.usage=/bloodmagic network cap [player]
+
+# en: /bloodmagic network fill [player]
+commands.bloodmagic.network.fill.usage=/bloodmagic network fill [player]
+
+# en: /bloodmagic network get [player]
+commands.bloodmagic.network.get.usage=/bloodmagic network get [player]
+
+# en: /bloodmagic network set [player] [amount]
+commands.bloodmagic.network.set.usage=/bloodmagic network set [player] [amount]
+
+# en: Cannot syphon more LP than available.
+commands.bloodmagic.network.syphon.amountTooHigh=Es kann nicht mehr LP abgezogen werden als vorhanden.
+
+# en: /bloodmagic network syphon [player] [amount]
+commands.bloodmagic.network.syphon.usage=/bloodmagic network syphon [player] [amount]
+
+# en: /bloodmagic network tickethistory [player]
+commands.bloodmagic.network.tickethistory.usage=/bloodmagic network tickethistory [player]
+
+# en: Current Orb tier is %d.
+commands.bloodmagic.orb.currenttier=Aktuelle Kugelstufe ist %d.
+
+# en: Orb tier cannot be higher than %d.
+commands.bloodmagic.orb.error.tierTooHigh=Die Kugelstufe kann nicht höher als %d sein.
+
+# en: /bloodmagic orb get [player|?|help]
+commands.bloodmagic.orb.get.usage=/bloodmagic orb get [player|?|help]
+
+# en: /bloodmagic orb set [player|?|help]
+commands.bloodmagic.orb.set.usage=/bloodmagic orb set [player|?|help]
+
+# en: Created or repaired ritual cannot be placed safely.
+commands.bloodmagic.ritaul.create.error.unsafe=Das erstellte oder reparierte Ritual kann nicht sicher platziert werden.
+
+# en: : Teleposer: DimID:
+commands.bloodmagic.teleposer.anddimension=: Teleposer: Dim-ID:
+
+# en: Focus: DimID:
+commands.bloodmagic.teleposer.focusanddim=Fokus: Dim-ID:
+
+# en: /bloodmagic teleposer list [player|?|help]
+commands.bloodmagic.teleposer.list.usage=/bloodmagic teleposer list [player|?|help]
+
+# en: Owner:
+commands.bloodmagic.teleposer.owner=Besitzer:
+
+# en: Removes the specified teleposer.
+commands.bloodmagic.teleposer.remove.help=Entfernt den angegebenen Teleposer.
+
+# en: /bloodmagic teleposer remove [ID|?|help]
+commands.bloodmagic.teleposer.remove.usage=/bloodmagic teleposer remove [ID|?|help]
+
+# en: /bloodmagic teleposer removeall [player|?|help]
+commands.bloodmagic.teleposer.removeall.usage=/bloodmagic teleposer removeall [player|?|help]
+
+# en: /bloodmagic teleposer rmrf [ID|?|help]
+commands.bloodmagic.teleposer.rmrf.usage=/bloodmagic teleposer rmrf [ID|?|help]
+
+# en: Teleports to the location of the specified teleposer.
+commands.bloodmagic.teleposer.teleport.help=Teleportiert zum angegebenen Teleposer.
+
+# en: /bloodmagic teleposer teleport [ID|?|help]
+commands.bloodmagic.teleposer.teleport.usage=/bloodmagic teleposer teleport [ID|?|help]
+
+# en: /bloodmagic teleposer teleportfocus [ID|?|help]
+commands.bloodmagic.teleposer.teleportfocus.usage=/bloodmagic teleposer teleportfocus [ID|?|help]
+
+# en: Teleposer Utilities ("?" or "help" for help)
+commands.bloodmagic.teleposer.usage=Teleposer-Hilfsmittel („?“ oder „help“ für Hilfe)
+
+# en: Edit HUD Elements
+config.bloodmagic.edit_hud=HUD-Elemente bearbeiten
+
+# en: Cancel
+gui.bloodmagic.cancel=Abbrechen
+
+# en: Default
+gui.bloodmagic.default=Standard
+
+# en: Save
+gui.bloodmagic.save=Speichern
+
+# en: Toggle
+gui.bloodmagic.toggle=Umschalten
+
+# en: Blood Magic
+itemGroup.bloodmagic.creativeTab=Blood Magic

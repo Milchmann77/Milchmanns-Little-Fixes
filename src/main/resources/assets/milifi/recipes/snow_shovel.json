@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " HH",
+    " SH",
+    "S  "
+  ],
+  "key": {
+    "H": {
+      "item": "mekanism:polyethene",
+      "data": 2
+    },
+    "S": {
+      "item": "mekanism:polyethene",
+      "data": 3
+    }
+  },
+  "result": {
+    "item": "milifi:snow_shovel"
+  }
+}

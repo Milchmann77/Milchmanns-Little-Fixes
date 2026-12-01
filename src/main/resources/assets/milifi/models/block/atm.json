@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "milifi:blocks/atm_side",
+    "north": "milifi:blocks/atm_front",
+    "south": "milifi:blocks/atm_side",
+    "east": "milifi:blocks/atm_side",
+    "west": "milifi:blocks/atm_side",
+    "up": "milifi:blocks/atm_top",
+    "down": "milifi:blocks/atm_bottom"
+  }
+}

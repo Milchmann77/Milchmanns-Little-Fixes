@@ -17,7 +17,9 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
+import net.milchmann77.milifi.init.MilifiBlocks;
 import net.minecraft.block.Block;
+import net.minecraft.block.state.IBlockState;
 import net.minecraft.init.Blocks;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
@@ -332,6 +334,33 @@ public final class SewageTanks {
     // ------------------------------------------------------------------
     // Missgeschick im Wasser
     // ------------------------------------------------------------------
+
+    /**
+     * Setzt einen Abwasserblock (eine Quelle) an pos - fuer eine Pfuetze, die
+     * keinen Platz findet oder nirgends liegen bleiben kann. Luft, alles
+     * Ersetzbare und eine Pfuetze weichen; Fluessigkeiten nicht.
+     *
+     * @return pos, oder null, wenn es dort nicht geht oder die Fluessigkeit fehlt
+     */
+    @Nullable
+    public static BlockPos placeSewage(World world, BlockPos pos) {
+        Fluid fluid = fluid();
+        Block sewage = fluid == null ? null : fluid.getBlock();
+        if (sewage == null || pos.getY() < 0 || pos.getY() > 255 || !world.isBlockLoaded(pos)) {
+            return null;
+        }
+        IBlockState state = world.getBlockState(pos);
+        Block block = state.getBlock();
+        if (block == sewage) {
+            return pos;
+        }
+        if (state.getMaterial().isLiquid()
+                || block != MilifiBlocks.puddle && !block.isReplaceable(world, pos)) {
+            return null;
+        }
+        world.setBlockState(pos, sewage.getDefaultState(), 3);   // eine Quelle, kein Rinnsal
+        return pos;
+    }
 
     /**
      * Ein Missgeschick im Wasser: das Wasser, in dem der Spieler steht, wird zu

@@ -13,7 +13,7 @@ apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'eclipse'
 apply plugin: 'maven-publish'
 
-version = '26w43'
+version = '26w49'
 group = 'com.milchmann77.milifi' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 archivesBaseName = 'milifi'
 
@@ -115,11 +115,14 @@ dependencies {
     // Fehlt Reforged im Modordner, registriert milifi die Bumerangs gar nicht erst.
     compileOnly files('libs/Reforged-0.7.9-1.12+.jar')
 
-    // CoFH Core - nur fuer die Schnittstelle IDismantleable: Ueber sie baut der
+    // CoFH Core - fuer zwei Schnittstellen: IDismantleable, ueber die der
     // Rollgabelschluessel (Crescent Hammer) aus Thermal Foundation den
-    // Schneeschmelzer samt Energie ab. Wie oben nur zum Uebersetzen, die Jar
-    // liegt in libs. Fehlt CoFH Core im Modordner, nimmt FML die Schnittstelle
-    // wieder heraus (@Optional.Interface in BlockSnowMelter).
+    // Schneeschmelzer samt Energie abbaut, und ISpecialFilterItem, ueber die der
+    // Erzfilter in den Filtern von Thermal Dynamics jedes Erz erkennt. Dazu
+    // traegt compat/CofhOreDictionary milifis Elemente in CoFHs OreDict-Abschrift
+    // ein. Wie oben nur zum Uebersetzen, die Jar liegt in libs. Fehlt CoFH Core
+    // im Modordner, nimmt FML die Schnittstellen wieder heraus
+    // (@Optional.Interface in BlockSnowMelter und ItemOreFilter).
     compileOnly files('libs/CoFHCore-1.12.2-4.6.6.1-universal.jar')
 
     // Thermal Expansion - die chemischen Elemente bekommen ihre Rezepte im
@@ -127,6 +130,41 @@ dependencies {
     // Wie oben nur zum Uebersetzen, die Jar liegt in libs. Ohne Thermal Expansion
     // im Modordner laedt milifi die Klasse gar nicht erst.
     compileOnly files('libs/ThermalExpansion-1.12.2-5.5.7.1-universal.jar')
+
+    // IndustrialCraft 2 - die Brennstaebe der radioaktiven Elemente sind Bauteile
+    // seines Reaktors (ic2.api.reactor.IReactorComponent); Kernbrennstoff und
+    // Wiederaufbereitung laufen ueber seine Rezeptlisten (compat/ic2). Wie oben nur
+    // zum Uebersetzen, die Jar liegt in libs. Ohne IC2 im Modordner registriert
+    // milifi die Brennstaebe gar nicht erst.
+    compileOnly files('libs/industrialcraft-2-2.8.222-ex112.jar')
+
+    // Baubles - den Geigerzaehler kann man auch als Schmuckstueck tragen
+    // (item/GeigerBauble). Wie oben nur zum Uebersetzen, die Jar liegt in libs.
+    // Fehlt Baubles im Modordner, nimmt FML die Schnittstelle wieder heraus
+    // (@Optional.Interface in ItemGeigerCounter).
+    compileOnly files('libs/Baubles-1.12-1.5.2.jar')
+
+    // Galacticraft und Mekanism - der Gasverfluessiger waehlt Gase aus der
+    // Atmosphaere und gibt sie als Fluessigkeit oder Mekanism-Gas ab (compat/gc,
+    // core/GalacticraftTransformer). BuildCraft braucht nur der Uebersetzer:
+    // Galacticrafts Maschinen tragen dessen Schnittstelle IMjReceiver. Wie oben
+    // nur zum Uebersetzen, die Jars liegen in libs. Ohne Galacticraft im
+    // Modordner bleibt compat/gc ungenutzt, ohne Mekanism gibt er nur
+    // Fluessigkeiten ab.
+    compileOnly files('libs/Galacticraft-1.12.2-4.0.6.jar')
+    compileOnly files('libs/Mekanism-1.12.2-9.8.3.390.jar')
+    compileOnly files('libs/buildcraft-all-7.99.24.8.jar')
+
+    // JEI - zeigt, was der Schwerionenbeschleuniger aus zwei Elementen macht
+    // (compat/jei). Wie oben nur zum Uebersetzen, die Jar liegt in libs.
+    compileOnly files('libs/jei_1.12.2-4.16.1.1003.jar')
+
+    // EnderIO und EnderCore - rohes Desh im Alloy Smelter, der Behaelter des
+    // Wasserstoffs bleibt (compat/eio, core/EnderIOAlloyTransformer). Wie oben
+    // nur zum Uebersetzen, die Jars liegen in libs. Ohne EnderIO im Modordner
+    // bleibt compat/eio ungenutzt.
+    compileOnly files('libs/EnderIO-1.12.2-5.3.70.jar')
+    compileOnly files('libs/EnderCore-1.12.2-0.5.76.jar')
 
     // You may put jars on which you depend on in ./libs or you may define them like so..
     // compile "some.group:artifact:version:classifier"
@@ -154,6 +192,11 @@ jar {
     // und die traegt sie). Ins Jar duerfen sie nicht - sonst stuenden sie dem
     // echten Thaumcraft im Weg.
     exclude 'thaumcraft/**'
+
+    // Die eigenen Musikstuecke kommen nicht mehr in die Jar - Milifi laedt sie aus
+    // dem Netz (Config "Biome music downloads", client/MusicPack). Im Ordner
+    // duerfen sie liegen bleiben, etwa als Vorlage zum Hochladen.
+    exclude 'assets/milifi/sounds/music/**'
 
     manifest {
         attributes([

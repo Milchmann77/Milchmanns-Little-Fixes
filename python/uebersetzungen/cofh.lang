@@ -1,0 +1,331 @@
+# cofh (CoFHCore-1.12.2-4.6.6.1-universal.jar)
+
+# en: No blocks to clear.
+chat.cofh.command.clearblocks.failure=Keine Blöcke zum Entfernen.
+
+# en: No blocks exist in the area.
+chat.cofh.command.countblocks.failure=In diesem Bereich gibt es keine Blöcke.
+
+# en: /cofh enchant [player] <enchantment ID> [level]
+chat.cofh.command.enchant.syntax=/cofh enchant [player] <enchantment ID> [level]
+
+# en: successfully added to your friends list.
+chat.cofh.command.friend.0=wurde zu deiner Freundesliste hinzugefügt.
+
+# en: Sorry, there was a problem adding
+chat.cofh.command.friend.1=Leider gab es ein Problem beim Hinzufügen von
+
+# en: to your list.
+chat.cofh.command.friend.2=zu deiner Liste.
+
+# en: Sorry, that is not a valid username.
+chat.cofh.command.friend.3=Das ist leider kein gültiger Benutzername.
+
+# en: successfully removed from your friends list.
+chat.cofh.command.friend.4=wurde von deiner Freundesliste entfernt.
+
+# en: was not your friend.
+chat.cofh.command.friend.5=war nicht dein Freund.
+
+# en: /cofh friend {gui | add <username> | remove <username>}
+chat.cofh.command.friend.syntax=/cofh friend {gui | add <username> | remove <username>}
+
+# en: Available commands are:
+chat.cofh.command.help.0=Verfügbare Befehle:
+
+# en: /cofh help [command]
+chat.cofh.command.help.syntax=/cofh help [Befehl]
+
+# en: No hostile mobs found!
+chat.cofh.command.killall.noHostile=Keine feindlichen Kreaturen gefunden!
+
+# en: No matching entities found!
+chat.cofh.command.killall.noMatch=Keine passenden Objekte gefunden!
+
+# en: Removed %d entities. (%s)
+chat.cofh.command.killall.success=%d Objekte entfernt. (%s)
+
+# en: Removed %d hostile mobs. (%s)
+chat.cofh.command.killall.successHostile=%d feindliche Kreaturen entfernt. (%s)
+
+# en: /cofh killall [partial name]
+chat.cofh.command.killall.syntax=/cofh killall [Namensteil]
+
+# en: Reloads world generation from disk.
+chat.cofh.command.reloadworldgen=Lädt die Weltgenerierung neu von der Festplatte.
+
+# en: Successfully reloaded World Generators.
+chat.cofh.command.reloadworldgen.success=Weltgeneratoren neu geladen.
+
+# en: /cofh reloadworldgen
+chat.cofh.command.reloadworldgen.syntax=/cofh reloadworldgen
+
+# en: No blocks to replace.
+chat.cofh.command.replaceblocks.failure=Keine Blöcke zum Ersetzen.
+
+# en: /cofh syntax [command]
+chat.cofh.command.syntax.syntax=/cofh syntax [Befehl]
+
+# en: Invalid Syntax.
+chat.cofh.command.syntaxError=Ungültige Syntax.
+
+# en: /cofh tps [{o | a | <dim ID>}]
+chat.cofh.command.tps.syntax=/cofh tps [{o | a | <dim ID>}]
+
+# en: Successfully teleported %s to %.2f %.2f %.2f
+chat.cofh.command.tpx.other=%s nach %.2f %.2f %.2f teleportiert
+
+# en: Successfully teleported to %.2f %.2f %.2f
+chat.cofh.command.tpx.self=Nach %.2f %.2f %.2f teleportiert
+
+# en: Successfully teleported you to yourself!
+chat.cofh.command.tpx.snark.0=Du wurdest zu dir selbst teleportiert!
+
+# en: Successfully teleported %s to themself!
+chat.cofh.command.tpx.snark.1=%s zu sich selbst teleportiert!
+
+# en: Unloads the chunk the player is looking at.
+chat.cofh.command.unloadchunk=Entlädt den Chunk, auf den der Spieler schaut.
+
+# en: Unloading Chunk at %s:%s
+chat.cofh.command.unloadchunk.success=Entlade Chunk bei %s:%s
+
+# en: /cofh unloadchunk
+chat.cofh.command.unloadchunk.syntax=/cofh unloadchunk
+
+# en: Gives you the version of this mod.
+chat.cofh.command.version=Zeigt die Version dieses Mods.
+
+# en: This mod is on version
+chat.cofh.command.version.0=Dieser Mod hat die Version
+
+# en: /cofh version
+chat.cofh.command.version.syntax=/cofh version
+
+# en: World does not exist.
+chat.cofh.command.world.notFound=Diese Welt gibt es nicht.
+
+# en: This block now belongs to you.
+chat.cofh.secure.block.success=Dieser Block gehört jetzt dir.
+
+# en: This item now belongs to you.
+chat.cofh.secure.item.success=Dieser Gegenstand gehört jetzt dir.
+
+# en: Increases the storage capacity of certain items.
+enchantment.cofhcore.holding.desc=Erhöht die Speicherkapazität mancher Gegenstände.
+
+# en: Insight
+enchantment.cofhcore.insight=Einsicht
+
+# en: Increases experience gain when using the item.
+enchantment.cofhcore.insight.desc=Erhöht die Erfahrung, die man beim Benutzen des Gegenstands bekommt.
+
+# en: Leech
+enchantment.cofhcore.leech=Blutegel
+
+# en: Restores health when a mob is killed.
+enchantment.cofhcore.leech.desc=Stellt Gesundheit wieder her, wenn eine Kreatur getötet wird.
+
+# en: Smashing
+enchantment.cofhcore.smashing=Zertrümmern
+
+# en: Smelting
+enchantment.cofhcore.smelting=Schmelzen
+
+# en: Soulbound
+enchantment.cofhcore.soulbound=Seelengebunden
+
+# en: Randomly performs powerful attacks and decapitations.
+enchantment.cofhcore.vorpal.desc=Führt zufällig mächtige Angriffe und Enthauptungen aus.
+
+# en: Molten Aluminum Brass
+fluid.tconstruct.alubrass=Geschmolzenes Aluminiummessing
+
+# en: Molten Aluminum 
+fluid.tconstruct.aluminum=Geschmolzenes Aluminium 
+
+# en: Molten Ardite
+fluid.tconstruct.ardite=Geschmolzenes Ardit
+
+# en: Blood
+fluid.tconstruct.blood=Blut
+
+# en: Liquid Blue Slime
+fluid.tconstruct.blueslime=Flüssiger blauer Schleim
+
+# en: Molten Brass
+fluid.tconstruct.brass=Geschmolzenes Messing
+
+# en: Molten Bronze
+fluid.tconstruct.bronze=Geschmolzene Bronze
+
+# en: Molten Clay
+fluid.tconstruct.clay=Geschmolzener Ton
+
+# en: Molten Cobalt
+fluid.tconstruct.cobalt=Geschmolzenes Cobalt
+
+# en: Molten Copper
+fluid.tconstruct.copper=Geschmolzenes Kupfer
+
+# en: Liquid Dirt
+fluid.tconstruct.dirt=Flüssige Erde
+
+# en: Molten Electrum
+fluid.tconstruct.electrum=Geschmolzenes Elektrum
+
+# en: Molten Emerald
+fluid.tconstruct.emerald=Geschmolzener Smaragd
+
+# en: Molten Glass
+fluid.tconstruct.glass=Geschmolzenes Glas
+
+# en: Molten Gold
+fluid.tconstruct.gold=Geschmolzenes Gold
+
+# en: Molten Iron
+fluid.tconstruct.iron=Geschmolzenes Eisen
+
+# en: Molten Knightslime
+fluid.tconstruct.knightslime=Geschmolzener Ritterschleim
+
+# en: Molten Lead
+fluid.tconstruct.lead=Geschmolzenes Blei
+
+# en: Molten Manyullyn
+fluid.tconstruct.manyullyn=Geschmolzenes Manyullyn
+
+# en: Milk
+fluid.tconstruct.milk=Milch
+
+# en: Molten Nickel
+fluid.tconstruct.nickel=Geschmolzenes Nickel
+
+# en: Molten Obsidian
+fluid.tconstruct.obsidian=Geschmolzener Obsidian
+
+# en: Molten Pigiron
+fluid.tconstruct.pigiron=Geschmolzenes Schweineeisen
+
+# en: Liquid Purple Slime
+fluid.tconstruct.purpleslime=Flüssiger violetter Schleim
+
+# en: Molten Silver
+fluid.tconstruct.silver=Geschmolzenes Silber
+
+# en: Molten Steel
+fluid.tconstruct.steel=Geschmolzener Stahl
+
+# en: Seared Stone
+fluid.tconstruct.stone=Versengter Stein
+
+# en: Molten Tin
+fluid.tconstruct.tin=Geschmolzenes Zinn
+
+# en: Molten Zinc
+fluid.tconstruct.zinc=Geschmolzenes Zink
+
+# en: Team Only
+info.cofh.accessTeam=Nur Team
+
+# en: Area
+info.cofh.area=Bereich
+
+# en: Arrows
+info.cofh.arrows=Pfeile
+
+# en: Duration
+info.cofh.duration=Dauer
+
+# en: Experience
+info.cofh.experience=Erfahrung
+
+# en: Blacklist
+info.cofh.filter.list.off=Ausschlussliste
+
+# en: Whitelist
+info.cofh.filter.list.on=Erlaubnisliste
+
+# en: Ignore Metadata
+info.cofh.filter.metadata.off=Ignoriere Metadaten
+
+# en: Use Metadata
+info.cofh.filter.metadata.on=Nutze Metadaten
+
+# en: Ignore NBT
+info.cofh.filter.nbt.off=Ignoriere NBT
+
+# en: Use NBT
+info.cofh.filter.nbt.on=Nutze NBT
+
+# en: Ignore Ore Dictionary
+info.cofh.filter.oreDict.off=Ignoriere Ore Dictionary
+
+# en: Use Ore Dictionary
+info.cofh.filter.oreDict.on=Nutze Ore Dictionary
+
+# en: Infinite RF
+info.cofh.infiniteEnergy=Unendlich RF
+
+# en: Infinite Fluid
+info.cofh.infiniteFluid=Unendliche Flüssigkeit
+
+# en: Input
+info.cofh.input=Eingang
+
+# en: Output
+info.cofh.output=Ausgang
+
+# en: Potency
+info.cofh.potency=Wirkstärke
+
+# en: Radius
+info.cofh.radius=Radius
+
+# en: Steam
+info.cofh.steam=Dampf
+
+# en: Steam Usage
+info.cofh.steamConsume=Dampfverbrauch
+
+# en: Maximum Steam
+info.cofh.steamMax=Dampfmaximum
+
+# en: Steam Output
+info.cofh.steamProduce=Dampfausgabe
+
+# en: Steam Stored
+info.cofh.steamStored=Gespeicherter Dampf
+
+# en: Upgrade Required
+info.cofh.upgradeRequired=Upgrade nötig
+
+# en: Lingering Potion of Absorption
+lingering_potion.effect.absorption=Verweiltrank der Absorption
+
+# en: Lingering Potion of Misfortune
+lingering_potion.effect.unluck=Verweiltrank des Pechs
+
+# en: Potion of Absorption
+potion.effect.absorption=Trank der Absorption
+
+# en: Potion of Misfortune
+potion.effect.unluck=Trank des Pechs
+
+# en: Splash Potion of Absorption
+splash_potion.effect.absorption=Wurftrank der Absorption
+
+# en: Splash Potion of Misfortune
+splash_potion.effect.unluck=Wurftrank des Pechs
+
+# en: Use this list to add and remove Friends!
+tab.cofh.friendList.0=Hier kannst du Freunde hinzufügen und entfernen!
+
+# en: Friends not provided.
+tab.cofh.friendList.2=Keine Freunde angegeben.
+
+# en: Arrow of Absorption
+tipped_arrow.effect.absorption=Pfeil der Absorption
+
+# en: Arrow of Misfortune
+tipped_arrow.effect.unluck=Pfeil des Pechs

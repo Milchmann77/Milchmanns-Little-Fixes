@@ -1,0 +1,4877 @@
+# enderio (EnderIO-1.12.2-5.3.70.jar)
+# Die Sprachdatei des Mods hat #PARSE_ESCAPES: \n ist ein Zeilenumbruch, \uXXXX ein Zeichen.
+
+# en: Warehouses
+//=Lagerhäuser
+
+# en: Mining Volume
+attribute.name.enderio.aoe.xyz=Abbauvolumen
+
+# en: Mining Range
+attribute.name.enderio.aoe.xz=Abbaureichweite
+
+# en: Mining Depth
+attribute.name.enderio.aoe.y=Abbautiefe
+
+# en: Double-Layer Capacitor
+enderio.activated.name=Doppelschicht-Kondensator
+
+# en: Craft a Simple Alloy Smelter
+enderio.advancement.alloy.1_alloy_smelter_get.desc=Stelle einen einfachen Legierungsschmelzofen her
+
+# en: Alloys and Enemies
+enderio.advancement.alloy.1_alloy_smelter_get.name=Legierungen und Feinde
+
+# en: Combine gold, redstone, and glowstone
+enderio.advancement.alloy.2_energetic_alloy_get.desc=Kombiniere Gold, Redstone und Glowstone
+
+# en: Energized Metal
+enderio.advancement.alloy.2_energetic_alloy_get.name=Energetisiertes Metall
+
+# en: Craft a Machine Chassis
+enderio.advancement.alloy.machine_chassis_get.desc=Stelle ein Maschinengehäuse her
+
+# en: The Culmination
+enderio.advancement.alloy.machine_chassis_get.name=Der Höhepunkt
+
+# en: Craft all simple machines
+enderio.advancement.challenge.1_all_simple_get.desc=Stelle alle einfachen Maschinen her
+
+# en: Start at the Beginning
+enderio.advancement.challenge.1_all_simple_get.name=Fang am Anfang an
+
+# en: Craft an Advanced Item Filter
+enderio.advancement.conduits.advanced_filter.desc=Stelle einen erweiterten Filter her
+
+# en: Maximum Control
+enderio.advancement.conduits.advanced_filter.name=Volle Kontrolle
+
+# en: Craft all of the core conduit types
+enderio.advancement.conduits.all_conduits.desc=Stelle alle Grundarten von Leitungen her
+
+# en: Jack of All Trades
+enderio.advancement.conduits.all_conduits.name=Hansdampf in allen Gassen
+
+# en: Craft all of the core filter types
+enderio.advancement.conduits.all_filters.desc=Stelle alle Grundarten von Filtern her
+
+# en: Getting Specific
+enderio.advancement.conduits.all_filters.name=Es wird konkret
+
+# en: Craft a Basic Item Filter
+enderio.advancement.conduits.basic_filter.desc=Stelle einen einfachen Filter her
+
+# en: Filtering For Dummies
+enderio.advancement.conduits.basic_filter.name=Filtern für Dummies
+
+# en: Craft a Big Advanced Item Filter
+enderio.advancement.conduits.big_advanced_filter.desc=Stelle einen großen erweiterten Filter her
+
+# en: One Filter to Rule Them All
+enderio.advancement.conduits.big_advanced_filter.name=Ein Filter, sie alle zu knechten
+
+# en: Craft a Big Item Filter
+enderio.advancement.conduits.big_filter.desc=Stelle einen großen Filter her
+
+# en: Maximum Size
+enderio.advancement.conduits.big_filter.name=Maximale Größe
+
+# en: Craft some Binder Composite
+enderio.advancement.conduits.binder_composite.desc=Stelle Bindergemisch her
+
+# en: I Am Not Grout!
+enderio.advancement.conduits.binder_composite.name=Ich bin kein Fugenmörtel!
+
+# en: Smelt some Conduit Binder
+enderio.advancement.conduits.conduit_binder.desc=Schmilz etwas Leitungsbinder
+
+# en: Universal Binder
+enderio.advancement.conduits.conduit_binder.name=Universalbinder
+
+# en: Craft some Energy Conduits
+enderio.advancement.conduits.energy_conduit.basic.desc=Stelle Energieleitungen her
+
+# en: Basic Energy
+enderio.advancement.conduits.energy_conduit.basic.name=Einfache Energie
+
+# en: Craft some Ender Energy Conduits
+enderio.advancement.conduits.energy_conduit.ender.desc=Stelle Ender-Energieleitungen her
+
+# en: Ender Energy
+enderio.advancement.conduits.energy_conduit.ender.name=Ender-Energie
+
+# en: Craft some Enhanced Energy Conduits
+enderio.advancement.conduits.energy_conduit.enhanced.desc=Stelle verbesserte Energieleitungen her
+
+# en: Enhanced Energy
+enderio.advancement.conduits.energy_conduit.enhanced.name=Verbesserte Energie
+
+# en: Craft some Fluid Conduits
+enderio.advancement.conduits.fluid_conduit.basic.desc=Stelle Flüssigkeitsleitungen her
+
+# en: Basic Fluid
+enderio.advancement.conduits.fluid_conduit.basic.name=Einfache Flüssigkeit
+
+# en: Craft some Ender Fluid Conduits
+enderio.advancement.conduits.fluid_conduit.ender.desc=Stelle Ender-Flüssigkeitsleitungen her
+
+# en: Instant Fluids, Just Add Ender
+enderio.advancement.conduits.fluid_conduit.ender.name=Sofort-Flüssigkeit, einfach Ender hinzufügen
+
+# en: Craft some Pressurized Fluid Conduits
+enderio.advancement.conduits.fluid_conduit.pressurized.desc=Stelle Druck-Flüssigkeitsleitungen her
+
+# en: Under Pressure
+enderio.advancement.conduits.fluid_conduit.pressurized.name=Unter Druck
+
+# en: Craft some Item Conduits
+enderio.advancement.conduits.item_conduit.desc=Stelle Gegenstandsleitungen her
+
+# en: Item Transfer
+enderio.advancement.conduits.item_conduit.name=Gegenstandstransport
+
+# en: Craft some Redstone Conduits
+enderio.advancement.conduits.redstone_conduit.desc=Stelle Redstone-Leitungen her
+
+# en: Redstone Transfer
+enderio.advancement.conduits.redstone_conduit.name=Redstone-Übertragung
+
+# en: How many pipes in one block?
+enderio.advancement.conduits.root.desc=Wie viele Rohre passen in einen Block?
+
+# en: Ender IO Conduits
+enderio.advancement.conduits.root.name=Ender IO: Leitungen
+
+# en: Craft a Stone Gear
+enderio.advancement.gear.g2_stone_gear.desc=Stelle ein Steinzahnrad her
+
+# en: Geologically Mechanical
+enderio.advancement.gear.g2_stone_gear.name=Geologisch mechanisch
+
+# en: Craft an Iron Gear
+enderio.advancement.gear.g3_iron_gear.desc=Stelle ein Eisenzahnrad her
+
+# en: Ferrously Mechanical
+enderio.advancement.gear.g3_iron_gear.name=Eisern mechanisch
+
+# en: Craft an Energized Bimetal Gear
+enderio.advancement.gear.g4_energized_gear.desc=Stelle ein energetisiertes Bimetallzahnrad her
+
+# en: Luminously Mechanical
+enderio.advancement.gear.g4_energized_gear.name=Leuchtend mechanisch
+
+# en: Craft a Vibrant Bimetal Gear
+enderio.advancement.gear.g5_vibrant_gear.desc=Stelle ein vibrierendes Bimetallzahnrad her
+
+# en: Mystically Mechanical
+enderio.advancement.gear.g5_vibrant_gear.name=Mystisch mechanisch
+
+# en: Craft a Wooden Gear
+enderio.advancement.gears.g1_wooden_gear.desc=Stelle ein Holzzahnrad her
+
+# en: Arboreally Mechanical
+enderio.advancement.gears.g1_wooden_gear.name=Baumig mechanisch
+
+# en: Begin your automation adventure
+enderio.advancement.machines.root.desc=Beginne dein Automatisierungsabenteuer
+
+# en: Ender IO Machines
+enderio.advancement.machines.root.name=Ender IO: Maschinen
+
+# en: A step closer to infinity
+enderio.advancement.root.desc=Ein Schritt näher an der Unendlichkeit
+
+# en: Ender IO Basics
+enderio.advancement.root.name=Ender IO: Grundlagen
+
+# en: Craft a simple SAG Mill
+enderio.advancement.sagmill.1_sagmill_get.desc=Stelle eine einfache SAG-Mühle her
+
+# en: Semi-Autogenous Grinding
+enderio.advancement.sagmill.1_sagmill_get.name=Halbautogenes Mahlen
+
+# en: Grind down some plant matter
+enderio.advancement.sagmill.2_sagmill_flowers.desc=Mahle etwas Pflanzenmaterial
+
+# en: Destroy Something Beautiful
+enderio.advancement.sagmill.2_sagmill_flowers.name=Zerstöre etwas Schönes
+
+# en: Grind down a dead bush
+enderio.advancement.sagmill.3_sagmill_bushes.desc=Mahle einen toten Busch
+
+# en: Useful in Death
+enderio.advancement.sagmill.3_sagmill_bushes.name=Nützlich im Tod
+
+# en: Combine some twigs and organic matter into dye
+enderio.advancement.sagmill.4_brown.desc=Mach aus Zweigen und organischem Material Farbstoff
+
+# en: Who Needs Jungles?
+enderio.advancement.sagmill.4_brown.name=Wer braucht schon Dschungel?
+
+# en: Caution: Do Not Eat
+enderio.advancement.sagmill.5_green.name=Achtung: Nicht essen
+
+# en: Grind down some coal
+enderio.advancement.sagmill.6_coal.desc=Mahle etwas Kohle
+
+# en: Chewing Dead Wood
+enderio.advancement.sagmill.6_coal.name=Totholz kauen
+
+# en: Who Needs Squid?
+enderio.advancement.sagmill.7_black.name=Wer braucht schon Tintenfische?
+
+# en: Grind down some Lapis Lazuli
+enderio.advancement.sagmill.8_blue.desc=Mahle etwas Lapislazuli
+
+# en: Bejeweled
+enderio.advancement.sagmill.8_blue.name=Juwelenbesetzt
+
+# en: Grind down some Quartz
+enderio.advancement.sagmill.9_white.desc=Mahle etwas Quarz
+
+# en: Bejeweled 2
+enderio.advancement.sagmill.9_white.name=Juwelenbesetzt 2
+
+# en: Craft some Organic Machine Powder Coating
+enderio.advancement.sagmill.a_powder_coating.desc=Stelle organische Maschinen-Pulverbeschichtung her
+
+# en: Classic Color
+enderio.advancement.sagmill.a_powder_coating.name=Klassische Farbe
+
+# en: Light Bedrock on fire and get a reward
+enderio.advancement.start.1_infinity_powder_get.desc=Zünde Grundgestein an und hol dir eine Belohnung
+
+# en: Collect the Infinite
+enderio.advancement.start.1_infinity_powder_get.name=Sammle das Unendliche
+
+# en: Make your first Machine Chassis
+enderio.advancement.start.2_simple_chassis_get.desc=Stelle dein erstes Maschinengehäuse her
+
+# en: The Third 'S' is Silent
+enderio.advancement.start.2_simple_chassis_get.name=Das dritte S ist stumm
+
+# en: Craft a Simple Stirling Generator
+enderio.advancement.stirling.1_stirling_generator_get.desc=Stelle einen einfachen Stirlinggenerator her
+
+# en: Harness the Heat
+enderio.advancement.stirling.1_stirling_generator_get.name=Bändige die Hitze
+
+# en: Not solid for animals
+enderio.block.tooltip.allowAnimals=Für Tiere durchlässig
+
+# en: Not solid for monsters
+enderio.block.tooltip.allowMonsters=Für Monster durchlässig
+
+# en: Not solid for players
+enderio.block.tooltip.allowPlayers=Für Spieler durchlässig
+
+# en: Solid only for animals
+enderio.block.tooltip.disallowAnimals=Nur für Tiere fest
+
+# en: Solid only for monsters
+enderio.block.tooltip.disallowMonsters=Nur für Monster fest
+
+# en: Solid only for players
+enderio.block.tooltip.disallowPlayers=Nur für Spieler fest
+
+# en: Conduit Bundle
+enderio.block_conduit_bundle=Leitungsbündel
+
+# en: Pay here
+enderio.block_creative_spawner.gui.offering=Hier bezahlen
+
+# en: Payment Template
+enderio.block_creative_spawner.gui.template=Zahlungsvorlage
+
+# en: Soul
+enderio.block_creative_spawner.gui.vial=Seele
+
+# en: Too many mobs
+enderio.block_powered_spawner.note.areaFull=Zu viele Kreaturen
+
+# en: Bad soul, cannot create entity
+enderio.block_powered_spawner.note.badSoul=Schlechte Seele, kann kein Objekt erzeugen
+
+# en: Denied by another mod
+enderio.block_powered_spawner.note.denied=Von einem anderen Mod verweigert
+
+# en: No viable space
+enderio.block_powered_spawner.note.noLocationAtAll=Kein brauchbarer Platz
+
+# en: No space found
+enderio.block_powered_spawner.note.noLocationFound=Kein Platz gefunden
+
+# en: No player in range
+enderio.block_powered_spawner.note.noPlayer=Kein Spieler in Reichweite
+
+# en: Cost Multiplier: %sx
+enderio.block_powered_spawner.tooltip.cost=Kostenfaktor: %sx
+
+# en: Empty
+enderio.block_powered_spawner.tooltip.empty=Leer
+
+# en: \u0020All panels can see the sun!
+enderio.block_solar_panel.probe.all_sun=Alle Module sehen die Sonne!
+
+# en: \u0020Energy was last accessed %s ticks ago
+enderio.block_solar_panel.probe.last_access=Zuletzt vor %s Ticks auf Energie zugegriffen
+
+# en: \u0020Panel at %s cannot see the sun!
+enderio.block_solar_panel.probe.no_sun=Das Modul bei %s sieht die Sonne nicht!
+
+# en: Max Output: %s
+enderio.block_solar_panel.tooltip.maxoutput=Max. Ausgabe: %s
+
+# en: In
+enderio.capbank.iodisplay.gain=Ein
+
+# en: Input
+enderio.capbank.iodisplay.input=Eingang
+
+# en: Out
+enderio.capbank.iodisplay.loss=Aus
+
+# en: Output
+enderio.capbank.iodisplay.output=Ausgang
+
+# en: Max Input
+enderio.capbank.max_in=Max. Eingabe
+
+# en: Max I/O
+enderio.capbank.max_io=Max. E/A
+
+# en: Max Output
+enderio.capbank.max_out=Max. Ausgabe
+
+# en: Not enough %s to teleport!
+enderio.chat.telepad.noFluid=Nicht genug %s zum Teleportieren!
+
+# en: Only §4%s §fmay harvest this block.
+enderio.chat.travel_accessable.error.harvest=Nur §4%s §fdarf diesen Block abbauen.
+
+# en: Only §4%s §fmay change this block's settings.
+enderio.chat.travel_accessable.error.private=Nur §4%s §fdarf die Einstellungen dieses Blocks ändern.
+
+# en: Dumping failed, output tank is not empty
+enderio.chat.vat.dump.fail=Umfüllen fehlgeschlagen, der Ausgangstank ist nicht leer
+
+# en: No such key
+enderio.command.config.error.key=Diesen Schlüssel gibt es nicht
+
+# en: No such section
+enderio.command.config.error.section=Diesen Abschnitt gibt es nicht
+
+# en: Invalid value. Possible: %s
+enderio.command.config.error.value=Ungültiger Wert. Möglich: %s
+
+# en: More with /enderio config help %s
+enderio.command.config.help.more=Mehr mit /enderio config help %s
+
+# en: Ender IO Configuration saved
+enderio.command.config.saved=Ender-IO-Konfiguration gespeichert
+
+# en: Players need to reconnect to experience the change
+enderio.command.config.warn.reconnect=Spieler müssen sich neu verbinden, um die Änderung zu sehen
+
+# en: Restrictions on possible values may apply
+enderio.command.config.warn.unchecked=Mögliche Werte können eingeschränkt sein
+
+# en: Capacitor Values
+enderio.config.capacitor=Kondensatorwerte
+
+# en: Capacitor Bank
+enderio.config.capbank=Kondensatorbank
+
+# en: Client Settings
+enderio.config.client=Client-Einstellungen
+
+# en: Conduits
+enderio.config.condit=Leitungen
+
+# en: Energy Conduits
+enderio.config.condit.energy=Energieleitungen
+
+# en: Fluid Conduits
+enderio.config.condit.fluid=Flüssigkeitsleitungen
+
+# en: Item Conduits
+enderio.config.condit.item=Gegenstandsleitungen
+
+# en: Redstone Conduits
+enderio.config.condit.redstone=Redstone-Leitungen
+
+# en: Experience Obelisk
+enderio.config.experience=Erfahrungsobelisk
+
+# en: Farming Station
+enderio.config.farm=Farmstation
+
+# en: "The commune is for life!"
+enderio.config.farm.tooltip=„Die Kommune ist fürs Leben!“
+
+# en: Generators
+enderio.config.generator=Generatoren
+
+# en: Combustion Generator
+enderio.config.generator.combustion=Verbrennungsgenerator
+
+# en: Solar Panels
+enderio.config.generator.solar=Solarmodule
+
+# en: Zombie Generator
+enderio.config.generator.zombie=Zombiegenerator
+
+# en: Inhibitor Obelisk
+enderio.config.inhibitor=Hemmobelisk
+
+# en: Armor
+enderio.config.items.darksteel.armor=Rüstung
+
+# en: Bow
+enderio.config.items.darksteel.bow=Bogen
+
+# en: Crook
+enderio.config.items.darksteel.crook=Hirtenstab
+
+# en: Shears
+enderio.config.items.darksteel.shears=Schere
+
+# en: Treetap
+enderio.config.items.darksteel.treetap=Baumzapfer
+
+# en: Chestplate: Elytra Upgrade
+enderio.config.items.darksteel.upgrades.elytra=Brustpanzer: Elytren-Upgrade
+
+# en: Empowered Upgrades
+enderio.config.items.darksteel.upgrades.empowered=Energetische Upgrades
+
+# en: Forestry Upgrades
+enderio.config.items.darksteel.upgrades.forestry=Forestry-Upgrades
+
+# en: Chestplate: Glider Upgrade
+enderio.config.items.darksteel.upgrades.glider=Brustpanzer: Gleiter-Upgrade
+
+# en: Helmet: Goggles of Revealing Upgrade
+enderio.config.items.darksteel.upgrades.gogglesofrevealing=Helm: Upgrade Brille der Enthüllung
+
+# en: Axe: Fork (Hoe) Upgrade
+enderio.config.items.darksteel.upgrades.hoe=Axt: Gabel-Upgrade (Hacke)
+
+# en: Boots: Jump Upgrade
+enderio.config.items.darksteel.upgrades.jump=Stiefel: Sprung-Upgrade
+
+# en: Helmet: Night Vision Upgrade
+enderio.config.items.darksteel.upgrades.nightvision=Helm: Nachtsicht-Upgrade
+
+# en: Helmet: Padding Upgrade
+enderio.config.items.darksteel.upgrades.padding=Helm: Polster-Upgrade
+
+# en: Helmet: Sound Locator Upgrade
+enderio.config.items.darksteel.upgrades.soundlocator=Helm: Fledermausohren-Upgrade
+
+# en: Pickaxe: Spoon (Shovel) Upgrade
+enderio.config.items.darksteel.upgrades.spoon=Spitzhacke: Löffel-Upgrade (Schaufel)
+
+# en: Leggings: Swimming Upgrade
+enderio.config.items.darksteel.upgrades.swim=Beinschutz: Schwimm-Upgrade
+
+# en: Armor: Thaumaturge's Robes Upgrades
+enderio.config.items.darksteel.upgrades.thaumaturgerobes=Rüstung: Upgrades der Thaumaturgenroben
+
+# en: Helmet: The One Probe Upgrade
+enderio.config.items.darksteel.upgrades.theoneprobe=Helm: The-One-Probe-Upgrade
+
+# en: Pickaxe/Sword: Travel Upgrade
+enderio.config.items.darksteel.upgrades.travel=Spitzhacke/Schwert: Reise-Upgrade
+
+# en: How do they work?
+enderio.config.items.magnet.tooltip=Wie funktionieren die?
+
+# en: Killer Joe
+enderio.config.killerjoe=Killer Joe
+
+# en: Painter Recipes
+enderio.config.recipe.painter=Malrezepte
+
+# en: Soulbinder
+enderio.config.soulbinder=Seelenbinder
+
+# en: Powered Spawner
+enderio.config.spawner=Energie-Spawner
+
+# en: I ran out of witty tooltips.
+enderio.config.spawner.tooltip=Mir sind die witzigen Tooltips ausgegangen.
+
+# en: Tank
+enderio.config.tank=Tank
+
+# en: TelePad
+enderio.config.telepad=TelePad
+
+# en: Tranceiver
+enderio.config.tranceiver=Transceiver
+
+# en: Vacuum Chest/XP Vacuum
+enderio.config.vacuum=Saugtruhe/Erfahrungssauger
+
+# en: Vat
+enderio.config.vat=Bottich
+
+# en: Weather Obelisk
+enderio.config.weather=Wetterobelisk
+
+# en: Micro Anvil
+enderio.darksteel.upgrade.anvil.0.name=Mikroamboss
+
+# en: Mini Anvil
+enderio.darksteel.upgrade.anvil.1.name=Miniamboss
+
+# en: Pocket Anvil
+enderio.darksteel.upgrade.anvil.2.name=Taschenamboss
+
+# en: Apiarist's Shirt
+enderio.darksteel.upgrade.apiarist_armor.chest.name=Imkerhemd
+
+# en: Protection against bees
+enderio.darksteel.upgrade.apiarist_armor.chest.tooltip.detailed.line1=Schutz vor Bienen
+
+# en: Apiarist's Shoes
+enderio.darksteel.upgrade.apiarist_armor.feet.name=Imkerschuhe
+
+# en: Protection against bees
+enderio.darksteel.upgrade.apiarist_armor.feet.tooltip.detailed.line1=Schutz vor Bienen
+
+# en: Apiarist's Hat
+enderio.darksteel.upgrade.apiarist_armor.head.name=Imkerhut
+
+# en: Protection against bees
+enderio.darksteel.upgrade.apiarist_armor.head.tooltip.detailed.line1=Schutz vor Bienen
+
+# en: Apiarist's Pants
+enderio.darksteel.upgrade.apiarist_armor.legs.name=Imkerhose
+
+# en: Protection against bees
+enderio.darksteel.upgrade.apiarist_armor.legs.tooltip.detailed.line1=Schutz vor Bienen
+
+# en: Carpeting
+enderio.darksteel.upgrade.carpet.name=Teppichboden
+
+# en: Flattens the explosive force into a carpet.
+enderio.darksteel.upgrade.carpet.tooltip.detailed.line1=Verteilt die Sprengkraft flach wie einen Teppich.
+
+# en: Depth
+enderio.darksteel.upgrade.depth.name=Tiefe
+
+# en: Directs the explosive force away from the player.
+enderio.darksteel.upgrade.depth.tooltip.detailed.line1=Lenkt die Sprengkraft vom Spieler weg.
+
+# en: Direct
+enderio.darksteel.upgrade.direct.name=Direkt
+
+# en: Teleports mined things directly into your inventory
+enderio.darksteel.upgrade.direct.tooltip.detailed.line1=Teleportiert Abgebautes direkt in dein Inventar
+
+# en: Magic is hidden from plain sight
+enderio.darksteel.upgrade.gogglesOfRevealing.disabled=Magie bleibt dem bloßen Auge verborgen
+
+# en: Magic is being revealed
+enderio.darksteel.upgrade.gogglesOfRevealing.enabled=Magie wird enthüllt
+
+# en: Revealing
+enderio.darksteel.upgrade.gogglesOfRevealing.name=Enthüllung
+
+# en: Vis Discount: 5%
+enderio.darksteel.upgrade.gogglesOfRevealing.tooltip.detailed.line1=Vis-Rabatt: 5%
+
+# en: Inventory I
+enderio.darksteel.upgrade.inv.0.name=Inventar I
+
+# en: Adds an inventory to your armor
+enderio.darksteel.upgrade.inv.0.tooltip.detailed.line1=Gibt deiner Rüstung ein Inventar
+
+# en: The size depends on the armor type
+enderio.darksteel.upgrade.inv.0.tooltip.detailed.line2=Die Größe hängt von der Rüstungsart ab
+
+# en: Inventory II
+enderio.darksteel.upgrade.inv.1.name=Inventar II
+
+# en: Increases the size of your armor's inventory
+enderio.darksteel.upgrade.inv.1.tooltip.detailed.line1=Vergrößert das Inventar deiner Rüstung
+
+# en: Inventory III
+enderio.darksteel.upgrade.inv.2.name=Inventar III
+
+# en: Increases the size of your armor's inventory
+enderio.darksteel.upgrade.inv.2.tooltip.detailed.line1=Vergrößert das Inventar deiner Rüstung
+
+# en: Item too big for the armor inventory
+enderio.darksteel.upgrade.inv.big=Der Gegenstand ist zu groß für das Rüstungsinventar
+
+# en: Cannot put a bag into the armor inventory
+enderio.darksteel.upgrade.inv.container=Eine Tasche kann nicht ins Rüstungsinventar
+
+# en: Jump Disabled
+enderio.darksteel.upgrade.jump_one.disabled=Sprung aus
+
+# en: Jump Enabled
+enderio.darksteel.upgrade.jump_one.enabled=Sprung an
+
+# en: Naturalist's Eye
+enderio.darksteel.upgrade.naturalist_eye.name=Auge des Naturforschers
+
+# en: Shows pollinated tree leaves
+enderio.darksteel.upgrade.naturalist_eye.tooltip.detailed.line1=Zeigt bestäubtes Laub
+
+# en: Padding
+enderio.darksteel.upgrade.padding.name=Polsterung
+
+# en: Muffles nearby sounds
+enderio.darksteel.upgrade.padding.tooltip.detailed.line1=Dämpft Geräusche in der Nähe
+
+# en: Simple Solar
+enderio.darksteel.upgrade.solar_0.name=Einfaches Solarmodul
+
+# en: Generates power from the sun.
+enderio.darksteel.upgrade.solar_0.tooltip.detailed.line1=Erzeugt Energie aus Sonnenlicht.
+
+# en: Solar I
+enderio.darksteel.upgrade.solar_1.name=Solar I
+
+# en: Generates power from the sun.
+enderio.darksteel.upgrade.solar_1.tooltip.detailed.line1=Erzeugt Energie aus Sonnenlicht.
+
+# en: Solar II
+enderio.darksteel.upgrade.solar_2.name=Solar II
+
+# en: Generates power from the sun.
+enderio.darksteel.upgrade.solar_2.tooltip.detailed.line1=Erzeugt Energie aus Sonnenlicht.
+
+# en: Solar III
+enderio.darksteel.upgrade.solar_3.name=Solar III
+
+# en: Generates power from the sun.
+enderio.darksteel.upgrade.solar_3.tooltip.detailed.line1=Erzeugt Energie aus Sonnenlicht.
+
+# en: Solar IV
+enderio.darksteel.upgrade.solar_4.name=Solar IV
+
+# en: Generates power from the sun.
+enderio.darksteel.upgrade.solar_4.tooltip.detailed.line1=Erzeugt Energie aus Sonnenlicht.
+
+# en: Solar V
+enderio.darksteel.upgrade.solar_5.name=Solar V
+
+# en: Generates power from the sun.
+enderio.darksteel.upgrade.solar_5.tooltip.detailed.line1=Erzeugt Energie aus Sonnenlicht.
+
+# en: Solar VI
+enderio.darksteel.upgrade.solar_6.name=Solar VI
+
+# en: Generates power from the sun.
+enderio.darksteel.upgrade.solar_6.tooltip.detailed.line1=Erzeugt Energie aus Sonnenlicht.
+
+# en: Speed Disabled
+enderio.darksteel.upgrade.speed_one.disabled=Superschnelligkeit aus
+
+# en: Speed Active
+enderio.darksteel.upgrade.speed_one.enabled=Superschnelligkeit an
+
+# en: Step Assist Disabled
+enderio.darksteel.upgrade.step_assist.disabled=Stufenhilfe aus
+
+# en: Step Assist Active
+enderio.darksteel.upgrade.step_assist.enabled=Stufenhilfe an
+
+# en: Step Assist
+enderio.darksteel.upgrade.step_assist.name=Stufenhilfe
+
+# en: Thaumaturge's Robe
+enderio.darksteel.upgrade.thaumaturge_robes.chest.name=Thaumaturgenrobe
+
+# en: Vis Discount: 3%
+enderio.darksteel.upgrade.thaumaturge_robes.chest.tooltip.detailed.line1=Vis-Rabatt: 3%
+
+# en: Thaumaturge's Boots
+enderio.darksteel.upgrade.thaumaturge_robes.feet.name=Thaumaturgenstiefel
+
+# en: Vis Discount: 2%
+enderio.darksteel.upgrade.thaumaturge_robes.feet.tooltip.detailed.line1=Vis-Rabatt: 2%
+
+# en: Thaumaturge's Leggings
+enderio.darksteel.upgrade.thaumaturge_robes.legs.name=Thaumaturgenhose
+
+# en: Vis Discount: 3%
+enderio.darksteel.upgrade.thaumaturge_robes.legs.tooltip.detailed.line1=Vis-Rabatt: 3%
+
+# en: Explosive Disabled
+enderio.darksteel.upgrade.tnt.0.disabled=Explosiv aus
+
+# en: Explosive Active
+enderio.darksteel.upgrade.tnt.0.enabled=Explosiv an
+
+# en: Explosive I
+enderio.darksteel.upgrade.tnt.0.name=Explosiv I
+
+# en: For problems that look like nails.
+enderio.darksteel.upgrade.tnt.0.tooltip.detailed.line2=Für Probleme, die wie Nägel aussehen.
+
+# en: Explosive II
+enderio.darksteel.upgrade.tnt.1.name=Explosiv II
+
+# en: For problems that look like nails.
+enderio.darksteel.upgrade.tnt.1.tooltip.detailed.line2=Für Probleme, die wie Nägel aussehen.
+
+# en: Explosive III
+enderio.darksteel.upgrade.tnt.2.name=Explosiv III
+
+# en: For problems that look like nails.
+enderio.darksteel.upgrade.tnt.2.tooltip.detailed.line2=Für Probleme, die wie Nägel aussehen.
+
+# en: Explosive IV
+enderio.darksteel.upgrade.tnt.3.name=Explosiv IV
+
+# en: For problems that look like combs.
+enderio.darksteel.upgrade.tnt.3.tooltip.detailed.line2=Für Probleme, die wie Waben aussehen.
+
+# en: Explosive V
+enderio.darksteel.upgrade.tnt.4.name=Explosiv V
+
+# en: https://youtu.be/ygE01sOhzz0
+enderio.darksteel.upgrade.tnt.4.tooltip.detailed.line2=https://youtu.be/ygE01sOhzz0
+
+# en: The One Probe Disabled
+enderio.darksteel.upgrade.top.disabled=The One Probe aus
+
+# en: The One Probe Enabled
+enderio.darksteel.upgrade.top.enabled=The One Probe an
+
+# en: Dark Steel Armors
+enderio.darksteel.upgrades.armor=Dunkelstahlrüstungen
+
+# en: Dark Steel Chestplates
+enderio.darksteel.upgrades.armor.chest=Dunkelstahlbrustpanzer
+
+# en: Dark Steel Boots
+enderio.darksteel.upgrades.armor.feet=Dunkelstahlstiefel
+
+# en: Dark Steel Helmets
+enderio.darksteel.upgrades.armor.head=Dunkelstahlhelme
+
+# en: Dark Steel Leg Armor
+enderio.darksteel.upgrades.armor.legs=Dunkelstahlbeinschutz
+
+# en: Requires item to be empowered
+enderio.darksteel.upgrades.check.prerequisite.energy=Der Gegenstand muss energetisiert sein
+
+# en: Requires upgrade "%s" to be installed
+enderio.darksteel.upgrades.check.prerequisite.missing=Braucht das eingebaute Upgrade „%s“
+
+# en: Any Dark Steel Item
+enderio.darksteel.upgrades.everything=Beliebiger Dunkelstahlgegenstand
+
+# en: Upgrade activated
+enderio.darksteel.upgrades.gui.activated=Upgrade aktiviert
+
+# en: No upgradeable Dark Steel items equipped
+enderio.darksteel.upgrades.gui.no_items=Keine aufrüstbaren Dunkelstahlgegenstände angelegt
+
+# en: Put an upgradeable item into the slot
+enderio.darksteel.upgrades.gui.not_inserted=Lege einen aufrüstbaren Gegenstand in den Platz
+
+# en: No upgradeable item equipped
+enderio.darksteel.upgrades.gui.not_installed=Kein aufrüstbarer Gegenstand angelegt
+
+# en: %s levels needed to activate this upgrade
+enderio.darksteel.upgrades.gui.not_levels=%s Level nötig, um dieses Upgrade zu aktivieren
+
+# en: Storage
+enderio.darksteel.upgrades.gui.storage=Speicher
+
+# en: Dark Steel Tools
+enderio.darksteel.upgrades.tools=Dunkelstahlwerkzeuge
+
+# en: Dark Steel Axes
+enderio.darksteel.upgrades.tools.axe=Dunkelstahläxte
+
+# en: Dark Steel Crooks
+enderio.darksteel.upgrades.tools.crook=Dunkelstahl-Hirtenstäbe
+
+# en: Dark Steel Pickaxes
+enderio.darksteel.upgrades.tools.pickaxe=Dunkelstahlspitzhacken
+
+# en: Needs to be applied to an item
+enderio.darksteel.upgrades.tooltip.apply.line1=Muss auf einen Gegenstand angewendet werden
+
+# en: Depends on:
+enderio.darksteel.upgrades.tooltip.dependencies=Hängt ab von:
+
+# en: Can be applied to:
+enderio.darksteel.upgrades.tooltip.itemclasses=Anwendbar auf:
+
+# en: %s levels needed to activate this upgrade
+enderio.darksteel.upgrades.tooltip.levels.line1=%s Level nötig, um dieses Upgrade zu aktivieren
+
+# en: (Activate this upgrade by right-clicking)
+enderio.darksteel.upgrades.tooltip.levels.line2=(Upgrade per Rechtsklick aktivieren)
+
+# en: Upgrade for Dark Steel Items
+enderio.darksteel.upgrades.tooltip.main=Upgrade für Dunkelstahlgegenstände
+
+# en: Dark Steel Weapons
+enderio.darksteel.upgrades.weapons=Dunkelstahlwaffen
+
+# en: Dark Steel Swords
+enderio.darksteel.upgrades.weapons.sword=Dunkelstahlschwerter
+
+# en: Octadic Capacitor
+enderio.ender.name=Oktadischer Kondensator
+
+# en: Down
+enderio.facing.down=Unten
+
+# en: East
+enderio.facing.east=Osten
+
+# en: North
+enderio.facing.north=Norden
+
+# en: South
+enderio.facing.south=Süden
+
+# en: Up
+enderio.facing.up=Oben
+
+# en: West
+enderio.facing.west=Westen
+
+# en: No Treetap
+enderio.farm.note.noTreetap=Kein Baumzapfer
+
+# en: No Water
+enderio.farm.note.noWater=Kein Wasser
+
+# en: mB/t
+enderio.fluid.millibuckets_tick=mB/t
+
+# en: %s%% efficiency
+enderio.format.percent_efficiency=%s%% Effizienz
+
+# en: %sSAG Mill Grinding Ball
+enderio.grindingball.tooltip.line1=%sMahlkugel für die SAG-Mühle
+
+# en: %sMain Output %s%%
+enderio.grindingball.tooltip.line2=%sHauptausbeute %s%%
+
+# en: %sBonus Output %s%%
+enderio.grindingball.tooltip.line3=%sZusatzausbeute %s%%
+
+# en: All Smelting
+enderio.gui.alloy.mode.all=Alles Schmelzen
+
+# en: Alloys Only
+enderio.gui.alloy.mode.alloy=Nur Legierungen
+
+# en: Furnace Only
+enderio.gui.alloy.mode.furnace=Nur Ofen
+
+# en: Furnace Mode
+enderio.gui.alloy.mode.heading=Ofenmodus
+
+# en: This is not your stuff!
+enderio.gui.block_death_pouch.not_owner=Das sind nicht deine Sachen!
+
+# en: Max In:
+enderio.gui.buffer.in=Max. Ein:
+
+# en: In/Out Max: %s
+enderio.gui.buffer.maxio=Ein/Aus max.: %s
+
+# en: Max Out:
+enderio.gui.buffer.out=Max. Aus:
+
+# en: Input
+enderio.gui.cap_bank.input_mode=Eingang
+
+# en: Input Redstone Mode
+enderio.gui.cap_bank.input_rs=Redstone-Modus Eingang
+
+# en: Max Input
+enderio.gui.cap_bank.max_input=Max. Eingabe
+
+# en: Max I/O
+enderio.gui.cap_bank.max_io=Max. E/A
+
+# en: Max Output
+enderio.gui.cap_bank.max_output=Max. Ausgabe
+
+# en: Output
+enderio.gui.cap_bank.output_mode=Ausgang
+
+# en: Output Redstone Mode
+enderio.gui.cap_bank.output_rs=Redstone-Modus Ausgang
+
+# en: Coolant: %s
+enderio.gui.combustion_generator.coolantTank=Kühlmittel: %s
+
+# en: Coolant
+enderio.gui.combustion_generator.coolantTank.empty=Kühlmittel
+
+# en: Fuel: %s
+enderio.gui.combustion_generator.fuelTank=Brennstoff: %s
+
+# en: Fuel
+enderio.gui.combustion_generator.fuelTank.empty=Brennstoff
+
+# en: Generating: %s
+enderio.gui.combustion_generator.output=Erzeugt: %s
+
+# en: In / Out
+enderio.gui.conduit.io_mode.in_out=Ein / Aus
+
+# en: Extract
+enderio.gui.conduit.io_mode.input=Entnehmen
+
+# en: Insert
+enderio.gui.conduit.io_mode.output=Einfügen
+
+# en: Filter Both Species
+enderio.gui.conduit.item.species.both_icon=Beide Arten filtern
+
+# en: Filter Primary Species
+enderio.gui.conduit.item.species.primary_icon=Primärart filtern
+
+# en: Filter Secondary Species
+enderio.gui.conduit.item.species.secondary_icon=Sekundärart filtern
+
+# en: Conduit partially in unloaded chunk(s)
+enderio.gui.conduit.network.unloaded=Leitung liegt teilweise in nicht geladenen Chunks
+
+# en: Bundle Full
+enderio.gui.conduit_bundle_full=Bündel voll
+
+# en: Channel
+enderio.gui.conduit_channel=Kanal
+
+# en: Disabled
+enderio.gui.conduit_disabled_mode=Deaktiviert
+
+# en: Enabled
+enderio.gui.conduit_enabled_mode=Aktiviert
+
+# en: Energy Conduit
+enderio.gui.conduit_energy.header=Energieleitung
+
+# en: Extract
+enderio.gui.conduit_extract_mode=Entnehmen
+
+# en: Fluid Conduit
+enderio.gui.conduit_fluid.header=Flüssigkeitsleitung
+
+# en: Insert
+enderio.gui.conduit_insert_mode=Einfügen
+
+# en: Item Conduit
+enderio.gui.conduit_item.header=Gegenstandsleitung
+
+# en: \u0020- Item %s has no valid outputs
+enderio.gui.conduit_probe.item.extract.item.no_targets=- Gegenstand %s hat kein gültiges Ziel
+
+# en: \u0020- Item %s will be inserted into:
+enderio.gui.conduit_probe.item.extract.item.targets=- Gegenstand %s geht nach:
+
+# en: \u0020- Extracted items have no valid outputs
+enderio.gui.conduit_probe.item.extract.no_item.no_targets=- Entnommene Gegenstände haben kein gültiges Ziel
+
+# en: \u0020- Extracted items will be inserted into:
+enderio.gui.conduit_probe.item.extract.no_item.targets=- Entnommene Gegenstände gehen nach:
+
+# en: Item Conduit connection to: %s
+enderio.gui.conduit_probe.item.heading=Gegenstandsleitung verbunden mit: %s
+
+# en: Item Conduit has no external connections
+enderio.gui.conduit_probe.item.heading.no_connections=Die Gegenstandsleitung hat keine Verbindungen nach außen
+
+# en: \u0020- Can receive item %s from:
+enderio.gui.conduit_probe.item.receive.item=- Kann Gegenstand %s annehmen von:
+
+# en: \u0020- Can receive items from:
+enderio.gui.conduit_probe.item.receive.items=- Kann Gegenstände annehmen von:
+
+# en: \u0020- Can not receive item %s
+enderio.gui.conduit_probe.item.receive.no_item=- Kann Gegenstand %s nicht annehmen
+
+# en: \u0020- Can not receive items
+enderio.gui.conduit_probe.item.receive.no_items=- Kann keine Gegenstände annehmen
+
+# en: Energy Conduit
+enderio.gui.conduit_probe.power.tracked_conduit.line1=Energieleitung
+
+# en: \u0020- Internal Buffer: %s
+enderio.gui.conduit_probe.power.tracked_conduit.line2=- Interner Puffer: %s
+
+# en: \u0020- Average output over 5 seconds: %s
+enderio.gui.conduit_probe.power.tracked_conduit.line3=- Durchschnittliche Ausgabe über 5 Sekunden: %s
+
+# en: \u0020- Average input over 5 seconds: %s
+enderio.gui.conduit_probe.power.tracked_conduit.line4=- Durchschnittliche Eingabe über 5 Sekunden: %s
+
+# en: Energy Network
+enderio.gui.conduit_probe.power.tracked_network.line1=Energienetz
+
+# en: \u0020- Conduit Storage: %s
+enderio.gui.conduit_probe.power.tracked_network.line2=- Speicher der Leitungen: %s
+
+# en: \u0020- Capacitor Bank Storage: %s
+enderio.gui.conduit_probe.power.tracked_network.line3=- Speicher der Kondensatorbank: %s
+
+# en: \u0020- Machine Buffers: %s
+enderio.gui.conduit_probe.power.tracked_network.line4=- Puffer der Maschinen: %s
+
+# en: \u0020- Average output over 5 seconds: %s
+enderio.gui.conduit_probe.power.tracked_network.line5=- Durchschnittliche Ausgabe über 5 Sekunden: %s
+
+# en: \u0020- Average input over 5 seconds: %s
+enderio.gui.conduit_probe.power.tracked_network.line6=- Durchschnittliche Eingabe über 5 Sekunden: %s
+
+# en: \u0020- Reads redstone level %s
+enderio.gui.conduit_probe.redstone.external=- Liest Redstone-Stärke %s
+
+# en: Redstone Conduit connection to: %s
+enderio.gui.conduit_probe.redstone.heading=Redstone-Leitung verbunden mit: %s
+
+# en: Redstone Conduit has no external connections
+enderio.gui.conduit_probe.redstone.heading.no_connections=Die Redstone-Leitung hat keine Verbindungen nach außen
+
+# en: \u0020- Provides strong signal level %s
+enderio.gui.conduit_probe.redstone.strong=- Gibt starkes Signal der Stärke %s
+
+# en: \u0020- Provides weak signal level %s
+enderio.gui.conduit_probe.redstone.weak=- Gibt schwaches Signal der Stärke %s
+
+# en: Redstone Conduit
+enderio.gui.conduit_redstone.header=Redstone-Leitung
+
+# en: Buffering Single Items
+enderio.gui.crafter.buffering_single=Puffert einzelne Gegenstände
+
+# en: Buffering Item Stacks
+enderio.gui.crafter.buffering_stack=Puffert Gegenstandsstapel
+
+# en: Per Craft: %s
+enderio.gui.crafter.use_per_craft=Pro Fertigung: %s
+
+# en: Disabled
+enderio.gui.disabled=Deaktiviert
+
+# en: Enabled
+enderio.gui.enabled=Aktiviert
+
+# en: Big Enchantment Item Filter
+enderio.gui.enchantment_filter_big=Großer Verzauberungsfilter
+
+# en: Enchantment Item Filter
+enderio.gui.enchantment_filter_normal=Verzauberungsfilter
+
+# en: Clear
+enderio.gui.existing.item_filter.clear=Leeren
+
+# en: Clear the snapshot
+enderio.gui.existing.item_filter.clear2=Momentaufnahme löschen
+
+# en: Merge
+enderio.gui.existing.item_filter.merge=Zusammenführen
+
+# en: Merge the current snapshot with a new one
+enderio.gui.existing.item_filter.merge2=Aktuelle Momentaufnahme mit einer neuen zusammenführen
+
+# en: Show
+enderio.gui.existing.item_filter.show=Zeigen
+
+# en: Show the current snapshot
+enderio.gui.existing.item_filter.show2=Aktuelle Momentaufnahme zeigen
+
+# en: Snapshot
+enderio.gui.existing.item_filter.snapshot=Momentaufnahme
+
+# en: Existing Item Filter
+enderio.gui.existing_item_filter=Bestandsfilter
+
+# en: Base Use: %s
+enderio.gui.farm.baseUse=Grundverbrauch: %s
+
+# en: Configure IO
+enderio.gui.generic.ioMode.overlay.tooltip=E/A einstellen
+
+# en: Configure IO
+enderio.gui.generic.ioMode.overlay.tooltip.visible.line1=E/A einstellen
+
+# en: Shift click to reset all sides
+enderio.gui.generic.ioMode.overlay.tooltip.visible.line2=Umschalt-Klick setzt alle Seiten zurück
+
+# en: to their default setting
+enderio.gui.generic.ioMode.overlay.tooltip.visible.line3=auf ihre Standardeinstellung
+
+# en: Output Locked
+enderio.gui.impulse_hopper.locked=Ausgang gesperrt
+
+# en: Output Unlocked
+enderio.gui.impulse_hopper.unlocked=Ausgang entsperrt
+
+# en: - %s <-- you are here
+enderio.gui.infinity_recipe_dimensions.list.here=- %s <-- du bist hier
+
+# en: Some Dimensions
+enderio.gui.infinity_recipe_dimensions.multi=Manche Dimensionen
+
+# en: You are currently not in one of these
+enderio.gui.infinity_recipe_dimensions.nothere=Du bist gerade in keiner davon
+
+# en: Can be crafted in:
+enderio.gui.infinity_recipe_dimensions.these=Herstellbar in:
+
+# en: Start when < 
+enderio.gui.inventorySensor.control1=Starten bei < 
+
+# en: Stop when >=
+enderio.gui.inventorySensor.control2=Stoppen bei >=
+
+# en: Crafting grid
+enderio.gui.inventorypanel.header.crafting=Fertigungsfeld
+
+# en: Return area
+enderio.gui.inventorypanel.header.return=Rückgabebereich
+
+# en: Storage area
+enderio.gui.inventorypanel.header.storage=Lagerbereich
+
+# en: <filter by name>
+enderio.gui.inventorypanel.info.filter=<nach Name filtern>
+
+# en: <No Connection>
+enderio.gui.inventorypanel.info.noconnection=<Keine Verbindung>
+
+# en: <Out of Fuel>
+enderio.gui.inventorypanel.info.offline=<Kein Brennstoff>
+
+# en: Store the current crafting recipe
+enderio.gui.inventorypanel.tooltip.addrecipe.line1=Aktuelles Fertigungsrezept speichern
+
+# en: A maximum of 6 recipes can be stored.
+enderio.gui.inventorypanel.tooltip.addrecipe.line2=Höchstens 6 Rezepte können gespeichert werden.
+
+# en: items for one crafting operation into the grid.
+enderio.gui.inventorypanel.tooltip.addrecipe.line4=Gegenstände für einen Fertigungsvorgang ins Feld.
+
+# en: Shift left clicking tries to fill the crafting
+enderio.gui.inventorypanel.tooltip.addrecipe.line5=Umschalt-Linksklick versucht, das Fertigungs
+
+# en: grid to the maximum.
+enderio.gui.inventorypanel.tooltip.addrecipe.line6=-Feld bis zum Maximum.
+
+# en: Right click a stored recipe to delete it.
+enderio.gui.inventorypanel.tooltip.addrecipe.line7=Rechtsklick auf ein gespeichertes Rezept löscht es.
+
+# en: Clear crafting grid
+enderio.gui.inventorypanel.tooltip.clear.line1=Fertigungsfeld leeren
+
+# en: Moves all items to the return area
+enderio.gui.inventorypanel.tooltip.clear.line2=Verschiebt alle Gegenstände in den Rückgabebereich
+
+# en: Filter card slot
+enderio.gui.inventorypanel.tooltip.filterslot.line1=Platz für die Filterkarte
+
+# en: Place configured item filters in
+enderio.gui.inventorypanel.tooltip.filterslot.line2=Lege eingestellte Gegenstandsfilter in
+
+# en: here to select which items to show.
+enderio.gui.inventorypanel.tooltip.filterslot.line3=hier, um zu wählen, welche Gegenstände angezeigt werden.
+
+# en: Nutrient Tank
+enderio.gui.inventorypanel.tooltip.fuelTank=Nährstofftank
+
+# en: Items Stored: %s
+enderio.gui.inventorypanel.tooltip.itemsstored=Gespeicherte Gegenstände: %s
+
+# en: CTRL-RIGHT-CLICK to delete recipe
+enderio.gui.inventorypanel.tooltip.recipe.delete=STRG-RECHTSKLICK löscht das Rezept
+
+# en: CLICK to load recipe
+enderio.gui.inventorypanel.tooltip.recipe.load=KLICKEN, um das Rezept zu laden
+
+# en: SHIFT-CLICK to load recipe with stacks
+enderio.gui.inventorypanel.tooltip.recipe.loadstacks=UMSCHALT-KLICK lädt das Rezept mit Stapeln
+
+# en: CLICK to store recipe
+enderio.gui.inventorypanel.tooltip.recipe.store=KLICKEN, um das Rezept zu speichern
+
+# en: Refills the crafting grid.
+enderio.gui.inventorypanel.tooltip.refill.line1=Füllt das Fertigungsfeld nach.
+
+# en: Click to place items
+enderio.gui.inventorypanel.tooltip.refill.line2=Klicken, um Gegenstände abzulegen
+
+# en: for one crafting operation,
+enderio.gui.inventorypanel.tooltip.refill.line3=für einen Fertigungsvorgang,
+
+# en: shift click to place as
+enderio.gui.inventorypanel.tooltip.refill.line4=Umschalt-Klick zum Platzieren als
+
+# en: many items as possible.
+enderio.gui.inventorypanel.tooltip.refill.line5=viele Gegenstände wie möglich.
+
+# en: Item return area
+enderio.gui.inventorypanel.tooltip.return.line1=Rückgabebereich
+
+# en: Items placed here can be extracted
+enderio.gui.inventorypanel.tooltip.return.line2=Hier abgelegte Gegenstände können entnommen werden
+
+# en: by an item conduit, but will not be
+enderio.gui.inventorypanel.tooltip.return.line3=von einer Gegenstandsleitung, wird aber nicht
+
+# en: used for crafting.
+enderio.gui.inventorypanel.tooltip.return.line4=zum Herstellen benutzt.
+
+# en: Click to change into storage area.
+enderio.gui.inventorypanel.tooltip.return.line5=Klicken, um zum Lagerbereich zu wechseln.
+
+# en: Sort items by their quantity
+enderio.gui.inventorypanel.tooltip.sort.count_down.line1=Gegenstände nach Anzahl sortieren
+
+# en: Starting with the highest quantity
+enderio.gui.inventorypanel.tooltip.sort.count_down.line2=Größte Anzahl zuerst
+
+# en: Sort items by their quantity
+enderio.gui.inventorypanel.tooltip.sort.count_up.line1=Gegenstände nach Anzahl sortieren
+
+# en: Starting with the lonely ones
+enderio.gui.inventorypanel.tooltip.sort.count_up.line2=Einzelstücke zuerst
+
+# en: Sort items by mod ID
+enderio.gui.inventorypanel.tooltip.sort.mod_down.line1=Gegenstände nach Mod-ID sortieren
+
+# en: Sort items by mod ID
+enderio.gui.inventorypanel.tooltip.sort.mod_up.line1=Gegenstände nach Mod-ID sortieren
+
+# en: Starting at the end of the alphabet
+enderio.gui.inventorypanel.tooltip.sort.mod_up.line3=Vom Ende des Alphabets her
+
+# en: Sort items by name
+enderio.gui.inventorypanel.tooltip.sort.name_down.line1=Gegenstände nach Name sortieren
+
+# en: Sort items by name
+enderio.gui.inventorypanel.tooltip.sort.name_up.line1=Gegenstände nach Name sortieren
+
+# en: Starting at the end of the alphabet
+enderio.gui.inventorypanel.tooltip.sort.name_up.line2=Vom Ende des Alphabets her
+
+# en: Item storage area
+enderio.gui.inventorypanel.tooltip.storage.line1=Lagerbereich
+
+# en: Small temporary item storage area.
+enderio.gui.inventorypanel.tooltip.storage.line2=Kleiner vorübergehender Lagerbereich.
+
+# en: Click to change into return area
+enderio.gui.inventorypanel.tooltip.storage.line3=Klicken, um zum Rückgabebereich zu wechseln
+
+# en: NEI/JEI Sync
+enderio.gui.inventorypanel.tooltip.sync=NEI/JEI-Abgleich
+
+# en: JEI Sync
+enderio.gui.inventorypanel.tooltip.sync.jei=JEI-Abgleich
+
+# en: Text entered into filter field will be remembered.
+enderio.gui.inventorypanel.tooltip.sync.jei.line1=Text im Filterfeld wird gemerkt.
+
+# en: Blacklist
+enderio.gui.item_filter.blacklist=Blacklist
+
+# en: Close Filter
+enderio.gui.item_filter.close=Filter schließen
+
+# en: Go back to previous inventory
+enderio.gui.item_filter.close2=Zurück zum vorigen Inventar
+
+# en: Sticky Mode Disabled
+enderio.gui.item_filter.sticky_disabled=Haftmodus aus
+
+# en: Sticky Mode Enabled
+enderio.gui.item_filter.sticky_enabled=Haftmodus an
+
+# en: Whitelist
+enderio.gui.item_filter.whitelist=Whitelist
+
+# en: Filter Upgrade
+enderio.gui.item_filter_upgrade=Filter-Upgrade
+
+# en: Function Upgrade
+enderio.gui.item_function_upgrade=Funktions-Upgrade
+
+# en: Effective speed:
+enderio.gui.item_function_upgrade.details=Tatsächliche Geschwindigkeit:
+
+# en: %s item(s) per operation
+enderio.gui.item_function_upgrade.details2=%s Gegenstand/Gegenstände pro Vorgang
+
+# en: Max Speed Upgrades is 15
+enderio.gui.item_function_upgrade2=Höchstens 15 Tempo-Upgrades
+
+# en: Max Speed Downgrades is 3
+enderio.gui.item_function_upgrade3=Höchstens 3 Tempo-Downgrades
+
+# en: %s Required for activation
+enderio.gui.killerJoe.fluid.minReq=%s zum Aktivieren nötig
+
+# en: Nutrient Tank
+enderio.gui.killerJoe.fuelTank=Nährstofftank
+
+# en: Heat
+enderio.gui.lavagen.heat=Hitze
+
+# en: Limited Item Filter
+enderio.gui.limited_item_filter=Begrenzter Filter
+
+# en: Auto Extract
+enderio.gui.liquid_auto_extract=Automatisch entnehmen
+
+# en: Blacklist
+enderio.gui.liquid_blacklist=Blacklist
+
+# en: Filter
+enderio.gui.liquid_filter=Filter
+
+# en: Effective speed:
+enderio.gui.liquid_function_upgrade.details=Tatsächliche Geschwindigkeit:
+
+# en: %s %% / %s per operation
+enderio.gui.liquid_function_upgrade.details2=%s %% / %s pro Vorgang
+
+# en: Whitelist
+enderio.gui.liquid_whitelist=Whitelist
+
+# en: Disabled
+enderio.gui.machine.ioMode.disabled=Deaktiviert
+
+# en: §cDisabled
+enderio.gui.machine.ioMode.disabled.colored=§cDeaktiviert
+
+# en: None
+enderio.gui.machine.ioMode.none=Keine
+
+# en: §7None
+enderio.gui.machine.ioMode.none.colored=§7Keine
+
+# en: Pull
+enderio.gui.machine.ioMode.pull=Ziehen
+
+# en: §bPull
+enderio.gui.machine.ioMode.pull.colored=§bZiehen
+
+# en: Push / Pull
+enderio.gui.machine.ioMode.pullPush=Schieben / Ziehen
+
+# en: §6Push §f/ §bPull
+enderio.gui.machine.ioMode.pullPush.colored=§6Schieben §f/ §bZiehen
+
+# en: Push
+enderio.gui.machine.ioMode.push=Schieben
+
+# en: §6Push
+enderio.gui.machine.ioMode.push.colored=§6Schieben
+
+# en: Delete
+enderio.gui.mod.item_filter.delete=Löschen
+
+# en: Input Slot
+enderio.gui.mod.item_filter.slot=Eingangsplatz
+
+# en: Mod Item Filter
+enderio.gui.mod_item_filter=Mod-Filter
+
+# en: Need Soul Vials!
+enderio.gui.obelisk.no_vials=Braucht Seelenflakons!
+
+# en: Comparison Mode
+enderio.gui.power.item_filter.compare=Vergleichsmodus
+
+# en: Power Percentage
+enderio.gui.power.item_filter.percent=Energie in Prozent
+
+# en: Power Item Filter
+enderio.gui.power_item_filter=Energiefilter
+
+# en: Average input over 5 seconds
+enderio.gui.power_monitor.average_input=Durchschnittliche Eingabe über 5 Sekunden
+
+# en: Average output over 5 seconds
+enderio.gui.power_monitor.average_output=Durchschnittliche Ausgabe über 5 Sekunden
+
+# en: Capacitor Bank Storage
+enderio.gui.power_monitor.capbank_storage=Speicher der Kondensatorbank
+
+# en: Conduit Storage
+enderio.gui.power_monitor.conduit_storage=Speicher der Leitungen
+
+# en: Emit
+enderio.gui.power_monitor.emit=Ausgeben
+
+# en: Engine Control
+enderio.gui.power_monitor.engine_control=Motorsteuerung
+
+# en: Emit signal when storage less
+enderio.gui.power_monitor.engine_section1=Signal ausgeben, wenn der Speicher weniger
+
+# en: than
+enderio.gui.power_monitor.engine_section2=als
+
+# en: % full.
+enderio.gui.power_monitor.engine_section3=% voll.
+
+# en: Stop when storage greater than
+enderio.gui.power_monitor.engine_section4=Stoppen, wenn der Speicher mehr als
+
+# en: or equal to
+enderio.gui.power_monitor.engine_section5=oder gleich
+
+# en: Machine Buffers
+enderio.gui.power_monitor.machine_buffer=Maschinenpuffer
+
+# en: of
+enderio.gui.power_monitor.of=von
+
+# en: Capture
+enderio.gui.powered_spawner.capture=Einfangen
+
+# en: Spawn
+enderio.gui.powered_spawner.spawn=Spawnen
+
+# en: Priority
+enderio.gui.priority=Priorität
+
+# en: Copied conduit settings
+enderio.gui.probe.copied=Leitungseinstellungen kopiert
+
+# en: Pasted conduit settings
+enderio.gui.probe.pasted=Leitungseinstellungen eingefügt
+
+# en: Hide Range
+enderio.gui.ranged.hideRange=Reichweite verbergen
+
+# en: Range: %s
+enderio.gui.ranged.range=Reichweite: %s
+
+# en: Show Range
+enderio.gui.ranged.showRange=Reichweite zeigen
+
+# en: Input
+enderio.gui.redstone_conduit_input_mode=Eingang
+
+# en: Output
+enderio.gui.redstone_conduit_output_mode=Ausgang
+
+# en: Redstone AND Filter
+enderio.gui.redstone_filter.and=Redstone-UND-Filter
+
+# en: Count
+enderio.gui.redstone_filter.count=Anzahl
+
+# en: Redstone Counting Filter
+enderio.gui.redstone_filter.counting=Redstone-Zählfilter
+
+# en: Input Signal
+enderio.gui.redstone_filter.input_signal=Eingangssignal
+
+# en: Redstone NAND Filter
+enderio.gui.redstone_filter.nand=Redstone-NAND-Filter
+
+# en: Redstone NOR Filter
+enderio.gui.redstone_filter.nor=Redstone-NOR-Filter
+
+# en: Redstone OR Filter
+enderio.gui.redstone_filter.or=Redstone-ODER-Filter
+
+# en: Redstone Signal Color
+enderio.gui.redstone_filter.signal_color=Farbe des Redstone-Signals
+
+# en: Time
+enderio.gui.redstone_filter.time=Zeit
+
+# en: Redstone Timer Filter
+enderio.gui.redstone_filter.timer=Redstone-Zeitgeberfilter
+
+# en: Redstone XNOR Filter
+enderio.gui.redstone_filter.xnor=Redstone-XNOR-Filter
+
+# en: Redstone XOR Filter
+enderio.gui.redstone_filter.xor=Redstone-XOR-Filter
+
+# en: Strong Signal
+enderio.gui.redstone_signal_strength=Starkes Signal
+
+# en: Round Robin Disabled
+enderio.gui.round_robin_disabled=Reihum-Verteilung aus
+
+# en: Round Robin Enabled
+enderio.gui.round_robin_enabled=Reihum-Verteilung an
+
+# en: Importer Filter
+enderio.gui.rs_filter_upgrade_in=Importfilter
+
+# en: Place a filter in this slot to
+enderio.gui.rs_filter_upgrade_in2=Lege einen Filter in diesen Platz, um
+
+# en: enable importing to Refined Storage
+enderio.gui.rs_filter_upgrade_in3=Import in Refined Storage aktivieren
+
+# en: Exporter Filter
+enderio.gui.rs_filter_upgrade_out=Exportfilter
+
+# en: Place a filter in this slot to
+enderio.gui.rs_filter_upgrade_out2=Lege einen Filter in diesen Platz, um
+
+# en: enable exporting from Refined Storage
+enderio.gui.rs_filter_upgrade_out3=Export aus Refined Storage aktivieren
+
+# en: Self Feed Disabled
+enderio.gui.self_feed_disabled=Selbstversorgung aus
+
+# en: Self Feed Enabled
+enderio.gui.self_feed_enabled=Selbstversorgung an
+
+# en: Signal Color
+enderio.gui.signal_color=Signalfarbe
+
+# en: Use Player XP
+enderio.gui.soul_binder.useplayerxp=Spielererfahrung nutzen
+
+# en: Big Soul Item Filter
+enderio.gui.soul_filter_big=Großer Seelenfilter
+
+# en: Soul Item Filter
+enderio.gui.soul_filter_normal=Seelenfilter
+
+# en: Species Item Filter
+enderio.gui.species_item_filter=Artenfilter
+
+# en: Step Assist may be disabled by another mod
+enderio.gui.step_assis_unavailable=Die Stufenhilfe kann von einem anderen Mod abgeschaltet sein
+
+# en: Efficiency: %s%%
+enderio.gui.stirling_generator.efficiency=Effizienz: %s%%
+
+# en: Generating: %s
+enderio.gui.stirling_generator.output=Erzeugt: %s
+
+# en: {0} gives {2}{1,number,#.#}x{3} efficiency
+enderio.gui.stirling_generator.upgrades={0} gibt {2}{1,number,#.#}x{3} Effizienz
+
+# en: Upgrade slot
+enderio.gui.stirling_generator.upgradeslot=Upgrade-Platz
+
+# en: Tank
+enderio.gui.tank.tank=Tank
+
+# en: Void Mode
+enderio.gui.tank.void.mode=Vernichtungsmodus
+
+# en: Always
+enderio.gui.tank.void.mode.always=Immer
+
+# en: Void slot accepts all items
+enderio.gui.tank.void.mode.always.desc=Der Vernichtungsplatz nimmt alle Gegenstände an
+
+# en: If Not Container
+enderio.gui.tank.void.mode.if_not_container=Wenn kein Behälter
+
+# en: Never
+enderio.gui.tank.void.mode.never=Nie
+
+# en: Void slot does not accept items
+enderio.gui.tank.void.mode.never.desc=Der Vernichtungsplatz nimmt keine Gegenstände an
+
+# en: Void Slot
+enderio.gui.tank.void.slot=Vernichtungsplatz
+
+# en: Teleport Blocked!
+enderio.gui.telepad.blocked=Teleport blockiert!
+
+# en: Telepad Settings
+enderio.gui.telepad.configure.telepad=Telepad-Einstellungen
+
+# en: Travel Settings
+enderio.gui.telepad.configure.travel=Reiseeinstellungen
+
+# en: Max: %s
+enderio.gui.telepad.max=Maximal: %s
+
+# en: Reagent Tank
+enderio.gui.telepad.tank=Reagenztank
+
+# en: Teleport!
+enderio.gui.telepad.teleport=Teleportieren!
+
+# en: Unnamed
+enderio.gui.telepad.unnamed_location=Unbenannt
+
+# en: Close Travel Settings
+enderio.gui.telepad_travel_settings.close=Reiseeinstellungen schließen
+
+# en: Go back to previous inventory
+enderio.gui.telepad_travel_settings.close2=Zurück zum vorigen Inventar
+
+# en: Redstone Mode
+enderio.gui.tooltip.redstoneControlMode=Redstone-Modus
+
+# en: Always active
+enderio.gui.tooltip.redstoneControlMode.ignore=Immer aktiv
+
+# en: Never active
+enderio.gui.tooltip.redstoneControlMode.never=Nie aktiv
+
+# en: Active without signal
+enderio.gui.tooltip.redstoneControlMode.off=Aktiv ohne Signal
+
+# en: Active with signal
+enderio.gui.tooltip.redstoneControlMode.on=Aktiv mit Signal
+
+# en: Add Channel
+enderio.gui.trans.addChannel=Kanal hinzufügen
+
+# en: Available
+enderio.gui.trans.available=Verfügbar
+
+# en: Limit to single items
+enderio.gui.trans.buffer.item.single=Auf einzelne Gegenstände beschränken
+
+# en: Accept item stacks
+enderio.gui.trans.buffer.item.stacks=Gegenstandsstapel annehmen
+
+# en: Local Buffer
+enderio.gui.trans.buffer.local=Lokaler Puffer
+
+# en: Upkeep: %s
+enderio.gui.trans.buffer.local.upkeep=Unterhalt: %s
+
+# en: Send/Receive Buffer
+enderio.gui.trans.buffer.shared=Sende-/Empfangspuffer
+
+# en: Max IO: %s
+enderio.gui.trans.buffer.shared.maxIo=Max. E/A: %s
+
+# en: Receive
+enderio.gui.trans.channel.receive=Empfangen
+
+# en: Send
+enderio.gui.trans.channel.send=Senden
+
+# en: Delete Channel
+enderio.gui.trans.deleteChannel=Kanal löschen
+
+# en: Private Channel
+enderio.gui.trans.privateChannel=Privater Kanal
+
+# en: Public Channel
+enderio.gui.trans.publicChannel=Öffentlicher Kanal
+
+# en: Receive
+enderio.gui.trans.receive=Empfangen
+
+# en: Send
+enderio.gui.trans.send=Senden
+
+# en: Destination is obstructed
+enderio.gui.travel_accessable.invalidtarget=Das Ziel ist versperrt
+
+# en: Destination out of range
+enderio.gui.travel_accessable.outofrange=Das Ziel ist außer Reichweite
+
+# en: Private
+enderio.gui.travel_accessable.private=Privat
+
+# en: Authorise
+enderio.gui.travel_accessable.promp.login=Autorisieren
+
+# en: Access Code Required
+enderio.gui.travel_accessable.prompt=Zugangscode nötig
+
+# en: Protected
+enderio.gui.travel_accessable.protected=Geschützt
+
+# en: Public
+enderio.gui.travel_accessable.public=Öffentlich
+
+# en: Skipped locked anchor
+enderio.gui.travel_accessable.skip.locked=Gesperrten Anker übersprungen
+
+# en: Skipped private anchor
+enderio.gui.travel_accessable.skip.obstructed=Privaten Anker übersprungen
+
+# en: Skipped obstructed anchor
+enderio.gui.travel_accessable.skip.private=Versperrten Anker übersprungen
+
+# en: You are not allowed to access this block
+enderio.gui.travel_accessable.unauthorized=Du darfst nicht auf diesen Block zugreifen
+
+# en: Visibility
+enderio.gui.travel_accessable.visible.line1=Sichtbarkeit
+
+# en: Vacuum Chest
+enderio.gui.vacuum.header.chest=Saugtruhe
+
+# en: Item Filter
+enderio.gui.vacuum.header.filter=Gegenstandsfilter
+
+# en: Range
+enderio.gui.vacuum.header.range=Reichweite
+
+# en: Suction Strength
+enderio.gui.vacuum.range=Saugkraft
+
+# en: XP Vacuum
+enderio.gui.vacuum.xp.header=Erfahrungssauger
+
+# en: Dump Input Tank Into Output Tank
+enderio.gui.vat.dump=Eingangstank in Ausgangstank umfüllen
+
+# en: Input Tank
+enderio.gui.vat.inputTank=Eingangstank
+
+# en: Output Tank
+enderio.gui.vat.outputTank=Ausgangstank
+
+# en: Void Output Tank
+enderio.gui.vat.void=Ausgangstank vernichten
+
+# en: Catalyst Tank
+enderio.gui.weather_obelisk.fuelTank=Katalysatortank
+
+# en: Retrieve 1
+enderio.gui.xp_obelisk.button.retrieve.1.line1=1 herausholen
+
+# en: player XP level
+enderio.gui.xp_obelisk.button.retrieve.1.line2=Level Spielererfahrung
+
+# en: Retrieve 10
+enderio.gui.xp_obelisk.button.retrieve.10.line1=10 herausholen
+
+# en: player XP levels
+enderio.gui.xp_obelisk.button.retrieve.10.line2=Level Spielererfahrung
+
+# en: Retrieve all
+enderio.gui.xp_obelisk.button.retrieve.all.line1=Alle herausholen
+
+# en: player XP levels
+enderio.gui.xp_obelisk.button.retrieve.all.line2=Level Spielererfahrung
+
+# en: §aGets you to level %d
+enderio.gui.xp_obelisk.button.retrieve.all.line3=§aBringt dich auf Level %d
+
+# en: §4XP Obelisk is empty
+enderio.gui.xp_obelisk.button.retrieve.empty=§4Der Erfahrungsobelisk ist leer
+
+# en: Store 1
+enderio.gui.xp_obelisk.button.store.1.line1=1 einlagern
+
+# en: level of player XP
+enderio.gui.xp_obelisk.button.store.1.line2=Level Spielererfahrung
+
+# en: Store 10
+enderio.gui.xp_obelisk.button.store.10.line1=10 einlagern
+
+# en: levels of player XP
+enderio.gui.xp_obelisk.button.store.10.line2=Level Spielererfahrung
+
+# en: Store all
+enderio.gui.xp_obelisk.button.store.all.line1=Alle einlagern
+
+# en: player XP
+enderio.gui.xp_obelisk.button.store.all.line2=Spielererfahrung
+
+# en: §4You don't have any XP
+enderio.gui.xp_obelisk.button.store.empty=§4Du hast keine Erfahrung
+
+# en: %s Required for activation
+enderio.gui.zombie_generator.fluid.minReq=%s zum Aktivieren nötig
+
+# en: Nutrient Tank
+enderio.gui.zombie_generator.fuelTank=Nährstofftank
+
+# en: Generating: %s
+enderio.gui.zombie_generator.output=Erzeugt: %s
+
+# en: Filter not updated
+enderio.item.item_existing_item_filter.filter_not_updated=Filter nicht aktualisiert
+
+# en: Filter updated
+enderio.item.item_existing_item_filter.filter_updated=Filter aktualisiert
+
+# en: Data Conduit
+enderio.item_data_conduit.name=Datenleitung
+
+# en: Item Conduit
+enderio.item_item_conduit.name=Gegenstandsleitung
+
+# en: Upgrade for item conduits
+enderio.item_item_filter_upgrade=Upgrade für Gegenstandsleitungen
+
+# en: %sPlace in crafting grid to clear
+enderio.item_item_filter_upgrade.clear_config_method=%sZum Löschen ins Fertigungsfeld legen
+
+# en: %sThis will clear all stored filter settings!
+enderio.item_item_filter_upgrade.clear_config_warning=%sDas löscht alle gespeicherten Filtereinstellungen!
+
+# en: %sConfigured
+enderio.item_item_filter_upgrade.configured=%sEingestellt
+
+# en: Fluid type locked to
+enderio.item_liquid_conduit.locked_type=Flüssigkeitsart festgelegt auf
+
+# en: Locked to 
+enderio.item_liquid_conduit.locked_waila=Festgelegt auf 
+
+# en: Fluid Conduit
+enderio.item_liquid_conduit.name=Flüssigkeitsleitung
+
+# en: Fluid flow respects gravity.
+enderio.item_liquid_conduit.tooltip.detailed.line1=Flüssigkeiten fließen der Schwerkraft nach.
+
+# en: Flow rate dependent on fluid viscosity.
+enderio.item_liquid_conduit.tooltip.detailed.line2=Die Durchflussrate hängt von der Zähigkeit der Flüssigkeit ab.
+
+# en: Max Extract:
+enderio.item_liquid_conduit.tooltip.max_extract=Max. Entnahme:
+
+# en: Max IO:
+enderio.item_liquid_conduit.tooltip.max_io=Max. E/A:
+
+# en: Fluid type unlocked
+enderio.item_liquid_conduit.unlocked_type=Flüssigkeitsart freigegeben
+
+# en: Pressurized Fluid Conduit
+enderio.item_liquid_conduit_advanced.name=Druck-Flüssigkeitsleitung
+
+# en: Ender Fluid Conduit
+enderio.item_liquid_conduit_ender.name=Ender-Flüssigkeitsleitung
+
+# en: Instant fluid teleportation.
+enderio.item_liquid_conduit_ender.tooltip.detailed.line1=Sofortige Flüssigkeitsteleportation.
+
+# en: ME Conduit
+enderio.item_me_conduit.name=ME-Leitung
+
+# en: Dense ME Conduit
+enderio.item_me_conduit_dense.name=Dichte ME-Leitung
+
+# en: OC Conduit
+enderio.item_opencomputers_conduit.name=OC-Leitung
+
+# en: Energy Conduit
+enderio.item_power_conduit.name=Energieleitung
+
+# en: Ender Energy Conduit
+enderio.item_power_conduit_ender.name=Ender-Energieleitung
+
+# en: Enhanced Energy Conduit
+enderio.item_power_conduit_enhanced.name=Verbesserte Energieleitung
+
+# en: Redstone Conduit
+enderio.item_redstone_conduit_insulated.name=Redstone-Leitung
+
+# en: Refined Storage Conduit
+enderio.item_refined_storage_conduit.name=Refined-Storage-Leitung
+
+# en: Depending on capacitor and generator model
+enderio.jei.combustion_generator.range.line1=Abhängig von Kondensator und Generatormodell
+
+# en: Calculated as original chance * bonus chance. 
+enderio.jei.grinding_ball.bonus.line2=Berechnet als ursprüngliche Chance * Bonuschance. 
+
+# en: Adds a chance to double all outputs
+enderio.jei.grinding_ball.main.line1=Gibt eine Chance, alle Ausbeuten zu verdoppeln
+
+# en: Cooling is optional
+enderio.jei.lavagen.cooling=Kühlung ist freiwillig
+
+# en: decreases with heat buildup
+enderio.jei.lavagen.heat=sinkt mit zunehmender Hitze
+
+# en: This recipe cannot be made in
+enderio.jei.notNormal.line1=Dieses Rezept geht nicht in
+
+# en: a Simple or Normal machine
+enderio.jei.notNormal.line2=eine einfache oder normale Maschine
+
+# en: This recipe cannot be made in
+enderio.jei.notSimple.line1=Dieses Rezept geht nicht in
+
+# en: a Simple Machine
+enderio.jei.notSimple.line2=eine einfache Maschine
+
+# en: Recipe: "%s"
+enderio.jei.recipe=Rezept: „%s“
+
+# en: bonus disabled by recipe; 100
+enderio.jei.sagmill.nomains=Bonus durch Rezept abgeschaltet; 100
+
+# en: Chance: {0,choice,0#'<1'|0<{0,number}}%
+enderio.jei.sagmill.outputchance=Chance: {0,choice,0#'<1'|0<{0,number}}%
+
+# en: %s (modified by grinding ball)
+enderio.jei.sagmill.outputchance.ball=%s (durch Mahlkugel verändert)
+
+# en: Generating up to
+enderio.jei.solar_panel.output=Erzeugt bis zu
+
+# en: This fuel cannot be used in
+enderio.jei.stirling_generator.notSimple.line1=Dieser Brennstoff kann nicht genutzt werden in
+
+# en: Simple Stirling generator
+enderio.jei.stirling_generator.notSimple.line2=Einfacher Stirlinggenerator
+
+# en: Actual power generated depends
+enderio.jei.stirling_generator.range.line1=Die tatsächlich erzeugte Energie hängt ab
+
+# en: on capacitor and generator model.
+enderio.jei.stirling_generator.range.line2=von Kondensator und Generatormodell ab.
+
+# en: Open Dark Steel Upgrade Inventory
+enderio.keybind.dsu=Dunkelstahl-Upgrade-Inventar öffnen
+
+# en: Zoom in
+enderio.keybind.fovminus=Hineinzoomen
+
+# en: Zoom in fast
+enderio.keybind.fovminusfast=Schnell hineinzoomen
+
+# en: Zoom out
+enderio.keybind.fovplus=Herauszoomen
+
+# en: Zoom out fast
+enderio.keybind.fovplusfast=Schnell herauszoomen
+
+# en: Recall Zoom Level
+enderio.keybind.fovrecall=Zoomstufe zurückholen
+
+# en: Reset Zoom
+enderio.keybind.fovreset=Zoom zurücksetzen
+
+# en: Store Zoom Level
+enderio.keybind.fovstore=Zoomstufe speichern
+
+# en: Revert Zoom (undo reset)
+enderio.keybind.fovunreset=Zoom wiederherstellen (Zurücksetzen rückgängig)
+
+# en: Glider/Elytra
+enderio.keybind.glidertoggle=Gleiter/Elytren
+
+# en: Goggles of Revealing
+enderio.keybind.gogglesofrevealing=Brille der Enthüllung
+
+# en: Open Armor Inventory
+enderio.keybind.inventory=Rüstungsinventar öffnen
+
+# en: No armor with inventory equipped
+enderio.keybind.inventory.none_equipped=Keine Rüstung mit Inventar angelegt
+
+# en: Jump
+enderio.keybind.jump=Sprung
+
+# en: Toggle Electromagnet
+enderio.keybind.magnet=Elektromagnet umschalten
+
+# en: Night Vision
+enderio.keybind.nightvision=Nachtsicht
+
+# en: Sound Locator
+enderio.keybind.soundlocator=Fledermausohren
+
+# en: Speed
+enderio.keybind.speed=Superschnelligkeit
+
+# en: Step Assist
+enderio.keybind.stepassist=Stufenhilfe
+
+# en: Explosive
+enderio.keybind.tnt=Explosiv
+
+# en: The One Probe (Helmet Upgrade)
+enderio.keybind.top=The One Probe (Helm-Upgrade)
+
+# en: Yeta Wrench Mode
+enderio.keybind.yetawrenchmode=Modus des Yeta-Schraubenschlüssels
+
+# en: Zoom level stored
+enderio.keybind.zoom.stored=Zoomstufe gespeichert
+
+# en: Hiding %s
+enderio.loot.capacitor.aa=Verbirgt %s
+
+# en: Big %s
+enderio.loot.capacitor.area=Große(r) %s
+
+# en: %s Dud
+enderio.loot.capacitor.baselevel.10=%s Blindgänger
+
+# en: Enhanced %s
+enderio.loot.capacitor.baselevel.25=Verbesserte(r) %s
+
+# en: Wonder %s
+enderio.loot.capacitor.baselevel.35=Wunder-%s
+
+# en: Impossible %s
+enderio.loot.capacitor.baselevel.45=Unmögliche(r) %s
+
+# en: Insatiable %s
+enderio.loot.capacitor.buffer=Unersättliche(r) %s
+
+# en: Clean Cut %s
+enderio.loot.capacitor.cleancut=Glatter Schnitt %s
+
+# en: Crushed %s
+enderio.loot.capacitor.crushed=Zerkleinerte(r) %s
+
+# en: An attached note describes this as "%s"
+enderio.loot.capacitor.entry.0=Ein angehefteter Zettel beschreibt das als „%s“
+
+# en: Atomic %s
+enderio.loot.capacitor.fatman=Atomare(r) %s
+
+# en: Planting %s
+enderio.loot.capacitor.green=Pflanzt %s
+
+# en: Hungry %s
+enderio.loot.capacitor.intake=Hungrige(r) %s
+
+# en: Explosive %s
+enderio.loot.capacitor.kaboom=Explosiv %s
+
+# en: Failed %s
+enderio.loot.capacitor.level.10=Misslungen: %s
+
+# en: Simple %s
+enderio.loot.capacitor.level.15=Einfache(r) %s
+
+# en: Nice %s
+enderio.loot.capacitor.level.25=Schöne(r) %s
+
+# en: Good %s
+enderio.loot.capacitor.level.30=Gute(r) %s
+
+# en: Enhanced %s
+enderio.loot.capacitor.level.35=Verbesserte(r) %s
+
+# en: Premium %s
+enderio.loot.capacitor.level.40=Premium-%s
+
+# en: Incredibly %s
+enderio.loot.capacitor.level.42=Unglaublich %s
+
+# en: Unstable %s
+enderio.loot.capacitor.level.45=Instabile(r) %s
+
+# en: Villainous %s
+enderio.loot.capacitor.mobby=Schurkische(r) %s
+
+# en: Capacitor
+enderio.loot.capacitor.name=Kondensator
+
+# en: Hot %s
+enderio.loot.capacitor.red=Heiße(r) %s
+
+# en: Smelting %s
+enderio.loot.capacitor.smelting=Schmilzt %s
+
+# en: Tight %s
+enderio.loot.capacitor.tight=Dichte(r) %s
+
+# en: Remarkable Capacitor
+enderio.loot.capacitor.title.0=Bemerkenswerter Kondensator
+
+# en: Unremarkable Capacitor
+enderio.loot.capacitor.title.1=Unscheinbarer Kondensator
+
+# en: A Mystery wrapped in tin foil
+enderio.loot.capacitor.title.10=Ein Rätsel, in Alufolie gewickelt
+
+# en: Something wonderful
+enderio.loot.capacitor.title.11=Etwas Wunderbares
+
+# en: A Capacitor. Maybe
+enderio.loot.capacitor.title.12=Ein Kondensator. Vielleicht
+
+# en: Heaven Cent
+enderio.loot.capacitor.title.13=Himmlischer Cent
+
+# en: Don't turn it on, take it apart!
+enderio.loot.capacitor.title.14=Nicht einschalten, auseinandernehmen!
+
+# en: Not blue. Not a box.
+enderio.loot.capacitor.title.15=Nicht blau. Keine Box.
+
+# en: Shocking Contraption
+enderio.loot.capacitor.title.16=Schockierende Vorrichtung
+
+# en: Technomagical Marvel
+enderio.loot.capacitor.title.17=Technomagisches Wunder
+
+# en: Unnamed Thing
+enderio.loot.capacitor.title.18=Unbenanntes Ding
+
+# en: Thing
+enderio.loot.capacitor.title.19=Ding
+
+# en: Found Capacitor
+enderio.loot.capacitor.title.2=Gefundener Kondensator
+
+# en: Something
+enderio.loot.capacitor.title.20=Etwas
+
+# en: Nothing
+enderio.loot.capacitor.title.21=Nichts
+
+# en: Help! I'm trapped in a video game!
+enderio.loot.capacitor.title.22=Hilfe! Ich stecke in einem Videospiel fest!
+
+# en: Lost Capacitor
+enderio.loot.capacitor.title.3=Verlorener Kondensator
+
+# en: Ancient Capacitor
+enderio.loot.capacitor.title.4=Uralter Kondensator
+
+# en: Magic Capacitor
+enderio.loot.capacitor.title.5=Magischer Kondensator
+
+# en: Capacitor of Holding
+enderio.loot.capacitor.title.6=Kondensator des Haltens
+
+# en: Capacitor of the Southern Winds
+enderio.loot.capacitor.title.7=Kondensator der Südwinde
+
+# en: Capacitor of What is This Doing Here
+enderio.loot.capacitor.title.8=Kondensator des „Was macht der denn hier?“
+
+# en: Modified Power Holding Device
+enderio.loot.capacitor.title.9=Modifiziertes Energiespeichergerät
+
+# en: Cooking %s
+enderio.loot.capacitor.wet=Kocht %s
+
+# en: %s (Configured)
+enderio.machine.tooltip.configured=%s (Eingestellt)
+
+# en: Machine Upgrade
+enderio.machine.tooltip.upgrade=Maschinen-Upgrade
+
+# en: Increases energy storage and speed / range of machines
+enderio.machine.tooltip.upgrade.tooltip.detailed.line1=Erhöht Energiespeicher und Tempo / Reichweite von Maschinen
+
+# en: No Owl found (install Ender IO Zoo!)
+enderio.owlegg.no_owl=Keine Eule gefunden (installiere Ender IO Zoo!)
+
+# en: A unit of energy
+enderio.power.format.details=Eine Einheit Energie
+
+# en: Micro Infinity (%s)
+enderio.power.format.name=Mikro-Unendlichkeit (%s)
+
+# en: Max Output
+enderio.power.max_output=Max. Ausgabe
+
+# en: §c§oThis will clear all stored info!
+enderio.recipe.tooltip.clearConfig=§c§oDas löscht alle gespeicherten Informationen!
+
+# en: ERROR: Technical error, see log
+enderio.remoteinv.chat.error=FEHLER: Technischer Fehler, siehe Log
+
+# en: ERROR: Target does not exist
+enderio.remoteinv.chat.invalidtarget=FEHLER: Das Ziel gibt es nicht
+
+# en: ERROR: Target in unaccessible dimension
+enderio.remoteinv.chat.invalidtargetworld=FEHLER: Das Ziel liegt in einer unerreichbaren Dimension
+
+# en: ERROR: No target
+enderio.remoteinv.chat.notarget=FEHLER: Kein Ziel
+
+# en: ERROR: Target is not loaded
+enderio.remoteinv.chat.notloaded=FEHLER: Das Ziel ist nicht geladen
+
+# en: ERROR: Out of {FLUIDNAME}
+enderio.remoteinv.chat.outoffluid=FEHLER: Kein {FLUIDNAME} mehr
+
+# en: ERROR: Out of power
+enderio.remoteinv.chat.outofpower=FEHLER: Keine Energie mehr
+
+# en: ERROR: Out of range
+enderio.remoteinv.chat.outofrange=FEHLER: Außer Reichweite
+
+# en: Target set
+enderio.remoteinv.chat.set=Ziel gesetzt
+
+# en: Permission §cdenied§r - this entity is blacklisted
+enderio.soulvial.blacklisted.denied=Erlaubnis §cverweigert§r – dieses Objekt steht auf der Blacklist
+
+# en: Permission §cdenied§r!
+enderio.soulvial.denied=Erlaubnis §cverweigert§r!
+
+# en: Pickup failed for unknown reasons.
+enderio.soulvial.unknown.denied=Aufnehmen aus unbekannten Gründen fehlgeschlagen.
+
+# en: §4Cannot spawn "nothing"
+enderio.status.powered_spawner.unbound=§4„Nichts“ kann nicht gespawnt werden
+
+# en: §4Telepad must be a 3x3 structure
+enderio.status.telepad.unformed=§4Das Telepad muss eine 3x3-Struktur sein
+
+# en: Possible Upgrades:
+enderio.tooltip.anvilupgrades=Mögliche Upgrades:
+
+# en: All Upgrades:
+enderio.tooltip.anvilupgrades.all=Alle Upgrades:
+
+# en: Inventory Charger disabled
+enderio.tooltip.inventory_charger.disabled=Inventarlader aus
+
+# en: Inventory Charger enabled
+enderio.tooltip.inventory_charger.enabled=Inventarlader an
+
+# en: §4No Empowered Upgrade installed!
+enderio.tooltip.inventory_charger.need_upgrade=§4Kein energetisches Upgrade eingebaut!
+
+# en: §4nothing
+enderio.top.action.none=§4nichts
+
+# en: §7None
+enderio.top.channel.none=§7Keine
+
+# en: §eRecv: §f
+enderio.top.channel.recv.pre=§eEmpf.: §f
+
+# en: §eSend: §f
+enderio.top.channel.send.pre=§eSend.: §f
+
+# en: active
+enderio.top.machine.active=aktiv
+
+# en: idle
+enderio.top.machine.idle=untätig
+
+# en: §eMode: §f
+enderio.top.machine.ioMode.pre=§eModus: §f
+
+# en: §4No Power
+enderio.top.machine.outofpower=§4Keine Energie
+
+# en: Down
+enderio.top.machine.side.down=Unten
+
+# en: East
+enderio.top.machine.side.east=Osten
+
+# en: North
+enderio.top.machine.side.north=Norden
+
+# en: §eSide: §f
+enderio.top.machine.side.pre=§eSeite: §f
+
+# en: South
+enderio.top.machine.side.south=Süden
+
+# en: Up
+enderio.top.machine.side.up=Oben
+
+# en: West
+enderio.top.machine.side.west=Westen
+
+# en: §eOwner:
+enderio.top.owner.header=§eBesitzer:
+
+# en: §ePainted with:
+enderio.top.paint.header=§eBemalt mit:
+
+# en: §4Out of Power
+enderio.top.progress.outofpower=§4Keine Energie mehr
+
+# en: %sx%sx%s
+enderio.top.range=%sx%sx%s
+
+# en: §eRange: §f
+enderio.top.range.header.pre=§eReichweite: §f
+
+# en: Off
+enderio.top.redstone.false=Aus
+
+# en: §eCurrently: §f
+enderio.top.redstone.header.pre=§eAktuell: §f
+
+# en: On
+enderio.top.redstone.true=An
+
+# en: §eMax Input:
+enderio.top.rf.header.maxin=§eMax. Eingabe:
+
+# en: §eMax Output:
+enderio.top.rf.header.maxout=§eMax. Ausgabe:
+
+# en: \u0020Items
+enderio.top.suffix.items=Gegenstände
+
+# en: \u0020Levels
+enderio.top.suffix.levels=Level
+
+# en: Empty
+enderio.top.tank.content.empty=Leer
+
+# en: \u0020mB
+enderio.top.tank.content.post=\u0020mB
+
+# en: §eInput Tank: §f
+enderio.top.tank.header.input.pre=§eEingangstank: §f
+
+# en: §eOutput Tank: §f
+enderio.top.tank.header.output.pre=§eAusgangstank: §f
+
+# en: Permission §cdenied§r!
+enderio.wrench.permission.denied=Erlaubnis §cverweigert§r!
+
+# en: Block breaking §cdenied§r!
+enderio.wrench.permission.denied.blockbreak=Blockabbau §cverweigert§r!
+
+# en: Owl Egg
+entity.enderio.enderio.owl_egg.name=Eulenei
+
+# en: Primed Charge
+entity.enderio.enderio.primed_charge.name=Scharfe Ladung
+
+# en: Owl Egg
+entity.enderio.owl_egg.name=Eulenei
+
+# en: Primed Charge
+entity.enderio.primed_charge.name=Scharfe Ladung
+
+# en: Cloud Seed
+fluid.cloud_seed=Wolkensaat
+
+# en: Concentrated Cloud Seed
+fluid.cloud_seed_concentrated=Konzentrierte Wolkensaat
+
+# en: Molten Conductive Iron
+fluid.conductive_iron=Geschmolzenes leitfähiges Eisen
+
+# en: Molten Iron Alloy
+fluid.construction_alloy=Geschmolzene Eisenlegierung
+
+# en: Molten Crude Steel
+fluid.crude_steel=Geschmolzener Rohstahl
+
+# en: Molten Crystalline Alloy
+fluid.crystalline_alloy=Geschmolzene kristalline Legierung
+
+# en: Molten Crystalline Pink Slime
+fluid.crystalline_pink_slime=Geschmolzener kristalliner Rosaschleim
+
+# en: Molten Dark Steel
+fluid.dark_steel=Geschmolzener Dunkelstahl
+
+# en: Molten Electrical Steel
+fluid.electrical_steel=Geschmolzener Elektrostahl
+
+# en: Molten End Steel
+fluid.end_steel=Geschmolzener Endstahl
+
+# en: Dew of the Void
+fluid.ender_distillation=Tau der Leere
+
+# en: Liquefied Ender Pearls
+fluid.enderio.ender=Verflüssigte Enderperlen
+
+# en: Glowgas
+fluid.enderio.glowstone=Leuchtgas
+
+# en: Molten Redstone
+fluid.enderio.redstone=Geschmolzenes Redstone
+
+# en: Molten Energetic Alloy
+fluid.energetic_alloy=Geschmolzene energetische Legierung
+
+# en: Molten Energetic Silver
+fluid.energetic_silver=Geschmolzenes energetisches Silber
+
+# en: Fire Water
+fluid.fire_water=Feuerwasser
+
+# en: Hootch
+fluid.hootch=Fusel
+
+# en: Liquid Sunshine
+fluid.liquid_sunshine=Flüssiger Sonnenschein
+
+# en: Molten Melodic Alloy
+fluid.melodic_alloy=Geschmolzene melodische Legierung
+
+# en: Nutrient Distillation
+fluid.nutrient_distillation=Nährstoffdestillat
+
+# en: Molten Pulsating Iron
+fluid.pulsating_iron=Geschmolzenes pulsierendes Eisen
+
+# en: Molten Redstone Alloy
+fluid.redstone_alloy=Geschmolzene Redstone-Legierung
+
+# en: Rocket Fuel
+fluid.rocket_fuel=Raketentreibstoff
+
+# en: Molten Soularium
+fluid.soularium=Geschmolzenes Soularium
+
+# en: Molten Stellar Alloy
+fluid.stellar_alloy=Geschmolzene stellare Legierung
+
+# en: Vapor of Levity
+fluid.vapor_of_levity=Dampf der Leichtigkeit
+
+# en: Molten Vibrant Alloy
+fluid.vibrant_alloy=Geschmolzene vibrierende Legierung
+
+# en: Molten Vivid Alloy
+fluid.vivid_alloy=Geschmolzene lebhafte Legierung
+
+# en: Dark Steel Door
+item.block_dark_steel_door.name=Dunkelstahltür
+
+# en: Death Urn
+item.block_death_pouch.name=Todesurne
+
+# en: Advanced Item Filter
+item.item_advanced_item_filter.name=Erweiterter Filter
+
+# en: Filters items with advanced configuration options
+item.item_advanced_item_filter.tooltip.detailed.line1=Filtert Gegenstände mit erweiterten Einstellungen
+
+# en: Conductive Iron Grinding Ball
+item.item_alloy_ball_conductive_iron.name=Mahlkugel aus leitfähigem Eisen
+
+# en: Iron Alloy Grinding Ball
+item.item_alloy_ball_construction_alloy.name=Eisenlegierungs-Mahlkugel
+
+# en: Dark Steel Grinding Ball
+item.item_alloy_ball_dark_steel.name=Dunkelstahl-Mahlkugel
+
+# en: Electrical Steel Grinding Ball
+item.item_alloy_ball_electrical_steel.name=Elektrostahl-Mahlkugel
+
+# en: End Steel Grinding Ball
+item.item_alloy_ball_end_steel.name=Endstahl-Mahlkugel
+
+# en: Energetic Alloy Grinding Ball
+item.item_alloy_ball_energetic_alloy.name=Mahlkugel aus energetischer Legierung
+
+# en: Pulsating Iron Grinding Ball
+item.item_alloy_ball_pulsating_iron.name=Mahlkugel aus pulsierendem Eisen
+
+# en: Redstone Alloy Grinding Ball
+item.item_alloy_ball_redstone_alloy.name=Redstone-Legierungs-Mahlkugel
+
+# en: Soularium Grinding Ball
+item.item_alloy_ball_soularium.name=Soularium-Mahlkugel
+
+# en: Vibrant Alloy Grinding Ball
+item.item_alloy_ball_vibrant_alloy.name=Mahlkugel aus vibrierender Legierung
+
+# en: Crude Steel Grinding Ball
+item.item_alloy_endergy_ball_crude_steel.name=Rohstahl-Mahlkugel
+
+# en: Crystalline Alloy Grinding Ball
+item.item_alloy_endergy_ball_crystalline_alloy.name=Mahlkugel aus kristalliner Legierung
+
+# en: Crystalline Pink Slime Grinding Ball
+item.item_alloy_endergy_ball_crystalline_pink_slime.name=Mahlkugel aus kristallinem Rosaschleim
+
+# en: Energetic Silver Grinding Ball
+item.item_alloy_endergy_ball_energetic_silver.name=Mahlkugel aus energetischem Silber
+
+# en: Melodic Alloy Grinding Ball
+item.item_alloy_endergy_ball_melodic_alloy.name=Mahlkugel aus melodischer Legierung
+
+# en: Stellar Alloy Grinding Ball
+item.item_alloy_endergy_ball_stellar_alloy.name=Mahlkugel aus stellarer Legierung
+
+# en: Vivid Alloy Grinding Ball
+item.item_alloy_endergy_ball_vivid_alloy.name=Mahlkugel aus lebhafter Legierung
+
+# en: Crude Steel Ingot
+item.item_alloy_endergy_ingot_crude_steel.name=Rohstahlbarren
+
+# en: Crystalline Alloy Ingot
+item.item_alloy_endergy_ingot_crystalline_alloy.name=Barren aus kristalliner Legierung
+
+# en: Crystalline Pink Slime Ingot
+item.item_alloy_endergy_ingot_crystalline_pink_slime.name=Barren aus kristallinem Rosaschleim
+
+# en: Energetic Silver Ingot
+item.item_alloy_endergy_ingot_energetic_silver.name=Barren aus energetischem Silber
+
+# en: Melodic Alloy Ingot
+item.item_alloy_endergy_ingot_melodic_alloy.name=Barren aus melodischer Legierung
+
+# en: Stellar Alloy Ingot
+item.item_alloy_endergy_ingot_stellar_alloy.name=Barren aus stellarer Legierung
+
+# en: Vivid Alloy Ingot
+item.item_alloy_endergy_ingot_vivid_alloy.name=Barren aus lebhafter Legierung
+
+# en: Crude Steel Nugget
+item.item_alloy_endergy_nugget_crude_steel.name=Rohstahlnugget
+
+# en: Crystalline Alloy Nugget
+item.item_alloy_endergy_nugget_crystalline_alloy.name=Nugget aus kristalliner Legierung
+
+# en: Crystalline Pink Slime Nugget
+item.item_alloy_endergy_nugget_crystalline_pink_slime.name=Nugget aus kristallinem Rosaschleim
+
+# en: Energetic Silver Nugget
+item.item_alloy_endergy_nugget_energetic_silver.name=Nugget aus energetischem Silber
+
+# en: Melodic Alloy Nugget
+item.item_alloy_endergy_nugget_melodic_alloy.name=Nugget aus melodischer Legierung
+
+# en: Stellar Alloy Nugget
+item.item_alloy_endergy_nugget_stellar_alloy.name=Nugget aus stellarer Legierung
+
+# en: Vivid Alloy Nugget
+item.item_alloy_endergy_nugget_vivid_alloy.name=Nugget aus lebhafter Legierung
+
+# en: Conductive Iron Ingot
+item.item_alloy_ingot_conductive_iron.name=Leitfähiger Eisenbarren
+
+# en: Iron Alloy Ingot
+item.item_alloy_ingot_construction_alloy.name=Eisenlegierungsbarren
+
+# en: Dark Steel Ingot
+item.item_alloy_ingot_dark_steel.name=Dunkelstahlbarren
+
+# en: Electrical Steel Ingot
+item.item_alloy_ingot_electrical_steel.name=Elektrostahlbarren
+
+# en: End Steel Ingot
+item.item_alloy_ingot_end_steel.name=Endstahlbarren
+
+# en: Energetic Alloy Ingot
+item.item_alloy_ingot_energetic_alloy.name=Barren aus energetischer Legierung
+
+# en: Pulsating Iron Ingot
+item.item_alloy_ingot_pulsating_iron.name=Pulsierender Eisenbarren
+
+# en: Redstone Alloy Ingot
+item.item_alloy_ingot_redstone_alloy.name=Redstone-Legierungsbarren
+
+# en: Soularium Ingot
+item.item_alloy_ingot_soularium.name=Soulariumbarren
+
+# en: Vibrant Alloy Ingot
+item.item_alloy_ingot_vibrant_alloy.name=Barren aus vibrierender Legierung
+
+# en: Conductive Iron Nugget
+item.item_alloy_nugget_conductive_iron.name=Leitfähiges Eisennugget
+
+# en: Iron Alloy Nugget
+item.item_alloy_nugget_construction_alloy.name=Eisenlegierungsnugget
+
+# en: Dark Steel Nugget
+item.item_alloy_nugget_dark_steel.name=Dunkelstahlnugget
+
+# en: Electrical Steel Nugget
+item.item_alloy_nugget_electrical_steel.name=Elektrostahlnugget
+
+# en: End Steel Nugget
+item.item_alloy_nugget_end_steel.name=Endstahlnugget
+
+# en: Energetic Alloy Nugget
+item.item_alloy_nugget_energetic_alloy.name=Nugget aus energetischer Legierung
+
+# en: Pulsating Iron Nugget
+item.item_alloy_nugget_pulsating_iron.name=Pulsierendes Eisennugget
+
+# en: Redstone Alloy Nugget
+item.item_alloy_nugget_redstone_alloy.name=Redstone-Legierungsnugget
+
+# en: Soularium Nugget
+item.item_alloy_nugget_soularium.name=Soulariumnugget
+
+# en: Vibrant Alloy Nugget
+item.item_alloy_nugget_vibrant_alloy.name=Nugget aus vibrierender Legierung
+
+# en: Double-Layer Capacitor
+item.item_basic_capacitor.activated.name=Doppelschicht-Kondensator
+
+# en: Basic Capacitor
+item.item_basic_capacitor.basic.name=Einfacher Kondensator
+
+# en: Octadic Capacitor
+item.item_basic_capacitor.ender.name=Oktadischer Kondensator
+
+# en: Basic Item Filter
+item.item_basic_item_filter.name=Einfacher Filter
+
+# en: Filters items with whitelist and match metadata options
+item.item_basic_item_filter.tooltip.detailed.line1=Filtert Gegenstände mit Whitelist und Metadaten-Abgleich
+
+# en: Advanced Big Item Filter
+item.item_big_advanced_item_filter.name=Erweiterter großer Filter
+
+# en: Filters even more items with
+item.item_big_advanced_item_filter.tooltip.detailed.line1=Filtert noch mehr Gegenstände mit
+
+# en: advanced configuration options
+item.item_big_advanced_item_filter.tooltip.detailed.line2=erweiterte Einstellungen
+
+# en: Big Item Filter
+item.item_big_item_filter.name=Großer Filter
+
+# en: Filters even more items
+item.item_big_item_filter.tooltip.detailed.line1=Filtert noch mehr Gegenstände
+
+# en: Broken Spawner
+item.item_broken_spawner.name=Zerstörter Monsterspawner
+
+# en: Combine with a Powered Spawner
+item.item_broken_spawner.tooltip.detailed.line1=Mit einem Energie-Spawner kombinieren
+
+# en: in an Anvil to set spawn type
+item.item_broken_spawner.tooltip.detailed.line2=in einem Amboss, um die Spawn-Art festzulegen
+
+# en: ERROR: Out of %s
+item.item_cold_fire_igniter.chat.outoffluid=FEHLER: Kein %s mehr
+
+# en: Cold Fire Igniter
+item.item_cold_fire_igniter.name=Kaltes Feuer
+
+# en: Allows to place Cold Fire.
+item.item_cold_fire_igniter.tooltip.detailed.line1=Erlaubt, kaltes Feuer zu legen.
+
+# en: Cold Fire will not spread to other blocks.
+item.item_cold_fire_igniter.tooltip.detailed.line2=Kaltes Feuer breitet sich nicht auf andere Blöcke aus.
+
+# en: Hardened Conduit Facade
+item.item_conduit_facade.hardened.name=Gehärtete Leitungsverkleidung
+
+# en: Hardened: Resists breaking and explosions
+item.item_conduit_facade.hardened.tooltip.detailed.line1=Gehärtet: widersteht Abbau und Explosionen
+
+# en: Conduit Facade
+item.item_conduit_facade.name=Leitungsverkleidung
+
+# en: Painted in the Painting Machine
+item.item_conduit_facade.tooltip.detailed.line1=In der Malmaschine bemalt
+
+# en: R-Click on a conduit to place
+item.item_conduit_facade.tooltip.detailed.line2=Rechtsklick auf eine Leitung zum Anbringen
+
+# en: Hidden when a wrench or conduit
+item.item_conduit_facade.tooltip.detailed.line3=Verborgen, wenn ein Schraubenschlüssel oder eine Leitung
+
+# en: is equipped
+item.item_conduit_facade.tooltip.detailed.line4=ist ausgerüstet
+
+# en: Transparent Hardened Conduit Facade
+item.item_conduit_facade.transparent.hardened.name=Durchsichtige gehärtete Leitungsverkleidung
+
+# en: Hardened: Resists breaking and explosions
+item.item_conduit_facade.transparent.hardened.tooltip.detailed.line2=Gehärtet: widersteht Abbau und Explosionen
+
+# en: Transparent Conduit Facade
+item.item_conduit_facade.transparent.name=Durchsichtige Leitungsverkleidung
+
+# en: Conduit Probe
+item.item_conduit_probe.name=Leitungssonde
+
+# en: Coordinate Selector
+item.item_coord_selector.name=Koordinatenwähler
+
+# en: Prints coordinates of a block.
+item.item_coord_selector.tooltip.detailed.line1=Druckt die Koordinaten eines Blocks aus.
+
+# en: Right click at block to select
+item.item_coord_selector.tooltip.detailed.line2=Rechtsklick auf einen Block zum Auswählen
+
+# en: the block adjacent on that side.
+item.item_coord_selector.tooltip.detailed.line3=den angrenzenden Block auf dieser Seite.
+
+# en: Shift right click at a block to
+item.item_coord_selector.tooltip.detailed.line4=Umschalt-Rechtsklick auf einen Block, um
+
+# en: select that specific block.
+item.item_coord_selector.tooltip.detailed.line5=genau diesen Block auswählen.
+
+# en: Can select from a distance.
+item.item_coord_selector.tooltip.detailed.line6=Kann aus der Ferne auswählen.
+
+# en: %sBetter protection when powered
+item.item_dark_steel_armor.tooltip.line1=%sBesserer Schutz mit Energie
+
+# en: Dark Axe
+item.item_dark_steel_axe.name=Dunkelaxt
+
+# en: %sEfficiency when powered: %s
+item.item_dark_steel_axe.tooltip.effPowered=%sEffizienz mit Energie: %s
+
+# en: Dark Boots
+item.item_dark_steel_boots.name=Dunkelstiefel
+
+# en: Fall damage negated when powered
+item.item_dark_steel_boots.tooltip.line1=Mit Energie kein Fallschaden
+
+# en: Dark Bow
+item.item_dark_steel_bow.name=Dunkelbogen
+
+# en: Dark Plate
+item.item_dark_steel_chestplate.name=Dunkelbrustpanzer
+
+# en: Dark Crook
+item.item_dark_steel_crook.name=Dunkler Hirtenstab
+
+# en: Dark Backhoe
+item.item_dark_steel_hand.name=Dunkelhacke
+
+# en: Farming Station Use Only!
+item.item_dark_steel_hand.tooltip.common.line1=Nur für die Farmstation!
+
+# en: Better than a hoe for mechanical use
+item.item_dark_steel_hand.tooltip.detailed.line1=Für Maschinen besser als eine Hacke
+
+# en: Dark Helm
+item.item_dark_steel_helmet.name=Dunkelhelm
+
+# en: Dark Leggings
+item.item_dark_steel_leggings.name=Dunkelbeinschutz
+
+# en: Dark Pick
+item.item_dark_steel_pickaxe.name=Dunkelspitzhacke
+
+# en: %s     (cost %s)
+item.item_dark_steel_pickaxe.tooltip.cost=%s     (Kosten %s)
+
+# en: %s+%s Efficiency breaking obsidian
+item.item_dark_steel_pickaxe.tooltip.effObs=%s+%s Effizienz beim Abbau von Obsidian
+
+# en: %s+%s Efficiency when powered
+item.item_dark_steel_pickaxe.tooltip.effPowered=%s+%s Effizienz mit Energie
+
+# en: Dark Shears
+item.item_dark_steel_shears.name=Dunkelschere
+
+# en: %sEfficiency when powered: %s
+item.item_dark_steel_shears.tooltip.effPowered=%sEffizienz mit Energie: %s
+
+# en: Shears multiple blocks/sheep when empowered
+item.item_dark_steel_shears.tooltip.multiHarvest=Schert mit Energie mehrere Blöcke/Schafe
+
+# en: Dark Black Shield
+item.item_dark_steel_shield.black.name=Schwarzer Dunkelschild
+
+# en: Dark Blue Shield
+item.item_dark_steel_shield.blue.name=Blauer Dunkelschild
+
+# en: Dark Brown Shield
+item.item_dark_steel_shield.brown.name=Brauner Dunkelschild
+
+# en: Dark Cyan Shield
+item.item_dark_steel_shield.cyan.name=Türkiser Dunkelschild
+
+# en: Dark Gray Shield
+item.item_dark_steel_shield.gray.name=Grauer Dunkelschild
+
+# en: Dark Green Shield
+item.item_dark_steel_shield.green.name=Grüner Dunkelschild
+
+# en: Dark Sky Blue Shield
+item.item_dark_steel_shield.lightBlue.name=Hellblauer Dunkelschild
+
+# en: Dark Lime Shield
+item.item_dark_steel_shield.lime.name=Hellgrüner Dunkelschild
+
+# en: Dark Magenta Shield
+item.item_dark_steel_shield.magenta.name=Magenta Dunkelschild
+
+# en: Dark Shield
+item.item_dark_steel_shield.name=Dunkelschild
+
+# en: Dark Orange Shield
+item.item_dark_steel_shield.orange.name=Oranger Dunkelschild
+
+# en: Dark Pink Shield
+item.item_dark_steel_shield.pink.name=Rosa Dunkelschild
+
+# en: Dark Purple Shield
+item.item_dark_steel_shield.purple.name=Violetter Dunkelschild
+
+# en: Dark Red Shield
+item.item_dark_steel_shield.red.name=Roter Dunkelschild
+
+# en: Dark Silver Shield
+item.item_dark_steel_shield.silver.name=Hellgrauer Dunkelschild
+
+# en: Dark White Shield
+item.item_dark_steel_shield.white.name=Weißer Dunkelschild
+
+# en: Dark Yellow Shield
+item.item_dark_steel_shield.yellow.name=Gelber Dunkelschild
+
+# en: The Ender
+item.item_dark_steel_sword.name=Dunkelschwert
+
+# en: Increased skull and ender pearl drops
+item.item_dark_steel_sword.tooltip.detailed.line1=Mehr Schädel und Enderperlen als Beute
+
+# en: Dark Treetap
+item.item_dark_steel_treetap.name=Dunkler Baumzapfer
+
+# en: Farming Station Use Only!
+item.item_dark_steel_treetap.tooltip.common.line1=Nur für die Farmstation!
+
+# en: Blank Dark Steel Upgrade
+item.item_dark_steel_upgrade.name=Leeres Dunkelstahl-Upgrade
+
+# en: Dark Steel Upgrade "%s"
+item.item_dark_steel_upgrade.with=Dunkelstahl-Upgrade „%s“
+
+# en: Big Enchantment Item Filter
+item.item_enchantment_filter_big.name=Großer Verzauberungsfilter
+
+# en: Enchantment Item Filter
+item.item_enchantment_filter_normal.name=Verzauberungsfilter
+
+# en: Ender Axe
+item.item_end_steel_axe.name=Enderaxt
+
+# en: Ender Boots
+item.item_end_steel_boots.name=Enderstiefel
+
+# en: Fall damage negated when powered
+item.item_end_steel_boots.tooltip.line1=Mit Energie kein Fallschaden
+
+# en: Ender Bow
+item.item_end_steel_bow.name=Enderbogen
+
+# en: Ender Plate
+item.item_end_steel_chestplate.name=Enderbrustpanzer
+
+# en: Ender Helm
+item.item_end_steel_helmet.name=Enderhelm
+
+# en: Ender Leggings
+item.item_end_steel_leggings.name=Enderbeinschutz
+
+# en: Ender Pickaxe
+item.item_end_steel_pickaxe.name=Enderspitzhacke
+
+# en: Black Ender Shield
+item.item_end_steel_shield.black.name=Schwarzer Enderschild
+
+# en: Blue Ender Shield
+item.item_end_steel_shield.blue.name=Blauer Enderschild
+
+# en: Brown Ender Shield
+item.item_end_steel_shield.brown.name=Brauner Enderschild
+
+# en: Cyan Ender Shield
+item.item_end_steel_shield.cyan.name=Türkiser Enderschild
+
+# en: Gray Ender Shield
+item.item_end_steel_shield.gray.name=Grauer Enderschild
+
+# en: Green Ender Shield
+item.item_end_steel_shield.green.name=Grüner Enderschild
+
+# en: Sky BlueEnder  Shield
+item.item_end_steel_shield.lightBlue.name=Hellblauer Enderschild
+
+# en: Lime Ender Shield
+item.item_end_steel_shield.lime.name=Hellgrüner Enderschild
+
+# en: Magenta Ender Shield
+item.item_end_steel_shield.magenta.name=Magenta Enderschild
+
+# en: Ender Shield
+item.item_end_steel_shield.name=Enderschild
+
+# en: Orange Ender Shield
+item.item_end_steel_shield.orange.name=Oranger Enderschild
+
+# en: Pink Ender Shield
+item.item_end_steel_shield.pink.name=Rosa Enderschild
+
+# en: Purple Ender Shield
+item.item_end_steel_shield.purple.name=Violetter Enderschild
+
+# en: Red Ender Shield
+item.item_end_steel_shield.red.name=Roter Enderschild
+
+# en: Silver Ender Shield
+item.item_end_steel_shield.silver.name=Hellgrauer Enderschild
+
+# en: White Ender Shield
+item.item_end_steel_shield.white.name=Weißer Enderschild
+
+# en: Yellow Ender Shield
+item.item_end_steel_shield.yellow.name=Gelber Enderschild
+
+# en: The Ender Mk2
+item.item_end_steel_sword.name=Dunkelschwert Mk2
+
+# en: "Enderios"
+item.item_ender_food.enderios.name=„Enderios“
+
+# en: Part of a balanced breakfast!
+item.item_ender_food.enderios.tooltip.common.line1=Teil eines ausgewogenen Frühstücks!
+
+# en: Enderface
+item.item_enderface.name=Enderface
+
+# en: Existing Item Filter
+item.item_existing_item_filter.name=Bestandsfilter
+
+# en: Filters items based on a snapshot 
+item.item_existing_item_filter.tooltip.detailed.line1=Filtert Gegenstände anhand einer Momentaufnahme 
+
+# en: of the connected inventory
+item.item_existing_item_filter.tooltip.detailed.line2=des angeschlossenen Inventars
+
+# en: Extract Speed Downgrade
+item.item_extract_speed_downgrade.name=Entnahmetempo-Downgrade
+
+# en: Extract Speed Upgrade
+item.item_extract_speed_upgrade.name=Entnahmetempo-Upgrade
+
+# en: Basic Fluid Filter
+item.item_fluid_filter.name=Einfacher Flüssigkeitsfilter
+
+# en: Filters fluids with whitelist options
+item.item_fluid_filter.tooltip.detailed.line1=Filtert Flüssigkeiten mit Whitelist-Optionen
+
+# en: Inventory Charger
+item.item_inventory_charger.name=Inventarlader
+
+# en: Basic Inventory Charger
+item.item_inventory_charger_basic.name=Einfacher Inventarlader
+
+# en: Simple Inventory Charger
+item.item_inventory_charger_simple.name=Einfacher Inventarlader
+
+# en: Vibrant Inventory Charger
+item.item_inventory_charger_vibrant.name=Vibrierender Inventarlader
+
+# en: Inventory Panel Upgrade
+item.item_inventory_panel_upgrade.name=Inventarpanel-Upgrade
+
+# en: Advanced Inventory Panel Remote
+item.item_inventory_remote_advanced.name=Erweiterte Fernbedienung für Inventarpanel
+
+# en: Inventory Panel Remote
+item.item_inventory_remote_basic.name=Fernbedienung für Inventarpanel
+
+# en: Ender Inventory Panel Remote
+item.item_inventory_remote_ender.name=Ender-Fernbedienung für Inventarpanel
+
+# en: Limited Item Filter
+item.item_limited_item_filter.name=Begrenzter Filter
+
+# en: Filters items based on their stack size in 
+item.item_limited_item_filter.tooltip.detailed.line1=Filtert Gegenstände nach ihrer Stapelgröße in 
+
+# en: Added target
+item.item_location_printout.chat.addTarget=Ziel hinzugefügt
+
+# en: No Paper in Inventory
+item.item_location_printout.chat.noPaper=Kein Papier im Inventar
+
+# en: Only %s may access this block
+item.item_location_printout.chat.privateBlock=Nur %s darf auf diesen Block zugreifen
+
+# en: Target set to
+item.item_location_printout.chat.setTarget=Ziel gesetzt auf
+
+# en: Location Printout
+item.item_location_printout.name=Standortausdruck
+
+# en: Created using the Coordinate Selector
+item.item_location_printout.tooltip.detailed.line1=Mit dem Koordinatenwähler erstellt
+
+# en: Used to add destinations to a Telepad
+item.item_location_printout.tooltip.detailed.line2=Fügt einem Telepad Ziele hinzu
+
+# en: Electromagnet Disabled
+item.item_magnet.disabled=Elektromagnet aus
+
+# en: Electromagnet Active
+item.item_magnet.enabled=Elektromagnet an
+
+# en: Pulls nearby item towards you
+item.item_magnet.everywhere.tooltip.detailed.line1=Zieht Gegenstände in der Nähe zu dir
+
+# en: Shift-R-Click to enable / disable
+item.item_magnet.everywhere.tooltip.detailed.line2=Umschalt-Rechtsklick zum Ein-/Ausschalten
+
+# en: Must be powered, active and in the
+item.item_magnet.everywhere.tooltip.detailed.line3=Muss mit Energie versorgt, aktiv und in der
+
+# en: inventory (or a Baubles slot) to function
+item.item_magnet.everywhere.tooltip.detailed.line4=Inventar (oder einem Baubles-Platz) liegen, um zu wirken
+
+# en: Electromagnet
+item.item_magnet.name=Elektromagnet
+
+# en: Pulls nearby item towards you
+item.item_magnet.tooltip.detailed.line1=Zieht Gegenstände in der Nähe zu dir
+
+# en: Shift-R-Click to enable / disable
+item.item_magnet.tooltip.detailed.line2=Umschalt-Rechtsklick zum Ein-/Ausschalten
+
+# en: Must be powered, active and in the
+item.item_magnet.tooltip.detailed.line3=Muss mit Energie versorgt, aktiv und in der
+
+# en: hot bar (or a Baubles slot) to function
+item.item_magnet.tooltip.detailed.line4=Schnellleiste (oder einem Baubles-Platz) liegen, um zu wirken
+
+# en: Enticing Crystal
+item.item_material.attractor_crystal.name=Lockkristall
+
+# en: Conduit Binder Composite
+item.item_material.binder_composite.name=Leitungsbinder-Gemisch
+
+# en: Black Paper
+item.item_material.black_paper.name=Schwarzes Papier
+
+# en: Cake Base
+item.item_material.cake_base.name=Kuchenboden
+
+# en: Machine Parts
+item.item_material.chassi_parts.name=Maschinenteile
+
+# en: Clay-Coated Glowstone Dust
+item.item_material.clayed_glowstone.name=Tonbeschichteter Glowstonestaub
+
+# en: Conduit Binder
+item.item_material.conduit_binder.name=Leitungsbinder
+
+# en: Confusing Powder
+item.item_material.confusing_dust.name=Verwirrendes Pulver
+
+# en: Unfired Death Urn
+item.item_material.death_urn_unfired.name=Ungebrannte Todesurne
+
+# en: Needs to be fired to be useful
+item.item_material.death_urn_unfired.tooltip.detailed=Muss gebrannt werden, um nützlich zu sein
+
+# en: Wireless Energy Transmitter Dish Assembly
+item.item_material.dish.name=Schüsselanlage des kabellosen Energiesenders
+
+# en: Flour
+item.item_material.dust_wheat.name=Mehl
+
+# en: End Steel Chassis
+item.item_material.end_steel_machine_chassi.name=Endstahlgehäuse
+
+# en: Ender Crystal
+item.item_material.ender_crystal.name=Enderkristall
+
+# en: Grains of the End
+item.item_material.ender_crystal_powder.name=Körner des Endes
+
+# en: Ender Fragment
+item.item_material.ender_fragment.name=Enderfragment
+
+# en: Enhanced Machine Parts
+item.item_material.enhanced_chassi_parts.name=Verbesserte Maschinenteile
+
+# en: Enhanced Machine Chassis
+item.item_material.enhanced_machine_chassi.name=Verbessertes Maschinengehäuse
+
+# en: A reinforced chassis for constructing sturdier machinery
+item.item_material.enhanced_machine_chassi.tooltip.detailed.line1=Ein verstärktes Gehäuse für robustere Maschinen
+
+# en: Enhanced Dye Blend
+item.item_material.enhanced_machine_dye.name=Verbesserte Farbmischung
+
+# en: Industrially produced dye with magical and inorganic components.
+item.item_material.enhanced_machine_dye.tooltip.detailed.line1=Industriell hergestellter Farbstoff mit magischen und anorganischen Bestandteilen.
+
+# en: Dark Bimetal Gear
+item.item_material.gear_darksteel.name=Dunkles Bimetallzahnrad
+
+# en: Energized Bimetal Gear
+item.item_material.gear_energized.name=Energetisiertes Bimetallzahnrad
+
+# en: Infinity Bimetal Gear
+item.item_material.gear_iron.name=Unendlichkeits-Bimetallzahnrad
+
+# en: Stone Compound Gear
+item.item_material.gear_stone.name=Stein-Verbundzahnrad
+
+# en: Vibrant Bimetal Gear
+item.item_material.gear_vibrant.name=Vibrierendes Bimetallzahnrad
+
+# en: Wooden Gear
+item.item_material.gear_wood.name=Holzzahnrad
+
+# en: Nethercotta
+item.item_material.glazed_nether_brick.name=Nethercotta
+
+# en: Glider Wing
+item.item_material.glider_wing.name=Gleiterflügel
+
+# en: Glider Wings
+item.item_material.glider_wings.name=Gleiterflügel
+
+# en: Upgrade for Dark Steel chestplate
+item.item_material.glider_wings.tooltip.detailed.line1=Upgrade für den Dunkelstahl-Brustpanzer
+
+# en: Enderium Grinding Ball
+item.item_material.grinding_ball_enderium.name=Enderium-Mahlkugel
+
+# en: Lumium Grinding Ball
+item.item_material.grinding_ball_lumium.name=Lumium-Mahlkugel
+
+# en: Signalum Grinding Ball
+item.item_material.grinding_ball_signalum.name=Signalum-Mahlkugel
+
+# en: Infinity Reagent
+item.item_material.infinity_goop.name=Unendlichkeitsreagenz
+
+# en: An infinitely sticky substance for conducting energy.
+item.item_material.infinity_goop.tooltip.detailed.line1=Ein unendlich klebriger Stoff, der Energie leitet.
+
+# en: Infinity Rod
+item.item_material.infinity_rod.name=Unendlichkeitsstab
+
+# en: Enderium Base
+item.item_material.ingot_enderium_base.name=Enderium-Basis
+
+# en: Industrial Machine Chassis
+item.item_material.machine_chassi.name=Industrielles Maschinengehäuse
+
+# en: Industrial Dye Blend
+item.item_material.machine_dye.name=Industrielle Farbmischung
+
+# en: Nutritious Stick
+item.item_material.nutritious_stick.name=Nahrhafter Stock
+
+# en: Organic Black Dye
+item.item_material.organic_black_dye.name=Organischer schwarzer Farbstoff
+
+# en: Organic Brown Dye
+item.item_material.organic_brown_dye.name=Organischer brauner Farbstoff
+
+# en: Organic Green Dye
+item.item_material.organic_green_dye.name=Organischer grüner Farbstoff
+
+# en: Twigs and Prunings
+item.item_material.plantbrown.name=Zweige und Schnittgut
+
+# en: Clippings and Trimmings
+item.item_material.plantgreen.name=Schnipsel und Abfälle
+
+# en: Photovoltaic Plate
+item.item_material.plate_photovoltaic.name=Photovoltaikplatte
+
+# en: Ardite Powder
+item.item_material.powder_ardite.name=Arditpulver
+
+# en: Coal Powder
+item.item_material.powder_coal.name=Kohlepulver
+
+# en: Cobalt Powder
+item.item_material.powder_cobalt.name=Cobaltpulver
+
+# en: Copper Powder
+item.item_material.powder_copper.name=Kupferpulver
+
+# en: Ender Pearl Powder
+item.item_material.powder_ender.name=Enderperlenpulver
+
+# en: Gold Powder
+item.item_material.powder_gold.name=Goldpulver
+
+# en: Grains of Infinity
+item.item_material.powder_infinity.name=Körner der Unendlichkeit
+
+# en: Iron Powder
+item.item_material.powder_iron.name=Eisenpulver
+
+# en: Lapis Lazuli Powder
+item.item_material.powder_lapis_lazuli.name=Lapislazulipulver
+
+# en: Obsidian Powder
+item.item_material.powder_obsidian.name=Obsidianpulver
+
+# en: Photovoltaic Composite
+item.item_material.powder_photovoltaic.name=Photovoltaik-Gemisch
+
+# en: Quartz Powder
+item.item_material.powder_quartz.name=Quarzpulver
+
+# en: Soul Powder
+item.item_material.powder_soul.name=Seelenpulver
+
+# en: Tin Powder
+item.item_material.powder_tin.name=Zinnpulver
+
+# en: Prescient Crystal
+item.item_material.precient_crystal.name=Kristall der Voraussicht
+
+# en: Grains of Prescience
+item.item_material.precient_powder.name=Körner der Voraussicht
+
+# en: Pulsating Crystal
+item.item_material.pulsating_crystal.name=Pulsierender Kristall
+
+# en: Grains of Piezallity
+item.item_material.pulsating_powder.name=Körner der Piezallität
+
+# en: Redstone Filter Base
+item.item_material.redstone_filter_base.name=Redstone-Filterbasis
+
+# en: Remote Awareness Upgrade
+item.item_material.remote_awareness_upgrade.name=Fernwahrnehmungs-Upgrade
+
+# en: Silicon
+item.item_material.silicon.name=Silizium
+
+# en: Simple Machine Parts
+item.item_material.simple_chassi_parts.name=Einfache Maschinenteile
+
+# en: Simple Machine Chassis
+item.item_material.simple_machine_chassi.name=Einfaches Maschinengehäuse
+
+# en: Ender Resonator
+item.item_material.skull_ender_resonator.name=Enderresonator
+
+# en: Guardian Diode
+item.item_material.skull_guardian_diode.name=Wächterdiode
+
+# en: Sentient Ender
+item.item_material.skull_sentient_ender.name=Fühlender Ender
+
+# en: Skeletal Contractor
+item.item_material.skull_skeletal_contractor.name=Skelettiertes Abkommen
+
+# en: Z-Logic Controller
+item.item_material.skull_zombie_controller.name=Z-Logik-Steuerung
+
+# en: Zombie Electrode
+item.item_material.skull_zombie_electrode.name=Zombie-Elektrode
+
+# en: Frank'N'Zombie
+item.item_material.skull_zombie_frankenstien.name=Frank'N'Zombie
+
+# en: Soul Machine Chassis
+item.item_material.soul_machine_chassi.name=Seelenmaschinengehäuse
+
+# en: Soul Attuned Dye Blend
+item.item_material.soul_machine_dye.name=Seelenabgestimmte Farbmischung
+
+# en: Animal Token
+item.item_material.token_animal.name=Tiermarke
+
+# en: Monster Token
+item.item_material.token_monster.name=Monstermarke
+
+# en: Player Token
+item.item_material.token_player.name=Spielermarke
+
+# en: Soulless Machine Chassis
+item.item_material.unsouled_machine_chassi.name=Seelenloses Maschinengehäuse
+
+# en: Vibrant Crystal
+item.item_material.vibrant_crystal.name=Vibrierender Kristall
+
+# en: Grains of Vibrancy
+item.item_material.vibrant_powder.name=Körner der Vibration
+
+# en: Weather Crystal
+item.item_material.weather_crystal.name=Wetterkristall
+
+# en: Withering Dust
+item.item_material.withering_dust.name=Zerfallsstaub
+
+# en: Mod Item Filter
+item.item_mod_item_filter.name=Mod-Filter
+
+# en: Owl Egg
+item.item_owl_egg.name=Eulenei
+
+# en: Power Item Filter
+item.item_power_item_filter.name=Energiefilter
+
+# en: Filters items based on their current energy
+item.item_power_item_filter.tooltip.detailed.line1=Filtert Gegenstände nach ihrer aktuellen Energie
+
+# en: Redstone AND Filter
+item.item_redstone_and_filter.name=Redstone-UND-Filter
+
+# en: Redstone Counting Filter
+item.item_redstone_counting_filter.name=Redstone-Zählfilter
+
+# en: Redstone NAND Filter
+item.item_redstone_nand_filter.name=Redstone-NAND-Filter
+
+# en: Redstone NOR Filter
+item.item_redstone_nor_filter.name=Redstone-NOR-Filter
+
+# en: Redstone NOT Filter
+item.item_redstone_not_filter.name=Redstone-NICHT-Filter
+
+# en: Redstone OR Filter
+item.item_redstone_or_filter.name=Redstone-ODER-Filter
+
+# en: Redstone Sensor Filter
+item.item_redstone_sensor_filter.name=Redstone-Sensorfilter
+
+# en: Redstone Timer Filter
+item.item_redstone_timer_filter.name=Redstone-Zeitgeberfilter
+
+# en: Redstone Toggle Latch Filter
+item.item_redstone_toggle_filter.name=Redstone-Umschalt-Speicherfilter
+
+# en: Redstone XNOR Filter
+item.item_redstone_xnor_filter.name=Redstone-XNOR-Filter
+
+# en: Redstone XOR Filter
+item.item_redstone_xor_filter.name=Redstone-XOR-Filter
+
+# en: %sNot enough fluid
+item.item_rod_of_return.chat.notEnoughFluid=%sNicht genug Flüssigkeit
+
+# en: %sNot enough power
+item.item_rod_of_return.chat.notEnoughPower=%sNicht genug Energie
+
+# en: Synchronised with location 
+item.item_rod_of_return.chat.sync=Abgeglichen mit Ort 
+
+# en: Synchronised with Telepad
+item.item_rod_of_return.chat.sync.telepad=Mit Telepad abgeglichen
+
+# en: %sNo destination set
+item.item_rod_of_return.chat.targetNotSet=%sKein Ziel festgelegt
+
+# en: Rod of Return
+item.item_rod_of_return.name=Stab der Wiederkehr
+
+# en: Returns the user to a Telepad
+item.item_rod_of_return.tooltip.detailed.line1=Bringt den Benutzer zu einem Telepad zurück
+
+# en: Sync with a Telepad using Shift-R-Click
+item.item_rod_of_return.tooltip.detailed.line2=Mit Umschalt-Rechtsklick mit einem Telepad abgleichen
+
+# en: Requires energy and %s
+item.item_rod_of_return.tooltip.detailed.line3=Braucht Energie und %s
+
+# en: Refined Storage Crafting Speed Downgrade
+item.item_rs_crafting_speed_downgrade.name=Refined Storage: Fertigungstempo-Downgrade
+
+# en: Refined Storage Crafting Speed Upgrade
+item.item_rs_crafting_speed_upgrade.name=Refined Storage: Fertigungstempo-Upgrade
+
+# en: Refined Storage Crafting Upgrade
+item.item_rs_crafting_upgrade.name=Refined Storage: Fertigungs-Upgrade
+
+# en: Big Soul Item Filter
+item.item_soul_filter_big.name=Großer Seelenfilter
+
+# en: Soul Item Filter
+item.item_soul_filter_normal.name=Seelenfilter
+
+# en: Soul Vial
+item.item_soul_vial.name=Seelenflakon
+
+# en: Color: %s
+item.item_soul_vial.tooltip.color=Farbe: %s
+
+# en: R-Click again to release it
+item.item_soul_vial.tooltip.detailed.line2=Erneut rechtsklicken, um es freizulassen
+
+# en: Empty
+item.item_soul_vial.tooltip.empty=Leer
+
+# en: Fluid Name: %s
+item.item_soul_vial.tooltip.fluidname=Flüssigkeit: %s
+
+# en: Health: %s
+item.item_soul_vial.tooltip.health=Gesundheit: %s
+
+# en: Species Item Filter
+item.item_species_item_filter.name=Artenfilter
+
+# en: Staff of Levity
+item.item_staff_of_levity.name=Stab der Leichtigkeit
+
+# en: Applies anti-gravity to the 
+item.item_staff_of_levity.tooltip.detailed.line1=Wendet Antigravitation an auf 
+
+# en: player with Shift-R-Click
+item.item_staff_of_levity.tooltip.detailed.line2=Spieler mit Umschalt-Rechtsklick
+
+# en: Not enough power
+item.item_travel_staff.chat.notEnoughPower=Nicht genug Energie
+
+# en: Staff of Traveling
+item.item_travel_staff.name=Stab des Reisens
+
+# en: When held Travel Anchors and EnderIO
+item.item_travel_staff.tooltip.detailed.line1=In der Hand werden Reiseanker und EnderIO-
+
+# en: blocks become visible and can be
+item.item_travel_staff.tooltip.detailed.line2=werden Blöcke sichtbar und können
+
+# en: activated by R-Click
+item.item_travel_staff.tooltip.detailed.line3=per Rechtsklick aktiviert
+
+# en: Shift-R-Click will teleport the
+item.item_travel_staff.tooltip.detailed.line4=Umschalt-Rechtsklick teleportiert den
+
+# en: player a short distance
+item.item_travel_staff.tooltip.detailed.line5=Spieler ein kurzes Stück
+
+# en: Experience Rod
+item.item_xp_transfer.name=Erfahrungsstab
+
+# en: R-Click on a fluid tank containing
+item.item_xp_transfer.tooltip.detailed.line1=Rechtsklick auf einen Flüssigkeitstank mit
+
+# en: liquid XP to gain levels
+item.item_xp_transfer.tooltip.detailed.line2=flüssige Erfahrung, um Level zu bekommen
+
+# en: Shift-R-Click to transfer levels to
+item.item_xp_transfer.tooltip.detailed.line3=Umschalt-Rechtsklick überträgt Level auf
+
+# en: the tank
+item.item_xp_transfer.tooltip.detailed.line4=den Tank
+
+# en: Yeta Wrench
+item.item_yeta_wrench.name=Yeta-Schraubenschlüssel
+
+# en: Hides conduit facades when held
+item.item_yeta_wrench.tooltip.detailed.line1=Verbirgt Leitungsverkleidungen, solange man ihn hält
+
+# en: Shift-R-Click to break machines
+item.item_yeta_wrench.tooltip.detailed.line2=Umschalt-Rechtsklick baut Maschinen ab
+
+# en: and conduits instantly
+item.item_yeta_wrench.tooltip.detailed.line3=und Leitungen sofort
+
+# en: Shift-L-Click on a conduit to 
+item.item_yeta_wrench.tooltip.detailed.line4=Umschalt-Linksklick auf eine Leitung, um 
+
+# en: open conduit settings GUI
+item.item_yeta_wrench.tooltip.detailed.line5=Leitungseinstellungen öffnen
+
+# en: Use Shift-Mouse Wheel or '%s' to
+item.item_yeta_wrench.tooltip.detailed.line6=Mit Umschalt-Mausrad oder „%s“
+
+# en: render a single conduit type
+item.item_yeta_wrench.tooltip.detailed.line7=nur eine Leitungsart anzeigen
+
+# en: EnderIO Conduits
+itemGroup.enderio.conduits=EnderIO: Leitungen
+
+# en: EnderIO Inventory Panel
+itemGroup.enderio.invpanel=EnderIO: Inventarpanel
+
+# en: EnderIO Items
+itemGroup.enderio.items=EnderIO: Gegenstände
+
+# en: EnderIO Machines
+itemGroup.enderio.machines=EnderIO: Maschinen
+
+# en: EnderIO Blocks
+itemGroup.enderio.main=EnderIO: Blöcke
+
+# en: EnderIO Materials
+itemGroup.enderio.materials=EnderIO: Materialien
+
+# en: EnderIO Souls
+itemGroup.enderio.mobs=EnderIO: Seelen
+
+# en: Camera Controls
+key.category.camera=Kamerasteuerung
+
+# en: Dark Steel Armor 
+key.category.darksteelarmor=Dunkelstahlrüstung 
+
+# en: Tools
+key.category.tools=Werkzeuge
+
+# en: Lingering Potion of Confusion
+lingering_potion.effect.enderio.confusion=Verweiltrank der Verwirrung
+
+# en: Lingering Potion of Rising
+lingering_potion.effect.enderio.floating=Verweiltrank des Aufstiegs
+
+# en: Lingering Potion of Decay
+lingering_potion.effect.enderio.withering=Verweiltrank des Verfalls
+
+# en: Conductive Iron
+material.conductive_iron.name=Leitfähiges Eisen
+
+# en: Conductive %s
+material.conductive_iron.prefix=Leitfähige(r) %s
+
+# en: Iron Alloy
+material.construction_alloy.name=Eisenlegierung
+
+# en: Fake-Iron %s
+material.construction_alloy.prefix=Scheineisen-%s
+
+# en: Dark Steel
+material.dark_steel.name=Dunkelstahl
+
+# en: Dark %s
+material.dark_steel.prefix=Dunkle(r) %s
+
+# en: Electrical Steel
+material.electrical_steel.name=Elektrostahl
+
+# en: Electrical %s
+material.electrical_steel.prefix=Elektrische(r) %s
+
+# en: End Steel
+material.end_steel.name=Endstahl
+
+# en: %s of the End
+material.end_steel.prefix=%s des Endes
+
+# en: Energetic Alloy
+material.energetic_alloy.name=Energetische Legierung
+
+# en: Energetic %s
+material.energetic_alloy.prefix=Energetische(r) %s
+
+# en: Pulsating Iron
+material.pulsating_iron.name=Pulsierendes Eisen
+
+# en: Pulsating %s
+material.pulsating_iron.prefix=Pulsierende(r) %s
+
+# en: Redstone Alloy
+material.redstone_alloy.name=Redstone-Legierung
+
+# en: Red %s
+material.redstone_alloy.prefix=Rote(r) %s
+
+# en: Soularium
+material.soularium.name=Soularium
+
+# en: Souled %s
+material.soularium.prefix=Beseelte(r) %s
+
+# en: Vibrant Alloy
+material.vibrant_alloy.name=Vibrierende Legierung
+
+# en: Vibrant %s
+material.vibrant_alloy.prefix=Vibrierende(r) %s
+
+# en: Direct
+modifier.enderpickup.name=Direkt
+
+# en: Vanishing
+modifier.enderport.name=Verschwinden
+
+# en: Potion of Confusion
+potion.effect.enderio.confusion=Trank der Verwirrung
+
+# en: Potion of Rising
+potion.effect.enderio.floating=Trank des Aufstiegs
+
+# en: Potion of Decay
+potion.effect.enderio.withering=Trank des Verfalls
+
+# en: Splash Potion of Confusion
+splash_potion.effect.enderio.confusion=Wurftrank der Verwirrung
+
+# en: Splash Potion of Rising
+splash_potion.effect.enderio.floating=Wurftrank des Aufstiegs
+
+# en: Splash Potion of Decay
+splash_potion.effect.enderio.withering=Wurftrank des Verfalls
+
+# en: Graphical Power Monitor
+tile.block_advanced_power_monitor.name=Grafischer Energiemonitor
+
+# en: Displays details of power use and storage.
+tile.block_advanced_power_monitor.tooltip.detailed.line1=Zeigt Einzelheiten zu Energieverbrauch und -speicher.
+
+# en: Must be attached to an EnderIO energy conduit.
+tile.block_advanced_power_monitor.tooltip.detailed.line5=Muss an einer EnderIO-Energieleitung hängen.
+
+# en: Conductive Iron Block
+tile.block_alloy.conductive_iron.name=Block aus leitfähigem Eisen
+
+# en: Iron Alloy Block
+tile.block_alloy.construction_alloy.name=Eisenlegierungsblock
+
+# en: Dark Steel Block
+tile.block_alloy.dark_steel.name=Dunkelstahlblock
+
+# en: Electrical Steel Block
+tile.block_alloy.electrical_steel.name=Elektrostahlblock
+
+# en: End Steel Block
+tile.block_alloy.end_steel.name=Endstahlblock
+
+# en: Energetic Alloy Block
+tile.block_alloy.energetic_alloy.name=Block aus energetischer Legierung
+
+# en: Alloy Block
+tile.block_alloy.name=Legierungsblock
+
+# en: Pulsating Iron Block
+tile.block_alloy.pulsating_iron.name=Block aus pulsierendem Eisen
+
+# en: Redstone Alloy Block
+tile.block_alloy.redstone_alloy.name=Redstone-Legierungsblock
+
+# en: Soularium Block
+tile.block_alloy.soularium.name=Soulariumblock
+
+# en: Vibrant Alloy Block
+tile.block_alloy.vibrant_alloy.name=Block aus vibrierender Legierung
+
+# en: Crude Steel Block
+tile.block_alloy_endergy.crude_steel.name=Rohstahlblock
+
+# en: Crystalline Alloy Block
+tile.block_alloy_endergy.crystalline_alloy.name=Block aus kristalliner Legierung
+
+# en: Crystalline Pink Slime Block
+tile.block_alloy_endergy.crystalline_pink_slime.name=Block aus kristallinem Rosaschleim
+
+# en: Energetic Silver Block
+tile.block_alloy_endergy.energetic_silver.name=Block aus energetischem Silber
+
+# en: Melodic Alloy Block
+tile.block_alloy_endergy.melodic_alloy.name=Block aus melodischer Legierung
+
+# en: Endergy Alloy Block
+tile.block_alloy_endergy.name=Endergy-Legierungsblock
+
+# en: Stellar Alloy Block
+tile.block_alloy_endergy.stellar_alloy.name=Block aus stellarer Legierung
+
+# en: Vivid Alloy Block
+tile.block_alloy_endergy.vivid_alloy.name=Block aus lebhafter Legierung
+
+# en: Alloy Smelter
+tile.block_alloy_smelter.name=Legierungsschmelzofen
+
+# en: Used to create EnderIO alloys
+tile.block_alloy_smelter.tooltip.detailed.line1=Zum Herstellen von EnderIO-Legierungen
+
+# en: Can also be used as a powered furnace
+tile.block_alloy_smelter.tooltip.detailed.line2=Kann auch als elektrischer Ofen benutzt werden
+
+# en: Attractor Obelisk
+tile.block_attractor_obelisk.name=Anziehungsobelisk
+
+# en: Entices mobs to walk to it
+tile.block_attractor_obelisk.tooltip.detailed.line1=Lockt Kreaturen zu sich
+
+# en: Aversion Obelisk
+tile.block_aversion_obelisk.name=Abwehrobelisk
+
+# en: Broken Dark Steel Anvil
+tile.block_broken_anvil.name=Kaputter Dunkelstahlamboss
+
+# en: Creative Buffer
+tile.block_buffer.creative.name=Kreativ-Puffer
+
+# en: Item Buffer
+tile.block_buffer.item.name=Gegenstandspuffer
+
+# en: Omni Buffer
+tile.block_buffer.omni.name=Omni-Puffer
+
+# en: Power Buffer
+tile.block_buffer.power.name=Energiepuffer
+
+# en: Capacitor Bank
+tile.block_cap_bank.activated.name=Kondensatorbank
+
+# en: Creative Capacitor Bank
+tile.block_cap_bank.creative.name=Kreativ-Kondensatorbank
+
+# en: Basic Capacitor Bank
+tile.block_cap_bank.simple.name=Einfache Kondensatorbank
+
+# en: Multi-block energy storage.
+tile.block_cap_bank.tooltip.detailed.line1=Energiespeicher aus mehreren Blöcken.
+
+# en: Can charge RF powered items. (to be removed)
+tile.block_cap_bank.tooltip.detailed.line2=Kann RF-Gegenstände aufladen. (wird entfernt)
+
+# en: to change information display
+tile.block_cap_bank.tooltip.detailed.line4=, um die Informationsanzeige zu ändern
+
+# en: §6Contains §4{0,number,integer}§6 {0,choice,1#item|1<items} in inventory
+tile.block_cap_bank.tooltip.has_items=§6Enthält §4{0,number,integer}§6 {0,choice,1#Gegenstand|1<Gegenstände} im Inventar
+
+# en: Vibrant Capacitor Bank
+tile.block_cap_bank.vibrant.name=Vibrierende Kondensatorbank
+
+# en: Cold Fire
+tile.block_cold_fire.name=Kaltes Feuer
+
+# en: Combustion Generator
+tile.block_combustion_generator.name=Verbrennungsgenerator
+
+# en: Burns liquid fuel to generate power
+tile.block_combustion_generator.tooltip.detailed.line1=Verbrennt flüssigen Brennstoff, um Energie zu erzeugen
+
+# en: Requires a coolant (e.g. water)
+tile.block_combustion_generator.tooltip.detailed.line2=Braucht ein Kühlmittel (z. B. Wasser)
+
+# en: Output dependent on fuel
+tile.block_combustion_generator.tooltip.detailed.line3=Leistung hängt vom Brennstoff ab
+
+# en: Concussion Charge
+tile.block_concussion_charge.name=Erschütterungsladung
+
+# en: Conduit Connector
+tile.block_conduit_bundle.name=Leitungsverbinder
+
+# en: Confusion Charge
+tile.block_confusion_charge.name=Blendladung
+
+# en: Crafter
+tile.block_crafter.name=Fertiger
+
+# en: Creative Spawner
+tile.block_creative_spawner.name=Kreativ-Spawner
+
+# en: Creative mode/server admin mob spawner
+tile.block_creative_spawner.tooltip.common.line1=Kreaturen-Spawner für Kreativmodus und Serveradmins
+
+# en: Dark Clear Glass
+tile.block_dark_fused_glass.name=Dunkles Klarglas
+
+# en: Dark Fused Quartz
+tile.block_dark_fused_quartz.name=Dunkles Quarzglas
+
+# en: Dark Iron Bars
+tile.block_dark_iron_bars.name=Dunkelstahlgitter
+
+# en: Dark Paper Anvil
+tile.block_dark_paper_anvil.intact.name=Dunkler Papieramboss
+
+# en: Dark Paper Anvil
+tile.block_dark_paper_anvil.name=Dunkler Papieramboss
+
+# en: Slightly Damaged Dark Paper Anvil
+tile.block_dark_paper_anvil.slightlyDamaged.name=Leicht beschädigter dunkler Papieramboss
+
+# en: Not durable
+tile.block_dark_paper_anvil.tooltip.common.line1=Nicht haltbar
+
+# en: Lasts much shorter than the vanilla anvil
+tile.block_dark_paper_anvil.tooltip.detailed.line1=Hält viel kürzer als der normale Amboss
+
+# en: Can be used to apply and remove upgrades
+tile.block_dark_paper_anvil.tooltip.detailed.line2=Zum Anbringen und Entfernen von Upgrades
+
+# en: Very Damaged Dark Paper Anvil
+tile.block_dark_paper_anvil.veryDamaged.name=Stark beschädigter dunkler Papieramboss
+
+# en: Dark Steel Anvil
+tile.block_dark_steel_anvil.intact.name=Dunkelstahlamboss
+
+# en: Dark Steel Anvil
+tile.block_dark_steel_anvil.name=Dunkelstahlamboss
+
+# en: Slightly Damaged Dark Steel Anvil
+tile.block_dark_steel_anvil.slightlyDamaged.name=Leicht beschädigter Dunkelstahlamboss
+
+# en: Damage Resistant
+tile.block_dark_steel_anvil.tooltip.common.line1=Schadensresistent
+
+# en: Lasts much longer than the vanilla anvil
+tile.block_dark_steel_anvil.tooltip.detailed.line1=Hält viel länger als der normale Amboss
+
+# en: Can be used to apply and remove upgrades
+tile.block_dark_steel_anvil.tooltip.detailed.line2=Zum Anbringen und Entfernen von Upgrades
+
+# en: Very Damaged Dark Steel Anvil
+tile.block_dark_steel_anvil.veryDamaged.name=Stark beschädigter Dunkelstahlamboss
+
+# en: Dark Steel Ladder
+tile.block_dark_steel_ladder.name=Dunkelstahlleiter
+
+# en: Faster than regular ladders
+tile.block_dark_steel_ladder.tooltip.common.line1=Schneller als normale Leitern
+
+# en: Dark Steel Trapdoor
+tile.block_dark_steel_trapdoor.name=Dunkelstahlfalltür
+
+# en: IT'S A TRAP!
+tile.block_dark_steel_trapdoor.tooltip.detailed.line1=ES IST EINE FALLE!
+
+# en: Dead Player
+tile.block_death_pouch.name=Toter Spieler
+
+# en: Decoration Block
+tile.block_decoration1.name=Dekoblock
+
+# en: Machine Chassis (decoration block)
+tile.block_decoration1.type00.name=Maschinengehäuse (Dekoblock)
+
+# en: Blank Machine (decoration block)
+tile.block_decoration1.type01.name=Leere Maschine (Dekoblock)
+
+# en: Machine Tops (decoration block)
+tile.block_decoration1.type02.name=Maschinenoberseiten (Dekoblock)
+
+# en: Machine Sides (decoration block)
+tile.block_decoration1.type03.name=Maschinenseiten (Dekoblock)
+
+# en: Machine Backs (decoration block)
+tile.block_decoration1.type04.name=Maschinenrückseiten (Dekoblock)
+
+# en: Machine with sides (decoration block)
+tile.block_decoration1.type05.name=Maschine mit Seiten (Dekoblock)
+
+# en: Machine width backs (decoration block)
+tile.block_decoration1.type06.name=Maschine mit Rückseiten (Dekoblock)
+
+# en: Blank Soul Machine (decoration block)
+tile.block_decoration1.type07.name=Leere Seelenmaschine (Dekoblock)
+
+# en: Soul Machine Tops (decoration block)
+tile.block_decoration1.type08.name=Seelenmaschinen-Oberseiten (Dekoblock)
+
+# en: Soul Machine Sides (decoration block)
+tile.block_decoration1.type09.name=Seelenmaschinen-Seiten (Dekoblock)
+
+# en: Soul Machine Backs (decoration block)
+tile.block_decoration1.type10.name=Seelenmaschinen-Rückseiten (Dekoblock)
+
+# en: Soul Machine with sides (decoration block)
+tile.block_decoration1.type11.name=Seelenmaschine mit Seiten (Dekoblock)
+
+# en: Soul Machine width backs (decoration block)
+tile.block_decoration1.type12.name=Seelenmaschine mit Rückseiten (Dekoblock)
+
+# en: Red Machine (decoration block)
+tile.block_decoration1.type13.name=Rote Maschine (Dekoblock)
+
+# en: Broken Spawner (decoration block)
+tile.block_decoration1.type14.name=Zerstörter Monsterspawner (Dekoblock)
+
+# en: Invisible Block (decoration block)
+tile.block_decoration1.type15.name=Unsichtbarer Block (Dekoblock)
+
+# en: Decoration Block
+tile.block_decoration2.name=Dekoblock
+
+# en: Alloy Smelter (decoration block)
+tile.block_decoration2.type00.name=Legierungsschmelzofen (Dekoblock)
+
+# en: Item Buffer (decoration block)
+tile.block_decoration2.type01.name=Gegenstandspuffer (Dekoblock)
+
+# en: Power Buffer (decoration block)
+tile.block_decoration2.type02.name=Energiepuffer (Dekoblock)
+
+# en: Omni Buffer (decoration block)
+tile.block_decoration2.type03.name=Omni-Puffer (Dekoblock)
+
+# en: Creative Buffer (decoration block)
+tile.block_decoration2.type04.name=Kreativ-Puffer (Dekoblock)
+
+# en: Crafter (decoration block)
+tile.block_decoration2.type05.name=Fertiger (Dekoblock)
+
+# en: Painting Machine (decoration block)
+tile.block_decoration2.type06.name=Malmaschine (Dekoblock)
+
+# en: Power Monitor (decoration block)
+tile.block_decoration2.type07.name=Energiemonitor (Dekoblock)
+
+# en: SAG Mill (decoration block)
+tile.block_decoration2.type08.name=SAG-Mühle (Dekoblock)
+
+# en: Slice'N'Splice (decoration block)
+tile.block_decoration2.type09.name=Slice'N'Splice (Dekoblock)
+
+# en: Stirling Generator (decoration block)
+tile.block_decoration2.type10.name=Stirlinggenerator (Dekoblock)
+
+# en: Fluid Tank (decoration block)
+tile.block_decoration2.type11.name=Flüssigkeitstank (Dekoblock)
+
+# en: Pressurized Fluid Tank (decoration block)
+tile.block_decoration2.type12.name=Druck-Flüssigkeitstank (Dekoblock)
+
+# en: Travel Anchor (decoration block)
+tile.block_decoration2.type13.name=Reiseanker (Dekoblock)
+
+# en: Vacuum Chest (decoration block)
+tile.block_decoration2.type14.name=Saugtruhe (Dekoblock)
+
+# en: Wireless Charger (decoration block)
+tile.block_decoration2.type15.name=Induktionslader (Dekoblock)
+
+# en: Decoration Block
+tile.block_decoration3.name=Dekoblock
+
+# en: XP Vacuum (decoration block)
+tile.block_decoration3.type00.name=Erfahrungssauger (Dekoblock)
+
+# en: Simple Alloy Smelter (decoration block)
+tile.block_decoration3.type01.name=Einfacher Legierungsschmelzofen (Dekoblock)
+
+# en: Simple Stirling Generator (decoration block)
+tile.block_decoration3.type02.name=Einfacher Stirlinggenerator (Dekoblock)
+
+# en: Wired Charger (decoration block)
+tile.block_decoration3.type03.name=Kabelladegerät (Dekoblock)
+
+# en: Simple Sagmill (decoration block)
+tile.block_decoration3.type04.name=Einfache SAG-Mühle (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type05.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type06.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type07.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type08.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type09.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type10.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type11.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type12.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type13.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type14.name=k. A. (Dekoblock)
+
+# en: n/a (decoration block)
+tile.block_decoration3.type15.name=k. A. (Dekoblock)
+
+# en: Block Detector
+tile.block_detector_block.name=Blockdetektor
+
+# en: Block Detector (Silent)
+tile.block_detector_block_silent.name=Blockdetektor (Leise)
+
+# en: Dialing Device
+tile.block_dialing_device.name=Wählgerät
+
+# en: Place near a Telepad 
+tile.block_dialing_device.tooltip.detailed.line1=In die Nähe eines Telepads stellen 
+
+# en: Stores and sets destinations.
+tile.block_dialing_device.tooltip.detailed.line2=Speichert und setzt Ziele.
+
+# en: Electric Light (Inverted)
+tile.block_electric_light.electric.inverted.name=Elektrisches Licht (Umgekehrt)
+
+# en: Electric Light
+tile.block_electric_light.electric.name=Elektrisches Licht
+
+# en: Light (Inverted)
+tile.block_electric_light.inverted.name=Licht (Umgekehrt)
+
+# en: Light
+tile.block_electric_light.name=Licht
+
+# en: Wireless Light (Inverted)
+tile.block_electric_light.wireless.inverted.name=Kabelloses Licht (Umgekehrt)
+
+# en: Wireless Light
+tile.block_electric_light.wireless.name=Kabelloses Licht
+
+# en: Enchanter
+tile.block_enchanter.name=Verzauberer
+
+# en: End Steel Bars
+tile.block_end_iron_bars.name=Endstahlgitter
+
+# en: Ender Charge
+tile.block_ender_charge.name=Enderladung
+
+# en: Ender Generator
+tile.block_ender_generator.name=Endergenerator
+
+# en: Consumes Dew of The Void to generate power
+tile.block_ender_generator.tooltip.detailed.line1=Verbraucht Tau der Leere, um Energie zu erzeugen
+
+# en: Enderman Head
+tile.block_enderman_skull.base.name=Endermankopf
+
+# en: Enderman Skull
+tile.block_enderman_skull.name=Endermanschädel
+
+# en: Reanimated Enderman Head
+tile.block_enderman_skull.reanimated.name=Wiederbelebter Endermankopf
+
+# en: Reanimated Tormented Enderman Head
+tile.block_enderman_skull.reanimated_tormented.name=Wiederbelebter gequälter Endermankopf
+
+# en: Tormented Enderman Head
+tile.block_enderman_skull.tormented.name=Gequälter Endermankopf
+
+# en: Enhanced Alloy Smelter
+tile.block_enhanced_alloy_smelter.name=Verbesserter Legierungsschmelzofen
+
+# en: Used to create EnderIO alloys
+tile.block_enhanced_alloy_smelter.tooltip.detailed.line1=Zum Herstellen von EnderIO-Legierungen
+
+# en: Can also be used as a powered furnace
+tile.block_enhanced_alloy_smelter.tooltip.detailed.line2=Kann auch als elektrischer Ofen benutzt werden
+
+# en: Enhanced Combustion Generator
+tile.block_enhanced_combustion_generator.name=Verbesserter Verbrennungsgenerator
+
+# en: Enhanced SAG Mill
+tile.block_enhanced_sag_mill.name=Verbesserte SAG-Mühle
+
+# en: Grinds ore and other items
+tile.block_enhanced_sag_mill.tooltip.detailed.line1=Mahlt Erze und andere Gegenstände
+
+# en: Add grinding balls to increase output and efficiency
+tile.block_enhanced_sag_mill.tooltip.detailed.line2=Mahlkugeln einlegen, um Ausbeute und Effizienz zu erhöhen
+
+# en: The Enhanced Vat
+tile.block_enhanced_vat.name=Der verbesserte Bottich
+
+# en: Used to brew EnderIO fluids
+tile.block_enhanced_vat.tooltip.detailed.line1=Zum Brauen von EnderIO-Flüssigkeiten
+
+# en: Enhanced Wired Charger
+tile.block_enhanced_wired_charger.name=Verbessertes Kabelladegerät
+
+# en: Charges items with µI
+tile.block_enhanced_wired_charger.tooltip.detailed.line1=Lädt Gegenstände mit µI
+
+# en: Enhanced Wireless Charging Antenna
+tile.block_enhanced_wireless_charger.name=Verbesserte kabellose Ladeantenne
+
+# en: Enlightened Clear Glass
+tile.block_enlightened_fused_glass.name=Erleuchtetes Klarglas
+
+# en: Enlightened Fused Quartz
+tile.block_enlightened_fused_quartz.name=Erleuchtetes Quarzglas
+
+# en: Exit Rail
+tile.block_exit_rail.name=Ausgangsschiene
+
+# en: Experience Obelisk
+tile.block_experience_obelisk.name=Erfahrungsobelisk
+
+# en: Stores Experience
+tile.block_experience_obelisk.tooltip.detailed.line1=Speichert Erfahrung
+
+# en: Can output liquid XP to adjacent tanks
+tile.block_experience_obelisk.tooltip.detailed.line2=Kann flüssige Erfahrung in angrenzende Tanks abgeben
+
+# en: Farming Station
+tile.block_farm_station.name=Farmstation
+
+# en: Plants and harvests crops
+tile.block_farm_station.tooltip.detailed.line1=Pflanzt und erntet Feldfrüchte
+
+# en: Looting / fortune on tools applied when harvesting
+tile.block_farm_station.tooltip.detailed.line3=Plünderung / Glück der Werkzeuge gilt beim Ernten
+
+# en: Frank'n'Zombie Generator
+tile.block_franken_zombie_generator.name=Frank'n'Zombie-Generator
+
+# en: Consumes Nutrient Distillation to generate even more power
+tile.block_franken_zombie_generator.tooltip.detailed.line1=Verbraucht Nährstoffdestillat, um noch mehr Energie zu erzeugen
+
+# en: Quite Clear Glass
+tile.block_fused_glass.name=Ziemlich klares Glas
+
+# en: Fused Quartz
+tile.block_fused_quartz.name=Quarzglas
+
+# en: Energy Gauge
+tile.block_gauge.name=Energieanzeige
+
+# en: Displays energy levels of adjacent blocks.
+tile.block_gauge.tooltip.detailed.line1=Zeigt den Energiestand angrenzender Blöcke.
+
+# en: Glowstone Nano-Particles
+tile.block_holier_fog.name=Glowstone-Nanopartikel
+
+# en: (PM2.5)
+tile.block_holier_fog.tooltip.common.line1=(PM2.5)
+
+# en: Dark Clear Glass
+tile.block_holy_dark_fused_glass.name=Dunkles Klarglas
+
+# en: Dark Fused Quartz
+tile.block_holy_dark_fused_quartz.name=Dunkles Quarzglas
+
+# en: Enlightened Clear Glass
+tile.block_holy_enlightened_fused_glass.name=Erleuchtetes Klarglas
+
+# en: Enlightened Fused Quartz
+tile.block_holy_enlightened_fused_quartz.name=Erleuchtetes Quarzglas
+
+# en: Glowstone Nano-Particles (old)
+tile.block_holy_fog.name=Glowstone-Nanopartikel (alt)
+
+# en: Quite Clear Glass
+tile.block_holy_fused_glass.name=Ziemlich klares Glas
+
+# en: Fused Quartz
+tile.block_holy_fused_quartz.name=Quarzglas
+
+# en: Impulse Hopper
+tile.block_impulse_hopper.name=Impulstrichter
+
+# en: Industrial Insulation
+tile.block_industrial_insulation.name=Industrielle Isolierung
+
+# en: Absorbs nearby fluids like a sponge
+tile.block_industrial_insulation.tooltip.common.line1=Saugt Flüssigkeiten in der Nähe auf wie ein Schwamm
+
+# en: Infinity Dust Block
+tile.block_infinity_0.name=Unendlichkeitsstaubblock
+
+# en: Not quite solid
+tile.block_infinity_0.tooltip.common.line1=Nicht ganz fest
+
+# en: Compressed Infinity Dust Block
+tile.block_infinity_1.name=Verdichteter Block aus Körnern der Unendlichkeit
+
+# en: Not quite solid
+tile.block_infinity_1.tooltip.common.line1=Nicht ganz fest
+
+# en: Double Compressed Infinity Dust Block
+tile.block_infinity_2.name=Doppelt verdichteter Block aus Körnern der Unendlichkeit
+
+# en: Not quite solid
+tile.block_infinity_2.tooltip.common.line1=Nicht ganz fest
+
+# en: Infinity Dust
+tile.block_infinity_fog.name=Unendlichkeitsstaub
+
+# en: §4§oDangerous
+tile.block_infinity_fog.tooltip.common.line1=§4§oGefährlich
+
+# en: Inhibitor Obelisk
+tile.block_inhibitor_obelisk.name=Hemmobelisk
+
+# en: Prevents teleporting within its area of effect
+tile.block_inhibitor_obelisk.tooltip.detailed.line1=Verhindert Teleportieren in seinem Wirkungsbereich
+
+# en: Big Inventory System Storage
+tile.block_inventory_chest_big.name=Großer Speicher des Inventarsystems
+
+# en: Enormous Inventory System Storage
+tile.block_inventory_chest_enormous.name=Gewaltiger Speicher des Inventarsystems
+
+# en: Huge Inventory System Storage
+tile.block_inventory_chest_huge.name=Riesiger Speicher des Inventarsystems
+
+# en: Large Inventory System Storage
+tile.block_inventory_chest_large.name=Sehr großer Speicher des Inventarsystems
+
+# en: Medium Inventory System Storage
+tile.block_inventory_chest_medium.name=Mittlerer Speicher des Inventarsystems
+
+# en: Small Inventory System Storage
+tile.block_inventory_chest_small.name=Kleiner Speicher des Inventarsystems
+
+# en: Tiny Inventory System Storage
+tile.block_inventory_chest_tiny.name=Winziger Speicher des Inventarsystems
+
+# en: Inventory System Storage Warehouse
+tile.block_inventory_chest_warehouse.name=Lagerhaus des Inventarsystems
+
+# en: Inventory System Storage Extended Warehouse
+tile.block_inventory_chest_warehouse13.name=Erweitertes Lagerhaus des Inventarsystems
+
+# en: Inventory Panel
+tile.block_inventory_panel.name=Inventarpanel
+
+# en: Remote access and crafting
+tile.block_inventory_panel.tooltip.basic.line1=Fernzugriff und Fertigung
+
+# en: Allows remote access to inventories via
+tile.block_inventory_panel.tooltip.detailed.line1=Erlaubt Fernzugriff auf Inventare über
+
+# en: Data and Item conduits.
+tile.block_inventory_panel.tooltip.detailed.line2=Daten- und Gegenstandsleitungen.
+
+# en: Uses Nutrient Distillation for power.
+tile.block_inventory_panel.tooltip.detailed.line3=Nutzt Nährstoffdestillat als Energie.
+
+# en: Offers a persistent crafting grid.
+tile.block_inventory_panel.tooltip.detailed.line4=Bietet ein dauerhaftes Fertigungsfeld.
+
+# en: Sneak-Click with a dye to color.
+tile.block_inventory_panel.tooltip.detailed.line5=Schleich-Klick mit einem Farbstoff zum Färben.
+
+# en: Inventory Sensor
+tile.block_inventory_panel_sensor.name=Inventarsensor
+
+# en: Emits redstone signals based
+tile.block_inventory_panel_sensor.tooltip.detailed.line1=Gibt Redstone-Signale aus, abhängig
+
+# en: on the number of an item available
+tile.block_inventory_panel_sensor.tooltip.detailed.line2=von der verfügbaren Anzahl eines Gegenstands
+
+# en: in an Inventory Panel network
+tile.block_inventory_panel_sensor.tooltip.detailed.line3=in einem Inventarpanel-Netzwerk
+
+# en: Killer Joe
+tile.block_killer_joe.name=Killer Joe
+
+# en: Lava Heat Exchanger
+tile.block_lava_generator.name=Lava-Wärmetauscher
+
+# en: Generates energy by cooling down lava.
+tile.block_lava_generator.tooltip.detailed.line1=Erzeugt Energie, indem es Lava abkühlt.
+
+# en: Make sure it doesn't overheat!
+tile.block_lava_generator.tooltip.detailed.line2=Pass auf, dass er nicht überhitzt!
+
+# en: (technical block)
+tile.block_machine_base.name=(technischer Block)
+
+# en: (technical block)
+tile.block_machine_io.name=(technischer Block)
+
+# en: The Niard
+tile.block_niard.name=The Niard
+
+# en: Releases fluids into the world
+tile.block_niard.tooltip.detailed.line1=Gibt Flüssigkeiten in die Welt ab
+
+# en: Wireless Charging Antenna
+tile.block_normal_wireless_charger.name=Kabellose Ladeantenne
+
+# en: Charges items in nearby players inventories.
+tile.block_normal_wireless_charger.tooltip.detailed.line1=Lädt Gegenstände in den Inventaren von Spielern in der Nähe.
+
+# en: Dark Clear Glass
+tile.block_not_holy_dark_fused_glass.name=Dunkles Klarglas
+
+# en: Dark Fused Quartz
+tile.block_not_holy_dark_fused_quartz.name=Dunkles Quarzglas
+
+# en: Enlightened Clear Glass
+tile.block_not_holy_enlightened_fused_glass.name=Erleuchtetes Klarglas
+
+# en: Enlightened Fused Quartz
+tile.block_not_holy_enlightened_fused_quartz.name=Erleuchtetes Quarzglas
+
+# en: Quite Clear Glass
+tile.block_not_holy_fused_glass.name=Ziemlich klares Glas
+
+# en: Fused Quartz
+tile.block_not_holy_fused_quartz.name=Quarzglas
+
+# en: Dark Clear Glass
+tile.block_not_pasture_dark_fused_glass.name=Dunkles Klarglas
+
+# en: Dark Fused Quartz
+tile.block_not_pasture_dark_fused_quartz.name=Dunkles Quarzglas
+
+# en: Enlightened Clear Glass
+tile.block_not_pasture_enlightened_fused_glass.name=Erleuchtetes Klarglas
+
+# en: Enlightened Fused Quartz
+tile.block_not_pasture_enlightened_fused_quartz.name=Erleuchtetes Quarzglas
+
+# en: Quite Clear Glass
+tile.block_not_pasture_fused_glass.name=Ziemlich klares Glas
+
+# en: Fused Quartz
+tile.block_not_pasture_fused_quartz.name=Quarzglas
+
+# en: Dark Clear Glass
+tile.block_not_unholy_dark_fused_glass.name=Dunkles Klarglas
+
+# en: Dark Fused Quartz
+tile.block_not_unholy_dark_fused_quartz.name=Dunkles Quarzglas
+
+# en: Enlightened Clear Glass
+tile.block_not_unholy_enlightened_fused_glass.name=Erleuchtetes Klarglas
+
+# en: Enlightened Fused Quartz
+tile.block_not_unholy_enlightened_fused_quartz.name=Erleuchtetes Quarzglas
+
+# en: Quite Clear Glass
+tile.block_not_unholy_fused_glass.name=Ziemlich klares Glas
+
+# en: Fused Quartz
+tile.block_not_unholy_fused_quartz.name=Quarzglas
+
+# en: Omnivoir
+tile.block_omni_reservoir.name=Omnivoir
+
+# en: A reservoir for any liquid.
+tile.block_omni_reservoir.tooltip.common.line1=Ein Speicher für jede Flüssigkeit.
+
+# en: Painted Carpet
+tile.block_painted_carpet.name=Bemalter Teppich
+
+# en: Painted Dark Steel Door
+tile.block_painted_dark_steel_door.name=Bemalte Dunkelstahltür
+
+# en: Painted Dark Steel Trapdoor
+tile.block_painted_dark_steel_trapdoor.name=Bemalte Dunkelstahlfalltür
+
+# en: Painted Slab
+tile.block_painted_double_slab.name=Bemalte Stufe
+
+# en: Painted Fence
+tile.block_painted_fence.name=Bemalter Zaun
+
+# en: Painted Gate
+tile.block_painted_fence_gate.name=Bemaltes Zauntor
+
+# en: Painted Fused Quartz
+tile.block_painted_fused_quartz.name=Bemaltes Quarzglas
+
+# en: Painted Fused Quartz
+tile.block_painted_fused_quartz1.name=Bemaltes Quarzglas
+
+# en: Painted Fused Quartz
+tile.block_painted_fused_quartz2.name=Bemaltes Quarzglas
+
+# en: Painted Glowstone
+tile.block_painted_glowstone.name=Bemalter Glowstone
+
+# en: Painted Glowstone
+tile.block_painted_glowstone_solid.name=Bemalter Glowstone
+
+# en: Painted Iron Door
+tile.block_painted_iron_door.name=Bemalte Eisentür
+
+# en: Painted Iron Trapdoor
+tile.block_painted_iron_trapdoor.name=Bemalte Eisenfalltür
+
+# en: Painted Packed Ice
+tile.block_painted_packed_ice.name=Bemaltes Packeis
+
+# en: Painted Packed Ice
+tile.block_painted_packed_ice_solid.name=Bemaltes Packeis
+
+# en: Dark Pressure Plate
+tile.block_painted_pressure_plate.darksteel.name=Dunkelstahl-Druckplatte
+
+# en: Dark Pressure Plate (Silent)
+tile.block_painted_pressure_plate.darksteel.silent.name=Dunkelstahl-Druckplatte (Leise)
+
+# en: Only activated by players.
+tile.block_painted_pressure_plate.darksteel.silent.tooltip.detailed.line1=Wird nur von Spielern ausgelöst.
+
+# en: Only activated by players.
+tile.block_painted_pressure_plate.darksteel.tooltip.detailed.line1=Wird nur von Spielern ausgelöst.
+
+# en: Weighted Pressure Plate (Light)
+tile.block_painted_pressure_plate.gold.name=Wägeplatte (leicht)
+
+# en: Weighted Pressure Plate (Light) (Silent)
+tile.block_painted_pressure_plate.gold.silent.name=Wägeplatte (leicht) (Leise)
+
+# en: Variable Redstone Output: One per item.
+tile.block_painted_pressure_plate.gold.silent.tooltip.detailed.line1=Variable Redstone-Ausgabe: eins pro Gegenstand.
+
+# en: Variable Redstone Output: One per item.
+tile.block_painted_pressure_plate.gold.tooltip.detailed.line1=Variable Redstone-Ausgabe: eins pro Gegenstand.
+
+# en: Weighted Pressure Plate (Heavy)
+tile.block_painted_pressure_plate.iron.name=Wägeplatte (schwer)
+
+# en: Weighted Pressure Plate (Heavy) (Silent)
+tile.block_painted_pressure_plate.iron.silent.name=Wägeplatte (schwer) (Leise)
+
+# en: Variable Redstone Output: One per entity.
+tile.block_painted_pressure_plate.iron.silent.tooltip.detailed.line1=Variable Redstone-Ausgabe: eins pro Objekt.
+
+# en: Variable Redstone Output: One per entity.
+tile.block_painted_pressure_plate.iron.tooltip.detailed.line1=Variable Redstone-Ausgabe: eins pro Objekt.
+
+# en: Painted Pressure Plate
+tile.block_painted_pressure_plate.name=Bemalte Druckplatte
+
+# en: Soularium Pressure Plate
+tile.block_painted_pressure_plate.soularium.name=Soularium-Druckplatte
+
+# en: Soularium Pressure Plate (Silent)
+tile.block_painted_pressure_plate.soularium.silent.name=Soularium-Druckplatte (Leise)
+
+# en: Only activated by hostile mobs.
+tile.block_painted_pressure_plate.soularium.silent.tooltip.detailed.line1=Wird nur von feindlichen Kreaturen ausgelöst.
+
+# en: Can be tuned in Soul Binder.
+tile.block_painted_pressure_plate.soularium.silent.tooltip.detailed.line3=Lässt sich im Seelenbinder abstimmen.
+
+# en: Only activated by hostile mobs.
+tile.block_painted_pressure_plate.soularium.tooltip.detailed.line1=Wird nur von feindlichen Kreaturen ausgelöst.
+
+# en: Can be tuned in Soul Binder.
+tile.block_painted_pressure_plate.soularium.tooltip.detailed.line3=Lässt sich im Seelenbinder abstimmen.
+
+# en: Stone Pressure Plate
+tile.block_painted_pressure_plate.stone.name=Steindruckplatte
+
+# en: Stone Pressure Plate (Silent)
+tile.block_painted_pressure_plate.stone.silent.name=Steindruckplatte (Leise)
+
+# en: Only activated by mobs and players.
+tile.block_painted_pressure_plate.stone.silent.tooltip.detailed.line1=Wird nur von Kreaturen und Spielern ausgelöst.
+
+# en: Only activated by mobs and players.
+tile.block_painted_pressure_plate.stone.tooltip.detailed.line1=Wird nur von Kreaturen und Spielern ausgelöst.
+
+# en: Soularium Pressure Plate (Tuned)
+tile.block_painted_pressure_plate.tuned.name=Soularium-Druckplatte (Abgestimmt)
+
+# en: Soularium Pressure Plate (Tuned) (Silent)
+tile.block_painted_pressure_plate.tuned.silent.name=Soularium-Druckplatte (Abgestimmt) (Leise)
+
+# en: Only activated by specific mobs.
+tile.block_painted_pressure_plate.tuned.silent.tooltip.detailed.line1=Wird nur von bestimmten Kreaturen ausgelöst.
+
+# en: Can be tuned in Soul Binder.
+tile.block_painted_pressure_plate.tuned.silent.tooltip.detailed.line3=Lässt sich im Seelenbinder abstimmen.
+
+# en: Tuned to: %s
+tile.block_painted_pressure_plate.tuned.tooltip=Abgestimmt auf: %s
+
+# en: Only activated by specific mobs.
+tile.block_painted_pressure_plate.tuned.tooltip.detailed.line1=Wird nur von bestimmten Kreaturen ausgelöst.
+
+# en: Can be tuned in Soul Binder.
+tile.block_painted_pressure_plate.tuned.tooltip.detailed.line3=Lässt sich im Seelenbinder abstimmen.
+
+# en: Wooden Pressure Plate
+tile.block_painted_pressure_plate.wood.name=Holzdruckplatte
+
+# en: Wooden Pressure Plate (Silent)
+tile.block_painted_pressure_plate.wood.silent.name=Holzdruckplatte (Leise)
+
+# en: Painted Redstone
+tile.block_painted_redstone.name=Bemaltes Redstone
+
+# en: Painted Redstone
+tile.block_painted_redstone_solid.name=Bemaltes Redstone
+
+# en: Painted Reinforced Obsidian
+tile.block_painted_reinforced_obsidian.name=Bemaltes verstärktes Obsidian
+
+# en: Wither Proof
+tile.block_painted_reinforced_obsidian.tooltip.common.line1=Withersicher
+
+# en: Painted Reinforced Obsidian
+tile.block_painted_reinforced_obsidian_nonsolid.name=Bemaltes verstärktes Obsidian
+
+# en: Wither Proof
+tile.block_painted_reinforced_obsidian_nonsolid.tooltip.common.line1=Withersicher
+
+# en: Painted Sand
+tile.block_painted_sand.name=Bemalter Sand
+
+# en: Painted Slab
+tile.block_painted_slab.name=Bemalte Stufe
+
+# en: Painted Stairs
+tile.block_painted_stair.name=Bemalte Treppe
+
+# en: Painted Cobblestone
+tile.block_painted_stone.name=Bemalter Bruchstein
+
+# en: Painted Stone Slab
+tile.block_painted_stone_double_slab.name=Bemalte Steinstufe
+
+# en: Painted Stone Fence
+tile.block_painted_stone_fence.name=Bemalter Steinzaun
+
+# en: Painted Stone Slab
+tile.block_painted_stone_slab.name=Bemalte Steinstufe
+
+# en: Painted Stone Stairs
+tile.block_painted_stone_stair.name=Bemalte Steintreppe
+
+# en: Painted Wall
+tile.block_painted_wall.name=Bemalte Mauer
+
+# en: Painted Wooden Door
+tile.block_painted_wooden_door.name=Bemalte Holztür
+
+# en: Painted Wooden Trapdoor
+tile.block_painted_wooden_trapdoor.name=Bemalte Holzfalltür
+
+# en: Painted Crafting Table
+tile.block_painted_workbench.name=Bemalte Werkbank
+
+# en: Painting Machine
+tile.block_painter.name=Malmaschine
+
+# en: Dark Clear Glass
+tile.block_pasture_dark_fused_glass.name=Dunkles Klarglas
+
+# en: Dark Fused Quartz
+tile.block_pasture_dark_fused_quartz.name=Dunkles Quarzglas
+
+# en: Enlightened Clear Glass
+tile.block_pasture_enlightened_fused_glass.name=Erleuchtetes Klarglas
+
+# en: Enlightened Fused Quartz
+tile.block_pasture_enlightened_fused_quartz.name=Erleuchtetes Quarzglas
+
+# en: Quite Clear Glass
+tile.block_pasture_fused_glass.name=Ziemlich klares Glas
+
+# en: Fused Quartz
+tile.block_pasture_fused_quartz.name=Quarzglas
+
+# en: Power Monitor
+tile.block_power_monitor.name=Energiemonitor
+
+# en: Displays details of power use and storage.
+tile.block_power_monitor.tooltip.detailed.line1=Zeigt Einzelheiten zu Energieverbrauch und -speicher.
+
+# en: Must be attached to an EnderIO energy conduit.
+tile.block_power_monitor.tooltip.detailed.line5=Muss an einer EnderIO-Energieleitung hängen.
+
+# en: Combine with a broken spawner in an anvil
+tile.block_powered_spawner.empty.tooltip.detailed.line1=Im Amboss mit einem zerstörten Monsterspawner kombinieren
+
+# en: Powered Spawner
+tile.block_powered_spawner.name=Energie-Spawner
+
+# en: Supply with power to activate
+tile.block_powered_spawner.tooltip.detailed.line1=Zum Aktivieren mit Energie versorgen
+
+# en: Reinforced Obsidian
+tile.block_reinforced_obsidian.name=Verstärktes Obsidian
+
+# en: Wither Proof
+tile.block_reinforced_obsidian.tooltip.common.line1=Withersicher
+
+# en: Relocator Obelisk
+tile.block_relocator_obelisk.name=Versetzungsobelisk
+
+# en: Endervoir
+tile.block_reservoir.name=Endervoir
+
+# en: An infinite reservoir for water.
+tile.block_reservoir.tooltip.common.line1=Ein unendlicher Wasserspeicher.
+
+# en: When connected with other Endervoirs:
+tile.block_reservoir.tooltip.detailed.line1=Mit anderen Endervoirs verbunden:
+
+# en: - Produces one bucket per second
+tile.block_reservoir.tooltip.detailed.line3=- Erzeugt einen Eimer pro Sekunde
+
+# en: SAG Mill
+tile.block_sag_mill.name=SAG-Mühle
+
+# en: Grinds ore and other items
+tile.block_sag_mill.tooltip.detailed.line1=Mahlt Erze und andere Gegenstände
+
+# en: Add grinding balls to increase output and efficiency
+tile.block_sag_mill.tooltip.detailed.line2=Mahlkugeln einlegen, um Ausbeute und Effizienz zu erhöhen
+
+# en: Self-resetting Lever (10 seconds)
+tile.block_self_resetting_lever10.name=Selbstrückstellender Hebel (10 Sekunden)
+
+# en: Inverted Self-resetting Lever (10 seconds)
+tile.block_self_resetting_lever10i.name=Umgekehrter selbstrückstellender Hebel (10 Sekunden)
+
+# en: Self-resetting Lever (30 seconds)
+tile.block_self_resetting_lever30.name=Selbstrückstellender Hebel (30 Sekunden)
+
+# en: Self-resetting Lever (5 Minutes)
+tile.block_self_resetting_lever300.name=Selbstrückstellender Hebel (5 Minuten)
+
+# en: Inverted Self-resetting Lever (5 Minutes)
+tile.block_self_resetting_lever300i.name=Umgekehrter selbstrückstellender Hebel (5 Minuten)
+
+# en: Inverted Self-resetting Lever (30 seconds)
+tile.block_self_resetting_lever30i.name=Umgekehrter selbstrückstellender Hebel (30 Sekunden)
+
+# en: Self-resetting Lever (5 seconds)
+tile.block_self_resetting_lever5.name=Selbstrückstellender Hebel (5 Sekunden)
+
+# en: Inverted Self-resetting Lever (5 seconds)
+tile.block_self_resetting_lever5i.name=Umgekehrter selbstrückstellender Hebel (5 Sekunden)
+
+# en: Self-resetting Lever (1 Minute)
+tile.block_self_resetting_lever60.name=Selbstrückstellender Hebel (1 Minute)
+
+# en: Inverted Self-resetting Lever (1 Minute)
+tile.block_self_resetting_lever60i.name=Umgekehrter selbstrückstellender Hebel (1 Minute)
+
+# en: Simple Alloy Smelter
+tile.block_simple_alloy_smelter.name=Einfacher Legierungsschmelzofen
+
+# en: Used to create EnderIO alloys
+tile.block_simple_alloy_smelter.tooltip.detailed.line1=Zum Herstellen von EnderIO-Legierungen
+
+# en: Simple Crafter
+tile.block_simple_crafter.name=Einfacher Fertiger
+
+# en: Simple Powered Furnace
+tile.block_simple_furnace.name=Einfacher elektrischer Ofen
+
+# en: Smelts items with energy
+tile.block_simple_furnace.tooltip.detailed.line1=Schmilzt Gegenstände mit Energie
+
+# en: Simple SAG Mill
+tile.block_simple_sag_mill.name=Einfache SAG-Mühle
+
+# en: Grinds ore and other items
+tile.block_simple_sag_mill.tooltip.detailed.line1=Mahlt Erze und andere Gegenstände
+
+# en: Simple Stirling Generator
+tile.block_simple_stirling_generator.name=Einfacher Stirlinggenerator
+
+# en: Simple Wired Charger
+tile.block_simple_wired_charger.name=Einfaches Kabelladegerät
+
+# en: Charges items with µI
+tile.block_simple_wired_charger.tooltip.detailed.line2=Lädt Gegenstände mit µI
+
+# en: Slice'N'Splice
+tile.block_slice_and_splice.name=Slice'N'Splice
+
+# en: Advanced Photovoltaic Cell
+tile.block_solar_panel.advanced.name=Erweiterte Photovoltaikzelle
+
+# en: Crystalline Photovoltaic Cell
+tile.block_solar_panel.compressed.name=Kristalline Photovoltaikzelle
+
+# en: Melodic Photovoltaic Cell
+tile.block_solar_panel.concentrated.name=Melodische Photovoltaikzelle
+
+# en: Photovoltaic Cell
+tile.block_solar_panel.name=Photovoltaikzelle
+
+# en: Simple Photovoltaic Cell
+tile.block_solar_panel.simple.name=Einfache Photovoltaikzelle
+
+# en: Solar Power!
+tile.block_solar_panel.tooltip.common.line1=Sonnenenergie!
+
+# en: Produces power during daylight hours
+tile.block_solar_panel.tooltip.detailed.line1=Erzeugt tagsüber Energie
+
+# en: Stellar Photovoltaic Cell
+tile.block_solar_panel.ultimate.name=Stellare Photovoltaikzelle
+
+# en: Vibrant Photovoltaic Cell
+tile.block_solar_panel.vibrant.name=Vibrierende Photovoltaikzelle
+
+# en: Soul Binder
+tile.block_soul_binder.name=Seelenbinder
+
+# en: Stirling Generator
+tile.block_stirling_generator.name=Stirlinggenerator
+
+# en: Burns solid fuel to generate power
+tile.block_stirling_generator.tooltip.detailed.line1=Verbrennt festen Brennstoff, um Energie zu erzeugen
+
+# en: Pressurized Fluid Tank
+tile.block_tank.advanced.name=Druck-Flüssigkeitstank
+
+# en: Fluid Tank
+tile.block_tank.name=Flüssigkeitstank
+
+# en: Portable fluid tank
+tile.block_tank.tooltip.detailed.line1=Tragbarer Flüssigkeitstank
+
+# en: Telepad Block
+tile.block_tele_pad.name=Telepad-Block
+
+# en: Must be placed in a 3x1x3 multiblock.
+tile.block_tele_pad.tooltip.detailed.line2=Muss in einem 3x1x3-Multiblock stehen.
+
+# en: Dimensional Transceiver
+tile.block_transceiver.name=Dimensionaler Transceiver
+
+# en: Travel Anchor
+tile.block_travel_anchor.name=Reiseanker
+
+# en: Allows teleportation between anchors
+tile.block_travel_anchor.tooltip.detailed.line1=Erlaubt Teleportieren zwischen Ankern
+
+# en: Can be painted in the Painting Machine
+tile.block_travel_anchor.tooltip.detailed.line6=Lässt sich in der Malmaschine bemalen
+
+# en: Dark Clear Glass
+tile.block_unholy_dark_fused_glass.name=Dunkles Klarglas
+
+# en: Dark Fused Quartz
+tile.block_unholy_dark_fused_quartz.name=Dunkles Quarzglas
+
+# en: Enlightened Clear Glass
+tile.block_unholy_enlightened_fused_glass.name=Erleuchtetes Klarglas
+
+# en: Enlightened Fused Quartz
+tile.block_unholy_enlightened_fused_quartz.name=Erleuchtetes Quarzglas
+
+# en: Quite Clear Glass
+tile.block_unholy_fused_glass.name=Ziemlich klares Glas
+
+# en: Fused Quartz
+tile.block_unholy_fused_quartz.name=Quarzglas
+
+# en: Vacuum Chest
+tile.block_vacuum_chest.name=Saugtruhe
+
+# en: Pulls nearby items into its inventory
+tile.block_vacuum_chest.tooltip.detailed.line1=Zieht Gegenstände in der Nähe in sein Inventar
+
+# en: The Vat
+tile.block_vat.name=Der Bottich
+
+# en: Used to brew EnderIO fluids
+tile.block_vat.tooltip.detailed.line1=Zum Brauen von EnderIO-Flüssigkeiten
+
+# en: Weather Obelisk
+tile.block_weather_obelisk.name=Wetterobelisk
+
+# en: Changes the current weather
+tile.block_weather_obelisk.tooltip.detailed.line1=Ändert das aktuelle Wetter
+
+# en: Wired Charger
+tile.block_wired_charger.name=Kabelladegerät
+
+# en: Charges items with µI
+tile.block_wired_charger.tooltip.detailed.line1=Lädt Gegenstände mit µI
+
+# en: Wireless Charger
+tile.block_wireless_charger.name=Induktionslader
+
+# en: Wireless Charging Antenna Extension
+tile.block_wireless_charger_extension.name=Verlängerung der kabellosen Ladeantenne
+
+# en: XP Vacuum
+tile.block_xp_vacuum.name=Erfahrungssauger
+
+# en: Needs to be activated with liquid XP.
+tile.block_xp_vacuum.tooltip.detailed.line2=Muss mit flüssiger Erfahrung aktiviert werden.
+
+# en: Zombie Generator
+tile.block_zombie_generator.name=Zombiegenerator
+
+# en: Consumes Nutrient Distillation to generate power
+tile.block_zombie_generator.tooltip.detailed.line1=Verbraucht Nährstoffdestillat, um Energie zu erzeugen
+
+# en: Cloud Seed
+tile.fluid.cloud_seed.name=Wolkensaat
+
+# en: Concentrated Cloud Seed
+tile.fluid.cloud_seed_concentrated.name=Konzentrierte Wolkensaat
+
+# en: Molten Conductive Iron
+tile.fluid.conductive_iron.name=Geschmolzenes leitfähiges Eisen
+
+# en: Molten Iron Alloy
+tile.fluid.construction_alloy.name=Geschmolzene Eisenlegierung
+
+# en: Molten Crude Steel
+tile.fluid.crude_steel=Geschmolzener Rohstahl
+
+# en: Molten Crystalline Alloy
+tile.fluid.crystalline_alloy=Geschmolzene kristalline Legierung
+
+# en: Molten Crystalline Pink Slime
+tile.fluid.crystalline_pink_slime=Geschmolzener kristalliner Rosaschleim
+
+# en: Molten Dark Steel
+tile.fluid.dark_steel.name=Geschmolzener Dunkelstahl
+
+# en: Molten Electrical Steel
+tile.fluid.electrical_steel.name=Geschmolzener Elektrostahl
+
+# en: Molten End Steel
+tile.fluid.end_steel.name=Geschmolzener Endstahl
+
+# en: Dew of the Void
+tile.fluid.ender_distillation.name=Tau der Leere
+
+# en: Liquefied Ender Pearls
+tile.fluid.enderio.ender.name=Verflüssigte Enderperlen
+
+# en: Glowgas
+tile.fluid.enderio.glowstone.name=Leuchtgas
+
+# en: Molten Redstone
+tile.fluid.enderio.redstone.name=Geschmolzenes Redstone
+
+# en: Molten Energetic Alloy
+tile.fluid.energetic_alloy.name=Geschmolzene energetische Legierung
+
+# en: Molten Energetic Silver
+tile.fluid.energetic_silver=Geschmolzenes energetisches Silber
+
+# en: Fire Water
+tile.fluid.fire_water.name=Feuerwasser
+
+# en: Hootch
+tile.fluid.hootch.name=Fusel
+
+# en: Liquid Sunshine
+tile.fluid.liquid_sunshine.name=Flüssiger Sonnenschein
+
+# en: Molten Melodic Alloy
+tile.fluid.melodic_alloy=Geschmolzene melodische Legierung
+
+# en: Nutrient Distillation
+tile.fluid.nutrient_distillation.name=Nährstoffdestillat
+
+# en: Molten Pulsating Iron
+tile.fluid.pulsating_iron.name=Geschmolzenes pulsierendes Eisen
+
+# en: Molten Redstone Alloy
+tile.fluid.redstone_alloy.name=Geschmolzene Redstone-Legierung
+
+# en: Rocket Fuel
+tile.fluid.rocket_fuel.name=Raketentreibstoff
+
+# en: Molten Soularium
+tile.fluid.soularium.name=Geschmolzenes Soularium
+
+# en: Molten Stellar Alloy
+tile.fluid.stellar_alloy=Geschmolzene stellare Legierung
+
+# en: Molten Vibrant Alloy
+tile.fluid.vibrant_alloy.name=Geschmolzene vibrierende Legierung
+
+# en: Molten Vivid Alloy
+tile.fluid.vivid_alloy=Geschmolzene lebhafte Legierung
+
+# en: Liquid XP
+tile.fluid.xpjuice.name=Flüssige Erfahrung
+
+# en: Vapor of Levity
+tile.vapor_of_levity.name=Dampf der Leichtigkeit
+
+# en: Arrow of Confusion
+tipped_arrow.effect.enderio.confusion=Pfeil der Verwirrung
+
+# en: Arrow of Rising
+tipped_arrow.effect.enderio.floating=Pfeil des Aufstiegs
+
+# en: Arrow of Decay
+tipped_arrow.effect.enderio.withering=Pfeil des Verfalls

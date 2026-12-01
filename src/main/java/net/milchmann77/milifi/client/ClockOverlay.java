@@ -1,29 +1,21 @@
 package net.milchmann77.milifi.client;
 
+import java.time.LocalDateTime;
+
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
-import net.milchmann77.milifi.Milifi;
+import net.milchmann77.milifi.util.MilifiTime;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.entity.item.EntityItemFrame;
 import net.minecraft.init.Items;
 import net.minecraft.util.EnumHand;
-import net.minecraft.util.text.TextComponentTranslation;
 import net.minecraftforge.client.event.RenderGameOverlayEvent;
 import net.minecraftforge.client.event.RenderWorldLastEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
 public class ClockOverlay {
 
-    public static final String[] WEEKDAYS = {
-    		I18n.format("weekday.monday"),
-    		I18n.format("weekday.tuesday"),
-    		I18n.format("weekday.wednesday"),
-    		I18n.format("weekday.thursday"),
-    		I18n.format("weekday.friday"),
-    		I18n.format("weekday.saturday"),
-    		I18n.format("weekday.sunday")
-    };
 
     // ------------------ HUD über XP-Leiste ------------------
     @SubscribeEvent
@@ -40,7 +32,7 @@ public class ClockOverlay {
 
         if (!hasClock) return;
 
-        String[] timeStrings = getTimeStrings(mc);
+        String[] timeStrings = getTimeStrings(mc, event.getPartialTicks());
 
         int centerX = event.getResolution().getScaledWidth() / 2;
         int baseY = event.getResolution().getScaledHeight() - 49;
@@ -101,7 +93,7 @@ public class ClockOverlay {
             // Skaliere Text und Y spiegeln
             GlStateManager.scale(0.003, -0.003, 0.003);
 
-            String[] timeStrings = getTimeStrings(mc);
+            String[] timeStrings = getTimeStrings(mc, event.getPartialTicks());
 
             // Text **statisch, Weltorientiert**
             mc.fontRenderer.drawString(timeStrings[0], -mc.fontRenderer.getStringWidth(timeStrings[0]) / 2, -10, 0x14283B);
@@ -113,30 +105,14 @@ public class ClockOverlay {
     }
 
 
-    // ------------------ Hilfsmethode: Uhrzeit, Tag, Wochentag ------------------
-    private String[] getTimeStrings(Minecraft mc) {
-        long totalTicks = mc.world.getWorldTime();
-
-        // Tick seit Mitternacht
-        long ticksSinceMidnight = (totalTicks + 6000) % 24000;
-
-        // Tage ab Mitternacht
-        long days = (totalTicks + 6000) / 24000 + 1;
-
-        // Wochentag
-        int weekdayIndex = (int)((days - 1) % 7);
-        String weekdayText = WEEKDAYS[weekdayIndex];
-
-        // Tag-Text
-        String dayText = "Tag " + days;
-
-        // Uhrzeit berechnen
-        int totalSeconds = (int)(ticksSinceMidnight * 3.6);
-        int hours = totalSeconds / 3600;
-        int minutes = (totalSeconds / 60) % 60;
-        int seconds = totalSeconds % 60;
-        String timeText = String.format("%02d:%02d:%02d", hours, minutes, seconds);
-
-        return new String[]{weekdayText, dayText, timeText};
+    // ------------------ Hilfsmethode: Wochentag, Datum, Uhrzeit ------------------
+    /**
+     * Wochentag, Datum und Uhrzeit im Milifi-Format (siehe util/MilifiTime):
+     * Tick 0 ist der 1.1.0001 um 06:00:00, jeder Tick 3,6 Sekunden. Mit B3M
+     * laufen die Sekunden auch zwischen zwei Schritten der Weltzeit weiter.
+     */
+    private String[] getTimeStrings(Minecraft mc, float partialTicks) {
+        LocalDateTime now = MilifiTime.now(mc.world, partialTicks);
+        return new String[] { I18n.format(MilifiTime.weekdayKey(now)), MilifiTime.date(now), MilifiTime.time(now) };
     }
 }

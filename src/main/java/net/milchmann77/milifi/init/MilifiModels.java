@@ -5,6 +5,7 @@ import net.milchmann77.milifi.client.ElementClient;
 import net.milchmann77.milifi.compat.MatterBoomerangs;
 import net.milchmann77.milifi.item.ItemCrypto;
 import net.milchmann77.milifi.item.matter.IMatterItem;
+import net.minecraft.block.Block;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
 import net.minecraft.item.Item;
 import net.minecraftforge.client.event.ModelRegistryEvent;
@@ -63,6 +64,19 @@ public class MilifiModels {
     	register(MilifiItems.sugarCoke);
     	register(MilifiItems.cactusCharcoal);
     	register(MilifiItems.cactusCoke);
+    	if (MilifiItems.hasOreFilter()) {
+    		register(MilifiItems.oreFilter);
+    		register(MilifiItems.mekanismOreFilter);
+    	}
+    	if (MilifiItems.hasWallet()) {
+    		register(MilifiItems.wallet);
+    	}
+    	if (MilifiItems.hasWaterWand()) {
+    		register(MilifiItems.waterWand);
+    	}
+    	if (MilifiItems.hasGeigerCounter()) {
+    		register(MilifiItems.geigerCounter);
+    	}
     	
     	for (ItemCrypto coin : MilifiCoins.all()) {
     		register(coin);
@@ -83,6 +97,11 @@ public class MilifiModels {
     	
     	// Die chemischen Elemente: graue Vorlagen, zur Laufzeit eingefaerbt (client/ElementClient).
     	ElementClient.registerModels();
+
+    	// Die Brennstaebe fuer IC2 - je Element ein eigenes Bild (client/NuclearClient).
+    	if (net.minecraftforge.fml.common.Loader.isModLoaded("ic2")) {
+    		net.milchmann77.milifi.client.NuclearClient.registerModels();
+    	}
     	
     	register(Item.getItemFromBlock(MilifiBlocks.blockBedrockDoor));
     	register(Item.getItemFromBlock(MilifiBlocks.blockAlphaCoal));
@@ -111,6 +130,21 @@ public class MilifiModels {
     	register(Item.getItemFromBlock(MilifiBlocks.blockOmegaCoal));
     	register(Item.getItemFromBlock(MilifiBlocks.lightningRod));   
     	register(Item.getItemFromBlock(MilifiBlocks.snowMelter)); 
+    	register(Item.getItemFromBlock(MilifiBlocks.ionAccelerator));
+    	register(Item.getItemFromBlock(MilifiBlocks.atm));
+
+    	// Blei- und Wolframtruhe: als Gegenstand gezeichnet wie der Block (Item-Modell erbt von item/chest).
+    	net.milchmann77.milifi.client.ShieldedChestItemRenderer chests = new net.milchmann77.milifi.client.ShieldedChestItemRenderer();
+    	for (Block chest : new Block[] {MilifiBlocks.leadChest, MilifiBlocks.tungstenChest}) {
+    		Item item = Item.getItemFromBlock(chest);
+    		register(item);
+    		item.setTileEntityItemStackRenderer(chests);
+    	}
+    	
+    	// Die Materiebloecke: alle mit demselben grauen Modell, eingefaerbt in MatterBlockColors.
+    	for (Block block : MilifiMatterBlocks.all()) {
+    		register(Item.getItemFromBlock(block));
+    	}
     }
 	
 	private static void register(Item item) {

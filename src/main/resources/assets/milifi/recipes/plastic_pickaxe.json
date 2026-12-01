@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:plastic_tools",
+  "pattern": [
+    "MMM",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "M": {
+      "item": "mekanism:polyethene",
+      "data": 2
+    },
+    "S": {
+      "item": "mekanism:polyethene",
+      "data": 3
+    }
+  },
+  "result": {
+    "item": "milifi:plastic_pickaxe"
+  }
+}

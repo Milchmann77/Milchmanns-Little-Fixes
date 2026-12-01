@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "facing=north": { "model": "milifi:ion_accelerator" },
+    "facing=east":  { "model": "milifi:ion_accelerator", "y": 90 },
+    "facing=south": { "model": "milifi:ion_accelerator", "y": 180 },
+    "facing=west":  { "model": "milifi:ion_accelerator", "y": 270 },
+    "inventory":    { "model": "milifi:ion_accelerator" }
+  }
+}

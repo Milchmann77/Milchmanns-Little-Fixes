@@ -17,4 +17,10 @@ public class ItemPlasticHoe extends ItemHoe{
     {
         return EnumRarity.RARE;
     }
+
+	/** Hacken fragt Minecraft 1.12 nicht nach dem Werkstoff - siehe MilifiRepair. */
+	@Override
+	public boolean getIsRepairable(ItemStack toRepair, ItemStack repair) {
+		return MilifiRepair.repairs(this.toolMaterial, repair) || super.getIsRepairable(toRepair, repair);
+	}
 }

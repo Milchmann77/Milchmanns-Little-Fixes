@@ -14,6 +14,7 @@ import dan200.computercraft.api.peripheral.IPeripheral;
 import dan200.computercraft.api.peripheral.IPeripheralProvider;
 
 import net.minecraft.util.EnumFacing;
+import net.minecraftforge.common.MinecraftForge;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
@@ -68,6 +69,18 @@ public final class CCIntegration {
                 return new FrameAPI(computer);
             }
         });
+
+        // Die Textverarbeitung "word" (und ihre Hilfe) im ROM jedes Computers.
+        ComputerCraftAPI.registerAPIFactory(new ILuaAPIFactory() {
+            @Nullable
+            @Override
+            public ILuaAPI create(@Nonnull IComputerSystem computer) {
+                return new RomPrograms(computer);
+            }
+        });
+
+        // Rahmen und Computer gehoeren Spielern; fremde Computer duerfen fremde Rahmen nicht aendern.
+        MinecraftForge.EVENT_BUS.register(FrameGuard.class);
 
         LOG.info("ComputerCraft gefunden - Bilderrahmen sind ueber die globale Tabelle "
                 + "\"frames\" und als Peripheriegeraet \"picture_frame\" ansprechbar.");

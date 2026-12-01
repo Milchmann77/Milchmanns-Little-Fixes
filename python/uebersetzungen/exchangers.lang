@@ -1,0 +1,211 @@
+# exchangers (Exchangers-1.12.2-2.10.2.jar)
+
+# en: §cError: This block is blacklisted by the config!
+exchangers.error.blacklisted=§cFehler: Dieser Block ist in der Config gesperrt!
+
+# en: §cYou need an Exchanger with higher harvest level due to Better With Mods Hardcore Strata!
+exchangers.error.event_cancelled_bwm=§cWegen der harten Schichten von Better With Mods brauchst du einen Austauscher mit höherer Abbaustufe!
+
+# en: §cError: Your Exchanger's maximum harvest level is too low to exchange this block!
+exchangers.error.low_harvest_level=§cFehler: Die Abbaustufe deines Austauschers reicht für diesen Block nicht!
+
+# en: Stone
+exchangers.harvest_level.0=Stein
+
+# en: Iron
+exchangers.harvest_level.1=Eisen
+
+# en: Diamond
+exchangers.harvest_level.2=Diamant
+
+# en: §d§kOver 9000
+exchangers.harvest_level.2147483647=§d§kÜber 9000
+
+# en: Obsidian
+exchangers.harvest_level.3=Obsidian
+
+# en: Cobalt
+exchangers.harvest_level.4=Kobalt
+
+# en: Cobalt+
+exchangers.harvest_level.5=Kobalt+
+
+# en: Cobalt++
+exchangers.harvest_level.6=Kobalt++
+
+# en: Cobalt+++
+exchangers.harvest_level.7=Kobalt+++
+
+# en: Horizontal Column
+exchangers.mode.horizontal=Waagrechte Reihe
+
+# en: Plane
+exchangers.mode.plane=Fläche
+
+# en: Vertical Column
+exchangers.mode.vertical=Senkrechte Säule
+
+# en: Directional Placement mode is now §4§ldisabled§r.
+exchangers.msg.directional_placement.off=Gerichtetes Platzieren ist jetzt §4§laus§r.
+
+# en: Directional Placement mode is now §a§lenabled§r.
+exchangers.msg.directional_placement.on=Gerichtetes Platzieren ist jetzt §a§lan§r.
+
+# en: Force Drop Items mode is now §4§ldisabled§r.
+exchangers.msg.force_drop_items.off=Items fallen lassen ist jetzt §4§laus§r.
+
+# en: Force Drop Items mode is now §a§lenabled§r.
+exchangers.msg.force_drop_items.on=Items fallen lassen ist jetzt §a§lan§r.
+
+# en: Fuzzy Placement mode is now §4§ldisabled§r.
+exchangers.msg.fuzzy_placement.off=Zufälliges Platzieren ist jetzt §4§laus§r.
+
+# en: Fuzzy Placement mode is now §a§lenabled§r.
+exchangers.msg.fuzzy_placement.on=Zufälliges Platzieren ist jetzt §a§lan§r.
+
+# en: Exchanger Mode is now set to: %s
+exchangers.msg.mode=Modus des Austauschers: %s
+
+# en: Void Items mode is now §4§ldisabled§r.
+exchangers.msg.void_items.off=Items vernichten ist jetzt §4§laus§r.
+
+# en: Void Items mode is now §a§lenabled§r.
+exchangers.msg.void_items.on=Items vernichten ist jetzt §a§lan§r.
+
+# en: Current Mode: %s
+exchangers.tooltip.current_mode=Aktueller Modus: %s
+
+# en: Decrease Range
+exchangers.tooltip.decrease_range_button=Reichweite verringern
+
+# en: Directional Placement mode is %s.
+exchangers.tooltip.directional_placement=Gerichtetes Platzieren ist %s.
+
+# en: This allows the Exchanger to exchange blocks based on the player's facing direction.
+exchangers.tooltip.directional_placement_button_desc=Der Austauscher tauscht Blöcke abhängig davon, in welche Richtung der Spieler schaut.
+
+# en: Directional Placement mode
+exchangers.tooltip.directional_placement_button_name=Gerichtetes Platzieren
+
+# en: Sneak right click on block to select.
+exchangers.tooltip.extra1=Schleichen + Rechtsklick auf einen Block wählt ihn aus.
+
+# en: Right click on a block to exchange.
+exchangers.tooltip.extra2=Rechtsklick auf einen Block tauscht ihn aus.
+
+# en: Use %s to open the GUI.
+exchangers.tooltip.extra3=%s öffnet die GUI.
+
+# en: Force Drop Items mode is %s.
+exchangers.tooltip.force_drop_items=Items fallen lassen ist %s.
+
+# en: This allows the Exchanger to drop exchanged blocks/items on the floor, works great with tools that can void excess blocks/items.
+exchangers.tooltip.force_drop_items_button_desc=Der Austauscher lässt ausgetauschte Blöcke/Items auf den Boden fallen – passt gut zu Werkzeugen, die überschüssige Blöcke/Items vernichten.
+
+# en: Force Drop Items mode
+exchangers.tooltip.force_drop_items_button_name=Items fallen lassen
+
+# en: Fuzzy Placement mode is %s.
+exchangers.tooltip.fuzzy_placement=Zufälliges Platzieren ist %s.
+
+# en: This allows the Exchanger to place blocks on a percentage basis, set the chance with the text box on the right.
+exchangers.tooltip.fuzzy_placement_button_desc=Der Austauscher setzt Blöcke nur mit einer gewissen Chance; die Chance steht im Textfeld rechts.
+
+# en: Fuzzy Placement mode
+exchangers.tooltip.fuzzy_placement_button_name=Zufälliges Platzieren
+
+# en: Set a value between 1 and 100 for the placement chance of each block, only takes effect when Fuzzy Placement mode is enabled.
+exchangers.tooltip.fuzzy_placement_chance_box_desc=Ein Wert von 1 bis 100 als Chance für jeden Block; wirkt nur, wenn zufälliges Platzieren an ist.
+
+# en: Fuzzy Placement chance
+exchangers.tooltip.fuzzy_placement_chance_box_name=Chance für zufälliges Platzieren
+
+# en: Hold %s for Extras
+exchangers.tooltip.hold_ctrl=%s halten für mehr
+
+# en: Ctrl
+exchangers.tooltip.hold_ctrl.ctrl=Strg
+
+# en: Increase Range
+exchangers.tooltip.increase_range_button=Reichweite erhöhen
+
+# en: Maximum Harvest Level: %s
+exchangers.tooltip.max_harvest_level=Höchste Abbaustufe: %s
+
+# en: Switch Exchange mode
+exchangers.tooltip.mode_switch_button=Austauschmodus wechseln
+
+# en: Unable to fetch block name
+exchangers.tooltip.selected_block.error=Blockname nicht lesbar
+
+# en: None
+exchangers.tooltip.selected_block.none=Keiner
+
+# en: Silk Touch mode is %s in config.
+exchangers.tooltip.silk_touch=Behutsamkeit ist in der Config %s.
+
+# en: State: %s
+exchangers.tooltip.state=Status: %s
+
+# en: disabled
+exchangers.tooltip.state.disabled=aus
+
+# en: enabled
+exchangers.tooltip.state.enabled=an
+
+# en: This voids ALL exchanged blocks/items, use with caution.
+exchangers.tooltip.void_items_button_desc=Vernichtet ALLE ausgetauschten Blöcke/Items – mit Vorsicht benutzen.
+
+# en: Void Items mode
+exchangers.tooltip.void_items_button_name=Items vernichten
+
+# en: Crude Steel Exchanger
+item.exchangers.crude_steel_exchanger.name=Rohstahl Austauscher
+
+# en: Crystalline Exchanger
+item.exchangers.crystalline_exchanger.name=Kristalliner Austauscher
+
+# en: Ender IO Endergy Exchanger Core (Tier 1)
+item.exchangers.eio_endergy_exchanger_core_tier1.name=Ender IO Endergy Austauscher Kern (Stufe 1)
+
+# en: Ender IO Endergy Exchanger Core (Tier 2)
+item.exchangers.eio_endergy_exchanger_core_tier2.name=Ender IO Endergy Austauscher Kern (Stufe 2)
+
+# en: Ender IO Endergy Exchanger Core (Tier 3)
+item.exchangers.eio_endergy_exchanger_core_tier3.name=Ender IO Endergy Austauscher Kern (Stufe 3)
+
+# en: End Exchanger
+item.exchangers.end_exchanger.name=End Austauscher
+
+# en: End Steel Exchanger
+item.exchangers.end_steel_exchanger.name=Endstahl Austauscher
+
+# en: Energetic Silver Exchanger
+item.exchangers.energetic_silver_exchanger.name=Energetisches Silber Austauscher
+
+# en: Melodic Exchanger
+item.exchangers.melodic_exchanger.name=Melodischer Austauscher
+
+# en: Stellar Exchanger
+item.exchangers.stellar_exchanger.name=Stellarer Austauscher
+
+# en: Vivid Exchanger
+item.exchangers.vivid_exchanger.name=Lebhafter Austauscher
+
+# en: Directional Placement Mode Toggle
+key.exchangers.directional_placement_mode_toggle=Gerichtetes Platzieren an/aus
+
+# en: Force Drop Items Mode Toggle
+key.exchangers.force_drop_items_mode_toggle=Items fallen lassen an/aus
+
+# en: Fuzzy Placement Mode Toggle
+key.exchangers.fuzzy_placement_mode_toggle=Zufälliges Platzieren an/aus
+
+# en: Exchanger Mode Switch
+key.exchangers.mode_switch=Austauschmodus wechseln
+
+# en: Open Exchanger GUI
+key.exchangers.open_gui=GUI des Austauschers öffnen
+
+# en: Void Items Mode Toggle
+key.exchangers.void_items_mode_toggle=Items vernichten an/aus

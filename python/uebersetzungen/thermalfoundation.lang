@@ -1,0 +1,505 @@
+# thermalfoundation (ThermalFoundation-1.12.2-2.6.7.1-universal.jar)
+
+# en: Basalz
+entity.thermalfoundation.basalz.name=Basalz
+
+# en: Blitz
+entity.thermalfoundation.blitz.name=Blitz
+
+# en: Blizz
+entity.thermalfoundation.blizz.name=Blizz
+
+# en: Biocrude
+fluid.biocrude=Bio-Rohöl
+
+# en: Molten Enderium
+fluid.enderium=Geschmolzenes Enderium
+
+# en: Essence of Knowledge
+fluid.experience=Essenz des Wissens
+
+# en: Molten Invar
+fluid.invar=Geschmolzenes Invar
+
+# en: Molten Iridium
+fluid.iridium=Geschmolzenes Iridium
+
+# en: Molten Lumium
+fluid.lumium=Geschmolzenes Lumium
+
+# en: Mushroom Stew
+fluid.mushroom_stew=Pilzsuppe
+
+# en: Molten Platinum
+fluid.platinum=Geschmolzenes Platin
+
+# en: Lingering Potion
+fluid.potion_lingering=Verweiltrank
+
+# en: Splash Potion
+fluid.potion_splash=Wurftrank
+
+# en: Grassoline
+fluid.refined_biofuel=Grasolin
+
+# en: Sap
+fluid.sap=Baumsaft
+
+# en: Seed Oil
+fluid.seed_oil=Saatöl
+
+# en: Molten Signalum
+fluid.signalum=Geschmolzenes Signalum
+
+# en: Syrup
+fluid.syrup=Sirup
+
+# en: Use while sneaking to erase.
+info.thermalfoundation.diagram.erase=Beim Schleichen benutzen, um zu löschen.
+
+# en: Use on a block to copy its settings.
+info.thermalfoundation.diagram.redprint.0=Auf einen Block anwenden, um seine Einstellungen zu kopieren.
+
+# en: Use on a block to transfer stored settings.
+info.thermalfoundation.diagram.redprint.1=Auf einen Block anwenden, um die gespeicherten Einstellungen zu übertragen.
+
+# en: Stores experience within its pages.
+info.thermalfoundation.tome.experience.0=Speichert Erfahrung in seinen Seiten.
+
+# en: Use to store knowledge in the tome.
+info.thermalfoundation.tome.experience.1=Benutzen, um Wissen im Folianten zu speichern.
+
+# en: Use while sneaking to retrieve stored knowledge.
+info.thermalfoundation.tome.experience.2=Beim Schleichen benutzen, um gespeichertes Wissen zurückzuholen.
+
+# en: §bPress (%s) to enable auto-collect.§r
+info.thermalfoundation.tome.experience.a.0=§b(%s) drücken, um automatisches Aufsammeln einzuschalten.§r
+
+# en: §ePress (%s) to disable auto-collect.§r
+info.thermalfoundation.tome.experience.a.1=§e(%s) drücken, um automatisches Aufsammeln auszuschalten.§r
+
+# en: Converts items to equivalent forms.
+info.thermalfoundation.tome.lexicon.0=Wandelt Gegenstände in gleichwertige Formen um.
+
+# en: Also known as a Thesoreus.
+info.thermalfoundation.tome.lexicon.1=Auch bekannt als Thesoreus.
+
+# en: Right click (open) to study.
+info.thermalfoundation.tome.lexicon.a.0=Rechtsklick (öffnen) zum Studieren.
+
+# en: Right click (open) to transmute items.
+info.thermalfoundation.tome.lexicon.a.1=Rechtsklick (öffnen), um Gegenstände umzuwandeln.
+
+# en: §bPress (%s) to gain wisdom!§r
+info.thermalfoundation.tome.lexicon.b.0=§b(%s) drücken, um Weisheit zu erlangen!§r
+
+# en: §ePress (%s) to forsake knowledge.§r
+info.thermalfoundation.tome.lexicon.b.1=§e(%s) drücken, um Wissen aufzugeben.§r
+
+# en: Converts a block to a Creative version.
+info.thermalfoundation.upgrade.creative.0=Macht aus einem Block seine Kreativ-Version.
+
+# en: May be used on any tier of block.
+info.thermalfoundation.upgrade.creative.1=Für Blöcke jeder Stufe verwendbar.
+
+# en: Fully upgrades a block to a given tier.
+info.thermalfoundation.upgrade.full.0=Rüstet einen Block ganz auf eine bestimmte Stufe auf.
+
+# en: May be used on any lower tier.
+info.thermalfoundation.upgrade.full.1=Für jede niedrigere Stufe verwendbar.
+
+# en: Incrementally upgrades a block.
+info.thermalfoundation.upgrade.incremental.0=Rüstet einen Block um eine Stufe auf.
+
+# en: Requires tier immediately preceding.
+info.thermalfoundation.upgrade.incremental.1=Braucht die Stufe direkt davor.
+
+# en: Provides information about things.
+info.thermalfoundation.util.multimeter.0=Gibt Auskunft über Dinge.
+
+# en: Use while sneaking to configure some blocks.
+info.thermalfoundation.util.multimeter.1=Beim Schleichen benutzen, um manche Blöcke einzustellen.
+
+# en: Rotates and dismantles blocks.
+info.thermalfoundation.util.wrench.0=Dreht und zerlegt Blöcke.
+
+# en: Aluminum Boots
+item.thermalfoundation.armor.aluminumBoots.name=Aluminiumstiefel
+
+# en: Aluminum Chestplate
+item.thermalfoundation.armor.aluminumChestplate.name=Aluminiumbrustpanzer
+
+# en: Aluminum Helmet
+item.thermalfoundation.armor.aluminumHelmet.name=Aluminiumhelm
+
+# en: Aluminum Leggings
+item.thermalfoundation.armor.aluminumLegs.name=Aluminiumbeinschutz
+
+# en: Constantan Boots
+item.thermalfoundation.armor.constantanBoots.name=Konstantanstiefel
+
+# en: Constantan Chestplate
+item.thermalfoundation.armor.constantanChestplate.name=Konstantanbrustpanzer
+
+# en: Constantan Helmet
+item.thermalfoundation.armor.constantanHelmet.name=Konstantanhelm
+
+# en: Constantan Leggings
+item.thermalfoundation.armor.constantanLegs.name=Konstantanbeinschutz
+
+# en: Steel Boots
+item.thermalfoundation.armor.steelBoots.name=Stahlstiefel
+
+# en: Steel Chestplate
+item.thermalfoundation.armor.steelChestplate.name=Stahlbrustpanzer
+
+# en: Steel Helmet
+item.thermalfoundation.armor.steelHelmet.name=Stahlhelm
+
+# en: Steel Leggings
+item.thermalfoundation.armor.steelLegs.name=Stahlbeinschutz
+
+# en: Aqua-Chow
+item.thermalfoundation.bait.baitBasic.name=Aqua-Futter
+
+# en: Fluxed Aqua-Chow
+item.thermalfoundation.bait.baitFlux.name=Fluxierendes Aqua-Futter
+
+# en: Rich Aqua-Chow
+item.thermalfoundation.bait.baitRich.name=Reichhaltiges Aqua-Futter
+
+# en: Black Pigment
+item.thermalfoundation.dye.dyeBlack.name=Schwarzes Pigment
+
+# en: Blue Pigment
+item.thermalfoundation.dye.dyeBlue.name=Blaues Pigment
+
+# en: Brown Pigment
+item.thermalfoundation.dye.dyeBrown.name=Braunes Pigment
+
+# en: Cyan Pigment
+item.thermalfoundation.dye.dyeCyan.name=Türkises Pigment
+
+# en: Gray Pigment
+item.thermalfoundation.dye.dyeGray.name=Graues Pigment
+
+# en: Green Pigment
+item.thermalfoundation.dye.dyeGreen.name=Grünes Pigment
+
+# en: Light Blue Pigment
+item.thermalfoundation.dye.dyeLightBlue.name=Hellblaues Pigment
+
+# en: Light Gray Pigment
+item.thermalfoundation.dye.dyeLightGray.name=Hellgraues Pigment
+
+# en: Lime Pigment
+item.thermalfoundation.dye.dyeLime.name=Hellgrünes Pigment
+
+# en: Magenta Pigment
+item.thermalfoundation.dye.dyeMagenta.name=Magenta Pigment
+
+# en: Orange Pigment
+item.thermalfoundation.dye.dyeOrange.name=Oranges Pigment
+
+# en: Pink Pigment
+item.thermalfoundation.dye.dyePink.name=Rosa Pigment
+
+# en: Purple Pigment
+item.thermalfoundation.dye.dyePurple.name=Violettes Pigment
+
+# en: Red Pigment
+item.thermalfoundation.dye.dyeRed.name=Rotes Pigment
+
+# en: White Pigment
+item.thermalfoundation.dye.dyeWhite.name=Weißes Pigment
+
+# en: Yellow Pigment
+item.thermalfoundation.dye.dyeYellow.name=Gelbes Pigment
+
+# en: Aluminum Horse Armor
+item.thermalfoundation.horseArmor.aluminum.name=Aluminium-Pferderüstung
+
+# en: Bronze Horse Armor
+item.thermalfoundation.horseArmor.bronze.name=Bronze-Pferderüstung
+
+# en: Constantan Horse Armor
+item.thermalfoundation.horseArmor.constantan.name=Konstantan-Pferderüstung
+
+# en: Copper Horse Armor
+item.thermalfoundation.horseArmor.copper.name=Kupfer-Pferderüstung
+
+# en: Electrum Horse Armor
+item.thermalfoundation.horseArmor.electrum.name=Elektrum-Pferderüstung
+
+# en: Invar Horse Armor
+item.thermalfoundation.horseArmor.invar.name=Invar-Pferderüstung
+
+# en: Lead Horse Armor
+item.thermalfoundation.horseArmor.lead.name=Blei-Pferderüstung
+
+# en: Nickel Horse Armor
+item.thermalfoundation.horseArmor.nickel.name=Nickel-Pferderüstung
+
+# en: Platinum Horse Armor
+item.thermalfoundation.horseArmor.platinum.name=Platin-Pferderüstung
+
+# en: Silver Horse Armor
+item.thermalfoundation.horseArmor.silver.name=Silber-Pferderüstung
+
+# en: Steel Horse Armor
+item.thermalfoundation.horseArmor.steel.name=Stahl-Pferderüstung
+
+# en: Tin Horse Armor
+item.thermalfoundation.horseArmor.tin.name=Zinn-Pferderüstung
+
+# en: Bitumen
+item.thermalfoundation.material.crystalCrudeOil.name=Bitumen
+
+# en: Resonant Clathrate
+item.thermalfoundation.material.crystalEnder.name=Resonantes Clathrat
+
+# en: Energized Clathrate
+item.thermalfoundation.material.crystalGlowstone.name=Energetisiertes Clathrat
+
+# en: Destabilized Clathrate
+item.thermalfoundation.material.crystalRedstone.name=Destabilisiertes Clathrat
+
+# en: Pulped Bioblend
+item.thermalfoundation.material.dustBioblend.name=Zerstampfte Biomischung
+
+# en: Rich Bioblend
+item.thermalfoundation.material.dustBioblendRich.name=Reichhaltige Biomischung
+
+# en: Pulped Biomass
+item.thermalfoundation.material.dustBiomass.name=Zerstampfte Biomasse
+
+# en: Rich Biomass
+item.thermalfoundation.material.dustBiomassRich.name=Reichhaltige Biomasse
+
+# en: Diamond Gear
+item.thermalfoundation.material.gearDiamond.name=Diamantzahnrad
+
+# en: Emerald Gear
+item.thermalfoundation.material.gearEmerald.name=Smaragdzahnrad
+
+# en: Stone Gear
+item.thermalfoundation.material.gearStone.name=Steinzahnrad
+
+# en: Wooden Gear
+item.thermalfoundation.material.gearWood.name=Holzzahnrad
+
+# en: Drill Head
+item.thermalfoundation.material.partDrillHead.name=Bohrkopf
+
+# en: Saw Blade
+item.thermalfoundation.material.partSawBlade.name=Sägeblatt
+
+# en: Tool Casing
+item.thermalfoundation.material.partToolCasing.name=Werkzeuggehäuse
+
+# en: Tome of Knowledge
+item.thermalfoundation.tome.experience.name=Foliant des Wissens
+
+# en: Aluminum Axe
+item.thermalfoundation.tool.aluminumAxe.name=Aluminiumaxt
+
+# en: Aluminum Reinforced Bow
+item.thermalfoundation.tool.aluminumBow.name=Aluminiumverstärkter Bogen
+
+# en: Aluminum Excavator
+item.thermalfoundation.tool.aluminumExcavator.name=Aluminiumexkavator
+
+# en: Aluminum Fishing Rod
+item.thermalfoundation.tool.aluminumFishingRod.name=Aluminiumangel
+
+# en: Aluminum Hammer
+item.thermalfoundation.tool.aluminumHammer.name=Aluminiumhammer
+
+# en: Aluminum Hoe
+item.thermalfoundation.tool.aluminumHoe.name=Aluminiumhacke
+
+# en: Aluminum Pickaxe
+item.thermalfoundation.tool.aluminumPickaxe.name=Aluminiumspitzhacke
+
+# en: Aluminum Shears
+item.thermalfoundation.tool.aluminumShears.name=Aluminiumschere
+
+# en: Aluminum Shield
+item.thermalfoundation.tool.aluminumShield.name=Aluminiumschild
+
+# en: Aluminum Shovel
+item.thermalfoundation.tool.aluminumShovel.name=Aluminiumschaufel
+
+# en: Aluminum Sickle
+item.thermalfoundation.tool.aluminumSickle.name=Aluminiumsichel
+
+# en: Aluminum Sword
+item.thermalfoundation.tool.aluminumSword.name=Aluminiumschwert
+
+# en: Bronze Excavator
+item.thermalfoundation.tool.bronzeExcavator.name=Bronzeexkavator
+
+# en: Constantan Axe
+item.thermalfoundation.tool.constantanAxe.name=Konstantanaxt
+
+# en: Constantan Reinforced Bow
+item.thermalfoundation.tool.constantanBow.name=Konstantanverstärkter Bogen
+
+# en: Constantan Excavator
+item.thermalfoundation.tool.constantanExcavator.name=Konstantanexkavator
+
+# en: Constantan Fishing Rod
+item.thermalfoundation.tool.constantanFishingRod.name=Konstantanangel
+
+# en: Constantan Hammer
+item.thermalfoundation.tool.constantanHammer.name=Konstantanhammer
+
+# en: Constantan Hoe
+item.thermalfoundation.tool.constantanHoe.name=Konstantanhacke
+
+# en: Constantan Pickaxe
+item.thermalfoundation.tool.constantanPickaxe.name=Konstantanspitzhacke
+
+# en: Constantan Shears
+item.thermalfoundation.tool.constantanShears.name=Konstantanschere
+
+# en: Constantan Shield
+item.thermalfoundation.tool.constantanShield.name=Konstantanschild
+
+# en: Constantan Shovel
+item.thermalfoundation.tool.constantanShovel.name=Konstantanschaufel
+
+# en: Constantan Sickle
+item.thermalfoundation.tool.constantanSickle.name=Konstantansichel
+
+# en: Constantan Sword
+item.thermalfoundation.tool.constantanSword.name=Konstantanschwert
+
+# en: Copper Excavator
+item.thermalfoundation.tool.copperExcavator.name=Kupferexkavator
+
+# en: Diamond Excavator
+item.thermalfoundation.tool.diamondExcavator.name=Diamantexkavator
+
+# en: Electrum Excavator
+item.thermalfoundation.tool.electrumExcavator.name=Elektrumexkavator
+
+# en: Gold Excavator
+item.thermalfoundation.tool.goldExcavator.name=Goldexkavator
+
+# en: Invar Excavator
+item.thermalfoundation.tool.invarExcavator.name=Invarexkavator
+
+# en: Iron Excavator
+item.thermalfoundation.tool.ironExcavator.name=Eisenexkavator
+
+# en: Lead Excavator
+item.thermalfoundation.tool.leadExcavator.name=Bleiexkavator
+
+# en: Nickel Excavator
+item.thermalfoundation.tool.nickelExcavator.name=Nickelexkavator
+
+# en: Platinum Excavator
+item.thermalfoundation.tool.platinumExcavator.name=Platinexkavator
+
+# en: Silver Excavator
+item.thermalfoundation.tool.silverExcavator.name=Silberexkavator
+
+# en: Steel Axe
+item.thermalfoundation.tool.steelAxe.name=Stahlaxt
+
+# en: Steel Reinforced Bow
+item.thermalfoundation.tool.steelBow.name=Stahlverstärkter Bogen
+
+# en: Steel Excavator
+item.thermalfoundation.tool.steelExcavator.name=Stahlexkavator
+
+# en: Steel Fishing Rod
+item.thermalfoundation.tool.steelFishingRod.name=Stahlangel
+
+# en: Steel Hammer
+item.thermalfoundation.tool.steelHammer.name=Stahlhammer
+
+# en: Steel Hoe
+item.thermalfoundation.tool.steelHoe.name=Stahlhacke
+
+# en: Steel Pickaxe
+item.thermalfoundation.tool.steelPickaxe.name=Stahlspitzhacke
+
+# en: Steel Shears
+item.thermalfoundation.tool.steelShears.name=Stahlschere
+
+# en: Steel Shield
+item.thermalfoundation.tool.steelShield.name=Stahlschild
+
+# en: Steel Shovel
+item.thermalfoundation.tool.steelShovel.name=Stahlschaufel
+
+# en: Steel Sickle
+item.thermalfoundation.tool.steelSickle.name=Stahlsichel
+
+# en: Steel Sword
+item.thermalfoundation.tool.steelSword.name=Stahlschwert
+
+# en: Stone Excavator
+item.thermalfoundation.tool.stoneExcavator.name=Steinexkavator
+
+# en: Tin Excavator
+item.thermalfoundation.tool.tinExcavator.name=Zinnexkavator
+
+# en: Wooden Excavator
+item.thermalfoundation.tool.woodExcavator.name=Holzexkavator
+
+# en: Crescent Hammer (Hardened)
+item.thermalfoundation.util.wrench1.name=Rollgabelschlüssel (Gehärtet)
+
+# en: Crescent Hammer (Reinforced)
+item.thermalfoundation.util.wrench2.name=Rollgabelschlüssel (Verstärkt)
+
+# en: Crescent Hammer (Signalum)
+item.thermalfoundation.util.wrench3.name=Rollgabelschlüssel (Signalum)
+
+# en: Crescent Hammer (Resonant)
+item.thermalfoundation.util.wrench4.name=Rollgabelschlüssel (Resonant)
+
+# en: Thermal Foundation: Utilities
+itemGroup.thermalfoundation.creativeTabUtils=Thermal Foundation: Hilfsmittel
+
+# en: Thermal Series: Blocks
+itemGroup.thermalseries.creativeTabBlocks=Thermal-Reihe: Blöcke
+
+# en: Thermal Series: Items
+itemGroup.thermalseries.creativeTabItems=Thermal-Reihe: Gegenstände
+
+# en: Thermal Series: Miscellaneous
+itemGroup.thermalseries.creativeTabMisc=Thermal-Reihe: Verschiedenes
+
+# en: Thermal Series: Tools
+itemGroup.thermalseries.creativeTabTools=Thermal-Reihe: Werkzeuge
+
+# en: Thermal Series: Utilities
+itemGroup.thermalseries.creativeTabUtils=Thermal-Reihe: Hilfsmittel
+
+# en: Oil Shale
+tile.thermalfoundation.ore.crude_oil_gravel.name=Ölschiefer
+
+# en: Oil Sand
+tile.thermalfoundation.ore.crude_oil_red_sand.name=Ölsand
+
+# en: Oil Sand
+tile.thermalfoundation.ore.crude_oil_sand.name=Ölsand
+
+# en: Resonant End Stone
+tile.thermalfoundation.ore.ender.name=Resonanter Endstein
+
+# en: Energized Netherrack
+tile.thermalfoundation.ore.glowstone.name=Energetisierter Netherrack
+
+# en: Destabilized Redstone Ore
+tile.thermalfoundation.ore.redstone.name=Destabilisiertes Redstone-Erz
+
+# en: Block of Charcoal
+tile.thermalfoundation.storage.charcoal.name=Holzkohleblock
+
+# en: Block of Coal Coke
+tile.thermalfoundation.storage.coke.name=Koksblock

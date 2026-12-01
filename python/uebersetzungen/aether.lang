@@ -1,0 +1,3298 @@
+# aether (aether_ii-1.12.2-0.3.0+build411-universal.jar)
+
+# en: §5Only Active:
+ability.active=§5Nur aktiv:
+
+# en: %s Attack Speed
+ability.attackSpeedMod.desc=%s Angriffsgeschwindigkeit
+
+# en: Attack Speed Modifier
+ability.attackSpeedMod.name=Angriffsgeschwindigkeit Multiplikator
+
+# en: §9Water Breathing
+ability.breatheUnderwater.desc=§9Unterwasseratmung
+
+# en: Underwater Breathing
+ability.breatheUnderwater.name=Unterwasseratmung
+
+# en: §9All Attacks Become:
+ability.changeAttackElement.desc=§9Alle Angriffe werden zu:
+
+# en: Change Attack Element
+ability.changeAttackElement.name=Angriffselement wechseln
+
+# en: For Companion
+ability.companion.desc=Für Gefährten
+
+# en: Companion Max Health Modifier
+ability.companionMaxHealthMod.name=Max. Gesundheit des Gefährten Multiplikator
+
+# en: §eCosmetic
+ability.cosmetic=§eKosmetisch
+
+# en: §9Snowballs Cause Damage
+ability.daggerfrost.desc=§9Schneebälle machen Schaden
+
+# en: Daggerfrost
+ability.daggerfrost.name=Dolchfrost
+
+# en: Defense
+ability.defenseMod.desc1=Verteidigung
+
+# en: Resistance
+ability.defenseMod.desc2=Resistenz
+
+# en: §9Double Mob Drops
+ability.doubleDrops.desc1=§9Doppelte Kreaturenbeute
+
+# en: %s%% Chance
+ability.doubleDrops.desc2=%s%% Chance
+
+# en: Double Drops
+ability.doubleDrops.name=Doppelte Beute
+
+# en: §9Double Jump
+ability.doubleJump.desc=§9Doppelsprung
+
+# en: Attack
+ability.extraDamage.attack=Angriff
+
+# en: %s %s Damage
+ability.extraDamage.desc=%s %s Schaden
+
+# en: Increased Damage
+ability.extraDamage.name=Erhöhter Schaden
+
+# en: §9Fire Immunity
+ability.fireImmunity.desc=§9Feuerimmunität
+
+# en: Fire Immunity
+ability.fireImmunity.name=Feuerimmunität
+
+# en: §9Freezes Nearby Blocks
+ability.freezeBlocks.desc=§9Friert Blöcke in der Nähe ein
+
+# en: Freezing Aura
+ability.freezeBlocks.name=Eisige Aura
+
+# en: §9Invisibility
+ability.invisibility.desc=§9Unsichtbarkeit
+
+# en: Invisibility
+ability.invisibility.name=Unsichtbarkeit
+
+# en: §9Life Leech
+ability.leechLife.desc1=§9Lebensraub
+
+# en: %s%% Chance
+ability.leechLife.desc2=%s%% Chance
+
+# en: §9Levitate Attackers
+ability.levitateAttackers.desc1=§9Lässt Angreifer schweben
+
+# en: %s%% Chance
+ability.levitateAttackers.desc2=%s%% Chance
+
+# en: %s Max Health
+ability.maxHealthMod.desc=%s max. Gesundheit
+
+# en: Max Health Modifier
+ability.maxHealthMod.name=Max. Gesundheit Multiplikator
+
+# en: Defense Modifier
+ability.modifyDefense.name=Verteidigung Multiplikator
+
+# en: %s XP Collected
+ability.modifyXPCollection.desc=%s Erfahrung gesammelt
+
+# en: XP Collection Modifier
+ability.modifyXPCollection.name=Erfahrungssammlung Multiplikator
+
+# en: %s Movement Speed
+ability.movementSpeedMod.desc=%s Bewegungsgeschwindigkeit
+
+# en: Movement Speed Modifier
+ability.movementSpeedMod.name=Bewegungsgeschwindigkeit Multiplikator
+
+# en: §9Stops Hunger
+ability.pauseHunger.desc=§9Stoppt den Hunger
+
+# en: Food Heaven
+ability.pauseHunger.name=Essenshimmel
+
+# en: %s Punching Damage
+ability.punchingDamage.desc1=%s Faustschlagschaden
+
+# en: %s %s Punching
+ability.punchingDamage.desc2=%s %s Faustschlag
+
+# en: Increased Punch
+ability.punchingDamage.name=Stärkerer Faustschlag
+
+# en: §9Reduces Hunger
+ability.reduceHunger.desc=§9Verringert Hunger
+
+# en: Well Fed
+ability.reduceHunger.name=Satt
+
+# en: §9Regenerates Health
+ability.regenerateHealth.desc=§9Regeneriert Gesundheit
+
+# en: Health Regeneration
+ability.regenerateHealth.name=Gesundheitsregeneration
+
+# en: §9Burns Attackers
+ability.setAttackersOnFire.desc1=§9Verbrennt Angreifer
+
+# en: %s%% Chance
+ability.setAttackersOnFire.desc2=%s%% Chance
+
+# en: §9Sets Enemies On Fire
+ability.setEnemiesOnFire.desc=§9Setzt Gegner in Brand
+
+# en: Sparking Touch
+ability.setEnemiesOnFire.name=Funkelnde Berührung
+
+# en: §9Slowfall
+ability.slowfall.desc=§9Langsamer Fall
+
+# en: Slowfall
+ability.slowfall.name=Langsamer Fall
+
+# en: %skg Weight
+ability.weight.desc1=%s kg Gewicht
+
+# en: %skg Weight Tolerance
+ability.weight.desc2=%s kg Traglast
+
+# en: Weight Tolerance
+ability.weightTolerance.name=Traglast
+
+# en: None
+aether.reward.none.name=Keine
+
+# en: Slider
+aether.reward.slider.name=Gleiter
+
+# en: Sun Spirit
+aether.reward.sun_spirit.name=Sonnengeist
+
+# en: Valkyrie Queen
+aether.reward.valkyrie_queen.name=Walkürenkönigin
+
+# en: Back
+aether.shop.back=Zurück
+
+# en: Buy %s
+aether.shop.buy=%s kaufen
+
+# en: Sell
+aether.shop.sell=Verkaufen
+
+# en: Your trade with %s has been canceled!
+aether.trade.chat.cancel=Dein Handel mit %s wurde abgebrochen!
+
+# en: Your trade request for %s has expired!
+aether.trade.chat.failexpired=Deine Handelsanfrage an %s ist abgelaufen!
+
+# en: %s is currently trading.
+aether.trade.chat.failtrade=%s handelt gerade.
+
+# en: Your trade with %s has been completed!
+aether.trade.chat.success=Dein Handel mit %s ist abgeschlossen!
+
+# en: Confirm Trade
+aether.trade.gui.confirm=Handel bestätigen
+
+# en: Your Trade
+aether.trade.gui.firsttrade=Dein Handel
+
+# en: Lock-in Trade
+aether.trade.gui.lock=Handel festlegen
+
+# en: %s's Trade
+aether.trade.gui.thirdtrade=Handel von %s
+
+# en: Unlock Trade
+aether.trade.gui.unlock=Handel freigeben
+
+# en: %s confirmed their trade!
+aether.trade.message.targetconfirm=%s hat den Handel bestätigt!
+
+# en: %s locked in their trade!
+aether.trade.message.targetlock=%s hat den Handel festgelegt!
+
+# en: %s unlocked their trade!
+aether.trade.message.unlocksafe=%s hat den Handel wieder freigegeben!
+
+# en: Waiting on both parties to confirm
+aether.trade.status.confirmboth=Warte, bis beide Seiten bestätigen
+
+# en: Waiting on other party to confirm
+aether.trade.status.confirmthem=Warte, bis die andere Seite bestätigt
+
+# en: Waiting on you to confirm
+aether.trade.status.confirmyou=Warte auf deine Bestätigung
+
+# en: Trade cannot safely be made
+aether.trade.status.sizeerror=Der Handel kann nicht sicher abgeschlossen werden
+
+# en: Waiting on both parties to lock-in
+aether.trade.status.waitingboth=Warte, bis beide Seiten festlegen
+
+# en: Waiting on other party to lock-in
+aether.trade.status.waitingthem=Warte, bis die andere Seite festlegt
+
+# en: Waiting on you to lock-in
+aether.trade.status.waitingyou=Warte, bis du festlegst
+
+# en: §cDeprecated! Will be removed!
+aether.warning.deprecated_item=§cVeraltet! Wird entfernt!
+
+# en: Requires Operator privileges
+aether.warning.operator_item=Braucht Operatorrechte
+
+# en: Immune To
+attribute.name.aether.complete_resistance=Immun gegen
+
+# en: Damage
+attribute.name.aether.damageLevel=Schaden
+
+# en: Impact
+attribute.name.aether.impact=Aufprall
+
+# en: Pierce
+attribute.name.aether.pierce=Durchbohren
+
+# en: Resistance
+attribute.name.aether.resistance=Resistenz
+
+# en: Slash
+attribute.name.aether.slash=Hieb
+
+# en: Weakness
+attribute.name.aether.weakness=Schwäche
+
+# en: Open Issue Tracker
+bug_report.button=Fehlerliste öffnen
+
+# en: Hello, again!
+bug_report.line1=Hallo, schon wieder!
+
+# en: %s was resurrected by their Nex Spirit
+chat.aether.resurrected=%s wurde von seinem Nex-Geist wiederbelebt
+
+# en: §9Ability:
+cloudParachute.ability=§9Fähigkeit:
+
+# en: Fast Elevation
+cloudParachute.ability.blue=Schneller Aufstieg
+
+# en: Slow Descent
+cloudParachute.ability.cold=Langsamer Abstieg
+
+# en: Directional Descent
+cloudParachute.ability.purple=Gerichteter Abstieg
+
+# en: §3Use:§r Right-Click
+cloudParachute.ability.rightClick=§3Benutzen:§r Rechtsklick
+
+# en: Rideable Aerwhales
+config.aether.aerwhale_riding.name=Reitbare Aerwale
+
+# en: Aether Dimension ID
+config.aether.aether_dimension_id.name=Dimensions-ID des Aether
+
+# en: Enable Analytics (client-side only)
+config.aether.analytics_enabled.name=Analysen aktivieren (nur Client)
+
+# en: Transparent Helmets
+config.aether.cutout_helmets.name=Durchsichtige Helme
+
+# en: Display Inventory Pattern
+config.aether.display_inventory_pattern.name=Inventarmuster anzeigen
+
+# en: Display Performance Indicator
+config.aether.display_performance_indicator.name=Leistungsanzeige zeigen
+
+# en: Display Aether Skybox
+config.aether.enable_skybox.name=Aether-Himmel anzeigen
+
+# en: Acknowledge Fingerprint Violation
+config.aether.fingerprint_violation.name=Fingerabdruck-Verstoß bestätigen
+
+# en: Transparent Helmet Shadows
+config.aether.helmet_shadow.name=Durchsichtige Helmschatten
+
+# en: Necromancer's Tower Dimension ID
+config.aether.necromancer_dimension_id.name=Dimensions-ID des Nekromantenturms
+
+# en: Skip Intro
+config.aether.skip_intro.name=Intro überspringen
+
+# en: Recipes (%s/%s)
+container.aether_workbench.recipes=Rezepte (%s/%s)
+
+# en: Holystone Furnace
+container.holystone_furnace=Heiligsteinofen
+
+# en: Icestone Cooler
+container.icestone_cooler=Eisstein-Kühler
+
+# en: Incubator
+container.incubator=Brutkasten
+
+# en: Labyrinth Chest
+container.labyrinth_chest=Labyrinthtruhe
+
+# en: Masonry Bench
+container.masonry_bench=Steinmetzbank
+
+# en: Skyroot Chest
+container.skyroot_chest=Himmelswurzeltruhe
+
+# en: Large Skyroot Chest
+container.skyroot_double_chest=Große Himmelswurzeltruhe
+
+# en: %1$s bled to death
+death.attack.aether.effect.bleed=%1$s ist verblutet
+
+# en: Oof owie %1$s's bones
+death.attack.aether.effect.fracture=Autsch, die Knochen von %1$s
+
+# en: %1$s succumbed to fungal rot
+death.attack.aether.effect.fungalRot=%1$s erlag der Pilzfäule
+
+# en: %1$s became irradiated
+death.attack.aether.effect.irradiation=%1$s wurde verstrahlt
+
+# en: You need anything before you head off?
+edison.greet.fine2=Brauchst du noch etwas, bevor du aufbrichst?
+
+# en: Do you have any more questions?
+edison.greet.no_we_talked5=Hast du noch Fragen?
+
+# en: This building.
+edison.greet.option.building=Dieses Gebäude.
+
+# en: I thought I was done for...
+edison.greet.option.died=Ich dachte, es ist aus mit mir …
+
+# en: You were expecting me?
+edison.greet.option.expecting=Du hast mich erwartet?
+
+# en: I'm fine.
+edison.greet.option.fine=Mir geht's gut.
+
+# en: I didn't exactly have a map.
+edison.greet.option.map=Ich hatte nicht gerade eine Karte.
+
+# en: I'll keep that in mind. Goodbye.
+edison.greet.option.mind_goodbye=Ich werde es mir merken. Auf Wiedersehen.
+
+# en: No we talked. You’re... Eddy, right?
+edison.greet.option.no_we_talked=Nein, wir haben geredet. Du bist … Eddy, oder?
+
+# en: I think I'm okay. Goodbye.
+edison.greet.option.okay_goodbye=Ich glaube, mir geht's gut. Auf Wiedersehen.
+
+# en: I think I'm ready. Bye, Eddy.
+edison.greet.option.ready_goodbye=Ich glaube, ich bin bereit. Tschüss, Eddy.
+
+# en: You got anything for sale?
+edison.greet.option.sale=Hast du etwas zu verkaufen?
+
+# en: Thanks, Eddy.
+edison.greet.option.thanks=Danke, Eddy.
+
+# en: Valkyries?
+edison.greet.option.valkyries=Walküren?
+
+# en: What is this place?
+edison.greet.option.what=Was ist das für ein Ort?
+
+# en: What about this building?
+edison.greet.option.what_building=Was ist mit diesem Gebäude?
+
+# en: What about this world?
+edison.greet.option.what_world=Was ist mit dieser Welt?
+
+# en: Who are you?
+edison.greet.option.who=Wer bist du?
+
+# en: This world.
+edison.greet.option.world=Diese Welt.
+
+# en: "You know who?"
+edison.greet.option.you_know_who=„Du weißt schon, wer?“
+
+# en: Have anything else you want to know?
+edison.greet.valkyries4=Willst du sonst noch etwas wissen?
+
+# en: Do you have any more questions?
+edison.greet.who5=Hast du noch Fragen?
+
+# en: Eddy
+edison.name=Eddy
+
+# en: 50%% Off Stock!\nHoliday Special
+edison.shop.holiday_notice=50%% Rabatt!\nFeiertagsangebot
+
+# en: Ambrosium Poisoning
+effect.aether.ambrosium_poisoning=Ambrosiumvergiftung
+
+# en: Bleed
+effect.aether.bleed=Blutung
+
+# en: Cockatrice Venom
+effect.aether.cockatrice_venom=Kokatrixgift
+
+# en: Fracture
+effect.aether.fracture=Bruch
+
+# en: Freeze
+effect.aether.freeze=Einfrieren
+
+# en: Fungal Rot
+effect.aether.fungal_rot=Pilzfäule
+
+# en: Guard Break
+effect.aether.guard_break=Deckungsbruch
+
+# en: Irradiation
+effect.aether.irradiation=Verstrahlung
+
+# en: Saturation Boost
+effect.aether.saturation_boost=Sättigungsbonus
+
+# en: Stun
+effect.aether.stun=Betäubung
+
+# en: Toxin
+effect.aether.toxin=Gift
+
+# en: Webbing
+effect.aether.webbing=Eingesponnen
+
+# en: Air
+elementalState.air=Luft
+
+# en: Biological
+elementalState.biological=Biologisch
+
+# en: Blight
+elementalState.blight=Fäule
+
+# en: Earth
+elementalState.earth=Erde
+
+# en: Fire
+elementalState.fire=Feuer
+
+# en: Frost
+elementalState.frost=Frost
+
+# en: Lightning
+elementalState.lightning=Blitz
+
+# en: Water
+elementalState.water=Wasser
+
+# en: Aechor Plant
+entity.aether.aechor_plant.name=Aechor-Pflanze
+
+# en: Aerbunny
+entity.aether.aerbunny.name=Aerhase
+
+# en: Aerwhale
+entity.aether.aerwhale.name=Aerwal
+
+# en: Arkenium Golem
+entity.aether.arkenium_golem.name=Arkenium-Golem
+
+# en: Battle Golem
+entity.aether.battle_golem.name=Kampfgolem
+
+# en: Battle Sentry
+entity.aether.battle_sentry.name=Kampfwächter
+
+# en: Burrukai
+entity.aether.burrukai.name=Burrukai
+
+# en: Carrion Sprout
+entity.aether.carrion_sprout.name=Aasspross
+
+# en: Chest Mimic
+entity.aether.chest_mimic.name=Truhenimitator
+
+# en: Cockatrice
+entity.aether.cockatrice.name=Kokatrix
+
+# en: Detonation Sentry
+entity.aether.detonation_sentry.name=Sprengwächter
+
+# en: Eddy
+entity.aether.edison.name=Eddy
+
+# en: Ethereal Wisp
+entity.aether.ethereal_wisp.name=Ätherisches Irrlicht
+
+# en: Fangrin
+entity.aether.fangrin.name=Fangrin
+
+# en: Fleeting Wisp
+entity.aether.fleeting_wisp.name=Flüchtiges Irrlicht
+
+# en: Frostpine Totem
+entity.aether.frostpine_totem.name=Frostkiefer-Totem
+
+# en: Entity Generator
+entity.aether.generator.name=Objektgenerator
+
+# en: Glactrix
+entity.aether.glactrix.name=Glactrix
+
+# en: Glitterwing
+entity.aether.glitterwing.name=Glitzerflügel
+
+# en: Icehog
+entity.aether.icehog.name=Eisigel
+
+# en: Josediya
+entity.aether.josediya.name=Josediya
+
+# en: Kirrid
+entity.aether.kirrid.name=Kirrid
+
+# en: Kraisith
+entity.aether.kraisith.name=Kraisith
+
+# en: Moa
+entity.aether.moa.name=Moa
+
+# en: Mysterious Figure
+entity.aether.mysterious_figure.name=Geheimnisvolle Gestalt
+
+# en: Necromancer
+entity.aether.necromancer.name=Nekromant
+
+# en: Nex Spirit
+entity.aether.nex_spirit.name=Nex-Geist
+
+# en: Pink Baby Swet
+entity.aether.pink_baby_swet.name=Rosa Swet-Baby
+
+# en: Production Line
+entity.aether.production_line.name=Fertigungsstraße
+
+# en: Repair Sentry
+entity.aether.repair_sentry.name=Reparaturwächter
+
+# en: Sentry Guardian
+entity.aether.sentry_guardian.name=Wachwächter
+
+# en: Shade of Arkenzus
+entity.aether.shade_of_arkenzus.name=Schatten von Arkenzus
+
+# en: Sheepuff
+entity.aether.sheepuff.name=Schafpuff
+
+# en: Skyroot Lizard
+entity.aether.skyroot_lizard.name=Himmelswurzel-Echse
+
+# en: Slider
+entity.aether.slider.name=Gleiter
+
+# en: Soaring Wisp
+entity.aether.soaring_wisp=Schwebendes Irrlicht
+
+# en: Swet
+entity.aether.swet.name=Swet
+
+# en: Taegore
+entity.aether.taegore.name=Taegore
+
+# en: Tempest
+entity.aether.tempest.name=Sturm
+
+# en: Tivalier
+entity.aether.tivalier.name=Tivalier
+
+# en: Tracking Sentry
+entity.aether.tracking_sentry.name=Verfolgungswächter
+
+# en: Varanys
+entity.aether.varanys.name=Varanys
+
+# en: Zephyr
+entity.aether.zephyr.name=Zephyr
+
+# en: Back
+generic.back=Zurück
+
+# en: Goodbye
+generic.goodbye=Auf Wiedersehen
+
+# en: Okay
+generic.okay=Okay
+
+# en: Baby Moa
+gui.aether.baby_moa=Moa-Küken
+
+# en: Respawn at Outpost
+gui.aether.campfire.bed=Am Außenposten wiederbeleben
+
+# en: Coolant
+gui.aether.coolant=Kühlmittel
+
+# en: Cools Into:
+gui.aether.cools_into=Kühlt ab zu:
+
+# en: Return to Overworld
+gui.aether.hover.campfire=Zurück in die Oberwelt
+
+# en: Talk to %s
+gui.aether.hover.npc=Mit %s reden
+
+# en: Enter the Aether
+gui.aether.hover.teleporter=Betritt den Aether
+
+# en: FAILING!
+gui.aether.incubator.label.fail=SCHEITERT!
+
+# en: Heating
+gui.aether.incubator.label.heating=Heizen
+
+# en: Incubation
+gui.aether.incubator.label.incubation=Brut
+
+# en: MAX
+gui.aether.incubator.label.max=MAX.
+
+# en: More Heat!
+gui.aether.incubator.label.more_heat=Mehr Hitze!
+
+# en: Ready!
+gui.aether.incubator.label.ready=Bereit!
+
+# en: Incubator Fuel
+gui.aether.incubator_fuel=Brennstoff für den Brutkasten
+
+# en: Loading...
+gui.aether.loading.indeterminate=Lädt …
+
+# en: Loading... %s%%
+gui.aether.loading.progress=Lädt … %s%%
+
+# en: Recipes
+gui.aether.masonry.label.recipes=Rezepte
+
+# en: Locked
+gui.aether.patreon.rewards.button.locked=Gesperrt
+
+# en: Use
+gui.aether.patreon.rewards.button.use=Benutzen
+
+# en: Random Armor
+gui.aether.random_armor=Zufällige Rüstung
+
+# en: Random Charm
+gui.aether.random_charm=Zufälliger Talisman
+
+# en: Random Item
+gui.aether.random_item=Zufälliger Gegenstand
+
+# en: Random Neckwear
+gui.aether.random_neckwear=Zufälliger Halsschmuck
+
+# en: Random Ring
+gui.aether.random_ring=Zufälliger Ring
+
+# en: Random Sword
+gui.aether.random_sword=Zufälliges Schwert
+
+# en: Random Tool
+gui.aether.random_tool=Zufälliges Werkzeug
+
+# en: Respawn in Bed
+gui.aether.respawn.bed=Im Bett wiederbeleben
+
+# en: Artifact
+gui.aether.slot.artifact=Artefakt
+
+# en: Boots
+gui.aether.slot.boots=Stiefel
+
+# en: Charm
+gui.aether.slot.charm=Talisman
+
+# en: Chestplate
+gui.aether.slot.chestplate=Brustpanzer
+
+# en: Companion
+gui.aether.slot.companion=Gefährte
+
+# en: Handwear
+gui.aether.slot.handwear=Handschuhe
+
+# en: Helmet
+gui.aether.slot.helmet=Helm
+
+# en: Leggings
+gui.aether.slot.leggings=Beinschutz
+
+# en: Neckwear
+gui.aether.slot.neckwear=Halsschmuck
+
+# en: Not Equippable
+gui.aether.slot.none=Nicht anlegbar
+
+# en: Off-Hand
+gui.aether.slot.offhand=Zweithand
+
+# en: Relic
+gui.aether.slot.relic=Relikt
+
+# en: Ring
+gui.aether.slot.ring=Ring
+
+# en: Shield
+gui.aether.slot.shield=Schild
+
+# en: Curatives
+gui.guidebook.discovery.curatives=Heilmittel
+
+# en: Moves:
+gui.guidebook.discovery.moves=Züge:
+
+# en: Stats
+gui.guidebook.discovery.stats=Werte
+
+# en: Active Effects
+gui.guidebook.status.effects=Aktive Effekte
+
+# en: FULL
+gui.guidebook.status.full=VOLL
+
+# en: RES
+gui.guidebook.status.res=RES
+
+# en: WEAK
+gui.guidebook.status.weak=SCHW
+
+# en: Bring it on!
+indev.button=Nur her damit!
+
+# en: Hello, eager player!
+indev.line1=Hallo, eifriger Spieler!
+
+# en: World corruption and crashes
+indev.line3=Weltbeschädigung und Abstürze
+
+# en: Mobs without models or textures
+indev.line4=Kreaturen ohne Modelle oder Texturen
+
+# en: Broken game mechanics
+indev.line5=Kaputte Spielmechaniken
+
+# en: And most importantly, lots of bugs!
+indev.line6=Und vor allem: jede Menge Fehler!
+
+# en: Hold To Skip
+intro.holdToSkip=Zum Überspringen halten
+
+# en: No
+intro.no=Nein
+
+# en: Proudly Presents...
+intro.proudlyPresents=Präsentiert stolz …
+
+# en: Begin your journey?
+intro.tip4=Deine Reise beginnen?
+
+# en: Yes
+intro.yes=Ja
+
+# en: Aechor Petal
+item.aether.aechor_petal.name=Aechor-Blütenblatt
+
+# en: AetherAudio - Aerwhale
+item.aether.aerwhale_music_disc.desc=AetherAudio – Aerwal
+
+# en: Aerwhale Music Disc
+item.aether.aerwhale_music_disc.name=Aerwal-Schallplatte
+
+# en: Moa Saddle
+item.aether.aether_saddle.name=Moa-Sattel
+
+# en: Spawn
+item.aether.aether_spawn_egg.name=Spawnen
+
+# en: Ambrosium Chunk
+item.aether.ambrosium_chunk.name=Ambrosiumbrocken
+
+# en: Ambrosium Shard
+item.aether.ambrosium_shard.name=Ambrosiumsplitter
+
+# en: Antidote Vial
+item.aether.antitoxin_vial.name=Gegengiftphiole
+
+# en: Antivenom Vial
+item.aether.antivenom_vial.name=Antiserumphiole
+
+# en: Arkenium Plate
+item.aether.arkenium.name=Arkeniumplatte
+
+# en: Arkenium Axe
+item.aether.arkenium_axe.name=Arkeniumaxt
+
+# en: Arkenium Boots
+item.aether.arkenium_boots.name=Arkeniumstiefel
+
+# en: Arkenium Chestplate
+item.aether.arkenium_chestplate.name=Arkeniumbrustpanzer
+
+# en: Long shot
+item.aether.arkenium_crossbow.ability=Weiter Schuss
+
+# en: Arkenium Crossbow
+item.aether.arkenium_crossbow.name=Arkeniumarmbrust
+
+# en: Arkenium Door
+item.aether.arkenium_door_item.name=Arkeniumtür
+
+# en: Arkenium Gauntlets
+item.aether.arkenium_gloves.name=Arkeniumhandschuhe
+
+# en: Arkenium Helmet
+item.aether.arkenium_helmet.name=Arkeniumhelm
+
+# en: Arkenium Leggings
+item.aether.arkenium_leggings.name=Arkeniumbeinschutz
+
+# en: Arkenium Ore
+item.aether.arkenium_ore_item.name=Arkeniumerz
+
+# en: Arkenium Pickaxe
+item.aether.arkenium_pickaxe.name=Arkeniumspitzhacke
+
+# en: Arkenium Shears
+item.aether.arkenium_shears.name=Arkeniumschere
+
+# en: Arkenium Shield
+item.aether.arkenium_shield.name=Arkeniumschild
+
+# en: Arkenium Shovel
+item.aether.arkenium_shovel.name=Arkeniumschaufel
+
+# en: Arkenium Strip
+item.aether.arkenium_strip.name=Arkeniumstreifen
+
+# en: Durable but heavy
+item.aether.arkenium_sword.ability.desc=Haltbar, aber schwer
+
+# en: Arkenium Sword
+item.aether.arkenium_sword.name=Arkeniumschwert
+
+# en: Becomes Stronger with Wear
+item.aether.armor.zanite.ability.desc=Wird beim Tragen stärker
+
+# en: Bandage
+item.aether.bandage.name=Verband
+
+# en: Blue Cloud Parachute
+item.aether.blue_cloud_parachute.name=Blauer Wolkenfallschirm
+
+# en: Blueberries
+item.aether.blueberries.name=Blaubeeren
+
+# en: Blueberry Lollipop
+item.aether.blueberry_lollipop.name=Blaubeerlutscher
+
+# en: Crossbow Ammo
+item.aether.bolt.desc=Armbrustmunition
+
+# en: Scatterglass Bolt
+item.aether.bolt.name=Streuglasbolzen
+
+# en: Brettl Cane
+item.aether.brettl_cane.name=Brettl-Rohr
+
+# en: Brettl Grass
+item.aether.brettl_grass.name=Brettl-Gras
+
+# en: Brettl Rope
+item.aether.brettl_rope.name=Brettl-Seil
+
+# en: Burrukai Pelt
+item.aether.burrukai_pelt.name=Burrukai-Fell
+
+# en: Burrukai Pelt Boots
+item.aether.burrukai_pelt_boots.name=Burrukai-Fellstiefel
+
+# en: Burrukai Pelt Jacket
+item.aether.burrukai_pelt_chestplate.name=Burrukai-Felljacke
+
+# en: Burrukai Pelt Gloves
+item.aether.burrukai_pelt_gloves.name=Burrukai-Fellhandschuhe
+
+# en: Burrukai Pelt Hood
+item.aether.burrukai_pelt_helmet.name=Burrukai-Fellkapuze
+
+# en: Burrukai Pelt Leggings
+item.aether.burrukai_pelt_leggings.name=Burrukai-Fellhose
+
+# en: Burrukai Rib Joint
+item.aether.burrukai_rib_cut.name=Burrukai-Rippenstück
+
+# en: Burrukai Ribs
+item.aether.burrukai_ribs.name=Burrukai-Rippen
+
+# en: Candy Cane
+item.aether.candy_cane.name=Zuckerstange
+
+# en: Drops Candy Canes
+item.aether.candy_cane_sword.ability.desc=Lässt Zuckerstangen fallen
+
+# en: Candy Corn
+item.aether.candy_corn.name=Zuckermais
+
+# en: Armor Charm
+item.aether.charm_arm_01.name=Rüstungstalisman
+
+# en: Greater Armor Charm
+item.aether.charm_arm_02.name=Großer Rüstungstalisman
+
+# en: Toughness Charm
+item.aether.charm_arm_tgh_01.name=Härtetalisman
+
+# en: Greater Toughness Charm
+item.aether.charm_arm_tgh_02.name=Großer Härtetalisman
+
+# en: Attack Speed Charm
+item.aether.charm_atk_spd_01.name=Angriffstempo-Talisman
+
+# en: Greater Attack Speed Charm
+item.aether.charm_atk_spd_02.name=Großer Angriffstempo-Talisman
+
+# en: Impact Charm
+item.aether.charm_imp_dmg_01.name=Wuchttalisman
+
+# en: Greater Impact Charm
+item.aether.charm_imp_dmg_02.name=Großer Wuchttalisman
+
+# en: Knockback Resist Charm
+item.aether.charm_kbk_res_01.name=Talisman gegen Rückstoß
+
+# en: Greater Knockback Resist Charm
+item.aether.charm_kbk_res_02.name=Großer Talisman gegen Rückstoß
+
+# en: Luck Charm
+item.aether.charm_lck_01.name=Glückstalisman
+
+# en: Greater Luck Charm
+item.aether.charm_lck_02.name=Großer Glückstalisman
+
+# en: Health Charm
+item.aether.charm_max_hlt_01.name=Lebenstalisman
+
+# en: Greater Health Charm
+item.aether.charm_max_hlt_02.name=Großer Lebenstalisman
+
+# en: Speed Charm
+item.aether.charm_mve_spd_01.name=Tempotalisman
+
+# en: Greater Speed Charm
+item.aether.charm_mve_spd_02.name=Großer Tempotalisman
+
+# en: Pierce Charm
+item.aether.charm_prc_dmg_01.name=Stichtalisman
+
+# en: Greater Pierce Charm
+item.aether.charm_prc_dmg_02.name=Großer Stichtalisman
+
+# en: Ambrosium Poison Resist Charm
+item.aether.charm_res_amb_01.name=Talisman gegen Ambrosiumvergiftung
+
+# en: Greater Ambrosium Poison Resist Charm
+item.aether.charm_res_amb_02.name=Großer Talisman gegen Ambrosiumvergiftung
+
+# en: Bleed Resist Charm
+item.aether.charm_res_bld_01.name=Talisman gegen Blutung
+
+# en: Greater Bleed Resist Charm
+item.aether.charm_res_bld_02.name=Großer Talisman gegen Blutung
+
+# en: Fracture Resist Charm
+item.aether.charm_res_fra_01.name=Talisman gegen Bruch
+
+# en: Greater Fracture Resist Charm
+item.aether.charm_res_fra_02.name=Großer Talisman gegen Bruch
+
+# en: Freeze Resist Charm
+item.aether.charm_res_frz_01.name=Talisman gegen Einfrieren
+
+# en: Greater Freeze Resist Charm
+item.aether.charm_res_frz_02.name=Großer Talisman gegen Einfrieren
+
+# en: Guard Break Resist Charm
+item.aether.charm_res_grd_brk_01.name=Talisman gegen Deckungsbruch
+
+# en: Greater Guard Break Resist Charm
+item.aether.charm_res_grd_brk_02.name=Großer Talisman gegen Deckungsbruch
+
+# en: Irradiation Resist Charm
+item.aether.charm_res_irr_01.name=Talisman gegen Verstrahlung
+
+# en: Greater Irradiation Resist Charm
+item.aether.charm_res_irr_02.name=Großer Talisman gegen Verstrahlung
+
+# en: Stun Resist Charm
+item.aether.charm_res_stn_01.name=Talisman gegen Betäubung
+
+# en: Greater Stun Resist Charm
+item.aether.charm_res_stn_02.name=Großer Talisman gegen Betäubung
+
+# en: Toxin Resist Charm
+item.aether.charm_res_tox_01.name=Talisman gegen Gift
+
+# en: Greater Toxin Resist Charm
+item.aether.charm_res_tox_02.name=Großer Talisman gegen Gift
+
+# en: Cockatrice Venom Resist Charm
+item.aether.charm_res_ven_01.name=Talisman gegen Kokatrixgift
+
+# en: Greater Cockatrice Venom Resist Charm
+item.aether.charm_res_ven_02.name=Großer Talisman gegen Kokatrixgift
+
+# en: Webbing Resist Charm
+item.aether.charm_res_web_01.name=Talisman gegen Einspinnen
+
+# en: Greater Webbing Resist Charm
+item.aether.charm_res_web_02.name=Großer Talisman gegen Einspinnen
+
+# en: Slash Charm
+item.aether.charm_slsh_dmg_01.name=Hiebtalisman
+
+# en: Greater Slash Charm
+item.aether.charm_slsh_dmg_02.name=Großer Hiebtalisman
+
+# en: Blue Cloud Parachute
+item.aether.cloud_parachute.blue.name=Blauer Wolkenfallschirm
+
+# en: Cold Cloud Parachute
+item.aether.cloud_parachute.cold.name=Kalter Wolkenfallschirm
+
+# en: Purple Cloud Parachute
+item.aether.cloud_parachute.purple.name=Violetter Wolkenfallschirm
+
+# en: Cloudtwine
+item.aether.cloudtwine.name=Wolkengarn
+
+# en: Cockatrice Feather
+item.aether.cockatrice_feather.name=Kokatrixfeder
+
+# en: Cocoatrice
+item.aether.cocoatrice.name=Kakaotrix
+
+# en: Cold Cloud Parachute
+item.aether.cold_cloud_parachute.name=Kalter Wolkenfallschirm
+
+# en: Continuum Orb
+item.aether.continuum_orb.name=Kontinuumskugel
+
+# en:  Reload Speed
+item.aether.crossbow.desc1= Nachladegeschwindigkeit
+
+# en: Seconds
+item.aether.crossbow.desc2=Sekunden
+
+# en: Second
+item.aether.crossbow.desc3=Sekunde
+
+# en: Ability
+item.aether.crossbow.desc4=Fähigkeit
+
+# en: Sneak & Reload
+item.aether.crossbow.use.desc=Schleichen & Nachladen
+
+# en: Scatterglass Shard
+item.aether.crude_scatterglass_shard.name=Streuglassplitter
+
+# en: Cures effect
+item.aether.curative.desc1=Heilt die Wirkung
+
+# en: Reduces buildup
+item.aether.curative.desc2=Verringert den Aufbau
+
+# en: Reduces healing time
+item.aether.curative.fracture.desc1=Verkürzt die Heilzeit
+
+# en: Dart Shooter Ammo
+item.aether.dart.desc=Pfeilschussmunition
+
+# en: Enchanted Dart
+item.aether.dart.enchanted.name=Verzauberter Pfeil
+
+# en: Golden Dart
+item.aether.dart.golden.name=Goldener Pfeil
+
+# en: Poison Dart
+item.aether.dart.poison.name=Giftpfeil
+
+# en: Enchanted Dart Shooter
+item.aether.dart_shooter.enchanted.name=Verzaubertes Pfeilschussgerät
+
+# en: Golden Dart Shooter
+item.aether.dart_shooter.golden.name=Goldenes Pfeilschussgerät
+
+# en: Poison Dart Shooter
+item.aether.dart_shooter.poison.name=Giftpfeil-Schussgerät
+
+# en: Eggnog
+item.aether.eggnog.name=Eierpunsch
+
+# en: Enchanted Blueberry
+item.aether.enchanted_blueberry.name=Verzauberte Blaubeere
+
+# en: Enchanted Wyndberry
+item.aether.enchanted_wyndberry.name=Verzauberte Windbeere
+
+# en: Ignites Mobs
+item.aether.flaming_sword.ability.desc=Entzündet Kreaturen
+
+# en: Fried Moa Egg
+item.aether.fried_moa_egg.name=Gebratenes Moa-Ei
+
+# en: Gingerbread Man
+item.aether.ginger_bread_man.name=Lebkuchenmann
+
+# en: Golden Amber
+item.aether.golden_amber.name=Goldener Bernstein
+
+# en: Gravitite Axe
+item.aether.gravitite_axe.name=Gravititaxt
+
+# en: Gravitite Boots
+item.aether.gravitite_boots.name=Gravititstiefel
+
+# en: Gravitite Chestplate
+item.aether.gravitite_chestplate.name=Gravititbrustpanzer
+
+# en: Straight shot
+item.aether.gravitite_crossbow.ability=Gerader Schuss
+
+# en: Gravitite Crossbow
+item.aether.gravitite_crossbow.name=Gravititarmbrust
+
+# en: Gravitite Gauntlets
+item.aether.gravitite_gloves.name=Gravitithandschuhe
+
+# en: Gravitite Helmet
+item.aether.gravitite_helmet.name=Gravitithelm
+
+# en: Gravitite Leggings
+item.aether.gravitite_leggings.name=Gravititbeinschutz
+
+# en: Gravitite Ore
+item.aether.gravitite_ore_item.name=Gravititerz
+
+# en: Gravitite Pickaxe
+item.aether.gravitite_pickaxe.name=Gravititspitzhacke
+
+# en: Gravitite Plate
+item.aether.gravitite_plate.name=Gravititplatte
+
+# en: Gravitite Shield
+item.aether.gravitite_shield.name=Gravititschild
+
+# en: Gravitite Shovel
+item.aether.gravitite_shovel.name=Gravititschaufel
+
+# en: Shifts gravity
+item.aether.gravitite_sword.ability.desc=Ändert die Schwerkraft
+
+# en: Gravitite Sword
+item.aether.gravitite_sword.name=Gravititschwert
+
+# en: Sneak & Attack
+item.aether.gravitite_sword.use.desc=Schleichen & Angreifen
+
+# en: Healing Stone
+item.aether.healing_stone.name=Heilstein
+
+# en: Depleted Healing Stone
+item.aether.healing_stone_depleted.name=Erschöpfter Heilstein
+
+# en: Obliterates Undead
+item.aether.holy_sword.ability.desc=Vernichtet Untote
+
+# en: Holystone Axe
+item.aether.holystone_axe.name=Heiligsteinaxt
+
+# en: Spread shot
+item.aether.holystone_crossbow.ability=Streuschuss
+
+# en: Holystone Crossbow
+item.aether.holystone_crossbow.name=Heiligsteinarmbrust
+
+# en: Holystone Pickaxe
+item.aether.holystone_pickaxe.name=Heiligsteinspitzhacke
+
+# en: Holystone Shield
+item.aether.holystone_shield.name=Heiligsteinschild
+
+# en: Holystone Shovel
+item.aether.holystone_shovel.name=Heiligsteinschaufel
+
+# en: Drops Ambrosium
+item.aether.holystone_sword.ability.desc=Lässt Ambrosium fallen
+
+# en: Holystone Sword
+item.aether.holystone_sword.name=Heiligsteinschwert
+
+# en: Icestone
+item.aether.icestone.name=Eisstein
+
+# en: Icestone Poprocks
+item.aether.icestone_poprocks.name=Eisstein-Knallbrause
+
+# en: Irradiated Armor
+item.aether.irradiated_armor.name=Bestrahlte Rüstung
+
+# en: Irradiated Charm
+item.aether.irradiated_charm.name=Bestrahlter Talisman
+
+# en: Irradiated Chunk
+item.aether.irradiated_chunk.name=Bestrahlter Brocken
+
+# en: Irradiated Dust
+item.aether.irradiated_dust.name=Bestrahlter Staub
+
+# en: Irradiated Neckwear
+item.aether.irradiated_neckwear.name=Bestrahlter Halsschmuck
+
+# en: Irradiated Ring
+item.aether.irradiated_ring.name=Bestrahlter Ring
+
+# en: Irradiated Sword
+item.aether.irradiated_sword.name=Bestrahltes Schwert
+
+# en: Irradiated Tool
+item.aether.irradiated_tool.name=Bestrahltes Werkzeug
+
+# en: Jelly Plumproot
+item.aether.jelly_plumproot.name=Pflaumenwurzel-Gelee
+
+# en: Kirrid Cutlet
+item.aether.kirrid_cutlet.name=Kirrid-Kotelett
+
+# en: Kirrid Loin
+item.aether.kirrid_loin.name=Kirrid-Lende
+
+# en: Moorziey - Demise
+item.aether.labyrinth_music_disc.desc=Moorziey - Demise
+
+# en: Labyrinth Music Disc
+item.aether.labyrinth_music_disc.name=Labyrinth-Schallplatte
+
+# en: Smites With Lightning
+item.aether.lightning_sword.ability.desc=Schlägt mit Blitzen zu
+
+# en: Moa Egg
+item.aether.moa_egg_item.name=Moa-Ei
+
+# en: Moa Feather
+item.aether.moa_feather.name=Moa-Feder
+
+# en: Moa Feed
+item.aether.moa_feed.name=Moafutter
+
+# en: Blueberry Moa Feed
+item.aether.moa_feed_blueberries.name=Blaubeer-Moafutter
+
+# en: Enchanted Moa Feed
+item.aether.moa_feed_enchanted_blueberries.name=Verzaubertes Moafutter
+
+# en: Emile van Krieken - Approaches
+item.aether.moa_music_disc.desc=Emile van Krieken - Approaches
+
+# en: Moa Music Disc
+item.aether.moa_music_disc.name=Moa-Schallplatte
+
+# en: Orange
+item.aether.orange.name=Orange
+
+# en: Orange Lollipop
+item.aether.orange_lollipop.name=Oranger Lutscher
+
+# en: Plumproot Mash
+item.aether.plumproot_mash.name=Pflaumenwurzelbrei
+
+# en: Plumproot Pie
+item.aether.plumproot_pie.name=Pflaumenwurzelkuchen
+
+# en: Empty
+item.aether.present.tooltip.empty=Leer
+
+# en: Contains an item inside!
+item.aether.present.tooltip.hasitem=Enthält einen Gegenstand!
+
+# en: Purple Cloud Parachute
+item.aether.purple_cloud_parachute.name=Violetter Wolkenfallschirm
+
+# en: Rainbow Moa Egg
+item.aether.rainbow_moa_egg.name=Regenbogen-Moa-Ei
+
+# en: Taegore Leg
+item.aether.raw_taegore_meat.name=Taegore-Keule
+
+# en: Emile van Krieken - ???
+item.aether.recording_892.desc=Emile van Krieken - ???
+
+# en: Recording #892
+item.aether.recording_892.name=Aufnahme #892
+
+# en: Scatterglass Vial
+item.aether.scatterglass_vial.name=Streuglasphiole
+
+# en: Secret Skyroot Door
+item.aether.secret_skyroot_door_item.name=Geheime Himmelswurzeltür
+
+# en: §dOutputs: §rRandom Items
+item.aether.sentry_vaultbox.ability.desc1=§dGibt aus: §rZufällige Gegenstände
+
+# en: §3Throw: §rRight-Click
+item.aether.sentry_vaultbox.ability.desc2=§3Werfen: §rRechtsklick
+
+# en: Shard of Life
+item.aether.shard_of_life.name=Splitter des Lebens
+
+# en: Skyroot Axe
+item.aether.skyroot_axe.name=Himmelswurzelaxt
+
+# en: Skyroot Bed
+item.aether.skyroot_bed_item.name=Himmelswurzelbett
+
+# en: Skyroot Bucket
+item.aether.skyroot_bucket.name=Himmelswurzeleimer
+
+# en: Double shot
+item.aether.skyroot_crossbow.ability=Doppelschuss
+
+# en: Skyroot Crossbow
+item.aether.skyroot_crossbow.name=Himmelswurzelarmbrust
+
+# en: Skyroot Door
+item.aether.skyroot_door_item.name=Himmelswurzeltür
+
+# en: Skyroot Lizard on a Stick
+item.aether.skyroot_lizard_stick.name=Himmelswurzel-Echse am Stiel
+
+# en: Roasted Skyroot Lizard on a Stick
+item.aether.skyroot_lizard_stick_roasted.name=Geröstete Himmelswurzel-Echse am Stiel
+
+# en: Skyroot Milk Bucket
+item.aether.skyroot_milk_bucket.name=Himmelswurzel-Milcheimer
+
+# en: Skyroot Pickaxe
+item.aether.skyroot_pickaxe.name=Himmelswurzelspitzhacke
+
+# en: Skyroot Pinecone
+item.aether.skyroot_pinecone.name=Himmelswurzel-Zapfen
+
+# en: Skyroot Poison Bucket
+item.aether.skyroot_poison_bucket.name=Himmelswurzel-Gifteimer
+
+# en: Skyroot Shield
+item.aether.skyroot_shield.name=Himmelswurzelschild
+
+# en: Skyroot Shovel
+item.aether.skyroot_shovel.name=Himmelswurzelschaufel
+
+# en: Skyroot Sign
+item.aether.skyroot_sign.name=Himmelswurzelschild (Schild)
+
+# en: Skyroot Stick
+item.aether.skyroot_stick.name=Himmelswurzelstock
+
+# en: Doubles drops
+item.aether.skyroot_sword.ability.desc=Verdoppelt die Beute
+
+# en: Skyroot Sword
+item.aether.skyroot_sword.name=Himmelswurzelschwert
+
+# en: Skyroot Water Bucket
+item.aether.skyroot_water_bucket.name=Himmelswurzel-Wassereimer
+
+# en: Splint
+item.aether.splint.name=Schiene
+
+# en: Stomper Pop
+item.aether.stomper_pop.name=Stampfer-Knall
+
+# en: Blue Swet Gel
+item.aether.swet_gel.blue.name=Blaues Swet-Gel
+
+# en: Green Swet Gel
+item.aether.swet_gel.green.name=Grünes Swet-Gel
+
+# en: Purple Swet Gel
+item.aether.swet_gel.purple.name=Violettes Swet-Gel
+
+# en: Blue Swet Jelly
+item.aether.swet_jelly.blue.name=Blaues Swet-Gelee
+
+# en: Green Swet Jelly
+item.aether.swet_jelly.green.name=Grünes Swet-Gelee
+
+# en: Purple Swet Jelly
+item.aether.swet_jelly.purple.name=Violettes Swet-Gelee
+
+# en: Swet Sugar
+item.aether.swet_sugar.name=Swet-Zucker
+
+# en: Taegore Hide
+item.aether.taegore_hide.name=Taegore-Haut
+
+# en: Taegore Hide Boots
+item.aether.taegore_hide_boots.name=Taegore-Lederstiefel
+
+# en: Taegore Hide Jacket
+item.aether.taegore_hide_chestplate.name=Taegore-Lederjacke
+
+# en: Taegore Hide Gloves
+item.aether.taegore_hide_gloves.name=Taegore-Lederhandschuhe
+
+# en: Taegore Hide Hood
+item.aether.taegore_hide_helmet.name=Taegore-Lederkapuze
+
+# en: Taegore Hide Leggings
+item.aether.taegore_hide_leggings.name=Taegore-Lederhose
+
+# en: Roast Taegore
+item.aether.taegore_steak.name=Taegore-Braten
+
+# en: When Used:
+item.aether.tea.applied.desc=Beim Benutzen:
+
+# en: Durable but heavy
+item.aether.tool.arkenium.ability.desc=Haltbar, aber schwer
+
+# en: Shifts block gravity
+item.aether.tool.gravitite.ability.desc=Ändert die Schwerkraft von Blöcken
+
+# en: Sneak & Use
+item.aether.tool.gravitite.use.desc=Schleichen & Benutzen
+
+# en: Drops Ambrosium
+item.aether.tool.holystone.ability.desc=Lässt Ambrosium fallen
+
+# en: Doubles block drops
+item.aether.tool.skyroot.ability.desc=Verdoppelt Blockbeute
+
+# en: Extended Reach
+item.aether.tool.valkyrie.ability.desc=Größere Reichweite
+
+# en: Faster with more use
+item.aether.tool.zanite.ability.desc=Mit mehr Nutzung schneller
+
+# en: Ability
+item.aether.tooltip.ability=Fähigkeit
+
+# en: Cures
+item.aether.tooltip.cures=Heilt
+
+# en: Heals
+item.aether.tooltip.heals=Heilt
+
+# en: When on hands:
+item.aether.tooltip.modifiers.gloves=An den Händen:
+
+# en: Use
+item.aether.tooltip.use=Benutzen
+
+# en: Extended Reach
+item.aether.valkyrie_lance.ability.desc=Größere Reichweite
+
+# en: Emile van Krieken - Ascending Dawn
+item.aether.valkyrie_music_disc.desc=Emile van Krieken - Ascending Dawn
+
+# en: Valkyrie Music Disc
+item.aether.valkyrie_music_disc.name=Walküren-Schallplatte
+
+# en: Double Saturation
+item.aether.valkyrie_tea.desc=Doppelte Sättigung
+
+# en: Valkyrie Tea
+item.aether.valkyrie_tea.name=Walkürentee
+
+# en: Valkyrie Wings
+item.aether.valkyrie_wings.name=Walkürenflügel
+
+# en: Leeches Life
+item.aether.vampire_blade.ability.desc=Saugt Leben
+
+# en: Water Vial
+item.aether.water_vial.name=Wasserphiole
+
+# en: Winter Hat
+item.aether.winter_hat.name=Wintermütze
+
+# en: Wrapped Chocolates
+item.aether.wrapped_chocolates.name=Verpackte Pralinen
+
+# en: Black Bow
+item.aether.wrapping_paper.bow.black.name=Schwarze Schleife
+
+# en: Blue Bow
+item.aether.wrapping_paper.bow.blue.name=Blaue Schleife
+
+# en: Brown Bow
+item.aether.wrapping_paper.bow.brown.name=Braune Schleife
+
+# en: Cyan Bow
+item.aether.wrapping_paper.bow.cyan.name=Türkise Schleife
+
+# en: Green Bow
+item.aether.wrapping_paper.bow.green.name=Grüne Schleife
+
+# en: Light Blue Bow
+item.aether.wrapping_paper.bow.light_blue.name=Hellblaue Schleife
+
+# en: Lime Bow
+item.aether.wrapping_paper.bow.lime.name=Hellgrüne Schleife
+
+# en: Magenta Bow
+item.aether.wrapping_paper.bow.magenta.name=Magenta Schleife
+
+# en: Orange Bow
+item.aether.wrapping_paper.bow.orange.name=Orange Schleife
+
+# en: Pink Bow
+item.aether.wrapping_paper.bow.pink.name=Rosa Schleife
+
+# en: Purple Bow
+item.aether.wrapping_paper.bow.purple.name=Violette Schleife
+
+# en: Red Bow
+item.aether.wrapping_paper.bow.red.name=Rote Schleife
+
+# en: White Bow
+item.aether.wrapping_paper.bow.white.name=Weiße Schleife
+
+# en: Yellow Bow
+item.aether.wrapping_paper.bow.yellow.name=Gelbe Schleife
+
+# en: Black Box
+item.aether.wrapping_paper.box.black.name=Schwarze Schachtel
+
+# en: Blue Box
+item.aether.wrapping_paper.box.blue.name=Blaue Schachtel
+
+# en: Brown Box
+item.aether.wrapping_paper.box.brown.name=Braune Schachtel
+
+# en: Cyan Box
+item.aether.wrapping_paper.box.cyan.name=Türkise Schachtel
+
+# en: Green Box
+item.aether.wrapping_paper.box.green.name=Grüne Schachtel
+
+# en: Light Blue Box
+item.aether.wrapping_paper.box.light_blue.name=Hellblaue Schachtel
+
+# en: Lime Box
+item.aether.wrapping_paper.box.lime.name=Hellgrüne Schachtel
+
+# en: Magenta Box
+item.aether.wrapping_paper.box.magenta.name=Magenta Schachtel
+
+# en: Orange Box
+item.aether.wrapping_paper.box.orange.name=Orange Schachtel
+
+# en: Pink Box
+item.aether.wrapping_paper.box.pink.name=Rosa Schachtel
+
+# en: Purple Box
+item.aether.wrapping_paper.box.purple.name=Violette Schachtel
+
+# en: Red Box
+item.aether.wrapping_paper.box.red.name=Rote Schachtel
+
+# en: White Box
+item.aether.wrapping_paper.box.white.name=Weiße Schachtel
+
+# en: Yellow Box
+item.aether.wrapping_paper.box.yellow.name=Gelbe Schachtel
+
+# en: Wrapping Paper
+item.aether.wrapping_paper.name=Geschenkpapier
+
+# en: Craft with items!
+item.aether.wrapping_paper.tooltip.craft=Mit Gegenständen herstellen!
+
+# en: Wyndberry
+item.aether.wyndberry.name=Windbeere
+
+# en: Yule Log
+item.aether.yule_log.name=Weihnachtsscheit
+
+# en: Zanite Axe
+item.aether.zanite_axe.name=Zanitaxt
+
+# en: Zanite Boots
+item.aether.zanite_boots.name=Zanitstiefel
+
+# en: Zanite Chestplate
+item.aether.zanite_chestplate.name=Zanitbrustpanzer
+
+# en: Stronger with more use
+item.aether.zanite_crossbow.ability=Mit mehr Nutzung stärker
+
+# en: Zanite Crossbow
+item.aether.zanite_crossbow.name=Zanitarmbrust
+
+# en: Zanite Gemstone
+item.aether.zanite_gemstone.name=Zanit-Edelstein
+
+# en: Zanite Arm Guards
+item.aether.zanite_gloves.name=Zanit-Armschienen
+
+# en: Zanite Helmet
+item.aether.zanite_helmet.name=Zanithelm
+
+# en: Zanite Leggings
+item.aether.zanite_leggings.name=Zanitbeinschutz
+
+# en: Zanite Pickaxe
+item.aether.zanite_pickaxe.name=Zanitspitzhacke
+
+# en: Zanite Shield
+item.aether.zanite_shield.name=Zanitschild
+
+# en: Zanite Shovel
+item.aether.zanite_shovel.name=Zanitschaufel
+
+# en: Stronger with more use
+item.aether.zanite_sword.ability.desc=Mit mehr Nutzung stärker
+
+# en: Zanite Sword
+item.aether.zanite_sword.name=Zanitschwert
+
+# en: §7§oCommon
+item.rarity.common.name=§7§oGewöhnlich
+
+# en: §5§oEpic
+item.rarity.epic.name=§5§oEpisch
+
+# en: §o§aG§bo§6d§dl§ey
+item.rarity.godly.name=§o§aGö§btt§6l§di§ech
+
+# en: §6§oMythic
+item.rarity.mythic.name=§6§oMythisch
+
+# en: §7§oBasic
+item.rarity.none.name=§7§oEinfach
+
+# en: §b§oRare
+item.rarity.rare.name=§b§oSelten
+
+# en: Aether II Armor
+itemGroup.aether.armor=Aether II: Rüstung
+
+# en: Aether II Artifacts
+itemGroup.aether.artifacts=Aether II: Artefakte
+
+# en: Aether II Blocks
+itemGroup.aether.blocks=Aether II: Blöcke
+
+# en: Aether II Charms
+itemGroup.aether.charms=Aether II: Talismane
+
+# en: Aether II Companions
+itemGroup.aether.companions=Aether II: Gefährten
+
+# en: Aether II Construction Blocks
+itemGroup.aether.construction=Aether II: Baublöcke
+
+# en: Aether II Consumables
+itemGroup.aether.consumables=Aether II: Verbrauchsgüter
+
+# en: Aether II Dungeon Blocks
+itemGroup.aether.dungeon_blocks=Aether II: Verliesblöcke
+
+# en: Aether II Food
+itemGroup.aether.food=Aether II: Nahrung
+
+# en: Aether II Materials
+itemGroup.aether.materials=Aether II: Materialien
+
+# en: Aether II Miscellaneous
+itemGroup.aether.miscellaneous=Aether II: Verschiedenes
+
+# en: Aether II Natural Blocks
+itemGroup.aether.natural_blocks=Aether II: Naturblöcke
+
+# en: Aether II Neckwear
+itemGroup.aether.neckwear=Aether II: Halsschmuck
+
+# en: Aether II Relics
+itemGroup.aether.relics=Aether II: Relikte
+
+# en: Aether II Rings
+itemGroup.aether.rings=Aether II: Ringe
+
+# en: Aether II Theran Blocks
+itemGroup.aether.thera=Aether II: Thera-Blöcke
+
+# en: Aether II Tools
+itemGroup.aether.tools=Aether II: Werkzeuge
+
+# en: Aether II Utility Blocks
+itemGroup.aether.utility_blocks=Aether II: Funktionsblöcke
+
+# en: Aether II Decorative Blocks
+itemGroup.aether.visual_variants=Aether II: Dekoblöcke
+
+# en: Aether II Weapons
+itemGroup.aether.weapons=Aether II: Waffen
+
+# en: You fly on him?
+josediya.greet.option.fly=Du fliegst auf ihm?
+
+# en: Are you not friends with "Baldy"?
+josediya.greet.option.friends=Bist du nicht mit „Glatzkopf“ befreundet?
+
+# en: How do you know where my home is?
+josediya.greet.option.home=Woher weißt du, wo ich wohne?
+
+# en: Can I get a Moa?
+josediya.greet.option.moa=Kann ich einen Moa bekommen?
+
+# en: Is he paying you to help me?
+josediya.greet.option.paying=Bezahlt er dich dafür, mir zu helfen?
+
+# en: What services do you provide?
+josediya.greet.option.services=Welche Dienste bietest du an?
+
+# en: Can you take me there?
+josediya.greet.option.take_me=Kannst du mich hinbringen?
+
+# en: Travel
+josediya.greet.option.travel=Reisen
+
+# en: Travel Back To Last Outpost
+josediya.greet.option.travel_from=Zurück zum letzten Außenposten reisen
+
+# en: Travel To Bed
+josediya.greet.option.travel_to=Zum Bett reisen
+
+# en: Why can't I just walk home?
+josediya.greet.option.walk_home=Warum kann ich nicht einfach nach Hause laufen?
+
+# en: What are you?
+josediya.greet.option.what=Was bist du?
+
+# en: Where do you come from?
+josediya.greet.option.where=Woher kommst du?
+
+# en: I don't have any Gilt. What now?
+josediya.greet.option.white_gold=Ich habe kein Gilt. Was jetzt?
+
+# en: Who are you?
+josediya.greet.option.who=Wer bist du?
+
+# en: What is that winged beast?
+josediya.greet.option.winged_beast=Was ist das für ein geflügeltes Tier?
+
+# en: Is there anything else you need?
+josediya.greet.start=Brauchst du sonst noch etwas?
+
+# en: Okay. Where to?
+josediya.greet.travel=Okay. Wohin?
+
+# en: Josediya
+josediya.name=Josediya
+
+# en: Eyes: %s
+moa.eyes=Augen: %s
+
+# en: Alto
+moa.eyes.alto=Alto
+
+# en: Gossip
+moa.eyes.gossip=Klatsch
+
+# en: Ice
+moa.eyes.ice=Eis
+
+# en: Illusion
+moa.eyes.illusion=Illusion
+
+# en: Mint
+moa.eyes.mint=Minze
+
+# en: Perano
+moa.eyes.perano=Perano
+
+# en: Perfume
+moa.eyes.perfume=Parfüm
+
+# en: Portage
+moa.eyes.portage=Portage
+
+# en: Straw
+moa.eyes.straw=Stroh
+
+# en: Wewak
+moa.eyes.wewak=Wewak
+
+# en: Winter Hazel
+moa.eyes.winter_hazel=Winterhasel
+
+# en: Feather Shape: %s
+moa.feather_type=Federform: %s
+
+# en: Feathers: %s
+moa.feathers=Federn: %s
+
+# en: Black
+moa.feathers.black=Schwarz
+
+# en: Blue
+moa.feathers.blue=Blau
+
+# en: Bossanova
+moa.feathers.bossanova=Bossanova
+
+# en: Cloud Burst
+moa.feathers.cloud_burst=Wolkenbruch
+
+# en: Deep Red
+moa.feathers.deep_red=Tiefrot
+
+# en: Everglade
+moa.feathers.everglade=Sumpfland
+
+# en: Green
+moa.feathers.green=Grün
+
+# en: Grey
+moa.feathers.grey=Grau
+
+# en: Iroko
+moa.feathers.iroko=Iroko
+
+# en: Lime Green
+moa.feathers.lime_green=Hellgrün
+
+# en: Lisbon Brown
+moa.feathers.lisbon_brown=Lissabonbraun
+
+# en: Livid Brown
+moa.feathers.livid_brown=Fahlbraun
+
+# en: Mallard
+moa.feathers.mallard=Stockente
+
+# en: Orange
+moa.feathers.orange=Orange
+
+# en: Pink
+moa.feathers.pink=Rosa
+
+# en: Plantation
+moa.feathers.plantation=Plantage
+
+# en: Port Gore
+moa.feathers.port_gore=Port Gore
+
+# en: Purple
+moa.feathers.purple=Violett
+
+# en: Puse
+moa.feathers.puse=Puse
+
+# en: Red
+moa.feathers.red=Rot
+
+# en: Sky Blue
+moa.feathers.sky_blue=Himmelblau
+
+# en: White
+moa.feathers.white=Weiß
+
+# en: Yellow
+moa.feathers.yellow=Gelb
+
+# en: Keratin: %s
+moa.keratin=Keratin: %s
+
+# en: Deep Sky
+moa.keratin.deep_sky=Tiefer Himmel
+
+# en: Midnight Sky
+moa.keratin.midnight_sky=Mitternachtshimmel
+
+# en: Royal
+moa.keratin.royal=Königlich
+
+# en: Sand
+moa.keratin.sand=Sand
+
+# en: Sky Blue
+moa.keratin.sky_blue=Himmelblau
+
+# en: Swamp
+moa.keratin.swamp=Sumpf
+
+# en: Tempest
+moa.keratin.tempest=Sturm
+
+# en: Curved
+moa.marks.curved=Gebogen
+
+# en: Flat
+moa.marks.flat=Flach
+
+# en: Pointed
+moa.marks.pointed=Spitz
+
+# en: Wing Strength: %s
+moa.wing_strength=Flügelkraft: %s
+
+# en: Excellent
+moa.wing_strength.excellent=Ausgezeichnet
+
+# en: Normal
+moa.wing_strength.normal=Normal
+
+# en: Strong
+moa.wing_strength.strong=Stark
+
+# en: Weak
+moa.wing_strength.weak=Schwach
+
+# en: Can I take a look at your wares?
+mysterious_figure.greet.option.sale=Kann ich mir deine Waren ansehen?
+
+# en: Who are you?
+mysterious_figure.greet.option.who_are_you=Wer bist du?
+
+# en: Not actually made with Icestone.
+mysterious_figure.shop.icestone_poprocks=Nicht wirklich aus Eisstein gemacht.
+
+# en: Necromancer
+necromancer.name=Nekromant
+
+# en: Safe travels, a new world awaits you.
+necromancer.them.start5=Gute Reise, eine neue Welt erwartet dich.
+
+# en: Thank you. Goodbye.
+necromancer.us.leadtheway=Danke. Auf Wiedersehen.
+
+# en: Gotcha!
+notice.gotcha=Erwischt!
+
+# en: Woah! Hold up
+notice.holdUp=Hoppla! Warte mal
+
+# en: Aercloud recoils
+subtitles.aether.block.aercloud.bounce=Aerwolke federt zurück
+
+# en: Rain pours
+subtitles.aether.environment.rain.heavy=Es gießt
+
+# en: Rain drizzles
+subtitles.aether.environment.rain.light=Es nieselt
+
+# en: Wind blows
+subtitles.aether.environment.snow.wind=Wind weht
+
+# en: Aerbunny squeaks
+subtitles.aether.mob.aerbunny.ambient=Aerhase quiekt
+
+# en: Aerbunny dies
+subtitles.aether.mob.aerbunny.death=Aerhase stirbt
+
+# en: Aerbunny hurts
+subtitles.aether.mob.aerbunny.hurt=Aerhase nimmt Schaden
+
+# en: Aerbunny lifted
+subtitles.aether.mob.aerbunny.lift=Aerhase hochgehoben
+
+# en: Aerwhale whistles
+subtitles.aether.mob.aerwhale.ambient=Aerwal pfeift
+
+# en: Aerwhale dies
+subtitles.aether.mob.aerwhale.death=Aerwal stirbt
+
+# en: Battle Sentry pounces
+subtitles.aether.mob.battle_sentry.pounce=Kampfwächter springt an
+
+# en: Burrukai huffs
+subtitles.aether.mob.burrukai.ambient=Burrukai schnaubt
+
+# en: Burrukai attacks
+subtitles.aether.mob.burrukai.attack=Burrukai greift an
+
+# en: Burrukai dies
+subtitles.aether.mob.burrukai.death=Burrukai stirbt
+
+# en: Burrukai hurts
+subtitles.aether.mob.burrukai.hurt=Burrukai nimmt Schaden
+
+# en: Chest Mimic awakens
+subtitles.aether.mob.chest_mimic.awake=Truhenimitator erwacht
+
+# en: Cockatrice hisses
+subtitles.aether.mob.cockatrice.ambient=Kokatrix zischt
+
+# en: Cockatrice dies
+subtitles.aether.mob.cockatrice.death=Kokatrix stirbt
+
+# en: Cockatrice hurts
+subtitles.aether.mob.cockatrice.hurt=Kokatrix nimmt Schaden
+
+# en: Wings flap
+subtitles.aether.mob.generic.wings.flap=Flügel schlagen
+
+# en: Kirrid baahs
+subtitles.aether.mob.kirrid.ambient=Kirrid blökt
+
+# en: Kirrid dies
+subtitles.aether.mob.kirrid.death=Kirrid stirbt
+
+# en: Kirrid hurts
+subtitles.aether.mob.kirrid.hurt=Kirrid nimmt Schaden
+
+# en: Moa calls
+subtitles.aether.mob.moa.ambient=Moa ruft
+
+# en: Moa hurts
+subtitles.aether.mob.moa.hurt=Moa nimmt Schaden
+
+# en: Sentry growls
+subtitles.aether.mob.sentry.ambient=Wächter knurrt
+
+# en: Sentry dies
+subtitles.aether.mob.sentry.death=Wächter stirbt
+
+# en: Sentry hurts
+subtitles.aether.mob.sentry.hurt=Wächter nimmt Schaden
+
+# en: Slider awakens
+subtitles.aether.mob.slider.awake=Gleiter erwacht
+
+# en: Slider collides
+subtitles.aether.mob.slider.collide=Gleiter prallt auf
+
+# en: Slider cracks
+subtitles.aether.mob.slider.die=Gleiter bekommt Risse
+
+# en: Slider moves
+subtitles.aether.mob.slider.move=Gleiter bewegt sich
+
+# en: Slider signals
+subtitles.aether.mob.slider.signal=Gleiter gibt Signal
+
+# en: Taegore snorts
+subtitles.aether.mob.taegore.ambient=Taegore schnaubt
+
+# en: Taegore attacks
+subtitles.aether.mob.taegore.attack=Taegore greift an
+
+# en: Taegore dies
+subtitles.aether.mob.taegore.death=Taegore stirbt
+
+# en: Taegore hurts
+subtitles.aether.mob.taegore.hurt=Taegore nimmt Schaden
+
+# en: Tempest drones
+subtitles.aether.mob.tempest.ambient=Sturm brummt
+
+# en: Tempest charges
+subtitles.aether.mob.tempest.angry=Sturm lädt auf
+
+# en: Tempest dies
+subtitles.aether.mob.tempest.death=Sturm stirbt
+
+# en: Tempest fires shock
+subtitles.aether.mob.tempest.electric_shock=Sturm schießt einen Schock ab
+
+# en: Tempest hurts
+subtitles.aether.mob.tempest.hurt=Sturm nimmt Schaden
+
+# en: Tracking Sentry alert
+subtitles.aether.mob.tracking_sentry.alarm=Verfolgungswächter schlägt Alarm
+
+# en: Zephyr wooshes
+subtitles.aether.mob.zephyr.ambient=Zephyr saust
+
+# en: Zephyr puffs
+subtitles.aether.mob.zephyr.puff=Zephyr pustet
+
+# en: Portal hums
+subtitles.aether.portal.glowstone.hum=Portal summt
+
+# en: Portal teleports
+subtitles.aether.portal.glowstone.travel=Portal teleportiert
+
+# en: Portal activates
+subtitles.aether.portal.glowstone.trigger=Portal aktiviert sich
+
+# en: Totem drones
+subtitles.aether.portal.labyrinth_totem.drone=Totem brummt
+
+# en: Totem wooshes
+subtitles.aether.portal.labyrinth_totem.woosh=Totem saust
+
+# en: Dart Shooter fired
+subtitles.aether.random.dart_shooter.fire=Pfeilschussgerät feuert
+
+# en: Explosive detonated
+subtitles.aether.random.detonate=Sprengstoff gezündet
+
+# en: Explosive detonating
+subtitles.aether.random.detonating=Sprengstoff zündet
+
+# en: Container smashed
+subtitles.aether.random.dungeon.container.smash=Behälter zerschlagen
+
+# en: Present rips
+subtitles.aether.random.present_unwrap=Geschenk reißt auf
+
+# en: Stone thud
+subtitles.aether.random.stone.thud=Stein dröhnt
+
+# en: Backpack
+tab.backpack.name=Rucksack
+
+# en: Report Bugs
+tab.bug_report=Fehler melden
+
+# en: Aether II
+tab.guidebook=Aether II
+
+# en: Discovery
+tab.guidebook.discovery=Entdeckung
+
+# en: Bestiary
+tab.guidebook.discovery.bestiary=Bestiarium
+
+# en: Characters
+tab.guidebook.discovery.characters=Figuren
+
+# en: Effects
+tab.guidebook.discovery.effects=Wirkungen
+
+# en: Landmarks
+tab.guidebook.discovery.landmarks=Wahrzeichen
+
+# en: Equipment
+tab.guidebook.equipment=Ausrüstung
+
+# en: Lore Tome
+tab.guidebook.loretome=Kundefoliant
+
+# en: Mount
+tab.guidebook.mount=Reittier
+
+# en: Status
+tab.guidebook.status=Status
+
+# en: Patron Rewards
+tab.patron_rewards=Belohnungen für Unterstützer
+
+# en: Blue Aercloud
+tile.aether.aercloud.blue.name=Blaue Aerwolke
+
+# en: Cold Aercloud
+tile.aether.aercloud.cold.name=Kalte Aerwolke
+
+# en: Golden Aercloud
+tile.aether.aercloud.golden.name=Goldene Aerwolke
+
+# en: Green Aercloud
+tile.aether.aercloud.green.name=Grüne Aerwolke
+
+# en: Purple Aercloud
+tile.aether.aercloud.purple.name=Violette Aerwolke
+
+# en: Storm Aercloud
+tile.aether.aercloud.storm.name=Sturm-Aerwolke
+
+# en: Skyroot Crafting Table
+tile.aether.aether_crafting_table.name=Himmelswurzel-Werkbank
+
+# en: Coarse Aether Dirt
+tile.aether.aether_dirt.coarse_dirt.name=Grobe Aether-Erde
+
+# en: Aether Dirt
+tile.aether.aether_dirt.dirt.name=Aether-Erde
+
+# en: Aechor Sprout
+tile.aether.aether_flower.aechor_sprout.name=Aechor-Spross
+
+# en: Burstblossom
+tile.aether.aether_flower.burstblossom.name=Platzblüte
+
+# en: Purple Flower
+tile.aether.aether_flower.purple_flower.name=Violette Blume
+
+# en: White Rose
+tile.aether.aether_flower.white_rose.name=Weiße Rose
+
+# en: Arctic Grass
+tile.aether.aether_grass.arctic.name=Arktisches Gras
+
+# en: Enchanted Grass
+tile.aether.aether_grass.enchanted.name=Verzaubertes Gras
+
+# en: Irradiated Grass
+tile.aether.aether_grass.irradiated.name=Bestrahltes Gras
+
+# en: Magnetic Grass
+tile.aether.aether_grass.magnetic.name=Magnetisches Gras
+
+# en: Highlands Grass
+tile.aether.aether_grass.normal.name=Hochlandgras
+
+# en: Aether Portal
+tile.aether.aether_portal.name=Aether-Portal
+
+# en: Aether Portal
+tile.aether.aether_teleporter.name=Aether-Portal
+
+# en: Agiosite
+tile.aether.agiosite.name=Agiosit
+
+# en: Agiosite Bricks
+tile.aether.agiosite_brick.name=Agiositziegel
+
+# en: Base Bricks
+tile.aether.agiosite_brick_decorative.base_bricks.name=Basisziegel
+
+# en: Base Pillar
+tile.aether.agiosite_brick_decorative.base_pillar.name=Basissäule
+
+# en: Capstone Bricks
+tile.aether.agiosite_brick_decorative.capstone_bricks.name=Schlusssteinziegel
+
+# en: Capstone Pillar
+tile.aether.agiosite_brick_decorative.capstone_pillar.name=Schlusssteinsäule
+
+# en: Flagstones
+tile.aether.agiosite_brick_decorative.flagstones.name=Steinplatten
+
+# en: Keystone
+tile.aether.agiosite_brick_decorative.keystone.name=Schlüsselstein
+
+# en: Decorative Agiosite Bricks
+tile.aether.agiosite_brick_decorative.name=Dekorative Agiositziegel
+
+# en: Agiosite Brick Slab
+tile.aether.agiosite_brick_slab.name=Agiositziegelstufe
+
+# en: Agiosite Brick Stairs
+tile.aether.agiosite_brick_stairs.name=Agiositziegeltreppe
+
+# en: Agiosite Brick Wall
+tile.aether.agiosite_brick_wall.name=Agiositziegelmauer
+
+# en: Agiosite Brick Pillar
+tile.aether.agiosite_pillar.name=Agiositziegelsäule
+
+# en: Agiosite Slab
+tile.aether.agiosite_slab.name=Agiositstufe
+
+# en: Agiosite Stairs
+tile.aether.agiosite_stairs.name=Agiosittreppe
+
+# en: Agiosite Wall
+tile.aether.agiosite_wall.name=Agiositmauer
+
+# en: Altar
+tile.aether.altar.name=Altar
+
+# en: Amberoot Leaves
+tile.aether.amberoot_leaves.name=Bernsteinwurzellaub
+
+# en: Ambrosium Ore
+tile.aether.ambrosium_ore.name=Ambrosiumerz
+
+# en: Ambrosium Torch
+tile.aether.ambrosium_torch.name=Ambrosiumfackel
+
+# en: Arctic Spikespring
+tile.aether.arctic_spikespring.name=Arktische Stachelfeder
+
+# en: Arkenium Frame
+tile.aether.arkenium_frame.name=Arkeniumrahmen
+
+# en: Arkenium Ore
+tile.aether.arkenium_ore.name=Arkeniumerz
+
+# en: Barkshroom
+tile.aether.barkshroom.name=Rindenpilz
+
+# en: Blue Greatroot Leaves
+tile.aether.blue_dark_skyroot_leaves.name=Blaues Großwurzellaub
+
+# en: Blue Wisproot Leaves
+tile.aether.blue_light_skyroot_leaves.name=Blaues Irrwurzellaub
+
+# en: Blue Skyroot Leaves
+tile.aether.blue_skyroot_leaves.name=Blaues Himmelswurzellaub
+
+# en: Blue Swingtip
+tile.aether.blue_swingtip.name=Blauer Swingtip
+
+# en: Blueberry Bush
+tile.aether.blueberry_bush.ripe.name=Blaubeerstrauch
+
+# en: Blueberry Bush Stem
+tile.aether.blueberry_bush.stem.name=Blaubeerstrauch-Stamm
+
+# en: Burstblossom
+tile.aether.burstblossom.name=Platzblüte
+
+# en: Candy Cane Block
+tile.aether.candy_cane_block.name=Zuckerstangenblock
+
+# en: Candy Cane Wall
+tile.aether.candy_cane_wall.name=Zuckerstangenmauer
+
+# en: Divine Carved Stone
+tile.aether.carved_stone.divine.name=Göttlicher gemeißelter Stein
+
+# en: Carved Stone
+tile.aether.carved_stone.normal.name=Gemeißelter Stein
+
+# en: Carved Stone Slab
+tile.aether.carved_stone_slab.name=Gemeißelte Steinstufe
+
+# en: Carved Stone Stairs
+tile.aether.carved_stone_stairs.name=Gemeißelte Steintreppe
+
+# en: Carved Stone Wall
+tile.aether.carved_stone_wall.name=Gemeißelte Steinmauer
+
+# en: Cloudwool
+tile.aether.cloudwool_block.name=Wolkenwolle
+
+# en: Cloudwool Carpet
+tile.aether.cloudwool_carpet.name=Wolkenwollteppich
+
+# en: Continuum Ore
+tile.aether.continuum_ore.name=Kontinuumserz
+
+# en: Crude Scatterglass
+tile.aether.crude_scatterglass.name=Rohes Streuglas
+
+# en: Arkenium Frame
+tile.aether.crude_scatterglass_decorative.arkenium_frame.name=Arkeniumrahmen
+
+# en: Decorative Crude Scatterglass
+tile.aether.crude_scatterglass_decorative.name=Dekoratives rohes Streuglas
+
+# en: Skyroot Frame
+tile.aether.crude_scatterglass_decorative.skyroot_frame.name=Himmelswurzelrahmen
+
+# en: Crude Scatterglass Pane
+tile.aether.crude_scatterglass_pane.name=Rohe Streuglasscheibe
+
+# en: Arkenium Frame
+tile.aether.crude_scatterglass_pane_decorative.arkenium_frame.name=Arkeniumrahmen
+
+# en: Decorative Crude Scatterglass Pane
+tile.aether.crude_scatterglass_pane_decorative.name=Dekorative rohe Streuglasscheibe
+
+# en: Skyroot Frame
+tile.aether.crude_scatterglass_pane_decorative.skyroot_frame.name=Himmelswurzelrahmen
+
+# en: Dark Blue Greatroot Leaves
+tile.aether.dark_blue_dark_skyroot_leaves.name=Dunkelblaues Großwurzellaub
+
+# en: Dark Blue Wisproot Leaves
+tile.aether.dark_blue_light_skyroot_leaves.name=Dunkelblaues Irrwurzellaub
+
+# en: Dark Blue Skyroot Leaves
+tile.aether.dark_blue_skyroot_leaves.name=Dunkelblaues Himmelswurzellaub
+
+# en: Greatroot Beam
+tile.aether.dark_skyroot_beam.name=Großwurzelbalken
+
+# en: Base Beam
+tile.aether.dark_skyroot_decorative.base_beam.name=Basisbalken
+
+# en: Base Planks
+tile.aether.dark_skyroot_decorative.base_planks.name=Basisbretter
+
+# en: Floorboards
+tile.aether.dark_skyroot_decorative.floorboards.name=Dielenbretter
+
+# en: Highlight
+tile.aether.dark_skyroot_decorative.highlight.name=Hervorheben
+
+# en: Decorative Greatroot Planks
+tile.aether.dark_skyroot_decorative.name=Dekorative Großwurzelbretter
+
+# en: Tiles
+tile.aether.dark_skyroot_decorative.tiles.name=Fliesen
+
+# en: Small Tiles
+tile.aether.dark_skyroot_decorative.tiles_small.name=Kleine Fliesen
+
+# en: Top Beam
+tile.aether.dark_skyroot_decorative.top_beam.name=Oberer Balken
+
+# en: Top Planks
+tile.aether.dark_skyroot_decorative.top_planks.name=Obere Bretter
+
+# en: Greatroot Wood
+tile.aether.dark_skyroot_log.name=Großwurzelholz
+
+# en: Greatroot Planks
+tile.aether.dark_skyroot_planks.name=Großwurzelbretter
+
+# en: Divine Carved Stone Slab
+tile.aether.divine_carved_stone_slab.name=Göttliche gemeißelte Steinstufe
+
+# en: Divine Carved Stone Stairs
+tile.aether.divine_carved_stone_stairs.name=Göttliche gemeißelte Steintreppe
+
+# en: Divine Sentry Stone Slab
+tile.aether.divine_sentry_stone_slab.name=Göttliche Wachsteinstufe
+
+# en: Divine Sentry Stone Stairs
+tile.aether.divine_sentry_stone_stairs.name=Göttliche Wachsteintreppe
+
+# en: Divine Sentry Stone Wall
+tile.aether.divine_sentry_wall.name=Göttliche Wachsteinmauer
+
+# en: Divine Stone Wall
+tile.aether.divine_stone_wall.name=Göttliche Steinmauer
+
+# en: Enchanted Blueberry Bush
+tile.aether.enchanted_blueberry_bush.ripe.name=Verzauberter Blaubeerstrauch
+
+# en: Enchanted Blueberry Bush Stem
+tile.aether.enchanted_blueberry_bush.stem.name=Stamm des verzauberten Blaubeerstrauchs
+
+# en: Faded Holystone Bricks
+tile.aether.faded_holystone_brick.name=Verblasste Heiligsteinziegel
+
+# en: Base Bricks
+tile.aether.faded_holystone_brick_decorative.base_bricks.name=Basisziegel
+
+# en: Base Pillar
+tile.aether.faded_holystone_brick_decorative.base_pillar.name=Basissäule
+
+# en: Capstone Bricks
+tile.aether.faded_holystone_brick_decorative.capstone_bricks.name=Schlusssteinziegel
+
+# en: Capstone Pillar
+tile.aether.faded_holystone_brick_decorative.capstone_pillar.name=Schlusssteinsäule
+
+# en: Flagstones
+tile.aether.faded_holystone_brick_decorative.flagstones.name=Steinplatten
+
+# en: Headstone
+tile.aether.faded_holystone_brick_decorative.headstone.name=Grabstein
+
+# en: Keystone
+tile.aether.faded_holystone_brick_decorative.keystone.name=Schlüsselstein
+
+# en: Decorative Faded Holystone Bricks
+tile.aether.faded_holystone_brick_decorative.name=Dekorative verblasste Heiligsteinziegel
+
+# en: Faded Holystone Brick Slab
+tile.aether.faded_holystone_brick_slab.name=Verblasste Heiligsteinziegelstufe
+
+# en: Faded Holystone Brick Stairs
+tile.aether.faded_holystone_brick_stairs.name=Verblasste Heiligsteinziegeltreppe
+
+# en: Faded Holystone Brick Wall
+tile.aether.faded_holystone_brick_wall.name=Verblasste Heiligsteinziegelmauer
+
+# en: Faded Holystone Brick Pillar
+tile.aether.faded_holystone_pillar.name=Verblasste Heiligsteinziegelsäule
+
+# en: Ferrosite
+tile.aether.ferrosite.name=Ferrosit
+
+# en: Ferrosite Sand
+tile.aether.ferrosite_sand.name=Ferrositsand
+
+# en: Forgotten Rose
+tile.aether.forgotten_rose.name=Vergessene Rose
+
+# en: Amberoot Wood
+tile.aether.golden_oak_log.name=Bernsteinwurzelholz
+
+# en: Block of Gravitite
+tile.aether.gravitite_block.name=Gravititblock
+
+# en: Gravitite Ore
+tile.aether.gravitite_ore.name=Gravititerz
+
+# en: Greatroot Button
+tile.aether.greatroot_button.name=Großwurzelknopf
+
+# en: Greatroot Fence
+tile.aether.greatroot_fence.name=Großwurzelzaun
+
+# en: Greatroot Fence Gate
+tile.aether.greatroot_fence_gate.name=Großwurzelzauntor
+
+# en: Greatroot Wood Wall
+tile.aether.greatroot_log_wall.name=Großwurzelholzmauer
+
+# en: Greatroot Pressure Plate
+tile.aether.greatroot_pressure_plate.name=Großwurzeldruckplatte
+
+# en: Blue Greatroot Sapling
+tile.aether.greatroot_sapling.blue_greatroot.name=Blauer Großwurzelsetzling
+
+# en: Dark Blue Greatroot Sapling
+tile.aether.greatroot_sapling.dark_blue_greatroot.name=Dunkelblauer Großwurzelsetzling
+
+# en: Green Greatroot Sapling
+tile.aether.greatroot_sapling.green_greatroot.name=Grüner Großwurzelsetzling
+
+# en: Greatroot Slab
+tile.aether.greatroot_slab.name=Großwurzelstufe
+
+# en: Greatroot Stairs
+tile.aether.greatroot_stairs.name=Großwurzeltreppe
+
+# en: Green Greatroot Leaves
+tile.aether.green_dark_skyroot_leaves.name=Grünes Großwurzellaub
+
+# en: Green Wisproot Leaves
+tile.aether.green_light_skyroot_leaves.name=Grünes Irrwurzellaub
+
+# en: Green Skyroot Leaves
+tile.aether.green_skyroot_leaves.name=Grünes Himmelswurzellaub
+
+# en: Green Swingtip
+tile.aether.green_swingtip.name=Grüner Swingtip
+
+# en: Hellfirestone Bricks
+tile.aether.hellfirestone_brick.name=Höllenfeuersteinziegel
+
+# en: Base Bricks
+tile.aether.hellfirestone_brick_decorative.base_bricks.name=Basisziegel
+
+# en: Base Pillar
+tile.aether.hellfirestone_brick_decorative.base_pillar.name=Basissäule
+
+# en: Capstone Bricks
+tile.aether.hellfirestone_brick_decorative.capstone_bricks.name=Schlusssteinziegel
+
+# en: Capstone Pillar
+tile.aether.hellfirestone_brick_decorative.capstone_pillar.name=Schlusssteinsäule
+
+# en: Flagstones
+tile.aether.hellfirestone_brick_decorative.flagstones.name=Steinplatten
+
+# en: Keystone
+tile.aether.hellfirestone_brick_decorative.keystone.name=Schlüsselstein
+
+# en: Decorative Hellfirestone Bricks
+tile.aether.hellfirestone_brick_decorative.name=Dekorative Höllenfeuersteinziegel
+
+# en: Hellfirestone Brick Slab
+tile.aether.hellfirestone_brick_slab.name=Höllenfeuersteinziegelstufe
+
+# en: Hellfirestone Brick Stairs
+tile.aether.hellfirestone_brick_stairs.name=Höllenfeuersteinziegeltreppe
+
+# en: Hellfirestone Brick Wall
+tile.aether.hellfirestone_brick_wall.name=Höllenfeuersteinziegelmauer
+
+# en: Hellfirestone Lantern
+tile.aether.hellfirestone_lantern.name=Höllenfeuersteinlaterne
+
+# en: Hellfirestone Brick Pillar
+tile.aether.hellfirestone_pillar.name=Höllenfeuersteinziegelsäule
+
+# en: Highlands Bush
+tile.aether.highlands_bush.name=Hochlandbusch
+
+# en: Highlands Ice
+tile.aether.highlands_ice.name=Hochlandeis
+
+# en: Ice Crystal
+tile.aether.highlands_ice_crystal.stalagmite.name=Eiskristall
+
+# en: Highlands Packed Ice
+tile.aether.highlands_packed_ice.name=Hochland-Packeis
+
+# en: Highlands Snow
+tile.aether.highlands_snow.name=Hochlandschnee
+
+# en: Highlands Snow
+tile.aether.highlands_snow_layer.name=Hochlandschnee
+
+# en: Highlands Tulips
+tile.aether.highlands_tulips.name=Hochlandtulpen
+
+# en: Blood Moss Holystone
+tile.aether.holystone.blood_moss.name=Heiligstein mit Blutmoos
+
+# en: Irradiated Holystone
+tile.aether.holystone.irradiated.name=Verstrahlter Heiligstein
+
+# en: Mossy Holystone
+tile.aether.holystone.mossy.name=Bemooster Heiligstein
+
+# en: Holystone
+tile.aether.holystone.normal.name=Heiligstein
+
+# en: Holystone Bookshelf
+tile.aether.holystone_bookshelf.name=Heiligstein-Bücherregal
+
+# en: Holystone Bricks
+tile.aether.holystone_brick.name=Heiligsteinziegel
+
+# en: Base Bricks
+tile.aether.holystone_brick_decorative.base_bricks.name=Basisziegel
+
+# en: Base Pillar
+tile.aether.holystone_brick_decorative.base_pillar.name=Basissäule
+
+# en: Capstone Bricks
+tile.aether.holystone_brick_decorative.capstone_bricks.name=Schlusssteinziegel
+
+# en: Capstone Pillar
+tile.aether.holystone_brick_decorative.capstone_pillar.name=Schlusssteinsäule
+
+# en: Flagstones
+tile.aether.holystone_brick_decorative.flagstones.name=Steinplatten
+
+# en: Headstone
+tile.aether.holystone_brick_decorative.headstone.name=Grabstein
+
+# en: Keystone
+tile.aether.holystone_brick_decorative.keystone.name=Schlüsselstein
+
+# en: Decorative Holystone Bricks
+tile.aether.holystone_brick_decorative.name=Dekorative Heiligsteinziegel
+
+# en: Holystone Brick Slab
+tile.aether.holystone_brick_slab.name=Heiligsteinziegelstufe
+
+# en: Holystone Brick Stairs
+tile.aether.holystone_brick_stairs.name=Heiligsteinziegeltreppe
+
+# en: Holystone Brick Wall
+tile.aether.holystone_brick_wall.name=Heiligsteinziegelmauer
+
+# en: Holystone Button
+tile.aether.holystone_button.name=Heiligsteinknopf
+
+# en: Holystone Furnace
+tile.aether.holystone_furnace.name=Heiligsteinofen
+
+# en: Holystone Brick Pillar
+tile.aether.holystone_pillar.name=Heiligsteinziegelsäule
+
+# en: Holystone Pressure Plate
+tile.aether.holystone_pressure_plate.name=Heiligsteindruckplatte
+
+# en: Holystone Quartz Ore
+tile.aether.holystone_quartz_ore.name=Heiligstein-Quarzerz
+
+# en: Holystone Rock
+tile.aether.holystone_rock.name=Heiligsteinbrocken
+
+# en: Holystone Slab
+tile.aether.holystone_slab.name=Heiligsteinstufe
+
+# en: Holystone Stairs
+tile.aether.holystone_stairs.name=Heiligsteintreppe
+
+# en: Holystone Wall
+tile.aether.holystone_wall.name=Heiligsteinmauer
+
+# en: Icestone Brick Stairs
+tile.aether.icestone_brick_stairs.name=Eissteinziegeltreppe
+
+# en: Icestone Bricks
+tile.aether.icestone_bricks.name=Eissteinziegel
+
+# en: Base
+tile.aether.icestone_bricks_decorative.base_bricks.name=Basis
+
+# en: Base Pillar
+tile.aether.icestone_bricks_decorative.base_pillar.name=Basissäule
+
+# en: Capstone
+tile.aether.icestone_bricks_decorative.capstone_bricks.name=Schlussstein
+
+# en: Capstone Pillar
+tile.aether.icestone_bricks_decorative.capstone_pillar.name=Schlusssteinsäule
+
+# en: Flagstones
+tile.aether.icestone_bricks_decorative.flagstones.name=Steinplatten
+
+# en: Headstone
+tile.aether.icestone_bricks_decorative.headstone.name=Grabstein
+
+# en: Keystone
+tile.aether.icestone_bricks_decorative.keystone.name=Schlüsselstein
+
+# en: Decorative Icestone Bricks
+tile.aether.icestone_bricks_decorative.name=Dekorative Eissteinziegel
+
+# en: Icestone Cooler
+tile.aether.icestone_cooler.name=Eisstein-Kühler
+
+# en: Icestone Ore
+tile.aether.icestone_ore.name=Eissteinerz
+
+# en: Icestone Brick Pillar
+tile.aether.icestone_pillar.name=Eissteinziegelsäule
+
+# en: Icestone Brick Slab
+tile.aether.icestone_slab.name=Eissteinziegelstufe
+
+# en: Icestone Brick Wall
+tile.aether.icestone_wall.name=Eissteinziegelmauer
+
+# en: Incubator
+tile.aether.incubator.name=Brutkasten
+
+# en: Irradiated Dust Block
+tile.aether.irradiated_dust_block.name=Verstrahlter Staubblock
+
+# en: Irradiated Flower
+tile.aether.irradiated_flower.name=Bestrahlte Blume
+
+# en: Labyrinth Base
+tile.aether.labyrinth_base.name=Labyrinth-Basis
+
+# en: Labyrinth Capstone
+tile.aether.labyrinth_capstone.name=Labyrinth-Schlussstein
+
+# en: Labyrinth Capstone Slab
+tile.aether.labyrinth_capstone_slab.name=Labyrinth-Schlusssteinstufe
+
+# en: Labyrinth Chest
+tile.aether.labyrinth_chest.name=Labyrinthtruhe
+
+# en: Large Labyrinth Container
+tile.aether.labyrinth_container.large.name=Großer Labyrinthbehälter
+
+# en: Small Labyrinth Container
+tile.aether.labyrinth_container.small.name=Kleiner Labyrinthbehälter
+
+# en: Labyrinth Eye
+tile.aether.labyrinth_eye.name=Labyrinthauge
+
+# en: Glowing Labyrinth Pillar
+tile.aether.labyrinth_glowing_pillar.name=Leuchtende Labyrinthsäule
+
+# en: Labyrinth Headstone
+tile.aether.labyrinth_headstone.name=Labyrinth-Grabstein
+
+# en: Labyrinth Lightstone
+tile.aether.labyrinth_lightstone.name=Labyrinth-Leuchtstein
+
+# en: Labyrinth Pillar
+tile.aether.labyrinth_pillar.name=Labyrinthsäule
+
+# en: Labyrinth Strongblock
+tile.aether.labyrinth_strongblock.name=Labyrinth-Starkblock
+
+# en: Labyrinth Totem
+tile.aether.labyrinth_totem.name=Labyrinth-Totem
+
+# en: Labyrinth Wall
+tile.aether.labyrinth_wall.name=Labyrinthmauer
+
+# en: Labyrinth Wall Slab
+tile.aether.labyrinth_wall_slab.name=Labyrinthmauer-Stufe
+
+# en: Wisproot Beam
+tile.aether.light_skyroot_beam.name=Irrwurzelbalken
+
+# en: Base Beam
+tile.aether.light_skyroot_decorative.base_beam.name=Basisbalken
+
+# en: Base Planks
+tile.aether.light_skyroot_decorative.base_planks.name=Basisbretter
+
+# en: Floorboards
+tile.aether.light_skyroot_decorative.floorboards.name=Dielenbretter
+
+# en: Highlight
+tile.aether.light_skyroot_decorative.highlight.name=Hervorheben
+
+# en: Decorative Wisproot Planks
+tile.aether.light_skyroot_decorative.name=Dekorative Irrwurzelbretter
+
+# en: Tiles
+tile.aether.light_skyroot_decorative.tiles.name=Fliesen
+
+# en: Small Tiles
+tile.aether.light_skyroot_decorative.tiles_small.name=Kleine Fliesen
+
+# en: Top Beam
+tile.aether.light_skyroot_decorative.top_beam.name=Oberer Balken
+
+# en: Top Planks
+tile.aether.light_skyroot_decorative.top_planks.name=Obere Bretter
+
+# en: Wisproot Wood
+tile.aether.light_skyroot_log.name=Irrwurzelholz
+
+# en: Wisproot Planks
+tile.aether.light_skyroot_planks.name=Irrwurzelbretter
+
+# en: Magnetic Shroom
+tile.aether.magnetic_shroom.name=Magnetpilz
+
+# en: Masonry Bench
+tile.aether.masonry_bench.name=Steinmetzbank
+
+# en: Moa Egg
+tile.aether.moa_egg.name=Moa-Ei
+
+# en: Moonlit Bloom
+tile.aether.moonlit_bloom.name=Mondscheinblüte
+
+# en: Mossy Holystone Slab
+tile.aether.mossy_holystone_slab.name=Bemooste Heiligsteinstufe
+
+# en: Mossy Holystone Stairs
+tile.aether.mossy_holystone_stairs.name=Bemooste Heiligsteintreppe
+
+# en: Mossy Holystone Wall
+tile.aether.mossy_holystone_wall.name=Bemooste Heiligsteinmauer
+
+# en: Mutated Leaves
+tile.aether.mutant_leaves.name=Mutiertes Laub
+
+# en: Decorated Mutated Leaves
+tile.aether.mutant_leaves_decorated.name=Verziertes mutiertes Laub
+
+# en: Neverbloom
+tile.aether.neverbloom.name=Nimmerblüte
+
+# en: Orange Tree
+tile.aether.orange_tree.name=Orangenbaum
+
+# en: Outpost Campfire
+tile.aether.outpost_campfire.name=Außenposten-Lagerfeuer
+
+# en: Pink Swingtip
+tile.aether.pink_swingtip.name=Rosa Swingtip
+
+# en: Plumproot
+tile.aether.plumproot.name=Pflaumenwurzel
+
+# en: Present
+tile.aether.present.name=Geschenk
+
+# en: Quickshoot
+tile.aether.quickshoot.name=Schnellschuss
+
+# en: Quicksoil
+tile.aether.quicksoil.name=Treibsand
+
+# en: Quicksoil Glass
+tile.aether.quicksoil_glass.name=Treibsandglas
+
+# en: Arkenium Frame
+tile.aether.quicksoil_glass_decorative.arkenium_frame.name=Arkeniumrahmen
+
+# en: Decorative Quicksoil Glass
+tile.aether.quicksoil_glass_decorative.name=Dekoratives Treibsandglas
+
+# en: Skyroot Frame
+tile.aether.quicksoil_glass_decorative.skyroot_frame.name=Himmelswurzelrahmen
+
+# en: Quicksoil Glass Pane
+tile.aether.quicksoil_glass_pane.name=Treibsandglasscheibe
+
+# en: Arkenium Frame
+tile.aether.quicksoil_glass_pane_decorative.arkenium_frame.name=Arkeniumrahmen
+
+# en: Decorative Quicksoil Glass Pane
+tile.aether.quicksoil_glass_pane_decorative.name=Dekorative Treibsandglasscheibe
+
+# en: Skyroot Frame
+tile.aether.quicksoil_glass_pane_decorative.skyroot_frame.name=Himmelswurzelrahmen
+
+# en: Rusted Ferrosite
+tile.aether.rusted_ferrosite.name=Rostiges Ferrosit
+
+# en: Scatterglass
+tile.aether.scatterglass.name=Streuglas
+
+# en: Arkenium Frame
+tile.aether.scatterglass_decorative.arkenium_frame.name=Arkeniumrahmen
+
+# en: Decorative Scatterglass
+tile.aether.scatterglass_decorative.name=Dekoratives Streuglas
+
+# en: Skyroot Frame
+tile.aether.scatterglass_decorative.skyroot_frame.name=Himmelswurzelrahmen
+
+# en: Scatterglass Pane
+tile.aether.scatterglass_pane.name=Streuglasscheibe
+
+# en: Arkenium Frame
+tile.aether.scatterglass_pane_decorative.arkenium_frame.name=Arkeniumrahmen
+
+# en: Decorative Scatterglass Pane
+tile.aether.scatterglass_pane_decorative.name=Dekorative Streuglasscheibe
+
+# en: Skyroot Frame
+tile.aether.scatterglass_pane_decorative.skyroot_frame.name=Himmelswurzelrahmen
+
+# en: Scatterglass Slab
+tile.aether.scatterglass_slab.name=Streuglasstufe
+
+# en: Scatterglass Stairs
+tile.aether.scatterglass_stairs.name=Streuglastreppe
+
+# en: Scatterglass Wall
+tile.aether.scatterglass_wall.name=Streuglasmauer
+
+# en: Secret Skyroot Trapdoor
+tile.aether.secret_skyroot_trapdoor.name=Geheime Himmelswurzelfalltür
+
+# en: Divine Sentry Stone
+tile.aether.sentry_stone.divine.name=Göttlicher Wachstein
+
+# en: Sentry Stone
+tile.aether.sentry_stone.normal.name=Wachstein
+
+# en: Sentry Stone Slab
+tile.aether.sentry_stone_slab.name=Wachsteinstufe
+
+# en: Sentry Stone Stairs
+tile.aether.sentry_stone_stairs.name=Wachsteintreppe
+
+# en: Sentry Stone Wall
+tile.aether.sentry_stone_wall.name=Wachsteinmauer
+
+# en: Sentrystone Bricks
+tile.aether.sentrystone_brick.name=Wachsteinziegel
+
+# en: Base Bricks
+tile.aether.sentrystone_brick_decorative.base_bricks.name=Basisziegel
+
+# en: Base Pillar
+tile.aether.sentrystone_brick_decorative.base_pillar.name=Basissäule
+
+# en: Capstone Bricks
+tile.aether.sentrystone_brick_decorative.capstone_bricks.name=Schlusssteinziegel
+
+# en: Capstone Pillar
+tile.aether.sentrystone_brick_decorative.capstone_pillar.name=Schlusssteinsäule
+
+# en: Flagstones
+tile.aether.sentrystone_brick_decorative.flagstones.name=Steinplatten
+
+# en: Keystone
+tile.aether.sentrystone_brick_decorative.keystone.name=Schlüsselstein
+
+# en: Lightstone
+tile.aether.sentrystone_brick_decorative.lightstone.name=Leuchtstein
+
+# en: Decorative Sentrystone Bricks
+tile.aether.sentrystone_brick_decorative.name=Dekorative Wachsteinziegel
+
+# en: Base Bricks Lit
+tile.aether.sentrystone_brick_decorative_lit.base_bricks.name=Basisziegel (leuchtend)
+
+# en: Base Pillar Lit
+tile.aether.sentrystone_brick_decorative_lit.base_pillar.name=Basissäule (leuchtend)
+
+# en: Capstone Bricks Lit
+tile.aether.sentrystone_brick_decorative_lit.capstone_bricks.name=Schlusssteinziegel (leuchtend)
+
+# en: Capstone Pillar Lit
+tile.aether.sentrystone_brick_decorative_lit.capstone_pillar.name=Schlusssteinsäule (leuchtend)
+
+# en: Keystone Lit
+tile.aether.sentrystone_brick_decorative_lit.keystone.name=Schlüsselstein (leuchtend)
+
+# en: Lightstone Lit
+tile.aether.sentrystone_brick_decorative_lit.lightstone.name=Leuchtstein (leuchtend)
+
+# en: Decorative Sentrystone Bricks Lit
+tile.aether.sentrystone_brick_decorative_lit.name=Dekorative Wachsteinziegel (leuchtend)
+
+# en: Sentrystone Brick Slab
+tile.aether.sentrystone_brick_slab.name=Wachsteinziegelstufe
+
+# en: Sentrystone Brick Stairs
+tile.aether.sentrystone_brick_stairs.name=Wachsteinziegeltreppe
+
+# en: Sentrystone Brick Wall
+tile.aether.sentrystone_brick_wall.name=Wachsteinziegelmauer
+
+# en: Sentrystone Brick Pillar
+tile.aether.sentrystone_pillar.name=Wachsteinziegelsäule
+
+# en: Sentrystone Brick Pillar Lit
+tile.aether.sentrystone_pillar_lit.name=Wachsteinziegelsäule (leuchtend)
+
+# en: Skyroot Beam
+tile.aether.skyroot_beam.name=Himmelswurzelbalken
+
+# en: Skyroot Bookshelf
+tile.aether.skyroot_bookshelf.name=Himmelswurzel-Bücherregal
+
+# en: Skyroot Button
+tile.aether.skyroot_button.name=Himmelswurzelknopf
+
+# en: Skyroot Chest
+tile.aether.skyroot_chest.name=Himmelswurzeltruhe
+
+# en: Base Beam
+tile.aether.skyroot_decorative.base_beam.name=Basisbalken
+
+# en: Base Planks
+tile.aether.skyroot_decorative.base_planks.name=Basisbretter
+
+# en: Floorboards
+tile.aether.skyroot_decorative.floorboards.name=Dielenbretter
+
+# en: Highlight
+tile.aether.skyroot_decorative.highlight.name=Hervorheben
+
+# en: Decorative Skyroot Planks
+tile.aether.skyroot_decorative.name=Dekorative Himmelswurzelbretter
+
+# en: Tiles
+tile.aether.skyroot_decorative.tiles.name=Fliesen
+
+# en: Small Tiles
+tile.aether.skyroot_decorative.tiles_small.name=Kleine Fliesen
+
+# en: Top Beam
+tile.aether.skyroot_decorative.top_beam.name=Oberer Balken
+
+# en: Top Planks
+tile.aether.skyroot_decorative.top_planks.name=Obere Bretter
+
+# en: Skyroot Fence
+tile.aether.skyroot_fence.name=Himmelswurzelzaun
+
+# en: Skyroot Fence Gate
+tile.aether.skyroot_fence_gate.name=Himmelswurzelzauntor
+
+# en: Skyroot Frame
+tile.aether.skyroot_frame.name=Himmelswurzelrahmen
+
+# en: Skyroot Ladder
+tile.aether.skyroot_ladder.name=Himmelswurzelleiter
+
+# en: Skyroot Wood
+tile.aether.skyroot_log.name=Himmelswurzelholz
+
+# en: Skyroot Wood Wall
+tile.aether.skyroot_log_wall.name=Himmelswurzelholzmauer
+
+# en: Skyroot Planks
+tile.aether.skyroot_planks.name=Himmelswurzelbretter
+
+# en: Skyroot Pressure Plate
+tile.aether.skyroot_pressure_plate.name=Himmelswurzeldruckplatte
+
+# en: Blue Skyroot Sapling
+tile.aether.skyroot_sapling.blue_skyroot.name=Blauer Himmelswurzelsetzling
+
+# en: Dark Blue Skyroot Sapling
+tile.aether.skyroot_sapling.dark_blue_skyroot.name=Dunkelblauer Himmelswurzelsetzling
+
+# en: Green Skyroot Sapling
+tile.aether.skyroot_sapling.green_skyroot.name=Grüner Himmelswurzelsetzling
+
+# en: Skyroot Slab
+tile.aether.skyroot_slab.name=Himmelswurzelstufe
+
+# en: Skyroot Stairs
+tile.aether.skyroot_stairs.name=Himmelswurzeltreppe
+
+# en: Skyroot Trapdoor
+tile.aether.skyroot_trapdoor.name=Himmelswurzelfalltür
+
+# en: Skyroot Twigs
+tile.aether.skyroot_twigs.name=Himmelswurzelzweige
+
+# en: Stoneshroom
+tile.aether.stoneshroom.name=Steinpilz
+
+# en: Long Highlands Grass
+tile.aether.tall_aether_grass.long.name=Langes Hochlandgras
+
+# en: Highlands Grass
+tile.aether.tall_aether_grass.normal.name=Hochlandgras
+
+# en: Short Highlands Grass
+tile.aether.tall_aether_grass.short.name=Kurzes Hochlandgras
+
+# en: Thera Dirt
+tile.aether.thera_dirt.dirt.name=Thera-Erde
+
+# en: Thera Grass
+tile.aether.thera_grass.normal.name=Thera-Gras
+
+# en: Therastone Bricks
+tile.aether.therastone_brick.name=Thera-Steinziegel
+
+# en: Base Bricks
+tile.aether.therastone_brick_decorative.base_bricks.name=Basisziegel
+
+# en: Base Pillar
+tile.aether.therastone_brick_decorative.base_pillar.name=Basissäule
+
+# en: Capstone Bricks
+tile.aether.therastone_brick_decorative.capstone_bricks.name=Schlusssteinziegel
+
+# en: Capstone Pillar
+tile.aether.therastone_brick_decorative.capstone_pillar.name=Schlusssteinsäule
+
+# en: Flagstones
+tile.aether.therastone_brick_decorative.flagstones.name=Steinplatten
+
+# en: Headstone
+tile.aether.therastone_brick_decorative.headstone.name=Grabstein
+
+# en: Keystone
+tile.aether.therastone_brick_decorative.keystone.name=Schlüsselstein
+
+# en: Decorative Therastone Bricks
+tile.aether.therastone_brick_decorative.name=Dekorative Thera-Steinziegel
+
+# en: Therastone Brick Slab
+tile.aether.therastone_brick_slab.name=Thera-Steinziegelstufe
+
+# en: Therastone Brick Stairs
+tile.aether.therastone_brick_stairs.name=Thera-Steinziegeltreppe
+
+# en: Therastone Brick Wall
+tile.aether.therastone_brick_wall.name=Thera-Steinziegelmauer
+
+# en: Therastone Pillar
+tile.aether.therastone_pillar.name=Thera-Steinsäule
+
+# en: Therawood Beam
+tile.aether.therawood_beam.name=Thera-Holzbalken
+
+# en: Therawood Button
+tile.aether.therawood_button.name=Thera-Holzknopf
+
+# en: Base Beam
+tile.aether.therawood_decorative.base_beam.name=Basisbalken
+
+# en: Base Planks
+tile.aether.therawood_decorative.base_planks.name=Basisbretter
+
+# en: Floorboards
+tile.aether.therawood_decorative.floorboards.name=Dielenbretter
+
+# en: Highlight
+tile.aether.therawood_decorative.highlight.name=Hervorheben
+
+# en: Decorative Therawood
+tile.aether.therawood_decorative.name=Dekoratives Thera-Holz
+
+# en: Top Beam
+tile.aether.therawood_decorative.top_beam.name=Oberer Balken
+
+# en: Top Planks
+tile.aether.therawood_decorative.top_planks.name=Obere Bretter
+
+# en: Therawood Fence
+tile.aether.therawood_fence.name=Thera-Holzzaun
+
+# en: Therawood Fence Gate
+tile.aether.therawood_fence_gate.name=Thera-Holzzauntor
+
+# en: Therawood Leaves
+tile.aether.therawood_leaves.name=Thera-Laub
+
+# en: Therawood Log
+tile.aether.therawood_log.name=Thera-Holzstamm
+
+# en: Therawood Log Wall
+tile.aether.therawood_log_wall.name=Thera-Holzstamm-Mauer
+
+# en: Therawood Planks
+tile.aether.therawood_planks.name=Thera-Holzbretter
+
+# en: Therawood Pressure Plate
+tile.aether.therawood_pressure_plate.name=Thera-Holzdruckplatte
+
+# en: Therawood Slab
+tile.aether.therawood_slab.name=Thera-Holzstufe
+
+# en: Therawood Stairs
+tile.aether.therawood_stairs.name=Thera-Holztreppe
+
+# en: Amberoot Sapling
+tile.aether.unique_sapling.amberoot.name=Bernsteinwurzelsetzling
+
+# en: Eddy's Crazy Mutant Tree Sapling
+tile.aether.unique_sapling.mutant_tree.name=Eddys verrückter Mutantenbaumsetzling
+
+# en: Unstable Labyrinth Capstone
+tile.aether.unstable_labyrinth_capstone.name=Instabiler Labyrinth-Schlussstein
+
+# en: Valkyrie Grass
+tile.aether.valkyrie_grass.full.name=Walkürengras
+
+# en: Valkyrie Grass Sprout
+tile.aether.valkyrie_grass.sprout.name=Walkürengras-Spross
+
+# en: Wildcard
+tile.aether.wildcard.name=Joker
+
+# en: Wisproot Button
+tile.aether.wisproot_button.name=Irrwurzelknopf
+
+# en: Wisproot Fence
+tile.aether.wisproot_fence.name=Irrwurzelzaun
+
+# en: Wisproot Fence Gate
+tile.aether.wisproot_fence_gate.name=Irrwurzelzauntor
+
+# en: Wisproot Wood Wall
+tile.aether.wisproot_log_wall.name=Irrwurzelholzmauer
+
+# en: Wisproot Pressure Plate
+tile.aether.wisproot_pressure_plate.name=Irrwurzeldruckplatte
+
+# en: Blue Wisproot Sapling
+tile.aether.wisproot_sapling.wisproot_blue.name=Blauer Irrwurzelsetzling
+
+# en: Dark Blue Wisproot Sapling
+tile.aether.wisproot_sapling.wisproot_dark_blue.name=Dunkelblauer Irrwurzelsetzling
+
+# en: Green Wisproot Sapling
+tile.aether.wisproot_sapling.wisproot_green.name=Grüner Irrwurzelsetzling
+
+# en: Wisproot Slab
+tile.aether.wisproot_slab.name=Irrwurzelstufe
+
+# en: Wisproot Stairs
+tile.aether.wisproot_stairs.name=Irrwurzeltreppe
+
+# en: Woven Skyroot Sticks
+tile.aether.woven_sticks.skyroot.name=Geflochtene Himmelswurzelstöcke
+
+# en: Block of Zanite
+tile.aether.zanite_block.name=Zanitblock
+
+# en: Zanite Ore
+tile.aether.zanite_ore.name=Zaniterz

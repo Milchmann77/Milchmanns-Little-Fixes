@@ -1,0 +1,253 @@
+# colossalchests (ColossalChests-1.12.2-1.7.3.jar)
+
+# en: Copper Colossal Chest
+advancement.colossalchests.copper=Kolossale Kupfertruhe
+
+# en: Form a copper Colossal Chest
+advancement.colossalchests.copper.desc=Baue eine kolossale Kupfertruhe
+
+# en: Diamond Colossal Chest
+advancement.colossalchests.diamond=Kolossale Diamanttruhe
+
+# en: Form a diamond Colossal Chest
+advancement.colossalchests.diamond.desc=Baue eine kolossale Diamanttruhe
+
+# en: Gold Colossal Chest
+advancement.colossalchests.gold=Kolossale Goldtruhe
+
+# en: Form a golden Colossal Chest
+advancement.colossalchests.gold.desc=Baue eine kolossale Goldtruhe
+
+# en: Iron Colossal Chest
+advancement.colossalchests.iron=Kolossale Eisentruhe
+
+# en: Form an iron Colossal Chest
+advancement.colossalchests.iron.desc=Baue eine kolossale Eisentruhe
+
+# en: Epic Copper Colossal Chest
+advancement.colossalchests.large.copper=Epische kolossale Kupfertruhe
+
+# en: Form a copper Colossal Chest of at least 10x10x10
+advancement.colossalchests.large.copper.desc=Baue eine kolossale Kupfertruhe von mindestens 10x10x10
+
+# en: Epic Diamond Colossal Chest
+advancement.colossalchests.large.diamond=Epische kolossale Diamanttruhe
+
+# en: Form a diamond Colossal Chest of at least 10x10x10
+advancement.colossalchests.large.diamond.desc=Baue eine kolossale Diamanttruhe von mindestens 10x10x10
+
+# en: Epic Gold Colossal Chest
+advancement.colossalchests.large.gold=Epische kolossale Goldtruhe
+
+# en: Form a golden Colossal Chest of at least 10x10x10
+advancement.colossalchests.large.gold.desc=Baue eine kolossale Goldtruhe von mindestens 10x10x10
+
+# en: Epic Iron Colossal Chest
+advancement.colossalchests.large.iron=Epische kolossale Eisentruhe
+
+# en: Form an iron Colossal Chest of at least 10x10x10
+advancement.colossalchests.large.iron.desc=Baue eine kolossale Eisentruhe von mindestens 10x10x10
+
+# en: Epic Obsidian Colossal Chest
+advancement.colossalchests.large.obsidian=Epische kolossale Obsidiantruhe
+
+# en: Form an obsidian Colossal Chest of at least 10x10x10
+advancement.colossalchests.large.obsidian.desc=Baue eine kolossale Obsidiantruhe von mindestens 10x10x10
+
+# en: Epic Silver Colossal Chest
+advancement.colossalchests.large.silver=Epische kolossale Silbertruhe
+
+# en: Form a silver Colossal Chest of at least 10x10x10
+advancement.colossalchests.large.silver.desc=Baue eine kolossale Silbertruhe von mindestens 10x10x10
+
+# en: Epic Wooden Colossal Chest
+advancement.colossalchests.large.wood=Epische kolossale Holztruhe
+
+# en: Form a wooden Colossal Chest of at least 10x10x10
+advancement.colossalchests.large.wood.desc=Baue eine kolossale Holztruhe von mindestens 10x10x10
+
+# en: Obsidian Colossal Chest
+advancement.colossalchests.obsidian=Kolossale Obsidiantruhe
+
+# en: Form an obsidian Colossal Chest
+advancement.colossalchests.obsidian.desc=Baue eine kolossale Obsidiantruhe
+
+# en: Silver Colossal Chest
+advancement.colossalchests.silver=Kolossale Silbertruhe
+
+# en: Form a silver Colossal Chest
+advancement.colossalchests.silver.desc=Baue eine kolossale Silbertruhe
+
+# en: The most colossal of 'em all!
+advancement.colossalchests.uncolossal=Die kolossalste von allen!
+
+# en: Obtain an Uncolossal Chest
+advancement.colossalchests.uncolossal.desc=Besorge dir eine unkolossale Truhe
+
+# en: Wooden Colossal Chest
+advancement.colossalchests.wood=Kolossale Holztruhe
+
+# en: Form a wooden Colossal Chest
+advancement.colossalchests.wood.desc=Baue eine kolossale Holztruhe
+
+# en: %s configuration
+config.colossalchests=%s – Einstellungen
+
+# en: Block settings
+config.colossalchests.block=Block-Einstellungen
+
+# en: Block settings
+config.colossalchests.block.tooltip=Block-Einstellungen
+
+# en: Chest animation
+config.colossalchests.colossalChest.chestAnimation=Truhen-Animation
+
+# en: Maximum colossal chest diameter
+config.colossalchests.colossalChest.maxSize=Größter Durchmesser einer kolossalen Truhe
+
+# en: Core settings
+config.colossalchests.core=Grundeinstellungen
+
+# en: Core settings
+config.colossalchests.core.tooltip=Grundeinstellungen
+
+# en: General settings
+config.colossalchests.general=Allgemeine Einstellungen
+
+# en: Render interface overlay
+config.colossalchests.general.alwaysShowInterfaceOverlay=Schnittstellen-Overlay zeigen
+
+# en: Send anonymous analytics
+config.colossalchests.general.analytics=Anonyme Nutzungsdaten senden
+
+# en: Crash on invalid Recipe
+config.colossalchests.general.crashOnInvalidRecipe=Bei ungültigem Rezept abstürzen
+
+# en: Crash on Compatibility issue
+config.colossalchests.general.crashOnModCompatCrash=Bei Kompatibilitätsproblemen abstürzen
+
+# en: Creative-mode chests
+config.colossalchests.general.creativeChests=Kreativ-Truhen
+
+# en: Develop mode
+config.colossalchests.general.debug=Entwicklermodus
+
+# en: Eject items on destroy
+config.colossalchests.general.ejectItemsOnDestroy=Items beim Abbauen auswerfen
+
+# en: Maximum packet buffer size
+config.colossalchests.general.maxPacketBufferSize=Maximale Paketpuffergröße
+
+# en: Metal variants
+config.colossalchests.general.metalVariants=Metallvarianten
+
+# en: General settings
+config.colossalchests.general.tooltip=Allgemeine Einstellungen
+
+# en: Version
+config.colossalchests.general.version=Version
+
+# en: Version check
+config.colossalchests.general.versionChecker=Versionsprüfung
+
+# en: Iron Chests
+config.colossalchests.ironchest=Iron Chests
+
+# en: Machine settings
+config.colossalchests.machine=Maschinen-Einstellungen
+
+# en: Machine settings
+config.colossalchests.machine.tooltip=Maschinen-Einstellungen
+
+# en: Mod compatibility settings
+config.colossalchests.modcompat=Kompatibilität mit anderen Mods
+
+# en: Mod compatibility settings
+config.colossalchests.modcompat.tooltip=Kompatibilität mit anderen Mods
+
+# en: %s Colossal Chest (%s)
+general.colossalchests.colossalchest.name=Kolossale %struhe (%s)
+
+# en: For when regular chests are too small.
+general.colossalchests.description=Für den Fall, dass normale Truhen zu klein sind.
+
+# en: Uncolossal Chest
+general.colossalchests.uncolossalchest.name=Unkolossale Truhe
+
+# en: Upgrade a Colossal Chest to the next tier when having all required items in your inventory.
+item.items.colossalchests.upgrade_tool.info=Wertet eine kolossale Truhe eine Stufe auf, wenn alle nötigen Items im Inventar sind.
+
+# en: Chest Upgrade Tool
+item.items.colossalchests.upgrade_tool.name=Truhen-Aufwerter
+
+# en: Downgrade a Colossal Chest to the previous tier when having all required items in your inventory. WARNING: items may pop out if the chest becomes too small for the contents.
+item.items.colossalchests.upgrade_tool.reverse.info=Wertet eine kolossale Truhe eine Stufe ab, wenn alle nötigen Items im Inventar sind. ACHTUNG: Wird die Truhe für ihren Inhalt zu klein, können Items herausfallen.
+
+# en: Chest Downgrade Tool
+item.items.colossalchests.upgrade_tool.reverse.name=Truhen-Abwerter
+
+# en: Colossal Chests
+itemGroup.colossalchests=Colossal Chests
+
+# en: Copper
+material.colossalchests.copper=Kupfer
+
+# en: Diamond
+material.colossalchests.diamond=Diamant
+
+# en: Gold
+material.colossalchests.gold=Gold
+
+# en: Iron
+material.colossalchests.iron=Eisen
+
+# en: Obsidian
+material.colossalchests.obsidian=Obsidian
+
+# en: Silver
+material.colossalchests.silver=Silber
+
+# en: Wood
+material.colossalchests.wood=Holz
+
+# en: Found a block of material %s at %s, while %s was expected.
+multiblock.colossalchests.error.material=Block aus %s bei %s gefunden, erwartet war %s.
+
+# en: ColossalChests
+multiblock.colossalchests.error.prefix=ColossalChests
+
+# en: Colossal Chest multiblock structure error
+multiblock.colossalchests.error.prefix.info=Fehler in der Struktur der kolossalen Truhe
+
+# en: Unexpected Colossal Chest structure error.
+multiblock.colossalchests.error.unexpected=Unerwarteter Fehler in der Struktur der kolossalen Truhe.
+
+# en: Not enough items for upgrading this chest, you need %s cores, %s interfaces and %s walls of at least the material %s.
+multiblock.colossalchests.error.upgrade=Nicht genug Items zum Aufwerten: Du brauchst %s Kerne, %s Schnittstellen und %s Wände aus mindestens %s.
+
+# en: You can not transform this chest anymore.
+multiblock.colossalchests.error.upgradeLimit=Diese Truhe lässt sich nicht weiter umwandeln.
+
+# en: Used to build a Colossal Chest structure
+tile.blocks.colossalchests.chest_wall.info=Zum Bau einer kolossalen Truhe
+
+# en: Colossal Chest Wall
+tile.blocks.colossalchests.chest_wall.name=Wand einer kolossalen Truhe
+
+# en: Exactly one required to build a Colossal Chest structure
+tile.blocks.colossalchests.colossal_chest.info=Für eine kolossale Truhe braucht es genau einen davon
+
+# en: Colossal Chest Core
+tile.blocks.colossalchests.colossal_chest.name=Kern einer kolossalen Truhe
+
+# en: To interact with pipes and hoppers
+tile.blocks.colossalchests.interface.info=Für Rohre und Trichter
+
+# en: Colossal Chest Interface
+tile.blocks.colossalchests.interface.name=Schnittstelle einer kolossalen Truhe
+
+# en: The most colossal of 'em all!
+tile.blocks.colossalchests.uncolossal_chest.info=Die kolossalste von allen!
+
+# en: Uncolossal Chest
+tile.blocks.colossalchests.uncolossal_chest.name=Unkolossale Truhe

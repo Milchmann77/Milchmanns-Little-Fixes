@@ -1,0 +1,196 @@
+# gravisuite (Gravitation+Suite-3.1.1.jar)
+
+# en: RelocatorPortal
+block.relocatorPortal.name=Versetzerportal
+
+# en: Advanced Chainsaw
+gravisuite.advancedChainsaw=Erweiterte Kettensäge
+
+# en: Shearing %s
+gravisuite.advancedChainsaw.shear=Scheren %s
+
+# en: Advanced Diamond Drill
+gravisuite.advancedDrill=Erweiterter Diamantkopfbohrer
+
+# en: Big holes
+gravisuite.advancedDrill.bigHoles=Große Löcher
+
+# en: Fine
+gravisuite.advancedDrill.fine=Fein
+
+# en: Low power
+gravisuite.advancedDrill.lowPower=Wenig Energie
+
+# en: Mode: %s
+gravisuite.advancedDrill.mode=Modus: %s
+
+# en: Normal
+gravisuite.advancedDrill.normal=Normal
+
+# en: Not enough energy to complete this operation!
+gravisuite.advancedDrill.ranOut=Nicht genug Energie für diesen Vorgang!
+
+# en: Advanced Electric Jetpack
+gravisuite.advancedJetpack=Erweitertes elektrisches Jetpack
+
+# en: Advanced Lappack
+gravisuite.advancedLappack=Erweitertes Lappack
+
+# en: Advanced NanoChestplate
+gravisuite.advancedNanoChestplate=Erweiterter Nano-Brustpanzer
+
+# en: Cooling Core
+gravisuite.crafting.cooling_core=Kühlkern
+
+# en: Engine Booster
+gravisuite.crafting.engine_booster=Triebwerksverstärker
+
+# en: Gravitation Engine
+gravisuite.crafting.gravitation_engine=Gravitationstriebwerk
+
+# en: Magnetron
+gravisuite.crafting.magnetron=Magnetron
+
+# en: Superconductor
+gravisuite.crafting.superconductor=Supraleiter
+
+# en: Superconductor Cover
+gravisuite.crafting.superconductor_cover=Supraleiter-Hülle
+
+# en: Vajra Core
+gravisuite.crafting.vajra_core=Vajra-Kern
+
+# en: GraviChestPlate
+gravisuite.graviChestplate=Gravi-Brustpanzer
+
+# en: GraviTool
+gravisuite.graviTool=Gravi-Werkzeug
+
+# en: %s activated
+gravisuite.graviTool.changeTool=%s aktiviert
+
+# en: Hoe
+gravisuite.graviTool.hoe=Hacke
+
+# en: Not enough energy to complete this operation!
+gravisuite.graviTool.noEnergy=Nicht genug Energie für diesen Vorgang!
+
+# en: Screwdriver
+gravisuite.graviTool.screwdriver=Schraubendreher
+
+# en: TreeTap
+gravisuite.graviTool.treetap=Zapfhahn
+
+# en: Wrench
+gravisuite.graviTool.wrench=Schraubenschlüssel
+
+# en: Energy level: %s
+gravisuite.message.energy=Energiestand: %s
+
+# en: (Hover mode)
+gravisuite.message.hover=(Schwebemodus)
+
+# en: Jetpack engine ON %s
+gravisuite.message.jetpackEngine=Jetpack-Triebwerk AN %s
+
+# en: Jetpack engine switched %s
+gravisuite.message.jetpackSwitch=Jetpack-Triebwerk %s
+
+# en: Off
+gravisuite.message.off=Aus
+
+# en: On
+gravisuite.message.on=An
+
+# en: Ultimate Lappack
+gravisuite.ultimateLappack=Ultimatives Lappack
+
+# en: Vajra
+gravisuite.vajra=Vajra
+
+# en: Silk touch mode %s
+gravisuite.vajra.silkTouch=Behutsamkeitsmodus %s
+
+# en: ADD NEW POINT
+item.relocator.gui.addPoint=NEUEN PUNKT HINZUFÜGEN
+
+# en: Relocator
+item.relocator.name=Versetzer
+
+# en: Gravitation engine
+message.graviChestPlate.gravitationEngine=Gravitationstriebwerk
+
+# en: Levitation mode
+message.graviChestPlate.levitationMode=Schwebemodus
+
+# en: Not enough energy to run Gravitation engine !
+message.graviChestPlate.lowEnergy=Nicht genug Energie für das Gravitationstriebwerk!
+
+# en: Not enough energy to boost !
+message.graviChestPlate.noEnergyToBoost=Nicht genug Energie für den Schub!
+
+# en: Display HUD
+message.hud.displayHud=HUD anzeigen
+
+# en: HUD location
+message.hud.location=HUD-Position
+
+# en: BottomLeft
+message.hud.location.bottomLeft=Unten links
+
+# en: BottomRight
+message.hud.location.bottomRight=Unten rechts
+
+# en: TopLeft
+message.hud.location.topLeft=Oben links
+
+# en: TopRight
+message.hud.location.topRight=Oben rechts
+
+# en: Default
+message.relocator.defPoint=Standard
+
+# en: Personal
+message.relocator.mode.personal=Persönlich
+
+# en: Portal
+message.relocator.mode.portal=Portal
+
+# en: Translocator
+message.relocator.mode.translocator=Translokator
+
+# en: Default teleport point set to
+message.relocator.text.defaultPointSet=Standard-Teleportpunkt gesetzt auf
+
+# en: Can't add point. Memory is full.
+message.relocator.text.memoryFull=Punkt kann nicht hinzugefügt werden. Speicher voll.
+
+# en: tried to teleport you !
+message.relocator.text.messageToTarget=hat versucht, dich zu teleportieren!
+
+# en: Portal mode disabled at server !
+message.relocator.text.modePortalDisabled=Der Portalmodus ist auf dem Server abgeschaltet!
+
+# en: Translocator mode disabled at server !
+message.relocator.text.modeTranslocatorDisabled=Der Translokatormodus ist auf dem Server abgeschaltet!
+
+# en: Default teleport point not set
+message.relocator.text.noDefaultPoint=Kein Standard-Teleportpunkt festgelegt
+
+# en: added to teleport list !
+message.relocator.text.poindAdded=zur Teleportliste hinzugefügt!
+
+# en: already exists in teleport list !
+message.relocator.text.pointExists=steht schon auf der Teleportliste!
+
+# en: disabled
+message.text.disabled=deaktiviert
+
+# en: enabled
+message.text.enabled=aktiviert
+
+# en: Energy level
+message.text.energyLevel=Energiestand
+
+# en: Power supply
+message.text.powerSupply=Stromversorgung

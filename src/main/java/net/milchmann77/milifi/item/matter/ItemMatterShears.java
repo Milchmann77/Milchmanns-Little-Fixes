@@ -16,10 +16,13 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 import net.minecraft.block.material.Material;
 import moze_intel.projecte.gameObjs.items.tools.DarkShears;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.util.EnumHand;
 
 /**
  * Schere einer Materiestufe - die rote Schere von ProjectE mit mehr Ladungen:
- * Rechtsklick schert alle Tiere im Umkreis, Laub und Wolle kommen beim
+ * Rechtsklick schert alle Tiere im Umkreis (Reichweite siehe shearEntityAOE),
+ * Laub und Wolle kommen beim
  * Abbauen als sie selbst heraus.
  */
 public class ItemMatterShears extends DarkShears implements IMatterTool {
@@ -94,24 +97,10 @@ public class ItemMatterShears extends DarkShears implements IMatterTool {
                 ATTACK_DAMAGE_MODIFIER, TYPE.damage(this.tier));
     }
 
-    /**
-     * Tiere scheren wie ProjectE, aber mit gedeckelter Reichweite - ProjectE
-     * verdoppelt sie je Ladung, siehe MatterCharge.SHEAR_CHARGE_LIMIT.
-     */
+    /** Tiere im Umkreis scheren - wie ProjectE, Reichweite und Suche siehe MatterShearing. */
     @Override
-    protected void shearEntityAOE(final ItemStack stack, final net.minecraft.entity.player.EntityPlayer player,
-                                  final long emcCost, final net.minecraft.util.EnumHand hand) {
-        MatterCharge.withLimit(MatterCharge.SHEAR_CHARGE_LIMIT, new Runnable() {
-            @Override
-            public void run() {
-                shearAround(stack, player, emcCost, hand);
-            }
-        });
-    }
-
-    private void shearAround(ItemStack stack, net.minecraft.entity.player.EntityPlayer player,
-                             long emcCost, net.minecraft.util.EnumHand hand) {
-        super.shearEntityAOE(stack, player, emcCost, hand);
+    protected void shearEntityAOE(ItemStack stack, EntityPlayer player, long emcCost, EnumHand hand) {
+        MatterShearing.shearAround(stack, player, emcCost, hand, getCharge(stack));
     }
 
     @SideOnly(Side.CLIENT)

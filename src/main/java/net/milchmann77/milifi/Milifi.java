@@ -99,6 +99,16 @@ public class Milifi
     	//client_proxy.postinit(event);
     }
 
+    // Alle Items haben ihre Nummern: pruefen, ob Items ueber 32767 wirklich heil
+    // uebers Netz gehen (util/ItemIdCheck, Zeile "Item-IDs: Selbsttest" im Log).
+    // Dazu die Erzuebernahme fuer CoFH World (element/OreTakeover).
+    @EventHandler
+    public void loadComplete(net.minecraftforge.fml.common.event.FMLLoadCompleteEvent event) {
+    	net.milchmann77.milifi.util.ItemIdCheck.loadComplete();
+    	// nach CoFH World (milifi laedt als Letztes): fremde Erzeintraege aus den Dimensionen der Erzuebernahme nehmen
+    	net.milchmann77.milifi.element.OreTakeover.loadComplete();
+    }
+
     // Erst beim Serverstart, weil ToughAsNails seine drink_stats.json vorher
     // noch gar nicht geschrieben haben muss.
     @EventHandler

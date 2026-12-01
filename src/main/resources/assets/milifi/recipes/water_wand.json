@@ -1,0 +1,34 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projecte"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BA",
+    " DB",
+    "D  "
+  ],
+  "key": {
+    "B": {
+      "item": "projectex:matter",
+      "data": 4
+    },
+    "A": {
+      "item": "projecte:item.pe_evertide_amulet"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "gemDiamond"
+    }
+  },
+  "result": {
+    "item": "milifi:water_wand"
+  }
+}

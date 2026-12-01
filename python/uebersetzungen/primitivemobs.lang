@@ -1,0 +1,454 @@
+# primitivemobs (primitivemobs-1.2.3a.jar)
+
+# en: Mimic Mob Trap Loot
+JER.catagory.primitivemobs.mimic_trap=Beute der Mimic-Falle
+
+# en: Mimic Treasure Loot
+JER.catagory.primitivemobs.mimic_treasure=Mimic-Schatzbeute
+
+# en: Follow Me
+achievement.primitivemobs.blazingjugger=Folge mir
+
+# en: Chameleon Cosplay
+achievement.primitivemobs.camouflagearmor=Chamäleon-Cosplay
+
+# en: Craft Camouflage armor
+achievement.primitivemobs.camouflagearmor.desc=Stelle eine Tarnrüstung her
+
+# en: Essence of Colors
+achievement.primitivemobs.camouflagedye=Essenz der Farben
+
+# en: Obtain Camouflage Dye
+achievement.primitivemobs.camouflagedye.desc=Besorge dir Tarnfarbstoff
+
+# en: Colorful Friend
+achievement.primitivemobs.chameleonfriend=Bunter Freund
+
+# en: Tame a Chameleon
+achievement.primitivemobs.chameleonfriend.desc=Zähme ein Chamäleon
+
+# en: Evil Sparkle
+achievement.primitivemobs.haunteddiamond=Böses Funkeln
+
+# en: Slay a Diamond Haunted Tool
+achievement.primitivemobs.haunteddiamond.desc=Besiege ein verfluchtes Diamantwerkzeug
+
+# en: My Precious
+achievement.primitivemobs.hauntedprecious=Mein Schatz
+
+# en: Slay a Precious Pickaxe Haunted Tool
+achievement.primitivemobs.hauntedprecious.desc=Besiege eine verfluchte Kostbare Spitzhacke
+
+# en: Forever Alone
+achievement.primitivemobs.lostminerhelp=Für immer allein
+
+# en: Save a Lost Miner
+achievement.primitivemobs.lostminerhelp.desc=Rette einen verirrten Bergarbeiter
+
+# en: Not So Fake Chest
+achievement.primitivemobs.mimicdungeon=Gar nicht so falsche Truhe
+
+# en: Jack in a Box
+achievement.primitivemobs.mimicfake=Kastenteufel
+
+# en: Find a Chest Mimic that attacks you
+achievement.primitivemobs.mimicfake.desc=Finde eine Mimic-Truhe, die dich angreift
+
+# en: Uninvited Guest
+achievement.primitivemobs.redcreepsurvive=Ungebetener Gast
+
+# en: Slay a Festive Creeper
+achievement.primitivemobs.redcreepsurvive.desc=Besiege einen festlichen Creeper
+
+# en: Color of Exploration
+achievement.primitivemobs.specialcolor1=Farbe der Erkundung
+
+# en: Hint: Spores
+achievement.primitivemobs.specialcolor1.desc=Tipp: Sporen
+
+# en: Color of Discovery
+achievement.primitivemobs.specialcolor2=Farbe der Entdeckung
+
+# en: Hint: Near the end
+achievement.primitivemobs.specialcolor2.desc=Tipp: Kurz vor dem Ende
+
+# en: Color of Victory
+achievement.primitivemobs.specialcolor3=Farbe des Sieges
+
+# en: Hint: Inside the beam
+achievement.primitivemobs.specialcolor3.desc=Tipp: Im Strahl
+
+# en: Eight Legged Soldier
+achievement.primitivemobs.spiderattack=Achtbeiniger Soldat
+
+# en: Let your Baby Spider atack a mob
+achievement.primitivemobs.spiderattack.desc=Lass deine Babyspinne eine Kreatur angreifen
+
+# en: Time Flies By
+achievement.primitivemobs.spidergrown=Die Zeit vergeht
+
+# en: Make your Baby Spider grow to adulthood
+achievement.primitivemobs.spidergrown.desc=Lass deine Babyspinne erwachsen werden
+
+# en: Mommy?
+achievement.primitivemobs.spiderowner=Mama?
+
+# en: Get your own Baby Spider
+achievement.primitivemobs.spiderowner.desc=Besorge dir eine eigene Babyspinne
+
+# en: Child Protection
+achievement.primitivemobs.spiderstealer=Kinderschutz
+
+# en: Capture a Baby Spider from a Mother Spider
+achievement.primitivemobs.spiderstealer.desc=Nimm einer Mutterspinne eine Babyspinne weg
+
+# en: Slimy Companion
+achievement.primitivemobs.treasureslimefriend=Schleimiger Gefährte
+
+# en: Get your own pet Treasure Slime
+achievement.primitivemobs.treasureslimefriend.desc=Besorge dir einen eigenen Schatzschleim als Haustier
+
+# en: Colors Combined
+achievement.primitivemobs.treasureslimewhite=Vereinte Farben
+
+# en: Make your pet Treasure Slime competely white
+achievement.primitivemobs.treasureslimewhite.desc=Mach deinen Schatzschleim komplett weiß
+
+# en: %1$s is now following.
+death.tamed.following =%1$s folgt jetzt.
+
+# en: %1$s is now sitting.
+death.tamed.sitting =%1$s sitzt jetzt.
+
+# en: %1$s is now wandering.
+death.tamed.wandering =%1$s streift jetzt umher.
+
+# en: Explosive Slash
+enchantment.primitivemobs.explosiveSlash=Explosiver Hieb
+
+# en: Sticky Feet
+enchantment.primitivemobs.stickyFeet=Klebrige Füße
+
+# en: Traveling Merchant
+entity.Villager.primitivemobs.fake_traveling_merchant=Fahrender Händler
+
+# en: Gem Miner
+entity.Villager.primitivemobs.gem_miner=Edelsteinschürfer
+
+# en: Ore Miner
+entity.Villager.primitivemobs.ore_miner=Erzschürfer
+
+# en: Sheepman Alchemist
+entity.Villager.primitivemobs.sheepman_alchemist=Schafsmensch-Alchemist
+
+# en: Sheepman Scavenger
+entity.Villager.primitivemobs.sheepman_scavenger=Schafsmensch-Sammler
+
+# en: Sheepman Thief
+entity.Villager.primitivemobs.sheepman_thief=Schafsmensch-Dieb
+
+# en: Stone Miner
+entity.Villager.primitivemobs.stone_miner=Steinbrecher
+
+# en: Traveling Merchant
+entity.Villager.primitivemobs.traveling_merchant=Fahrender Händler
+
+# en: Dungeon Bewitched Tome
+entity.primitivemobs.BewitchedTomeSpecial.name=Verhextes Buch (Verlies)
+
+# en: Blaze Cow
+entity.primitivemobs.BlazeCow.name=Lohenkuh
+
+# en: Ender Chicken
+entity.primitivemobs.EnderChicken.name=Enderhuhn
+
+# en: Skull Minion
+entity.primitivemobs.Minion.name=Schädel-Diener
+
+# en: Ore Golem
+entity.primitivemobs.OreGolem.name=Erzgolem
+
+# en: Sheeper
+entity.primitivemobs.Sheeper.name=Schafscreeper
+
+# en: Sheepman Smith
+entity.primitivemobs.SheepmanSmith.name=Schafsmensch-Schmied
+
+# en: Spider+
+entity.primitivemobs.Spider+.name=Spider+
+
+# en: Summoner
+entity.primitivemobs.Summoner.name=Beschwörer
+
+# en: Wizard
+entity.primitivemobs.Wizard.name=Zauberer
+
+# en: Baby Spider
+entity.primitivemobs.baby_spider.name=Babyspinne
+
+# en: Bewitched Tome
+entity.primitivemobs.bewitched_tome.name=Verhextes Buch
+
+# en: Blazing Juggernaut
+entity.primitivemobs.blazing_juggernaut.name=Lodernder Koloss
+
+# en: Brain Slime
+entity.primitivemobs.brain_slime.name=Hirnschleim
+
+# en: Chameleon
+entity.primitivemobs.chameleon.name=Chamäleon
+
+# en: Dodo
+entity.primitivemobs.dodo.name=Dodo
+
+# en: Festive Creeper
+entity.primitivemobs.festive_creeper.name=Festlicher Creeper
+
+# en: Filch Lizard
+entity.primitivemobs.filch_lizard.name=Diebesechse
+
+# en: Flame Spewer
+entity.primitivemobs.flame_spewer.name=Flammenspeier
+
+# en: Goblin
+entity.primitivemobs.goblin.name=Goblin
+
+# en: Grove Sprite
+entity.primitivemobs.grovesprite.name=Hainkobold
+
+# en: Harpy
+entity.primitivemobs.harpy.name=Harpyie
+
+# en: Haunted Tool
+entity.primitivemobs.haunted_tool.name=Verfluchtes Werkzeug
+
+# en: Lily Lurker
+entity.primitivemobs.lily_lurker.name=Seerosenlauerer
+
+# en: Lost Miner
+entity.primitivemobs.lost_miner.name=Verirrter Bergarbeiter
+
+# en: Mimic
+entity.primitivemobs.mimic.name=Mimic
+
+# en: Mother Spider
+entity.primitivemobs.mother_spider.name=Mutterspinne
+
+# en: Rocket Creeper
+entity.primitivemobs.rocket_creeper.name=Raketen-Creeper
+
+# en: Sheepman
+entity.primitivemobs.sheepman.name=Schafsmensch
+
+# en: Skeleton Warrior
+entity.primitivemobs.skeleton_warrior.name=Skelettkrieger
+
+# en: Support Creeper
+entity.primitivemobs.support_creeper.name=Unterstützungs-Creeper
+
+# en: Traveling Merchant
+entity.primitivemobs.traveling_merchant.name=Fahrender Händler
+
+# en: Treasure Slime
+entity.primitivemobs.treasure_slime.name=Schatzschleim
+
+# en: Trollager
+entity.primitivemobs.trollager.name=Trollager
+
+# en: Void Eye
+entity.primitivemobs.void_eye.name=Leerenauge
+
+# en: Blue Skull MinionSpawner
+item.primitivemobs.BlueSkullMinionSpawner.name=Spawner für blaue Schädel-Diener
+
+# en: Creeper Cave Spawner
+item.primitivemobs.CreeperCaveStructureSpawner.name=Spawner für Creeper-Höhle
+
+# en: Evil Wizard Tower Spawner
+item.primitivemobs.EvilWizardTowerStructureSpawner.name=Spawner für bösen Zaubererturm
+
+# en: Gem Cave Spawner
+item.primitivemobs.GemCaveStructureSpawner.name=Spawner für Edelsteinhöhle
+
+# en: Good Wizard Tower Spawner
+item.primitivemobs.GoodWizardTowerStructureSpawner.name=Spawner für guten Zaubererturm
+
+# en: Green Skull Minion Spawner
+item.primitivemobs.GreenSkullMinionSpawner.name=Spawner für grüne Schädel-Diener
+
+# en: Magenta Skull Minion Spawner
+item.primitivemobs.MagentaSkullMinionSpawner.name=Spawner für magenta Schädel-Diener
+
+# en: Mystery Egg
+item.primitivemobs.MysteryEgg.name=Mysteriöses Ei
+
+# en: Neutral Wizard Tower Spawner
+item.primitivemobs.NeutralWizardTowerStructureSpawner.name=Spawner für neutralen Zaubererturm
+
+# en: Pet Treasure Slime Spawner
+item.primitivemobs.PetTreasureSlimeSpawner.name=Spawner für Haustier-Schatzschleim
+
+# en: Pink Slime Ball
+item.primitivemobs.PinkSlimeBall.name=Rosa Schleimball
+
+# en: Precious Axe
+item.primitivemobs.PreciousAxe.name=Kostbare Axt
+
+# en: Precious Pickaxe
+item.primitivemobs.PreciousPickaxe.name=Kostbare Spitzhacke
+
+# en: Precious Pickaxe Haunted Tool Spawner
+item.primitivemobs.PreciousPickaxeSpawner.name=Spawner für verfluchte Kostbare Spitzhacke
+
+# en: Red Skull Minion Spawner
+item.primitivemobs.RedSkullMinionSpawner.name=Spawner für rote Schädel-Diener
+
+# en: Skull Minion Orb
+item.primitivemobs.SkullMinionOrb.name=Schädel-Diener-Kugel
+
+# en: Small Rock
+item.primitivemobs.SmallRock.name=Kleiner Stein
+
+# en: Spider Cave Spawner
+item.primitivemobs.SpiderCaveStructureSpawner.name=Spawner für Spinnenhöhle
+
+# en: Spider Egg
+item.primitivemobs.SpiderEgg.name=Spinnenei
+
+# en: Spider Egg Shell
+item.primitivemobs.SpiderEggShell.name=Spinneneischale
+
+# en: Ball of Tar
+item.primitivemobs.TarBall.name=Teerkugel
+
+# en: Web Ball
+item.primitivemobs.WebBall.name=Netzkugel
+
+# en: Wither Skull Minion Spawner
+item.primitivemobs.WitherSkullMinionSpawner.name=Spawner für Wither-Schädel-Diener
+
+# en: Wizard Tome
+item.primitivemobs.WizardTome.name=Zauberbuch
+
+# en: Yellow Skull Minion Spawner
+item.primitivemobs.YellowSkullMinionSpawner.name=Spawner für gelbe Schädel-Diener
+
+# en: Camouflage Boots
+item.primitivemobs:camouflage_boots.name=Tarnstiefel
+
+# en: Camouflage Chestplate
+item.primitivemobs:camouflage_chestplate.name=Tarnbrustpanzer
+
+# en: Camouflage Dye
+item.primitivemobs:camouflage_dye.name=Tarnfarbstoff
+
+# en: Camouflage Helmet
+item.primitivemobs:camouflage_helmet.name=Tarnhelm
+
+# en: Camouflage Leggings
+item.primitivemobs:camouflage_leggings.name=Tarnhose
+
+# en: Cooked Dodo
+item.primitivemobs:cooked_dodo.name=Gebratener Dodo
+
+# en: Raw Dodo
+item.primitivemobs:dodo.name=Roher Dodo
+
+# en: Dodo Egg
+item.primitivemobs:dodo_egg.name=Dodo-Ei
+
+# en: Goblin Mace
+item.primitivemobs:goblin_mace.name=Goblin-Streitkolben
+
+# en: Mimic Orb
+item.primitivemobs:mimic_orb.name=Mimic-Kugel
+
+# en: Mystery Egg
+item.primitivemobs:mysteryegg1.name=Mysteriöses Ei
+
+# en: Mystery Egg
+item.primitivemobs:mysteryegg2.name=Mysteriöses Ei
+
+# en: Mystery Egg
+item.primitivemobs:mysteryegg3.name=Mysteriöses Ei
+
+# en: Spider Egg
+item.primitivemobs:spider_egg.name=Spinnenei
+
+# en: Spider Egg Shell
+item.primitivemobs:spider_eggshell.name=Spinneneischale
+
+# en: Wonder Sap
+item.primitivemobs:wonder_sap.name=Wundersaft
+
+# en: PrimitiveMobs
+key.primitivemobs.category=PrimitiveMobs
+
+# en: Toggle Camouflage
+key.primitivemobs.desc=Tarnung umschalten
+
+# en: Bewitched Tome Spawner
+tile.primitivemobs.BookcaseSpawner.name=Spawner für verhextes Buch
+
+# en: Bat Mimic Chest
+tile.primitivemobs.Chest.BatMimic.name=Fledermaus-Mimic-Truhe
+
+# en: Creepy Chest
+tile.primitivemobs.Chest.Creeper.name=Gruselige Truhe
+
+# en: Ender Mimic Chest
+tile.primitivemobs.Chest.EnderMimic.name=Ender-Mimic-Truhe
+
+# en: Evil Mimic Chest
+tile.primitivemobs.Chest.EvilMimic.name=Böse Mimic-Truhe
+
+# en: Explosion Mimic Chest
+tile.primitivemobs.Chest.ExplosionMimic.name=Explosions-Mimic-Truhe
+
+# en: Gem Chest
+tile.primitivemobs.Chest.Gem.name=Edelsteintruhe
+
+# en: Haunted Tool Mimic Chest
+tile.primitivemobs.Chest.HauntedToolMimic.name=Mimic-Truhe mit verfluchtem Werkzeug
+
+# en: Chest
+tile.primitivemobs.Chest.RandomMimic.name=Truhe
+
+# en: Skeleton Warrior Mimic Chest
+tile.primitivemobs.Chest.SkeletonWarriorMimic.name=Skelettkrieger-Mimic-Truhe
+
+# en: Webbed Chest
+tile.primitivemobs.Chest.Spider.name=Eingesponnene Truhe
+
+# en: Zombie Mimic Chest
+tile.primitivemobs.Chest.ZombieMimic.name=Zombie-Mimic-Truhe
+
+# en: Webbed Stone
+tile.primitivemobs.Decorative.WebbedStone.name=Eingesponnener Stein
+
+# en: Cinder Leaves
+tile.primitivemobs.Leaf.Cinder.name=Glutlaub
+
+# en: Cinder Log
+tile.primitivemobs.Log.Cinder.name=Glutholzstamm
+
+# en: Cinder Planks
+tile.primitivemobs.Planks.Cinder.name=Glutholzbretter
+
+# en: Cinder Sapling
+tile.primitivemobs.Sapling.Cinder.name=Glutholzsetzling
+
+# en: Grove Sprite Sapling
+tile.primitivemobs.Sapling.GroveSprite.name=Hainkobold-Setzling
+
+# en: Cinder Slab
+tile.primitivemobs.Slab.Cinder.name=Glutholzstufe
+
+# en: Spider Egg
+tile.primitivemobs.SpiderEgg.name=Spinnenei
+
+# en: Cinder Stairs
+tile.primitivemobs.Stairs.Cinder.name=Glutholztreppe
+
+# en: Tar
+tile.primitivemobs.Tar.name=Teer

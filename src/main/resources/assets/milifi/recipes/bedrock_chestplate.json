@@ -1,0 +1,24 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extrautils2"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:bedrock_armor",
+  "pattern": [
+    "M M",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "extrautils2:decorativebedrock",
+      "data": 2
+    }
+  },
+  "result": {
+    "item": "milifi:bedrock_chestplate"
+  }
+}

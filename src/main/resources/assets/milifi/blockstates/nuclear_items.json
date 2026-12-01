@@ -1,0 +1,1439 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "builtin/generated",
+    "textures": {
+      "layer0": "milifi:items/nuclear/fuel_rod_thorium"
+    },
+    "transform": "forge:default-item"
+  },
+  "variants": {
+    "type": {
+      "fuel_rod_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_technetium"
+        }
+      },
+      "dual_fuel_rod_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_technetium"
+        }
+      },
+      "quad_fuel_rod_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_technetium"
+        }
+      },
+      "depleted_fuel_rod_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_technetium"
+        }
+      },
+      "depleted_dual_fuel_rod_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_technetium"
+        }
+      },
+      "depleted_quad_fuel_rod_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_technetium"
+        }
+      },
+      "nuclear_fuel_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_technetium"
+        }
+      },
+      "fuel_rod_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_promethium"
+        }
+      },
+      "dual_fuel_rod_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_promethium"
+        }
+      },
+      "quad_fuel_rod_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_promethium"
+        }
+      },
+      "depleted_fuel_rod_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_promethium"
+        }
+      },
+      "depleted_dual_fuel_rod_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_promethium"
+        }
+      },
+      "depleted_quad_fuel_rod_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_promethium"
+        }
+      },
+      "nuclear_fuel_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_promethium"
+        }
+      },
+      "fuel_rod_polonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_polonium"
+        }
+      },
+      "dual_fuel_rod_polonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_polonium"
+        }
+      },
+      "quad_fuel_rod_polonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_polonium"
+        }
+      },
+      "depleted_fuel_rod_polonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_polonium"
+        }
+      },
+      "depleted_dual_fuel_rod_polonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_polonium"
+        }
+      },
+      "depleted_quad_fuel_rod_polonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_polonium"
+        }
+      },
+      "nuclear_fuel_polonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_polonium"
+        }
+      },
+      "fuel_rod_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_astatine"
+        }
+      },
+      "dual_fuel_rod_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_astatine"
+        }
+      },
+      "quad_fuel_rod_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_astatine"
+        }
+      },
+      "depleted_fuel_rod_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_astatine"
+        }
+      },
+      "depleted_dual_fuel_rod_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_astatine"
+        }
+      },
+      "depleted_quad_fuel_rod_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_astatine"
+        }
+      },
+      "nuclear_fuel_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_astatine"
+        }
+      },
+      "fuel_rod_radon": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_radon"
+        }
+      },
+      "dual_fuel_rod_radon": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_radon"
+        }
+      },
+      "quad_fuel_rod_radon": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_radon"
+        }
+      },
+      "depleted_fuel_rod_radon": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_radon"
+        }
+      },
+      "depleted_dual_fuel_rod_radon": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_radon"
+        }
+      },
+      "depleted_quad_fuel_rod_radon": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_radon"
+        }
+      },
+      "nuclear_fuel_radon": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_radon"
+        }
+      },
+      "fuel_rod_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_francium"
+        }
+      },
+      "dual_fuel_rod_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_francium"
+        }
+      },
+      "quad_fuel_rod_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_francium"
+        }
+      },
+      "depleted_fuel_rod_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_francium"
+        }
+      },
+      "depleted_dual_fuel_rod_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_francium"
+        }
+      },
+      "depleted_quad_fuel_rod_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_francium"
+        }
+      },
+      "nuclear_fuel_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_francium"
+        }
+      },
+      "fuel_rod_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_radium"
+        }
+      },
+      "dual_fuel_rod_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_radium"
+        }
+      },
+      "quad_fuel_rod_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_radium"
+        }
+      },
+      "depleted_fuel_rod_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_radium"
+        }
+      },
+      "depleted_dual_fuel_rod_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_radium"
+        }
+      },
+      "depleted_quad_fuel_rod_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_radium"
+        }
+      },
+      "nuclear_fuel_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_radium"
+        }
+      },
+      "fuel_rod_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_actinium"
+        }
+      },
+      "dual_fuel_rod_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_actinium"
+        }
+      },
+      "quad_fuel_rod_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_actinium"
+        }
+      },
+      "depleted_fuel_rod_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_actinium"
+        }
+      },
+      "depleted_dual_fuel_rod_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_actinium"
+        }
+      },
+      "depleted_quad_fuel_rod_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_actinium"
+        }
+      },
+      "nuclear_fuel_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_actinium"
+        }
+      },
+      "fuel_rod_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_thorium"
+        }
+      },
+      "dual_fuel_rod_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_thorium"
+        }
+      },
+      "quad_fuel_rod_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_thorium"
+        }
+      },
+      "depleted_fuel_rod_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_thorium"
+        }
+      },
+      "depleted_dual_fuel_rod_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_thorium"
+        }
+      },
+      "depleted_quad_fuel_rod_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_thorium"
+        }
+      },
+      "nuclear_fuel_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_thorium"
+        }
+      },
+      "fuel_rod_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_protactinium"
+        }
+      },
+      "dual_fuel_rod_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_protactinium"
+        }
+      },
+      "quad_fuel_rod_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_protactinium"
+        }
+      },
+      "depleted_fuel_rod_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_protactinium"
+        }
+      },
+      "depleted_dual_fuel_rod_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_protactinium"
+        }
+      },
+      "depleted_quad_fuel_rod_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_protactinium"
+        }
+      },
+      "nuclear_fuel_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_protactinium"
+        }
+      },
+      "fuel_rod_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_neptunium"
+        }
+      },
+      "dual_fuel_rod_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_neptunium"
+        }
+      },
+      "quad_fuel_rod_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_neptunium"
+        }
+      },
+      "depleted_fuel_rod_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_neptunium"
+        }
+      },
+      "depleted_dual_fuel_rod_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_neptunium"
+        }
+      },
+      "depleted_quad_fuel_rod_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_neptunium"
+        }
+      },
+      "nuclear_fuel_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_neptunium"
+        }
+      },
+      "fuel_rod_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_plutonium"
+        }
+      },
+      "dual_fuel_rod_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_plutonium"
+        }
+      },
+      "quad_fuel_rod_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_plutonium"
+        }
+      },
+      "depleted_fuel_rod_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_plutonium"
+        }
+      },
+      "depleted_dual_fuel_rod_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_plutonium"
+        }
+      },
+      "depleted_quad_fuel_rod_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_plutonium"
+        }
+      },
+      "nuclear_fuel_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_plutonium"
+        }
+      },
+      "fuel_rod_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_americium"
+        }
+      },
+      "dual_fuel_rod_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_americium"
+        }
+      },
+      "quad_fuel_rod_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_americium"
+        }
+      },
+      "depleted_fuel_rod_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_americium"
+        }
+      },
+      "depleted_dual_fuel_rod_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_americium"
+        }
+      },
+      "depleted_quad_fuel_rod_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_americium"
+        }
+      },
+      "nuclear_fuel_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_americium"
+        }
+      },
+      "fuel_rod_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_curium"
+        }
+      },
+      "dual_fuel_rod_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_curium"
+        }
+      },
+      "quad_fuel_rod_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_curium"
+        }
+      },
+      "depleted_fuel_rod_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_curium"
+        }
+      },
+      "depleted_dual_fuel_rod_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_curium"
+        }
+      },
+      "depleted_quad_fuel_rod_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_curium"
+        }
+      },
+      "nuclear_fuel_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_curium"
+        }
+      },
+      "fuel_rod_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_berkelium"
+        }
+      },
+      "dual_fuel_rod_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_berkelium"
+        }
+      },
+      "quad_fuel_rod_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_berkelium"
+        }
+      },
+      "depleted_fuel_rod_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_berkelium"
+        }
+      },
+      "depleted_dual_fuel_rod_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_berkelium"
+        }
+      },
+      "depleted_quad_fuel_rod_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_berkelium"
+        }
+      },
+      "nuclear_fuel_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_berkelium"
+        }
+      },
+      "fuel_rod_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_californium"
+        }
+      },
+      "dual_fuel_rod_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_californium"
+        }
+      },
+      "quad_fuel_rod_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_californium"
+        }
+      },
+      "depleted_fuel_rod_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_californium"
+        }
+      },
+      "depleted_dual_fuel_rod_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_californium"
+        }
+      },
+      "depleted_quad_fuel_rod_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_californium"
+        }
+      },
+      "nuclear_fuel_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_californium"
+        }
+      },
+      "fuel_rod_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_einsteinium"
+        }
+      },
+      "dual_fuel_rod_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_einsteinium"
+        }
+      },
+      "quad_fuel_rod_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_einsteinium"
+        }
+      },
+      "depleted_fuel_rod_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_einsteinium"
+        }
+      },
+      "depleted_dual_fuel_rod_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_einsteinium"
+        }
+      },
+      "depleted_quad_fuel_rod_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_einsteinium"
+        }
+      },
+      "nuclear_fuel_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_einsteinium"
+        }
+      },
+      "fuel_rod_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_fermium"
+        }
+      },
+      "dual_fuel_rod_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_fermium"
+        }
+      },
+      "quad_fuel_rod_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_fermium"
+        }
+      },
+      "depleted_fuel_rod_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_fermium"
+        }
+      },
+      "depleted_dual_fuel_rod_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_fermium"
+        }
+      },
+      "depleted_quad_fuel_rod_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_fermium"
+        }
+      },
+      "nuclear_fuel_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_fermium"
+        }
+      },
+      "fuel_rod_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_mendelevium"
+        }
+      },
+      "dual_fuel_rod_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_mendelevium"
+        }
+      },
+      "quad_fuel_rod_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_mendelevium"
+        }
+      },
+      "depleted_fuel_rod_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_mendelevium"
+        }
+      },
+      "depleted_dual_fuel_rod_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_mendelevium"
+        }
+      },
+      "depleted_quad_fuel_rod_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_mendelevium"
+        }
+      },
+      "nuclear_fuel_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_mendelevium"
+        }
+      },
+      "fuel_rod_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_nobelium"
+        }
+      },
+      "dual_fuel_rod_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_nobelium"
+        }
+      },
+      "quad_fuel_rod_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_nobelium"
+        }
+      },
+      "depleted_fuel_rod_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_nobelium"
+        }
+      },
+      "depleted_dual_fuel_rod_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_nobelium"
+        }
+      },
+      "depleted_quad_fuel_rod_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_nobelium"
+        }
+      },
+      "nuclear_fuel_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_nobelium"
+        }
+      },
+      "fuel_rod_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_lawrencium"
+        }
+      },
+      "dual_fuel_rod_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_lawrencium"
+        }
+      },
+      "quad_fuel_rod_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_lawrencium"
+        }
+      },
+      "depleted_fuel_rod_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_lawrencium"
+        }
+      },
+      "depleted_dual_fuel_rod_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_lawrencium"
+        }
+      },
+      "depleted_quad_fuel_rod_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_lawrencium"
+        }
+      },
+      "nuclear_fuel_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_lawrencium"
+        }
+      },
+      "fuel_rod_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_rutherfordium"
+        }
+      },
+      "dual_fuel_rod_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_rutherfordium"
+        }
+      },
+      "quad_fuel_rod_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_rutherfordium"
+        }
+      },
+      "depleted_fuel_rod_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_rutherfordium"
+        }
+      },
+      "depleted_dual_fuel_rod_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_rutherfordium"
+        }
+      },
+      "depleted_quad_fuel_rod_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_rutherfordium"
+        }
+      },
+      "nuclear_fuel_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_rutherfordium"
+        }
+      },
+      "fuel_rod_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_dubnium"
+        }
+      },
+      "dual_fuel_rod_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_dubnium"
+        }
+      },
+      "quad_fuel_rod_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_dubnium"
+        }
+      },
+      "depleted_fuel_rod_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_dubnium"
+        }
+      },
+      "depleted_dual_fuel_rod_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_dubnium"
+        }
+      },
+      "depleted_quad_fuel_rod_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_dubnium"
+        }
+      },
+      "nuclear_fuel_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_dubnium"
+        }
+      },
+      "fuel_rod_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_seaborgium"
+        }
+      },
+      "dual_fuel_rod_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_seaborgium"
+        }
+      },
+      "quad_fuel_rod_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_seaborgium"
+        }
+      },
+      "depleted_fuel_rod_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_seaborgium"
+        }
+      },
+      "depleted_dual_fuel_rod_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_seaborgium"
+        }
+      },
+      "depleted_quad_fuel_rod_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_seaborgium"
+        }
+      },
+      "nuclear_fuel_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_seaborgium"
+        }
+      },
+      "fuel_rod_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_bohrium"
+        }
+      },
+      "dual_fuel_rod_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_bohrium"
+        }
+      },
+      "quad_fuel_rod_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_bohrium"
+        }
+      },
+      "depleted_fuel_rod_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_bohrium"
+        }
+      },
+      "depleted_dual_fuel_rod_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_bohrium"
+        }
+      },
+      "depleted_quad_fuel_rod_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_bohrium"
+        }
+      },
+      "nuclear_fuel_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_bohrium"
+        }
+      },
+      "fuel_rod_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_hassium"
+        }
+      },
+      "dual_fuel_rod_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_hassium"
+        }
+      },
+      "quad_fuel_rod_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_hassium"
+        }
+      },
+      "depleted_fuel_rod_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_hassium"
+        }
+      },
+      "depleted_dual_fuel_rod_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_hassium"
+        }
+      },
+      "depleted_quad_fuel_rod_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_hassium"
+        }
+      },
+      "nuclear_fuel_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_hassium"
+        }
+      },
+      "fuel_rod_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_meitnerium"
+        }
+      },
+      "dual_fuel_rod_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_meitnerium"
+        }
+      },
+      "quad_fuel_rod_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_meitnerium"
+        }
+      },
+      "depleted_fuel_rod_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_meitnerium"
+        }
+      },
+      "depleted_dual_fuel_rod_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_meitnerium"
+        }
+      },
+      "depleted_quad_fuel_rod_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_meitnerium"
+        }
+      },
+      "nuclear_fuel_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_meitnerium"
+        }
+      },
+      "fuel_rod_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_darmstadtium"
+        }
+      },
+      "dual_fuel_rod_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_darmstadtium"
+        }
+      },
+      "quad_fuel_rod_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_darmstadtium"
+        }
+      },
+      "depleted_fuel_rod_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_darmstadtium"
+        }
+      },
+      "depleted_dual_fuel_rod_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_darmstadtium"
+        }
+      },
+      "depleted_quad_fuel_rod_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_darmstadtium"
+        }
+      },
+      "nuclear_fuel_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_darmstadtium"
+        }
+      },
+      "fuel_rod_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_roentgenium"
+        }
+      },
+      "dual_fuel_rod_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_roentgenium"
+        }
+      },
+      "quad_fuel_rod_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_roentgenium"
+        }
+      },
+      "depleted_fuel_rod_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_roentgenium"
+        }
+      },
+      "depleted_dual_fuel_rod_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_roentgenium"
+        }
+      },
+      "depleted_quad_fuel_rod_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_roentgenium"
+        }
+      },
+      "nuclear_fuel_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_roentgenium"
+        }
+      },
+      "fuel_rod_copernicium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_copernicium"
+        }
+      },
+      "dual_fuel_rod_copernicium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_copernicium"
+        }
+      },
+      "quad_fuel_rod_copernicium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_copernicium"
+        }
+      },
+      "depleted_fuel_rod_copernicium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_copernicium"
+        }
+      },
+      "depleted_dual_fuel_rod_copernicium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_copernicium"
+        }
+      },
+      "depleted_quad_fuel_rod_copernicium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_copernicium"
+        }
+      },
+      "nuclear_fuel_copernicium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_copernicium"
+        }
+      },
+      "fuel_rod_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_nihonium"
+        }
+      },
+      "dual_fuel_rod_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_nihonium"
+        }
+      },
+      "quad_fuel_rod_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_nihonium"
+        }
+      },
+      "depleted_fuel_rod_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_nihonium"
+        }
+      },
+      "depleted_dual_fuel_rod_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_nihonium"
+        }
+      },
+      "depleted_quad_fuel_rod_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_nihonium"
+        }
+      },
+      "nuclear_fuel_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_nihonium"
+        }
+      },
+      "fuel_rod_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_flerovium"
+        }
+      },
+      "dual_fuel_rod_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_flerovium"
+        }
+      },
+      "quad_fuel_rod_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_flerovium"
+        }
+      },
+      "depleted_fuel_rod_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_flerovium"
+        }
+      },
+      "depleted_dual_fuel_rod_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_flerovium"
+        }
+      },
+      "depleted_quad_fuel_rod_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_flerovium"
+        }
+      },
+      "nuclear_fuel_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_flerovium"
+        }
+      },
+      "fuel_rod_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_moscovium"
+        }
+      },
+      "dual_fuel_rod_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_moscovium"
+        }
+      },
+      "quad_fuel_rod_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_moscovium"
+        }
+      },
+      "depleted_fuel_rod_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_moscovium"
+        }
+      },
+      "depleted_dual_fuel_rod_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_moscovium"
+        }
+      },
+      "depleted_quad_fuel_rod_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_moscovium"
+        }
+      },
+      "nuclear_fuel_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_moscovium"
+        }
+      },
+      "fuel_rod_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_livermorium"
+        }
+      },
+      "dual_fuel_rod_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_livermorium"
+        }
+      },
+      "quad_fuel_rod_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_livermorium"
+        }
+      },
+      "depleted_fuel_rod_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_livermorium"
+        }
+      },
+      "depleted_dual_fuel_rod_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_livermorium"
+        }
+      },
+      "depleted_quad_fuel_rod_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_livermorium"
+        }
+      },
+      "nuclear_fuel_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_livermorium"
+        }
+      },
+      "fuel_rod_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_tennessine"
+        }
+      },
+      "dual_fuel_rod_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_tennessine"
+        }
+      },
+      "quad_fuel_rod_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_tennessine"
+        }
+      },
+      "depleted_fuel_rod_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_tennessine"
+        }
+      },
+      "depleted_dual_fuel_rod_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_tennessine"
+        }
+      },
+      "depleted_quad_fuel_rod_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_tennessine"
+        }
+      },
+      "nuclear_fuel_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_tennessine"
+        }
+      },
+      "fuel_rod_oganesson": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/fuel_rod_oganesson"
+        }
+      },
+      "dual_fuel_rod_oganesson": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/dual_fuel_rod_oganesson"
+        }
+      },
+      "quad_fuel_rod_oganesson": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/quad_fuel_rod_oganesson"
+        }
+      },
+      "depleted_fuel_rod_oganesson": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_fuel_rod_oganesson"
+        }
+      },
+      "depleted_dual_fuel_rod_oganesson": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_dual_fuel_rod_oganesson"
+        }
+      },
+      "depleted_quad_fuel_rod_oganesson": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/depleted_quad_fuel_rod_oganesson"
+        }
+      },
+      "nuclear_fuel_oganesson": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/nuclear_fuel_oganesson"
+        }
+      },
+      "small_pile_ruthenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_ruthenium"
+        }
+      },
+      "small_pile_samarium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_samarium"
+        }
+      },
+      "small_pile_astatine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_astatine"
+        }
+      },
+      "small_pile_francium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_francium"
+        }
+      },
+      "small_pile_radium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_radium"
+        }
+      },
+      "small_pile_actinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_actinium"
+        }
+      },
+      "small_pile_thorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_thorium"
+        }
+      },
+      "small_pile_technetium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_technetium"
+        }
+      },
+      "small_pile_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_neptunium"
+        }
+      },
+      "small_pile_promethium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_promethium"
+        }
+      },
+      "small_pile_americium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_americium"
+        }
+      },
+      "small_pile_curium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_curium"
+        }
+      },
+      "small_pile_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_berkelium"
+        }
+      },
+      "small_pile_californium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_californium"
+        }
+      },
+      "small_pile_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_einsteinium"
+        }
+      },
+      "small_pile_fermium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_fermium"
+        }
+      },
+      "small_pile_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_mendelevium"
+        }
+      },
+      "small_pile_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_nobelium"
+        }
+      },
+      "small_pile_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_lawrencium"
+        }
+      },
+      "small_pile_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_rutherfordium"
+        }
+      },
+      "small_pile_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_dubnium"
+        }
+      },
+      "small_pile_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_seaborgium"
+        }
+      },
+      "small_pile_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_bohrium"
+        }
+      },
+      "small_pile_hassium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_hassium"
+        }
+      },
+      "small_pile_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_meitnerium"
+        }
+      },
+      "small_pile_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_darmstadtium"
+        }
+      },
+      "small_pile_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_roentgenium"
+        }
+      },
+      "small_pile_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_nihonium"
+        }
+      },
+      "small_pile_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_flerovium"
+        }
+      },
+      "small_pile_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_moscovium"
+        }
+      },
+      "small_pile_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_livermorium"
+        }
+      },
+      "small_pile_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_tennessine"
+        }
+      },
+      "small_pile_ununennium": {
+        "textures": {
+          "layer0": "milifi:items/nuclear/small_pile_ununennium"
+        }
+      }
+    }
+  }
+}

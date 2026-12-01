@@ -1,0 +1,616 @@
+# littletiles (LittleTiles_v1.5.87_mc1.12.2.jar)
+
+# en: Entity not found
+action.entity.notfound=Wesen nicht gefunden
+
+# en: Action cannot be reverted
+action.revert.notavailable=Aktion kann nicht rückgängig gemacht werden
+
+# en: Structure is not loaded
+action.structure.notloaded=Struktur ist nicht geladen
+
+# en: Tile not found
+action.tile.notfound=Teil nicht gefunden
+
+# en: Tile is missing
+action.tile.notthere=Teil fehlt
+
+# en: TileEntity not found
+action.tileentity.notfound=TileEntity nicht gefunden
+
+# en: Activate Child
+animation.event.child.name=Unterstruktur aktivieren
+
+# en: Play Sound Event
+animation.event.sound-event.name=Sound-Ereignis abspielen
+
+# en: black
+color.unit.black=schwarz
+
+# en: cyan
+color.unit.cyan=cyan
+
+# en: magenta
+color.unit.magenta=magenta
+
+# en: units
+color.unit.multiple=Einheiten
+
+# en: unit
+color.unit.single=Einheit
+
+# en: yellow
+color.unit.yellow=gelb
+
+# en: Structure is not loaded
+commands.open.notloaded=Struktur ist nicht geladen
+
+# en: Opens all doors at the given coordinate
+commands.open.usage=Öffnet alle Türen an der angegebenen Koordinate
+
+# en: Number of actions which can be reverted.
+config.littletiles.building.maxSavedActions.comment=Anzahl der Aktionen, die rückgängig gemacht werden können.
+
+# en: 0: any, 1: stone, 2: iron, 3: dimanond.
+config.littletiles.creative.harvestLevelBlock.comment=0: beliebig, 1: Stein, 2: Eisen, 3: Diamant.
+
+# en: Whether animations should push entities (has performance impact)
+config.littletiles.general.enableAnimationCollision.comment=Ob Animationen Wesen schieben sollen (kostet Leistung)
+
+# en: Whether the particle block is visible or not
+config.littletiles.rendering.hideParticleBlock.comment=Ob der Partikelblock sichtbar ist
+
+# en: Number of threads for rendering blocks
+config.littletiles.rendering.renderingThreadCount.comment=Anzahl der Threads zum Rendern von Blöcken
+
+# en: Used to smooth out placement of doors
+config.littletiles.rendering.uploadToVBODirectly.comment=Glättet das Platzieren von Türen
+
+# en: 0: any, 1: stone, 2: iron, 3: dimanond.
+config.littletiles.survival.harvestLevelBlock.comment=0: beliebig, 1: Stein, 2: Eisen, 3: Diamant.
+
+# en: Cannot interact with door (broken connection to child)
+exception.door.brokenchild=Tür nicht benutzbar (Verbindung zur Unterstruktur unterbrochen)
+
+# en: Cannot interact with door (broken connection to parent)
+exception.door.brokenparent=Tür nicht benutzbar (Verbindung zur Hauptstruktur unterbrochen)
+
+# en: Something is in the way
+exception.door.notenoughspace=Etwas ist im Weg
+
+# en: Not enough ingredients
+exception.ingredient.missing=Nicht genug Zutaten
+
+# en: Not enough space for
+exception.ingredient.space=Nicht genug Platz für
+
+# en: circular reference
+exception.pattern.circular=Zirkelbezug
+
+# en: empty
+exception.pattern.empty=leer
+
+# en: broken children
+exception.pattern.novalidchildren=defekte Unterstrukturen
+
+# en: area protected
+exception.permission.area-protected=Gebiet geschützt
+
+# en: Cannot edit more than %s blocks
+exception.permission.convert=Kann nicht mehr als %s Blöcke bearbeiten
+
+# en: Only %s tiles are allowed in block
+exception.permission.density=Nur %s Teile pro Block erlaubt
+
+# en: Pixel Mode
+grabber.mode.pixel=Pixelmodus
+
+# en: Recipe Mode
+grabber.mode.place_preview=Rezeptmodus
+
+# en: Replace Mode
+grabber.mode.replace=Ersetzmodus
+
+# en: right click to drain
+gui.color.rightclick=Rechtsklick zum Leeren
+
+# en: right-turning
+gui.door.axis.clockwise=rechtsdrehend
+
+# en: left-turning
+gui.door.axis.counterclockwise=linksdrehend
+
+# en: Children
+gui.door.children=Unterstrukturen
+
+# en: Closing
+gui.door.close=Schließen
+
+# en: Duration
+gui.door.duration=Dauer
+
+# en: Events
+gui.door.events=Ereignisse
+
+# en: No-Clip
+gui.door.noClip=No-Clip
+
+# en: Opening
+gui.door.open=Öffnen
+
+# en: Pick Sound
+gui.door.pick-sound=Sound wählen
+
+# en: Play Place Sounds
+gui.door.playPlaceSounds=Platziergeräusche abspielen
+
+# en: Allow right click
+gui.door.rightclick=Rechtsklick erlauben
+
+# en: Settings
+gui.door.settings=Einstellungen
+
+# en: Stay Animated
+gui.door.stayAnimated=Animiert bleiben
+
+# en: Listen to signal
+gui.door.useInternalOutput=Auf Signal hören
+
+# en: Craft
+gui.frame_builder.craft=Herstellen
+
+# en: Missing blueprint
+gui.frame_builder.failed=Bauplan fehlt
+
+# en: Height:
+gui.frame_builder.height=Höhe:
+
+# en: Thickness:
+gui.frame_builder.thickness=Dicke:
+
+# en: Width:
+gui.frame_builder.width=Breite:
+
+# en: Okay
+gui.ok=OK
+
+# en: Age
+gui.particle.age=Alter
+
+# en: Deviation
+gui.particle.agedeviation=Abweichung
+
+# en: Count
+gui.particle.count=Anzahl
+
+# en: Gravity
+gui.particle.gravity=Schwerkraft
+
+# en: load preset
+gui.particle.load=Vorlage laden
+
+# en: per
+gui.particle.per=pro
+
+# en: Presets
+gui.particle.preset=Vorlagen
+
+# en: big smoke
+gui.particle.preset.big_smoke=dicker Rauch
+
+# en: confetti
+gui.particle.preset.confetti=Konfetti
+
+# en: flame
+gui.particle.preset.flame=Flamme
+
+# en: note
+gui.particle.preset.note=Note
+
+# en: sand
+gui.particle.preset.sand=Sand
+
+# en: smoke
+gui.particle.preset.smoke=Rauch
+
+# en: water drop
+gui.particle.preset.water_drop=Wassertropfen
+
+# en: Random Color
+gui.particle.randomcolor=Zufällige Farbe
+
+# en: Size
+gui.particle.size=Größe
+
+# en: Deviation
+gui.particle.sizedeviation=Abweichung
+
+# en: Radius
+gui.particle.spread.radius=Radius
+
+# en: X-Side
+gui.particle.spread.speedx=X-Seite
+
+# en: Velocity
+gui.particle.spread.speedy=Geschwindigkeit
+
+# en: Z-Side
+gui.particle.spread.speedz=Z-Seite
+
+# en: Deviation
+gui.particle.spread.spread=Abweichung
+
+# en: Steps
+gui.particle.spread.steps=Schritte
+
+# en: Textures
+gui.particle.texture=Texturen
+
+# en: tick(s)
+gui.particle.tick=Tick(s)
+
+# en: equation
+gui.signal.configuration.input.operation.type.equation=Gleichung
+
+# en: none
+gui.signal.configuration.input.operation.type.none=keine
+
+# en: operation
+gui.signal.configuration.input.operation.type.operation=Operation
+
+# en: pattern
+gui.signal.configuration.input.operation.type.pattern=Muster
+
+# en: result:
+gui.signal.configuration.result=Ergebnis:
+
+# en: save
+gui.signal.configuration.save=speichern
+
+# en: Signals
+gui.signal.events=Signale
+
+# en: Pitch
+gui.sound.pitch=Tonhöhe
+
+# en: Volume
+gui.sound.volume=Lautstärke
+
+# en: Hierarchy
+gui.structure.hierarchy=Hierarchie
+
+# en: Black Bottle
+item.LTColorBottleBlack.name=Schwarze Flasche
+
+# en: Cyan Bottle
+item.LTColorBottleCyan.name=Cyan-Flasche
+
+# en: Magenta Bottle
+item.LTColorBottleMagenta.name=Magenta-Flasche
+
+# en: Yellow Bottle
+item.LTColorBottleYellow.name=Gelbe Flasche
+
+# en: Little Glove
+item.LTGrabber.name=Kleiner Handschuh
+
+# en: Blank-o-matic
+item.LTPremade.blankomatic.name=Blank-o-matic
+
+# en: Little Exporter
+item.LTPremade.exporter.name=Kleiner Exporter
+
+# en: Little Importer
+item.LTPremade.importer.name=Kleiner Importer
+
+# en: Item Holder
+item.LTPremade.item_holder.name=Gegenstandshalter
+
+# en: Particle Emitter
+item.LTPremade.particle_emitter.name=Partikelsender
+
+# en: Signal Display (16 bit)
+item.LTPremade.signal_display_16.name=Signalanzeige (16 Bit)
+
+# en: Single Cable (1-bit)
+item.LTPremade.single_cable1.name=Einzelkabel (1 Bit)
+
+# en: Single Cable (16-bit)
+item.LTPremade.single_cable16.name=Einzelkabel (16 Bit)
+
+# en: Single Cable (4-bit)
+item.LTPremade.single_cable4.name=Einzelkabel (4 Bit)
+
+# en: Single Input (1-bit)
+item.LTPremade.single_input1.name=Einzeleingang (1 Bit)
+
+# en: Single Input (16-bit)
+item.LTPremade.single_input16.name=Einzeleingang (16 Bit)
+
+# en: Single Input (4-bit)
+item.LTPremade.single_input4.name=Einzeleingang (4 Bit)
+
+# en: Single Output (1-bit)
+item.LTPremade.single_output1.name=Einzelausgang (1 Bit)
+
+# en: Single Output (16-bit)
+item.LTPremade.single_output16.name=Einzelausgang (16 Bit)
+
+# en: Single Output (4-bit)
+item.LTPremade.single_output4.name=Einzelausgang (4 Bit)
+
+# en: Structure Builder
+item.LTPremade.structure_builder.name=Strukturbauer
+
+# en: Little Workbench
+item.LTPremade.workbench.name=Kleine Werkbank
+
+# en: Little Blueprint
+item.LTRecipeAdvanced.name=Kleiner Bauplan
+
+# en: LittleTiles
+itemGroup.littletiles=LittleTiles
+
+# en: Configure Advanced
+key.little.config=Erweitert einstellen
+
+# en: Configure Tool
+key.little.config.item=Werkzeug einstellen
+
+# en: Flip Preview
+key.little.flip=Vorschau spiegeln
+
+# en: Mark Preview
+key.little.mark=Vorschau markieren
+
+# en: Redo
+key.little.redo=Wiederholen
+
+# en: Undo
+key.little.undo=Rückgängig
+
+# en: Rotate down
+key.rotatedown=Nach unten drehen
+
+# en: Rotate left
+key.rotateleft=Nach links drehen
+
+# en: Rotate right
+key.rotateright=Nach rechts drehen
+
+# en: Rotate up
+key.rotateup=Nach oben drehen
+
+# en: Low resolution
+markmode.gui.allowlowresolution=Niedrige Auflösung
+
+# en: Switch Position
+markmode.gui.switchpos=Position wechseln
+
+# en: Area
+mode.selection.area=Bereich
+
+# en: All Mode
+placement.mode.all=Alles-Modus
+
+# en: Colorize Mode
+placement.mode.colorize=Einfärbemodus
+
+# en: Default Mode
+placement.mode.default=Standardmodus
+
+# en: Fill Mode
+placement.mode.fill=Füllmodus
+
+# en: Overwrite Mode
+placement.mode.overwrite=Überschreibmodus
+
+# en: Overwrite All Mode
+placement.mode.overwriteall=Alles-überschreiben-Modus
+
+# en: Can place structures.
+placement.mode.placestructure=Kann Strukturen platzieren.
+
+# en: Replace Mode
+placement.mode.replace=Ersetzmodus
+
+# en: Stencil Mode
+placement.mode.stencil=Schablonenmodus
+
+# en: clear
+selection.clear=leeren
+
+# en: Do you really want to clear all content?
+selection.dialog.clear=Willst du wirklich alle Inhalte löschen?
+
+# en: C&B Blocks
+selection.include.cb=C&B-Blöcke
+
+# en: LittleTiles Blocks
+selection.include.lt=LittleTiles-Blöcke
+
+# en: Remember Structures
+selection.include.structure=Strukturen merken
+
+# en: Regular Blocks
+selection.include.vanilla=Normale Blöcke
+
+# en: First position selected [%s,%s,%s]
+selection.mode.area.pos.first=Erste Position gewählt [%s,%s,%s]
+
+# en: Second position selected [%s,%s,%s]
+selection.mode.area.pos.second=Zweite Position gewählt [%s,%s,%s]
+
+# en: Save
+selection.save=Speichern
+
+# en: Scale
+selection.scale=Maßstab
+
+# en: structure name
+selection.structure.name=Strukturname
+
+# en: tile
+selection.structure.tile=Teil
+
+# en: tiles
+selection.structure.tiles=Teile
+
+# en: Ingredients
+selector.ingredients=Zutaten
+
+# en: Box
+shape.box=Quader
+
+# en: Connected Tiles
+shape.connected=Verbundene Teile
+
+# en: Curve
+shape.curve=Kurve
+
+# en: Curved Wall
+shape.curvewall=Gebogene Wand
+
+# en: Cylinder
+shape.cylinder=Zylinder
+
+# en: Inner Slope Corner
+shape.inner_corner=Innere Schrägecke
+
+# en: Outer Slope Corner
+shape.outer_corner=Äußere Schrägecke
+
+# en: Pillar
+shape.pillar=Säule
+
+# en: Pixel Polygon
+shape.polygon=Pixel-Polygon
+
+# en: Pyramid
+shape.pyramid=Pyramide
+
+# en: Slope
+shape.slice=Schräge
+
+# en: Sphere
+shape.sphere=Kugel
+
+# en: Tile
+shape.tile=Teil
+
+# en: Tiles of Type
+shape.type=Teile eines Typs
+
+# en: Wall
+shape.wall=Wand
+
+# en: EQUAL
+signal.mode.equal=GLEICH
+
+# en: EXTENDER
+signal.mode.extender=VERLÄNGERER
+
+# en: PULSE
+signal.mode.pulse=PULS
+
+# en: STABILIZER
+signal.mode.stabilizer=STABILISATOR
+
+# en: THRESHOLD
+signal.mode.threshold=SCHWELLE
+
+# en: TOGGLE
+signal.mode.toggle=UMSCHALTER
+
+# en: Advanced Door
+structure.advancedDoor.name=Erweiterte Tür
+
+# en: Bed
+structure.bed.name=Bett
+
+# en: Doors
+structure.category.door=Türen
+
+# en: Simple
+structure.category.simple=Einfach
+
+# en: Chair
+structure.chair.name=Stuhl
+
+# en: Axis Door
+structure.door.name=Achsentür
+
+# en: Door Activator
+structure.doorActivator.name=Türaktivator
+
+# en: Fixed
+structure.fixed.name=Fest
+
+# en: Item Holder
+structure.item_holder.name=Gegenstandshalter
+
+# en: Ladder
+structure.ladder.name=Leiter
+
+# en: Light
+structure.light.name=Licht
+
+# en: Little Frame
+structure.little_frame.name=Kleiner Rahmen
+
+# en: Message
+structure.message.name=Nachricht
+
+# en: No-clip
+structure.noclip.name=No-clip
+
+# en: None
+structure.none.name=Keine
+
+# en: Sliding Door
+structure.slidingDoor.name=Schiebetür
+
+# en: Storage
+structure.storage.name=Lager
+
+# en: Dyeable Chiseled
+tile.LTColoredBlock.chiseled.name=Gefärbter Block Gemeißelt
+
+# en: Dyeable Strips
+tile.LTColoredBlock.strips.name=Gefärbter Block Streifen
+
+# en: White Lava Block
+tile.LTColoredBlock.white_lava.name=Weißer Lavablock
+
+# en: Dyeable Cork
+tile.LTColoredBlock2.cork.name=Gefärbter Block Kork
+
+# en: Dyeable Gravel
+tile.LTColoredBlock2.gravel.name=Gefärbter Block Kies
+
+# en: Dyeable Sand
+tile.LTColoredBlock2.sand.name=Gefärbter Block Sand
+
+# en: Dyeable Stone
+tile.LTColoredBlock2.stone.name=Gefärbter Block Stein
+
+# en: White Opaque Water
+tile.LTColoredBlock2.white_opaque_water.name=Weißes undurchsichtiges Wasser
+
+# en: White Water
+tile.LTTransparentColoredBlock.white_water.name=Weißes Wasser
+
+# en: Signal Converter
+tile.signal_converter.name=Signalwandler
+
+# en: blocks
+volume.unit.big.multiple=Blöcke
+
+# en: block
+volume.unit.big.single=Block
+
+# en: pixels
+volume.unit.small.multiple=Pixel
+
+# en: pixel
+volume.unit.small.single=Pixel

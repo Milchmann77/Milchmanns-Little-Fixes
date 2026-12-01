@@ -1,0 +1,265 @@
+# cookingforblockheads (CookingForBlockheads_1.12.2-6.5.0.jar)
+
+# en: Kitchen Cabinet
+container.cookingforblockheads:cabinet=Küchenschrank
+
+# en: Kitchen Counter
+container.cookingforblockheads:counter=Küchenarbeitsplatte
+
+# en: Fridge
+container.cookingforblockheads:fridge=Kühlschrank
+
+# en: Fruit Basket
+container.cookingforblockheads:fruit_basket=Obstkorb
+
+# en: Cooking Oven
+container.cookingforblockheads:oven=Backofen
+
+# en: Spice Rack
+container.cookingforblockheads:spice_rack=Gewürzregal
+
+# en: Fridge closes
+cookingforblockheads:subtitle.fridge_close=Kühlschrank schließt
+
+# en: Fridge opens
+cookingforblockheads:subtitle.fridge_open=Kühlschrank öffnet
+
+# en: Oven closes
+cookingforblockheads:subtitle.oven_close=Backofen schließt
+
+# en: Oven opens
+cookingforblockheads:subtitle.oven_open=Backofen öffnet
+
+# en: Toaster starts toasting
+cookingforblockheads:subtitle.toaster_start=Toaster toastet
+
+# en: Toaster finished toasting
+cookingforblockheads:subtitle.toaster_stop=Toaster ist fertig
+
+# en: Not\nenough\ningredients
+gui.cookingforblockheads:no_ingredients=Nicht\ngenug\nZutaten
+
+# en: Select an item\non the right to\nsee its recipe.
+gui.cookingforblockheads:no_selection=Wähle rechts\nein Item, um sein\nRezept zu sehen.
+
+# en: Heating Unit
+item.cookingforblockheads:heating_unit.name=Heizelement
+
+# en: Ice Unit
+item.cookingforblockheads:ice_unit.name=Eisfach
+
+# en: Preservation Chamber
+item.cookingforblockheads:preservation_chamber.name=Frischhaltefach
+
+# en: Cooking for Blockheads
+item.cookingforblockheads:recipe_book_tier0.name=Cooking for Blockheads
+
+# en: Cooking for Blockheads I
+item.cookingforblockheads:recipe_book_tier1.name=Cooking for Blockheads I
+
+# en: Cooking for Blockheads II
+item.cookingforblockheads:recipe_book_tier2.name=Cooking for Blockheads II
+
+# en: Cooking for Blockheads
+itemGroup.cookingforblockheads=Cooking for Blockheads
+
+# en: Cow in a Jar
+jei.cookingforblockheads:cow_jar=Kuh im Glas
+
+# en: Kitchen Cabinet
+tile.cookingforblockheads:cabinet.name=Küchenschrank
+
+# en: Cooking Table
+tile.cookingforblockheads:cooking_table.name=Kochtisch
+
+# en: Kitchen Corner
+tile.cookingforblockheads:corner.name=Küchenecke
+
+# en: Kitchen Counter
+tile.cookingforblockheads:counter.name=Küchenarbeitsplatte
+
+# en: Cow in a Jar
+tile.cookingforblockheads:cow_jar.name=Kuh im Glas
+
+# en: Cutting Board
+tile.cookingforblockheads:cutting_board.name=Schneidebrett
+
+# en: Fridge
+tile.cookingforblockheads:fridge.name=Kühlschrank
+
+# en: Fruit Basket
+tile.cookingforblockheads:fruit_basket.name=Obstkorb
+
+# en: Kitchen Floor
+tile.cookingforblockheads:kitchen_floor.name=Küchenboden
+
+# en: Milk Jar
+tile.cookingforblockheads:milk_jar.name=Milchkrug
+
+# en: Oven
+tile.cookingforblockheads:oven.name=Backofen
+
+# en: Sink
+tile.cookingforblockheads:sink.name=Spüle
+
+# en: Spice Rack
+tile.cookingforblockheads:spice_rack.name=Gewürzregal
+
+# en: Toaster
+tile.cookingforblockheads:toaster.name=Toaster
+
+# en: Tool Rack
+tile.cookingforblockheads:tool_rack.name=Werkzeugregal
+
+# en: Can be placed on the wall above kitchen blocks.
+tooltip.cookingforblockheads:cabinet.description=Lässt sich an der Wand über Küchenblöcken anbringen.
+
+# en: Can be placed in the world.
+tooltip.cookingforblockheads:can_be_placed_in_world=Lässt sich in der Welt platzieren.
+
+# en: Click again to craft
+tooltip.cookingforblockheads:click_to_craft_one=Nochmal klicken zum Herstellen
+
+# en: Shift-Click to craft a stack
+tooltip.cookingforblockheads:click_to_craft_stack=Shift-Klick: einen Stapel herstellen
+
+# en: Right-Click to lock item
+tooltip.cookingforblockheads:click_to_lock=Rechtsklick: Item festhalten
+
+# en: Click to see recipe
+tooltip.cookingforblockheads:click_to_see_recipe=Klicken für das Rezept
+
+# en: Click again to cook
+tooltip.cookingforblockheads:click_to_smelt_one=Nochmal klicken zum Kochen
+
+# en: Shift-Click to cook a stack
+tooltip.cookingforblockheads:click_to_smelt_stack=Shift-Klick: einen Stapel kochen
+
+# en: Right-Click to unlock item
+tooltip.cookingforblockheads:click_to_unlock=Rechtsklick: Item freigeben
+
+# en: Enables crafting abilities.
+tooltip.cookingforblockheads:cooking_table.description=Ermöglicht das Herstellen.
+
+# en: No use in particular.
+tooltip.cookingforblockheads:corner.description=Hat keinen besonderen Nutzen.
+
+# en: Stores ingredients for recipes.
+tooltip.cookingforblockheads:counter.description=Lagert Zutaten für Rezepte.
+
+# en: Slowly produces milk for recipes.
+tooltip.cookingforblockheads:cow_jar.description=Gibt nach und nach Milch für Rezepte.
+
+# en: Provides a cutting board for recipes.
+tooltip.cookingforblockheads:cutting_board.description=Stellt ein Schneidebrett für Rezepte bereit.
+
+# en: This item is deprecated.\nPam's Cutting board can be placed directly now.
+tooltip.cookingforblockheads:cutting_board_deprecated=Dieses Item ist veraltet.\nPams Schneidebrett lässt sich jetzt direkt platzieren.
+
+# en: Dyeable
+tooltip.cookingforblockheads:dyeable=Färbbar
+
+# en: Energy stored: %d/%d
+tooltip.cookingforblockheads:energy_stored=Gespeicherte Energie: %d/%d
+
+# en: Stores ingredients for recipes.
+tooltip.cookingforblockheads:fridge.description=Lagert Zutaten für Rezepte.
+
+# en: Fridge Upgrade
+tooltip.cookingforblockheads:fridge_upgrade=Kühlschrank-Upgrade
+
+# en: Stores fruits for recipes.
+tooltip.cookingforblockheads:fruit_basket.description=Lagert Obst für Rezepte.
+
+# en: Allows to heat an oven using energy.
+tooltip.cookingforblockheads:heating_unit.description=Heizt einen Backofen mit Energie.
+
+# en: Provides snow and ice to recipes.
+tooltip.cookingforblockheads:ice_unit.description=Liefert Schnee und Eis für Rezepte.
+
+# en: No use in particular.
+tooltip.cookingforblockheads:kitchen_floor.description=Hat keinen besonderen Nutzen.
+
+# en: Provides milk to recipes.
+tooltip.cookingforblockheads:milk_jar.description=Liefert Milch für Rezepte.
+
+# en: Missing ingredients to craft
+tooltip.cookingforblockheads:missing_ingredients=Es fehlen Zutaten
+
+# en: Missing oven to cook
+tooltip.cookingforblockheads:missing_oven=Es fehlt ein Backofen
+
+# en: Missing tools to craft
+tooltip.cookingforblockheads:missing_tools=Es fehlen Werkzeuge
+
+# en: Multiblock Kitchen
+tooltip.cookingforblockheads:multiblock_kitchen=Mehrblock-Küche
+
+# en: Enables smelting abilities.
+tooltip.cookingforblockheads:oven.description=Ermöglicht das Garen.
+
+# en: Oven Upgrade
+tooltip.cookingforblockheads:oven_upgrade=Backofen-Upgrade
+
+# en: Prevents the last item of a slot from being used up.
+tooltip.cookingforblockheads:preservation_chamber.description=Verhindert, dass das letzte Item eines Platzes verbraucht wird.
+
+# en: #NoFilter Edition
+tooltip.cookingforblockheads:recipe_book_tier0=#NoFilter-Ausgabe
+
+# en: Shows all food recipes.
+tooltip.cookingforblockheads:recipe_book_tier0.description=Zeigt alle Essensrezepte.
+
+# en: Recipe Book
+tooltip.cookingforblockheads:recipe_book_tier1=Rezeptbuch
+
+# en: Shows food you can make with the\nthings you have in your inventory.
+tooltip.cookingforblockheads:recipe_book_tier1.description=Zeigt Essen, das du aus dem\nmachen kannst, was du dabeihast.
+
+# en: Crafting Book
+tooltip.cookingforblockheads:recipe_book_tier2=Herstellungsbuch
+
+# en: Can craft food using the things\nyou have in your inventory.
+tooltip.cookingforblockheads:recipe_book_tier2.description=Stellt Essen aus dem her,\nwas du im Inventar hast.
+
+# en: Requires Pam's Harvestcraft
+tooltip.cookingforblockheads:requires_pams=Braucht Pam's HarvestCraft
+
+# en: Scroll to select item
+tooltip.cookingforblockheads:scroll_to_switch=Scrollen zum Auswählen
+
+# en: Provides water to recipes.
+tooltip.cookingforblockheads:sink.description=Liefert Wasser für Rezepte.
+
+# en: Sort by Hunger Restored
+tooltip.cookingforblockheads:sort_by_hunger=Nach Hungerpunkten sortieren
+
+# en: Sort by Name
+tooltip.cookingforblockheads:sort_by_name=Nach Name sortieren
+
+# en: Sort by Saturation
+tooltip.cookingforblockheads:sort_by_saturation=Nach Sättigung sortieren
+
+# en: Stores spices and ingredients.
+tooltip.cookingforblockheads:spice_rack.description=Lagert Gewürze und Zutaten.
+
+# en: Magically turns bread into toast.
+tooltip.cookingforblockheads:toaster.description=Macht wie von Zauberhand aus Brot Toast.
+
+# en: Provides tools to recipes.
+tooltip.cookingforblockheads:tool_rack.description=Liefert Werkzeuge für Rezepte.
+
+# en: Upgrade: Heating Unit
+waila.cookingforblockheads:heating_unit=Upgrade: Heizelement
+
+# en: Upgrade: Ice Unit
+waila.cookingforblockheads:ice_unit=Upgrade: Eisfach
+
+# en: Milk Stored: %d/%d
+waila.cookingforblockheads:milk_stored=Milch: %d/%d
+
+# en: Upgrade: Preservation Chamber
+waila.cookingforblockheads:preservation_chamber=Upgrade: Frischhaltefach
+
+# en: Toasting... (%s)
+waila.cookingforblockheads:toast_progress=Toastet... (%s)

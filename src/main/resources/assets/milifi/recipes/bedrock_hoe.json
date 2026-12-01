@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extrautils2"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "milifi:bedrock_tools",
+  "pattern": [
+    "MM",
+    " S",
+    " S"
+  ],
+  "key": {
+    "M": {
+      "item": "extrautils2:decorativebedrock",
+      "data": 2
+    },
+    "S": {
+      "type": "forge:ore_dict",
+      "ore": "stickWood"
+    }
+  },
+  "result": {
+    "item": "milifi:bedrock_hoe"
+  }
+}

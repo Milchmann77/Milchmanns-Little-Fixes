@@ -1,0 +1,187 @@
+# immersiverailroading (ImmersiveRailroading-1.12.2-forge-1.10.0.jar)
+
+# en: Picker Menu
+chat.immersiverailroading:brush.mode.gui=Auswahlmenü
+
+# en: Random (train)
+chat.immersiverailroading:brush.mode.random_coupled=Zufällig (Zug)
+
+# en: Random (stock)
+chat.immersiverailroading:brush.mode.random_single=Zufällig (Fahrzeug)
+
+# en: Mode changed to: %s
+chat.immersiverailroading:brush.mode.set=Modus geändert auf: %s
+
+# en: Locomotive %s does not have radio control equipment
+chat.immersiverailroading:radio.cant_link=Lok %s hat keine Funkfernsteuerung
+
+# en: Card linked to locomotive
+chat.immersiverailroading:radio.link=Karte mit Lok verbunden
+
+# en: Card has no linked locomotive
+chat.immersiverailroading:radio.nolink=Karte ist mit keiner Lok verbunden
+
+# en: Card linked to new locomotive
+chat.immersiverailroading:radio.relink=Karte mit neuer Lok verbunden
+
+# en: Card unlinked from its locomotive
+chat.immersiverailroading:radio.unlink=Karte von ihrer Lok getrennt
+
+# en: The last-locked switch is already unlocked!
+chat.immersiverailroading:switch_state.already_reset=Die zuletzt verriegelte Weiche ist schon entriegelt!
+
+# en: Switch locked to %s
+chat.immersiverailroading:switch_state.locked=Weiche verriegelt auf %s
+
+# en: The last-locked switch has been wirelessly unlocked!
+chat.immersiverailroading:switch_state.reset=Die zuletzt verriegelte Weiche wurde per Funk entriegelt!
+
+# en: Switch unlocked
+chat.immersiverailroading:switch_state.unlocked=Weiche entriegelt
+
+# en: Sneak-Right-Click cycle modes
+gui.immersiverailroading:item.paint_brush.description=Schleichen + Rechtsklick wechselt den Modus
+
+# en: Current mode: %s
+gui.immersiverailroading:item.paint_brush.mode=Aktueller Modus: %s
+
+# en: Last locked switch: %s in %s
+gui.immersiverailroading:item.switch_key.data=Zuletzt verriegelte Weiche: %s in %s
+
+# en: Reverser
+gui.immersiverailroading:label.reverser=Fahrtrichtungsschalter
+
+# en: %s Curvosity
+gui.immersiverailroading:selector.curvosity=%s Kurvigkeit
+
+# en: Grade Crossing
+gui.immersiverailroading:selector.grade_crossing=Bahnübergang
+
+# en: Vertical Smoothing: %s
+gui.immersiverailroading:selector.smoothing=Senkrechtes Glätten: %s
+
+# en: Track Style: %s
+gui.immersiverailroading:selector.track=Gleisart: %s
+
+# en: Modeler:        %s
+gui.immersiverailroading:stock.modeler=Modell:         %s
+
+# en: Pack:            %s
+gui.immersiverailroading:stock.pack=Paket:           %s
+
+# en: Variant:        %s
+gui.immersiverailroading:stock.texture=Variante:       %s
+
+# en: %s Curvosity
+gui.immersiverailroading:track.curvosity=%s Kurvigkeit
+
+# en: Smoothing: %s
+gui.immersiverailroading:track.smoothing=Glätten: %s
+
+# en: Bell
+immersiverailroading:loco_control_mode.bell=Glocke
+
+# en: Reverser
+immersiverailroading:loco_control_mode.reverser=Fahrtrichtungsschalter
+
+# en: Throttle
+immersiverailroading:loco_control_mode.throttle=Fahrschalter
+
+# en: Disabled
+immersiverailroading:redstone_mode.disabled=Deaktiviert
+
+# en: Enabled
+immersiverailroading:redstone_mode.enabled=Aktiviert
+
+# en: Disabled with Redstone
+immersiverailroading:redstone_mode.inverted=Mit Redstone aus
+
+# en: Enabled with Redstone
+immersiverailroading:redstone_mode.required=Mit Redstone an
+
+# en: None
+immersiverailroading:switch_state.none=Keine
+
+# en: Straight
+immersiverailroading:switch_state.straight=Gerade
+
+# en: Diverge
+immersiverailroading:switch_state.turn=Abzweig
+
+# en: Sound Bell
+ir_keys.bell=Glocke läuten
+
+# en: Decrease Independent Brake
+ir_keys.decrease_independent_brake=Zusatzbremse verringern
+
+# en: Increase Independent Brake
+ir_keys.increase_independent_brake=Zusatzbremse erhöhen
+
+# en: Zero Independent Brake
+ir_keys.zero_independent_brake=Zusatzbremse auf null
+
+# en: Door Actuator
+item.immersiverailroading:item_augment.ACTUATOR.name=Türantrieb
+
+# en: Golden Spike
+item.immersiverailroading:item_golden_spike.name=Goldener Schienennagel
+
+# en: Paint Brush
+item.immersiverailroading:item_paint_brush.name=Pinsel
+
+# en: Train Radio-control Card
+item.immersiverailroading:item_radio_control_card.name=Funkfernsteuerkarte
+
+# en: Switch Key
+item.immersiverailroading:item_switch_key.name=Weichenschlüssel
+
+# en: Track Exchanger
+item.immersiverailroading:item_track_exchanger.name=Gleistauscher
+
+# en: Crankshaft
+part.immersiverailroading:component.crankshaft=Kurbelwelle
+
+# en: Drive Shaft
+part.immersiverailroading:component.drive_shaft=Antriebswelle
+
+# en: Fan
+part.immersiverailroading:component.fan=Lüfter
+
+# en: Final Drive
+part.immersiverailroading:component.final_drive=Achsgetriebe
+
+# en: Fluid Coupling
+part.immersiverailroading:component.fluid_coupling=Strömungskupplung
+
+# en: Gearbox
+part.immersiverailroading:component.gearbox=Getriebe
+
+# en: Rear Frame
+part.immersiverailroading:component.rear_frame=Hinterrahmen
+
+# en: Steam Chest
+part.immersiverailroading:component.steam_chest_pos=Schieberkasten
+
+# en: Torque Converter
+part.immersiverailroading:component.torque_converter=Drehmomentwandler
+
+# en: Valve Gear Component
+part.immersiverailroading:component.valve_rod=Steuerungsteil
+
+# en: Wheel Driver
+part.immersiverailroading:component.wheel_driver_pos=Radantrieb
+
+# en: Custom Curve
+track.immersiverailroading:class.custom=Eigene Kurve
+
+# en: Both
+track.immersiverailroading:smoothing.both=Beides
+
+# en: Far
+track.immersiverailroading:smoothing.far=Fern
+
+# en: Near
+track.immersiverailroading:smoothing.near=Nah
+
+# en: Neither
+track.immersiverailroading:smoothing.neither=Keins

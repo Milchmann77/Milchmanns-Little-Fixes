@@ -1,0 +1,190 @@
+# treecapitator ([1.12]TreeCapitator-client-1.43.0.jar)
+
+# en: Enable Auto Axe Detection
+bspkrs.tc.configgui.allowAutoAxeDetection=Äxte automatisch erkennen
+
+# en: Enable Auto Tree Detection
+bspkrs.tc.configgui.allowAutoTreeDetection=Bäume automatisch erkennen
+
+# en: Enable Debug Logging
+bspkrs.tc.configgui.allowDebugLogging=Debug-Log aktivieren
+
+# en: Enable Item Damage
+bspkrs.tc.configgui.allowItemDamage=Werkzeug nutzt sich ab
+
+# en: Allow More Blocks Than Damage Left
+bspkrs.tc.configgui.allowMoreBlocksThanDamage=Mehr Blöcke fällen, als Haltbarkeit übrig ist
+
+# en: Enable Ore Dictionary Block Scan
+bspkrs.tc.configgui.allowOreDictionaryLookup=Blöcke im OreDict suchen
+
+# en: Enable Smart Tree Detection
+bspkrs.tc.configgui.allowSmartTreeDetection=Schlaue Baumerkennung
+
+# en: Axe Item ID List
+bspkrs.tc.configgui.axeIDList=Item-IDs der Äxte
+
+# en: Log Block ID Blacklist
+bspkrs.tc.configgui.blockIDBlacklist=Ausgeschlossene Stamm-Block-IDs
+
+# en: Break Speed Multiplier
+bspkrs.tc.configgui.breakSpeedModifier=Faktor Abbaugeschwindigkeit
+
+# en: General Settings
+bspkrs.tc.configgui.ctgy.general_settings=Allgemeine Einstellungen
+
+# en: Break Speed Settings
+bspkrs.tc.configgui.ctgy.general_settings.break_speed_settings=Abbaugeschwindigkeit
+
+# en: Enchantment Mode
+bspkrs.tc.configgui.ctgy.general_settings.enchantment_mode_settings=Verzauberungsmodus
+
+# en: Settings to tune how Enchantment Mode works.
+bspkrs.tc.configgui.ctgy.general_settings.enchantment_mode_settings.tooltip=Einstellungen für den Verzauberungsmodus.
+
+# en: Item Settings
+bspkrs.tc.configgui.ctgy.general_settings.item_settings=Items
+
+# en: Miscellaneous Settings
+bspkrs.tc.configgui.ctgy.general_settings.miscellaneous_settings=Sonstiges
+
+# en: Mod Settings Used to Tune How Treecapitator Works
+bspkrs.tc.configgui.ctgy.general_settings.tooltip=Einstellungen, wie TreeCapitator arbeitet
+
+# en: Tree Chop Behavior
+bspkrs.tc.configgui.ctgy.general_settings.tree_chop_behavior_settings=Verhalten beim Fällen
+
+# en: Tree and Mod Configuration
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs=Bäume und Mods
+
+# en: Vanilla Trees and Items
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs.1_vanilla_trees_and_items=Vanilla-Bäume und -Items
+
+# en: Increasing Item Damage Amount
+bspkrs.tc.configgui.damageIncreaseAmount=Zunahme der Abnutzung
+
+# en: Item Damage Multiplier
+bspkrs.tc.configgui.damageMultiplier=Faktor Abnutzung
+
+# en: Destroy Leaves
+bspkrs.tc.configgui.destroyLeaves=Laub zerstören
+
+# en: Disable Drops in Creative Mode
+bspkrs.tc.configgui.disableCreativeDrops=Keine Drops im Kreativmodus
+
+# en: Disable in Creative Mode
+bspkrs.tc.configgui.disableInCreative=Im Kreativmodus aus
+
+# en: [Global] Flag to disable Treecapitation in Creative mode.
+bspkrs.tc.configgui.disableInCreative.tooltip=[Global] Schaltet das Baumfällen im Kreativmodus ab.
+
+# en: Enable Enchantment Mode
+bspkrs.tc.configgui.enableEnchantmentMode=Verzauberungsmodus an
+
+# en: Enabled
+bspkrs.tc.configgui.enabled=Aktiviert
+
+# en: Treecapitating Enchantment ID
+bspkrs.tc.configgui.enchantmentID=ID der Verzauberung Baumfäller
+
+# en: Increase Damage Every X Blocks
+bspkrs.tc.configgui.increaseDamageEveryXBlocks=Abnutzung alle X Blöcke erhöhen
+
+# en: Axe/Shears Item ID Blacklist
+bspkrs.tc.configgui.itemIDBlacklist=Ausgeschlossene Äxte/Scheren (Item-IDs)
+
+# en: Items Drop In Place
+bspkrs.tc.configgui.itemsDropInPlace=Items fallen an Ort und Stelle
+
+# en: Leaves
+bspkrs.tc.configgui.leaves=Laub
+
+# en: Logs
+bspkrs.tc.configgui.logs=Stämme
+
+# en: Max Horizontal Leaf Break Dist
+bspkrs.tc.configgui.maxHorLeafBreakDist=Max. waagrechte Reichweite Laub
+
+# en: Max Horizontal Log Break Dist
+bspkrs.tc.configgui.maxHorLogBreakDist=Max. waagrechte Reichweite Stämme
+
+# en: Max Tree ID Leaf Search Dist
+bspkrs.tc.configgui.maxLeafIDDist=Max. Suchweite Laub für Baumerkennung
+
+# en: Max # of logs in trees
+bspkrs.tc.configgui.maxNumberOfBlocksInTree=Max. Zahl Stämme pro Baum
+
+# en: Max Vertical Log Break Dist
+bspkrs.tc.configgui.maxVerLogBreakDist=Max. senkrechte Reichweite Stämme
+
+# en: Min # Leaves to Identify a Tree
+bspkrs.tc.configgui.minLeavesToID=Min. Zahl Laubblöcke für einen Baum
+
+# en: Mod ID
+bspkrs.tc.configgui.modID=Mod-ID
+
+# en: Multi-Mine Mod ID
+bspkrs.tc.configgui.multiMineID=Mod-ID von Multi-Mine
+
+# en: Require an Item to Chop
+bspkrs.tc.configgui.needItem=Zum Fällen ein Werkzeug nötig
+
+# en: Treecapitation Only Travels Upwards
+bspkrs.tc.configgui.onlyDestroyUpwards=Nur nach oben fällen
+
+# en: Ore Dictionary Leaf Strings
+bspkrs.tc.configgui.oreDictionaryLeafStrings=OreDict-Namen für Laub
+
+# en: Ore Dictionary Log Strings
+bspkrs.tc.configgui.oreDictionaryLogStrings=OreDict-Namen für Stämme
+
+# en: Local Config Overrides IMC Msg
+bspkrs.tc.configgui.overrideIMC=Lokale Einstellung schlägt IMC
+
+# en: Require Item In Axe List to Enchant
+bspkrs.tc.configgui.requireItemInAxeListForEnchant=Zum Verzaubern muss das Werkzeug in der Axtliste stehen
+
+# en: Check Leaf Decay When Breaking
+bspkrs.tc.configgui.requireLeafDecayCheck=Beim Abbauen Laubzerfall prüfen
+
+# en: Save IMC Msgs to Local Config
+bspkrs.tc.configgui.saveIMCConfigsToFile=IMC-Nachrichten in der lokalen Einstellung speichern
+
+# en: Shear Leaves
+bspkrs.tc.configgui.shearLeaves=Laub scheren
+
+# en: Shear Vines
+bspkrs.tc.configgui.shearVines=Ranken scheren
+
+# en: Shears Item ID List
+bspkrs.tc.configgui.shearsIDList=Item-IDs der Scheren
+
+# en: Sneak Action
+bspkrs.tc.configgui.sneakAction=Aktion beim Schleichen
+
+# en: Stack Dropped Items
+bspkrs.tc.configgui.stackDrops=Drops stapeln
+
+# en: Break Speed is Linked to Tree Height
+bspkrs.tc.configgui.treeHeightDecidesBreakSpeed=Abbaugeschwindigkeit hängt von der Baumhöhe ab
+
+# en: Tree Height Multiplier
+bspkrs.tc.configgui.treeHeightModifier=Faktor Baumhöhe
+
+# en: [Global] See description for treeHeightDecidesBreakSpeed.
+bspkrs.tc.configgui.treeHeightModifier.tooltip=[Global] Siehe Beschreibung von treeHeightDecidesBreakSpeed.
+
+# en: Enable Advanced Top Log Logic
+bspkrs.tc.configgui.useAdvancedTopLogLogic=Erweiterte Logik für den obersten Stamm
+
+# en: Enable Increasing Item Damage
+bspkrs.tc.configgui.useIncreasingItemDamage=Zunehmende Abnutzung
+
+# en: Enable Strict Log/Leaf Pairing
+bspkrs.tc.configgui.useStrictBlockPairing=Strenge Zuordnung von Stamm und Laub
+
+# en: Local Cfg Overrides IMC Msg Default
+bspkrs.tc.configgui.userConfigOverridesIMC=Lokale Einstellung schlägt IMC-Standard
+
+# en: Treecapitating
+enchantment.treecapitating=Baumfäller

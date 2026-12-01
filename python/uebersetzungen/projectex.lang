@@ -1,0 +1,358 @@
+# projectex (ProjectEX-1.2.0.40.jar)
+
+# en: Balance / Spread
+gui.arcane_tablet.balance=Ausgleichen / Verteilen
+
+# en: Clear
+gui.arcane_tablet.clear=Leeren
+
+# en: Rotate
+gui.arcane_tablet.rotate=Drehen
+
+# en: Can't use this item in Stone Table!
+gui.stone_table.cant_use=Diesen Gegenstand kannst du im Steintisch nicht benutzen!
+
+# en: Arcane Transmutation Tablet
+item.projectex.arcane_tablet.name=Arkane Transmutationsplatte
+
+# en: Colossal Star Drei
+item.projectex.colossal_star_drei.name=Colossal Star Drei
+
+# en: Colossal Star Ein
+item.projectex.colossal_star_ein.name=Colossal Star Ein
+
+# en: Colossal Star Omega
+item.projectex.colossal_star_omega.name=Colossal Star Omega
+
+# en: Colossal Star Sphere
+item.projectex.colossal_star_sphere.name=Colossal Star Sphere
+
+# en: Colossal Star Vier
+item.projectex.colossal_star_vier.name=Colossal Star Vier
+
+# en: Colossal Star Zwei
+item.projectex.colossal_star_zwei.name=Colossal Star Zwei
+
+# en: The Final Star
+item.projectex.final_star.name=Der letzte Stern
+
+# en: The Final Star Shard
+item.projectex.final_star_shard.name=Splitter des letzten Sterns
+
+# en: Knowledge Sharing Book
+item.projectex.knowledge_sharing_book.name=Buch des geteilten Wissens
+
+# en: Magnum Star Drei
+item.projectex.magnum_star_drei.name=Magnum Star Drei
+
+# en: Magnum Star Ein
+item.projectex.magnum_star_ein.name=Magnum Star Ein
+
+# en: Magnum Star Omega
+item.projectex.magnum_star_omega.name=Magnum Star Omega
+
+# en: Magnum Star Sphere
+item.projectex.magnum_star_sphere.name=Magnum Star Sphere
+
+# en: Magnum Star Vier
+item.projectex.magnum_star_vier.name=Magnum Star Vier
+
+# en: Magnum Star Zwei
+item.projectex.magnum_star_zwei.name=Magnum Star Zwei
+
+# en: Blue Matter
+item.projectex.matter.blue.name=Blaue Materie
+
+# en: Clay Matter
+item.projectex.matter.clay.name=Ton-Materie
+
+# en: Cyan Matter
+item.projectex.matter.cyan.name=Türkise Materie
+
+# en: Fading Matter
+item.projectex.matter.fading.name=Verblassende Materie
+
+# en: Gray Matter
+item.projectex.matter.gray.name=Graue Materie
+
+# en: Green Matter
+item.projectex.matter.green.name=Grüne Materie
+
+# en: Lime Matter
+item.projectex.matter.lime.name=Hellgrüne Materie
+
+# en: Magenta Matter
+item.projectex.matter.magenta.name=Magenta Materie
+
+# en: Orange Matter
+item.projectex.matter.orange.name=Orange Materie
+
+# en: Pink Matter
+item.projectex.matter.pink.name=Rosa Materie
+
+# en: Purple Matter
+item.projectex.matter.purple.name=Purpurne Materie
+
+# en: Violet Matter
+item.projectex.matter.violet.name=Violette Materie
+
+# en: White Matter
+item.projectex.matter.white.name=Weiße Materie
+
+# en: Yellow Matter
+item.projectex.matter.yellow.name=Gelbe Materie
+
+# en: Project EX
+itemGroup.projectex=Project EX
+
+# en: Project EX Common
+projectex=Project EX (allgemein)
+
+# en: Blacklist Power Flower from Watch
+projectex.general.blacklist_power_flower_from_watch=Kraftblume von der Uhr ausschließen
+
+# en: EMC Link Max Item Output
+projectex.general.emc_link_max_out=Max. Gegenstandsausgabe der EMC-Verbindung
+
+# en: EMC Screen Position
+projectex.general.emc_screen_position=Position der EMC-Anzeige
+
+# en: Enable Stone Table Whitelist
+projectex.general.enable_stone_table_whitelist=Positivliste des Steintischs aktivieren
+
+# en: Final Star Can Copy Any Item
+projectex.general.final_star_copy_any_item=Letzter Stern kann jeden Gegenstand kopieren
+
+# en: Final Star Can Copy NBT
+projectex.general.final_star_copy_nbt=Letzter Stern kann NBT kopieren
+
+# en: Override EMC Formatter
+projectex.general.override_emc_formatter=EMC-Formatierung übersteuern
+
+# en: Search Type
+projectex.general.search_type=Suchart
+
+# en: Auto-selected
+projectex.general.search_type.autoselected=Automatisch ausgewählt
+
+# en: Auto-selected (JEI Sync)
+projectex.general.search_type.autoselected_jei_sync=Automatisch ausgewählt (JEI-Abgleich)
+
+# en: Normal
+projectex.general.search_type.normal=Normal
+
+# en: Normal (JEI Sync)
+projectex.general.search_type.normal_jei_sync=Normal (JEI-Abgleich)
+
+# en: Stone Table Whitelist
+projectex.general.stone_table_whitelist=Positivliste des Steintischs
+
+# en: Items
+projectex.items=Gegenstände
+
+# en: Collectors
+projectex.items.collectors=Sammler
+
+# en: Power Flowers
+projectex.items.power_flowers=Kraftblumen
+
+# en: Relays
+projectex.items.relays=Relais
+
+# en: Stars
+projectex.items.stars=Sterne
+
+# en: Tome Recipe
+projectex.items.tome=Rezept für den Wälzer
+
+# en: Collector Output
+projectex.tiers.collector_output=Sammlerleistung
+
+# en: Relay Bonus
+projectex.tiers.relay_bonus=Relais-Bonus
+
+# en: Relay Transfer
+projectex.tiers.relay_transfer=Relais-Übertragung
+
+# en: Project EX Client
+projectex_client=Project EX (Client)
+
+# en: Alchemy Table
+tile.projectex.alchemy_table.name=Alchemietisch
+
+# en: Basic Collector [MK1]
+tile.projectex.collector.basic.name=Einfacher Energiesammler [MK1]
+
+# en: Blue Matter Collector [MK8]
+tile.projectex.collector.blue.name=Energiesammler (Blaue Materie) [MK8]
+
+# en: Compressed, Crafting Material
+tile.projectex.collector.compressed=Komprimiert, Herstellungsmaterial
+
+# en: Cyan Matter Collector [MK9]
+tile.projectex.collector.cyan.name=Energiesammler (Türkise Materie) [MK9]
+
+# en: Dark Matter Collector [MK2]
+tile.projectex.collector.dark.name=Energiesammler (Dunkle Materie) [MK2]
+
+# en: Produced EMC: %s/s
+tile.projectex.collector.emc_produced=Erzeugtes EMC: %s/s
+
+# en: Fading Matter Collector [MK15]
+tile.projectex.collector.fading.name=Energiesammler (Verblassende Materie) [MK15]
+
+# en: The Final Collector
+tile.projectex.collector.final.name=Der letzte Energiesammler
+
+# en: Green Matter Collector [MK10]
+tile.projectex.collector.green.name=Energiesammler (Grüne Materie) [MK10]
+
+# en: Lime Matter Collector [MK11]
+tile.projectex.collector.lime.name=Energiesammler (Hellgrüne Materie) [MK11]
+
+# en: Magenta Matter Collector [MK4]
+tile.projectex.collector.magenta.name=Energiesammler (Magenta Materie) [MK4]
+
+# en: Orange Matter Collector [MK13]
+tile.projectex.collector.orange.name=Energiesammler (Orange Materie) [MK13]
+
+# en: Pink Matter Collector [MK5]
+tile.projectex.collector.pink.name=Energiesammler (Rosa Materie) [MK5]
+
+# en: Purple Matter Collector [MK6]
+tile.projectex.collector.purple.name=Energiesammler (Purpurne Materie) [MK6]
+
+# en: Red Matter Collector [MK3]
+tile.projectex.collector.red.name=Energiesammler (Rote Materie) [MK3]
+
+# en: Violet Matter Collector [MK7]
+tile.projectex.collector.violet.name=Energiesammler (Violette Materie) [MK7]
+
+# en: White Matter Collector [MK14]
+tile.projectex.collector.white.name=Energiesammler (Weiße Materie) [MK14]
+
+# en: Yellow Matter Collector [MK12]
+tile.projectex.collector.yellow.name=Energiesammler (Gelbe Materie) [MK12]
+
+# en: Compressed Refined EMC Link
+tile.projectex.compressed_refined_link.name=Komprimierte veredelte EMC-Verbindung
+
+# en: Basic Energy EMC Link
+tile.projectex.energy_link.name=Einfache Energie-EMC-Verbindung
+
+# en: Personal EMC Link
+tile.projectex.personal_link.name=Persönliche EMC-Verbindung
+
+# en: Basic Power Flower Bonsai Pot [MK1]
+tile.projectex.power_flower.basic.name=Einfacher Kraftblumen-Bonsaitopf [MK1]
+
+# en: Blue Matter Power Flower Bonsai Pot [MK8]
+tile.projectex.power_flower.blue.name=Kraftblumen-Bonsaitopf (Blaue Materie) [MK8]
+
+# en: Cyan Matter Power Flower Bonsai Pot [MK9]
+tile.projectex.power_flower.cyan.name=Kraftblumen-Bonsaitopf (Türkise Materie) [MK9]
+
+# en: Dark Matter Power Flower Bonsai Pot [MK2]
+tile.projectex.power_flower.dark.name=Kraftblumen-Bonsaitopf (Dunkle Materie) [MK2]
+
+# en: Fading Matter Power Flower Bonsai Pot [MK15]
+tile.projectex.power_flower.fading.name=Kraftblumen-Bonsaitopf (Verblassende Materie) [MK15]
+
+# en: The Final Power Flower Bonsai Pot
+tile.projectex.power_flower.final.name=Der letzte Kraftblumen-Bonsaitopf
+
+# en: Green Matter Power Flower Bonsai Pot [MK10]
+tile.projectex.power_flower.green.name=Kraftblumen-Bonsaitopf (Grüne Materie) [MK10]
+
+# en: Lime Matter Power Flower Bonsai Pot [MK11]
+tile.projectex.power_flower.lime.name=Kraftblumen-Bonsaitopf (Hellgrüne Materie) [MK11]
+
+# en: Magenta Matter Power Flower Bonsai Pot [MK4]
+tile.projectex.power_flower.magenta.name=Kraftblumen-Bonsaitopf (Magenta Materie) [MK4]
+
+# en: Orange Matter Power Flower Bonsai Pot [MK13]
+tile.projectex.power_flower.orange.name=Kraftblumen-Bonsaitopf (Orange Materie) [MK13]
+
+# en: Pink Matter Power Flower Bonsai Pot [MK5]
+tile.projectex.power_flower.pink.name=Kraftblumen-Bonsaitopf (Rosa Materie) [MK5]
+
+# en: Purple Matter Power Flower Bonsai Pot [MK6]
+tile.projectex.power_flower.purple.name=Kraftblumen-Bonsaitopf (Purpurne Materie) [MK6]
+
+# en: Red Matter Power Flower Bonsai Pot [MK3]
+tile.projectex.power_flower.red.name=Kraftblumen-Bonsaitopf (Rote Materie) [MK3]
+
+# en: Violet Matter Power Flower Bonsai Pot [MK7]
+tile.projectex.power_flower.violet.name=Kraftblumen-Bonsaitopf (Violette Materie) [MK7]
+
+# en: White Matter Power Flower Bonsai Pot [MK14]
+tile.projectex.power_flower.white.name=Kraftblumen-Bonsaitopf (Weiße Materie) [MK14]
+
+# en: Yellow Matter Power Flower Bonsai Pot [MK12]
+tile.projectex.power_flower.yellow.name=Kraftblumen-Bonsaitopf (Gelbe Materie) [MK12]
+
+# en: Refined EMC Link
+tile.projectex.refined_link.name=Veredelte EMC-Verbindung
+
+# en: Basic Relay [MK1]
+tile.projectex.relay.basic.name=Einfaches Relais [MK1]
+
+# en: Blue Matter Relay [MK8]
+tile.projectex.relay.blue.name=Relais (Blaue Materie) [MK8]
+
+# en: Cyan Matter Relay [MK9]
+tile.projectex.relay.cyan.name=Relais (Türkise Materie) [MK9]
+
+# en: Dark Matter Relay [MK2]
+tile.projectex.relay.dark.name=Relais (Dunkle Materie) [MK2]
+
+# en: Fading Matter Relay [MK15]
+tile.projectex.relay.fading.name=Relais (Verblassende Materie) [MK15]
+
+# en: The Final Relay
+tile.projectex.relay.final.name=Das letzte Relais
+
+# en: Green Matter Relay [MK10]
+tile.projectex.relay.green.name=Relais (Grüne Materie) [MK10]
+
+# en: Lime Matter Relay [MK11]
+tile.projectex.relay.lime.name=Relais (Hellgrüne Materie) [MK11]
+
+# en: Magenta Matter Relay [MK4]
+tile.projectex.relay.magenta.name=Relais (Magenta Materie) [MK4]
+
+# en: Max EMC Transfer: %s/s
+tile.projectex.relay.max_transfer=Max. EMC-Übertragung: %s/s
+
+# en: Orange Matter Relay [MK13]
+tile.projectex.relay.orange.name=Relais (Orange Materie) [MK13]
+
+# en: Pink Matter Relay [MK5]
+tile.projectex.relay.pink.name=Relais (Rosa Materie) [MK5]
+
+# en: Purple Matter Relay [MK6]
+tile.projectex.relay.purple.name=Relais (Purpurne Materie) [MK6]
+
+# en: Red Matter Relay [MK3]
+tile.projectex.relay.red.name=Relais (Rote Materie) [MK3]
+
+# en: Relay Bonus: %s/s
+tile.projectex.relay.relay_bonus=Relais-Bonus: %s/s
+
+# en: Violet Matter Relay [MK7]
+tile.projectex.relay.violet.name=Relais (Violette Materie) [MK7]
+
+# en: White Matter Relay [MK14]
+tile.projectex.relay.white.name=Relais (Weiße Materie) [MK14]
+
+# en: Yellow Matter Relay [MK12]
+tile.projectex.relay.yellow.name=Relais (Gelbe Materie) [MK12]
+
+# en: Learn
+tile.projectex.stone_table.learn=Lernen
+
+# en: Stone Transmutation Table
+tile.projectex.stone_table.name=Stein-Transmutationstisch
+
+# en: Unlearn
+tile.projectex.stone_table.unlearn=Verlernen

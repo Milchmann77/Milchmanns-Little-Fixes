@@ -34,6 +34,7 @@ public class ItemBlockSnowMelter extends ItemBlock {
         if (energy > 0) {
             tooltip.add(TextFormatting.GOLD + I18n.format(getUnlocalizedName() + ".energy", String.format("%,d", energy)));
         }
+        tooltip.add(TextFormatting.GRAY + "" + TextFormatting.ITALIC + I18n.format(getUnlocalizedName() + ".redstone"));
         if (BlockSnowMelter.wrenchable()) {
             tooltip.add(TextFormatting.GRAY + "" + TextFormatting.ITALIC + I18n.format(getUnlocalizedName() + ".wrench"));
         }

@@ -2,8 +2,11 @@ package net.milchmann77.milifi.needs;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Random;
+import java.util.Set;
 import java.util.UUID;
 
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
@@ -19,6 +22,7 @@ import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.init.SoundEvents;
 import net.minecraft.item.ItemStack;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumHand;
 import net.minecraft.util.SoundCategory;
@@ -77,6 +81,13 @@ public class NeedsHandler {
      * Tick nachgezaehlt werden. Nur auf dem Server-Thread benutzt.
      */
     private final Map<UUID, List<Bite>> pendingBites = new HashMap<UUID, List<Bite>>();
+
+    /**
+     * Wer auf der Toilette Blase und Darm schon einmal leer hatte und jetzt nur
+     * noch sitzt (AFKacken) - Aufstehen ist dann der normale Schluss, auch wenn
+     * inzwischen ein Schluck nachgekommen ist. Nur auf dem Server-Thread benutzt.
+     */
+    private final Set<UUID> emptied = new HashSet<UUID>();
 
     /** Was vor dem Rechtsklick in welchem Platz lag. */
     private static final class Bite {
@@ -478,14 +489,12 @@ public class NeedsHandler {
 
         // 1200 Ticks sind eine Minute. Zum Grundtempo kommt ein Anteil dessen,
         // was noch unterwegs ist - nach mehreren Mahlzeiten geht es schneller.
-        // Waehrend eines Geschaefts ruht die Verdauung: auf der Toilette geht
-        // der Vorrat ohnehin direkt ab, und der Stand soll im Sitzen nicht
-        // wieder steigen.
-        if (needs.getActivePos() == null) {
-            needs.digest(Milchmann77ConfigHandler.needsDigestPerMinute / 1200.0D,
-                    Milchmann77ConfigHandler.needsDigestPercentPerMinute / 100.0D / 1200.0D,
-                    CHECK_INTERVAL);
-        }
+        // Auch auf der Toilette: Was dabei in Blase und Darm ankommt, geht dort
+        // gleich weiter in die Schuessel (relieve) - 2 Liter Tee kommen auch im
+        // Sitzen nur nach und nach.
+        needs.digest(Milchmann77ConfigHandler.needsDigestPerMinute / 1200.0D,
+                Milchmann77ConfigHandler.needsDigestPercentPerMinute / 100.0D / 1200.0D,
+                CHECK_INTERVAL);
 
         if (Milchmann77ConfigHandler.bladderEnabled) {
             check(player, needs, false,
@@ -510,6 +519,12 @@ public class NeedsHandler {
         int capacity = Math.max(1, capacityRaw);
 
         if (amount >= capacity) {
+            if (relievingNow(needs, bowel)) {
+                // Sitzt er auf der Toilette (die Blase: auch am Urinal oder
+                // Waschbecken), geht es dort hinein - kein Unfall daneben, auch
+                // wenn er erst noch pinkelt (relieve: ein voller Darm wartet nicht).
+                return;
+            }
             if (bowel) {
                 bowelAccident(player, needs);
             } else {
@@ -536,6 +551,14 @@ public class NeedsHandler {
         } else {
             needs.setWarned(bowel, false);
         }
+    }
+
+    /**
+     * Wird das gerade an Toilette, Urinal oder Waschbecken erledigt? Die Blase an
+     * allen dreien, der Darm nur auf der Toilette.
+     */
+    static boolean relievingNow(INeeds needs, boolean bowel) {
+        return needs.getActivePos() != null && (!bowel || !needs.isActiveUrinal());
     }
 
     /**
@@ -567,25 +590,40 @@ public class NeedsHandler {
             world.playSound(null, sewage, SoundEvents.ENTITY_GENERIC_SPLASH,
                     SoundCategory.PLAYERS, 0.6F, 1.4F);
             player.sendMessage(new TextComponentTranslation("milifi.needs.urine.accident.water"));
+            shame(player, false);
             return;
         }
 
-        // Unter die Fuesse, und liegt dort schon eine, direkt daneben.
+        // Unter die Fuesse, und liegt dort schon eine, direkt daneben. Ohne
+        // Boden unter den Fuessen (im Sprung, im Flug) faellt sie hinunter.
         BlockPos spot = PuddleSpot.find(world, feet, player.posX, player.posZ);
+        if (spot == null && PuddleGravity.canDropFrom(world, feet)) {
+            spot = feet;
+        }
         if (spot != null) {
             world.setBlockState(spot, MilifiBlocks.puddle.getDefaultState(), 3);
             TileEntity te = world.getTileEntity(spot);
             if (te instanceof TileEntityPuddle) {
                 ((TileEntityPuddle) te).setOwner(player.getUniqueID(), player.getName());
             }
+        } else if (!world.getBlockState(feet).getMaterial().isLiquid()) {
+            // Eine Pfuetze muss immer entstehen - wo keine hinpasst, laeuft es
+            // als Abwasser davon: an den Fuessen oder, wo die stecken, darueber.
+            // Im Wasser nicht: dort gilt allein needsPolluteWater (oben).
+            sewage = SewageTanks.placeSewage(world, feet);
+            if (sewage == null) {
+                sewage = SewageTanks.placeSewage(world, feet.up());
+            }
         }
 
         needs.setUrine(0);
 
-        world.playSound(null, spot != null ? spot : feet, SoundEvents.ENTITY_GENERIC_SPLASH,
+        BlockPos where = spot != null ? spot : sewage != null ? sewage : feet;
+        world.playSound(null, where, SoundEvents.ENTITY_GENERIC_SPLASH,
                 SoundCategory.PLAYERS, 0.6F, 1.4F);
-        player.sendMessage(new TextComponentTranslation(spot != null
-                ? "milifi.needs.urine.accident" : "milifi.needs.urine.accident.nospace"));
+        player.sendMessage(new TextComponentTranslation(spot != null ? "milifi.needs.urine.accident"
+                : sewage != null ? "milifi.needs.urine.accident.sewage" : "milifi.needs.urine.accident.nospace"));
+        shame(player, false);
     }
 
     private void bowelAccident(EntityPlayer player, INeeds needs) {
@@ -603,6 +641,46 @@ public class NeedsHandler {
                 SoundCategory.PLAYERS, Milchmann77ConfigHandler.fartVolume, 0.8F);
         player.sendMessage(new TextComponentTranslation(sewage != null
                 ? "milifi.needs.feces.accident.water" : "milifi.needs.feces.accident"));
+        shame(player, true);
+    }
+
+    /** So viele Sprueche je Art stehen in den Sprachdateien: milifi.needs.shame.urine.1 bis .25, feces ebenso. */
+    static final int SHAME_LINES = 25;
+    private static final Random SHAME_RANDOM = new Random();
+    /** Der zuletzt gezeigte Spruch je Art (0-basiert) - nie zweimal hintereinander derselbe. */
+    private static int lastUrineShame = -1;
+    private static int lastFecesShame = -1;
+
+    /**
+     * Alle sollen es mitbekommen: ein Spruch im Chat des ganzen Servers, jedes
+     * Mal ein anderer - gelb fuers Einnaessen, braun (Gold) fuers Einkacken.
+     * Uebersetzt wird beim Empfaenger, jeder liest ihn in seiner Sprache.
+     */
+    static void shame(EntityPlayer player, boolean feces) {
+        MinecraftServer server = player.getServer();
+        if (!Milchmann77ConfigHandler.needsShameMessages || server == null) {
+            return;
+        }
+        int last = feces ? lastFecesShame : lastUrineShame;
+        int pick = pickShame(SHAME_RANDOM, last);
+        if (feces) {
+            lastFecesShame = pick;
+        } else {
+            lastUrineShame = pick;
+        }
+        TextComponentTranslation text = new TextComponentTranslation(
+                "milifi.needs.shame." + (feces ? "feces." : "urine.") + (pick + 1), player.getDisplayName());
+        text.setStyle(new Style().setColor(feces ? TextFormatting.GOLD : TextFormatting.YELLOW));
+        server.getPlayerList().sendMessage(text);
+    }
+
+    /** Ein zufaelliger Spruch 0 .. SHAME_LINES-1, nicht der letzte (last, -1: keiner). */
+    static int pickShame(Random random, int last) {
+        if (last < 0 || last >= SHAME_LINES) {
+            return random.nextInt(SHAME_LINES);
+        }
+        int pick = random.nextInt(SHAME_LINES - 1);
+        return pick >= last ? pick + 1 : pick;
     }
 
     /** Setzt ein Haeufchen in die Welt. Auch fuer Tiere gedacht. */
@@ -800,9 +878,10 @@ public class NeedsHandler {
         } else {
             Entity seat = player.getRidingEntity();
             if (seat == null || seat.getDistanceSq(pos) > 4.0D) {
-                // Aufgestanden. Sind Blase und Darm leer, ist das der normale
-                // Schluss - auch wenn noch etwas unterwegs war. Sonst ein Abbruch.
-                if (urine + feces <= 0) {
+                // Aufgestanden. Waren Blase und Darm einmal leer, ist das der
+                // normale Schluss - auch wenn seitdem ein Schluck nachgekommen
+                // ist oder noch etwas unterwegs war. Sonst ein Abbruch.
+                if (urine + feces <= 0 || emptied.contains(player.getUniqueID())) {
                     finish(player, needs, pos, kind);
                 } else {
                     stop(player, needs, "milifi.needs.interrupted");
@@ -811,32 +890,30 @@ public class NeedsHandler {
             }
         }
 
-        // Erst die Blase, dann der Darm - nacheinander, nicht gleichzeitig.
+        // Erst die Blase, dann der Darm - nacheinander, nicht gleichzeitig. Ist der
+        // Darm aber schon voll (100 %), wartet er nicht, bis die Blase leer ist:
+        // dann geht beides zugleich.
         int rate = Math.max(1, Milchmann77ConfigHandler.needsRelievePerTick);
         int fromUrine = Math.min(rate, urine);
-        int fromFeces = Math.min(rate - fromUrine, feces);
-        boolean transit = false;
+        boolean bowelFull = feces >= Math.max(1, Milchmann77ConfigHandler.bowelCapacity);
+        int fromFeces = Math.min(bowelFull ? rate : rate - fromUrine, feces);
 
         if (fromUrine + fromFeces <= 0) {
             if (urinal) {
                 finish(player, needs, pos, kind);
                 return;
             }
-            // Beides leer, und man sitzt noch: jetzt geht ab, was noch
-            // unterwegs ist - in derselben Reihenfolge, und so lange, bis man
-            // aufsteht. Die Verdauung ruht dabei (siehe onPlayerTick), sonst
-            // stiege der Stand im Sitzen wieder an.
-            int drain = Math.max(1, Milchmann77ConfigHandler.needsTransitDrainPerTick);
-            fromUrine = Milchmann77ConfigHandler.bladderEnabled
-                    ? Math.min(drain, needs.getPendingUrine()) : 0;
-            fromFeces = Milchmann77ConfigHandler.bowelEnabled
-                    ? Math.min(drain - fromUrine, needs.getPendingFeces()) : 0;
-            transit = true;
-            if (fromUrine + fromFeces <= 0) {
-                // Auch nichts mehr unterwegs - dann sitzt man eben nur.
-                sound(player, needs, NeedsSync.SOUND_NONE);
-                return;
-            }
+            // Beides leer, und man sitzt noch: AFKacken. Was noch unterwegs ist,
+            // kommt mit der Verdauung nach und nach in Blase und Darm (onPlayerTick)
+            // und geht von dort gleich hier ab. Das Geraeusch laeuft so lange
+            // weiter, wie noch etwas unterwegs ist - sonst ginge es jede Sekunde
+            // an und aus.
+            emptied.add(player.getUniqueID());
+            boolean pendingUrine = Milchmann77ConfigHandler.bladderEnabled && needs.getPendingUrine() > 0;
+            boolean pendingFeces = Milchmann77ConfigHandler.bowelEnabled && needs.getPendingFeces() > 0;
+            sound(player, needs, pendingUrine ? NeedsSync.SOUND_PEE
+                    : pendingFeces ? NeedsSync.SOUND_POOP : NeedsSync.SOUND_NONE);
+            return;
         }
 
         int total = fromUrine + fromFeces;
@@ -857,16 +934,11 @@ public class NeedsHandler {
 
         int takeUrine = Math.min(accepted, fromUrine);
         int takeFeces = Math.min(accepted - takeUrine, fromFeces);
-        if (transit) {
-            needs.addPendingUrine(-takeUrine);
-            needs.addPendingFeces(-takeFeces);
-        } else {
-            if (takeUrine > 0) {
-                needs.setUrine(needs.getUrine() - takeUrine);
-            }
-            if (takeFeces > 0) {
-                needs.setFeces(needs.getFeces() - takeFeces);
-            }
+        if (takeUrine > 0) {
+            needs.setUrine(needs.getUrine() - takeUrine);
+        }
+        if (takeFeces > 0) {
+            needs.setFeces(needs.getFeces() - takeFeces);
         }
 
         // Laeuft in diesem Tick beides, war die Blase eben fertig - dann ist
@@ -892,6 +964,7 @@ public class NeedsHandler {
     }
 
     private void stop(EntityPlayer player, INeeds needs, String message) {
+        emptied.remove(player.getUniqueID());
         needs.setActive(null, false);
         sound(player, needs, NeedsSync.SOUND_NONE);
         if (message != null) {

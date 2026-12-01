@@ -17,6 +17,9 @@ import org.apache.logging.log4j.Logger;
 
 import net.milchmann77.milifi.Milchmann77Constants;
 import net.milchmann77.milifi.item.ItemCrypto;
+import net.minecraft.item.Item;
+import net.minecraft.util.ResourceLocation;
+import net.minecraftforge.registries.IForgeRegistry;
 
 /**
  * Legt alle Krypto-Muenzen aus assets/milifi/coins.txt an.
@@ -99,5 +102,44 @@ public final class MilifiCoins {
 
 		LOG.info("Kryptowaehrungen: {} Muenzen aus {} angelegt.", Integer.valueOf(coins.size()), LIST);
 		return Collections.unmodifiableList(coins);
+	}
+
+	/*
+	 * Jede Muenze heisst wie ihr Kuerzel (milifi:btc). Bekommt ein anderes Item von milifi
+	 * denselben Namen, nimmt Forge das zuerst hin und bricht dann den Start ab, mit einer
+	 * Meldung, die nichts erklaert ("One of more entry values did not copy to the correct
+	 * id") - so ging es dem Geldautomaten neben der Muenze ATM. Darum vorher pruefen und
+	 * mit Namen abbrechen. Neue Bloecke und Items daher mit Unterstrich benennen
+	 * (cash_machine): Ein Kuerzel hat nur A-Z und 0-9 und kann nie so heissen.
+	 */
+
+	/** Vor dem Anlegen der Muenze: Hat schon ein anderes Item ihren Namen? */
+	public static void checkFree(IForgeRegistry<Item> registry, ItemCrypto coin) {
+		ResourceLocation name = coin.getRegistryName();
+		if (registry.containsKey(name)) {
+			Item other = registry.getValue(name);
+			if (other != coin) {
+				throw clash(coin, other);
+			}
+		}
+	}
+
+	/** Ganz am Ende des Anlegens: Hat ein spaeteres Item - etwa ein ItemBlock - einer Muenze den Namen genommen? */
+	public static void checkNames(IForgeRegistry<Item> registry) {
+		for (ItemCrypto coin : COINS) {
+			Item item = registry.getValue(coin.getRegistryName());
+			if (item != null && item != coin) {
+				throw clash(coin, item);
+			}
+		}
+	}
+
+	private static IllegalStateException clash(ItemCrypto coin, Item other) {
+		return new IllegalStateException(String.format(
+				"milifi: Der Name %s ist doppelt vergeben - die Muenze %s aus coins.txt und %s (%s)."
+						+ " Einen der beiden umbenennen; neue Bloecke und Items am besten mit Unterstrich.",
+				coin.getRegistryName(), coin.getSymbol(),
+				other == null ? "?" : other.getClass().getName(),
+				other == null ? "?" : other.getUnlocalizedName()));
 	}
 }

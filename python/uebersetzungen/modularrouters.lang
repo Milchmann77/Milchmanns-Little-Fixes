@@ -1,0 +1,589 @@
+# modularrouters (modular-routers-1.12.2-3.3.0-33.jar)
+
+# en: Merged %d item(s) into the %s
+chatText.misc.inventoryMerged=%d Gegenstände in %s zusammengeführt
+
+# en: §eTarget: §b%s
+chatText.misc.target=§eZiel: §b%s
+
+# en: §eTarget added: §b%s (%d/%d)
+chatText.misc.targetAdded=§eZiel hinzugefügt: §b%s (%d/%d)
+
+# en: §eTarget cleared
+chatText.misc.targetCleared=§eZiel gelöscht
+
+# en: §eTarget removed: §b%s (%d/%d)
+chatText.misc.targetRemoved=§eZiel entfernt: §b%s (%d/%d)
+
+# en: §eTarget set: §b%s
+chatText.misc.targetSet=§eZiel gesetzt: §b%s
+
+# en: §cToo many targets! (max: %d)
+chatText.misc.tooManyTargets=§cZu viele Ziele! (max.: %d)
+
+# en: Added player [%s]
+chatText.security.ADDED=Spieler [%s] hinzugefügt
+
+# en: Player [%s] is already on this upgrade
+chatText.security.ALREADY_ADDED=Spieler [%s] steht schon auf diesem Upgrade
+
+# en: Couldn't add player [%s] (internal error)
+chatText.security.ERROR=Spieler [%s] konnte nicht hinzugefügt werden (interner Fehler)
+
+# en: Security upgrade items full!
+chatText.security.FULL=Sicherheits-Upgrade ist voll!
+
+# en: Player [%s] is not on this uprade
+chatText.security.NOT_PRESENT=Spieler [%s] steht nicht auf diesem Upgrade
+
+# en: Removed player [%s]
+chatText.security.REMOVED=Spieler [%s] entfernt
+
+# en: §c--[Access Denied]--
+chatText.security.accessDenied=§c--[Zugriff verweigert]--
+
+# en: Error
+chatText.subtitle.error=Fehler
+
+# en: Success
+chatText.subtitle.success=Erfolg
+
+# en: *THUD*
+chatText.subtitle.thud=*RUMMS*
+
+# en: §c✘ No Inventory
+chatText.targetValidation.NOT_INVENTORY=§c✘ Kein Inventar
+
+# en: §c✘ Not Loaded
+chatText.targetValidation.NOT_LOADED=§c✘ Nicht geladen
+
+# en: §a✔ Target OK
+chatText.targetValidation.OK=§a✔ Ziel OK
+
+# en: §c✘ Out of Range
+chatText.targetValidation.OUT_OF_RANGE=§c✘ Außer Reichweite
+
+# en: Base router tick rate (with no Speed Upgrades)
+gui.config.baseTickRate=Grund-Tickrate des Routers (ohne Geschwindigkeits-Upgrades)
+
+# en: Misc
+gui.config.ctgy.misc=Sonstiges
+
+# en: Miscellaneous settings
+gui.config.ctgy.misc.tooltip=Sonstige Einstellungen
+
+# en: Modules
+gui.config.ctgy.module=Module
+
+# en: Config settings for Item Router Modules
+gui.config.ctgy.module.tooltip=Einstellungen für die Module des Gegenstandsrouters
+
+# en: Routers
+gui.config.ctgy.router=Router
+
+# en: Config settings for Item Routers
+gui.config.ctgy.router.tooltip=Einstellungen für Gegenstandsrouter
+
+# en: Hard minimum (fastest) router tick rate
+gui.config.hardMinTicks=Feste Mindest-Tickrate des Routers (am schnellsten)
+
+# en: Modular Routers Configuration
+gui.config.mainTitle=Modular-Routers-Einstellungen
+
+# en: Tick rate reduction (speedup) per Speed Upgrade
+gui.config.ticksPerUpgrade=Verringerung der Tickrate (Beschleunigung) pro Geschwindigkeits-Upgrade
+
+# en: Base Range for Vacuum Module (no Range Upgrades)
+gui.config.vacuumBaseRange=Grundreichweite des Saugmoduls (ohne Reichweiten-Upgrades)
+
+# en: Buffer
+guiText.label.buffer=Puffer
+
+# en: Direction
+guiText.label.direction=Richtung
+
+# en: Filters
+guiText.label.filters=Filter
+
+# en: Force
+guiText.label.fluidForceEmpty=Erzwingen
+
+# en: Durability
+guiText.label.inspectionSubject.DURABILITY=Haltbarkeit
+
+# en: Enchantment
+guiText.label.inspectionSubject.ENCHANT=Verzauberung
+
+# en: Energy Level
+guiText.label.inspectionSubject.ENERGY=Energiestand
+
+# en: Fluid Level
+guiText.label.inspectionSubject.FLUID=Füllstand
+
+# en: Food Value
+guiText.label.inspectionSubject.FOOD=Nährwert
+
+# en:  (installed)
+guiText.label.installed= (eingebaut)
+
+# en: Match Any
+guiText.label.matchAll.false=Einer reicht
+
+# en: Match All
+guiText.label.matchAll.true=Alle müssen passen
+
+# en: Modules
+guiText.label.modules=Module
+
+# en: From Player to Item Router
+guiText.label.playerOp.EXTRACT=Vom Spieler zum Gegenstandsrouter
+
+# en: From Item Router to Player
+guiText.label.playerOp.INSERT=Vom Gegenstandsrouter zum Spieler
+
+# en: Armor Slots
+guiText.label.playerSect.ARMOR=Rüstungsplätze
+
+# en: Ender Inventory
+guiText.label.playerSect.ENDER=Ender-Inventar
+
+# en: Main Inventory
+guiText.label.playerSect.MAIN=Hauptinventar
+
+# en: Offhand Slot
+guiText.label.playerSect.OFFHAND=Zweithandplatz
+
+# en: Invalid regular expression
+guiText.label.regexError=Ungültiger regulärer Ausdruck
+
+# en: Upgrades
+guiText.label.upgrades=Upgrades
+
+# en: XP Type
+guiText.label.xpVacuum=Erfahrungsart
+
+# en: Eject
+guiText.label.xpVacuum.eject=Auswerfen
+
+# en: Back
+guiText.tooltip.BACK=Hinten
+
+# en: Whitelist\nAn empty whitelist will match nothing.
+guiText.tooltip.BLACKLIST.1=Positivliste\nEine leere Positivliste passt auf nichts.
+
+# en: Blacklist\nAn empty blacklist will match everything.
+guiText.tooltip.BLACKLIST.2=Sperrliste\nEine leere Sperrliste passt auf alles.
+
+# en: Down
+guiText.tooltip.DOWN=Unten
+
+# en: Front
+guiText.tooltip.FRONT=Vorne
+
+# en: Don't use Oredict
+guiText.tooltip.IGNORE_OREDICT.2=Ore Dictionary nicht verwenden
+
+# en: Left
+guiText.tooltip.LEFT=Links
+
+# en: None
+guiText.tooltip.NONE=Keine
+
+# en: Right
+guiText.tooltip.RIGHT=Rechts
+
+# en: Up
+guiText.tooltip.UP=Oben
+
+# en: Action
+guiText.tooltip.activator.action=Aktion
+
+# en: Look
+guiText.tooltip.activator.lookDirection=Blickrichtung
+
+# en: Sneak
+guiText.tooltip.activator.sneak=Schleichen
+
+# en: All
+guiText.tooltip.allDirections=Alle
+
+# en: Clear Filter
+guiText.tooltip.clearFilter=Filter leeren
+
+# en: §bRedstone Signal Level
+guiText.tooltip.detectorTooltip=§bRedstone-Signalstärke
+
+# en: Distribution Strategy
+guiText.tooltip.distributor.strategy=Verteilungsstrategie
+
+# en: §bPitch (%f → %f)
+guiText.tooltip.flinger.pitch=§bNeigung (%f → %f)
+
+# en: §bSpeed (%f → %f)
+guiText.tooltip.flinger.speed=§bGeschwindigkeit (%f → %f)
+
+# en: §bYaw (%f → %f)
+guiText.tooltip.flinger.yaw=§bDrehung (%f → %f)
+
+# en: Merge Filter\n from §e%s§r @ %s
+guiText.tooltip.mergeFilter=Filter zusammenführen\n aus §e%s§r @ %s
+
+# en: Click to activate mouse-over help
+guiText.tooltip.mouseOverHelp.false=Klicken, um die Maus-Hilfe zu aktivieren
+
+# en: Mouse-over help active \n§7Click to deactivate
+guiText.tooltip.mouseOverHelp.true=Maus-Hilfe aktiv \n§7Klicken zum Deaktivieren
+
+# en: Always
+guiText.tooltip.redstone.ALWAYS=Immer
+
+# en: High
+guiText.tooltip.redstone.HIGH=Hoch
+
+# en: Low
+guiText.tooltip.redstone.LOW=Niedrig
+
+# en: Never
+guiText.tooltip.redstone.NEVER=Nie
+
+# en: Pulsed
+guiText.tooltip.redstone.PULSE=Gepulst
+
+# en: Redstone Mode
+guiText.tooltip.redstone.label=Redstone-Modus
+
+# en: %d Item(s)
+guiText.tooltip.regulator.label=%d Stück
+
+# en: §7§oSneak + Left-Click: remove item from filter
+guiText.tooltip.removeFilterHint=§7§oSchleichen + Linksklick: Gegenstand aus dem Filter entfernen
+
+# en: §bTuned Value (%d → %d)
+guiText.tooltip.tunedValue=§bAbgestimmter Wert (%d → %d)
+
+# en: XP Fluids Ejected
+guiText.tooltip.xpVacuum.ejectFluid=Erfahrungsflüssigkeiten ausgeworfen
+
+# en: Introduction
+guidebook.categories.introduction=Einführung
+
+# en: Item Routers
+guidebook.categories.routers=Gegenstandsrouter
+
+# en: Module Augments
+guidebook.words.augments=Modulerweiterungen
+
+# en: Eco Mode
+guidebook.words.ecoMode=Sparmodus
+
+# en: Overview
+guidebook.words.overview=Übersicht
+
+# en: §l§nModular Routers
+item.GuideBook.name=§l§nModular Routers
+
+# en: Activator Module
+item.activator_module.name=Aktivatormodul
+
+# en: Augment Core
+item.augment_core.name=Erweiterungskern
+
+# en: Blank Module
+item.blank_module.name=Leeres Modul
+
+# en: Blank Upgrade
+item.blank_upgrade.name=Leeres Upgrade
+
+# en: Blast Upgrade
+item.blast_upgrade.name=Explosionsschutz-Upgrade
+
+# en: Breaker Module
+item.breaker_module.name=Abbaumodul
+
+# en: Bulk Item Filter
+item.bulkitem_filter.name=Massen-Gegenstandsfilter
+
+# en: Camouflage Upgrade
+item.camouflage_upgrade.name=Tarn-Upgrade
+
+# en: Detector Module
+item.detector_module.name=Detektormodul
+
+# en: Distributor Module
+item.distributor_module.name=Verteilermodul
+
+# en: Dropper Module
+item.dropper_module.name=Spendermodul
+
+# en: Extruder Module Mk2
+item.extruder2_module.name=Extrudermodul Mk2
+
+# en: Extruder Module Mk1
+item.extruder_module.name=Extrudermodul Mk1
+
+# en: Fast Pickup Augment
+item.fast_pickup_augment.name=Erweiterung: Schnelles Aufheben
+
+# en: Flinger Module
+item.flinger_module.name=Schleudermodul
+
+# en: Fluid Transfer Upgrade
+item.fluid_upgrade.name=Flüssigkeitstransfer-Upgrade
+
+# en: Inspection Filter
+item.inspection_filter.name=Prüffilter
+
+# en: Mimic Augment
+item.mimic_augment.name=Erweiterung: Nachahmung
+
+# en: Mod Filter
+item.mod_filter.name=Mod-Filter
+
+# en: Mod Sorter Module
+item.modsorter_module.name=Mod-Sortiermodul
+
+# en: Muffler Upgrade
+item.muffler_upgrade.name=Schalldämpfer-Upgrade
+
+# en: Security Override Card
+item.override_card.name=Sicherheits-Übersteuerungskarte
+
+# en: Pickup Delay Augment
+item.pickup_delay_augment.name=Erweiterung: Aufhebeverzögerung
+
+# en: Placer Module
+item.placer_module.name=Platziermodul
+
+# en: Player Module
+item.player_module.name=Spielermodul
+
+# en: Puller Module Mk2
+item.puller2_module.name=Ziehmodul Mk2
+
+# en: Puller Module Mk1
+item.puller_module.name=Ziehmodul Mk1
+
+# en: Pushing Augment
+item.pushing_augment.name=Erweiterung: Schieben
+
+# en: Range Down Augment
+item.range_down_augment.name=Erweiterung: Weniger Reichweite
+
+# en: Range Up Augment
+item.range_up_augment.name=Erweiterung: Mehr Reichweite
+
+# en: Range Upgrade
+item.range_upgrade.name=Reichweiten-Upgrade
+
+# en: Range Downgrade
+item.rangedown_upgrade.name=Reichweiten-Downgrade
+
+# en: Receiver Module
+item.receiver_module.name=Empfängermodul
+
+# en: Redstone Augment
+item.redstone_augment.name=Erweiterung: Redstone
+
+# en: Regex Filter
+item.regex_filter.name=Regex-Filter
+
+# en: Regulator Augment
+item.regulator_augment.name=Erweiterung: Regler
+
+# en: Security Upgrade
+item.security_upgrade.name=Sicherheits-Upgrade
+
+# en: Sender Module Mk1
+item.sender1_module.name=Sendermodul Mk1
+
+# en: Sender Module Mk2
+item.sender2_module.name=Sendermodul Mk2
+
+# en: Sender Module Mk3
+item.sender3_module.name=Sendermodul Mk3
+
+# en: Sorter Module
+item.sorter_module.name=Sortiermodul
+
+# en: Speed Upgrade
+item.speed_upgrade.name=Geschwindigkeits-Upgrade
+
+# en: Stack Augment
+item.stack_augment.name=Erweiterung: Stapel
+
+# en: Stack Upgrade
+item.stack_upgrade.name=Stapel-Upgrade
+
+# en: Sync Upgrade
+item.sync_upgrade.name=Synchron-Upgrade
+
+# en: Vacuum Module
+item.vacuum_module.name=Saugmodul
+
+# en: Void Module
+item.void_module.name=Vernichtungsmodul
+
+# en: XP Vacuum Augment
+item.xp_vacuum_augment.name=Erweiterung: Erfahrung saugen
+
+# en: Modular Routers
+itemGroup.modularrouters=Modular Routers
+
+# en: Activate Block
+itemText.activator.action.ACTIVATE_BLOCK=Block aktivieren
+
+# en: Right-click item in buffer
+itemText.activator.action.USE_ITEM=Gegenstand im Puffer rechtsklicken
+
+# en: Right-click item in buffer on nearest entity
+itemText.activator.action.USE_ITEM_ON_ENTITY=Gegenstand im Puffer auf nächstes Wesen rechtsklicken
+
+# en: Look Above
+itemText.activator.direction.ABOVE=Nach oben schauen
+
+# en: Look Below
+itemText.activator.direction.BELOW=Nach unten schauen
+
+# en: Look Level
+itemText.activator.direction.LEVEL=Geradeaus schauen
+
+# en: Augments:
+itemText.augments=Erweiterungen:
+
+# en: %d ticks (%f sec)
+itemText.augments.pickupDelay=%d Ticks (%f s)
+
+# en: %d items/tick
+itemText.augments.stackInfo=%d Gegenstände/Tick
+
+# en: §eCamouflage as: §b%s
+itemText.camouflage.held=§eGetarnt als: §b%s
+
+# en: Furthest First
+itemText.distributor.strategy.FURTHEST_FIRST=Fernste zuerst
+
+# en: Nearest First
+itemText.distributor.strategy.NEAREST_FIRST=Nächste zuerst
+
+# en: Random
+itemText.distributor.strategy.RANDOM=Zufällig
+
+# en: Round Robin
+itemText.distributor.strategy.ROUND_ROBIN=Reihum
+
+# en: §eExtend: §bWith redstone signal > 0
+itemText.extruder.mode.ALWAYS=§eAusfahren: §bBei Redstone-Signal > 0
+
+# en: §eExtend: §bWith redstone signal = 15
+itemText.extruder.mode.HIGH=§eAusfahren: §bBei Redstone-Signal = 15
+
+# en: §eExtend: §bWith redstone signal = 0
+itemText.extruder.mode.LOW=§eAusfahren: §bBei Redstone-Signal = 0
+
+# en: §eExtend: §bNever
+itemText.extruder.mode.NEVER=§eAusfahren: §bNie
+
+# en: §eExtend: §bNever
+itemText.extruder.mode.PULSE=§eAusfahren: §bNie
+
+# en: Template Blocks:
+itemText.extruder2.template=Vorlagenblöcke:
+
+# en: §eFluid Direction: §b%s
+itemText.fluid.direction=§eFlüssigkeitsrichtung: §b%s
+
+# en: Transfer into Router
+itemText.fluid.direction.IN=In den Router übertragen
+
+# en: Transfer out of Router
+itemText.fluid.direction.OUT=Aus dem Router übertragen
+
+# en: §eFluid Rate:§b Up to %d mB / operation
+itemText.fluid.maxTransfer=§eFlussrate:§b Bis zu %d mB / Vorgang
+
+# en: Meta
+itemText.misc.IGNORE_META=Meta
+
+# en: NBT
+itemText.misc.IGNORE_NBT=NBT
+
+# en: Oredict
+itemText.misc.IGNORE_OREDICT=Ore Dictionary
+
+# en: Termination
+itemText.misc.TERMINATE=Abbruch
+
+# en: Blacklist
+itemText.misc.blacklist=Sperrliste
+
+# en: §ePickaxe: §b%s
+itemText.misc.breakerModulePick=§eSpitzhacke: §b%s
+
+# en: • %d item(s) in filter
+itemText.misc.bulkItemFilter.count=• %d Gegenstände im Filter
+
+# en: Flags
+itemText.misc.flags=Optionen
+
+# en: Hold §e§oCtrl§r§7 for info
+itemText.misc.holdCtrl=§e§oStrg§r§7 halten für Infos
+
+# en: • %d mod(s) in filter
+itemText.misc.modFilter.count=• %d Mods im Filter
+
+# en: §fModules: §b%d
+itemText.misc.moduleCount=§fModule: §b%d
+
+# en: Empty
+itemText.misc.noItems=Leer
+
+# en: Operation
+itemText.misc.operation=Betrieb
+
+# en: Range: %s%d §7[base %d, max %d]
+itemText.misc.rangeInfo=Reichweite: %s%d §7[Basis %d, max. %d]
+
+# en: §eSignal Level: §b%d (%s)
+itemText.misc.redstoneLevel=§eSignalstärke: §b%d (%s)
+
+# en: • %d regex(es) in filter
+itemText.misc.regexFilter.count=• %d Regex im Filter
+
+# en: §oThis router has been configured
+itemText.misc.routerConfigured=§oDieser Router wurde eingerichtet
+
+# en: Weak
+itemText.misc.strongSignal.false=Schwach
+
+# en: Strong
+itemText.misc.strongSignal.true=Stark
+
+# en: Whitelist
+itemText.misc.whitelist=Positivliste
+
+# en: %d / %d other player(s):
+itemText.security.count=%d / %d weitere Spieler:
+
+# en: §eOwner: §b%s
+itemText.security.owner=§eBesitzer: §b%s
+
+# en: §eTuned Value: §b%d
+itemText.sync.tuning=§eAbgestimmter Wert: §b%d
+
+# en: • This router's transfer rate: %d mB/tick
+itemText.usage.item.fluidUpgradeRouter=• Übertragungsrate dieses Routers: %d mB/Tick
+
+# en: Reduces range of modules by 1 block per augment.
+itemText.usage.item.range_down_augment=Verringert die Reichweite der Module um 1 Block pro Erweiterung.
+
+# en: §c*** CAUTION ***\nPermanently destroys items in the buffer!
+itemText.usage.item.void_module=§c*** ACHTUNG ***\nVernichtet Gegenstände im Puffer endgültig!
+
+# en: Module Reset
+jei.recipe.reset.name=Modul zurücksetzen
+
+# en: Item Router
+tile.item_router.name=Gegenstandsrouter
+
+# en: Template Frame
+tile.template_frame.name=Vorlagenrahmen

@@ -1,0 +1,856 @@
+# industrialforegoing (industrialforegoing-1.12.2-1.12.13-237.jar)
+
+# en: Invalid Conveyor Upgrade
+conveyor.upgrade.error.name=Ungültiges Förderband-Upgrade
+
+# en: Blinking Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.blinking.name=Blink-Förderband-Upgrade
+
+# en: Bouncing Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.bouncing.name=Sprung-Förderband-Upgrade
+
+# en: Detection Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.detection.name=Erkennungs-Förderband-Upgrade
+
+# en: Dropping Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.dropping.name=Abwurf-Förderband-Upgrade
+
+# en: Extraction Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.extraction.name=Entnahme-Förderband-Upgrade
+
+# en: Insertion Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.insertion.name=Einfüge-Förderband-Upgrade
+
+# en: Splitting Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.splitting.name=Verteiler-Förderband-Upgrade
+
+# en: Blacklist
+conveyor.upgrade.industrialforegoing.tooltip.blacklist=Sperrliste
+
+# en: Horizontal strength
+conveyor.upgrade.industrialforegoing.tooltip.bouncing_horizontal=Waagerechte Stärke
+
+# en: Vertical strength
+conveyor.upgrade.industrialforegoing.tooltip.bouncing_vertical=Senkrechte Stärke
+
+# en: Decrease
+conveyor.upgrade.industrialforegoing.tooltip.decrease=Verringern
+
+# en: Horizontal distance
+conveyor.upgrade.industrialforegoing.tooltip.distance_horizontal=Waagerechter Abstand
+
+# en: Vertical distance
+conveyor.upgrade.industrialforegoing.tooltip.distance_vertical=Senkrechter Abstand
+
+# en: Increase
+conveyor.upgrade.industrialforegoing.tooltip.increase=Erhöhen
+
+# en: Inserting items in all the conveyor
+conveyor.upgrade.industrialforegoing.tooltip.insert_all=Fügt Gegenstände in das ganze Förderband ein
+
+# en: Inserting items touching the upgrade
+conveyor.upgrade.industrialforegoing.tooltip.insert_near=Fügt Gegenstände ein, die das Upgrade berühren
+
+# en: Redstone inverted
+conveyor.upgrade.industrialforegoing.tooltip.redstone_inverted=Redstone umgekehrt
+
+# en: Redstone not inverted
+conveyor.upgrade.industrialforegoing.tooltip.redstone_normal=Redstone nicht umgekehrt
+
+# en: Splitting ratio
+conveyor.upgrade.industrialforegoing.tooltip.splitting_ratio=Teilungsverhältnis
+
+# en: Whitelist
+conveyor.upgrade.industrialforegoing.tooltip.whitelist=Erlaubt-Liste
+
+# en: Pink Slime
+entity.pink_slime.name=Rosa Schleim
+
+# en: Biofuel
+fluid.biofuel=Biokraftstoff
+
+# en: Essence
+fluid.essence=Essenz
+
+# en: Fermented Ore Meat
+fluid.if.ore_fluid_fermented=Fermentiertes Erzfleisch
+
+# en: Raw Ore Meat
+fluid.if.ore_fluid_raw=Rohes Erzfleisch
+
+# en: Pink Slime
+fluid.if.pink_slime=Rosa Schleim
+
+# en: Protein
+fluid.if.protein=Protein
+
+# en: Latex
+fluid.latex=Latex
+
+# en: Liquid Meat
+fluid.meat=Flüssiges Fleisch
+
+# en: Sewage
+fluid.sewage=Abwasser
+
+# en: Sludge
+fluid.sludge=Schlamm
+
+# en: Biofuel Tank
+gui.industrialforegoing.side_config.biofuel_tank=Biokraftstofftank
+
+# en: Black Hole Units
+gui.industrialforegoing.side_config.black_hole_units=Schwarze-Loch-Einheiten
+
+# en: Transformed Items
+gui.industrialforegoing.side_config.change=Umgewandelte Gegenstände
+
+# en: Crafting Grid
+gui.industrialforegoing.side_config.crafting=Werkbankraster
+
+# en: Crops Output
+gui.industrialforegoing.side_config.crops_output=Ausgabe Feldfrüchte
+
+# en: Dye Items
+gui.industrialforegoing.side_config.dye_items=Farbstoff-Gegenstände
+
+# en: Enchanted Books Output
+gui.industrialforegoing.side_config.enchanted_books=Ausgabe verzauberte Bücher
+
+# en: Enchanted Items
+gui.industrialforegoing.side_config.enchanted_items=Verzauberte Gegenstände
+
+# en: Non Enchanted Items Output
+gui.industrialforegoing.side_config.enchantless_items=Ausgabe unverzauberte Gegenstände
+
+# en: Essence Tank
+gui.industrialforegoing.side_config.essence_tank=Essenztank
+
+# en: Essence Tank
+gui.industrialforegoing.side_config.experience_tank=Essenztank
+
+# en: Fertilizer Input
+gui.industrialforegoing.side_config.fertilizer_input=Eingabe Dünger
+
+# en: Item Type Filter
+gui.industrialforegoing.side_config.filter=Gegenstandsart-Filter
+
+# en: Fish Output
+gui.industrialforegoing.side_config.fish_output=Ausgabe Fische
+
+# en: Food Items Input
+gui.industrialforegoing.side_config.food_items=Eingabe Nahrung
+
+# en: Fuel Input
+gui.industrialforegoing.side_config.fuel_input=Eingabe Brennstoff
+
+# en: Glass Bottles Input
+gui.industrialforegoing.side_config.glass_bottles_input=Eingabe Glasflaschen
+
+# en: Ingredients Items Input
+gui.industrialforegoing.side_config.ingredients_items=Eingabe Zutaten
+
+# en: Input
+gui.industrialforegoing.side_config.input=Eingabe
+
+# en: Input Books
+gui.industrialforegoing.side_config.input_books=Eingabe Bücher
+
+# en: Enchanted Books Input
+gui.industrialforegoing.side_config.input_enchanted_books=Eingabe verzauberte Bücher
+
+# en: Enchanted Items Input
+gui.industrialforegoing.side_config.input_enchanted_items=Eingabe verzauberte Gegenstände
+
+# en: Input Items
+gui.industrialforegoing.side_config.input_items=Eingabe Gegenstände
+
+# en: Latex Tank
+gui.industrialforegoing.side_config.latex_tank=Latextank
+
+# en: Lava Tank
+gui.industrialforegoing.side_config.lava_tank=Lavatank
+
+# en: Lens Items
+gui.industrialforegoing.side_config.lens_items=Linsen
+
+# en: Material Process
+gui.industrialforegoing.side_config.material_process=Materialverarbeitung
+
+# en: Meat Tank
+gui.industrialforegoing.side_config.meat_tank=Fleischtank
+
+# en: Mob Drop Output
+gui.industrialforegoing.side_config.mob_drops=Ausgabe Kreaturenbeute
+
+# en: Mob Imprisonment Tool
+gui.industrialforegoing.side_config.mob_imprisonment_tool=Kreaturen-Gefängniswerkzeug
+
+# en: No Enchanted Items
+gui.industrialforegoing.side_config.no_enchanted_items=Keine verzauberten Gegenstände
+
+# en: Ores Input
+gui.industrialforegoing.side_config.ores_input=Eingabe Erze
+
+# en: Output
+gui.industrialforegoing.side_config.output=Ausgabe
+
+# en: Output Items
+gui.industrialforegoing.side_config.output_items=Ausgabe Gegenstände
+
+# en: Output Tank
+gui.industrialforegoing.side_config.output_tank=Ausgabetank
+
+# en: Pink Slime Tank
+gui.industrialforegoing.side_config.pink_slime_tank=Rosa-Schleim-Tank
+
+# en: Potions Items Output
+gui.industrialforegoing.side_config.potions_items=Ausgabe Tränke
+
+# en: Processed Ores Output
+gui.industrialforegoing.side_config.processed_ores_output=Ausgabe verarbeitete Erze
+
+# en: Seeds Input
+gui.industrialforegoing.side_config.seeds_input=Eingabe Samen
+
+# en: Sewage Tank
+gui.industrialforegoing.side_config.sewage_tank=Abwassertank
+
+# en: Sludge Tank
+gui.industrialforegoing.side_config.sludge_tank=Schlammtank
+
+# en: Soulsand
+gui.industrialforegoing.side_config.soulsand=Seelensand
+
+# en: Tank
+gui.industrialforegoing.side_config.tank=Tank
+
+# en: Trade Input
+gui.industrialforegoing.side_config.trade_input=Eingabe Handel
+
+# en: Trade Output
+gui.industrialforegoing.side_config.trade_output=Ausgabe Handel
+
+# en: Villager Mob Imprisonment Tool
+gui.industrialforegoing.side_config.villager_mob_imprisonment_tool=Dorfbewohner-Gefängniswerkzeug
+
+# en: Water Input
+gui.industrialforegoing.side_config.water=Eingabe Wasser
+
+# en: Water Tank
+gui.industrialforegoing.side_config.water_tank=Wassertank
+
+# en: Wither Skulls
+gui.industrialforegoing.side_config.wither_skulls=Witherskelettschädel
+
+# en: Adult Filter
+item.industrialforegoing.adult_filter.name=Erwachsenenfilter
+
+# en: Energy Field Addon
+item.industrialforegoing.energy_field_addon.name=Energiefeld-Erweiterung
+
+# en: Fluid Transfer Addon
+item.industrialforegoing.fluid_transfer_addon.name=Flüssigkeitstransfer-Erweiterung
+
+# en: Fortune Addon
+item.industrialforegoing.fortune_addon.name=Glücks-Erweiterung
+
+# en: Itemstack Transfer Addon
+item.industrialforegoing.itemstack_transfer_addon.name=Gegenstandstransfer-Erweiterung
+
+# en: Leaf Shearing Addon
+item.industrialforegoing.leaf_shearing.name=Laubschnitt-Erweiterung
+
+# en: Range Addon
+item.industrialforegoing.range_addon.name=Reichweiten-Erweiterung
+
+# en: Artificial Dye
+item.industrialforegoing_artificial_dye.name=Künstlicher Farbstoff
+
+# en: Industrial Foregoing's Manual
+item.industrialforegoing_book_manual.name=Handbuch von Industrial Foregoing
+
+# en: Dry Rubber
+item.industrialforegoing_dryrubber.name=Trockener Kautschuk
+
+# en: Fertilizer
+item.industrialforegoing_fertilizer.name=Dünger
+
+# en: Infinity Drill
+item.industrialforegoing_infinity_drill.name=Unendlichkeitsbohrer
+
+# en: Laser Lens
+item.industrialforegoing_laser_lens.name=Laserlinse
+
+# en: Laser Lens (Inverted)
+item.industrialforegoing_laser_lens_inverted.name=Laserlinse (umgekehrt)
+
+# en: Machine Hull
+item.industrialforegoing_machinehull.name=Maschinengehäuse
+
+# en: Meat Feeder
+item.industrialforegoing_meat_feeder.name=Fleischfütterer
+
+# en: Mob Imprisonment Tool
+item.industrialforegoing_mob_imprisonment_tool.name=Kreaturen-Gefängniswerkzeug
+
+# en: Pink Slime
+item.industrialforegoing_pink_slime.name=Rosa Schleim
+
+# en: Pink Slime Ingot
+item.industrialforegoing_pink_slime_ingot.name=Rosa-Schleim-Barren
+
+# en: Plastic
+item.industrialforegoing_plastic.name=Plastik
+
+# en: Inverted Redstone Control
+item.industrialforegoing_redstone_inverted.name=Umgekehrte Redstone-Steuerung
+
+# en: Straw
+item.industrialforegoing_straw.name=Strohhalm
+
+# en: Tiny Dry Rubber
+item.industrialforegoing_tinydryrubber.name=Winziger trockener Kautschuk
+
+# en: Industrial Foregoing
+itemGroup.industrialforegoing=Industrial Foregoing
+
+# en: Action:
+text.industrialforegoing.action=Aktion:
+
+# en: Biomes
+text.industrialforegoing.biomes=Biome
+
+# en: Accepted items:
+text.industrialforegoing.book.accepted_items=Angenommene Gegenstände:
+
+# en: Deprecated use the Black Hole Controller v2.0
+text.industrialforegoing.book.black_hole_controller=Veraltet, nimm den Schwarzes-Loch-Controller v2.0
+
+# en: Agriculture
+text.industrialforegoing.book.category.agriculture=Landwirtschaft
+
+# en: Animal Husbandry
+text.industrialforegoing.book.category.animal_husbandry=Tierhaltung
+
+# en: Conveyor Belts
+text.industrialforegoing.book.category.conveyors=Förderbänder
+
+# en: Generators
+text.industrialforegoing.book.category.generators=Generatoren
+
+# en: Getting Started
+text.industrialforegoing.book.category.getting_started=Erste Schritte
+
+# en: Items
+text.industrialforegoing.book.category.items=Gegenstände
+
+# en: Magic
+text.industrialforegoing.book.category.magic=Magie
+
+# en: Mob Interaction
+text.industrialforegoing.book.category.mob_interaction=Kreaturen
+
+# en: Resource Production
+text.industrialforegoing.book.category.resource_production=Rohstoffgewinnung
+
+# en: Storage
+text.industrialforegoing.book.category.storage=Lagerung
+
+# en: Produced items:
+text.industrialforegoing.book.produced_items=Erzeugte Gegenstände:
+
+# en: Industrial Foregoing's Manual
+text.industrialforegoing.book.title=Handbuch von Industrial Foregoing
+
+# en: Empty player inventory
+text.industrialforegoing.button.blackhole.empty=Spielerinventar leeren
+
+# en: Fill player inventory with items
+text.industrialforegoing.button.blackhole.fill=Spielerinventar mit Gegenständen füllen
+
+# en: Select Previous
+text.industrialforegoing.button.decrease=Vorherige wählen
+
+# en: Decrease Drill Depth
+text.industrialforegoing.button.decrease_depth=Bohrtiefe verringern
+
+# en: Select Previous Fluid
+text.industrialforegoing.button.decrease_fluid=Vorherige Flüssigkeit
+
+# en: Decrease Stack Size
+text.industrialforegoing.button.decrease_stack=Stapelgröße verringern
+
+# en: Select Previous Trade
+text.industrialforegoing.button.decrease_trade=Vorheriges Angebot
+
+# en: Gathering anything
+text.industrialforegoing.button.gather.any=Sammelt alles
+
+# en: Gathering plants
+text.industrialforegoing.button.gather.plant=Sammelt Pflanzen
+
+# en: Gathering trees
+text.industrialforegoing.button.gather.tree=Sammelt Bäume
+
+# en: Hide working area
+text.industrialforegoing.button.hide_area=Arbeitsbereich ausblenden
+
+# en: Select Next
+text.industrialforegoing.button.increase=Nächste wählen
+
+# en: Increase Drill Depth
+text.industrialforegoing.button.increase_depth=Bohrtiefe erhöhen
+
+# en: Select Next Fluid
+text.industrialforegoing.button.increase_fluid=Nächste Flüssigkeit
+
+# en: Increase Stack Size
+text.industrialforegoing.button.increase_stack=Stapelgröße erhöhen
+
+# en: Select Next Trade
+text.industrialforegoing.button.increase_trade=Nächstes Angebot
+
+# en: Next Rarity Information
+text.industrialforegoing.button.jei.next_rarity=Nächste Seltenheitsinfo
+
+# en: Previous Rarity Information
+text.industrialforegoing.button.jei.prev_rarity=Vorherige Seltenheitsinfo
+
+# en: None Selected
+text.industrialforegoing.button.none=Nichts gewählt
+
+# en: Show working area
+text.industrialforegoing.button.show_area=Arbeitsbereich anzeigen
+
+# en: Crop hoeing disabled
+text.industrialforegoing.button.sower.hoe.false=Pflügen der Felder aus
+
+# en: Crop hoeing enabled
+text.industrialforegoing.button.sower.hoe.true=Pflügen der Felder an
+
+# en: Furnace Mode
+text.industrialforegoing.button.stone.furnace=Ofenmodus
+
+# en: Grind Mode
+text.industrialforegoing.button.stone.grind=Mahlmodus
+
+# en: Stopped
+text.industrialforegoing.button.stone.stopped=Gestoppt
+
+# en: 3x3 Craft
+text.industrialforegoing.button.stone.three_craft=Herstellen 3x3
+
+# en: 2x2 Craft
+text.industrialforegoing.button.stone.two_craft=Herstellen 2x2
+
+# en: * Can harvest:
+text.industrialforegoing.can_harvest=* Kann ernten:
+
+# en:  %s%d was ground to bits.
+text.industrialforegoing.chat.crusher_kill= %s%d wurde zu Staub zermahlen.
+
+# en:  %s%d was slaughtered to bits.
+text.industrialforegoing.chat.slaughter_kill= %s%d wurde in Stücke geschlachtet.
+
+# en: Direction:
+text.industrialforegoing.direction=Richtung:
+
+# en: Amount:
+text.industrialforegoing.display.amount=Menge:
+
+# en: Block:
+text.industrialforegoing.display.block=Block:
+
+# en: Burning time:
+text.industrialforegoing.display.burning=Brenndauer:
+
+# en: Current Area:
+text.industrialforegoing.display.current_area=Aktueller Bereich:
+
+# en: Dye Amount:
+text.industrialforegoing.display.dye_amount=Farbstoffmenge:
+
+# en: Efficiency:
+text.industrialforegoing.display.efficiency=Effizienz:
+
+# en: Empty
+text.industrialforegoing.display.empty=Leer
+
+# en: Filter:
+text.industrialforegoing.display.filter=Filter:
+
+# en: Fluid:
+text.industrialforegoing.display.fluid=Flüssigkeit:
+
+# en: Item:
+text.industrialforegoing.display.item=Gegenstand:
+
+# en: Max Area:
+text.industrialforegoing.display.max_area=Max. Bereich:
+
+# en: for next tier
+text.industrialforegoing.display.next_tier=bis zur nächsten Stufe
+
+# en: No Laser Base
+text.industrialforegoing.display.no_laser_base=Keine Laserbasis
+
+# en: Power:
+text.industrialforegoing.display.power=Leistung:
+
+# en: Producing:
+text.industrialforegoing.display.producing=Erzeugt:
+
+# en: Shiny
+text.industrialforegoing.display.special=Glänzend
+
+# en: Stack Size:
+text.industrialforegoing.display.stacksize=Stapelgröße:
+
+# en: Tier:
+text.industrialforegoing.display.tier=Stufe:
+
+# en: Work:
+text.industrialforegoing.display.work=Arbeit:
+
+# en: Down
+text.industrialforegoing.down=Unten
+
+# en: East
+text.industrialforegoing.east=Osten
+
+# en: * Accepts Leaf Shearing Addon
+text.industrialforegoing.leaf_shearing_addon=* Nimmt die Laubschnitt-Erweiterung an
+
+# en: Max Y:
+text.industrialforegoing.maxy=Max. Y:
+
+# en: Min Y:
+text.industrialforegoing.miny=Min. Y:
+
+# en: North
+text.industrialforegoing.north=Norden
+
+# en:  - Any Minecraft style crop
+text.industrialforegoing.plant.any= - Jede Feldfrucht im Minecraft-Stil
+
+# en:  - Any Minecraft style tree
+text.industrialforegoing.plant.any_tree= - Jeder Baum im Minecraft-Stil
+
+# en:  - Cactus §o(No need for replanting)
+text.industrialforegoing.plant.cactus= - Kaktus §o(muss nicht neu gepflanzt werden)
+
+# en:  - Chorus Plant
+text.industrialforegoing.plant.chorus= - Choruspflanze
+
+# en:  - Melon §o(No need for replanting)
+text.industrialforegoing.plant.melon= - Melone §o(muss nicht neu gepflanzt werden)
+
+# en:  - Nether Wart
+text.industrialforegoing.plant.nether_wart= - Netherwarze
+
+# en:  - Pumpkin §o(No need for replanting)
+text.industrialforegoing.plant.pumpkin= - Kürbis §o(muss nicht neu gepflanzt werden)
+
+# en:  - Tinker's construct slime trees
+text.industrialforegoing.plant.slime_tree= - Schleimbäume aus Tinkers' Construct
+
+# en:  - Sugar cane §o(No need for replanting)
+text.industrialforegoing.plant.sugar_cane= - Zuckerrohr §o(muss nicht neu gepflanzt werden)
+
+# en: Pull
+text.industrialforegoing.pull=Ziehen
+
+# en: Push
+text.industrialforegoing.push=Schieben
+
+# en: South
+text.industrialforegoing.south=Süden
+
+# en: * Accepts Range Addon
+text.industrialforegoing.tooltip.accepts_range_addons=* Nimmt die Reichweiten-Erweiterung an
+
+# en: * Accepts Adult Filters
+text.industrialforegoing.tooltip.adult_filter=* Nimmt Erwachsenenfilter an
+
+# en: Blacklisted Biomes
+text.industrialforegoing.tooltip.blacklisted_biomes=Gesperrte Biome
+
+# en: Charge:
+text.industrialforegoing.tooltip.energy_field_charge=Ladung:
+
+# en: Linked Pos:
+text.industrialforegoing.tooltip.energy_field_linked=Verknüpfte Pos.:
+
+# en: Right Click into Energy Field Provider to link
+text.industrialforegoing.tooltip.energy_field_right_click=Zum Verknüpfen rechts auf einen Energiefeld-Erzeuger klicken
+
+# en: * Accepts Fortune Addon
+text.industrialforegoing.tooltip.fortune_addon=* Nimmt die Glücks-Erweiterung an
+
+# en: Cold Source available
+text.industrialforegoing.tooltip.found_cold=Kältequelle vorhanden
+
+# en: Heat Source available
+text.industrialforegoing.tooltip.found_heat=Wärmequelle vorhanden
+
+# en: Hold §e§oShift §7for Details
+text.industrialforegoing.tooltip.hold_shift=§e§oUmschalt §7halten für Details
+
+# en: Artifact
+text.industrialforegoing.tooltip.infinitydrill.artifact=Artefakt
+
+# en: Common
+text.industrialforegoing.tooltip.infinitydrill.common=Gewöhnlich
+
+# en: Epic
+text.industrialforegoing.tooltip.infinitydrill.epic=Episch
+
+# en: Legendary
+text.industrialforegoing.tooltip.infinitydrill.legendary=Legendär
+
+# en: Poor
+text.industrialforegoing.tooltip.infinitydrill.poor=Schlecht
+
+# en: Rare
+text.industrialforegoing.tooltip.infinitydrill.rare=Selten
+
+# en: Uncommon
+text.industrialforegoing.tooltip.infinitydrill.uncommon=Ungewöhnlich
+
+# en: items
+text.industrialforegoing.tooltip.items=Gegenstände
+
+# en: Max Tier:
+text.industrialforegoing.tooltip.max_tier=Max. Stufe:
+
+# en: Max Transfer Amount:
+text.industrialforegoing.tooltip.max_transfer_amount=Max. Übertragungsmenge:
+
+# en: mb
+text.industrialforegoing.tooltip.mb=mb
+
+# en: Missing cold source
+text.industrialforegoing.tooltip.missing_cold=Kältequelle fehlt
+
+# en: Missing hot source
+text.industrialforegoing.tooltip.missing_heat=Wärmequelle fehlt
+
+# en: * Base Area: {0}x{1} (Width x Height)
+text.industrialforegoing.tooltip.range=* Grundfläche: {0}x{1} (Breite x Höhe)
+
+# en: 10 ticks
+text.industrialforegoing.tooltip.tick_time=10 Ticks
+
+# en: Whitelisted Biomes
+text.industrialforegoing.tooltip.whitelisted_biomes=Erlaubte Biome
+
+# en: Up
+text.industrialforegoing.up=Oben
+
+# en: Weight:
+text.industrialforegoing.weight=Gewicht:
+
+# en: West
+text.industrialforegoing.west=Westen
+
+# en: Biofuel
+tile.biofuel.name=Biokraftstoff
+
+# en: Essence
+tile.essence.name=Essenz
+
+# en: Pink Slime
+tile.if.pink_slime.name=Rosa Schleim
+
+# en: Protein
+tile.if.protein.name=Protein
+
+# en: Animal Sewer
+tile.industrialforegoing.animal_byproduct_recolector.name=Tierkanalisation
+
+# en: Animal Grower
+tile.industrialforegoing.animal_growth_increaser.name=Tierwachstumsbeschleuniger
+
+# en: Animal Baby Separator
+tile.industrialforegoing.animal_independence_selector.name=Jungtier-Trenner
+
+# en: Animal Rancher
+tile.industrialforegoing.animal_resource_harvester.name=Tierfarmer
+
+# en: Animal Feeder
+tile.industrialforegoing.animal_stock_increaser.name=Tierfütterer
+
+# en: Biofuel Generator
+tile.industrialforegoing.biofuel_generator.name=Biokraftstoff-Generator
+
+# en: Bioreactor
+tile.industrialforegoing.bioreactor.name=Bioreaktor
+
+# en: Black Hole Controller (DEPRECATED)
+tile.industrialforegoing.black_hole_controller.name=Schwarzes-Loch-Controller (VERALTET)
+
+# en: Black Hole Controller v2.0
+tile.industrialforegoing.black_hole_controller_reworked.name=Schwarzes-Loch-Controller v2.0
+
+# en: Black Hole Label
+tile.industrialforegoing.black_hole_label.name=Schwarzes-Loch-Etikett
+
+# en: Black Hole Tank
+tile.industrialforegoing.black_hole_tank.name=Schwarzes-Loch-Tank
+
+# en: Black Hole Unit
+tile.industrialforegoing.black_hole_unit.name=Schwarzes-Loch-Einheit
+
+# en: Block Breaker
+tile.industrialforegoing.block_destroyer.name=Blockbrecher
+
+# en: Block Placer
+tile.industrialforegoing.block_placer.name=Blockplatzierer
+
+# en: Conveyor Belt
+tile.industrialforegoing.conveyor.name=Förderband
+
+# en: Plant Fertilizer
+tile.industrialforegoing.crop_enrich_material_injector.name=Pflanzendünger
+
+# en: Plant Gatherer
+tile.industrialforegoing.crop_recolector.name=Pflanzensammler
+
+# en: Plant Sower
+tile.industrialforegoing.crop_sower.name=Pflanzensäer
+
+# en: Dye Mixer
+tile.industrialforegoing.dye_mixer.name=Farbmischer
+
+# en: Enchantment Applicator
+tile.industrialforegoing.enchantment_aplicator.name=Verzauberungs-Auftrager
+
+# en: Enchantment Extractor
+tile.industrialforegoing.enchantment_extractor.name=Verzauberungs-Extraktor
+
+# en: Enchantment Factory
+tile.industrialforegoing.enchantment_invoker.name=Verzauberungsfabrik
+
+# en: Enchantment Sorter
+tile.industrialforegoing.enchantment_refiner.name=Verzauberungs-Sortierer
+
+# en: Energy Field Provider
+tile.industrialforegoing.energy_field_provider.name=Energiefeld-Erzeuger
+
+# en: Fluid Crafter
+tile.industrialforegoing.fluid_crafter.name=Flüssigkeitswerkbank
+
+# en: Fluid Pump
+tile.industrialforegoing.fluid_pump.name=Flüssigkeitspumpe
+
+# en: Fluid Dictionary Converter
+tile.industrialforegoing.fluiddictionary_converter.name=Flüssigkeitswörterbuch-Umwandler
+
+# en: Froster
+tile.industrialforegoing.froster.name=Froster
+
+# en: Hydrator
+tile.industrialforegoing.hydrator.name=Befeuchter
+
+# en: Item Splitter
+tile.industrialforegoing.item_splitter.name=Gegenstandsverteiler
+
+# en: Laser Base
+tile.industrialforegoing.laser_base.name=Laserbasis
+
+# en: Laser Drill
+tile.industrialforegoing.laser_drill.name=Laserbohrer
+
+# en: Latex Processing Unit
+tile.industrialforegoing.latex_processing_unit.name=Latex-Verarbeitungseinheit
+
+# en: Lava Fabricator
+tile.industrialforegoing.lava_fabricator.name=Lavafabrikator
+
+# en: Material StoneWork Factory
+tile.industrialforegoing.material_stonework_factory.name=Steinmetz-Materialfabrik
+
+# en: Mob Detector
+tile.industrialforegoing.mob_detector.name=Kreaturendetektor
+
+# en: Mob Duplicator
+tile.industrialforegoing.mob_duplicator.name=Kreaturenvervielfältiger
+
+# en: Mob Crusher
+tile.industrialforegoing.mob_relocator.name=Kreaturenzermalmer
+
+# en: Mob Slaughter Factory
+tile.industrialforegoing.mob_slaughter_factory.name=Kreaturenschlachtfabrik
+
+# en: Fermentation Station
+tile.industrialforegoing.ore_fermenter.name=Fermentierstation
+
+# en: Ore Processor
+tile.industrialforegoing.ore_processor.name=Erzverarbeiter
+
+# en: Fluid Sieving Machine
+tile.industrialforegoing.ore_sieve.name=Flüssigkeitssiebmaschine
+
+# en: Washing Factory
+tile.industrialforegoing.ore_washer.name=Waschfabrik
+
+# en: Ore Dictionary Converter
+tile.industrialforegoing.oredictionary_converter.name=Erzwörterbuch-Umwandler
+
+# en: Petrified Fuel Generator
+tile.industrialforegoing.petrified_fuel_generator.name=Versteinerter-Brennstoff-Generator
+
+# en: Pitiful Fuel Generator
+tile.industrialforegoing.pitiful_fuel_generator.name=Kümmerlicher Brennstoffgenerator
+
+# en: Plant Interactor
+tile.industrialforegoing.plant_interactor.name=Pflanzen-Interaktor
+
+# en: Potion Brewer
+tile.industrialforegoing.potion_enervator.name=Trankbrauer
+
+# en: Protein Generator
+tile.industrialforegoing.protein_generator.name=Proteingenerator
+
+# en: Protein Reactor
+tile.industrialforegoing.protein_reactor.name=Proteinreaktor
+
+# en: Resourceful Furnace
+tile.industrialforegoing.resourceful_furnace.name=Ergiebiger Ofen
+
+# en: Sewage Composter
+tile.industrialforegoing.sewage_composter_solidifier.name=Abwasser-Komposter
+
+# en: Sludge Refiner
+tile.industrialforegoing.sludge_refiner.name=Schlammraffinerie
+
+# en: Spores Recreator
+tile.industrialforegoing.spores_recreator.name=Sporen-Neuzüchter
+
+# en: Tree Fluid Extractor
+tile.industrialforegoing.tree_fluid_extractor.name=Baumsaft-Extraktor
+
+# en: Villager Trade Exchanger
+tile.industrialforegoing.villager_trade_exchanger.name=Dorfbewohner-Handelstauscher
+
+# en: Water Condensator
+tile.industrialforegoing.water_condensator.name=Wasserkondensator
+
+# en: Resources Fisher
+tile.industrialforegoing.water_resources_collector.name=Rohstoff-Angler
+
+# en: Wither Builder
+tile.industrialforegoing.wither_builder.name=Wither-Erbauer
+
+# en: Latex
+tile.latex.name=Latex
+
+# en: Liquid Meat
+tile.meat.name=Flüssiges Fleisch
+
+# en: Milk
+tile.milk.name=Milch
+
+# en: Sewage
+tile.sewage.name=Abwasser

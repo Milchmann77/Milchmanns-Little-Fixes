@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "thermaldynamics"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "RIR",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "I": [
+      { "type": "forge:ore_dict", "ore": "oreIron" },
+      { "type": "forge:ore_dict", "ore": "oreGold" },
+      { "type": "forge:ore_dict", "ore": "oreOsmium" },
+      { "type": "forge:ore_dict", "ore": "oreCopper" },
+      { "type": "forge:ore_dict", "ore": "oreTin" },
+      { "type": "forge:ore_dict", "ore": "oreSilver" },
+      { "type": "forge:ore_dict", "ore": "oreLead" }
+    ]
+  },
+  "result": {
+    "item": "milifi:mekanism_ore_filter"
+  }
+}

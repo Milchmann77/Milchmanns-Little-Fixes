@@ -1,0 +1,436 @@
+# modularmachinery (modularmachinery-1.12.2-1.11.1.jar)
+
+# en: /mm-hand
+command.modularmachinery.hand=/mm-hand
+
+# en: /mm-syntax
+command.modularmachinery.syntax=/mm-syntax
+
+# en: No Energy Input Hatch found!
+component.missing.modularmachinery.energy.input=Keine Energie-Eingangsluke gefunden!
+
+# en: No Energy Output Hatch found!
+component.missing.modularmachinery.energy.output=Keine Energie-Ausgangsluke gefunden!
+
+# en: No Fluid Input Hatch found!
+component.missing.modularmachinery.fluid.input=Keine Flüssigkeits-Eingangsluke gefunden!
+
+# en: No Fluid Output Hatch found!
+component.missing.modularmachinery.fluid.output=Keine Flüssigkeits-Ausgangsluke gefunden!
+
+# en: No Fluid Input Hatch found!
+component.missing.modularmachinery.gas.input=Keine Flüssigkeits-Eingangsluke gefunden!
+
+# en: No Fluid Output Hatch found!
+component.missing.modularmachinery.gas.output=Keine Flüssigkeits-Ausgangsluke gefunden!
+
+# en: No Item Input found!
+component.missing.modularmachinery.item.input=Kein Gegenstandseingang gefunden!
+
+# en: No Item Output found!
+component.missing.modularmachinery.item.output=Kein Gegenstandsausgang gefunden!
+
+# en: Not enough energy!
+craftcheck.failure.energy.input=Nicht genug Energie!
+
+# en: Missing fluid input!
+craftcheck.failure.fluid.input=Flüssigkeitseingabe fehlt!
+
+# en: Not enough tank space for fluid output(s)!
+craftcheck.failure.fluid.output.space=Nicht genug Tankplatz für die Flüssigkeitsausgabe!
+
+# en: Missing gas input!
+craftcheck.failure.gas.input=Gaseingabe fehlt!
+
+# en: Not enough space for gas output(s)!
+craftcheck.failure.gas.output.space=Nicht genug Platz für die Gasausgabe!
+
+# en: Missing input item!
+craftcheck.failure.item.input=Eingabegegenstand fehlt!
+
+# en: Not enough inventory space for item output(s)!
+craftcheck.failure.item.output.space=Nicht genug Inventarplatz für die Gegenstandsausgabe!
+
+# en: Blueprint Found: %s
+gui.controller.blueprint=Bauplan gefunden: %s
+
+# en: None
+gui.controller.blueprint.none=Keiner
+
+# en: Status:
+gui.controller.status=Status:
+
+# en: Processing...
+gui.controller.status.crafting=In Arbeit...
+
+# en: Progress: %s
+gui.controller.status.crafting.progress=Fortschritt: %s
+
+# en: Missing structure
+gui.controller.status.missing_structure=Struktur fehlt
+
+# en: No matching recipe found
+gui.controller.status.no_recipe=Kein passendes Rezept gefunden
+
+# en: Machine stopped by incoming redstone signal
+gui.controller.status.redstone_stopped=Maschine durch Redstone-Signal angehalten
+
+# en: Structure Found: %s
+gui.controller.structure=Struktur gefunden: %s
+
+# en: None
+gui.controller.structure.none=Keiner
+
+# en: Machine Blueprint
+item.modularmachinery.itemblueprint.name=Maschinenbauplan
+
+# en: Construct Selection Tool
+item.modularmachinery.itemconstructtool.name=Struktur-Auswahlwerkzeug
+
+# en: Modularium
+item.modularmachinery.itemmodularium.name=Modularium
+
+# en: Modular Machinery
+itemGroup.modularmachinery=Modular Machinery
+
+# en: Structure Preview
+jei.category.preview=Strukturvorschau
+
+# en: Controller is facing %s
+message.structurebuild.confirmrotation=Steuerung zeigt nach %s
+
+# en: Rotating structure for saving by %s degrees...
+message.structurebuild.confirmrotation.rotating=Struktur wird zum Speichern um %s Grad gedreht...
+
+# en: You have nothing selected to save.
+message.structurebuild.empty=Du hast nichts zum Speichern ausgewählt.
+
+# en: Machine saved as %s in the machinery directory!
+message.structurebuild.save=Maschine als %s im Maschinenordner gespeichert!
+
+# en: Machine Circuitry
+tile.modularmachinery.blockcasing.circuitry.name=Maschinenschaltkreis
+
+# en: Firebox Casing
+tile.modularmachinery.blockcasing.firebox.name=Feuerraum-Gehäuse
+
+# en: Machine Gearbox
+tile.modularmachinery.blockcasing.gearbox.name=Maschinengetriebe
+
+# en: Machine Casing
+tile.modularmachinery.blockcasing.plain.name=Maschinengehäuse
+
+# en: Reinforced Machine Casing
+tile.modularmachinery.blockcasing.reinforced.name=Verstärktes Maschinengehäuse
+
+# en: Machine Vent
+tile.modularmachinery.blockcasing.vent.name=Maschinenlüftung
+
+# en: Machine Controller
+tile.modularmachinery.blockcontroller.name=Maschinensteuerung
+
+# en: Big Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.big.name=Große Energie-Eingangsluke
+
+# en: Huge Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.huge.name=Riesige Energie-Eingangsluke
+
+# en: Ludicrous Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.ludicrous.name=Absurd große Energie-Eingangsluke
+
+# en: Normal Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.normal.name=Normale Energie-Eingangsluke
+
+# en: Reinforced Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.reinforced.name=Verstärkte Energie-Eingangsluke
+
+# en: Small Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.small.name=Kleine Energie-Eingangsluke
+
+# en: Tiny Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.tiny.name=Winzige Energie-Eingangsluke
+
+# en: Ultimate Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.ultimate.name=Ultimative Energie-Eingangsluke
+
+# en: Big Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.big.name=Große Energie-Ausgangsluke
+
+# en: Huge Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.huge.name=Riesige Energie-Ausgangsluke
+
+# en: Ludicrous Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.ludicrous.name=Absurd große Energie-Ausgangsluke
+
+# en: Normal Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.normal.name=Normale Energie-Ausgangsluke
+
+# en: Reinforced Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.reinforced.name=Verstärkte Energie-Ausgangsluke
+
+# en: Small Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.small.name=Kleine Energie-Ausgangsluke
+
+# en: Tiny Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.tiny.name=Winzige Energie-Ausgangsluke
+
+# en: Ultimate Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.ultimate.name=Ultimative Energie-Ausgangsluke
+
+# en: Big Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.big.name=Große Flüssigkeits-Eingangsluke
+
+# en: Huge Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.huge.name=Riesige Flüssigkeits-Eingangsluke
+
+# en: Ludicrous Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.ludicrous.name=Absurd große Flüssigkeits-Eingangsluke
+
+# en: Normal Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.normal.name=Normale Flüssigkeits-Eingangsluke
+
+# en: Reinforced Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.reinforced.name=Verstärkte Flüssigkeits-Eingangsluke
+
+# en: Small Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.small.name=Kleine Flüssigkeits-Eingangsluke
+
+# en: Tiny Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.tiny.name=Winzige Flüssigkeits-Eingangsluke
+
+# en: Vacuum Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.vacuum.name=Vakuum-Flüssigkeits-Eingangsluke
+
+# en: Big Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.big.name=Große Flüssigkeits-Ausgangsluke
+
+# en: Huge Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.huge.name=Riesige Flüssigkeits-Ausgangsluke
+
+# en: Ludicrous Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.ludicrous.name=Absurd große Flüssigkeits-Ausgangsluke
+
+# en: Normal Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.normal.name=Normale Flüssigkeits-Ausgangsluke
+
+# en: Reinforced Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.reinforced.name=Verstärkte Flüssigkeits-Ausgangsluke
+
+# en: Small Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.small.name=Kleine Flüssigkeits-Ausgangsluke
+
+# en: Tiny Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.tiny.name=Winzige Flüssigkeits-Ausgangsluke
+
+# en: Vacuum Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.vacuum.name=Vakuum-Flüssigkeits-Ausgangsluke
+
+# en: Big Item Input
+tile.modularmachinery.blockinputbus.big.name=Großer Gegenstandseingang
+
+# en: Huge Item Input
+tile.modularmachinery.blockinputbus.huge.name=Riesiger Gegenstandseingang
+
+# en: Ludicrous Item Input
+tile.modularmachinery.blockinputbus.ludicrous.name=Absurd großer Gegenstandseingang
+
+# en: Normal Item Input
+tile.modularmachinery.blockinputbus.normal.name=Normaler Gegenstandseingang
+
+# en: Reinforced Item Input
+tile.modularmachinery.blockinputbus.reinforced.name=Verstärkter Gegenstandseingang
+
+# en: Small Item Input
+tile.modularmachinery.blockinputbus.small.name=Kleiner Gegenstandseingang
+
+# en: Tiny Item Input
+tile.modularmachinery.blockinputbus.tiny.name=Winziger Gegenstandseingang
+
+# en: Big Item Output
+tile.modularmachinery.blockoutputbus.big.name=Großer Gegenstandsausgang
+
+# en: Huge Item Output
+tile.modularmachinery.blockoutputbus.huge.name=Riesiger Gegenstandsausgang
+
+# en: Ludicrous Item Output
+tile.modularmachinery.blockoutputbus.ludicrous.name=Absurd großer Gegenstandsausgang
+
+# en: Normal Item Output
+tile.modularmachinery.blockoutputbus.normal.name=Normaler Gegenstandsausgang
+
+# en: Reinforced Item Output
+tile.modularmachinery.blockoutputbus.reinforced.name=Verstärkter Gegenstandsausgang
+
+# en: Small Item Output
+tile.modularmachinery.blockoutputbus.small.name=Kleiner Gegenstandsausgang
+
+# en: Tiny Item Output
+tile.modularmachinery.blockoutputbus.tiny.name=Winziger Gegenstandsausgang
+
+# en: Creative Structure-To-JSON Tool
+tooltip.constructtool.creative=Kreativ-Werkzeug Struktur zu JSON
+
+# en: FE
+tooltip.energy.type.fe=FE
+
+# en: EU
+tooltip.energy.type.gt_eu=EU
+
+# en: EU
+tooltip.energy.type.ic2_eu=EU
+
+# en: Amperage: §e%s
+tooltip.energyhatch.gregtech.amperage=Stromstärke: §e%s
+
+# en: Internal Energy Capacity: §9%s
+tooltip.energyhatch.gregtech.storage=Interne Energiekapazität: §9%s
+
+# en: Voltage IN: §a%s §7(§a%s§7)
+tooltip.energyhatch.gregtech.voltage.in=Spannung EIN: §a%s §7(§a%s§7)
+
+# en: Voltage OUT: §a%s §7(§a%s§7)
+tooltip.energyhatch.gregtech.voltage.out=Spannung AUS: §a%s §7(§a%s§7)
+
+# en: Any
+tooltip.energyhatch.ic2.any=Beliebig
+
+# en: EU Input Transfer: %s %s
+tooltip.energyhatch.ic2.in.transfer=EU-Eingangsübertragung: %s %s
+
+# en: EU Input Voltage: %s
+tooltip.energyhatch.ic2.in.voltage=EU-Eingangsspannung: %s
+
+# en: EU Output Transfer: %s %s
+tooltip.energyhatch.ic2.out.transfer=EU-Ausgangsübertragung: %s %s
+
+# en: EU Output Voltage: %s
+tooltip.energyhatch.ic2.out.voltage=EU-Ausgangsspannung: %s
+
+# en: EU/t
+tooltip.energyhatch.ic2.powerrate=EU/t
+
+# en: Accepts %s FE per tick
+tooltip.energyhatch.in.accept=Nimmt %s FE pro Tick an
+
+# en: Transfers %s FE per tick
+tooltip.energyhatch.out.transfer=Überträgt %s FE pro Tick
+
+# en: Stores %s FE
+tooltip.energyhatch.storage=Speichert %s FE
+
+# en: Empty
+tooltip.fluidhatch.empty=Leer
+
+# en: [Fluid]
+tooltip.fluidhatch.fluid=[Flüssigkeit]
+
+# en: [Gas]
+tooltip.fluidhatch.gas=[Gas]
+
+# en: %smb / %smb
+tooltip.fluidhatch.tank=%smb / %smb
+
+# en: Can hold %s mb
+tooltip.fluidhatch.tank.info=Fasst %s mB
+
+# en: Accepts Mekanism Gas
+tooltip.fluidhatch.tank.mek=Nimmt Mekanism-Gas an
+
+# en: ULV
+tooltip.ic2.powertier.0.name=ULV
+
+# en: LV
+tooltip.ic2.powertier.1.name=LV
+
+# en: UEV
+tooltip.ic2.powertier.10.name=UEV
+
+# en: UIV
+tooltip.ic2.powertier.11.name=UIV
+
+# en: UXV
+tooltip.ic2.powertier.12.name=UXV
+
+# en: MV
+tooltip.ic2.powertier.2.name=MV
+
+# en: HV
+tooltip.ic2.powertier.3.name=HV
+
+# en: EV
+tooltip.ic2.powertier.4.name=EV
+
+# en: IV
+tooltip.ic2.powertier.5.name=IV
+
+# en: LuV
+tooltip.ic2.powertier.6.name=LuV
+
+# en: ZPM
+tooltip.ic2.powertier.7.name=ZPM
+
+# en: UV
+tooltip.ic2.powertier.8.name=UV
+
+# en: UHV
+tooltip.ic2.powertier.9.name=UHV
+
+# en: 1 Slot
+tooltip.itembus.slot=1 Platz
+
+# en: %s Slots
+tooltip.itembus.slots=%s Plätze
+
+# en: Requires Blueprint
+tooltip.machinery.blueprint.required=Braucht Bauplan
+
+# en: Upgrades
+tooltip.machinery.blueprint.upgrades=Upgrades
+
+# en: Consumption Chance: %s
+tooltip.machinery.chance.in=Verbrauchschance: %s
+
+# en: Doesn't get consumed.
+tooltip.machinery.chance.in.never=Wird nicht verbraucht.
+
+# en: Production Chance: %s
+tooltip.machinery.chance.out=Produktionschance: %s
+
+# en: Is never produced.
+tooltip.machinery.chance.out.never=Wird nie hergestellt.
+
+# en: Processing Time: %s ticks
+tooltip.machinery.duration=Bearbeitungszeit: %s Ticks
+
+# en: Empty
+tooltip.machinery.empty=Leer
+
+# en: Required Energy:
+tooltip.machinery.energy.in=Benötigte Energie:
+
+# en: Per Tick: %s %s/t
+tooltip.machinery.energy.in.tick=Pro Tick: %s %s/t
+
+# en: Total: %s %s
+tooltip.machinery.energy.in.total=Gesamt: %s %s
+
+# en: Produced Energy:
+tooltip.machinery.energy.out=Erzeugte Energie:
+
+# en: Per Tick: %s %s/t
+tooltip.machinery.energy.out.tick=Pro Tick: %s %s/t
+
+# en: Total: %s %s
+tooltip.machinery.energy.out.total=Gesamt: %s %s
+
+# en: Accepts any fuel.
+tooltip.machinery.fuel=Nimmt jeden Brennstoff.
+
+# en: Required total Fuel Burntime:
+tooltip.machinery.fuel.in=Benötigte Gesamtbrenndauer:
+
+# en: %s ticks.
+tooltip.machinery.fuel.in.total=%s Ticks.
+
+# en: BurnTime: %s
+tooltip.machinery.fuel.item=Brenndauer: %s

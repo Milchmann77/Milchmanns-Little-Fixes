@@ -1,0 +1,32 @@
+# Deutsche Texte fuer Tough Expansion - die Mod bringt selbst keine mit.
+# Die englischen liegen daneben in en_us.lang.
+
+tile.ac.name=Temperaturregler
+tile.heater.name=Temperaturregler
+tile.temp_regulator.name=Temperaturregler
+
+item.portable_temp_regulator.name=Tragbarer Temperaturregler
+item.thirst_quencher.name=Durstlöscher
+
+name.TRINKET=Baubles-Schmuckstück
+
+itemGroup.tanaddons=Tough Expansion
+
+tooltip.tanaddons.thirstquencher.desc=Rechtsklick auf eine Wasserquelle oder einen Tank mit Wasser füllt ihn
+tooltip.tanaddons.thirstquencher.desc2=Braucht Wasser
+tooltip.tanaddons.thirstquencher.desc3=Reinigt das Wasser selbst
+tooltip.tanaddons.thirstquencher.desc4=und Forge Energy
+tooltip.tanaddons.thirstquencher.desc5=zum Betrieb.
+tooltip.tanaddons.ptempregulator.desc=Hält die Körpertemperatur im besten Bereich
+tooltip.tanaddons.ptempregulator.desc2=Braucht Forge Energy zum Arbeiten
+tooltip.tanaddons.holdshift=<%s halten für mehr Infos>
+tooltip.tanaddons.baublesitem=Passt in jeden Baubles-Platz
+tooltip.tanaddons.redstone_rclick.desc=Rechtsklick mit leerer Hand stellt den Redstone-Modus ein
+tooltip.tanaddons.redstone_rclick.desc2=(Schleichen + Rechtsklick zeigt die Energie)
+tooltip.tanaddons.redstone_mode=Redstone-Modus
+tooltip.tanaddons.energy=Energie
+tooltip.tanaddons.energy2=Energie je Tick und Spieler beim Temperieren
+
+message.tanaddons.redstonerequired=Braucht ein Redstone-Signal
+message.tanaddons.noredstonerequired=Braucht kein Redstone-Signal
+message.tanaddons.redstoneignored=Redstone wird nicht beachtet

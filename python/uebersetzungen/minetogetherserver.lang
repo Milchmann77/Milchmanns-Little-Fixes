@@ -1,0 +1,436 @@
+# minetogetherserver (MineTogether-1.12.2-2.4.5.jar)
+
+# en: Cancel
+creeperhost.button.cancel=Abbrechen
+
+# en: Done
+creeperhost.button.done=Fertig
+
+# en: View invoice
+creeperhost.button.invoice=Rechnung ansehen
+
+# en: Logging in
+creeperhost.button.logging=Anmeldung läuft
+
+# en: Login
+creeperhost.button.login=Anmelden
+
+# en: Try again
+creeperhost.button.logintryagain=Erneut versuchen
+
+# en: Next Step
+creeperhost.button.next=Nächster Schritt
+
+# en: Place order
+creeperhost.button.order=Bestellen
+
+# en: Previous Step
+creeperhost.button.prev=Vorheriger Schritt
+
+# en: Back to quote
+creeperhost.button.quoteback=Zurück zum Angebot
+
+# en: CreeperHost Enabled
+creeperhost.config.creeperhostenabled=CreeperHost aktiviert
+
+# en: Curse Project ID
+creeperhost.config.curseprojectid=Curse-Projekt-ID
+
+# en: Main Menu Enabled
+creeperhost.config.mainmenuenabled=Hauptmenü aktiviert
+
+# en: MP Menu Enabled
+creeperhost.config.mpmenuenabled=Mehrspielermenü aktiviert
+
+# en: Pre-generate diameter
+creeperhost.config.pregendiameter=Durchmesser der Vorgenerierung
+
+# en: Promotional Code
+creeperhost.config.promocode=Gutscheincode
+
+# en: Your CreeperHost promotional code
+creeperhost.config.promocode.tooltip=Dein CreeperHost-Gutscheincode
+
+# en: Server host button brand
+creeperhost.config.serverhostbuttonimage=Marke des Server-Hosting-Knopfes
+
+# en: Server host menu brand
+creeperhost.config.serverhostmenuimage=Marke des Server-Hosting-Menüs
+
+# en: Public server list
+creeperhost.config.serverlistenabled=Öffentliche Serverliste
+
+# en: Whether the public server list is enabled
+creeperhost.config.serverlistenabled.tooltip=Ob die öffentliche Serverliste aktiviert ist
+
+# en: SIV integration
+creeperhost.config.sivintegration=SIV-Anbindung
+
+# en: CreeperHost Config
+creeperhost.config.title=CreeperHost-Einstellungen
+
+# en: Logging in. Please wait
+creeperhost.details.login=Anmeldung läuft. Bitte warten
+
+# en: An error occurred. Error:
+creeperhost.details.loginerror=Ein Fehler ist aufgetreten. Fehler:
+
+# en: Logged in successfully. Proceed to order!
+creeperhost.details.loginsuccess=Erfolgreich angemeldet. Weiter zur Bestellung!
+
+# en: Entities for current dimension
+creeperhost.gui.entities=Wesen in der aktuellen Dimension
+
+# en: General Server Info
+creeperhost.gui.general_info=Allgemeine Serverinfo
+
+# en: Order CreeperHost Server
+creeperhost.gui.get_server=CreeperHost-Server bestellen
+
+# en: Order details
+creeperhost.gui.order=Bestelldetails
+
+# en: Personal Details
+creeperhost.gui.personal_details=Persönliche Daten
+
+# en: Server Quote
+creeperhost.gui.quote=Server-Angebot
+
+# en: Server Location
+creeperhost.gui.server_location=Serverstandort
+
+# en: Current dimension TPS:
+creeperhost.gui.tps=TPS der aktuellen Dimension:
+
+# en: Address
+creeperhost.info.address=Adresse
+
+# en: City
+creeperhost.info.city=Stadt
+
+# en: Country
+creeperhost.info.country=Land
+
+# en: E-Mail
+creeperhost.info.e_mail=E-Mail
+
+# en: First Name
+creeperhost.info.first_name=Vorname
+
+# en: Last Name
+creeperhost.info.last_name=Nachname
+
+# en: Password
+creeperhost.info.password=Passwort
+
+# en: Phone Number
+creeperhost.info.phone=Telefonnummer
+
+# en: Agree to Mojang EULA and pre-generate world?
+creeperhost.info.pregen=Mojang-EULA zustimmen und Welt vorgenerieren?
+
+# en: Server Name
+creeperhost.info.server_name=Servername
+
+# en: State
+creeperhost.info.state=Bundesland
+
+# en: Step %s of %s
+creeperhost.info.step=Schritt %s von %s
+
+# en: Zip Code
+creeperhost.info.zip=Postleitzahl
+
+# en: Click here!
+creeperhost.mp.clickhere=Hier klicken!
+
+# en: Click here to get one from CreeperHost!
+creeperhost.mp.clickherebrand=Hier klicken, um einen bei CreeperHost zu bekommen!
+
+# en: Want a server?
+creeperhost.mp.getserver=Willst du einen Server?
+
+# en: Support the modpack creator!
+creeperhost.mp.partner=Unterstütze den Modpack-Ersteller!
+
+# en: Add friend
+creeperhost.multiplayer.button.addfriend=Freund hinzufügen
+
+# en: Copy
+creeperhost.multiplayer.button.copy=Kopieren
+
+# en: Invite friend
+creeperhost.multiplayer.button.invite=Freund einladen
+
+# en: List: Invite
+creeperhost.multiplayer.button.private=Liste: Einladung
+
+# en: List: Public
+creeperhost.multiplayer.button.public=Liste: Öffentlich
+
+# en: Refresh
+creeperhost.multiplayer.button.refresh=Aktualisieren
+
+# en: Cancel
+creeperhost.multiplayer.cancel=Abbrechen
+
+# en: Connect
+creeperhost.multiplayer.connect=Verbinden
+
+# en: Copied to clipboard
+creeperhost.multiplayer.copied=In die Zwischenablage kopiert
+
+# en: Invite could not be sent - not accepted?
+creeperhost.multiplayer.couldnotinvite=Einladung konnte nicht gesendet werden – nicht angenommen?
+
+# en: Friends display name
+creeperhost.multiplayer.displayname=Anzeigename des Freundes
+
+# en: FriendCode
+creeperhost.multiplayer.friendcode=Freundescode
+
+# en: Friends list
+creeperhost.multiplayer.friends=Freundesliste
+
+# en: Friend request sent!
+creeperhost.multiplayer.friendsent=Freundschaftsanfrage gesendet!
+
+# en: Server invite
+creeperhost.multiplayer.invite=Servereinladung
+
+# en: Invite sent!
+creeperhost.multiplayer.invitesent=Einladung gesendet!
+
+# en: Server invite. Press %s or check friends list!
+creeperhost.multiplayer.invitetoast=Servereinladung. Drücke %s oder sieh in die Freundesliste!
+
+# en: Do you wish to join the server?
+creeperhost.multiplayer.join=Willst du dem Server beitreten?
+
+# en: Type:
+creeperhost.multiplayer.list=Typ:
+
+# en: Application List
+creeperhost.multiplayer.list.application=Bewerbungsliste
+
+# en: Invite List
+creeperhost.multiplayer.list.invite=Einladungsliste
+
+# en: Public List
+creeperhost.multiplayer.list.public=Öffentliche Liste
+
+# en: Muted Player's List
+creeperhost.multiplayer.muted=Liste stummgeschalteter Spieler
+
+# en: Friends unique code
+creeperhost.multiplayer.othercode=Eindeutiger Code des Freundes
+
+# en: Public server list
+creeperhost.multiplayer.public=Öffentliche Serverliste
+
+# en: Servers are not endorsed!
+creeperhost.multiplayer.public.random=Für Server wird keine Empfehlung ausgesprochen!
+
+# en: Sort: %s
+creeperhost.multiplayer.sort=Sortieren: %s
+
+# en: Location
+creeperhost.multiplayer.sort.location=Standort
+
+# en: Name
+creeperhost.multiplayer.sort.name=Name
+
+# en: Ping
+creeperhost.multiplayer.sort.ping=Ping
+
+# en: Players
+creeperhost.multiplayer.sort.player=Spieler
+
+# en: Random
+creeperhost.multiplayer.sort.random=Zufällig
+
+# en: Uptime
+creeperhost.multiplayer.sort.uptime=Laufzeit
+
+# en: Community
+creeperhost.multiplayer.title.prefix.application=Community
+
+# en: Closed
+creeperhost.multiplayer.title.prefix.invite=Geschlossen
+
+# en: Public
+creeperhost.multiplayer.title.prefix.public=Öffentlich
+
+# en: Server List
+creeperhost.multiplayer.title.suffix.generic=Serverliste
+
+# en: Please wait. Account being created
+creeperhost.order.accountcreating=Bitte warten. Konto wird erstellt
+
+# en: Error occurred while creating account. Error:
+creeperhost.order.accounterror=Fehler beim Erstellen des Kontos. Fehler:
+
+# en: Please go back and correct the errors
+creeperhost.order.accounterrorgoback=Bitte geh zurück und korrigiere die Fehler
+
+# en: Cancel order
+creeperhost.order.ordercancel=Bestellung abbrechen
+
+# en: Error occurred while placing order. Error:
+creeperhost.order.ordererror=Fehler beim Bestellen. Fehler:
+
+# en: Please contact support if the problem persists
+creeperhost.order.ordererrorsupport=Bitte wende dich an den Support, falls das Problem bleibt
+
+# en: Please wait. Order being placed
+creeperhost.order.orderplacing=Bitte warten. Bestellung wird aufgegeben
+
+# en: Click to open in your web browser
+creeperhost.order.url=Klicken, um im Webbrowser zu öffnen
+
+# en: Will automatically refresh!
+creeperhost.pregen.refresh=Aktualisiert sich automatisch!
+
+# en: Discount
+creeperhost.quote.discount=Rabatt
+
+# en: Error occurred while fetching quote.
+creeperhost.quote.error=Fehler beim Abrufen des Angebots.
+
+# en: Figures based on you being in
+creeperhost.quote.figures=Zahlen ausgehend von deinem Standort
+
+# en: Promo code does not exist on CreeperHost.
+creeperhost.quote.promoerror=Diesen Gutscheincode gibt es bei CreeperHost nicht.
+
+# en: Please wait - refreshing quote
+creeperhost.quote.refreshing=Bitte warten – Angebot wird aktualisiert
+
+# en: Based on your requirements, we recommend a
+creeperhost.quote.requirements=Nach deinen Anforderungen empfehlen wir
+
+# en: SubTotal
+creeperhost.quote.subtotal=Zwischensumme
+
+# en: Tax
+creeperhost.quote.tax=Steuer
+
+# en: Total
+creeperhost.quote.total=Gesamt
+
+# en: VPS Features
+creeperhost.quote.vpsfeatures=VPS-Funktionen
+
+# en: Included Features
+creeperhost.quote.vpsincluded=Enthaltene Funktionen
+
+# en: Free Dedicated IPv4
+creeperhost.quote.vpsincluded1=Kostenlose eigene IPv4
+
+# en: Unmetered slots
+creeperhost.quote.vpsincluded2=Unbegrenzte Plätze
+
+# en: Free website
+creeperhost.quote.vpsincluded3=Kostenlose Website
+
+# en: Free VoIP
+creeperhost.quote.vpsincluded4=Kostenloses VoIP
+
+# en: Install or switch games for free
+creeperhost.quote.vpsincluded5=Spiele kostenlos installieren oder wechseln
+
+# en: Monthly subscription - cancel at any
+creeperhost.quote.vpsincluded6=Monatliches Abo – jederzeit kündbar
+
+# en: time with 7 days notice
+creeperhost.quote.vpsincluded7=mit 7 Tagen Frist
+
+# en: Expected Average Player Count
+creeperhost.slider.player_count=Erwartete durchschnittliche Spielerzahl
+
+# en: /chkillall EntityType [items, mobs, animals, all]
+creeperhostserver.command.killall.usage=/chkillall EntityType [items, mobs, animals, all]
+
+# en: Pregen task added!
+creeperhostserver.command.pregen.added=Vorgenerierung hinzugefügt!
+
+# en: Dimension doesn't exist
+creeperhostserver.command.pregen.dimensionnoexists=Dimension gibt es nicht
+
+# en: Pregen task doesn't exist for dimension.
+creeperhostserver.command.pregen.noexists=Für diese Dimension gibt es keine Vorgenerierung.
+
+# en: Pregen task added!
+creeperhostserver.command.pregen.removed=Vorgenerierung hinzugefügt!
+
+# en: - OR -
+creeperhostserver.command.pregen.usage2=- ODER -
+
+# en: - OR -
+creeperhostserver.command.pregen.usage4=- ODER -
+
+# en: /chpregen remove current|dimID
+creeperhostserver.command.pregen.usage5=/chpregen remove current|dimID
+
+# en: Could not add %s to the invite list
+creeperhostserver.commands.invite.add.failed=%s konnte nicht zur Einladungsliste hinzugefügt werden
+
+# en: Added %s to the invite list
+creeperhostserver.commands.invite.add.success=%s zur Einladungsliste hinzugefügt
+
+# en: /invite add <player>
+creeperhostserver.commands.invite.add.usage=/invite add <player>
+
+# en: Reloaded the invite list
+creeperhostserver.commands.invite.reloaded=Einladungsliste neu geladen
+
+# en: Could not remove %s from the invite list
+creeperhostserver.commands.invite.remove.failed=%s konnte nicht von der Einladungsliste entfernt werden
+
+# en: Removed %s from the invite list
+creeperhostserver.commands.invite.remove.success=%s von der Einladungsliste entfernt
+
+# en: /invite remove <player>
+creeperhostserver.commands.invite.remove.usage=/invite remove <player>
+
+# en: /invite <list|add|remove|reload>
+creeperhostserver.commands.invite.usage=/invite <list|add|remove|reload>
+
+# en: Befriend
+minetogether.chat.button.addfriend=Befreunden
+
+# en: Mute
+minetogether.chat.button.mute=Stummschalten
+
+# en: Accept friend
+minetogether.friend.acceptgui=Freund annehmen
+
+# en: Add friend
+minetogether.friend.addgui=Freund hinzufügen
+
+# en: Welcome new player!
+minetogether.gdprtext=Willkommen, neuer Spieler!
+
+# en: Cancel
+minetogether.global.cancel=Abbrechen
+
+# en: MineTogether
+minetogether.ingame.chat.global=MineTogether
+
+# en: Group
+minetogether.ingame.chat.group=Gruppe
+
+# en: Commands
+minetogether.ingame.chat.local=Befehle
+
+# en: Server
+minetogether.ingame.chat.server=Server
+
+# en: Open Friends List
+minetogether.key.friends=Freundesliste öffnen
+
+# en: MineTogether
+minetogether.keys=MineTogether
+
+# en: Server Type
+minetogether.listing.title=Servertyp

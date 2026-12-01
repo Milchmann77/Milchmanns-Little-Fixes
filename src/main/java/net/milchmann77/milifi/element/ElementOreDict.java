@@ -18,6 +18,9 @@ public final class ElementOreDict {
             "crushed", "crystal", "cluster", "nugget", "ingot", "block", "plate", "clump", "shard",
             "dust", "gear", "wire", "foil", "stick", "rod", "gem", "ore", "item"};
 
+    /** Blosse Namen, die etwas anderes meinen als das Element: "lead" ist die Leine. */
+    static final java.util.Set<String> NOT_ELEMENTS = java.util.Collections.singleton("lead");
+
     private ElementOreDict() {
     }
 
@@ -58,8 +61,11 @@ public final class ElementOreDict {
                 }
             }
         }
-        // Ganz kleingeschrieben, ohne Vorsilbe: "quicksilver" (Thaumcraft).
-        if (oreName.equals(oreName.toLowerCase(Locale.ROOT)) && Character.isLetter(oreName.charAt(0))) {
+        // Ganz kleingeschrieben, ohne Vorsilbe: "quicksilver" (Thaumcraft). Nicht aber
+        // "lead": so tragen manche Mods die Leine (minecraft:lead) ein - Blei heisst
+        // im OreDict nie einfach so.
+        if (oreName.equals(oreName.toLowerCase(Locale.ROOT)) && Character.isLetter(oreName.charAt(0))
+                && !NOT_ELEMENTS.contains(oreName)) {
             Element e = Element.byOreName(Character.toUpperCase(oreName.charAt(0)) + oreName.substring(1));
             if (e != null) {
                 return new Match(e, "");

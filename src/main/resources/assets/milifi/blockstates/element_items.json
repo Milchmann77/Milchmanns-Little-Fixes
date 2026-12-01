@@ -1,0 +1,994 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "builtin/generated",
+    "textures": {
+      "layer0": "milifi:items/element_ingot"
+    },
+    "transform": "forge:default-item"
+  },
+  "variants": {
+    "type": {
+      "ingot_lithium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_lithium"
+        }
+      },
+      "dust_lithium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_lithium"
+        }
+      },
+      "ingot_beryllium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_beryllium"
+        }
+      },
+      "dust_beryllium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_beryllium"
+        }
+      },
+      "ingot_boron": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_boron"
+        }
+      },
+      "dust_boron": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_boron"
+        }
+      },
+      "ingot_sodium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_sodium"
+        }
+      },
+      "dust_sodium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_sodium"
+        }
+      },
+      "ingot_magnesium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_magnesium"
+        }
+      },
+      "dust_magnesium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_magnesium"
+        }
+      },
+      "ingot_aluminum": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_aluminum"
+        }
+      },
+      "dust_aluminum": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_aluminum"
+        }
+      },
+      "ingot_silicon": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_silicon"
+        }
+      },
+      "dust_silicon": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_silicon"
+        }
+      },
+      "dust_phosphorus": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_phosphorus"
+        }
+      },
+      "dust_sulfur": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_sulfur"
+        }
+      },
+      "ingot_potassium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_potassium"
+        }
+      },
+      "dust_potassium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_potassium"
+        }
+      },
+      "ingot_calcium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_calcium"
+        }
+      },
+      "dust_calcium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_calcium"
+        }
+      },
+      "ingot_scandium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_scandium"
+        }
+      },
+      "dust_scandium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_scandium"
+        }
+      },
+      "ingot_titanium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_titanium"
+        }
+      },
+      "dust_titanium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_titanium"
+        }
+      },
+      "ingot_vanadium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_vanadium"
+        }
+      },
+      "dust_vanadium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_vanadium"
+        }
+      },
+      "ingot_chromium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_chromium"
+        }
+      },
+      "dust_chromium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_chromium"
+        }
+      },
+      "ingot_manganese": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_manganese"
+        }
+      },
+      "dust_manganese": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_manganese"
+        }
+      },
+      "ingot_cobalt": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_cobalt"
+        }
+      },
+      "dust_cobalt": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_cobalt"
+        }
+      },
+      "ingot_nickel": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_nickel"
+        }
+      },
+      "dust_nickel": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_nickel"
+        }
+      },
+      "ingot_copper": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_copper"
+        }
+      },
+      "dust_copper": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_copper"
+        }
+      },
+      "ingot_zinc": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_zinc"
+        }
+      },
+      "dust_zinc": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_zinc"
+        }
+      },
+      "ingot_gallium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_gallium"
+        }
+      },
+      "dust_gallium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_gallium"
+        }
+      },
+      "ingot_germanium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_germanium"
+        }
+      },
+      "dust_germanium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_germanium"
+        }
+      },
+      "ingot_arsenic": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_arsenic"
+        }
+      },
+      "dust_arsenic": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_arsenic"
+        }
+      },
+      "dust_selenium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_selenium"
+        }
+      },
+      "ingot_rubidium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_rubidium"
+        }
+      },
+      "dust_rubidium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_rubidium"
+        }
+      },
+      "ingot_strontium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_strontium"
+        }
+      },
+      "dust_strontium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_strontium"
+        }
+      },
+      "ingot_yttrium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_yttrium"
+        }
+      },
+      "dust_yttrium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_yttrium"
+        }
+      },
+      "ingot_zirconium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_zirconium"
+        }
+      },
+      "dust_zirconium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_zirconium"
+        }
+      },
+      "ingot_niobium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_niobium"
+        }
+      },
+      "dust_niobium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_niobium"
+        }
+      },
+      "ingot_molybdenum": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_molybdenum"
+        }
+      },
+      "dust_molybdenum": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_molybdenum"
+        }
+      },
+      "ingot_technetium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_technetium"
+        }
+      },
+      "dust_technetium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_technetium"
+        }
+      },
+      "ingot_ruthenium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_ruthenium"
+        }
+      },
+      "dust_ruthenium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_ruthenium"
+        }
+      },
+      "ingot_rhodium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_rhodium"
+        }
+      },
+      "dust_rhodium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_rhodium"
+        }
+      },
+      "ingot_palladium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_palladium"
+        }
+      },
+      "dust_palladium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_palladium"
+        }
+      },
+      "ingot_silver": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_silver"
+        }
+      },
+      "dust_silver": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_silver"
+        }
+      },
+      "ingot_cadmium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_cadmium"
+        }
+      },
+      "dust_cadmium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_cadmium"
+        }
+      },
+      "ingot_indium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_indium"
+        }
+      },
+      "dust_indium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_indium"
+        }
+      },
+      "ingot_tin": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_tin"
+        }
+      },
+      "dust_tin": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_tin"
+        }
+      },
+      "ingot_antimony": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_antimony"
+        }
+      },
+      "dust_antimony": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_antimony"
+        }
+      },
+      "ingot_tellurium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_tellurium"
+        }
+      },
+      "dust_tellurium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_tellurium"
+        }
+      },
+      "dust_iodine": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_iodine"
+        }
+      },
+      "ingot_cesium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_cesium"
+        }
+      },
+      "dust_cesium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_cesium"
+        }
+      },
+      "ingot_barium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_barium"
+        }
+      },
+      "dust_barium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_barium"
+        }
+      },
+      "ingot_lanthanum": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_lanthanum"
+        }
+      },
+      "dust_lanthanum": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_lanthanum"
+        }
+      },
+      "ingot_cerium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_cerium"
+        }
+      },
+      "dust_cerium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_cerium"
+        }
+      },
+      "ingot_praseodymium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_praseodymium"
+        }
+      },
+      "dust_praseodymium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_praseodymium"
+        }
+      },
+      "ingot_neodymium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_neodymium"
+        }
+      },
+      "dust_neodymium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_neodymium"
+        }
+      },
+      "ingot_promethium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_promethium"
+        }
+      },
+      "dust_promethium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_promethium"
+        }
+      },
+      "ingot_samarium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_samarium"
+        }
+      },
+      "dust_samarium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_samarium"
+        }
+      },
+      "ingot_europium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_europium"
+        }
+      },
+      "dust_europium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_europium"
+        }
+      },
+      "ingot_gadolinium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_gadolinium"
+        }
+      },
+      "dust_gadolinium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_gadolinium"
+        }
+      },
+      "ingot_terbium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_terbium"
+        }
+      },
+      "dust_terbium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_terbium"
+        }
+      },
+      "ingot_dysprosium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_dysprosium"
+        }
+      },
+      "dust_dysprosium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_dysprosium"
+        }
+      },
+      "ingot_holmium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_holmium"
+        }
+      },
+      "dust_holmium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_holmium"
+        }
+      },
+      "ingot_erbium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_erbium"
+        }
+      },
+      "dust_erbium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_erbium"
+        }
+      },
+      "ingot_thulium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_thulium"
+        }
+      },
+      "dust_thulium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_thulium"
+        }
+      },
+      "ingot_ytterbium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_ytterbium"
+        }
+      },
+      "dust_ytterbium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_ytterbium"
+        }
+      },
+      "ingot_lutetium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_lutetium"
+        }
+      },
+      "dust_lutetium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_lutetium"
+        }
+      },
+      "ingot_hafnium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_hafnium"
+        }
+      },
+      "dust_hafnium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_hafnium"
+        }
+      },
+      "ingot_tantalum": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_tantalum"
+        }
+      },
+      "dust_tantalum": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_tantalum"
+        }
+      },
+      "ingot_tungsten": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_tungsten"
+        }
+      },
+      "dust_tungsten": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_tungsten"
+        }
+      },
+      "ingot_rhenium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_rhenium"
+        }
+      },
+      "dust_rhenium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_rhenium"
+        }
+      },
+      "ingot_osmium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_osmium"
+        }
+      },
+      "dust_osmium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_osmium"
+        }
+      },
+      "ingot_iridium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_iridium"
+        }
+      },
+      "dust_iridium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_iridium"
+        }
+      },
+      "ingot_platinum": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_platinum"
+        }
+      },
+      "dust_platinum": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_platinum"
+        }
+      },
+      "ingot_thallium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_thallium"
+        }
+      },
+      "dust_thallium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_thallium"
+        }
+      },
+      "ingot_lead": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_lead"
+        }
+      },
+      "dust_lead": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_lead"
+        }
+      },
+      "ingot_bismuth": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_bismuth"
+        }
+      },
+      "dust_bismuth": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_bismuth"
+        }
+      },
+      "ingot_polonium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_polonium"
+        }
+      },
+      "dust_polonium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_polonium"
+        }
+      },
+      "dust_astatine": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_astatine"
+        }
+      },
+      "ingot_francium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_francium"
+        }
+      },
+      "dust_francium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_francium"
+        }
+      },
+      "ingot_radium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_radium"
+        }
+      },
+      "dust_radium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_radium"
+        }
+      },
+      "ingot_actinium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_actinium"
+        }
+      },
+      "dust_actinium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_actinium"
+        }
+      },
+      "ingot_thorium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_thorium"
+        }
+      },
+      "dust_thorium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_thorium"
+        }
+      },
+      "ingot_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_protactinium"
+        }
+      },
+      "dust_protactinium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_protactinium"
+        }
+      },
+      "ingot_uranium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_uranium"
+        }
+      },
+      "dust_uranium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_uranium"
+        }
+      },
+      "ingot_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_neptunium"
+        }
+      },
+      "dust_neptunium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_neptunium"
+        }
+      },
+      "ingot_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_plutonium"
+        }
+      },
+      "dust_plutonium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_plutonium"
+        }
+      },
+      "ingot_americium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_americium"
+        }
+      },
+      "dust_americium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_americium"
+        }
+      },
+      "ingot_curium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_curium"
+        }
+      },
+      "dust_curium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_curium"
+        }
+      },
+      "ingot_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_berkelium"
+        }
+      },
+      "dust_berkelium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_berkelium"
+        }
+      },
+      "ingot_californium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_californium"
+        }
+      },
+      "dust_californium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_californium"
+        }
+      },
+      "ingot_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_einsteinium"
+        }
+      },
+      "dust_einsteinium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_einsteinium"
+        }
+      },
+      "ingot_fermium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_fermium"
+        }
+      },
+      "dust_fermium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_fermium"
+        }
+      },
+      "ingot_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_mendelevium"
+        }
+      },
+      "dust_mendelevium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_mendelevium"
+        }
+      },
+      "ingot_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_nobelium"
+        }
+      },
+      "dust_nobelium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_nobelium"
+        }
+      },
+      "ingot_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_lawrencium"
+        }
+      },
+      "dust_lawrencium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_lawrencium"
+        }
+      },
+      "ingot_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_rutherfordium"
+        }
+      },
+      "dust_rutherfordium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_rutherfordium"
+        }
+      },
+      "ingot_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_dubnium"
+        }
+      },
+      "dust_dubnium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_dubnium"
+        }
+      },
+      "ingot_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_seaborgium"
+        }
+      },
+      "dust_seaborgium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_seaborgium"
+        }
+      },
+      "ingot_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_bohrium"
+        }
+      },
+      "dust_bohrium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_bohrium"
+        }
+      },
+      "ingot_hassium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_hassium"
+        }
+      },
+      "dust_hassium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_hassium"
+        }
+      },
+      "ingot_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_meitnerium"
+        }
+      },
+      "dust_meitnerium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_meitnerium"
+        }
+      },
+      "ingot_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_darmstadtium"
+        }
+      },
+      "dust_darmstadtium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_darmstadtium"
+        }
+      },
+      "ingot_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_roentgenium"
+        }
+      },
+      "dust_roentgenium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_roentgenium"
+        }
+      },
+      "ingot_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_nihonium"
+        }
+      },
+      "dust_nihonium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_nihonium"
+        }
+      },
+      "ingot_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_flerovium"
+        }
+      },
+      "dust_flerovium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_flerovium"
+        }
+      },
+      "ingot_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_moscovium"
+        }
+      },
+      "dust_moscovium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_moscovium"
+        }
+      },
+      "ingot_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_livermorium"
+        }
+      },
+      "dust_livermorium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_livermorium"
+        }
+      },
+      "dust_tennessine": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_tennessine"
+        }
+      },
+      "ingot_ununennium": {
+        "textures": {
+          "layer0": "milifi:items/element_ingot_ununennium"
+        }
+      },
+      "dust_ununennium": {
+        "textures": {
+          "layer0": "milifi:items/element_dust_ununennium"
+        }
+      }
+    }
+  }
+}

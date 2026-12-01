@@ -1,0 +1,313 @@
+# icbmclassic (ICBM-classic-1.12.2-5.3.0.jar)
+
+# en: Colorful Minecart
+bombcart.icbmclassic:colors.name=Bunte Sprenglore
+
+# en: Nightmare Minecart
+bombcart.icbmclassic:nightmare.name=Albtraum-Sprenglore
+
+# en: Smoke Marking Minecart
+bombcart.icbmclassic:smoke.name=Rauchmarkierungs-Sprenglore
+
+# en: Unexpect error creating blast, see console for details.
+command.icbmclassic:icbm.blast.error=Unerwarteter Fehler beim Erzeugen der Explosion, Details in der Konsole.
+
+# en: Blast was blocked by a forge event, see console for details.
+command.icbmclassic:icbm.blast.error.blocked=Die Explosion wurde von einem Forge-Event verhindert, Details in der Konsole.
+
+# en: Explosive with ID '%1$s' could not be found
+command.icbmclassic:icbm.blast.error.explosive.id=Sprengstoff mit der ID '%1$s' nicht gefunden
+
+# en: BlastFactory did not generate a blast, see console for details.
+command.icbmclassic:icbm.blast.error.null=BlastFactory hat keine Explosion erzeugt, Details in der Konsole.
+
+# en: Scale must be greater than zero!
+command.icbmclassic:icbm.blast.error.scale.zero=Die Größe muss über null liegen!
+
+# en: Blast was already triggered, this should never happen and is a bug.
+command.icbmclassic:icbm.blast.error.triggered=Die Explosion war schon ausgelöst – das darf nie passieren und ist ein Fehler.
+
+# en: Command received an unknown blast status code, see console for details.
+command.icbmclassic:icbm.blast.error.unknown=Der Befehl bekam einen unbekannten Explosions-Status, Details in der Konsole.
+
+# en: Blast sent queue with explosive %1$s and scale %2$f. When done processing it will trigger at [%3$s@%4$d, %5$d, %6$d, %7$d].
+command.icbmclassic:icbm.blast.threaded=Explosion mit Sprengstoff %1$s und Größe %2$f in die Warteschlange gestellt. Nach der Berechnung löst sie bei [%3$s@%4$d, %5$d, %6$d, %7$d] aus.
+
+# en: Blast triggered with explosive %1$s and scale %2$f at [%3$s@%4$d, %5$d, %6$d, %7$d].
+command.icbmclassic:icbm.blast.triggered=Explosion mit Sprengstoff %1$s und Größe %2$f bei [%3$s@%4$d, %5$d, %6$d, %7$d] ausgelöst.
+
+# en: Unknown command. See %s help for more info.
+command.icbmclassic:icbm.error.unknown.command=Unbekannter Befehl. Mehr unter %s help.
+
+# en: Removed %1$d blast and %2$d entities within %3$d meters
+command.icbmclassic:icbm.lag.remove=%1$d Explosionen und %2$d Entities im Umkreis von %3$d Metern entfernt
+
+# en: Removed %1%d entities within %2$d meters
+command.icbmclassic:icbm.remove=%1%d Entities im Umkreis von %2$d Metern entfernt
+
+# en: Triggering %10$d blasts with explosive %1$s and scale %2$f at [%3$s@%4$d, %5$d, %6$d, %7$d] with a spread of %8$d over a distance %9$d.
+command.icbmclassic:icbm.spread.started=Löse %10$d Explosionen mit Sprengstoff %1$s und Größe %2$f bei [%3$s@%4$d, %5$d, %6$d, %7$d] aus, Streuung %8$d über eine Strecke von %9$d.
+
+# en: Surface to Air Missile
+config.icbmclassic:missile.sam.title=Boden-Luft-Rakete
+
+# en: So many colors!!!
+explosive.icbmclassic:colors.info=So viele Farben!!!
+
+# en: Colorful Explosives
+explosive.icbmclassic:colors.name=Bunter Sprengstoff
+
+# en: Nightmare Explosives
+explosive.icbmclassic:nightmare.name=Albtraum-Sprengstoff
+
+# en: Short smoke signal for target testing
+explosive.icbmclassic:smoke.info=Kurzes Rauchsignal zum Testen von Zielen
+
+# en: Smoke Marking Explosives
+explosive.icbmclassic:smoke.name=Rauchmarkierungs-Sprengstoff
+
+# en: Colorful Grenade
+grenade.icbmclassic:colors.name=Bunte Granate
+
+# en: Smoke Marking Grenade
+grenade.icbmclassic:smoke.name=Rauchmarkierungs-Granate
+
+# en: Firing Safety: \n \t  Cooling... %1$s
+gui.icbmclassic:empTower.cooling=Feuersperre: \n \t  Kühlt ab... %1$s
+
+# en: EMP Tower
+gui.icbmclassic:empTower.name=EMP-Turm
+
+# en: Firing Safety: \n \t  Charging... %1$s
+gui.icbmclassic:empTower.power=Feuersperre: \n \t  Lädt... %1$s
+
+# en: Ready to fire
+gui.icbmclassic:empTower.ready=Feuerbereit
+
+# en: §aEnergy:§r %1$s / §a%2$s FE
+gui.icbmclassic:energy=§aEnergie:§r %1$s / §a%2$s FE
+
+# en: §aEnergy:§r %1$s / %2$s FE \n §cAction:§r %4$s FE
+gui.icbmclassic:energy.withAction=§aEnergie:§r %1$s / %2$s FE \n §cAktion:§r %4$s FE
+
+# en: §aEnergy:§r %1$s / %2$s FE \n §dUpkeep:§r %3$s FE/t
+gui.icbmclassic:energy.withCost=§aEnergie:§r %1$s / %2$s FE \n §dUnterhalt:§r %3$s FE/t
+
+# en: §aEnergy:§r %1$s / %2$s FE \n §dUpkeep:§r %3$s FE/t \n §cAction:§r %4$s FE
+gui.icbmclassic:energy.withCostAndAction=§aEnergie:§r %1$s / %2$s FE \n §dUnterhalt:§r %3$s FE/t \n §cAktion:§r %4$s FE
+
+# en: Unknown Error; Check console for more information.
+gui.icbmclassic:error=Unbekannter Fehler; mehr in der Konsole.
+
+# en: Invalid format: \n \t  Requires decimal number. \n Example: 45.678
+gui.icbmclassic:error.format.number.float=Ungültiges Format: \n \t  Dezimalzahl nötig. \n Beispiel: 45.678
+
+# en: Invalid format: \n \t  Requires whole number \n Example: 4578
+gui.icbmclassic:error.format.number.int=Ungültiges Format: \n \t  Ganze Zahl nötig \n Beispiel: 4578
+
+# en: Invalid format: \n \t  Requires 2 positional coordinates separated by commas. \n Example: 4567, 5678
+gui.icbmclassic:error.format.vector.2d=Ungültiges Format: \n \t  Zwei Koordinaten nötig, durch Kommas getrennt. \n Beispiel: 4567, 5678
+
+# en: Invalid format: \n \t  Requires 3 positional coordinates separated by commas. \n Example: 4567, 5678, 8974
+gui.icbmclassic:error.format.vector.3d=Ungültiges Format: \n \t  Drei Koordinaten nötig, durch Kommas getrennt. \n Beispiel: 4567, 5678, 8974
+
+# en: Failed to connect to launcher network
+gui.icbmclassic:error.no_network=Keine Verbindung zum Startnetz
+
+# en: Invalid format: \n \t  Input required
+gui.icbmclassic:error.null=Ungültiges Format: \n \t  Eingabe nötig
+
+# en: Firing Delay: \n \t  Time in ticks before firing. Useful for chain firing delay. 20 ticks in a second.
+gui.icbmclassic:launcherbase.firing_delay=Startverzögerung: \n \t  Ticks bis zum Abschuss, nützlich für Abschüsse nacheinander. 20 Ticks sind eine Sekunde.
+
+# en: Group ID: \n \t  Used to group missiles for fire missions
+gui.icbmclassic:launcherbase.group_id=Gruppen-ID: \n \t  Fasst Raketen für gemeinsame Einsätze zusammen
+
+# en: Group Index: \n \t  Index of the missile in the group. Used for chain firing and other group firing features
+gui.icbmclassic:launcherbase.group_index=Platz in der Gruppe: \n \t  Nummer der Rakete in ihrer Gruppe, für Abschüsse nacheinander und andere Gruppenfunktionen
+
+# en: Lock Height: \n \t  Distance the missile will travel up before changing course.
+gui.icbmclassic:launcherbase.lock_height=Steighöhe: \n \t  So weit steigt die Rakete, bevor sie den Kurs ändert.
+
+# en: Launcher Platform
+gui.icbmclassic:launcherbase.name=Startplattform
+
+# en: Radar Station
+gui.icbmclassic:radar.name=Radarstation
+
+# en: Range Settings: \n \t  Trigger range & Detection range. \n \n §bShift§r for more info
+gui.icbmclassic:radar.range=Reichweiten: \n \t  Auslöse- und Erfassungsreichweite. \n \n §bShift§r für mehr Infos
+
+# en: Trigger range will define threat area. Detection range will define radar max area of operation. Only detects flying entities of known type. Will trigger redstone and SAM missiles in response.
+gui.icbmclassic:radar.range.shift=Die Auslösereichweite legt den Gefahrenbereich fest, die Erfassungsreichweite, wie weit das Radar höchstens schaut. Erfasst nur fliegende Entities bekannter Art. Löst dann Redstone und Boden-Luft-Raketen aus.
+
+# en: Redstone Off: \n \t  Click to enable outputting redstone for incoming threats
+gui.icbmclassic:radar.redstone.off=Redstone aus: \n \t  Klicken, damit bei anfliegenden Gefahren ein Redstone-Signal kommt
+
+# en: Redstone On: \n \t  Click to disable outputting redstone for incoming threats
+gui.icbmclassic:radar.redstone.on=Redstone an: \n \t  Klicken, damit bei anfliegenden Gefahren kein Redstone-Signal mehr kommt
+
+# en: Radio Channel: \n \t Set to a shared alpha-numeric value to connect devices. \n \n §bAlt§r + Click to toggle active
+gui.icbmclassic:tooltip.radio.channel=Funkkanal: \n \t Geräte mit demselben Wert (Buchstaben und Ziffern) sind verbunden. \n \n §bAlt§r + Klick schaltet an/aus
+
+# en: Target: \n \t Current aim position. Can be set by tools or manually using format 'x, y, z'. \n Example: 56.5, 40, 89
+gui.icbmclassic:tooltip.target=Ziel: \n \t Aktuelle Zielposition. Per Werkzeug oder von Hand im Format 'x, y, z'. \n Beispiel: 56.5, 40, 89
+
+# en: Cruise Launcher
+gui.launcher.cruise.name=Mobile Abschussrampe
+
+# en: Radius in meters from target the missile could land. Driven by a range of factors, such as: number of launchers, and distances.
+gui.launcherscreen.inaccuracy.info=In diesem Umkreis (Meter) um das Ziel kann die Rakete landen. Hängt von mehreren Dingen ab, etwa der Zahl der Startplattformen und den Entfernungen.
+
+# en: Unknown Error
+info.icbmclassic:launcher.error=Unbekannter Fehler
+
+# en: Firing Safety; Not enough fuel
+info.icbmclassic:launcher.error.fuel=Feuersperre; zu wenig Treibstoff
+
+# en: Firing Failure; Null launcher detected
+info.icbmclassic:launcher.error.launcher=Startfehler; keine Startplattform erkannt
+
+# en: Firing Safety; %s launchers not ready
+info.icbmclassic:launcher.error.missile.multi=Feuersperre; %s Startplattformen nicht bereit
+
+# en: Firing Safety; No missile
+info.icbmclassic:launcher.error.missile.none=Feuersperre; keine Rakete
+
+# en: Guidance Safety; launcher collision detected.
+info.icbmclassic:launcher.error.missile.space=Lenksperre; Kollision an der Startplattform.
+
+# en: Firing Failure; Missile Spawn Prevented
+info.icbmclassic:launcher.error.missile.spawn=Startfehler; Rakete konnte nicht erscheinen
+
+# en: Self Check; No launcher network
+info.icbmclassic:launcher.error.network=Selbsttest; kein Startnetz
+
+# en: Self Check; No launcher(s) connected
+info.icbmclassic:launcher.error.network.launchers=Selbsttest; keine Startplattform verbunden
+
+# en: Dev Bug; No status data
+info.icbmclassic:launcher.error.network.status.missing=Programmfehler; keine Statusdaten
+
+# en: Firing Safety; Not enough power
+info.icbmclassic:launcher.error.power=Feuersperre; zu wenig Energie
+
+# en: Guidance Safety; Aiming angle limits hit
+info.icbmclassic:launcher.error.target.angle=Lenksperre; Grenze des Zielwinkels erreicht
+
+# en: Guidance safety; Target too far
+info.icbmclassic:launcher.error.target.max=Lenksperre; Ziel zu weit weg
+
+# en: Guidance safety; Target too close
+info.icbmclassic:launcher.error.target.min=Lenksperre; Ziel zu nah
+
+# en: Guidance Safety; No target set
+info.icbmclassic:launcher.error.target.none=Lenksperre; kein Ziel gesetzt
+
+# en: Unknown Status
+info.icbmclassic:launcher.status=Unbekannter Status
+
+# en: Launch Canceled
+info.icbmclassic:launcher.status.canceled=Start abgebrochen
+
+# en: Launch Triggered; Starting process
+info.icbmclassic:launcher.status.firing=Start ausgelöst; Ablauf beginnt
+
+# en: Launch Triggered; Aiming at target
+info.icbmclassic:launcher.status.firing.aiming=Start ausgelöst; zielt
+
+# en: Launch Triggered; Firing in %s
+info.icbmclassic:launcher.status.firing.delayed=Start ausgelöst; Abschuss in %s
+
+# en: Launch Triggered
+info.icbmclassic:launcher.status.launched=Start ausgelöst
+
+# en: Ready to fire
+info.icbmclassic:launcher.status.ready=Feuerbereit
+
+# en: Old method for steel creation using coal casing to enrich the iron with carbon
+item.icbmclassic:clump.steel.info=Alte Art, Stahl herzustellen: Eine Kohlehülle reichert das Eisen mit Kohlenstoff an
+
+# en: Laser event canceled
+item.icbmclassic:laserDetonator.laser.canceled=Laser abgebrochen
+
+# en: Target set (%1$s, %2$s, %3$s)
+item.icbmclassic:laserDetonator.target=Ziel gesetzt (%1$s, %2$s, %3$s)
+
+# en: Sends a radio signal to trigger devices
+item.icbmclassic:remoteDetonator.info=Sendet ein Funksignal, das Geräte auslöst
+
+# en: Missile %1 doesn't implement IMissileAiming to allow for use in handheld launchers
+item.icbmclassic:rocketLauncher.error.IMissileAiming=Rakete %1 unterstützt IMissileAiming nicht und taugt nicht für Raketenwerfer
+
+# en: Missile spawning was canceled by world
+item.icbmclassic:rocketLauncher.error.spawning=Die Welt hat das Erscheinen der Rakete verhindert
+
+# en: Use in furnace to extract saltpeter
+item.icbmclassic:saltpeter_ball.info=Im Ofen schmelzen, um Salpeter zu gewinnen
+
+# en: Saltpeter Starter
+item.icbmclassic:saltpeter_ball.name=Salpeter-Starter
+
+# en: Missile designed to fire from the ground to attack flying targets
+item.icbmclassic:surface_to_air_missile.info=Rakete, die vom Boden aus fliegende Ziele angreift
+
+# en: Surface to Air Missile
+item.icbmclassic:surface_to_air_missile.name=Boden-Luft-Rakete
+
+# en: Colorful Missile
+missile.icbmclassic:colors.name=Bunte Rakete
+
+# en: Missile
+missile.icbmclassic:generic.name=Rakete
+
+# en: Smoke Marking Missile
+missile.icbmclassic:smoke.name=Rauchmarkierungs-Rakete
+
+# en: Failed to fire missile(s)
+radio.icbmclassic:message.launch.failed=Rakete(n) nicht abgefeuert
+
+# en: Firing missile(s) at (%1$f %2$f %3$f) with range %4$f
+radio.icbmclassic:message.launch.success=Feuert Rakete(n) auf (%1$f %2$f %3$f), Reichweite %4$f
+
+# en: Firing missile(s), aiming launcher(s)
+radio.icbmclassic:message.launch.triggered=Feuert Rakete(n), richtet Startplattform(en) aus
+
+# en: Target data missing
+radio.icbmclassic:message.target.null=Zieldaten fehlen
+
+# en: Target set to (%1$f %2$f %3$f)
+radio.icbmclassic:message.target.set=Ziel gesetzt auf (%1$f %2$f %3$f)
+
+# en: Missile Launch
+subtitle.icbmclassic:missile.launch=Raketenstart
+
+# en: Missile Engine
+subtitle.icbmclassic:missile.movement=Raketentriebwerk
+
+# en: Generates an emp blast using power
+tile.icbmclassic:emptower.0.info=Erzeugt mit Energie einen EMP-Stoß
+
+# en: EMP Tower
+tile.icbmclassic:emptower.0.name=EMP-Turm
+
+# en: Increases max range of emp tower by %1$s
+tile.icbmclassic:emptower.1.info=Erhöht die Reichweite des EMP-Turms um %1$s
+
+# en: EMP Tower Extender
+tile.icbmclassic:emptower.1.name=EMP-Turm-Erweiterung
+
+# en: Optional decorative launcher connection block
+tile.icbmclassic:launcher_connector.info=Optionaler Zierblock zum Verbinden von Startplattformen
+
+# en: Launcher Connector
+tile.icbmclassic:launcher_connector.name=Startplattform-Verbinder
+
+# en: Launcher Pad
+tile.icbmclassic:launcherbase.name=Startplattform
+
+# en: Launcher Frame
+tile.icbmclassic:launcherframe.name=Startplattform-Stützgestell
+
+# en: Launcher Screen
+tile.icbmclassic:launcherscreen.name=Abschuss-Steuerpult

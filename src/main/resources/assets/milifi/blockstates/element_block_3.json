@@ -1,52 +1,90 @@
 {
+  "forge_marker": 1,
+  "defaults": {
+    "model": "cube_all",
+    "textures": {
+      "all": "milifi:blocks/element_block"
+    },
+    "transform": "forge:default-block"
+  },
   "variants": {
-    "element=0": {
-      "model": "milifi:element_block"
-    },
-    "element=1": {
-      "model": "milifi:element_block"
-    },
-    "element=2": {
-      "model": "milifi:element_block"
-    },
-    "element=3": {
-      "model": "milifi:element_block"
-    },
-    "element=4": {
-      "model": "milifi:element_block"
-    },
-    "element=5": {
-      "model": "milifi:element_powder"
-    },
-    "element=6": {
-      "model": "milifi:element_block"
-    },
-    "element=7": {
-      "model": "milifi:element_block"
-    },
-    "element=8": {
-      "model": "milifi:element_block"
-    },
-    "element=9": {
-      "model": "milifi:element_block"
-    },
-    "element=10": {
-      "model": "milifi:element_block"
-    },
-    "element=11": {
-      "model": "milifi:element_block"
-    },
-    "element=12": {
-      "model": "milifi:element_block"
-    },
-    "element=13": {
-      "model": "milifi:element_block"
-    },
-    "element=14": {
-      "model": "milifi:element_block"
-    },
-    "element=15": {
-      "model": "milifi:element_block"
+    "element": {
+      "0": {
+        "textures": {
+          "all": "milifi:blocks/element_block_cadmium"
+        }
+      },
+      "1": {
+        "textures": {
+          "all": "milifi:blocks/element_block_indium"
+        }
+      },
+      "2": {
+        "textures": {
+          "all": "milifi:blocks/element_block_tin"
+        }
+      },
+      "3": {
+        "textures": {
+          "all": "milifi:blocks/element_block_antimony"
+        }
+      },
+      "4": {
+        "textures": {
+          "all": "milifi:blocks/element_block_tellurium"
+        }
+      },
+      "5": {
+        "textures": {
+          "all": "milifi:blocks/element_block_iodine"
+        }
+      },
+      "6": {},
+      "7": {
+        "textures": {
+          "all": "milifi:blocks/element_block_cesium"
+        }
+      },
+      "8": {
+        "textures": {
+          "all": "milifi:blocks/element_block_barium"
+        }
+      },
+      "9": {
+        "textures": {
+          "all": "milifi:blocks/element_block_lanthanum"
+        }
+      },
+      "10": {
+        "textures": {
+          "all": "milifi:blocks/element_block_cerium"
+        }
+      },
+      "11": {
+        "textures": {
+          "all": "milifi:blocks/element_block_praseodymium"
+        }
+      },
+      "12": {
+        "textures": {
+          "all": "milifi:blocks/element_block_neodymium"
+        }
+      },
+      "13": {
+        "textures": {
+          "all": "milifi:blocks/element_block_promethium"
+        }
+      },
+      "14": {
+        "textures": {
+          "all": "milifi:blocks/element_block_samarium"
+        }
+      },
+      "15": {
+        "textures": {
+          "all": "milifi:blocks/element_block_europium"
+        }
+      }
     }
   }
 }

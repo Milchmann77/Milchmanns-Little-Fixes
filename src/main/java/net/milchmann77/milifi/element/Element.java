@@ -25,7 +25,8 @@ import java.util.Locale;
 import java.util.Map;
 
 /**
- * Das Periodensystem - alle 118 Elemente mit dem, was milifi von ihnen wissen muss.
+ * Das Periodensystem - alle 118 Elemente mit dem, was milifi von ihnen wissen muss,
+ * dazu das noch unbekannte Element 119 (Ununennium), das der Oganesson-Brennstab erbruetet.
  *
  * Spalten: Ordnungszahl, Symbol, Name im OreDict (englisch, wie "ingotScandium"),
  * deutscher Name (fuer die Sprachdateien, siehe python/elemente.py), Zustand bei
@@ -44,7 +45,7 @@ import java.util.Map;
  *   VANILLA    gibt es immer (Eisen, Gold, Kohlenstoff) - milifi fuegt es nie hinzu
  *   ORE        kommt in echt als Erz vor - milifi laesst es als Erz entstehen
  *   BYPRODUCT  nur Nebenprodukt anderer Erze - siehe ElementByproducts
- *   SYNTHETIC  nur kuenstlich (spaeter: Fusionsreaktor)
+ *   SYNTHETIC  nur kuenstlich - erbruetet mit den Brennstaeben fuer IC2 (compat/ic2/FuelRods)
  *   ATMOSPHERE aus der Luft (spaeter: Luftzerleger)
  *   UNSOURCED  noch ohne Quelle im Spiel
  *
@@ -169,7 +170,10 @@ public enum Element {
     MOSCOVIUM    (115, "Mc", "Moscovium",     "Moscovium",      SOLID,  METAL,    0,        SYNTHETIC,  EXTREME, 0xFB000E),
     LIVERMORIUM  (116, "Lv", "Livermorium",   "Livermorium",    SOLID,  METAL,    0,        SYNTHETIC,  EXTREME, 0xFC000A),
     TENNESSINE   (117, "Ts", "Tennessine",    "Tenness",        SOLID,  NONMETAL, 0,        SYNTHETIC,  EXTREME, 0xFE0006),
-    OGANESSON    (118, "Og", "Oganesson",     "Oganesson",      GAS,    NONMETAL, 0,        SYNTHETIC,  EXTREME, 0xFF0002);
+    OGANESSON    (118, "Og", "Oganesson",     "Oganesson",      GAS,    NONMETAL, 0,        SYNTHETIC,  EXTREME, 0xFF0002),
+    // Noch unentdeckt: Platzhaltername Ununennium (Uue), erwartet ein Alkalimetall.
+    // Im Spiel nur aus dem Oganesson-Brennstab (compat/ic2/FuelRods), Bild ein Fragezeichen.
+    UNUNENNIUM   (119, "Uue", "Ununennium",   "Element 119",    SOLID,  METAL,    0,        SYNTHETIC,  EXTREME, 0xFF0000);
 
     /** Zustand bei Raumtemperatur. Gase und Fluessigkeiten gibt es nur als Fluessigkeit. */
     public enum Phase {
@@ -319,7 +323,7 @@ public enum Element {
         return radiation != NONE;
     }
 
-    /** Ordnungszahl 1 bis 118, sonst null. */
+    /** Ordnungszahl 1 bis 119, sonst null. */
     public static Element byZ(int z) {
         return z >= 1 && z <= BY_Z.length ? BY_Z[z - 1] : null;
     }

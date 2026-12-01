@@ -1,0 +1,919 @@
+# genetics (binnie-mods-1.12.2-2.5.1.203.jar)
+
+# en: %.2fx (Max: %.2fx)
+bee.modifier.format.max=%.2fx (max. %.2fx)
+
+# en: %.2fx (Min: %.2fx)
+bee.modifier.format.min=%.2fx (min. %.2fx)
+
+# en: Advanced Genetic Machine
+extrabees.block.advGeneticMachine.name=Fortgeschrittene Genmaschine
+
+# en: Apiarist Machine
+extrabees.block.apiaristMachine.name=Imkermaschine
+
+# en: Genetic Machine
+extrabees.block.geneticMachine.name=Genmaschine
+
+# en: Average
+extrabees.genetics.allele.average=Durchschnittlich
+
+# en: Both 1
+extrabees.genetics.allele.both1=Beides 1
+
+# en: Both 2
+extrabees.genetics.allele.both2=Beides 2
+
+# en: Both 3
+extrabees.genetics.allele.both3=Beides 3
+
+# en: Both 4
+extrabees.genetics.allele.both4=Beides 4
+
+# en: Both 5
+extrabees.genetics.allele.both5=Beides 5
+
+# en: Cave Dwelling
+extrabees.genetics.allele.caveDwelling=Höhlenbewohnend
+
+# en: Default
+extrabees.genetics.allele.default=Standard
+
+# en: Down 1
+extrabees.genetics.allele.down1=Runter 1
+
+# en: Down 2
+extrabees.genetics.allele.down2=Runter 2
+
+# en: Down 3
+extrabees.genetics.allele.down3=Runter 3
+
+# en: Down 4
+extrabees.genetics.allele.down4=Runter 4
+
+# en: Down 5
+extrabees.genetics.allele.down5=Runter 5
+
+# en: %s Effect
+extrabees.genetics.allele.effect=Effekt: %s
+
+# en: Elongated
+extrabees.genetics.allele.elongated=Verlängert
+
+# en: Fast
+extrabees.genetics.allele.fast=Schnell
+
+# en: Faster
+extrabees.genetics.allele.faster=Schneller
+
+# en: Fastest
+extrabees.genetics.allele.fastest=Am schnellsten
+
+# en: %s Fertility
+extrabees.genetics.allele.fertility=Fruchtbarkeit: %s
+
+# en: %s Pollination
+extrabees.genetics.allele.flower=Bestäubung: %s
+
+# en: %s Flowering
+extrabees.genetics.allele.flowering=Blütezeit: %s
+
+# en: High
+extrabees.genetics.allele.high=Hoch
+
+# en: Humid.
+extrabees.genetics.allele.humidity=Feucht.
+
+# en: Large
+extrabees.genetics.allele.large=Groß
+
+# en: Larger
+extrabees.genetics.allele.larger=Größer
+
+# en: Largest
+extrabees.genetics.allele.largest=Am größten
+
+# en: %s Lifespan
+extrabees.genetics.allele.lifespan=Lebensdauer: %s
+
+# en: Long
+extrabees.genetics.allele.long=Lang
+
+# en: Longer
+extrabees.genetics.allele.longer=Länger
+
+# en: Longest
+extrabees.genetics.allele.longest=Am längsten
+
+# en: Low
+extrabees.genetics.allele.low=Niedrig
+
+# en: Maximum
+extrabees.genetics.allele.maximum=Maximal
+
+# en: Nocturnal
+extrabees.genetics.allele.nocturnal=Nachtaktiv
+
+# en: Effect Cancellation
+extrabees.genetics.allele.noeffect=Effektaufhebung
+
+# en: Non-pollination
+extrabees.genetics.allele.noflower=Keine Bestäubung
+
+# en: None
+extrabees.genetics.allele.none=Nichts
+
+# en: Normal
+extrabees.genetics.allele.norm=Normal
+
+# en: Normal
+extrabees.genetics.allele.normal=Normal
+
+# en: %s Production
+extrabees.genetics.allele.production=Produktion: %s
+
+# en: Short
+extrabees.genetics.allele.short=Kurz
+
+# en: Shortened
+extrabees.genetics.allele.shortened=Verkürzt
+
+# en: Shorter
+extrabees.genetics.allele.shorter=Kürzer
+
+# en: Shortest
+extrabees.genetics.allele.shortest=Am kürzesten
+
+# en: Slow
+extrabees.genetics.allele.slow=Langsam
+
+# en: Slower
+extrabees.genetics.allele.slower=Langsamer
+
+# en: Slowest
+extrabees.genetics.allele.slowest=Am langsamsten
+
+# en: %s Species
+extrabees.genetics.allele.species=Art: %s
+
+# en: Temp.
+extrabees.genetics.allele.temperature=Temp.
+
+# en: %s Territory
+extrabees.genetics.allele.territory=Gebiet: %s
+
+# en: %s %s Tol.
+extrabees.genetics.allele.tolerance=%s-%s-Tol.
+
+# en: Rainfall
+extrabees.genetics.allele.tolerantFlyer=Niederschlag
+
+# en: Up 1
+extrabees.genetics.allele.up1=Hoch 1
+
+# en: Up 2
+extrabees.genetics.allele.up2=Hoch 2
+
+# en: Up 3
+extrabees.genetics.allele.up3=Hoch 3
+
+# en: Up 4
+extrabees.genetics.allele.up4=Hoch 4
+
+# en: Up 5
+extrabees.genetics.allele.up5=Hoch 5
+
+# en: Corrupted
+extrabees.genetics.corrupted=Beschädigt
+
+# en: Average
+extrabees.genetics.quality.average=Durchschnittlich
+
+# en: Awful
+extrabees.genetics.quality.awful=Schrecklich
+
+# en: Excellent
+extrabees.genetics.quality.excellent=Ausgezeichnet
+
+# en: Good
+extrabees.genetics.quality.good=Gut
+
+# en: Poor
+extrabees.genetics.quality.poor=Schlecht
+
+# en: %s Quality
+extrabees.genetics.quality.tooltip=Qualität: %s
+
+# en: Corrupted Serum
+extrabees.item.serum.corrupted=Beschädigtes Serum
+
+# en: Empty Serum
+extrabees.item.serum.empty=Leeres Serum
+
+# en: %s Serum
+extrabees.item.serum.name=Serum %s
+
+# en: 1 Charge
+extrabees.item.serum.tooltip.charge1=1 Ladung
+
+# en: %d Charges
+extrabees.item.serum.tooltip.manycharge=%d Ladungen
+
+# en: Empty
+extrabees.item.serum.tooltip.nocharge=Leer
+
+# en: Corrupted Template
+extrabees.item.template.corrupted=Beschädigte Vorlage
+
+# en: Blank Template
+extrabees.item.template.empty=Leere Vorlage
+
+# en: %s Template
+extrabees.item.template.name=Vorlage %s
+
+# en: Liquid DNA
+extrabees.liquid.dna=Flüssige DNA
+
+# en: Energy used per tick by the acclimatiser
+genetics.config.acclimatiser.energy=Energieverbrauch des Akklimatisierers pro Tick
+
+# en: Energy used per process by the analyzer
+genetics.config.analyser.energy=Energieverbrauch des Analysators je Vorgang
+
+# en: Time per process for the analyzer
+genetics.config.analyser.time=Dauer je Vorgang beim Analysator
+
+# en: Energy used per process by the genepool
+genetics.config.genepool.energy=Energieverbrauch des Genpools je Vorgang
+
+# en: Time per process for the genepool
+genetics.config.genepool.time=Dauer je Vorgang beim Genpool
+
+# en: Energy used by the incubator per tick
+genetics.config.incubator.energy=Energieverbrauch des Inkubators pro Tick
+
+# en: Energy used per gene by the inoculator
+genetics.config.inoculator.energy=Energieverbrauch des Impfers je Gen
+
+# en: Time per gene for the inoculator
+genetics.config.inoculator.time=Dauer je Gen beim Impfer
+
+# en: Energy used per process by the isolator
+genetics.config.isolator.energy=Energieverbrauch des Isolators je Vorgang
+
+# en: Time per process for the isolator
+genetics.config.isolator.time=Dauer je Vorgang beim Isolator
+
+# en: Energy used per process by the polymeriser
+genetics.config.polymeriser.energy=Energieverbrauch des Polymerisators je Vorgang
+
+# en: Time per process by the polymeriser
+genetics.config.polymeriser.time=Dauer je Vorgang beim Polymerisator
+
+# en: Energy multiplier for sequencer
+genetics.config.sequencer.energy=Energiefaktor des Sequenzers
+
+# en: Time multiplier for sequencer
+genetics.config.sequencer.time=Zeitfaktor des Sequenzers
+
+# en: Base energy for the splicer
+genetics.config.splicer.energy=Grundenergie des Spleißers
+
+# en: Base time for the splicer
+genetics.config.splicer.time=Grundzeit des Spleißers
+
+# en: Cannot Acclimatise this individual with these items
+genetics.errors.acclimatiser.can.not.acclimatise.desc=Dieses Individuum lässt sich mit diesen Gegenständen nicht akklimatisieren
+
+# en: No Acclimatising Items
+genetics.errors.acclimatiser.no.item.desc=Keine Akklimatisierungsgegenstände
+
+# en: Already Analyzed
+genetics.errors.analyser.already.analysed.desc=Schon analysiert
+
+# en: Item has already been analyzed
+genetics.errors.analyser.already.analysed.name=Der Gegenstand wurde schon analysiert
+
+# en: Not enough DNA dye to analyze
+genetics.errors.analyser.insufficient.dye.desc=Nicht genug DNA-Farbstoff zum Analysieren
+
+# en: Insufficient Dye
+genetics.errors.analyser.insufficient.dye.name=Zu wenig Farbstoff
+
+# en: No item to analyze
+genetics.errors.analyser.no.item.desc=Kein Gegenstand zum Analysieren
+
+# en: Individual already possesses this allele
+genetics.errors.defunct.serum.desc=Das Individuum hat dieses Allel schon
+
+# en: Defunct Serum
+genetics.errors.defunct.serum.name=Unbrauchbares Serum
+
+# en: Serum is empty
+genetics.errors.empty.serum.desc=Das Serum ist leer
+
+# en: Empty Serum
+genetics.errors.empty.serum.name=Leeres Serum
+
+# en: Insufficient Enzyme
+genetics.errors.genepool.insufficient.enzyme.desc=Zu wenig Enzym
+
+# en: Insufficient Ethanol
+genetics.errors.genepool.insufficient.ethanol.desc=Zu wenig Ethanol
+
+# en: Not enough incubation liquid
+genetics.errors.incubator.insufficient.liquid.desc=Nicht genug Brutflüssigkeit
+
+# en: Not enough Vector
+genetics.errors.inoculator.insufficient.vector=Nicht genug Vektor
+
+# en: Mismatch of Serum Type and Target
+genetics.errors.invalid.serum.mismatch.desc=Serumart passt nicht zum Ziel
+
+# en: Invalid Serum
+genetics.errors.invalid.serum.name=Ungültiges Serum
+
+# en: Serum does not hold any genes
+genetics.errors.invalid.serum.no.genes.desc=Das Serum enthält keine Gene
+
+# en: Insufficient Ethanol
+genetics.errors.isolator.insufficient.ethanol.desc=Zu wenig Ethanol
+
+# en: No empty sequencer vials
+genetics.errors.isolator.no.empty.sequencer.desc=Keine leeren Sequenzer-Phiolen
+
+# en: No room for DNA sequences
+genetics.errors.isolator.no.room.desc=Kein Platz für DNA-Sequenzen
+
+# en: No enzyme
+genetics.errors.no.enzyme.desc=Kein Enzym
+
+# en: No Individual
+genetics.errors.no.individual.desc=Kein Individuum
+
+# en: Replace this block to claim this machine
+genetics.errors.no.owner.desc=Diesen Block neu setzen, um die Maschine zu beanspruchen
+
+# en: No Owner
+genetics.errors.no.owner.name=Kein Besitzer
+
+# en: No Serum
+genetics.errors.no.serum.desc=Kein Serum
+
+# en: Insufficient Bacteria
+genetics.errors.polymeriser.insufficient.bacteria.desc=Zu wenig Bakterien
+
+# en: Insufficient DNA
+genetics.errors.polymeriser.insufficient.dna.desc=Zu wenig DNA
+
+# en: Item filled
+genetics.errors.polymeriser.item.filled.desc=Gegenstand gefüllt
+
+# en: No item to replicate
+genetics.errors.polymeriser.item.no.desc=Kein Gegenstand zum Vervielfältigen
+
+# en: Insufficient Dye
+genetics.errors.sequencer.insufficient.dye.desc=Zu wenig Farbstoff
+
+# en: No DNA sequence
+genetics.errors.sequencer.no.dna.desc=Keine DNA-Sequenz
+
+# en: No space for empty sequences
+genetics.errors.sequencer.no.space.desc=Kein Platz für leere Sequenzen
+
+# en: Bacteria
+genetics.fluid.geneticliquid.bacteria=Bakterien
+
+# en: Polymerising Bacteria
+genetics.fluid.geneticliquid.bacteriapoly=Polymerisierende Bakterien
+
+# en: Bacteria Vector
+genetics.fluid.geneticliquid.bacteriavector=Bakterienvektor
+
+# en: Growth Medium
+genetics.fluid.geneticliquid.growthmedium=Nährmedium
+
+# en: Raw DNA
+genetics.fluid.geneticliquid.rawdna=Roh-DNA
+
+# en: Primary Petal Colour
+genetics.gui.analyst.appearance.primary=Hauptfarbe der Blüte
+
+# en: Secondary Petal Colour
+genetics.gui.analyst.appearance.secondary=Zweitfarbe der Blüte
+
+# en: Stem Colour
+genetics.gui.analyst.appearance.stem=Stielfarbe
+
+# en: Appearance
+genetics.gui.analyst.appearance.title=Aussehen
+
+# en: Behaviour
+genetics.gui.analyst.behaviour=Verhalten
+
+# en: Effect: %s
+genetics.gui.analyst.behaviour.effect=Effekt: %s
+
+# en: Every %s
+genetics.gui.analyst.behaviour.everyTime=Alle %s
+
+# en: Metabolism: %s
+genetics.gui.analyst.behaviour.metabolism=Stoffwechsel: %s
+
+# en: Pollinates nearby
+genetics.gui.analyst.behaviour.pollinatesNearby=Bestäubt Pflanzen in der Nähe
+
+# en: Territory: %dx%dx%d
+genetics.gui.analyst.behaviour.territory=Gebiet: %dx%dx%d
+
+# en: Within %d blocks
+genetics.gui.analyst.behaviour.withinBlocks=Innerhalb von %d Blöcken
+
+# en: Biology
+genetics.gui.analyst.biology=Biologie
+
+# en: Active all day and night
+genetics.gui.analyst.biology.allDay=Tag und Nacht aktiv
+
+# en: Average Lifespan
+genetics.gui.analyst.biology.averageLifespan=Durchschnittliche Lebensdauer
+
+# en: %d blocks per second
+genetics.gui.analyst.biology.blocksPerSec=%d Blöcke pro Sekunde
+
+# en: Caterpillar Gestation
+genetics.gui.analyst.biology.caterpillarGestation=Raupenentwicklung
+
+# en: Active during the day
+genetics.gui.analyst.biology.day=Tagsüber aktiv
+
+# en: 1 drone per hive
+genetics.gui.analyst.biology.fertility.drone=1 Drohne pro Stock
+
+# en: %d drones per hive
+genetics.gui.analyst.biology.fertility.drones=%d Drohnen pro Stock
+
+# en: 1 Sapling per 1 leaf
+genetics.gui.analyst.biology.fertility.leaf=1 Setzling pro Laubblock
+
+# en: 1 Sapling per %d leaves
+genetics.gui.analyst.biology.fertility.leaves=1 Setzling pro %d Laubblöcke
+
+# en: Lays 1 caterpillar before dying
+genetics.gui.analyst.biology.fertility.moth=Legt 1 Raupe, bevor er stirbt
+
+# en: Lays %d caterpillars before dying
+genetics.gui.analyst.biology.fertility.moths=Legt %d Raupen, bevor er stirbt
+
+# en: Flammable
+genetics.gui.analyst.biology.flammable=Brennbar
+
+# en: Flight Speed
+genetics.gui.analyst.biology.flightSpeed=Fluggeschwindigkeit
+
+# en: %s MC days
+genetics.gui.analyst.biology.mcDays=%s MC-Tage
+
+# en: Butterflies spawn every %s
+genetics.gui.analyst.biology.mothSpawn=Schmetterlinge erscheinen alle %s
+
+# en: Butterflies spawn every %s per leaf
+genetics.gui.analyst.biology.mothSpawn.perLeaf=Schmetterlinge erscheinen alle %s je Laubblock
+
+# en: Active at night
+genetics.gui.analyst.biology.night=Nachts aktiv
+
+# en: Nonflammable
+genetics.gui.analyst.biology.nonflammable=Nicht brennbar
+
+# en: Cannot work during rain
+genetics.gui.analyst.biology.notRain=Kann bei Regen nicht arbeiten
+
+# en: Cannot work underground
+genetics.gui.analyst.biology.notUnderground=Kann unterirdisch nicht arbeiten
+
+# en: %d per lifetime
+genetics.gui.analyst.biology.perLifetime=%d pro Leben
+
+# en: Plant Types
+genetics.gui.analyst.biology.plantTypes=Pflanzenarten
+
+# en: Pollination
+genetics.gui.analyst.biology.pollination=Bestäubung
+
+# en: Can work during rain
+genetics.gui.analyst.biology.rain=Kann bei Regen arbeiten
+
+# en: Sappiness: %s
+genetics.gui.analyst.biology.sappiness=Saftgehalt: %s
+
+# en: Seed Dispersal
+genetics.gui.analyst.biology.seedDispersal=Samenverbreitung
+
+# en: Can work underground
+genetics.gui.analyst.biology.underground=Kann unterirdisch arbeiten
+
+# en: Biomes
+genetics.gui.analyst.climate.biomes=Biome
+
+# en: Humidity Tolerance
+genetics.gui.analyst.climate.hum=Feuchtigkeitstoleranz
+
+# en: Temp. Tolerance
+genetics.gui.analyst.climate.temp=Temp.-Toleranz
+
+# en: Climate
+genetics.gui.analyst.climate.title=Klima
+
+# en: Genetic Complexity
+genetics.gui.analyst.description.complexity=Genetische Komplexität
+
+# en: Discovered by
+genetics.gui.analyst.description.discovered=Entdeckt von
+
+# en: Description
+genetics.gui.analyst.description.title=Beschreibung
+
+# en: Natural Fruit
+genetics.gui.analyst.fruit.natural=Natürliche Frucht
+
+# en: This tree has no \n fruits or nuts
+genetics.gui.analyst.fruit.noFruits=Dieser Baum trägt \n keine Früchte oder Nüsse
+
+# en: Possible Fruits
+genetics.gui.analyst.fruit.possible=Mögliche Früchte
+
+# en: Refined Products
+genetics.gui.analyst.fruit.refined=Veredelte Erzeugnisse
+
+# en: Specialty Fruit
+genetics.gui.analyst.fruit.specialty=Besondere Frucht
+
+# en: Fruit
+genetics.gui.analyst.fruit.title=Frucht
+
+# en: Yield
+genetics.gui.analyst.fruit.yield=Ertrag
+
+# en: Active
+genetics.gui.analyst.genome.active=Aktiv
+
+# en: Inactive
+genetics.gui.analyst.genome.inactive=Inaktiv
+
+# en: %s Genome
+genetics.gui.analyst.genome.title=Genom: %s
+
+# en: Girth
+genetics.gui.analyst.growth.girth=Stammumfang
+
+# en: Height
+genetics.gui.analyst.growth.height=Höhe
+
+# en: Saplings mature in
+genetics.gui.analyst.growth.mature=Setzlinge reifen in
+
+# en: Growth
+genetics.gui.analyst.growth.title=Wachstum
+
+# en: Karyogram
+genetics.gui.analyst.karyogram.title=Karyogramm
+
+# en: Dungeon Chests
+genetics.gui.analyst.mutations.bee.dungeon=Verliestruhen
+
+# en: Found in any Hive
+genetics.gui.analyst.mutations.bee.hive=In jedem Stock zu finden
+
+# en: Natural Habitat
+genetics.gui.analyst.mutations.bee.natural=Natürlicher Lebensraum
+
+# en: Bought from Villagers
+genetics.gui.analyst.mutations.bee.villager=Von Dorfbewohnern gekauft
+
+# en: Chance
+genetics.gui.analyst.mutations.chance=Chance
+
+# en: currently
+genetics.gui.analyst.mutations.currently=derzeit
+
+# en: Further Mutations
+genetics.gui.analyst.mutations.further=Weitere Mutationen
+
+# en: Resultant Mutations
+genetics.gui.analyst.mutations.resultant=Resultierende Mutationen
+
+# en: Mutations
+genetics.gui.analyst.mutations.title=Mutationen
+
+# en: UNKNOWN
+genetics.gui.analyst.mutations.unknown=UNBEKANNT
+
+# en: Unknown Mutation
+genetics.gui.analyst.mutations.unknown.tooltip=Unbekannte Mutation
+
+# en: Centrifuges to give
+genetics.gui.analyst.products.centrifuges=Zentrifugieren ergibt
+
+# en: Every
+genetics.gui.analyst.products.every=Alle
+
+# en: Natural Products
+genetics.gui.analyst.products.natural=Natürliche Erzeugnisse
+
+# en: Rate
+genetics.gui.analyst.products.rate=Rate
+
+# en: Refined Products
+genetics.gui.analyst.products.refined=Veredelte Erzeugnisse
+
+# en: Specialty Products
+genetics.gui.analyst.products.specialty=Besondere Erzeugnisse
+
+# en: Squeezes to give
+genetics.gui.analyst.products.squeezes=Pressen ergibt
+
+# en: Produce
+genetics.gui.analyst.products.title=Erzeugnisse
+
+# en: Registry
+genetics.gui.analyst.registry.title=Register
+
+# en: Other Soils
+genetics.gui.analyst.soil.other=Andere Böden
+
+# en: Recommended Soil
+genetics.gui.analyst.soil.recommended=Empfohlener Boden
+
+# en: Soil
+genetics.gui.analyst.soil.title=Boden
+
+# en: Moisture Tolerance
+genetics.gui.analyst.soil.tolerance.moisture=Feuchtigkeitstoleranz
+
+# en: pH Tolerance
+genetics.gui.analyst.soil.tolerance.ph=pH-Toleranz
+
+# en: Specimen
+genetics.gui.analyst.specimen.title=Exemplar
+
+# en: Analyst
+genetics.gui.analyst.title=Analytiker
+
+# en: Fireproof
+genetics.gui.analyst.wood.fireproof=Feuerfest
+
+# en: Flammable
+genetics.gui.analyst.wood.flammable=Brennbar
+
+# en: Logs
+genetics.gui.analyst.wood.logs=Stämme
+
+# en: This tree has no \n fruits or nuts
+genetics.gui.analyst.wood.noFruits=Dieser Baum trägt \n keine Früchte oder Nüsse
+
+# en: Refined Products
+genetics.gui.analyst.wood.refined=Veredelte Erzeugnisse
+
+# en: Wood
+genetics.gui.analyst.wood.title=Holz
+
+# en: Every %s hours
+genetics.gui.database.control.extrabees.time.hours=Alle %s Stunden
+
+# en: Every %s min.
+genetics.gui.database.control.extrabees.time.min=Alle %s Min.
+
+# en: Every %s sec.
+genetics.gui.database.control.extrabees.time.sec=Alle %s Sek.
+
+# en: Products
+genetics.gui.database.products.extrabees.products=Erzeugnisse
+
+# en: Specialties
+genetics.gui.database.products.extrabees.specialties=Besonderheiten
+
+# en: Overview
+genetics.gui.database.tab.branches.overview=Überblick
+
+# en: Species
+genetics.gui.database.tab.branches.species=Art
+
+# en: Breeder
+genetics.gui.database.tab.breeder=Züchter
+
+# en: Classification
+genetics.gui.database.tab.species.classification=Klassifikation
+
+# en: Climate
+genetics.gui.database.tab.species.climate=Klima
+
+# en: Further Mutations
+genetics.gui.database.tab.species.further=Weitere Mutationen
+
+# en: Genome
+genetics.gui.database.tab.species.genome=Genom
+
+# en: All Day
+genetics.gui.database.tab.species.genome.extrabees.allDay=Ganztägig
+
+# en: Behavior:
+genetics.gui.database.tab.species.genome.extrabees.behavior=Verhalten:
+
+# en: %d children
+genetics.gui.database.tab.species.genome.extrabees.children=%d Nachkommen
+
+# en: Daytime
+genetics.gui.database.tab.species.genome.extrabees.daytime=Tagsüber
+
+# en: Effect:
+genetics.gui.database.tab.species.genome.extrabees.effect=Effekt:
+
+# en: Fertility:
+genetics.gui.database.tab.species.genome.extrabees.fertility=Fruchtbarkeit:
+
+# en: Flower:
+genetics.gui.database.tab.species.genome.extrabees.flower=Blume:
+
+# en: Flowering:
+genetics.gui.database.tab.species.genome.extrabees.flowering=Bestäubung:
+
+# en: Lifespan:
+genetics.gui.database.tab.species.genome.extrabees.lifespan=Lebensdauer:
+
+# en: Nighttime
+genetics.gui.database.tab.species.genome.extrabees.nighttime=Nachts
+
+# en: Not Needed
+genetics.gui.database.tab.species.genome.extrabees.notNeeded=Nicht nötig
+
+# en: Rain:
+genetics.gui.database.tab.species.genome.extrabees.rain=Regen:
+
+# en: Required
+genetics.gui.database.tab.species.genome.extrabees.required=Erforderlich
+
+# en: Speed:
+genetics.gui.database.tab.species.genome.extrabees.speed=Tempo:
+
+# en: Sunlight:
+genetics.gui.database.tab.species.genome.extrabees.sunlight=Sonnenlicht:
+
+# en: Territory:
+genetics.gui.database.tab.species.genome.extrabees.territory=Gebiet:
+
+# en: Genome
+genetics.gui.database.tab.species.genome.extrabees.title=Genom
+
+# en: Tolerated
+genetics.gui.database.tab.species.genome.extrabees.tolerated=Toleriert
+
+# en: Overview
+genetics.gui.database.tab.species.overview=Überblick
+
+# en: Products
+genetics.gui.database.tab.species.products=Erzeugnisse
+
+# en: Resultant Mutations
+genetics.gui.database.tab.species.resultant=Resultierende Mutationen
+
+# en: Master Registry
+genetics.gui.registry.master.title=Meister-Register
+
+# en: Registry
+genetics.gui.registry.title=Register
+
+# en: Master Gene Database
+genetics.item.database.master.name=Meister-Gendatenbank
+
+# en: Gene Database
+genetics.item.database.name=Gendatenbank
+
+# en: Charge
+genetics.item.gene.charge=Ladung
+
+# en: Charges
+genetics.item.gene.charges=Ladungen
+
+# en: Empty
+genetics.item.gene.empty=Leer
+
+# en: more genes. Hold shift to display.
+genetics.item.gene.more.genes=weitere Gene. Umschalt halten zum Anzeigen.
+
+# en: Serum
+genetics.item.gene.serum=Serum
+
+# en: Serum Array
+genetics.item.gene.serum.array=Serum-Satz
+
+# en: Corrupted Serum Array
+genetics.item.gene.serum.array.corrupted=Beschädigter Serum-Satz
+
+# en: Corrupted Serum
+genetics.item.gene.serum.corrupted=Beschädigtes Serum
+
+# en: Very Faint
+genetics.item.sequence.0=Sehr schwach
+
+# en: Faint
+genetics.item.sequence.1=Schwach
+
+# en: Weak
+genetics.item.sequence.2=Gering
+
+# en: Average
+genetics.item.sequence.3=Durchschnittlich
+
+# en: Strong
+genetics.item.sequence.4=Stark
+
+# en: Very Strong
+genetics.item.sequence.5=Sehr stark
+
+# en: Corrupted Sequence
+genetics.item.sequence.corrupted.name=Beschädigte Sequenz
+
+# en: DNA Sequence
+genetics.item.sequence.name=DNA-Sequenz
+
+# en: Partially Sequenced (%s)
+genetics.item.sequence.partially=Teilweise sequenziert (%s)
+
+# en: Fully Sequenced
+genetics.item.sequence.sequenced=Vollständig sequenziert
+
+# en: Unknown
+genetics.item.sequence.unknown=Unbekannt
+
+# en: Unsequenced
+genetics.item.sequence.unsequenced=Nicht sequenziert
+
+# en: Splicer
+genetics.machine.adv_machine.splicer=Spleißer
+
+# en: spliceable Individual
+genetics.machine.adv_machine.splicer.tooltips.slots.individual=spleißbares Individuum
+
+# en: Serum Vials & Arrays
+genetics.machine.adv_machine.splicer.tooltips.slots.serum=Serumphiolen & -sätze
+
+# en: Inoculator
+genetics.machine.inoculator=Impfer
+
+# en: Inoculating with 1 gene
+genetics.machine.inoculator.tooltips.logic.gene=Impft mit 1 Gen
+
+# en: Inoculating with %s genes
+genetics.machine.inoculator.tooltips.logic.genes=Impft mit %s Genen
+
+# en: Isolator
+genetics.machine.isolator=Isolator
+
+# en: Acclimatiser
+genetics.machine.lab_machine.acclimatiser=Akklimatisierer
+
+# en: Acclimatising Items
+genetics.machine.lab_machine.acclimatiser.tooltips.slots.acclimatising=Akklimatisierungsgegenstände
+
+# en: Analyzer
+genetics.machine.lab_machine.analyser=Analysator
+
+# en: Unanalyzed Item
+genetics.machine.lab_machine.analyser.tooltips.slots.unanalysed=Nicht analysierter Gegenstand
+
+# en: Genepool
+genetics.machine.lab_machine.genepool=Genpool
+
+# en: Incubator
+genetics.machine.lab_machine.incubator=Inkubator
+
+# en: Lab Stand
+genetics.machine.lab_machine.lab_machine=Laborständer
+
+# en: Polymeriser
+genetics.machine.polymeriser=Polymerisator
+
+# en: Replicating 1 genes
+genetics.machine.polymeriser.tooltips.logic.gene=Vervielfältigt 1 Gen
+
+# en: Replicating %s geness
+genetics.machine.polymeriser.tooltips.logic.genes=Vervielfältigt %s Gene
+
+# en: Unfilled Serum
+genetics.machine.polymeriser.tooltips.slots.unfilled=Ungefülltes Serum
+
+# en: Sequencer
+genetics.machine.sequencer=Sequenzer
+
+# en: Genes will be sequenced by %s
+genetics.machine.sequencer.texts.sequenced.by=Gene werden sequenziert von %s
+
+# en: Userless. Will not save sequences
+genetics.machine.sequencer.texts.userless=Ohne Benutzer. Speichert keine Sequenzen
+
+# en: Unsequenced DNA
+genetics.machine.sequencer.tooltips.slots.unsequenced.dna=Nicht sequenzierte DNA
+
+# en: Genetics
+genetics.tab.genetics=Genetik

@@ -1,0 +1,106 @@
+# wct (WirelessCraftingTerminal-1.12.2-3.12.97.jar)
+
+# en: Magnet Card Activated
+chatmessages.magnet_activated.desc=Magnetkarte an
+
+# en: Magnet Card Deactivated
+chatmessages.magnet_deactivated.desc=Magnetkarte aus
+
+# en: Magnet Mode
+gui.magnetmode=Magnetmodus
+
+# en: Open Magnet Filter GUI
+gui.openmagnetgui=Magnetfilter öffnen
+
+# en: Opens the Magnet Card filter
+gui.openmagnetgui.desc=Öffnet den Filter der Magnetkarte
+
+# en: GUI to configure filterable items
+gui.openmagnetgui.desc2=Fenster zum Einstellen der filterbaren Gegenstände
+
+# en: Magnet Filter
+gui.title.magnet_filter=Magnetfilter
+
+# en: Magnet Card
+item.wct:magnet_card.name=Magnetkarte
+
+# en: Wireless Crafting Terminal
+item.wct:wct.name=Drahtlose Fertigungskonsole
+
+# en: Creative Wireless Crafting Terminal
+item.wct:wct_creative.name=Kreative drahtlose Fertigungskonsole
+
+# en: Activate/Deactivate Magnet Card (nearest terminal)
+key.cycle_magnet_mode.desc=Magnetkarte ein-/ausschalten (nächste Konsole)
+
+# en: Open Magnet Card Filter GUI
+key.open_magnet.desc=Filter der Magnetkarte öffnen
+
+# en: Open Wireless Crafting Terminal
+key.open_wct.desc=Drahtlose Fertigungskonsole öffnen
+
+# en: Advanced Charger (WIP)
+tile.advanced_charger.name=Erweitertes Ladegerät (in Arbeit)
+
+# en: Active
+tooltip.active.desc=Aktiv
+
+# en: Filter Mode
+tooltip.filter_mode.desc=Filtermodus
+
+# en: Filtered Items
+tooltip.filtered_items.desc=Gefilterte Gegenstände
+
+# en: Ignoring
+tooltip.ignoring.desc=Ignoriert
+
+# en: Inactive
+tooltip.inactive.desc=Inaktiv
+
+# en: Extra items added to inventory
+tooltip.magnet_active_1.desc=Zusätzliche Gegenstände ins Inventar
+
+# en: Extra items left on ground
+tooltip.magnet_active_2.desc=Zusätzliche Gegenstände bleiben liegen
+
+# en: Blacklisting
+tooltip.magnet_blacklisting.desc=Blacklist
+
+# en: Magnet Mode Keybind
+tooltip.magnet_mode_keybind.desc=Taste für den Magnetmodus
+
+# en: Right-click to set filter
+tooltip.magnet_set_filter.desc=Rechtsklick zum Festlegen des Filters
+
+# en: Whitelisting
+tooltip.magnet_whitelisting.desc=Whitelist
+
+# en: MetaData
+tooltip.meta.desc=Metadaten
+
+# en: NBT
+tooltip.nbt.desc=NBT
+
+# en: Only works when in Wireless Crafting Terminal slot!
+tooltip.only_works.desc=Wirkt nur im Platz der drahtlosen Fertigungskonsole!
+
+# en: Ore Dictionary
+tooltip.oredict.desc=Ore Dictionary
+
+# en: Shift-Click Output
+tooltip.shiftcraft.title=Umschalt-Klick-Ausgabe
+
+# en: your inventory
+tooltip.shiftcraft.to_inventory=dein Inventar
+
+# en: the linked ME network
+tooltip.shiftcraft.to_network=das verbundene ME-Netzwerk
+
+# en: Status
+tooltip.status.desc=Status
+
+# en: to switch mode
+tooltip.to_switch.desc=, um den Modus zu wechseln
+
+# en: Using
+tooltip.using.desc=Nutzt

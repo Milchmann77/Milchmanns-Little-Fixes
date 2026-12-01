@@ -14,6 +14,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.BiConsumer;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -48,6 +49,8 @@ public final class ElementSetup {
         if (!Milchmann77ConfigHandler.elementsEnabled) {
             Elements.set(Collections.<Element>emptySet(), Collections.<Element, String>emptyMap());
             LOG.info("Elemente: in der Config abgeschaltet - milifi fuegt keine hinzu.");
+            OreTakeover.activate(OreBalance.setup(configDir, LOG, OreTakeover.configured(),
+                    OreTakeover.overworldLike(LOG)).takeover, LOG);
             return;
         }
         Set<String> oreNames = new HashSet<String>();
@@ -72,6 +75,9 @@ public final class ElementSetup {
                 ElementFluids.register(e);
             }
         }
+        if (Loader.isModLoaded("cofhcore")) {
+            tellCofh(active);
+        }
         ElementRecipes.register(active);
 
         Map<Element, ElementByproducts.Slot> byproducts = Collections.emptyMap();
@@ -91,8 +97,13 @@ public final class ElementSetup {
                 ores.add(e);
             }
         }
-        OreGeneration worldgen = worldgen(configDir, ores);
+        // nach dem OreDict der Elemente: auch milifis Erze gehoeren zur Erzverteilung
+        OreBalance.Result balance = OreBalance.setup(configDir, LOG, OreTakeover.configured(),
+                OreTakeover.overworldLike(LOG));
+        OreTakeover.activate(balance.takeover, LOG);
+        OreGeneration worldgen = worldgen(configDir, ores, balance.elements, balance.overworldLike);
         ElementRadiation.clearCache();
+        ElementToxicity.clearCache();
         report(configDir, present, active, byproducts, worldgen);
     }
 
@@ -100,6 +111,8 @@ public final class ElementSetup {
     static final class OreGeneration {
         final String description;
         final ElementWorldGen.Placer placer;
+        /** Elemente, deren Erze in der Oberwelt aus der Erzverteilung kommen */
+        Set<Element> balanced = Collections.emptySet();
 
         OreGeneration(String description, ElementWorldGen.Placer placer) {
             this.description = description;
@@ -130,19 +143,47 @@ public final class ElementSetup {
 
     /** Barren, Staub, Block und Erz ins OreDict - unter allen Schreibweisen des Elements. */
     static void registerOreDict(Element e) {
+        forEachOreName(e, OreDictionary::registerOre);
+    }
+
+    /** Jeder OreDict-Eintrag eines Elements: Name (Vorsilbe und Schreibweise) und Gegenstand. */
+    static void forEachOreName(Element e, BiConsumer<String, ItemStack> action) {
         for (ElementForm form : ElementForm.values()) {
             if (!form.has(e)) {
                 continue;
             }
             ItemStack stack = ElementContent.stack(e, form, 1);
             for (String name : e.oreNames()) {
-                OreDictionary.registerOre(form.prefix + name, stack);
+                action.accept(form.prefix + name, stack);
             }
         }
     }
 
-    /** Erze ueber CoFH World, sonst selbst. */
-    private static OreGeneration worldgen(File configDir, final List<Element> ores) {
+    /**
+     * Dieselben Eintraege fuer CoFH Core, das sich das OreDict schon vor
+     * milifis postInit abgeschrieben hat - sonst waeren milifis Erze fuer
+     * Thermal Expansion bis zum Betreten einer Welt keine Erze, und JEI liesse
+     * sie in den Augment-Reitern weg. Siehe compat.CofhOreDictionary.
+     */
+    static void tellCofh(Collection<Element> active) {
+        try {
+            for (Element e : active) {
+                forEachOreName(e, net.milchmann77.milifi.compat.CofhOreDictionary::register);
+            }
+        } catch (RuntimeException | LinkageError ex) {
+            LOG.warn("Elemente: CoFH Core liess sich das OreDict nicht nachtragen - in JEI fehlen milifis Erze "
+                    + "dann in den Augment-Reitern von Thermal Expansion.", ex);
+        }
+    }
+
+    /**
+     * Erze ueber CoFH World, sonst selbst.
+     *
+     * @param overworldLike Dimensionen, in denen die Erze von balanced wie in der
+     *                      Oberwelt aus der Erzverteilung kommen
+     */
+    private static OreGeneration worldgen(File configDir, final List<Element> ores, Set<Element> balanced,
+                                          Set<Integer> overworldLike) {
         String mode = String.valueOf(Milchmann77ConfigHandler.elementOreGeneration).trim().toLowerCase(Locale.ROOT);
         if (ores.isEmpty()) {
             return new OreGeneration("keine Erze noetig", null);
@@ -153,9 +194,11 @@ public final class ElementSetup {
         boolean cofh = Loader.isModLoaded("cofhworld");
         if (cofh && !"milifi".equals(mode)) {
             File dir = new File(configDir, "cofh" + File.separator + "world");
-            boolean written = ElementWorldGen.writeCofhWorld(dir, ores, LOG);
-            return new OreGeneration("CoFH World (" + new File(dir, ElementWorldGen.FILE_NAME)
+            boolean written = ElementWorldGen.writeCofhWorld(dir, ores, LOG, balanced, overworldLike);
+            OreGeneration generation = new OreGeneration("CoFH World (" + new File(dir, ElementWorldGen.FILE_NAME)
                     + (written ? "" : ", selbst gepflegt") + ")", ElementWorldGen.Placer.COFH_WORLD);
+            generation.balanced = balanced;
+            return generation;
         }
         if ("cofhworld".equals(mode)) {
             LOG.warn("Elemente: CoFH World ist eingestellt, aber nicht geladen - milifi legt die Erze selbst an.");
@@ -188,11 +231,12 @@ public final class ElementSetup {
                 how = "Erz - in der Welt abgeschaltet";
             } else if (e.hasOre()) {
                 ElementWorldGen.Vein vein = ElementWorldGen.vein(e, worldgen.placer);
-                how = String.format(Locale.ROOT, "Erz: %d %s zu %d%s, y %d-%d, im Mittel %s",
+                how = String.format(Locale.ROOT, "Erz: %d %s zu %d%s, y %d-%d, im Mittel %s%s",
                         vein.count, vein.count == 1 ? "Ader" : "Adern", vein.size,
                         vein.chunkChance > 1 ? " in jedem " + vein.chunkChance + ". Chunk" : " je Chunk",
                         ElementWorldGen.MIN_Y, ElementWorldGen.MAX_Y,
-                        ElementWorldGen.describe(vein.blocksPerChunk(worldgen.placer)));
+                        ElementWorldGen.describe(vein.blocksPerChunk(worldgen.placer)),
+                        worldgen.balanced.contains(e) ? " - in der Oberwelt ueber " + OreBalance.LIST : "");
             } else if (e.origin == Element.Origin.BYPRODUCT) {
                 ElementByproducts.Slot slot = byproducts.get(e);
                 how = slot != null ? "Nebenprodukt aus " + slot + ", " + ElementByproducts.chance(e, slot.machine) + " %"

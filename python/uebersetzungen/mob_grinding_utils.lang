@@ -1,0 +1,214 @@
+# mob_grinding_utils (MobGrindingUtils-0.3.13.jar)
+
+# en: %1$s was impaled on spikes.
+death.attack.spikes=%1$s wurde von Stacheln aufgespießt.
+
+# en: %1$s was impaled on spikes %2$s.
+death.attack.spikes.player=%1$s wurde von Stacheln aufgespießt %2$s.
+
+# en: Mob Masher
+fakeplayer.mob_masher=Mob-Zerquetscher
+
+# en: Fluid XP
+fluid.mob_grinding_utils.fluid_xp=Flüssige Erfahrung
+
+# en: Absorption Radius Upgrade
+item.mob_grinding_utils.absorption_upgrade.name=Upgrade: Absorptionsradius
+
+# en: Mob Fan Upgrade
+item.mob_grinding_utils.fan_upgrade.name=Upgrade: Mob-Ventilator
+
+# en: GM Chicken Feed
+item.mob_grinding_utils.gm_chicken_feed.name=Gen-Hühnerfutter
+
+# en: Mob Swab
+item.mob_grinding_utils.mob_swab.name=Mob-Abstrich
+
+# en: Imaginary Not Here Sword
+item.mob_grinding_utils.null_sword.name=Eingebildetes Nicht-da-Schwert
+
+# en: Mob Masher Upgrade
+item.mob_grinding_utils.saw_upgrade.name=Upgrade: Mob-Zerquetscher
+
+# en: Mob Grinding Utils
+itemGroup.mob_grinding_utils=Mob Grinding Utils
+
+# en: Absorption Hopper
+tile.mob_grinding_utils.absorption_hopper.name=Absorptionstrichter
+
+# en: Offset D/U
+tile.mob_grinding_utils.absorption_hopper_d_u.name=Versatz U/O
+
+# en: Offset N/S
+tile.mob_grinding_utils.absorption_hopper_n_s.name=Versatz N/S
+
+# en: Offset W/E
+tile.mob_grinding_utils.absorption_hopper_w_e.name=Versatz W/O
+
+# en: Dark Oak Stone
+tile.mob_grinding_utils.dark_oak_stone.name=Schwarzeichenstein
+
+# en: Ender Dragon Death Muffler
+tile.mob_grinding_utils.dragon_muffler.name=Todesdämpfer für den Enderdrachen
+
+# en: Ender Inhibitor Inactive
+tile.mob_grinding_utils.ender_inhibitor_off.name=Ender-Hemmer (inaktiv)
+
+# en: Ender Inhibitor Active
+tile.mob_grinding_utils.ender_inhibitor_on.name=Ender-Hemmer (aktiv)
+
+# en: Entity Conveyor
+tile.mob_grinding_utils.entity_conveyor.name=Wesen-Förderband
+
+# en: Mob Fan
+tile.mob_grinding_utils.fan.name=Mob-Ventilator
+
+# en: Mob Masher
+tile.mob_grinding_utils.saw.name=Mob-Zerquetscher
+
+# en: Iron Spikes
+tile.mob_grinding_utils.spikes.name=Eisenstacheln
+
+# en: Singularity Tank
+tile.mob_grinding_utils.tank.name=Singularitätstank
+
+# en: XP Drain Singularity Tank
+tile.mob_grinding_utils.tank_sink.name=Singularitätstank mit Erfahrungsabfluss
+
+# en: Wither Boss Death Muffler
+tile.mob_grinding_utils.wither_muffler.name=Todesdämpfer für den Wither
+
+# en: XP Tap
+tile.mob_grinding_utils.xp_tap.name=Erfahrungshahn
+
+# en: Feed to Chickens.
+tooltip.chickenfeed_1=An Hühner verfüttern.
+
+# en: Single use for the Chicken...
+tooltip.chickenfeed_2=Einmalig für das Huhn ...
+
+# en: Contains:
+tooltip.chickenfeed_3=Enthält:
+
+# en: And they said it couldn't be done...
+tooltip.darkoakstone=Und sie sagten, das ginge nicht ...
+
+# en: Stops Ender Dragon Death sounds
+tooltip.dragonmuffler_1=Dämpft die Todesgeräusche des Enderdrachen
+
+# en: within an 32 Block radius.
+tooltip.dragonmuffler_2=im Umkreis von 32 Blöcken.
+
+# en: Right Click to hide Boss Bar.
+tooltip.dragonmuffler_3=Rechtsklick blendet die Bossleiste aus.
+
+# en: Inhibits Teleportation for Entities up to 8 Blocks away.
+tooltip.enderinhibitor_1=Verhindert Teleportation von Wesen bis 8 Blöcke entfernt.
+
+# en: Can be attached on ANY side of Solid Blocks.
+tooltip.enderinhibitor_2=Lässt sich an JEDE Seite fester Blöcke setzen.
+
+# en: Right Click to Deactivate/Activate.
+tooltip.enderinhibitor_3=Rechtsklick schaltet aus/an.
+
+# en: Conveyer to move Mobs and Items along a Horizontal Vector.
+tooltip.entityconveyor_1=Förderband, das Mobs und Items waagrecht weiterbewegt.
+
+# en: Mobs Can Spawn on this Block.
+tooltip.entityconveyor_2=Mobs können auf diesem Block spawnen.
+
+# en: Pushes Mobs in the facing direction.
+tooltip.fan_1=Schiebt Mobs in Blickrichtung.
+
+# en: Can be modified with Mob Fan Upgrades.
+tooltip.fan_2=Lässt sich mit Mob-Ventilator-Upgrades verbessern.
+
+# en: Area of Effect can be toggled in it's gui.
+tooltip.fan_3=Der Wirkbereich lässt sich in der GUI ein- und ausblenden.
+
+# en: Distance Modifier: +1. Max of 10.
+tooltip.fanupgrade_distance=Reichweite: +1. Höchstens 10.
+
+# en: Height Modifier: +1. Max of 3.
+tooltip.fanupgrade_height=Höhe: +1. Höchstens 3.
+
+# en: Width Modifier: +1. Max of 3.
+tooltip.fanupgrade_width=Breite: +1. Höchstens 3.
+
+# en: Vacuums up Items and XP Orbs in a 7x7x7 area.
+tooltip.hopper_1=Saugt Items und Erfahrungskugeln im Bereich 7x7x7 ein.
+
+# en: Can be configured to push out on any side.
+tooltip.hopper_2=Kann an jeder Seite ausgeben.
+
+# en: Fluids will insert to Tanks and Items to Inventories.
+tooltip.hopper_3=Flüssigkeiten gehen in Tanks, Items in Inventare.
+
+# en: Range is increased by Absorption Radius Upgrades.
+tooltip.hopper_4=Absorptionsradius-Upgrades erhöhen die Reichweite.
+
+# en: Area of Effect can be toggled in it's gui.
+tooltip.hopper_5=Der Wirkbereich lässt sich in der GUI ein- und ausblenden.
+
+# en: Position can be offset in it's gui.
+tooltip.hopper_6=Die Position lässt sich in der GUI versetzen.
+
+# en: Radius Modifier: +1. Max of 6.
+tooltip.hopperupgrade=Radius: +1. Höchstens 6.
+
+# en: Use on mobs to collect 'DNA'.
+tooltip.mobswab_1=An Mobs benutzen, um 'DNA' zu sammeln.
+
+# en: Craft with a Bucket of XP and Seeds.
+tooltip.mobswab_2=Mit einem Eimer Erfahrung und Samen herstellen.
+
+# en: Contains:
+tooltip.mobswab_3=Enthält:
+
+# en: Advanced Modular Mob grinder.
+tooltip.saw_1=Fortgeschrittene, modulare Mob-Mühle.
+
+# en: Can be enhanced with Mob Masher Upgrades.
+tooltip.saw_2=Lässt sich mit Mob-Zerquetscher-Upgrades verbessern.
+
+# en: Mobs Mashed DO count as Player Kills.
+tooltip.saw_3=Zerquetschte Mobs ZÄHLEN als vom Spieler getötet.
+
+# en: Bane of Arthropods: +1. Max of 10.
+tooltip.sawupgrade_arthropods=Nemesis der Gliederfüßer: +1. Höchstens 10.
+
+# en: Beheading: +1. Max of 10.
+tooltip.sawupgrade_beheading=Enthauptung: +1. Höchstens 10.
+
+# en: Fire Aspect: +1. Max of 10.
+tooltip.sawupgrade_fire=Verbrennung: +1. Höchstens 10.
+
+# en: Looting: +1. Max of 10.
+tooltip.sawupgrade_looting=Plünderung: +1. Höchstens 10.
+
+# en: Sharpness: +1. Max of 10.
+tooltip.sawupgrade_sharpness=Schärfe: +1. Höchstens 10.
+
+# en: Smite: +1. Max of 10.
+tooltip.sawupgrade_smite=Bann: +1. Höchstens 10.
+
+# en: Basic spikes - will also drop Mob's XP.
+tooltip.spikes_1=Einfache Stacheln – Mobs lassen auch Erfahrung fallen.
+
+# en: Mobs killed by spikes DO NOT count as Player Kills.
+tooltip.spikes_2=Von Stacheln getötete Mobs zählen NICHT als vom Spieler getötet.
+
+# en: Stops Wither Boss Death sounds
+tooltip.withermuffler_1=Dämpft die Todesgeräusche des Withers
+
+# en: within an 8 Block radius.
+tooltip.withermuffler_2=im Umkreis von 8 Blöcken.
+
+# en: Right Click to hide Boss Bar.
+tooltip.withermuffler_3=Rechtsklick blendet die Bossleiste aus.
+
+# en: Attach to the side of a Singularity Tank.
+tooltip.xptap_1=An die Seite eines Singularitätstanks setzen.
+
+# en: Will turn XP Fluid back to Orbs.
+tooltip.xptap_2=Macht flüssige Erfahrung wieder zu Kugeln.

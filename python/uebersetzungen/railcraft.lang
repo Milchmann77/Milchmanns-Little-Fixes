@@ -1,0 +1,436 @@
+# railcraft (railcraft-12.0.0.jar)
+
+# en: Sleeping while riding the bed cart
+advancements.railcraft.carts.bed_cart.desc=Schlafe während der Fahrt im Bettwaggon
+
+# en: Dreams on the wheels
+advancements.railcraft.carts.bed_cart.name=Träume auf Rädern
+
+# en: Play a record in a jukebox cart
+advancements.railcraft.carts.jukebox_cart.desc=Spiele eine Schallplatte im Plattenspielwagen
+
+# en: Moving Music
+advancements.railcraft.carts.jukebox_cart.name=Musik in Bewegung
+
+# en: Never forget to sneak!
+advancements.railcraft.carts.link_carts.desc=Vergiss nie zu schleichen!
+
+# en: Linking Carts
+advancements.railcraft.carts.link_carts.name=Waggons koppeln
+
+# en: Power your train with locomotives
+advancements.railcraft.carts.locomotive.desc=Treibe deinen Zug mit Lokomotiven an
+
+# en: Rolling Through
+advancements.railcraft.carts.locomotive.name=Freie Fahrt
+
+# en: Vehicles and magic from Railcraft
+advancements.railcraft.carts.root.desc=Fahrzeuge und Magie von Railcraft
+
+# en: Carts
+advancements.railcraft.carts.root.name=Waggons
+
+# en: Anachronism
+advancements.railcraft.carts.seasons.name=Anachronismus
+
+# en: Explode a seasonal cart and collect (really?) gifts
+advancements.railcraft.carts.surprise.desc=Sprenge einen Festtagswaggon und sammle (wirklich?) Geschenke ein
+
+# en: Opportune Kaboom
+advancements.railcraft.carts.surprise.name=Passendes Kawumm
+
+# en: Build a blast furnace
+advancements.railcraft.tracks.blast_furnace.desc=Baue einen Hochofen
+
+# en: Steel Mill
+advancements.railcraft.tracks.blast_furnace.name=Stahlwerk
+
+# en: Coke Head
+advancements.railcraft.tracks.coke_oven.name=Koksnase
+
+# en: Intractable Energy
+advancements.railcraft.tracks.firestone.name=Unbändige Energie
+
+# en: Fired up Carts
+advancements.railcraft.tracks.high_speed_track.name=Feurige Waggons
+
+# en: Better Forks
+advancements.railcraft.tracks.junctions.name=Bessere Weichen
+
+# en: Build a manual rolling machine out of alloys
+advancements.railcraft.tracks.manual_rolling_machine.desc=Baue eine manuelle Walzmaschine aus Legierungen
+
+# en: Tireless Rolling
+advancements.railcraft.tracks.manual_rolling_machine.name=Unermüdliches Walzen
+
+# en: Manufacture tracks made of regular rails
+advancements.railcraft.tracks.regular_track.desc=Stelle Gleise aus normalen Schienen her
+
+# en: Reasonably Priced
+advancements.railcraft.tracks.regular_track.name=Preiswert
+
+# en: Build a rock crusher
+advancements.railcraft.tracks.rock_crusher.desc=Baue einen Steinbrecher
+
+# en: Heavy Machinery
+advancements.railcraft.tracks.rock_crusher.name=Schwere Maschinen
+
+# en: Railcraft Inc.'s dedication
+advancements.railcraft.tracks.root.desc=Die Hingabe der Railcraft Inc.
+
+# en: Tracks
+advancements.railcraft.tracks.root.name=Gleise
+
+# en: Multifunctional Rails
+advancements.railcraft.tracks.track_kit.name=Multifunktionale Schienen
+
+# en: Wood Age
+advancements.railcraft.tracks.wooden_track.name=Holzzeitalter
+
+# en: - %s : Test blast furnace recipe outputs
+command.railcraft.railcraft.crafting.blast.furnace.desc=- %s : Hochofen-Rezeptergebnisse testen
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.blast.furnace.format=Format: /%s
+
+# en: - %s : Test blast furnace fuel values
+command.railcraft.railcraft.crafting.blast.furnace.fuel.desc=- %s : Brennwerte des Hochofens testen
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.blast.furnace.fuel.format=Format: /%s
+
+# en: - %s : Test coke oven recipe outputs
+command.railcraft.railcraft.crafting.coke.oven.desc=- %s : Koksofen-Rezeptergebnisse testen
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.coke.oven.format=Format: /%s
+
+# en: - %s : Recipe Testings
+command.railcraft.railcraft.crafting.desc=- %s : Rezepttests
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.format=Format: /%s
+
+# en: Tests recipes' outputs and effects.
+command.railcraft.railcraft.crafting.help=Testet Ergebnisse und Wirkungen von Rezepten.
+
+# en: - %s : Clear trains
+command.railcraft.railcraft.debug.train.clear.desc=- %s : Züge löschen
+
+# en: Format: /%s
+command.railcraft.railcraft.debug.train.clear.format=Format: /%s
+
+# en: Clears the train save data.
+command.railcraft.railcraft.debug.train.clear.help=Löscht die gespeicherten Zugdaten.
+
+# en: - %s : Train Debug Tools
+command.railcraft.railcraft.debug.train.desc=- %s : Zug-Debugwerkzeuge
+
+# en: Format: /%s
+command.railcraft.railcraft.debug.train.format=Format: /%s
+
+# en: Tools for debugging trains.
+command.railcraft.railcraft.debug.train.help=Werkzeuge zum Debuggen von Zügen.
+
+# en: - %s : Messenger Track Actionbar
+command.railcraft.railcraft.track.message.actionbar.desc=- %s : Aktionsleiste des Nachrichtengleises
+
+# en: - %s : Messenger Track Title
+command.railcraft.railcraft.track.message.title.desc=- %s : Titel des Nachrichtengleises
+
+# en: Alloy Smith
+entity.Villager.alloyer=Legierungsschmied
+
+# en: Cartman
+entity.Villager.cartman=Waggonbauer
+
+# en: Steel Forger
+entity.Villager.steel_forger=Stahlschmied
+
+# en: Bed Cart
+entity.railcraft.cart_bed.name=Bettwaggon
+
+# en: Metals Chest Cart
+entity.railcraft.cart_chest_metals.name=Metalltruhenwaggon
+
+# en: Void Chest Cart
+entity.railcraft.cart_chest_void.name=Leertruhenwaggon
+
+# en: Command Block Cart
+entity.railcraft.cart_command_block.name=Befehlsblockwaggon
+
+# en: Spawner Cart
+entity.railcraft.cart_spawner.name=Spawnerwaggon
+
+# en: Trade Station Cart
+entity.railcraft.cart_trade_station.name=Handelsstationswaggon
+
+# en: Currently has %d force tracks
+gui.railcraft.force.track.emitter.info=Hat derzeit %d Kraftfeldgleise
+
+# en: Blast Furnace Smelting
+gui.railcraft.jei.category.blast_furnace=Hochofen-Schmelzen
+
+# en: Coke Oven Smelting
+gui.railcraft.jei.category.coke=Verkokung im Koksofen
+
+# en: Rock Crushing
+gui.railcraft.jei.category.crushing=Zerkleinern im Steinbrecher
+
+# en: Copy NBT
+gui.railcraft.jei.recipe.copy=NBT kopieren
+
+# en: Paint
+gui.railcraft.jei.recipe.paint=Färben
+
+# en: Repair
+gui.railcraft.jei.recipe.repair=Reparieren
+
+# en: Setup
+gui.railcraft.jei.recipe.setup=Einrichten
+
+# en: Split
+gui.railcraft.jei.recipe.split=Teilen
+
+# en: %s sec
+gui.railcraft.jei.seconds=%s s
+
+# en: Next cart number: %d
+gui.railcraft.mag.glass.cart.number=Nächste Waggonnummer: %d
+
+# en: Default
+gui.railcraft.season.default=Standard
+
+# en: Delay = %s ticks
+gui.railcraft.track.locking.delay.delay=Verzögerung = %s Ticks
+
+# en: §o§7Optional actionbar message here
+gui.railcraft.track_kit.messenger.actionbar.default=§o§7Optionale Aktionsleisten-Nachricht hier
+
+# en: Track actionbar message set
+gui.railcraft.track_kit.messenger.actionbar.set=Aktionsleisten-Nachricht des Gleises gesetzt
+
+# en: Radio Circuit
+item.railcraft.circuit.radio.name=Funkschaltung
+
+# en: Bed Cart
+item.railcraft.entity.cart.bed.name=Bettwaggon
+
+# en: Metals Chest Cart
+item.railcraft.entity.cart.chest.metals.name=Metalltruhenwaggon
+
+# en: Void Chest Cart
+item.railcraft.entity.cart.chest.void.name=Leertruhenwaggon
+
+# en: Spawner Cart
+item.railcraft.entity.cart.spawner.name=Spawnerwaggon
+
+# en: Trade Station Cart
+item.railcraft.entity.cart.trade.station.name=Handelsstationswaggon
+
+# en: Railcraft Decorative Blocks
+itemGroup.railcraft.structure=Railcraft-Dekoblöcke
+
+# en: Bed Cart Sleep Key
+keybind.railcraft.cart.bed=Schlaftaste für Bettwaggon
+
+# en: Lingering Potion of Creosote
+lingering_potion.effect.railcraft.creosote=Verweiltrank des Teeröls
+
+# en: Potion of Creosote
+potion.effect.railcraft.creosote=Trank des Teeröls
+
+# en: Creosote
+potion.railcraft.creosote=Teeröl
+
+# en: This is not the master block
+railcraft.multiblock.state.master.false=Das ist nicht der Hauptblock
+
+# en: This is the master block
+railcraft.multiblock.state.master.true=Das ist der Hauptblock
+
+# en: Splash Potion of Creosote
+splash_potion.effect.railcraft.creosote=Wurftrank des Teeröls
+
+# en: Electric locomotive whistles
+subtitles.railcraft.locomotive.electric.whistle=Elektrolok pfeift
+
+# en: Steam locomotive whistles
+subtitles.railcraft.locomotive.steam.whistle=Dampflok pfeift
+
+# en: Steam bursts
+subtitles.railcraft.machine.steamburst=Dampf strömt aus
+
+# en: Steam hisses
+subtitles.railcraft.machine.steamhiss=Dampf zischt
+
+# en: Machine zaps
+subtitles.railcraft.machine.zap=Maschine knistert
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.nickel.iron.tips=§9Ladungsnetzwerk-Batterie
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.nickel.zinc.tips=§9Ladungsnetzwerk-Batterie
+
+# en: Disabled
+tile.railcraft.battery.state.disabled=Deaktiviert
+
+# en: Disposable
+tile.railcraft.battery.state.disposable=Einweg
+
+# en: Infinite
+tile.railcraft.battery.state.infinite=Unendlich
+
+# en: Rechargeable
+tile.railcraft.battery.state.rechargeable=Wiederaufladbar
+
+# en: Source
+tile.railcraft.battery.state.source=Quelle
+
+# en: Type: %s
+tile.railcraft.battery.tips.type=Typ: %s
+
+# en: Zinc-Carbon Battery
+tile.railcraft.battery.zinc.carbon.name=Zink-Kohle-Batterie
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.zinc.carbon.tips=§9Ladungsnetzwerk-Batterie
+
+# en: Zinc-Silver Battery
+tile.railcraft.battery.zinc.silver.name=Zink-Silber-Batterie
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.zinc.silver.tips=§9Ladungsnetzwerk-Batterie
+
+# en: Black Strengthened Glass
+tile.railcraft.glass.black.name=Schwarzes gestärktes Glas
+
+# en: Blue Strengthened Glass
+tile.railcraft.glass.blue.name=Blaues gestärktes Glas
+
+# en: Brown Strengthened Glass
+tile.railcraft.glass.brown.name=Braunes gestärktes Glas
+
+# en: Cyan Strengthened Glass
+tile.railcraft.glass.cyan.name=Türkises gestärktes Glas
+
+# en: Gray Strengthened Glass
+tile.railcraft.glass.gray.name=Graues gestärktes Glas
+
+# en: Green Strengthened Glass
+tile.railcraft.glass.green.name=Grünes gestärktes Glas
+
+# en: Light Blue Strengthened Glass
+tile.railcraft.glass.light.blue.name=Hellblaues gestärktes Glas
+
+# en: Light Gray Strengthened Glass
+tile.railcraft.glass.light.gray.name=Hellgraues gestärktes Glas
+
+# en: Lime Strengthened Glass
+tile.railcraft.glass.lime.name=Hellgrünes gestärktes Glas
+
+# en: Magenta Strengthened Glass
+tile.railcraft.glass.magenta.name=Magenta gestärktes Glas
+
+# en: Orange Strengthened Glass
+tile.railcraft.glass.orange.name=Oranges gestärktes Glas
+
+# en: Pink Strengthened Glass
+tile.railcraft.glass.pink.name=Rosa gestärktes Glas
+
+# en: Purple Strengthened Glass
+tile.railcraft.glass.purple.name=Violettes gestärktes Glas
+
+# en: Red Strengthened Glass
+tile.railcraft.glass.red.name=Rotes gestärktes Glas
+
+# en: Strengthened Glass
+tile.railcraft.glass.white.name=Gestärktes Glas
+
+# en: Yellow Strengthened Glass
+tile.railcraft.glass.yellow.name=Gelbes gestärktes Glas
+
+# en: Block of Brass
+tile.railcraft.metal_brass.name=Messingblock
+
+# en: Block of Bronze
+tile.railcraft.metal_bronze.name=Bronzeblock
+
+# en: Block of Copper
+tile.railcraft.metal_copper.name=Kupferblock
+
+# en: Block of Invar
+tile.railcraft.metal_invar.name=Invarblock
+
+# en: Block of Lead
+tile.railcraft.metal_lead.name=Bleiblock
+
+# en: Block of Nickel
+tile.railcraft.metal_nickel.name=Nickelblock
+
+# en: Block of Silver
+tile.railcraft.metal_silver.name=Silberblock
+
+# en: Block of Steel
+tile.railcraft.metal_steel.name=Stahlblock
+
+# en: Block of Tin
+tile.railcraft.metal_tin.name=Zinnblock
+
+# en: Block of Zinc
+tile.railcraft.metal_zinc.name=Zinkblock
+
+# en: Black Reinforced Concrete
+tile.railcraft.reinforced.concrete.black.name=Schwarzer verstärkter Beton
+
+# en: Blue Reinforced Concrete
+tile.railcraft.reinforced.concrete.blue.name=Blauer verstärkter Beton
+
+# en: Brown Reinforced Concrete
+tile.railcraft.reinforced.concrete.brown.name=Brauner verstärkter Beton
+
+# en: Cyan Reinforced Concrete
+tile.railcraft.reinforced.concrete.cyan.name=Türkiser verstärkter Beton
+
+# en: Gray Reinforced Concrete
+tile.railcraft.reinforced.concrete.gray.name=Grauer verstärkter Beton
+
+# en: Green Reinforced Concrete
+tile.railcraft.reinforced.concrete.green.name=Grüner verstärkter Beton
+
+# en: Light Blue Reinforced Concrete
+tile.railcraft.reinforced.concrete.light.blue.name=Hellblauer verstärkter Beton
+
+# en: Reinforced Concrete
+tile.railcraft.reinforced.concrete.light.gray.name=Verstärkter Beton
+
+# en: Lime Reinforced Concrete
+tile.railcraft.reinforced.concrete.lime.name=Hellgrüner verstärkter Beton
+
+# en: Magenta Reinforced Concrete
+tile.railcraft.reinforced.concrete.magenta.name=Magenta verstärkter Beton
+
+# en: Orange Reinforced Concrete
+tile.railcraft.reinforced.concrete.orange.name=Oranger verstärkter Beton
+
+# en: Pink Reinforced Concrete
+tile.railcraft.reinforced.concrete.pink.name=Rosa verstärkter Beton
+
+# en: Purple Reinforced Concrete
+tile.railcraft.reinforced.concrete.purple.name=Violetter verstärkter Beton
+
+# en: Red Reinforced Concrete
+tile.railcraft.reinforced.concrete.red.name=Roter verstärkter Beton
+
+# en: White Reinforced Concrete
+tile.railcraft.reinforced.concrete.white.name=Weißer verstärkter Beton
+
+# en: Yellow Reinforced Concrete
+tile.railcraft.reinforced.concrete.yellow.name=Gelber verstärkter Beton
+
+# en: Arrow of Creosote
+tipped_arrow.effect.railcraft.creosote=Pfeil des Teeröls
+
+# en: Delayed Locking
+track_kit.railcraft.railcraft_delayed.name=Verzögerungs-Sperrgleis

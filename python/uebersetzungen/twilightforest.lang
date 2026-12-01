@@ -1,0 +1,857 @@
+# twilightforest (twilightforest-1.12.2-3.11.1021-universal.jar)
+# Werte in .properties-Schreibweise (die Datei des Mods hat #PARSE_ESCAPES oder ist eine .properties): \n ist ein Zeilenumbruch, \uXXXX ein Zeichen.
+
+# en: Maniacal Dendrologist
+advancement.twilightforest.arborist=Wahnsinniger Dendrologe
+
+# en: Getting in Fashion
+advancement.twilightforest.arctic_dyed=Ganz in Mode
+
+# en: Dye all four pieces of Arctic Armor.
+advancement.twilightforest.arctic_dyed.desc=Färbe alle vier Teile der Arktisrüstung.
+
+# en: Mystery Meat?
+advancement.twilightforest.experiment_115=Mysteriöses Fleisch?
+
+# en: It looks like cake, though...
+advancement.twilightforest.experiment_115.desc=Sieht aber aus wie Kuchen …
+
+# en: Making a note: Huge Success!
+advancement.twilightforest.experiment_115_2=Notiz: großer Erfolg!
+
+# en: It's so delicious and moist!
+advancement.twilightforest.experiment_115_2.desc=Der ist so lecker und saftig!
+
+# en: Eating 115 Everyday, 115 Years, Forever
+advancement.twilightforest.experiment_115_3=Eating 115 Everyday, 115 Years, Forever
+
+# en: Something Strange in Towerwood
+advancement.twilightforest.ghast_trap=Etwas Seltsames im Turmholz
+
+# en: One Hit Wonder
+advancement.twilightforest.glass_sword=Eintagsfliege
+
+# en: Hope you made good use of that.
+advancement.twilightforest.glass_sword.desc=Hoffentlich hast du das gut genutzt.
+
+# en: Ultimate Showdown
+advancement.twilightforest.progress_merge=Ultimativer Showdown
+
+# en: Enter the mysterious magical woodlands; the Twilight Forest.
+advancement.twilightforest.root.desc=Betritt die geheimnisvollen Zauberwälder: den Twilight Forest.
+
+# en: We Dine At Eternal Sundown
+advancement.twilightforest.twilight_dining=Wir speisen beim ewigen Sonnenuntergang
+
+# en: Center of feature: %s
+commands.tffeature.center=Mitte des Bauwerks: %s
+
+# en: Are in feature chunk: %s
+commands.tffeature.chunk=Im Bauwerk-Chunk: %s
+
+# en: /tffeature locate <feature>
+commands.tffeature.locate.usage=/tffeature locate <feature>
+
+# en: The nearest feature is %s
+commands.tffeature.nearest=Das nächste Bauwerk ist %s
+
+# en: You are not in the Twilight Forest dimension
+commands.tffeature.not_in_twilight_forest=Du bist nicht in der Dimension des Twilight Forest
+
+# en: Structure conquer flag: %s
+commands.tffeature.structure.conquer.status=Eroberungsmarke des Bauwerks: %s
+
+# en: Structure conquer flag was %s, changing to %s
+commands.tffeature.structure.conquer.update=Eroberungsmarke des Bauwerks war %s, wird zu %s
+
+# en: You are in the structure for that feature
+commands.tffeature.structure.inside=Du bist im Bauwerk dieser Art
+
+# en: You are not in a structure
+commands.tffeature.structure.required=Du bist in keinem Bauwerk
+
+# en: /tffeature <info|reactivate|conquer|center>
+commands.tffeature.usage=/tffeature <info|reactivate|conquer|center>
+
+# en: Castle Guardian [NYI]
+entity.twilightforest.castle_guardian.name=Burgwächter [NYI]
+
+# en: Zombie
+entity.twilightforest.rising_zombie.name=Zombie
+
+# en: Fiery Essence
+fluid.fiery_essence=Feuriges Wesen
+
+# en: Molten Fiery
+fluid.fierymetal=Geschmolzenes Feuermetall
+
+# en: Molten Knightmetal
+fluid.knightmetal=Geschmolzenes Rittermetall
+
+# en: Twilit Shader: %s
+item.tfEngineeringShader=Zwielicht-Shader: %s
+
+# en: Twilit %s Shader Bag
+item.tfEngineeringShaderBag=Zwielichtiger %s-Shaderbeutel
+
+# en: Canopy Door
+item.tile.twilightforest.CanopyDoor.name=Blätterdachholztür
+
+# en: Darkwood Door
+item.tile.twilightforest.DarkDoor.name=Dunkelholztür
+
+# en: Mangrove Door
+item.tile.twilightforest.MangroveDoor.name=Mangrovenholztür
+
+# en: Minewood Door
+item.tile.twilightforest.MineDoor.name=Bergwerksholztür
+
+# en: Sortingwood Door
+item.tile.twilightforest.SortDoor.name=Sortierholztür
+
+# en: Timewood Door
+item.tile.twilightforest.TimeDoor.name=Zeitholztür
+
+# en: Transwood Door
+item.tile.twilightforest.TransDoor.name=Wandelholztür
+
+# en: Twilight Oak Door
+item.tile.twilightforest.TwilightOakDoor.name=Twilight-Eichenholztür
+
+# en: Twilight Forest Portal
+item.twilightforest.Portal.name=Twilight-Forest-Portal
+
+# en: Dyeable like Leather Armor
+item.twilightforest.arctic_armor.tooltip=Färbbar wie Lederrüstung
+
+# en: Traveller's Logbook
+item.twilightforest.guide.name=Logbuch des Reisenden
+
+# en: Knightly Shield
+item.twilightforest.knightlyShield.name=Ritterlicher Schild
+
+# en: Golden Minotaur Axe
+item.twilightforest.minotaurAxeGold.name=Goldene Minotaurusaxt
+
+# en: Extra damage while charging
+item.twilightforest.minotaurAxeGold.tooltip=Zusätzlicher Schaden beim Ansturm
+
+# en: Moon Dial
+item.twilightforest.moonDial.name=Mondzeiger
+
+# en: Is never lost on death
+item.twilightforest.phantomHelm.tooltip=Geht beim Tod nie verloren
+
+# en: Is never lost on death
+item.twilightforest.phantomPlate.tooltip=Geht beim Tod nie verloren
+
+# en: Scepter of Fortification
+item.twilightforest.scepterShield.name=Zepter der Befestigung
+
+# en: %s Trophy
+item.twilightforest.tf_trophy.name=%s-Trophäe
+
+# en: Fiery
+material.fierymetal.name=Feurig
+
+# en: Knightly
+material.knightmetal.name=Ritterlich
+
+# en: Naga Scale
+material.nagascale.name=Nagaschuppe
+
+# en: Raven Feather
+material.raven_feather.name=Rabenfeder
+
+# en: Steeleaf
+material.steeleaf.name=Stahlblatt
+
+# en: Precipitate
+modifier.precipitate.name=Niederschlag
+
+# en: Stalwart
+modifier.stalwart.name=Unerschütterlich
+
+# en: Synergy
+modifier.synergy.name=Synergie
+
+# en: Damage outside the Twilight Forest: +%s
+modifier.twilit.extra.damage=Schaden außerhalb des Twilight Forest: +%s
+
+# en: Mining Speed in Twilight Forest: +%s
+modifier.twilit.extra.speed=Abbaugeschwindigkeit im Twilight Forest: +%s
+
+# en: Twilit
+modifier.twilit.name=Zwielichtig
+
+# en: §oLike a Specter!§r\nProjectile will be invisible.
+modifier.veiled.desc=§oWie ein Geist!§r\nDas Geschoss wird unsichtbar.
+
+# en: Veiled
+modifier.veiled.name=Verschleiert
+
+# en: Aurora Palace
+structure.aurora_palace.name=Aurora-Palast
+
+# en: Dark Tower
+structure.dark_tower.name=Dunkler Turm
+
+# en: Final Castle
+structure.final_castle.name=Letzte Burg
+
+# en: Goblin Stronghold
+structure.goblin_stronghold.name=Goblin-Festung
+
+# en: Hedge Maze
+structure.hedge_maze.name=Heckenlabyrinth
+
+# en: Hollow Hill
+structure.hollow_hill.name=Hohler Hügel
+
+# en: Hydra's Lair
+structure.hydra_lair.name=Hort der Hydra
+
+# en: Lich Tower
+structure.lich_tower.name=Lich-Turm
+
+# en: Minotaur Labyrinth
+structure.minotaur_labyrinth.name=Minotaurus-Labyrinth
+
+# en: Mushroom Castle
+structure.mushroom_tower.name=Pilzburg
+
+# en: Naga Courtyard
+structure.naga_courtyard.name=Naga-Hof
+
+# en: Quest Grove
+structure.quest_grove.name=Quest-Hain
+
+# en: Troll Cave and House in the Clouds
+structure.troll_cave_and_cloud_castle.name=Trollhöhle und Haus in den Wolken
+
+# en: Twilight Portal
+structure.twilight_portal.name=Twilight-Portal
+
+# en: Yeti Cave
+structure.yeti_cave.name=Yeti-Höhle
+
+# en: Auroralized Glass
+tile.twilightforest.AuroralizedGlass.name=Aurorisiertes Glas
+
+# en: Block Of Lapis [NYI]
+tile.twilightforest.BlockOfLapisTF.name=Lapisblock [NYI]
+
+# en: Block of Ironwood
+tile.twilightforest.BlockOfStorage.0.name=Eisenholzblock
+
+# en: Block of Fiery Metal
+tile.twilightforest.BlockOfStorage.1.name=Feuermetallblock
+
+# en: Block of Steeleaf
+tile.twilightforest.BlockOfStorage.2.name=Stahlblattblock
+
+# en: Block of Arctic Fur
+tile.twilightforest.BlockOfStorage.3.name=Arktispelzblock
+
+# en: Block of Carminite
+tile.twilightforest.BlockOfStorage.4.name=Karminitblock
+
+# en: Snow Queen Spawner
+tile.twilightforest.BossSpawner.5.name=Schneekönigin-Spawner
+
+# en: Minoshroom Spawner
+tile.twilightforest.BossSpawner.6.name=Minoschwammerl-Spawner
+
+# en: Alpha Yeti Spawner
+tile.twilightforest.BossSpawner.7.name=Alpha-Yeti-Spawner
+
+# en: Canopy Button
+tile.twilightforest.CanopyButton.name=Blätterdachholzknopf
+
+# en: Canopy Fence
+tile.twilightforest.CanopyFence.name=Blätterdachholzzaun
+
+# en: Canopy Gate
+tile.twilightforest.CanopyGate.name=Blätterdachholzzauntor
+
+# en: Canopy Planks
+tile.twilightforest.CanopyPlanks.name=Blätterdachholzbretter
+
+# en: Canopy Pressure Plate
+tile.twilightforest.CanopyPlate.name=Blätterdachholzdruckplatte
+
+# en: Canopy Slab
+tile.twilightforest.CanopySlab.name=Blätterdachholzstufe
+
+# en: Canopy Stairs
+tile.twilightforest.CanopyStairs.name=Blätterdachholztreppe
+
+# en: Canopy Trapdoor
+tile.twilightforest.CanopyTrapDoor.name=Blätterdachholzfalltür
+
+# en: Mossy Castle Brick
+tile.twilightforest.CastleBrick.4.name=Bemooster Burgziegel
+
+# en: Thick Castle Brick
+tile.twilightforest.CastleBrick.5.name=Dicker Burgziegel
+
+# en: Yellow Castle Door
+tile.twilightforest.CastleDoor.0.name=Gelbe Burgtür
+
+# en: Violet Castle Door
+tile.twilightforest.CastleDoor.1.name=Violette Burgtür
+
+# en: Pink Castle Door
+tile.twilightforest.CastleDoor.2.name=Rosa Burgtür
+
+# en: Blue Castle Door
+tile.twilightforest.CastleDoor.3.name=Blaue Burgtür
+
+# en: Encased Castle Brick Pillar
+tile.twilightforest.CastlePillar.0.name=Eingefasste Burgziegelsäule
+
+# en: Encased Castle Brick Tile
+tile.twilightforest.CastlePillar.1.name=Eingefasste Burgziegelfliese
+
+# en: Bold Castle Brick Pillar
+tile.twilightforest.CastlePillar.2.name=Kräftige Burgziegelsäule
+
+# en: Bold Castle Brick Tiles
+tile.twilightforest.CastlePillar.3.name=Kräftige Burgziegelfliesen
+
+# en: Encased Castle Brick Stairs
+tile.twilightforest.CastleStairs.0.name=Eingefasste Burgziegeltreppe
+
+# en: Bold Castle Brick Stairs
+tile.twilightforest.CastleStairs.8.name=Kräftige Burgziegeltreppe
+
+# en: Castle Brick Stairs
+tile.twilightforest.CastleStairsBrick.name=Burgziegeltreppe
+
+# en: Cracked Castle Brick Stairs
+tile.twilightforest.CastleStairsCracked.name=Rissige Burgziegeltreppe
+
+# en: Mossy Castle Brick Stairs
+tile.twilightforest.CastleStairsMossy.name=Bemooste Burgziegeltreppe
+
+# en: Worn Castle Brick Stairs
+tile.twilightforest.CastleStairsWorn.name=Abgenutzte Burgziegeltreppe
+
+# en: Cinder Furnace [NYI]
+tile.twilightforest.CinderFurnaceIdle.name=Schlackeofen [NYI]
+
+# en: Cinder Log [NYI]
+tile.twilightforest.CinderLog.name=Schlackenstamm [NYI]
+
+# en: Darkwood Button
+tile.twilightforest.DarkButton.name=Dunkelholzknopf
+
+# en: Darkwood Fence
+tile.twilightforest.DarkFence.name=Dunkelholzzaun
+
+# en: Darkwood Gate
+tile.twilightforest.DarkGate.name=Dunkelholzzauntor
+
+# en: Darkwood Planks
+tile.twilightforest.DarkPlanks.name=Dunkelholzbretter
+
+# en: Darkwood Pressure Plate
+tile.twilightforest.DarkPlate.name=Dunkelholzdruckplatte
+
+# en: Darkwood Slab
+tile.twilightforest.DarkSlab.name=Dunkelholzstufe
+
+# en: Darkwood Stairs
+tile.twilightforest.DarkStairs.name=Dunkelholztreppe
+
+# en: Darkwood Trapdoor
+tile.twilightforest.DarkTrapDoor.name=Dunkelholzfalltür
+
+# en: Etched Nagastone
+tile.twilightforest.EtchedNagastone.name=Geätzter Nagastein
+
+# en: Mossy Etched Nagastone
+tile.twilightforest.EtchedNagastoneMossy.name=Bemooster geätzter Nagastein
+
+# en: Ruined Etched Nagastone
+tile.twilightforest.EtchedNagastoneWeathered.name=Zerfallener geätzter Nagastein
+
+# en: Iron Ladder
+tile.twilightforest.IronLadder.name=Eisenleiter
+
+# en: Twilight Oak Wood
+tile.twilightforest.Log.0.name=Twilight-Eichenholz
+
+# en: Mangrove Button
+tile.twilightforest.MangroveButton.name=Mangrovenholzknopf
+
+# en: Mangrove Fence
+tile.twilightforest.MangroveFence.name=Mangrovenholzzaun
+
+# en: Mangrove Gate
+tile.twilightforest.MangroveGate.name=Mangrovenholzzauntor
+
+# en: Mangrove Planks
+tile.twilightforest.MangrovePlanks.name=Mangrovenholzbretter
+
+# en: Mangrove Pressure Plate
+tile.twilightforest.MangrovePlate.name=Mangrovenholzdruckplatte
+
+# en: Mangrove Slab
+tile.twilightforest.MangroveSlab.name=Mangrovenholzstufe
+
+# en: Mangrove Stairs
+tile.twilightforest.MangroveStairs.name=Mangrovenholztreppe
+
+# en: Mangrove Trapdoor
+tile.twilightforest.MangroveTrapDoor.name=Mangrovenholzfalltür
+
+# en: Minewood Button
+tile.twilightforest.MineButton.name=Bergwerksholzknopf
+
+# en: Minewood Fence
+tile.twilightforest.MineFence.name=Bergwerksholzzaun
+
+# en: Minewood Gate
+tile.twilightforest.MineGate.name=Bergwerksholzzauntor
+
+# en: Minewood Planks
+tile.twilightforest.MinePlanks.name=Bergwerksholzbretter
+
+# en: Minewood Pressure Plate
+tile.twilightforest.MinePlate.name=Bergwerksholzdruckplatte
+
+# en: Minewood Slab
+tile.twilightforest.MineSlab.name=Bergwerksholzstufe
+
+# en: Minewood Stairs
+tile.twilightforest.MineStairs.name=Bergwerksholztreppe
+
+# en: Minewood Trapdoor
+tile.twilightforest.MineTrapDoor.name=Bergwerksholzfalltür
+
+# en: Miniature %s [NYI]
+tile.twilightforest.MiniatureStructure=Miniatur-%s [NYI]
+
+# en: Nagastone Pillar
+tile.twilightforest.NagastonePillar.name=Nagasteinsäule
+
+# en: Mossy Nagastone Pillar
+tile.twilightforest.NagastonePillarMossy.name=Bemooste Nagasteinsäule
+
+# en: Ruined Nagastone Pillar
+tile.twilightforest.NagastonePillarWeathered.name=Zerfallene Nagasteinsäule
+
+# en: Nagastone Stairs (Left)
+tile.twilightforest.NagastoneStairs.0.name=Nagasteintreppe (links)
+
+# en: Nagastone Stairs (Right)
+tile.twilightforest.NagastoneStairs.8.name=Nagasteintreppe (rechts)
+
+# en: Mossy Nagastone Stairs (Left)
+tile.twilightforest.NagastoneStairsMossy.0.name=Bemooste Nagasteintreppe (links)
+
+# en: Mossy Nagastone Stairs (Right)
+tile.twilightforest.NagastoneStairsMossy.8.name=Bemooste Nagasteintreppe (rechts)
+
+# en: Weathered Nagastone Stairs (Left)
+tile.twilightforest.NagastoneStairsWeathered.0.name=Verwitterte Nagasteintreppe (links)
+
+# en: Weathered Nagastone Stairs (Right)
+tile.twilightforest.NagastoneStairsWeathered.8.name=Verwitterte Nagasteintreppe (rechts)
+
+# en: Moss Patch
+tile.twilightforest.Plant.0.name=Moosfleck
+
+# en: Mayapple
+tile.twilightforest.Plant.1.name=Maiapfel
+
+# en: Clover Patch [WIP]
+tile.twilightforest.Plant.2.name=Kleefleck [WIP]
+
+# en: Dried Bush
+tile.twilightforest.Plant.6.name=Vertrockneter Busch
+
+# en: Torchberry Plant
+tile.twilightforest.Plant.7.name=Fackelbeerenpflanze
+
+# en: Twilight Sapling
+tile.twilightforest.Sapling.name=Twilight-Setzling
+
+# en: Sortingwood Button
+tile.twilightforest.SortButton.name=Sortierholzknopf
+
+# en: Sortingwood Fence
+tile.twilightforest.SortFence.name=Sortierholzzaun
+
+# en: Sortingwood Gate
+tile.twilightforest.SortGate.name=Sortierholzzauntor
+
+# en: Sortingwood Planks
+tile.twilightforest.SortPlanks.name=Sortierholzbretter
+
+# en: Sortingwood Pressure Plate
+tile.twilightforest.SortPlate.name=Sortierholzdruckplatte
+
+# en: Sortingwood Slab
+tile.twilightforest.SortSlab.name=Sortierholzstufe
+
+# en: Sortingwood Stairs
+tile.twilightforest.SortStairs.name=Sortierholztreppe
+
+# en: Sortingwood Trapdoor
+tile.twilightforest.SortTrapDoor.name=Sortierholzfalltür
+
+# en: Spiral Stone Bricks
+tile.twilightforest.SpiralBricks.name=Spiralsteinziegel
+
+# en: Terrorcotta (Circular)
+tile.twilightforest.TerrorCottaCircle.name=Terrorkotta (rund)
+
+# en: Terrorcotta (Diagonal)
+tile.twilightforest.TerrorCottaDiagonal.name=Terrorkotta (diagonal)
+
+# en: Timewood Button
+tile.twilightforest.TimeButton.name=Zeitholzknopf
+
+# en: Timewood Fence
+tile.twilightforest.TimeFence.name=Zeitholzzaun
+
+# en: Timewood Gate
+tile.twilightforest.TimeGate.name=Zeitholzzauntor
+
+# en: Timewood Planks
+tile.twilightforest.TimePlanks.name=Zeitholzbretter
+
+# en: Timewood Pressure Plate
+tile.twilightforest.TimePlate.name=Zeitholzdruckplatte
+
+# en: Timewood Slab
+tile.twilightforest.TimeSlab.name=Zeitholzstufe
+
+# en: Timewood Stairs
+tile.twilightforest.TimeStairs.name=Zeitholztreppe
+
+# en: Timewood Trapdoor
+tile.twilightforest.TimeTrapDoor.name=Zeitholzfalltür
+
+# en: Transwood Button
+tile.twilightforest.TransButton.name=Wandelholzknopf
+
+# en: Transwood Fence
+tile.twilightforest.TransFence.name=Wandelholzzaun
+
+# en: Transwood Gate
+tile.twilightforest.TransGate.name=Wandelholzzauntor
+
+# en: Transwood Planks
+tile.twilightforest.TransPlanks.name=Wandelholzbretter
+
+# en: Transwood Pressure Plate
+tile.twilightforest.TransPlate.name=Wandelholzdruckplatte
+
+# en: Transwood Slab
+tile.twilightforest.TransSlab.name=Wandelholzstufe
+
+# en: Transwood Stairs
+tile.twilightforest.TransStairs.name=Wandelholztreppe
+
+# en: Transwood Trapdoor
+tile.twilightforest.TransTrapDoor.name=Wandelholzfalltür
+
+# en: Twilight Oak Button
+tile.twilightforest.TwilightOakButton.name=Twilight-Eichenholzknopf
+
+# en: Twilight Oak Fence
+tile.twilightforest.TwilightOakFence.name=Twilight-Eichenholzzaun
+
+# en: Twilight Oak Gate
+tile.twilightforest.TwilightOakGate.name=Twilight-Eichenholzzauntor
+
+# en: Twilight Oak Planks
+tile.twilightforest.TwilightOakPlanks.name=Twilight-Eichenholzbretter
+
+# en: Twilight Oak Pressure Plate
+tile.twilightforest.TwilightOakPlate.name=Twilight-Eichenholzdruckplatte
+
+# en: Twilight Oak Slab
+tile.twilightforest.TwilightOakSlab.name=Twilight-Eichenholzstufe
+
+# en: Twilight Oak Stairs
+tile.twilightforest.TwilightOakStairs.name=Twilight-Eichenholztreppe
+
+# en: Twilight Oak Trapdoor
+tile.twilightforest.TwilightOakTrapDoor.name=Twilight-Eichenholzfalltür
+
+# en: Underbrick Floor
+tile.twilightforest.UnderBrick.3.name=Unterziegelboden
+
+# en: main part of the stronghold.
+twilightforest.book.tfstronghold.5=Hauptteil der Festung.
+
+# en: Admin-Only Twilight Portals
+twilightforest.config.admin_portals=Twilight-Portale nur für Admins
+
+# en: Rotate Trophy Heads on Item model
+twilightforest.config.animate_trophyitem=Trophäenköpfe im Gegenstandsmodell drehen
+
+# en: Antibuilder Blacklist
+twilightforest.config.antibuilder_blacklist=Blacklist des Antibauers
+
+# en: Canopy Coverage
+twilightforest.config.canopy_coverage=Dichte des Blätterdachs
+
+# en: Pre-Check Portal Destination
+twilightforest.config.check_portal_destination=Portalziel vorab prüfen
+
+# en: Compatibility
+twilightforest.config.compat=Kompatibilität
+
+# en: Dimension Settings
+twilightforest.config.dimension=Dimensionseinstellungen
+
+# en: Dimension ID
+twilightforest.config.dimension_id=Dimensions-ID
+
+# en: Dimension Seed
+twilightforest.config.dimension_seed=Dimensions-Startwert
+
+# en: Druid Hut weight
+twilightforest.config.druid_hut_weight=Gewicht der Druidenhütte
+
+# en: Enable Skylight
+twilightforest.config.enable_skylight=Himmelslicht an
+
+# en: Fallen Hollow Log weight
+twilightforest.config.fallen_hollow_log_weight=Gewicht hohler umgestürzter Stämme
+
+# en: Fallen Small Log weight
+twilightforest.config.fallen_small_log_weight=Gewicht kleiner umgestürzter Stämme
+
+# en: Render 1st Person Effects
+twilightforest.config.first_person_effects=Effekte in der Ich-Perspektive zeigen
+
+# en: Foundation weight
+twilightforest.config.foundation_weight=Gewicht der Fundamente
+
+# en: Glaciers made of Packed Ice instead of Ice
+twilightforest.config.glacier_packed_ice=Gletscher aus Packeis statt Eis
+
+# en: Grove Ruins weight
+twilightforest.config.grove_ruins_weight=Gewicht der Hainruinen
+
+# en: Custom Hollow Hill Stalactites
+twilightforest.config.hollow_hill_stalactites=Eigene Stalaktiten in hohlen Hügeln
+
+# en: Hollow Stump weight
+twilightforest.config.hollow_stump_weight=Gewicht hohler Baumstümpfe
+
+# en: Large Hills
+twilightforest.config.large_hill=Große Hügel
+
+# en: Blocks generating as stalactites in large hills only.
+twilightforest.config.large_hill.tooltip=Blöcke, die nur in großen Hügeln als Stalaktiten entstehen.
+
+# en: Twilight Leaves opacity
+twilightforest.config.leaves_light_opacity=Deckkraft des Twilight-Laubs
+
+# en: Icon Bounciness
+twilightforest.config.loading_icon_bounciness=Hüpfen des Symbols
+
+# en: How much the loading icon bounces.
+twilightforest.config.loading_icon_bounciness.tooltip=Wie stark das Ladesymbol hüpft.
+
+# en: Enable Loading Icon Animation
+twilightforest.config.loading_icon_enable=Animation des Ladesymbols an
+
+# en: Icon Scaling
+twilightforest.config.loading_icon_scale=Größe des Symbols
+
+# en: Scale of whole bouncy loading icon.
+twilightforest.config.loading_icon_scale.tooltip=Größe des ganzen hüpfenden Ladesymbols.
+
+# en: Icon Tilt Offset
+twilightforest.config.loading_icon_tilt_pushback=Neigung des Symbols
+
+# en: Icon Wobbliness
+twilightforest.config.loading_icon_tilting=Wackeln des Symbols
+
+# en: How far the loading icon wobbles.
+twilightforest.config.loading_icon_tilting.tooltip=Wie weit das Ladesymbol wackelt.
+
+# en: Icon Animation Speed
+twilightforest.config.loading_icon_wobble_bounce_frequency=Geschwindigkeit der Symbolanimation
+
+# en: Frequency of wobble and bounce.
+twilightforest.config.loading_icon_wobble_bounce_frequency.tooltip=Häufigkeit von Wackeln und Hüpfen.
+
+# en: Loading Screen
+twilightforest.config.loading_screen=Ladebildschirm
+
+# en: Client only: Controls for the Loading screen
+twilightforest.config.loading_screen.tooltip=Nur Client: Einstellungen für den Ladebildschirm
+
+# en: Loading Screen switching
+twilightforest.config.loading_screen_swap_frequency=Wechsel des Ladebildschirms
+
+# en: Medium and Large Hills
+twilightforest.config.medium_hill=Mittlere und große Hügel
+
+# en: Monolith weight
+twilightforest.config.monolith_weight=Gewicht der Monolithen
+
+# en: Origin Dimension
+twilightforest.config.origin_dimension=Ursprungsdimension
+
+# en: Parry non-Twilight projectiles
+twilightforest.config.parry_non_twilight=Geschosse von außerhalb des Twilight Forest parieren
+
+# en: Timing Windowspan for Arrows
+twilightforest.config.parry_window_arrow=Zeitfenster für Pfeile
+
+# en: Timing Windowspan for Fireballs
+twilightforest.config.parry_window_fireball=Zeitfenster für Feuerbälle
+
+# en: Timing Windowspan for Throwables
+twilightforest.config.parry_window_throwable=Zeitfenster für Wurfgeschosse
+
+# en: Performance Tweaks
+twilightforest.config.performance=Leistungsanpassungen
+
+# en: Portal Creation Item
+twilightforest.config.portal_creator=Gegenstand zum Portalbau
+
+# en: Portal Creation Lightning Fire
+twilightforest.config.portal_lighting=Blitzfeuer beim Portalbau
+
+# en: Should Portals generate as a two-way portal
+twilightforest.config.portal_return=Sollen Portale in beide Richtungen entstehen
+
+# en: Disable Twilight Portals
+twilightforest.config.portals=Twilight-Portale abschalten
+
+# en: Portals in other dimensions
+twilightforest.config.portals_in_other_dimensions=Portale in anderen Dimensionen
+
+# en: Progression Rule Default
+twilightforest.config.progression_default=Standard der Fortschrittsregel
+
+# en: Timing Windowspan for Beams???
+twilightforest.config.shieldParryTicksBeam=Zeitfenster für Strahlen???
+
+# en: Shield Parrying
+twilightforest.config.shield_parry=Schildparade
+
+# en: Silent Cicadas
+twilightforest.config.silent_cicadas=Stille Zikaden
+
+# en: Skylight Forest [WIP]
+twilightforest.config.skylight_forest=Himmelslichtwald [WIP]
+
+# en: Skylight Oaks [WIP]
+twilightforest.config.skylight_oaks=Himmelslicht-Eichen [WIP]
+
+# en: All Hills
+twilightforest.config.small_hill=Alle Hügel
+
+# en: Blocks generating as stalactites in all hills.
+twilightforest.config.small_hill.tooltip=Blöcke, die in allen Hügeln als Stalaktiten entstehen.
+
+# en: New Players Spawn in Twilight Forest
+twilightforest.config.spawn_in_tf=Neue Spieler spawnen im Twilight Forest
+
+# en: Only Use the Stalactite Config
+twilightforest.config.stalactite_config_only=Nur die Stalaktiten-Einstellung nutzen
+
+# en: Stalagmite weight
+twilightforest.config.stalagmite_weight=Gewicht der Stalagmiten
+
+# en: Stone Circle weight
+twilightforest.config.stone_circle_weight=Gewicht der Steinkreise
+
+# en: Twilight Oak Chance
+twilightforest.config.twilight_oaks=Chance auf Twilight-Eichen
+
+# en: Disable Uncrafting in Uncrafting Table
+twilightforest.config.uncrafting=Zerlegen am Zerlegetisch abschalten
+
+# en: Well weight
+twilightforest.config.well_weight=Gewicht der Brunnen
+
+# en: World-Gen Weights
+twilightforest.config.world_gen_weights=Gewichte der Weltgenerierung
+
+# en: Weights for various small features
+twilightforest.config.world_gen_weights.tooltip=Gewichte verschiedener kleiner Bauwerke
+
+# en: Frosted
+twilightforest.effect.frosted=Bereift
+
+# en: Whisking you off to the Twilight Forest...
+twilightforest.loading.title.enter=Du wirst in den Twilight Forest gebracht …
+
+# en: Whisking you from the Twilight Forest...
+twilightforest.loading.title.leave=Du wirst aus dem Twilight Forest gebracht …
+
+# en: Use with caution.
+twilightforest.misc.wip1=Vorsichtig benutzen.
+
+# en: Exposed: %s
+twilightforest.ore_meter.exposed=Freiliegend: %s
+
+# en: Radius: %s, Origin: [%s, %s]
+twilightforest.ore_meter.range=Radius: %s, Ursprung: [%s, %s]
+
+# en: %d charges left
+twilightforest.scepter_charges=Noch %d Ladungen
+
+# en: Alpha Yeti
+twilightforest.shader.alpha_yeti=Alpha-Yeti
+
+# en: Auroralized
+twilightforest.shader.auroralized=Aurorisiert
+
+# en: Final Castle
+twilightforest.shader.final_castle=Letzte Burg
+
+# en: Hydra
+twilightforest.shader.hydra=Hydra
+
+# en: Knight Phantom
+twilightforest.shader.knight_phantom=Phantomritter
+
+# en: Lich
+twilightforest.shader.lich=Lich
+
+# en: Mazestone
+twilightforest.shader.mazestone=Labyrinthstein
+
+# en: Minoshroom
+twilightforest.shader.minoshroom=Minoschwammerl
+
+# en: Naga
+twilightforest.shader.naga=Naga
+
+# en: Snakestone
+twilightforest.shader.snakestone=Schlangenstein
+
+# en: Snow Queen
+twilightforest.shader.snow_queen=Schneekönigin
+
+# en: Towerwood
+twilightforest.shader.towerwood=Turmholz
+
+# en: Twilight
+twilightforest.shader.twilight=Twilight
+
+# en: Underbrick
+twilightforest.shader.underbrick=Unterziegel
+
+# en: Ur-Ghast
+twilightforest.shader.ur-ghast=Ur-Ghast
+
+# en: You are unworthy.
+twilightforest.trophy_pedestal.ineligible=Du bist unwürdig.
+
+# en: It doesn't seem safe here...
+twilightforest.twilight_portal.unsafe=Hier scheint es nicht sicher zu sein …

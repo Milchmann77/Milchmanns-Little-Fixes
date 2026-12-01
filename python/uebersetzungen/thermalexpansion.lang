@@ -1,0 +1,1249 @@
+# thermalexpansion (ThermalExpansion-1.12.2-5.5.7.1-universal.jar)
+
+# en: Mode: Combine
+gui.thermalexpansion.device.factorizer.modeCombine=Modus: Zusammenfügen
+
+# en: Mode: Split
+gui.thermalexpansion.device.factorizer.modeSplit=Modus: Teilen
+
+# en: Decrease Input by
+gui.thermalexpansion.device.item_buffer.decInput=Verringert Input um
+
+# en: Decrease Output by
+gui.thermalexpansion.device.item_buffer.decOutput=Verringert Output um
+
+# en: Increase Input by
+gui.thermalexpansion.device.item_buffer.incInput=Erhöht Input um
+
+# en: Increase Output by
+gui.thermalexpansion.device.item_buffer.incOutput=Erhöht Output um
+
+# en: Capture All
+gui.thermalexpansion.device.mob_catcher.modeAll=Alle einfangen
+
+# en: Capture Only Passive
+gui.thermalexpansion.device.mob_catcher.modeFriendly=Nur friedliche einfangen
+
+# en: Capture Only Hostile
+gui.thermalexpansion.device.mob_catcher.modeHostile=Nur feindliche einfangen
+
+# en: Base Chance
+gui.thermalexpansion.jei.centrifuge.mobChance=Grundchance
+
+# en: Up to the listed amount may be produced.
+gui.thermalexpansion.jei.centrifuge.mobNotice=Es kann bis zur angegebenen Menge entstehen.
+
+# en: Combine
+gui.thermalexpansion.jei.factorizer.modeCombine=Zusammenfügen
+
+# en: Split
+gui.thermalexpansion.jei.factorizer.modeSplit=Teilen
+
+# en: Clear Recipe
+gui.thermalexpansion.machine.crafter.clearRecipe=Rezept löschen
+
+# en: Set Recipe
+gui.thermalexpansion.machine.crafter.setRecipe=Rezept festlegen
+
+# en: Arcana Slot Locked
+gui.thermalexpansion.machine.enchanter.modeLocked=Arkana-Slot gesperrt
+
+# en: Arcana Slot Unlocked
+gui.thermalexpansion.machine.enchanter.modeUnlocked=Arkana-Slot entsperrt
+
+# en: Does more than a tooltip can explain.
+info.thermalexpansion.apparatus.activator=Kann mehr, als ein Tooltip erklären kann.
+
+# en: Breaks blocks. Simple enough.
+info.thermalexpansion.apparatus.breaker=Baut Blöcke ab. Ganz einfach.
+
+# en: Procures items from an area.
+info.thermalexpansion.apparatus.collector=Beschafft Gegenstände aus einem Bereich.
+
+# en: Dynamos: Output Specialization
+info.thermalexpansion.augment.dynamoBoiler.0=Dynamos: Leistungsspezialisierung
+
+# en: Converts an applicable Dynamo into a Steam Boiler.
+info.thermalexpansion.augment.dynamoBoiler.a.0=Baut einen passenden Dynamo zu einem Dampfkessel um.
+
+# en: Increases effective fuel efficiency.
+info.thermalexpansion.augment.dynamoBoiler.a.1=Erhöht die tatsächliche Brennstoffeffizienz.
+
+# en: Generation cannot be throttled.
+info.thermalexpansion.augment.dynamoBoiler.b.0=Die Erzeugung lässt sich nicht drosseln.
+
+# en: Steam is produced instead of RF.
+info.thermalexpansion.augment.dynamoBoiler.c.0=Statt RF wird Dampf erzeugt.
+
+# en: Dynamos: Side Accessibility
+info.thermalexpansion.augment.dynamoCoilDuct.0=Dynamos: Seitenzugriff
+
+# en: Allows insertion and extraction through the coil.
+info.thermalexpansion.augment.dynamoCoilDuct.a.0=Erlaubt Ein- und Ausgabe durch die Spule.
+
+# en: Compression Dynamo: Specialization
+info.thermalexpansion.augment.dynamoCompressionBiofuel.0=Kompressionsdynamo: Spezialisierung
+
+# en: Greatly increases power generation and efficiency.
+info.thermalexpansion.augment.dynamoCompressionBiofuel.a.0=Erhöht Energieerzeugung und Effizienz stark.
+
+# en: Only §2§oGrassoline§r§4 can be utilized.
+info.thermalexpansion.augment.dynamoCompressionBiofuel.b.0=Nur §2§oGrasolin§r§4 kann genutzt werden.
+
+# en: Compression Dynamo: Specialization
+info.thermalexpansion.augment.dynamoCompressionCoolant.0=Kompressionsdynamo: Spezialisierung
+
+# en: Coolant is no longer consumed for operation.
+info.thermalexpansion.augment.dynamoCompressionCoolant.a.0=Für den Betrieb wird kein Kühlmittel mehr verbraucht.
+
+# en: Some coolant must be present.
+info.thermalexpansion.augment.dynamoCompressionCoolant.b.0=Etwas Kühlmittel muss vorhanden sein.
+
+# en: Stronger coolants result in higher efficiency.
+info.thermalexpansion.augment.dynamoCompressionCoolant.c.0=Stärkere Kühlmittel bringen höhere Effizienz.
+
+# en: Compression Dynamo: Specialization
+info.thermalexpansion.augment.dynamoCompressionFuel.0=Kompressionsdynamo: Spezialisierung
+
+# en: Greatly increases power generation and efficiency.
+info.thermalexpansion.augment.dynamoCompressionFuel.a.0=Erhöht Energieerzeugung und Effizienz stark.
+
+# en: Only §e§oRefined Fuel§r§4 can be utilized.
+info.thermalexpansion.augment.dynamoCompressionFuel.b.0=Nur §e§oRaffinierter Kraftstoff§r§4 kann genutzt werden.
+
+# en: Dynamos: Increased Efficiency
+info.thermalexpansion.augment.dynamoEfficiency.0=Dynamos: Höhere Effizienz
+
+# en: More energy (RF) is produced by fuels.
+info.thermalexpansion.augment.dynamoEfficiency.a.0=Brennstoffe erzeugen mehr Energie (RF).
+
+# en: Enervation Dynamo: Specialization
+info.thermalexpansion.augment.dynamoEnervationEnchant.0=Enervationsdynamo: Spezialisierung
+
+# en: Greatly increases power generation and efficiency.
+info.thermalexpansion.augment.dynamoEnervationEnchant.a.1=Erhöht Energieerzeugung und Effizienz stark.
+
+# en: Only enchanted items can be utilized.
+info.thermalexpansion.augment.dynamoEnervationEnchant.b.0=Nur verzauberte Gegenstände können genutzt werden.
+
+# en: The items are destroyed in this process.
+info.thermalexpansion.augment.dynamoEnervationEnchant.c.0=Die Gegenstände werden dabei zerstört.
+
+# en: Magmatic Dynamo: Specialization
+info.thermalexpansion.augment.dynamoMagmaticCoolant.0=Magmatischer Dynamo: Spezialisierung
+
+# en: Greatly increases power generation and efficiency.
+info.thermalexpansion.augment.dynamoMagmaticCoolant.a.0=Erhöht Energieerzeugung und Effizienz stark.
+
+# en: Coolant is required for operation.
+info.thermalexpansion.augment.dynamoMagmaticCoolant.b.0=Für den Betrieb wird Kühlmittel benötigt.
+
+# en: Stronger coolants result in higher efficiency.
+info.thermalexpansion.augment.dynamoMagmaticCoolant.c.0=Stärkere Kühlmittel bringen höhere Effizienz.
+
+# en: Numismatic Dynamo: Specialization
+info.thermalexpansion.augment.dynamoNumismaticGem.0=Numismatischer Dynamo: Spezialisierung
+
+# en: Greatly increases power generation and efficiency.
+info.thermalexpansion.augment.dynamoNumismaticGem.a.1=Erhöht Energieerzeugung und Effizienz stark.
+
+# en: Only gemstones may be utilized.
+info.thermalexpansion.augment.dynamoNumismaticGem.b.0=Nur Edelsteine können genutzt werden.
+
+# en: Dynamos: Increased Output
+info.thermalexpansion.augment.dynamoPower.0=Dynamos: Höhere Leistung
+
+# en: Increases power generation (RF/t).
+info.thermalexpansion.augment.dynamoPower.a.0=Erhöht die Energieerzeugung (RF/t).
+
+# en: Reactant Dynamo: Specialization
+info.thermalexpansion.augment.dynamoReactantElemental.0=Reaktordynamo: Spezialisierung
+
+# en: Greatly increases power generation and efficiency.
+info.thermalexpansion.augment.dynamoReactantElemental.a.0=Erhöht Energieerzeugung und Effizienz stark.
+
+# en: Only Elemental Reactions can be performed.
+info.thermalexpansion.augment.dynamoReactantElemental.b.0=Nur elementare Reaktionen sind möglich.
+
+# en: Steam Dynamo: Specialization
+info.thermalexpansion.augment.dynamoSteamTurbine.0=Dampfdynamo: Spezialisierung
+
+# en: Greatly increases power generation.
+info.thermalexpansion.augment.dynamoSteamTurbine.a.0=Erhöht die Energieerzeugung stark.
+
+# en: Steam must be provided from an external source.
+info.thermalexpansion.augment.dynamoSteamTurbine.c.0=Dampf muss von außen zugeführt werden.
+
+# en: Dynamos: Advanced Throttle
+info.thermalexpansion.augment.dynamoThrottle.0=Dynamos: Erweiterte Drosselung
+
+# en: Prevents RF loss due to flux coil saturation.
+info.thermalexpansion.augment.dynamoThrottle.a.0=Verhindert RF-Verlust durch gesättigte Fluxspulen.
+
+# en: Alchemical Imbuer: Efficiency
+info.thermalexpansion.augment.machineBrewerReagent.0=Alchemischer Durchtränker: Effizienz
+
+# en: Provides a chance to not consume Reagent.
+info.thermalexpansion.augment.machineBrewerReagent.a.0=Gibt eine Chance, kein Reagenz zu verbrauchen.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineBrewerReagent.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Centrifugal Separator: Specialization
+info.thermalexpansion.augment.machineCentrifugeMobs.0=Zentrifugalseparator: Spezialisierung
+
+# en: Allows for the "processing" of Morbs.
+info.thermalexpansion.augment.machineCentrifugeMobs.a.0=Erlaubt die „Verarbeitung“ von Morbs.
+
+# en: Morbs will provide items from the contained mobs.
+info.thermalexpansion.augment.machineCentrifugeMobs.a.1=Morbs liefern Gegenstände der darin enthaltenen Kreaturen.
+
+# en: Only Morbs may be "processed."
+info.thermalexpansion.augment.machineCentrifugeMobs.b.0=Nur Morbs können „verarbeitet“ werden.
+
+# en: Not all mobs are compatible.
+info.thermalexpansion.augment.machineCentrifugeMobs.c.0=Nicht alle Kreaturen sind geeignet.
+
+# en: Energetic Infuser: Specialization
+info.thermalexpansion.augment.machineChargerRepair.0=Energieinfundierer: Spezialisierung
+
+# en: Allows for damaged items to be repaired.
+info.thermalexpansion.augment.machineChargerRepair.a.0=Erlaubt, beschädigte Gegenstände zu reparieren.
+
+# en: Will no longer recharge items.
+info.thermalexpansion.augment.machineChargerRepair.b.0=Lädt keine Gegenstände mehr auf.
+
+# en: Essence of Knowledge must be supplied.
+info.thermalexpansion.augment.machineChargerRepair.c.0=Essenz des Wissens muss zugeführt werden.
+
+# en: Energetic Infuser: Specialization
+info.thermalexpansion.augment.machineChargerThroughput.0=Energieinfundierer: Spezialisierung
+
+# en: Cannot exceed charge rate of the item itself.
+info.thermalexpansion.augment.machineChargerThroughput.c.0=Kann nicht schneller laden, als der Gegenstand selbst erlaubt.
+
+# en: Energetic Infuser: Specialization
+info.thermalexpansion.augment.machineChargerWireless.0=Energieinfundierer: Spezialisierung
+
+# en: Allows for rapid wireless recharging of Flux Capacitors.
+info.thermalexpansion.augment.machineChargerWireless.a.0=Erlaubt schnelles kabelloses Aufladen von Fluxkondensatoren.
+
+# en: Will no longer accept, process, or recharge items.
+info.thermalexpansion.augment.machineChargerWireless.b.0=Nimmt keine Gegenstände mehr an, verarbeitet und lädt keine mehr.
+
+# en: Compactor: Specialization
+info.thermalexpansion.augment.machineCompactorCoin.0=Kompaktor: Spezialisierung
+
+# en: Allows for the creation of currency.
+info.thermalexpansion.augment.machineCompactorCoin.a.0=Erlaubt die Herstellung von Geld.
+
+# en: Currency can be exchanged for goods and services.
+info.thermalexpansion.augment.machineCompactorCoin.a.1=Geld lässt sich gegen Waren und Dienstleistungen tauschen.
+
+# en: Machine will not manufacture Plates.
+info.thermalexpansion.augment.machineCompactorCoin.c.0=Die Maschine stellt keine Platten her.
+
+# en: Compactor: Specialization
+info.thermalexpansion.augment.machineCompactorGear.0=Kompaktor: Spezialisierung
+
+# en: Allows for the efficient creation of Gears.
+info.thermalexpansion.augment.machineCompactorGear.a.0=Erlaubt die effiziente Herstellung von Zahnrädern.
+
+# en: Machine will not manufacture Plates.
+info.thermalexpansion.augment.machineCompactorGear.c.0=Die Maschine stellt keine Platten her.
+
+# en: Sequential Fabricator: Functionality
+info.thermalexpansion.augment.machineCrafterInput.0=Zyklischer Assembler: Funktionalität
+
+# en: Adds intelligent auto-input capability.
+info.thermalexpansion.augment.machineCrafterInput.a.0=Ermöglicht intelligente automatische Eingabe.
+
+# en: Two slots are designated for each crafting slot.
+info.thermalexpansion.augment.machineCrafterInput.c.0=Für jeden Fertigungsplatz sind zwei Slots vorgesehen.
+
+# en: Sequential Fabricator: Functionality
+info.thermalexpansion.augment.machineCrafterTank.0=Zyklischer Assembler: Funktionalität
+
+# en: Adds a fluid tank to the machine.
+info.thermalexpansion.augment.machineCrafterTank.a.0=Gibt der Maschine einen Flüssigkeitstank.
+
+# en: Not all recipes are compatible.
+info.thermalexpansion.augment.machineCrafterTank.c.0=Nicht alle Rezepte sind geeignet.
+
+# en: Magma Crucible: Specialization
+info.thermalexpansion.augment.machineCrucibleAlloy.0=Magmatiegel: Spezialisierung
+
+# en: Magma Crucible: Specialization
+info.thermalexpansion.augment.machineCrucibleAlloy.a.0=Magmatiegel: Spezialisierung
+
+# en: Magma Crucible: Specialization
+info.thermalexpansion.augment.machineCrucibleAlloy.b.0=Magmatiegel: Spezialisierung
+
+# en: Magma Crucible: Specialization
+info.thermalexpansion.augment.machineCrucibleLava.0=Magmatiegel: Spezialisierung
+
+# en: Greatly increases Lava production speed.
+info.thermalexpansion.augment.machineCrucibleLava.a.0=Erhöht die Lavaproduktion stark.
+
+# en: Only Lava can be created.
+info.thermalexpansion.augment.machineCrucibleLava.b.0=Nur Lava kann hergestellt werden.
+
+# en: Arcane Ensorcellator: Specialization
+info.thermalexpansion.augment.machineEnchanterEmpowered.0=Arkaner Verzauberer: Spezialisierung
+
+# en: Additional resources are required.
+info.thermalexpansion.augment.machineEnchanterEmpowered.b.0=Zusätzliche Ressourcen werden benötigt.
+
+# en: Igneous Extruder: Specialization
+info.thermalexpansion.augment.machineExtruderNoWater.0=Eruptivextrudierer: Spezialisierung
+
+# en: Water is no longer consumed for operation.
+info.thermalexpansion.augment.machineExtruderNoWater.a.0=Für den Betrieb wird kein Wasser mehr verbraucht.
+
+# en: Igneous Extruder: Specialization
+info.thermalexpansion.augment.machineExtruderSedimentary.0=Eruptivextrudierer: Spezialisierung
+
+# en: Allows for the creation of sedimentary rock.
+info.thermalexpansion.augment.machineExtruderSedimentary.a.0=Erlaubt die Herstellung von Sedimentgestein.
+
+# en: Igneous rock cannot be created.
+info.thermalexpansion.augment.machineExtruderSedimentary.c.0=Eruptivgestein kann nicht hergestellt werden.
+
+# en: Redstone Furnace: Specialization
+info.thermalexpansion.augment.machineFurnaceFood.0=Redstone-Ofen: Spezialisierung
+
+# en: Gain additional food when cooking.
+info.thermalexpansion.augment.machineFurnaceFood.a.0=Beim Kochen gibt es zusätzliches Essen.
+
+# en: Only food items can be processed.
+info.thermalexpansion.augment.machineFurnaceFood.b.0=Nur Nahrungsmittel können verarbeitet werden.
+
+# en: Redstone Furnace: Specialization
+info.thermalexpansion.augment.machineFurnaceOre.0=Redstone-Ofen: Spezialisierung
+
+# en: Gain additional output when smelting ores.
+info.thermalexpansion.augment.machineFurnaceOre.a.0=Beim Schmelzen von Erzen gibt es zusätzliche Ausbeute.
+
+# en: Only ores can be processed.
+info.thermalexpansion.augment.machineFurnaceOre.b.0=Nur Erze können verarbeitet werden.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineFurnaceOre.b.1=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Redstone Furnace: Specialization
+info.thermalexpansion.augment.machineFurnacePyrolysis.0=Redstone-Ofen: Spezialisierung
+
+# en: Allows for pyrolysis and Creosote production.
+info.thermalexpansion.augment.machineFurnacePyrolysis.a.0=Erlaubt Pyrolyse und die Herstellung von Teeröl.
+
+# en: Only certain items can be processed.
+info.thermalexpansion.augment.machineFurnacePyrolysis.b.0=Nur bestimmte Gegenstände können verarbeitet werden.
+
+# en: Processing speed is greatly reduced.
+info.thermalexpansion.augment.machineFurnacePyrolysis.b.1=Die Verarbeitung ist stark verlangsamt.
+
+# en: Phytogenic Insolator: Efficiency
+info.thermalexpansion.augment.machineInsolatorFertilizer.0=Phytogeninsolator: Effizienz
+
+# en: Provides a chance to not consume Fertilizer.
+info.thermalexpansion.augment.machineInsolatorFertilizer.a.0=Gibt eine Chance, keinen Dünger zu verbrauchen.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineInsolatorFertilizer.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Phytogenic Insolator: Specialization
+info.thermalexpansion.augment.machineInsolatorMonoculture.0=Phytogeninsolator: Spezialisierung
+
+# en: Non-fertilizer inputs are not consumed, improving automation.
+info.thermalexpansion.augment.machineInsolatorMonoculture.a.0=Eingaben außer Dünger werden nicht verbraucht, das erleichtert die Automatisierung.
+
+# en: Provides a minor chance to not consume Fertilizer.
+info.thermalexpansion.augment.machineInsolatorMonoculture.a.1=Gibt eine kleine Chance, keinen Dünger zu verbrauchen.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineInsolatorMonoculture.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Secondary output chance is substantially reduced.
+info.thermalexpansion.augment.machineInsolatorMonoculture.b.1=Die Chance auf Nebenprodukte ist deutlich geringer.
+
+# en: Phytogenic Insolator: Functionality
+info.thermalexpansion.augment.machineInsolatorTree.0=Phytogeninsolator: Funktionalität
+
+# en: Allows for trees to be grown.
+info.thermalexpansion.augment.machineInsolatorTree.a.0=Erlaubt, Bäume wachsen zu lassen.
+
+# en: Not all saplings are compatible.
+info.thermalexpansion.augment.machineInsolatorTree.c.0=Nicht alle Setzlinge sind geeignet.
+
+# en: Machines: Processing Speed
+info.thermalexpansion.augment.machinePower.0=Maschinen: Verarbeitungstempo
+
+# en: Increases maximum power usage.
+info.thermalexpansion.augment.machinePower.a.0=Erhöht den maximalen Energieverbrauch.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machinePower.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Pulverizer: Specialization
+info.thermalexpansion.augment.machinePulverizerGeode.0=Pulverisierer: Spezialisierung
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machinePulverizerGeode.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Pulverizer: Specialization
+info.thermalexpansion.augment.machinePulverizerPetrotheum.0=Pulverisierer: Spezialisierung
+
+# en: Increases yield from ores.
+info.thermalexpansion.augment.machinePulverizerPetrotheum.a.0=Erhöht die Ausbeute aus Erzen.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machinePulverizerPetrotheum.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Tectonic Petrotheum must be supplied.
+info.thermalexpansion.augment.machinePulverizerPetrotheum.c.0=Tektonisches Petrotheum muss zugeführt werden.
+
+# en: Fractionating Still: Specialization
+info.thermalexpansion.augment.machineRefineryBio.0=Fraktionierungsdestille: Spezialisierung
+
+# en: Greatly increases conversion efficiency for biofuels.
+info.thermalexpansion.augment.machineRefineryBio.a.0=Erhöht die Umwandlungseffizienz für Biokraftstoffe stark.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineRefineryBio.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Fractionating Still: Specialization
+info.thermalexpansion.augment.machineRefineryFossil.0=Fraktionierungsdestille: Spezialisierung
+
+# en: Greatly increases conversion efficiency for fossil fuels.
+info.thermalexpansion.augment.machineRefineryFossil.a.0=Erhöht die Umwandlungseffizienz für fossile Brennstoffe stark.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineRefineryFossil.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Fractionating Still: Specialization
+info.thermalexpansion.augment.machineRefineryPotion.0=Fraktionierungsdestille: Spezialisierung
+
+# en: Allows for Potions to be refined.
+info.thermalexpansion.augment.machineRefineryPotion.a.0=Erlaubt, Tränke zu veredeln.
+
+# en: Only Potions can be processed.
+info.thermalexpansion.augment.machineRefineryPotion.b.0=Nur Tränke können verarbeitet werden.
+
+# en: Sawmill: Specialization
+info.thermalexpansion.augment.machineSawmillTapper.0=Sägewerk: Spezialisierung
+
+# en: Allows for fluids to be extracted from logs.
+info.thermalexpansion.augment.machineSawmillTapper.a.0=Erlaubt, Flüssigkeiten aus Holzstämmen zu gewinnen.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineSawmillTapper.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Machines: Secondary Output
+info.thermalexpansion.augment.machineSecondary.0=Maschinen: Nebenprodukte
+
+# en: Increases the chances of a secondary product.
+info.thermalexpansion.augment.machineSecondary.a.0=Erhöht die Chance auf ein Nebenprodukt.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineSecondary.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Machines: Secondary Nullifier
+info.thermalexpansion.augment.machineSecondaryNull.0=Maschinen: Nebenprodukt-Nullifizierer
+
+# en: Destroys excess secondary outputs.
+info.thermalexpansion.augment.machineSecondaryNull.a.0=Vernichtet überschüssige Nebenprodukte.
+
+# en: Really. They just disappear. Gone.
+info.thermalexpansion.augment.machineSecondaryNull.b.0=Wirklich. Sie verschwinden einfach. Weg.
+
+# en: Induction Smelter: Efficiency
+info.thermalexpansion.augment.machineSmelterFlux.0=Induktionsschmelzerei: Effizienz
+
+# en: Provides a chance to not consume Metallurgical Flux.
+info.thermalexpansion.augment.machineSmelterFlux.a.0=Gibt eine Chance, kein metallurgisches Flussmittel zu verbrauchen.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineSmelterFlux.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Induction Smelter: Specialization
+info.thermalexpansion.augment.machineSmelterPyrotheum.0=Induktionsschmelzerei: Spezialisierung
+
+# en: Increases yield from ores.
+info.thermalexpansion.augment.machineSmelterPyrotheum.a.0=Erhöht die Ausbeute aus Erzen.
+
+# en: Additional energy is required per operation.
+info.thermalexpansion.augment.machineSmelterPyrotheum.b.0=Pro Vorgang wird zusätzliche Energie benötigt.
+
+# en: Blazing Pyrotheum must be supplied.
+info.thermalexpansion.augment.machineSmelterPyrotheum.c.0=Lodernes Pyrotheum muss zugeführt werden.
+
+# en: NYI
+info.thermalexpansion.augment.noticeAdvanced=Noch nicht umgesetzt
+
+# en: Requires a Creative block.
+info.thermalexpansion.augment.noticeCreative=Braucht einen Kreativ-Block.
+
+# en: Requires a Resonant block.
+info.thermalexpansion.augment.noticeEnder=Braucht einen resonanten Block.
+
+# en: Only one Specialization may be installed.
+info.thermalexpansion.augment.noticeMode=Nur eine Spezialisierung kann eingebaut werden.
+
+# en: Stores Redstone Flux. Can recharge equipment and items.
+info.thermalexpansion.capacitor.a.0=Speichert Redstone Flux. Kann Ausrüstung und Gegenstände aufladen.
+
+# en: §ePress (%s) to change Charge mode.§r
+info.thermalexpansion.capacitor.b.0=§e(%s) drücken, um den Lademodus zu wechseln.§r
+
+# en: Use while sneaking to activate.
+info.thermalexpansion.capacitor.c.0=Beim Schleichen benutzen, um zu aktivieren.
+
+# en: Use while sneaking to deactivate.
+info.thermalexpansion.capacitor.c.1=Beim Schleichen benutzen, um zu deaktivieren.
+
+# en: Charging Equipment
+info.thermalexpansion.capacitor.d.0=Lädt Ausrüstung
+
+# en: Charging Inventory
+info.thermalexpansion.capacitor.d.1=Lädt Inventar
+
+# en: Charging All Items
+info.thermalexpansion.capacitor.d.2=Lädt alle Gegenstände
+
+# en: Coolant
+info.thermalexpansion.coolant=Kühlmittel
+
+# en: Spreads potion effects to an area.
+info.thermalexpansion.device.diffuser=Verteilt Trankwirkungen in einem Bereich.
+
+# en: Combines and splits various items.
+info.thermalexpansion.device.factorizer=Fügt verschiedene Gegenstände zusammen und teilt sie.
+
+# en: Catches fish and other aquatic life.
+info.thermalexpansion.device.fisher=Fängt Fische und andere Wasserlebewesen.
+
+# en: Stores and transfers fluid.
+info.thermalexpansion.device.fluid_buffer=Speichert und überträgt Flüssigkeit.
+
+# en: Improves operational speed of adjacent blocks.
+info.thermalexpansion.device.heat_sink=Erhöht die Arbeitsgeschwindigkeit angrenzender Blöcke.
+
+# en: Stores and transfers items.
+info.thermalexpansion.device.item_buffer=Speichert und überträgt Gegenstände.
+
+# en: Collects items in an area.
+info.thermalexpansion.device.item_collector=Sammelt Gegenstände in einem Bereich.
+
+# en: Transmutes items among equivalent forms.
+info.thermalexpansion.device.lexicon=Wandelt Gegenstände zwischen gleichwertigen Formen um.
+
+# en: Captures nearby mobs.
+info.thermalexpansion.device.mob_catcher=Fängt Kreaturen in der Nähe ein.
+
+# en: Removes things from existence.
+info.thermalexpansion.device.nullifier=Löscht Dinge aus der Existenz.
+
+# en: Extracts fluid from a tree.
+info.thermalexpansion.device.tapper=Gewinnt Flüssigkeit aus einem Baum.
+
+# en: Pulls water from surroundings.
+info.thermalexpansion.device.water_gen=Zieht Wasser aus der Umgebung.
+
+# en: Collects experience in an area.
+info.thermalexpansion.device.xp_collector=Sammelt Erfahrung in einem Bereich.
+
+# en: Generates Energy (Redstone Flux).
+info.thermalexpansion.dynamo.0=Erzeugt Energie (Redstone Flux).
+
+# en: Requires fluid fuel and coolant.
+info.thermalexpansion.dynamo.compression=Braucht flüssigen Brennstoff und Kühlmittel.
+
+# en: Extracts flux from various objects.
+info.thermalexpansion.dynamo.enervation=Gewinnt Flux aus verschiedenen Dingen.
+
+# en: Requires hot fluids.
+info.thermalexpansion.dynamo.magmatic=Braucht heiße Flüssigkeiten.
+
+# en: Requires...currency?
+info.thermalexpansion.dynamo.numismatic=Braucht ... Geld?
+
+# en: Requires fluid fuel and solid reactant.
+info.thermalexpansion.dynamo.reactant=Braucht flüssigen Brennstoff und festen Reaktanten.
+
+# en: Requires water and solid fuel.
+info.thermalexpansion.dynamo.steam=Braucht Wasser und festen Brennstoff.
+
+# en: Holds 1000 mB of most fluids.
+info.thermalexpansion.florb.a.0=Fasst 1000 mB der meisten Flüssigkeiten.
+
+# en: Holds 1000 mB of most hot fluids.
+info.thermalexpansion.florb.b.0=Fasst 1000 mB der meisten heißen Flüssigkeiten.
+
+# en: Fill with a §e§oFluid Transposer§r§7.
+info.thermalexpansion.florb.c.0=Mit einem §e§oFluidtransposer§r§7 füllen.
+
+# en: Yes, you can throw it.
+info.thermalexpansion.florb.c.1=Ja, man kann ihn werfen.
+
+# en: This fluid is lighter than air.
+info.thermalexpansion.florb.d.0=Diese Flüssigkeit ist leichter als Luft.
+
+# en: The Florb will travel further.
+info.thermalexpansion.florb.d.1=Der Florb fliegt weiter.
+
+# en: Basic
+info.thermalexpansion.level.0=Einfach
+
+# en: Hardened
+info.thermalexpansion.level.1=Gehärtet
+
+# en: Reinforced
+info.thermalexpansion.level.2=Verstärkt
+
+# en: Signalum
+info.thermalexpansion.level.3=Signalum
+
+# en: Resonant
+info.thermalexpansion.level.4=Resonant
+
+# en: Creative
+info.thermalexpansion.level.creative=Kreativ
+
+# en: Brews potions.
+info.thermalexpansion.machine.brewer=Braut Tränke.
+
+# en: Separates items into component parts.
+info.thermalexpansion.machine.centrifuge=Zerlegt Gegenstände in ihre Bestandteile.
+
+# en: Charges items with RF.
+info.thermalexpansion.machine.charger=Lädt Gegenstände mit RF auf.
+
+# en: Compresses items.
+info.thermalexpansion.machine.compactor=Verdichtet Gegenstände.
+
+# en: Crafts items.
+info.thermalexpansion.machine.crafter=Stellt Gegenstände her.
+
+# en: Melts items into fluids.
+info.thermalexpansion.machine.crucible=Schmilzt Gegenstände zu Flüssigkeiten.
+
+# en: Creates magical tomes and scrolls.
+info.thermalexpansion.machine.enchanter=Stellt magische Folianten und Schriftrollen her.
+
+# en: Mixes hot and cold fluids.
+info.thermalexpansion.machine.extruder=Mischt heiße und kalte Flüssigkeiten.
+
+# en: Smelts items.
+info.thermalexpansion.machine.furnace=Schmilzt Gegenstände.
+
+# en: Infuses plants with 'sun' and RF.
+info.thermalexpansion.machine.insolator=Versorgt Pflanzen mit „Sonne“ und RF.
+
+# en: Freezes fluids into solids.
+info.thermalexpansion.machine.precipitator=Friert Flüssigkeiten zu Feststoffen.
+
+# en: Crushes items.
+info.thermalexpansion.machine.pulverizer=Zerkleinert Gegenstände.
+
+# en: Refines fluids into other products.
+info.thermalexpansion.machine.refinery=Veredelt Flüssigkeiten zu anderen Produkten.
+
+# en: Provides additional lumber.
+info.thermalexpansion.machine.sawmill=Liefert zusätzliches Holz.
+
+# en: Smelts alloys and metals. Two inputs.
+info.thermalexpansion.machine.smelter=Schmilzt Legierungen und Metalle. Zwei Eingänge.
+
+# en: Manipulates fluids and fluid containers.
+info.thermalexpansion.machine.transposer=Bearbeitet Flüssigkeiten und Flüssigkeitsbehälter.
+
+# en: Holds a mob in stasis.
+info.thermalexpansion.morb.a.0=Hält eine Kreatur in Stasis.
+
+# en: This Morb is reusable.
+info.thermalexpansion.morb.a.1=Dieser Morb ist wiederverwendbar.
+
+# en: Throw at a mob to capture it.
+info.thermalexpansion.morb.b.0=Auf eine Kreatur werfen, um sie einzufangen.
+
+# en: Throw to release the captured mob.
+info.thermalexpansion.morb.b.1=Werfen, um die gefangene Kreatur freizulassen.
+
+# en: This Morb holds a generic mob.
+info.thermalexpansion.morb.b.2=Dieser Morb enthält eine gewöhnliche Kreatur.
+
+# en: Stores and transfers fluid. Can refill equipment.
+info.thermalexpansion.reservoir.a.0=Speichert und überträgt Flüssigkeit. Kann Ausrüstung nachfüllen.
+
+# en: Use to fill with fluid.
+info.thermalexpansion.reservoir.a.1=Benutzen, um mit Flüssigkeit zu füllen.
+
+# en: Use to empty fluid.
+info.thermalexpansion.reservoir.a.2=Benutzen, um die Flüssigkeit auszuleeren.
+
+# en: §ePress (%s) to change On Use action.§r
+info.thermalexpansion.reservoir.b.0=§e(%s) drücken, um die Aktion beim Benutzen zu wechseln.§r
+
+# en: Use while sneaking to activate.
+info.thermalexpansion.reservoir.c.0=Beim Schleichen benutzen, um zu aktivieren.
+
+# en: Use while sneaking to deactivate.
+info.thermalexpansion.reservoir.c.1=Beim Schleichen benutzen, um zu deaktivieren.
+
+# en: On Use: Fill
+info.thermalexpansion.reservoir.d.0=Beim Benutzen: Füllen
+
+# en: On Use: Empty
+info.thermalexpansion.reservoir.d.1=Beim Benutzen: Leeren
+
+# en: Refilling Equipment
+info.thermalexpansion.reservoir.d.2=Füllt Ausrüstung nach
+
+# en: Stores and collects items. Can be secured.
+info.thermalexpansion.satchel.a.0=Speichert und sammelt Gegenstände. Kann gesichert werden.
+
+# en: Use while sneaking to configure.
+info.thermalexpansion.satchel.a.2=Beim Schleichen benutzen, um einzustellen.
+
+# en: Removes items from existence. Can be secured.
+info.thermalexpansion.satchel.a.v=Löscht Gegenstände aus der Existenz. Kann gesichert werden.
+
+# en: §bPress (%s) to enable auto-collect.§r
+info.thermalexpansion.satchel.b.0=§b(%s) drücken, um automatisches Aufsammeln einzuschalten.§r
+
+# en: §ePress (%s) to disable auto-collect.§r
+info.thermalexpansion.satchel.b.1=§e(%s) drücken, um automatisches Aufsammeln auszuschalten.§r
+
+# en: Auto-collect Disabled
+info.thermalexpansion.satchel.c.0=Automatisches Aufsammeln aus
+
+# en: Auto-collect Enabled
+info.thermalexpansion.satchel.c.1=Automatisches Aufsammeln an
+
+# en: Stores a large amount of an item.
+info.thermalexpansion.storage.cache=Speichert viel von einem Gegenstand.
+
+# en: Stores a large amount of Redstone Flux.
+info.thermalexpansion.storage.cell=Speichert viel Redstone Flux.
+
+# en: Stores items. Can be secured.
+info.thermalexpansion.storage.strongbox=Speichert Gegenstände. Kann gesichert werden.
+
+# en: Stores a large amount of a fluid.
+info.thermalexpansion.storage.tank=Speichert viel von einer Flüssigkeit.
+
+# en: WIP
+item.thermalexpansion.augment.apparatusDepth.name=In Arbeit
+
+# en: WIP
+item.thermalexpansion.augment.apparatusRadius.name=In Arbeit
+
+# en: Boiler Conversion
+item.thermalexpansion.augment.dynamoBoiler.name=Kesselwandelmodul
+
+# en: Agitative Manifold
+item.thermalexpansion.augment.dynamoCompressionBiofuel.name=Agitativer Verteiler
+
+# en: Disjunctive Extraction
+item.thermalexpansion.augment.dynamoEnervationEnchant.name=Disjunktive Extraktion
+
+# en: Lapidary Calibration
+item.thermalexpansion.augment.dynamoNumismaticGem.name=Lapidare Kalibrierung
+
+# en: Elemental Catalyzer
+item.thermalexpansion.augment.dynamoReactantElemental.name=Elementarkatalysator
+
+# en: Reagent Recovery
+item.thermalexpansion.augment.machineBrewerReagent.name=Reagenzrückgewinnung
+
+# en: Enstabulation Apparatus
+item.thermalexpansion.augment.machineCentrifugeMobs.name=Einstallungsapparat
+
+# en: Flux Reconstruction
+item.thermalexpansion.augment.machineChargerRepair.name=Flux-Rekonstruktion
+
+# en: Parabolic Flux Coupling
+item.thermalexpansion.augment.machineChargerWireless.name=Parabolische Fluxkopplung
+
+# en: Gearworking Die
+item.thermalexpansion.augment.machineCompactorGear.name=Zahnradmatrize
+
+# en: Pattern Validation
+item.thermalexpansion.augment.machineCrafterInput.name=Musterprüfung
+
+# en: Fluidic Fabrication
+item.thermalexpansion.augment.machineCrafterTank.name=Fluidische Fertigung
+
+# en: Pyroconvective Loop
+item.thermalexpansion.augment.machineCrucibleLava.name=Pyrokonvektive Schleife
+
+# en: Recombinant Focus
+item.thermalexpansion.augment.machineEnchanterEmpowered.name=Rekombinanter Fokus
+
+# en: Pyroclastic Injection
+item.thermalexpansion.augment.machineExtruderNoWater.name=Pyroklastische Injektion
+
+# en: Clastic Deposition
+item.thermalexpansion.augment.machineExtruderSedimentary.name=Klastische Ablagerung
+
+# en: Pyrolytic Conversion
+item.thermalexpansion.augment.machineFurnacePyrolysis.name=Pyrolytische Umwandlung
+
+# en: Nutrient Recovery
+item.thermalexpansion.augment.machineInsolatorFertilizer.name=Nährstoffrückgewinnung
+
+# en: Monoculture Cycle
+item.thermalexpansion.augment.machineInsolatorMonoculture.name=Monokulturzyklus
+
+# en: Sapling Infuser
+item.thermalexpansion.augment.machineInsolatorTree.name=Setzling-Infundierer
+
+# en: Biocatalytic Flue
+item.thermalexpansion.augment.machineRefineryBio.name=Biokatalytischer Abzug
+
+# en: Reflux Column
+item.thermalexpansion.augment.machineRefineryFossil.name=Rückflusssäule
+
+# en: Alchemical Retort
+item.thermalexpansion.augment.machineRefineryPotion.name=Alchemische Retorte
+
+# en: Metallurgical Recovery
+item.thermalexpansion.augment.machineSmelterFlux.name=Metallurgische Rückgewinnung
+
+# en: Flux Capacitor (Creative)
+item.thermalexpansion.capacitor.creative.name=Fluxkondensator (Kreativ)
+
+# en: Flux Capacitor (Basic)
+item.thermalexpansion.capacitor.standard0.name=Fluxkondensator (Einfach)
+
+# en: Flux Capacitor (Hardened)
+item.thermalexpansion.capacitor.standard1.name=Fluxkondensator (Gehärtet)
+
+# en: Flux Capacitor (Reinforced)
+item.thermalexpansion.capacitor.standard2.name=Fluxkondensator (Verstärkt)
+
+# en: Flux Capacitor (Signalum)
+item.thermalexpansion.capacitor.standard3.name=Fluxkondensator (Signalum)
+
+# en: Flux Capacitor (Resonant)
+item.thermalexpansion.capacitor.standard4.name=Fluxkondensator (Resonant)
+
+# en: Hardened Cell Frame
+item.thermalexpansion.frame.frameCell1.name=Gehärteter Zellenrahmen
+
+# en: Reinforced Cell Frame (Empty)
+item.thermalexpansion.frame.frameCell2.name=Verstärkter Zellenrahmen (Leer)
+
+# en: Reinforced Cell Frame (Full)
+item.thermalexpansion.frame.frameCell2Filled.name=Verstärkter Zellenrahmen (Voll)
+
+# en: Signalum Cell Frame (Empty)
+item.thermalexpansion.frame.frameCell3.name=Signalum-Zellenrahmen (Leer)
+
+# en: Signalum Cell Frame (Full)
+item.thermalexpansion.frame.frameCell3Filled.name=Signalum-Zellenrahmen (Voll)
+
+# en: Resonant Cell Frame (Empty)
+item.thermalexpansion.frame.frameCell4.name=Resonanter Zellenrahmen (Leer)
+
+# en: Resonant Cell Frame (Full)
+item.thermalexpansion.frame.frameCell4Filled.name=Resonanter Zellenrahmen (Voll)
+
+# en: Reusable Morb
+item.thermalexpansion.morb.reusable.name=Wiederverwendbarer Morb
+
+# en: Morb
+item.thermalexpansion.morb.standard.name=Morb
+
+# en: Reservoir (Creative)
+item.thermalexpansion.reservoir.creative.name=Reservoir (Kreativ)
+
+# en: Reservoir (Basic)
+item.thermalexpansion.reservoir.standard0.name=Reservoir (Einfach)
+
+# en: Reservoir (Hardened)
+item.thermalexpansion.reservoir.standard1.name=Reservoir (Gehärtet)
+
+# en: Reservoir (Reinforced)
+item.thermalexpansion.reservoir.standard2.name=Reservoir (Verstärkt)
+
+# en: Reservoir (Signalum)
+item.thermalexpansion.reservoir.standard3.name=Reservoir (Signalum)
+
+# en: Reservoir (Resonant)
+item.thermalexpansion.reservoir.standard4.name=Reservoir (Resonant)
+
+# en: Satchel (Creative)
+item.thermalexpansion.satchel.creative.name=Umhängetasche (Kreativ)
+
+# en: Satchel
+item.thermalexpansion.satchel.name=Umhängetasche
+
+# en: Satchel (Basic)
+item.thermalexpansion.satchel.standard0.name=Umhängetasche (Einfach)
+
+# en: Satchel (Hardened)
+item.thermalexpansion.satchel.standard1.name=Umhängetasche (Gehärtet)
+
+# en: Satchel (Reinforced)
+item.thermalexpansion.satchel.standard2.name=Umhängetasche (Verstärkt)
+
+# en: Satchel (Signalum)
+item.thermalexpansion.satchel.standard3.name=Umhängetasche (Signalum)
+
+# en: Satchel (Resonant)
+item.thermalexpansion.satchel.standard4.name=Umhängetasche (Resonant)
+
+# en: Satchel (Void)
+item.thermalexpansion.satchel.void.name=Umhängetasche (Leere)
+
+# en: Thermal Expansion: Morbs
+itemGroup.thermalexpansion.creativeTabMorbs=Thermal Expansion: Morbs
+
+# en: Deceptively versatile!
+tab.thermalexpansion.apparatus.activator.2=Vielseitiger, als man denkt!
+
+# en: Breaks all the things!
+tab.thermalexpansion.apparatus.breaker.0=Macht alles kaputt!
+
+# en: Keep face away from front.
+tab.thermalexpansion.apparatus.breaker.1=Gesicht von der Vorderseite fernhalten.
+
+# en: Picks up items in an area.
+tab.thermalexpansion.apparatus.collector.0=Sammelt Gegenstände in einem Bereich auf.
+
+# en: Anything not nailed down is fair game!
+tab.thermalexpansion.apparatus.collector.1=Was nicht niet- und nagelfest ist, ist Freiwild!
+
+# en: Probably won't steal from your inventory. Probably.
+tab.thermalexpansion.apparatus.collector.2=Klaut wahrscheinlich nichts aus deinem Inventar. Wahrscheinlich.
+
+# en: Spreads potions within the nearby area.
+tab.thermalexpansion.device.diffuser.0=Verteilt Tränke in der Umgebung.
+
+# en: Potion duration is reduced compared to drinking.
+tab.thermalexpansion.device.diffuser.1=Die Wirkung hält kürzer als beim Trinken.
+
+# en: Certain reagents will boost the effect.
+tab.thermalexpansion.device.diffuser.2=Bestimmte Reagenzien verstärken die Wirkung.
+
+# en: Click the button to change modes.
+tab.thermalexpansion.device.factorizer.1=Klicke auf den Knopf, um den Modus zu wechseln.
+
+# en: Refactor your storage!
+tab.thermalexpansion.device.factorizer.2=Bring dein Lager auf Vordermann!
+
+# en: Must be placed in a body of water.
+tab.thermalexpansion.device.fisher.1=Muss in einem Gewässer stehen.
+
+# en: Hang up your fishing rod.
+tab.thermalexpansion.device.fisher.2=Häng deine Angel an den Nagel.
+
+# en: Stores and transfers fluids. Can automatically extract.
+tab.thermalexpansion.device.fluid_buffer.0=Speichert und überträgt Flüssigkeiten. Kann automatisch abziehen.
+
+# en: It's like a hopper, for fluids!
+tab.thermalexpansion.device.fluid_buffer.1=Wie ein Trichter, nur für Flüssigkeiten!
+
+# en: Hold Shift or Ctrl to fine tune quantities.
+tab.thermalexpansion.device.fluid_buffer.2=Halte Umschalt oder Strg, um die Mengen fein einzustellen.
+
+# en: Cools down adjacent blocks, improving their speed.
+tab.thermalexpansion.device.heat_sink.0=Kühlt angrenzende Blöcke und macht sie dadurch schneller.
+
+# en: Just fill with coolant and watch it work!
+tab.thermalexpansion.device.heat_sink.1=Einfach mit Kühlmittel füllen und zusehen, wie er arbeitet!
+
+# en: Coolants have varying degrees of effectiveness.
+tab.thermalexpansion.device.heat_sink.2=Kühlmittel wirken unterschiedlich gut.
+
+# en: Stores and transfers items. Can automatically extract.
+tab.thermalexpansion.device.item_buffer.0=Speichert und überträgt Gegenstände. Kann automatisch abziehen.
+
+# en: Better than a Hopper, really!
+tab.thermalexpansion.device.item_buffer.1=Besser als ein Trichter, ehrlich!
+
+# en: Hold Shift or Ctrl to fine tune quantities.
+tab.thermalexpansion.device.item_buffer.2=Halte Umschalt oder Strg, um die Mengen fein einzustellen.
+
+# en: Configure which items this block will accept.
+tab.thermalexpansion.device.item_buffer_filter.0=Lege fest, welche Gegenstände dieser Block annimmt.
+
+# en: See, way better than a hopper.
+tab.thermalexpansion.device.item_buffer_filter.1=Siehst du, viel besser als ein Trichter.
+
+# en: Picks up items from the nearby area.
+tab.thermalexpansion.device.item_collector.0=Sammelt Gegenstände in der Umgebung auf.
+
+# en: Yes, this block sucks.
+tab.thermalexpansion.device.item_collector.2=Ja, dieser Block saugt.
+
+# en: Configure which items this block will pick up.
+tab.thermalexpansion.device.item_collector_filter.0=Lege fest, welche Gegenstände dieser Block aufsammelt.
+
+# en: So technically, it doesn't completely suck.
+tab.thermalexpansion.device.item_collector_filter.1=Technisch gesehen saugt er also nicht vollständig.
+
+# en: Transmutes equivalent items.
+tab.thermalexpansion.device.lexicon.0=Wandelt gleichwertige Gegenstände um.
+
+# en: Place preferred items into the transmutation array.
+tab.thermalexpansion.device.lexicon.1=Lege die gewünschten Gegenstände in das Umwandlungsfeld.
+
+# en: Items may be restricted by higher powers.
+tab.thermalexpansion.device.lexicon.2=Gegenstände können von höheren Mächten eingeschränkt sein.
+
+# en: Captures nearby mobs using Morbs.
+tab.thermalexpansion.device.mob_catcher.0=Fängt Kreaturen in der Nähe mit Morbs ein.
+
+# en: Click the button to change capture preference.
+tab.thermalexpansion.device.mob_catcher.1=Klicke auf den Knopf, um festzulegen, was eingefangen wird.
+
+# en: Gotta catch 'em all!
+tab.thermalexpansion.device.mob_catcher.2=Schnapp sie dir alle!
+
+# en: Sends all the things to /dev/null!
+tab.thermalexpansion.device.nullifier.0=Schickt alles nach /dev/null!
+
+# en: Not every tree will be productive.
+tab.thermalexpansion.device.tapper.1=Nicht jeder Baum wird ertragreich sein.
+
+# en: Put down the axe.
+tab.thermalexpansion.device.tapper.2=Leg die Axt weg.
+
+# en: Extracts water from its surroundings.
+tab.thermalexpansion.device.water_gen.0=Gewinnt Wasser aus der Umgebung.
+
+# en: Don't drown.
+tab.thermalexpansion.device.water_gen.2=Nicht ertrinken.
+
+# en: Collects experience from the nearby area.
+tab.thermalexpansion.device.xp_collector.0=Sammelt Erfahrung aus der Umgebung.
+
+# en: Experience is converted to a versatile fluid form.
+tab.thermalexpansion.device.xp_collector.1=Erfahrung wird in eine vielseitige flüssige Form umgewandelt.
+
+# en: Certain catalysts will boost production.
+tab.thermalexpansion.device.xp_collector.2=Bestimmte Katalysatoren steigern die Produktion.
+
+# en: Generation rate varies according to energy demand.
+tab.thermalexpansion.dynamo.0=Die Erzeugung richtet sich nach dem Energiebedarf.
+
+# en: Generates Redstone Flux using fluid fuels and coolants.
+tab.thermalexpansion.dynamo.compression.0=Erzeugt Redstone Flux aus flüssigen Brennstoffen und Kühlmitteln.
+
+# en: Stronger coolants result in higher efficiency.
+tab.thermalexpansion.dynamo.compression.1=Stärkere Kühlmittel bringen höhere Effizienz.
+
+# en: Generates Redstone Flux using extremely hot fluids.
+tab.thermalexpansion.dynamo.magmatic.0=Erzeugt Redstone Flux aus extrem heißen Flüssigkeiten.
+
+# en: Generates Redstone Flux using economic arbitrage.
+tab.thermalexpansion.dynamo.numismatic.0=Erzeugt Redstone Flux durch wirtschaftliche Arbitrage.
+
+# en: Don't overthink it, just insert coins.
+tab.thermalexpansion.dynamo.numismatic.2=Nicht lange nachdenken, einfach Münzen einwerfen.
+
+# en: Generates Redstone Flux using alchemical reactions.
+tab.thermalexpansion.dynamo.reactant.0=Erzeugt Redstone Flux durch alchemistische Reaktionen.
+
+# en: Generates Redstone Flux using Steam.
+tab.thermalexpansion.dynamo.steam.0=Erzeugt Redstone Flux aus Dampf.
+
+# en: Brews potions and imbues fluids.
+tab.thermalexpansion.machine.brewer.0=Braut Tränke und durchtränkt Flüssigkeiten.
+
+# en: Bottles not included.
+tab.thermalexpansion.machine.brewer.2=Flaschen nicht im Lieferumfang.
+
+# en: Separates items into their components.
+tab.thermalexpansion.machine.centrifuge.0=Trennt Gegenstände in ihre Bestandteile.
+
+# en: Some items will result in a fluid component.
+tab.thermalexpansion.machine.centrifuge.1=Manche Gegenstände ergeben einen flüssigen Bestandteil.
+
+# en: Spin to win!
+tab.thermalexpansion.machine.centrifuge.2=Dreh dich zum Sieg!
+
+# en: Infuses energy into compatible items.
+tab.thermalexpansion.machine.charger.0=Lädt passende Gegenstände mit Energie auf.
+
+# en: Charge rate may be limited by the item.
+tab.thermalexpansion.machine.charger.1=Die Ladegeschwindigkeit kann durch den Gegenstand begrenzt sein.
+
+# en: Feel the hum.
+tab.thermalexpansion.machine.charger.2=Spür das Summen.
+
+# en: Applies pressure to items, changing their form.
+tab.thermalexpansion.machine.compactor.0=Übt Druck auf Gegenstände aus und verändert so ihre Form.
+
+# en: Useful for crafting advanced components.
+tab.thermalexpansion.machine.compactor.1=Nützlich für fortgeschrittene Bauteile.
+
+# en: More gentle than a Pulverizer.
+tab.thermalexpansion.machine.compactor.2=Sanfter als ein Pulverisierer.
+
+# en: Simply press the confirm button and walk away!
+tab.thermalexpansion.machine.crafter.1=Einfach auf Bestätigen drücken und weggehen!
+
+# en: Not all recipes are valid.
+tab.thermalexpansion.machine.crafter.2=Nicht alle Rezepte sind gültig.
+
+# en: Turns solid materials into fluids!
+tab.thermalexpansion.machine.crucible.0=Macht aus festen Stoffen Flüssigkeiten!
+
+# en: Very useful for building advanced blocks.
+tab.thermalexpansion.machine.crucible.1=Sehr nützlich für fortgeschrittene Blöcke.
+
+# en: Keep away from small children and pets.
+tab.thermalexpansion.machine.crucible.2=Von kleinen Kindern und Haustieren fernhalten.
+
+# en: Enchants books and other arcana.
+tab.thermalexpansion.machine.enchanter.0=Verzaubert Bücher und andere Arkana.
+
+# en: Useful for acquiring a specific tome of enchantment.
+tab.thermalexpansion.machine.enchanter.1=Nützlich, um an ein bestimmtes Zauberbuch zu kommen.
+
+# en: Behold, magitech.
+tab.thermalexpansion.machine.enchanter.3=Siehe da: Magitech.
+
+# en: Minecraft physics are fun!
+tab.thermalexpansion.machine.extruder.2=Minecraft-Physik macht Spaß!
+
+# en: Smelts things using Redstone Flux.
+tab.thermalexpansion.machine.furnace.0=Schmilzt Dinge mit Redstone Flux.
+
+# en: Uses very little energy to cook food.
+tab.thermalexpansion.machine.furnace.1=Kocht Essen mit sehr wenig Energie.
+
+# en: Om nom nom.
+tab.thermalexpansion.machine.furnace.2=Mampf mampf.
+
+# en: Not exactly 'organic' farming.
+tab.thermalexpansion.machine.insolator.1=Nicht gerade „Bio“-Landwirtschaft.
+
+# en: Gloriously incandescent!
+tab.thermalexpansion.machine.insolator.3=Herrlich glühend!
+
+# en: Uses Redstone Flux to freeze fluids!
+tab.thermalexpansion.machine.precipitator.0=Friert Flüssigkeiten mit Redstone Flux ein!
+
+# en: Have a snowball fight.
+tab.thermalexpansion.machine.precipitator.2=Mach eine Schneeballschlacht.
+
+# en: Smashes things into other things.
+tab.thermalexpansion.machine.pulverizer.0=Zertrümmert Dinge zu anderen Dingen.
+
+# en: Useful for processing ores or converting items.
+tab.thermalexpansion.machine.pulverizer.1=Nützlich zum Verarbeiten von Erzen oder Umwandeln von Gegenständen.
+
+# en: This is typically not reversible.
+tab.thermalexpansion.machine.pulverizer.2=Das lässt sich meist nicht rückgängig machen.
+
+# en: Refines various fluids.
+tab.thermalexpansion.machine.refinery.0=Veredelt verschiedene Flüssigkeiten.
+
+# en: Some fluids will leave behind a solid component.
+tab.thermalexpansion.machine.refinery.1=Manche Flüssigkeiten hinterlassen einen festen Bestandteil.
+
+# en: Products may or may not be drinkable.
+tab.thermalexpansion.machine.refinery.2=Die Produkte sind vielleicht trinkbar. Vielleicht auch nicht.
+
+# en: Cuts logs into planks and reprocesses wooden things.
+tab.thermalexpansion.machine.sawmill.0=Sägt Stämme zu Brettern und verarbeitet Holzsachen wieder.
+
+# en: Watch your hands.
+tab.thermalexpansion.machine.sawmill.2=Pass auf deine Hände auf.
+
+# en: Smelts metals and things that require high temperatures.
+tab.thermalexpansion.machine.smelter.0=Schmilzt Metalle und alles, was hohe Temperaturen braucht.
+
+# en: Useful for processing ores and building advanced blocks.
+tab.thermalexpansion.machine.smelter.1=Nützlich zum Verarbeiten von Erzen und für fortgeschrittene Blöcke.
+
+# en: Will absolutely not cook food.
+tab.thermalexpansion.machine.smelter.3=Kocht ganz bestimmt kein Essen.
+
+# en: Fills or empties things that hold fluids.
+tab.thermalexpansion.machine.transposer.0=Füllt oder leert Dinge, die Flüssigkeiten fassen.
+
+# en: Click the button to change modes.
+tab.thermalexpansion.machine.transposer.1=Klicke auf den Knopf, um den Modus zu wechseln.
+
+# en: Typically reversible.
+tab.thermalexpansion.machine.transposer.2=Lässt sich meist rückgängig machen.
+
+# en: Stores Redstone Flux.
+tab.thermalexpansion.storage.cell.0=Speichert Redstone Flux.
+
+# en: Can be enchanted to increase storage capacity.
+tab.thermalexpansion.storage.enchant=Lässt sich verzaubern, um die Speicherkapazität zu erhöhen.
+
+# en: Will not store some objects.
+tab.thermalexpansion.storage.satchel.1=Speichert manche Dinge nicht.
+
+# en: Will not store some objects.
+tab.thermalexpansion.storage.satchel_c.1=Speichert manche Dinge nicht.
+
+# en: Reclaim your inventory!
+tab.thermalexpansion.storage.satchel_filter.1=Hol dir dein Inventar zurück!
+
+# en: This includes items which are automatically picked up.
+tab.thermalexpansion.storage.satchel_v.1=Das gilt auch für automatisch aufgesammelte Gegenstände.
+
+# en: Watch your hands!
+tab.thermalexpansion.storage.satchel_v.2=Pass auf deine Hände auf!
+
+# en: It's a tank! It stores fluid.
+tab.thermalexpansion.storage.tank.0=Ein Tank! Er speichert Flüssigkeit.
+
+# en: Can automatically output from the bottom side.
+tab.thermalexpansion.storage.tank.1=Kann automatisch nach unten ausgeben.
+
+# en: Decoctive Diffuser
+tile.thermalexpansion.device.diffuser.name=Dekoktiver Diffusor
+
+# en: Factorizer
+tile.thermalexpansion.device.factorizer.name=Faktorisierer
+
+# en: Aquatic Entangler
+tile.thermalexpansion.device.fisher.name=Aquatischer Verstricker
+
+# en: Fluid Allocator
+tile.thermalexpansion.device.fluid_buffer.name=Fluid-Allokator
+
+# en: Vacuumulator
+tile.thermalexpansion.device.item_collector.name=Vakuumulator
+
+# en: Lexical Transmuter
+tile.thermalexpansion.device.lexicon.name=Lexikalischer Transmutator
+
+# en: Creature Encaptulator
+tile.thermalexpansion.device.mob_catcher.name=Kreaturenverkapsler
+
+# en: Insightful Condenser
+tile.thermalexpansion.device.xp_collector.name=Einsichtiger Kondensator
+
+# en: Dynamo
+tile.thermalexpansion.dynamo=Dynamo
+
+# en: Glowstone Illuminator
+tile.thermalexpansion.light.illuminator.name=Glowstone-Illuminator
+
+# en: Lumium Lamp
+tile.thermalexpansion.light.lumium_lamp.name=Lumiumlampe
+
+# en: Radiant Lumium Lamp
+tile.thermalexpansion.light.radiant_lamp.name=Strahlende Lumiumlampe
+
+# en: Alchemical Imbuer
+tile.thermalexpansion.machine.brewer.name=Alchemischer Durchtränker
+
+# en: Centrifugal Separator
+tile.thermalexpansion.machine.centrifuge.name=Zentrifugalseparator
+
+# en: Arcane Ensorcellator
+tile.thermalexpansion.machine.enchanter.name=Arkaner Verzauberer
+
+# en: Strongbox
+tile.thermalexpansion.storage.strongbox.name=Tresor

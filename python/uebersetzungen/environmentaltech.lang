@@ -1,0 +1,625 @@
+# environmentaltech (environmentaltech-1.12.2-2.0.20.1.jar)
+
+# en: Lightning Rod Tier 1
+gui.environmentaltech.lightning_cont_1.name=Blitzableiter Stufe 1
+
+# en: Lightning Rod Tier 2
+gui.environmentaltech.lightning_cont_2.name=Blitzableiter Stufe 2
+
+# en: Lightning Rod Tier 3
+gui.environmentaltech.lightning_cont_3.name=Blitzableiter Stufe 3
+
+# en: Lightning Rod Tier 4
+gui.environmentaltech.lightning_cont_4.name=Blitzableiter Stufe 4
+
+# en: Lightning Rod Tier 5
+gui.environmentaltech.lightning_cont_5.name=Blitzableiter Stufe 5
+
+# en: Lightning Rod Tier 6
+gui.environmentaltech.lightning_cont_6.name=Blitzableiter Stufe 6
+
+# en: Required Blocks for next tier
+gui.environmentaltech.nexttier=Benötigte Blöcke für die nächste Stufe
+
+# en: Solar Array Tier 1
+gui.environmentaltech.solar_cont_1.title=Solaranlage Stufe 1
+
+# en: Solar Array Tier 2
+gui.environmentaltech.solar_cont_2.title=Solaranlage Stufe 2
+
+# en: Solar Array Tier 3
+gui.environmentaltech.solar_cont_3.title=Solaranlage Stufe 3
+
+# en: Solar Array Tier 4
+gui.environmentaltech.solar_cont_4.title=Solaranlage Stufe 4
+
+# en: Solar Array Tier 5
+gui.environmentaltech.solar_cont_5.title=Solaranlage Stufe 5
+
+# en: Solar Array Tier 6
+gui.environmentaltech.solar_cont_6.title=Solaranlage Stufe 6
+
+# en: Assembler
+guide.environmentaltech.assembler.button.title=Montagemaschine
+
+# en: Assembling Machines
+guide.environmentaltech.assembler.page.title=Maschinen montieren
+
+# en: Environmental Tech
+guide.environmentaltech.buttontitle=Environmental Tech
+
+# en: Environmental Tech Guide
+guide.environmentaltech.buttontooltip=Environmental-Tech-Handbuch
+
+# en: Coming Soon
+guide.environmentaltech.comingsoon=Bald verfügbar
+
+# en: Above Controller
+guide.environmentaltech.generic.abovecont=Über der Steuerung
+
+# en: Below Controller
+guide.environmentaltech.generic.belowcont=Unter der Steuerung
+
+# en: Between
+guide.environmentaltech.generic.between=Zwischen
+
+# en: Block Requirements
+guide.environmentaltech.generic.blockreq=Benötigte Blöcke
+
+# en: Common Requirements
+guide.environmentaltech.generic.commonreq=Allgemeine Anforderungen
+
+# en: Default Duration
+guide.environmentaltech.generic.defduration=Standarddauer
+
+# en: Description
+guide.environmentaltech.generic.description=Beschreibung
+
+# en: Duration
+guide.environmentaltech.generic.duration=Dauer
+
+# en: Duration Range
+guide.environmentaltech.generic.durationrange=Dauerbereich
+
+# en: During
+guide.environmentaltech.generic.during=Während
+
+# en: Energy
+guide.environmentaltech.generic.energy=Energie
+
+# en: Energy Input Directions
+guide.environmentaltech.generic.energyindirections=Richtungen für Energieeingang
+
+# en: Energy Output Directions
+guide.environmentaltech.generic.energyoutdirections=Richtungen für Energieausgang
+
+# en: FE
+guide.environmentaltech.generic.fe=FE
+
+# en: Peak FE Generation
+guide.environmentaltech.generic.fegenpeak=FE-Spitzenerzeugung
+
+# en: FE Generation Range
+guide.environmentaltech.generic.fegenrange=FE-Erzeugungsbereich
+
+# en: Fluid
+guide.environmentaltech.generic.fluid=Flüssigkeit
+
+# en: Any Compass Direction From Controller
+guide.environmentaltech.generic.horizcont=Beliebige Himmelsrichtung von der Steuerung aus
+
+# en: How to use
+guide.environmentaltech.generic.howtouse=Benutzung
+
+# en: Item
+guide.environmentaltech.generic.item=Gegenstand
+
+# en: Item Input Directions
+guide.environmentaltech.generic.itemindirections=Richtungen für Gegenstandseingang
+
+# en: Item Output Directions
+guide.environmentaltech.generic.itemoutdirections=Richtungen für Gegenstandsausgang
+
+# en: Max Duration
+guide.environmentaltech.generic.maxduration=Max. Dauer
+
+# en: Max FE Generation
+guide.environmentaltech.generic.maxfegen=Max. FE-Erzeugung
+
+# en: Min Duration
+guide.environmentaltech.generic.minduration=Min. Dauer
+
+# en: Min FE Generation
+guide.environmentaltech.generic.minfegen=Min. FE-Erzeugung
+
+# en: Modifier Effects
+guide.environmentaltech.generic.modifiereffects=Modifikatorwirkungen
+
+# en: Modifiers
+guide.environmentaltech.generic.modifiers=Modifikatoren
+
+# en: Modifier Slots
+guide.environmentaltech.generic.modslots=Modifikatorplätze
+
+# en: Multiblock Position
+guide.environmentaltech.generic.multiblockposition=Position im Multiblock
+
+# en: Other
+guide.environmentaltech.generic.other=Sonstiges
+
+# en: Output Directions
+guide.environmentaltech.generic.outputdirections=Ausgaberichtungen
+
+# en: Rainy
+guide.environmentaltech.generic.rainy=Regnerisch
+
+# en: Random Range
+guide.environmentaltech.generic.randomrange=Zufallsbereich
+
+# en: Space Requirements
+guide.environmentaltech.generic.spacereq=Platzbedarf
+
+# en: Specifications
+guide.environmentaltech.generic.specifications=Technische Daten
+
+# en: Structure Size
+guide.environmentaltech.generic.structuresize=Strukturgröße
+
+# en: Sunny
+guide.environmentaltech.generic.sunny=Sonnig
+
+# en: Thundering
+guide.environmentaltech.generic.thundering=Gewitter
+
+# en: Tier 1
+guide.environmentaltech.generic.tier1=Stufe 1
+
+# en: Tier 2
+guide.environmentaltech.generic.tier2=Stufe 2
+
+# en: Tier 3
+guide.environmentaltech.generic.tier3=Stufe 3
+
+# en: Tier 4
+guide.environmentaltech.generic.tier4=Stufe 4
+
+# en: Tier 5
+guide.environmentaltech.generic.tier5=Stufe 5
+
+# en: Tier 6
+guide.environmentaltech.generic.tier6=Stufe 6
+
+# en: Weather
+guide.environmentaltech.generic.weather=Wetter
+
+# en: While
+guide.environmentaltech.generic.while=Solange
+
+# en: Lightning Rods
+guide.environmentaltech.lightning_rods.button.title=Blitzableiter
+
+# en: Maximum FE pre Strike
+guide.environmentaltech.lightning_rods.page.text.maxenergystrike=Maximale FE pro Einschlag
+
+# en: Minimum FE pre Strike
+guide.environmentaltech.lightning_rods.page.text.minenergystrike=Minimale FE pro Einschlag
+
+# en: Lightning Rods
+guide.environmentaltech.lightning_rods.page.title=Blitzableiter
+
+# en: Strike Chance
+guide.environmentaltech.lightning_rods.page.title.strikechance=Einschlagchance
+
+# en: Lightning Rod Tier 1
+guide.environmentaltech.lightning_rods.page.title.t1=Blitzableiter Stufe 1
+
+# en: Lightning Rod Tier 2
+guide.environmentaltech.lightning_rods.page.title.t2=Blitzableiter Stufe 2
+
+# en: Lightning Rod Tier 3
+guide.environmentaltech.lightning_rods.page.title.t3=Blitzableiter Stufe 3
+
+# en: Lightning Rod Tier 4
+guide.environmentaltech.lightning_rods.page.title.t4=Blitzableiter Stufe 4
+
+# en: Lightning Rod Tier 5
+guide.environmentaltech.lightning_rods.page.title.t5=Blitzableiter Stufe 5
+
+# en: Lightning Rod Tier 6
+guide.environmentaltech.lightning_rods.page.title.t6=Blitzableiter Stufe 6
+
+# en: Modifiers
+guide.environmentaltech.modifiers.button.title=Modifikatoren
+
+# en: Modifiers
+guide.environmentaltech.modifiers.page.title=Modifikatoren
+
+# en: Personal Nanobot Beacons
+guide.environmentaltech.nanobot_personal.button.title=Persönliche Nanobot-Leuchtfeuer
+
+# en: Personal Nanobot Beacon
+guide.environmentaltech.nanobot_personal.page.title=Persönliches Nanobot-Leuchtfeuer
+
+# en: Personal Nanobot Beacon Tier 1
+guide.environmentaltech.nanobot_personal.page.title.t1=Persönliches Nanobot-Leuchtfeuer Stufe 1
+
+# en: Personal Nanobot Beacon Tier 2
+guide.environmentaltech.nanobot_personal.page.title.t2=Persönliches Nanobot-Leuchtfeuer Stufe 2
+
+# en: Personal Nanobot Beacon Tier 3
+guide.environmentaltech.nanobot_personal.page.title.t3=Persönliches Nanobot-Leuchtfeuer Stufe 3
+
+# en: Personal Nanobot Beacon Tier 4
+guide.environmentaltech.nanobot_personal.page.title.t4=Persönliches Nanobot-Leuchtfeuer Stufe 4
+
+# en: Personal Nanobot Beacon Tier 5
+guide.environmentaltech.nanobot_personal.page.title.t5=Persönliches Nanobot-Leuchtfeuer Stufe 5
+
+# en: Personal Nanobot Beacon Tier 6
+guide.environmentaltech.nanobot_personal.page.title.t6=Persönliches Nanobot-Leuchtfeuer Stufe 6
+
+# en: Ranged Nanobot Beacons
+guide.environmentaltech.nanobot_ranged.button.title=Nanobot-Leuchtfeuer mit Reichweite
+
+# en: Ranged Nanobot Beacon
+guide.environmentaltech.nanobot_ranged.page.title=Nanobot-Leuchtfeuer mit Reichweite
+
+# en: Ranged Nanobot Beacon Tier 1
+guide.environmentaltech.nanobot_ranged.page.title.t1=Nanobot-Leuchtfeuer mit Reichweite Stufe 1
+
+# en: Ranged Nanobot Beacon Tier 2
+guide.environmentaltech.nanobot_ranged.page.title.t2=Nanobot-Leuchtfeuer mit Reichweite Stufe 2
+
+# en: Ranged Nanobot Beacon Tier 3
+guide.environmentaltech.nanobot_ranged.page.title.t3=Nanobot-Leuchtfeuer mit Reichweite Stufe 3
+
+# en: Ranged Nanobot Beacon Tier 4
+guide.environmentaltech.nanobot_ranged.page.title.t4=Nanobot-Leuchtfeuer mit Reichweite Stufe 4
+
+# en: Ranged Nanobot Beacon Tier 5
+guide.environmentaltech.nanobot_ranged.page.title.t5=Nanobot-Leuchtfeuer mit Reichweite Stufe 5
+
+# en: Ranged Nanobot Beacon Tier 6
+guide.environmentaltech.nanobot_ranged.page.title.t6=Nanobot-Leuchtfeuer mit Reichweite Stufe 6
+
+# en: No effects
+guide.environmentaltech.null_modifier.effects=Keine Wirkung
+
+# en: Solar Arrays
+guide.environmentaltech.solar_arrays.button.title=Solaranlagen
+
+# en: Solar Array
+guide.environmentaltech.solar_arrays.page.title=Solaranlage
+
+# en: Solar Array Tier 1
+guide.environmentaltech.solar_arrays.page.title.t1=Solaranlage Stufe 1
+
+# en: Solar Array Tier 2
+guide.environmentaltech.solar_arrays.page.title.t2=Solaranlage Stufe 2
+
+# en: Solar Array Tier 3
+guide.environmentaltech.solar_arrays.page.title.t3=Solaranlage Stufe 3
+
+# en: Solar Array Tier 4
+guide.environmentaltech.solar_arrays.page.title.t4=Solaranlage Stufe 4
+
+# en: Solar Array Tier 5
+guide.environmentaltech.solar_arrays.page.title.t5=Solaranlage Stufe 5
+
+# en: Solar Array Tier 6
+guide.environmentaltech.solar_arrays.page.title.t6=Solaranlage Stufe 6
+
+# en: Structure Blocks
+guide.environmentaltech.structure_blocks.button.title=Strukturblöcke
+
+# en: Multiblock Structure Blocks
+guide.environmentaltech.structure_blocks.page.title=Multiblock-Strukturblöcke
+
+# en: Tiered Crystals
+guide.environmentaltech.tiered_crystals.button.title=Gestufte Kristalle
+
+# en: Crystal Blocks
+guide.environmentaltech.tiered_crystals.page.text.blocks=Kristallblöcke
+
+# en: Crystals
+guide.environmentaltech.tiered_crystals.page.text.crystals=Kristalle
+
+# en: LLLL
+guide.environmentaltech.tiered_crystals.page.text.litherite=LLLL
+
+# en: Crystal Slabs
+guide.environmentaltech.tiered_crystals.page.text.slabs=Kristallstufen
+
+# en: Crystal Stairs
+guide.environmentaltech.tiered_crystals.page.text.stairs=Kristalltreppen
+
+# en: Environmental Crystals
+guide.environmentaltech.tiered_crystals.page.title=Umweltkristalle
+
+# en: Void Botanic Miners
+guide.environmentaltech.void_botanic_miner.button.title=Leeren Botaniker
+
+# en: Void Botanic Miner
+guide.environmentaltech.void_botanic_miner.page.title=Leeren Botaniker
+
+# en: Void Botanic Miner Tier 1
+guide.environmentaltech.void_botanic_miner.page.title.t1=Leeren Botaniker Stufe 1
+
+# en: Void Botanic Miner Tier 2
+guide.environmentaltech.void_botanic_miner.page.title.t2=Leeren Botaniker Stufe 2
+
+# en: Void Botanic Miner Tier 3
+guide.environmentaltech.void_botanic_miner.page.title.t3=Leeren Botaniker Stufe 3
+
+# en: Void Botanic Miner Tier 4
+guide.environmentaltech.void_botanic_miner.page.title.t4=Leeren Botaniker Stufe 4
+
+# en: Void Botanic Miner Tier 5
+guide.environmentaltech.void_botanic_miner.page.title.t5=Leeren Botaniker Stufe 5
+
+# en: Void Botanic Miner Tier 6
+guide.environmentaltech.void_botanic_miner.page.title.t6=Leeren Botaniker Stufe 6
+
+# en: Void Ore Miners
+guide.environmentaltech.void_ore_miner.button.title=Leeren Erzsteinbrüche
+
+# en: Void Ore Miner
+guide.environmentaltech.void_ore_miner.page.title=Leeren Erzsteinbruch
+
+# en: Void Ore Miner Tier 1
+guide.environmentaltech.void_ore_miner.page.title.t1=Leeren Erzsteinbruch Stufe 1
+
+# en: Void Ore Miner Tier 2
+guide.environmentaltech.void_ore_miner.page.title.t2=Leeren Erzsteinbruch Stufe 2
+
+# en: Void Ore Miner Tier 3
+guide.environmentaltech.void_ore_miner.page.title.t3=Leeren Erzsteinbruch Stufe 3
+
+# en: Void Ore Miner Tier 4
+guide.environmentaltech.void_ore_miner.page.title.t4=Leeren Erzsteinbruch Stufe 4
+
+# en: Void Ore Miner Tier 5
+guide.environmentaltech.void_ore_miner.page.title.t5=Leeren Erzsteinbruch Stufe 5
+
+# en: Void Ore Miner Tier 6
+guide.environmentaltech.void_ore_miner.page.title.t6=Leeren Erzsteinbruch Stufe 6
+
+# en: Void Resource Miners
+guide.environmentaltech.void_res_miner.button.title=Leeren Ressourcensteinbrüche
+
+# en: Void Resource Miner
+guide.environmentaltech.void_res_miner.page.title=Leeren Ressourcensteinbruch
+
+# en: Void Resourse Miner Tier 1
+guide.environmentaltech.void_resource_miner.page.title.t1=Leeren Ressourcensteinbruch Stufe 1
+
+# en: Void Resourse Miner Tier 2
+guide.environmentaltech.void_resource_miner.page.title.t2=Leeren Ressourcensteinbruch Stufe 2
+
+# en: Void Resourse Miner Tier 3
+guide.environmentaltech.void_resource_miner.page.title.t3=Leeren Ressourcensteinbruch Stufe 3
+
+# en: Void Resourse Miner Tier 4
+guide.environmentaltech.void_resource_miner.page.title.t4=Leeren Ressourcensteinbruch Stufe 4
+
+# en: Void Resourse Miner Tier 5
+guide.environmentaltech.void_resource_miner.page.title.t5=Leeren Ressourcensteinbruch Stufe 5
+
+# en: Void Resourse Miner Tier 6
+guide.environmentaltech.void_resource_miner.page.title.t6=Leeren Ressourcensteinbruch Stufe 6
+
+# en: Lonsdaleite Crystal
+item.environmentaltech.lonsdaleite_crystal.name=Lonsdaleit-Kristall
+
+# en: Assembler
+item.environmentaltech.tool_multiblock_assembler.name=Montagemaschine
+
+# en: Aethium
+tile.environmentaltech.aethium.name=Aethium
+
+# en: Aethium Bricks
+tile.environmentaltech.aethium_bricks.name=Aethiumziegel
+
+# en: Aethium Paver
+tile.environmentaltech.aethium_paver.name=Aethium-Pflaster
+
+# en: Aethium Tile Slab
+tile.environmentaltech.aethium_tile_slab.name=Aethium-Fliesenstufe
+
+# en: Aethium Tile Stairs
+tile.environmentaltech.aethium_tile_stairs.name=Aethium-Fliesentreppe
+
+# en: Aethium Tiles
+tile.environmentaltech.aethium_tiles.name=Aethium-Fliesen
+
+# en: Erodium
+tile.environmentaltech.erodium.name=Erodium
+
+# en: Erodium Bricks
+tile.environmentaltech.erodium_bricks.name=Erodiumziegel
+
+# en: Erodium Paver
+tile.environmentaltech.erodium_paver.name=Erodium-Pflaster
+
+# en: Erodium Tile Slab
+tile.environmentaltech.erodium_tile_slab.name=Erodium-Fliesenstufe
+
+# en: Erodium Tile Stairs
+tile.environmentaltech.erodium_tile_stairs.name=Erodium-Fliesentreppe
+
+# en: Erodium Tiles
+tile.environmentaltech.erodium_tiles.name=Erodium-Fliesen
+
+# en: Ionite
+tile.environmentaltech.ionite.name=Ionite
+
+# en: Ionite Bricks
+tile.environmentaltech.ionite_bricks.name=Ioniteziegel
+
+# en: Ionite Paver
+tile.environmentaltech.ionite_paver.name=Ionite-Pflaster
+
+# en: Ionite Tile Slab
+tile.environmentaltech.ionite_tile_slab.name=Ionite-Fliesenstufe
+
+# en: Ionite Tile Stairs
+tile.environmentaltech.ionite_tile_stairs.name=Ionite-Fliesentreppe
+
+# en: Ionite Tiles
+tile.environmentaltech.ionite_tiles.name=Ionite-Fliesen
+
+# en: Kyronite
+tile.environmentaltech.kyronite.name=Kyronite
+
+# en: Kyronite Bricks
+tile.environmentaltech.kyronite_bricks.name=Kyroniteziegel
+
+# en: Kyronite Paver
+tile.environmentaltech.kyronite_paver.name=Kyronite-Pflaster
+
+# en: Kyronite Tile Slab
+tile.environmentaltech.kyronite_tile_slab.name=Kyronite-Fliesenstufe
+
+# en: Kyronite Tile Stairs
+tile.environmentaltech.kyronite_tile_stairs.name=Kyronite-Fliesentreppe
+
+# en: Kyronite Tiles
+tile.environmentaltech.kyronite_tiles.name=Kyronite-Fliesen
+
+# en: Crystal Laser Lens
+tile.environmentaltech.laser_lens_crystal.name=Kristall-Laserlinse
+
+# en: Lightning Controller Tier 1
+tile.environmentaltech.lightning_cont_1.name=Blitzableiter Kontrollblock Stufe 1
+
+# en: Lightning Controller Tier 2
+tile.environmentaltech.lightning_cont_2.name=Blitzableiter Kontrollblock Stufe 2
+
+# en: Lightning Controller Tier 3
+tile.environmentaltech.lightning_cont_3.name=Blitzableiter Kontrollblock Stufe 3
+
+# en: Lightning Controller Tier 4
+tile.environmentaltech.lightning_cont_4.name=Blitzableiter Kontrollblock Stufe 4
+
+# en: Lightning Controller Tier 5
+tile.environmentaltech.lightning_cont_5.name=Blitzableiter Kontrollblock Stufe 5
+
+# en: Lightning Controller Tier 6
+tile.environmentaltech.lightning_cont_6.name=Blitzableiter Kontrollblock Stufe 6
+
+# en: Litherite
+tile.environmentaltech.litherite.name=Litherite
+
+# en: Litherite Bricks
+tile.environmentaltech.litherite_bricks.name=Litheriteziegel
+
+# en: Litherite Paver
+tile.environmentaltech.litherite_paver.name=Litherite-Pflaster
+
+# en: Litherite Tile Slab
+tile.environmentaltech.litherite_tile_slab.name=Litherite-Fliesenstufe
+
+# en: Litherite Tile Stairs
+tile.environmentaltech.litherite_tile_stairs.name=Litherite-Fliesentreppe
+
+# en: Litherite Tiles
+tile.environmentaltech.litherite_tiles.name=Litherite-Fliesen
+
+# en: Lonsdaleite
+tile.environmentaltech.lonsdaleite.name=Lonsdaleit
+
+# en: Lonsdaleite Bricks
+tile.environmentaltech.lonsdaleite_bricks.name=Lonsdaleitziegel
+
+# en: Lonsdaleite Paver
+tile.environmentaltech.lonsdaleite_paver.name=Lonsdaleit-Pflaster
+
+# en: Lonsdaleite Tile Slab
+tile.environmentaltech.lonsdaleite_tile_slab.name=Lonsdaleit-Fliesenstufe
+
+# en: Lonsdaleite Tile Stairs
+tile.environmentaltech.lonsdaleite_tile_stairs.name=Lonsdaleit-Fliesentreppe
+
+# en: Lonsdaleite Tiles
+tile.environmentaltech.lonsdaleite_tiles.name=Lonsdaleit-Fliesen
+
+# en: Absoption Modifier
+tile.environmentaltech.modifier_absorption.name=Absorptionsmodifikator
+
+# en: Creative Flight Modifier
+tile.environmentaltech.modifier_creative_flight.name=Kreativflug-Modifikator
+
+# en: Flight Speed Modifier
+tile.environmentaltech.modifier_flight_speed.name=Fluggeschwindigkeits-Modifikator
+
+# en: Glowing Modifier
+tile.environmentaltech.modifier_glowing.name=Leuchten-Modifikator
+
+# en: Health Boost Modifier
+tile.environmentaltech.modifier_health_boost.name=Extraenergie-Modifikator
+
+# en: Invisibility Modifier
+tile.environmentaltech.modifier_invisibility.name=Unsichtbarkeits-Modifikator
+
+# en: Luck Modifier
+tile.environmentaltech.modifier_luck.name=Glücks-Modifikator
+
+# en: Regen Modifier
+tile.environmentaltech.modifier_regeneration.name=Regenerations-Modifikator
+
+# en: Personal Nano Bot Beacon Tier 1
+tile.environmentaltech.nano_cont_personal_1.name=Persönliches Nanobot-Leuchtfeuer Stufe 1
+
+# en: Personal Nano Bot Beacon Tier 2
+tile.environmentaltech.nano_cont_personal_2.name=Persönliches Nanobot-Leuchtfeuer Stufe 2
+
+# en: Personal Nano Bot Beacon Tier 3
+tile.environmentaltech.nano_cont_personal_3.name=Persönliches Nanobot-Leuchtfeuer Stufe 3
+
+# en: Personal Nano Bot Beacon Tier 4
+tile.environmentaltech.nano_cont_personal_4.name=Persönliches Nanobot-Leuchtfeuer Stufe 4
+
+# en: Personal Nano Bot Beacon Tier 5
+tile.environmentaltech.nano_cont_personal_5.name=Persönliches Nanobot-Leuchtfeuer Stufe 5
+
+# en: Personal Nano Bot Beacon Tier 6
+tile.environmentaltech.nano_cont_personal_6.name=Persönliches Nanobot-Leuchtfeuer Stufe 6
+
+# en: Ranged Nano Bot Beacon Tier 1
+tile.environmentaltech.nano_cont_ranged_1.name=Nanobot-Leuchtfeuer mit Reichweite Stufe 1
+
+# en: Ranged Nano Bot Beacon Tier 2
+tile.environmentaltech.nano_cont_ranged_2.name=Nanobot-Leuchtfeuer mit Reichweite Stufe 2
+
+# en: Ranged Nano Bot Beacon Tier 3
+tile.environmentaltech.nano_cont_ranged_3.name=Nanobot-Leuchtfeuer mit Reichweite Stufe 3
+
+# en: Ranged Nano Bot Beacon Tier 4
+tile.environmentaltech.nano_cont_ranged_4.name=Nanobot-Leuchtfeuer mit Reichweite Stufe 4
+
+# en: Ranged Nano Bot Beacon Tier 5
+tile.environmentaltech.nano_cont_ranged_5.name=Nanobot-Leuchtfeuer mit Reichweite Stufe 5
+
+# en: Ranged Nano Bot Beacon Tier 6
+tile.environmentaltech.nano_cont_ranged_6.name=Nanobot-Leuchtfeuer mit Reichweite Stufe 6
+
+# en: Pladium
+tile.environmentaltech.pladium.name=Pladium
+
+# en: Pladium Bricks
+tile.environmentaltech.pladium_bricks.name=Pladiumziegel
+
+# en: Pladium Paver
+tile.environmentaltech.pladium_paver.name=Pladium-Pflaster
+
+# en: Pladium Tile Slab
+tile.environmentaltech.pladium_tile_slab.name=Pladium-Fliesenstufe
+
+# en: Pladium Tile Stairs
+tile.environmentaltech.pladium_tile_stairs.name=Pladium-Fliesentreppe
+
+# en: Pladium Tiles
+tile.environmentaltech.pladium_tiles.name=Pladium-Fliesen
+
+# en: Thermal Cell
+tile.environmentaltech.thermal_cell.name=Thermozelle

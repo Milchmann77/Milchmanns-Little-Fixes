@@ -454,7 +454,7 @@ Ein Binance-Paar zählt nur, wenn darauf in den letzten 24 Stunden mindestens 10
 
 ### Kothaufen
 
-Das Kothaufen-Item fällt bei der [Notdurft](#notdurft-blase-und-darm) an. Man kann es essen – es ist immer essbar –, bereut das aber: Hunger III für eine Minute, Übelkeit, eine kurze Vergiftung und Schwäche, dazu – sofern Matter Overdrive installiert ist – ein Würgegeräusch. Nützlicher ist es auf dem Feld: auf Pflanzen wirkt es wie Knochenmehl. Ungeschorene Schafe färbt es braun. Im Ore Dictionary steht es unter `itemScrap`.
+Das Kothaufen-Item fällt bei der [Notdurft](#notdurft-blase-und-darm) an. Man kann es essen – es ist immer essbar –, bereut das aber: Hunger III für eine Minute, Übelkeit, eine kurze Vergiftung und Schwäche, dazu – sofern Matter Overdrive installiert ist – ein Würgegeräusch. Nützlicher ist es auf dem Feld: auf Pflanzen wirkt es wie Knochenmehl. Ungeschorene Schafe färbt es braun. Im Ore Dictionary steht es unter `itemScrap`, ebenso der Dünger von Industrial Foregoing. Rezepte, die `itemScrap` verlangen, nehmen deshalb beides – so lässt sich mit einem CraftTweaker-Rezept auch ein Schrottkasten von IndustrialCraft² daraus craften. Das eingebaute Rezept von IC2 nimmt dafür nur dessen eigenen Schrott.
 
 ### Klarheitskapsel
 
@@ -928,7 +928,7 @@ Keine davon ist Pflicht. Fehlt eine, entfällt still nur der jeweilige Teil.
 | **Thermal Foundation, CoFH Core** | Der Rollgabelschlüssel baut den Schneeschmelzer samt Energie ab; Zinnober und Schlacke für den Induction Smelter. |
 | **CoFH World** | erzeugt die Erze der Elemente aus `config/cofh/world/milifi_elements.json`. |
 | **DecoCraft** | liefert die Toiletten und das Urinal (Vorgaben der Listen). |
-| **Industrial Foregoing** | liefert die Flüssigkeit `sewage`, in die die Toilette entleert, und den Sewage Composter, der sie bevorzugt bekommt. |
+| **Industrial Foregoing** | liefert die Flüssigkeit `sewage`, in die die Toilette entleert, und den Sewage Composter, der sie bevorzugt bekommt; sein Dünger steht wie der Kothaufen unter `itemScrap`. |
 | **Water Skin** | Dessen eigene Getränke-Auswertung meldet milifi ab: Sie zählte jedes Getränk ein zweites Mal, die Feldflasche sogar als ungefiltertes Wasser. Die Hydrationsanzeige von Water Skin bleibt. |
 | **ToughAsNails** | `drink_stats.json` als Quelle für Trinkwerte; die Datei wird direkt gelesen. Der Durstbalken selbst wird über die Capability gelesen, damit auch Durst zählt, den kein Getränk gebracht hat. |
 | **IndustrialCraft²** | Konserven aus jedem Lebensmittel in der Canning Machine; die Strahlenkrankheit radioaktiver Elemente und der Hazmat-Anzug, der davor schützt. |

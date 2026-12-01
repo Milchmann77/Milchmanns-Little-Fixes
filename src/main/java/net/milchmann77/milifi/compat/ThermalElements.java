@@ -7,6 +7,7 @@ import java.util.Map;
 
 import org.apache.logging.log4j.Logger;
 
+import cofh.thermalexpansion.util.managers.machine.FurnaceManager;
 import cofh.thermalexpansion.util.managers.machine.PulverizerManager;
 import cofh.thermalexpansion.util.managers.machine.SmelterManager;
 import net.milchmann77.milifi.element.Element;
@@ -23,8 +24,9 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.oredict.OreDictionary;
 
 /**
- * Thermal Expansion: die hinzugefuegten Elemente im Pulverizer und im Induction
- * Smelter - wie die Erze von Thermal Foundation - und die Nebenprodukte.
+ * Thermal Expansion: die hinzugefuegten Elemente im Pulverizer, im Induction
+ * Smelter und im Redstone Furnace - wie die Erze von Thermal Foundation - und
+ * die Nebenprodukte.
  *
  * Erst in milifis postInit. Thermal Expansion hat seine Standardrezepte fuer
  * alles im OreDict dann schon angelegt (in seiner postInit), milifis Elemente
@@ -36,6 +38,15 @@ import net.minecraftforge.oredict.OreDictionary;
  *                     Erz + Reiche Schlacke -> 3 Barren + 75 % Schlacke
  *                     Erz + Zinnober -> 3 Barren + Nebenprodukt (sonst 75 % Reiche Schlacke)
  *                     Staub + Sand -> Barren + 25 % Schlacke
+ *   Redstone Furnace  Erz -> Barren (Nichtmetalle: Staub), Staub -> Barren
+ *
+ * Den Redstone Furnace braucht es eigens: Thermal Expansion uebernimmt die
+ * Ofenrezepte nur einmal, in seiner postInit - milifis kommen spaeter.
+ *
+ * Die Augments arbeiten mit genau diesen Rezepten und zeigen sie in JEI in
+ * eigenen Reitern: der Tectonic Initiator (Petrotheum) im Pulverizer und der
+ * Pyro-Concentrator (Pyrotheum) im Induction Smelter bei Erzen, die
+ * Erzaufbereitung im Redstone Furnace ebenso.
  *
  * Ein Nebenprodukt an einem fremden Erz (Uran, Zink, Salpeter ...) ersetzt nur
  * ein Rezept, das noch keine Zweitausgabe hat - Thermals eigene Verwandte
@@ -51,6 +62,9 @@ public final class ThermalElements {
     static final int ORE_MULTIPLIER = 2;
     static final int ORE_MULTIPLIER_SPECIAL = 3;
 
+    /** Wie FurnaceManager.DEFAULT_ENERGY; Staub braucht drei Viertel davon, wie bei Thermal Expansion. */
+    static final int FURNACE_ENERGY = 2000;
+
     private ThermalElements() {
     }
 
@@ -64,6 +78,7 @@ public final class ThermalElements {
         int recipes = 0;
         for (Element e : active) {
             recipes += standard(e, sand, cinnabar, richSlag, slag);
+            recipes += furnace(e);
         }
 
         List<Element> needed = new ArrayList<Element>();
@@ -128,6 +143,27 @@ public final class ThermalElements {
                     added += count(SmelterManager.addRecipe(ORE_ENERGY, ore, cinnabar,
                             copy(ingot, ORE_MULTIPLIER_SPECIAL), richSlag, 75));
                 }
+            }
+        }
+        return added;
+    }
+
+    /**
+     * Der Redstone Furnace: wie die Ofenrezepte von Minecraft (ElementRecipes),
+     * mit der Energie, die Thermal Expansion beim Uebernehmen ansetzt.
+     */
+    static int furnace(Element e) {
+        int added = 0;
+        ItemStack dust = ElementContent.stack(e, ElementForm.DUST, 1);
+        ItemStack ingot = ElementContent.stack(e, ElementForm.INGOT, 1);
+        if (!dust.isEmpty() && !ingot.isEmpty() && !FurnaceManager.recipeExists(dust, false)) {
+            added += count(FurnaceManager.addRecipe(FURNACE_ENERGY * 3 / 4, dust, ingot.copy()));
+        }
+        if (e.hasOre()) {
+            ItemStack ore = ElementContent.stack(e, ElementForm.ORE, 1);
+            ItemStack unit = ingot.isEmpty() ? dust : ingot;
+            if (!unit.isEmpty() && !FurnaceManager.recipeExists(ore, false)) {
+                added += count(FurnaceManager.addRecipe(FURNACE_ENERGY, ore, unit.copy()));
             }
         }
         return added;

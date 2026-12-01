@@ -1,0 +1,398 @@
+# dimdoors (DimensionalDoors-3.0.9-288.jar)
+# Werte in .properties-Schreibweise (die Datei des Mods hat #PARSE_ESCAPES oder ist eine .properties): \n ist ein Zeilenumbruch, \uXXXX ein Zeichen.
+
+# en: /dimteleport <dimension> <x> <y> <z> [yaw] [pitch]
+commands.dimteleport.usage=/dimteleport <dimension> <x> <y> <z> [yaw] [pitch]
+
+# en: All fabric of reality has been converted to black.
+commands.fabricconvert.success=Aller Stoff der Realität wurde zu schwarzem umgewandelt.
+
+# en: /fabricconvert
+commands.fabricconvert.usage=/fabricconvert
+
+# en: You must be in a pocket to use this command.
+commands.generic.dimdoors.not_in_pocket=Für diesen Befehl musst du in einer Tasche sein.
+
+# en: You must be in a pocket dimension to use this command.
+commands.generic.dimdoors.not_in_pocket_dim=Für diesen Befehl musst du in einer Taschendimension sein.
+
+# en: Group %s not found
+commands.pocket.group_not_found=Gruppe %s nicht gefunden
+
+# en: Template %s not found
+commands.pocket.template_not_found=Vorlage %s nicht gefunden
+
+# en: /pocket <group> <name> [setup]
+commands.pocket.usage=/pocket <group> <name> [setup]
+
+# en: Pocket %s has been successfully saved
+commands.saveschem.success=Taschendimension %s wurde gespeichert
+
+# en: /saveschem <name>
+commands.saveschem.usage=/saveschem <name>
+
+# en: Dungeon Settings
+dimdoors.dungeons=Verlies-Einstellungen
+
+# en: Maximum Dungeon Depth
+dimdoors.dungeons.maxDungeonDepth=Maximale Verliestiefe
+
+# en: The depth at which limbo is located. If a Rift reaches any deeper than this while searching for a new destination, the player trying to enter the Rift will be sent straight to Limbo.
+dimdoors.dungeons.maxDungeonDepth.tooltip=Die Tiefe, in der das Limbo liegt. Reicht ein Spalt bei der Suche nach einem neuen Ziel tiefer, landet der Spieler, der ihn betreten will, direkt im Limbo.
+
+# en: Settings that affect the generation of pocket dungeons
+dimdoors.dungeons.tooltip=Einstellungen zur Erzeugung der Taschenverliese
+
+# en: General Settings
+dimdoors.general=Allgemeine Einstellungen
+
+# en: Base Dimension ID
+dimdoors.general.baseDimensionID=Basis-Dimensions-ID
+
+# en: Dimension ID of the first Dimensional Doors dimension. Other dimensions will use consecutive IDs. It is strongly recommended to leave this to the default value.
+dimdoors.general.baseDimensionID.tooltip=Dimensions-ID der ersten Dimension von Dimensional Doors; die weiteren bekommen die folgenden IDs. Am besten den Standardwert lassen.
+
+# en: Close Door Behind
+dimdoors.general.closeDoorBehind=Tür hinter sich schließen
+
+# en: When true, Dimensional Doors will automatically close when the player enters their portal.
+dimdoors.general.closeDoorBehind.tooltip=Wenn an, schließen sich Dimensionstüren von selbst, sobald der Spieler ihr Portal betritt.
+
+# en: Depth Spread Factor
+dimdoors.general.depthSpreadFactor=Tiefen-Streufaktor
+
+# en: The scale of the dispersion when escaping from a pocket or limbo, in blocks/depth. It is important to remember that by default, limbo is treated as depth 50.
+dimdoors.general.depthSpreadFactor.tooltip=Wie weit man beim Entkommen aus einer Tasche oder dem Limbo verstreut wird, in Blöcken pro Tiefe. Das Limbo zählt standardmäßig als Tiefe 50.
+
+# en: Rift Bounding Box in Creative
+dimdoors.general.riftBoundingBoxInCreative=Spalt-Hitbox im Kreativmodus
+
+# en: When true, shows the bounding boxes of floating rifts when the player is in creative.
+dimdoors.general.riftBoundingBoxInCreative.tooltip=Wenn an, zeigt der Kreativmodus die Hitboxen schwebender Spalte.
+
+# en: Rift Close Speed
+dimdoors.general.riftCloseSpeed=Schließgeschwindigkeit der Spalte
+
+# en: The speed at which rifts close when using the rift remover, in units of rift size per tick.
+dimdoors.general.riftCloseSpeed.tooltip=Wie schnell sich Spalte mit dem Spaltentferner schließen, in Spaltgröße pro Tick.
+
+# en: Teleport Offset
+dimdoors.general.teleportOffset=Teleport-Versatz
+
+# en: Distance in blocks to teleport the player in front of the dimensional door.
+dimdoors.general.teleportOffset.tooltip=Wie viele Blöcke vor der Dimensionstür der Spieler ankommt.
+
+# en: General configuration settings for the mod
+dimdoors.general.tooltip=Allgemeine Einstellungen der Mod
+
+# en: Status Bar Messages
+dimdoors.general.useStatusBar=Meldungen in der Statusleiste
+
+# en: Whether to use the status bar to send messages rather than the chat.
+dimdoors.general.useStatusBar.tooltip=Meldungen in der Statusleiste statt im Chat zeigen.
+
+# en: Graphics Settings
+dimdoors.graphics=Grafikeinstellungen
+
+# en: Time to Highlight Rift Core
+dimdoors.graphics.highlightRiftCoreFor=Dauer der Spaltkern-Hervorhebung
+
+# en: How long, in milliseconds, the rift's core (tesseract animation) should be shown for when attempting to place a door near a large rift but not directly on it. Set to -1 to disable.
+dimdoors.graphics.highlightRiftCoreFor.tooltip=Wie lange (in Millisekunden) der Spaltkern (Tesserakt-Animation) zu sehen ist, wenn man eine Tür nahe an einem großen Spalt, aber nicht direkt darauf setzen will. -1 schaltet das ab.
+
+# en: Rift Jitter
+dimdoors.graphics.riftJitter=Spalt-Zittern
+
+# en: Multiplier affecting how much rifts should jitter, 1 being the default size.
+dimdoors.graphics.riftJitter.tooltip=Faktor dafür, wie stark Spalte zittern; 1 ist der Standard.
+
+# en: Rift Size
+dimdoors.graphics.riftSize=Spaltgröße
+
+# en: Multiplier affecting how large rifts should be rendered, 1 being the default size.
+dimdoors.graphics.riftSize.tooltip=Faktor dafür, wie groß Spalte gezeichnet werden; 1 ist der Standard.
+
+# en: Always Show Rift Cores
+dimdoors.graphics.showRiftCore=Spaltkerne immer zeigen
+
+# en: Set this to true to always show rifts' cores (tesseract animation).
+dimdoors.graphics.showRiftCore.tooltip=Wenn an, sind die Spaltkerne (Tesserakt-Animation) immer zu sehen.
+
+# en: Settings that control the appearance of dimdoors, such as the rift animation.
+dimdoors.graphics.tooltip=Einstellungen zum Aussehen von Dimensional Doors, etwa der Spalt-Animation.
+
+# en: Limbo Settings
+dimdoors.limbo=Limbo-Einstellungen
+
+# en: Hardcore Limbo
+dimdoors.limbo.hardcoreLimbo=Hardcore-Limbo
+
+# en: When true, a player dying in Limbo will respawn in Limbo, making Eternal Fluid or Golden Dimensional Doors the only way to escape Limbo.
+dimdoors.limbo.hardcoreLimbo.tooltip=Wenn an, kehrt ein Spieler, der im Limbo stirbt, ins Limbo zurück – dann führen nur Ewige Flüssigkeit oder goldene Dimensionstüren hinaus.
+
+# en: Settings that control various aspects of the Limbo dimension
+dimdoors.limbo.tooltip=Einstellungen zur Limbo-Dimension
+
+# en: Universal Limbo
+dimdoors.limbo.universalLimbo=Universelles Limbo
+
+# en: When true, players are also teleported to Limbo when they die in any non-Pocket Dimension (except Limbo itself). Otherwise, players only go to Limbo if they die in a Pocket Dimension.
+dimdoors.limbo.universalLimbo.tooltip=Wenn an, landen Spieler auch im Limbo, wenn sie außerhalb einer Taschendimension sterben (außer im Limbo selbst). Sonst nur, wenn sie in einer Taschendimension sterben.
+
+# en: Monolith Settings
+dimdoors.monoliths=Monolith-Einstellungen
+
+# en: Dangerous Limbo Monoliths
+dimdoors.monoliths.dangerousLimboMonoliths=Gefährliche Monolithen im Limbo
+
+# en: When true, Monoliths in Limbo attack the player and deal damage.
+dimdoors.monoliths.dangerousLimboMonoliths.tooltip=Wenn an, greifen Monolithen im Limbo den Spieler an und verursachen Schaden.
+
+# en: Monolith Teleportation
+dimdoors.monoliths.monolithTeleportation=Teleportation durch Monolithen
+
+# en: When true, being exposed to the gaze of Monoliths for too long, will cause the player to be teleported to the void above Limbo.
+dimdoors.monoliths.monolithTeleportation.tooltip=Wenn an, wird ein Spieler, den Monolithen zu lange anstarren, in die Leere über dem Limbo teleportiert.
+
+# en: Settings that determine how dangerous monoliths are
+dimdoors.monoliths.tooltip=Wie gefährlich Monolithen sind
+
+# en: Pocket Dimension Settings
+dimdoors.pockets=Einstellungen der Taschendimensionen
+
+# en: Maximum number of cached schematics
+dimdoors.pockets.cachedSchematics=Maximale Zahl zwischengespeicherter Schematics
+
+# en: The maximum number of schematics cached as NBT instead of bytes. If a schematic is cached, it will be faster to place, but takes up more RAM. Schematics that are used more are more likely to be cached. The cache resets on restart.
+dimdoors.pockets.cachedSchematics.tooltip=Wie viele Schematics höchstens als NBT statt als Bytes zwischengespeichert werden. Zwischengespeicherte lassen sich schneller setzen, brauchen aber mehr RAM. Häufig genutzte werden eher zwischengespeichert. Der Zwischenspeicher wird beim Neustart geleert.
+
+# en: Load All Schematics
+dimdoors.pockets.loadAllSchematics=Alle Schematics laden
+
+# en: When true, all available Pocket Schematics will be loaded on game-start, even if the gridSize and pocketSize configuration fields would exclude these schematics from being used in 'naturally generated' pockets. The /pocket command can be used to force-generate these pockets for dungeon building or testing purposes.
+dimdoors.pockets.loadAllSchematics.tooltip=Wenn an, werden beim Spielstart alle Taschen-Schematics geladen, auch solche, die gridSize und pocketSize für 'natürlich erzeugte' Taschen ausschließen würden. Mit /pocket lassen sich diese Taschen dann gezielt erzeugen, etwa zum Bauen oder Testen von Verliesen.
+
+# en: Maximum Pocket Size
+dimdoors.pockets.maxPocketSize=Maximale Taschengröße
+
+# en: Sets the maximum size of any pocket. A size of x will allow for pockets up to (x + 1) * (x + 1) chunks. If this is set to any value bigger than pocketGridSize / 2, the value of pocketGridSize / 2 will be used instead.
+dimdoors.pockets.maxPocketSize.tooltip=Die größte erlaubte Taschengröße. Bei x sind Taschen bis (x + 1) * (x + 1) Chunks möglich. Ist der Wert größer als pocketGridSize / 2, gilt pocketGridSize / 2.
+
+# en: Pocket Grid Size
+dimdoors.pockets.pocketGridSize=Rastergröße der Taschen
+
+# en: Sets how many chunks apart all pockets in any pocket dimensions should be placed.
+dimdoors.pockets.pocketGridSize.tooltip=Wie viele Chunks die Taschen in den Taschendimensionen auseinanderliegen.
+
+# en: Private Pocket Size
+dimdoors.pockets.privatePocketSize=Größe privater Taschen
+
+# en: Sets the minimum size of a newly created Private Pocket. If this is set to any value bigger than maxPocketSize, the value of maxPocketSize will be used instead.
+dimdoors.pockets.privatePocketSize.tooltip=Mindestgröße einer neuen privaten Tasche. Ist der Wert größer als maxPocketSize, gilt maxPocketSize.
+
+# en: Public Pocket Size
+dimdoors.pockets.publicPocketSize=Größe öffentlicher Taschen
+
+# en: Sets the minimum size of a newly created Public Pocket. If this is set to any value bigger than privatePocketSize, the value of privatePocketSize will be used instead.
+dimdoors.pockets.publicPocketSize.tooltip=Mindestgröße einer neuen öffentlichen Tasche. Ist der Wert größer als privatePocketSize, gilt privatePocketSize.
+
+# en: Settings that determine the spacing and maximum size of pockets in the pocket world
+dimdoors.pockets.tooltip=Abstand und Höchstgröße der Taschen in der Taschenwelt
+
+# en: World Generation Settings
+dimdoors.world=Einstellungen der Weltgenerierung
+
+# en: Cluster Dimension Blacklist
+dimdoors.world.clusterDimBlacklist=Ausgeschlossene Dimensionen für Spaltgruppen
+
+# en: Dimension Blacklist for the generation of Rift Scar clusters. Add a dimension ID here to prevent generation in certain dimensions.
+dimdoors.world.clusterDimBlacklist.tooltip=Dimensionen, in denen keine Gruppen von Spaltnarben entstehen. Eine Dimensions-ID hier eintragen, um sie dort zu verhindern.
+
+# en: Cluster Generation Chance
+dimdoors.world.clusterGenChance=Chance für Spaltgruppen
+
+# en: Sets the chance (out of 1) that a cluster of rifts will generate in a given chunk.
+dimdoors.world.clusterGenChance.tooltip=Die Chance (von 1), dass in einem Chunk eine Gruppe von Spalten entsteht.
+
+# en: Gateway Dimension Blacklist
+dimdoors.world.gatewayDimBlacklist=Ausgeschlossene Dimensionen für Portale
+
+# en: Dimension Blacklist for the generation of Dimensional Portal gateways. Add a dimension ID here to prevent generation in certain dimensions.
+dimdoors.world.gatewayDimBlacklist.tooltip=Dimensionen, in denen keine Dimensionsportale entstehen. Eine Dimensions-ID hier eintragen, um sie dort zu verhindern.
+
+# en: Gateway Generation Chance
+dimdoors.world.gatewayGenChance=Chance für Portale
+
+# en: Sets the chance (out of 1) that a dimensional gateway will generate in a given chunk.
+dimdoors.world.gatewayGenChance.tooltip=Die Chance (von 1), dass in einem Chunk ein Dimensionsportal entsteht.
+
+# en: Settings that determine where dimensional gateways and rift clusters can be generated and at what frequency
+dimdoors.world.tooltip=Wo und wie oft Dimensionsportale und Spaltgruppen entstehen
+
+# en: Creepy - The sound of Limbo
+item.record.creepy.desc=Creepy – Der Klang des Limbo
+
+# en: You can only use this item on a rift's core
+item.rift_blade.rift_miss=Das geht nur am Kern eines Spalts
+
+# en: This rift is already closing
+item.rift_remover.already_closing=Dieser Spalt schließt sich schon
+
+# en: The rift will close soon
+item.rift_remover.closing=Der Spalt schließt sich bald
+
+# en: Rift created
+item.rift_signature.created=Spalt erzeugt
+
+# en: Location stored
+item.rift_signature.stored=Ort gespeichert
+
+# en: This rift is already stable
+item.rift_stabilizer.already_stabilized=Dieser Spalt ist schon stabil
+
+# en: Use on a rift's core to stop its growth.
+item.rift_stabilizer.info=Am Kern eines Spalts benutzen, damit er nicht weiter wächst.
+
+# en: Rift Stabilizer
+item.rift_stabilizer.name=Spaltstabilisator
+
+# en: The rift has been stabilized and will stop growing
+item.rift_stabilizer.stabilized=Der Spalt ist stabilisiert und wächst nicht weiter
+
+# en: Rift created
+item.stabilized_rift_signature.created=Spalt erzeugt
+
+# en: Location stored
+item.stabilized_rift_signature.stored=Ort gespeichert
+
+# en: Woven World Thread Boots
+item.woven_world_thread_boots.name=Gewebte Weltenfaden-Stiefel
+
+# en: Woven World Thread Chestplate
+item.woven_world_thread_chestplate.name=Gewebter Weltenfaden-Brustpanzer
+
+# en: Woven World Thread Helmet
+item.woven_world_thread_helmet.name=Gewebter Weltenfaden-Helm
+
+# en: Woven World Thread Leggings
+item.woven_world_thread_leggings.name=Gewebte Weltenfaden-Hose
+
+# en: Nice try, but you'll need to either die or find some eternal fabric to get out of Limbo.
+rifts.destinations.escape.cannot_escape_limbo=Netter Versuch – aus dem Limbo kommst du nur, wenn du stirbst oder Ewigen Stoff findest.
+
+# en: You didn't use a rift to enter the pocket dimension, so you ended up in Limbo!
+rifts.destinations.escape.did_not_use_rift=Du bist nicht durch einen Spalt in die Taschendimension gekommen, also bist du im Limbo gelandet!
+
+# en: You can only use this to escape from a pocket dimension!
+rifts.destinations.escape.not_in_pocket_dim=Damit kannst du nur aus einer Taschendimension entkommen!
+
+# en: The rift you used to enter the pocket dimension has closed and you ended up in Limbo!
+rifts.destinations.escape.rift_has_closed=Der Spalt, durch den du in die Taschendimension gekommen bist, hat sich geschlossen – du bist im Limbo gelandet!
+
+# en: You didn't use a rift to enter the pocket dimension and you ended up in Limbo!
+rifts.destinations.private_pocket_exit.did_not_use_rift=Du bist nicht durch einen Spalt in die Taschendimension gekommen und im Limbo gelandet!
+
+# en: The rift you used to enter the pocket dimension has closed and you ended up in Limbo!
+rifts.destinations.private_pocket_exit.rift_has_closed=Der Spalt, durch den du in die Taschendimension gekommen bist, hat sich geschlossen – du bist im Limbo gelandet!
+
+# en: This type of door can't be placed on a rift.
+rifts.entrances.cannot_be_placed_on_rift=Diese Art Tür lässt sich nicht auf einen Spalt setzen.
+
+# en: Placing a door this close to a tear in the world would be dangerous. Shift-right-click to place anyway, or place it on the rift's core (tesseract) to bind it to the rift.
+rifts.entrances.rift_too_close=Eine Tür so nah an einem Riss in der Welt zu setzen, wäre gefährlich. Mit Shift-Rechtsklick trotzdem setzen, oder auf den Kern des Spalts (Tesserakt), um sie an ihn zu binden.
+
+# en: This rift doesn't lead anywhere
+rifts.unlinked=Dieser Spalt führt nirgendwohin
+
+# en: Blue Altered Ancient Fabric
+tile.ancient_fabric.blue.name=Blauer veränderter antiker Stoff
+
+# en: Brown Altered Ancient Fabric
+tile.ancient_fabric.brown.name=Brauner veränderter antiker Stoff
+
+# en: Cyan Altered Ancient Fabric
+tile.ancient_fabric.cyan.name=Türkiser veränderter antiker Stoff
+
+# en: Gray Altered Ancient Fabric
+tile.ancient_fabric.gray.name=Grauer veränderter antiker Stoff
+
+# en: Green Altered Ancient Fabric
+tile.ancient_fabric.green.name=Grüner veränderter antiker Stoff
+
+# en: Light Blue Altered Ancient Fabric
+tile.ancient_fabric.lightBlue.name=Hellblauer veränderter antiker Stoff
+
+# en: Lime Altered Ancient Fabric
+tile.ancient_fabric.lime.name=Hellgrüner veränderter antiker Stoff
+
+# en: Magenta Altered Ancient Fabric
+tile.ancient_fabric.magenta.name=Magentafarbener veränderter antiker Stoff
+
+# en: Orange Altered Ancient Fabric
+tile.ancient_fabric.orange.name=Oranger veränderter antiker Stoff
+
+# en: Pink Altered Ancient Fabric
+tile.ancient_fabric.pink.name=Rosa veränderter antiker Stoff
+
+# en: Purple Altered Ancient Fabric
+tile.ancient_fabric.purple.name=Violetter veränderter antiker Stoff
+
+# en: Red Altered Ancient Fabric
+tile.ancient_fabric.red.name=Roter veränderter antiker Stoff
+
+# en: Light Gray Altered Ancient Fabric
+tile.ancient_fabric.silver.name=Hellgrauer veränderter antiker Stoff
+
+# en: Altered Ancient Fabric
+tile.ancient_fabric.white.name=Veränderter antiker Stoff
+
+# en: Yellow Altered Ancient Fabric
+tile.ancient_fabric.yellow.name=Gelber veränderter antiker Stoff
+
+# en: Blue Altered Fabric
+tile.fabric.blue.name=Blauer veränderter Stoff
+
+# en: Brown Altered Fabric
+tile.fabric.brown.name=Brauner veränderter Stoff
+
+# en: Cyan Altered Fabric
+tile.fabric.cyan.name=Türkiser veränderter Stoff
+
+# en: Gray Altered Fabric
+tile.fabric.gray.name=Grauer veränderter Stoff
+
+# en: Green Altered Fabric
+tile.fabric.green.name=Grüner veränderter Stoff
+
+# en: Light Blue Altered Fabric
+tile.fabric.lightBlue.name=Hellblauer veränderter Stoff
+
+# en: Lime Altered Fabric
+tile.fabric.lime.name=Hellgrüner veränderter Stoff
+
+# en: Magenta Altered Fabric
+tile.fabric.magenta.name=Magentafarbener veränderter Stoff
+
+# en: Orange Altered Fabric
+tile.fabric.orange.name=Oranger veränderter Stoff
+
+# en: Pink Altered Fabric
+tile.fabric.pink.name=Rosa veränderter Stoff
+
+# en: Purple Altered Fabric
+tile.fabric.purple.name=Violetter veränderter Stoff
+
+# en: Red Altered Fabric
+tile.fabric.red.name=Roter veränderter Stoff
+
+# en: Light Gray Altered Fabric
+tile.fabric.silver.name=Hellgrauer veränderter Stoff
+
+# en: Yellow Altered Fabric
+tile.fabric.yellow.name=Gelber veränderter Stoff
+
+# en: You can only use this item on a rift's core
+tools.rift_miss=Das geht nur am Kern eines Spalts
+
+# en: Failed, there is now a block at the stored location
+tools.target_became_block=Fehlgeschlagen: Am gespeicherten Ort steht jetzt ein Block

@@ -1,0 +1,514 @@
+# darkutils (DarkUtils-1.12.2-1.8.230.jar)
+
+# en: %sYou were saved by the focus sash!
+chat.darkutils.focussash=%sDer Fokusgurt hat dich gerettet!
+
+# en: This monolith has spawned %d mobs.
+chat.darkutils.monolith.spawning=Dieser Monolith hat %d Kreaturen hervorgebracht.
+
+# en: Null Charm
+container.darkutils.charm.null=Null-Talisman
+
+# en: Block of TNT
+entity.FakeTNT.name=TNT
+
+# en: Enter the lore text in the field above. 
+gui.darkutils.loretag.desc.1=Gib den Beschreibungstext im Feld oben ein. 
+
+# en: Lore Text
+gui.darkutils.loretag.field=Beschreibungstext
+
+# en: Lore Tag
+gui.darkutils.loretag.title=Beschreibungsschild
+
+# en: Timer Delay
+gui.darkutils.timer.delay=Timer-Verzögerung
+
+# en: The minimum is 10 and the maximum is 12000. 
+gui.darkutils.timer.desc.4=Das Minimum ist 10 und das Maximum 12000. 
+
+# en: Remaining Time
+gui.darkutils.timer.remaining=Verbleibende Zeit
+
+# en: Timer Settings
+gui.darkutils.timer.title=Timer-Einstellungen
+
+# en: Black Vector Pattern
+item.banner.du_vector_plate.black=Schwarzes Vektormuster
+
+# en: Blue Vector Pattern
+item.banner.du_vector_plate.blue=Blaues Vektormuster
+
+# en: Brown Vector Pattern
+item.banner.du_vector_plate.brown=Braunes Vektormuster
+
+# en: Cyan Vector Pattern
+item.banner.du_vector_plate.cyan=Türkises Vektormuster
+
+# en: Gray Vector Pattern
+item.banner.du_vector_plate.gray=Graues Vektormuster
+
+# en: Green Vector Pattern
+item.banner.du_vector_plate.green=Grünes Vektormuster
+
+# en: LightBlue Vector Pattern
+item.banner.du_vector_plate.lightBlue=Hellblaues Vektormuster
+
+# en: Lime Vector Pattern
+item.banner.du_vector_plate.lime=Hellgrünes Vektormuster
+
+# en: Magenta Vector Pattern
+item.banner.du_vector_plate.magenta=Magenta Vektormuster
+
+# en: Orange Vector Pattern
+item.banner.du_vector_plate.orange=Oranges Vektormuster
+
+# en: Pink Vector Pattern
+item.banner.du_vector_plate.pink=Rosa Vektormuster
+
+# en: Purple Vector Pattern
+item.banner.du_vector_plate.purple=Violettes Vektormuster
+
+# en: Red Vector Pattern
+item.banner.du_vector_plate.red=Rotes Vektormuster
+
+# en: Silver Vector Pattern
+item.banner.du_vector_plate.silver=Hellgraues Vektormuster
+
+# en: White Vector Pattern
+item.banner.du_vector_plate.white=Weißes Vektormuster
+
+# en: Yellow Vector Pattern
+item.banner.du_vector_plate.yellow=Gelbes Vektormuster
+
+# en: Aggression Charm
+item.darkutils.charm.agression.name=Aggressionstalisman
+
+# en: Gluttony Charm
+item.darkutils.charm.gluttony.name=Völlereitalisman
+
+# en: Null Charm
+item.darkutils.charm.null.name=Null-Talisman
+
+# en: Portal Charm
+item.darkutils.charm.portal.name=Portaltalisman
+
+# en: Sleep Charm
+item.darkutils.charm.sleep.name=Schlaftalisman
+
+# en: Disabled Item
+item.darkutils.disabled.name=Deaktivierter Gegenstand
+
+# en: Focus Sash
+item.darkutils.focus.sash.name=Fokusgurt
+
+# en: Lore Tag
+item.darkutils.lore.tag.name=Beschreibungsschild
+
+# en: Dwindle Cream
+item.darkutils.material.cream.name=Schrumpfcreme
+
+# en: Dark Sugar
+item.darkutils.material.sugar.name=Dunkler Zucker
+
+# en: Unstable Ender Pearl
+item.darkutils.material.unstable.name=Instabile Enderperle
+
+# en: Wither Dust
+item.darkutils.material.wither.name=Wither-Staub
+
+# en: Mysterious Potion
+item.darkutils.mystery.potion.name=Mysteriöser Trank
+
+# en: Angler's Ring
+item.darkutils.ring.angler.name=Anglerring
+
+# en: Ring of the Deep
+item.darkutils.ring.depth.name=Ring der Tiefe
+
+# en: Engineer's Ring
+item.darkutils.ring.engineer.name=Ingenieursring
+
+# en: Frosted Ring
+item.darkutils.ring.frost.name=Frostring
+
+# en: Ring of Protection
+item.darkutils.ring.protect.name=Ring des Schutzes
+
+# en: Pyromancer's Ring
+item.darkutils.ring.pyro.name=Ring des Pyromanten
+
+# en: Titan Ring
+item.darkutils.ring.titan.name=Titanenring
+
+# en: Shulker Pearl
+item.darkutils.shulker.pearl.name=Shulkerperle
+
+# en: Dark Utilities
+itemGroup.darkutils=Dark Utilities
+
+# en: Makes sleeping easier while in the inventory.
+jei.item.darkutils.charm.sleep=Erleichtert das Schlafen, solange er im Inventar ist.
+
+# en: Prevents 1-hit K.Os while in the inventory.
+jei.item.darkutils.focus.sash=Verhindert ein K.-o. durch einen einzigen Treffer, solange er im Inventar ist.
+
+# en: A special ingredient used in various crafting recipes.
+jei.item.darkutils.material=Eine besondere Zutat für verschiedene Rezepte.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.cream=Eine Zutat, die Dark Utils oft in Rezepten verwendet.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.sugar=Eine Zutat, die Dark Utils oft in Rezepten verwendet.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.unstable=Eine Zutat, die Dark Utils oft in Rezepten verwendet.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.wither=Eine Zutat, die Dark Utils oft in Rezepten verwendet.
+
+# en: Prevents slimes from spawning near the block. 
+jei.tile.darkutils.anti.slime=Verhindert, dass in der Nähe des Blocks Schleime erscheinen. 
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.brick=Ein dekorativer Perlenblock. Wird manchmal zum Herstellen benutzt.
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.carved=Ein dekorativer Perlenblock. Wird manchmal zum Herstellen benutzt.
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.chiseled=Ein dekorativer Perlenblock. Wird manchmal zum Herstellen benutzt.
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.default=Ein dekorativer Perlenblock. Wird manchmal zum Herstellen benutzt.
+
+# en: A slime block, but black.
+jei.tile.darkutils.slime.dyed.black=Ein Schleimblock, aber schwarz.
+
+# en: A slime block, but blue.
+jei.tile.darkutils.slime.dyed.blue=Ein Schleimblock, aber blau.
+
+# en: A slime block, but brown.
+jei.tile.darkutils.slime.dyed.brown=Ein Schleimblock, aber braun.
+
+# en: A slime block, but cyan.
+jei.tile.darkutils.slime.dyed.cyan=Ein Schleimblock, aber türkis.
+
+# en: A slime block, but gray.
+jei.tile.darkutils.slime.dyed.gray=Ein Schleimblock, aber grau.
+
+# en: A slime block, but green.
+jei.tile.darkutils.slime.dyed.green=Ein Schleimblock, aber grün.
+
+# en: A slime block, but light blue.
+jei.tile.darkutils.slime.dyed.light_blue=Ein Schleimblock, aber hellblau.
+
+# en: A slime block, but lime.
+jei.tile.darkutils.slime.dyed.lime=Ein Schleimblock, aber hellgrün.
+
+# en: A slime block, but magenta.
+jei.tile.darkutils.slime.dyed.magenta=Ein Schleimblock, aber magenta.
+
+# en: A slime block, but orange.
+jei.tile.darkutils.slime.dyed.orange=Ein Schleimblock, aber orange.
+
+# en: A slime block, but pink.
+jei.tile.darkutils.slime.dyed.pink=Ein Schleimblock, aber rosa.
+
+# en: A slime block, but purple.
+jei.tile.darkutils.slime.dyed.purple=Ein Schleimblock, aber violett.
+
+# en: A slime block, but red.
+jei.tile.darkutils.slime.dyed.red=Ein Schleimblock, aber rot.
+
+# en: A slime block, but silver.
+jei.tile.darkutils.slime.dyed.silver=Ein Schleimblock, aber hellgrau.
+
+# en: A slime block, but white.
+jei.tile.darkutils.slime.dyed.white=Ein Schleimblock, aber weiß.
+
+# en: A slime block, but yellow.
+jei.tile.darkutils.slime.dyed.yellow=Ein Schleimblock, aber gelb.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.bricked=Ein dekorativer Block, der manchmal zum Herstellen benutzt wird.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.carved=Ein dekorativer Block, der manchmal zum Herstellen benutzt wird.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.chiseled=Ein dekorativer Block, der manchmal zum Herstellen benutzt wird.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.default=Ein dekorativer Block, der manchmal zum Herstellen benutzt wird.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.magma=Ein dekorativer Block, der manchmal zum Herstellen benutzt wird.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.tiled=Ein dekorativer Block, der manchmal zum Herstellen benutzt wird.
+
+# en: Feeder info?
+option.darkutils.feeder.info=Futterspender-Info?
+
+# en: Filter Type?
+option.darkutils.filter.type=Filtertyp?
+
+# en: Sneaky for Owners?
+option.darkutils.sneaky.owner=Getarnt für Besitzer?
+
+# en: Timer Time?
+option.darkutils.timer.time=Timer-Zeit?
+
+# en: Anti-Slime Block
+tile.darkutils.anti.slime.name=Anti-Schleim-Block
+
+# en: Glacial Chest
+tile.darkutils.chest.glacial.name=Gletschertruhe
+
+# en: Glass Chest
+tile.darkutils.chest.glass.name=Glastruhe
+
+# en: Jungle Chest
+tile.darkutils.chest.jungle.name=Tropentruhe
+
+# en: Mystic Chest
+tile.darkutils.chest.magic.name=Mystische Truhe
+
+# en: Nether Chest
+tile.darkutils.chest.nether.name=Nethertruhe
+
+# en: Prismarine Chest
+tile.darkutils.chest.prismarine.name=Prismarintruhe
+
+# en: Royal Chest
+tile.darkutils.chest.royal.name=Königliche Truhe
+
+# en: Sandstone Chest
+tile.darkutils.chest.sandstone.name=Sandsteintruhe
+
+# en: Ender Hopper
+tile.darkutils.ender.hopper.name=Endertrichter
+
+# en: Pearled Ender Hopper
+tile.darkutils.ender.pearl.hopper.name=Perlen-Endertrichter
+
+# en: Ender Tether
+tile.darkutils.ender.tether.name=Enderfessel
+
+# en: Enchanted Plus Cake
+tile.darkutils.eplus.name=Verzauberter Plus-Kuchen
+
+# en: TNT
+tile.darkutils.fake.tnt.name=TNT
+
+# en: Feeder
+tile.darkutils.feeder.name=Futterspender
+
+# en: Inverted Mob Filter
+tile.darkutils.filter.inverted.name=Umgekehrter Mobfilter
+
+# en: Mob Filter
+tile.darkutils.filter.name=Mobfilter
+
+# en: Item Grate
+tile.darkutils.grate.name=Gegenstandsgitter
+
+# en: Monolith of Experience
+tile.darkutils.monolith.exp.name=Monolith der Erfahrung
+
+# en: Monolith of Spawning
+tile.darkutils.monolith.spawning.name=Monolith der Erschaffung
+
+# en: Pearl Brick
+tile.darkutils.pearl.block.brick.name=Perlenziegel
+
+# en: Carved Pearl Block
+tile.darkutils.pearl.block.carved.name=Geschnitzter Perlenblock
+
+# en: Chiseled Pearl Block
+tile.darkutils.pearl.block.chiseled.name=Gemeißelter Perlenblock
+
+# en: Pearl Block
+tile.darkutils.pearl.block.default.name=Perlenblock
+
+# en: Black Slime Block
+tile.darkutils.slime.dyed.black.name=Schwarzer Schleimblock
+
+# en: Blue Slime Block
+tile.darkutils.slime.dyed.blue.name=Blauer Schleimblock
+
+# en: Brown Slime Block
+tile.darkutils.slime.dyed.brown.name=Brauner Schleimblock
+
+# en: Cyan Slime Block
+tile.darkutils.slime.dyed.cyan.name=Türkiser Schleimblock
+
+# en: Gray Slime Block
+tile.darkutils.slime.dyed.gray.name=Grauer Schleimblock
+
+# en: Green Slime Block
+tile.darkutils.slime.dyed.green.name=Grüner Schleimblock
+
+# en: Light Blue Slime Block
+tile.darkutils.slime.dyed.light_blue.name=Hellblauer Schleimblock
+
+# en: Lime Slime Block
+tile.darkutils.slime.dyed.lime.name=Hellgrüner Schleimblock
+
+# en: Magenta Slime Block
+tile.darkutils.slime.dyed.magenta.name=Magenta Schleimblock
+
+# en: Orange Slime Block
+tile.darkutils.slime.dyed.orange.name=Oranger Schleimblock
+
+# en: Pink Slime Block
+tile.darkutils.slime.dyed.pink.name=Rosa Schleimblock
+
+# en: Purple Slime Block
+tile.darkutils.slime.dyed.purple.name=Violetter Schleimblock
+
+# en: Red Slime Block
+tile.darkutils.slime.dyed.red.name=Roter Schleimblock
+
+# en: Light Gray Slime Block
+tile.darkutils.slime.dyed.silver.name=Hellgrauer Schleimblock
+
+# en: White Slime Block
+tile.darkutils.slime.dyed.white.name=Weißer Schleimblock
+
+# en: Yellow Slime Block
+tile.darkutils.slime.dyed.yellow.name=Gelber Schleimblock
+
+# en: Sneaky Bedrock
+tile.darkutils.sneaky.bedrock.name=Getarntes Grundgestein
+
+# en: Sneaky Button
+tile.darkutils.sneaky.button.name=Getarnter Knopf
+
+# en: Sneaky False Block
+tile.darkutils.sneaky.ghost.name=Getarnter Scheinblock
+
+# en: Sneaky Lever
+tile.darkutils.sneaky.lever.name=Getarnter Hebel
+
+# en: Sneaky Block
+tile.darkutils.sneaky.name=Getarnter Block
+
+# en: Sneaky Obsidian
+tile.darkutils.sneaky.obsidian.name=Getarnter Obsidian
+
+# en: Sneaky Pressure Plate
+tile.darkutils.sneaky.plate.name=Getarnte Druckplatte
+
+# en: Sneaky Torch
+tile.darkutils.sneaky.torch.name=Getarnte Fackel
+
+# en: Timer
+tile.darkutils.timer.name=Timer
+
+# en: Anchor Plate
+tile.darkutils.trap.anchor.name=Ankerplatte
+
+# en: Fast Vector Plate
+tile.darkutils.trap.move.fast.name=Schnelle Vektorplatte
+
+# en: Extreme Vector Plate
+tile.darkutils.trap.move.hyper.name=Extreme Vektorplatte
+
+# en: Vector Plate
+tile.darkutils.trap.move.name=Vektorplatte
+
+# en: Flame Trap
+tile.darkutils.trap.tile.fire.name=Flammenfalle
+
+# en: Damage Trap
+tile.darkutils.trap.tile.harming.name=Schadensfalle
+
+# en: Maim Trap
+tile.darkutils.trap.tile.maim.name=Verstümmelungsfalle
+
+# en: Player Trap
+tile.darkutils.trap.tile.player.name=Spielerfalle
+
+# en: Poison Trap
+tile.darkutils.trap.tile.poison.name=Giftfalle
+
+# en: Slowness Trap
+tile.darkutils.trap.tile.slowness.name=Langsamkeitsfalle
+
+# en: Weakness Trap
+tile.darkutils.trap.tile.weakness.name=Schwächefalle
+
+# en: Wither Trap
+tile.darkutils.trap.tile.wither.name=Wither-Falle
+
+# en: Block Update Detector
+tile.darkutils.update.detector.name=Blockaktualisierungsdetektor
+
+# en: Wither Dust Bricks
+tile.darkutils.wither.block.bricked.name=Wither-Staub-Ziegel
+
+# en: Carved Wither Dust Block
+tile.darkutils.wither.block.carved.name=Geschnitzter Wither-Staub-Block
+
+# en: Chiseled Wither Dust Block
+tile.darkutils.wither.block.chiseled.name=Gemeißelter Wither-Staub-Block
+
+# en: Wither Dust Block
+tile.darkutils.wither.block.default.name=Wither-Staub-Block
+
+# en: Corrupted Wither Dust Block
+tile.darkutils.wither.block.magma.name=Verderbter Wither-Staub-Block
+
+# en: Wither Block
+tile.darkutils.wither.block.name=Wither-Block
+
+# en: Checkered Wither Dust Block
+tile.darkutils.wither.block.tiled.name=Karierter Wither-Staub-Block
+
+# en: Amount
+tooltip.darkutils.feeder.amount=Menge
+
+# en: Food Type
+tooltip.darkutils.feeder.type=Futterart
+
+# en: Type
+tooltip.darkutils.filter.type=Typ
+
+# en: Animal
+tooltip.darkutils.filter.type.animal=Tier
+
+# en: Arthropod
+tooltip.darkutils.filter.type.arthropod=Gliederfüßer
+
+# en: Baby
+tooltip.darkutils.filter.type.baby=Jungtier
+
+# en: Boss
+tooltip.darkutils.filter.type.boss=Boss
+
+# en: Fire Resistant
+tooltip.darkutils.filter.type.fireres=Feuerresistent
+
+# en: Hostile
+tooltip.darkutils.filter.type.monster=Feindlich
+
+# en: Pet
+tooltip.darkutils.filter.type.pet=Haustier
+
+# en: Player
+tooltip.darkutils.filter.type.player=Spieler
+
+# en: Slime
+tooltip.darkutils.filter.type.slime=Schleim
+
+# en: Undead
+tooltip.darkutils.filter.type.undead=Untot
+
+# en: Water
+tooltip.darkutils.filter.type.water=Wasserwesen
+
+# en: There is already a monolith in this chunk.
+tooltip.darkutils.monolith.invalid=In diesem Chunk steht schon ein Monolith.

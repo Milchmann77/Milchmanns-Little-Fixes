@@ -1,0 +1,298 @@
+# rftoolsdim (rftoolsdim-1.12-5.71.jar)
+
+# en: Dimension Screen Module
+item.dimension_module.name=Bildschirmmodul: Dimension
+
+# en: Dimension Monitor
+item.dimension_monitor.name=Dimensionsmonitor
+
+# en: Dimlet Base Part
+item.dimlet_base.name=Dimlet-Grundteil
+
+# en: Dimlet Control Circuit Rarity 0
+item.dimlet_control_circuit0.name=Dimlet-Steuerschaltung, Seltenheit 0
+
+# en: Dimlet Control Circuit Rarity 1
+item.dimlet_control_circuit1.name=Dimlet-Steuerschaltung, Seltenheit 1
+
+# en: Dimlet Control Circuit Rarity 2
+item.dimlet_control_circuit2.name=Dimlet-Steuerschaltung, Seltenheit 2
+
+# en: Dimlet Control Circuit Rarity 3
+item.dimlet_control_circuit3.name=Dimlet-Steuerschaltung, Seltenheit 3
+
+# en: Dimlet Control Circuit Rarity 4
+item.dimlet_control_circuit4.name=Dimlet-Steuerschaltung, Seltenheit 4
+
+# en: Dimlet Control Circuit Rarity 5
+item.dimlet_control_circuit5.name=Dimlet-Steuerschaltung, Seltenheit 5
+
+# en: Dimlet Control Circuit Rarity 6
+item.dimlet_control_circuit6.name=Dimlet-Steuerschaltung, Seltenheit 6
+
+# en: Dimlet Basic Energy Module
+item.dimlet_energy_module0.name=Dimlet-Energiemodul (einfach)
+
+# en: Dimlet Regular Energy Module
+item.dimlet_energy_module1.name=Dimlet-Energiemodul (normal)
+
+# en: Dimlet Advanced Energy Module
+item.dimlet_energy_module2.name=Dimlet-Energiemodul (fortgeschritten)
+
+# en: Dimlet Basic Memory Unit
+item.dimlet_memory_unit0.name=Dimlet-Speichereinheit (einfach)
+
+# en: Dimlet Regular Memory Unit
+item.dimlet_memory_unit1.name=Dimlet-Speichereinheit (normal)
+
+# en: Dimlet Advanced Memory Unit
+item.dimlet_memory_unit2.name=Dimlet-Speichereinheit (fortgeschritten)
+
+# en: Dimlet Parcel
+item.dimlet_parcel.name=Dimlet-Paket
+
+# en: Dimlet Template
+item.dimlet_template.name=Dimlet-Vorlage
+
+# en: Dimlet Biome Type Controller
+item.dimlet_type_controller_biome.name=Dimlet-Typsteuerung: Biom
+
+# en: Dimlet Controller Type Controller
+item.dimlet_type_controller_controller.name=Dimlet-Typsteuerung: Steuerung
+
+# en: Dimlet Digit Type Controller
+item.dimlet_type_controller_digit.name=Dimlet-Typsteuerung: Ziffer
+
+# en: Dimlet Effect Type Controller
+item.dimlet_type_controller_effect.name=Dimlet-Typsteuerung: Effekt
+
+# en: Dimlet Feature Type Controller
+item.dimlet_type_controller_feature.name=Dimlet-Typsteuerung: Merkmal
+
+# en: Dimlet Liquid Type Controller
+item.dimlet_type_controller_liquid.name=Dimlet-Typsteuerung: Flüssigkeit
+
+# en: Dimlet Material Type Controller
+item.dimlet_type_controller_material.name=Dimlet-Typsteuerung: Material
+
+# en: Dimlet Mob Type Controller
+item.dimlet_type_controller_mob.name=Dimlet-Typsteuerung: Mob
+
+# en: Dimlet Patreon Type Controller
+item.dimlet_type_controller_patreon.name=Dimlet-Typsteuerung: Patreon
+
+# en: Dimlet Sky Type Controller
+item.dimlet_type_controller_sky.name=Dimlet-Typsteuerung: Himmel
+
+# en: Dimlet Special Type Controller
+item.dimlet_type_controller_special.name=Dimlet-Typsteuerung: Spezial
+
+# en: Dimlet Structure Type Controller
+item.dimlet_type_controller_structure.name=Dimlet-Typsteuerung: Bauwerk
+
+# en: Dimlet Terrain Type Controller
+item.dimlet_type_controller_terrain.name=Dimlet-Typsteuerung: Gelände
+
+# en: Dimlet Time Type Controller
+item.dimlet_type_controller_time.name=Dimlet-Typsteuerung: Zeit
+
+# en: Dimlet Weather Type Controller
+item.dimlet_type_controller_weather.name=Dimlet-Typsteuerung: Wetter
+
+# en: Efficiency Essence
+item.efficiency_essence.name=Effizienz-Essenz
+
+# en: Empty Dimension Tab
+item.empty_dimension_tab.name=Leere Dimensionskarte
+
+# en: Biome Dimlet
+item.known_dimlet_biome.name=Dimlet: Biom
+
+# en: Controller Dimlet
+item.known_dimlet_controller.name=Dimlet: Steuerung
+
+# en: Digit Dimlet
+item.known_dimlet_digit.name=Dimlet: Ziffer
+
+# en: Effect Dimlet
+item.known_dimlet_effect.name=Dimlet: Effekt
+
+# en: Feature Dimlet
+item.known_dimlet_feature.name=Dimlet: Merkmal
+
+# en: Liquid Dimlet
+item.known_dimlet_liquid.name=Dimlet: Flüssigkeit
+
+# en: Material Dimlet
+item.known_dimlet_material.name=Dimlet: Material
+
+# en: Mob Dimlet
+item.known_dimlet_mob.name=Dimlet: Mob
+
+# en: Patreon Dimlet
+item.known_dimlet_patreon.name=Dimlet: Patreon
+
+# en: Sky Dimlet
+item.known_dimlet_sky.name=Dimlet: Himmel
+
+# en: Special Dimlet
+item.known_dimlet_special.name=Dimlet: Spezial
+
+# en: Structure Dimlet
+item.known_dimlet_structure.name=Dimlet: Bauwerk
+
+# en: Terrain Dimlet
+item.known_dimlet_terrain.name=Dimlet: Gelände
+
+# en: Time Dimlet
+item.known_dimlet_time.name=Dimlet: Zeit
+
+# en: Weather Dimlet
+item.known_dimlet_weather.name=Dimlet: Wetter
+
+# en: Mediocre Efficiency Essence
+item.mediocre_efficiency_essence.name=Mäßige Effizienz-Essenz
+
+# en: Peace Essence
+item.peace_essence.name=Friedens-Essenz
+
+# en: Phased Field Generator
+item.phased_field_generator.name=Phasenfeldgenerator
+
+# en: Realized Dimension Tab
+item.realized_dimension_tab.name=Verwirklichte Dimensionskarte
+
+# en: RFTools Dimension Manual
+item.rftoolsdim_manual.name=RFTools-Dimensions-Handbuch
+
+# en: Structure Desert Temple Essence
+item.structure_essence_desertTemple.name=Bauwerks-Essenz: Wüstentempel
+
+# en: Structure Dungeon Essence
+item.structure_essence_dungeon.name=Bauwerks-Essenz: Verlies
+
+# en: Structure Fortress Essence
+item.structure_essence_fortress.name=Bauwerks-Essenz: Netherfestung
+
+# en: Structure Igloo Essence
+item.structure_essence_igloo.name=Bauwerks-Essenz: Iglu
+
+# en: Structure Jungle Temple Essence
+item.structure_essence_jungleTemple.name=Bauwerks-Essenz: Dschungeltempel
+
+# en: Structure Mineshaft Essence
+item.structure_essence_mineshaft.name=Bauwerks-Essenz: Mine
+
+# en: Structure None Essence
+item.structure_essence_none.name=Bauwerks-Essenz: Keine
+
+# en: Structure Ocean Monument Essence
+item.structure_essence_oceanMonument.name=Bauwerks-Essenz: Ozeanmonument
+
+# en: Structure Scattered Essence
+item.structure_essence_scattered.name=Bauwerks-Essenz: Verstreut
+
+# en: Structure Stronghold Essence
+item.structure_essence_stronghold.name=Bauwerks-Essenz: Festung
+
+# en: Structure Swamp Hut Essence
+item.structure_essence_swampHut.name=Bauwerks-Essenz: Sumpfhütte
+
+# en: Structure Village Essence
+item.structure_essence_village.name=Bauwerks-Essenz: Dorf
+
+# en: RFTools Dimensions
+itemGroup.RfToolsDim=RFTools Dimensions
+
+# en: Activity Probe
+tile.rftoolsdim.activity_probe.name=Aktivitätssonde
+
+# en: Biome Absorber
+tile.rftoolsdim.biome_absorber.name=Biom-Absorber
+
+# en: Creative Dimension Builder
+tile.rftoolsdim.creativeDimensionBuilderBlock.name=Kreativ-Dimensionsbauer
+
+# en: Dimension Editor
+tile.rftoolsdim.dimensionEditorBlock.name=Dimensionseditor
+
+# en: Dimension Monitor
+tile.rftoolsdim.dimensionMonitorBlock.name=Dimensionsmonitor
+
+# en: Dimension Builder
+tile.rftoolsdim.dimension_builder.name=Dimensionsbauer
+
+# en: Dimension Editor
+tile.rftoolsdim.dimension_editor.name=Dimensionseditor
+
+# en: Dimension Enscriber
+tile.rftoolsdim.dimension_enscriber.name=Dimensionsschreiber
+
+# en: Dimensional Blank Block
+tile.rftoolsdim.dimensional_blank_block.name=Leerer Dimensionsblock
+
+# en: Dimensional Block
+tile.rftoolsdim.dimensional_block.name=Dimensionsblock
+
+# en: Dimensional Cross 2 Block
+tile.rftoolsdim.dimensional_cross2_block.name=Dimensionsblock Kreuz 2
+
+# en: Dimensional Cross Block
+tile.rftoolsdim.dimensional_cross_block.name=Dimensionsblock Kreuz
+
+# en: Dimensional Pattern 1 Block
+tile.rftoolsdim.dimensional_pattern1_block.name=Dimensionsblock Muster 1
+
+# en: Dimensional Pattern 2 Block
+tile.rftoolsdim.dimensional_pattern2_block.name=Dimensionsblock Muster 2
+
+# en: Dimensional Small Blocks
+tile.rftoolsdim.dimensional_small_blocks.name=Kleine Dimensionsblöcke
+
+# en: Dimlet Filter
+tile.rftoolsdim.dimletFilterBlock.name=Dimlet-Filter
+
+# en: Dimlet Workbench
+tile.rftoolsdim.dimlet_workbench.name=Dimlet-Werkbank
+
+# en: Energy Extractor
+tile.rftoolsdim.energy_extractor.name=Energieextraktor
+
+# en: Essence Painter
+tile.rftoolsdim.essence_painter.name=Essenzmaler
+
+# en: levarG
+tile.rftoolsdim.fake_gravel.name=seiK
+
+# en: dnaS
+tile.rftoolsdim.fake_sand.name=dnaS
+
+# en: retaW
+tile.rftoolsdim.fake_water.name=ressaW
+
+# en: Feature Absorber
+tile.rftoolsdim.feature_absorber.name=Merkmal-Absorber
+
+# en: Liquid Absorber
+tile.rftoolsdim.liquid_absorber.name=Flüssigkeits-Absorber
+
+# en: Machine Infuser
+tile.rftoolsdim.machineInfuserBlock.name=Maschinen-Infusor
+
+# en: Material Absorber
+tile.rftoolsdim.material_absorber.name=Material-Absorber
+
+# en: Terrain Absorber
+tile.rftoolsdim.terrain_absorber.name=Gelände-Absorber
+
+# en: Time Absorber
+tile.rftoolsdim.timeAbsorberBlock.name=Zeit-Absorber
+
+# en: Time Absorber
+tile.rftoolsdim.time_absorber.name=Zeit-Absorber
+
+# en: Volcanic Block
+tile.rftoolsdim.volcanicBlock.name=Vulkanblock
+
+# en: Volcanic Core
+tile.rftoolsdim.volcanicCoreBlock.name=Vulkankern

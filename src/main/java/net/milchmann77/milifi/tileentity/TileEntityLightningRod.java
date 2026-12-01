@@ -1,14 +1,22 @@
 package net.milchmann77.milifi.tileentity;
 
+import net.milchmann77.milifi.Milchmann77ConfigHandler;
 import net.milchmann77.milifi.Milchmann77Sounds;
 import net.milchmann77.milifi.energy.LongEnergyStorage;
-import net.minecraft.block.material.Material;
+import net.milchmann77.milifi.util.LightningGround;
+import net.milchmann77.milifi.util.MilifiTime;
+import net.minecraft.block.Block;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.effect.EntityLightningBolt;
+import net.minecraft.init.Blocks;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ITickable;
+import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.text.ITextComponent;
+import net.minecraft.util.text.TextComponentTranslation;
+import net.minecraft.util.text.TextFormatting;
 import net.minecraft.world.WorldServer;
 import net.minecraft.network.NetworkManager;
 import net.minecraft.network.play.server.SPacketUpdateTileEntity;
@@ -16,17 +24,37 @@ import net.minecraft.nbt.NBTTagCompound;
 import net.minecraftforge.common.capabilities.Capability;
 import net.minecraftforge.energy.CapabilityEnergy;
 import net.minecraftforge.energy.IEnergyStorage;
+import net.minecraftforge.fml.common.registry.ForgeRegistries;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.Random;
 
+/**
+ * Der Blitzableiter.
+ *
+ * Bei Gewitter schlaegt der Blitz einmal je Gewitter in den hoechsten
+ * Blitzableiter im Umkreis von 64 Bloecken ein - wenn er leer ist, auf einem
+ * festen Block steht und geerdet ist (beides siehe util/LightningGround). Der
+ * Einschlag bringt 0,5 bis 5 Milliarden RF und setzt rundherum Feuer: das von
+ * Random Things (randomthings:blazingfire), das sich schneller ausbreitet, und
+ * ohne Random Things gewoehnliches.
+ *
+ * Wann es zuletzt eingeschlagen hat und mit wie viel Energie, merkt er sich -
+ * ein Rechtsklick zeigt es im Chat, Datum und Uhrzeit im Milifi-Format (siehe
+ * util/MilifiTime).
+ */
 public class TileEntityLightningRod extends TileEntity implements ITickable {
 
     private static final long CAPACITY = 5_000_000_000L;
     private static final int RADIUS = 64;
+
+    /** So lange gilt eine gepruefte Erdung, bevor neu gesucht wird. */
+    private static final int GROUND_CHECK_TICKS = 200;
 
     private static final List<TileEntityLightningRod> ALL_RODS = new ArrayList<>();
 
@@ -36,6 +64,17 @@ public class TileEntityLightningRod extends TileEntity implements ITickable {
     private long lastGeneratedEnergy = 0;
     private int weatherCooldown = 0;
     private boolean hasStruckThisStorm = false;
+
+    /** Weltzeit des letzten Einschlags, -1 = noch keiner. */
+    private long lastStrikeTime = -1L;
+    /** Der Teil des laufenden Weltzeit-Ticks dabei (wichtig mit B3M). */
+    private double lastStrikeFraction = 0.0D;
+    /** Die Energie des letzten Einschlags in RF. */
+    private long lastStrikeEnergy = 0L;
+
+    /** Zuletzt gepruefte Erdung und wann (Laufzeit der Welt). */
+    private boolean groundedCache;
+    private long groundCheckedAt = Long.MIN_VALUE;
 
     public TileEntityLightningRod() {
         super();
@@ -98,6 +137,15 @@ public class TileEntityLightningRod extends TileEntity implements ITickable {
         long generated = 500_000_000L + (Math.abs(rand.nextLong()) % 4_500_000_000L);
         energyStorage.receiveEnergyLong(generated, false);
         lastGeneratedEnergy = generated;
+
+        // Fuer den Rechtsklick: wann und wie viel.
+        lastStrikeTime = world.getWorldTime();
+        lastStrikeFraction = MilifiTime.fraction(world, 0.0F);
+        lastStrikeEnergy = generated;
+        markDirty();
+
+        // Feuer rundherum - das von Random Things, wenn es das gibt.
+        setFire();
 
         // Sound
         world.playSound(null, pos, net.minecraft.init.SoundEvents.ENTITY_LIGHTNING_THUNDER,
@@ -163,13 +211,14 @@ public class TileEntityLightningRod extends TileEntity implements ITickable {
     private boolean canActivate() {
         if (energyStorage.getEnergyStoredLong() > 0) return false;
         if (!isSupported()) return false;
+        if (!isGrounded()) return false;
 
         TileEntityLightningRod highestRod = this;
         for (TileEntityLightningRod rod : ALL_RODS) {
             if (rod == this) continue;
             if (!rod.isInvalid() && rod.getWorld() == this.world) {
                 double distSq = rod.getPos().distanceSq(this.pos);
-                if (distSq <= (RADIUS * RADIUS) && rod.isSupported()) {
+                if (distSq <= (RADIUS * RADIUS) && rod.isSupported() && rod.isGrounded()) {
                     if (rod.getPos().getY() > highestRod.getPos().getY()) {
                         highestRod = rod;
                     }
@@ -179,10 +228,108 @@ public class TileEntityLightningRod extends TileEntity implements ITickable {
         return highestRod == this;
     }
 
-    private boolean isSupported() {
-        BlockPos below = pos.down();
-        IBlockState stateBelow = world.getBlockState(below);
-        return stateBelow.getMaterial() == Material.IRON;
+    /** Steht er auf einem festen Block? Frueher musste es Metall sein - jetzt reicht jeder feste. */
+    public boolean isSupported() {
+        return LightningGround.solid(world, pos.down());
+    }
+
+    /**
+     * Fuehrt vom Unterbau eine leitende Kette bis auf Y=1? Die Suche kostet
+     * etwas - das Ergebnis gilt deshalb GROUND_CHECK_TICKS lang.
+     */
+    public boolean isGrounded() {
+        long now = world.getTotalWorldTime();
+        if (groundCheckedAt == Long.MIN_VALUE || now - groundCheckedAt >= GROUND_CHECK_TICKS
+                || now < groundCheckedAt) {
+            groundedCache = LightningGround.grounded(world, pos);
+            groundCheckedAt = now;
+        }
+        return groundedCache;
+    }
+
+    /** Erdung neu pruefen lassen, etwa nach einem Rechtsklick. */
+    public void forgetGrounding() {
+        groundCheckedAt = Long.MIN_VALUE;
+    }
+
+    // ------------------- Feuer -------------------
+
+    /**
+     * Feuer nach dem Einschlag: obendrauf und an bis zu vier zufaelligen
+     * Stellen rundherum, so wie Minecraft es bei jedem Blitz tut. Was der Blitz
+     * selbst schon an gewoehnlichem Feuer gelegt hat, wird zum Feuer von Random
+     * Things. Nur mit doFireTick, wie bei Minecraft.
+     */
+    private void setFire() {
+        if (!world.getGameRules().getBoolean("doFireTick")) {
+            return;
+        }
+        Block fire = fireBlock();
+        BlockPos top = pos.up();
+        if (world.isAirBlock(top) && fire.canPlaceBlockAt(world, top)) {
+            world.setBlockState(top, fire.getDefaultState(), 11);
+        }
+        for (int i = 0; i < 4; i++) {
+            BlockPos spot = pos.add(rand.nextInt(3) - 1, rand.nextInt(3) - 1, rand.nextInt(3) - 1);
+            if (world.isAirBlock(spot) && fire.canPlaceBlockAt(world, spot)) {
+                world.setBlockState(spot, fire.getDefaultState(), 11);
+            }
+        }
+        if (fire != Blocks.FIRE) {
+            for (BlockPos spot : BlockPos.getAllInBoxMutable(pos.add(-1, -1, -1), pos.add(1, 2, 1))) {
+                if (world.getBlockState(spot).getBlock() == Blocks.FIRE) {
+                    world.setBlockState(spot.toImmutable(), fire.getDefaultState(), 11);
+                }
+            }
+        }
+    }
+
+    /** Das Feuer aus der Config, sonst das gewoehnliche. */
+    static Block fireBlock() {
+        String name = Milchmann77ConfigHandler.lightningRodFire;
+        if (name != null && !name.trim().isEmpty()) {
+            Block block = ForgeRegistries.BLOCKS.getValue(new ResourceLocation(name.trim()));
+            if (block != null && block != Blocks.AIR) {
+                return block;
+            }
+        }
+        return Blocks.FIRE;
+    }
+
+    // ------------------- Rechtsklick -------------------
+
+    /** Der letzte Einschlag fuer den Chat - oder dass es noch keinen gab. */
+    public ITextComponent describeLastStrike() {
+        ITextComponent text;
+        if (lastStrikeTime < 0) {
+            text = new TextComponentTranslation("milifi.lightning_rod.none");
+        } else {
+            LocalDateTime at = MilifiTime.at(lastStrikeTime, lastStrikeFraction);
+            text = new TextComponentTranslation("milifi.lightning_rod.last",
+                    new TextComponentTranslation(MilifiTime.weekdayKey(at)),
+                    MilifiTime.date(at), MilifiTime.time(at),
+                    String.format(Locale.GERMANY, "%,d", lastStrikeEnergy));
+        }
+        text.getStyle().setColor(TextFormatting.YELLOW);
+        return text;
+    }
+
+    /** Was ihn gerade vom Einschlag abhaelt, oder null, wenn er bereit ist. */
+    public ITextComponent describeProblem() {
+        String key = null;
+        if (!isSupported()) {
+            key = "milifi.lightning_rod.unsupported";
+        } else if (!isGrounded()) {
+            key = "milifi.lightning_rod.ungrounded";
+        } else if (energyStorage.getEnergyStoredLong() > 0) {
+            key = "milifi.lightning_rod.full";
+        }
+        if (key == null) {
+            return null;
+        }
+        ITextComponent text = new TextComponentTranslation(key);
+        text.getStyle().setColor(TextFormatting.GOLD);
+        return text;
     }
 
     private void distributeEnergy() {
@@ -272,6 +419,9 @@ public class TileEntityLightningRod extends TileEntity implements ITickable {
         compound.setLong("Energy", energyStorage.getEnergyStoredLong());
         compound.setInteger("WeatherCooldown", weatherCooldown);
         compound.setBoolean("HasStruckThisStorm", hasStruckThisStorm);
+        compound.setLong("LastStrikeTime", lastStrikeTime);
+        compound.setDouble("LastStrikeFraction", lastStrikeFraction);
+        compound.setLong("LastStrikeEnergy", lastStrikeEnergy);
         return compound;
     }
 
@@ -287,6 +437,9 @@ public class TileEntityLightningRod extends TileEntity implements ITickable {
         if (compound.hasKey("HasStruckThisStorm")) {
             hasStruckThisStorm = compound.getBoolean("HasStruckThisStorm");
         }
+        lastStrikeTime = compound.hasKey("LastStrikeTime") ? compound.getLong("LastStrikeTime") : -1L;
+        lastStrikeFraction = compound.getDouble("LastStrikeFraction");
+        lastStrikeEnergy = compound.getLong("LastStrikeEnergy");
     }
 
     // ------------------- Partikel -------------------

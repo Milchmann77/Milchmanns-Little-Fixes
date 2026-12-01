@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "facing=north": { "model": "milifi:atm" },
+    "facing=east":  { "model": "milifi:atm", "y": 90 },
+    "facing=south": { "model": "milifi:atm", "y": 180 },
+    "facing=west":  { "model": "milifi:atm", "y": 270 },
+    "inventory":    { "model": "milifi:atm" }
+  }
+}

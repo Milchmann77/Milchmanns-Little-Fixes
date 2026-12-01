@@ -30,4 +30,9 @@ public class ItemBedrockHoe extends ItemHoe{
         list.add("\u00a75" + "\u00a7o" + Milifi.localize(getUnlocalizedName() + ".tooltip.line1") + "\u00a79" + "\u00a7o" + "M0nkeyK1n9" + "\u00a75" + "\u00a7o" + Milifi.localize(getUnlocalizedName() + ".tooltip.line2"));
     }
 
+	/** Hacken fragt Minecraft 1.12 nicht nach dem Werkstoff - siehe MilifiRepair. */
+	@Override
+	public boolean getIsRepairable(ItemStack toRepair, ItemStack repair) {
+		return MilifiRepair.repairs(this.toolMaterial, repair) || super.getIsRepairable(toRepair, repair);
+	}
 }

@@ -16,6 +16,11 @@ public class Milchmann77Sounds
   // Laufen in Schleife, solange es laeuft - siehe NeedsHandler und client/NeedsSounds.
   public static final SoundEvent PEEING = newEvent("peeing");
   public static final SoundEvent POOPING = newEvent("pooping");
+  // Geigerzaehler, drei Schleifen von langsam bis schnell - die Dateien kommen aus IC2,
+  // siehe client/Ic2SoundPack und client/GeigerClient.
+  public static final SoundEvent GEIGER_LOW = newEvent("geiger_low");
+  public static final SoundEvent GEIGER_MED = newEvent("geiger_med");
+  public static final SoundEvent GEIGER_HIGH = newEvent("geiger_high");
   
   private static SoundEvent newEvent(String name) { return (SoundEvent)(new SoundEvent(new ResourceLocation("milifi", name))).setRegistryName(new ResourceLocation("milifi", name)); }
 

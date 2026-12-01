@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectex"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "group": "milifi:matter_blocks_back",
+  "ingredients": [
+    {
+      "item": "milifi:cyan_matter_block"
+    }
+  ],
+  "result": {
+    "item": "projectex:matter",
+    "data": 5,
+    "count": 4
+  }
+}

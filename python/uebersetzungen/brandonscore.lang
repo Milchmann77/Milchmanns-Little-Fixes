@@ -1,0 +1,91 @@
+# brandonscore (BrandonsCore-1.12.2-2.4.20.162-universal.jar)
+
+# en: The specified dimension does not exist.
+bc.commands.tpx.invalid_dim=Diese Dimension gibt es nicht.
+
+# en: Teleported %s to dimension %s
+bc.commands.tpx.success.dim=%s in Dimension %s teleportiert
+
+# en: Cancel
+generic.cancel.txt=Abbrechen
+
+# en: Configure Redstone Control
+generic.configureRedstone.txt=Redstone-Steuerung einstellen
+
+# en: Mode
+generic.de.Mode.txt=Modus
+
+# en: Energy Cost
+generic.de.energyCost.txt=Energiekosten
+
+# en: Edit
+generic.edit.txt=Bearbeiten
+
+# en: No
+generic.no.txt=Nein
+
+# en: OK
+generic.ok.txt=OK
+
+# en: Options
+generic.options.txt=Optionen
+
+# en: Remove
+generic.remove.txt=Entfernen
+
+# en: Yes
+generic.yes.txt=Ja
+
+# en: Downloading Image
+gui.bc.downloading_image.info=Bild wird heruntergeladen
+
+# en: Image Download failed! Shift + Left click to retry.
+gui.bc.downloading_image_failed.info=Bild-Download fehlgeschlagen! Umschalt + Linksklick für einen neuen Versuch.
+
+# en: Save
+gui.button.save=Speichern
+
+# en: Close
+gui.de.button.close=Schließen
+
+# en: Extract
+gui.de.button.extract=Entnehmen
+
+# en: Start
+gui.de.button.start=Starten
+
+# en: Toggle
+gui.de.button.toggle=Umschalten
+
+# en: Toggle Off
+gui.de.button.toggleOff=Ausschalten
+
+# en: Toggle On
+gui.de.button.toggleOn=Einschalten
+
+# en: Black List
+gui.entityFilter.button.blackList=Blacklist
+
+# en: Edit List
+gui.entityFilter.button.editList=Liste bearbeiten
+
+# en: Hostile
+gui.entityFilter.button.hostile=Feindlich
+
+# en: Other
+gui.entityFilter.button.other=Sonstige
+
+# en: Passive
+gui.entityFilter.button.passive=Friedlich
+
+# en: Players
+gui.entityFilter.button.players=Spieler
+
+# en: White List
+gui.entityFilter.button.whiteList=Whitelist
+
+# en: Player usernames must be formatted as [player]:username
+gui.entityFilter.customTip.txt=Spielernamen müssen als [player]:Benutzername angegeben werden
+
+# en: Filter
+gui.entityFilter.filter.txt=Filter

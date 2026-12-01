@@ -1,0 +1,260 @@
+# ironbackpacks (IronBackpacks-1.12.2-3.0.8-12.jar)
+# Werte in .properties-Schreibweise (die Datei des Mods hat #PARSE_ESCAPES oder ist eine .properties): \n ist ein Zeilenumbruch, \uXXXX ein Zeichen.
+
+# en: The Basics
+achievement.ironbackpacks.basicBackpackCrafted=Die Grundlagen
+
+# en: Craft a basic backpack
+achievement.ironbackpacks.basicBackpackCrafted.desc=Stelle einen einfachen Rucksack her
+
+# en: Tier-y Eyed
+achievement.ironbackpacks.diamondBackpackCrafted=Stufe um Stufe
+
+# en: Craft a diamond backpack (either specialization)
+achievement.ironbackpacks.diamondBackpackCrafted.desc=Stelle einen Diamantrucksack her (beliebiger Schwerpunkt)
+
+# en: Gilded Age
+achievement.ironbackpacks.goldBackpackCrafted=Goldenes Zeitalter
+
+# en: Craft a gold backpack (either specialization)
+achievement.ironbackpacks.goldBackpackCrafted.desc=Stelle einen Goldrucksack her (beliebiger Schwerpunkt)
+
+# en: Ironing Things Out
+achievement.ironbackpacks.ironBackpackCrafted=Alles im eisernen Griff
+
+# en: Craft an iron backpack (either specialization)
+achievement.ironbackpacks.ironBackpackCrafted.desc=Stelle einen Eisenrucksack her (beliebiger Schwerpunkt)
+
+# en: Information about the backpack goes here.
+button.ironbackpacks.info.tooltip=Hier stehen Infos zum Rucksack.
+
+# en: Sorts and condenses the items in the backpack by localized, alphabetical name (right click to change).
+button.ironbackpacks.sort.tooltip.alphabetical=Sortiert die Items im Rucksack nach Namen und fasst sie zusammen (Rechtsklick zum Wechseln).
+
+# en: Sorts and condenses the items in the backpack by item ID (right click to change).
+button.ironbackpacks.sort.tooltip.id=Sortiert die Items im Rucksack nach Item-ID und fasst sie zusammen (Rechtsklick zum Wechseln).
+
+# en: Void Matching (Deletes items)
+button.ironbackpacks.void.tooltip=Passende vernichten (löscht Items)
+
+# en: Deleted the equipped backpack for
+chat.ironbackpacks.command.deletedEquippedPack=Angelegten Rucksack gelöscht von
+
+# en: Deleted your equipped backpack.
+chat.ironbackpacks.command.deletedYourEquippedPack=Dein angelegter Rucksack wurde gelöscht.
+
+# en: Removed (put in offhand) the equipped backpack for
+chat.ironbackpacks.command.removedEquippedPack=Angelegten Rucksack abgenommen (in die Zweithand) von
+
+# en: Removed (put in offhand) your equipped backpack.
+chat.ironbackpacks.command.removedYourEquippedPack=Dein angelegter Rucksack wurde abgenommen (in die Zweithand).
+
+# en: Open Backpack
+container.ironbackpacks.backpack=Rucksack
+
+# en: Open this backpack normally once!
+gui.ironbackpacks.uuidError=Öffne diesen Rucksack einmal normal!
+
+# en: Basic Backpack
+item.ironbackpacks.backpack.basicBackpack.name=Einfacher Rucksack
+
+# en: Diamond Backpack (Storage Emphasis)
+item.ironbackpacks.backpack.diamondBackpackStorageEmphasis.name=Diamantrucksack (Schwerpunkt Platz)
+
+# en: Diamond Backpack (Upgrade Emphasis)
+item.ironbackpacks.backpack.diamondBackpackUpgradeEmphasis.name=Diamantrucksack (Schwerpunkt Upgrades)
+
+# en: Gold Backpack (Storage Emphasis)
+item.ironbackpacks.backpack.goldBackpackStorageEmphasis.name=Goldrucksack (Schwerpunkt Platz)
+
+# en: Gold Backpack (Upgrade Emphasis)
+item.ironbackpacks.backpack.goldBackpackUpgradeEmphasis.name=Goldrucksack (Schwerpunkt Upgrades)
+
+# en: Iron Backpack (Storage Emphasis)
+item.ironbackpacks.backpack.ironBackpackStorageEmphasis.name=Eisenrucksack (Schwerpunkt Platz)
+
+# en: Iron Backpack (Upgrade Emphasis)
+item.ironbackpacks.backpack.ironBackpackUpgradeEmphasis.name=Eisenrucksack (Schwerpunkt Upgrades)
+
+# en: Basic Backpack
+item.ironbackpacks.backpack.ironbackpacks.basic.name=Einfacher Rucksack
+
+# en: Diamond Backpack
+item.ironbackpacks.backpack.ironbackpacks.diamond.name=Diamantrucksack
+
+# en: Gold Backpack
+item.ironbackpacks.backpack.ironbackpacks.gold.name=Goldrucksack
+
+# en: Iron Backpack
+item.ironbackpacks.backpack.ironbackpacks.iron.name=Eisenrucksack
+
+# en: Torn Backpack
+item.ironbackpacks.backpack.name=Zerrissener Rucksack
+
+# en: Upgrade Core
+item.ironbackpacks.crafting.upgradeCore.name=Upgrade-Kern
+
+# en: Additional Upgrade Points Upgrade
+item.ironbackpacks.upgrade.additionalUpgradePoints.name=Upgrade: Zusätzliche Upgrade-Punkte
+
+# en: Button Upgrade
+item.ironbackpacks.upgrade.button.name=Knopf-Upgrade
+
+# en: Compression Upgrade
+item.ironbackpacks.upgrade.crafting.name=Verdichtungs-Upgrade
+
+# en: Small Compression Upgrade
+item.ironbackpacks.upgrade.craftingSmall.name=Kleines Verdichtungs-Upgrade
+
+# en: Decompression Upgrade
+item.ironbackpacks.upgrade.craftingTiny.name=Entpackungs-Upgrade
+
+# en: Damage Bar Upgrade
+item.ironbackpacks.upgrade.damageBar.name=Haltbarkeitsbalken-Upgrade
+
+# en: Depth Upgrade
+item.ironbackpacks.upgrade.depth.name=Tiefen-Upgrade
+
+# en: Eternity Upgrade
+item.ironbackpacks.upgrade.eternity.name=Ewigkeits-Upgrade
+
+# en: Advanced Filter Upgrade
+item.ironbackpacks.upgrade.filterAdvanced.name=Erweitertes Filter-Upgrade
+
+# en: Basic Filter Upgrade
+item.ironbackpacks.upgrade.filterBasic.name=Einfaches Filter-Upgrade
+
+# en: Fuzzy Filter Upgrade
+item.ironbackpacks.upgrade.filterFuzzy.name=Unscharfes Filter-Upgrade
+
+# en: Mining Filter Upgrade
+item.ironbackpacks.upgrade.filterMining.name=Bergbau-Filter-Upgrade
+
+# en: Mod Specific Filter Upgrade
+item.ironbackpacks.upgrade.filterModSpecific.name=Mod-Filter-Upgrade
+
+# en: Ore Dictionary Filter Upgrade
+item.ironbackpacks.upgrade.filterOreDict.name=OreDict-Filter-Upgrade
+
+# en: Void Filter Upgrade
+item.ironbackpacks.upgrade.filterVoid.name=Vernichtungsfilter-Upgrade
+
+# en: Blank Upgrade
+item.ironbackpacks.upgrade.name=Leeres Upgrade
+
+# en: Nesting Upgrade
+item.ironbackpacks.upgrade.nesting.name=Verschachtelungs-Upgrade
+
+# en: Advanced Nesting Upgrade
+item.ironbackpacks.upgrade.nestingAdvanced.name=Erweitertes Verschachtelungs-Upgrade
+
+# en: Quick Deposit Upgrade
+item.ironbackpacks.upgrade.quickDeposit.name=Schnellablage-Upgrade
+
+# en: Precise Quick Deposit Upgrade
+item.ironbackpacks.upgrade.quickDepositPrecise.name=Präzises Schnellablage-Upgrade
+
+# en: Renaming Upgrade
+item.ironbackpacks.upgrade.renaming.name=Umbenennungs-Upgrade
+
+# en: Restocking Upgrade
+item.ironbackpacks.upgrade.restocking.name=Nachfüll-Upgrade
+
+# en: §2Location
+jei.description.removeUpgrade.slot1=§2Ort
+
+# en: §2Dependent
+jei.description.removeUpgrade.slot2=§2Abhängig
+
+# en: Shaped Crafting
+jei.description.shapedCrafting=Geformtes Rezept
+
+# en: Shapeless Crafting
+jei.description.shapelessCrafting=Formloses Rezept
+
+# en: Add Upgrades
+jei.ironbackpacks.addUpgradeRecipe.name=Upgrades hinzufügen
+
+# en: Increase Backpack Tier
+jei.ironbackpacks.increaseTier.name=Rucksackstufe erhöhen
+
+# en: Increase Backpack Tier
+jei.ironbackpacks.increaseTierRecipe.name=Rucksackstufe erhöhen
+
+# en: Remove Upgrades
+jei.ironbackpacks.removeUpgradeRecipe.name=Upgrades entfernen
+
+# en: Equip/Unequip Backpack (Disabled)
+key.ironbackpacks.equip=Rucksack anlegen/ablegen (deaktiviert)
+
+# en: Open Backpack
+key.ironbackpacks.open=Rucksack
+
+# en: Equipped Backpack
+misc.ironbackpacks.default.equipped.backpack.name=Angelegter Rucksack
+
+# en: Storage Emphasis
+tooltip.ironbackpacks.backpack.emphasis.storage=Schwerpunkt Platz
+
+# en: Upgrade Emphasis
+tooltip.ironbackpacks.backpack.emphasis.upgrade=Schwerpunkt Upgrades
+
+# en: Tier: %d
+tooltip.ironbackpacks.backpack.tier=Stufe: %d
+
+# en: Basic Backpack
+tooltip.ironbackpacks.backpack.tier.basicBackpack.name=Einfacher Rucksack
+
+# en: Diamond Backpack
+tooltip.ironbackpacks.backpack.tier.diamondBackpack.name=Diamantrucksack
+
+# en: Gold Backpack
+tooltip.ironbackpacks.backpack.tier.goldBackpack.name=Goldrucksack
+
+# en: Iron Backpack
+tooltip.ironbackpacks.backpack.tier.ironBackpack.name=Eisenrucksack
+
+# en: Installed upgrades:
+tooltip.ironbackpacks.backpack.upgrade.list=Eingebaute Upgrades:
+
+# en: %d/%d additional upgrade points added.
+tooltip.ironbackpacks.backpack.upgrade.used.additionalPoints=%d/%d zusätzliche Upgrade-Punkte hinzugefügt.
+
+# en: upgrade point
+tooltip.ironbackpacks.upgrade.addUpgrades.amount.single=Upgrade-Punkt
+
+# en: Minimum tier: %s.
+tooltip.ironbackpacks.upgrade.minimumTier=Mindeststufe: %s.
+
+# en: Minimum tier: %d
+tooltip.ironbackpacks.upgrade.minimum_tier=Mindeststufe: %d
+
+# en: Automatically picks up any ores, gems, or dusts and has a basic filter for other items (ex: cobble).
+tooltip.ironbackpacks.upgrade.miningFilter.desc=Sammelt Erze, Edelsteine und Staub automatisch ein und hat einen einfachen Filter für andere Items (z. B. Bruchstein).
+
+# en: Recipe Disabled!
+tooltip.ironbackpacks.upgrade.recipeDisabled=Rezept deaktiviert!
+
+# en: Adds a damage bar to visually represent how full the backpack is at a glance.
+upgrade.ironbackpacks.damage_bar.desc=Zeigt mit einem Balken auf einen Blick, wie voll der Rucksack ist.
+
+# en: Damage Bar Upgrade
+upgrade.ironbackpacks.damage_bar.name=Haltbarkeitsbalken-Upgrade
+
+# en: Keeps backpacks that have been dropped from de-spawning.
+upgrade.ironbackpacks.everlasting.desc=Fallen gelassene Rucksäcke verschwinden nicht.
+
+# en: Everlasting Upgrade
+upgrade.ironbackpacks.everlasting.name=Unvergänglichkeits-Upgrade
+
+# en: Adds an additional upgrade point.
+upgrade.ironbackpacks.extra_upgrade.desc=Gibt einen zusätzlichen Upgrade-Punkt.
+
+# en: Extra Upgrade Point
+upgrade.ironbackpacks.extra_upgrade.name=Zusätzlicher Upgrade-Punkt
+
+# en: Locks everybody but the owner out of the pack.
+upgrade.ironbackpacks.lock.desc=Nur der Besitzer kann den Rucksack öffnen.
+
+# en: Latch Upgrade
+upgrade.ironbackpacks.lock.name=Riegel-Upgrade

@@ -1,7 +1,7 @@
 package net.milchmann77.milifi.element;
 
-import java.util.HashMap;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
 import net.minecraft.entity.EntityLivingBase;
@@ -10,6 +10,7 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.fluids.FluidStack;
 import net.minecraftforge.fluids.FluidUtil;
+import net.minecraftforge.fluids.capability.CapabilityFluidHandler;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
 import net.minecraftforge.oredict.OreDictionary;
@@ -25,7 +26,8 @@ import net.minecraftforge.oredict.OreDictionary;
  * soll nicht gleich daran sterben.
  *
  * Das gilt fuer alles, was im OreDict als radioaktives Element steht, auch aus
- * anderen Mods - und fuer Behaelter mit Radon. Ohne IC2 gibt es statt der
+ * anderen Mods - und fuer Behaelter mit Radon. Desh strahlt wie sein
+ * Einsteinium (ElementCompound). Ohne IC2 gibt es statt der
  * Strahlenkrankheit Wither, und nichts schuetzt.
  */
 public final class ElementRadiation {
@@ -48,6 +50,33 @@ public final class ElementRadiation {
             this.amplifier = amplifier;
         }
 
+        /** Eine Dosis von aussen - etwa wie IC2 sie fuer seine Sachen angibt: Sekunden und Verstaerker. */
+        public static Dose of(int seconds, int amplifier) {
+            return seconds <= 0 ? NONE : new Dose(seconds, Math.max(0, amplifier));
+        }
+
+        /**
+         * Wie stark sie ist, nach der Dauer - die Stufen der Elemente
+         * (Element.Radiation): bis 10 s schwach, bis 60 s mittel, bis 150 s
+         * stark, darueber extrem. So lassen sich auch die Sachen von IC2
+         * einordnen. Davon haengt ab, wie weit etwas strahlt (RadiationNearby).
+         */
+        public Element.Radiation level() {
+            if (seconds <= 0) {
+                return Element.Radiation.NONE;
+            }
+            if (seconds <= Element.Radiation.WEAK.seconds) {
+                return Element.Radiation.WEAK;
+            }
+            if (seconds <= Element.Radiation.MEDIUM.seconds) {
+                return Element.Radiation.MEDIUM;
+            }
+            if (seconds <= Element.Radiation.STRONG.seconds) {
+                return Element.Radiation.STRONG;
+            }
+            return Element.Radiation.EXTREME;
+        }
+
         /** Schaden je Treffer des IC2-Effekts: Verstaerker / 100 + 0,5 (ganzzahlig geteilt). */
         public float damage() {
             return amplifier / 100 + 0.5F;
@@ -58,7 +87,7 @@ public final class ElementRadiation {
         }
 
         /** Die staerkere von beiden: mehr Schaden, bei gleichem der laengere. */
-        Dose max(Dose other) {
+        public Dose max(Dose other) {
             if (other.damage() != damage()) {
                 return other.damage() > damage() ? other : this;
             }
@@ -66,8 +95,11 @@ public final class ElementRadiation {
         }
     }
 
-    /** Je Gegenstand (Item und Metadaten): was er an Strahlung hat. */
-    private static final Map<Long, Dose> CACHE = new HashMap<Long, Dose>();
+    /**
+     * Je Gegenstand (Item und Metadaten): was er an Strahlung hat. Server und
+     * Client fragen gleichzeitig (Einzelspieler: zwei Threads).
+     */
+    private static final Map<Long, Dose> CACHE = new ConcurrentHashMap<Long, Dose>();
 
     private ElementRadiation() {
     }
@@ -92,6 +124,10 @@ public final class ElementRadiation {
             return Dose.NONE;
         }
         Dose dose = itemDose(stack);
+        // Erst fragen, ob es ueberhaupt ein Behaelter ist - getFluidContained kopiert den Stapel.
+        if (!stack.hasCapability(CapabilityFluidHandler.FLUID_HANDLER_ITEM_CAPABILITY, null)) {
+            return dose;
+        }
         FluidStack fluid = FluidUtil.getFluidContained(stack);
         if (fluid != null && fluid.getFluid() != null) {
             dose = dose.max(dose(ElementOreDict.fluid(fluid.getFluid().getName()), false));
@@ -124,6 +160,11 @@ public final class ElementRadiation {
                 dose = dose.max(dose(match.element, match.isStorageBlock()));
             }
         }
+        for (ElementCompound.Match match : ElementCompound.of(stack)) {
+            if (!match.isOre() && match.compound.radiates != null) {
+                dose = dose.max(dose(match.compound.radiates, match.isStorageBlock()));
+            }
+        }
         return dose;
     }
 
@@ -145,6 +186,9 @@ public final class ElementRadiation {
     /** Vergisst, was ueber die Gegenstaende bekannt ist - nach dem Laden der Elemente. */
     static void clearCache() {
         CACHE.clear();
+        ElementCompound.clearCache();
+        net.milchmann77.milifi.util.RadiationBlocks.reset();
+        net.milchmann77.milifi.util.RadioactiveElements.clear();
     }
 
     @SubscribeEvent

@@ -1,0 +1,355 @@
+# quarryplus (AdditionalEnchantedMiner-1.12.2-12.5.7.jar)
+
+# en: UNKNOWN Direction
+FD.UNKNOWN=UNBEKANNTE Richtung
+
+# en: DOWN
+FD.down=UNTEN
+
+# en: EAST
+FD.east=OSTEN
+
+# en: NORTH
+FD.north=NORDEN
+
+# en: SOUTH
+FD.south=SÜDEN
+
+# en: UP
+FD.up=OBEN
+
+# en: WEST
+FD.west=WESTEN
+
+# en: Working mode was changed to %s
+chat.changemode=Arbeitsmodus geändert zu %s
+
+# en: Now, working in %s
+chat.currentmode=Arbeitet jetzt im %s
+
+# en: Frame Mode
+chat.fillermode=Rahmenmodus
+
+# en: This markar's Area is:
+chat.markerarea=Gebiet dieses Markers:
+
+# en: ---- This PlusMachine has these Enchantments
+chat.plusenchant=---- Diese Plus-Maschine hat diese Verzauberungen
+
+# en: ---- This PlusMachine has NO Enchantments
+chat.plusenchantno=---- Diese Plus-Maschine hat KEINE Verzauberungen
+
+# en: Now, PumpPlus search radius of %s chunks
+chat.pump_rtoggle.num=PumpPlus sucht jetzt im Radius von %s Chunks
+
+# en: Now, PumpPlus search quarry area chunks
+chat.pump_rtoggle.quarry=PumpPlus sucht jetzt in den Chunks des Steinbruchs
+
+# en: ---- This PumpPlus contains these liquids
+chat.pumpcontain=---- Diese PumpPlus enthält diese Flüssigkeiten
+
+# en: ---- This PumpPlus contains NO liquids
+chat.pumpcontainno=---- Diese PumpPlus enthält KEINE Flüssigkeiten
+
+# en: ---- Direction and liquid mapping is here
+chat.pumpmapping=---- Richtungen und Flüssigkeiten:
+
+# en: Quarry Restarted
+chat.quarry.restart=Steinbruch neu gestartet
+
+# en: Quarry Mode
+chat.quarrymode=Steinbruchmodus
+
+# en: Quarry digs to %s.
+chat.ylevel=Steinbruch gräbt bis %s.
+
+# en: Machine Buffer
+container.yog.basic=Maschinenpuffer
+
+# en: Apply
+gui.apply=Anwenden
+
+# en: BuildAdvFrame
+gui.buildAdvFrame=Erweiterten Rahmen bauen
+
+# en: FortuneBlockList
+gui.fortuneList=Glück-Blockliste
+
+# en: Energy(MJ)
+gui.infmjsrc.energy=Energie (MJ)
+
+# en: Interval(tick)
+gui.infmjsrc.itv=Intervall (Ticks)
+
+# en: 20 tick = 1 second
+gui.infmjsrc.tickinfo=20 Ticks = 1 Sekunde
+
+# en: ResetWork
+gui.quarryReset=Arbeit zurücksetzen
+
+# en: RemoveLava
+gui.removeLava=Lava entfernen
+
+# en: RemoveLiquid
+gui.removeLiquid=Flüssigkeit entfernen
+
+# en: RemoveWater
+gui.removeWater=Wasser entfernen
+
+# en: Reset
+gui.reset=Zurücksetzen
+
+# en: SilktouchBlockList
+gui.silktouchList=Behutsamkeit-Blockliste
+
+# en: DimensionalMirror
+item.dimensionmirror.name=Dimensionsspiegel
+
+# en: ElectricArmorPlus
+item.electric_armor.name=Elektrorüstung Plus
+
+# en: Quarry Exp Collect Module
+item.exppump_module.name=Steinbruch-Erfahrungssammelmodul
+
+# en: Quarry Creative Energy Module
+item.fuel_module_creative.name=Steinbruch-Kreativenergiemodul
+
+# en: Quarry Fuel Module
+item.fuel_module_normal.name=Steinbruch-Brennstoffmodul
+
+# en: LiquidSelector
+item.liquidselector.name=Flüssigkeitswähler
+
+# en: ListEditor
+item.listeditor.name=Listeneditor
+
+# en: MagicMirror
+item.magicmirror.name=Zauberspiegel
+
+# en: OverworldMirror
+item.overworldmirror.name=Oberweltspiegel
+
+# en: Quarry Pump Module
+item.pump_module.name=Steinbruch-Pumpenmodul
+
+# en: QuarryPlus Debug Item
+item.quarrydebug.name=QuarryPlus-Debuggegenstand
+
+# en: Quarry Replacing Module
+item.replacer_module.name=Steinbruch-Ersetzmodul
+
+# en: StatusChecker
+item.statuschecker.name=Statusprüfer
+
+# en: Quarry Torch Module
+item.torch_module.name=Steinbruch-Fackelmodul
+
+# en: Quarry Y Setter
+item.y_setter.name=Steinbruch-Höheneinsteller
+
+# en: QuarryPlus
+itemGroup.QuarryPlus=QuarryPlus
+
+# en: Mode Switch Key
+key.hover=Taste zum Moduswechsel
+
+# en: QuarryPlus
+key.yoglib=QuarryPlus
+
+# en: QuarryPlus Machine Usage
+nei.handler.qpusage=Nutzung der QuarryPlus-Maschinen
+
+# en: ChangeDirection
+pp.change=Richtung ändern
+
+# en: CopySettingFrom
+pp.copy=Einstellung kopieren von
+
+# en: Please select direction to copy setting from
+pp.copy.select=Bitte die Richtung wählen, von der kopiert werden soll
+
+# en: sorted PumpPlus's extractable fluids list :Direction:
+pp.list.setting=sortierte Liste der Flüssigkeiten, die PumpPlus abpumpen kann :Richtung:
+
+# en: Please select direction to change setting
+pp.set.select=Bitte die Richtung wählen, deren Einstellung geändert werden soll
+
+# en: PlusMachine's enable block list of %s
+qp.list.setting=Freigegebene Blöcke der Plus-Maschine für %s
+
+# en: Client
+quarryplus.client.tooltip=Client
+
+# en: Machines
+quarryplus.machines.tooltip=Maschinen
+
+# en: Enchantments
+quarryplus.status.enchantment=Verzauberungen
+
+# en: %s mB of fluids
+quarryplus.status.fluid=%s mB Flüssigkeiten
+
+# en: FluidStorage is empty.
+quarryplus.status.fluid_empty=Flüssigkeitsspeicher ist leer.
+
+# en: %s items in total
+quarryplus.status.item=%s Gegenstände insgesamt
+
+# en: ItemStorage is empty.
+quarryplus.status.item_empty=Gegenstandsspeicher ist leer.
+
+# en: Requires
+quarryplus.status.require=Benötigt
+
+# en: InfinityMJSource
+tile.InfMJSrc.name=Unendliche MJ-Quelle
+
+# en: Breaker Plus
+tile.breakerplus.name=Abbauer Plus
+
+# en: Chunk Destroyer
+tile.chunkdestroyer.name=Chunkzerstörer
+
+# en: EnchantMover
+tile.enchantmover.name=Verzauberungsübertrager
+
+# en: Book EnchantMover
+tile.enchantmoverfrombook.name=Buch-Verzauberungsübertrager
+
+# en: Experience Pump for Quarry
+tile.exppump.name=Erfahrungspumpe für den Steinbruch
+
+# en: Filler
+tile.filler.name=Füller
+
+# en: Laser Plus
+tile.laserplus.name=Laser Plus
+
+# en: Marker Plus
+tile.markerplus.name=Marker Plus
+
+# en: MiningWell Plus
+tile.miningwellplus.name=Minenbohrer Plus
+
+# en: Placer Plus
+tile.placerplus.name=Platzierer Plus
+
+# en: MiningWellPlusPipe
+tile.plainpipe.name=Minenbohrer-Plus-Rohr
+
+# en: Pump Plus
+tile.pumpplus.name=Pumpe Plus
+
+# en: Quarry Plus
+tile.quarry.name=Steinbruch Plus
+
+# en: QuarryPlus Frame
+tile.quarryframe.name=QuarryPlus-Rahmen
+
+# en: Dummy Block
+tile.quarryplus.dummyblock.name=Platzhalterblock
+
+# en: Old Quarry Plus
+tile.quarryplus.name=Alter Steinbruch Plus
+
+# en: Quarry Replacer
+tile.quarryreplacer.name=Steinbruch-Ersetzer
+
+# en: Refinery Plus
+tile.refineryplus.name=Raffinerie Plus
+
+# en: Solid Fuel Quarry
+tile.solidquarry.name=Festbrennstoff-Steinbruch
+
+# en: Spawner Controller
+tile.spawnercontroller.name=Spawner-Steuerung
+
+# en: Advanced Pump
+tile.standalonepump.name=Erweiterte Pumpe
+
+# en: Workbench Plus
+tile.workbenchplus.name=Werkbank Plus
+
+# en: Are you sure to add this block?
+tof.addblocksure=Diesen Block wirklich hinzufügen?
+
+# en: Are you sure to add this fluid?
+tof.addfluidsure=Diese Flüssigkeit wirklich hinzufügen?
+
+# en: Add
+tof.addnewore=Hinzufügen
+
+# en: This block is already added!!
+tof.alreadyerror=Dieser Block ist schon hinzugefügt!!
+
+# en: BlockID
+tof.blockid=Block-ID
+
+# en: Go to BOTTOM
+tof.bottom=Ganz nach UNTEN
+
+# en: Are you sure to delete this block?
+tof.deleteblocksure=Diesen Block wirklich löschen?
+
+# en: Are you sure to delete this fluid?
+tof.deletefluidsure=Diese Flüssigkeit wirklich löschen?
+
+# en: Go to DOWN
+tof.down=Nach UNTEN
+
+# en: Error
+tof.error=Fehler
+
+# en: Exclude
+tof.exclude=Ausschließen
+
+# en: FluidName(Interval)
+tof.fluidid=Flüssigkeitsname (Intervall)
+
+# en: FromList
+tof.fromlist=Aus Liste
+
+# en: Include
+tof.include=Einschließen
+
+# en: ManualInput
+tof.manualinput=Manuelle Eingabe
+
+# en: Meta
+tof.meta=Meta
+
+# en: SelectBlock
+tof.selectblock=Block wählen
+
+# en: SelectFluid
+tof.selectfluid=Flüssigkeit wählen
+
+# en: Block was successfully added.
+tof.success=Block wurde hinzugefügt.
+
+# en: Tips: Meta is 0 in most cases
+tof.tipsmeta=Tipp: Meta ist meistens 0
+
+# en: Go to TOP
+tof.top=Ganz nach OBEN
+
+# en: Go to UP
+tof.up=Nach OBEN
+
+# en: The PlusMachine's work is done.
+trigger.plus_done=Die Plus-Maschine ist fertig.
+
+# en: The PlusMachine is working.
+trigger.plus_working=Die Plus-Maschine arbeitet.
+
+# en: Hover Mode disabled.
+yog.armor.hover.off=Schwebemodus aus.
+
+# en: Hover Mode enabled.
+yog.armor.hover.on=Schwebemodus an.
+
+# en: -    %s: %smB
+yog.pump.liquid=-    %s: %smB
+
+# en: Please select entity to be spawned by spawner
+yog.spanwer.setting=Bitte das Wesen wählen, das der Spawner erzeugen soll

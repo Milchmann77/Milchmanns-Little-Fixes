@@ -8,6 +8,7 @@ import com.google.common.collect.Multimap;
 
 import moze_intel.projecte.gameObjs.ObjHandler;
 import net.milchmann77.milifi.Milchmann77Constants;
+import net.milchmann77.milifi.block.BlockMatter;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.state.IBlockState;
@@ -85,6 +86,14 @@ public final class MatterToolFactory {
     static float speed(MatterTier tier, IBlockState state, float peSpeed, boolean breaksMatter) {
         if (breaksMatter && isMatter(state)) {
             return MATTER_SPEED;
+        }
+        if (breaksMatter && state.getBlock() instanceof BlockMatter) {
+            // Die Materiebloecke von milifi: so schnell wie ProjectEs Block aus
+            // Dunkler Materie, aber nur bis zur eigenen Stufe.
+            BlockMatter block = (BlockMatter) state.getBlock();
+            if (block.getTier().ordinal() <= tier.ordinal()) {
+                return MATTER_SPEED * (2 + block.getTier().stepsAboveRed());
+            }
         }
         if (peSpeed >= MATTER_SPEED) {
             return peSpeed;

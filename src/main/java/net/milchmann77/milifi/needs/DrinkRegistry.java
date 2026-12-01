@@ -50,24 +50,21 @@ public final class DrinkRegistry {
      * ToughAsNails fuehrt in drink_stats.json nur die Sachen anderer Mods; die
      * eigenen Flaschen wickelt es intern ab und taucht dort nicht auf.
      *
-     * Die Saefte kommen in derselben Glasflasche wie das Wasser und zaehlen
-     * deshalb gleich viel - egal, wie sehr sie bei ToughAsNails den Durst
-     * loeschen.
+     * Die Saefte von ToughAsNails zaehlen wie alles aus drink_stats.json: so
+     * viele Durstpunkte, wie sie loeschen, mal "Bladder thirst to millibuckets"
+     * (juiceLines). Die Punkte stehen in TANs ItemFruitJuice.JuiceType:
+     *
+     *   0 Apfel 8, 1 Rote Bete 10, 2 Kaktus 9, 3 Karotte 8, 4 Chorusfrucht 12,
+     *   5 Glitzernde Melone 16, 6 Goldener Apfel 20, 7 Goldene Karotte 14,
+     *   8 Melone 8, 9 Kuerbis 7
      */
     private static final String[] BUILT_IN_LINES = new String[] {
         "toughasnails:purified_water_bottle:0=500",
-        "toughasnails:water_bottle:0=250",
-        "toughasnails:fruit_juice:0=250",   // Apfelsaft
-        "toughasnails:fruit_juice:1=250",   // Rote-Bete-Saft
-        "toughasnails:fruit_juice:2=250",   // Kaktussaft
-        "toughasnails:fruit_juice:3=250",   // Karottensaft
-        "toughasnails:fruit_juice:4=250",   // Chorusfruchtsaft
-        "toughasnails:fruit_juice:5=250",   // Glitzernder Melonensaft
-        "toughasnails:fruit_juice:6=250",   // Goldener Apfelsaft
-        "toughasnails:fruit_juice:7=250",   // Goldener Karottensaft
-        "toughasnails:fruit_juice:8=250",   // Melonensaft
-        "toughasnails:fruit_juice:9=250"    // Kuerbissaft
+        "toughasnails:water_bottle:0=250"
     };
+
+    /** Durstpunkte der Saefte, falls ToughAsNails sie nicht selbst nennt (Metadaten 0 bis 9). */
+    static final int[] JUICE_THIRST = {8, 10, 9, 8, 12, 16, 20, 14, 8, 7};
 
     private static final List<Rule> OWN = new ArrayList<Rule>();
     private static final List<Rule> BUILT_IN = new ArrayList<Rule>();
@@ -107,6 +104,7 @@ public final class DrinkRegistry {
 
         load(Milchmann77ConfigHandler.bladderDrinks, OWN);
         load(BUILT_IN_LINES, BUILT_IN);
+        load(juiceLines(), BUILT_IN);
         if (Milchmann77ConfigHandler.bladderUseToughAsNails) {
             loadToughAsNails();
         }
@@ -119,6 +117,32 @@ public final class DrinkRegistry {
                 OWN.size(), BUILT_IN.size(), TAN.size(),
                 Milchmann77ConfigHandler.bladderUseToughAsNails && !tanFileFound
                         ? " (drink_stats.json nicht gefunden)" : "");
+    }
+
+    /**
+     * Die Saefte: fruit_juice:n = Durstpunkte * bladderThirstToMilliBuckets. Die
+     * Punkte fragt milifi bei ToughAsNails selbst (JuiceType.getThirst, so wie
+     * es sie beim Trinken vergibt), sonst JUICE_THIRST.
+     */
+    static String[] juiceLines() {
+        int[] thirst = JUICE_THIRST.clone();
+        try {
+            Class<?> type = Class.forName("toughasnails.item.ItemFruitJuice$JuiceType");
+            Object[] values = (Object[]) type.getMethod("values").invoke(null);
+            java.lang.reflect.Method getThirst = type.getMethod("getThirst");
+            thirst = new int[values.length];
+            for (int i = 0; i < values.length; i++) {
+                thirst[i] = (Integer) getThirst.invoke(values[i]);
+            }
+        } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
+            // Ohne ToughAsNails (oder anders gebaut): die bekannten Werte.
+        }
+        double factor = Milchmann77ConfigHandler.bladderThirstToMilliBuckets;
+        String[] lines = new String[thirst.length];
+        for (int i = 0; i < thirst.length; i++) {
+            lines[i] = "toughasnails:fruit_juice:" + i + "=" + Math.max(0, (int) Math.round(thirst[i] * factor));
+        }
+        return lines;
     }
 
     private static void load(String[] lines, List<Rule> target) {

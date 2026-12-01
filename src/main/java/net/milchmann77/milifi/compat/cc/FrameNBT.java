@@ -15,6 +15,7 @@ import net.minecraft.nbt.NBTTagIntArray;
 import net.minecraft.nbt.NBTTagList;
 import net.minecraft.nbt.NBTTagString;
 import net.minecraft.tileentity.TileEntity;
+import net.minecraft.tileentity.TileEntityCommandBlock;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
@@ -69,6 +70,33 @@ public final class FrameNBT {
         }
 
         return findUrlKey(snapshot(te)) != null;
+    }
+
+    /**
+     * Ist das ein Bilderrahmen, in den die Lua-Aufrufe schreiben duerfen?
+     * Strenger als isFrame: Steht in der Config eine Blockliste, gilt nur die;
+     * sonst muss die TileEntity einen der konfigurierten URL-Schluessel als
+     * Text fuehren - leer darf er sein, ein neuer Rahmen hat noch kein Bild.
+     * Eine Adresse irgendwo in den Daten genuegt hier nicht (eine Truhe, die
+     * jemand "https://..." getauft hat, ist kein Rahmen), und Befehlsbloecke
+     * sind nie einer.
+     */
+    public static boolean isWritableFrame(World world, BlockPos pos) {
+        TileEntity te = world.getTileEntity(pos);
+        if (te == null || te instanceof TileEntityCommandBlock) {
+            return false;
+        }
+        String[] whitelist = Milchmann77ConfigHandler.frameBlocks;
+        if (whitelist != null && whitelist.length > 0) {
+            return isFrame(world, pos);
+        }
+        NBTTagCompound tag = snapshot(te);
+        for (String candidate : Milchmann77ConfigHandler.frameUrlKeys) {
+            if (candidate != null && !candidate.trim().isEmpty() && tag.hasKey(candidate.trim(), 8)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     // ------------------------------------------------------------------

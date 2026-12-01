@@ -1,0 +1,3202 @@
+# cyclicmagic (Cyclic-1.12.2-1.20.14.jar)
+
+# en: Enchanted books must be stack size 1 to store
+block_library.stacksize=Verzauberte Bücher müssen einzeln (Stapelgröße 1) sein, um sie einzulagern
+
+# en: Toggle
+builder.toggle.name=Umschalten
+
+# en: Circle - Horizontal
+buildertype.circle.name=Kreis - waagerecht
+
+# en: Cup
+buildertype.cup.name=Schale
+
+# en: Diagonal
+buildertype.diagonal.name=Diagonal
+
+# en: Dome
+buildertype.dome.name=Kuppel
+
+# en: Wall
+buildertype.facing.name=Wand
+
+# en: Pyramid
+buildertype.pyramid.name=Pyramide
+
+# en: Solid Square
+buildertype.solid.name=Volles Quadrat
+
+# en: Sphere
+buildertype.sphere.name=Kugel
+
+# en: Square
+buildertype.square.name=Quadrat
+
+# en: Tunnel (Circle - Vertical)
+buildertype.tunnel.name=Tunnel (Kreis - senkrecht)
+
+# en: Normal
+button.build.first=Normal
+
+# en: Use blocks left to right as normal
+button.build.first.tooltip=Blöcke wie üblich von links nach rechts verwenden
+
+# en: Match
+button.build.match=Angleichen
+
+# en: Match the targeted block
+button.build.match.tooltip=Den anvisierten Block nachahmen
+
+# en: Random
+button.build.random=Zufällig
+
+# en: Use a random block each time
+button.build.random.tooltip=Jedes Mal einen zufälligen Block verwenden
+
+# en: Pattern
+button.build.rotate=Muster
+
+# en: Use blocks one by one in a pattern
+button.build.rotate.tooltip=Blöcke der Reihe nach als Muster verwenden
+
+# en: Change Shape
+button.builder.tooltip=Form ändern
+
+# en: Close
+button.close=Schließen
+
+# en: Spray Orbs
+button.exp_pylon.collect0=Kugeln versprühen
+
+# en: Collect Orbs
+button.exp_pylon.collect1=Kugeln sammeln
+
+# en: None
+button.exp_pylon.collect2=Nichts
+
+# en: Bottle
+button.exp_pylon.collect3=Flasche
+
+# en: Drain experience from the player
+button.exp_pylon.deposit.tooltip=Dem Spieler Erfahrung entziehen
+
+# en: All
+button.exp_pylon.depositall=Alle
+
+# en: Drain all experience from the player
+button.exp_pylon.depositall.tooltip=Dem Spieler alle Erfahrung entziehen
+
+# en: Add experience to the player from the pylon
+button.exp_pylon.drain.tooltip=Dem Spieler Erfahrung aus dem Pylon geben
+
+# en: Fixed
+button.extending.name0=Fest
+
+# en: Extending
+button.extending.name1=Ausfahrend
+
+# en: Fixed or Extending
+button.extending.tooltip=Fest oder ausfahrend
+
+# en: Show or hide particles
+button.fan.particles.tooltip=Partikel ein- oder ausblenden
+
+# en: Particles
+button.fan.particles0=Partikel
+
+# en: No Particles
+button.fan.particles1=Keine Partikel
+
+# en: Toggle direction
+button.fan.pushpull.tooltip=Richtung umschalten
+
+# en: Push
+button.fan.pushpull0=Drücken
+
+# en: Pull
+button.fan.pushpull1=Ziehen
+
+# en: Control the range
+button.fan.range.tooltip=Reichweite einstellen
+
+# en: Enable or disable sound
+button.fan.sound.tooltip=Geräusche ein- oder ausschalten
+
+# en: Control the speed
+button.fan.speed.tooltip=Geschwindigkeit einstellen
+
+# en: Normal item matching (metadata and NBT)
+button.filter.ignoredamage0.tooltip=Normaler Abgleich (Metadaten und NBT)
+
+# en: Ignore metadata/NBT and match only on item
+button.filter.ignoredamage1.tooltip=Metadaten/NBT ignorieren, nur der Gegenstand zählt
+
+# en: Ore Dictionary matching
+button.filter.ignoredamage2.tooltip=Abgleich über das Erzwörterbuch
+
+# en: Single
+button.harvester.mode0=Einzeln
+
+# en: Area
+button.harvester.mode1=Bereich
+
+# en: Preview
+button.harvester.preview=Vorschau
+
+# en: Decrease height
+button.height.down=Höhe verringern
+
+# en: Increase height
+button.height.up=Höhe erhöhen
+
+# en: Swap armor with left column
+button.inventory.armorswap=Rüstung mit der linken Spalte tauschen
+
+# en: Swap row with hotbar
+button.inventory.hotbarswap=Reihe mit der Schnellleiste tauschen
+
+# en: Ignore List
+button.itemfilter.tooltip.type0=Sperrliste
+
+# en: Allowed List
+button.itemfilter.tooltip.type1=Erlaubt-Liste
+
+# en: Toggle the ignore list type
+button.listtype=Art der Sperrliste umschalten
+
+# en: List type (Allowed or Ignored)
+button.listtype.up=Listenart (erlaubt oder gesperrt)
+
+# en: Mining Height
+button.miner.height=Abbauhöhe
+
+# en: Ignore List
+button.miner.whitelist.0=Sperrliste
+
+# en: Allowed List
+button.miner.whitelist.1=Erlaubt-Liste
+
+# en: Top
+button.offsetblock.name0=Oben
+
+# en: Center
+button.offsetblock.name1=Mitte
+
+# en: Bottom
+button.offsetblock.name2=Unten
+
+# en: X Offset
+button.offsetx.tooltip=X-Versatz
+
+# en: Y Offset
+button.offsety.tooltip=Y-Versatz
+
+# en: Z Offset
+button.offsetz.tooltip=Z-Versatz
+
+# en: Stationary
+button.pulsing.name0=Stillstehend
+
+# en: Rotating
+button.pulsing.name1=Drehend
+
+# en: Movement
+button.pulsing.tooltip=Bewegung
+
+# en: Reset
+button.reset.name=Zurücksetzen
+
+# en: Reset position to first slot
+button.reset.tooltip=Position auf den ersten Platz zurücksetzen
+
+# en: Energy
+button.screen.energy=Energie
+
+# en: Fluid
+button.screen.fluid=Flüssigkeit
+
+# en: Items
+button.screen.item=Gegenstände
+
+# en: What is being measured
+button.screen.type=Was gemessen wird
+
+# en: Decrease size
+button.size.down=Größe verringern
+
+# en: Change Size
+button.size.tooltip=Größe ändern
+
+# en: Increase size
+button.size.up=Größe erhöhen
+
+# en: Crafting
+button.terraria.crafting=Herstellen
+
+# en: Deposit
+button.terraria.deposit=Einlagern
+
+# en: Loot All
+button.terraria.lootall=Alles plündern
+
+# en: Quick Stack
+button.terraria.quickstack=Schnell stapeln
+
+# en: Restock
+button.terraria.restock=Auffüllen
+
+# en: Accepts and deletes Fluids
+button.trash.fluid.tooltip=Nimmt Flüssigkeiten an und vernichtet sie
+
+# en: Accepts and deletes Items
+button.trash.items.tooltip=Nimmt Gegenstände an und vernichtet sie
+
+# en: Exp Cost: 
+button.waypoint.cost=EP-Kosten:
+
+# en: Only in dimension 
+button.waypoint.dimension=Nur in Dimension
+
+# en: Distance: 
+button.waypoint.distance=Entfernung:
+
+# en: Restored cable connection 
+cable.block.toggled.false=Kabelverbindung wiederhergestellt
+
+# en: Blocked cable connection 
+cable.block.toggled.true=Kabelverbindung gesperrt
+
+# en: Pickup disabled by config
+chest_sack.error.blacklist=Aufheben in der Konfiguration abgeschaltet
+
+# en: No tile entity found
+chest_sack.error.null=Keine Tile-Entity gefunden
+
+# en: Action failed; chunk not loaded
+chunk.unloaded=Fehlgeschlagen; Chunk nicht geladen
+
+# en: Black
+colour.black.name=Schwarz
+
+# en: Blue
+colour.blue.name=Blau
+
+# en: Brown
+colour.brown.name=Braun
+
+# en: Cyan
+colour.cyan.name=Türkis
+
+# en: Gray
+colour.gray.name=Grau
+
+# en: Green
+colour.green.name=Grün
+
+# en: Light Blue
+colour.lightBlue.name=Hellblau
+
+# en: Lime
+colour.lime.name=Hellgrün
+
+# en: Magenta
+colour.magenta.name=Magenta
+
+# en: Orange
+colour.orange.name=Orange
+
+# en: Pink
+colour.pink.name=Rosa
+
+# en: Purple
+colour.purple.name=Violett
+
+# en: Red
+colour.red.name=Rot
+
+# en: Light Gray
+colour.silver.name=Hellgrau
+
+# en: White
+colour.white.name=Weiß
+
+# en: Yellow
+colour.yellow.name=Gelb
+
+# en: Your home bed was missing or obstructed
+command.gethome.bed=Dein Bett fehlt oder ist verstellt
+
+# en: No home outside the overworld
+command.gethome.overworld=Kein Zuhause außerhalb der Oberwelt
+
+# en: Your home bed is at
+command.gethome.yours=Dein Bett steht bei
+
+# en: NBT data is empty
+command.nbtprint.null=Keine NBT-Daten
+
+# en: Ore Dictionary: 
+command.nbtprint.oredict=Erzwörterbuch:
+
+# en: Recipe Empty
+command.recipes.empty=Rezept leer
+
+# en: Recipe Found
+command.recipes.found=Rezept gefunden
+
+# en: Recipe Not Found
+command.recipes.notfound=Rezept nicht gefunden
+
+# en: No items found within search radius
+command.searchitem.none=Keine Gegenstände im Suchradius gefunden
+
+# en: None Found with radius
+command.searchspawner.none=Keiner im Radius gefunden
+
+# en: No matching trades found in nearby villagers
+command.searchtrade.none=Keine passenden Angebote bei Dorfbewohnern in der Nähe
+
+# en: From Center: 
+command.villageinfo.center=Vom Zentrum:
+
+# en: Doors: 
+command.villageinfo.doors=Türen:
+
+# en: No Nearby Village
+command.villageinfo.none=Kein Dorf in der Nähe
+
+# en: Population: 
+command.villageinfo.popul=Einwohner:
+
+# en: Rep: 
+command.villageinfo.reputation=Ruf:
+
+# en: Wrong Dimension
+command.worldhome.dim=Falsche Dimension
+
+# en: Fluid: 
+cyclic.fluid.amount=Flüssigkeit:
+
+# en: Empty
+cyclic.fluid.empty=Leer
+
+# en: incoming from 
+cyclic.fluid.flowing=kommt von
+
+# en: Empty
+cyclic.item.empty=Leer
+
+# en: incoming from 
+cyclic.item.flowing=kommt von
+
+# en: Restone: Off
+cyclic.redstone.off=Redstone: Aus
+
+# en: Restone: On
+cyclic.redstone.on=Redstone: An
+
+# en: Spikes
+cyclicmagic.fake_player.spikes=Stacheln
+
+# en: Horse Jump: 
+debug.horsejump=Pferdesprung:
+
+# en: Horse Speed: 
+debug.horsespeed=Pferdetempo:
+
+# en: Within Spawn Chunk
+debug.spawn.chunks=Innerhalb der Spawn-Chunks
+
+# en: From Spawn: 
+debug.spawn.distance=Vom Spawn:
+
+# en: Dimension not found
+dimension.notfound=Dimension nicht gefunden
+
+# en: Count
+dropper.count=Anzahl
+
+# en: Delay
+dropper.delay=Verzögerung
+
+# en: Offset
+dropper.offset=Versatz
+
+# en: Beheading
+enchantment.beheading=Enthauptung
+
+# en: Smelts whatever you harvest with this tool.
+enchantment.cyclicmagic.enchantment.autosmelt.desc=Schmilzt alles, was du mit diesem Werkzeug abbaust.
+
+# en: Increases experience drops from killing and mining
+enchantment.cyclicmagic.enchantment.expboost.desc=Mehr Erfahrung beim Töten und Abbauen
+
+# en: Fires extra arrows from your bow
+enchantment.cyclicmagic.enchantment.multishot.desc=Verschießt zusätzliche Pfeile aus deinem Bogen
+
+# en: Increases your building and mining reach
+enchantment.cyclicmagic.enchantment.reach.desc=Erhöht deine Reichweite beim Bauen und Abbauen
+
+# en: Inflicts the poison status effect on the target
+enchantment.cyclicmagic.enchantment.venom.desc=Vergiftet das Ziel
+
+# en: Excavation
+enchantment.excavation=Ausgrabung
+
+# en: Experience Boost
+enchantment.expboost=Erfahrungsschub
+
+# en: Multi-Jump
+enchantment.launch=Mehrfachsprung
+
+# en: Life Leech
+enchantment.lifeleech=Lebensraub
+
+# en: Magnet
+enchantment.magnet=Magnet
+
+# en: Multi-Shot
+enchantment.multishot=Mehrfachschuss
+
+# en: Quickdraw
+enchantment.quickdraw=Schnellziehen
+
+# en: Block Reach
+enchantment.reach=Reichweite
+
+# en: Venom
+enchantment.venom=Gift
+
+# en: Waterwalking
+enchantment.waterwalking=Wasserlaufen
+
+# en: Walk on liquid as if it is solid
+enchantment.waterwalking.guide=Über Flüssigkeiten laufen, als wären sie fest
+
+# en: Empty; use an enchanted book to store
+enchantment_stack.empty=Leer; zum Einlagern ein verzaubertes Buch benutzen
+
+# en: Fuel Bar Side
+energy.button.side=Brennstoffleiste seitlich
+
+# en: Fuel Bar Above
+energy.button.top=Brennstoffleiste oben
+
+# en: Druid
+entity.Villager.druid=Druide
+
+# en: Sage
+entity.Villager.sage=Weiser
+
+# en: Dropper Minecart
+entity.cyclicmagic.golddropperminecart.name=Spenderlore
+
+# en: Gold Furnace Minecart
+entity.cyclicmagic.goldfurnaceminecart.name=Gold-Antriebslore
+
+# en: Gold Minecart
+entity.cyclicmagic.goldminecart.name=Goldlore
+
+# en: Gold Minecart
+entity.cyclicmagic.stoneminecart.name=Goldlore
+
+# en: Turret Minecart
+entity.cyclicmagic.turretminecart.name=Geschützlore
+
+# en: Target Dummy
+entity.cyclicmagic_robot.name=Übungspuppe
+
+# en:  key to open in tool-belt mode
+extended.toolbelt= Taste: im Werkzeuggürtel-Modus öffnen
+
+# en: Fire
+fire_starter.fire0=Feuer
+
+# en: Dark Fire
+fire_starter.fire1=Dunkles Feuer
+
+# en: Frost Fire
+fire_starter.fire2=Frostfeuer
+
+# en: Fire Type
+fire_starter.firetype.button=Feuerart
+
+# en: Range
+fire_starter.offset.tooltip=Reichweite
+
+# en: Vertical Offset
+fire_starter.yoffset.tooltip=Senkrechter Versatz
+
+# en: Amber
+fluid.amber=Bernstein
+
+# en: Crystallized Obsidian
+fluid.crystal=Kristallisierter Obsidian
+
+# en: Not enough experience
+gui.chatexp=Nicht genug Erfahrung
+
+# en: Back
+gui.enderbook.back=Zurück
+
+# en: To previous location, saves for 
+gui.enderbook.back.tooltip=Zum vorherigen Ort, gespeichert für
+
+# en: Go
+gui.enderbook.go=Los
+
+# en: New
+gui.enderbook.new=Neu
+
+# en: Ender Book Waypoints
+gui.enderbook.title=Wegpunkte des Enderbuchs
+
+# en: Cancel 
+gui.signs.cancel=Abbrechen
+
+# en: Save
+gui.signs.save=Speichern
+
+# en: Signpost Customization
+gui.signs.title=Wegweiser anpassen
+
+# en: Blocks
+guide.category.block=Blöcke
+
+# en: Machines
+guide.category.blockmachine=Maschinen
+
+# en: Plate Blocks
+guide.category.blockplate=Platten
+
+# en: Enchantments
+guide.category.enchant=Verzauberungen
+
+# en: Gear
+guide.category.gear=Ausrüstung
+
+# en: Items
+guide.category.item=Gegenstände
+
+# en: Passive Items
+guide.category.itembaubles=Passive Gegenstände
+
+# en: Projectiles
+guide.category.itemthrow=Geschosse
+
+# en: Potions
+guide.category.potion=Tränke
+
+# en: Transport
+guide.category.transport=Transport
+
+# en: World Generation
+guide.category.world=Weltgenerierung
+
+# en: Cyclic Guide
+guide.title=Cyclic-Handbuch
+
+# en: Cyclic
+guide.welcome=Cyclic
+
+# en: Imbued: 
+imbue.prefix=Getränkt:
+
+# en: Imbue Recipes:
+imbue.recipes=Tränk-Rezepte:
+
+# en: Grenade
+imbue.type.explosion=Granate
+
+# en: Flame
+imbue.type.fire=Flamme
+
+# en: Glowing
+imbue.type.glowing=Leuchten
+
+# en: Invisibility
+imbue.type.invisibility=Unsichtbarkeit
+
+# en: Poison
+imbue.type.poison=Vergiftung
+
+# en: Slowness
+imbue.type.slowness=Langsamkeit
+
+# en: Levitate
+impue.type.levitate=Schweben
+
+# en: Trades Unlocked: 
+item.apple_emerald.merchant=Freigeschaltete Angebote:
+
+# en: Emerald Apple
+item.apple_emerald.name=Smaragdapfel
+
+# en: Tames any un-tameable horse.
+item.apple_lapis.guide=Zähmt jedes sonst unzähmbare Pferd.
+
+# en: Lapis Apple
+item.apple_lapis.name=Lapisapfel
+
+# en: Tame undead horses
+item.apple_lapis.tooltip=Zähmt untote Pferde
+
+# en: Ender Book
+item.book_ender.name=Enderbuch
+
+# en: Saved Waypoints: 
+item.book_ender.tooltip=Gespeicherte Wegpunkte:
+
+# en: Boomerang
+item.boomerang.name=Bumerang
+
+# en: Stuns enemies and picks up items
+item.boomerang.tooltip=Betäubt Gegner und sammelt Gegenstände ein
+
+# en: Right-Click to toggle: 
+item.cantoggle.tooltip.info=Rechtsklick zum Umschalten:
+
+# en: Off
+item.cantoggle.tooltip.off=Aus
+
+# en: On
+item.cantoggle.tooltip.on=An
+
+# en: Carbon Paper
+item.carbon_paper.name=Kohlepapier
+
+# en: Note: 
+item.carbon_paper.note=Notiz:
+
+# en: Use to copy a sign or noteblock
+item.carbon_paper.tooltip=Kopiert ein Schild oder einen Notenblock
+
+# en: GPS Marker
+item.card_location.name=GPS-Markierung
+
+# en: Saves the location of a block
+item.card_location.tooltip=Speichert die Position eines Blocks
+
+# en: Air Charm
+item.charm_air.name=Lufttalisman
+
+# en: Walk on air; Sneak to descend.
+item.charm_air.tooltip=Auf Luft gehen; Schleichen zum Absteigen.
+
+# en: Antidote Charm
+item.charm_antidote.name=Gegengift-Talisman
+
+# en: Auto cure poison and wither
+item.charm_antidote.tooltip=Heilt Vergiftung und Ausdörrung von selbst
+
+# en: Sailor Charm
+item.charm_boat.name=Seemannstalisman
+
+# en: Increases boat speed while carrying
+item.charm_boat.tooltip=Schnelleres Boot, solange du ihn trägst
+
+# en: Fire Charm
+item.charm_fire.name=Feuertalisman
+
+# en: Fire protection while carrying
+item.charm_fire.tooltip=Feuerschutz, solange du ihn trägst
+
+# en: Speed Charm
+item.charm_speed.name=Tempotalisman
+
+# en: Speeds up you and your mount
+item.charm_speed.tooltip=Macht dich und dein Reittier schneller
+
+# en: Void Charm
+item.charm_void.name=Leere-Talisman
+
+# en: Saves you from falling into the void
+item.charm_void.tooltip=Bewahrt dich vor dem Sturz in die Leere
+
+# en: Water Charm
+item.charm_water.name=Wassertalisman
+
+# en: Drowning protection while carrying
+item.charm_water.tooltip=Schutz vor Ertrinken, solange du ihn trägst
+
+# en: Wing Charm
+item.charm_wing.name=Flügeltalisman
+
+# en: Gives slowfall after 6 blocks
+item.charm_wing.tooltip=Sanfter Fall nach 6 Blöcken
+
+# en: Sack of Holding
+item.chest_sack.name=Sack des Haltens
+
+# en: Item Stacks: 
+item.chest_sack.tooltip=Stapel:
+
+# en: Only works on inventories
+item.chest_sack_empty.inventory=Geht nur mit Behältern
+
+# en: Empty Sack of Holding
+item.chest_sack_empty.name=Leerer Sack des Haltens
+
+# en: Transport a container with its contents
+item.chest_sack_empty.tooltip=Trägt einen Behälter samt Inhalt
+
+# en: Corrupted Chorus Fruit
+item.corrupted_chorus.name=Verdorbene Chorusfrucht
+
+# en: Inventory Crafting Table
+item.crafting_food.name=Inventar-Werkbank
+
+# en: Eat to Upgrade your inventory
+item.crafting_food.tooltip=Essen, um dein Inventar zu erweitern
+
+# en: Crystal Axe
+item.crystal_axe.guide=Kristallaxt
+
+# en: Crystal Hoe
+item.crystal_hoe.guide=Kristallhacke
+
+# en: Crystal Pickaxe
+item.crystal_pickaxe.guide=Kristallspitzhacke
+
+# en: Crystal Shovel
+item.crystal_spade.guide=Kristallschaufel
+
+# en: Crystal Shovel
+item.crystal_spade.name=Kristallschaufel
+
+# en: Crystal Sword
+item.crystal_sword.guide=Kristallschwert
+
+# en: Crystallized Amber
+item.crystallized_amber.name=Kristallisierter Bernstein
+
+# en: Crafting material
+item.crystallized_amber.tooltip=Material zum Herstellen
+
+# en: Crystal made from an obsidian alloy.  Crafting material
+item.crystallized_obsidian.guide=Kristall aus einer Obsidianlegierung. Material zum Herstellen
+
+# en: Crystallized Obsidian
+item.crystallized_obsidian.name=Kristallisierter Obsidian
+
+# en: Crafting material
+item.crystallized_obsidian.tooltip=Material zum Herstellen
+
+# en: Use the mouse wheel while sneaking to rotate
+item.cyclic_wand.shifting=Beim Schleichen mit dem Mausrad drehen
+
+# en: Max Range: 
+item.cyclic_wand.tooltiprange=Max. Reichweite:
+
+# en: Advanced long range building tool
+item.cyclic_wand_build.guide=Fortgeschrittenes Bauwerkzeug für große Entfernungen
+
+# en: Ranged Building Scepter
+item.cyclic_wand_build.name=Fern-Bauzepter
+
+# en: Dropper Minecart
+item.dropper_minecart.name=Spenderlore
+
+# en: Mining Dynamite
+item.dynamite_mining.name=Bergbau-Dynamit
+
+# en: Combat Dynamite
+item.dynamite_safe.name=Kampf-Dynamit
+
+# en: Does not break blocks or hurt players
+item.dynamite_safe.tooltip=Zerstört keine Blöcke und verletzt keine Spieler
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_axe.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Axe
+item.emerald_axe.name=Smaragdaxt
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_boots.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Boots
+item.emerald_boots.name=Smaragdstiefel
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_chestplate.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Chestplate
+item.emerald_chestplate.name=Smaragdharnisch
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_helmet.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Helmet
+item.emerald_helmet.name=Smaragdhelm
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_hoe.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Hoe
+item.emerald_hoe.name=Smaragdhacke
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_leggings.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Leggings
+item.emerald_leggings.name=Smaragdbeinschutz
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_pickaxe.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Pickaxe
+item.emerald_pickaxe.name=Smaragdspitzhacke
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_spade.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Shovel
+item.emerald_spade.name=Smaragdschaufel
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_sword.guide=Wie Diamant, aber besser verzauberbar
+
+# en: Emerald Sword
+item.emerald_sword.name=Smaragdschwert
+
+# en: Emerald Gear
+item.emeraldgear.title=Smaragdausrüstung
+
+# en: Duskflame Hex
+item.ender_blaze.name=Dämmerflammen-Fluch
+
+# en: Charge and launch dark fireballs
+item.ender_blaze.tooltip=Dunkle Feuerkugeln aufladen und abfeuern
+
+# en: Spawner Seeker
+item.ender_dungeon.name=Spawnersucher
+
+# en: No spawners in range
+item.ender_dungeon.notfound=Keine Spawner in Reichweite
+
+# en: Searches out the nearest spawner
+item.ender_dungeon.tooltip=Spürt den nächsten Spawner auf
+
+# en: Solid Ender Eye
+item.ender_eye_orb.name=Festes Enderauge
+
+# en: Reuseable ender eye for finding strongholds
+item.ender_eye_orb.tooltip=Wiederverwendbares Enderauge zum Finden von Festungen
+
+# en: Alluring Fishhook
+item.ender_fishing.name=Lockender Angelhaken
+
+# en: Longrange Speed Fishing
+item.ender_fishing.tooltip=Schnelles Angeln auf große Entfernung
+
+# en: Engraved Thunder
+item.ender_lightning.name=Gravierter Donner
+
+# en: Charge and launch lightning orbs
+item.ender_lightning.tooltip=Blitzkugeln aufladen und abfeuern
+
+# en: Ender Orb Translocator
+item.ender_pearl_mounted.name=Ender-Kugel-Transporter
+
+# en: Reuseable ender pearl that carries you
+item.ender_pearl_mounted.tooltip=Wiederverwendbare Enderperle, die dich mitnimmt
+
+# en: Ender Orb
+item.ender_pearl_reuse.name=Ender-Kugel
+
+# en: Reuseable ender pearl
+item.ender_pearl_reuse.tooltip=Wiederverwendbare Enderperle
+
+# en: Frost Bringer
+item.ender_snow.name=Frostbringer
+
+# en: Rapid-fire snow and ice
+item.ender_snow.tooltip=Schnellfeuer mit Schnee und Eis
+
+# en: Dynamite I
+item.ender_tnt_1.name=Dynamit I
+
+# en: 1/3 power of creeper
+item.ender_tnt_1.tooltip=1/3 der Kraft eines Creepers
+
+# en: 2/3 power of creeper
+item.ender_tnt_2.guide=2/3 der Kraft eines Creepers
+
+# en: Dynamite II
+item.ender_tnt_2.name=Dynamit II
+
+# en: 2/3 power of creeper
+item.ender_tnt_2.tooltip=2/3 der Kraft eines Creepers
+
+# en: Same power as creeper
+item.ender_tnt_3.guide=So stark wie ein Creeper
+
+# en: Dynamite III
+item.ender_tnt_3.name=Dynamit III
+
+# en: Same power as creeper
+item.ender_tnt_3.tooltip=So stark wie ein Creeper
+
+# en: 1/3 power of charged creeper; Same strength as TNT
+item.ender_tnt_4.guide=1/3 der Kraft eines geladenen Creepers; so stark wie TNT
+
+# en: Dynamite IV
+item.ender_tnt_4.name=Dynamit IV
+
+# en: 1/3 power of charged creeper; Same strength as TNT
+item.ender_tnt_4.tooltip=1/3 der Kraft eines geladenen Creepers; so stark wie TNT
+
+# en: 2/3 power of charged creeper
+item.ender_tnt_5.guide=2/3 der Kraft eines geladenen Creepers
+
+# en: Dynamite V
+item.ender_tnt_5.name=Dynamit V
+
+# en: 2/3 power of charged creeper
+item.ender_tnt_5.tooltip=2/3 der Kraft eines geladenen Creepers
+
+# en: Dynamite VI
+item.ender_tnt_6.name=Dynamit VI
+
+# en: Throwing Torch
+item.ender_torch.name=Wurffackel
+
+# en: Throwable Torch
+item.ender_torch.tooltip=Werfbare Fackel
+
+# en: Antimatter Evaporator
+item.ender_water.name=Antimaterie-Verdampfer
+
+# en: Vaporize nearby liquid
+item.ender_water.tooltip=Verdampft Flüssigkeiten in der Nähe
+
+# en: Enhanced Shears
+item.ender_wool.name=Verstärkte Schere
+
+# en: Launches magic shears
+item.ender_wool.tooltip=Schießt magische Scheren ab
+
+# en: Evoker Fang
+item.evoker_fang.name=Magierfangzahn
+
+# en: Summons the secret magic of the Evoker Illager
+item.evoker_fang.tooltip=Ruft die geheime Magie des Magiers herbei
+
+# en: Does not burn players or destroy blocks.
+item.fire_dark.guide=Verbrennt keine Spieler und zerstört keine Blöcke.
+
+# en: Used for Duskflame Hex
+item.fire_dark_anim.guide=Für den Dämmerflammen-Fluch
+
+# en: Duskflame Essence
+item.fire_dark_anim.name=Dämmerflammen-Essenz
+
+# en: Used for Duskflame Hex
+item.fire_dark_anim.tooltip=Für den Dämmerflammen-Fluch
+
+# en: Extinguish all nearby fire.
+item.fire_killer.guide=Löscht alles Feuer in der Nähe.
+
+# en: Fire Slayer
+item.fire_killer.name=Feuertöter
+
+# en: Extinguish nearby fire
+item.fire_killer.tooltip=Löscht Feuer in der Nähe
+
+# en: Apple of Lofty Stature
+item.food_step.name=Apfel der stattlichen Größe
+
+# en: Climbing Gloves
+item.glove_climb.name=Klettenhandschuhe
+
+# en: Climb any vertical surface
+item.glove_climb.tooltip=Jede senkrechte Fläche hochklettern
+
+# en: Glowing Chorus Fruit
+item.glowing_chorus.name=Leuchtende Chorusfrucht
+
+# en: Vision Helmet
+item.glowing_helmet.name=Sichthelm
+
+# en: Grants night vision
+item.glowing_helmet.tooltip=Gewährt Nachtsicht
+
+# en: Gold Furnace Minecart
+item.gold_furnace_minecart.name=Gold-Antriebslore
+
+# en: Does not lose momentum while fueled
+item.gold_furnace_minecart.tooltip=Verliert keinen Schwung, solange sie Brennstoff hat
+
+# en: Gold Minecart
+item.gold_minecart.name=Goldlore
+
+# en: Higher max speed, and less drag when carrying
+item.gold_minecart.tooltip=Höchstgeschwindigkeit höher, weniger Widerstand mit Ladung
+
+# en: Cyclic Guide Book
+item.guide.name=Cyclic-Handbuch
+
+# en: Heart Container
+item.heart_food.name=Herzbehälter
+
+# en: +1 Heart
+item.heart_food.tooltip=+1 Herz
+
+# en: A permanent health downgrade. 
+item.heart_toxic.guide=Senkt die Gesundheit dauerhaft.
+
+# en: Empty Heart Container
+item.heart_toxic.name=Leerer Herzbehälter
+
+# en: -1 Heart
+item.heart_toxic.tooltip=-1 Herz
+
+# en: Horse Upgrade: Health
+item.horse_upgrade_health.effect=Pferde-Upgrade: Gesundheit
+
+# en: A permanent health upgrade
+item.horse_upgrade_health.guide=Erhöht die Gesundheit dauerhaft
+
+# en: Diamond Carrot
+item.horse_upgrade_health.name=Diamantkarotte
+
+# en: Increase jump height of your horse
+item.horse_upgrade_jump.effect=Dein Pferd springt höher
+
+# en: A permanent stackable jump increase for your horse.
+item.horse_upgrade_jump.guide=Dauerhaft höhere Sprungkraft für dein Pferd, mehrfach anwendbar.
+
+# en: Ender Carrot
+item.horse_upgrade_jump.name=Enderkarotte
+
+# en: Increase horse speed slightly
+item.horse_upgrade_speed.effect=Dein Pferd wird etwas schneller
+
+# en: Redstone Carrot
+item.horse_upgrade_speed.name=Redstone-Karotte
+
+# en: Turns your horse into a Zombie Horse
+item.horse_upgrade_type.effect=Verwandelt dein Pferd in ein Zombiepferd
+
+# en: Infected Carrot
+item.horse_upgrade_type.name=Infizierte Karotte
+
+# en: Change horse variant color
+item.horse_upgrade_variant.effect=Ändert Farbe und Muster des Pferdes
+
+# en: Lapis Carrot
+item.horse_upgrade_variant.name=Lapiskarotte
+
+# en: Inventory Upgrade
+item.inventory_food.name=Inventar-Erweiterung
+
+# en: Eat to Upgrade your inventory
+item.inventory_food.tooltip=Essen, um dein Inventar zu erweitern
+
+# en: Fire a randomly coloured beam
+item.laser_cannon.guide=Verschießt einen Strahl in zufälliger Farbe
+
+# en: Rainbow Cannon
+item.laser_cannon.name=Regenbogenkanone
+
+# en: Fire a randomly coloured beam
+item.laser_cannon.tooltip=Verschießt einen Strahl in zufälliger Farbe
+
+# en: Saved 
+item.location.saved=Gespeichert
+
+# en: Monster Ball
+item.magic_net.name=Monsterball
+
+# en: Throw at a living entity to capture
+item.magic_net.tooltip=Auf ein Lebewesen werfen, um es einzufangen
+
+# en: Mattock
+item.mattock.name=Breithacke
+
+# en: 3x3 mining; equal parts shovel and pickaxe
+item.mattock.tooltip=Abbau 3x3; halb Schaufel, halb Spitzhacke
+
+# en: Stone mining level with improved stats
+item.netherbrick_axe.guide=Abbaustufe von Stein, aber bessere Werte
+
+# en: Nether Axe
+item.netherbrick_axe.name=Netheraxt
+
+# en: Stone mining level with improved stats
+item.netherbrick_hoe.guide=Abbaustufe von Stein, aber bessere Werte
+
+# en: Nether Hoe
+item.netherbrick_hoe.name=Netherhacke
+
+# en: Stone mining level with improved stats
+item.netherbrick_pickaxe.guide=Abbaustufe von Stein, aber bessere Werte
+
+# en: Nether Pickaxe
+item.netherbrick_pickaxe.name=Netherspitzhacke
+
+# en: Stone mining level with improved stats
+item.netherbrick_spade.guide=Abbaustufe von Stein, aber bessere Werte
+
+# en: Nether Shovel
+item.netherbrick_spade.name=Netherschaufel
+
+# en: Invalid position, Lever not found
+item.password_remote.invalid=Ungültige Position, kein Hebel gefunden
+
+# en: Remote Lever
+item.password_remote.name=Fernhebel
+
+# en: Off
+item.password_remote.powered.false=Aus
+
+# en: On
+item.password_remote.powered.true=An
+
+# en: Position Saved
+item.password_remote.saved=Position gespeichert
+
+# en: Created using plant matter in the Hydrator
+item.peat_biomass.guide=Entsteht im Befeuchter aus Pflanzenmaterial
+
+# en: Biomass
+item.peat_biomass.name=Biomasse
+
+# en: Used to create Peat Bog
+item.peat_biomass.tooltip=Damit entsteht Torfmoor
+
+# en: Peat
+item.peat_fuel.name=Torf
+
+# en: Create energy in a Peat-fired Generator
+item.peat_fuel.tooltip=Erzeugt Energie im Torfgenerator
+
+# en: Enriched Peat
+item.peat_fuel_enriched.name=Angereicherter Torf
+
+# en: Create energy in a Peat-fired Generator
+item.peat_fuel_enriched.tooltip=Erzeugt Energie im Torfgenerator
+
+# en: Blinded
+item.potion.blindness.guide=Blind
+
+# en: Continually bounce and gain momentum
+item.potion.bounce.guide=Ständig hüpfen und Schwung holen
+
+# en: Randomly drop items whenever you move
+item.potion.butter.guide=Bei jeder Bewegung zufällig Gegenstände fallen lassen
+
+# en: No damage from ender pearl throws
+item.potion.ender.guide=Kein Schaden beim Werfen von Enderperlen
+
+# en: Frost walk over water with magic cold
+item.potion.frostwalker.guide=Mit magischer Kälte über Wasser gehen
+
+# en: Haste for improved mining speed
+item.potion.haste.guide=Eile: schneller abbauen
+
+# en: Temporary boost to max health
+item.potion.healthboost.guide=Vorübergehend mehr maximale Gesundheit
+
+# en: Levitate out of control
+item.potion.levitation.guide=Unkontrolliert schweben
+
+# en: Pull items and exp towards you
+item.potion.magnet.guide=Zieht Gegenstände und Erfahrung zu dir
+
+# en: Resistance for standard combat defense
+item.potion.resistance.guide=Resistenz: Schutz im normalen Kampf
+
+# en: Food is satisfied completely
+item.potion.saturation.guide=Völlig satt
+
+# en: Reduces fall speed just like a parachute
+item.potion.slowfall.guide=Langsamer fallen, wie mit einem Fallschirm
+
+# en: Place snow wherever you walk
+item.potion.snow.guide=Wo du gehst, entsteht Schnee
+
+# en: Increase swim speed well beyond normal
+item.potion.swim.guide=Viel schneller schwimmen als normal
+
+# en: Walk on water
+item.potion.waterwalk.guide=Auf Wasser gehen
+
+# en: Withered
+item.potion.wither.guide=Ausgedörrt
+
+# en: Crystallized Obsidian Boots
+item.purple_boots.name=Kristallobsidian-Stiefel
+
+# en: Stronger than diamond, comes pre-enchanted with Protection.  
+item.purple_chestplate.guide=Stärker als Diamant, schon mit Schutz verzaubert.
+
+# en: Crystallized Obsidian Chestplate
+item.purple_chestplate.name=Kristallobsidian-Harnisch
+
+# en: Crystallized Obsidian Helmet
+item.purple_helmet.name=Kristallobsidian-Helm
+
+# en: Stronger than diamond, comes pre-enchanted with Mending. 
+item.purple_leggings.guide=Stärker als Diamant, schon mit Reparatur verzaubert.
+
+# en: Crystallized Obsidian Leggings
+item.purple_leggings.name=Kristallobsidian-Beinschutz
+
+# en: Target Dummy Spawner
+item.robot_spawner.name=Übungspuppen-Spawner
+
+# en: Ender Sack
+item.sack_ender.name=Endersack
+
+# en: Portable Ender Chest
+item.sack_ender.tooltip=Tragbare Endertruhe
+
+# en: Worse than stone but better than wood
+item.sandstone_axe.guide=Schlechter als Stein, aber besser als Holz
+
+# en: Sandstone Axe
+item.sandstone_axe.name=Sandsteinaxt
+
+# en: Worse than stone but better than wood
+item.sandstone_hoe.guide=Schlechter als Stein, aber besser als Holz
+
+# en: Sandstone Hoe
+item.sandstone_hoe.name=Sandsteinhacke
+
+# en: Worse than stone but better than wood
+item.sandstone_pickaxe.guide=Schlechter als Stein, aber besser als Holz
+
+# en: Sandstone Pickaxe
+item.sandstone_pickaxe.name=Sandsteinspitzhacke
+
+# en: Worse than stone but better than wood
+item.sandstone_spade.guide=Schlechter als Stein, aber besser als Holz
+
+# en: Sandstone Shovel
+item.sandstone_spade.name=Sandsteinschaufel
+
+# en: Sandstone Sword
+item.sandstone_sword.name=Sandsteinschwert
+
+# en: Sandstone Gear
+item.sandstonegear.title=Sandsteinausrüstung
+
+# en: Obsidian Shears
+item.shears_obsidian.name=Obsidianschere
+
+# en: Reinforced durability
+item.shears_obsidian.tooltip=Verstärkte Haltbarkeit
+
+# en: Press Shift for more info
+item.shift=Umschalt drücken für mehr Infos
+
+# en: Rainbow Crayon
+item.sign_editor.name=Regenbogen-Wachsmalstift
+
+# en: Edit sign text, colour, and font
+item.sign_editor.tooltip=Schildtext, Farbe und Schrift bearbeiten
+
+# en: Sleeping Mat
+item.sleeping_mat.name=Schlafmatte
+
+# en: A portable bed
+item.sleeping_mat.tooltip=Ein tragbares Bett
+
+# en: Right-Click to toggle: 
+item.sleeping_mat.tooltip.info=Rechtsklick zum Umschalten:
+
+# en: Spawnpoint Off
+item.sleeping_mat.tooltip.off=Spawnpunkt aus
+
+# en: Sets Spawnpoint
+item.sleeping_mat.tooltip.on=Setzt den Spawnpunkt
+
+# en: Trying to sleep...
+item.sleeping_mat.trying=Versuche zu schlafen ...
+
+# en: Slingshot
+item.slingshot_weapon.name=Steinschleuder
+
+# en: Fires pebbles
+item.slingshot_weapon.tooltip=Verschießt Kiesel
+
+# en: Soulstone
+item.soulstone.name=Seelenstein
+
+# en:  has revived using a Soulstone
+item.soulstone.used= wurde mit einem Seelenstein wiederbelebt
+
+# en: Magic Bean
+item.sprout_seed.name=Zauberbohne
+
+# en: Grow to harvest random junk and treasure
+item.sprout_seed.tooltip=Wachsen lassen und zufälligen Kram und Schätze ernten
+
+# en: Stone Minecart
+item.stone_minecart.name=Steinlore
+
+# en: Carry one block, unload with activator rail
+item.stone_minecart.tooltip=Trägt einen Block, entladen mit Aktivierungsschiene
+
+# en: Tiny stone for a slingshot
+item.stone_pebble.guide=Kleiner Stein für die Steinschleuder
+
+# en: Pebble
+item.stone_pebble.name=Kiesel
+
+# en: Tiny stone for a slingshot
+item.stone_pebble.tooltip=Kleiner Stein für die Steinschleuder
+
+# en: Dump
+item.storage_bag.deposit=Ausleeren
+
+# en: Hit deposit is disabled
+item.storage_bag.disabled=Einlagern per Schlag ist abgeschaltet
+
+# en: Merge
+item.storage_bag.merge=Zusammenführen
+
+# en: Storage Bag
+item.storage_bag.name=Aufbewahrungsbeutel
+
+# en: Nothing
+item.storage_bag.nothing=Nichts
+
+# en: Gather everything picked up
+item.storage_bag.pickup.everything=Alles Aufgehobene einsammeln
+
+# en: Gather items matching contents
+item.storage_bag.pickup.filter=Gegenstände wie im Inhalt einsammeln
+
+# en: Bag will gather nothing
+item.storage_bag.pickup.nothing=Der Beutel sammelt nichts ein
+
+# en: Items moved: 
+item.storage_bag.success=Gegenstände verschoben:
+
+# en: Item Stacks: 
+item.storage_bag.tooltip=Stapel:
+
+# en: Hit Deposit Mode: 
+item.storage_bag.tooltip2=Einlagern per Schlag:
+
+# en: Sword of Evasion
+item.sword_ender.name=Schwert des Ausweichens
+
+# en: Blocking shoots an ender pearl
+item.sword_ender.tooltip=Blocken verschießt eine Enderperle
+
+# en: Sword of Decay
+item.sword_slowness.name=Schwert des Verfalls
+
+# en: Blocking shoots a slowness splash potion
+item.sword_slowness.tooltip=Blocken verschießt einen Wurftrank der Langsamkeit
+
+# en: Sword of Atrophy
+item.sword_weakness.name=Schwert der Auszehrung
+
+# en: Blocking shoots a weakness splash potion
+item.sword_weakness.tooltip=Blocken verschießt einen Wurftrank der Schwäche
+
+# en: Automatic Torch
+item.tool_auto_torch.name=Automatische Fackel
+
+# en: Torches the darkness while in your inventory
+item.tool_auto_torch.tooltip=Setzt Fackeln ins Dunkle, solange sie im Inventar ist
+
+# en: Rod of Elevation
+item.tool_elevate.name=Stab der Erhebung
+
+# en: Garden Scythe
+item.tool_harvest_crops.name=Gartensense
+
+# en: Harvest and replant large areas
+item.tool_harvest_crops.tooltip=Große Flächen ernten und neu pflanzen
+
+# en: Harvests all nearby leaves.
+item.tool_harvest_leaves.guide=Erntet alles Laub in der Nähe.
+
+# en: Tree Scythe
+item.tool_harvest_leaves.name=Baumsense
+
+# en: Mass leaf removal
+item.tool_harvest_leaves.tooltip=Laub in Massen entfernen
+
+# en: Brush Scythe
+item.tool_harvest_weeds.name=Gestrüppsense
+
+# en: Chop areas of weeds and flowers
+item.tool_harvest_weeds.tooltip=Unkraut und Blumen flächig abmähen
+
+# en: Player Launcher
+item.tool_launcher.name=Spielerschleuder
+
+# en: Mount any entity that is not normally mountable.
+item.tool_mount.guide=Auf jedes Lebewesen aufsteigen, auf das man sonst nicht kann.
+
+# en: Stirrups
+item.tool_mount.name=Steigbügel
+
+# en: Inverted Stirrups
+item.tool_mount_inverse.name=Umgekehrte Steigbügel
+
+# en: Prospector
+item.tool_prospector.name=Erzsucher
+
+# en: Detects ores in a straight line
+item.tool_prospector.tooltip=Findet Erze in gerader Linie
+
+# en: Piston Scepter
+item.tool_push.name=Kolbenzepter
+
+# en: Block Randomizer
+item.tool_randomize.name=Block-Zufallsmischer
+
+# en: Randomize selected blocks.  Left click to resize.
+item.tool_randomize.tooltip=Gewählte Blöcke zufällig mischen. Linksklick zum Ändern der Größe.
+
+# en: Wooden Wrench
+item.tool_rotate.name=Holzschraubenschlüssel
+
+# en: Rotates simple blocks/machines if they are able
+item.tool_rotate.tooltip=Dreht einfache Blöcke/Maschinen, wenn sie das können
+
+# en: Nothing can spawn here
+item.tool_spawn_inspect.empty=Hier kann nichts spawnen
+
+# en: Spawn Detector
+item.tool_spawn_inspect.name=Spawn-Detektor
+
+# en: Click on the top side of a block
+item.tool_spawn_inspect.up=Auf die Oberseite eines Blocks klicken
+
+# en: Cavefinder
+item.tool_spelunker.name=Höhlenfinder
+
+# en: Search for underground caves
+item.tool_spelunker.tooltip=Sucht nach unterirdischen Höhlen
+
+# en: Standard Exchange Scepter
+item.tool_swap.name=Normales Austauschzepter
+
+# en: Gentle Exchange Scepter
+item.tool_swap_match.name=Sanftes Austauschzepter
+
+# en: Torch launcher
+item.tool_torch_launcher.name=Fackelwerfer
+
+# en: Spawns in a torch wherever it lands
+item.tool_torch_launcher.tooltip=Wo sie landet, entsteht eine Fackel
+
+# en: Merchant Almanac
+item.tool_trade.name=Händleralmanach
+
+# en: Ender Wing Prime
+item.tool_warp_home.name=Enderschwinge Prime
+
+# en: Teleport to your personal spawn point
+item.tool_warp_home.tooltip=Teleportiert dich zu deinem eigenen Spawnpunkt
+
+# en: Ender Wing
+item.tool_warp_spawn.name=Enderschwinge
+
+# en: Teleport to world-spawn
+item.tool_warp_spawn.tooltip=Teleportiert dich zum Weltspawn
+
+# en: Turret Minecart
+item.turret_minecart.name=Geschützlore
+
+# en: Confuse nearby hostiles so they attack each other
+item.wand_hypno.guide=Verwirrt feindliche Kreaturen in der Nähe, sodass sie sich gegenseitig angreifen
+
+# en: Chaos Reaper
+item.wand_hypno.name=Chaos-Schnitter
+
+# en: Confuse nearby hostiles so they attack each other
+item.wand_hypno.tooltip=Verwirrt feindliche Kreaturen in der Nähe, sodass sie sich gegenseitig angreifen
+
+# en: Spawns homing missiles at nearby hostile targets
+item.wand_missile.guide=Schießt zielsuchende Geschosse auf feindliche Kreaturen in der Nähe
+
+# en: Spirit Seeker
+item.wand_missile.name=Geistersucher
+
+# en: Spawns homing missiles at nearby hostile targets
+item.wand_missile.tooltip=Schießt zielsuchende Geschosse auf feindliche Kreaturen in der Nähe
+
+# en: Water Froster
+item.water_freezer.name=Wasserfroster
+
+# en: Freeze nearby water into ice
+item.water_freezer.tooltip=Friert Wasser in der Nähe zu Eis
+
+# en: Water Spreader
+item.water_spreader.name=Wasserverteiler
+
+# en: Replace nearby flowing water with source water
+item.water_spreader.tooltip=Ersetzt fließendes Wasser in der Nähe durch Wasserquellen
+
+# en: Cyclic
+itemGroup.cyclicmagic=Cyclic
+
+# en: Cyclic Keybindings
+key.categories.inventorycontrol=Cyclic-Tastenbelegung
+
+# en: Row Shift Down
+key.columnbardown=Reihe nach unten schieben
+
+# en: Row Shift Up
+key.columnbarup=Reihe nach oben schieben
+
+# en: Item Shift Down
+key.columnshiftdown=Gegenstand nach unten schieben
+
+# en: Item Shift Up
+key.columnshiftup=Gegenstand nach oben schieben
+
+# en: Inventory Crafting (if unlocked)
+key.keyExtraCraftin=Inventar-Werkbank (wenn freigeschaltet)
+
+# en: Extended Inventory (if unlocked)
+key.keyExtraInvo=Erweitertes Inventar (wenn freigeschaltet)
+
+# en: Extended Inventory Tool Belt (if unlocked)
+key.keyWheel=Werkzeuggürtel des erweiterten Inventars (wenn freigeschaltet)
+
+# en: Lingering Potion of Bouncing
+lingering_potion.effect.bounce=Verweiltrank des Hüpfens
+
+# en: Lingering Potion of Butterfingers
+lingering_potion.effect.butter=Verweiltrank der Tollpatschigkeit
+
+# en: Lingering Potion of Butterfingers II
+lingering_potion.effect.butter2=Verweiltrank der Tollpatschigkeit II
+
+# en: Lingering Potion of Ender
+lingering_potion.effect.ender=Verweiltrank der Ender-Aura
+
+# en: Lingering Potion of Frostwalking
+lingering_potion.effect.frostwalker=Verweiltrank des Eisläufers
+
+# en: Lingering Potion of Haste
+lingering_potion.effect.haste2=Verweiltrank der Eile
+
+# en: Lingering Potion of Health Boost
+lingering_potion.effect.healthboost=Verweiltrank der Extraenergie
+
+# en: Lingering Potion of Magnetism
+lingering_potion.effect.magnet=Verweiltrank des Magnetismus
+
+# en: Lingering Potion of Resistance
+lingering_potion.effect.resistance2=Verweiltrank der Resistenz
+
+# en: Lingering Potion of Saturation
+lingering_potion.effect.saturation=Verweiltrank der Sättigung
+
+# en: Lingering Potion of Slowfall
+lingering_potion.effect.slowfall=Verweiltrank des sanften Falls
+
+# en: Lingering Potion of Snow
+lingering_potion.effect.snow=Verweiltrank des Schnees
+
+# en: Lingering Potion of Swim Speed
+lingering_potion.effect.swim=Verweiltrank der Schwimmgeschwindigkeit
+
+# en: Lingering Potion of Swim Speed II
+lingering_potion.effect.swim2=Verweiltrank der Schwimmgeschwindigkeit II
+
+# en: Lingering Potion of Waterwalking
+lingering_potion.effect.waterwalk=Verweiltrank des Wasserlaufens
+
+# en: Lingering Potion of Wither
+lingering_potion.effect.wither=Verweiltrank der Ausdörrung
+
+# en: Inventory Crafting still locked
+locked.crafting=Inventar-Werkbank noch gesperrt
+
+# en: Extended Inventory still locked
+locked.extended=Erweitertes Inventar noch gesperrt
+
+# en: Fuel: 
+minecart.fuel=Brennstoff:
+
+# en: Bouncy
+potion.bounce=Hüpfend
+
+# en: Butterfingers
+potion.butter=Tollpatschigkeit
+
+# en: Butterfingers!  Dropped something when you moved.
+potion.butter.oops=Tollpatsch! Beim Bewegen etwas fallen gelassen.
+
+# en: Potion of Bouncing
+potion.effect.bounce=Trank des Hüpfens
+
+# en: Potion of Butterfingers
+potion.effect.butter=Trank der Tollpatschigkeit
+
+# en: Potion of Butterfingers II
+potion.effect.butter2=Trank der Tollpatschigkeit II
+
+# en: Potion of Ender
+potion.effect.ender=Trank der Ender-Aura
+
+# en: Potion of Frostwalking
+potion.effect.frostwalker=Trank des Eisläufers
+
+# en: Potion of Haste
+potion.effect.haste2=Trank der Eile
+
+# en: Potion of Health Boost
+potion.effect.healthboost=Trank der Extraenergie
+
+# en: Potion of Magnetism
+potion.effect.magnet=Trank des Magnetismus
+
+# en: Potion of Resistance
+potion.effect.resistance2=Trank der Resistenz
+
+# en: Potion of Saturation
+potion.effect.saturation=Trank der Sättigung
+
+# en: Potion of Slowfall
+potion.effect.slowfall=Trank des sanften Falls
+
+# en: Potion of Snow
+potion.effect.snow=Trank des Schnees
+
+# en: Potion of Swim Speed
+potion.effect.swim=Trank der Schwimmgeschwindigkeit
+
+# en: Potion of Swim Speed II
+potion.effect.swim2=Trank der Schwimmgeschwindigkeit II
+
+# en: Potion of Waterwalking
+potion.effect.waterwalk=Trank des Wasserlaufens
+
+# en: Potion of Wither
+potion.effect.wither=Trank der Ausdörrung
+
+# en: Ender Aura
+potion.ender=Ender-Aura
+
+# en: Frost Walker
+potion.frostwalker=Eisläufer
+
+# en: Magnet
+potion.magnet=Magnet
+
+# en: Saturation
+potion.saturation=Sättigung
+
+# en: Slowfall
+potion.slowfall=Sanfter Fall
+
+# en: Snow
+potion.snow=Schnee
+
+# en: Swim Speed
+potion.swimspeed=Schwimmgeschwindigkeit
+
+# en: Waterwalking
+potion.waterwalk=Wasserlaufen
+
+# en: Transfer Rate
+pump.rate=Übertragungsrate
+
+# en: Alpha Transparency
+screen.alpha=Alpha-Transparenz
+
+# en: Blue
+screen.blue=Blau
+
+# en: Font
+screen.font=Schrift
+
+# en: Font Size
+screen.fontsize=Schriftgröße
+
+# en: Green
+screen.green=Grün
+
+# en: Text Alignment
+screen.justification=Textausrichtung
+
+# en: Block Offset
+screen.offset=Blockversatz
+
+# en: Padding
+screen.padding=Innenabstand
+
+# en: Red
+screen.red=Rot
+
+# en: Style
+screen.style=Stil
+
+# en: Normal
+screen.style0=Normal
+
+# en: Max
+screen.style2=Max.
+
+# en: Horizontal Padding
+screen.x=Waagerechter Abstand
+
+# en: Vertical Padding
+screen.y=Senkrechter Abstand
+
+# en: Flying: 
+screentext.flying.seconds=Fliegen:
+
+# en: NoClip: 
+screentext.noclip.seconds=NoClip:
+
+# en: Height
+slider.height.tooltip=Höhe
+
+# en: Size
+slider.size.tooltip=Größe
+
+# en: No pebbles left
+slingshot.ammoempty=Keine Kiesel mehr
+
+# en: Ghost Mode
+spell.ghost.name=Geistmodus
+
+# en: Open Wand container inventory (Used for Reach spell)
+spell.inventory.info=Inventar des Zauberstabs öffnen (für den Reichweite-Zauber)
+
+# en: Inventory
+spell.inventory.name=Inventar
+
+# en: Super jump based on facing direction
+spell.launch.info=Supersprung in Blickrichtung
+
+# en: Launch
+spell.launch.name=Abheben
+
+# en: Cannot toggle current spell
+spell.locked.current=Aktueller Zauber kann nicht umgeschaltet werden
+
+# en: Inventory spell cannot be disabled
+spell.locked.inventory=Inventar-Zauber kann nicht abgeschaltet werden
+
+# en: Cost: 
+spell.meta.cost=Kosten:
+
+# en: Disabled
+spell.meta.disabled=Deaktiviert
+
+# en: Enabled
+spell.meta.enabled=Aktiviert
+
+# en: Build circles
+spell.placecircle.info=Kreise bauen
+
+# en: Circle
+spell.placecircle.name=Kreis
+
+# en: Build a floor
+spell.placefloor.info=Einen Boden bauen
+
+# en: Floor
+spell.placefloor.name=Boden
+
+# en: Build in a line
+spell.placeline.info=In einer Linie bauen
+
+# en: Line
+spell.placeline.name=Linie
+
+# en: Build stairs
+spell.placestair.info=Treppen bauen
+
+# en: Stair
+spell.placestair.name=Treppe
+
+# en: Pull the targeted block (based on side hit)
+spell.pull.info=Den anvisierten Block heranziehen (je nach getroffener Seite)
+
+# en: Pull Block
+spell.pull.name=Block ziehen
+
+# en: Push the target away
+spell.push.info=Das Ziel wegstoßen
+
+# en: Push Block
+spell.push.name=Block schieben
+
+# en: Build at long range
+spell.reach.info=Auf große Entfernung bauen
+
+# en: Build
+spell.reach.name=Bauen
+
+# en: Build at range, always down
+spell.reachdown.info=Auf Entfernung bauen, immer nach unten
+
+# en: Build Down
+spell.reachdown.name=Nach unten bauen
+
+# en: Build Left
+spell.reachleft.name=Nach links bauen
+
+# en: Place Block
+spell.reachplace.name=Block setzen
+
+# en: Build Right
+spell.reachright.name=Nach rechts bauen
+
+# en: Build at range, always up
+spell.reachup.info=Auf Entfernung bauen, immer nach oben
+
+# en: Build Up
+spell.reachup.name=Nach oben bauen
+
+# en: Replacement
+spell.replacer.name=Ersetzen
+
+# en: Rotate the targeted block
+spell.rotate.info=Den anvisierten Block drehen
+
+# en: Rotation
+spell.rotate.name=Drehung
+
+# en: Move animals using a respawn egg
+spell.spawnegg.info=Tiere mit einem Spawn-Ei versetzen
+
+# en: Respawn Egg
+spell.spawnegg.name=Spawn-Ei
+
+# en: Splash Potion of Bouncing
+splash_potion.effect.bounce=Wurftrank des Hüpfens
+
+# en: Splash Potion of Butterfingers
+splash_potion.effect.butter=Wurftrank der Tollpatschigkeit
+
+# en: Splash Potion of Butterfingers II
+splash_potion.effect.butter2=Wurftrank der Tollpatschigkeit II
+
+# en: Splash Potion of Ender
+splash_potion.effect.ender=Wurftrank der Ender-Aura
+
+# en: Splash Potion of Frostwalking
+splash_potion.effect.frostwalker=Wurftrank des Eisläufers
+
+# en: Splash Potion of Haste
+splash_potion.effect.haste2=Wurftrank der Eile
+
+# en: Splash Potion of Health Boost
+splash_potion.effect.healthboost=Wurftrank der Extraenergie
+
+# en: Splash Potion of Magnetism
+splash_potion.effect.magnet=Wurftrank des Magnetismus
+
+# en: Splash Potion of Resistance
+splash_potion.effect.resistance2=Wurftrank der Resistenz
+
+# en: Splash Potion of Saturation
+splash_potion.effect.saturation=Wurftrank der Sättigung
+
+# en: Splash Potion of Slowfall
+splash_potion.effect.slowfall=Wurftrank des sanften Falls
+
+# en: Splash Potion of Snow
+splash_potion.effect.snow=Wurftrank des Schnees
+
+# en: Splash Potion of Swim Speed
+splash_potion.effect.swim=Wurftrank der Schwimmgeschwindigkeit
+
+# en: Splash Potion of Swim Speed II
+splash_potion.effect.swim2=Wurftrank der Schwimmgeschwindigkeit II
+
+# en: Splash Potion of Waterwalking
+splash_potion.effect.waterwalk=Wurftrank des Wasserlaufens
+
+# en: Splash Potion of Wither
+splash_potion.effect.wither=Wurftrank der Ausdörrung
+
+# en: Cannot cross dimensions
+teleport.dimension=Dimensionen können nicht überquert werden
+
+# en: Amber
+tile.amber.name=Bernstein
+
+# en: Apple Sprout
+tile.apple.name=Apfelspross
+
+# en: Plant below a leaf to grow
+tile.apple.tooltip=Unter Laub pflanzen, dann wächst er
+
+# en: End Aquamarine Ore
+tile.aquamarine_end_ore.name=End-Aquamarinerz
+
+# en: Nether Aquamarine Ore
+tile.aquamarine_nether_ore.name=Nether-Aquamarinerz
+
+# en: Auto Crafter
+tile.auto_crafter.name=Automatische Werkbank
+
+# en: Automated 3x3 crafting
+tile.auto_crafter.tooltip=Automatisches Herstellen 3x3
+
+# en: Packager
+tile.auto_packager.name=Verpacker
+
+# en: Bulk packaging with custom recipes
+tile.auto_packager.tooltip=Massenverpackung mit eigenen Rezepten
+
+# en: Battery
+tile.battery.name=Batterie
+
+# en: Stores energy (FE)
+tile.battery.tooltip=Speichert Energie (FE)
+
+# en: Infinite Battery
+tile.battery_infinite.name=Unendliche Batterie
+
+# en: Creative energy source
+tile.battery_infinite.tooltip=Energiequelle für den Kreativmodus
+
+# en: End Bauxite Ore
+tile.bauxite_end_ore.name=End-Bauxiterz
+
+# en: Nether Bauxite Ore
+tile.bauxite_nether_ore.name=Nether-Bauxiterz
+
+# en: All
+tile.beacon_potion.all=Alle
+
+# en: Ambient
+tile.beacon_potion.ambient=Umgebung
+
+# en: Creature
+tile.beacon_potion.creature=Lebewesen
+
+# en: Entity type filter
+tile.beacon_potion.entity.tooltip=Filter nach Art der Lebewesen
+
+# en: Use potions to generate beacon effects
+tile.beacon_potion.guide=Erzeugt mit Tränken Leuchtfeuer-Effekte
+
+# en: Monster
+tile.beacon_potion.monster=Monster
+
+# en: Pharos Beacon
+tile.beacon_potion.name=Pharos-Leuchtfeuer
+
+# en: Non-Players
+tile.beacon_potion.nonplayer=Keine Spieler
+
+# en: Players
+tile.beacon_potion.players=Spieler
+
+# en: Use potions to generate beacon effects
+tile.beacon_potion.tooltip=Erzeugt mit Tränken Leuchtfeuer-Effekte
+
+# en: Aqua
+tile.beacon_potion.water=Wasser
+
+# en: Displays a beacon beam when powered with redstone
+tile.beacon_redstone.guide=Zeigt einen Leuchtfeuerstrahl, wenn mit Redstone versorgt
+
+# en: Empty Beacon
+tile.beacon_redstone.name=Leeres Leuchtfeuer
+
+# en: Displays a beacon beam when powered with redstone
+tile.beacon_redstone.tooltip=Zeigt einen Leuchtfeuerstrahl, wenn mit Redstone versorgt
+
+# en: Biomass
+tile.biomass.name=Biomasse
+
+# en: Powered Diamond Anvil
+tile.block_anvil.name=Elektrischer Diamantamboss
+
+# en: Repair anything using Energy
+tile.block_anvil.tooltip=Repariert alles mit Energie
+
+# en: Magma Anvil
+tile.block_anvil_magma.name=Magmaamboss
+
+# en: Repair anything using Lava
+tile.block_anvil_magma.tooltip=Repariert alles mit Lava
+
+# en: Unchant Pylon
+tile.block_disenchanter.name=Entzauberungs-Pylon
+
+# en: Remove enchantments for a price
+tile.block_disenchanter.tooltip=Entfernt Verzauberungen gegen Bezahlung
+
+# en: Add enchantments using experience fluid and energy
+tile.block_enchanter.tooltip=Verzaubert mit flüssiger Erfahrung und Energie
+
+# en: Requires a fishing rod
+tile.block_fishing.invalidequip=Braucht eine Angel
+
+# en: Requires water on at least four sides.
+tile.block_fishing.invalidpos=Braucht auf mindestens vier Seiten Wasser.
+
+# en: Water
+tile.block_fishing.invalidpos.gui1=Wasser
+
+# en: not 
+tile.block_fishing.invalidpos.gui2=nicht
+
+# en: found
+tile.block_fishing.invalidpos.gui3=gefunden
+
+# en: Automatic Fishing Net
+tile.block_fishing.name=Automatisches Fischernetz
+
+# en: Fishing...
+tile.block_fishing.progress=Angeln ...
+
+# en: Forester
+tile.block_forester.name=Förster
+
+# en: Plants saplings and harvests logs
+tile.block_forester.tooltip=Pflanzt Setzlinge und erntet Stämme
+
+# en: Fragile Scaffolding
+tile.block_fragile.name=Zerbrechliches Gerüst
+
+# en: Decays over time; Place in mid-air.
+tile.block_fragile.tooltip=Zerfällt mit der Zeit; frei in die Luft setzen.
+
+# en: Responsive Scaffolding
+tile.block_fragile_auto.name=Reagierendes Gerüst
+
+# en: Replaceable Scaffolding
+tile.block_fragile_weak.name=Ersetzbares Gerüst
+
+# en: Hydrator
+tile.block_hydrator.name=Befeuchter
+
+# en: Infuses concrete and other blocks with water
+tile.block_hydrator.tooltip=Tränkt Beton und andere Blöcke mit Wasser
+
+# en: Ender Bookshelf
+tile.block_library.name=Ender-Bücherregal
+
+# en: Four drawers of deep enchantment storage
+tile.block_library.tooltip=Vier Schubladen als tiefer Verzauberungsspeicher
+
+# en: Ender Library
+tile.block_library_ctrl.name=Ender-Bibliothek
+
+# en: Surround this with Ender Bookshelves to deposit
+tile.block_library_ctrl.tooltip=Mit Ender-Bücherregalen umgeben, um einzulagern
+
+# en: A simple block breaker.  Breaks anything it faces.
+tile.block_miner.guide=Ein einfacher Blockbrecher. Zerstört alles vor sich.
+
+# en: Block Miner
+tile.block_miner.name=Blockabbauer
+
+# en: Simple Block breaker
+tile.block_miner.tooltip=Einfacher Blockbrecher
+
+# en: Ignored List
+tile.block_miner_smart. =Sperrliste
+
+# en: Controlled Miner
+tile.block_miner_smart.name=Gesteuerter Abbauer
+
+# en: Block Breaker with controls and tool slot
+tile.block_miner_smart.tooltip=Blockbrecher mit Steuerung und Werkzeugplatz
+
+# en: Block Miner Advanced
+tile.block_miner_tunnel.name=Fortgeschrittener Blockabbauer
+
+# en: 3x3 automated Block Breaker
+tile.block_miner_tunnel.tooltip=Automatischer Blockbrecher 3x3
+
+# en: Like a slightly advanced computerized sign
+tile.block_screen.guide=Wie ein etwas fortgeschrittenes Computerschild
+
+# en: Text Projector
+tile.block_screen.name=Textprojektor
+
+# en: Shearing Block
+tile.block_shears.name=Scherblock
+
+# en: Shear entities on collision
+tile.block_shears.tooltip=Schert Lebewesen bei Berührung
+
+# en: Soundproofing
+tile.block_soundproofing.name=Schalldämmung
+
+# en: Each block reduces sound within a radius of
+tile.block_soundproofing.tooltip=Jeder Block dämpft Geräusche im Umkreis von
+
+# en: Fluid Storage Tank
+tile.block_storeempty.name=Flüssigkeitstank
+
+# en: Stores up to 64 buckets of any liquid
+tile.block_storeempty.tooltip=Fasst bis zu 64 Eimer jeder Flüssigkeit
+
+# en: Change action type
+tile.block_user.action=Aktion ändern
+
+# en: Use
+tile.block_user.action0=Benutzen
+
+# en: Attack
+tile.block_user.action1=Angreifen
+
+# en: Input
+tile.block_user.input=Eingang
+
+# en: Automated User
+tile.block_user.name=Automatischer Benutzer
+
+# en: Output
+tile.block_user.output=Ausgang
+
+# en: Tick Delay
+tile.block_user.speed.tooltip=Tick-Verzögerung
+
+# en: Autonomous right-click activation using any item
+tile.block_user.tooltip=Selbsttätiger Rechtsklick mit jedem Gegenstand
+
+# en: Vertical Offset
+tile.block_user.yoffset=Senkrechter Versatz
+
+# en: Filter: 
+tile.block_vacuum.filter=Filter:
+
+# en: Item Collector
+tile.block_vacuum.name=Gegenstandssammler
+
+# en: A Vacuum Chest with a control list.
+tile.block_vacuum.tooltip=Eine Saugtruhe mit Steuerliste.
+
+# en: Workbench
+tile.block_workbench.name=Werkbank
+
+# en: A Crafting table that keeps its inventory
+tile.block_workbench.tooltip=Eine Werkbank, die ihr Inventar behält
+
+# en: End Boron Ore
+tile.boron_end_ore.name=End-Borerz
+
+# en: Nether Boron Ore
+tile.boron_nether_ore.name=Nether-Borerz
+
+# en: Structure Builder
+tile.builder_block.name=Bauwerkbauer
+
+# en: Automate building simple shapes
+tile.builder_block.tooltip=Baut einfache Formen automatisch
+
+# en: Flip Regions (purple is source, white is target)
+tile.builder_pattern.flip=Bereiche spiegeln (violett ist die Quelle, weiß das Ziel)
+
+# en: Toggle flip on axis
+tile.builder_pattern.flipaxis=Spiegeln an der Achse umschalten
+
+# en: Height Down
+tile.builder_pattern.heightdown=Höhe runter
+
+# en: Height Up
+tile.builder_pattern.heightup=Höhe hoch
+
+# en: Pattern Replicator
+tile.builder_pattern.name=Musterkopierer
+
+# en: None
+tile.builder_pattern.name.preview0=Nichts
+
+# en: Outline
+tile.builder_pattern.name.preview1=Umriss
+
+# en: Phantom Blocks
+tile.builder_pattern.name.preview2=Phantomblöcke
+
+# en: Solid Blocks
+tile.builder_pattern.name.preview3=Feste Blöcke
+
+# en: Rotation
+tile.builder_pattern.rotation=Drehung
+
+# en: Radius Down
+tile.builder_pattern.sizerdown=Radius runter
+
+# en: Radius Up
+tile.builder_pattern.sizerup=Radius hoch
+
+# en: Source
+tile.builder_pattern.source_gps_label=Quelle
+
+# en: Target
+tile.builder_pattern.target_gps_label=Ziel
+
+# en: Toggle rendering bounding boxes
+tile.builder_pattern.togglerender=Begrenzungsrahmen anzeigen/ausblenden
+
+# en: Bundled Cable
+tile.bundled_pipe.name=Gebündeltes Kabel
+
+# en: Transfer items, fluids, and energy
+tile.bundled_pipe.tooltip=Überträgt Gegenstände, Flüssigkeiten und Energie
+
+# en: A pressure plate sized button
+tile.button_large.guide=Ein Knopf so groß wie eine Druckplatte
+
+# en: Large Button
+tile.button_large.name=Großer Knopf
+
+# en: A pressure plate sized button
+tile.button_large.tooltip=Ein Knopf so groß wie eine Druckplatte
+
+# en: Wireless transmission of items
+tile.cable_wireless.guide=Drahtlose Übertragung von Gegenständen
+
+# en: Item Transfer Node
+tile.cable_wireless.name=Gegenstands-Übertragungsknoten
+
+# en: Wireless transmission of items
+tile.cable_wireless.tooltip=Drahtlose Übertragung von Gegenständen
+
+# en: Wireless transmission of energy
+tile.cable_wireless_energy.guide=Drahtlose Übertragung von Energie
+
+# en: Energy Transfer Node
+tile.cable_wireless_energy.name=Energie-Übertragungsknoten
+
+# en: Wireless transmission of energy
+tile.cable_wireless_energy.tooltip=Drahtlose Übertragung von Energie
+
+# en: Wireless transmission of fluid
+tile.cable_wireless_fluid.guide=Drahtlose Übertragung von Flüssigkeit
+
+# en: Fluid Transfer Node
+tile.cable_wireless_fluid.name=Flüssigkeits-Übertragungsknoten
+
+# en: Wireless transmission of fluid
+tile.cable_wireless_fluid.tooltip=Drahtlose Übertragung von Flüssigkeit
+
+# en: Delay (ticks)
+tile.clock.delay=Verzögerung (Ticks)
+
+# en: Duration (ticks)
+tile.clock.duration=Dauer (Ticks)
+
+# en: Down
+tile.clock.facing.down=Unten
+
+# en: East
+tile.clock.facing.east=Osten
+
+# en: North
+tile.clock.facing.north=Norden
+
+# en: South
+tile.clock.facing.south=Süden
+
+# en: Up
+tile.clock.facing.up=Oben
+
+# en: West
+tile.clock.facing.west=Westen
+
+# en: Redstone Clock
+tile.clock.name=Redstone-Taktgeber
+
+# en: Power
+tile.clock.power=Stärke
+
+# en: Clock with time and power controls
+tile.clock.tooltip=Taktgeber mit Zeit- und Stärkeeinstellung
+
+# en: End Cobalt Ore
+tile.cobalt_end_ore.name=End-Kobalterz
+
+# en: Nether Cobalt Ore
+tile.cobalt_nether_ore.name=Nether-Kobalterz
+
+# en: End Copper Ore
+tile.copper_end_ore.name=End-Kupfererz
+
+# en: Nether Copper Ore
+tile.copper_nether_ore.name=Nether-Kupfererz
+
+# en: Creative Item Duplicator
+tile.creative_items.name=Kreativ-Gegenstandsvervielfältiger
+
+# en: Duplicates items given
+tile.creative_items.tooltip=Vervielfältigt die eingelegten Gegenstände
+
+# en: Dehydrator
+tile.dehydrator.name=Entfeuchter
+
+# en: Process dehydration recipes
+tile.dehydrator.tooltip=Verarbeitet Trocknungsrezepte
+
+# en: Dice
+tile.dice.name=Würfel
+
+# en: Randomize on placement and click
+tile.dice.tooltip=Würfelt beim Setzen und beim Anklicken
+
+# en: End Dilithium Ore
+tile.dilithium_end_ore.name=End-Dilithiumerz
+
+# en: Nether Dilithium Ore
+tile.dilithium_nether_ore.name=Nether-Dilithiumerz
+
+# en: Plays single sound on click
+tile.doorbell_simple.guide=Spielt beim Anklicken ein einzelnes Geräusch
+
+# en: Doorbell
+tile.doorbell_simple.name=Türklingel
+
+# en: Makes sound
+tile.doorbell_simple.tooltip=Macht ein Geräusch
+
+# en: Control location and speed of drops
+tile.dropper_exact.guide=Ort und Tempo des Auswurfs steuern
+
+# en: Precise Dropper
+tile.dropper_exact.name=Präziser Spender
+
+# en: Drop with no randomness and more control
+tile.dropper_exact.tooltip=Auswurf ohne Zufall und mit mehr Kontrolle
+
+# en: Coal ore that spawns in the End.
+tile.end_coal_ore.guide=Steinkohle, die im End vorkommt.
+
+# en: End Coal Ore
+tile.end_coal_ore.name=End-Steinkohle
+
+# en: Diamond ore that spawns in the End.
+tile.end_diamond_ore.guide=Diamanterz, das im End vorkommt.
+
+# en: End Diamond Ore
+tile.end_diamond_ore.name=End-Diamanterz
+
+# en: Emerald ore that spawns in the End.
+tile.end_emerald_ore.guide=Smaragderz, das im End vorkommt.
+
+# en: End Emerald Ore
+tile.end_emerald_ore.name=End-Smaragderz
+
+# en: End Gold Ore
+tile.end_gold_ore.name=End-Golderz
+
+# en: End Iron Ore
+tile.end_iron_ore.name=End-Eisenerz
+
+# en: Lapis ore that spawns in the End.
+tile.end_lapis_ore.guide=Lapislazulierz, das im End vorkommt.
+
+# en: End Lapis Ore
+tile.end_lapis_ore.name=End-Lapislazulierz
+
+# en: Redstone ore that spawns in the End.
+tile.end_redstone_ore.guide=Redstone-Erz, das im End vorkommt.
+
+# en: End Redstone Ore
+tile.end_redstone_ore.name=End-Redstone-Erz
+
+# en: Energy Cable
+tile.energy_pipe.name=Energiekabel
+
+# en: Connect to an Extraction Cable to transfer power
+tile.energy_pipe.tooltip=Mit einem Entnahmekabel verbinden, um Energie zu übertragen
+
+# en: Energy Extraction Cable
+tile.energy_pump.name=Energie-Entnahmekabel
+
+# en: Extract power into cables or machines
+tile.energy_pump.tooltip=Entnimmt Energie in Kabel oder Maschinen
+
+# en: Which Entity types are counted
+tile.entity_detector.entitytype=Welche Arten von Lebewesen gezählt werden
+
+# en: Equal
+tile.entity_detector.equal=Gleich
+
+# en: Exp
+tile.entity_detector.exp=EP
+
+# en: Greater
+tile.entity_detector.greater=Mehr
+
+# en: Items
+tile.entity_detector.item=Gegenstände
+
+# en: Less
+tile.entity_detector.less=Weniger
+
+# en: (-) Count before trigger
+tile.entity_detector.limitdown=(-) Anzahl bis zum Auslösen
+
+# en: (+) Count before trigger
+tile.entity_detector.limitup=(+) Anzahl bis zum Auslösen
+
+# en: Living
+tile.entity_detector.living=Lebend
+
+# en: Entity Detector
+tile.entity_detector.name=Lebewesen-Detektor
+
+# en: Players
+tile.entity_detector.player=Spieler
+
+# en: Range X
+tile.entity_detector.rangex=Reichweite X
+
+# en: Range Y
+tile.entity_detector.rangey=Reichweite Y
+
+# en: Range Z
+tile.entity_detector.rangez=Reichweite Z
+
+# en: It's getting full
+tile.exp_pylon.full=Er wird langsam voll
+
+# en: Experience Pylon
+tile.exp_pylon.name=Erfahrungspylon
+
+# en: Not enough experience
+tile.exp_pylon.notenough=Nicht genug Erfahrung
+
+# en: Fan
+tile.fan.name=Ventilator
+
+# en: Dark Fire
+tile.fire_dark.name=Dunkles Feuer
+
+# en: Does not harm players or destroy blocks
+tile.fire_dark.tooltip=Verletzt keine Spieler und zerstört keine Blöcke
+
+# en: Low intermittent damage; slowness and weakness
+tile.fire_frost.guide=Geringer Schaden mit Pausen; Langsamkeit und Schwäche
+
+# en: Frost Fire
+tile.fire_frost.name=Frostfeuer
+
+# en: Low intermittent damage; slowness and weakness
+tile.fire_frost.tooltip=Geringer Schaden mit Pausen; Langsamkeit und Schwäche
+
+# en: Fire Starter
+tile.fire_starter.name=Feuerentzünder
+
+# en: Use flint to start a fire on signal
+tile.fire_starter.tooltip=Entzündet auf Signal mit Feuerstein ein Feuer
+
+# en: Fluid Collector
+tile.fluid_drain.name=Flüssigkeitssammler
+
+# en: Use an Extraction cable to transfer liquids
+tile.fluid_pipe.tooltip=Mit einem Entnahmekabel Flüssigkeiten übertragen
+
+# en: Fluid Placer
+tile.fluid_placer.name=Flüssigkeitsplatzierer
+
+# en: Place fluid in the world
+tile.fluid_placer.tooltip=Setzt Flüssigkeit in die Welt
+
+# en: Fluid Extraction Cable
+tile.fluid_pump.name=Flüssigkeits-Entnahmekabel
+
+# en: Extract liquid into cables or machines
+tile.fluid_pump.tooltip=Entnimmt Flüssigkeit in Kabel oder Maschinen
+
+# en: End Galena Ore
+tile.galena_end_ore.name=End-Galenit
+
+# en: Nether Galena Ore
+tile.galena_nether_ore.name=Nether-Galenit
+
+# en: Tempered Glass
+tile.glass_strong.name=Gehärtetes Glas
+
+# en: Immune to light and explosions
+tile.glass_strong.tooltip=Unempfindlich gegen Licht und Explosionen
+
+# en: Harvester
+tile.harvester_block.name=Ernter
+
+# en: Automated gentle harvesting
+tile.harvester_block.tooltip=Automatische, schonende Ernte
+
+# en: Heat  
+tile.heat.level=Hitze
+
+# en: Recipe Locked; minimum stack size 1
+tile.hydrator.locked.tooltip=Rezept gesperrt; mindestens 1 Stück je Stapel
+
+# en: Recipe Unlocked
+tile.hydrator.unlocked.tooltip=Rezept entsperrt
+
+# en: Imbue Station
+tile.imbuer.name=Tränkstation
+
+# en: Imbue your bow with secret powers
+tile.imbuer.tooltip=Verleiht deinem Bogen geheime Kräfte
+
+# en: End Iridium Ore
+tile.iridium_end_ore.name=End-Iridiumerz
+
+# en: Nether Iridium Ore
+tile.iridium_nether_ore.name=Nether-Iridiumerz
+
+# en: Item Cable
+tile.item_pipe.name=Gegenstandskabel
+
+# en: Use an Extraction cable to transfer items
+tile.item_pipe.tooltip=Mit einem Entnahmekabel Gegenstände übertragen
+
+# en: Output everything here, ignoring this filter
+tile.item_pipe_sort.everything=Alles hier ausgeben, Filter ignorieren
+
+# en: Output here only if it matches this filter
+tile.item_pipe_sort.filter=Nur hier ausgeben, wenn es zum Filter passt
+
+# en: Item Sorter
+tile.item_pipe_sort.name=Gegenstandssortierer
+
+# en: Output nothing here, ignoring this filter
+tile.item_pipe_sort.nothing=Hier nichts ausgeben, Filter ignorieren
+
+# en: Sorting machine for use with cables and hoppers
+tile.item_pipe_sort.tooltip=Sortiermaschine für Kabel und Trichter
+
+# en: Item Extraction Cable
+tile.item_pump.name=Gegenstands-Entnahmekabel
+
+# en: Extracts items into Item Cables
+tile.item_pump.tooltip=Entnimmt Gegenstände in Gegenstandskabel
+
+# en: Laser Cell
+tile.laser.name=Laserzelle
+
+# en: Render harmless lasers
+tile.laser.tooltip=Zeigt harmlose Laser an
+
+# en: End Lead Ore
+tile.lead_end_ore.name=End-Bleierz
+
+# en: Nether Lead Ore
+tile.lead_nether_ore.name=Nether-Bleierz
+
+# en: End Lithium Ore
+tile.lithium_end_ore.name=End-Lithiumerz
+
+# en: Nether Lithium Ore
+tile.lithium_nether_ore.name=Nether-Lithiumerz
+
+# en: End Magnesium Ore
+tile.magnesium_end_ore.name=End-Magnesiumerz
+
+# en: Nether Magnesium Ore
+tile.magnesium_nether_ore.name=Nether-Magnesiumerz
+
+# en: Interdiction Pulsar
+tile.magnet_anti_block.name=Abwehr-Pulsar
+
+# en: Repels mobs every $t$ ticks with range $r$
+tile.magnet_anti_block.tooltip=Stößt alle $t$ Ticks Kreaturen in Reichweite $r$ ab
+
+# en: Item Magnet
+tile.magnet_block.name=Gegenstandsmagnet
+
+# en: Melter
+tile.melter.name=Schmelzer
+
+# en: Place over lava to melt items
+tile.melter.tooltip=Über Lava setzen, um Gegenstände zu schmelzen
+
+# en: End Mithril Ore
+tile.mithril_end_ore.name=End-Mithrilerz
+
+# en: Nether Mithril Ore
+tile.mithril_nether_ore.name=Nether-Mithrilerz
+
+# en: Moon Phase Sensor
+tile.moon_sensor.name=Mondphasensensor
+
+# en: Emits signal based on current moons phase
+tile.moon_sensor.tooltip=Sendet ein Signal je nach Mondphase
+
+# en: Coal ore that spawns in the nether.
+tile.nether_coal_ore.guide=Steinkohle, die im Nether vorkommt.
+
+# en: Nether Coal Ore
+tile.nether_coal_ore.name=Nether-Steinkohle
+
+# en: Diamond ore that spawns in the Nether.
+tile.nether_diamond_ore.guide=Diamanterz, das im Nether vorkommt.
+
+# en: Nether Diamond Ore
+tile.nether_diamond_ore.name=Nether-Diamanterz
+
+# en: Emerald ore that spawns in the Nether.
+tile.nether_emerald_ore.guide=Smaragderz, das im Nether vorkommt.
+
+# en: Nether Emerald Ore
+tile.nether_emerald_ore.name=Nether-Smaragderz
+
+# en: Nether Gold Ore
+tile.nether_gold_ore.name=Nether-Golderz
+
+# en: Nether Iron Ore
+tile.nether_iron_ore.name=Nether-Eisenerz
+
+# en: Lapis ore that spawns in the Nether.
+tile.nether_lapis_ore.guide=Lapislazulierz, das im Nether vorkommt.
+
+# en: Nether Lapis Ore
+tile.nether_lapis_ore.name=Nether-Lapislazulierz
+
+# en: Redstone ore that spawns in the Nether.
+tile.nether_redstone_ore.guide=Redstone-Erz, das im Nether vorkommt.
+
+# en: Nether Redstone Ore
+tile.nether_redstone_ore.name=Nether-Redstone-Erz
+
+# en: End Nickel Ore
+tile.nickel_end_ore.name=End-Nickelerz
+
+# en: Nether Nickel Ore
+tile.nickel_nether_ore.name=Nether-Nickelerz
+
+# en: End Nitre Ore
+tile.nitre_end_ore.name=End-Salpetererz
+
+# en: Nether Nitre Ore
+tile.nitre_nether_ore.name=Nether-Salpetererz
+
+# en: End Osmium Ore
+tile.osmium_end_ore.name=End-Osmiumerz
+
+# en: Nether Osmium Ore
+tile.osmium_nether_ore.name=Nether-Osmiumerz
+
+# en: Pulse
+tile.password_block.activetype.pulse=Impuls
+
+# en: Cycle
+tile.password_block.activetype.toggle=Wechsel
+
+# en: Switch between On/Off and Pulse mode
+tile.password_block.activetype.tooltip=Zwischen An/Aus und Impuls wechseln
+
+# en: Password Trigger
+tile.password_block.name=Passwort-Auslöser
+
+# en: Password based wireless redstone
+tile.password_block.tooltip=Drahtloses Redstone per Passwort
+
+# en: Password Block triggered; chat message cancelled: 
+tile.password_block.triggered=Passwortblock ausgelöst; Chatnachricht unterdrückt:
+
+# en: Password Blocks triggered; chat message cancelled: 
+tile.password_block.triggeredmany=Passwortblöcke ausgelöst; Chatnachricht unterdrückt:
+
+# en: Claim ownership
+tile.password_block.userclaim.claim=In Besitz nehmen
+
+# en: Is Owned By: 
+tile.password_block.userclaim.isclaimed=Gehört:
+
+# en: Claimed by you
+tile.password_block.userclaim.ismine=Gehört dir
+
+# en: Revoke claim
+tile.password_block.userclaim.unclaim=Besitz aufgeben
+
+# en: Anyone
+tile.password_block.usersallowed.all=Jeder
+
+# en: Me
+tile.password_block.usersallowed.me=Ich
+
+# en: Who can active this block with the password
+tile.password_block.usersallowed.tooltip=Wer den Block mit dem Passwort auslösen darf
+
+# en: Saturated Peat Deposit
+tile.peat_baked.name=Gesättigtes Torflager
+
+# en: Peat ready to be harvested
+tile.peat_baked.tooltip=Torf, bereit zur Ernte
+
+# en: Peat Farmer
+tile.peat_farm.name=Torfbauer
+
+# en: Places and harvests a Peat Bog
+tile.peat_farm.tooltip=Legt Torfmoor an und erntet es
+
+# en: Peat-fired Generator
+tile.peat_generator.name=Torfgenerator
+
+# en: Create 128 energy per tick using Peat Fuel
+tile.peat_generator.tooltip=Erzeugt mit Torf 128 Energie pro Tick
+
+# en: Dry Peat Bog
+tile.peat_unbaked.name=Trockenes Torfmoor
+
+# en: Place single blocks in the world.
+tile.placer_block.guide=Setzt einzelne Blöcke in die Welt.
+
+# en: Block Placer
+tile.placer_block.name=Blockplatzierer
+
+# en: Jump Strength: 
+tile.plate_launch.tooltip=Sprungkraft:
+
+# en: Extreme Slime Plate
+tile.plate_launch_extra.name=Extreme Schleimplatte
+
+# en: Hardened Slime Plate
+tile.plate_launch_large.name=Gehärtete Schleimplatte
+
+# en: Slime Plate
+tile.plate_launch_med.name=Schleimplatte
+
+# en: Soft Slime Plate
+tile.plate_launch_small.name=Weiche Schleimplatte
+
+# en: Conveyor Belt
+tile.plate_push.name=Förderband
+
+# en: Pushes all entities.  Speed: 
+tile.plate_push.tooltip=Schiebt alle Lebewesen. Tempo:
+
+# en: Conveyor Belt Corner
+tile.plate_push_corner.name=Förderband-Ecke
+
+# en: Fast Conveyor Belt
+tile.plate_push_fast.name=Schnelles Förderband
+
+# en: Fast Conveyor Belt Ramp
+tile.plate_push_fast_angle.name=Schnelle Förderband-Rampe
+
+# en: Fast Conveyor Belt Corner
+tile.plate_push_fast_corner.name=Schnelle Förderband-Ecke
+
+# en: Conveyor Belt Ramp
+tile.plate_push_med_angle.name=Förderband-Rampe
+
+# en: Slow Conveyor Belt
+tile.plate_push_slow.name=Langsames Förderband
+
+# en: Slow Conveyor Belt Ramp
+tile.plate_push_slow_angle.name=Langsame Förderband-Rampe
+
+# en: Slow Conveyor Belt Corner
+tile.plate_push_slow_corner.name=Langsame Förderband-Ecke
+
+# en: Slowest Conveyor Belt
+tile.plate_push_slowest.name=Langsamstes Förderband
+
+# en: Slowest Conveyor Belt Ramp
+tile.plate_push_slowest_angle.name=Langsamste Förderband-Rampe
+
+# en: Slowest Conveyor Belt Corner
+tile.plate_push_slowest_corner.name=Langsamste Förderband-Ecke
+
+# en: Plate data copied into block
+tile.plate_vector.copied=Plattendaten in den Block kopiert
+
+# en: Pitch
+tile.plate_vector.gui.angle=Neigung
+
+# en: Strength
+tile.plate_vector.gui.power=Stärke
+
+# en: Silent
+tile.plate_vector.gui.sound0=Lautlos
+
+# en: Sound
+tile.plate_vector.gui.sound1=Geräusch
+
+# en: Aerial Faith Plate
+tile.plate_vector.name=Glaubenssprung-Platte
+
+# en: Pitch: 
+tile.plate_vector.tooltip.angle=Neigung:
+
+# en: Power: 
+tile.plate_vector.tooltip.power=Stärke:
+
+# en: Yaw: 
+tile.plate_vector.tooltip.yaw=Gieren:
+
+# en: End Platinum Ore
+tile.platinum_end_ore.name=End-Platinerz
+
+# en: Nether Platinum Ore
+tile.platinum_nether_ore.name=Nether-Platinerz
+
+# en: Poison
+tile.poison.name=Vergiftung
+
+# en: Preview Hidden
+tile.preview.button.off=Vorschau ausgeblendet
+
+# en: Preview Rendered
+tile.preview.button.on=Vorschau angezeigt
+
+# en: End Black Quartz Ore
+tile.quartz_black_end_ore.name=End-Schwarzquarzerz
+
+# en: Nether Black Quartz Ore
+tile.quartz_black_nether_ore.name=Nether-Schwarzquarzerz
+
+# en: End Charged Certus Quartz Ore
+tile.quartz_certus_charged_end_ore.name=End-Erz aus geladenem Certus-Quarz
+
+# en: Nether Charged Certus Quartz Ore
+tile.quartz_certus_charged_nether_ore.name=Nether-Erz aus geladenem Certus-Quarz
+
+# en: End Certus Quartz Ore
+tile.quartz_certus_end_ore.name=End-Certus-Quarzerz
+
+# en: Nether Certus Quartz Ore
+tile.quartz_certus_nether_ore.name=Nether-Certus-Quarzerz
+
+# en: Always On
+tile.redstone.button0=Immer an
+
+# en: Requires Redstone
+tile.redstone.button1=Braucht Redstone
+
+# en: End Ruby Ore
+tile.ruby_end_ore.name=End-Rubinerz
+
+# en: Nether Ruby Ore
+tile.ruby_nether_ore.name=Nether-Rubinerz
+
+# en: End Sapphire Ore
+tile.sapphire_end_ore.name=End-Saphirerz
+
+# en: Nether Sapphire Ore
+tile.sapphire_nether_ore.name=Nether-Saphirerz
+
+# en: Sensor Display
+tile.screen_target.name=Sensoranzeige
+
+# en: Display properties of a distant block
+tile.screen_target.tooltip=Zeigt Eigenschaften eines entfernten Blocks an
+
+# en: End Silver Ore
+tile.silver_end_ore.name=End-Silbererz
+
+# en: Nether Silver Ore
+tile.silver_nether_ore.name=Nether-Silbererz
+
+# en: Solidifier
+tile.solidifier.name=Verfestiger
+
+# en: Convert fluid into items
+tile.solidifier.tooltip=Wandelt Flüssigkeit in Gegenstände um
+
+# en: SFX Block
+tile.sound_player.name=Klangeffekt-Block
+
+# en: Can play almost any sound
+tile.sound_player.tooltip=Kann fast jedes Geräusch abspielen
+
+# en: Diamond Spikes
+tile.spikes_diamond.name=Diamantstacheln
+
+# en: Iron Spikes
+tile.spikes_iron.name=Eisenstacheln
+
+# en: Powered by redstone; damage on contact
+tile.spikes_iron.tooltip=Mit Redstone betrieben; Schaden bei Berührung
+
+# en: Put water below to enable
+tile.sprinkler.empty=Zum Einschalten Wasser darunter setzen
+
+# en: Sprinkler
+tile.sprinkler.name=Rasensprenger
+
+# en: Particle splashes turned off
+tile.sprinkler.particles.false=Spritzpartikel abgeschaltet
+
+# en: Particle splashes turned on
+tile.sprinkler.particles.true=Spritzpartikel eingeschaltet
+
+# en: Place over water and near crops
+tile.sprinkler.tooltip=Über Wasser und neben Feldfrüchte setzen
+
+# en: Magic Bean Sprout
+tile.sprout.name=Zauberbohnenspross
+
+# en: Bullseye Target
+tile.target.name=Zielscheibe
+
+# en: Emits redstone based on where the arrow lands
+tile.target.tooltip=Gibt Redstone je nach Trefferstelle des Pfeils ab
+
+# en: End Thorium Ore
+tile.thorium_end_ore.name=End-Thoriumerz
+
+# en: Nether Thorium Ore
+tile.thorium_nether_ore.name=Nether-Thoriumerz
+
+# en: End Tin Ore
+tile.tin_end_ore.name=End-Zinnerz
+
+# en: Nether Tin Ore
+tile.tin_nether_ore.name=Nether-Zinnerz
+
+# en: End Titanium Ore
+tile.titanium_end_ore.name=End-Titanerz
+
+# en: Nether Titanium Ore
+tile.titanium_nether_ore.name=Nether-Titanerz
+
+# en: Quick Trade
+tile.tool_trade.button.tooltip=Schnellhandel
+
+# en: Trash Void
+tile.trash.name=Mülleimer
+
+# en: Dispose of any fluid or item
+tile.trash.tooltip=Vernichtet jede Flüssigkeit und jeden Gegenstand
+
+# en: Warning! DELETES all items
+tile.trash.warning=Achtung! LÖSCHT alle Gegenstände
+
+# en: End Tritanium Ore
+tile.tritanium_end_ore.name=End-Tritaniumerz
+
+# en: Nether Tritanium Ore
+tile.tritanium_nether_ore.name=Nether-Tritaniumerz
+
+# en: End Tungsten Ore
+tile.tungsten_end_ore.name=End-Wolframerz
+
+# en: Nether Tungsten Ore
+tile.tungsten_nether_ore.name=Nether-Wolframerz
+
+# en: Empty
+tile.uncrafting.empty=Leer
+
+# en: Enchantment mismatch
+tile.uncrafting.enchantmatch=Verzauberungen passen nicht
+
+# en: No recipe found
+tile.uncrafting.norecipe=Kein Rezept gefunden
+
+# en: Not enough items to satisfy recipe
+tile.uncrafting.notenoughitems=Nicht genug Gegenstände für das Rezept
+
+# en: Recipe found
+tile.uncrafting.success=Rezept gefunden
+
+# en: Unknown Recipe Type
+tile.uncrafting.unknown=Unbekannte Rezeptart
+
+# en: Uncrafting Grinder
+tile.uncrafting_block.name=Zerlegemühle
+
+# en: Reverses most recipes
+tile.uncrafting_block.tooltip=Macht die meisten Rezepte rückgängig
+
+# en: End Uranium Ore
+tile.uranium_end_ore.name=End-Uranerz
+
+# en: Nether Uranium Ore
+tile.uranium_nether_ore.name=Nether-Uranerz
+
+# en: Delete enchantments off anything
+tile.void_anvil.guide=Entfernt Verzauberungen von allem
+
+# en: Void Anvil
+tile.void_anvil.name=Leere-Amboss
+
+# en: Delete enchantments off anything
+tile.void_anvil.tooltip=Entfernt Verzauberungen von allem
+
+# en: Water Candle
+tile.water_candle.name=Wasserkerze
+
+# en: Increase nearby spawns when lit
+tile.water_candle.tooltip=Mehr Kreaturen in der Nähe, wenn sie brennt
+
+# en: Wireless Receiver
+tile.wireless_receiver.name=Funkempfänger
+
+# en: Receive wireless redstone signals from a Transmitter
+tile.wireless_receiver.tooltip=Empfängt drahtlose Redstone-Signale von einem Sender
+
+# en: No target saved
+tile.wireless_transmitter.empty=Kein Ziel gespeichert
+
+# en: Wireless Transmitter
+tile.wireless_transmitter.name=Funksender
+
+# en: Saved coordinates: 
+tile.wireless_transmitter.saved=Gespeicherte Koordinaten:
+
+# en: Experience
+tile.xpjuice.name=Erfahrung
+
+# en: End Yellorite Ore
+tile.yellorite_end_ore.name=End-Yelloriterz
+
+# en: Nether Yellorite Ore
+tile.yellorite_nether_ore.name=Nether-Yelloriterz
+
+# en: End Zinc Ore
+tile.zinc_end_ore.name=End-Zinkerz
+
+# en: Nether Zinc Ore
+tile.zinc_nether_ore.name=Nether-Zinkerz
+
+# en: Arrow of Bouncing
+tipped_arrow.effect.bounce=Pfeil des Hüpfens
+
+# en: Arrow of Butterfingers
+tipped_arrow.effect.butter=Pfeil der Tollpatschigkeit
+
+# en: Arrow of Butterfingers II
+tipped_arrow.effect.butter2=Pfeil der Tollpatschigkeit II
+
+# en: Arrow of Ender
+tipped_arrow.effect.ender=Pfeil der Ender-Aura
+
+# en: Arrow of Frostwalking
+tipped_arrow.effect.frostwalker=Pfeil des Eisläufers
+
+# en: Arrow of Haste
+tipped_arrow.effect.haste2=Pfeil der Eile
+
+# en: Arrow of Health Boost
+tipped_arrow.effect.healthboost=Pfeil der Extraenergie
+
+# en: Arrow of Magnetism
+tipped_arrow.effect.magnet=Pfeil des Magnetismus
+
+# en: Arrow of Resistance
+tipped_arrow.effect.resistance2=Pfeil der Resistenz
+
+# en: Arrow of Saturation
+tipped_arrow.effect.saturation=Pfeil der Sättigung
+
+# en: Arrow of Slowfall
+tipped_arrow.effect.slowfall=Pfeil des sanften Falls
+
+# en: Arrow of Snow
+tipped_arrow.effect.snow=Pfeil des Schnees
+
+# en: Arrow of Swim Speed
+tipped_arrow.effect.swim=Pfeil der Schwimmgeschwindigkeit
+
+# en: Arrow of Swim Speed II
+tipped_arrow.effect.swim2=Pfeil der Schwimmgeschwindigkeit II
+
+# en: Arrow of Waterwalking
+tipped_arrow.effect.waterwalk=Pfeil des Wasserlaufens
+
+# en: Arrow of Wither
+tipped_arrow.effect.wither=Pfeil der Ausdörrung
+
+# en: Direction: Forward
+tool.action.forward=Richtung: vorwärts
+
+# en: Off
+tool.action.off=Aus
+
+# en: On
+tool.action.on=An
+
+# en: Pull
+tool.action.pull=Ziehen
+
+# en: Push
+tool.action.push=Drücken
+
+# en: Direction: Reverse
+tool.action.reverse=Richtung: rückwärts
+
+# en: Rotate
+tool.action.rotate=Drehen
+
+# en: Single
+tool.action.single=Einzeln
+
+# en: Found: 
+tool_prospector.found=Gefunden:
+
+# en: Nothing of interest up to 
+tool_prospector.none=Nichts Interessantes bis
+
+# en: Hollow at distance 
+tool_spelunker.cave=Hohlraum in Entfernung
+
+# en: Lava found at distance 
+tool_spelunker.lava=Lava in Entfernung
+
+# en: Solid up to distance 
+tool_spelunker.none=Massiv bis Entfernung
+
+# en: Water found at distance 
+tool_spelunker.water=Wasser in Entfernung
+
+# en: Deposit and swap items here
+toolcircle.swap=Gegenstände hier einlagern und tauschen
+
+# en: Burn Time: 
+tooltip.burntime=Brenndauer:
+
+# en: Unlocked Inventory Crafting
+unlocks.crafting=Inventar-Werkbank freigeschaltet
+
+# en: Unlocked Extended Inventory
+unlocks.extended=Erweitertes Inventar freigeschaltet
+
+# en: Step Height Disabled
+unlocks.stepheight.false=Stufenhöhe aus
+
+# en: Step Height Enabled
+unlocks.stepheight.true=Stufenhöhe an
+
+# en: Mode: Double Shot
+wand.action.double=Modus: Doppelschuss
+
+# en: Mode: Single Shot
+wand.action.single=Modus: Einzelschuss
+
+# en: Mode: Triple Shot
+wand.action.triple=Modus: Dreifachschuss
+
+# en: Scepter Inventory is Empty
+wand.inventory.empty=Inventar des Zepters ist leer
+
+# en: Mode: Generic Liquid
+wand.liquid.generic=Modus: Beliebige Flüssigkeit
+
+# en: Mode: Lava
+wand.liquid.lava=Modus: Lava
+
+# en: Mode: Water
+wand.liquid.water=Modus: Wasser
+
+# en: No Targets Found
+wand.result.notargets=Keine Ziele gefunden
+
+# en: Cannot cross dimensions
+wireless.dimension=Dimensionen können nicht überquert werden
+
+# en: Bind a location to a GPS Marker
+wireless.empty=Einen Ort an eine GPS-Markierung binden
+
+# en: Detect target block
+wireless.target=Zielblock erkennen
+
+# en: End Ore
+world.endore.title=End-Erze
+
+# en: Nether Ore
+world.netherore.title=Nether-Erze

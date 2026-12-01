@@ -1,0 +1,985 @@
+# energycontrol (EnergyControl-1.12.2-0.3.1.jar)
+
+# en: Alarm Pause in ticks
+ec.config.alarmPause=Alarmpause in Ticks
+
+# en: Allowed Alarms
+ec.config.allowedAlarms=Erlaubte Alarme
+
+# en: Disable Range Check
+ec.config.disableRangeCheck=Reichweitenprüfung aus
+
+# en: Howler Alarm Range
+ec.config.howlerAlarmRange=Reichweite des Heulalarms
+
+# en: Info Panel Refresh Period
+ec.config.infoPanelRefreshPeriod=Aktualisierungszeit der Infotafel
+
+# en: Max Alarm Range
+ec.config.maxAlarmRange=Max. Alarmreichweite
+
+# en: Range Trigger Refresh Period
+ec.config.rangeTriggerRefreshPeriod=Aktualisierungszeit des Bereichsauslösers
+
+# en: Show Ore Info
+ec.config.showOreInfo=Erzinfos zeigen
+
+# en: Thermal Monitor Refresh Period
+ec.config.thermalMonitorRefreshPeriod=Aktualisierungszeit des Temperaturmonitors
+
+# en: Energy Control Configuration
+ec.config.title=Energy-Control-Konfiguration
+
+# en: Use Custom Sounds
+ec.config.useCustomSounds=Eigene Töne nutzen
+
+# en: Web Socket Enabled
+ec.config.wsEnabled=WebSocket an
+
+# en: Web Socket Host
+ec.config.wsHost=WebSocket-Host
+
+# en: Web Socket Port
+ec.config.wsPort=WebSocket-Port
+
+# en: Web Socket Refresh Rate in ticks
+ec.config.wsRefreshRate=WebSocket-Aktualisierungsrate in Ticks
+
+# en: Web Socket Server ID
+ec.config.wsServerID=WebSocket-Server-ID
+
+# en: Web Socket Token
+ec.config.wsToken=WebSocket-Token
+
+# en: Energy Control
+ec.creativetab=Energy Control
+
+# en:   Next tier IC2 MFSU block.
+ec.jei.blockAFSU=  Nächste Stufe des IC2-MFSU-Blocks.
+
+# en:   Restone variable distance audible howling alarm.
+ec.jei.blockHowlerAlarm=  Heulender Alarm mit einstellbarer Hörweite, per Redstone.
+
+# en:   Redstone powered orange lamp.
+ec.jei.blockLightOrange=  Orange Lampe, mit Redstone betrieben.
+
+# en:   Redstone powered white lamp.
+ec.jei.blockLightWhite=  Weiße Lampe, mit Redstone betrieben.
+
+# en:   Portable storage for 54 sensor cards.
+ec.jei.itemCardHolder=  Tragbarer Speicher für 54 Sensorkarten.
+
+# en:   Portable variant of information panel.
+ec.jei.itemPortablePanel=  Tragbare Version der Infotafel.
+
+# en: AFB
+ic2.afb=AFB
+
+# en: Redstone Behavior:
+info.redstoneMode=Redstone-Verhalten:
+
+# en: Nothing
+info.redstoneMode0=Nichts
+
+# en: Emit if full
+info.redstoneMode1=Signal, wenn voll
+
+# en: Emit if partially filled
+info.redstoneMode2=Signal, wenn teilweise gefüllt
+
+# en: Emit if partially filled or empty
+info.redstoneMode3=Signal, wenn teilweise gefüllt oder leer
+
+# en: Emit if empty
+info.redstoneMode4=Signal, wenn leer
+
+# en: Do not output energy
+info.redstoneMode5=Keine Energie abgeben
+
+# en: Do not output energy unless full
+info.redstoneMode6=Nur voll Energie abgeben
+
+# en: Advanced Circuit
+item.advanced_circuit.name=Erweiterter Schaltkreis
+
+# en: AFSU Upgrade Kit
+item.afsu_upgrade_kit.name=AFSU-Upgrade-Bausatz
+
+# en: Basic Circuit
+item.basic_circuit.name=Einfacher Schaltkreis
+
+# en: Applied Energistics Sensor Card
+item.card_app_eng.name=Applied-Energistics-Sensorkarte
+
+# en: AE Inventory Sensor Card
+item.card_app_eng_inv.name=AE-Inventar-Sensorkarte
+
+# en: Extreme Reactors Sensor Card
+item.card_big_reactors.name=Extreme-Reactors-Sensorkarte
+
+# en: Counter Sensor Card
+item.card_counter.name=Zähler-Sensorkarte
+
+# en: Draconic Sensor Card
+item.card_draconic_evolution.name=Draconic-Sensorkarte
+
+# en: EnderIO Sensor Card
+item.card_ender_io.name=EnderIO-Sensorkarte
+
+# en: Energy Sensor Card
+item.card_energy.name=Energie-Sensorkarte
+
+# en: Energy Array Card
+item.card_energy_array.name=Energie-Anlagenkarte
+
+# en: Galacticraft Sensor Card
+item.card_galacticraft.name=Galacticraft-Sensorkarte
+
+# en: Generator Array Card
+item.card_generator_array.name=Generator-Anlagenkarte
+
+# en: GregTech Sensor Card
+item.card_gregtech.name=GregTech-Sensorkarte
+
+# en: HBM Sensor Card
+item.card_hbm.name=HBM-Sensorkarte
+
+# en: Card Holder
+item.card_holder.name=Kartenhalter
+
+# en: IC2 Sensor Card
+item.card_ic2.name=IC2-Sensorkarte
+
+# en: Remote Inventory Card
+item.card_inventory.name=Fern-Inventarkarte
+
+# en: Liquid Sensor Card
+item.card_liquid.name=Flüssigkeits-Sensorkarte
+
+# en: Advanced Liquid Sensor Card
+item.card_liquid_advanced.name=Erweiterte Flüssigkeits-Sensorkarte
+
+# en: Liquid Array Card
+item.card_liquid_array.name=Flüssigkeits-Anlagenkarte
+
+# en: Mekanism Sensor Card
+item.card_mekanism.name=Mekanism-Sensorkarte
+
+# en: NuclearCraft Sensor Card
+item.card_nuclearcraft.name=NuclearCraft-Sensorkarte
+
+# en: PneumaticCraft Sensor Card
+item.card_pneumaticcraft.name=PneumaticCraft-Sensorkarte
+
+# en: Remote Redstone Card
+item.card_redstone.name=Fern-Redstone-Karte
+
+# en: Text Card
+item.card_text.name=Textkarte
+
+# en: Thermal Expansion Sensor Card
+item.card_thermal_expansion.name=Thermal-Expansion-Sensorkarte
+
+# en: Time Card
+item.card_time.name=Zeitkarte
+
+# en: Remote Toggle Card
+item.card_toggle.name=Fern-Schaltkarte
+
+# en: Remote Vanilla Card
+item.card_vanilla.name=Fern-Vanilla-Karte
+
+# en: Applied Energistics Sensor Kit
+item.kit_app_eng.name=Applied-Energistics-Sensorbausatz
+
+# en: Extreme Reactors Sensor Kit
+item.kit_big_reactors.name=Extreme-Reactors-Sensorbausatz
+
+# en: Counter Sensor Kit
+item.kit_counter.name=Zähler-Sensorbausatz
+
+# en: Draconic Sensor Kit
+item.kit_draconic_evolution.name=Draconic-Sensorbausatz
+
+# en: EnderIO Sensor Kit
+item.kit_ender_io.name=EnderIO-Sensorbausatz
+
+# en: Energy Sensor Kit
+item.kit_energy.name=Energie-Sensorbausatz
+
+# en: Galacticraft Sensor Kit
+item.kit_galacticraft.name=Galacticraft-Sensorbausatz
+
+# en: GregTech Sensor Kit
+item.kit_gregtech.name=GregTech-Sensorbausatz
+
+# en: HBM Sensor Kit
+item.kit_hbm.name=HBM-Sensorbausatz
+
+# en: IC2 Sensor Kit
+item.kit_ic2.name=IC2-Sensorbausatz
+
+# en: Remote Inventory Kit
+item.kit_inventory.name=Fern-Inventarbausatz
+
+# en: Liquid Sensor Kit
+item.kit_liquid.name=Flüssigkeits-Sensorbausatz
+
+# en: Advanced Liquid Sensor Kit
+item.kit_liquid_advanced.name=Erweiterter Flüssigkeits-Sensorbausatz
+
+# en: Mekanism Sensor Kit
+item.kit_mekanism.name=Mekanism-Sensorbausatz
+
+# en: NuclearCraft Sensor Kit
+item.kit_nuclearcraft.name=NuclearCraft-Sensorbausatz
+
+# en: PneumaticCraft Sensor Kit
+item.kit_pneumaticcraft.name=PneumaticCraft-Sensorbausatz
+
+# en: Remote Redstone Kit
+item.kit_redstone.name=Fern-Redstone-Bausatz
+
+# en: Thermal Expansion Sensor Kit
+item.kit_thermal_expansion.name=Thermal-Expansion-Sensorbausatz
+
+# en: Remote Toggle Kit
+item.kit_toggle.name=Fern-Schaltbausatz
+
+# en: Remote Vanilla Kit
+item.kit_vanilla.name=Fern-Vanilla-Bausatz
+
+# en: Machine Casing
+item.machine_casing.name=Maschinengehäuse
+
+# en: Portable Panel
+item.portable_panel.name=Tragbare Tafel
+
+# en: Radio Transmitter
+item.radio_transmitter.name=Funksender
+
+# en: Strong String
+item.strong_string.name=Starkes Signal
+
+# en: Digital Thermometer
+item.thermometer_digital.name=Digitalthermometer
+
+# en: Color Upgrade
+item.upgrade_color.name=Farb-Upgrade
+
+# en: Range Upgrade
+item.upgrade_range.name=Reichweiten-Upgrade
+
+# en: Touch Screen Upgrade
+item.upgrade_touch.name=Touchscreen-Upgrade
+
+# en: Web Upgrade
+item.upgrade_web.name=Web-Upgrade
+
+# en: Burn Time: %s
+msg.burnTime=Brenndauer: %s
+
+# en: Burn Time
+msg.burnTimeText=Brenndauer
+
+# en: Cooking: %sx - %s
+msg.cooking=Kocht: %sx - %s
+
+# en: Cooking
+msg.cookingText=Kocht
+
+# en: Period: %ssec
+msg.ec.AverageCounterPeriod=Zeitraum: %ss
+
+# en: Cards quantity: %d
+msg.ec.EnergyCardQuantity=Anzahl Karten: %d
+
+# en: Sound
+msg.ec.HowlerAlarmSound=Ton
+
+# en: Sound range: %s
+msg.ec.HowlerAlarmSoundRange=Tonreichweite: %s
+
+# en: Amount: %s
+msg.ec.InfoPanelAmount=Menge: %s
+
+# en: Amount: %s mB
+msg.ec.InfoPanelAmountmB=Menge: %s mB
+
+# en: Atmospheric Valve: %s
+msg.ec.InfoPanelAtmosphericValve=Atmosphärenventil: %s
+
+# en: Augmentation: %s
+msg.ec.InfoPanelAugmentation=Erweiterung: %s
+
+# en: Blades: %s
+msg.ec.InfoPanelBlades=Blätter: %s
+
+# en: Block Powered: %s
+msg.ec.InfoPanelBlockPowered=Block mit Energie: %s
+
+# en: Boil Rate: %s mB/t
+msg.ec.InfoPanelBoilRate=Siederate: %s mB/t
+
+# en: Buffer: %s
+msg.ec.InfoPanelBuffer=Puffer: %s
+
+# en: Buffer: %s HU
+msg.ec.InfoPanelBufferHU=Puffer: %s HU
+
+# en: Burn Time: %s
+msg.ec.InfoPanelBurnTime=Brenndauer: %s
+
+# en: Burnup Rate: %s mb/t
+msg.ec.InfoPanelBurnupRatemb=Abbrandrate: %s mb/t
+
+# en: %d of %d Bytes Used
+msg.ec.InfoPanelBytesUsed=%d von %d Bytes belegt
+
+# en: Can Provide Power: %s
+msg.ec.InfoPanelCanProvidePower=Kann Energie liefern: %s
+
+# en: Capacity: %s
+msg.ec.InfoPanelCapacity=Kapazität: %s
+
+# en: Carbon Dioxide: %s
+msg.ec.InfoPanelCarbonDioxide=Kohlendioxid: %s
+
+# en: Casing Heat: %s
+msg.ec.InfoPanelCasingHeat=Gehäusehitze: %s
+
+# en: Cells: %s
+msg.ec.InfoPanelCells=Zellen: %s
+
+# en: Coils: %s
+msg.ec.InfoPanelCoils=Spulen: %s
+
+# en: Collecting: %s/s
+msg.ec.InfoPanelCollecting=Sammelt: %s/s
+
+# en: Conductors: %s
+msg.ec.InfoPanelConductors=Leiter: %s
+
+# en: Connections: %s
+msg.ec.InfoPanelConnections=Verbindungen: %s
+
+# en: Consumption: %s
+msg.ec.InfoPanelConsumption=Verbrauch: %s
+
+# en: Conversion Rate: %s
+msg.ec.InfoPanelConversionRate=Umwandlungsrate: %s
+
+# en: Converted Fuel: %s
+msg.ec.InfoPanelConvertedFuel=Umgewandelter Brennstoff: %s
+
+# en: Cooling Rate: %s H/t
+msg.ec.InfoPanelCoolingRate=Kühlrate: %s H/t
+
+# en: Core Heat: %s
+msg.ec.InfoPanelCoreHeat=Kernhitze: %s
+
+# en: Depleted: %s
+msg.ec.InfoPanelDepleted=Erschöpft: %s
+
+# en: Diameter: %s
+msg.ec.InfoPanelDiameter=Durchmesser: %s
+
+# en: Difference: %s
+msg.ec.InfoPanelDifference=Differenz: %s
+
+# en: Efficiency: %s
+msg.ec.InfoPanelEfficiency=Effizienz: %s
+
+# en: Energy: %s
+msg.ec.InfoPanelEnergy=Energie: %s
+
+# en: Energy: %s FE
+msg.ec.InfoPanelEnergyFE=Energie: %s FE
+
+# en: #%d Energy: %s
+msg.ec.InfoPanelEnergyN=#%d Energie: %s
+
+# en: Environmental Boost: %s%%
+msg.ec.InfoPanelEnvironmentalBoost=Umgebungsbonus: %s%%
+
+# en: False
+msg.ec.InfoPanelFalse=Falsch
+
+# en: Field Strength: %s
+msg.ec.InfoPanelFieldStrength=Feldstärke: %s
+
+# en: Fill: %s%%
+msg.ec.InfoPanelFill=Füllung: %s%%
+
+# en: Flow Rate: %s mB/t
+msg.ec.InfoPanelFlowRate=Durchfluss: %s mB/t
+
+# en: Flux Fast: %s
+msg.ec.InfoPanelFluxFast=Flux schnell: %s
+
+# en: Slow Fast: %s
+msg.ec.InfoPanelFluxSlow=Langsam schnell: %s
+
+# en: Fragmented Carbon: %s
+msg.ec.InfoPanelFragmentedCarbon=Fragmentierter Kohlenstoff: %s
+
+# en: Free: %s
+msg.ec.InfoPanelFree=Frei: %s
+
+# en: #%d Free: %s
+msg.ec.InfoPanelFreeN=#%d Frei: %s
+
+# en: Frequency: %s
+msg.ec.InfoPanelFrequency=Frequenz: %s
+
+# en: Fuel: %s
+msg.ec.InfoPanelFuel=Brennstoff: %s
+
+# en: Fuel Rods: %s
+msg.ec.InfoPanelFuelRods=Brennstäbe: %s
+
+# en: Gas: %s
+msg.ec.InfoPanelGas=Gas: %s
+
+# en: Heat: %s
+msg.ec.InfoPanelHeat=Hitze: %s
+
+# en: Heat Change: %s H/t
+msg.ec.InfoPanelHeatChange=Hitzeänderung: %s H/t
+
+# en: Heat: %s%%
+msg.ec.InfoPanelHeatPercentage=Hitze: %s%%
+
+# en: Height: %s
+msg.ec.InfoPanelHeight=Höhe: %s
+
+# en: Hull Heat: %s
+msg.ec.InfoPanelHullHeat=Hüllenhitze: %s
+
+# en: Hydrogen: %s
+msg.ec.InfoPanelHydrogen=Wasserstoff: %s
+
+# en: Indirect Power: %s
+msg.ec.InfoPanelIndirectPower=Indirekte Energie: %s
+
+# en: Injection Rate: %s
+msg.ec.InfoPanelInjectionRate=Einspritzrate: %s
+
+# en: Input: %s
+msg.ec.InfoPanelInput=Eingang: %s
+
+# en: Invalid Card
+msg.ec.InfoPanelInvalidCard=Ungültige Karte
+
+# en: Leakage: %s
+msg.ec.InfoPanelLeakage=Verlust: %s
+
+# en: #%d Capacity: %s
+msg.ec.InfoPanelLiquidCapacityN=#%d Kapazität: %s
+
+# en: #%d Free: %s
+msg.ec.InfoPanelLiquidFreeN=#%d Frei: %s
+
+# en: #%d Amount: %s
+msg.ec.InfoPanelLiquidN=#%d Menge: %s
+
+# en: #%d Name: %s
+msg.ec.InfoPanelLiquidNameN=#%d Name: %s
+
+# en: #%d Fill: %s%%
+msg.ec.InfoPanelLiquidPercentageN=#%d Füllung: %s%%
+
+# en: Max Flow Rate: %s mB/t
+msg.ec.InfoPanelMaxFlowRate=Max. Durchfluss: %s mB/t
+
+# en: Max Heat: %s
+msg.ec.InfoPanelMaxHeat=Max. Hitze: %s
+
+# en: Max Input: %s
+msg.ec.InfoPanelMaxInput=Max. Eingabe: %s
+
+# en: Max Output: %s
+msg.ec.InfoPanelMaxOutput=Max. Ausgabe: %s
+
+# en: Max Speed: %s RPM
+msg.ec.InfoPanelMaxSpeed=Max. Drehzahl: %s U/min
+
+# en: Max Storage: %s
+msg.ec.InfoPanelMaxStorage=Max. Speicher: %s
+
+# en: #%d MaxStorage: %s
+msg.ec.InfoPanelMaxStorageN=#%d Max. Speicher: %s
+
+# en: Melting: %s
+msg.ec.InfoPanelMelting=Schmelzen: %s
+
+# en: Methane: %s
+msg.ec.InfoPanelMethane=Methan: %s
+
+# en: Motors: %s
+msg.ec.InfoPanelMotors=Motoren: %s
+
+# en: Multiplier: %s
+msg.ec.InfoPanelMultiplier=Multiplikator: %s
+
+# en: Name: %s
+msg.ec.InfoPanelName=Name: %s
+
+# en: Target Not Found
+msg.ec.InfoPanelNoTarget=Ziel nicht gefunden
+
+# en: #%d Not Found
+msg.ec.InfoPanelNotFoundN=#%d nicht gefunden
+
+# en: Obstructed Blocks: %s
+msg.ec.InfoPanelObstructedBlocks=Verdeckte Blöcke: %s
+
+# en: Off
+msg.ec.InfoPanelOff=Aus
+
+# en: Oil Tank: %s
+msg.ec.InfoPanelOilTank=Öltank: %s
+
+# en: On
+msg.ec.InfoPanelOn=An
+
+# en: Operating Level: %s
+msg.ec.InfoPanelOperatingLevel=Betriebsstufe: %s
+
+# en: Out Of Range
+msg.ec.InfoPanelOutOfRange=Außer Reichweite
+
+# en: #%d Out Of Range
+msg.ec.InfoPanelOutOfRangeN=#%d außer Reichweite
+
+# en: Output: %s
+msg.ec.InfoPanelOutput=Ausgabe: %s
+
+# en: #%d Output: %s
+msg.ec.InfoPanelOutputN=#%d Ausgabe: %s
+
+# en: Oxygen: %s
+msg.ec.InfoPanelOxygen=Sauerstoff: %s
+
+# en: Oxygen Detected: %s
+msg.ec.InfoPanelOxygenDetected=Sauerstoff erkannt: %s
+
+# en: Oxygen Use: %s
+msg.ec.InfoPanelOxygenUse=Sauerstoffverbrauch: %s
+
+# en: Passive Cooling: %s
+msg.ec.InfoPanelPassiveCooling=Passive Kühlung: %s
+
+# en: Pellets: %s
+msg.ec.InfoPanelPellets=Pellets: %s
+
+# en: Fill: %s%%
+msg.ec.InfoPanelPercentage=Füllung: %s%%
+
+# en: #%d Fill: %s%%
+msg.ec.InfoPanelPercentageN=#%d Füllung: %s%%
+
+# en: Period: %s sec
+msg.ec.InfoPanelPeriod=Zeitraum: %s s
+
+# en: Plasma: %s
+msg.ec.InfoPanelPlasma=Plasma: %s
+
+# en: Power: %s
+msg.ec.InfoPanelPower=Energie: %s
+
+# en: Power Multiplier: x%s
+msg.ec.InfoPanelPowerMultiplierRF=Energiefaktor: x%s
+
+# en: Power Usage: %s RF/t
+msg.ec.InfoPanelPowerUsage=Energieverbrauch: %s RF/t
+
+# en: Pressure: %s
+msg.ec.InfoPanelPressure=Druck: %s
+
+# en: ProcessPower: %s RF/t
+msg.ec.InfoPanelProcessPowerRF=Verarbeitungsleistung: %s RF/t
+
+# en: Process Time: %s t
+msg.ec.InfoPanelProcessTime=Verarbeitungszeit: %s t
+
+# en: Progress: %s
+msg.ec.InfoPanelProgress=Fortschritt: %s
+
+# en: Radiation: %s
+msg.ec.InfoPanelRadiation=Strahlung: %s
+
+# en: Rate Limit: %s mB/t
+msg.ec.InfoPanelRateLimit=Ratengrenze: %s mB/t
+
+# en: Redstone Mode: %s
+msg.ec.InfoPanelRedstoneMode=Redstone-Modus: %s
+
+# en: Redstone Power: %s
+msg.ec.InfoPanelRedstonePower=Redstone-Stärke: %s
+
+# en: Rotor Efficiency: %s
+msg.ec.InfoPanelRotorEfficiency=Rotoreffizienz: %s
+
+# en: RotorHealth: %s
+msg.ec.InfoPanelRotorHealth=Rotorzustand: %s
+
+# en: Rotor Mass: %s
+msg.ec.InfoPanelRotorMass=Rotormasse: %s
+
+# en: Rotor Speed: %s RPM
+msg.ec.InfoPanelRotorSpeed=Rotordrehzahl: %s U/min
+
+# en: Saturation: %s
+msg.ec.InfoPanelSaturation=Sättigung: %s
+
+# en: Send Strong Power: %s
+msg.ec.InfoPanelSendStrongPower=Starkes Signal senden: %s
+
+# en: Send Week Power: %s
+msg.ec.InfoPanelSendWeekPower=Schwaches Signal senden: %s
+
+# en: Sided Inventory: %s
+msg.ec.InfoPanelSidedInventory=Seitenabhängiges Inventar: %s
+
+# en: Signal High: %s
+msg.ec.InfoPanelSignalHigh=Signal hoch: %s
+
+# en: Signal Low: %s
+msg.ec.InfoPanelSignalLow=Signal niedrig: %s
+
+# en: Size: %s
+msg.ec.InfoPanelSize=Größe: %s
+
+# en: Slot 1: %s
+msg.ec.InfoPanelSlot1=Platz 1: %s
+
+# en: Slot 2: %s
+msg.ec.InfoPanelSlot2=Platz 2: %s
+
+# en: Slot 3: %s
+msg.ec.InfoPanelSlot3=Platz 3: %s
+
+# en: Slot 4: %s
+msg.ec.InfoPanelSlot4=Platz 4: %s
+
+# en: Slot 5: %s
+msg.ec.InfoPanelSlot5=Platz 5: %s
+
+# en: Slot 6: %s
+msg.ec.InfoPanelSlot6=Platz 6: %s
+
+# en: Slots Used: %s
+msg.ec.InfoPanelSlotsUsed=Belegte Plätze: %s
+
+# en: Speed: %s
+msg.ec.InfoPanelSpeed=Geschwindigkeit: %s
+
+# en: Speed Multiplier: x%s
+msg.ec.InfoPanelSpeedMultiplierRF=Geschwindigkeitsfaktor: x%s
+
+# en: Status: %s
+msg.ec.InfoPanelStatus=Status: %s
+
+# en: Steam: %s
+msg.ec.InfoPanelSteam=Dampf: %s
+
+# en: Storage: %s
+msg.ec.InfoPanelStorage=Speicher: %s
+
+# en: Storage Cells: %s
+msg.ec.InfoPanelStorageCells=Speicherzellen: %s
+
+# en: #%d Storage: %s
+msg.ec.InfoPanelStorageN=#%d Speicher: %s
+
+# en: Sun Visible: %s%%
+msg.ec.InfoPanelSunVisible=Sonne sichtbar: %s%%
+
+# en: Tank: %s
+msg.ec.InfoPanelTank=Tank: %s
+
+# en: Target: %s
+msg.ec.InfoPanelTarget=Ziel: %s
+
+# en: Temp: %s
+msg.ec.InfoPanelTemp=Temp.: %s
+
+# en: Temperature: %s
+msg.ec.InfoPanelTemperature=Temperatur: %s
+
+# en: Thermal Control: %s
+msg.ec.InfoPanelThermalControl=Temperaturregelung: %s
+
+# en: Tier: %s
+msg.ec.InfoPanelTier=Stufe: %s
+
+# en: Time: %s
+msg.ec.InfoPanelTime=Zeit: %s
+
+# en: Remaining: %s
+msg.ec.InfoPanelTimeRemaining=Verbleibend: %s
+
+# en: Total Items %d
+msg.ec.InfoPanelTotalItems=Gegenstände gesamt %d
+
+# en: Total Nodes: %s
+msg.ec.InfoPanelTotalNodes=Knoten gesamt: %s
+
+# en: True
+msg.ec.InfoPanelTrue=Wahr
+
+# en: %d of %d Types
+msg.ec.InfoPanelTypes=%d von %d Arten
+
+# en: Using: %s
+msg.ec.InfoPanelUsing=Nutzt: %s
+
+# en: Waste: %s mB
+msg.ec.InfoPanelWastemb=Abfall: %s mB
+
+# en: Water: %s
+msg.ec.InfoPanelWater=Wasser: %s
+
+# en: WaterFlow: %s
+msg.ec.InfoPanelWaterFlow=Wasserdurchfluss: %s
+
+# en: Wind Strength: %s
+msg.ec.InfoPanelWindStrength=Windstärke: %s
+
+# en: Cards quantity: %d
+msg.ec.LiquidCardQuantity=Anzahl Karten: %d
+
+# en: Panel Refresh Rate
+msg.ec.PanelRefreshRate=Aktualisierungsrate der Tafel
+
+# en: Reset
+msg.ec.Reset=Zurücksetzen
+
+# en: Screen Color
+msg.ec.ScreenColor=Bildschirmfarbe
+
+# en: Text Color
+msg.ec.TextColor=Textfarbe
+
+# en: Save setting
+msg.ec.ThermalMonitorSave=Einstellung speichern
+
+# en: Signal at %s heat
+msg.ec.ThermalMonitorSignalAt=Signal bei %s Hitze
+
+# en: Hull heat: %s
+msg.ec.Thermo=Hüllenhitze: %s
+
+# en: Hull heat: %s (Water evaporate: %s / melting: %s)
+msg.ec.ThermoDigital=Hüllenhitze: %s (Wasser verdampft: %s / Schmelzen: %s)
+
+# en: %s tick(s)
+msg.ec.Ticks=%s Tick(s)
+
+# en: cards: %s
+msg.ec.cards=Karten: %s
+
+# en: 24h Mode
+msg.ec.cb24h=24-Stunden-Modus
+
+# en: Additional Info
+msg.ec.cbInfoPanelAdditionalInfo=Zusätzliche Infos
+
+# en: Buffer
+msg.ec.cbInfoPanelBuffer=Puffer
+
+# en: Capacity
+msg.ec.cbInfoPanelCapacity=Kapazität
+
+# en: Each Card Info
+msg.ec.cbInfoPanelEachCard=Infos jeder Karte
+
+# en: Energy
+msg.ec.cbInfoPanelEnergy=Energie
+
+# en: Free
+msg.ec.cbInfoPanelFree=Frei
+
+# en: Fuel
+msg.ec.cbInfoPanelFuel=Brennstoff
+
+# en: Heat Level
+msg.ec.cbInfoPanelHeat=Hitzestufe
+
+# en: Height
+msg.ec.cbInfoPanelHeight=Höhe
+
+# en: Items
+msg.ec.cbInfoPanelItems=Gegenstände
+
+# en: Amount
+msg.ec.cbInfoPanelLiquidAmount=Menge
+
+# en: Capacity
+msg.ec.cbInfoPanelLiquidCapacity=Kapazität
+
+# en: Free
+msg.ec.cbInfoPanelLiquidFree=Frei
+
+# en: Liquid name
+msg.ec.cbInfoPanelLiquidName=Name der Flüssigkeit
+
+# en: Fill percentage
+msg.ec.cbInfoPanelLiquidPercentage=Füllstand in Prozent
+
+# en: Max Heat
+msg.ec.cbInfoPanelMaxHeat=Max. Hitze
+
+# en: Max Storage
+msg.ec.cbInfoPanelMaxStorage=Max. Speicher
+
+# en: Melting Temp
+msg.ec.cbInfoPanelMelting=Schmelztemperatur
+
+# en: Multiplier
+msg.ec.cbInfoPanelMultiplier=Multiplikator
+
+# en: On/Off Status
+msg.ec.cbInfoPanelOnOff=An/Aus-Status
+
+# en: Other
+msg.ec.cbInfoPanelOther=Sonstiges
+
+# en: Output
+msg.ec.cbInfoPanelOutput=Ausgang
+
+# en: Fill Percentage
+msg.ec.cbInfoPanelPercentage=Füllstand in Prozent
+
+# en: Rate
+msg.ec.cbInfoPanelRate=Rate
+
+# en: Show Bar
+msg.ec.cbInfoPanelShowBar=Balken zeigen
+
+# en: Status
+msg.ec.cbInfoPanelStatus=Status
+
+# en: Storage
+msg.ec.cbInfoPanelStorage=Speicher
+
+# en: Tanks
+msg.ec.cbInfoPanelTank=Tanks
+
+# en: Time to cycle end
+msg.ec.cbInfoPanelTimeRemaining=Zeit bis Zyklusende
+
+# en: Summary
+msg.ec.cbInfoPanelTotal=Zusammenfassung
+
+# en: Using
+msg.ec.cbInfoPanelUsing=Nutzt
+
+# en: Touch Card
+msg.ec.touch_card=Touchkarte
+
+# en: Fuel: %sx - %s
+msg.fuel=Brennstoff: %sx - %s
+
+# en: Fuel
+msg.fuelText=Brennstoff
+
+# en: Casing Heat Level: %s
+msg.nc.CasingHeatLevel=Hitzestufe des Gehäuses: %s
+
+# en: Casing Temperature: %s
+msg.nc.CasingTemp=Gehäusetemperatur: %s
+
+# en: Mean Efficiency: %s%%
+msg.nc.MeanEfficiency=Mittlere Effizienz: %s%%
+
+# en: Net Cluster Heating: %s
+msg.nc.NetClusterHeating=Netto-Clusterheizung: %s
+
+# en: Number of Clusters: %s
+msg.nc.NumberOfClusters=Anzahl Cluster: %s
+
+# en: Production Rate: %s
+msg.nc.ProductionRate=Produktionsrate: %s
+
+# en: Raw Heating: %s
+msg.nc.RawHeating=Rohheizung: %s
+
+# en: Sparsity Efficiency Mult: %s%%
+msg.nc.SparsityEfficiencyMult=Effizienzfaktor Dünnbesetzung: %s%%
+
+# en: Total Cluster Cooling: %s
+msg.nc.TotalClusterCooling=Gesamte Clusterkühlung: %s
+
+# en: Output: %sx - %s
+msg.output=Ausgabe: %sx - %s
+
+# en: Output
+msg.outputText=Ausgang
+
+# en: AFSU
+tile.afsu.name=AFSU
+
+# en: Average Counter
+tile.average_counter.name=Durchschnittszähler
+
+# en: White Lamp
+tile.eclight0.name=Weiße Lampe
+
+# en: White Lamp
+tile.eclight1.name=Weiße Lampe
+
+# en: Orange Lamp
+tile.eclight2.name=Orange Lampe
+
+# en: Orange Lamp
+tile.eclight3.name=Orange Lampe
+
+# en: Energy Counter
+tile.energy_counter.name=Energiezähler
+
+# en: Holographic Information Panel
+tile.holo_panel.name=Holografische Infotafel
+
+# en: Holographic Panel Extender
+tile.holo_panel_extender.name=Holografische Tafelverlängerung
+
+# en: Howler Alarm
+tile.howler_alarm.name=Heulalarm
+
+# en: Industrial Alarm
+tile.industrial_alarm.name=Industriealarm
+
+# en: Industrial Information Panel
+tile.info_panel.name=Industrielle Infotafel
+
+# en: Advanced Information Panel
+tile.info_panel_advanced.name=Erweiterte Infotafel
+
+# en: Advanced Panel Extender
+tile.info_panel_advanced_extender.name=Erweiterte Tafelverlängerung
+
+# en: Information Panel Extender
+tile.info_panel_extender.name=Infotafel-Verlängerung
+
+# en: Kit Assembler
+tile.kit_assembler.name=Bausatz-Monteur
+
+# en: Range Trigger
+tile.range_trigger.name=Bereichsauslöser
+
+# en: Remote Thermal Monitor
+tile.remote_thermo.name=Fern-Temperaturmonitor
+
+# en: Seed Analyzer
+tile.seed_analyzer.name=Saatgut-Analysator
+
+# en: Seed Library
+tile.seed_library.name=Saatgut-Bibliothek
+
+# en: Thermal Monitor
+tile.thermal_monitor.name=Temperaturmonitor
+
+# en: Timer
+tile.timer.name=Zeitgeber

@@ -1,5 +1,7 @@
 package net.milchmann77.milifi.item;
 
+import net.minecraftforge.oredict.OreDictionary;
+import net.minecraft.item.ItemStack;
 import java.util.Set;
 
 import com.google.common.collect.Sets;
@@ -33,4 +35,15 @@ public class ItemSnowShovel extends ItemTool
         }
     }
 
+    /** Die Schneeschaufel ist aus HDPE: HDPE-Pellets reparieren sie (siehe MilifiRepair). */
+    @Override
+    public boolean getIsRepairable(ItemStack toRepair, ItemStack repair)
+    {
+        ItemStack pellet = MilifiRepair.hdpePellet();
+        if (!pellet.isEmpty() && OreDictionary.itemMatches(pellet, repair, false))
+        {
+            return true;
+        }
+        return super.getIsRepairable(toRepair, repair);
+    }
 }

@@ -1,52 +1,82 @@
 {
+  "forge_marker": 1,
+  "defaults": {
+    "model": "cube_all",
+    "textures": {
+      "all": "milifi:blocks/element_block"
+    },
+    "transform": "forge:default-block"
+  },
   "variants": {
-    "element=0": {
-      "model": "milifi:element_powder"
-    },
-    "element=1": {
-      "model": "milifi:element_block"
-    },
-    "element=2": {
-      "model": "milifi:element_block"
-    },
-    "element=3": {
-      "model": "milifi:element_block"
-    },
-    "element=4": {
-      "model": "milifi:element_block"
-    },
-    "element=5": {
-      "model": "milifi:element_block"
-    },
-    "element=6": {
-      "model": "milifi:element_block"
-    },
-    "element=7": {
-      "model": "milifi:element_block"
-    },
-    "element=8": {
-      "model": "milifi:element_block"
-    },
-    "element=9": {
-      "model": "milifi:element_block"
-    },
-    "element=10": {
-      "model": "milifi:element_block"
-    },
-    "element=11": {
-      "model": "milifi:element_block"
-    },
-    "element=12": {
-      "model": "milifi:element_block"
-    },
-    "element=13": {
-      "model": "milifi:element_block"
-    },
-    "element=14": {
-      "model": "milifi:element_block"
-    },
-    "element=15": {
-      "model": "milifi:element_block"
+    "element": {
+      "0": {
+        "textures": {
+          "all": "milifi:blocks/element_block_sulfur"
+        }
+      },
+      "1": {},
+      "2": {},
+      "3": {
+        "textures": {
+          "all": "milifi:blocks/element_block_potassium"
+        }
+      },
+      "4": {
+        "textures": {
+          "all": "milifi:blocks/element_block_calcium"
+        }
+      },
+      "5": {
+        "textures": {
+          "all": "milifi:blocks/element_block_scandium"
+        }
+      },
+      "6": {
+        "textures": {
+          "all": "milifi:blocks/element_block_titanium"
+        }
+      },
+      "7": {
+        "textures": {
+          "all": "milifi:blocks/element_block_vanadium"
+        }
+      },
+      "8": {
+        "textures": {
+          "all": "milifi:blocks/element_block_chromium"
+        }
+      },
+      "9": {
+        "textures": {
+          "all": "milifi:blocks/element_block_manganese"
+        }
+      },
+      "10": {},
+      "11": {
+        "textures": {
+          "all": "milifi:blocks/element_block_cobalt"
+        }
+      },
+      "12": {
+        "textures": {
+          "all": "milifi:blocks/element_block_nickel"
+        }
+      },
+      "13": {
+        "textures": {
+          "all": "milifi:blocks/element_block_copper"
+        }
+      },
+      "14": {
+        "textures": {
+          "all": "milifi:blocks/element_block_zinc"
+        }
+      },
+      "15": {
+        "textures": {
+          "all": "milifi:blocks/element_block_gallium"
+        }
+      }
     }
   }
 }

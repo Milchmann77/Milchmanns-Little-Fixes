@@ -6,9 +6,11 @@ import net.minecraft.advancements.AdvancementProgress;
 import net.minecraft.advancements.PlayerAdvancements;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
+import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.ResourceLocation;
+import net.minecraftforge.event.entity.living.LivingEquipmentChangeEvent;
 import net.minecraftforge.event.entity.player.AnvilRepairEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.PlayerEvent;
@@ -17,7 +19,8 @@ import net.minecraftforge.fml.common.gameevent.PlayerEvent;
  * Die Fortschritte, die kein Ausloeser von Minecraft 1.12 erkennt.
  *
  * Vanilla kennt weder "im Amboss repariert" noch "an der Werkbank
- * hergestellt", und ins Waschbecken pinkeln schon gar nicht. Diese Kriterien
+ * hergestellt", einen Helm aufsetzen auch nicht, und ins Waschbecken pinkeln
+ * schon gar nicht. Diese Kriterien
  * stehen in den JSON-Dateien unter assets/milifi/advancements deshalb als
  * "minecraft:impossible" und werden von hier aus vergeben. Alles andere -
  * etwa das Abnutzen der Schneeschaufel - erledigen die Ausloeser von
@@ -33,6 +36,9 @@ public class MilifiAdvancements {
 
     /** Eine Schneeschaufel hergestellt (und, ueber Minecraft, bis zum Ende benutzt). */
     public static final ResourceLocation WINTERDIENST = id("winterdienst");
+
+    /** Den Aluminiumhelm von Thermal Foundation aufgesetzt. */
+    public static final ResourceLocation ALUHUT = id("aluhut_schwurbler");
 
     private static ResourceLocation id(String path) {
         return new ResourceLocation(Milchmann77Constants.MODID, path);
@@ -103,6 +109,32 @@ public class MilifiAdvancements {
         if (output.getItemDamage() < left.getItemDamage()) {
             grant(player, PLASTIK, "repaired_plastic_tool");
         }
+    }
+
+    /**
+     * Aluhut-Schwurbler: den Aluminiumhelm von Thermal Foundation aufgesetzt.
+     * Minecraft meldet jeden Wechsel der Ausruestung - auch beim Einloggen mit
+     * dem Helm schon auf dem Kopf.
+     */
+    @SubscribeEvent
+    public void onEquipmentChange(LivingEquipmentChangeEvent event) {
+        if (event.getSlot() != EntityEquipmentSlot.HEAD || !(event.getEntityLiving() instanceof EntityPlayerMP)) {
+            return;
+        }
+        if (isAluminiumHelmet(event.getTo())) {
+            grant((EntityPlayer) event.getEntityLiving(), ALUHUT, "aluhut");
+        }
+    }
+
+    /** thermalfoundation:armor.helmet_aluminum - Thermal schreibt es amerikanisch, gezaehlt wird beides. */
+    private static boolean isAluminiumHelmet(ItemStack stack) {
+        if (stack.isEmpty()) {
+            return false;
+        }
+        ResourceLocation name = stack.getItem().getRegistryName();
+        return name != null && "thermalfoundation".equals(name.getResourceDomain())
+                && ("armor.helmet_aluminum".equals(name.getResourcePath())
+                || "armor.helmet_aluminium".equals(name.getResourcePath()));
     }
 
     private static boolean isPlastic(Item item) {

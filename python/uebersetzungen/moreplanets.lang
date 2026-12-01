@@ -1,0 +1,2377 @@
+# moreplanets (moreplanets-mc1.12.2-v2.4.1.jar)
+
+# en: What's going on here?
+advancements.diona.find_crashed_alien_ship.description=Was ist hier los?
+
+# en: Mystery Crashed Ship?
+advancements.diona.find_crashed_alien_ship.title=Geheimnisvolles Absturzschiff?
+
+# en: Find a way to the Purlonite Mineshaft!
+advancements.diona.find_diona_mineshaft.description=Finde einen Weg zum Purlonit-Bergwerk!
+
+# en: Crystal Mineshaft?
+advancements.diona.find_diona_mineshaft.title=Kristallbergwerk?
+
+# en: Kill the damaged miner robot
+advancements.diona.kill_an_alien_miner.description=Töte den beschädigten Bergbauroboter
+
+# en: Robot Hunter
+advancements.diona.kill_an_alien_miner.title=Roboterjäger
+
+# en: A Glowing Iron
+advancements.diona.obtain_glowing_iron.title=Ein leuchtendes Eisen
+
+# en: Reaches to the Diona like a moon!
+advancements.diona.root.description=Erreiche Diona wie einen Mond!
+
+# en: The beginning of More Planets
+advancements.diona.root.title=Der Beginn von More Planets
+
+# en: Advancement Made!
+advancements.toast.task_purple=Fortschritt erzielt!
+
+# en: %s has made the advancement %s
+chat.type.advancement.task_purple=%s hat den Fortschritt %s erzielt
+
+# en: Craft Infected Spore Protection Capsule
+checklist.craft_infected_spore_protection_capsule.key=Stelle eine Schutzkapsel gegen infizierte Sporen her
+
+# en: Black Hole Storage
+container.black_hole_storage.name=Schwarzes-Loch-Lager
+
+# en: BH. Storage
+container.black_hole_storage_short.name=SL-Lager
+
+# en: Chalos Ancient Chest
+container.chalos.ancientchest.name=Uralte Chalos-Truhe
+
+# en: Chalos Treasure Chest
+container.chalos.treasurechest.name=Chalos-Schatztruhe
+
+# en: Dark Energy Generator
+container.dark_energy_generator.name=Dunkle-Energie-Generator
+
+# en: Dark Energy Receiver
+container.dark_energy_receiver.name=Dunkle-Energie-Empfänger
+
+# en: Dark Energy Storage Cluster
+container.dark_energy_storage_cluster.name=Dunkle-Energie-Speichercluster
+
+# en: Diona Ancient Chest
+container.diona.ancientchest.name=Uralte Diona-Truhe
+
+# en: Diona Treasure Chest
+container.diona.treasurechest.name=Diona-Schatztruhe
+
+# en: Nibiru Ancient Chest
+container.nibiru.ancientchest.name=Uralte Nibiru-Truhe
+
+# en: Nibiru Treasure Chest
+container.nibiru.treasurechest.name=Nibiru-Schatztruhe
+
+# en: Nuclear Waste Storage Cluster
+container.nuclear_waste_energy_storage_cluster.name=Atommüll-Speichercluster
+
+# en: Nuclear Waste Generator
+container.nuclear_waste_generator.name=Atommüll-Generator
+
+# en: Black Hole Storage
+container.schematic.black_hole_storage=Schwarzes-Loch-Lager
+
+# en: Shield Generator
+container.shield_generator.name=Schildgenerator
+
+# en: Space Warp Pad
+container.space_warp_pad.name=Raumkrümmungs-Feld
+
+# en: %s was sucked into black hole (tasty)
+death.attack.black_hole=%s wurde in ein schwarzes Loch gesaugt (lecker)
+
+# en: %s body was consumed by dark energy
+death.attack.dark_energy=Der Körper von %s wurde von dunkler Energie verzehrt
+
+# en: %s was killed by infected gas
+death.attack.infected_gas=%s wurde von infiziertem Gas getötet
+
+# en: %s was infected by crystals
+death.attack.infected_purlonite=%s wurde von Kristallen infiziert
+
+# en: Collect Mode
+desc.bhs_collect_mode.name=Sammelmodus
+
+# en: Disable
+desc.bhs_disable.name=Deaktivieren
+
+# en: Use Hopper
+desc.bhs_hopper.name=Trichter benutzen
+
+# en: and %s more...
+desc.bhs_more.name=und %s weitere ...
+
+# en: Slot Used
+desc.bhs_slot_used.name=Platz belegt
+
+# en: XP
+desc.bhs_xp.name=EP
+
+# en: Black Hole Storage
+desc.black_hole_storage.name=Schwarzes-Loch-Lager
+
+# en: Press <CONTROL> for more info
+desc.control_info.name=<CONTROL> drücken für mehr Infos
+
+# en: Dark Energy Fuel: %s
+desc.dark_energy_fuel.name=Dunkle-Energie-Brennstoff: %s
+
+# en: Energy Stored: %s
+desc.energy_stored.name=Gespeicherte Energie: %s
+
+# en: Ion Cannon
+desc.ion_cannon.name=Ionenkanone
+
+# en: Press <SHIFT> for more info
+desc.shift_info.name=<SHIFT> drücken für mehr Infos
+
+# en: Albetius Worm
+entity.moreplanets.albetius_worm.name=Albetius-Wurm
+
+# en: Alien Beam
+entity.moreplanets.alien_beam.name=Alien-Strahl
+
+# en: Alien Miner
+entity.moreplanets.alien_miner.name=Alien-Bergarbeiter
+
+# en: Anti Gravity Arrow
+entity.moreplanets.anti_gravity_arrow.name=Antigravitationspfeil
+
+# en: Anti Gravity Falling Block
+entity.moreplanets.anti_gravity_falling_block.name=Fallender Antigravitationsblock
+
+# en: Bearry
+entity.moreplanets.bearry.name=Bärbeere
+
+# en: Berry
+entity.moreplanets.berry.name=Beere
+
+# en: Black Hole
+entity.moreplanets.black_hole.name=Schwarzes Loch
+
+# en: Black Hole Storage
+entity.moreplanets.black_hole_storage.name=Schwarzes-Loch-Lager
+
+# en: Cheese Cow
+entity.moreplanets.cheese_cow.name=Käsekuh
+
+# en: Cheese Cube Eye Boss
+entity.moreplanets.cheese_cube_eye_boss.name=Käsewürfel-Augenboss
+
+# en: Cheese Floater
+entity.moreplanets.cheese_floater.name=Käseschweber
+
+# en: Cheese Slime
+entity.moreplanets.cheese_slime.name=Käseschleim
+
+# en: Cheese Spore
+entity.moreplanets.cheese_spore.name=Käsespore
+
+# en: Dark Lightning Bolt
+entity.moreplanets.dark_lightning_bolt.name=Dunkler Blitz
+
+# en: Falling Koentus Meteor
+entity.moreplanets.falling_koentus_meteor.name=Fallender Koentus-Meteor
+
+# en: Giant Blueberry
+entity.moreplanets.giant_blueberry.name=Riesenblaubeere
+
+# en: Giant Worm
+entity.moreplanets.giant_worm.name=Riesenwurm
+
+# en: Infected Arrow
+entity.moreplanets.infected_arrow.name=Infizierter Pfeil
+
+# en: Infected Cave Spider
+entity.moreplanets.infected_cave_spider.name=Infizierte Höhlenspinne
+
+# en: Infected Chicken
+entity.moreplanets.infected_chicken.name=Infiziertes Huhn
+
+# en: Infected Cow
+entity.moreplanets.infected_cow.name=Infizierte Kuh
+
+# en: Infected Creeper
+entity.moreplanets.infected_creeper.name=Infizierter Creeper
+
+# en: Infected Egg
+entity.moreplanets.infected_egg.name=Infiziertes Ei
+
+# en: Infected Elder Guardian
+entity.moreplanets.infected_elder_guardian.name=Infizierter großer Wächter
+
+# en: Infected Guardian
+entity.moreplanets.infected_guardian.name=Infizierter Wächter
+
+# en: Infected Purlonite Arrow
+entity.moreplanets.infected_purlonite_arrow.name=Infizierter Purlonit-Pfeil
+
+# en: Infected Purlonite Bomb
+entity.moreplanets.infected_purlonite_bomb.name=Infizierte Purlonit-Bombe
+
+# en: Infected Purlonite Slime Boss
+entity.moreplanets.infected_purlonite_slime_boss.name=Infizierter Purlonit-Schleim-Boss
+
+# en: Infected Purlonite Slime Minion
+entity.moreplanets.infected_purlonite_slime_minion.name=Infizierter Purlonit-Schleim-Diener
+
+# en: Infected Purlonite Spider
+entity.moreplanets.infected_purlonite_spider.name=Infizierte Purlonit-Spinne
+
+# en: Infected Purlonite Tentacle
+entity.moreplanets.infected_purlonite_tentacle.name=Infizierter Purlonit-Tentakel
+
+# en: Infected Purlonite Worm
+entity.moreplanets.infected_purlonite_worm.name=Infizierter Purlonit-Wurm
+
+# en: Infected Skeleton
+entity.moreplanets.infected_skeleton.name=Infiziertes Skelett
+
+# en: Infected Snowball
+entity.moreplanets.infected_snowball.name=Infizierter Schneeball
+
+# en: Infected Snowman
+entity.moreplanets.infected_snowman.name=Infizierter Schneegolem
+
+# en: Infected Squid
+entity.moreplanets.infected_squid.name=Infizierter Tintenfisch
+
+# en: Infected Worm
+entity.moreplanets.infected_worm.name=Infizierter Wurm
+
+# en: Infected Zombie
+entity.moreplanets.infected_zombie.name=Infizierter Zombie
+
+# en: Jelly Slime
+entity.moreplanets.jelly_slime.name=Geleeschleim
+
+# en: Koentus Meteor
+entity.moreplanets.koentus_meteor.name=Koentus-Meteor
+
+# en: Laser Bullet
+entity.moreplanets.laser_bullet.name=Laserprojektil
+
+# en: Marshmallow
+entity.moreplanets.marshmallow.name=Marshmallow
+
+# en: Mini Vein Floater
+entity.moreplanets.mini_vein_floater.name=Kleiner Aderschweber
+
+# en: Nibiru Lightning Bolt
+entity.moreplanets.nibiru_lightning_bolt.name=Nibiru-Blitz
+
+# en: Nibiru Villager
+entity.moreplanets.nibiru_villager.name=Nibiru-Dorfbewohner
+
+# en: Shlime
+entity.moreplanets.shlime.name=Schlimer
+
+# en: Small Cheese Spore
+entity.moreplanets.small_cheese_spore.name=Kleine Käsespore
+
+# en: Space Fish Hook
+entity.moreplanets.space_fish_hook.name=Weltraum-Angelhaken
+
+# en: Space Minecart Chest
+entity.moreplanets.space_minecart_chest.name=Weltraum-Güterlore
+
+# en: Terrasquid
+entity.moreplanets.terrasquid.name=Terratintenfisch
+
+# en: Terrastone Golem
+entity.moreplanets.terrastone_golem.name=Terrastein-Golem
+
+# en: Vein Ball
+entity.moreplanets.vein_ball.name=Aderball
+
+# en: Vein Eye
+entity.moreplanets.vein_eye.name=Aderauge
+
+# en: Vein Floater
+entity.moreplanets.vein_floater.name=Aderschweber
+
+# en: Vein Floater Minion
+entity.moreplanets.vein_floater_minion.name=Aderschweber-Diener
+
+# en: Zelius Creeper
+entity.moreplanets.zelius_creeper.name=Zelius-Creeper
+
+# en: Zelius Skeleton
+entity.moreplanets.zelius_skeleton.name=Zelius-Skelett
+
+# en: Zelius Zombie
+entity.moreplanets.zelius_zombie.name=Zelius-Zombie
+
+# en: Zergius
+entity.moreplanets.zergius.name=Zergius
+
+# en: Green Vein Farmer
+entity.nibiru_villager.green_vein_farmer=Grüner Ader-Bauer
+
+# en: Green Vein Librarian
+entity.nibiru_villager.green_vein_librarian=Grüner Ader-Bibliothekar
+
+# en: Green Vein Medic
+entity.nibiru_villager.green_vein_medic=Grüner Ader-Arzt
+
+# en: Infected Farmer
+entity.nibiru_villager.infected_farmer=Infizierter Bauer
+
+# en: Infected Librarian
+entity.nibiru_villager.infected_librarian=Infizierter Bibliothekar
+
+# en: Infected Medic
+entity.nibiru_villager.infected_medic=Infizierter Arzt
+
+# en: Cheese Milk
+fluid.cheese_milk_fluid=Käsemilch
+
+# en: Gaseous Cheese Milk
+fluid.gaseous_cheese_milk=Gasförmige Käsemilch
+
+# en: Helium Gas
+fluid.helium_gas=Heliumgas
+
+# en: Infected Purlonite Lava
+fluid.infected_purlonite_lava_fluid=Infizierte Purlonit-Lava
+
+# en: Infected Purlonite Water
+fluid.infected_purlonite_water_fluid=Infiziertes Purlonit-Wasser
+
+# en: Infected Water
+fluid.infected_water_fluid_mp=Infiziertes Wasser
+
+# en: Nuclear Waste
+fluid.nuclear_waste_fluid=Atommüll
+
+# en: Purified Water
+fluid.purified_water_fluid=Gereinigtes Wasser
+
+# en: XP
+fluid.xpjuice=EP
+
+# en: Alien Defender Reinforcement have arrived!
+gui.alien_defender_arrived.message=Verstärkung der Alien-Verteidiger ist eingetroffen!
+
+# en: Alien Defender Reinforcement beacon is created!
+gui.alien_defender_beacon.message=Leuchtfeuer für die Verstärkung der Alien-Verteidiger erschaffen!
+
+# en: Too close to another Black Hole Storage
+gui.bh_storage.too_close.message=Zu nah an einem anderen Schwarzes-Loch-Lager
+
+# en: You are not the owner of this storage!
+gui.bh_storage_not_owner.message=Dieses Lager gehört dir nicht!
+
+# en: Config
+gui.button.config.name=Konfiguration
+
+# en: Collect Mode
+gui.collect_mode.desc=Sammelmodus
+
+# en: Planet or Moon Dimension IDs Configuration.
+gui.config.mp.dimension=Konfiguration der Dimensions-IDs von Planeten und Monden.
+
+# en: GC-Addon Compatibility Configuration.
+gui.config.mp.gcaddon=Kompatibilität mit Galacticraft-Addons.
+
+# en: Others Configuration.
+gui.config.mp.other=Sonstige Einstellungen.
+
+# en: Dark Energy Receiver already activated
+gui.dark_energy_already_active.message=Dunkle-Energie-Empfänger ist schon aktiviert
+
+# en: You should enable this first!
+gui.dark_energy_disabled.message=Das solltest du zuerst aktivieren!
+
+# en: Dark Energy Receiver successfully activated
+gui.dark_energy_success.message=Dunkle-Energie-Empfänger aktiviert
+
+# en: Disable Black Hole
+gui.disable_black_hole.desc=Schwarzes Loch deaktivieren
+
+# en: Enable Shield
+gui.enable_shield.desc=Schild aktivieren
+
+# en: Enable Damage
+gui.enable_shield_damage.desc=Schaden aktivieren
+
+# en: Dark Energy Transform
+gui.jei.dark_energy_transform=Dunkle-Energie-Umwandlung
+
+# en: Machine Speed Upgrade slot,
+gui.machine_upgrade_slot.desc.0=Platz für Maschinentempo-Upgrade,
+
+# en: place here to increase speed of production
+gui.machine_upgrade_slot.desc.1=hier einsetzen, um die Produktion zu beschleunigen
+
+# en: Missing Block %s at %s %s %s
+gui.missing_block.message=Fehlender Block %s bei %s %s %s
+
+# en: Multiblock Structure Guide
+gui.multiblock_guide.desc=Anleitung für die Mehrblockstruktur
+
+# en: Unknown destination!
+gui.no_warp_destination.message=Unbekanntes Ziel!
+
+# en: Target is not an air block!
+gui.not_air_block.message=Ziel ist kein Luftblock!
+
+# en: Cannot place block inside a liquid!
+gui.place_in_liquid.message=Kann keinen Block in eine Flüssigkeit setzen!
+
+# en: Shield Capacity Upgrade slot,
+gui.shield_capacity_upgrade.desc.0=Platz für Schildkapazitäts-Upgrade,
+
+# en: place here to get max capacity of shield
+gui.shield_capacity_upgrade.desc.1=hier einsetzen für die maximale Schildkapazität
+
+# en: Shield Damage Upgrade slot,
+gui.shield_damage_upgrade.desc.0=Platz für Schildschaden-Upgrade,
+
+# en: Shield Size Upgrade slot,
+gui.shield_size_upgrade.desc.0=Platz für Schildgrößen-Upgrade,
+
+# en: place here to expand the range of shield
+gui.shield_size_upgrade.desc.1=hier einsetzen, um den Schild zu vergrößern
+
+# en: Shield Visible
+gui.shield_visible.desc=Schild sichtbar
+
+# en: Item
+gui.status.collect_item.name=Gegenstand
+
+# en: Item/XP
+gui.status.collect_item_and_xp.name=Gegenstand/EP
+
+# en: Collect
+gui.status.collect_mode.name=Sammeln
+
+# en: XP
+gui.status.collect_xp.name=EP
+
+# en: Configuration saved!
+gui.status.config_save.name=Einstellungen gespeichert!
+
+# en: Create Rod Progress
+gui.status.create_rod_progress.name=Fortschritt der Stabherstellung
+
+# en: Core Created
+gui.status.dark_energy_core_created.name=Kern erschaffen
+
+# en: Dark Energy Fuel
+gui.status.dark_energy_fuel.name=Dunkle-Energie-Brennstoff
+
+# en: Offline
+gui.status.dark_energy_offline.name=Offline
+
+# en: % Complete
+gui.status.dark_energy_percent1.name=% fertig
+
+# en: Destination
+gui.status.destination.name=Ziel
+
+# en: Destruct in
+gui.status.destruct.name=Zerstörung in
+
+# en: Dimension
+gui.status.dimension.name=Dimension
+
+# en: Empty
+gui.status.empty.name=Leer
+
+# en: Empty Dimension Data!
+gui.status.empty_dimension_data.name=Leere Dimensionsdaten!
+
+# en: Status: Has Waste Fluid
+gui.status.has_waste=Status: Abfallflüssigkeit vorhanden
+
+# en: Knock Amount
+gui.status.knock_amount.name=Rückstoßmenge
+
+# en: Machine Status
+gui.status.machine_status.name=Maschinenstatus
+
+# en: Mode
+gui.status.mode.name=Modus
+
+# en: Name
+gui.status.name.name=Name
+
+# en: Status: No Waste Rod
+gui.status.no_waste_rod=Status: Kein Abfallstab
+
+# en: No Waste Sources
+gui.status.no_waste_sources.name=Keine Abfallquellen
+
+# en: Owner
+gui.status.owner.name=Besitzer
+
+# en: Process
+gui.status.process.name=Vorgang
+
+# en: Status: Processing
+gui.status.rod_processing=Status: Verarbeitet
+
+# en: Size
+gui.status.set_max_shield_size.name=Größe
+
+# en: Damage
+gui.status.set_shield_damage.name=Schaden
+
+# en: Settings
+gui.status.settings.name=Einstellungen
+
+# en: Shield Capacity
+gui.status.shield_capacity.name=Schildkapazität
+
+# en: Charge Cooldown
+gui.status.shield_charge_cooldown.name=Ladeabklingzeit
+
+# en: Charging...
+gui.status.shield_charging.name=Lädt ...
+
+# en: Shield Damage
+gui.status.shield_damage.name=Schildschaden
+
+# en: Shield Size
+gui.status.shield_size.name=Schildgröße
+
+# en: Transform Time
+gui.status.transform_time.name=Umwandlungszeit
+
+# en: Hopper
+gui.status.use_hopper.name=Trichter
+
+# en: Space Warper Core required!
+gui.status.warp_core_required.name=Raumkrümmungskern benötigt!
+
+# en: Power Sources Depleted
+gui.status.waste_and_tank_depleted.name=Energiequellen erschöpft
+
+# en: Waste Depleted
+gui.status.waste_depleted.name=Abfall erschöpft
+
+# en: Waste Amount
+gui.status.waste_fluid_amount=Abfallmenge
+
+# en: Waste Tank Depleted
+gui.status.waste_tank_depleted.name=Abfalltank erschöpft
+
+# en: Target is too far away by %s blocks!
+gui.target_too_far.message=Ziel ist %s Blöcke zu weit entfernt!
+
+# en: Use Hopper
+gui.use_hopper.desc=Trichter benutzen
+
+# en: Space Dimension data added
+gui.warp_core_data_add.message=Weltraum-Dimensionsdaten hinzugefügt
+
+# en: You can only add Dimension data at once!
+gui.warp_core_data_add_fail.message=Du kannst Dimensionsdaten nur einmal hinzufügen!
+
+# en: XP
+gui.xp_value.desc=EP
+
+# en: Alien Berry
+item.alien_berry.name=Alienbeere
+
+# en: Alien Berry Oak Door
+item.alien_berry_oak_door.name=Alienbeeren-Eichentür
+
+# en: Alien Berry Wooden Axe
+item.alien_berry_wood_axe.name=Alienbeeren-Holzaxt
+
+# en: Alien Berry Wooden Hoe
+item.alien_berry_wood_hoe.name=Alienbeeren-Holzhacke
+
+# en: Alien Berry Wooden Pickaxe
+item.alien_berry_wood_pickaxe.name=Alienbeeren-Holzspitzhacke
+
+# en: Alien Berry Wooden Shovel
+item.alien_berry_wood_shovel.name=Alienbeeren-Holzschaufel
+
+# en: Alien Berry Wooden Sword
+item.alien_berry_wood_sword.name=Alienbeeren-Holzschwert
+
+# en: Alien Defender Reinforcement
+item.alien_defender_reinforcement.name=Verstärkung der Alien-Verteidiger
+
+# en: Alien Miner Part
+item.alien_miner_part.name=Alien-Bergarbeiter-Teil
+
+# en: Anti Gravity Arrow
+item.anti_gravity_arrow.name=Antigravitationspfeil
+
+# en: Anti Gravity Fragments
+item.anti_gravity_fragments.name=Antigravitations-Fragmente
+
+# en: Berry Jelly
+item.berry_jelly.name=Beerengelee
+
+# en: Black Hole Fragments
+item.black_hole_fragments.name=Schwarzes-Loch-Fragmente
+
+# en: Blue Candy Cane Stick
+item.blue_candy_cane_stick.name=Blaue Zuckerstange
+
+# en: Blue Pear
+item.blue_pear.name=Blaue Birne
+
+# en: Breathable Diremsium Helmet
+item.breathable_diremsium_helmet.name=Atembarer Diremsium-Helm
+
+# en: Breathable Illenium Helmet
+item.breathable_illenium_helmet.name=Atembarer Illenium-Helm
+
+# en: Breathable Multalic Crystal Helmet
+item.breathable_multalic_crystal_helmet.name=Atembarer Multalischer-Kristall-Helm
+
+# en: Chalos Dungeon Key
+item.chalos_dungeon_key.name=Chalos-Verliesschlüssel
+
+# en: Cheese Fish
+item.cheese_fish.name=Käsefisch
+
+# en: Cheese Milk Curd
+item.cheese_milk_curd.name=Käsemilch-Quark
+
+# en: Cheese Slimeball
+item.cheese_slimeball.name=Käseschleimball
+
+# en: Cheese Spore Berry
+item.cheese_spore_berry.name=Käsesporenbeere
+
+# en: Cheese Spore Door
+item.cheese_spore_door.name=Käsesporentür
+
+# en: Cheese Spore
+item.cheese_spore_item.name=Käsespore
+
+# en: Cheese Spore Seed
+item.cheese_spore_seed.name=Käsesporensamen
+
+# en: Cheese Spore Wooden Axe
+item.cheese_spore_wood_axe.name=Käsesporen-Holzaxt
+
+# en: Cheese Spore Wooden Hoe
+item.cheese_spore_wood_hoe.name=Käsesporen-Holzhacke
+
+# en: Cheese Spore Wooden Pickaxe
+item.cheese_spore_wood_pickaxe.name=Käsesporen-Holzspitzhacke
+
+# en: Cheese Spore Wooden Shovel
+item.cheese_spore_wood_shovel.name=Käsesporen-Holzschaufel
+
+# en: Cheese Spore Wooden Sword
+item.cheese_spore_wood_sword.name=Käsesporen-Holzschwert
+
+# en: Compressed Diremsium
+item.compressed_diremsium.name=Gepresstes Diremsium
+
+# en: Compressed Extrailonite
+item.compressed_extrailonite.name=Gepresstes Extrailonit
+
+# en: Compressed Illenium
+item.compressed_illenium.name=Gepresstes Illenium
+
+# en: Compressed Setrorium
+item.compressed_setrorium.name=Gepresstes Setrorium
+
+# en: Compressed Zyptorium
+item.compressed_zyptorium.name=Gepresstes Zyptorium
+
+# en: Cooked Cheese Steak
+item.cooked_cheese_beef.name=Gebratenes Käsesteak
+
+# en: Cooked Marshmallow
+item.cooked_marshmallow.name=Gerösteter Marshmallow
+
+# en: Cooked Shlime Meat
+item.cooked_shlime_meat.name=Gebratenes Schlimerfleisch
+
+# en: Creative Space Kit
+item.creative_space_kit.name=Kreativ-Weltraumset
+
+# en: Dark Energy Pearl
+item.dark_energy_pearl.name=Dunkle-Energie-Perle
+
+# en: Dark Energy Protection Capsule
+item.dark_energy_protection_capsule.name=Schutzkapsel gegen dunkle Energie
+
+# en: Diona Dungeon Key
+item.diona_dungeon_key.name=Diona-Verliesschlüssel
+
+# en: Diremsium Axe
+item.diremsium_axe.name=Diremsiumaxt
+
+# en: Diremsium Boots
+item.diremsium_boots.name=Diremsiumstiefel
+
+# en: Diremsium Chestplate
+item.diremsium_chestplate.name=Diremsiumharnisch
+
+# en: Diremsium Helmet
+item.diremsium_helmet.name=Diremsiumhelm
+
+# en: Diremsium Hoe
+item.diremsium_hoe.name=Diremsiumhacke
+
+# en: Diremsium Ingot
+item.diremsium_ingot.name=Diremsiumbarren
+
+# en: Diremsium Leggings
+item.diremsium_leggings.name=Diremsiumbeinschutz
+
+# en: Diremsium Pickaxe
+item.diremsium_pickaxe.name=Diremsiumspitzhacke
+
+# en: Diremsium Shovel
+item.diremsium_shovel.name=Diremsiumschaufel
+
+# en: Diremsium Sword
+item.diremsium_sword.name=Diremsiumschwert
+
+# en: Empty Capsule
+item.empty_capsule.name=Leere Kapsel
+
+# en: Extrailonite Ingot
+item.extrailonite_ingot.name=Extrailonitbarren
+
+# en: Frolia Door
+item.frolia_door.name=Froliatür
+
+# en: Giant Blueberry
+item.giant_blueberry.name=Riesenblaubeere
+
+# en: Glowing Alien Fish
+item.glowing_alien_fish.name=Leuchtender Alienfisch
+
+# en: Glowing Iron Ingot
+item.glowing_iron_ingot.name=Leuchtender Eisenbarren
+
+# en: Golden Alien Berry
+item.golden_alien_berry.name=Goldene Alienbeere
+
+# en: Grape Jelly
+item.grape_jelly.name=Traubengelee
+
+# en: Gravity Amulet (WIP)
+item.gravity_amulet.name=Gravitationsamulett (in Arbeit)
+
+# en: Gravity Boots
+item.gravity_boots.name=Gravitationsstiefel
+
+# en: Green Candy Cane Stick
+item.green_candy_cane_stick.name=Grüne Zuckerstange
+
+# en: Green Jelly
+item.green_jelly.name=Grünes Gelee
+
+# en: Illenium Axe
+item.illenium_axe.name=Illeniumaxt
+
+# en: Illenium Boots
+item.illenium_boots.name=Illeniumstiefel
+
+# en: Illenium Chestplate
+item.illenium_chestplate.name=Illeniumharnisch
+
+# en: Illenium Helmet
+item.illenium_helmet.name=Illeniumhelm
+
+# en: Illenium Hoe
+item.illenium_hoe.name=Illeniumhacke
+
+# en: Illenium Ingot
+item.illenium_ingot.name=Illeniumbarren
+
+# en: Illenium Leggings
+item.illenium_leggings.name=Illeniumbeinschutz
+
+# en: Illenium Pickaxe
+item.illenium_pickaxe.name=Illeniumspitzhacke
+
+# en: Illenium Shovel
+item.illenium_shovel.name=Illeniumschaufel
+
+# en: Illenium Sword
+item.illenium_sword.name=Illeniumschwert
+
+# en: Infected Apple
+item.infected_apple.name=Infizierter Apfel
+
+# en: Infected Arrow
+item.infected_arrow.name=Infizierter Pfeil
+
+# en: Infected Charcoal
+item.infected_charcoal.name=Infizierte Holzkohle
+
+# en: Infected Clay Ball
+item.infected_clay_ball.name=Infizierter Tonklumpen
+
+# en: Infected Coal
+item.infected_coal.name=Infizierte Kohle
+
+# en: Infected Egg
+item.infected_egg.name=Infiziertes Ei
+
+# en: Infected Golden Apple
+item.infected_golden_apple.name=Infizierter goldener Apfel
+
+# en: Infected Melon Seeds
+item.infected_melon_seeds.name=Infizierte Melonenkerne
+
+# en: Infected Melon Slice
+item.infected_melon_slice.name=Infizierte Melonenscheibe
+
+# en: Infected Oak Door
+item.infected_oak_door.name=Infizierte Eichenholztür
+
+# en: Infected Prismarine Crystals
+item.infected_prismarine_crystals.name=Infizierte Prismarinkristalle
+
+# en: Infected Prismarine Shard
+item.infected_prismarine_shard.name=Infizierte Prismarinscherbe
+
+# en: Infected Purlonite Arrow
+item.infected_purlonite_arrow.name=Infizierter Purlonit-Pfeil
+
+# en: Infected Purlonite Bomb
+item.infected_purlonite_bomb.name=Infizierte Purlonit-Bombe
+
+# en: Infected Purlonite Laser Bullet
+item.infected_purlonite_laser_bullet.name=Infiziertes Purlonit-Laserprojektil
+
+# en: Infected Purlonite Shard
+item.infected_purlonite_shard.name=Infizierte Purlonit-Scherbe
+
+# en: Infected Purlonite Slimeball
+item.infected_purlonite_slimeball.name=Infizierter Purlonit-Schleimball
+
+# en: Infected Snowball
+item.infected_snowball.name=Infizierter Schneeball
+
+# en: Infected Spore Protection Capsule
+item.infected_spore_protection_capsule.name=Schutzkapsel gegen infizierte Sporen
+
+# en: Infected Sugar Cane
+item.infected_sugar_cane.name=Infiziertes Zuckerrohr
+
+# en: Infected Wheat
+item.infected_wheat.name=Infizierter Weizen
+
+# en: Infected Wheat Seeds
+item.infected_wheat_seeds.name=Infizierte Weizenkörner
+
+# en: Infected Wooden Axe
+item.infected_wood_axe.name=Infizierte Holzaxt
+
+# en: Infected Wooden Hoe
+item.infected_wood_hoe.name=Infizierte Holzhacke
+
+# en: Infected Wooden Pickaxe
+item.infected_wood_pickaxe.name=Infizierte Holzspitzhacke
+
+# en: Infected Wooden Shovel
+item.infected_wood_shovel.name=Infizierte Holzschaufel
+
+# en: Infected Wooden Sword
+item.infected_wood_sword.name=Infiziertes Holzschwert
+
+# en: Inferumite Crystal
+item.inferumite_crystal.name=Inferumit-Kristall
+
+# en: Jelly Beans
+item.jelly_beans.name=Jelly Beans
+
+# en: Laser Bullet
+item.laser_bullet.name=Laserprojektil
+
+# en: Laser Gun
+item.laser_gun.name=Lasergewehr
+
+# en: Lemon Jelly
+item.lemon_jelly.name=Zitronengelee
+
+# en: Lime Jelly
+item.lime_jelly.name=Limettengelee
+
+# en: Machine Speed Upgrade
+item.machine_speed_upgrade.name=Maschinentempo-Upgrade
+
+# en: Marshmallow
+item.marshmallow.name=Marshmallow
+
+# en: Multalic Crystal Axe
+item.multalic_crystal_axe.name=Multalischer-Kristall-Axt
+
+# en: Multalic Crystal Boots
+item.multalic_crystal_boots.name=Multalischer-Kristall-Stiefel
+
+# en: Multalic Crystal Chestplate
+item.multalic_crystal_chestplate.name=Multalischer-Kristall-Harnisch
+
+# en: Multalic Crystal Helmet
+item.multalic_crystal_helmet.name=Multalischer-Kristall-Helm
+
+# en: Multalic Crystal Hoe
+item.multalic_crystal_hoe.name=Multalischer-Kristall-Hacke
+
+# en: Multalic Crystal Leggings
+item.multalic_crystal_leggings.name=Multalischer-Kristall-Beinschutz
+
+# en: Multalic Crystal Pickaxe
+item.multalic_crystal_pickaxe.name=Multalischer-Kristall-Spitzhacke
+
+# en: Multalic Crystal Pieces
+item.multalic_crystal_pieces.name=Multalische Kristallstücke
+
+# en: Multalic Crystal Shovel
+item.multalic_crystal_shovel.name=Multalischer-Kristall-Schaufel
+
+# en: Multalic Crystal Sword
+item.multalic_crystal_sword.name=Multalischer-Kristall-Schwert
+
+# en: NASA Workbench Schematic
+item.nasa_workbench_schematic.name=Bauplan: NASA-Werkbank
+
+# en: Nibiru Dungeon Key
+item.nibiru_dungeon_key.name=Nibiru-Verliesschlüssel
+
+# en: Nibiru Dungeon Key Blade
+item.nibiru_dungeon_key_blade.name=Klinge des Nibiru-Verliesschlüssels
+
+# en: Nibiru Dungeon Key Bow
+item.nibiru_dungeon_key_bow.name=Bogen des Nibiru-Verliesschlüssels
+
+# en: Nibiru Stone Axe
+item.nibiru_stone_axe.name=Nibiru-Steinaxt
+
+# en: Nibiru Stone Hoe
+item.nibiru_stone_hoe.name=Nibiru-Steinhacke
+
+# en: Nibiru Stone Pickaxe
+item.nibiru_stone_pickaxe.name=Nibiru-Steinspitzhacke
+
+# en: Nibiru Stone Shovel
+item.nibiru_stone_shovel.name=Nibiru-Steinschaufel
+
+# en: Nibiru Stone Sword
+item.nibiru_stone_sword.name=Nibiru-Steinschwert
+
+# en: Nuclear Waste Rod
+item.nuclear_waste_rod.name=Atommüllstab
+
+# en: Orange Candy Cane Stick
+item.orange_candy_cane_stick.name=Orange Zuckerstange
+
+# en: Orange Jelly
+item.orange_jelly.name=Orangengelee
+
+# en: Oscalea Door
+item.oscalea_door.name=Oscaleatür
+
+# en: Pink Candy Cane Stick
+item.pink_candy_cane_stick.name=Rosa Zuckerstange
+
+# en: Purified Snowball
+item.purified_snowball.name=Gereinigter Schneeball
+
+# en: Purple Candy Cane Stick
+item.purple_candy_cane_stick.name=Violette Zuckerstange
+
+# en: Rainbow Candy Cane Stick
+item.rainbow_candy_cane_stick.name=Regenbogen-Zuckerstange
+
+# en: Raspberry Jelly
+item.raspberry_jelly.name=Himbeergelee
+
+# en: Raw Cheese Beef
+item.raw_cheese_beef.name=Rohes Käserindfleisch
+
+# en: Raw Shlime Meat
+item.raw_shlime_meat.name=Rohes Schlimerfleisch
+
+# en: Phil Rey - A planet to conquer
+item.record.a_planet_to_conquer.desc=Phil Rey - A planet to conquer
+
+# en: Red Candy Cane Stick
+item.red_candy_cane_stick.name=Rote Zuckerstange
+
+# en: Setrorium Shard
+item.setrorium_shard.name=Setrorium-Scherbe
+
+# en: Shield Capacity Upgrade
+item.shield_capacity_upgrade.name=Schildkapazitäts-Upgrade
+
+# en: Shield Damage Upgrade
+item.shield_damage_upgrade.name=Schildschaden-Upgrade
+
+# en: Shield Size Upgrade
+item.shield_size_upgrade.name=Schildgrößen-Upgrade
+
+# en: Shlime Tail
+item.shlime_tail.name=Schlimerschwanz
+
+# en: Space Bow
+item.space_bow.name=Weltraumbogen
+
+# en: Space Fishing Rod
+item.space_fishing_rod.name=Weltraum-Angel
+
+# en: Space Warper Core
+item.space_warper_core.name=Raumkrümmungskern
+
+# en: Strawberry
+item.strawberry.name=Erdbeere
+
+# en: Strawberry Jelly
+item.strawberry_jelly.name=Erdbeergelee
+
+# en: Terraberry
+item.terraberry.name=Terrabeere
+
+# en: Upgrade Template
+item.upgrade_template.name=Upgrade-Schablone
+
+# en: Vein Eye
+item.vein_eye.name=Aderauge
+
+# en: Waste Rod Picker
+item.waste_rod_picker.name=Abfallstab-Greifer
+
+# en: Yellow Candy Cane Stick
+item.yellow_candy_cane_stick.name=Gelbe Zuckerstange
+
+# en: Zelius Fish
+item.zelius_fish.name=Zelius-Fisch
+
+# en: Zyptorium Ingot
+item.zyptorium_ingot.name=Zyptoriumbarren
+
+# en: More Planets Blocks
+item_group.more_planets_blocks=More Planets: Blöcke
+
+# en: More Planets Items
+item_group.more_planets_items=More Planets: Gegenstände
+
+# en: Celestial Selection Screen
+message.survival_planet.2=Himmelskörper-Auswahl
+
+# en: to get start over there!
+message.survival_planet.3=um dort anzufangen!
+
+# en: Or if you don't want to go.
+message.survival_planet.4=Oder falls du nicht hinwillst.
+
+# en: Click here to disable this message
+message.survival_planet.5=Hier klicken, um diese Nachricht auszublenden
+
+# en: You select
+message.survival_planet_selected.1=Du hast
+
+# en: as a survival planet, Good Luck!
+message.survival_planet_selected.2=als Überlebensplanet gewählt. Viel Glück!
+
+# en: Koentus
+moon.koentus=Koentus
+
+# en: GC-Addon Config
+moreplanets_addon_compat=Galacticraft-Addon-Einstellungen
+
+# en: Dimensions Config
+moreplanets_dimension=Dimensions-Einstellungen
+
+# en: General Config
+moreplanets_general=Allgemeine Einstellungen
+
+# en: Moons Config
+moreplanets_moon_settings=Mond-Einstellungen
+
+# en: Others Config
+moreplanets_other=Sonstige Einstellungen
+
+# en: Planets Config
+moreplanets_planet_settings=Planeten-Einstellungen
+
+# en: World Gen Config
+moreplanets_world_gen=Weltgenerierungs-Einstellungen
+
+# en: Chalos
+planet.chalos=Chalos
+
+# en: Diona
+planet.diona=Diona
+
+# en: Fronos
+planet.fronos=Fronos
+
+# en: Nibiru
+planet.nibiru=Nibiru
+
+# en: Dark Energy
+potion.dark_energy=Dunkle Energie
+
+# en: Dark Energy Protection
+potion.dark_energy_protection=Schutz vor dunkler Energie
+
+# en: Crystal Infection
+potion.infected_purlonite=Kristallinfektion
+
+# en: Infected Spore
+potion.infected_spore=Infizierte Spore
+
+# en: Infected Spore Protection
+potion.infected_spore_protection=Schutz vor infizierten Sporen
+
+# en: Lazendus
+solarsystem.lazendus=Lazendus
+
+# en: Lazendus Star
+star.lazendus=Stern Lazendus
+
+# en: Alien beam strikes
+subtitles.ambient.alien_beam=Alien-Strahl schlägt ein
+
+# en: Black hole inhales
+subtitles.ambient.black_hole=Schwarzes Loch saugt ein
+
+# en: Gravity acts weird
+subtitles.ambient.black_hole_created=Schwerkraft spielt verrückt
+
+# en: Black hole blows up
+subtitles.ambient.black_hole_destroyed=Schwarzes Loch explodiert
+
+# en: Machine has a problem
+subtitles.ambient.machine_alert=Maschine hat ein Problem
+
+# en: Machine works
+subtitles.ambient.machine_ambient=Maschine arbeitet
+
+# en: Machine danger
+subtitles.ambient.machine_danger=Maschine in Gefahr
+
+# en: Generator generates
+subtitles.ambient.machine_generator_ambient=Generator erzeugt Energie
+
+# en: Machine starts
+subtitles.ambient.machine_start=Maschine startet
+
+# en: Machine stops
+subtitles.ambient.machine_stop=Maschine stoppt
+
+# en: Alien miner ambient
+subtitles.entity.alien_miner_ambient=Alien-Bergarbeiter (Umgebung)
+
+# en: Alien miner attacks
+subtitles.entity.alien_miner_attack=Alien-Bergarbeiter greift an
+
+# en: Alien miner charges
+subtitles.entity.alien_miner_charged=Alien-Bergarbeiter lädt auf
+
+# en: Alien miner dies
+subtitles.entity.alien_miner_death=Alien-Bergarbeiter stirbt
+
+# en: Mob shocks
+subtitles.entity.alien_miner_electric_shock=Kreatur schockt
+
+# en: Alien miner hurts
+subtitles.entity.alien_miner_hurt=Alien-Bergarbeiter wird verletzt
+
+# en: Fronos creature ambient
+subtitles.entity.fronos.ambient=Fronos-Kreatur (Umgebung)
+
+# en: Fronos creature dies
+subtitles.entity.fronos.death=Fronos-Kreatur stirbt
+
+# en: Fronos creature hurts
+subtitles.entity.fronos.hurt=Fronos-Kreatur wird verletzt
+
+# en: Infected mob attacks
+subtitles.entity.infected_attack=Infizierte Kreatur greift an
+
+# en: Infected mob explodes
+subtitles.entity.infected_explode=Infizierte Kreatur explodiert
+
+# en: Infected mob hurts
+subtitles.entity.infected_hurt=Infizierte Kreatur wird verletzt
+
+# en: Shlime dies
+subtitles.entity.shlime_death=Schlimer stirbt
+
+# en: Shlime hurts
+subtitles.entity.shlime_hurt=Schlimer wird verletzt
+
+# en: Laser zaps
+subtitles.player.laser_shooted=Laser zischt
+
+# en: Unlocked treasure chest
+subtitles.player.unlock_treasure_chest=Schatztruhe entriegelt
+
+# en: Loud thunder strikes
+subtitles.weather.loud_thunder=Lauter Donner schlägt ein
+
+# en: Albetius Worm Egg Rock
+tile.albetius_worm_egg_rock.name=Albetius-Wurmeier-Felsen
+
+# en: Alien Berry Chest
+tile.alien_berry_chest.name=Alienbeeren-Truhe
+
+# en: Alien Berry Crafting Table
+tile.alien_berry_crafting_table.name=Alienbeeren-Werkbank
+
+# en: Alien Berry Oak Bookshelf
+tile.alien_berry_oak_bookshelf.name=Alienbeeren-Eichenbücherregal
+
+# en: Alien Berry Oak Fence
+tile.alien_berry_oak_fence.name=Alienbeeren-Eichenzaun
+
+# en: Alien Berry Oak Fence Gate
+tile.alien_berry_oak_fence_gate.name=Alienbeeren-Eichenzauntor
+
+# en: Alien Berry Oak Leaves
+tile.alien_berry_oak_leaves.name=Alienbeeren-Eichenlaub
+
+# en: Alien Berry Oak Log
+tile.alien_berry_oak_log.name=Alienbeeren-Eichenstamm
+
+# en: Alien Berry Oak Planks
+tile.alien_berry_oak_planks.name=Alienbeeren-Eichenbretter
+
+# en: Alien Berry Oak Pressure Plate
+tile.alien_berry_oak_pressure_plate.name=Alienbeeren-Eichendruckplatte
+
+# en: Alien Berry Oak Sapling
+tile.alien_berry_oak_sapling.name=Alienbeeren-Eichensetzling
+
+# en: Alien Berry Oak Slab
+tile.alien_berry_oak_slab.name=Alienbeeren-Eichenstufe
+
+# en: Alien Berry Oak Stairs
+tile.alien_berry_oak_stairs.name=Alienbeeren-Eichentreppe
+
+# en: Alien Chest
+tile.alien_chest.name=Alientruhe
+
+# en: Alien Defender Beacon
+tile.alien_defender_beacon.name=Leuchtfeuer der Alien-Verteidiger
+
+# en: Alien Miner Blood
+tile.alien_miner_blood.name=Alien-Bergarbeiter-Blut
+
+# en: Alien Ship Booster
+tile.alien_ship_booster.name=Alienschiff-Triebwerk
+
+# en: Alien Ship Decoration
+tile.alien_ship_decoration_0.name=Alienschiff-Dekoration
+
+# en: Alien Ship Decoration
+tile.alien_ship_decoration_1.name=Alienschiff-Dekoration
+
+# en: Alien Ship Decoration Slab
+tile.alien_ship_decoration_slab.name=Alienschiff-Dekorationsstufe
+
+# en: Alien Ship Decoration Stairs
+tile.alien_ship_decoration_stairs.name=Alienschiff-Dekorationstreppe
+
+# en: Block of Anti Gravity Fragments
+tile.anti_gravity_fragments_block.name=Block aus Antigravitations-Fragmenten
+
+# en: Anti Gravity Ore
+tile.anti_gravity_ore.name=Antigravitationserz
+
+# en: Bastasia Dandelion
+tile.batasia_dandelion.name=Bastasia-Löwenzahn
+
+# en: Berry Jelly Block
+tile.berry_jelly_block.name=Beerengelee-Block
+
+# en: Black Glowing Hardened Ice
+tile.black_glowing_hardened_ice.name=Schwarzes leuchtendes gehärtetes Eis
+
+# en: Black Hole Storage
+tile.black_hole_storage.name=Schwarzes-Loch-Lager
+
+# en: Black Tinted Glass
+tile.black_tinted_glass.name=Schwarz getöntes Glas
+
+# en: Black Tinted Glass Pane
+tile.black_tinted_glass_pane.name=Schwarz getönte Glasscheibe
+
+# en: Blue Candy Cane
+tile.blue_candy_cane.name=Blaue Zuckerstange
+
+# en: Blue Glowing Hardened Ice
+tile.blue_glowing_hardened_ice.name=Blaues leuchtendes gehärtetes Eis
+
+# en: Blue Tinted Glass
+tile.blue_tinted_glass.name=Blau getöntes Glas
+
+# en: Blue Tinted Glass Pane
+tile.blue_tinted_glass_pane.name=Blau getönte Glasscheibe
+
+# en: Brown Glowing Hardened Ice
+tile.brown_glowing_hardened_ice.name=Braunes leuchtendes gehärtetes Eis
+
+# en: Brown Tinted Glass
+tile.brown_tinted_glass.name=Braun getöntes Glas
+
+# en: Brown Tinted Glass Pane
+tile.brown_tinted_glass_pane.name=Braun getönte Glasscheibe
+
+# en: Aluminum Ore
+tile.chalos_aluminum_ore.name=Aluminiumerz
+
+# en: Chalos Ancient Chest
+tile.chalos_ancient_chest.name=Uralte Chalos-Truhe
+
+# en: Chalos Cobblestone
+tile.chalos_cobblestone.name=Chalos-Bruchstein
+
+# en: Chalos Cobblestone Slab
+tile.chalos_cobblestone_slab.name=Chalos-Bruchsteinstufe
+
+# en: Chalos Cobblestone Stairs
+tile.chalos_cobblestone_stairs.name=Chalos-Bruchsteintreppe
+
+# en: Chalos Cobblestone Wall
+tile.chalos_cobblestone_wall.name=Chalos-Bruchsteinmauer
+
+# en: Copper Ore
+tile.chalos_copper_ore.name=Kupfererz
+
+# en: Chalos Dungeon Brick
+tile.chalos_dungeon_brick.name=Chalos-Verliesziegel
+
+# en: Chalos Dungeon Brick Slab
+tile.chalos_dungeon_brick_slab.name=Chalos-Verliesziegelstufe
+
+# en: Chalos Dungeon Brick Stairs
+tile.chalos_dungeon_brick_stairs.name=Chalos-Verliesziegeltreppe
+
+# en: Chalos Dungeon Brick Wall
+tile.chalos_dungeon_brick_wall.name=Chalos-Verliesziegelmauer
+
+# en: Iron Ore
+tile.chalos_iron_ore.name=Eisenerz
+
+# en: Chalos Rock
+tile.chalos_rock.name=Chalos-Gestein
+
+# en: Tin Ore
+tile.chalos_tin_ore.name=Zinnerz
+
+# en: Chalos Treasure Chest
+tile.chalos_treasure_chest.name=Chalos-Schatztruhe
+
+# en: Cheese Coarse Dirt
+tile.cheese_coarse_dirt.name=Grobe Käseerde
+
+# en: Cheese Dirt
+tile.cheese_dirt.name=Käseerde
+
+# en: Cheese Farmland
+tile.cheese_farmland.name=Käse-Ackerboden
+
+# en: Cheese Grass
+tile.cheese_grass.name=Käsegras
+
+# en: Cheese Grass Block
+tile.cheese_grass_block.name=Käse-Grasblock
+
+# en: Cheese Milk Cake
+tile.cheese_milk_cake.name=Käsemilchkuchen
+
+# en: Cheese Milk
+tile.cheese_milk_fluid.name=Käsemilch
+
+# en: Cheese Milk Ore
+tile.cheese_milk_ore.name=Käsemilcherz
+
+# en: Cheese Slime Block
+tile.cheese_slime_block.name=Käseschleimblock
+
+# en: Cheese Spore
+tile.cheese_spore_block.name=Käsespore
+
+# en: Cheese Spore Chest
+tile.cheese_spore_chest.name=Käsesporentruhe
+
+# en: Cheese Spore Crafting Table
+tile.cheese_spore_crafting_table.name=Käsesporen-Werkbank
+
+# en: Cheese Spore Fence
+tile.cheese_spore_fence.name=Käsesporenzaun
+
+# en: Cheese Spore Fence Gate
+tile.cheese_spore_fence_gate.name=Käsesporenzauntor
+
+# en: Cheese Spore Flower
+tile.cheese_spore_flower.name=Käsesporenblume
+
+# en: Cheese Spore Planks
+tile.cheese_spore_planks.name=Käsesporenbretter
+
+# en: Cheese Spore Slab
+tile.cheese_spore_slab.name=Käsesporenstufe
+
+# en: Cheese Spore Stairs
+tile.cheese_spore_stairs.name=Käsesporentreppe
+
+# en: Cheese Spore Stem
+tile.cheese_spore_stem.name=Käsesporenstiel
+
+# en: Cheese Tall Grass
+tile.cheese_tall_grass.name=Hohes Käsegras
+
+# en: Cracked Infected Stone Bricks
+tile.cracked_infected_stone_bricks_stairs.name=Rissige infizierte Steinziegel
+
+# en: Crashed Alien Probe
+tile.crashed_alien_probe.name=Abgestürzte Alien-Sonde
+
+# en: Creep Block
+tile.creep_block.name=Kriechblock
+
+# en: Cyan Glowing Hardened Ice
+tile.cyan_glowing_hardened_ice.name=Türkises leuchtendes gehärtetes Eis
+
+# en: Cyan Tinted Glass
+tile.cyan_tinted_glass.name=Türkis getöntes Glas
+
+# en: Cyan Tinted Glass Pane
+tile.cyan_tinted_glass_pane.name=Türkis getönte Glasscheibe
+
+# en: Dark Energy Core
+tile.dark_energy_core.name=Dunkle-Energie-Kern
+
+# en: Dark Energy Generator
+tile.dark_energy_generator.name=Dunkle-Energie-Generator
+
+# en: Dark Energy Receiver
+tile.dark_energy_receiver.name=Dunkle-Energie-Empfänger
+
+# en: Dark Energy Storage Cluster
+tile.dark_energy_storage_cluster.name=Dunkle-Energie-Speichercluster
+
+# en: Desh Frame
+tile.desh_frame.name=Desh-Rahmen
+
+# en: Aluminum Ore
+tile.diona_aluminum_ore.name=Aluminiumerz
+
+# en: Diona Ancient Chest
+tile.diona_ancient_chest.name=Uralte Diona-Truhe
+
+# en: Diona Cobblestone
+tile.diona_cobblestone.name=Diona-Bruchstein
+
+# en: Diona Cobblestone Slab
+tile.diona_cobblestone_slab.name=Diona-Bruchsteinstufe
+
+# en: Diona Cobblestone Stairs
+tile.diona_cobblestone_stairs.name=Diona-Bruchsteintreppe
+
+# en: Diona Cobblestone Wall
+tile.diona_cobblestone_wall.name=Diona-Bruchsteinmauer
+
+# en: Copper Ore
+tile.diona_copper_ore.name=Kupfererz
+
+# en: Diona Dungeon Brick
+tile.diona_dungeon_brick.name=Diona-Verliesziegel
+
+# en: Diona Dungeon Brick Slab
+tile.diona_dungeon_brick_slab.name=Diona-Verliesziegelstufe
+
+# en: Diona Dungeon Brick Stairs
+tile.diona_dungeon_brick_stairs.name=Diona-Verliesziegeltreppe
+
+# en: Diona Dungeon Brick Wall
+tile.diona_dungeon_brick_wall.name=Diona-Verliesziegelmauer
+
+# en: Diona Rock
+tile.diona_rock.name=Diona-Gestein
+
+# en: Diona Sub-Surface Rock
+tile.diona_sub_surface_rock.name=Diona-Untergrundgestein
+
+# en: Diona Surface Rock
+tile.diona_surface_rock.name=Diona-Oberflächengestein
+
+# en: Tin Ore
+tile.diona_tin_ore.name=Zinnerz
+
+# en: Diona Treasure Chest
+tile.diona_treasure_chest.name=Diona-Schatztruhe
+
+# en: Block of Diremsium
+tile.diremsium_block.name=Diremsiumblock
+
+# en: Diremsium Ore
+tile.diremsium_ore.name=Diremsiumerz
+
+# en: Dungeon Glowstone
+tile.dungeon_glowstone.name=Verlies-Glowstone
+
+# en: Extrailonite Ore
+tile.extrailonite_ore.name=Extrailoniterz
+
+# en: Fallen Koentus Meteor
+tile.fallen_koentus_meteor.name=Gefallener Koentus-Meteor
+
+# en: Flowering Frolia Leaves
+tile.flowering_frolia_leaves.name=Blühendes Frolialaub
+
+# en: Frolia Fence
+tile.frolia_fence.name=Froliazaun
+
+# en: Frolia Fence Gate
+tile.frolia_fence_gate.name=Froliazauntor
+
+# en: Frolia Leaves
+tile.frolia_leaves.name=Frolialaub
+
+# en: Frolia Log
+tile.frolia_log.name=Froliastamm
+
+# en: Frolia Planks
+tile.frolia_planks.name=Froliabretter
+
+# en: Frolia Pressure Plate
+tile.frolia_pressure_plate.name=Froliadruckplatte
+
+# en: Frolia Sapling
+tile.frolia_sapling.name=Froliasetzling
+
+# en: Frolia Slab
+tile.frolia_slab.name=Froliastufe
+
+# en: Frolia Stairs
+tile.frolia_stairs.name=Froliatreppe
+
+# en: Frolia Trapdoor
+tile.frolia_trapdoor.name=Froliafalltür
+
+# en: Aluminum Ore
+tile.fronos_aluminum_ore.name=Aluminiumerz
+
+# en: Fronos Chiseled Stone Bricks
+tile.fronos_chiseled_stone_bricks.name=Gemeißelte Fronos-Steinziegel
+
+# en: Coal Ore
+tile.fronos_coal_ore.name=Steinkohle
+
+# en: Fronos Coarse Dirt
+tile.fronos_coarse_dirt.name=Grobe Fronos-Erde
+
+# en: Fronos Cobblestone
+tile.fronos_cobblestone.name=Fronos-Bruchstein
+
+# en: Copper Ore
+tile.fronos_copper_ore.name=Kupfererz
+
+# en: Fronos Cracked Stone Bricks
+tile.fronos_cracked_stone_bricks.name=Rissige Fronos-Steinziegel
+
+# en: Diamond Ore
+tile.fronos_diamond_ore.name=Diamanterz
+
+# en: Fronos Dirt
+tile.fronos_dirt.name=Fronos-Erde
+
+# en: Fronos Dungeon Brick
+tile.fronos_dungeon_brick.name=Fronos-Verliesziegel
+
+# en: Emerald Ore
+tile.fronos_emerald_ore.name=Smaragderz
+
+# en: Fronos Farmland
+tile.fronos_farmland.name=Fronos-Ackerboden
+
+# en: Fronos Fern
+tile.fronos_fern.name=Fronos-Farn
+
+# en: Gold Ore
+tile.fronos_gold_ore.name=Golderz
+
+# en: Fronos Grass
+tile.fronos_grass.name=Fronos-Gras
+
+# en: Fronos Grass Block
+tile.fronos_grass_block.name=Fronos-Grasblock
+
+# en: Iron Ore
+tile.fronos_iron_ore.name=Eisenerz
+
+# en: Lapis Ore
+tile.fronos_lapis_ore.name=Lapislazulierz
+
+# en: Lead Ore
+tile.fronos_lead_ore.name=Bleierz
+
+# en: Fronos Lily Pad
+tile.fronos_lily_pad.name=Fronos-Seerosenblatt
+
+# en: Fronos Mossy Stone Bricks
+tile.fronos_mossy_stone_bricks.name=Bemooste Fronos-Steinziegel
+
+# en: Fronos Mushroom
+tile.fronos_mushroom.name=Fronos-Pilz
+
+# en: Quartz Ore
+tile.fronos_quartz_ore.name=Quarzerz
+
+# en: Redstone Ore
+tile.fronos_redstone_ore.name=Redstone-Erz
+
+# en: Silicon Ore
+tile.fronos_silicon_ore.name=Siliziumerz
+
+# en: Fronos Stone
+tile.fronos_stone.name=Fronos-Stein
+
+# en: Fronos Stone Bricks
+tile.fronos_stone_bricks.name=Fronos-Steinziegel
+
+# en: Fronos Tall Grass
+tile.fronos_tall_grass.name=Hohes Fronos-Gras
+
+# en: Tin Ore
+tile.fronos_tin_ore.name=Zinnerz
+
+# en: Gaseous Cheese Milk
+tile.gaseous_cheese_milk.name=Gasförmige Käsemilch
+
+# en: Block of Glowing Iron
+tile.glowing_iron_block.name=Block aus leuchtendem Eisen
+
+# en: Block of Goldenite Crystals
+tile.goldenite_crystals_block.name=Block aus Goldenit-Kristallen
+
+# en: Goldenite Crystals Ore
+tile.goldenite_crystals_ore.name=Goldenit-Kristallerz
+
+# en: Grape Jelly Block
+tile.grape_jelly_block.name=Traubengelee-Block
+
+# en: Gravity Creep Block
+tile.gravity_creep_block.name=Gravitationskriech-Block
+
+# en: Gravity Creep Extractor
+tile.gravity_creep_extractor.name=Gravitationskriech-Extraktor
+
+# en: Gravity Creep Vines
+tile.gravity_creep_vines.name=Gravitationskriech-Ranken
+
+# en: Gray Glowing Hardened Ice
+tile.gray_glowing_hardened_ice.name=Graues leuchtendes gehärtetes Eis
+
+# en: Gray Tinted Glass
+tile.gray_tinted_glass.name=Grau getöntes Glas
+
+# en: Gray Tinted Glass Pane
+tile.gray_tinted_glass_pane.name=Grau getönte Glasscheibe
+
+# en: Green Candy Cane
+tile.green_candy_cane.name=Grüne Zuckerstange
+
+# en: Green Glowing Hardened Ice
+tile.green_glowing_hardened_ice.name=Grünes leuchtendes gehärtetes Eis
+
+# en: Green Jelly Block
+tile.green_jelly_block.name=Grüner Geleeblock
+
+# en: Green Tinted Glass
+tile.green_tinted_glass.name=Grün getöntes Glas
+
+# en: Green Tinted Glass Pane
+tile.green_tinted_glass_pane.name=Grün getönte Glasscheibe
+
+# en: Green Vein Grass
+tile.green_vein_grass.name=Grünes Adergras
+
+# en: Green Vein Grass Block
+tile.green_vein_grass_block.name=Grüner Adergras-Block
+
+# en: Green Vein Grass Path
+tile.green_vein_grass_path.name=Grüner Adergras-Pfad
+
+# en: Green Vein Tall Grass
+tile.green_vein_tall_grass.name=Hohes grünes Adergras
+
+# en: Helium Gas
+tile.helium_gas.name=Heliumgas
+
+# en: Terrashroom Block
+tile.huge_terrashroom_block.name=Terrapilz-Block
+
+# en: Block of Illenium
+tile.illenium_block.name=Illeniumblock
+
+# en: Illenium Ore
+tile.illenium_ore.name=Illeniumerz
+
+# en: Infected Aluminum Ore
+tile.infected_aluminum_ore.name=Infiziertes Aluminiumerz
+
+# en: Infected Cactus
+tile.infected_cactus.name=Infizierter Kaktus
+
+# en: Infected Chest
+tile.infected_chest.name=Infizierte Truhe
+
+# en: Infected Chiseled Sandstone
+tile.infected_chiseled_sandstone.name=Infizierter gemeißelter Sandstein
+
+# en: Chiseled Infected Stone Bricks
+tile.infected_chiseled_stone_bricks.name=Gemeißelte infizierte Steinziegel
+
+# en: Infected Clay
+tile.infected_clay.name=Infizierter Ton
+
+# en: Infected Coal Ore
+tile.infected_coal_ore.name=Infizierte Steinkohle
+
+# en: Infected Coarse Dirt
+tile.infected_coarse_dirt.name=Infizierte grobe Erde
+
+# en: Infected Copper Ore
+tile.infected_copper_ore.name=Infiziertes Kupfererz
+
+# en: Cracked Infected Stone Bricks
+tile.infected_cracked_stone_bricks.name=Rissige infizierte Steinziegel
+
+# en: Cracked Infected Stone Bricks Slab
+tile.infected_cracked_stone_bricks_slab.name=Rissige infizierte Steinziegelstufe
+
+# en: Infected Crafting Table
+tile.infected_crafting_table.name=Infizierte Werkbank
+
+# en: Infected Cut Sandstone
+tile.infected_cut_sandstone.name=Infizierter geschnittener Sandstein
+
+# en: Infected Cut Sandstone Slab
+tile.infected_cut_sandstone_slab.name=Infizierte geschnittene Sandsteinstufe
+
+# en: Infected Cut Sandstone Stairs
+tile.infected_cut_sandstone_stairs.name=Infizierte geschnittene Sandsteintreppe
+
+# en: Infected Dark Prismarine
+tile.infected_dark_prismarine.name=Infizierter dunkler Prismarin
+
+# en: Infected Dark Prismarine Slab
+tile.infected_dark_prismarine_slab.name=Infizierte dunkle Prismarinstufe
+
+# en: Infected Dark Prismarine Stairs
+tile.infected_dark_prismarine_stairs.name=Infizierte dunkle Prismarintreppe
+
+# en: Infected Deadwood Log
+tile.infected_deadwood_log.name=Infizierter Totholzstamm
+
+# en: Infected Diamond Ore
+tile.infected_diamond_ore.name=Infiziertes Diamanterz
+
+# en: Infected Dirt
+tile.infected_dirt.name=Infizierte Erde
+
+# en: Infected Emerald Ore
+tile.infected_emerald_ore.name=Infiziertes Smaragderz
+
+# en: Infected Farmland
+tile.infected_farmland.name=Infizierter Ackerboden
+
+# en: Infected Fern
+tile.infected_fern.name=Infizierter Farn
+
+# en: Infected Furnace
+tile.infected_furnace.name=Infizierter Ofen
+
+# en: Infected Gold Ore
+tile.infected_gold_ore.name=Infiziertes Golderz
+
+# en: Infected Grass
+tile.infected_grass.name=Infiziertes Gras
+
+# en: Infected Grass Block
+tile.infected_grass_block.name=Infizierter Grasblock
+
+# en: Infected Grass Path
+tile.infected_grass_path.name=Infizierter Trampelpfad
+
+# en: Infected Gravel
+tile.infected_gravel.name=Infizierter Kies
+
+# en: Infected Ice
+tile.infected_ice.name=Infiziertes Eis
+
+# en: Infected Iron Ore
+tile.infected_iron_ore.name=Infiziertes Eisenerz
+
+# en: Infected Jungle Leaves
+tile.infected_jungle_leaves.name=Infiziertes Tropenbaumlaub
+
+# en: Infected Jungle Log
+tile.infected_jungle_log.name=Infizierter Tropenbaumstamm
+
+# en: Infected Jungle Sapling
+tile.infected_jungle_sapling.name=Infizierter Tropenbaumsetzling
+
+# en: Infected Lapis Ore
+tile.infected_lapis_ore.name=Infiziertes Lapislazulierz
+
+# en: Infected Large Fern
+tile.infected_large_fern.name=Infizierter großer Farn
+
+# en: Infected Melon
+tile.infected_melon.name=Infizierte Melone
+
+# en: Infected Oak Bookshelf
+tile.infected_oak_bookshelf.name=Infiziertes Eichenbücherregal
+
+# en: Infected Oak Fence
+tile.infected_oak_fence.name=Infizierter Eichenholzzaun
+
+# en: Infected Oak Fence Gate
+tile.infected_oak_fence_gate.name=Infiziertes Eichenholzzauntor
+
+# en: Infected Oak Leaves
+tile.infected_oak_leaves.name=Infiziertes Eichenlaub
+
+# en: Infected Oak Log
+tile.infected_oak_log.name=Infizierter Eichenstamm
+
+# en: Infected Oak Planks
+tile.infected_oak_planks.name=Infizierte Eichenholzbretter
+
+# en: Infected Oak Pressure Plate
+tile.infected_oak_pressure_plate.name=Infizierte Eichenholzdruckplatte
+
+# en: Infected Oak Sapling
+tile.infected_oak_sapling.name=Infizierter Eichensetzling
+
+# en: Infected Oak Slab
+tile.infected_oak_slab.name=Infizierte Eichenholzstufe
+
+# en: Infected Oak Stairs
+tile.infected_oak_stairs.name=Infizierte Eichenholztreppe
+
+# en: Infected Orange Rose Bush
+tile.infected_orange_rose_bush.name=Infizierter orangefarbener Rosenstrauch
+
+# en: Infected Packed Ice
+tile.infected_packed_ice.name=Infiziertes Packeis
+
+# en: Infected Podzol
+tile.infected_podzol.name=Infizierter Podsol
+
+# en: Infected Prismarine
+tile.infected_prismarine.name=Infizierter Prismarin
+
+# en: Infected Prismarine Brick Slab
+tile.infected_prismarine_brick_slab.name=Infizierte Prismarinziegelstufe
+
+# en: Infected Prismarine Brick Stairs
+tile.infected_prismarine_brick_stairs.name=Infizierte Prismarinziegeltreppe
+
+# en: Infected Prismarine Bricks
+tile.infected_prismarine_bricks.name=Infizierte Prismarinziegel
+
+# en: Infected Prismarine Slab
+tile.infected_prismarine_slab.name=Infizierte Prismarinstufe
+
+# en: Infected Prismarine Stairs
+tile.infected_prismarine_stairs.name=Infizierte Prismarintreppe
+
+# en: Infected Purlonite Cobweb
+tile.infected_purlonite_cobweb.name=Infiziertes Purlonit-Spinnennetz
+
+# en: Infected Purlonite Crystal
+tile.infected_purlonite_crystal.name=Infizierter Purlonit-Kristall
+
+# en: Infected Purlonite Ender Core
+tile.infected_purlonite_ender_core.name=Infizierter Purlonit-Enderkern
+
+# en: Infected Purlonite Eye Core
+tile.infected_purlonite_eye_core.name=Infizierter Purlonit-Augenkern
+
+# en: Infected Purlonite Fence
+tile.infected_purlonite_fence.name=Infizierter Purlonit-Zaun
+
+# en: Infected Purlonite Lava
+tile.infected_purlonite_lava_fluid.name=Infizierte Purlonit-Lava
+
+# en: Infected Purlonite Planks
+tile.infected_purlonite_planks.name=Infizierte Purlonit-Bretter
+
+# en: Infected Purlonite Segment
+tile.infected_purlonite_segment.name=Infiziertes Purlonit-Segment
+
+# en: Infected Purlonite Slime Block
+tile.infected_purlonite_slime_block.name=Infizierter Purlonit-Schleimblock
+
+# en: Infected Purlonite Torch
+tile.infected_purlonite_torch.name=Infizierte Purlonit-Fackel
+
+# en: Infected Purlonite Water
+tile.infected_purlonite_water_fluid.name=Infiziertes Purlonit-Wasser
+
+# en: Infected Redstone Ore
+tile.infected_redstone_ore.name=Infiziertes Redstone-Erz
+
+# en: Infected Sand
+tile.infected_sand.name=Infizierter Sand
+
+# en: Infected Sandstone
+tile.infected_sandstone.name=Infizierter Sandstein
+
+# en: Infected Sandstone Slab
+tile.infected_sandstone_slab.name=Infizierte Sandsteinstufe
+
+# en: Infected Sandstone Stairs
+tile.infected_sandstone_stairs.name=Infizierte Sandsteintreppe
+
+# en: Infected Sea Lantern
+tile.infected_sea_lantern.name=Infizierte Seelaterne
+
+# en: Infected Seaweed
+tile.infected_seaweed.name=Infizierter Seetang
+
+# en: Infected Silicon Ore
+tile.infected_silicon_ore.name=Infiziertes Siliziumerz
+
+# en: Infected Snow
+tile.infected_snow.name=Infizierter Schnee
+
+# en: Infected Sponge
+tile.infected_sponge.name=Infizierter Schwamm
+
+# en: Infected Spruce Leaves
+tile.infected_spruce_leaves.name=Infizierte Fichtennadeln
+
+# en: Infected Spruce Log
+tile.infected_spruce_log.name=Infizierter Fichtenstamm
+
+# en: Infected Spruce Planks
+tile.infected_spruce_planks.name=Infizierte Fichtenholzbretter
+
+# en: Infected Spruce Sapling
+tile.infected_spruce_sapling.name=Infizierter Fichtensetzling
+
+# en: Infected Stone Bricks
+tile.infected_stone_bricks.name=Infizierte Steinziegel
+
+# en: Infected Stone Bricks Slab
+tile.infected_stone_bricks_slab.name=Infizierte Steinziegelstufe
+
+# en: Infected Stone Bricks Stairs
+tile.infected_stone_bricks_stairs.name=Infizierte Steinziegeltreppe
+
+# en: Infected Tall Grass
+tile.infected_tall_grass.name=Infiziertes hohes Gras
+
+# en: Infected Tin Ore
+tile.infected_tin_ore.name=Infiziertes Zinnerz
+
+# en: Infected Torch
+tile.infected_torch.name=Infizierte Fackel
+
+# en: Infected Vein Stone Bricks
+tile.infected_vein_stone_bricks.name=Infizierte Ader-Steinziegel
+
+# en: Infected Vein Stone Bricks Slab
+tile.infected_vein_stone_bricks_slab.name=Infizierte Ader-Steinziegelstufe
+
+# en: Infected Vein Stone Bricks Stairs
+tile.infected_vein_stone_bricks_stairs.name=Infizierte Ader-Steinziegeltreppe
+
+# en: Infected Vines
+tile.infected_vines.name=Infizierte Ranken
+
+# en: Infected Vines Dirt
+tile.infected_vines_dirt.name=Infizierte Rankenerde
+
+# en: Infected Water
+tile.infected_water_fluid_mp.name=Infiziertes Wasser
+
+# en: Infected Wet Sponge
+tile.infected_wet_sponge.name=Infizierter nasser Schwamm
+
+# en: Block of Inferumite
+tile.inferumite_block.name=Inferumitblock
+
+# en: Inferumite Crystal Ore
+tile.inferumite_crystal_ore.name=Inferumit-Kristallerz
+
+# en: Infested Chiseled Infected Stone Bricks
+tile.infested_infected_chiseled_stone_bricks.name=Befallene gemeißelte infizierte Steinziegel
+
+# en: Infested Cracked Infected Stone Bricks
+tile.infested_infected_cracked_stone_bricks.name=Befallene rissige infizierte Steinziegel
+
+# en: Infested Infected Stone Bricks
+tile.infested_infected_stone_bricks.name=Befallene infizierte Steinziegel
+
+# en: Infested Infected Vein Stone Bricks
+tile.infested_infected_vein_stone_bricks.name=Befallene infizierte Ader-Steinziegel
+
+# en: Infested Nibiru Cobblestone
+tile.infested_nibiru_cobblestone.name=Befallener Nibiru-Bruchstein
+
+# en: Infested Nibiru Rock
+tile.infested_nibiru_rock.name=Befallenes Nibiru-Gestein
+
+# en: Infested Nibiru Vein Cobblestone
+tile.infested_nibiru_vein_cobblestone.name=Befallener Nibiru-Ader-Bruchstein
+
+# en: Juicer Egg
+tile.juicer_egg.name=Saftsauger-Ei
+
+# en: Aluminum Ore
+tile.koentus_aluminum_ore.name=Aluminiumerz
+
+# en: Koentus Cobblestone
+tile.koentus_cobblestone.name=Koentus-Bruchstein
+
+# en: Copper Ore
+tile.koentus_copper_ore.name=Kupfererz
+
+# en: Koentus Dungeon Brick
+tile.koentus_dungeon_brick.name=Koentus-Verliesziegel
+
+# en: Koentus Fine Regolith
+tile.koentus_fine_regolith.name=Feiner Koentus-Regolith
+
+# en: Koentus Ice
+tile.koentus_ice.name=Koentus-Eis
+
+# en: Iron Ore
+tile.koentus_iron_ore.name=Eisenerz
+
+# en: Koentus Regolith
+tile.koentus_regolith.name=Koentus-Regolith
+
+# en: Koentus Rock
+tile.koentus_rock.name=Koentus-Gestein
+
+# en: Tin Ore
+tile.koentus_tin_ore.name=Zinnerz
+
+# en: Large Wheat
+tile.large_wheat.name=Großer Weizen
+
+# en: Lemon Jelly Block
+tile.lemon_jelly_block.name=Zitronengelee-Block
+
+# en: Light Blue Glowing Hardened Ice
+tile.light_blue_glowing_hardened_ice.name=Hellblaues leuchtendes gehärtetes Eis
+
+# en: Light Blue Tinted Glass
+tile.light_blue_tinted_glass.name=Hellblau getöntes Glas
+
+# en: Light Blue Tinted Glass Pane
+tile.light_blue_tinted_glass_pane.name=Hellblau getönte Glasscheibe
+
+# en: Lime Glowing Hardened Ice
+tile.lime_glowing_hardened_ice.name=Hellgrünes leuchtendes gehärtetes Eis
+
+# en: Lime Jelly Block
+tile.lime_jelly_block.name=Limettengelee-Block
+
+# en: Lime Tinted Glass
+tile.lime_tinted_glass.name=Hellgrün getöntes Glas
+
+# en: Lime Tinted Glass Pane
+tile.lime_tinted_glass_pane.name=Hellgrün getönte Glasscheibe
+
+# en: Magenta Glowing Hardened Ice
+tile.magenta_glowing_hardened_ice.name=Magenta leuchtendes gehärtetes Eis
+
+# en: Magenta Tinted Glass
+tile.magenta_tinted_glass.name=Magenta getöntes Glas
+
+# en: Magenta Tinted Glass Pane
+tile.magenta_tinted_glass_pane.name=Magenta getönte Glasscheibe
+
+# en: Mossy Nibiru Dungeon Brick
+tile.mossy_nibiru_dungeon_brick.name=Bemooste Nibiru-Verliesziegel
+
+# en: Multalic Crystal
+tile.multalic_crystal.name=Multalischer Kristall
+
+# en: Block of Multalic Crystal
+tile.multalic_crystal_block.name=Block aus multalischem Kristall
+
+# en: Nemophila
+tile.nemophila.name=Nemophila
+
+# en: Nibiru Ancient Chest
+tile.nibiru_ancient_chest.name=Uralte Nibiru-Truhe
+
+# en: Nibiru Cobblestone
+tile.nibiru_cobblestone.name=Nibiru-Bruchstein
+
+# en: Nibiru Cobblestone Slab
+tile.nibiru_cobblestone_slab.name=Nibiru-Bruchsteinstufe
+
+# en: Nibiru Cobblestone Stairs
+tile.nibiru_cobblestone_stairs.name=Nibiru-Bruchsteintreppe
+
+# en: Nibiru Cobblestone Wall
+tile.nibiru_cobblestone_wall.name=Nibiru-Bruchsteinmauer
+
+# en: Nibiru Dungeon Brick
+tile.nibiru_dungeon_brick.name=Nibiru-Verliesziegel
+
+# en: Nibiru Dungeon Brick Slab
+tile.nibiru_dungeon_brick_slab.name=Nibiru-Verliesziegelstufe
+
+# en: Nibiru Dungeon Brick Stairs
+tile.nibiru_dungeon_brick_stairs.name=Nibiru-Verliesziegeltreppe
+
+# en: Nibiru Dungeon Brick Wall
+tile.nibiru_dungeon_brick_wall.name=Nibiru-Verliesziegelmauer
+
+# en: Nibiru Rock
+tile.nibiru_rock.name=Nibiru-Gestein
+
+# en: Nibiru Treasure Chest
+tile.nibiru_treasure_chest.name=Nibiru-Schatztruhe
+
+# en: Nibiru Vein Cobblestone
+tile.nibiru_vein_cobblestone.name=Nibiru-Ader-Bruchstein
+
+# en: Nuclear Waste Energy Storage Cluster
+tile.nuclear_waste_energy_storage_cluster.name=Atommüll-Energiespeichercluster
+
+# en: Nuclear Waste
+tile.nuclear_waste_fluid.name=Atommüll
+
+# en: Nuclear Waste Generator
+tile.nuclear_waste_generator.name=Atommüll-Generator
+
+# en: Nuclear Waste Tank
+tile.nuclear_waste_tank.name=Atommülltank
+
+# en: Oil Ore
+tile.oil_ore.name=Ölerz
+
+# en: Orange Candy Cane
+tile.orange_candy_cane.name=Orange Zuckerstange
+
+# en: Orange Glowing Hardened Ice
+tile.orange_glowing_hardened_ice.name=Oranges leuchtendes gehärtetes Eis
+
+# en: Orange Jelly Block
+tile.orange_jelly_block.name=Orangengelee-Block
+
+# en: Orange Tinted Glass
+tile.orange_tinted_glass.name=Orange getöntes Glas
+
+# en: Orange Tinted Glass Pane
+tile.orange_tinted_glass_pane.name=Orange getönte Glasscheibe
+
+# en: Oscalea Fence
+tile.oscalea_fence.name=Oscaleazaun
+
+# en: Oscalea Fence Gate
+tile.oscalea_fence_gate.name=Oscaleazauntor
+
+# en: Oscalea Leaves
+tile.oscalea_leaves.name=Oscalealaub
+
+# en: Oscalea Log
+tile.oscalea_log.name=Oscaleastamm
+
+# en: Oscalea Planks
+tile.oscalea_planks.name=Oscaleabretter
+
+# en: Oscalea Pressure Plate
+tile.oscalea_pressure_plate.name=Oscaleadruckplatte
+
+# en: Oscalea Sapling
+tile.oscalea_sapling.name=Oscaleasetzling
+
+# en: Oscalea Slab
+tile.oscalea_slab.name=Oscaleastufe
+
+# en: Oscalea Stairs
+tile.oscalea_stairs.name=Oscaleatreppe
+
+# en: Oscalea Trapdoor
+tile.oscalea_trapdoor.name=Oscaleafalltür
+
+# en: Philipy
+tile.philipy.name=Philipy
+
+# en: Pink Blechnum
+tile.pink_blechnum.name=Rosa Rippenfarn
+
+# en: Pink Candy Cane
+tile.pink_candy_cane.name=Rosa Zuckerstange
+
+# en: Pink Glowing Hardened Ice
+tile.pink_glowing_hardened_ice.name=Rosa leuchtendes gehärtetes Eis
+
+# en: Pink Tinted Glass
+tile.pink_tinted_glass.name=Rosa getöntes Glas
+
+# en: Pink Tinted Glass Pane
+tile.pink_tinted_glass_pane.name=Rosa getönte Glasscheibe
+
+# en: Polished Aluminum Decoration Block
+tile.polished_aluminum_decoration_block.name=Polierter Aluminium-Dekorationsblock
+
+# en: Polished Tin Decoration Block
+tile.polished_tin_decoration_block.name=Polierter Zinn-Dekorationsblock
+
+# en: Pure Herb
+tile.pure_herb.name=Reines Kraut
+
+# en: Purified Gravel
+tile.purified_gravel.name=Gereinigter Kies
+
+# en: Purified Snow
+tile.purified_snow.name=Gereinigter Schnee
+
+# en: Purified Water
+tile.purified_water_fluid.name=Gereinigtes Wasser
+
+# en: Purple Bush
+tile.purple_bush.name=Violetter Busch
+
+# en: Purple Candy Cane
+tile.purple_candy_cane.name=Violette Zuckerstange
+
+# en: Purple Glowing Hardened Ice
+tile.purple_glowing_hardened_ice.name=Violettes leuchtendes gehärtetes Eis
+
+# en: Purple Tinted Glass
+tile.purple_tinted_glass.name=Violett getöntes Glas
+
+# en: Purple Tinted Glass Pane
+tile.purple_tinted_glass_pane.name=Violett getönte Glasscheibe
+
+# en: Pyolonia
+tile.pyolonia.name=Pyolonia
+
+# en: Rainbow Candy Cane
+tile.rainbow_candy_cane.name=Regenbogen-Zuckerstange
+
+# en: Raspberry Jelly Block
+tile.raspberry_jelly_block.name=Himbeergelee-Block
+
+# en: Red Candy Cane
+tile.red_candy_cane.name=Rote Zuckerstange
+
+# en: Red Glowing Hardened Ice
+tile.red_glowing_hardened_ice.name=Rotes leuchtendes gehärtetes Eis
+
+# en: Red Tinted Glass
+tile.red_tinted_glass.name=Rot getöntes Glas
+
+# en: Red Tinted Glass Pane
+tile.red_tinted_glass_pane.name=Rot getönte Glasscheibe
+
+# en: Rocket Crusher
+tile.rocket_crusher.name=Raketenzerkleinerer
+
+# en: Sealable Nuclear Waste Rod
+tile.sealable_nuclear_waste_rod.name=Verschließbarer Atommüllstab
+
+# en: Block of Setrorium
+tile.setrorium_block.name=Setroriumblock
+
+# en: Setrorium Ore
+tile.setrorium_ore.name=Setroriumerz
+
+# en: Shield Generator
+tile.shield_generator.name=Schildgenerator
+
+# en: Silver Glowing Hardened Ice
+tile.silver_glowing_hardened_ice.name=Hellgraues leuchtendes gehärtetes Eis
+
+# en: Light Gray Tinted Glass
+tile.silver_tinted_glass.name=Hellgrau getöntes Glas
+
+# en: Light Gray Tinted Glass Pane
+tile.silver_tinted_glass_pane.name=Hellgrau getönte Glasscheibe
+
+# en: Space Warp Pad
+tile.space_warp_pad.name=Raumkrümmungs-Feld
+
+# en: Sporelily
+tile.sporelily.name=Sporenlilie
+
+# en: Strawberry Jelly Block
+tile.strawberry_jelly_block.name=Erdbeergelee-Block
+
+# en: Terrapuff Herb
+tile.terrapuff_herb.name=Terrapuff-Kraut
+
+# en: Terrashroom
+tile.terrashroom.name=Terrapilz
+
+# en: Terrastone
+tile.terrastone.name=Terrastein
+
+# en: Terrastone Furnace
+tile.terrastone_furnace.name=Terrastein-Ofen
+
+# en: Terrastone Slab
+tile.terrastone_slab.name=Terrasteinstufe
+
+# en: Terrastone Stairs
+tile.terrastone_stairs.name=Terrasteintreppe
+
+# en: Tinted Glass
+tile.tinted_glass.name=Getöntes Glas
+
+# en: Tinted Glass Pane
+tile.tinted_glass_pane.name=Getönte Glasscheibe
+
+# en: Vealium Vines
+tile.vealium_vines.name=Vealium-Ranken
+
+# en: Vein Frame
+tile.vein_frame.name=Ader-Rahmen
+
+# en: White Glowing Hardened Ice
+tile.white_glowing_hardened_ice.name=Weißes leuchtendes gehärtetes Eis
+
+# en: White Tail
+tile.white_tail.name=Weißschwanz
+
+# en: White Tinted Glass
+tile.white_tinted_glass.name=Weiß getöntes Glas
+
+# en: White Tinted Glass Pane
+tile.white_tinted_glass_pane.name=Weiß getönte Glasscheibe
+
+# en: Yellow Candy Cane
+tile.yellow_candy_cane.name=Gelbe Zuckerstange
+
+# en: Yellow Glowing Hardened Ice
+tile.yellow_glowing_hardened_ice.name=Gelbes leuchtendes gehärtetes Eis
+
+# en: Yellow Tinted Glass
+tile.yellow_tinted_glass.name=Gelb getöntes Glas
+
+# en: Yellow Tinted Glass Pane
+tile.yellow_tinted_glass_pane.name=Gelb getönte Glasscheibe
+
+# en: Zelius Egg
+tile.zelius_egg.name=Zelius-Ei
+
+# en: Block of Zyptorium
+tile.zyptorium_block.name=Zyptoriumblock
+
+# en: Zyptorium Ore
+tile.zyptorium_ore.name=Zyptoriumerz

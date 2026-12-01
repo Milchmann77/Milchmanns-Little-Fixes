@@ -9,8 +9,10 @@ import java.util.TreeSet;
 
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
 import net.milchmann77.milifi.element.Element;
+import net.milchmann77.milifi.element.ElementCompound;
 import net.milchmann77.milifi.element.ElementOreDict;
 import net.milchmann77.milifi.element.ElementRadiation;
+import net.milchmann77.milifi.element.ElementToxicity;
 import net.milchmann77.milifi.element.IElementItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
@@ -23,16 +25,25 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.oredict.OreDictionary;
 
 /**
- * Das chemische Symbol unter dem Namen - bei allem, was im OreDict als Element
- * steht, auch bei Gegenstaenden und Bloecken anderer Mods, und bei Tanks und
- * Eimern mit einem Element: "Cu" unter Kupferbarren, "U" unter Uranerz, "U" und
- * das Strahlenzeichen unter Uranbarren - das Zeichen nur bei dem, was wirklich
- * strahlt (siehe ElementRadiation; Erze strahlen nicht).
+ * Das chemische Symbol mit der Ordnungszahl unter dem Namen - bei allem, was im
+ * OreDict als Element steht, auch bei Gegenstaenden und Bloecken anderer Mods,
+ * und bei Tanks und Eimern mit einem Element: "Cu (29)" unter Kupferbarren,
+ * "U (92)" unter Uranerz, dazu das Strahlenzeichen unter Uranbarren - das
+ * Zeichen nur bei dem, was wirklich strahlt (siehe ElementRadiation; Erze
+ * strahlen nicht). Giftiges bekommt dazu einen Totenkopf (ElementToxicity; Erze
+ * vergiften nicht). Das Symbol gelb, die Ordnungszahl grau - wie beim
+ * Schwerionenbeschleuniger "H (1) + Os (76)".
+ *
+ * Dazu Stoffe, die kein Element sind (ElementCompound): Dilithium "D", Desh
+ * "DEsH" - nur die Formel, ohne Ordnungszahl.
  */
 public final class ElementTooltips {
 
     /** Strahlenzeichen U+2622 */
     public static final String RADIOACTIVE = "\u2622";
+
+    /** Totenkopf U+2620 - fuer giftige Elemente (ElementToxicity). */
+    public static final String TOXIC = "\u2620";
 
     /** Je Gegenstand (Item und Metadaten) seine Elemente aus milifi und dem OreDict. */
     private static final Map<Long, Set<Element>> CACHE = new HashMap<Long, Set<Element>>();
@@ -64,7 +75,11 @@ public final class ElementTooltips {
             withFluid.add(fluid);
             elements = withFluid;
         }
-        return format(elements, ElementRadiation.doseOf(stack).any());
+        String line = format(elements, ElementCompound.compounds(stack), ElementRadiation.doseOf(stack).any());
+        if (line.isEmpty() || ElementToxicity.of(stack) == ElementToxicity.Level.NONE) {
+            return line;
+        }
+        return line + " " + TextFormatting.YELLOW + TOXIC;
     }
 
     /** Das Element einer Fluessigkeit im Gegenstand (Eimer, Tank), sonst null. */
@@ -91,18 +106,36 @@ public final class ElementTooltips {
         return found;
     }
 
-    /** "Sc", "Ag, Pb" oder "U" mit Strahlenzeichen - gelb, wie die Formeln bei GregTech. */
+    /**
+     * "Sc (21)", "Ag (47), Pb (82)" oder "U (92)" mit Strahlenzeichen - das
+     * Symbol gelb wie die Formeln bei GregTech, die Ordnungszahl grau.
+     */
     public static String format(Iterable<Element> elements, boolean radioactive) {
-        StringBuilder symbols = new StringBuilder();
+        return format(elements, java.util.Collections.<ElementCompound>emptySet(), radioactive);
+    }
+
+    /** Wie oben, danach die Stoffe ohne Ordnungszahl: "DEsH", "D". */
+    public static String format(Iterable<Element> elements, Iterable<ElementCompound> compounds, boolean radioactive) {
+        StringBuilder line = new StringBuilder();
         for (Element e : elements) {
-            if (symbols.length() > 0) {
-                symbols.append(", ");
+            if (line.length() > 0) {
+                line.append(TextFormatting.YELLOW).append(", ");
             }
-            symbols.append(e.symbol);
+            line.append(TextFormatting.YELLOW).append(e.symbol)
+                    .append(TextFormatting.GRAY).append(" (").append(e.z).append(')');
         }
-        if (symbols.length() == 0) {
+        for (ElementCompound c : compounds) {
+            if (line.length() > 0) {
+                line.append(TextFormatting.YELLOW).append(", ");
+            }
+            line.append(TextFormatting.YELLOW).append(c.formula);
+        }
+        if (line.length() == 0) {
             return "";
         }
-        return TextFormatting.YELLOW + symbols.toString() + (radioactive ? " " + RADIOACTIVE : "");
+        if (radioactive) {
+            line.append(' ').append(TextFormatting.YELLOW).append(RADIOACTIVE);
+        }
+        return line.toString();
     }
 }

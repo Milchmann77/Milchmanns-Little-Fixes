@@ -1,0 +1,859 @@
+# harvestcraft (Pam's HarvestCraft 1.12.2zg.jar)
+
+# en: Agave Crop
+harvestcraft.tile.pamagavecrop.name=Agavenpflanze
+
+# en: Amaranth Crop
+harvestcraft.tile.pamamaranthcrop.name=Amaranthpflanze
+
+# en: Arrowroot Crop
+harvestcraft.tile.pamarrowrootcrop.name=Pfeilwurzpflanze
+
+# en: Artichoke Crop
+harvestcraft.tile.pamartichokecrop.name=Artischockenpflanze
+
+# en: Asparagus Crop
+harvestcraft.tile.pamasparaguscrop.name=Spargelpflanze
+
+# en: Bamboo Crop
+harvestcraft.tile.pambambooshootcrop.name=Bambuspflanze
+
+# en: Barley Crop
+harvestcraft.tile.pambarleycrop.name=Gerstenpflanze
+
+# en: Bean Crop
+harvestcraft.tile.pambeancrop.name=Bohnenpflanze
+
+# en: Beet Crop
+harvestcraft.tile.pambeetcrop.name=Rote-Bete-Pflanze
+
+# en: Bell Pepper Crop
+harvestcraft.tile.pambellpeppercrop.name=Paprikapflanze
+
+# en: Blackberry Crop
+harvestcraft.tile.pamblackberrycrop.name=Brombeerpflanze
+
+# en: Blueberry Crop
+harvestcraft.tile.pamblueberrycrop.name=Blaubeerpflanze
+
+# en: Broccoli Crop
+harvestcraft.tile.pambroccolicrop.name=Brokkolipflanze
+
+# en: Brussel Sprout Crop
+harvestcraft.tile.pambrusselsproutcrop.name=Rosenkohlpflanze
+
+# en: Cabbage Crop
+harvestcraft.tile.pamcabbagecrop.name=Weißkohlpflanze
+
+# en: Cactus Fruit Crop
+harvestcraft.tile.pamcactusfruitcrop.name=Kaktusfruchtpflanze
+
+# en: Candleberry Crop
+harvestcraft.tile.pamcandleberrycrop.name=Kerzennusspflanze
+
+# en: Cantaloupe Crop
+harvestcraft.tile.pamcantaloupecrop.name=Zuckermelonenpflanze
+
+# en: Cassava Crop
+harvestcraft.tile.pamcassavacrop.name=Maniokpflanze
+
+# en: Cauliflower Crop
+harvestcraft.tile.pamcauliflowercrop.name=Blumenkohlpflanze
+
+# en: Celery Crop
+harvestcraft.tile.pamcelerycrop.name=Selleriepflanze
+
+# en: Chickpea Crop
+harvestcraft.tile.pamchickpeacrop.name=Kichererbsenpflanze
+
+# en: Chili Pepper Crop
+harvestcraft.tile.pamchilipeppercrop.name=Chilipflanze
+
+# en: Coffee Bean Crop
+harvestcraft.tile.pamcoffeebeancrop.name=Kaffeepflanze
+
+# en: Corn Crop
+harvestcraft.tile.pamcorncrop.name=Maispflanze
+
+# en: Cotton Crop
+harvestcraft.tile.pamcottoncrop.name=Baumwollpflanze
+
+# en: Cranberry Crop
+harvestcraft.tile.pamcranberrycrop.name=Cranberrypflanze
+
+# en: Cucumber Crop
+harvestcraft.tile.pamcucumbercrop.name=Gurkenpflanze
+
+# en: Curry Leaf Crop
+harvestcraft.tile.pamcurryleafcrop.name=Currypflanze
+
+# en: Eggplant Crop
+harvestcraft.tile.pameggplantcrop.name=Auberginenpflanze
+
+# en: Elderberry Crop
+harvestcraft.tile.pamelderberrycrop.name=Holunderpflanze
+
+# en: Garlic Crop
+harvestcraft.tile.pamgarliccrop.name=Knoblauchpflanze
+
+# en: Ginger Crop
+harvestcraft.tile.pamgingercrop.name=Ingwerpflanze
+
+# en: Gooseberry Crop
+harvestcraft.tile.pamgooseberry.name=Stachelbeerpflanze
+
+# en: Grape Crop
+harvestcraft.tile.pamgrapecrop.name=Weintraubenpflanze
+
+# en: Green Grape Crop
+harvestcraft.tile.pamgreengrapecrop.name=Grüne-Weintrauben-Pflanze
+
+# en: Huckleberry Crop
+harvestcraft.tile.pamhuckleberrycrop.name=Huckleberry-Pflanze
+
+# en: Jicama Crop
+harvestcraft.tile.pamjicamacrop.name=Yambohnenpflanze
+
+# en: Juniperberry Crop
+harvestcraft.tile.pamjuniperberrycrop.name=Wacholderpflanze
+
+# en: Jute Crop
+harvestcraft.tile.pamjutecrop.name=Jutepflanze
+
+# en: Kale Crop
+harvestcraft.tile.pamkalecrop.name=Grünkohlpflanze
+
+# en: Kenaf Crop
+harvestcraft.tile.pamkenafcrop.name=Kenafpflanze
+
+# en: Kiwi Crop
+harvestcraft.tile.pamkiwicrop.name=Kiwipflanze
+
+# en: Kohlrabi Crop
+harvestcraft.tile.pamkohlrabicrop.name=Kohlrabiknollenpflanze
+
+# en: Leek Crop
+harvestcraft.tile.pamleekcrop.name=Porreepflanze
+
+# en: Lentil Crop
+harvestcraft.tile.pamlentilcrop.name=Linsenpflanze
+
+# en: Lettuce Crop
+harvestcraft.tile.pamlettucecrop.name=Kopfsalatpflanze
+
+# en: Millet Crop
+harvestcraft.tile.pammilletcrop.name=Hirsepflanze
+
+# en: Mulberry Crop
+harvestcraft.tile.pammulberrycrop.name=Maulbeerpflanze
+
+# en: Mustard Seeds Crop
+harvestcraft.tile.pammustardseedscrop.name=Senfpflanze
+
+# en: Oats Crop
+harvestcraft.tile.pamoatscrop.name=Haferpflanze
+
+# en: Okra Crop
+harvestcraft.tile.pamokracrop.name=Okrapflanze
+
+# en: Onion Crop
+harvestcraft.tile.pamonioncrop.name=Zwiebelpflanze
+
+# en: Parsnip Crop
+harvestcraft.tile.pamparsnipcrop.name=Pastinakpflanze
+
+# en: Peanut Crop
+harvestcraft.tile.pampeanutcrop.name=Erdnusspflanze
+
+# en: Peas Crop
+harvestcraft.tile.pampeascrop.name=Erbsenpflanze
+
+# en: Pineapple Crop
+harvestcraft.tile.pampineapplecrop.name=Ananaspflanze
+
+# en: Quinoa Crop
+harvestcraft.tile.pamquinoacrop.name=Quinoapflanze
+
+# en: Radish Crop
+harvestcraft.tile.pamradishcrop.name=Radieschenpflanze
+
+# en: Raspberry Crop
+harvestcraft.tile.pamraspberrycrop.name=Himbeerpflanze
+
+# en: Rhubarb Crop
+harvestcraft.tile.pamrhubarbcrop.name=Rhabarberpflanze
+
+# en: Rice Crop
+harvestcraft.tile.pamricecrop.name=Reispflanze
+
+# en: Rutabaga Crop
+harvestcraft.tile.pamrutabagacrop.name=Steckrübenpflanze
+
+# en: Rye Crop
+harvestcraft.tile.pamryecrop.name=Roggenpflanze
+
+# en: Scallion Crop
+harvestcraft.tile.pamscallioncrop.name=Frühlingszwiebelpflanze
+
+# en: Seaweed Crop
+harvestcraft.tile.pamseaweedcrop.name=Seetangpflanze
+
+# en: Sesame Seeds Crop
+harvestcraft.tile.pamsesameseedscrop.name=Sesampflanze
+
+# en: Sisal Crop
+harvestcraft.tile.pamsisalcrop.name=Sisalpflanze
+
+# en: Soybean Crop
+harvestcraft.tile.pamsoybeancrop.name=Sojabohnenpflanze
+
+# en: Spice Leaf Crop
+harvestcraft.tile.pamspiceleafcrop.name=Pfefferminzpflanze
+
+# en: Spinach Crop
+harvestcraft.tile.pamspinachcrop.name=Spinatpflanze
+
+# en: Strawberry Crop
+harvestcraft.tile.pamstrawberrycrop.name=Erdbeerpflanze
+
+# en: Sweet Potato Crop
+harvestcraft.tile.pamsweetpotatocrop.name=Süßkartoffelpflanze
+
+# en: Taro Crop
+harvestcraft.tile.pamtarocrop.name=Taropflanze
+
+# en: Tea Leaf Crop
+harvestcraft.tile.pamtealeafcrop.name=Teepflanze
+
+# en: Tomato Crop
+harvestcraft.tile.pamtomatocrop.name=Tomatenpflanze
+
+# en: Turnip Crop
+harvestcraft.tile.pamturnipcrop.name=Kohlrabipflanze
+
+# en: Water Chestnut Crop
+harvestcraft.tile.pamwaterchestnutcrop.name=Wasserkastanienpflanze
+
+# en: White Mushroom Crop
+harvestcraft.tile.pamwhitemushroomcrop.name=Champignonpflanze
+
+# en: Winter Squash Crop
+harvestcraft.tile.pamwintersquashcrop.name=Winterkürbispflanze
+
+# en: Zucchini Crop
+harvestcraft.tile.pamzucchinicrop.name=Zucchinipflanze
+
+# en: Agave
+item.agaveitem.name=Agave
+
+# en: Agave Seed
+item.agaveseeditem.name=Agavensamen
+
+# en: Amaranth
+item.amaranthitem.name=Amaranth
+
+# en: Amaranth Seed
+item.amaranthseeditem.name=Amaranthsamen
+
+# en: Apple Snow
+item.applesnowitem.name=Apfelschnee
+
+# en: Arrowroot
+item.arrowrootitem.name=Pfeilwurz
+
+# en: Arrowroot Seed
+item.arrowrootseeditem.name=Pfeilwurzsamen
+
+# en: Bacon Pancakes
+item.baconpancakesitem.name=Speckpfannkuchen
+
+# en: Bacon Wrapped Chili
+item.baconwrappedchiliitem.name=Chili im Speckmantel
+
+# en: Baked Alaska
+item.bakedalaskaitem.name=Omelette surprise
+
+# en: Battenberg
+item.battenbergitem.name=Battenbergkuchen
+
+# en: BBQ Chicken Biscuit
+item.bbqchickenbiscuititem.name=BBQ-Hühnchen-Biskuit
+
+# en: BBQ Chicken Pizza
+item.bbqchickenpizzaitem.name=BBQ-Hühnchen-Pizza
+
+# en: BBQ Jackfruit
+item.bbqjackfruititem.name=BBQ-Jackfrucht
+
+# en: BBQ Sauce
+item.bbqsauceitem.name=BBQ-Soße
+
+# en: Bento Box
+item.bentoboxitem.name=Bento-Box
+
+# en: Berry Meringue Nest
+item.berrymeringuenestitem.name=Beeren-Baiser-Nest
+
+# en: Bibimbap
+item.bibimbapitem.name=Bibimbap
+
+# en: Black Paella
+item.blackpaellaitem.name=Schwarze Paella
+
+# en: Blazing Soup
+item.blazingsoupitem.name=Lodernde Suppe
+
+# en: Bologna
+item.bolognaitem.name=Fleischwurst
+
+# en: Bologna Sandwich
+item.bolognasandwichitem.name=Fleischwurst-Sandwich
+
+# en: Bratwurst
+item.bratwurstitem.name=Bratwurst
+
+# en: Breadfruit
+item.breadfruititem.name=Brotfrucht
+
+# en: Brioche Bun
+item.briochebunitem.name=Brioche-Brötchen
+
+# en: Butter Tart
+item.buttertartitem.name=Buttertörtchen
+
+# en: Caramel Cupcake
+item.caramelcupcakeitem.name=Karamell-Cupcake
+
+# en: Carrot Cupcake
+item.carrotcupcakeitem.name=Karotten-Cupcake
+
+# en: Cassava
+item.cassavaitem.name=Maniok
+
+# en: Cassava Seed
+item.cassavaseeditem.name=Maniok-Samen
+
+# en: Cassoulet
+item.cassouletitem.name=Cassoulet
+
+# en: Cheese Danish
+item.cheesedanishitem.name=Käseplunder
+
+# en: Cheesesteak
+item.cheesesteakitem.name=Cheesesteak
+
+# en: Cherry Slushie
+item.cherryslushieitem.name=Kirsch-Slush
+
+# en: Chicken Biscuit
+item.chickenbiscuititem.name=Hühnchen-Biskuit
+
+# en: Chicken Cordon Bleu
+item.chickencordonbleuitem.name=Hähnchen Cordon bleu
+
+# en: Chicken Paella
+item.chickenpaellaitem.name=Hühnchen-Paella
+
+# en: Chickpeas
+item.chickpeaitem.name=Kichererbsen
+
+# en: Chickpea Seed
+item.chickpeaseeditem.name=Kichererbsensamen
+
+# en: Chili Cupcake
+item.chilicupcakeitem.name=Chili-Cupcake
+
+# en: Chili Donut
+item.chilidonutitem.name=Chili-Donut
+
+# en: Chocolate Coconut Bar
+item.chocolatecoconutbaritem.name=Schoko-Kokos-Riegel
+
+# en: Chocolate Cupcake
+item.chocolatecupcakeitem.name=Schoko-Cupcake
+
+# en: Chocolate Pudding
+item.chocolatepuddingitem.name=Schokopudding
+
+# en: Cinnamon Bread
+item.cinnamonbreaditem.name=Zimtbrot
+
+# en: Coffee Cupcake
+item.coffeecupcakeitem.name=Kaffee-Cupcake
+
+# en: Corn Chips
+item.cornchipsitem.name=Maischips
+
+# en: Cracklins
+item.cracklinsitem.name=Grieben
+
+# en: Cucumber Sandwich
+item.cucumbersandwichitem.name=Gurkensandwich
+
+# en: Dandelion Salad
+item.dandelionsaladitem.name=Löwenzahnsalat
+
+# en: Dandelion Tea
+item.dandelionteaitem.name=Löwenzahntee
+
+# en: Elderberry
+item.elderberryitem.name=Holunderbeere
+
+# en: Elderberry Seed
+item.elderberryseeditem.name=Holunderbeersamen
+
+# en: Epic BLT
+item.epicbltitem.name=Episches BLT
+
+# en: Escargot
+item.escargotitem.name=Weinbergschnecken
+
+# en: Eton Mess
+item.etonmessitem.name=Eton Mess
+
+# en: Flax
+item.flaxitem.name=Flachs
+
+# en: Flax Seed
+item.flaxseeditem.name=Leinsamen
+
+# en: Fried Bologna Sandwich
+item.friedbolognasandwichitem.name=Gebratenes Fleischwurst-Sandwich
+
+# en: Fried Feast
+item.friedfeastitem.name=Frittiertes Festmahl
+
+# en: Fruit Cake
+item.fruitcakeitem.name=Früchtekuchen
+
+# en: Glistening Salad
+item.glisteningsaladitem.name=Glitzernder Salat
+
+# en: Gourmet Beef Burger
+item.gourmetbeefburgeritem.name=Gourmet-Rindfleischburger
+
+# en: Gourmet Beef Patty
+item.gourmetbeefpattyitem.name=Gourmet-Rindfleischpatty
+
+# en: Gourmet Mutton Burger
+item.gourmetmuttonburgeritem.name=Gourmet-Hammelfleischburger
+
+# en: Gourmet Mutton Patty
+item.gourmetmuttonpattyitem.name=Gourmet-Hammelfleischpatty
+
+# en: Gourmet Pork Burger
+item.gourmetporkburgeritem.name=Gourmet-Schweinefleischburger
+
+# en: Gourmet Pork Patty
+item.gourmetporkpattyitem.name=Gourmet-Schweinefleischpatty
+
+# en: Gourmet Venison Burger
+item.gourmetvenisonburgeritem.name=Gourmet-Wildburger
+
+# en: Gourmet Venison Patty
+item.gourmetvenisonpattyitem.name=Gourmet-Wildpatty
+
+# en: Gravlax
+item.gravlaxitem.name=Graved Lachs
+
+# en: Green Grape
+item.greengrapeitem.name=Grüne Weintraube
+
+# en: Green Grape Seed
+item.greengrapeseeditem.name=Samen grüner Weintrauben
+
+# en: Groiled Cheese Sandwich
+item.groiledcheesesandwichitem.name=Gegrilltes Käsesandwich
+
+# en: Guava
+item.guavaitem.name=Guave
+
+# en: Guiso
+item.guisoitem.name=Guiso
+
+# en: Gyudon
+item.gyudonitem.name=Gyudon
+
+# en: Hazelnut
+item.hazelnutitem.name=Haselnuss
+
+# en: Hot Cocoa
+item.hotcocoaitem.name=Heiße Schokolade
+
+# en: Huckleberry
+item.huckleberryitem.name=Huckleberry
+
+# en: Huckleberry Seed
+item.huckleberryseeditem.name=Huckleberry-Samen
+
+# en: Imagawayaki
+item.imagawayakiitem.name=Imagawayaki
+
+# en: Imitation Crab Sticks
+item.imitationcrabsticksitem.name=Surimi-Sticks
+
+# en: Jackfruit
+item.jackfruititem.name=Jackfrucht
+
+# en: Jellied Eel
+item.jelliedeelitem.name=Aal in Aspik
+
+# en: Jicama
+item.jicamaitem.name=Yambohne
+
+# en: Jicama Seed
+item.jicamaseeditem.name=Yambohnensamen
+
+# en: Juniperberry
+item.juniperberryitem.name=Wacholderbeere
+
+# en: Juniperberry Seed
+item.juniperberryseeditem.name=Wacholderbeersamen
+
+# en: Jute
+item.juteitem.name=Jute
+
+# en: Jute Seed
+item.juteseeditem.name=Jutesamen
+
+# en: Kale Chips
+item.kalechipsitem.name=Grünkohlchips
+
+# en: Kale
+item.kaleitem.name=Grünkohl
+
+# en: Kale Seed
+item.kaleseeditem.name=Grünkohlsamen
+
+# en: Kenaf
+item.kenafitem.name=Kenaf
+
+# en: Kenaf Seed
+item.kenafseeditem.name=Kenafsamen
+
+# en: Kohlrabi
+item.kohlrabiitem.name=Kohlrabiknolle
+
+# en: Kohlrabi Seed
+item.kohlrabiseeditem.name=Kohlrabiknollensamen
+
+# en: Kohl und Pinkel
+item.kohlundpinkelitem.name=Grünkohl mit Pinkel
+
+# en: Lemon Cupcake
+item.lemoncupcakeitem.name=Zitronen-Cupcake
+
+# en: Lentils
+item.lentilitem.name=Linsen
+
+# en: Lentil Seed
+item.lentilseeditem.name=Linsensamen
+
+# en: Lychee
+item.lycheeitem.name=Litschi
+
+# en: Lychee Tea
+item.lycheeteaitem.name=Litschitee
+
+# en: Marshmellow Chicks
+item.marshmellowchicksitem.name=Marshmallow-Küken
+
+# en: Mashed Potatoes and Chicken Biscuit
+item.mashedpotatoeschickenbiscuititem.name=Kartoffelbrei mit Hühnchen-Biskuit
+
+# en: Meatloaf Sandwich
+item.meatloafsandwichitem.name=Hackbraten-Sandwich
+
+# en: Meringue Bombe
+item.meringuebombeitem.name=Baiser-Bombe
+
+# en: Meringue Brownie
+item.meringuebrownieitem.name=Baiser-Brownie
+
+# en: Meringue Cookie
+item.meringuecookieitem.name=Baiserkeks
+
+# en: Meringue
+item.meringueitem.name=Baiser
+
+# en: Meringue Roulade
+item.meringuerouladeitem.name=Baiser-Roulade
+
+# en: Merveilleux
+item.merveilleuxitem.name=Merveilleux
+
+# en: Millet
+item.milletitem.name=Hirse
+
+# en: Millet Seed
+item.milletseeditem.name=Hirsesamen
+
+# en: Miner's Stew
+item.minerstewitem.name=Bergmannseintopf
+
+# en: Mint Cupcake
+item.mintcupcakeitem.name=Minz-Cupcake
+
+# en: Miso Paste
+item.misopasteitem.name=Misopaste
+
+# en: Mob Soup
+item.mobsoupitem.name=Monstersuppe
+
+# en: Mochi Cake
+item.mochicakeitem.name=Mochi-Kuchen
+
+# en: Mochi Dessert
+item.mochidessertitem.name=Mochi-Dessert
+
+# en: Mulberry
+item.mulberryitem.name=Maulbeere
+
+# en: Mulberry Seed
+item.mulberryseeditem.name=Maulbeersamen
+
+# en: Mushroom Ketchup
+item.mushroomketchupitem.name=Pilzketchup
+
+# en: Mushroom Ketchup Omelet
+item.mushroomketchupomeletitem.name=Omelett mit Pilzketchup
+
+# en: Musubi
+item.musubiitem.name=Musubi
+
+# en: Nether Star on Toast
+item.netherstartoastitem.name=Netherstern auf Toast
+
+# en: Nopales Salad
+item.nopalessaladitem.name=Nopal-Salat
+
+# en: Pad Thai
+item.padthaiitem.name=Pad Thai
+
+# en: Pam Bits Box
+item.pambitsboxitem.name=Pam-Bits-Box
+
+# en: Paradise Burger
+item.paradiseburgeritem.name=Paradiesburger
+
+# en: Passion Fruit
+item.passionfruititem.name=Passionsfrucht
+
+# en: Pawpaw
+item.pawpawitem.name=Indianerbanane
+
+# en: Peanut Butter and Banana Sandwich
+item.peanutbutterbananasandwichitem.name=Erdnussbutter-Bananen-Sandwich
+
+# en: Peanut Butter Cupcake
+item.peanutbuttercupcakeitem.name=Erdnussbutter-Cupcake
+
+# en: Peanut Butter Cup
+item.peanutbuttercupitem.name=Erdnussbutter-Cup
+
+# en: Peanut Soup
+item.peanutsoupitem.name=Erdnusssuppe
+
+# en: Pinkel
+item.pinkelitem.name=Pinkel
+
+# en: Pitepalt
+item.pitepaltitem.name=Pitepalt
+
+# en: Pizza Slice
+item.pizzasliceitem.name=Pizzastück
+
+# en: Pork Rinds
+item.porkrindsitem.name=Schweinekrusten
+
+# en: Potato Skins
+item.potatoskinsitem.name=Kartoffelschalen
+
+# en: Pumpkin Spice Latte
+item.pumpkinspicelatteitem.name=Pumpkin Spice Latte
+
+# en: Quesadilla
+item.quesadillaitem.name=Quesadilla
+
+# en: Quinoa
+item.quinoaitem.name=Quinoa
+
+# en: Quinoa Seed
+item.quinoaseeditem.name=Quinoasamen
+
+# en: Rambutan
+item.rambutanitem.name=Rambutan
+
+# en: Raspberry Milk Shake
+item.raspberrymilkshakeitem.name=Himbeer-Milchshake
+
+# en: Red Velvet Cupcake
+item.redvelvetcupcakeitem.name=Red-Velvet-Cupcake
+
+# en: Rice Pudding
+item.ricepuddingitem.name=Milchreis
+
+# en: River Mud Cake
+item.rivermudcakeitem.name=Flussschlamm-Kuchen
+
+# en: Root Beer Float
+item.rootbeerfloatitem.name=Root-Beer-Float
+
+# en: Rose Petal Tea
+item.rosepetalteaitem.name=Rosenblütentee
+
+# en: Salmon Onigiri
+item.salmononigiriitem.name=Lachs-Onigiri
+
+# en: Sauerbraten
+item.sauerbratenitem.name=Sauerbraten
+
+# en: Schnitzel
+item.schnitzelitem.name=Schnitzel
+
+# en: Seed Energy Gel
+item.seedenergygelitem.name=Samen-Energiegel
+
+# en: Shrimp Cocktail
+item.shrimpcocktailitem.name=Krabbencocktail
+
+# en: Shrimp Tempura
+item.shrimptemperaitem.name=Garnelen-Tempura
+
+# en: Sisal
+item.sisalitem.name=Sisal
+
+# en: Sisal Seed
+item.sisalseeditem.name=Sisalsamen
+
+# en: Slaw Dog
+item.slawdogitem.name=Krautsalat-Hotdog
+
+# en: Slime Gummies
+item.slimegummiesitem.name=Schleim-Gummibärchen
+
+# en: Slime Pie
+item.slimepieitem.name=Schleimkuchen
+
+# en: Soursop
+item.soursopitem.name=Stachelannone
+
+# en: Sprinkles Cupcake
+item.sprinklescupcakeitem.name=Streusel-Cupcake
+
+# en: Strawberry Cupcake
+item.strawberrycupcakeitem.name=Erdbeer-Cupcake
+
+# en: Strawberry Rhubarb Pie
+item.strawberryrhubarbpieitem.name=Erdbeer-Rhabarber-Kuchen
+
+# en: Strawberry Soufflé
+item.strawberrysouffleitem.name=Erdbeer-Soufflé
+
+# en: Stuffed Chili Peppers
+item.stuffedchilipeppersitem.name=Gefüllte Chilischoten
+
+# en: Sunday High Tea
+item.sundayhighteaitem.name=Sonntäglicher High Tea
+
+# en: Swedish Meatballs
+item.swedishmeatballsitem.name=Köttbullar
+
+# en: Taiyaki
+item.taiyakiitem.name=Taiyaki
+
+# en: Tamarind
+item.tamarinditem.name=Tamarinde
+
+# en: Taro
+item.taroitem.name=Taro
+
+# en: Taro Seed
+item.taroseeditem.name=Tarosamen
+
+# en: Timpano
+item.timpanoitem.name=Timpano
+
+# en: Tiropita
+item.tiropitaitem.name=Tiropita
+
+# en: Tomatillo
+item.tomatilloitem.name=Tomatillo
+
+# en: Tomatillo Seed
+item.tomatilloseeditem.name=Tomatillosamen
+
+# en: Tuna Onigiri
+item.tunaonigiriitem.name=Thunfisch-Onigiri
+
+# en: Vanilla Conchas Bread
+item.vanillaconchasbreaditem.name=Vanille-Conchas
+
+# en: Vanilla Cupcake
+item.vanillacupcakeitem.name=Vanille-Cupcake
+
+# en: Breadfruit Sapling
+tile.breadfruit_sapling.name=Brotfruchtbaumsetzling
+
+# en: Guava Sapling
+tile.guava_sapling.name=Guavenbaumsetzling
+
+# en: Hazelnut Sapling
+tile.hazelnut_sapling.name=Haselnusssetzling
+
+# en: Jackfruit Sapling
+tile.jackfruit_sapling.name=Jackfruchtbaumsetzling
+
+# en: Lychee Sapling
+tile.lychee_sapling.name=Litschibaumsetzling
+
+# en: Breadfruit
+tile.pambreadfruit.name=Brotfrucht
+
+# en: Guava
+tile.pamguava.name=Guave
+
+# en: Hazelnut
+tile.pamhazelnut.name=Haselnuss
+
+# en: Jackfruit
+tile.pamjackfruit.name=Jackfrucht
+
+# en: Lychee
+tile.pamlychee.name=Litschi
+
+# en: Passionfruit
+tile.pampassionfruit.name=Passionsfrucht
+
+# en: Pawpaw
+tile.pampawpaw.name=Indianerbanane
+
+# en: Rambutan
+tile.pamrambutan.name=Rambutan
+
+# en: Soursop
+tile.pamsoursop.name=Stachelannone
+
+# en: Spider Web
+tile.pamspiderweb.name=Spinnennetz
+
+# en: Tamarind
+tile.pamtamarind.name=Tamarinde
+
+# en: Passion Fruit Sapling
+tile.passionfruit_sapling.name=Passionsfruchtsetzling
+
+# en: Pawpaw Sapling
+tile.pawpaw_sapling.name=Indianerbananensetzling
+
+# en: Rambutan Sapling
+tile.rambutan_sapling.name=Rambutansetzling
+
+# en: Soursop Sapling
+tile.soursop_sapling.name=Stachelannonensetzling
+
+# en: Spider Web Sapling
+tile.spiderweb_sapling.name=Spinnennetzsetzling
+
+# en: Tamarind Sapling
+tile.tamarind_sapling.name=Tamarindensetzling

@@ -12,14 +12,20 @@ import net.milchmann77.milifi.Milchmann77ConfigHandler;
 public final class MatterCharge {
 
     /**
-     * Hoechste Ladung, mit der die Tiere im Umkreis geschoren werden.
+     * Wie weit die Schere die Tiere um den Spieler schert, in Bloecken.
      *
-     * ProjectE verdoppelt die Reichweite dabei mit jeder Ladung: 32 Bloecke
-     * bei Roter Materie, 64 bei Magenta - und bei Fading waeren es ueber
-     * hunderttausend. So weit sucht niemand nach Schafen, der Server aber
-     * wuerde dabei stehen bleiben. Bei 5 ist Schluss: 128 Bloecke.
+     * ProjectE verdoppelt die Reichweite mit jeder Ladung: 2 hoch (2 + Ladung),
+     * also 32 Bloecke bei Roter Materie, 64 bei Magenta - und bei Fading mit
+     * voller Ladung 131072. Die Config kann das deckeln (Standard 128 Bloecke);
+     * 0 heisst ohne Deckel, dann sind die geladenen Chunks die Grenze. Gesucht
+     * wird dabei nicht Chunk fuer Chunk wie bei ProjectE, sondern in der Liste
+     * der geladenen Wesen - siehe ItemMatterShears.
      */
-    public static final int SHEAR_CHARGE_LIMIT = 5;
+    public static int shearRange(int charge) {
+        int range = charge >= 28 ? (1 << 30) : 1 << (2 + Math.max(0, charge));
+        int cap = Milchmann77ConfigHandler.matterShearsRange;
+        return cap > 0 ? Math.min(range, cap) : range;
+    }
 
     private static final ThreadLocal<Integer> TEMPORARY_LIMIT = new ThreadLocal<Integer>();
 

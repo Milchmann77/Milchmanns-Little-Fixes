@@ -1,0 +1,166 @@
+# randompatches (randompatches-1.12.2-1.22.1.10.jar)
+
+# en: RandomPatches client-sided configuration reloaded!
+commands.rpreloadclient.success=Client-Einstellungen von RandomPatches neu geladen!
+
+# en: /rpreloadclient
+commands.rpreloadclient.usage=/rpreloadclient
+
+# en: Dismount
+key.dismount=Absteigen
+
+# en: Toggle Narrator
+key.narrator=Sprachausgabe an/aus
+
+# en: Boats
+randompatches.config.boats=Boote
+
+# en: Patch EntityBoat
+randompatches.config.boats.patchEntityBoat=EntityBoat patchen
+
+# en: Prevent underwater boat passenger ejection
+randompatches.config.boats.preventUnderwaterBoatPassengerEjection=Passagiere unter Wasser nicht aus dem Boot werfen
+
+# en: Underwater boat buoyancy
+randompatches.config.boats.underwaterBoatBuoyancy=Auftrieb von Booten unter Wasser
+
+# en: Client-sided
+randompatches.config.client=Client
+
+# en: Dismount keybind
+randompatches.config.client.dismountKeybind=Taste zum Absteigen
+
+# en: Fast language switch
+randompatches.config.client.fastLanguageSwitch=Schneller Sprachwechsel
+
+# en: Force title screen on disconnect
+randompatches.config.client.forceTitleScreenOnDisconnect=Beim Trennen zum Titelbildschirm
+
+# en: Framerate limit slider step size
+randompatches.config.client.framerateLimitSliderStepSize=Schrittweite des Bildratenreglers
+
+# en: Invisible player model fix
+randompatches.config.client.invisiblePlayerModelFix=Fix für unsichtbares Spielermodell
+
+# en: Toggle Narrator keybind
+randompatches.config.client.narratorKeybind=Taste für die Sprachausgabe
+
+# en: Patch Minecraft class
+randompatches.config.client.patchMinecraftClass=Minecraft-Klasse patchen
+
+# en: Patch potion glint
+randompatches.config.client.patchPotionGlint=Trankschimmer patchen
+
+# en: Patch smooth eye level changes
+randompatches.config.client.patchSmoothEyeLevelChanges=Sanften Wechsel der Augenhöhe patchen
+
+# en: Patch title screen on disconnect
+randompatches.config.client.patchTitleScreenOnDisconnect=Titelbildschirm beim Trennen patchen
+
+# en: Remove potion glint
+randompatches.config.client.removePotionGlint=Trankschimmer entfernen
+
+# en: /rpreloadclient
+randompatches.config.client.rpreloadclient=/rpreloadclient
+
+# en: Smooth eye level changes
+randompatches.config.client.smoothEyeLevelChanges=Sanfter Wechsel der Augenhöhe
+
+# en: Window
+randompatches.config.client.window=Fenster
+
+# en: Window icon (16x16)
+randompatches.config.client.window.icon16=Fenstersymbol (16x16)
+
+# en: Window icon (256x256)
+randompatches.config.client.window.icon256=Fenstersymbol (256x256)
+
+# en: Window icon (32x32)
+randompatches.config.client.window.icon32=Fenstersymbol (32x32)
+
+# en: Window title
+randompatches.config.client.window.title=Fenstertitel
+
+# en: Miscellaneous
+randompatches.config.misc=Verschiedenes
+
+# en: Disable observer signal on place
+randompatches.config.misc.disableObserverSignalOnPlace=Kein Beobachter-Signal beim Platzieren
+
+# en: Dismount position fix
+randompatches.config.misc.dismountPositionFix=Fix für die Position beim Absteigen
+
+# en: End portal tweaks
+randompatches.config.misc.endPortalTweaks=Anpassungen am Endportal
+
+# en: MC-2025 fix
+randompatches.config.misc.mc2025Fix=Fix für MC-2025
+
+# en: Minecart AI fix
+randompatches.config.misc.minecartAIFix=Fix für die KI von Loren
+
+# en: Mining ghost blocks fix
+randompatches.config.misc.miningGhostBlocksFix=Fix für Geisterblöcke beim Abbauen
+
+# en: Packet size limit
+randompatches.config.misc.packetSizeLimit=Grenze der Paketgröße
+
+# en: Particle fixes
+randompatches.config.misc.particleFixes=Fixes für Partikel
+
+# en: Patch NetHandlerPlayServer
+randompatches.config.misc.patchNetHandlerPlayServer=NetHandlerPlayServer patchen
+
+# en: Patch packet size limit
+randompatches.config.misc.patchPacketSizeLimit=Grenze der Paketgröße patchen
+
+# en: Piston ghost blocks fix
+randompatches.config.misc.pistonGhostBlocksFix=Fix für Geisterblöcke durch Kolben
+
+# en: Portal bucket replacement fix
+randompatches.config.misc.portalBucketReplacementFix=Fix für Eimer an Portalen
+
+# en: Portal bucket replacement fix for Nether portals
+randompatches.config.misc.portalBucketReplacementFixForNetherPortals=Fix für Eimer an Netherportalen
+
+# en: Recipe book NBT fix
+randompatches.config.misc.recipeBookNBTFix=Fix für NBT im Rezeptbuch
+
+# en: /rpreload
+randompatches.config.misc.rpreload=/rpreload
+
+# en: Skull stacking fix
+randompatches.config.misc.skullStackingFix=Fix fürs Stapeln von Köpfen
+
+# en: Skull stacking requires same textures
+randompatches.config.misc.skullStackingRequiresSameTextures=Köpfe stapeln nur mit gleichen Texturen
+
+# en: Speed Limits
+randompatches.config.speedLimits=Tempogrenzen
+
+# en: Maximum player elytra speed
+randompatches.config.speedLimits.maxPlayerElytraSpeed=Höchsttempo mit Elytren
+
+# en: Maximum player speed
+randompatches.config.speedLimits.maxPlayerSpeed=Höchsttempo von Spielern
+
+# en: Maximum player vehicle speed
+randompatches.config.speedLimits.maxPlayerVehicleSpeed=Höchsttempo von Spielern in Fahrzeugen
+
+# en: Disconnect timeouts
+randompatches.config.timeouts=Zeitlimits beim Trennen
+
+# en: KeepAlive packet interval
+randompatches.config.timeouts.keepAlivePacketInterval=Abstand der KeepAlive-Pakete
+
+# en: Login timeout
+randompatches.config.timeouts.loginTimeout=Zeitlimit beim Einloggen
+
+# en: Patch login timeout
+randompatches.config.timeouts.patchLoginTimeout=Zeitlimit beim Einloggen patchen
+
+# en: Patch NetworkManager
+randompatches.config.timeouts.patchNetworkManager=NetworkManager patchen
+
+# en: Read timeout
+randompatches.config.timeouts.readTimeout=Zeitlimit beim Lesen

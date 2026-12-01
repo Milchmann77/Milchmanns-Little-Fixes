@@ -106,6 +106,33 @@
             }
         ]
     },
+    "geiger_low": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "milifi:geiger/low",
+                "stream": false
+            }
+        ]
+    },
+    "geiger_med": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "milifi:geiger/med",
+                "stream": false
+            }
+        ]
+    },
+    "geiger_high": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "milifi:geiger/high",
+                "stream": false
+            }
+        ]
+    },
     "music.default": {
         "category": "music",
         "sounds": [
@@ -264,15 +291,19 @@
         "category": "music",
         "sounds": [
             {
-                "name": "milifi:music/desert1",
+                "name": "minecraft:music/game/calm1",
                 "stream": true
             },
             {
-                "name": "milifi:music/desert2",
+                "name": "minecraft:music/game/hal4",
                 "stream": true
             },
             {
-                "name": "milifi:music/desert3",
+                "name": "minecraft:music/game/nuance2",
+                "stream": true
+            },
+            {
+                "name": "minecraft:music/game/creative/creative5",
                 "stream": true
             }
         ]

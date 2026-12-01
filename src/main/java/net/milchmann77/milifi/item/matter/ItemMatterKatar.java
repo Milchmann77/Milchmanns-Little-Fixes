@@ -88,24 +88,11 @@ public class ItemMatterKatar extends RedKatar implements IMatterTool {
                 ATTACK_DAMAGE_MODIFIER, TYPE.damage(this.tier) + getCharge(stack));
     }
 
-    /**
-     * Tiere scheren wie ProjectE, aber mit gedeckelter Reichweite - ProjectE
-     * verdoppelt sie je Ladung, siehe MatterCharge.SHEAR_CHARGE_LIMIT.
-     */
+    /** Tiere im Umkreis scheren - wie ProjectE, Reichweite und Suche siehe MatterShearing. */
     @Override
-    protected void shearEntityAOE(final ItemStack stack, final net.minecraft.entity.player.EntityPlayer player,
-                                  final long emcCost, final net.minecraft.util.EnumHand hand) {
-        MatterCharge.withLimit(MatterCharge.SHEAR_CHARGE_LIMIT, new Runnable() {
-            @Override
-            public void run() {
-                shearAround(stack, player, emcCost, hand);
-            }
-        });
-    }
-
-    private void shearAround(ItemStack stack, net.minecraft.entity.player.EntityPlayer player,
-                             long emcCost, net.minecraft.util.EnumHand hand) {
-        super.shearEntityAOE(stack, player, emcCost, hand);
+    protected void shearEntityAOE(ItemStack stack, net.minecraft.entity.player.EntityPlayer player,
+                                  long emcCost, net.minecraft.util.EnumHand hand) {
+        MatterShearing.shearAround(stack, player, emcCost, hand, getCharge(stack));
     }
 
     @SideOnly(Side.CLIENT)

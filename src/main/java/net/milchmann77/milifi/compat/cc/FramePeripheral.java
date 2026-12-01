@@ -85,14 +85,14 @@ public class FramePeripheral implements IPeripheral {
 
         switch (method) {
             case 0:
-                return onMainThread(context, this.pos, FrameOps.Op.GET_URL, null, null);
+                return onMainThread(context, computer, this.pos, FrameOps.Op.GET_URL, null, null);
             case 1:
-                return onMainThread(context, this.pos, FrameOps.Op.SET_URL,
+                return onMainThread(context, computer, this.pos, FrameOps.Op.SET_URL,
                         null, FrameOps.requireString(args, 0, "url"));
             case 2:
-                return onMainThread(context, this.pos, FrameOps.Op.GET_NBT, null, null);
+                return onMainThread(context, computer, this.pos, FrameOps.Op.GET_NBT, null, null);
             case 3:
-                return onMainThread(context, this.pos, FrameOps.Op.SET_TAG,
+                return onMainThread(context, computer, this.pos, FrameOps.Op.SET_TAG,
                         FrameOps.requireString(args, 0, "key"),
                         FrameOps.requireString(args, 1, "value"));
             case 4:
@@ -101,16 +101,16 @@ public class FramePeripheral implements IPeripheral {
                                       Double.valueOf(pos.getZ()) };
 
             case 5:
-                return onMainThread(context, FrameOps.requirePos(args, 0),
+                return onMainThread(context, computer, FrameOps.requirePos(args, 0),
                         FrameOps.Op.GET_URL, null, null);
             case 6:
-                return onMainThread(context, FrameOps.requirePos(args, 0), FrameOps.Op.SET_URL,
+                return onMainThread(context, computer, FrameOps.requirePos(args, 0), FrameOps.Op.SET_URL,
                         null, FrameOps.requireString(args, 3, "url"));
             case 7:
-                return onMainThread(context, FrameOps.requirePos(args, 0),
+                return onMainThread(context, computer, FrameOps.requirePos(args, 0),
                         FrameOps.Op.GET_NBT, null, null);
             case 8:
-                return onMainThread(context, FrameOps.requirePos(args, 0), FrameOps.Op.SET_TAG,
+                return onMainThread(context, computer, FrameOps.requirePos(args, 0), FrameOps.Op.SET_TAG,
                         FrameOps.requireString(args, 3, "key"),
                         FrameOps.requireString(args, 4, "value"));
 
@@ -126,14 +126,15 @@ public class FramePeripheral implements IPeripheral {
     // Ausfuehrung auf dem Serverthread
     // ------------------------------------------------------------------
 
-    private Object[] onMainThread(ILuaContext context, final BlockPos target,
+    private Object[] onMainThread(ILuaContext context, IComputerAccess computer, final BlockPos target,
                                   final FrameOps.Op op, final String key, final String value)
             throws LuaException, InterruptedException {
 
+        final int computerId = computer.getID();
         return context.executeMainThreadTask(new ILuaTask() {
             @Override
             public Object[] execute() throws LuaException {
-                return FrameOps.run(world, target, op, key, value);
+                return FrameOps.run(world, target, op, key, value, computerId);
             }
         });
     }

@@ -1,0 +1,1288 @@
+# extrautils2 (extrautils2-1.12-1.9.9.jar)
+
+# en: Armor Piercing Damage
+attribute.name.extrautils2.armorpiercingattackdamage=Rüstungsdurchdringender Schaden
+
+# en: Divine Damage
+attribute.name.extrautils2.godslayingattackdamage=Göttlicher Schaden
+
+# en: Permanent Damage
+attribute.name.extrautils2.souldamage=Dauerhafter Schaden
+
+# en: %1$s was consumed by shadows
+death.attack.darkness=%1$s wurde von Schatten verschlungen
+
+# en: %1$s was consumed by shadows while fighting %2$s
+death.attack.darkness.player=%1$s wurde im Kampf gegen %2$s von Schatten verschlungen
+
+# en: %1$s met their doom
+death.attack.doom=%1$s fand sein Verhängnis
+
+# en: %1$s met their doom
+death.attack.doom.item=%1$s fand sein Verhängnis
+
+# en: %1$s met their doom whilst fighting %2$s
+death.attack.doom.player=%1$s fand im Kampf gegen %2$s sein Verhängnis
+
+# en: Doom
+effect.xu2.doom=Verderben
+
+# en: Gravity
+effect.xu2.gravity.long=Schwerkraft
+
+# en: Purging
+effect.xu2.purging=Reinigung
+
+# en: Golden Resonance
+enchantment.xu.golden.resonance=Goldene Resonanz
+
+# en: Alchemist
+entity.villager.alchemist=Alchemist
+
+# en: Red Priest
+entity.villager.red_mechanic=Roter Priester
+
+# en: Shady Merchant
+entity.villager.shady_merchant=Zwielichtiger Händler
+
+# en: A strange and weak sapling.
+extrautils2.text.a.strange.and.weak.sapling=Ein seltsamer, schwacher Setzling.
+
+# en: Above %s GP: %s
+extrautils2.text.above.s.gp.s=Über %s GP: %s
+
+# en: Accessible from all Sides
+extrautils2.text.accessible.from.all.sides=Von allen Seiten zugänglich
+
+# en: Additionally these ingots do not stack
+extrautils2.text.additionally.these.ingots.do.not=Außerdem lassen sich diese Barren nicht stapeln
+
+# en: All players can currently access your inventories
+extrautils2.text.all.players.can.currently.access=Gerade können alle Spieler auf deine Inventare zugreifen
+
+# en: Analog Crafting Box
+extrautils2.text.analogcrafter=Analoge Fertigungskiste
+
+# en: Block Range End
+extrautils2.text.block.range.end=Blockbereich Ende
+
+# en: Block Range Start
+extrautils2.text.block.range.start=Blockbereich Anfang
+
+# en: Can be mined infinitely without being destroyed.
+extrautils2.text.can.be.mined.infinitely.without.being=Lässt sich endlos abbauen, ohne zerstört zu werden.
+
+# en: Climograph
+extrautils2.text.climograph=Klimagraph
+
+# en: Controller
+extrautils2.text.controller=Steuerung
+
+# en: Cooler
+extrautils2.text.cooler=Kühler
+
+# en: Creative Chest
+extrautils2.text.creative.chest=Kreativ-Truhe
+
+# en: Current efficiency boost: %s
+extrautils2.text.current.efficiency.boost.s=Aktueller Effizienzbonus: %s
+
+# en: Dehostilifier
+extrautils2.text.dehostilifier=Entfeindlicher
+
+# en: Dehumidifier
+extrautils2.text.dehumidifier=Entfeuchter
+
+# en: Disabled
+extrautils2.text.disabled=Deaktiviert
+
+# en: Distribute input items evenly among existing stacks
+extrautils2.text.distribute.input.items.evenly.among=Eingehende Gegenstände gleichmäßig auf vorhandene Stapel verteilen
+
+# en:  - Do not craft unless ready -
+extrautils2.text.do.not.craft.unless.ready= - Erst herstellen, wenn du bereit bist -
+
+# en: Down Only
+extrautils2.text.down.only=Nur unten
+
+# en: East Only
+extrautils2.text.east.only=Nur Osten
+
+# en: Effective Power:
+extrautils2.text.effective.rate=Tatsächliche Leistung:
+
+# en: Ender Porcupine
+extrautils2.text.ender.porcupine=Enderstachelschwein
+
+# en: entity.Villager.alchemist
+extrautils2.text.entityvillageralchemist=Alchemist
+
+# en: entity.Villager.red_mechanic
+extrautils2.text.entityvillagerredmechanic=Roter Mechaniker
+
+# en: entity.Villager.shady_merchant
+extrautils2.text.entityvillagershadymerchant=Zwielichtiger Händler
+
+# en: ERROR: Divide by diamond
+extrautils2.text.error.divide.by.diamond=FEHLER: Division durch Diamant
+
+# en: Explosion in %s
+extrautils2.text.explosion.in.s=Explosion in %s
+
+# en: Feast on their blood
+extrautils2.text.feast.on.their.blood=Labe dich an ihrem Blut
+
+# en: Flight of the majestic beast!
+extrautils2.text.flight.of.the.majestic.beast=Flug des majestätischen Tiers!
+
+# en: End
+extrautils2.text.globe.biome.end=Ende
+
+# en: Forest
+extrautils2.text.globe.biome.forest=Wald
+
+# en: Hills
+extrautils2.text.globe.biome.hills=Hügel
+
+# en: Jungle
+extrautils2.text.globe.biome.jungle=Dschungel
+
+# en: Magical
+extrautils2.text.globe.biome.magical=Magisch
+
+# en: Mountain
+extrautils2.text.globe.biome.mountain=Berg
+
+# en: Nether
+extrautils2.text.globe.biome.nether=Nether
+
+# en: Ocean
+extrautils2.text.globe.biome.ocean=Ozean
+
+# en: Plains
+extrautils2.text.globe.biome.plains=Ebene
+
+# en: Sandy
+extrautils2.text.globe.biome.sandy=Sandig
+
+# en: Snowy
+extrautils2.text.globe.biome.snowy=Verschneit
+
+# en: Swamp
+extrautils2.text.globe.biome.swamp=Sumpf
+
+# en: Heater
+extrautils2.text.heater=Heizer
+
+# en: Hey you, let's go kill everything!
+extrautils2.text.hey.you.lets.go.kill.everything=He du, lass uns alles umbringen!
+
+# en: Hold %s when placing to reverse flow.
+extrautils2.text.hold.s.when.placing.to.reverse.flow=Beim Platzieren %s halten, um die Flussrichtung umzukehren.
+
+# en: Hold %s when placing to reverse push/pull.
+extrautils2.text.hold.s.when.placing.to.reverse.pushpull=Beim Platzieren %s halten, um Schieben/Ziehen umzukehren.
+
+# en: Hope you got x receipt.
+extrautils2.text.hope.you.got.x.receipt=Hoffentlich hast du eine Quittung.
+
+# en: Humidifier
+extrautils2.text.humidifier=Befeuchter
+
+# en: I feel... sharp.
+extrautils2.text.i.feel.sharp=Ich fühle mich … scharf.
+
+# en: I'm hungry, feed me.
+extrautils2.text.im.hungry.feed.me=Ich hab Hunger, füttere mich.
+
+# en: I'm ready and willing.
+extrautils2.text.im.ready.and.willing=Ich bin bereit und willig.
+
+# en: Inactive.
+extrautils2.text.inactive=Inaktiv.
+
+# en: Input Inventory
+extrautils2.text.input.inventory=Eingangsinventar
+
+# en: Ender Porcupine
+extrautils2.text.interactionproxy=Enderstachelschwein
+
+# en: is x fake made out of cardboard.
+extrautils2.text.is.x.fake.made.out.of.cardboard=ist eine Fälschung aus Pappe.
+
+# en: is x fake made out of enchanted cardboard.
+extrautils2.text.is.x.fake.made.out.of.enchanted.cardboard=ist eine Fälschung aus verzauberter Pappe.
+
+# en: It's dead.
+extrautils2.text.its.dead=Es ist tot.
+
+# en: Jet propulsion at your fingertips!
+extrautils2.text.jet.propulsion.at.your.fingertips=Düsenantrieb auf Knopfdruck!
+
+# en: Keep Ancillary Items In Input
+extrautils2.text.keep.ancillary.items.in.input=Nebengegenstände im Eingang behalten
+
+# en: Kill!
+extrautils2.text.kill=Töte!
+
+# en: Magic Infuser
+extrautils2.text.magic.infuser=Magieinfundierer
+
+# en: Missing antenna
+extrautils2.text.missing.antenna=Antenne fehlt
+
+# en: Missing Climographs:
+extrautils2.text.missing.climographs=Fehlende Klimagraphen:
+
+# en: Missing Types:
+extrautils2.text.missing.types=Fehlende Arten:
+
+# en: Move Ancillary Items To Output
+extrautils2.text.move.ancillary.items.to.output=Nebengegenstände in den Ausgang verschieben
+
+# en: Murder! Death! Kill!
+extrautils2.text.murder.death.kill=Mord! Tod! Töten!
+
+# en: Must be crafted in a vanilla crafting table.
+extrautils2.text.must.be.crafted.in.a.vanilla.crafting=Muss in einer normalen Werkbank hergestellt werden.
+
+# en: No biome marker.
+extrautils2.text.no.biome.marker=Kein Biommarker.
+
+# en: North Only
+extrautils2.text.north.only=Nur Norden
+
+# en: Operates when adjacent to lava.
+extrautils2.text.operates.when.adjacent.to.lava=Arbeitet, wenn Lava angrenzt.
+
+# en: Operates when placed over fire.
+extrautils2.text.operates.when.placed.over.fire=Arbeitet, wenn sie über Feuer steht.
+
+# en: Origin: [%s, %s, %s]
+extrautils2.text.origin.s.s.s=Ursprung: [%s, %s, %s]
+
+# en: Output Inventory
+extrautils2.text.output.inventory=Ausgangsinventar
+
+# en: Place Climographs within %s blocks of Terraformer
+extrautils2.text.place.climographs.within.s.blocks=Klimagraphen höchstens %s Blöcke vom Terraformer entfernt aufstellen
+
+# en: Place within %s blocks
+extrautils2.text.place.within.s.blocks=Höchstens %s Blöcke entfernt aufstellen
+
+# en: Efficiency Loss
+extrautils2.text.power.loss=Effizienzverlust
+
+# en: Power: %s / %s GP
+extrautils2.text.power.s.s.gp=Energie: %s / %s GP
+
+# en: <Press Shift for more details>
+extrautils2.text.press.shift.for.more.details=<Shift drücken für mehr Einzelheiten>
+
+# en: Processing %s, %s, %s
+extrautils2.text.processing.s.s.s=Bearbeitet %s, %s, %s
+
+# en: Progressive Efficiency Loss:
+extrautils2.text.progressive.efficiency.loss=Zunehmender Effizienzverlust:
+
+# en: Range is set to zero.
+extrautils2.text.range.is.set.to.zero=Die Reichweite steht auf null.
+
+# en: Redstone Off
+extrautils2.text.redstone.off=Redstone aus
+
+# en: Redstone Pulse
+extrautils2.text.redstone.pulse=Redstone-Impuls
+
+# en: [Requires an active Rainbow Generator]
+extrautils2.text.requires.an.active.rainbow.generator=[Braucht einen aktiven Regenbogengenerator]
+
+# en: Right click soil with x drop of evil.
+extrautils2.text.right.click.soil.with.x.drop.of.evil=Rechtsklick auf Erde mit einem Tropfen des Bösen.
+
+# en: %s GP to %s GP: %s
+extrautils2.text.s.gp.to.s.gp.s=%s GP bis %s GP: %s
+
+# en: %s (Infinite)
+extrautils2.text.s.infinite=%s (Unendlich)
+
+# en: %s is not x hostile mob.
+extrautils2.text.s.is.not.x.hostile.mob=%s ist keine feindliche Kreatur.
+
+# en: %s is x hostile mob.
+extrautils2.text.s.is.x.hostile.mob=%s ist eine feindliche Kreatur.
+
+# en: Scanning: [%s, %s, %s]
+extrautils2.text.scanning.s.s.s=Scannt: [%s, %s, %s]
+
+# en: Searching...
+extrautils2.text.searching=Sucht …
+
+# en: Secure Inventories
+extrautils2.text.secure.inventories=Inventare sichern
+
+# en: Small enough to fit between blocks
+extrautils2.text.small.enough.to.fit.between.blocks=Klein genug, um zwischen Blöcke zu passen
+
+# en: South Only
+extrautils2.text.south.only=Nur Süden
+
+# en: Spread Items
+extrautils2.text.spread.items=Gegenstände verteilen
+
+# en: Stabby stabby stab!.
+extrautils2.text.stabby.stabby.stab=Stich, stich, stich!.
+
+# en: Sticky
+extrautils2.text.sticky=Klebrig
+
+# en: Stored Energy (Total): %s / %s RF
+extrautils2.text.stored.energy.total.s.s.rf=Gespeicherte Energie (gesamt): %s / %s RF
+
+# en: Terraformer
+extrautils2.text.terraformer=Terraformer
+
+# en: Terraformer Controller
+extrautils2.text.terraformer.controller=Terraformer-Steuerung
+
+# en: The remote block changes once per second.
+extrautils2.text.the.remote.block.changes.once.per=Der entfernte Block wechselt einmal pro Sekunde.
+
+# en: Thinner than the thinnest of pancakes.
+extrautils2.text.thinner.than.the.thinnest.of.pancakes=Dünner als der dünnste Pfannkuchen.
+
+# en: Time for death and destruction?
+extrautils2.text.time.for.death.and.destruction=Zeit für Tod und Zerstörung?
+
+# en: Transfer Filter
+extrautils2.text.transfer.filter=Übertragungsfilter
+
+# en: Transform Time: %s
+extrautils2.text.transform.time.s=Umwandlungszeit: %s
+
+# en: Up Only
+extrautils2.text.up.only=Nur oben
+
+# en: (visited)
+extrautils2.text.visited=(besucht)
+
+# en: West Only
+extrautils2.text.west.only=Nur Westen
+
+# en: You feel your luck changing
+extrautils2.text.you.feel.your.luck.changing=Du spürst, wie sich dein Glück wendet
+
+# en: Molten Demon Metal
+fluid.xu_demonic_metal=Geschmolzenes Dämonenmetall
+
+# en: Enchanted Metal
+fluid.xu_enchanted_metal=Verzaubertes Metall
+
+# en: Evil Infused Iron
+fluid.xu_evil_metal=Böse-durchtränktes Eisen
+
+# en: Great Wall
+generator.xu_wall=Große Mauer
+
+# en: Angel Ring
+item.extrautils2:angelring.name=Engelsring
+
+# en: Bag Of Holding
+item.extrautils2:bagofholding.name=Nimmervoller Beutel
+
+# en: Biome Marker
+item.extrautils2:biomemarker.name=Biommarker
+
+# en: Extra Utilities 2 Manual
+item.extrautils2:book.name=Handbuch zu Extra Utilities 2
+
+# en: Magical Boomerang
+item.extrautils2:boomerang.name=Magischer Bumerang
+
+# en: Builders Wand
+item.extrautils2:builderswand.name=Bauzauberstab
+
+# en: Chicken Wing Ring
+item.extrautils2:chickenring.name=Hühnerflügelring
+
+# en: Ring of the Flying Squid
+item.extrautils2:chickenring.squid.name=Ring des fliegenden Tintenfischs
+
+# en: Compound Bow
+item.extrautils2:compound_bow.name=Compoundbogen
+
+# en: Compound Bow
+item.extrautils2:compoundbow.name=Compoundbogen
+
+# en: Contract
+item.extrautils2:contract.name=Vertrag
+
+# en: Creative Builders Wand
+item.extrautils2:creativebuilderswand.name=Kreativ-Bauzauberstab
+
+# en: Creative Destruction Wand
+item.extrautils2:creativedestructionwand.name=Kreativ-Zerstörungsstab
+
+# en: Destruction Wand
+item.extrautils2:destructionwand.name=Zerstörungsstab
+
+# en: Ender Shard
+item.extrautils2:endershard.name=Endersplitter
+
+# en: Filter
+item.extrautils2:filter.name=Filter
+
+# en: Fluid Filter
+item.extrautils2:filter_fluid.name=Flüssigkeitsfilter
+
+# en: Item Filter
+item.extrautils2:filter_item.name=Gegenstandsfilter
+
+# en: Filter Fluids
+item.extrautils2:filterfluids.name=Flüssigkeiten filtern
+
+# en: Filters
+item.extrautils2:filteritems.name=Filters
+
+# en: Fire Axe
+item.extrautils2:fireaxe.name=Feuerwehraxt
+
+# en: Fire Extenguisher
+item.extrautils2:fireextenguisher.name=Feuerlöscher
+
+# en: Fire Extinguisher
+item.extrautils2:fireextinguisher.name=Feuerlöscher
+
+# en: Flat Transfer Node (Fluids)
+item.extrautils2:flattransfernode.fluid.name=Flacher Übertragungsknoten (Flüssigkeiten)
+
+# en: Flat Transfer Node (Items)
+item.extrautils2:flattransfernode.item.name=Flacher Übertragungsknoten (Gegenstände)
+
+# en: Glass Cutter
+item.extrautils2:glasscutter.name=Glasschneider
+
+# en: Golden Lasso
+item.extrautils2:goldenlasso.0.name=Goldenes Lasso
+
+# en: Cursed Lasso
+item.extrautils2:goldenlasso.1.name=Verfluchtes Lasso
+
+# en: goldenlasso 2
+item.extrautils2:goldenlasso.2.name=goldenlasso 2
+
+# en: Transfer Node (Items)
+item.extrautils2:grocket.0.name=Übertragungsknoten (Gegenstände)
+
+# en: Transfer Filter
+item.extrautils2:grocket.1.name=Übertragungsfilter
+
+# en: Transfer Node (Fluids)
+item.extrautils2:grocket.2.name=Übertragungsknoten (Flüssigkeiten)
+
+# en: Retrieval Node (Items)
+item.extrautils2:grocket.3.name=Abholknoten (Gegenstände)
+
+# en: Retrieval Node (Fluids)
+item.extrautils2:grocket.4.name=Abholknoten (Flüssigkeiten)
+
+# en: Transfer Pipe Filter
+item.extrautils2:grocket.5.name=Übertragungsrohrfilter
+
+# en: Transfer Node (Energy)
+item.extrautils2:grocket.6.name=Übertragungsknoten (Energie)
+
+# en: grocket 7
+item.extrautils2:grocket.7.name=grocket 7
+
+# en: Indexer Remote
+item.extrautils2:indexerremote.name=Indexierer-Fernbedienung
+
+# en: Demon Ingot
+item.extrautils2:ingredients.demon_ingot.name=Dämonenbarren
+
+# en: Blue Dye
+item.extrautils2:ingredients.dye_powder_blue.name=Blauer Farbstoff
+
+# en: Lunar Reactive Dust
+item.extrautils2:ingredients.dye_powder_lunar.name=Mondreaktiver Staub
+
+# en: Enchanted Ingot
+item.extrautils2:ingredients.enchanted_ingot.name=Verzauberter Barren
+
+# en: Drop of Evil
+item.extrautils2:ingredients.evil_drop.name=Tropfen des Bösen
+
+# en: Evil Infused Iron Ingot
+item.extrautils2:ingredients.evil_infused_ingot.name=Böse-durchtränkter Eisenbarren
+
+# en: Eye of Redstone
+item.extrautils2:ingredients.eye_redstone.name=Redstone-Auge
+
+# en: Moon Stone
+item.extrautils2:ingredients.moon_stone.name=Mondstein
+
+# en: Red Coal
+item.extrautils2:ingredients.red_coal.name=Rote Kohle
+
+# en: Wireless RF Heating Coil
+item.extrautils2:ingredients.redstone_coil.name=Kabellose RF-Heizspirale
+
+# en: Resonating Redstone Crystal
+item.extrautils2:ingredients.redstone_crystal.name=Resonierender Redstone-Kristall
+
+# en: Redstone Gear
+item.extrautils2:ingredients.redstone_gear.name=Redstone-Zahnrad
+
+# en: Error
+item.extrautils2:ingredients.symbol_error.name=Fehler
+
+# en: Unable to Craft
+item.extrautils2:ingredients.symbol_nocraft.name=Kann nicht hergestellt werden
+
+# en: Upgrade Base
+item.extrautils2:ingredients.upgrade_base.name=Upgrade-Basis
+
+# en: Upgrade Mining
+item.extrautils2:ingredients.upgrade_mining.name=Abbau-Upgrade
+
+# en: Upgrade Speed
+item.extrautils2:ingredients.upgrade_speed.name=Geschwindigkeitsupgrade
+
+# en: Upgrade Speed (Magical)
+item.extrautils2:ingredients.upgrade_speed_enchanted.name=Geschwindigkeitsupgrade (Magisch)
+
+# en: Upgrade Speed Skeleton
+item.extrautils2:ingredients.upgrade_speed_skeleton.name=Geschwindigkeitsupgrade-Gerüst
+
+# en: Upgrade Speed (Ultimate)
+item.extrautils2:ingredients.upgrade_speed_super.name=Geschwindigkeitsupgrade (Ultimativ)
+
+# en: Upgrade Stack
+item.extrautils2:ingredients.upgrade_stack.name=Stapel-Upgrade
+
+# en: Builders Wand
+item.extrautils2:itembuilderswand.name=Bauzauberstab
+
+# en: Creative Builders Wand
+item.extrautils2:itemcreativebuilderswand.name=Kreativ-Bauzauberstab
+
+# en: Creative Destruction Wand
+item.extrautils2:itemcreativedestructionwand.name=Kreativ-Zerstörungsstab
+
+# en: Destruction Wand
+item.extrautils2:itemdestructionwand.name=Zerstörungsstab
+
+# en: Klein Flask
+item.extrautils2:klein.name=Kleinscher Kolben
+
+# en: Kikoku
+item.extrautils2:lawsword.name=Kikoku
+
+# en: Lux Saber
+item.extrautils2:luxsaber.name=Lux-Säbel
+
+# en: Magical Apple
+item.extrautils2:magicapple.name=Magischer Apfel
+
+# en: Power Manager
+item.extrautils2:powermanager.name=Energieverwaltung
+
+# en: Diamond Sickle
+item.extrautils2:sickle_diamond.name=Diamantsichel
+
+# en: Golden Sickle
+item.extrautils2:sickle_gold.name=Goldsichel
+
+# en: Iron Sickle
+item.extrautils2:sickle_iron.name=Eisensichel
+
+# en: Stone Sickle
+item.extrautils2:sickle_stone.name=Steinsichel
+
+# en: Wooden Sickle
+item.extrautils2:sickle_wood.name=Holzsichel
+
+# en: Magical Snow Globe
+item.extrautils2:snowglobe.name=Magische Schneekugel
+
+# en: Sun Crystal (Empty)
+item.extrautils2:suncrystal.empty.name=Sonnenkristall (Leer)
+
+# en: Sun Crystal
+item.extrautils2:suncrystal.name=Sonnenkristall
+
+# en: Trowel
+item.extrautils2:trowel.name=Maurerkelle
+
+# en: Unstable Ingot
+item.extrautils2:unstableingots.0.name=Instabiler Barren
+
+# en: Stable-'Unstable Nugget'
+item.extrautils2:unstableingots.1.name=Stabiles „Instabiles Nugget“
+
+# en: Stable-'Unstable Ingot'
+item.extrautils2:unstableingots.2.name=Stabiler „Instabiler Barren“
+
+# en: Unstable Ingot
+item.extrautils2:unstableingots.name=Instabiler Barren
+
+# en: Watering Can
+item.extrautils2:wateringcan.name=Gießkanne
+
+# en: Wrench
+item.extrautils2:wrench.name=Schraubenschlüssel
+
+# en: Extra Utilities 2
+itemgroup.extrautils2=Extra Utilities 2
+
+# en: Search Nearby Inventories for Item
+key.xu2.searchforitems=Inventare in der Nähe nach dem Gegenstand durchsuchen
+
+# en: Lingering Potion of Doom
+lingering_potion.effect.xu2.doom=Verweiltrank des Verderbens
+
+# en: Lingering Potion of Gravity
+lingering_potion.effect.xu2.gravity.long=Verweiltrank der Schwerkraft
+
+# en: Lingering Potion of Purging
+lingering_potion.effect.xu2.purging=Verweiltrank der Reinigung
+
+# en: Enchanter
+machine.extrautils2:enchanter=Verzauberer
+
+# en: Demonic Metal
+material.xu_demonic_metal.name=Dämonisches Metall
+
+# en: Demonic %s
+material.xu_demonic_metal.prefix=Dämonische(r) %s
+
+# en: Enchanted Metal
+material.xu_enchanted_metal.name=Verzaubertes Metall
+
+# en: Enchanted %s
+material.xu_enchanted_metal.prefix=Verzauberte(r) %s
+
+# en: Evil Infused Iron
+material.xu_evil_metal.name=Böse-durchtränktes Eisen
+
+# en: Evil Infused %s
+material.xu_evil_metal.prefix=Böse-durchtränkte(r) %s
+
+# en: Magical Wood
+material.xu_magical_wood.name=Magisches Holz
+
+# en: Magical Wooden %s
+material.xu_magical_wood.prefix=Magische(r) Holz-%s
+
+# en: Magically Brittle
+modifier.brittle.name=Magisch spröde
+
+# en: Adds 3 extra modifiers to a tool
+modifier.magical_modifier.desc=Gibt einem Werkzeug 3 zusätzliche Modifikatoren
+
+# en: Magically Modifiable
+modifier.magical_modifier.name=Magisch veränderbar
+
+# en: Will occasionally whisper it's will to you
+modifier.xu_whispering.desc=Flüstert dir hin und wieder seinen Willen zu
+
+# en: Whispering
+modifier.xu_whispering.name=Flüsternd
+
+# en: Evil Aura
+modifier.xu_withering.name=Böse Aura
+
+# en: Gives bonus XP when mining or slaying mobs.
+modifier.xu_xp_boost.desc=Gibt beim Abbauen oder Töten von Kreaturen zusätzliche Erfahrung.
+
+# en: Experience Boost
+modifier.xu_xp_boost.name=Erfahrungsbonus
+
+# en: Potion of Doom
+potion.effect.xu2.doom=Trank des Verderbens
+
+# en: Potion of Gravity
+potion.effect.xu2.gravity.long=Trank der Schwerkraft
+
+# en: Potion of Purging
+potion.effect.xu2.purging=Trank der Reinigung
+
+# en: Splash Potion of Doom
+splash_potion.effect.xu2.doom=Wurftrank des Verderbens
+
+# en: Splash Potion of Gravity
+splash_potion.effect.xu2.gravity.long=Wurftrank der Schwerkraft
+
+# en: Splash Potion of Purging
+splash_potion.effect.xu2.purging=Wurftrank der Reinigung
+
+# en: Analog Crafter
+tile.extrautils2:analogcrafter.name=Analoger Fertiger
+
+# en: Angel Block
+tile.extrautils2:angelblock.name=Engelsblock
+
+# en: Chunk Loading Ward
+tile.extrautils2:chunkloader.name=Chunk-Lader-Schutzzeichen
+
+# en: colored_obsidian
+tile.extrautils2:colored_obsidian.name=colored_obsidian
+
+# en: colored_planks_oak
+tile.extrautils2:colored_planks_oak.name=colored_planks_oak
+
+# en: colored_redstone_block
+tile.extrautils2:colored_redstone_block.name=colored_redstone_block
+
+# en: colored_stone
+tile.extrautils2:colored_stone.name=colored_stone
+
+# en: colored_stone_brick
+tile.extrautils2:colored_stone_brick.name=colored_stone_brick
+
+# en: colored_stonebrick
+tile.extrautils2:colored_stonebrick.name=colored_stonebrick
+
+# en: colored_stonebrick_carved
+tile.extrautils2:colored_stonebrick_carved.name=colored_stonebrick_carved
+
+# en: colored_wool_colored_white
+tile.extrautils2:colored_wool_colored_white.name=colored_wool_colored_white
+
+# en: Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.1.name=Verdichteter Bruchstein
+
+# en: Double Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.2.name=Doppelt verdichteter Bruchstein
+
+# en: Triple Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.3.name=Dreifach verdichteter Bruchstein
+
+# en: Quadruple Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.4.name=Vierfach verdichteter Bruchstein
+
+# en: Quintuple Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.5.name=Fünffach verdichteter Bruchstein
+
+# en: Sextuple Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.6.name=Sechsfach verdichteter Bruchstein
+
+# en: Septuple Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.7.name=Siebenfach verdichteter Bruchstein
+
+# en: Octuple Compressed Cobblestone
+tile.extrautils2:compressedcobblestone.8.name=Achtfach verdichteter Bruchstein
+
+# en: Compressed Dirt
+tile.extrautils2:compresseddirt.1.name=Verdichtete Erde
+
+# en: Double Compressed Dirt
+tile.extrautils2:compresseddirt.2.name=Doppelt verdichtete Erde
+
+# en: Triple Compressed Dirt
+tile.extrautils2:compresseddirt.3.name=Dreifach verdichtete Erde
+
+# en: Quadruple Compressed Dirt
+tile.extrautils2:compresseddirt.4.name=Vierfach verdichtete Erde
+
+# en: Compressed Gravel
+tile.extrautils2:compressedgravel.1.name=Verdichteter Kies
+
+# en: Double Compressed Gravel
+tile.extrautils2:compressedgravel.2.name=Doppelt verdichteter Kies
+
+# en: Compressed Netherrack
+tile.extrautils2:compressednetherrack.1.name=Verdichteter Netherrack
+
+# en: Double Compressed Netherrack
+tile.extrautils2:compressednetherrack.2.name=Doppelt verdichteter Netherrack
+
+# en: Triple Compressed Netherrack
+tile.extrautils2:compressednetherrack.3.name=Dreifach verdichteter Netherrack
+
+# en: Quadruple Compressed Netherrack
+tile.extrautils2:compressednetherrack.4.name=Vierfach verdichteter Netherrack
+
+# en: Quintuple Compressed Netherrack
+tile.extrautils2:compressednetherrack.5.name=Fünffach verdichteter Netherrack
+
+# en: Sextuple Compressed Netherrack
+tile.extrautils2:compressednetherrack.6.name=Sechsfach verdichteter Netherrack
+
+# en: Compressed Sand
+tile.extrautils2:compressedsand.1.name=Verdichteter Sand
+
+# en: Double Compressed Sand
+tile.extrautils2:compressedsand.2.name=Doppelt verdichteter Sand
+
+# en: Mechanical Crafter
+tile.extrautils2:crafter.name=Mechanischer Fertiger
+
+# en: Creative Chest
+tile.extrautils2:creativechest.name=Kreativ-Truhe
+
+# en: Creative Energy Source
+tile.extrautils2:creativeenergy.name=Kreativ-Energiequelle
+
+# en: Creative Harvest
+tile.extrautils2:creativeharvest.name=Kreativ-Ernte
+
+# en: Cursed Earth
+tile.extrautils2:cursedearth.name=Verfluchte Erde
+
+# en: Bedrock Bricks
+tile.extrautils2:decorativebedrock.bedrock_bricks.name=Grundgesteinziegel
+
+# en: Bedrock Cobblestone
+tile.extrautils2:decorativebedrock.bedrock_cobblestone.name=Grundgestein-Bruchstein
+
+# en: Bedrock Slabs
+tile.extrautils2:decorativebedrock.bedrock_slabs.name=Grundgesteinstufen
+
+# en: Dark Glass
+tile.extrautils2:decorativeglass.darkglass.name=Dunkles Glas
+
+# en: Thickened Glass
+tile.extrautils2:decorativeglass.glass.name=Verdicktes Glas
+
+# en: Thickened Glass (Bordered)
+tile.extrautils2:decorativeglass.glass_border.name=Verdicktes Glas (Gerahmt)
+
+# en: Diamond Glass
+tile.extrautils2:decorativeglass.glass_diamond.name=Diamantglas
+
+# en: Thickened Glass (Patterned)
+tile.extrautils2:decorativeglass.glass_diamonds.name=Verdicktes Glas (Gemustert)
+
+# en: Glowing Glass
+tile.extrautils2:decorativeglass.glass_glowstone.name=Leuchtendes Glas
+
+# en: Redstone Glass
+tile.extrautils2:decorativeglass.glass_redstone.name=Redstone-Glas
+
+# en: Block of Evil Infused Iron
+tile.extrautils2:decorativesolid.block_evil.name=Block aus Böse-durchtränktem Eisen
+
+# en: Blue Quartz
+tile.extrautils2:decorativesolid.blue_quartz.name=Blauer Quarz
+
+# en: Border Stone
+tile.extrautils2:decorativesolid.borderstone.name=Randstein
+
+# en: Quartzburnt
+tile.extrautils2:decorativesolid.burnt_quartz.name=Quarzgebrannt
+
+# en: Rainbow Stone
+tile.extrautils2:decorativesolid.rainbow.name=Regenbogenstein
+
+# en: Sandy Glass
+tile.extrautils2:decorativesolid.sandy_glass.name=Sandiges Glas
+
+# en: Stoneburnt
+tile.extrautils2:decorativesolid.stoneburnt.name=Steingebrannt
+
+# en: Crossed Stone
+tile.extrautils2:decorativesolid.stonecross.name=Gekreuzter Stein
+
+# en: Stonelayers
+tile.extrautils2:decorativesolid.stonelayers.name=Steinschichten
+
+# en: Polished Stone
+tile.extrautils2:decorativesolid.stoneslab.name=Polierter Stein
+
+# en: Truchet
+tile.extrautils2:decorativesolid.truchet.name=Truchet
+
+# en: Diagonal Wood
+tile.extrautils2:decorativesolidwood.diagonalwood.name=Diagonales Holz
+
+# en: Magical Planks
+tile.extrautils2:decorativesolidwood.magical_planks.name=Magische Holzbretter
+
+# en: Magical Wood
+tile.extrautils2:decorativesolidwood.magical_wood.name=Magisches Holz
+
+# en: Stone Drum
+tile.extrautils2:drum.drum_16.name=Steinfass
+
+# en: Iron Drum
+tile.extrautils2:drum.drum_256.name=Eisenfass
+
+# en: Reinforced Large Drum
+tile.extrautils2:drum.drum_4096.name=Verstärktes großes Fass
+
+# en: Demonically Gargantuan Drum
+tile.extrautils2:drum.drum_65536.name=Dämonisch gigantisches Fass
+
+# en: Creative Drum
+tile.extrautils2:drum.drum_creative.name=Kreativ-Fass
+
+# en: Drum
+tile.extrautils2:drum.name=Fass
+
+# en: Ender Lilly
+tile.extrautils2:enderlilly.name=Enderlilie
+
+# en: Evil
+tile.extrautils2:evil.name=Böse
+
+# en: Cache
+tile.extrautils2:grouper.name=Lager
+
+# en: Indexer
+tile.extrautils2:indexer.name=Indexierer
+
+# en: Ineffable Glass
+tile.extrautils2:ineffableglass.clear.name=Unbeschreibliches Glas
+
+# en: Dark Ineffable Glass
+tile.extrautils2:ineffableglass.dark.name=Dunkles unbeschreibliches Glas
+
+# en: Ineffable Glass
+tile.extrautils2:ineffableglass.ineffable.name=Unbeschreibliches Glas
+
+# en: Ethereal Glass
+tile.extrautils2:ineffableglass.normal.name=Ätherisches Glas
+
+# en: Reverse Ethereal Glass
+tile.extrautils2:ineffableglass.reverse.name=Umgekehrtes ätherisches Glas
+
+# en: Ender Porcupine
+tile.extrautils2:interactionproxy.name=Enderstachelschwein
+
+# en: Burnt Ferrous-Juniper Leaves
+tile.extrautils2:ironwood_leaves.burnt.name=Verbranntes Eisenwacholderlaub
+
+# en: Ferrous-Juniper Leaves
+tile.extrautils2:ironwood_leaves.raw.name=Eisenwacholderlaub
+
+# en: Ferrous-Juniper Log
+tile.extrautils2:ironwood_log.burnt.name=Eisenwacholderholz
+
+# en: Ferrous-Juniper Log
+tile.extrautils2:ironwood_log.raw.name=Eisenwacholderholz
+
+# en: Raw Ferrous-Juniper Planks
+tile.extrautils2:ironwood_planks.burnt.name=Rohe Eisenwacholderholzbretter
+
+# en: Ferrous-Juniper Planks
+tile.extrautils2:ironwood_planks.raw.name=Eisenwacholderholzbretter
+
+# en: Dead Ferrous-Juniper Sapling
+tile.extrautils2:ironwood_sapling.burnt.name=Toter Eisenwacholdersetzling
+
+# en: Ferrous-Juniper Sapling
+tile.extrautils2:ironwood_sapling.raw.name=Eisenwacholdersetzling
+
+# en: Content Transposer
+tile.extrautils2:itemwrapper.name=Inhaltsumfüller
+
+# en: Klein Bottle
+tile.extrautils2:klein.name=Kleinsche Flasche
+
+# en: Slightly-Larger Chest
+tile.extrautils2:largishchest.name=Etwas größere Truhe
+
+# en: Machine
+tile.extrautils2:machine.name=Maschine
+
+# en: Mechanical Miner
+tile.extrautils2:miner.name=Mechanischer Bergarbeiter
+
+# en: Mini Chest
+tile.extrautils2:minichest.name=Minitruhe
+
+# en: Mini Sun
+tile.extrautils2:minisun.name=Minisonne
+
+# en: Moon Stone
+tile.extrautils2:moonstone.name=Mondstein
+
+# en: oneway
+tile.extrautils2:oneway.name=oneway
+
+# en: Opinium Core (Pathetic)
+tile.extrautils2:opinium.0.name=Opiniumkern (Erbärmlich)
+
+# en: Opinium Core (Mediocre)
+tile.extrautils2:opinium.1.name=Opiniumkern (Mittelmäßig)
+
+# en: Opinium Core (Passable)
+tile.extrautils2:opinium.2.name=Opiniumkern (Passabel)
+
+# en: Opinium Core (Decent)
+tile.extrautils2:opinium.3.name=Opiniumkern (Anständig)
+
+# en: Opinium Core (Good)
+tile.extrautils2:opinium.4.name=Opiniumkern (Gut)
+
+# en: Opinium Core (Damn Good)
+tile.extrautils2:opinium.5.name=Opiniumkern (Verdammt gut)
+
+# en: Opinium Core (Amazing)
+tile.extrautils2:opinium.6.name=Opiniumkern (Großartig)
+
+# en: Opinium Core (Inspiring)
+tile.extrautils2:opinium.7.name=Opiniumkern (Inspirierend)
+
+# en: Opinium Core (Perfected)
+tile.extrautils2:opinium.8.name=Opiniumkern (Vollendet)
+
+# en: Creative Mill
+tile.extrautils2:passivegenerator.creative.name=Kreativ-Mühle
+
+# en: Dragon Egg Mill
+tile.extrautils2:passivegenerator.dragon_egg.name=Drachenei-Mühle
+
+# en: Fire Mill
+tile.extrautils2:passivegenerator.fire.name=Feuermühle
+
+# en: Lava Mill
+tile.extrautils2:passivegenerator.lava.name=Lavamühle
+
+# en: Lunar Panel
+tile.extrautils2:passivegenerator.lunar.name=Mondmodul
+
+# en: Manual Mill
+tile.extrautils2:passivegenerator.player_wind_up.name=Manuelle Mühle
+
+# en: Solar Panel
+tile.extrautils2:passivegenerator.solar.name=Solarmodul
+
+# en: Water Mill
+tile.extrautils2:passivegenerator.water.name=Wassermühle
+
+# en: Wind Mill
+tile.extrautils2:passivegenerator.wind.name=Windmühle
+
+# en: Transfer Pipe (w/Stuff)
+tile.extrautils2:pipe.container.name=Übertragungsrohr (mit Zeug)
+
+# en: Transfer Pipe
+tile.extrautils2:pipe.name=Übertragungsrohr
+
+# en: Player Chest
+tile.extrautils2:playerchest.name=Spielertruhe
+
+# en: Wireless RF Battery
+tile.extrautils2:powerbattery.name=Kabellose RF-Batterie
+
+# en: Power Overload
+tile.extrautils2:poweroverload.name=Energieüberlastung
+
+# en: Wireless RF Transmitter
+tile.extrautils2:powertransmitter.name=Kabelloser RF-Sender
+
+# en: Quantum Quarry
+tile.extrautils2:quarry.name=Quantensteinbruch
+
+# en: Quantum Quarry Actuator
+tile.extrautils2:quarryproxy.name=Antrieb des Quantensteinbruchs
+
+# en: Rainbow Generator (bottom half)
+tile.extrautils2:rainbowgenerator.bottom_half.name=Regenbogengenerator (untere Hälfte)
+
+# en: Rainbow Generator!
+tile.extrautils2:rainbowgenerator.full.name=Regenbogengenerator!
+
+# en: Rainbow Generator (top half)
+tile.extrautils2:rainbowgenerator.top_half.name=Regenbogengenerator (obere Hälfte)
+
+# en: Red Orchid
+tile.extrautils2:redorchid.name=Rote Orchidee
+
+# en: Redstone Clock
+tile.extrautils2:redstoneclock.name=Redstone-Taktgeber
+
+# en: Redstone Lantern
+tile.extrautils2:redstonelantern.name=Redstone-Laterne
+
+# en: Resonator
+tile.extrautils2:resonator.name=Resonator
+
+# en: Scanner
+tile.extrautils2:scanner.name=Scanner
+
+# en: Screen
+tile.extrautils2:screen.name=Bildschirm
+
+# en: Block of Demon Metal
+tile.extrautils2:simpledecorative.block_demonic.name=Dämonenmetallblock
+
+# en: Block of Enchanted Metal
+tile.extrautils2:simpledecorative.block_enchanted.name=Block aus verzaubertem Metall
+
+# en: Block of Evil Infused Iron
+tile.extrautils2:simpledecorative.block_evil.name=Block aus Böse-durchtränktem Eisen
+
+# en: Sludge
+tile.extrautils2:sludge.name=Schlamm
+
+# en: Sound Muffler
+tile.extrautils2:soundmuffler.name=Schalldämpfer
+
+# en: Creative Spikes
+tile.extrautils2:spike_creative.name=Kreativ-Stacheln
+
+# en: Diamond Spikes
+tile.extrautils2:spike_diamond.name=Diamantstacheln
+
+# en: Golden Spikes
+tile.extrautils2:spike_gold.name=Goldstacheln
+
+# en: Iron Spikes
+tile.extrautils2:spike_iron.name=Eisenstacheln
+
+# en: Stone Spikes
+tile.extrautils2:spike_stone.name=Steinstacheln
+
+# en: Wooden Spikes
+tile.extrautils2:spike_wood.name=Holzstacheln
+
+# en: Spotlight
+tile.extrautils2:spotlight.name=Scheinwerfer
+
+# en: Resturbed Mob Spawner
+tile.extrautils2:supermobspawner.name=Gestörter Monsterspawner
+
+# en: Aurora
+tile.extrautils2:synergy.aurora.name=Polarlicht
+
+# en: Blank
+tile.extrautils2:synergy.blank.name=Leer
+
+# en: Bloodmoon
+tile.extrautils2:synergy.bloodmoon.name=Blutmond
+
+# en: Brimstone
+tile.extrautils2:synergy.brimstone.name=Schwefelstein
+
+# en: Cobblestone
+tile.extrautils2:synergy.cobblestone.name=Bruchstein
+
+# en: Eclipse
+tile.extrautils2:synergy.eclipse.name=Finsternis
+
+# en: End
+tile.extrautils2:synergy.end.name=Ende
+
+# en: Firestorm
+tile.extrautils2:synergy.firestorm.name=Feuersturm
+
+# en: Guardian
+tile.extrautils2:synergy.guardian.name=Wächter
+
+# en: Heatwave
+tile.extrautils2:synergy.heatwave.name=Hitzewelle
+
+# en: Hightide
+tile.extrautils2:synergy.hightide.name=Flut
+
+# en: Incandescence
+tile.extrautils2:synergy.incandescence.name=Weißglut
+
+# en: Lowtide
+tile.extrautils2:synergy.lowtide.name=Ebbe
+
+# en: Meteor
+tile.extrautils2:synergy.meteor.name=Meteor
+
+# en: Moonquake
+tile.extrautils2:synergy.moonquake.name=Mondbeben
+
+# en: Nether
+tile.extrautils2:synergy.nether.name=Nether
+
+# en: Plasma
+tile.extrautils2:synergy.plasma.name=Plasma
+
+# en: Rain
+tile.extrautils2:synergy.rain.name=Regen
+
+# en: Solarflare
+tile.extrautils2:synergy.solarflare.name=Sonneneruption
+
+# en: Steam
+tile.extrautils2:synergy.steam.name=Dampf
+
+# en: Temple
+tile.extrautils2:synergy.temple.name=Tempel
+
+# en: Void
+tile.extrautils2:synergy.void.name=Leere
+
+# en: Wither
+tile.extrautils2:synergy.wither.name=Wither
+
+# en: Synergy Unit
+tile.extrautils2:synergyunit.name=Synergieeinheit
+
+# en: Deep Dark Portal
+tile.extrautils2:teleporter.deep_dark.name=Portal ins Tiefe Dunkel
+
+# en: Dream World
+tile.extrautils2:teleporter.dream_world.name=Traumwelt
+
+# en: Overworld Portal
+tile.extrautils2:teleporter.overworld.name=Oberweltportal
+
+# en: Special Dim
+tile.extrautils2:teleporter.special_dim.name=Sonderdimension
+
+# en: Antenna
+tile.extrautils2:terraformer.antenna.name=Antenne
+
+# en: Climograph Base Unit
+tile.extrautils2:terraformer.climograph_base.name=Klimagraph-Grundeinheit
+
+# en: Terraformer
+tile.extrautils2:terraformer.controller.name=Terraformer
+
+# en: Cooler
+tile.extrautils2:terraformer.cooler.name=Kühler
+
+# en: Dehostilifier
+tile.extrautils2:terraformer.dehostilifier.name=Entfeindlicher
+
+# en: Dehumidifier
+tile.extrautils2:terraformer.dehumidifier.name=Entfeuchter
+
+# en: Heater
+tile.extrautils2:terraformer.heater.name=Heizer
+
+# en: Humidifier
+tile.extrautils2:terraformer.humidifier.name=Befeuchter
+
+# en: Magic Absorbtion
+tile.extrautils2:terraformer.magic_absorbtion.name=Magieabsorption
+
+# en: Magic Infuser
+tile.extrautils2:terraformer.magic_infuser.name=Magieinfundierer
+
+# en: Trash Can
+tile.extrautils2:trashcan.name=Mülleimer
+
+# en: Trash Can (Energy)
+tile.extrautils2:trashcanenergy.name=Mülleimer (Energie)
+
+# en: Trash Can (Fluid)
+tile.extrautils2:trashcanfluid.name=Mülleimer (Flüssigkeit)
+
+# en: Trash Chest
+tile.extrautils2:trashchest.name=Mülltruhe
+
+# en: Mechanical User
+tile.extrautils2:user.name=Mechanischer Benutzer
+
+# en: Ward Chunk Loader
+tile.extrautils2:wardchunkloader.name=Chunk-Lader-Schutzzeichen
+
+# en: Arrow of Doom
+tipped_arrow.effect.xu2.doom=Pfeil des Verderbens
+
+# en: Arrow of Gravity
+tipped_arrow.effect.xu2.gravity.long=Pfeil der Schwerkraft
+
+# en: Arrow of Purging
+tipped_arrow.effect.xu2.purging=Pfeil der Reinigung

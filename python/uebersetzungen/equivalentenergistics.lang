@@ -1,0 +1,154 @@
+# equivalentenergistics (EquivalentEnergistics-1.12.2-PE_1.4.1-0.8.4.jar)
+
+# en: Alchemical Tome
+item.equivalentenergistics:emc_book.name=Alchemistischer Foliant
+
+# en: Tier 1 EMC Storage Cell
+item.equivalentenergistics:emc_cell_0.name=EMC-Speicherzelle Stufe 1
+
+# en: Tier 2 EMC Storage Cell
+item.equivalentenergistics:emc_cell_1.name=EMC-Speicherzelle Stufe 2
+
+# en: Tier 3 EMC Storage Cell
+item.equivalentenergistics:emc_cell_2.name=EMC-Speicherzelle Stufe 3
+
+# en: Tier 4 EMC Storage Cell
+item.equivalentenergistics:emc_cell_3.name=EMC-Speicherzelle Stufe 4
+
+# en: Tier 5 EMC Storage Cell
+item.equivalentenergistics:emc_cell_4.name=EMC-Speicherzelle Stufe 5
+
+# en: Tier 6 EMC Storage Cell
+item.equivalentenergistics:emc_cell_5.name=EMC-Speicherzelle Stufe 6
+
+# en: Tier 7 EMC Storage Cell
+item.equivalentenergistics:emc_cell_6.name=EMC-Speicherzelle Stufe 7
+
+# en: Tier 8 EMC Storage Cell
+item.equivalentenergistics:emc_cell_7.name=EMC-Speicherzelle Stufe 8
+
+# en: Creative EMC Storage Cell
+item.equivalentenergistics:emc_cell_creative_0.name=Kreative EMC-Speicherzelle
+
+# en: EMC Crystal Splinter
+item.equivalentenergistics:emc_crystal_0.name=EMC-Kristallsplitter
+
+# en: EMC Crystal Shard
+item.equivalentenergistics:emc_crystal_1.name=EMC-Kristallscherbe
+
+# en: EMC Crystal
+item.equivalentenergistics:emc_crystal_2.name=EMC-Kristall
+
+# en: Dense EMC Crystal
+item.equivalentenergistics:emc_crystal_3.name=Dichter EMC-Kristall
+
+# en: Super Dense EMC Crystal
+item.equivalentenergistics:emc_crystal_4.name=Superdichter EMC-Kristall
+
+# en: Tier 1 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_0.name=EMC-Speicherkomponente Stufe 1
+
+# en: Tier 2 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_1.name=EMC-Speicherkomponente Stufe 2
+
+# en: Tier 3 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_2.name=EMC-Speicherkomponente Stufe 3
+
+# en: Tier 4 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_3.name=EMC-Speicherkomponente Stufe 4
+
+# en: Tier 5 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_4.name=EMC-Speicherkomponente Stufe 5
+
+# en: Tier 6 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_5.name=EMC-Speicherkomponente Stufe 6
+
+# en: Tier 7 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_6.name=EMC-Speicherkomponente Stufe 7
+
+# en: Tier 8 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_7.name=EMC-Speicherkomponente Stufe 8
+
+# en: Empty EMC Cell Housing
+item.equivalentenergistics:item_misc_0.name=Leeres EMC-Zellengehäuse
+
+# en: EMC Total
+item.equivalentenergistics:item_misc_1.name=EMC gesamt
+
+# en: Equivalent Energistics
+itemGroup.equivalentenergistics=Equivalent Energistics
+
+# en: Owner Cleared!
+message.book.clear=Besitzer entfernt!
+
+# en: Tome linked!
+message.book.link=Foliant verbunden!
+
+# en: No owner set.
+message.book.no_owner=Kein Besitzer festgelegt.
+
+# en: Owner:
+message.book.owner=Besitzer:
+
+# en: You are not the owner of this Tome.
+message.book.wrongowner=Dir gehört dieser Foliant nicht.
+
+# en: Capacity:
+message.cell.capacity=Kapazität:
+
+# en: Active
+message.condenser.statename.active=Aktiv
+
+# en: Idle
+message.condenser.statename.idle=Untätig
+
+# en: No EMC Storage
+message.condenser.statename.noemcstorage=Kein EMC-Speicher
+
+# en: No Item Storage
+message.condenser.statename.noitemstorage=Kein Gegenstandsspeicher
+
+# en: Not enough power
+message.condenser.statename.nopower=Nicht genug Energie
+
+# en: EMC Condenser
+tile.equivalentenergistics:emc_condenser_0.name=EMC-Kondensator
+
+# en: Advanced EMC Condenser
+tile.equivalentenergistics:emc_condenser_1.name=Erweiterter EMC-Kondensator
+
+# en: Improved EMC Condenser
+tile.equivalentenergistics:emc_condenser_2.name=Verbesserter EMC-Kondensator
+
+# en: Ultimate EMC Condenser
+tile.equivalentenergistics:emc_condenser_3.name=Ultimativer EMC-Kondensator
+
+# en: EMC Assembler
+tile.equivalentenergistics:emc_crafter_0.name=EMC-Assembler
+
+# en: Advanced EMC Assembler
+tile.equivalentenergistics:emc_crafter_1.name=Erweiterter EMC-Assembler
+
+# en: Improved EMC Assembler
+tile.equivalentenergistics:emc_crafter_2.name=Verbesserter EMC-Assembler
+
+# en: Ultimate EMC Assembler
+tile.equivalentenergistics:emc_crafter_3.name=Ultimativer EMC-Assembler
+
+# en: Device Missing Channel
+tooltip.devicemissingchannel=Gerät ohne Kanal
+
+# en: Device Offline
+tooltip.deviceoffline=Gerät offline
+
+# en: Device Online
+tooltip.deviceonline=Gerät online
+
+# en: Stored EMC:
+tooltip.emc.name=Gespeicherte EMC:
+
+# en: Owner:
+tooltip.owner.name=Besitzer:
+
+# en: Status:
+tooltip.status.name=Status:

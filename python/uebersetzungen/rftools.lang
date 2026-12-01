@@ -1,0 +1,518 @@
+# rftools (rftools-1.12-7.73.jar)
+# Werte in .properties-Schreibweise (die Datei des Mods hat #PARSE_ESCAPES oder ist eine .properties): \n ist ein Zeilenumbruch, \uXXXX ein Zeichen.
+
+# en: Place down a modular storage block
+advancements.rftools.alltheitems.description=Platziere einen modularen Lagerblock
+
+# en: Storing the stuff!
+advancements.rftools.alltheitems.title=Zeug einlagern!
+
+# en: Bob The Builder!
+advancements.rftools.builder.description=Bob der Baumeister!
+
+# en: Builder
+advancements.rftools.builder.title=Baumeister
+
+# en: Place a modular screen
+advancements.rftools.clearvision.description=Platziere einen modularen Bildschirm
+
+# en: Your Vision Clears!
+advancements.rftools.clearvision.title=Du siehst klarer!
+
+# en: Teleport to a new location @todo
+advancements.rftools.firstteleport.description=Teleportiere dich an einen neuen Ort @todo
+
+# en: The World Moved! @todo
+advancements.rftools.firstteleport.title=Die Welt hat sich bewegt! @todo
+
+# en: Starting RFTools!
+advancements.rftools.general.description=Los geht's mit RFTools!
+
+# en: RFTools
+advancements.rftools.general.title=RFTools
+
+# en: Make an elevator and go up (or down?)
+advancements.rftools.goingup.description=Baue einen Fahrstuhl und fahre nach oben (oder unten?)
+
+# en: Going Up!
+advancements.rftools.goingup.title=Aufwärts!
+
+# en: Build an Endergenic Generator
+advancements.rftools.hardpower.description=Baue einen endergenen Generator
+
+# en: Advanced Power!
+advancements.rftools.hardpower.title=Fortgeschrittene Energie!
+
+# en: Activate a shield
+advancements.rftools.shieldsafety.description=Aktiviere einen Schild
+
+# en: Feeling safe now?
+advancements.rftools.shieldsafety.title=Fühlst du dich jetzt sicher?
+
+# en: Mine dimensional shards
+advancements.rftools.specialores.description=Grabe nach Dimensionsscherben
+
+# en: Exotic Miner!
+advancements.rftools.specialores.title=Exotischer Bergarbeiter!
+
+# en: Put down a powercell
+advancements.rftools.storepower.description=Platziere eine Energiezelle
+
+# en: Store all the Power!
+advancements.rftools.storepower.title=Speichere alle Energie!
+
+# en: Advanced Charged Porter
+item.advanced_charged_porter.name=Fortgeschrittener geladener Porter
+
+# en: Blindness Environmental Module
+item.blindness_module.name=Umweltmodul: Blindheit
+
+# en: Button Screen Module
+item.button_module.name=Bildschirmmodul: Knopf
+
+# en: Charged Porter
+item.charged_porter.name=Geladener Porter
+
+# en: Clock Screen Module
+item.clock_module.name=Bildschirmmodul: Uhr
+
+# en: Counter Screen Module
+item.counter_module.name=Bildschirmmodul: Zähler
+
+# en: Counter Plus Screen Module
+item.counterplus_module.name=Bildschirmmodul: Zähler Plus
+
+# en: Developers Delight
+item.developers_delight.name=Entwicklerfreude
+
+# en: Dimensional Shard
+item.dimensional_shard.name=Dimensionsscherbe
+
+# en: Dump Screen Module
+item.dump_module.name=Bildschirmmodul: Abladen
+
+# en: Elevator Button Screen Module
+item.elevator_button_module.name=Bildschirmmodul: Fahrstuhlknopf
+
+# en: Energy Screen Module
+item.energy_module.name=Bildschirmmodul: Energie
+
+# en: Energy Plus Screen Module
+item.energyplus_module.name=Bildschirmmodul: Energie Plus
+
+# en: Feather Falling Environmental Module
+item.featherfalling_module.name=Umweltmodul: Federfall
+
+# en: Feather Falling Plus Environmental Module
+item.featherfallingplus_module.name=Umweltmodul: Federfall Plus
+
+# en: Filter Module
+item.filter_module.name=Filtermodul
+
+# en: Flight Environmental Module
+item.flight_module.name=Umweltmodul: Flug
+
+# en: Fluid Screen Module
+item.fluid_module.name=Bildschirmmodul: Flüssigkeit
+
+# en: Fluid Plus Screen Module
+item.fluidplus_module.name=Bildschirmmodul: Flüssigkeit Plus
+
+# en: Generic Type Module
+item.generic_module.name=Typmodul: Allgemein
+
+# en: Glowing Environmental Module
+item.glowing_module.name=Umweltmodul: Leuchten
+
+# en: Haste Environmental Module
+item.haste_module.name=Umweltmodul: Eile
+
+# en: Haste Plus Environmental Module
+item.hasteplus_module.name=Umweltmodul: Eile Plus
+
+# en: Infused Diamond
+item.infused_diamond.name=Durchdrungener Diamant
+
+# en: Infused Enderpearl
+item.infused_enderpearl.name=Durchdrungene Enderperle
+
+# en: Inventory Screen Module
+item.inventory_module.name=Bildschirmmodul: Inventar
+
+# en: Inventory Plus Screen Module
+item.inventoryplus_module.name=Bildschirmmodul: Inventar Plus
+
+# en: Luck Environmental Module
+item.luck_module.name=Umweltmodul: Glück
+
+# en: Machine Information Screen Module
+item.machineinformation_module.name=Bildschirmmodul: Maschineninfo
+
+# en: Modifier
+item.modifier_module.name=Modifikator
+
+# en: RF Network Monitor
+item.network_monitor.name=RF-Netzwerkmonitor
+
+# en: Night Vision Environmental Module
+item.nightvision_module.name=Umweltmodul: Nachtsicht
+
+# en: No Teleport Environmental Module
+item.noteleport_module.name=Umweltmodul: Teleportsperre
+
+# en: Ore Dictionary Type Module
+item.oredict_module.name=Typmodul: Ore Dictionary
+
+# en: Orphaning Card
+item.orphaning_card.name=Verwaisungskarte
+
+# en: Peaceful Environmental Module
+item.peaceful_module.name=Umweltmodul: Friedlich
+
+# en: Poison Environmental Module
+item.poison_module.name=Umweltmodul: Vergiftung
+
+# en: Powercell Card
+item.powercell_card.name=Energiezellenkarte
+
+# en: Redstone Screen Module
+item.redstone_module.name=Bildschirmmodul: Redstone
+
+# en: Regeneration Environmental Module
+item.regeneration_module.name=Umweltmodul: Regeneration
+
+# en: Regeneration Plus Environmental Module
+item.regenerationplus_module.name=Umweltmodul: Regeneration Plus
+
+# en: RFTools Manual
+item.rftools_manual.name=RFTools-Handbuch
+
+# en: RFTools Shape Manual
+item.rftools_shape_manual.name=RFTools-Formenhandbuch
+
+# en: Saturation Environmental Module
+item.saturation_module.name=Umweltmodul: Sättigung
+
+# en: Saturation Plus Environmental Module
+item.saturationplus_module.name=Umweltmodul: Sättigung Plus
+
+# en: Security Card
+item.security_card.name=Sicherheitskarte
+
+# en: Shape Card
+item.shape_card.name=Formkarte
+
+# en: Shape Card (Void)
+item.shape_card1.name=Formkarte (Vernichten)
+
+# en: Shape Card (Placing Liquids)
+item.shape_card10.name=Formkarte (Flüssigkeiten setzen)
+
+# en: Shape Card (Quarry)
+item.shape_card2.name=Formkarte (Steinbruch)
+
+# en: Shape Card (Silk Quarry)
+item.shape_card3.name=Formkarte (Steinbruch mit Behutsamkeit)
+
+# en: Shape Card (Fortune Quarry)
+item.shape_card4.name=Formkarte (Steinbruch mit Glück)
+
+# en: Shape Card (Clearing Quarry)
+item.shape_card5.name=Formkarte (Räumender Steinbruch)
+
+# en: Shape Card (Clearing Silk Quarry)
+item.shape_card6.name=Formkarte (Räumender Steinbruch mit Behutsamkeit)
+
+# en: Shape Card (Clearing Fortune Quarry)
+item.shape_card7.name=Formkarte (Räumender Steinbruch mit Glück)
+
+# en: Shape Card (Pump)
+item.shape_card8.name=Formkarte (Pumpe)
+
+# en: Shape Card (Clearing Pump)
+item.shape_card9.name=Formkarte (Räumende Pumpe)
+
+# en: Shard Wand
+item.shard_wand.name=Scherbenstab
+
+# en: Slowness Environmental Module
+item.slowness_module.name=Umweltmodul: Langsamkeit
+
+# en: Smart Wrench
+item.smartwrench.name=Intelligenter Schraubenschlüssel
+
+# en: Space Chamber Card
+item.space_chamber_card.name=Raumkammerkarte
+
+# en: Speed Environmental Module
+item.speed_module.name=Umweltmodul: Schnelligkeit
+
+# en: Speed Plus Environmental Module
+item.speedplus_module.name=Umweltmodul: Schnelligkeit Plus
+
+# en: Storage Control Screen Module
+item.storage_control_module.name=Bildschirmmodul: Lagersteuerung
+
+# en: Tier 1 Storage Module
+item.storage_module0.name=Lagermodul Stufe 1
+
+# en: Tier 2 Storage Module
+item.storage_module1.name=Lagermodul Stufe 2
+
+# en: Tier 3 Storage Module
+item.storage_module2.name=Lagermodul Stufe 3
+
+# en: Remote Storage Module
+item.storage_module6.name=Fernlagermodul
+
+# en: Storage Tablet
+item.storage_module_tablet.name=Lager-Tablet
+
+# en: Syringe
+item.syringe.name=Spritze
+
+# en: Teleporter Probe
+item.teleport_probe.name=Teleportersonde
+
+# en: Text Screen Module
+item.text_module.name=Bildschirmmodul: Text
+
+# en: Water Breathing Environmental Module
+item.waterbreathing_module.name=Umweltmodul: Unterwasseratmung
+
+# en: Weakness Environmental Module
+item.weakness_module.name=Umweltmodul: Schwäche
+
+# en: RFTools
+key.categories.rftools=RFTools
+
+# en: Dump NBT for Selected Block
+key.debugDumpNBTBlock=NBT des ausgewählten Blocks ausgeben
+
+# en: Dump NBT for Held Item
+key.debugDumpNBTItem=NBT des gehaltenen Gegenstands ausgeben
+
+# en: Next Destination for Porter
+key.porterNextDestination=Nächstes Ziel für Porter
+
+# en: Previous Destination for Porter
+key.porterPrevDestination=Vorheriges Ziel für Porter
+
+# en: <Press Shift>
+message.rftools.shiftmessage=<Shift drücken>
+
+# en: Analog
+tile.rftools.analog_block.name=Analog
+
+# en: Block Protector
+tile.rftools.block_protector.name=Blockschützer
+
+# en: Booster
+tile.rftools.booster.name=Verstärker
+
+# en: Builder
+tile.rftools.builder.name=Baumeister
+
+# en: Camo Shield Block
+tile.rftools.camo_shield_block.name=Tarnschildblock
+
+# en: Coal Generator
+tile.rftools.coalgenerator.name=Kohlegenerator
+
+# en: Composer
+tile.rftools.composer.name=Komponist
+
+# en: Counter
+tile.rftools.counter_block.name=Zähler
+
+# en: Crafter Tier 1
+tile.rftools.crafter1.name=Crafter Stufe 1
+
+# en: Crafter Tier 2
+tile.rftools.crafter2.name=Crafter Stufe 2
+
+# en: Crafter Tier 3
+tile.rftools.crafter3.name=Crafter Stufe 3
+
+# en: Creative Screen
+tile.rftools.creative_screen.name=Kreativ-Bildschirm
+
+# en: Destination Analyzer
+tile.rftools.destination_analyzer.name=Zielanalysator
+
+# en: Dialing Device
+tile.rftools.dialing_device.name=Wählgerät
+
+# en: Digit
+tile.rftools.digit_block.name=Ziffer
+
+# en: Dimensional Shard Ore
+tile.rftools.dimensional_shard_ore.name=Dimensionsscherbenerz
+
+# en: Elevator
+tile.rftools.elevator.name=Fahrstuhl
+
+# en: Ender Monitor
+tile.rftools.ender_monitor.name=Ender-Monitor
+
+# en: Endergenic Generator
+tile.rftools.endergenic.name=Endergener Generator
+
+# en: Environmental Controller
+tile.rftools.environmental_controller.name=Umweltsteuerung
+
+# en: Inventory Checker
+tile.rftools.invchecker_block.name=Inventarprüfer
+
+# en: Invisible Shield Block
+tile.rftools.invisible_shield_block.name=Unsichtbarer Schildblock
+
+# en: Item Filter
+tile.rftools.item_filter.name=Gegenstandsfilter
+
+# en: Level Emitter
+tile.rftools.level_emitter.name=Füllstandssender
+
+# en: Liquid Monitor
+tile.rftools.liquid_monitor.name=Flüssigkeitsmonitor
+
+# en: Locator
+tile.rftools.locator.name=Ortungsgerät
+
+# en: Logic Gate
+tile.rftools.logic_block.name=Logikgatter
+
+# en: Machine Base
+tile.rftools.machine_base.name=Maschinensockel
+
+# en: Machine Frame
+tile.rftools.machine_frame.name=Maschinenrahmen
+
+# en: Machine Infuser
+tile.rftools.machine_infuser.name=Maschinen-Infusor
+
+# en: Matter Beamer
+tile.rftools.matter_beamer.name=Materiestrahler
+
+# en: Matter Booster
+tile.rftools.matter_booster.name=Materieverstärker
+
+# en: Matter Receiver
+tile.rftools.matter_receiver.name=Materieempfänger
+
+# en: Matter Transmitter
+tile.rftools.matter_transmitter.name=Materiesender
+
+# en: Modular Storage
+tile.rftools.modular_storage.name=Modulares Lager
+
+# en: Camo Shield Block
+tile.rftools.notick_camo_shield_block.name=Tarnschildblock
+
+# en: Invisible Shield Block
+tile.rftools.notick_invisible_shield_block.name=Unsichtbarer Schildblock
+
+# en: Solid Shield Block
+tile.rftools.notick_solid_shield_block.name=Fester Schildblock
+
+# en: Pearl Injector
+tile.rftools.pearl_injector.name=Perleninjektor
+
+# en: Powercell
+tile.rftools.powercell.name=Energiezelle
+
+# en: Advanced Powercell
+tile.rftools.powercell_advanced.name=Fortgeschrittene Energiezelle
+
+# en: Creative Powercell
+tile.rftools.powercell_creative.name=Kreativ-Energiezelle
+
+# en: Simple Powercell
+tile.rftools.powercell_simple.name=Einfache Energiezelle
+
+# en: Projector
+tile.rftools.projector.name=Projektor
+
+# en: Redstone Receiver
+tile.rftools.redstone_receiver_block.name=Redstone-Empfänger
+
+# en: Redstone Transmitter
+tile.rftools.redstone_transmitter_block.name=Redstone-Sender
+
+# en: Power Relay
+tile.rftools.relay.name=Energierelais
+
+# en: Remote Scanner
+tile.rftools.remote_scanner.name=Fernscanner
+
+# en: Remote Storage
+tile.rftools.remote_storage.name=Fernlager
+
+# en: RF Monitor
+tile.rftools.rf_monitor.name=RF-Monitor
+
+# en: Scanner
+tile.rftools.scanner.name=Scanner
+
+# en: Screen
+tile.rftools.screen.name=Bildschirm
+
+# en: Screen Controller
+tile.rftools.screen_controller.name=Bildschirmsteuerung
+
+# en: Screen
+tile.rftools.screen_hitblock.name=Bildschirm
+
+# en: Security Manager
+tile.rftools.security_manager.name=Sicherheitsmanager
+
+# en: Sensor
+tile.rftools.sensor_block.name=Sensor
+
+# en: Sequencer
+tile.rftools.sequencer_block.name=Sequenzer
+
+# en: Shield Projector Tier 1
+tile.rftools.shield_block1.name=Schildprojektor Stufe 1
+
+# en: Shield Projector Tier 2
+tile.rftools.shield_block2.name=Schildprojektor Stufe 2
+
+# en: Shield Projector Tier 3
+tile.rftools.shield_block3.name=Schildprojektor Stufe 3
+
+# en: Shield Projector Tier 4
+tile.rftools.shield_block4.name=Schildprojektor Stufe 4
+
+# en: Shield Template
+tile.rftools.shield_template_block.name=Schildvorlage
+
+# en: Simple Dialer
+tile.rftools.simple_dialer.name=Einfaches Wählgerät
+
+# en: Solid Shield Block
+tile.rftools.solid_shield_block.name=Fester Schildblock
+
+# en: Space Chamber Corner Block
+tile.rftools.space_chamber.name=Raumkammer-Eckblock
+
+# en: Space Chamber Controller Block
+tile.rftools.space_chamber_controller.name=Raumkammer-Steuerblock
+
+# en: Spawner
+tile.rftools.spawner.name=Spawner
+
+# en: Storage Scanner
+tile.rftools.storage_scanner.name=Lagerscanner
+
+# en: Storage Terminal
+tile.rftools.storage_terminal.name=Lagerterminal
+
+# en: Support Block
+tile.rftools.support_block.name=Stützblock
+
+# en: Timer
+tile.rftools.timer_block.name=Timer
+
+# en: Wire
+tile.rftools.wire_block.name=Kabel

@@ -1,0 +1,481 @@
+# forestry (forestry_1.12.2-5.8.2.422.jar)
+
+# en: Accepted Flowers
+for.config.beekeeping.flowers.accepted=Akzeptierte Blumen
+
+# en: Plantable Flowers
+for.config.beekeeping.flowers.plantable=Pflanzbare Blumen
+
+# en: Max Flowers Spawned
+for.config.beekeeping.flowers.spawn=Max. erzeugte Blumen
+
+# en: Defend Hive Damage
+for.config.beekeeping.hivedamage.onlyAfterAttack=Schaden durch verteidigende Stöcke
+
+# en: Player Hive Damage
+for.config.beekeeping.hivedamage.onlyPlayers=Schaden durch Stöcke gegen Spieler
+
+# en: Peaceful Hive Damage
+for.config.beekeeping.hivedamage.peaceful=Schaden durch Stöcke im Friedlich-Modus
+
+# en: Underwater Hive Damage
+for.config.beekeeping.hivedamage.underwater=Schaden durch Unterwasser-Stöcke
+
+# en: Ignoble Decay
+for.config.beekeeping.ignoble.decay=Verfall unedler Bienen
+
+# en: Whether ignoble bees will eventually die out.
+for.config.beekeeping.ignoble.decay.comment=Ob unedle Bienen irgendwann aussterben.
+
+# en: Beekeeping Mode
+for.config.beekeeping.mode=Imkerei-Modus
+
+# en: Change the beekeeping mode.
+for.config.beekeeping.mode.comment=Ändert den Imkerei-Modus.
+
+# en: Second Princess Chance
+for.config.beekeeping.second.princess=Chance auf eine zweite Prinzessin
+
+# en: Leaf Self Pollination
+for.config.beekeeping.self.pollination=Selbstbestäubung von Laub
+
+# en: Ticks per Cycle
+for.config.beekeeping.ticks.work=Ticks pro Zyklus
+
+# en: The number of ticks per bee work cycle.
+for.config.beekeeping.ticks.work.comment=Anzahl der Ticks pro Arbeitszyklus einer Biene.
+
+# en: Butterfly Cocoon Frequency
+for.config.butterfly.cocoons.amount=Häufigkeit von Schmetterlingskokons
+
+# en: How often butterfly cocoons should generate
+for.config.butterfly.cocoons.amount.comment=Wie oft Schmetterlingskokons entstehen sollen
+
+# en: Generate Butterfly Cocoons
+for.config.butterfly.cocoons.generate=Schmetterlingskokons erzeugen
+
+# en: Second Serum Drop Chance
+for.config.butterfly.cocoons.second.serum=Chance auf ein zweites Serum
+
+# en: How often cocoons should drop a second serum
+for.config.butterfly.cocoons.second.serum.comment=Wie oft Kokons ein zweites Serum fallen lassen
+
+# en: Serum Drop Chance
+for.config.butterfly.cocoons.serum=Serum-Chance
+
+# en: How often cocoons should drop a serum
+for.config.butterfly.cocoons.serum.comment=Wie oft Kokons ein Serum fallen lassen
+
+# en: Maximum Distance To Home
+for.config.butterfly.entities.maxDistance=Maximale Entfernung zum Zuhause
+
+# en: Butterfly Maximum
+for.config.butterfly.entities.maximum=Maximum an Schmetterlingen
+
+# en: Butterfly Pollination
+for.config.butterfly.entities.pollination=Bestäubung durch Schmetterlinge
+
+# en: Allow butterflies to pollinate leaves.
+for.config.butterfly.entities.pollination.comment=Erlaubt Schmetterlingen, Laub zu bestäuben.
+
+# en: Spawn Butterflies From Leaves
+for.config.butterfly.entities.spawn.leaves=Schmetterlinge aus Laub erscheinen lassen
+
+# en: Butterfly Spawn Limit
+for.config.butterfly.entities.spawn.limit=Grenze für Schmetterlinge
+
+# en: Crafting
+for.config.crafting=Herstellung
+
+# en: Craft Bronze
+for.config.crafting.bronze=Bronze herstellen
+
+# en: Enables the crafting recipe for bronze.
+for.config.crafting.bronze.comment=Aktiviert das Rezept für Bronze.
+
+# en: Disabled Stamps
+for.config.crafting.stamps.disabled=Deaktivierte Briefmarken
+
+# en: Disables the crafting recipe for certain stamps.
+for.config.crafting.stamps.disabled.comment=Deaktiviert das Rezept für bestimmte Briefmarken.
+
+# en: Craft Stamps
+for.config.crafting.stamps.enabled=Briefmarken herstellen
+
+# en: Debug Mode
+for.config.debug.enabled=Debug-Modus
+
+# en: Enable Debug mode (only useful to developers).
+for.config.debug.enabled.comment=Debug-Modus aktivieren (nur für Entwickler nützlich).
+
+# en: Difficulty
+for.config.difficulty=Schwierigkeit
+
+# en: Game Mode
+for.config.difficulty.game.mode=Spielmodus
+
+# en: Recreate Definitions
+for.config.difficulty.recreate.definitions=Definitionen neu erstellen
+
+# en: Fluid Blocks
+for.config.fluid.blocks=Flüssigkeitsblöcke
+
+# en: Enables %s in-world fluid block.
+for.config.fluid.blocks.enable.format=Aktiviert den Flüssigkeitsblock %s in der Welt.
+
+# en: Fluids
+for.config.fluids=Flüssigkeiten
+
+# en: Enables %s fluid.
+for.config.fluids.enable.format=Aktiviert die Flüssigkeit %s.
+
+# en: Game Mode
+for.config.gamemode=Spielmodus
+
+# en: Enable the clockwork engine.
+for.config.gamemode.energy.engine.clockwork.comment=Aktiviert den Uhrwerkmotor.
+
+# en: amount yielded by the recipe for tin cans.
+for.config.gamemode.recipe.output.can.comment=Menge, die das Rezept für Blechbüchsen ergibt.
+
+# en: amount yielded by the recipe for wax capsules.
+for.config.gamemode.recipe.output.capsule.comment=Menge, die das Rezept für Wachskapseln ergibt.
+
+# en: amount yielded by the recipe for refractory capsules.
+for.config.gamemode.recipe.output.refractory.comment=Menge, die das Rezept für feuerfeste Kapseln ergibt.
+
+# en: modifies the chance of mulch per squeezed apple.
+for.config.gamemode.squeezer.mulch.apple.comment=Ändert die Chance auf Mulch je gepresstem Apfel.
+
+# en: Genetics
+for.config.genetics=Genetik
+
+# en: Analyzer Block Energy Usage
+for.config.genetics.analyzerblock.energy.use=Energieverbrauch des Analysators
+
+# en: Energy use of Analyzer Block per work cycle.
+for.config.genetics.analyzerblock.energy.use.comment=Energieverbrauch des Analysators je Arbeitszyklus.
+
+# en: Pollinate Vanilla Trees
+for.config.genetics.pollinate.vanilla.trees=Vanilla-Bäume bestäuben
+
+# en: Research Mutation Max
+for.config.genetics.research.boost.max.percent=Max. Mutationsforschung
+
+# en: Research Mutation Multiplier
+for.config.genetics.research.boost.multiplier=Faktor der Mutationsforschung
+
+# en: Enabled machines.
+for.config.machines.enabled=Aktivierte Maschinen.
+
+# en: Performance
+for.config.performance=Leistung
+
+# en: Backpack Resupply
+for.config.performance.backpacks.resupply=Nachschub für Rucksäcke
+
+# en: Particle Effects
+for.config.performance.particleFX=Partikeleffekte
+
+# en: Power Display Mode
+for.config.power.display.mode=Anzeige der Energie
+
+# en: MJ
+for.config.power.types.mj=MJ
+
+# en: Enable MJ power support.
+for.config.power.types.mj.comment=Aktiviert Unterstützung für MJ.
+
+# en: Redstone Flux
+for.config.power.types.rf=Redstone Flux
+
+# en: Enable Redstone Flux power support.
+for.config.power.types.rf.comment=Aktiviert Unterstützung für Redstone Flux.
+
+# en: Tesla
+for.config.power.types.tesla=Tesla
+
+# en: Enable Tesla power support.
+for.config.power.types.tesla.comment=Aktiviert Unterstützung für Tesla.
+
+# en: Species Blacklist
+for.config.species.blacklist=Sperrliste der Arten
+
+# en: Structures
+for.config.structures=Bauwerke
+
+# en: Disabled Structures
+for.config.structures.disabled=Deaktivierte Bauwerke
+
+# en: List specific structures to disable them.
+for.config.structures.disabled.comment=Bestimmte Bauwerke auflisten, um sie zu deaktivieren.
+
+# en: Tweaks
+for.config.tweaks=Anpassungen
+
+# en: Forester's Manual
+for.config.tweaks.book.spawn=Försterhandbuch
+
+# en: Capsule Pickup
+for.config.tweaks.capsule.capsulePickup=Kapseln aufheben
+
+# en: Reuseable Capsules
+for.config.tweaks.capsule.capsuleReuseable=Wiederverwendbare Kapseln
+
+# en: Capsules are no longer consumed after being emptied.
+for.config.tweaks.capsule.capsuleReuseable.comment=Kapseln werden nach dem Leeren nicht mehr verbraucht.
+
+# en: Amount Base
+for.config.tweaks.charcoal.amount.base=Grundmenge
+
+# en: Wall Check Range
+for.config.tweaks.charcoal.check.range=Reichweite der Wandprüfung
+
+# en: Cultivation Farm Size
+for.config.tweaks.cultivation.extend=Größe der Anbaufarm
+
+# en: Ring Cultivation Farms
+for.config.tweaks.cultivation.ring=Ringförmige Anbaufarmen
+
+# en: Inner Ring Size
+for.config.tweaks.cultivation.ring_size=Größe des inneren Rings
+
+# en: EnderLily Farm Support
+for.config.tweaks.farms.enderlily=Farm-Unterstützung für Enderlilien
+
+# en: Farm Fertilizer
+for.config.tweaks.farms.fertilizer=Farmdünger
+
+# en: Magical Crops Farm Support
+for.config.tweaks.farms.magicalcrops=Farm-Unterstützung für Magical Crops
+
+# en: Enables farm support for Magical Crops.
+for.config.tweaks.farms.magicalcrops.comment=Aktiviert die Farm-Unterstützung für Magical Crops.
+
+# en: Red Orchid Farm Support
+for.config.tweaks.farms.redorchid=Farm-Unterstützung für rote Orchideen
+
+# en: Enables farm support for Extra Utilities Red Orchid.
+for.config.tweaks.farms.redorchid.comment=Aktiviert die Farm-Unterstützung für die rote Orchidee aus Extra Utilities.
+
+# en: Farm Size
+for.config.tweaks.farms.size=Farmgröße
+
+# en: Sets the size multiplier of the farmland.
+for.config.tweaks.farms.size.comment=Legt den Größenfaktor des Ackerlands fest.
+
+# en: Square Farms
+for.config.tweaks.farms.square=Quadratische Farmen
+
+# en: Mail Alert
+for.config.tweaks.gui.mail.alert.enabled=Post-Benachrichtigung
+
+# en: Enables the new mail alert box.
+for.config.tweaks.gui.mail.alert.enabled.comment=Aktiviert das neue Benachrichtigungsfeld für Post.
+
+# en: Horizontal Position
+for.config.tweaks.gui.mail.alert.xPosition=Waagerechte Position
+
+# en: Vertical Position
+for.config.tweaks.gui.mail.alert.yPosition=Senkrechte Position
+
+# en: Energy Tab
+for.config.tweaks.gui.tabs.energy=Energie-Reiter
+
+# en: Display the energy statistics tab on energy consumers.
+for.config.tweaks.gui.tabs.energy.comment=Zeigt den Reiter mit Energiewerten bei Energieverbrauchern.
+
+# en: Hints
+for.config.tweaks.gui.tabs.hints=Hinweise
+
+# en: Tab Speed
+for.config.tweaks.gui.tabs.speed=Reiter-Tempo
+
+# en: Liquid Tooltip
+for.config.tweaks.gui.tooltip.liquidamount=Flüssigkeits-Tooltip
+
+# en: Display liquid amounts in tank tooltips.
+for.config.tweaks.gui.tooltip.liquidamount.comment=Zeigt Flüssigkeitsmengen in Tank-Tooltips.
+
+# en: Humus Degrade Delimiter
+for.config.tweaks.humus.degradeDelimiter=Grenzwert für Humusabbau
+
+# en: Permissions
+for.config.tweaks.permissions=Berechtigungen
+
+# en: Enables access restrictions on Forestry machines.
+for.config.tweaks.permissions.comment=Aktiviert Zugriffsbeschränkungen für Forestry-Maschinen.
+
+# en: Version Check
+for.config.tweaks.version.check=Versionsprüfung
+
+# en: Enables update and version check notice.
+for.config.tweaks.version.check.comment=Aktiviert Hinweise zu Updates und Versionen.
+
+# en: World Generation
+for.config.world.generate=Weltgenerierung
+
+# en: Beehives Generation Amount
+for.config.world.generate.beehives.amount=Anzahl erzeugter Bienenstöcke
+
+# en: Sets how many beehives spawn in the world.
+for.config.world.generate.beehives.amount.comment=Legt fest, wie viele Bienenstöcke in der Welt entstehen.
+
+# en: Debug Beehive Generation
+for.config.world.generate.beehives.debug=Debug für Bienenstock-Generierung
+
+# en: Beehive Generation Dimension Blacklist
+for.config.world.generate.beehives.dimBlacklist=Dimensions-Sperrliste für Bienenstöcke
+
+# en: Generate Apatite
+for.config.world.generate.ore.apatite=Apatit erzeugen
+
+# en: Generates apatite ore blocks in the world.
+for.config.world.generate.ore.apatite.comment=Erzeugt Apatiterz in der Welt.
+
+# en: Generate Copper
+for.config.world.generate.ore.copper=Kupfer erzeugen
+
+# en: Generates copper ore blocks in the world.
+for.config.world.generate.ore.copper.comment=Erzeugt Kupfererz in der Welt.
+
+# en: Ore generation Dimension Blacklist
+for.config.world.generate.ore.dimBlacklist=Dimensions-Sperrliste für Erzgenerierung
+
+# en: Generate Tin
+for.config.world.generate.ore.tin=Zinn erzeugen
+
+# en: Generates tin ore blocks in the world.
+for.config.world.generate.ore.tin.comment=Erzeugt Zinnerz in der Welt.
+
+# en: Forced Retrogen
+for.config.world.generate.retrogen.forced=Erzwungene Nachgenerierung
+
+# en: Retrogen
+for.config.world.generate.retrogen.normal=Nachgenerierung
+
+# en: Generate Villagers
+for.config.world.generate.villagers=Dorfbewohner erzeugen
+
+# en: Generates Forestry villagers and their houses.
+for.config.world.generate.villagers.comment=Erzeugt Forestry-Dorfbewohner und ihre Häuser.
+
+# en: Wrong Resource
+for.errors.wrong_resource.desc=Falscher Rohstoff
+
+# en: Habitat Former
+for.gui.book.category.habitat_former.title=Habitatformer
+
+# en: Habitat Former
+for.gui.habitat_former=Habitatformer
+
+# en: Circular Mode Disabled
+for.gui.habitat_former.climate.circle.disabled=Kreismodus deaktiviert
+
+# en: Circular Mode Enabled
+for.gui.habitat_former.climate.circle.enabled=Kreismodus aktiviert
+
+# en: Default: %s
+for.gui.habitat_former.climate.default=Standard: %s
+
+# en: Habitats
+for.gui.habitat_former.climate.habitats=Habitate
+
+# en: Humidity
+for.gui.habitat_former.climate.humidity=Feuchtigkeit
+
+# en: Preview Mode Disabled
+for.gui.habitat_former.climate.preview.disabled=Vorschaumodus deaktiviert
+
+# en: Preview Mode Enabled
+for.gui.habitat_former.climate.preview.enabled=Vorschaumodus aktiviert
+
+# en: Range
+for.gui.habitat_former.climate.range=Reichweite
+
+# en: %s Blocks
+for.gui.habitat_former.climate.range.blocks=%s Blöcke
+
+# en: Selection
+for.gui.habitat_former.climate.selection=Auswahl
+
+# en: Targeted: %s
+for.gui.habitat_former.climate.target=Anvisiert: %s
+
+# en: Temperature
+for.gui.habitat_former.climate.temperature=Temperatur
+
+# en: Value: %s
+for.gui.habitat_former.climate.value=Wert: %s
+
+# en: Range
+for.gui.habitat_former.range=Reichweite
+
+# en: Resources
+for.gui.habitat_former.resources=Rohstoffe
+
+# en: Speed
+for.gui.habitat_former.speed=Tempo
+
+# en: Humidity: %s
+for.habitat_screen.humidity=Feuchtigkeit: %s
+
+# en: Preview Mode: Active
+for.habitat_screen.mode.active=Vorschaumodus: aktiv
+
+# en: Preview Mode: Inactive
+for.habitat_screen.mode.inactive=Vorschaumodus: inaktiv
+
+# en: Not Linked
+for.habitat_screen.state.fail=Nicht verbunden
+
+# en: Position '%s, %s, %s', Dimension '%s'
+for.habitat_screen.state.linked=Position „%s, %s, %s“, Dimension „%s“
+
+# en: No State Found
+for.habitat_screen.status.nostate=Kein Zustand gefunden
+
+# en: Temperature: %s, Humidity: %s
+for.habitat_screen.status.state=Temperatur: %s, Feuchtigkeit: %s
+
+# en: Temperature: %s
+for.habitat_screen.temperature=Temperatur: %s
+
+# en: Click and done!
+for.hints.formergui.tag=Klick und fertig!
+
+# en: What do you need?
+for.hints.formerresources.tag=Was brauchst du?
+
+# en: Everything you want
+for.hints.formersettings.tag=Alles, was du willst
+
+# en: Extra inventory that automatically picks up bees.
+for.jei.description.apiarist_bag=Zusätzliches Inventar, das Bienen automatisch einsammelt.
+
+# en: Creative-only. Creates hybrid bees of any type.
+for.jei.description.imprinter=Nur im Kreativmodus. Erschafft Hybridbienen jeder Art.
+
+# en: Extra inventory that automatically picks up butterflies.
+for.jei.description.lepidopterist_bag=Zusätzliches Inventar, das Schmetterlinge automatisch einsammelt.
+
+# en: Habitat Screen
+item.for.habitat_screen.name=Habitat-Anzeige
+
+# en: Ash Block
+tile.for.ash_block_0.name=Ascheblock
+
+# en: Ash Block
+tile.for.ash_block_1.name=Ascheblock
+
+# en: Ash Block
+tile.for.ash_block_2.name=Ascheblock
+
+# en: Ash Block
+tile.for.ash_block_3.name=Ascheblock
+
+# en: This item has been deprecated
+tile.for.greenhouse.deprecated1=Dieser Gegenstand ist veraltet
+
+# en: Habitat Former
+tile.for.habitat_former.name=Habitatformer

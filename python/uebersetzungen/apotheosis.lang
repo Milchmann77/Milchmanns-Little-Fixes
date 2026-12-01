@@ -1,0 +1,856 @@
+# apotheosis (Apotheosis-1.12.2-1.12.5.jar)
+
+# en: Bloodseeking %s
+affix.apotheosis:always_crit=Blutsuchende(r) %s
+
+# en: Your attacks always critically strike.
+affix.apotheosis:always_crit.desc=Deine Angriffe treffen immer kritisch.
+
+# en: Bloodseeking %s
+affix.apotheosis:always_crit.double=Blutsuchende(r) %s
+
+# en: Ironclad %s
+affix.apotheosis:armor=Eisengepanzerte(r) %s
+
+# en: Steelclad %s
+affix.apotheosis:armor.double=Stahlgepanzerte(r) %s
+
+# en: %s of Defiance
+affix.apotheosis:armor_toughness=%s des Trotzes
+
+# en: %s of Anarchy
+affix.apotheosis:armor_toughness.double=%s der Anarchie
+
+# en: Quick-Striking %s
+affix.apotheosis:attack_speed=Schnell schlagende(r) %s
+
+# en: Swift-Striking %s
+affix.apotheosis:attack_speed.double=Flink schlagende(r) %s
+
+# en: Icy %s
+affix.apotheosis:cold_damage=Eisige(r) %s
+
+# en: Frostbitten %s
+affix.apotheosis:cold_damage.double=Erfrorene(r) %s
+
+# en: %s of Domination
+affix.apotheosis:crit_damage=%s der Herrschaft
+
+# en: %s of Subjugationn
+affix.apotheosis:crit_damage.double=%s der Unterwerfung
+
+# en: Eternal %s
+affix.apotheosis:eternal=Ewige(r) %s
+
+# en: Truly-Eternal %s
+affix.apotheosis:eternal.double=Wahrhaft ewige(r) %s
+
+# en: Burning %s
+affix.apotheosis:fire_damage=Brennende(r) %s
+
+# en: Blazing %s
+affix.apotheosis:fire_damage.double=Lodernde(r) %s
+
+# en: % of Great Fortune
+affix.apotheosis:fortunate=% des großen Glücks
+
+# en: % of Cosmic Fortunes
+affix.apotheosis:fortunate.double=% des kosmischen Glücks
+
+# en: %s of the Moon
+affix.apotheosis:lunar_damage=%s des Mondes
+
+# en: %s of the Two Moons
+affix.apotheosis:lunar_damage.double=%s der zwei Monde
+
+# en: %s of the Mages
+affix.apotheosis:magic_resist=%s der Magier
+
+# en: %s of the Archmage
+affix.apotheosis:magic_resist.double=%s des Erzmagiers
+
+# en: %s of Vitality
+affix.apotheosis:max_health=%s der Vitalität
+
+# en: %s of Enhanced Vitality
+affix.apotheosis:max_health.double=%s der gesteigerten Vitalität
+
+# en: Energetic %s
+affix.apotheosis:movement_speed=Energetische(r) %s
+
+# en: Energized %s
+affix.apotheosis:movement_speed.double=Energetisierte(r) %s
+
+# en: Dwarven-Forged %s
+affix.apotheosis:power=Zwergengeschmiedete(r) %s
+
+# en: Elven-Forged %s
+affix.apotheosis:power.double=Elfengeschmiedete(r) %s
+
+# en: Quartz-Fused %s
+affix.apotheosis:quartz_fused=Quarzverschmolzene(r) %s
+
+# en: Quartz-Bifused %s
+affix.apotheosis:quartz_fused.double=Quarz-zweifach-verschmolzene(r) %s
+
+# en: %s of Infinity
+affix.apotheosis:reach_distance=%s der Unendlichkeit
+
+# en: %s of Infinity
+affix.apotheosis:reach_distance.double=%s der Unendlichkeit
+
+# en: %s the Spiked Barricade
+affix.apotheosis:reflective=%s, die stachlige Barrikade
+
+# en: %s the Vengeful Barricade
+affix.apotheosis:reflective.double=%s, die rachsüchtige Barrikade
+
+# en: Regenerative %s
+affix.apotheosis:regeneration=Regenerierende(r) %s
+
+# en: Regenerative %s
+affix.apotheosis:regeneration.double=Regenerierende(r) %s
+
+# en: %s of the Defender
+affix.apotheosis:resistance=%s des Verteidigers
+
+# en: You gain resistance while blocking.
+affix.apotheosis:resistance.desc=Beim Blocken bekommst du Resistenz.
+
+# en: %s of the Bastille
+affix.apotheosis:resistance.double=%s der Bastille
+
+# en: %s of the Deadeye
+affix.apotheosis:sharpshooter=%s des Meisterschützen
+
+# en: Enemies more than 30 blocks away take more damage.
+affix.apotheosis:sharpshooter.desc=Gegner, die mehr als 30 Blöcke entfernt sind, erleiden mehr Schaden.
+
+# en: %s of the First Deadeye
+affix.apotheosis:sharpshooter.double=%s des ersten Meisterschützen
+
+# en: Orebound %s
+affix.apotheosis:sifting=Erzgebundene(r) %s
+
+# en: You may find metal nuggets.
+affix.apotheosis:sifting.desc=Du kannst Metallnuggets finden.
+
+# en: Fortunate Orebound %s
+affix.apotheosis:sifting.double=Glückliche(r) erzgebundene(r) %s
+
+# en: %s of the Sun
+affix.apotheosis:solar_damage=%s der Sonne
+
+# en: %s of the Two Suns
+affix.apotheosis:solar_damage.double=%s der zwei Sonnen
+
+# en: %s of the Sea
+affix.apotheosis:swim_speed=%s des Meeres
+
+# en: %s of the Seven Seas
+affix.apotheosis:swim_speed.double=%s der sieben Meere
+
+# en: Polished %s
+affix.apotheosis:weak_armor=Polierte(r) %s
+
+# en: Sharp %s
+affix.apotheosis:weak_damage=Scharfe(r) %s
+
+# en: Cold Damage
+attribute.name.apoth.colddmg=Kälteschaden
+
+# en: Critical Damage
+attribute.name.apoth.critdmg=Kritischer Schaden
+
+# en: Fire Damage
+attribute.name.apoth.firedmg=Feuerschaden
+
+# en: Longshot Damage
+attribute.name.apoth.longshot=Fernschussschaden
+
+# en: Lunar Damage
+attribute.name.apoth.lunardmg=Mondschaden
+
+# en: Magic Resistance
+attribute.name.apoth.magicresist=Magieresistenz
+
+# en: Solar Damage
+attribute.name.apoth.solardmg=Sonnenschaden
+
+# en: %1$s was drained by a corrupted enchantment.
+death.apotheosis.corrupted=%1$s wurde von einer verdorbenen Verzauberung ausgezehrt.
+
+# en: Knowledge
+effect.apotheosis.knowledge=Wissen
+
+# en: Sundering
+effect.apotheosis.sundering=Spaltung
+
+# en: Berserker's Fury
+enchantment.apotheosis.berserk=Berserkerwut
+
+# en: Become enraged when taking damage.
+enchantment.apotheosis.berserk.desc=Gerät bei Schaden in Rage.
+
+# en: Miner's Fervor
+enchantment.apotheosis.depth_miner=Eifer des Bergmanns
+
+# en: Adjusts mining speed based on Y-level.
+enchantment.apotheosis.depth_miner.desc=Passt die Abbaugeschwindigkeit an die Y-Höhe an.
+
+# en: Hell Infusion
+enchantment.apotheosis.hell_infusion=Höllendurchtränkung
+
+# en: Deals extra magic damage in the Nether.
+enchantment.apotheosis.hell_infusion.desc=Macht im Nether zusätzlichen magischen Schaden.
+
+# en: Icy Thorns
+enchantment.apotheosis.icy_thorns=Eisige Dornen
+
+# en: Slows attackers.
+enchantment.apotheosis.icy_thorns.desc=Verlangsamt Angreifer.
+
+# en: Knowledge of the Ages
+enchantment.apotheosis.knowledge=Wissen der Zeitalter
+
+# en: Enemy drops are directly converted to experience.
+enchantment.apotheosis.knowledge.desc=Beute von Gegnern wird direkt zu Erfahrung.
+
+# en: Life-Mending
+enchantment.apotheosis.life_mending=Lebensreparatur
+
+# en: Converts health into durability.
+enchantment.apotheosis.life_mending.desc=Wandelt Gesundheit in Haltbarkeit um.
+
+# en: Occult Aversion
+enchantment.apotheosis.magic_protection=Okkulte Abneigung
+
+# en: Mounted Strike
+enchantment.apotheosis.mounted_strike=Berittener Schlag
+
+# en: Deals extra damage when on a horse.
+enchantment.apotheosis.mounted_strike.desc=Macht zu Pferd zusätzlichen Schaden.
+
+# en: Nature's Blessing
+enchantment.apotheosis.natures_blessing=Segen der Natur
+
+# en: Hoes may be used to bonemeal crops.
+enchantment.apotheosis.natures_blessing.desc=Mit Hacken lassen sich Feldfrüchte düngen.
+
+# en: Rebounding
+enchantment.apotheosis.rebounding=Abprallen
+
+# en: Melee attackers may find themselves much further away.
+enchantment.apotheosis.rebounding.desc=Nahkampfangreifer finden sich womöglich viel weiter weg wieder.
+
+# en: Reflective Defenses
+enchantment.apotheosis.reflective=Spiegelnde Abwehr
+
+# en: Blocked attacks may harm the attacker.
+enchantment.apotheosis.reflective.desc=Abgewehrte Angriffe können dem Angreifer schaden.
+
+# en: Scavenger
+enchantment.apotheosis.scavenger=Aasfresser
+
+# en: Mobs killed may roll their loot tables twice.
+enchantment.apotheosis.scavenger.desc=Getötete Kreaturen können ihre Beute doppelt auswürfeln.
+
+# en: Shield Bash
+enchantment.apotheosis.shield_bash=Schildstoß
+
+# en: Empowers damage done by shields.
+enchantment.apotheosis.shield_bash.desc=Verstärkt den Schaden durch Schilde.
+
+# en: Splitting
+enchantment.apotheosis.splitting=Spalten
+
+# en: Stable Footing
+enchantment.apotheosis.stable_footing=Sicherer Stand
+
+# en: Negates the mining speed penalty for flying.
+enchantment.apotheosis.stable_footing.desc=Hebt die Abbaustrafe beim Fliegen auf.
+
+# en: Temptation
+enchantment.apotheosis.tempting=Versuchung
+
+# en: Entices nearby farm animals.
+enchantment.apotheosis.tempting.desc=Lockt Nutztiere in der Nähe an.
+
+# en: Endless Quiver
+enchantment.apotheosis.true_infinity=Endloser Köcher
+
+# en: Makes all arrows infinite.
+enchantment.apotheosis.true_infinity.desc=Macht alle Pfeile unendlich.
+
+# en: CI
+enchantment.level.101=CI
+
+# en: CII
+enchantment.level.102=CII
+
+# en: CIII
+enchantment.level.103=CIII
+
+# en: CIV
+enchantment.level.104=CIV
+
+# en: CV
+enchantment.level.105=CV
+
+# en: CVI
+enchantment.level.106=CVI
+
+# en: CVII
+enchantment.level.107=CVII
+
+# en: CVIII
+enchantment.level.108=CVIII
+
+# en: CIX
+enchantment.level.109=CIX
+
+# en: XI
+enchantment.level.11=XI
+
+# en: CX
+enchantment.level.110=CX
+
+# en: CXI
+enchantment.level.111=CXI
+
+# en: CXII
+enchantment.level.112=CXII
+
+# en: CXIII
+enchantment.level.113=CXIII
+
+# en: CXIV
+enchantment.level.114=CXIV
+
+# en: CXV
+enchantment.level.115=CXV
+
+# en: CXVI
+enchantment.level.116=CXVI
+
+# en: CXVII
+enchantment.level.117=CXVII
+
+# en: CXVIII
+enchantment.level.118=CXVIII
+
+# en: CXIX
+enchantment.level.119=CXIX
+
+# en: XII
+enchantment.level.12=XII
+
+# en: CXX
+enchantment.level.120=CXX
+
+# en: CXXI
+enchantment.level.121=CXXI
+
+# en: CXXII
+enchantment.level.122=CXXII
+
+# en: CXXIII
+enchantment.level.123=CXXIII
+
+# en: CXXIV
+enchantment.level.124=CXXIV
+
+# en: CXXV
+enchantment.level.125=CXXV
+
+# en: CXXVI
+enchantment.level.126=CXXVI
+
+# en: CXXVII
+enchantment.level.127=CXXVII
+
+# en: XIII
+enchantment.level.13=XIII
+
+# en: XIV
+enchantment.level.14=XIV
+
+# en: XV
+enchantment.level.15=XV
+
+# en: XVI
+enchantment.level.16=XVI
+
+# en: XVII
+enchantment.level.17=XVII
+
+# en: XVIII
+enchantment.level.18=XVIII
+
+# en: XIX
+enchantment.level.19=XIX
+
+# en: XX
+enchantment.level.20=XX
+
+# en: XXI
+enchantment.level.21=XXI
+
+# en: XXII
+enchantment.level.22=XXII
+
+# en: XXIII
+enchantment.level.23=XXIII
+
+# en: XXIV
+enchantment.level.24=XXIV
+
+# en: XXV
+enchantment.level.25=XXV
+
+# en: XXVI
+enchantment.level.26=XXVI
+
+# en: XXVII
+enchantment.level.27=XXVII
+
+# en: XXVIII
+enchantment.level.28=XXVIII
+
+# en: XXIX
+enchantment.level.29=XXIX
+
+# en: XXX
+enchantment.level.30=XXX
+
+# en: XXXI
+enchantment.level.31=XXXI
+
+# en: XXXII
+enchantment.level.32=XXXII
+
+# en: XXXIII
+enchantment.level.33=XXXIII
+
+# en: XXXIV
+enchantment.level.34=XXXIV
+
+# en: XXXV
+enchantment.level.35=XXXV
+
+# en: XXXVI
+enchantment.level.36=XXXVI
+
+# en: XXXVII
+enchantment.level.37=XXXVII
+
+# en: XXXVIII
+enchantment.level.38=XXXVIII
+
+# en: XXXIX
+enchantment.level.39=XXXIX
+
+# en: XL
+enchantment.level.40=XL
+
+# en: XLI
+enchantment.level.41=XLI
+
+# en: XLII
+enchantment.level.42=XLII
+
+# en: XLIII
+enchantment.level.43=XLIII
+
+# en: XLIV
+enchantment.level.44=XLIV
+
+# en: XLV
+enchantment.level.45=XLV
+
+# en: XLVI
+enchantment.level.46=XLVI
+
+# en: XLVII
+enchantment.level.47=XLVII
+
+# en: XLVIII
+enchantment.level.48=XLVIII
+
+# en: XLIX
+enchantment.level.49=XLIX
+
+# en: LI
+enchantment.level.51=LI
+
+# en: LII
+enchantment.level.52=LII
+
+# en: LIII
+enchantment.level.53=LIII
+
+# en: LIV
+enchantment.level.54=LIV
+
+# en: LV
+enchantment.level.55=LV
+
+# en: LVI
+enchantment.level.56=LVI
+
+# en: LVII
+enchantment.level.57=LVII
+
+# en: LVIII
+enchantment.level.58=LVIII
+
+# en: LIX
+enchantment.level.59=LIX
+
+# en: LX
+enchantment.level.60=LX
+
+# en: LXI
+enchantment.level.61=LXI
+
+# en: LXII
+enchantment.level.62=LXII
+
+# en: LXIII
+enchantment.level.63=LXIII
+
+# en: LXIV
+enchantment.level.64=LXIV
+
+# en: LXV
+enchantment.level.65=LXV
+
+# en: LXVI
+enchantment.level.66=LXVI
+
+# en: LXVII
+enchantment.level.67=LXVII
+
+# en: LXVIII
+enchantment.level.68=LXVIII
+
+# en: LXIX
+enchantment.level.69=LXIX
+
+# en: LXX
+enchantment.level.70=LXX
+
+# en: LXXI
+enchantment.level.71=LXXI
+
+# en: LXXII
+enchantment.level.72=LXXII
+
+# en: LXXIII
+enchantment.level.73=LXXIII
+
+# en: LXXIV
+enchantment.level.74=LXXIV
+
+# en: LXXV
+enchantment.level.75=LXXV
+
+# en: LXXVI
+enchantment.level.76=LXXVI
+
+# en: LXXVII
+enchantment.level.77=LXXVII
+
+# en: LXXVIII
+enchantment.level.78=LXXVIII
+
+# en: LXXIX
+enchantment.level.79=LXXIX
+
+# en: LXXX
+enchantment.level.80=LXXX
+
+# en: LXXXI
+enchantment.level.81=LXXXI
+
+# en: LXXXII
+enchantment.level.82=LXXXII
+
+# en: LXXXIII
+enchantment.level.83=LXXXIII
+
+# en: LXXXIV
+enchantment.level.84=LXXXIV
+
+# en: LXXXV
+enchantment.level.85=LXXXV
+
+# en: LXXXVI
+enchantment.level.86=LXXXVI
+
+# en: LXXXVII
+enchantment.level.87=LXXXVII
+
+# en: LXXXVIII
+enchantment.level.88=LXXXVIII
+
+# en: LXXXIX
+enchantment.level.89=LXXXIX
+
+# en: XC
+enchantment.level.90=XC
+
+# en: XCI
+enchantment.level.91=XCI
+
+# en: XCII
+enchantment.level.92=XCII
+
+# en: XCIII
+enchantment.level.93=XCIII
+
+# en: XCIV
+enchantment.level.94=XCIV
+
+# en: XCV
+enchantment.level.95=XCV
+
+# en: XCVI
+enchantment.level.96=XCVI
+
+# en: XCVII
+enchantment.level.97=XCVII
+
+# en: XCVIII
+enchantment.level.98=XCVIII
+
+# en: XCIX
+enchantment.level.99=XCIX
+
+# en: Capturing
+enchantment.spw.capturing=Einfangen
+
+# en: Can be enchanted.
+info.apotheosis.anvil=Lässt sich verzaubern.
+
+# en: Accepts chestplate enchantments.
+info.apotheosis.armor_chest_book=Nimmt Brustpanzerverzauberungen an.
+
+# en: Accepts boot enchantments
+info.apotheosis.armor_feet_book=Nimmt Stiefelverzauberungen an
+
+# en: Accepts helmet enchantments.
+info.apotheosis.armor_head_book=Nimmt Helmverzauberungen an.
+
+# en: Accepts legplate enchantments.
+info.apotheosis.armor_legs_book=Nimmt Beinschutzverzauberungen an.
+
+# en: Accepts bow enchantments.
+info.apotheosis.bow_book=Nimmt Bogenverzauberungen an.
+
+# en: Can be used to remove enchantments.
+info.apotheosis.cobweb=Entfernt Verzauberungen.
+
+# en: Held Entity: %s
+info.apotheosis.containedentity=Gehaltenes Objekt: %s
+
+# en: Corrupted
+info.apotheosis.corrupted=Verdorben
+
+# en: Accepts mining enchantments.
+info.apotheosis.digger_book=Nimmt Abbauverzauberungen an.
+
+# en: Accepts fishing pole enchantments.
+info.apotheosis.fishing_rod_book=Nimmt Angelverzauberungen an.
+
+# en: Provides %s enchanting power.
+info.apotheosis.hellshelf=Gibt %s Verzauberungskraft.
+
+# en: A rare find
+info.apotheosis.lucky=Ein seltener Fund
+
+# en: Masterwork
+info.apotheosis.masterwork=Meisterwerk
+
+# en: Held Entity: Nothing
+info.apotheosis.noentity=Gehaltenes Objekt: nichts
+
+# en: Accepts miscellaneous enchantments.
+info.apotheosis.null_book=Nimmt sonstige Verzauberungen an.
+
+# en: Can be used to remove curses.
+info.apotheosis.prismatic_cobweb=Entfernt Flüche.
+
+# en: Will consume the item in the process.
+info.apotheosis.scrap_tome2=Verbraucht dabei den Gegenstand.
+
+# en: Twisted
+info.apotheosis.twisted=Verdreht
+
+# en: Accepts weapon enchantments.
+info.apotheosis.weapon_book=Nimmt Waffenverzauberungen an.
+
+# en: Entity: %s
+info.spw.entity=Objekt: %s
+
+# en: Tome of Chestplates
+item.apotheosis.armor_chest_book.name=Foliant der Brustpanzer
+
+# en: Tome of Boots
+item.apotheosis.armor_feet_book.name=Foliant der Stiefel
+
+# en: Tome of Helmets
+item.apotheosis.armor_head_book.name=Foliant der Helme
+
+# en: Tome of Legplates
+item.apotheosis.armor_legs_book.name=Foliant der Beinschutze
+
+# en: Tome of the Archers
+item.apotheosis.bow_book.name=Foliant der Bogenschützen
+
+# en: Tome of the Miners
+item.apotheosis.digger_book.name=Foliant der Bergleute
+
+# en: Ender-Farmer's Lead
+item.apotheosis.farmers_leash.name=Leine des Ender-Bauern
+
+# en: Tome of the Fishers
+item.apotheosis.fishing_rod_book.name=Foliant der Angler
+
+# en: Lucky Rabbit's Foot
+item.apotheosis.lucky_foot.name=Glückshasenpfote
+
+# en: Tome of the Others
+item.apotheosis.null_book.name=Foliant der Übrigen
+
+# en: Prismatic Cobweb
+item.apotheosis.prismatic_web.name=Prismatisches Spinnennetz
+
+# en: Tome of Scrapping
+item.apotheosis.scrap_tome.name=Foliant der Verschrottung
+
+# en: Tome of Weaponry
+item.apotheosis.weapon_book.name=Foliant der Waffen
+
+# en: Changes entity spawned
+jei.spw.changeentity=Ändert das gespawnte Objekt
+
+# en: Decreases maximum spawn delay
+jei.spw.editmaxdelay=Verringert die maximale Spawnverzögerung
+
+# en: Decreases minimum spawn delay
+jei.spw.editmindelay=Verringert die minimale Spawnverzögerung
+
+# en: Increases max nearby entities
+jei.spw.editnearby=Erhöht die maximale Zahl naher Objekte
+
+# en: Increases required player range
+jei.spw.editplayer=Erhöht die nötige Spielerreichweite
+
+# en: Increases spawn range
+jei.spw.editspawn=Erhöht die Spawnreichweite
+
+# en: Increases spawn count
+jei.spw.editspawncount=Erhöht die Spawnanzahl
+
+# en: Ignores spawn cap
+jei.spw.ignorecap=Ignoriert die Spawngrenze
+
+# en: Ignores spawn conditions
+jei.spw.ignoreconditions=Ignoriert Spawnbedingungen
+
+# en: Ignores nearby players
+jei.spw.ignoreplayers=Ignoriert Spieler in der Nähe
+
+# en: Inverts the behavior of modifiers
+jei.spw.invert=Kehrt die Wirkung der Modifikatoren um
+
+# en: Must be held in opposite hand
+jei.spw.invert2=Muss in der anderen Hand gehalten werden
+
+# en: Enables redstone control
+jei.spw.redstone=Ermöglicht Redstone-Steuerung
+
+# en: Spawner Modification
+jei.spw.title=Spawner-Veränderung
+
+# en: Lingering Potion of Ancient Knowledge
+lingering_potion.effect.knowledge=Verweiltrank des uralten Wissens
+
+# en: Lingering Potion of Sundering
+lingering_potion.effect.sundering=Verweiltrank der Spaltung
+
+# en: Potion of Ancient Knowledge
+potion.effect.knowledge=Trank des uralten Wissens
+
+# en: Potion of Sundering
+potion.effect.sundering=Trank der Spaltung
+
+# en: Ancient
+rarity.apoth.ancient=Uralt
+
+# en: Common
+rarity.apoth.common=Gewöhnlich
+
+# en: Epic
+rarity.apoth.epic=Episch
+
+# en: Rare
+rarity.apoth.rare=Selten
+
+# en: Uncommon
+rarity.apoth.uncommon=Ungewöhnlich
+
+# en: Unique
+rarity.apoth.unique=Einzigartig
+
+# en: Splash Potion of Ancient Knowledge
+splash_potion.effect.knowledge=Wurftrank des uralten Wissens
+
+# en: Splash Potion of Sundering
+splash_potion.effect.sundering=Wurftrank der Spaltung
+
+# en: Hellshelf
+tile.apotheosis.hellshelf.name=Höllenregal
+
+# en: Altar of the Sea
+tile.apotheosis.prismatic_altar.name=Altar des Meeres
+
+# en: Arrow of Ancient Knowledge
+tipped_arrow.effect.knowledge=Pfeil des uralten Wissens
+
+# en: Arrow of Sundering
+tipped_arrow.effect.sundering=Pfeil der Spaltung
+
+# en: Ignores Spawn Cap
+waila.spw.ignorecap=Ignoriert die Spawngrenze
+
+# en: Ignores Spawn Conditions
+waila.spw.ignoreconditions=Ignoriert Spawnbedingungen
+
+# en: Ignores Players
+waila.spw.ignoreplayers=Ignoriert Spieler
+
+# en: Max Delay: %s
+waila.spw.maxdelay=Max. Verzögerung: %s
+
+# en: Max Nearby Entities: %s
+waila.spw.maxnearby=Max. Objekte in der Nähe: %s
+
+# en: Min Delay: %s
+waila.spw.mindelay=Min. Verzögerung: %s
+
+# en: Player Range: %s
+waila.spw.playerrange=Spielerreichweite: %s
+
+# en: Requires Redstone
+waila.spw.redstone=Braucht Redstone
+
+# en: Sneak for Info
+waila.spw.sneak=Schleichen für Infos
+
+# en: Spawn Count: %s
+waila.spw.spawncount=Spawnanzahl: %s
+
+# en: Spawn Range: %s
+waila.spw.spawnrange=Spawnreichweite: %s

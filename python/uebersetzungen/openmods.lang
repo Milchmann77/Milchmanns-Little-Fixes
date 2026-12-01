@@ -1,0 +1,214 @@
+# openmods (OpenModsLib-1.12.2-0.12.2.jar)
+
+# en: Page %d of %d
+openmodslib.book.page=Seite %d von %d
+
+# en: Black
+openmodslib.color.black=Schwarz
+
+# en: Blue
+openmodslib.color.blue=Blau
+
+# en: Brown
+openmodslib.color.brown=Braun
+
+# en: Cyan
+openmodslib.color.cyan=Türkis
+
+# en: Gray
+openmodslib.color.gray=Grau
+
+# en: Green
+openmodslib.color.green=Grün
+
+# en: Light Blue
+openmodslib.color.lightBlue=Hellblau
+
+# en: Light Gray
+openmodslib.color.lightGray=Hellgrau
+
+# en: Lime
+openmodslib.color.lime=Hellgrün
+
+# en: Magenta
+openmodslib.color.magenta=Magenta
+
+# en: Orange
+openmodslib.color.orange=Orange
+
+# en: Pink
+openmodslib.color.pink=Rosa
+
+# en: Purple
+openmodslib.color.purple=Violett
+
+# en: Red
+openmodslib.color.red=Rot
+
+# en: White
+openmodslib.color.white=Weiß
+
+# en: Yellow
+openmodslib.color.yellow=Gelb
+
+# en: API information: name='%s', ownerMod='%s', version='%s'
+openmodslib.command.api_class=API-Info: name='%s', ownerMod='%s', version='%s'
+
+# en: Popped calculator, stack size: %s
+openmodslib.command.calc_after_pop=Rechner vom Stapel genommen, Stapelgröße: %s
+
+# en: Pushed calculator, stack size: %s
+openmodslib.command.calc_after_push=Rechner auf den Stapel gelegt, Stapelgröße: %s
+
+# en: Failed to set property
+openmodslib.command.calc_cant_set=Eigenschaft ließ sich nicht setzen
+
+# en: Failed to execute: '%s'
+openmodslib.command.calc_error=Ausführen fehlgeschlagen: '%s'
+
+# en: Executed %d commands
+openmodslib.command.calc_executed_count=%d Befehle ausgeführt
+
+# en: Unparsed arguments left in command: %s
+openmodslib.command.calc_extra_args=Übrige, nicht gelesene Argumente: %s
+
+# en: Defined function %s
+openmodslib.command.calc_function_defined=Funktion %s definiert
+
+# en: Invalid property name
+openmodslib.command.calc_invalid_key=Ungültiger Eigenschaftsname
+
+# en: Invalid calculator mode. Allowed modes: %s
+openmodslib.command.calc_invalid_mode=Ungültiger Rechnermodus. Erlaubt: %s
+
+# en: Invalid calculator name
+openmodslib.command.calc_invalid_name=Ungültiger Rechnername
+
+# en: '%s' is not valid number
+openmodslib.command.calc_invalid_number='%s' ist keine gültige Zahl
+
+# en: Invalid calculator type. Allowed types: %s
+openmodslib.command.calc_invalid_type=Ungültiger Rechnertyp. Erlaubt: %s
+
+# en: Please provide name of property
+openmodslib.command.calc_no_key=Bitte den Namen der Eigenschaft angeben
+
+# en: Please provide calculator name
+openmodslib.command.calc_no_name=Bitte einen Rechnernamen angeben
+
+# en: Please provide new calculator type
+openmodslib.command.calc_no_type=Bitte einen neuen Rechnertyp angeben
+
+# en: Please provide new value of property
+openmodslib.command.calc_no_value=Bitte einen neuen Wert für die Eigenschaft angeben
+
+# en: Path %s is not child of %s
+openmodslib.command.calc_not_child=Pfad %s liegt nicht in %s
+
+# en: Path %s is not valid file
+openmodslib.command.calc_not_file=Pfad %s ist keine gültige Datei
+
+# en: Failed to execute command '%s': 
+openmodslib.command.calc_runtime_error_path=Befehl '%s' fehlgeschlagen:
+
+# en: Value %s set to %s
+openmodslib.command.calc_set=Wert %s auf %s gesetzt
+
+# en: Stack size: %s
+openmodslib.command.calc_stack_size=Stapelgröße: %s
+
+# en: Calculator stack underflow
+openmodslib.command.calc_stack_underflow=Rechnerstapel ist leer
+
+# en: Failed to parse command '%s': 
+openmodslib.command.calc_syntax_error_path=Befehl '%s' nicht lesbar:
+
+# en: Config change cancelled!
+openmodslib.command.cancelled=Änderung der Einstellung abgebrochen!
+
+# en: Class provided by file %s (mods: %s)
+openmodslib.command.class_provider=Klasse aus Datei %s (Mods: %s)
+
+# en: Class '%s' loaded from '%s'
+openmodslib.command.class_source=Klasse '%s' geladen aus '%s'
+
+# en: Invalid class name %s
+openmodslib.command.invalid_class_name=Ungültiger Klassenname %s
+
+# en: Invalid command '%s'
+openmodslib.command.invalid_command=Ungültiger Befehl '%s'
+
+# en: Can't convert value %s to %s
+openmodslib.command.invalid_type=Wert %s lässt sich nicht in %s umwandeln
+
+# en: Not enough arguments
+openmodslib.command.no_enough_args=Nicht genug Argumente
+
+# en: Can't find subcommand: %s
+openmodslib.command.no_subcommand=Unterbefehl nicht gefunden: %s
+
+# en: Command has no subcommands
+openmodslib.command.no_subcommands=Der Befehl hat keine Unterbefehle
+
+# en: Not enough arguments
+openmodslib.command.not_enough_arguments=Nicht genug Argumente
+
+# en: This property doesn't accept multiple values
+openmodslib.command.not_multiple=Diese Eigenschaft nimmt nur einen Wert
+
+# en: Config property changed. Using new value. 
+openmodslib.command.online_change=Einstellung geändert, der neue Wert gilt.
+
+# en: Saved configuration to %s
+openmodslib.command.saved=Einstellungen gespeichert in %s
+
+# en: Unknown error during config property change: %s
+openmodslib.command.unknown_error=Unbekannter Fehler beim Ändern der Einstellung: %s
+
+# en: Unknown error. Please check logs for more details.
+openmodslib.command.unknown_error_details=Unbekannter Fehler. Mehr dazu im Log.
+
+# en: Unknown mod id
+openmodslib.command.unknown_modid=Unbekannte Mod-ID
+
+# en: Unknown config value
+openmodslib.command.unknown_value=Unbekannter Einstellungswert
+
+# en: Mod specific configuration
+openmodslib.config.config=Einstellungen der Mod
+
+# en: Enable/disable features
+openmodslib.config.features=Funktionen an/aus
+
+# en: Enable/disable blocks
+openmodslib.config.features.blocks=Blöcke an/aus
+
+# en: Enable/disable items
+openmodslib.config.features.items=Items an/aus
+
+# en: Watch video
+openmodslib.gui.watch_video=Video ansehen
+
+# en: End City
+openmodslib.structure.endcity=Endsiedlung
+
+# en: Nether Fortress
+openmodslib.structure.fortress=Netherfestung
+
+# en: Woodland Mansion
+openmodslib.structure.mansion=Waldanwesen
+
+# en: Mineshaft
+openmodslib.structure.mineshaft=Mine
+
+# en: Ocean Monument
+openmodslib.structure.monument=Ozeanmonument
+
+# en: Stronghold
+openmodslib.structure.stronghold=Festung
+
+# en: Shrine
+openmodslib.structure.temple=Tempel
+
+# en: Village
+openmodslib.structure.village=Dorf

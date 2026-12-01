@@ -1,0 +1,1342 @@
+# xreliquary (Reliquary-1.12.2-1.3.4.796.jar)
+
+# en: XP Juice
+fluid.xreliquary.xpjuice=Erfahrungssaft
+
+# en: IV
+potion.potency.3=IV
+
+# en: VI
+potion.potency.5=VI
+
+# en: VII
+potion.potency.6=VII
+
+# en: VIII
+potion.potency.7=VIII
+
+# en: IX
+potion.potency.8=IX
+
+# en: General settings
+xreliquary.general=Allgemeine Einstellungen
+
+# en: Altar of Light
+xreliquary.general.block_settings.altar=Altar des Lichts
+
+# en: Maximum time variance in minutes
+xreliquary.general.block_settings.altar.maximumtimevarianceinminutes=Max. Zeitabweichung in Minuten
+
+# en: Output light level while active
+xreliquary.general.block_settings.altar.outputlightlevelwhileactive=Ausgegebene Lichtstufe, solange aktiv
+
+# en: Redstone cost
+xreliquary.general.block_settings.altar.redstonecost=Redstonekosten
+
+# en: Time in minutes
+xreliquary.general.block_settings.altar.timeinminutes=Zeit in Minuten
+
+# en: Cook time
+xreliquary.general.block_settings.apothecary_cauldron.cooktime=Garzeit
+
+# en: Glowstone limit
+xreliquary.general.block_settings.apothecary_cauldron.glowstonelimit=Glowstone-Grenze
+
+# en: Heat sources
+xreliquary.general.block_settings.apothecary_cauldron.heatsources=Hitzequellen
+
+# en: Redstone limit
+xreliquary.general.block_settings.apothecary_cauldron.redstonelimit=Redstone-Grenze
+
+# en: Apothecary Cauldron
+xreliquary.general.block_settings.apothecarycauldron=Apothekerkessel
+
+# en: Full potency range
+xreliquary.general.block_settings.fertile_lilypad.fullpotencyrange=Reichweite voller Wirkung
+
+# en: Seconds between growth ticks
+xreliquary.general.block_settings.fertile_lilypad.secondsbetweengrowthticks=Sekunden zwischen Wachstumsschritten
+
+# en: Tile range
+xreliquary.general.block_settings.fertile_lilypad.tilerange=Blockreichweite
+
+# en: Lilypad of Fertility
+xreliquary.general.block_settings.fertilelilypad=Seerosenblatt der Fruchtbarkeit
+
+# en: Can push projectiles
+xreliquary.general.block_settings.interdiction_torch.canpushprojectiles=Kann Geschosse wegstoßen
+
+# en: Entities that are banned from being pushed
+xreliquary.general.block_settings.interdiction_torch.pushableentitiesblacklist=Objekte, die nicht weggestoßen werden dürfen
+
+# en: Projectiles that are banned from being pushed
+xreliquary.general.block_settings.interdiction_torch.pushableprojectilesblacklist=Geschosse, die nicht weggestoßen werden dürfen
+
+# en: Push radius
+xreliquary.general.block_settings.interdiction_torch.pushradius=Stoßradius
+
+# en: Interdiction Torch
+xreliquary.general.block_settings.interdictiontorch=Bannfackel
+
+# en: Pedestal
+xreliquary.general.block_settings.pedestal=Sockel
+
+# en: Bucket wrapper cooldown
+xreliquary.general.block_settings.pedestal.bucketwrappercooldown=Abklingzeit der Eimer-Hülle
+
+# en: Bucket wrapper range
+xreliquary.general.block_settings.pedestal.bucketwrapperrange=Reichweite der Eimer-Hülle
+
+# en: Fishing Rod wrapper retract delay
+xreliquary.general.block_settings.pedestal.fishingwrapperretractdelay=Einholverzögerung der Angel-Hülle
+
+# en: Fishing Rod wrapper success rate
+xreliquary.general.block_settings.pedestal.fishingwrappersuccessrate=Erfolgsrate der Angel-Hülle
+
+# en: Melee wrapper cooldown
+xreliquary.general.block_settings.pedestal.meleewrappercooldown=Abklingzeit der Nahkampf-Hülle
+
+# en: Melee wrapper range
+xreliquary.general.block_settings.pedestal.meleewrapperrange=Reichweite der Nahkampf-Hülle
+
+# en: Redstone wrapper range
+xreliquary.general.block_settings.pedestal.redstonewrapperrange=Reichweite der Redstone-Hülle
+
+# en: Shears wrapper cooldown
+xreliquary.general.block_settings.pedestal.shearswrappercooldown=Abklingzeit der Scheren-Hülle
+
+# en: Shears wrapper range
+xreliquary.general.block_settings.pedestal.shearswrapperrange=Reichweite der Scheren-Hülle
+
+# en: Block settings
+xreliquary.general.blocks=Blockeinstellungen
+
+# en: Chest loot enabled
+xreliquary.general.chestlootenabled=Truhenbeute an
+
+# en: Drop crafting recipes enabled
+xreliquary.general.dropcraftingrecipesenabled=Rezepte für Beute an
+
+# en: Alkahestry Tome
+xreliquary.general.hud_positions.alkahestrytome=Foliant der Alkahestrie
+
+# en: Destruction Catalyst
+xreliquary.general.hud_positions.destructioncatalyst=Zerstörungskatalysator
+
+# en: Ender Staff
+xreliquary.general.hud_positions.enderstaff=Enderstab
+
+# en: Glacial Staff
+xreliquary.general.hud_positions.glacialstaff=Gletscherstab
+
+# en: Handgun
+xreliquary.general.hud_positions.handgun=Handfeuerwaffe
+
+# en: Harvest Rod
+xreliquary.general.hud_positions.harvestrod=Erntestab
+
+# en: Hero Medallion
+xreliquary.general.hud_positions.heromedallion=Heldenmedaillon
+
+# en: Ice Magus Rod
+xreliquary.general.hud_positions.icemagusrod=Stab des Eismagiers
+
+# en: Infernal Chalice
+xreliquary.general.hud_positions.infernalchalice=Höllischer Kelch
+
+# en: Midas Touchstone
+xreliquary.general.hud_positions.midastouchstone=Midas-Prüfstein
+
+# en: Mob Charm
+xreliquary.general.hud_positions.mobcharm=Kreaturentalisman
+
+# en: Pyromancer Staff
+xreliquary.general.hud_positions.pyromancerstaff=Stab des Pyromanten
+
+# en: Rending Gale
+xreliquary.general.hud_positions.rendinggale=Reißender Sturm
+
+# en: Sojouner Staff
+xreliquary.general.hud_positions.sojournerstaff=Wanderstab
+
+# en: Void Tear
+xreliquary.general.hud_positions.voidtear=Träne der Leere
+
+# en: HUD positions
+xreliquary.general.hudpositions=HUD-Positionen
+
+# en: Charge limit
+xreliquary.general.item_settings.alkahestry_tome.chargelimit=Ladungsgrenze
+
+# en: Alkahestry Tome
+xreliquary.general.item_settings.alkahestrytome=Foliant der Alkahestrie
+
+# en: Heal percentage of max life
+xreliquary.general.item_settings.angelheart_vial.healpercentageofmaxlife=Heilung in Prozent des maximalen Lebens
+
+# en: Remove negative status
+xreliquary.general.item_settings.angelheart_vial.removenegativestatus=Negative Wirkungen entfernen
+
+# en: Angelheart Vial
+xreliquary.general.item_settings.angelheartvial=Engelsherzphiole
+
+# en: Hunger cost in percent
+xreliquary.general.item_settings.angelic_feather.hungercostpercent=Hungerkosten in Prozent
+
+# en: Leaping potency
+xreliquary.general.item_settings.angelic_feather.leapingpotency=Sprungkraftstärke
+
+# en: Angelic Feather
+xreliquary.general.item_settings.angelicfeather=Engelsfeder
+
+# en: Centered explosion
+xreliquary.general.item_settings.destruction_catalyst.centeredexplosion=Zentrierte Explosion
+
+# en: Explosion radius
+xreliquary.general.item_settings.destruction_catalyst.explosionradius=Explosionsradius
+
+# en: Gunpowder cost
+xreliquary.general.item_settings.destruction_catalyst.gunpowdercost=Schwarzpulverkosten
+
+# en: Gunpowder limit
+xreliquary.general.item_settings.destruction_catalyst.gunpowderlimit=Schwarzpulver-Grenze
+
+# en: Gunpowder worth
+xreliquary.general.item_settings.destruction_catalyst.gunpowderworth=Schwarzpulverwert
+
+# en: Mundane blocks
+xreliquary.general.item_settings.destruction_catalyst.mundaneblocks=Gewöhnliche Blöcke
+
+# en: Perfect cube
+xreliquary.general.item_settings.destruction_catalyst.perfectcube=Perfekter Würfel
+
+# en: Destruction Catalyst
+xreliquary.general.item_settings.destructioncatalyst=Zerstörungskatalysator
+
+# en: Hunger satiation multiplier
+xreliquary.general.item_settings.emperor_chalice.hungersatiationmultiplier=Sättigungsfaktor
+
+# en: Emperor Chalice
+xreliquary.general.item_settings.emperorchalice=Kaiserkelch
+
+# en: Ender pearl cast cost
+xreliquary.general.item_settings.ender_staff.enderpearlcastcost=Enderperlenkosten pro Wurf
+
+# en: Ender pearl limit
+xreliquary.general.item_settings.ender_staff.enderpearllimit=Enderperlen-Grenze
+
+# en: Ender pearl node warp cost
+xreliquary.general.item_settings.ender_staff.enderpearlnodewarpcost=Enderperlenkosten pro Knotensprung
+
+# en: Ender pearl worth
+xreliquary.general.item_settings.ender_staff.enderpearlworth=Enderperlenwert
+
+# en: Node warp cast time
+xreliquary.general.item_settings.ender_staff.nodewarpcasttime=Wirkzeit des Knotensprungs
+
+# en: Ender Staff
+xreliquary.general.item_settings.enderstaff=Enderstab
+
+# en: Disable audio
+xreliquary.general.item_settings.fortune_coin.disableaudio=Ton aus
+
+# en: Range pull distance
+xreliquary.general.item_settings.fortune_coin.longrangepulldistance=Zugweite auf Entfernung
+
+# en: Standard pull distance
+xreliquary.general.item_settings.fortune_coin.standardpulldistance=Normale Zugweite
+
+# en: Fortune Coin
+xreliquary.general.item_settings.fortunecoin=Glücksmünze
+
+# en: Snowball cost
+xreliquary.general.item_settings.glacial_staff.snowballcost=Schneeballkosten
+
+# en: Snowball damage
+xreliquary.general.item_settings.glacial_staff.snowballdamage=Schneeballschaden
+
+# en: Damage bonus against fire immune mobs
+xreliquary.general.item_settings.glacial_staff.snowballdamagebonusblaze=Schadensbonus gegen feuerimmune Kreaturen
+
+# en: Snowball damage bonus against fire immune
+xreliquary.general.item_settings.glacial_staff.snowballdamagebonusfireimmune=Schneeball-Schadensbonus gegen Feuerimmune
+
+# en: Snowball limit
+xreliquary.general.item_settings.glacial_staff.snowballlimit=Schneeball-Grenze
+
+# en: Snowball worth
+xreliquary.general.item_settings.glacial_staff.snowballworth=Schneeballwert
+
+# en: Glacial Staff
+xreliquary.general.item_settings.glacialstaff=Gletscherstab
+
+# en: AOE cooldown ticks
+xreliquary.general.item_settings.harvest_rod.aoecooldown=Abklingzeit des Flächenangriffs (Ticks)
+
+# en: AOE radius
+xreliquary.general.item_settings.harvest_rod.aoeradius=Radius des Flächenangriffs
+
+# en: Bonemeal cost
+xreliquary.general.item_settings.harvest_rod.bonemealcost=Knochenmehlkosten
+
+# en: Bonemeal limit
+xreliquary.general.item_settings.harvest_rod.bonemeallimit=Knochenmehl-Grenze
+
+# en: Bonemeal luck percent chance
+xreliquary.general.item_settings.harvest_rod.bonemealluckpercentchance=Glückschance Knochenmehl in Prozent
+
+# en: Bonemeal luck rolls
+xreliquary.general.item_settings.harvest_rod.bonemealluckrolls=Glückswürfe Knochenmehl
+
+# en: Bonemeal worth
+xreliquary.general.item_settings.harvest_rod.bonemealworth=Knochenmehlwert
+
+# en: Max capacity per plantable
+xreliquary.general.item_settings.harvest_rod.maxcapacityperplantable=Max. Kapazität pro Pflanzbarem
+
+# en: Pedestal cooldown
+xreliquary.general.item_settings.harvest_rod.pedestalcooldown=Abklingzeit des Sockels
+
+# en: Pedestal range
+xreliquary.general.item_settings.harvest_rod.pedestalrange=Reichweite des Sockels
+
+# en: Harvest Rod
+xreliquary.general.item_settings.harvestrod=Erntestab
+
+# en: Experience dropped on ground
+xreliquary.general.item_settings.hero_medallion.experiencedrop=Erfahrung fällt auf den Boden
+
+# en: Experience level maximum
+xreliquary.general.item_settings.hero_medallion.experiencelevelmaximum=Erfahrungslevel höchstens
+
+# en: Experience level minimum
+xreliquary.general.item_settings.hero_medallion.experiencelevelminimum=Erfahrungslevel mindestens
+
+# en: Experience limit
+xreliquary.general.item_settings.hero_medallion.experiencelimit=Erfahrungsgrenze
+
+# en: Pedestal cooldown
+xreliquary.general.item_settings.hero_medallion.pedestalcooldown=Abklingzeit des Sockels
+
+# en: Pedestal range
+xreliquary.general.item_settings.hero_medallion.pedestalrange=Reichweite des Sockels
+
+# en: Pedestal repair step xp
+xreliquary.general.item_settings.hero_medallion.pedestalrepairstepxp=Erfahrung pro Reparaturschritt am Sockel
+
+# en: Hero Medallion
+xreliquary.general.item_settings.heromedallion=Heldenmedaillon
+
+# en: Snowball cost
+xreliquary.general.item_settings.ice_magus_rod.snowballcost=Schneeballkosten
+
+# en: Snowball damage
+xreliquary.general.item_settings.ice_magus_rod.snowballdamage=Schneeballschaden
+
+# en: Snowball damage bonus against blaze
+xreliquary.general.item_settings.ice_magus_rod.snowballdamagebonusblaze=Schneeball-Schadensbonus gegen Lohen
+
+# en: Snowball damage bonus against fire immune
+xreliquary.general.item_settings.ice_magus_rod.snowballdamagebonusfireimmune=Schneeball-Schadensbonus gegen Feuerimmune
+
+# en: Snowball limit
+xreliquary.general.item_settings.ice_magus_rod.snowballlimit=Schneeball-Grenze
+
+# en: Snowball worth
+xreliquary.general.item_settings.ice_magus_rod.snowballworth=Schneeballwert
+
+# en: Ice Magus Rod
+xreliquary.general.item_settings.icemagusrod=Stab des Eismagiers
+
+# en: Fluid limit
+xreliquary.general.item_settings.infernal_chalice.fluidlimit=Flüssigkeitsgrenze
+
+# en: Hunger cost in percent
+xreliquary.general.item_settings.infernal_chalice.hungercostpercent=Hungerkosten in Prozent
+
+# en: Hunger cost in percent
+xreliquary.general.item_settings.infernal_claws.hungercostpercent=Hungerkosten in Prozent
+
+# en: Absorb when created
+xreliquary.general.item_settings.infernal_tear.absorbwhencreated=Beim Herstellen aufnehmen
+
+# en: Infernal Chalice
+xreliquary.general.item_settings.infernalchalice=Höllischer Kelch
+
+# en: Infernal Claws
+xreliquary.general.item_settings.infernalclaws=Höllische Klauen
+
+# en: Infernal Tear
+xreliquary.general.item_settings.infernaltear=Höllische Träne
+
+# en: Hunger cost in percent
+xreliquary.general.item_settings.kraken_shell.hungercostpercent=Hungerkosten in Prozent
+
+# en: Kraken Shell
+xreliquary.general.item_settings.krakenshell=Krakenpanzer
+
+# en: Minimum light level
+xreliquary.general.item_settings.lantern_of_paranoia.minlightlevel=Min. Lichtstufe
+
+# en: Placement scan radius
+xreliquary.general.item_settings.lantern_of_paranoia.placementscanradius=Suchradius beim Platzieren
+
+# en: Lantern of Paranoia
+xreliquary.general.item_settings.lanternofparanoia=Laterne der Paranoia
+
+# en: Glowstone cost
+xreliquary.general.item_settings.midas_touchstone.glowstonecost=Glowstonekosten
+
+# en: Glowstone limit
+xreliquary.general.item_settings.midas_touchstone.glowstonelimit=Glowstone-Grenze
+
+# en: Glowstone worth
+xreliquary.general.item_settings.midas_touchstone.glowstoneworth=Glowstonewert
+
+# en: Gold items
+xreliquary.general.item_settings.midas_touchstone.golditems=Goldgegenstände
+
+# en: Midas Touchstone
+xreliquary.general.item_settings.midastouchstone=Midas-Prüfstein
+
+# en: Damage per kill
+xreliquary.general.item_settings.mob_charm.damageperkill=Schaden pro Tötung
+
+# en: Display position
+xreliquary.general.item_settings.mob_charm.displayposition=Anzeigeposition
+
+# en: Drop durability repair
+xreliquary.general.item_settings.mob_charm.dropdurabilityrepair=Haltbarkeitsreparatur pro Beute
+
+# en: Total durability
+xreliquary.general.item_settings.mob_charm.durability=Gesamthaltbarkeit
+
+# en: Keep almost destroyed charms displayed
+xreliquary.general.item_settings.mob_charm.keepalmostdestroyeddisplayed=Fast zerstörte Talismane weiter anzeigen
+
+# en: Max charms to display in HUD
+xreliquary.general.item_settings.mob_charm.maxcharmstodisplay=Max. Talismane im HUD
+
+# en: Mob Charm
+xreliquary.general.item_settings.mobcharm=Kreaturentalisman
+
+# en: Give temporary damage resistance
+xreliquary.general.item_settings.phoenix_down.givetemporarydamageresistance=Gibt vorübergehend Resistenz
+
+# en: Give temporary fire resistance
+xreliquary.general.item_settings.phoenix_down.givetemporaryfireresistanceiffiredamagekilledyou=Gibt vorübergehend Feuerresistenz
+
+# en: Give temporary regeneration
+xreliquary.general.item_settings.phoenix_down.givetemporaryregeneration=Gibt vorübergehend Regeneration
+
+# en: Give temporary water breathing
+xreliquary.general.item_settings.phoenix_down.givetemporarywaterbreathingifdrowningkilledyou=Gibt vorübergehend Unterwasseratmung
+
+# en: Heal percentage of max life
+xreliquary.general.item_settings.phoenix_down.healpercentageofmaxlife=Heilung in Prozent des maximalen Lebens
+
+# en: Hunger cost in percent
+xreliquary.general.item_settings.phoenix_down.hungercostpercent=Hungerkosten in Prozent
+
+# en: Leaping potency
+xreliquary.general.item_settings.phoenix_down.leapingpotency=Sprungkraftstärke
+
+# en: Remove negative status
+xreliquary.general.item_settings.phoenix_down.removenegativestatus=Negative Wirkungen entfernen
+
+# en: Phoenix Down
+xreliquary.general.item_settings.phoenixdown=Phönixdaune
+
+# en: Blaze absorb worth
+xreliquary.general.item_settings.pyromancer_staff.blazeabsorbworth=Wert beim Aufnehmen von Lohen
+
+# en: Blaze powder cost
+xreliquary.general.item_settings.pyromancer_staff.blazepowdercost=Lohenstaubkosten
+
+# en: Blaze powder limite
+xreliquary.general.item_settings.pyromancer_staff.blazepowderlimit=Lohenstaub-Grenze
+
+# en: Blaze powder worth
+xreliquary.general.item_settings.pyromancer_staff.blazepowderworth=Lohenstaubwert
+
+# en: Fire charge cost
+xreliquary.general.item_settings.pyromancer_staff.firechargecost=Feuerkugelkosten
+
+# en: Fire charge limit
+xreliquary.general.item_settings.pyromancer_staff.firechargelimit=Feuerkugel-Grenze
+
+# en: Fire charge worth
+xreliquary.general.item_settings.pyromancer_staff.firechargeworth=Feuerkugelwert
+
+# en: Ghast absorb worth
+xreliquary.general.item_settings.pyromancer_staff.ghastabsorbworth=Wert beim Aufnehmen von Ghasts
+
+# en: Pyromancer Staff
+xreliquary.general.item_settings.pyromancerstaff=Stab des Pyromanten
+
+# en: Block target range
+xreliquary.general.item_settings.rending_gale.blocktargetrange=Reichweite für Blockziele
+
+# en: Bolt charge cost
+xreliquary.general.item_settings.rending_gale.boltchargecost=Ladungskosten pro Blitz
+
+# en: Can push projectiles
+xreliquary.general.item_settings.rending_gale.canpushprojectiles=Kann Geschosse wegstoßen
+
+# en: Cast charge cost
+xreliquary.general.item_settings.rending_gale.castchargecost=Ladungskosten pro Zauber
+
+# en: Charge feather worth
+xreliquary.general.item_settings.rending_gale.chargefeatherworth=Wert einer Feder beim Laden
+
+# en: Charge limit
+xreliquary.general.item_settings.rending_gale.chargelimit=Ladungsgrenze
+
+# en: Pedestal cost per second
+xreliquary.general.item_settings.rending_gale.pedestalcostpersecond=Kosten des Sockels pro Sekunde
+
+# en: Pedestal flight range
+xreliquary.general.item_settings.rending_gale.pedestalflightrange=Flugreichweite des Sockels
+
+# en: Entities that are banned from being pushed
+xreliquary.general.item_settings.rending_gale.pushableentitiesblacklist=Objekte, die nicht weggestoßen werden dürfen
+
+# en: Projectiles that are banned from being pushed
+xreliquary.general.item_settings.rending_gale.pushableprojectilesblacklist=Geschosse, die nicht weggestoßen werden dürfen
+
+# en: Push/Pull radius
+xreliquary.general.item_settings.rending_gale.pushpullradius=Stoß-/Zugradius
+
+# en: Rending Gale
+xreliquary.general.item_settings.rendinggale=Reißender Sturm
+
+# en: Anger on steal failure
+xreliquary.general.item_settings.rod_of_lyssa.angeronstealfailure=Wütend bei misslungenem Diebstahl
+
+# en: Fail steal from vacant slots
+xreliquary.general.item_settings.rod_of_lyssa.failstealfromvacantslots=Diebstahl aus leeren Plätzen misslingt
+
+# en: Flat steal failure percent rate
+xreliquary.general.item_settings.rod_of_lyssa.flatstealfailurepercentrate=Feste Misserfolgsrate beim Diebstahl in Prozent
+
+# en: Level cap for leveled formula
+xreliquary.general.item_settings.rod_of_lyssa.levelcapforleveledformula=Stufengrenze für die gestufte Formel
+
+# en: Steal from vacant slots
+xreliquary.general.item_settings.rod_of_lyssa.stealfromvacantslots=Aus leeren Plätzen stehlen
+
+# en: Use leveled failure rate
+xreliquary.general.item_settings.rod_of_lyssa.useleveledfailurerate=Gestufte Misserfolgsrate nutzen
+
+# en: Rod of Lyssa
+xreliquary.general.item_settings.rodoflyssa=Stab der Lyssa
+
+# en: Entities that are banned from being hunted
+xreliquary.general.item_settings.seeker_shot.huntableentitiesblacklist=Objekte, die nicht gejagt werden dürfen
+
+# en: Seeker Shot
+xreliquary.general.item_settings.seekershot=Suchschuss
+
+# en: Max capacity per type
+xreliquary.general.item_settings.sojourner_staff.maxcapacityperitemtype=Max. Kapazität pro Art
+
+# en: Max range
+xreliquary.general.item_settings.sojourner_staff.maxrange=Max. Reichweite
+
+# en: Tile per cost multiplier
+xreliquary.general.item_settings.sojourner_staff.tilepercostmultiplier=Blöcke pro Kostenfaktor
+
+# en: Torches
+xreliquary.general.item_settings.sojourner_staff.torches=Fackeln
+
+# en: Sojourner Staff
+xreliquary.general.item_settings.sojournerstaff=Wanderstab
+
+# en: Max light level
+xreliquary.general.item_settings.twilight_cloak.maxlightlevel=Max. Lichtstufe
+
+# en: Twilight Cloak
+xreliquary.general.item_settings.twilightcloak=Zwielichtumhang
+
+# en: Absorb when created
+xreliquary.general.item_settings.void_tear.absorbwhencreated=Beim Herstellen aufnehmen
+
+# en: Item limit
+xreliquary.general.item_settings.void_tear.itemlimit=Gegenstandsgrenze
+
+# en: Void Tear
+xreliquary.general.item_settings.voidtear=Träne der Leere
+
+# en: Item settings
+xreliquary.general.items=Gegenstandseinstellungen
+
+# en: Mob drops enabled
+xreliquary.general.mobdropsenabled=Kreaturenbeute an
+
+# en: Potions
+xreliquary.general.potions=Tränke
+
+# en: Different durations
+xreliquary.general.potions.differentdurations=Verschiedene Wirkdauern
+
+# en: Max effect count
+xreliquary.general.potions.maxeffectcount=Max. Anzahl Wirkungen
+
+# en: Potion ingredients
+xreliquary.general.potions.potionmap=Trankzutaten
+
+# en: Redstone and Glowstone
+xreliquary.general.potions.redstoneandglowstone=Redstone und Glowstone
+
+# en: Three ingredients
+xreliquary.general.potions.threeingredients=Drei Zutaten
+
+# en: Shift for more waila info
+xreliquary.general.wailashiftforinfo=Shift für mehr WAILA-Infos
+
+# en: Tome of Alkahestry
+xreliquary.item.alkahestry_tome.name=Foliant der Alkahestrie
+
+# en: Uses its charge to duplicate items.
+xreliquary.item.alkahestry_tome.tooltip=Vervielfältigt Gegenstände mit seiner Ladung.
+
+# en: Angelheart Vial
+xreliquary.item.angelheart_vial.name=Engelsherzphiole
+
+# en: Resurrects you;once and breaks.
+xreliquary.item.angelheart_vial.tooltip=Belebt dich;einmal wieder und zerbricht.
+
+# en: Angelic Feather
+xreliquary.item.angelic_feather.name=Engelsfeder
+
+# en: Aphrodite's Serum
+xreliquary.item.attraction_potion.name=Aphrodites Serum
+
+# en: Makes animals mate.
+xreliquary.item.attraction_potion.tooltip=Lässt Tiere sich paaren.
+
+# en: Empty Casing
+xreliquary.item.bullet_0.name=Leere Hülse
+
+# en: Neutral Shot
+xreliquary.item.bullet_1.name=Neutraler Schuss
+
+# en: Exorcism Shot
+xreliquary.item.bullet_2.name=Exorzismusschuss
+
+# en: Effective vs. undead.
+xreliquary.item.bullet_2.tooltip=Wirksam gegen Untote.
+
+# en: Blaze Shot
+xreliquary.item.bullet_3.name=Lohenschuss
+
+# en: Deals only fire damage.
+xreliquary.item.bullet_3.tooltip=Macht nur Feuerschaden.
+
+# en: Ender Shot
+xreliquary.item.bullet_4.name=Enderschuss
+
+# en: Pierce enemies, seek targets.
+xreliquary.item.bullet_4.tooltip=Durchbohrt Gegner, sucht Ziele.
+
+# en: Concussive Shot
+xreliquary.item.bullet_5.name=Erschütterungsschuss
+
+# en: Small area damage.
+xreliquary.item.bullet_5.tooltip=Schaden in kleinem Bereich.
+
+# en: Buster Shot
+xreliquary.item.bullet_6.name=Sprengschuss
+
+# en: Large area damage.
+xreliquary.item.bullet_6.tooltip=Schaden in großem Bereich.
+
+# en: Seeker Shot
+xreliquary.item.bullet_7.name=Suchschuss
+
+# en: Seeks its targets.
+xreliquary.item.bullet_7.tooltip=Sucht seine Ziele.
+
+# en: Sand Shot
+xreliquary.item.bullet_8.name=Sandschuss
+
+# en: Blinds target,;irritates creepers.
+xreliquary.item.bullet_8.tooltip=Blendet das Ziel,;reizt Creeper.
+
+# en: Storm Shot
+xreliquary.item.bullet_9.name=Sturmschuss
+
+# en: Stronger during storms,;charges creepers.
+xreliquary.item.bullet_9.tooltip=Stärker bei Gewitter,;lädt Creeper auf.
+
+# en: Destruction Catalyst
+xreliquary.item.destruction_catalyst.name=Zerstörungskatalysator
+
+# en: Consumes gunpowder to destroy blocks
+xreliquary.item.destruction_catalyst.tooltip=Verbraucht Schwarzpulver, um Blöcke zu zerstören
+
+# en: {{!colors.yellow}}Charge: {{charge}}
+xreliquary.item.destruction_catalyst.tooltip2={{!colors.yellow}}Ladung: {{charge}}
+
+# en: Elsewhere Flask
+xreliquary.item.elsewhere_flask.name=Anderswo-Flasche
+
+# en: Imbibe potions within it simultaneously.{{contents}}
+xreliquary.item.elsewhere_flask.tooltip=Trinke die Tränke darin gleichzeitig.{{contents}}
+
+# en: Emperor's Chalice
+xreliquary.item.emperor_chalice.name=Kelch des Kaisers
+
+# en: An infinite water bucket
+xreliquary.item.emperor_chalice.tooltip=Ein unendlicher Wassereimer
+
+# en: Ender Staff
+xreliquary.item.ender_staff.name=Enderstab
+
+# en: Uses ender pearls to let player teleport around
+xreliquary.item.ender_staff.tooltip=Lässt den Spieler mit Enderperlen teleportieren
+
+# en: Fertile Potion
+xreliquary.item.fertile_potion.name=Fruchtbarkeitstrank
+
+# en: Causes plants to grow.
+xreliquary.item.fertile_potion.tooltip=Lässt Pflanzen wachsen.
+
+# en: Coin of Fortune
+xreliquary.item.fortune_coin.name=Glücksmünze
+
+# en: Draws in items and XP
+xreliquary.item.fortune_coin.tooltip=Zieht Gegenstände und Erfahrung an
+
+# en: Glacial Staff
+xreliquary.item.glacial_staff.name=Gletscherstab
+
+# en: {{!colors.blue}}Charge: {{charge}}
+xreliquary.item.glacial_staff.tooltip2={{!colors.blue}}Ladung: {{charge}}
+
+# en: Glowing Bread
+xreliquary.item.glowing_bread.name=Leuchtendes Brot
+
+# en: Completely restores hunger.
+xreliquary.item.glowing_bread.tooltip=Stellt den Hunger vollständig wieder her.
+
+# en: Glowing Water
+xreliquary.item.glowing_water.name=Leuchtendes Wasser
+
+# en: Harms undead enemies.
+xreliquary.item.glowing_water.tooltip=Schadet untoten Gegnern.
+
+# en: Grip Assembly
+xreliquary.item.gun_part_0.name=Griffbaugruppe
+
+# en: Handgun part
+xreliquary.item.gun_part_0.tooltip=Teil der Handfeuerwaffe
+
+# en: Barrel Assembly
+xreliquary.item.gun_part_1.name=Laufbaugruppe
+
+# en: Handgun part
+xreliquary.item.gun_part_1.tooltip=Teil der Handfeuerwaffe
+
+# en: Hammer Assembly
+xreliquary.item.gun_part_2.name=Hahnbaugruppe
+
+# en: Handgun part
+xreliquary.item.gun_part_2.tooltip=Teil der Handfeuerwaffe
+
+# en: Hunter's Handgun
+xreliquary.item.handgun.name=Handfeuerwaffe des Jägers
+
+# en: {{count}} x {{type}}
+xreliquary.item.handgun.tooltip2={{count}} x {{type}}
+
+# en: {{!colors.green}}Harvest Rod
+xreliquary.item.harvest_rod.name={{!colors.green}}Erntestab
+
+# en: {{!colors.green}}Bonemeal charge: {{charge}}
+xreliquary.item.harvest_rod.tooltip2={{!colors.green}}Knochenmehl-Ladung: {{charge}}
+
+# en: {{!colors.green}}{{plantable}}: {{charge}}
+xreliquary.item.harvest_rod.tooltip3={{!colors.green}}{{plantable}}: {{charge}}
+
+# en: Hero's Medallion
+xreliquary.item.hero_medallion.name=Medaillon des Helden
+
+# en: {{!colors.green}}Levels: {{levels}} + Partial experience: {{experience}}
+xreliquary.item.hero_medallion.tooltip2={{!colors.green}}Level: {{levels}} + Teilerfahrung: {{experience}}
+
+# en: Holy Hand Grenade
+xreliquary.item.holy_hand_grenade.name=Heilige Handgranate
+
+# en: Ice Magus Rod
+xreliquary.item.ice_magus_rod.name=Stab des Eismagiers
+
+# en: Lobs harmful snowballs.
+xreliquary.item.ice_magus_rod.tooltip=Wirft schädliche Schneebälle.
+
+# en: {{!colors.blue}}Charge: {{charge}}
+xreliquary.item.ice_magus_rod.tooltip2={{!colors.blue}}Ladung: {{charge}}
+
+# en: Infernal Chalice
+xreliquary.item.infernal_chalice.name=Höllischer Kelch
+
+# en: Stores lava and protects you from lava damage
+xreliquary.item.infernal_chalice.tooltip=Speichert Lava und schützt vor Lavaschaden
+
+# en: {{!colors.red}}Holds {{amount}} mB of Lava
+xreliquary.item.infernal_chalice.tooltip2={{!colors.red}}Enthält {{amount}} mB Lava
+
+# en: {{!colors.red}}Infernal Claws
+xreliquary.item.infernal_claws.name={{!colors.red}}Höllische Klauen
+
+# en: Absorbs fire damage at;the expense of hunger.
+xreliquary.item.infernal_claws.tooltip=Fängt Feuerschaden ab;auf Kosten von Hunger.
+
+# en: {{!colors.red}}Infernal Tear
+xreliquary.item.infernal_tear.name={{!colors.red}}Höllische Träne
+
+# en: Burns items into experience.
+xreliquary.item.infernal_tear.tooltip=Verbrennt Gegenstände zu Erfahrung.
+
+# en: Kraken Shell
+xreliquary.item.kraken_shell.name=Krakenpanzer
+
+# en: Absorbs drowning damage;at the expense of hunger.
+xreliquary.item.kraken_shell.tooltip=Fängt Ertrinkungsschaden ab;auf Kosten von Hunger.
+
+# en: {{!colors.yellow}}Lantern Of Paranoia
+xreliquary.item.lantern_of_paranoia.name={{!colors.yellow}}Laterne der Paranoia
+
+# en: Empty Magazine
+xreliquary.item.magazine_0.name=Leeres Magazin
+
+# en: Neutral Magazine
+xreliquary.item.magazine_1.name=Neutrales Magazin
+
+# en: Exorcism Magazine
+xreliquary.item.magazine_2.name=Exorzismusmagazin
+
+# en: Blaze Magazine
+xreliquary.item.magazine_3.name=Lohenmagazin
+
+# en: Ender Magazine
+xreliquary.item.magazine_4.name=Endermagazin
+
+# en: Concussive Magazine
+xreliquary.item.magazine_5.name=Erschütterungsmagazin
+
+# en: Buster Magazine
+xreliquary.item.magazine_6.name=Sprengmagazin
+
+# en: Seeker Magazine
+xreliquary.item.magazine_7.name=Suchmagazin
+
+# en: Sand Magazine
+xreliquary.item.magazine_8.name=Sandmagazin
+
+# en: Storm Magazine
+xreliquary.item.magazine_9.name=Sturmmagazin
+
+# en: Magicbane
+xreliquary.item.magicbane.name=Magiebann
+
+# en: Increases its strength;with each enchantment.
+xreliquary.item.magicbane.tooltip=Wird stärker;mit jeder Verzauberung.
+
+# en: Cross of Mercy
+xreliquary.item.mercy_cross.name=Kreuz der Gnade
+
+# en: Deals extra damage;to undead creatures.
+xreliquary.item.mercy_cross.tooltip=Macht zusätzlichen Schaden;bei Untoten.
+
+# en: Touchstone of Midas
+xreliquary.item.midas_touchstone.name=Prüfstein des Midas
+
+# en: Repairs gold items
+xreliquary.item.midas_touchstone.tooltip=Repariert Goldgegenstände
+
+# en: {{!colors.yellow}}Charge: {{charge}}
+xreliquary.item.midas_touchstone.tooltip2={{!colors.yellow}}Ladung: {{charge}}
+
+# en: {{!colors.light_green}}Zombie Charm
+xreliquary.item.mob_charm_0.name={{!colors.light_green}}Zombietalisman
+
+# en: Zombies can't see you with this.
+xreliquary.item.mob_charm_0.tooltip=Zombies können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Skeleton Charm
+xreliquary.item.mob_charm_1.name={{!colors.light_green}}Skeletttalisman
+
+# en: Skeletons can't see you with this.
+xreliquary.item.mob_charm_1.tooltip=Skelette können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Slime Charm
+xreliquary.item.mob_charm_10.name={{!colors.light_green}}Schleimtalisman
+
+# en: Slimes can't see you with this.
+xreliquary.item.mob_charm_10.tooltip=Schleime können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Magma Cube Charm
+xreliquary.item.mob_charm_11.name={{!colors.light_green}}Magmawürfeltalisman
+
+# en: Magma Cubes can't see you with this.
+xreliquary.item.mob_charm_11.tooltip=Magmawürfel können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Blaze Charm
+xreliquary.item.mob_charm_12.name={{!colors.light_green}}Lohentalisman
+
+# en: Blazes can't see you with this.
+xreliquary.item.mob_charm_12.tooltip=Lohen können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Guardian Charm
+xreliquary.item.mob_charm_13.name={{!colors.light_green}}Wächtertalisman
+
+# en: Guardians can't see you with this.
+xreliquary.item.mob_charm_13.tooltip=Wächter können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Wither Skeleton Charm
+xreliquary.item.mob_charm_2.name={{!colors.light_green}}Witherskeletttalisman
+
+# en: Wither skeletons can't see you with this.
+xreliquary.item.mob_charm_2.tooltip=Witherskelette können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Creeper Charm
+xreliquary.item.mob_charm_3.name={{!colors.light_green}}Creepertalisman
+
+# en: Creepers can't see you with this.
+xreliquary.item.mob_charm_3.tooltip=Creeper können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Witch Charm
+xreliquary.item.mob_charm_4.name={{!colors.light_green}}Hexentalisman
+
+# en: Witches can't see you with this.
+xreliquary.item.mob_charm_4.tooltip=Hexen können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Zombie Pigman Charm
+xreliquary.item.mob_charm_5.name={{!colors.light_green}}Schweinezombietalisman
+
+# en: Zombie Pigmen can't see you with this.
+xreliquary.item.mob_charm_5.tooltip=Schweinezombies können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Cave Spider Charm
+xreliquary.item.mob_charm_6.name={{!colors.light_green}}Höhlenspinnentalisman
+
+# en: Cave Spiders can't see you with this.
+xreliquary.item.mob_charm_6.tooltip=Höhlenspinnen können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Spider Charm
+xreliquary.item.mob_charm_7.name={{!colors.light_green}}Spinnentalisman
+
+# en: Spiders can't see you with this.
+xreliquary.item.mob_charm_7.tooltip=Spinnen können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Enderman Charm
+xreliquary.item.mob_charm_8.name={{!colors.light_green}}Endermantalisman
+
+# en: Endermen can't see you with this.
+xreliquary.item.mob_charm_8.tooltip=Endermen können dich damit nicht sehen.
+
+# en: {{!colors.light_green}}Ghast Charm
+xreliquary.item.mob_charm_9.name={{!colors.light_green}}Ghasttalisman
+
+# en: Ghasts can't see you with this.
+xreliquary.item.mob_charm_9.tooltip=Ghasts können dich damit nicht sehen.
+
+# en: Charm Belt
+xreliquary.item.mob_charm_belt.name=Talismangürtel
+
+# en: Holds all the mob charms
+xreliquary.item.mob_charm_belt.tooltip=Fasst alle Kreaturentalismane
+
+# en: {{!colors.light_green}}Zombie Charm Fragment
+xreliquary.item.mob_charm_fragment_0.name={{!colors.light_green}}Zombietalisman-Fragment
+
+# en: {{!colors.light_green}}Skeleton Charm Fragment
+xreliquary.item.mob_charm_fragment_1.name={{!colors.light_green}}Skeletttalisman-Fragment
+
+# en: {{!colors.light_green}}Slime Charm Fragment
+xreliquary.item.mob_charm_fragment_10.name={{!colors.light_green}}Schleimtalisman-Fragment
+
+# en: {{!colors.light_green}}Magma Cube Charm Fragment
+xreliquary.item.mob_charm_fragment_11.name={{!colors.light_green}}Magmawürfeltalisman-Fragment
+
+# en: {{!colors.light_green}}Blaze Charm Fragment
+xreliquary.item.mob_charm_fragment_12.name={{!colors.light_green}}Lohentalisman-Fragment
+
+# en: {{!colors.light_green}}Guardian Charm Fragment
+xreliquary.item.mob_charm_fragment_13.name={{!colors.light_green}}Wächtertalisman-Fragment
+
+# en: {{!colors.light_green}}Wither Skeleton Charm Fragment
+xreliquary.item.mob_charm_fragment_2.name={{!colors.light_green}}Witherskeletttalisman-Fragment
+
+# en: {{!colors.light_green}}Creeper Charm Fragment
+xreliquary.item.mob_charm_fragment_3.name={{!colors.light_green}}Creepertalisman-Fragment
+
+# en: {{!colors.light_green}}Witch Charm Fragment
+xreliquary.item.mob_charm_fragment_4.name={{!colors.light_green}}Hexentalisman-Fragment
+
+# en: {{!colors.light_green}}Zombie Pigman Charm Fragment
+xreliquary.item.mob_charm_fragment_5.name={{!colors.light_green}}Schweinezombietalisman-Fragment
+
+# en: {{!colors.light_green}}Cave Spider Charm Fragment
+xreliquary.item.mob_charm_fragment_6.name={{!colors.light_green}}Höhlenspinnentalisman-Fragment
+
+# en: {{!colors.light_green}}Spider Charm Fragment
+xreliquary.item.mob_charm_fragment_7.name={{!colors.light_green}}Spinnentalisman-Fragment
+
+# en: {{!colors.light_green}}Enderman Charm Fragment
+xreliquary.item.mob_charm_fragment_8.name={{!colors.light_green}}Endermantalisman-Fragment
+
+# en: {{!colors.light_green}}Ghast Charm Fragment
+xreliquary.item.mob_charm_fragment_9.name={{!colors.light_green}}Ghasttalisman-Fragment
+
+# en: Rib Bone
+xreliquary.item.mob_ingredient_0.name=Rippenknochen
+
+# en: Skeleton drop
+xreliquary.item.mob_ingredient_0.tooltip=Beute von Skeletten
+
+# en: Withered Rib
+xreliquary.item.mob_ingredient_1.name=Verdorrte Rippe
+
+# en: Wither Skeleton drop
+xreliquary.item.mob_ingredient_1.tooltip=Beute von Witherskeletten
+
+# en: Frozen Core
+xreliquary.item.mob_ingredient_10.name=Gefrorener Kern
+
+# en: Snowman drop
+xreliquary.item.mob_ingredient_10.tooltip=Beute von Schneemännern
+
+# en: Nebulous Heart
+xreliquary.item.mob_ingredient_11.name=Nebelherz
+
+# en: Enderman drop
+xreliquary.item.mob_ingredient_11.tooltip=Beute von Endermen
+
+# en: Squid Beak
+xreliquary.item.mob_ingredient_12.name=Tintenfischschnabel
+
+# en: Squid drop
+xreliquary.item.mob_ingredient_12.tooltip=Beute von Tintenfischen
+
+# en: Infernal Claw
+xreliquary.item.mob_ingredient_13.name=Höllische Klaue
+
+# en: Crafting ingredient
+xreliquary.item.mob_ingredient_13.tooltip=Herstellungszutat
+
+# en: Kraken Shell Fragment
+xreliquary.item.mob_ingredient_14.name=Krakenpanzerstück
+
+# en: Crafting ingredient
+xreliquary.item.mob_ingredient_14.tooltip=Herstellungszutat
+
+# en: Crimson Cloth
+xreliquary.item.mob_ingredient_15.name=Karmesinstoff
+
+# en: Crafting ingredient
+xreliquary.item.mob_ingredient_15.tooltip=Herstellungszutat
+
+# en: Guardian Spike
+xreliquary.item.mob_ingredient_16.name=Wächterstachel
+
+# en: Guardian drop
+xreliquary.item.mob_ingredient_16.tooltip=Beute von Wächtern
+
+# en: Chelicerae
+xreliquary.item.mob_ingredient_2.name=Cheliceren
+
+# en: Spider drop
+xreliquary.item.mob_ingredient_2.tooltip=Beute von Spinnen
+
+# en: Catalyzing Gland
+xreliquary.item.mob_ingredient_3.name=Katalysierende Drüse
+
+# en: Creeper/Ghast drop
+xreliquary.item.mob_ingredient_3.tooltip=Beute von Creepern/Ghasts
+
+# en: Slime Pearl
+xreliquary.item.mob_ingredient_4.name=Schleimperle
+
+# en: Slime drop
+xreliquary.item.mob_ingredient_4.tooltip=Beute von Schleimen
+
+# en: Bat Wing
+xreliquary.item.mob_ingredient_5.name=Fledermausflügel
+
+# en: Bat drop
+xreliquary.item.mob_ingredient_5.tooltip=Beute von Fledermäusen
+
+# en: Zombie Heart
+xreliquary.item.mob_ingredient_6.name=Zombieherz
+
+# en: Zombie/Pigman drop
+xreliquary.item.mob_ingredient_6.tooltip=Beute von Zombies/Schweinezombies
+
+# en: Molten Core
+xreliquary.item.mob_ingredient_7.name=Geschmolzener Kern
+
+# en: Blaze/Magma Cube drop
+xreliquary.item.mob_ingredient_7.tooltip=Beute von Lohen/Magmawürfeln
+
+# en: Eye of the Storm
+xreliquary.item.mob_ingredient_8.name=Auge des Sturms
+
+# en: Charged Creeper drop
+xreliquary.item.mob_ingredient_8.tooltip=Beute von geladenen Creepern
+
+# en: Fertile Essence
+xreliquary.item.mob_ingredient_9.name=Fruchtbare Essenz
+
+# en: Crafting ingredient
+xreliquary.item.mob_ingredient_9.tooltip=Herstellungszutat
+
+# en: Phoenix Down
+xreliquary.item.phoenix_down.name=Phönixdaune
+
+# en: Condensed Potion
+xreliquary.item.potion.name=Verdichteter Trank
+
+# en: Effects:;{{effects}}
+xreliquary.item.potion.tooltip=Wirkungen:;{{effects}}
+
+# en: Condensed Potion Vial
+xreliquary.item.potion_empty.name=Phiole mit verdichtetem Trank
+
+# en: Potion Essence
+xreliquary.item.potion_essence.name=Trankessenz
+
+# en: Effects:;{{effects}}
+xreliquary.item.potion_essence.tooltip=Wirkungen:;{{effects}}
+
+# en: Lingering Condensed Potion
+xreliquary.item.potion_lingering.name=Verweilender verdichteter Trank
+
+# en: Splash Condensed Potion
+xreliquary.item.potion_splash.name=Verdichteter Wurftrank
+
+# en: {{!colors.red}}Pyromancer's Staff
+xreliquary.item.pyromancer_staff.name={{!colors.red}}Stab des Pyromanten
+
+# en: {{!colors.yellow}}Rending Gale
+xreliquary.item.rending_gale.name={{!colors.yellow}}Reißender Sturm
+
+# en: {{!colors.yellow}}Charge: {{charge}}
+xreliquary.item.rending_gale.tooltip2={{!colors.yellow}}Ladung: {{charge}}
+
+# en: Rod of Lyssa
+xreliquary.item.rod_of_lyssa.name=Stab der Lyssa
+
+# en: Salamander's Eye
+xreliquary.item.salamander_eye.name=Salamanderauge
+
+# en: {{!colors.green}}Serpent Staff
+xreliquary.item.serpent_staff.name={{!colors.green}}Schlangenstab
+
+# en: Shears of Winter
+xreliquary.item.shears_of_winter.name=Schere des Winters
+
+# en: Sojourner's Staff
+xreliquary.item.sojourner_staff.name=Stab des Wanderers
+
+# en: Tipped Arrow
+xreliquary.item.tipped_arrow.name=Getränkter Pfeil
+
+# en: Twilight Cloak
+xreliquary.item.twilight_cloak.name=Zwielichtumhang
+
+# en: Makes you invisible in darkness.
+xreliquary.item.twilight_cloak.tooltip=Macht dich in der Dunkelheit unsichtbar.
+
+# en: FILL
+xreliquary.item.void_tear.mode.full_inventory=FÜLLEN
+
+# en: EMPTY
+xreliquary.item.void_tear.mode.no_refill=LEER
+
+# en: STACK
+xreliquary.item.void_tear.mode.one_stack=STAPEL
+
+# en: Void Tear
+xreliquary.item.void_tear.name=Träne der Leere
+
+# en: Keeps almost unlimited amount of one item type
+xreliquary.item.void_tear.tooltip=Fasst fast unbegrenzt viel von einer Gegenstandsart
+
+# en: Empty Void Tear
+xreliquary.item.void_tear_empty.name=Leere Träne der Leere
+
+# en: {{!colors.yellow}}Witch Hat
+xreliquary.item.witch_hat.name={{!colors.yellow}}Hexenhut
+
+# en: Witherless Rose
+xreliquary.item.witherless_rose.name=Witherlose Rose
+
+# en: Basic shots enhanced with potion effect.
+xreliquary.jei.descriptions.bullet1_potion=Einfache Schüsse mit Trankwirkung.
+
+# en: Fertile potion applies bonemeal effect where it lands.
+xreliquary.jei.descriptions.fertile_potion=Der Fruchtbarkeitstrank wirkt beim Aufprall wie Knochenmehl.
+
+# en: Absorbs fire (not lava) damage for hunger.
+xreliquary.jei.descriptions.infernal_claws=Fängt Feuerschaden (keinen Lavaschaden) gegen Hunger ab.
+
+# en: Absorbs drowning damage in exchange for hunger.
+xreliquary.jei.descriptions.kraken_shell=Fängt Ertrinkungsschaden gegen Hunger ab.
+
+# en: Empty magazine.
+xreliquary.jei.descriptions.magazine0=Leeres Magazin.
+
+# en: Magazine filled with neutral shots.
+xreliquary.jei.descriptions.magazine1=Magazin voller neutraler Schüsse.
+
+# en: Magazine filled with exorcism shots.
+xreliquary.jei.descriptions.magazine2=Magazin voller Exorzismusschüsse.
+
+# en: Magazine filled with blaze shots.
+xreliquary.jei.descriptions.magazine3=Magazin voller Lohenschüsse.
+
+# en: Magazine filled with ender shots.
+xreliquary.jei.descriptions.magazine4=Magazin voller Enderschüsse.
+
+# en: Magazine filled with concussive shots.
+xreliquary.jei.descriptions.magazine5=Magazin voller Erschütterungsschüsse.
+
+# en: Magazine filled with buster shots.
+xreliquary.jei.descriptions.magazine6=Magazin voller Sprengschüsse.
+
+# en: Magazine filled with seeker shots.
+xreliquary.jei.descriptions.magazine7=Magazin voller Suchschüsse.
+
+# en: Magazine filled with sand shots.
+xreliquary.jei.descriptions.magazine8=Magazin voller Sandschüsse.
+
+# en: Magazine filled with storm shots.
+xreliquary.jei.descriptions.magazine9=Magazin voller Sturmschüsse.
+
+# en: Alkahestry Tome Charging
+xreliquary.jei.recipe.alkahest_charging=Laden des Folianten der Alkahestrie
+
+# en: Alkahestry Tome Crafting
+xreliquary.jei.recipe.alkahest_crafting=Herstellen mit dem Folianten der Alkahestrie
+
+# en: Apothecary Cauldron
+xreliquary.jei.recipe.cauldron=Apothekerkessel
+
+# en: Apothecary Cauldron
+xreliquary.jei.recipe.cauldron_splash=Apothekerkessel
+
+# en: Apothecary Mortar
+xreliquary.jei.recipe.mortar=Apothekermörser
+
+# en: Reliquary
+xreliquary.keybind.category=Reliquary
+
+# en: Enable/Disable Fortune Coin
+xreliquary.keybind.fortune_coin=Glücksmünze ein-/ausschalten
+
+# en: Cure
+xreliquary.potion.cure=Heilung
+
+# en: Flight
+xreliquary.potion.flight=Flug
+
+# en: Altar of Light
+xreliquary.tile.altar.name=Altar des Lichts
+
+# en: Feed it redstone and;it will grow glowstone.
+xreliquary.tile.altar.tooltip=Füttere ihn mit Redstone und;es wächst Glowstone.
+
+# en: Altar of Light
+xreliquary.tile.altar_idle.name=Altar des Lichts
+
+# en: Feed it redstone and;it will grow glowstone.
+xreliquary.tile.altar_idle.tooltip=Füttere ihn mit Redstone und;es wächst Glowstone.
+
+# en: Apothecary Cauldron
+xreliquary.tile.apothecary_cauldron.name=Apothekerkessel
+
+# en: Used to brew potions;from potion essence.
+xreliquary.tile.apothecary_cauldron.tooltip=Zum Brauen von Tränken;aus Trankessenz.
+
+# en: Apothecary Mortar
+xreliquary.tile.apothecary_mortar.name=Apothekermörser
+
+# en: Used to grind ingredients;into potion essence.
+xreliquary.tile.apothecary_mortar.tooltip=Zum Mahlen von Zutaten;zu Trankessenz.
+
+# en: Lilypad of Fertility
+xreliquary.tile.fertile_lilypad.name=Seerosenblatt der Fruchtbarkeit
+
+# en: Speeds up growth of crops
+xreliquary.tile.fertile_lilypad.tooltip=Beschleunigt das Wachstum von Feldfrüchten
+
+# en: {{!colors.yellow}}Interdiction Torch
+xreliquary.tile.interdiction_torch.name={{!colors.yellow}}Bannfackel
+
+# en: Repels creatures and projectiles.
+xreliquary.tile.interdiction_torch.tooltip=Stößt Kreaturen und Geschosse ab.
+
+# en: Pedestal
+xreliquary.tile.pedestal.name=Sockel
+
+# en: Automates stuff and things placed in it
+xreliquary.tile.pedestal.tooltip=Automatisiert Dinge, die man hineinlegt
+
+# en: Pedestal (Display only)
+xreliquary.tile.pedestal_passive.name=Sockel (nur zur Anzeige)
+
+# en: Used as a fancy display of items
+xreliquary.tile.pedestal_passive.tooltip=Zum schicken Ausstellen von Gegenständen
+
+# en: Wraith Node
+xreliquary.tile.wraith_node.name=Geisterknoten
+
+# en: Reliquary settings
+xreliquary.title1=Reliquary-Einstellungen
+
+# en: {{!colors.purple}}Automagically absorbs {{item}}{{!colors.purple}}.
+xreliquary.tooltip.absorb_active={{!colors.purple}}Nimmt automagisch {{item}}{{!colors.purple}} auf.
+
+# en: Right-Click to remove item association
+xreliquary.tooltip.infernal_tear.absorb_unset=Rechtsklick entfernt die Gegenstandsbindung
+
+# en: Hold Shift for more info
+xreliquary.tooltip.shift_for_more_info=Shift halten für mehr Infos
+
+# en: Currently holds {{!colors.yellow}}{{item}}{{!colors.light_gray}}.
+xreliquary.tooltip.tear=Enthält gerade {{!colors.yellow}}{{item}}{{!colors.light_gray}}.
+
+# en: Active
+xreliquary.waila.xreliquary.altar.active=Aktiv
+
+# en: Inactive
+xreliquary.waila.xreliquary.altar.inactive=Inaktiv
+
+# en: Time remaining: %s
+xreliquary.waila.xreliquary.altar.time_remaining=Verbleibende Zeit: %s
+
+# en: Lingering potion
+xreliquary.waila.xreliquary.cauldron.lingering=Verweiltrank
+
+# en: Missing Gunpowder
+xreliquary.waila.xreliquary.cauldron.missing_gunpowder=Schwarzpulver fehlt
+
+# en: Missing Nether Wart
+xreliquary.waila.xreliquary.cauldron.missing_netherwart=Netherwarze fehlt
+
+# en: Potion
+xreliquary.waila.xreliquary.cauldron.potion=Trank
+
+# en: Splash potion
+xreliquary.waila.xreliquary.cauldron.splash=Wurftrank
+
+# en: Ingredients:
+xreliquary.waila.xreliquary.mortar.ingredients=Zutaten:
+
+# en: Resulting potion effects:
+xreliquary.waila.xreliquary.mortar.result=Entstehende Trankwirkungen:
+
+# en: Hold shift for more info
+xreliquary.waila.xreliquary.shift_for_more=Shift halten für mehr Infos

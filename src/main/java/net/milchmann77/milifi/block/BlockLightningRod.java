@@ -5,9 +5,12 @@ import net.minecraft.block.Block;
 import net.minecraft.block.ITileEntityProvider;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.IBlockState;
+import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
+import net.minecraft.util.EnumHand;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.text.ITextComponent;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
 
@@ -27,6 +30,33 @@ public class BlockLightningRod extends Block implements ITileEntityProvider {
 
     @Override
     public boolean hasTileEntity(IBlockState state) {
+        return true;
+    }
+
+    /**
+     * Rechtsklick zeigt im Chat, wann es zuletzt eingeschlagen hat und mit wie
+     * viel Energie - Datum und Uhrzeit im Milifi-Format. Fehlt ihm etwas
+     * (fester Unterbau, Erdung), steht das dahinter. Wer schleicht, baut nur
+     * etwas daran an.
+     */
+    @Override
+    public boolean onBlockActivated(World world, BlockPos pos, IBlockState state, EntityPlayer player,
+                                    EnumHand hand, EnumFacing facing, float hitX, float hitY, float hitZ) {
+        if (player.isSneaking() || hand != EnumHand.MAIN_HAND) {
+            return false;
+        }
+        if (!world.isRemote) {
+            TileEntity tile = world.getTileEntity(pos);
+            if (tile instanceof TileEntityLightningRod) {
+                TileEntityLightningRod rod = (TileEntityLightningRod) tile;
+                rod.forgetGrounding();
+                player.sendMessage(rod.describeLastStrike());
+                ITextComponent problem = rod.describeProblem();
+                if (problem != null) {
+                    player.sendMessage(problem);
+                }
+            }
+        }
         return true;
     }
     

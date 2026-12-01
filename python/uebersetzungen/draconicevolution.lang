@@ -1,0 +1,1489 @@
+# draconicevolution (Draconic-Evolution-1.12.2-2.3.28.354-universal.jar)
+
+# en: Flight Speed Modifier
+button.de.ArmorFlightSpeedMult.name=Fluggeschwindigkeit Multiplikator
+
+# en: Inertia Cancellation
+button.de.ArmorInertiaCancellation.name=Trägheitsaufhebung
+
+# en: Base Damage
+button.de.BowArrowDamage.name=Grundschaden
+
+# en: Arrow Velocity Modifier
+button.de.BowArrowSpeedModifier.name=Pfeilgeschwindigkeit Multiplikator
+
+# en: Auto Fire
+button.de.BowAutoFire.name=Dauerfeuer
+
+# en: Arrow of Draconic Fire
+button.de.BowEnergyBolt.name=Pfeil des drakonischen Feuers
+
+# en: Explosive Power
+button.de.BowExplosionPower.name=Sprengkraft
+
+# en: Shock Wave Power
+button.de.BowShockWavePower.name=Stärke der Schockwelle
+
+# en: Magnification
+button.de.BowZoomModifier.name=Vergrößerung
+
+# en: Activate
+button.de.activate.txt=Aktivieren
+
+# en: Assemble Core
+button.de.assembleCore.txt=Kern zusammenbauen
+
+# en: Build Guide:
+button.de.buildGuide.txt=Bauanleitung:
+
+# en: Deactivate
+button.de.deactivate.txt=Deaktivieren
+
+# en: Fade Out: Off
+button.de.fadeMode0.txt=Ausblenden: aus
+
+# en: Fade Out: 25%%
+button.de.fadeMode1.txt=Ausblenden: 25%%
+
+# en: Fade Out: 50%%
+button.de.fadeMode2.txt=Ausblenden: 50%%
+
+# en: Fade Out: 75%%
+button.de.fadeMode3.txt=Ausblenden: 75%%
+
+# en: Fade Out: Full
+button.de.fadeMode4.txt=Ausblenden: ganz
+
+# en: Numeric:
+button.de.numeric.txt=Numerisch:
+
+# en: Open
+button.de.open=Öffnen
+
+# en: Rotate
+button.de.rotate.txt=Drehen
+
+# en: Scale -
+button.de.scaleDown.txt=Größe -
+
+# en: Scale +
+button.de.scaleUp.txt=Größe +
+
+# en: Tier Down
+button.de.tierDown.txt=Stufe runter
+
+# en: Tier Up
+button.de.tierUp.txt=Stufe hoch
+
+# en: Toggle Hidden
+button.de.toggleHidden.txt=Versteckt umschalten
+
+# en: You require %s levels to extract that enchantment!
+chat.dissEnchanter.notEnoughLevels.msg=Du brauchst %s Level, um diese Verzauberung herauszulösen!
+
+# en: Item Dislocator Activated
+chat.item_dislocator_activate.msg=Gegenstandsversetzer an
+
+# en: Item Dislocator Deactivated
+chat.item_dislocator_deactivate.msg=Gegenstandsversetzer aus
+
+# en: Draconic Shields Activated
+chat.shields_activated.msg=Drakonische Schilde an
+
+# en: Draconic Shields Deactivated
+chat.shields_deactivated.msg=Drakonische Schilde aus
+
+# en: That item is not configurable.
+chat.toolConfig.thatItemNotConfigurable.msg=Dieser Gegenstand lässt sich nicht einstellen.
+
+# en: Helmet Profile:
+config.de.armor_profile_0.msg=Helmprofil:
+
+# en: Chestplate Profile:
+config.de.armor_profile_1.msg=Brustpanzerprofil:
+
+# en: Leggings Profile:
+config.de.armor_profile_2.msg=Beinschutzprofil:
+
+# en: Boots Profile:
+config.de.armor_profile_3.msg=Stiefelprofil:
+
+# en: A.O.E Safe Mode
+config.field.aoeSafeMode.entry=A.O.E Sicherer Modus
+
+# en: Auto Feed
+config.field.armorAutoFeed.entry=Automatisch essen
+
+# en: Flight Speed Modifier
+config.field.armorFSpeedModifier.entry=Fluggeschwindigkeit Multiplikator
+
+# en: Flight Lock
+config.field.armorFlightLock.entry=Sperre Fliegen
+
+# en: Step Assist
+config.field.armorHillStep.entry=Stufenhilfe
+
+# en: Inertia Cancellation
+config.field.armorInertiaCancel.entry=Trägheitsaufhebung
+
+# en: Jump Modifier
+config.field.armorJumpModifier.entry=Sprung Multiplikator
+
+# en: Night Vision
+config.field.armorNV.entry=Nachtsicht
+
+# en: Night Vision Lock
+config.field.armorNVLock.entry=Sperre Nachtsicht
+
+# en: Disable FOV Warp
+config.field.armorSpeedFOVWarp.entry=Sichtfeld-Verzerrung aus
+
+# en: Speed Modifier
+config.field.armorSpeedModifier.entry=Geschwindigkeit Multiplikator
+
+# en: Vertical Boost
+config.field.armorVFSpeedModifier.entry=Vertikaler Schub
+
+# en: Attack Radius
+config.field.attackAOE.entry=Angriffsradius
+
+# en: Arrow Base Damage
+config.field.bowArrowDamage.entry=Grundschaden der Pfeile
+
+# en: Arrow Velocity Modifier
+config.field.bowArrowSpeedModifier.entry=Pfeilgeschwindigkeit Multiplikator
+
+# en: Fires automatically when fully charged
+config.field.bowAutoFire.description=Schießt automatisch, wenn voll gespannt
+
+# en: Auto Fire
+config.field.bowAutoFire.entry=Dauerfeuer
+
+# en: Adjusts the explosion power of your arrows.
+config.field.bowExplosionPower.description=Stellt die Sprengkraft deiner Pfeile ein.
+
+# en: Explosion Power
+config.field.bowExplosionPower.entry=Sprengkraft
+
+# en: Arrow of Draconic Fire
+config.field.bowFireArrow.entry=Pfeil des drakonischen Feuers
+
+# en: Shock Wave Power
+config.field.bowShockPower.entry=Stärke der Schockwelle
+
+# en: Magnification
+config.field.bowZoomModifier.entry=Vergrößerung
+
+# en: Dig A.O.E
+config.field.digAOE.entry=Abbau A.O.E
+
+# en: Dig Depth
+config.field.digDepth.entry=Abbautiefe
+
+# en: Dig Speed Multiplier
+config.field.digSpeed.entry=Abbaugeschwindigkeit Multiplikator
+
+# en: Allows you to enable/disable the junk filter.
+config.field.enableJunkFilter.description=Schaltet den Müllfilter ein und aus.
+
+# en: Enable Junk Filter
+config.field.enableJunkFilter.entry=Müllfilter an
+
+# en: Fill Logic
+config.field.fillLogic.entry=Fülllogik
+
+# en: Hide Armor
+config.field.hideArmor.entry=Rüstung verstecken
+
+# en: Open Junk Filter
+config.field.junkFilter.button=Müllfilter öffnen
+
+# en: Configure Junk Filter
+config.field.junkFilter.entry=Müllfilter einstellen
+
+# en: Junk NBT Sensitive
+config.field.junkNbtSens.entry=Müll: NBT beachten
+
+# en: Land Fill
+config.field.landFill.entry=Auffüllen
+
+# en: Off
+config.field.off.state=Aus
+
+# en: On
+config.field.on.state=An
+
+# en: Replace Same Blocks
+config.field.replaceSame.entry=Gleiche Blöcke ersetzen
+
+# en: Replace Visible
+config.field.replaceVisible.entry=Sichtbare ersetzen
+
+# en: Show Dig A.O.E
+config.field.showDigAOE.entry=Abbaubereich zeigen
+
+# en: Shows where the axe is currently harvesting blocks.
+config.field.showHarvestIndicator.description=Zeigt, wo die Axt gerade Blöcke abbaut.
+
+# en: Harvest Indicator
+config.field.showHarvestIndicator.entry=Abbauanzeige
+
+# en: Boost on Sprint
+config.field.sprintBoost.entry=Schub beim Sprinten
+
+# en: %1$s was struck down by an unsurvivable force
+death.attack.administrative.kill=%1$s wurde von einer unüberlebbaren Kraft niedergestreckt
+
+# en: %1$s was shot by %2$s
+death.attack.customArrowEnergy=%1$s wurde von %2$s erschossen
+
+# en: %1$s was shot by %2$s using %3$s
+death.attack.customArrowEnergy.item=%1$s wurde von %2$s mit %3$s erschossen
+
+# en: %1$s was firebombed by a Chaos Guardian
+death.attack.de.GuardianFireball=%1$s wurde von einem Chaoswächter mit Feuerbomben belegt
+
+# en: I/O Mode:%s Input
+eNet.de.IOOutput_false.info=E/A-Modus:%s Eingang
+
+# en: I/O Mode:%s Output
+eNet.de.IOOutput_true.info=E/A-Modus:%s Ausgang
+
+# en: The tool is bound to an invalid block!
+eNet.de.boundToInvalid.info=Das Werkzeug ist an einen ungültigen Block gebunden!
+
+# en: Clear Links
+eNet.de.clearLinks.gui=Verbindungen löschen
+
+# en: Clear Receivers
+eNet.de.clearReceivers.gui=Empfänger löschen
+
+# en: That is not a valid device!
+eNet.de.deviceInvalid.info=Das ist kein gültiges Gerät!
+
+# en: Devices Linked!
+eNet.de.devicesLinked.info=Geräte verbunden!
+
+# en: Charge
+eNet.de.hudCharge.info=Laden
+
+# en: Links
+eNet.de.hudLinks.info=Verbindungen
+
+# en: Wireless Links
+eNet.de.hudWirelessLinks.info=Kabellose Verbindungen
+
+# en: Identify
+eNet.de.identify.gui=Erkennen
+
+# en: Input
+eNet.de.input.info=Eingang
+
+# en: Link Broken!
+eNet.de.linkBroken.info=Verbindung getrennt!
+
+# en: Link Failed! [Reason Unknown...]
+eNet.de.linkFailedUnknown.info=Verbinden fehlgeschlagen! [Grund unbekannt …]
+
+# en: The target device has reached its connection limit!
+eNet.de.linkLimitReachedTarget.info=Das Zielgerät hat seine Verbindungsgrenze erreicht!
+
+# en: This device has reached its connection limit!
+eNet.de.linkLimitReachedThis.info=Dieses Gerät hat seine Verbindungsgrenze erreicht!
+
+# en: You can not link a device to itself...
+eNet.de.linkToSelf.info=Ein Gerät kann nicht mit sich selbst verbunden werden …
+
+# en: Receiver Limit Reached!
+eNet.de.maxReceivers.info=Empfängergrenze erreicht!
+
+# en: Output
+eNet.de.output.info=Ausgang
+
+# en: Position Cleared
+eNet.de.posCleared.info=Position gelöscht
+
+# en: The target device is too far away!
+eNet.de.thisRangeLimit.info=Das Zielgerät ist zu weit weg!
+
+# en: Tool not bound! Sneak+Right click to bind.
+eNet.de.toolNotBound.info=Werkzeug nicht gebunden! Schleichen + Rechtsklick zum Binden.
+
+# en: UnLink
+eNet.de.unlink.gui=Trennen
+
+# en: Assembly already in progress!
+ecore.de.already_assembling.txt=Zusammenbau läuft schon!
+
+# en: Chaos Guardian
+entity.draconicevolution:ChaosGuardian.name=Chaoswächter
+
+# en: Ender Dragon
+entity.draconicevolution:EnderDragon.name=Enderdrache
+
+# en: Loot Core
+entity.draconicevolution:lootCore.name=Beutekern
+
+# en: Base Damage
+gui.de.ArrowDamage.txt=Grundschaden
+
+# en: Arrow Velocity
+gui.de.ArrowSpeed.txt=Pfeilgeschwindigkeit
+
+# en: Attack A.O.E
+gui.de.AttackAOE.txt=Angriff A.O.E
+
+# en: Attack Damage
+gui.de.AttackDamage.txt=Angriffsschaden
+
+# en: Dig A.O.E
+gui.de.DigAOE.txt=Abbau A.O.E
+
+# en: Dig Depth
+gui.de.DigDepth.txt=Abbautiefe
+
+# en: Dig Speed
+gui.de.DigSpeed.txt=Abbau Multiplikator
+
+# en: Draw Speed
+gui.de.DrawSpeed.txt=Spanngeschwindigkeit
+
+# en: Jump Boost
+gui.de.JumpBoost.txt=Sprungstärke
+
+# en: Move Speed
+gui.de.MoveSpeed.txt=Laufgeschwindigkeit
+
+# en: RF Capacity
+gui.de.RFCapacity.txt=RF-Kapazität
+
+# en: Shield Capacity
+gui.de.ShieldCapacity.txt=Schildkapazität
+
+# en: Shield Recovery
+gui.de.ShieldRecovery.txt=Schilderholung
+
+# en: Active
+gui.de.active.txt=Aktiv
+
+# en: Add Core
+gui.de.addCore.txt=Kern hinzufügen
+
+# en: Advanced Stabilizers Required
+gui.de.advancedStabilizersRequired.txt=Erweiterte Stabilisatoren nötig
+
+# en: Almost Infinite!
+gui.de.almostInfinite.txt=Fast unendlich!
+
+# en: Base Points
+gui.de.basePoints.txt=Grundpunkte
+
+# en: Cap
+gui.de.cap.txt=Grenze
+
+# en: Capacity
+gui.de.capacity.txt=Kapazität
+
+# en: Mid Day
+gui.de.celMod.midDay=Mittag
+
+# en: Midnight
+gui.de.celMod.midnight=Mitternacht
+
+# en: Moon Rise
+gui.de.celMod.moonRise=Mondaufgang
+
+# en: Moon Set
+gui.de.celMod.moonSet=Monduntergang
+
+# en: Stop Rain
+gui.de.celMod.rs.0=Regen beenden
+
+# en: Start Rain
+gui.de.celMod.rs.1=Regen starten
+
+# en: Start Storm
+gui.de.celMod.rs.2=Gewitter starten
+
+# en: Sun Rise
+gui.de.celMod.rs.3=Sonnenaufgang
+
+# en: Mid Day
+gui.de.celMod.rs.4=Mittag
+
+# en: Sun Set
+gui.de.celMod.rs.5=Sonnenuntergang
+
+# en: Moon Rise
+gui.de.celMod.rs.6=Mondaufgang
+
+# en: Midnight
+gui.de.celMod.rs.7=Mitternacht
+
+# en: Moon Set
+gui.de.celMod.rs.8=Monduntergang
+
+# en: Skip 24
+gui.de.celMod.skip24=24 überspringen
+
+# en: Skip To...
+gui.de.celMod.skipTo=Springen zu …
+
+# en: Skip To Time
+gui.de.celMod.skipToTime=Zur Uhrzeit springen
+
+# en: Start Rain
+gui.de.celMod.startRain=Regen starten
+
+# en: Start Storm
+gui.de.celMod.startStorm=Gewitter starten
+
+# en: Stop
+gui.de.celMod.stop=Stopp
+
+# en: Stop Rain
+gui.de.celMod.stopRain=Regen beenden
+
+# en: Sun Rise
+gui.de.celMod.sunRise=Sonnenaufgang
+
+# en: Sun Set
+gui.de.celMod.sunSet=Sonnenuntergang
+
+# en: Time
+gui.de.celMod.time=Zeit
+
+# en: Weather
+gui.de.celMod.weather=Wetter
+
+# en: Configure HUD Elements
+gui.de.configureGuiElements.txt=HUD-Elemente einstellen
+
+# en: Configure Item
+gui.de.configureItem.txt=Gegenstand einstellen
+
+# en: Core
+gui.de.core.txt=Kern
+
+# en: Cores
+gui.de.cores.txt=Kerne
+
+# en: Disenchanter
+gui.de.dissEnchanter.name=Entzauberer
+
+# en: Energy Storage
+gui.de.energyStorage.txt=Energiespeicher
+
+# en: Tier %s Energy Core
+gui.de.energyStorageCore.name=Energiekern Stufe %s
+
+# en: Computer Override Enabled
+gui.de.flowGateOverridden.txt=Computersteuerung aktiv
+
+# en: Free
+gui.de.free.txt=Frei
+
+# en: Fusion Crafting
+gui.de.fusionCraftingCore.name=Fusionsfertigung
+
+# en: HUD Display Settings
+gui.de.hudDisplaySettings.txt=HUD-Anzeige-Einstellungen
+
+# en: Inactive
+gui.de.inactive.txt=Inaktiv
+
+# en: Installed
+gui.de.installed.txt=Eingebaut
+
+# en: Invalid
+gui.de.invalid.txt=Ungültig
+
+# en: Item Inventory
+gui.de.itemInventory.txt=Gegenstandsinventar
+
+# en: Tool Junk Filter
+gui.de.junkFilter.name=Müllfilter des Werkzeugs
+
+# en: Max
+gui.de.max.txt=Max.
+
+# en: Max Damage
+gui.de.maxDamage.txt=Max. Schaden
+
+# en: Max Points
+gui.de.maxPoints.txt=Max. Punkte
+
+# en: >> Max Storage <<
+gui.de.maxStorage.txt=>> Max. Speicher <<
+
+# en: Min
+gui.de.min.txt=Min.
+
+# en: Off
+gui.de.off.txt=Aus
+
+# en: On
+gui.de.on.txt=An
+
+# en: Point
+gui.de.point.txt=Punkt
+
+# en: Point Cost
+gui.de.pointCost.txt=Punktkosten
+
+# en: Points
+gui.de.points.txt=Punkte
+
+# en: Profile
+gui.de.profile.txt=Profil
+
+# en: Remove Core
+gui.de.removeCore.txt=Kern entfernen
+
+# en: RF/Shot
+gui.de.rfPerShot.txt=RF/Schuss
+
+# en: Shield Display Settings
+gui.de.shieldDisplaySettings.txt=Schildanzeige-Einstellungen
+
+# en: Stabilizers
+gui.de.stabilizers.txt=Stabilisatoren
+
+# en: Tier
+gui.de.tier.txt=Stufe
+
+# en: HUD
+gui.de.toolConfig.hud.txt=HUD
+
+# en: Open HUD Configuration GUI
+gui.de.toolConfig.hudDesc.txt=HUD-Einstellungen öffnen
+
+# en: Transfer / Charge ETA
+gui.de.transfer.charge.txt=Übertragung / Ladezeit
+
+# en: Transfer / Discharge ETA
+gui.de.transfer.discharge.txt=Übertragung / Entladezeit
+
+# en: Transfer
+gui.de.transfer.txt=Übertragen
+
+# en: Valid
+gui.de.valid.txt=Gültig
+
+# en: Value
+gui.de.value.txt=Wert
+
+# en: Disable Region
+gui.draconiumChest.disableRegion.btn=Bereich deaktivieren
+
+# en: Edit IO for unassigned Slots
+gui.draconiumChest.editDefaultRegion.btn=E/A für nicht zugewiesene Plätze bearbeiten
+
+# en: Edit Region
+gui.draconiumChest.editRegion.btn=Bereich bearbeiten
+
+# en: Enable Region
+gui.draconiumChest.enableRegion.btn=Bereich aktivieren
+
+# en: Energy Consumption
+gui.draconiumChest.energyConsumption.info=Energieverbrauch
+
+# en: All
+gui.draconiumChest.fMode.all.btn=Alle
+
+# en: Auto Feed
+gui.draconiumChest.fMode.btn=Automatisch essen
+
+# en: Fill
+gui.draconiumChest.fMode.fill.btn=Füllen
+
+# en: Lock
+gui.draconiumChest.fMode.lock.btn=Sperren
+
+# en: Off
+gui.draconiumChest.fMode.off.btn=Aus
+
+# en: Auto feed is disabled.
+gui.draconiumChest.fMode.off.info=Automatisches Essen ist aus.
+
+# en: I/O Regions
+gui.draconiumChest.ioRegions.btn=E/A-Bereiche
+
+# en: Disabled
+gui.draconiumChest.ioState0.btn=Deaktiviert
+
+# en: Input Only
+gui.draconiumChest.ioState1.btn=Nur Eingang
+
+# en: Output Only
+gui.draconiumChest.ioState2.btn=Nur Ausgang
+
+# en: Input & Output
+gui.draconiumChest.ioState3.btn=Ein- & Ausgang
+
+# en: Draconium Chest
+gui.draconiumChest.name=Drakonium-Truhe
+
+# en: Chest Color
+gui.draconiumChest.pickColour.btn=Truhenfarbe
+
+# en: Process Speed
+gui.draconiumChest.processTime.info=Verarbeitungstempo
+
+# en: Toggle Bottom IO mode.
+gui.draconiumChest.toggleIOMode.down.btn=E/A-Modus unten umschalten.
+
+# en: Toggle Left IO mode.
+gui.draconiumChest.toggleIOMode.east.btn=E/A-Modus links umschalten.
+
+# en: Toggle Furnace IO mode.
+gui.draconiumChest.toggleIOMode.furnace.btn=E/A-Modus Ofen umschalten.
+
+# en: Toggle Front IO mode.
+gui.draconiumChest.toggleIOMode.north.btn=E/A-Modus vorne umschalten.
+
+# en: Toggle Back IO mode.
+gui.draconiumChest.toggleIOMode.south.btn=E/A-Modus hinten umschalten.
+
+# en: Toggle Top IO mode.
+gui.draconiumChest.toggleIOMode.up.btn=E/A-Modus oben umschalten.
+
+# en: Toggle Right IO mode.
+gui.draconiumChest.toggleIOMode.west.btn=E/A-Modus rechts umschalten.
+
+# en: Energy Per Pulse
+gui.entityDetector.energyCost=Energie pro Impuls
+
+# en: Open Entity Filter Configurator
+gui.entityDetector.filter=Objektfilter einstellen
+
+# en: Fixed Output Mode
+gui.entityDetector.outputContin=Fester Ausgabemodus
+
+# en: Pulse Output Mode
+gui.entityDetector.outputPulse=Impuls-Ausgabemodus
+
+# en: Pulse Delay
+gui.entityDetector.pulseDelay=Impulsverzögerung
+
+# en: Range
+gui.entityDetector.range=Reichweite
+
+# en: RS Max Threshold
+gui.entityDetector.rsMax=RS-Obergrenze
+
+# en: RS Min Threshold
+gui.entityDetector.rsMin=RS-Untergrenze
+
+# en: Charging
+gui.fusionCrafting.charging.info=Lädt
+
+# en: Crafting
+gui.fusionCrafting.crafting.info=Fertigung
+
+# en: Output Obstructed
+gui.fusionCrafting.outputObstructed.info=Ausgang versperrt
+
+# en: Pedestal Tier Too Low
+gui.fusionCrafting.tierLow.info=Stufe des Sockels zu niedrig
+
+# en: Tier: Basic
+gui.jeiFusion.tier.0=Stufe: Einfach
+
+# en: Tier: Wyvern
+gui.jeiFusion.tier.1=Stufe: Wyvern
+
+# en: Tier: Draconic
+gui.jeiFusion.tier.2=Stufe: Drakonisch
+
+# en: Tier: Chaotic
+gui.jeiFusion.tier.3=Stufe: Chaotisch
+
+# en: Alpha
+gui.particleGenerator.alpha=Alpha
+
+# en: Blue
+gui.particleGenerator.blue=Blau
+
+# en: Collision
+gui.particleGenerator.collision=Kollision
+
+# en: Delay
+gui.particleGenerator.delay=Verzögerung
+
+# en: Fade
+gui.particleGenerator.fade=Verblassen
+
+# en: Gravity
+gui.particleGenerator.gravity=Schwerkraft
+
+# en: Green
+gui.particleGenerator.green=Grün
+
+# en: Life
+gui.particleGenerator.life=Leben
+
+# en: X Velocity
+gui.particleGenerator.motionX=X-Geschwindigkeit
+
+# en: Y Velocity
+gui.particleGenerator.motionY=Y-Geschwindigkeit
+
+# en: Z Velocity
+gui.particleGenerator.motionZ=Z-Geschwindigkeit
+
+# en: Particle Generator
+gui.particleGenerator.name=Teilchengenerator
+
+# en: Red
+gui.particleGenerator.red=Rot
+
+# en: Scale
+gui.particleGenerator.scale=Größe
+
+# en: Spawn X
+gui.particleGenerator.spawnX=Spawn X
+
+# en: Spawn Y
+gui.particleGenerator.spawnY=Spawn Y
+
+# en: Spawn Z
+gui.particleGenerator.spawnZ=Spawn Z
+
+# en: Type
+gui.particleGenerator.type=Art
+
+# en: Orb
+gui.particleGenerator.type0=Kugel
+
+# en: Square
+gui.particleGenerator.type1=Quadrat
+
+# en: Dark Orb
+gui.particleGenerator.type2=Dunkle Kugel
+
+# en: Orb 2
+gui.particleGenerator.type3=Kugel 2
+
+# en: Star
+gui.particleGenerator.type4=Stern
+
+# en: Activate
+gui.reactor.activate.btn=Aktivieren
+
+# en: Chaos (out)
+gui.reactor.chaosOut.txt=Chaos (aus)
+
+# en: Charge
+gui.reactor.charge.btn=Laden
+
+# en: Core Volume
+gui.reactor.coreVolume.info=Kernvolumen
+
+# en: Draconic Reactor
+gui.reactor.draconicReactor.txt=Drakonischer Reaktor
+
+# en: Energy Saturation
+gui.reactor.energySaturation.info=Energiesättigung
+
+# en: Fail-Safe
+gui.reactor.failSafe.btn=Ausfallsicherung
+
+# en: Field Input Rate
+gui.reactor.fieldInputRate.info=Feld-Zufuhrrate
+
+# en: Containment Field Strength
+gui.reactor.fieldStrength.info=Stärke des Eindämmungsfelds
+
+# en: Fuel Conversion Level
+gui.reactor.fuelConversion.info=Treibstoff-Umwandlungsgrad
+
+# en: Fuel Conversion Rate
+gui.reactor.fuelConversionRate.info=Treibstoff-Umwandlungsrate
+
+# en: Fuel (in)
+gui.reactor.fuelIn.txt=Treibstoff (ein)
+
+# en: Generation Rate
+gui.reactor.genRate.info=Erzeugungsrate
+
+# en: Core Temperature
+gui.reactor.reactionTemp.info=Kerntemperatur
+
+# en: Configure the comparator output for this reactor component.
+gui.reactor.redstoneMode.txt=Stellt die Komparator-Ausgabe dieses Reaktorteils ein.
+
+# en: Redstone\nMode
+gui.reactor.rsMode.btn=Redstone-\nModus
+
+# en: Shield
+gui.reactor.rsMode_field.btn=Schild
+
+# en: -Shield
+gui.reactor.rsMode_field_inv.btn=-Schild
+
+# en: Conversion
+gui.reactor.rsMode_fuel.btn=Umwandlung
+
+# en: -Conversion
+gui.reactor.rsMode_fuel_inv.btn=-Umwandlung
+
+# en: Saturation
+gui.reactor.rsMode_sat.btn=Sättigung
+
+# en: -Saturation
+gui.reactor.rsMode_sat_inv.btn=-Sättigung
+
+# en: Temp
+gui.reactor.rsMode_temp.btn=Temp.
+
+# en: -Temp
+gui.reactor.rsMode_temp_inv.btn=-Temp.
+
+# en: Shutdown
+gui.reactor.shutdown.btn=Abschalten
+
+# en: Explosion Imminent!!!
+gui.reactor.status.beyond_hope.info=Explosion steht bevor!!!
+
+# en: Offline
+gui.reactor.status.cold.info=Offline
+
+# en: Cooling Down
+gui.reactor.status.cooling.info=Kühlt ab
+
+# en: Status
+gui.reactor.status.info=Status
+
+# en: Invalid Setup
+gui.reactor.status.invalid.info=Ungültiger Aufbau
+
+# en: Online
+gui.reactor.status.running.info=Online
+
+# en: Stopping
+gui.reactor.status.stopping.info=Hält an
+
+# en: Warming Up
+gui.reactor.status.warming_up.info=Wärmt auf
+
+# en: Temperature Load Factor
+gui.reactor.tempLoad.info=Temperatur-Lastfaktor
+
+# en: Home
+guiwiki.button.home=Start
+
+# en: Mods
+guiwiki.label.mods=Mods
+
+# en: Navigation
+guiwiki.label.navigation=Navigation
+
+# en: Charge
+info.bc.charge.txt=Laden
+
+# en: CTRL
+info.bc.ctrl.txt=STRG
+
+# en: for Details
+info.bc.forDetails.txt=für Einzelheiten
+
+# en: Hold
+info.bc.hold.txt=Halte
+
+# en: Hold %sShift%s for Details
+info.bc.holdShiftForDetails.txt=Halte %sShift%s für Einzelheiten
+
+# en: Shift
+info.bc.shift.txt=Shift
+
+# en: Can source or sink
+info.creativeCapacitor.txt=Kann liefern oder aufnehmen
+
+# en: Block Range.
+info.de.blockRange.txt=Blockreichweite.
+
+# en: Bound To
+info.de.bound_dislocator.bound_to=Gebunden an
+
+# en: The bound player is not online!
+info.de.bound_dislocator.cant_find_player=Der gebundene Spieler ist nicht online!
+
+# en: Could not find the bound dislocator!
+info.de.bound_dislocator.cant_find_target=Der gebundene Versetzer wurde nicht gefunden!
+
+# en: Right click to create bound pair.
+info.de.bound_dislocator.click_to_link=Rechtsklick erstellt ein gebundenes Paar.
+
+# en: Right click to bind to yourself.
+info.de.bound_dislocator.click_to_link_self=Rechtsklick bindet ihn an dich.
+
+# en: Unique Key
+info.de.bound_dislocator.key=Eindeutiger Schlüssel
+
+# en: Bound to player
+info.de.bound_dislocator.player_link=An Spieler gebunden
+
+# en: Unknown Location
+info.de.bound_dislocator.unknown_link=Unbekannter Ort
+
+# en: Charge All
+info.de.capacitorMode4.txt=Alles laden
+
+# en: Hold item and sneak to charge from capacitor.
+info.de.draconiumBlockCapacitorCharge.txt=Gegenstand halten und schleichen, um ihn am Kompensator zu laden.
+
+# en: The Ender Dragon could not be found!
+info.de.ender_energy_manipulator.dead.msg=Der Enderdrache wurde nicht gefunden!
+
+# en: Must be placed on the end gateway!
+info.de.ender_energy_manipulator.location.msg=Muss auf das Endtransitportal gesetzt werden!
+
+# en: Energy Buffer
+info.de.energyBuffer.txt=Energiepuffer
+
+# en: Contents Saved!
+info.de.hasSavedData.txt=Inhalt gespeichert!
+
+# en: Power
+info.de.power.txt=Energie
+
+# en: Hold Shift to reverse placement logic.
+info.de.shiftReversePlaceLogic.txt=Shift halten kehrt die Platzierungslogik um.
+
+# en: Shift-Right click to activate.
+info.de.shiftRightClickToActivate.txt=Shift-Rechtsklick zum Aktivieren.
+
+# en: Awakened Core
+item.draconicevolution:awakened_core.name=Erwachter Kern
+
+# en: Large Chaos Fragment
+item.draconicevolution:chaos_shard.fragLarge.name=Großes Chaosfragment
+
+# en: Small Chaos Fragment
+item.draconicevolution:chaos_shard.fragMedium.name=Kleines Chaosfragment
+
+# en: Tiny Chaos Fragment
+item.draconicevolution:chaos_shard.fragSmall.name=Winziges Chaosfragment
+
+# en: Chaos Shard
+item.draconicevolution:chaos_shard.shard.name=Chaossplitter
+
+# en: Chaotic Core
+item.draconicevolution:chaotic_core.name=Chaotischer Kern
+
+# en: Creative Block Exchanger
+item.draconicevolution:creative_exchanger.name=Kreativ-Blocktauscher
+
+# en: Spawn Comet
+item.draconicevolution:creative_structure_spawner_comet.name=Komet spawnen
+
+# en: Spawn Ender Island
+item.draconicevolution:creative_structure_spawner_ender_island.name=Enderinsel spawnen
+
+# en: Crystal Binder
+item.draconicevolution:crystal_binder.name=Kristallbinder
+
+# en: Dezil's Marshmallow
+item.draconicevolution:dezils_marshmallow.name=Dezils Marshmallow
+
+# en: Dislocator
+item.draconicevolution:dislocator.name=Versetzer
+
+# en: Advanced Dislocator
+item.draconicevolution:dislocator_advanced.name=Erweiterter Versetzer
+
+# en: Bound Dislocator
+item.draconicevolution:dislocator_bound.bound.name=Gebundener Versetzer
+
+# en: Bound Dislocator (Point to Point)
+item.draconicevolution:dislocator_bound.p2p.name=Gebundener Versetzer (Punkt zu Punkt)
+
+# en: Bound Dislocator (Player)
+item.draconicevolution:dislocator_bound.player.name=Gebundener Versetzer (Spieler)
+
+# en: Draconic Axe
+item.draconicevolution:draconic_axe.name=Drakonische Axt
+
+# en: Draconic Boots
+item.draconicevolution:draconic_boots.name=Drakonische Stiefel
+
+# en: Draconic Bow
+item.draconicevolution:draconic_bow.name=Drakonischer Bogen
+
+# en: Draconic Chestplate
+item.draconicevolution:draconic_chest.name=Drakonischer Brustpanzer
+
+# en: Draconic Core
+item.draconicevolution:draconic_core.name=Drakonischer Kern
+
+# en: Draconic Energy Core
+item.draconicevolution:draconic_energy_core.name=Drakonischer Energiekern
+
+# en: Draconic Helm
+item.draconicevolution:draconic_helm.name=Drakonischer Helm
+
+# en: Draconic Hoe
+item.draconicevolution:draconic_hoe.name=Drakonische Hacke
+
+# en: Awakened Draconium Ingot
+item.draconicevolution:draconic_ingot.name=Erwachter Drakoniumbarren
+
+# en: Draconic Leggings
+item.draconicevolution:draconic_legs.name=Drakonischer Beinschutz
+
+# en: Draconic Pickaxe
+item.draconicevolution:draconic_pick.name=Drakonische Spitzhacke
+
+# en: Draconic Shovel
+item.draconicevolution:draconic_shovel.name=Drakonische Schaufel
+
+# en: Draconic Staff of Power
+item.draconicevolution:draconic_staff_of_power.name=Drakonischer Stab der Macht
+
+# en: Draconic Sword
+item.draconicevolution:draconic_sword.name=Drakonisches Schwert
+
+# en: Draconium Blend (Depreciated)
+item.draconicevolution:draconium_blend.name=Drakoniummischung (veraltet)
+
+# en: Creative Flux Capacitor
+item.draconicevolution:draconium_capacitor.creative.name=Kreativ-Fluxkompensator
+
+# en: Draconic Flux Capacitor
+item.draconicevolution:draconium_capacitor.draconic.name=Drakonischer Fluxkompensator
+
+# en: Wyvern Flux Capacitor
+item.draconicevolution:draconium_capacitor.wyvern.name=Wyvernfluxkompensator
+
+# en: Draconium Dust
+item.draconicevolution:draconium_dust.name=Drakoniumstaub
+
+# en: Draconium Ingot
+item.draconicevolution:draconium_ingot.name=Drakoniumbarren
+
+# en: Dragon Heart
+item.draconicevolution:dragon_heart.name=Drachenherz
+
+# en: Ender Arrow
+item.draconicevolution:ender_arrow.name=Enderpfeil
+
+# en: Ender Energy Manipulator
+item.draconicevolution:ender_energy_manipulator.name=Ender-Energiemanipulator
+
+# en: Draconic Evolution Information Tablet
+item.draconicevolution:info_tablet.name=Draconic-Evolution-Infotafel
+
+# en: Awakened Item Dislocator
+item.draconicevolution:magnet.advanced.name=Erwachter Gegenstandsversetzer
+
+# en: Item Dislocator
+item.draconicevolution:magnet.basic.name=Gegenstandsversetzer
+
+# en: Soul
+item.draconicevolution:mob_soul.name=Seele
+
+# en: Awakened Draconium Nugget
+item.draconicevolution:nugget.awakened.name=Erwachtes Drakoniumnugget
+
+# en: Draconium Nugget
+item.draconicevolution:nugget.draconium.name=Drakoniumnugget
+
+# en: Reactor Stabilizer Focus Ring
+item.draconicevolution:reactor_part.focus_ring.name=Fokusring des Reaktorstabilisators
+
+# en: Reactor Stabilizer Inner Rotor
+item.draconicevolution:reactor_part.inner_rotor.name=Innerer Rotor des Reaktorstabilisators
+
+# en: Reactor Stabilizer Outer Rotor
+item.draconicevolution:reactor_part.outer_rotor.name=Äußerer Rotor des Reaktorstabilisators
+
+# en: Reactor Stabilizer Rotor Assembly
+item.draconicevolution:reactor_part.rotor_assembly.name=Rotorbaugruppe des Reaktorstabilisators
+
+# en: Reactor Stabilizer Frame
+item.draconicevolution:reactor_part.stabilizer_frame.name=Rahmen des Reaktorstabilisators
+
+# en: Safety Match
+item.draconicevolution:safety_match.name=Sicherheitszündholz
+
+# en: Box of Safety Matches
+item.draconicevolution:safety_match_box.name=Schachtel Sicherheitszündhölzer
+
+# en: Solar Focus
+item.draconicevolution:sun_focus.name=Sonnenfokus
+
+# en: Upgrade Key (Arrow Damage)
+item.draconicevolution:tool_upgrade.arrowDmg.name=Upgrade-Schlüssel (Pfeilschaden)
+
+# en: Upgrade Key (Arrow Speed)
+item.draconicevolution:tool_upgrade.arrowSpeed.name=Upgrade-Schlüssel (Pfeilgeschwindigkeit)
+
+# en: Upgrade Key (Attack AOE)
+item.draconicevolution:tool_upgrade.attackAOE.name=Upgrade-Schlüssel (Angriffsbereich)
+
+# en: Upgrade Key (Attack Damage)
+item.draconicevolution:tool_upgrade.attackDmg.name=Upgrade-Schlüssel (Angriffsschaden)
+
+# en: Upgrade Key (Dig AOE)
+item.draconicevolution:tool_upgrade.digAOE.name=Upgrade-Schlüssel (Abbaubereich)
+
+# en: Upgrade Key (Dig Depth)
+item.draconicevolution:tool_upgrade.digDepth.name=Upgrade-Schlüssel (Abbautiefe)
+
+# en: Upgrade Key (Dig Speed)
+item.draconicevolution:tool_upgrade.digSpeed.name=Upgrade-Schlüssel (Abbaugeschwindigkeit)
+
+# en: Upgrade Key (Draw Speed)
+item.draconicevolution:tool_upgrade.drawSpeed.name=Upgrade-Schlüssel (Spanngeschwindigkeit)
+
+# en: Upgrade Key (Jump Boost)
+item.draconicevolution:tool_upgrade.jumpBoost.name=Upgrade-Schlüssel (Sprungstärke)
+
+# en: Upgrade Key (Movement Speed)
+item.draconicevolution:tool_upgrade.moveSpeed.name=Upgrade-Schlüssel (Bewegungsgeschwindigkeit)
+
+# en: Upgrade Key (RF Capacity)
+item.draconicevolution:tool_upgrade.rfCap.name=Upgrade-Schlüssel (RF-Kapazität)
+
+# en: Upgrade Key (Shield Capacity)
+item.draconicevolution:tool_upgrade.shieldCap.name=Upgrade-Schlüssel (Schildkapazität)
+
+# en: Upgrade Key (Shield Recovery)
+item.draconicevolution:tool_upgrade.shieldRec.name=Upgrade-Schlüssel (Schilderholung)
+
+# en: Axe of the Wyvern
+item.draconicevolution:wyvern_axe.name=Axt des Wyvern
+
+# en: Wyvern Boots
+item.draconicevolution:wyvern_boots.name=Wyvernstiefel
+
+# en: Bow of the Wyvern
+item.draconicevolution:wyvern_bow.name=Bogen des Wyvern
+
+# en: Wyvern Chestplate
+item.draconicevolution:wyvern_chest.name=Wyvernbrustpanzer
+
+# en: Wyvern Core
+item.draconicevolution:wyvern_core.name=Wyvernkern
+
+# en: Wyvern Energy Core
+item.draconicevolution:wyvern_energy_core.name=Wyvern-Energiekern
+
+# en: Wyvern Helm
+item.draconicevolution:wyvern_helm.name=Wyvernhelm
+
+# en: Wyvern Leggings
+item.draconicevolution:wyvern_legs.name=Wyvernbeinschutz
+
+# en: Pickaxe of the Wyvern
+item.draconicevolution:wyvern_pick.name=Spitzhacke des Wyvern
+
+# en: Shovel of the Wyvern
+item.draconicevolution:wyvern_shovel.name=Schaufel des Wyvern
+
+# en: Sword of the Wyvern
+item.draconicevolution:wyvern_sword.name=Schwert des Wyvern
+
+# en: Change Armor Config Profiles
+key.draconicevolution.armorProfileChange=Rüstungsprofil wechseln
+
+# en: Cycle Attack AOE
+key.draconicevolution.cycleAttackAOE=Angriffsbereich durchschalten
+
+# en: Cycle Dig AOE / Depth
+key.draconicevolution.cycleDigAOE=Abbaubereich/-tiefe durchschalten
+
+# en: Place Item in world
+key.draconicevolution.placeItem=Gegenstand in die Welt setzen
+
+# en: Toggle Item Dislocator
+key.draconicevolution.toggleDislocator=Gegenstandsversetzer umschalten
+
+# en: Toggle Creative Flight
+key.draconicevolution.toggleFlight=Kreativflug umschalten
+
+# en: Toggle Draconic Shielding
+key.draconicevolution.toggleShields=Drakonische Schilde umschalten
+
+# en: Tool & Armor Config GUI
+key.draconicevolution.toolConfig=Einstellungen für Werkzeug & Rüstung
+
+# en: Change Tool Config Profile
+key.draconicevolution.toolProfileChange=Werkzeugprofil wechseln
+
+# en: Style
+modwiki.label.style=Stil
+
+# en: Main Window
+modwiki.style.mainWindow=Hauptfenster
+
+# en: Menu
+modwiki.style.menu=Menü
+
+# en: Nav Text
+modwiki.style.navText=Navigationstext
+
+# en: Nav Window
+modwiki.style.navWindow=Navigationsfenster
+
+# en: Black & White
+modwiki.style.preset.black&white=Schwarz & Weiß
+
+# en: Draconic
+modwiki.style.preset.draconic=Drakonisch
+
+# en: Intellij
+modwiki.style.preset.intellij=Intellij
+
+# en: Purple
+modwiki.style.preset.purple=Violett
+
+# en: Transparent
+modwiki.style.preset.transparent=Durchsichtig
+
+# en: White & Black
+modwiki.style.preset.white&black=Weiß & Schwarz
+
+# en: Presets
+modwiki.style.presets=Vorlagen
+
+# en: Text
+modwiki.style.text=Text
+
+# en: Single Item Mode: Inactive
+msg.craftingInjector.singleItemOff.txt=Einzelgegenstand-Modus: aus
+
+# en: Single Item Mode: Active
+msg.craftingInjector.singleItemOn.txt=Einzelgegenstand-Modus: an
+
+# en: Its already raining!
+msg.de.alreadyRaining.txt=Es regnet schon!
+
+# en: Already Running!
+msg.de.alreadyRunning.txt=Läuft schon!
+
+# en: Its already thundering!
+msg.de.alreadyStorm.txt=Es gewittert schon!
+
+# en: [Error: 404] Core Not Found!
+msg.de.coreNotFound.txt=[Fehler 404] Kern nicht gefunden!
+
+# en: Your attack is blocked by the guardians crystals!
+msg.de.guardianAttackBlocked.txt=Dein Angriff wird von den Kristallen des Wächters abgewehrt!
+
+# en: Insufficient Power!
+msg.de.insufficientPower.txt=Nicht genug Energie!
+
+# en: Insufficient Power to Fire
+msg.de.insufficientPowerToFire.txt=Nicht genug Energie zum Schießen
+
+# en: Its not currently raining!
+msg.de.notRaining.txt=Es regnet gerade nicht!
+
+# en: Out of Arrows!!!
+msg.de.outOfArrows.txt=Keine Pfeile mehr!!!
+
+# en: Warning Critical Damage!!!
+msg.de.shieldDepleted.txt=Warnung: kritischer Schaden!!!
+
+# en: Celestial Manipulator
+tile.draconicevolution:celestial_manipulator.name=Himmelsmanipulator
+
+# en: Chaos Crystal
+tile.draconicevolution:chaos_crystal.name=Chaoskristall
+
+# en: Basic Fusion Crafting Injector
+tile.draconicevolution:crafting_injector_basic.name=Einfacher Fusions-Injektor
+
+# en: Chaotic Fusion Crafting Injector
+tile.draconicevolution:crafting_injector_chaotic.name=Chaotischer Fusions-Injektor
+
+# en: Draconic Fusion Crafting Injector
+tile.draconicevolution:crafting_injector_draconic.name=Drakonischer Fusions-Injektor
+
+# en: Wyvern Fusion Crafting Injector
+tile.draconicevolution:crafting_injector_wyvern.name=Wyvern-Fusions-Injektor
+
+# en: Creative RF Source
+tile.draconicevolution:creative_rf_source.name=Kreativ-RF-Quelle
+
+# en: Dislocator Pedestal
+tile.draconicevolution:dislocator_pedestal.name=Versetzer-Sockel
+
+# en: Dislocator Receptacle
+tile.draconicevolution:dislocator_receptacle.name=Versetzer-Aufnahme
+
+# en: Disenchanter
+tile.draconicevolution:diss_enchanter.name=Entzauberer
+
+# en: Stabilized Mob Spawner
+tile.draconicevolution:draconic_spawner.name=Stabilisierter Monsterspawner
+
+# en: Draconium Block
+tile.draconicevolution:draconium_block.name=Drakoniumblock
+
+# en: Charged Draconium Block
+tile.draconicevolution:draconium_block_charged.name=Geladener Drakoniumblock
+
+# en: Draconium Chest
+tile.draconicevolution:draconium_chest.name=Drakonium-Truhe
+
+# en: Ender Draconium Ore
+tile.draconicevolution:draconium_ore_end.name=Ender-Drakoniumerz
+
+# en: Nether Draconium Ore
+tile.draconicevolution:draconium_ore_nether.name=Nether-Drakoniumerz
+
+# en: Draconium Ore
+tile.draconicevolution:draconium_ore_normal.name=Drakoniumerz
+
+# en: Energy Core Stabilizer
+tile.draconicevolution:energy_core_stabilizer.name=Energiekern-Stabilisator
+
+# en: Basic Energy I/O Crystal
+tile.draconicevolution:energy_crystal.crystal_io.basic.name=Einfacher Energie-E/A-Kristall
+
+# en: Draconic Energy I/O Crystal
+tile.draconicevolution:energy_crystal.crystal_io.draconic.name=Drakonischer Energie-E/A-Kristall
+
+# en: Wyvern Energy I/O Crystal
+tile.draconicevolution:energy_crystal.crystal_io.wyvern.name=Wyvern-Energie-E/A-Kristall
+
+# en: Basic Energy Relay Crystal
+tile.draconicevolution:energy_crystal.relay.basic.name=Einfacher Energie-Relaiskristall
+
+# en: Draconic Energy Relay Crystal
+tile.draconicevolution:energy_crystal.relay.draconic.name=Drakonischer Energie-Relaiskristall
+
+# en: Wyvern Energy Relay Crystal
+tile.draconicevolution:energy_crystal.relay.wyvern.name=Wyvern-Energie-Relaiskristall
+
+# en: Basic Wireless Energy Crystal
+tile.draconicevolution:energy_crystal.wireless.basic.name=Einfacher kabelloser Energiekristall
+
+# en: Draconic Wireless Energy Crystal
+tile.draconicevolution:energy_crystal.wireless.draconic.name=Drakonischer kabelloser Energiekristall
+
+# en: Wyvern Wireless Energy Crystal
+tile.draconicevolution:energy_crystal.wireless.wyvern.name=Kabelloser Wyvern-Energiekristall
+
+# en: Energy Infuser
+tile.draconicevolution:energy_infuser.name=Energieinfundierer
+
+# en: Energy Pylon
+tile.draconicevolution:energy_pylon.name=Energiepylon
+
+# en: Entity Detector
+tile.draconicevolution:entity_detector.name=Objektdetektor
+
+# en: Advanced Entity Detector
+tile.draconicevolution:entity_detector_advanced.name=Erweiterter Objektdetektor
+
+# en: Entity Detector
+tile.draconicevolution:entity_detector_basic.name=Objektdetektor
+
+# en: Fluid Gate
+tile.draconicevolution:fluid_gate.name=Flüssigkeitstor
+
+# en: Flux Gate
+tile.draconicevolution:flux_gate.name=Fluxtor
+
+# en: Fusion Crafting Core
+tile.draconicevolution:fusion_crafting_core.name=Fusionsfertigungskern
+
+# en: Draconium Infused Obsidian
+tile.draconicevolution:infused_obsidian.name=Drakonium-Obsidian
+
+# en: Dislocation Normalization Field Projector
+tile.draconicevolution:item_dislocation_inhibitor.name=Projektor für Versetzungs-Normalisierungsfeld
+
+# en: Rain Sensor
+tile.draconicevolution:rain_sensor.name=Regensensor
+
+# en: Draconic Reactor Core
+tile.draconicevolution:reactor_core.name=Kern des drakonischen Reaktors
+
+# en: Reactor Energy Injector
+tile.draconicevolution:reactor_injector.name=Reaktor-Energieinjektor
+
+# en: Reactor Stabilizer
+tile.draconicevolution:reactor_stabilizer.name=Reaktorstabilisator
+
+# en: Arrow Damage
+upgrade.de.arrowDmg.name=Pfeilschaden
+
+# en: Arrow Speed
+upgrade.de.arrowSpeed.name=Pfeilgeschwindigkeit
+
+# en: Attack AOE
+upgrade.de.attackAOE.name=Angriffsbereich
+
+# en: Attack Damage
+upgrade.de.attackDmg.name=Angriffsschaden
+
+# en: Dig AOE
+upgrade.de.digAOE.name=Abbaubereich
+
+# en: Dig Depth
+upgrade.de.digDepth.name=Abbautiefe
+
+# en: Dig Speed
+upgrade.de.digSpeed.name=Abbau Multiplikator
+
+# en: Draw Speed
+upgrade.de.drawSpeed.name=Spanngeschwindigkeit
+
+# en: CTRL to Pause
+upgrade.de.holdCTRLToPause.info=STRG zum Anhalten
+
+# en: Hold %sCTRL%s for Upgrades
+upgrade.de.holdCtrlForUpgrades.info=Halte %sSTRG%s für Upgrades
+
+# en: Hold %sShift%s for Recipes
+upgrade.de.holdShiftForRecipes.info=Halte %sShift%s für Rezepte
+
+# en: Jump Boost
+upgrade.de.jumpBoost.name=Sprungstärke
+
+# en: Level
+upgrade.de.level.info=Stufe
+
+# en: Movement Speed
+upgrade.de.moveSpeed.name=Bewegungsgeschwindigkeit
+
+# en: RF Capacity
+upgrade.de.rfCap.name=RF-Kapazität
+
+# en: Shield Capacity
+upgrade.de.shieldCap.name=Schildkapazität
+
+# en: Shield Recovery
+upgrade.de.shieldRec.name=Schilderholung
+
+# en: Upgrade Applied
+upgrade.de.upgradeApplied.info=Upgrade angewendet
+
+# en: Upgrade level too high for this item
+upgrade.de.upgradeLevelToHigh.info=Upgrade-Stufe zu hoch für diesen Gegenstand
+
+# en: Upgrade Not Applicable for this item
+upgrade.de.upgradeNA.info=Upgrade passt nicht zu diesem Gegenstand
+
+# en: Previous level must be applied first
+upgrade.de.upgradePrevLevelRequired.info=Die vorige Stufe muss zuerst angewendet werden
+
+# en: Upgrades
+upgrade.de.upgrades.info=Upgrades
+
+# en: Basic
+upgrade.level.1=Einfach
+
+# en: Wyvern
+upgrade.level.2=Wyvern
+
+# en: Draconic
+upgrade.level.3=Drakonisch
+
+# en: Chaotic
+upgrade.level.4=Chaotisch

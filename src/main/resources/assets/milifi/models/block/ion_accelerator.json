@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "milifi:blocks/ion_accelerator_side",
+    "north": "milifi:blocks/ion_accelerator_front",
+    "south": "milifi:blocks/ion_accelerator_side",
+    "east": "milifi:blocks/ion_accelerator_side",
+    "west": "milifi:blocks/ion_accelerator_side",
+    "up": "milifi:blocks/ion_accelerator_top",
+    "down": "milifi:blocks/ion_accelerator_bottom"
+  }
+}

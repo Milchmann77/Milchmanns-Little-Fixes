@@ -2,14 +2,18 @@ package net.milchmann77.milifi.util;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
+import java.util.WeakHashMap;
 
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
 import net.minecraft.entity.EntityAreaEffectCloud;
 import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.init.MobEffects;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
 import net.minecraft.potion.Potion;
@@ -54,6 +58,21 @@ import net.minecraftforge.fml.common.gameevent.TickEvent;
  * goldene Aepfel geben damit Absorption VIII und 16 goldene Herzen statt
  * zweimal derselben 8.
  *
+ * Bei Absorption kommen dabei nur die Herzen der neuen Stufen dazu, je Stufe
+ * zwei. Vanilla nimmt nach jeder Aenderung die Herzen der neuen Stufe ab und
+ * setzt sie wieder voll auf - wer seine gelben Herzen schon verbraucht hatte,
+ * bekaeme sie damit alle zurueck. Was Vanilla zu viel gibt, ziehen wir am Ende
+ * des Server-Ticks wieder ab (keepAbsorption).
+ *
+ * Nichts addiert sich, wenn ein Effekt nur laufend aufgefrischt wird: IC2
+ * setzt seine Strahlung jeden Tick neu, solange man Uran traegt, Ruestung und
+ * Ringe tun Aehnliches. Erkannt wird das daran, dass derselbe Effekt binnen
+ * weniger Ticks wiederkommt (Trinken dauert 32 Ticks, Traenke bleiben also
+ * unberuehrt) - und an einer Liste von Effekten, die nie addieren. Dann gilt
+ * Vanilla: die laengere Dauer bleibt. Die Wolke eines Verweiltranks wirkt
+ * alle 20 Ticks; fuer sie gilt ein Fenster knapp darunter, damit sie sich
+ * weiter addiert.
+ *
  * Der Stapel haengt in den ForgeData des Lebewesens. Der Teil wird mit der
  * Welt gespeichert, ueberlebt also das Ausloggen, wird beim Tod aber nicht
  * mitkopiert - genau wie die Effekte selbst.
@@ -86,12 +105,35 @@ public class PotionStackHandler {
     /** Schuetzt das eigene Nachlegen davor, sich selbst wieder abzufangen. */
     private static boolean rescaling = false;
 
+    /**
+     * Eine Effektwolke wirkt auf dasselbe Lebewesen hoechstens alle so viele
+     * Ticks (reapplicationDelay in EntityAreaEffectCloud).
+     */
+    private static final int CLOUD_REAPPLICATION_TICKS = 20;
+
     /** Zwischenspeicher der Config-Liste, damit nicht jedes Mal geparst wird. */
     private static String[] additiveSource = null;
     private static Set<String> additiveNames = Collections.emptySet();
 
+    /** Dasselbe fuer die Liste der Effekte, die nie addieren. */
+    private static String[] excludedSource = null;
+    private static Set<String> excludedNames = Collections.emptySet();
+
+    /**
+     * Wann ein Lebewesen einen Effekt zuletzt bekam (Weltzeit) - fuer das
+     * Auffrisch-Fenster. Nur im Speicher; verschwindet mit dem Lebewesen.
+     */
+    private static final Map<EntityLivingBase, Map<Potion, Long>> LAST_ARRIVAL =
+            new WeakHashMap<EntityLivingBase, Map<Potion, Long>>();
+
     /** Effekte, deren schwaechere Stufe im naechsten Tick anlaufen soll. */
     private static final List<PendingResume> RESUMES = new ArrayList<PendingResume>();
+
+    /**
+     * Absorption, die Vanilla in diesem Tick zu viel aufgefuellt hat - je
+     * Lebewesen. Wird am Ende des Server-Ticks abgezogen und geleert.
+     */
+    private static final Map<EntityLivingBase, Float> ABSORPTION_EXCESS = new HashMap<EntityLivingBase, Float>();
 
     private static final class PendingResume {
         private final EntityLivingBase entity;
@@ -124,10 +166,9 @@ public class PotionStackHandler {
             return;
         }
 
-        int divisor = Milchmann77ConfigHandler.potionStackingLingeringDivisor;
-        if (divisor <= 1) {
-            return;
-        }
+        // Auch bei 1 (keine Kuerzung) legen wir selbst nach - so erkennt
+        // onPotionAdded die Wolke, und ihre Anwendungen addieren sich weiter.
+        int divisor = Math.max(1, Milchmann77ConfigHandler.potionStackingLingeringDivisor);
 
         EntityLivingBase entity = event.getEntityLiving();
         if (entity == null || entity.world == null || entity.world.isRemote) {
@@ -209,6 +250,12 @@ public class PotionStackHandler {
 
         PotionEffect incoming = event.getPotionEffect();
         PotionEffect active = event.getOldPotionEffect();
+
+        // Jede Ankunft merken, auch die erste - so ist eine Quelle, die den
+        // Effekt laufend neu setzt, schon beim zweiten Mal erkannt.
+        boolean refreshed = incoming != null && incoming.getPotion() != null
+                && arrivedRecently(entity, incoming.getPotion(), refreshWindow());
+
         if (incoming == null || active == null) {
             // Ohne laufenden Effekt gibt es nichts zu addieren.
             return;
@@ -227,6 +274,12 @@ public class PotionStackHandler {
             return;
         }
 
+        // Laufend aufgefrischt oder ausgenommen: wie in Vanilla, die laengere
+        // Dauer bleibt, nichts wird addiert und nichts auf den Stapel gelegt.
+        if (refreshed || isExcluded(potion)) {
+            return;
+        }
+
         int activeAmp = active.getAmplifier();
         int incomingAmp = incoming.getAmplifier();
 
@@ -239,7 +292,9 @@ public class PotionStackHandler {
             // combine() uebernimmt bei hoeherem Verstaerker auch dessen Dauer,
             // setzt also beides in einem Zug. Vanillas anschliessendes
             // onChangedPotionEffect nimmt die Absorption mit der NEUEN Stufe
-            // ab und gleich wieder drauf - dadurch stimmt die Herzzahl.
+            // ab und gleich wieder voll drauf - keepAbsorption laesst davon nur
+            // die Herzen der hinzugekommenen Stufen stehen.
+            keepAbsorption(entity, potion, incomingAmp, mergedAmp);
             active.combine(new PotionEffect(potion, mergedDur, mergedAmp,
                     active.getIsAmbient(), active.doesShowParticles()));
             return;
@@ -261,6 +316,43 @@ public class PotionStackHandler {
         } else {
             push(entity, potion, incomingAmp, incoming.getDuration(),
                     incoming.getIsAmbient(), incoming.doesShowParticles());
+            // Die schwaechere Stufe ruht auf dem Stapel und bringt ihre Herzen
+            // erst mit, wenn sie anlaeuft. Vanilla wuerde die laufende Stufe
+            // trotzdem wieder voll auffuellen.
+            keepAbsorption(entity, potion, -1, activeAmp);
+        }
+    }
+
+    /**
+     * Merkt sich, wie viel Absorption Vanilla gleich zu viel gibt.
+     *
+     * Nach PotionAddedEvent ruft Vanilla onChangedPotionEffect auf: Absorption
+     * der Endstufe ab (nie unter 0) und wieder drauf - das Ergebnis ist
+     * max(jetzt, voll). Gewollt ist der echte Stand plus zwei Herzen (4 Punkte)
+     * je hinzugekommener Stufe, hoechstens voll. Den Unterschied zieht
+     * onServerTick am Ende des Ticks ab; bis dahin ist Vanilla fertig, auch bei
+     * Spielern, die ihren Apfel erst im Netzwerk-Tick aufessen. Mehrere
+     * Ankuenfte im selben Tick rechnen vom echten Stand aus weiter.
+     *
+     * @param gainAmp  Verstaerker der hinzukommenden Stufen, -1 fuer keine
+     * @param finalAmp Verstaerker, mit dem der Effekt danach laeuft
+     */
+    private static void keepAbsorption(EntityLivingBase entity, Potion potion, int gainAmp, int finalAmp) {
+        if (potion != MobEffects.ABSORPTION) {
+            return;
+        }
+        float current = entity.getAbsorptionAmount();
+        Float pending = ABSORPTION_EXCESS.get(entity);
+        float real = Math.max(0.0F, current - (pending == null ? 0.0F : pending.floatValue()));
+        float full = 4.0F * (finalAmp + 1);
+        float gain = gainAmp < 0 ? 0.0F : 4.0F * (gainAmp + 1);
+        float wanted = Math.min(real + gain, Math.max(real, full));
+        float vanilla = Math.max(current, full);
+        float excess = vanilla - wanted;
+        if (excess > 0.0F) {
+            ABSORPTION_EXCESS.put(entity, Float.valueOf(excess));
+        } else {
+            ABSORPTION_EXCESS.remove(entity);
         }
     }
 
@@ -307,10 +399,29 @@ public class PotionStackHandler {
         }
     }
 
-    /** Der aufgeschobene Wiedereinstieg, einen Tick nach dem Ablauf. */
+    /**
+     * Der aufgeschobene Wiedereinstieg, einen Tick nach dem Ablauf - und die
+     * Korrektur der Absorption aus keepAbsorption.
+     */
     @SubscribeEvent
     public void onServerTick(TickEvent.ServerTickEvent event) {
-        if (event.phase != TickEvent.Phase.END || RESUMES.isEmpty()) {
+        if (event.phase != TickEvent.Phase.END) {
+            return;
+        }
+        if (!ABSORPTION_EXCESS.isEmpty()) {
+            for (Map.Entry<EntityLivingBase, Float> entry : ABSORPTION_EXCESS.entrySet()) {
+                EntityLivingBase entity = entry.getKey();
+                if (entity == null || entity.isDead || entity.world == null || entity.world.isRemote
+                        || entity.getActivePotionEffect(MobEffects.ABSORPTION) == null) {
+                    continue;
+                }
+                // Was das Lebewesen seit der Ankunft verloren hat, bleibt verloren.
+                entity.setAbsorptionAmount(Math.max(0.0F,
+                        entity.getAbsorptionAmount() - entry.getValue().floatValue()));
+            }
+            ABSORPTION_EXCESS.clear();
+        }
+        if (RESUMES.isEmpty()) {
             return;
         }
 
@@ -490,6 +601,55 @@ public class PotionStackHandler {
         }
         String id = idOf(potion);
         return id != null && additiveNames.contains(id.toLowerCase(Locale.ROOT));
+    }
+
+    /**
+     * Das Auffrisch-Fenster in Ticks. In der Wolke eines Verweiltranks kuerzer:
+     * Sie wirkt alle 20 Ticks, so oft wie viele Dauerquellen auch, und soll sich
+     * trotzdem addieren. Dort gilt deshalb nur als aufgefrischt, was schneller
+     * wiederkommt, als eine Wolke wirken kann - etwa ein Ruestungseffekt, der
+     * jeden Tick neu gesetzt wird, waehrend man in der Wolke steht.
+     */
+    private static int refreshWindow() {
+        int window = Milchmann77ConfigHandler.potionStackingRefreshTicks;
+        return rescaling ? Math.min(window, CLOUD_REAPPLICATION_TICKS - 1) : window;
+    }
+
+    /**
+     * Kam dieser Effekt eben schon einmal an, hoechstens window Ticks zuvor?
+     * Merkt sich dabei die jetzige Ankunft.
+     */
+    static boolean arrivedRecently(EntityLivingBase entity, Potion potion, int window) {
+        long now = entity.world.getTotalWorldTime();
+        Map<Potion, Long> times = LAST_ARRIVAL.get(entity);
+        if (times == null) {
+            times = new HashMap<Potion, Long>();
+            LAST_ARRIVAL.put(entity, times);
+        }
+        Long last = times.put(potion, now);
+        return window > 0 && last != null && now >= last && now - last <= window;
+    }
+
+    /** Steht dieser Effekt in der Config-Liste der Effekte, die nie addieren? */
+    private static boolean isExcluded(Potion potion) {
+        String[] configured = Milchmann77ConfigHandler.potionStackingExcluded;
+        if (configured != excludedSource) {
+            Set<String> rebuilt = new HashSet<String>();
+            if (configured != null) {
+                for (String entry : configured) {
+                    if (entry != null && !entry.trim().isEmpty()) {
+                        rebuilt.add(entry.trim().toLowerCase(Locale.ROOT));
+                    }
+                }
+            }
+            excludedNames = rebuilt;
+            excludedSource = configured;
+        }
+        if (excludedNames.isEmpty()) {
+            return false;
+        }
+        String id = idOf(potion);
+        return id != null && excludedNames.contains(id.toLowerCase(Locale.ROOT));
     }
 
     private static int clampAmplifier(int amplifier) {

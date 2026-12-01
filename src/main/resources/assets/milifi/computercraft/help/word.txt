@@ -1,0 +1,20 @@
+word ist eine Textverarbeitung zum Schreiben und farbigen Drucken. Sie zeigt den Text so, wie er aufs Papier kommt: 25 Zeichen je Zeile, 21 Zeilen je Seite, mit automatischem Zeilenumbruch.
+
+Aufruf: word [datei]
+Ohne Datei beginnt ein neues Dokument. Dokumente werden als .wrd gespeichert; eine andere Datei (etwa eine .txt) wird als Text geöffnet.
+
+Bedienung:
+Strg allein öffnet das Menü (Datei, Farbe, Drucken, Hilfe), mit der Maus geht es per Klick.
+Strg+S speichern, Strg+O öffnen, Strg+N neu, Strg+I Textdatei an der Schreibmarke einfügen, Strg+P drucken, Strg+F Farbe wählen, Strg+A alles markieren, Strg+Q beenden, F1 Hilfe.
+Umschalt+Pfeiltasten oder Ziehen mit der Maus markiert. Eine gewählte Farbe gilt fürs Weiterschreiben und, wenn etwas markiert ist, auch für die Markierung.
+
+Unten stehen Papier, Tinte je Farbe (vorhanden/gebraucht), Zeichen, Wörter, Zeilen und Seiten.
+
+Drucken:
+Ein Drucker hat immer nur eine Tinte. word druckt deshalb jede Seite einmal je Farbe, die auf ihr vorkommt, und braucht dafür je Farbe und Seite einen Farbstoff (Tintenbeutel für Schwarz, Rosenrot für Rot und so weiter).
+Hängt neben dem Drucker eine Truhe am Computer (oder beide im selben Netzwerk) und ist Plethora installiert, holt word Papier und Farbstoffe selbst aus der Truhe und legt die Seiten für die nächste Farbe wieder ein. Der Drucker wird dazu vorher in die Truhe geleert. Fertige Seiten bleiben im Ausgabefach, bis es voll ist, dann kommen sie in die Truhe.
+Ohne Truhe sagt word, welchen Farbstoff man einlegen und welche Seite man wieder ins Papierfach legen soll.
+
+Einstellungen (mit "set"):
+word.printer - Name des Druckers, falls mehrere da sind
+word.supply - Name der Truhe für Papier und Tinte

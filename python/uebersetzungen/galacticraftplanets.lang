@@ -1,0 +1,133 @@
+# galacticraftplanets (Galacticraft-1.12.2-4.0.6.jar)
+
+# en: To The Asteroid Belt
+achievement.asteroids=Zum Asteroidengürtel
+
+# en: Take a Tier 3 Rocket to The Asteroid Belt!
+achievement.asteroids.desc=Fliege mit einer Rakete der Stufe 3 zum Asteroidengürtel!
+
+# en: To Mars!
+achievement.mars=Zum Mars!
+
+# en: Take a Tier 2 Rocket to Mars!
+achievement.mars.desc=Fliege mit einer Rakete der Stufe 2 zum Mars!
+
+# en: To Venus!
+achievement.venus=Zur Venus!
+
+# en: Take a Tier 3 Rocket to Venus!
+achievement.venus.desc=Fliege mit einer Rakete der Stufe 3 zur Venus!
+
+# en: Solar Array Controller
+container.solar_array_controller.name=Solarfeld-Steuerung
+
+# en: Disable Small Asteroid spawning (Asteroids)
+gc.configgui.disable_small_asteroids=Kleine Asteroiden nicht spawnen (Asteroiden)
+
+# en: Disable Aluminum Ore Gen (Venus)
+gc.configgui.disable_venus_aluminum_gen=Aluminiumerz-Generierung abschalten (Venus)
+
+# en: Disable Copper Ore Gen (Venus)
+gc.configgui.disable_venus_copper_gen=Kupfererz-Generierung abschalten (Venus)
+
+# en: Disable Galena Ore Gen (Venus)
+gc.configgui.disable_venus_galena_gen=Galenit-Generierung abschalten (Venus)
+
+# en: Disable Quartz Ore Gen (Venus)
+gc.configgui.disable_venus_quartz_gen=Quarzerz-Generierung abschalten (Venus)
+
+# en: Disable Silicon Ore Gen (Venus)
+gc.configgui.disable_venus_silicon_gen=Siliziumerz-Generierung abschalten (Venus)
+
+# en: Disable Solar Ore Gen (Venus)
+gc.configgui.disable_venus_solar_gen=Solarerz-Generierung abschalten (Venus)
+
+# en: Disable Tin Ore Gen (Venus)
+gc.configgui.disable_venus_tin_gen=Zinnerz-Generierung abschalten (Venus)
+
+# en: Blacklist
+gui.button.add_blacklist.name=Sperrliste
+
+# en: Add Entity
+gui.button.add_entity.name=Lebewesen hinzufügen
+
+# en: Add Player
+gui.button.add_player.name=Spieler hinzufügen
+
+# en: Whitelist
+gui.button.add_whitelist.name=Erlaubt-Liste
+
+# en: Edit Blacklist
+gui.button.edit_blacklist.name=Sperrliste bearbeiten
+
+# en: Edit Priority
+gui.button.edit_priority.name=Priorität bearbeiten
+
+# en: Edit Whitelist
+gui.button.edit_whitelist.name=Erlaubt-Liste bearbeiten
+
+# en: Never fire at space race team
+gui.button.never_fire_team.name=Nie auf das eigene Weltraumrennen-Team feuern
+
+# en: Remove Selected
+gui.button.remove_selected.name=Auswahl entfernen
+
+# en: Protected Area!
+gui.message.astro_miner1_b.fail=Geschütztes Gebiet!
+
+# en: Blacklist Mode
+gui.message.blacklist_mode.name=Sperrlisten-Modus
+
+# en: %d attached (16 block range)
+gui.message.connected_solar_controller.name=%d verbunden (16 Blöcke Reichweite)
+
+# en: Enter entity name/id
+gui.message.enter_entity.name=Name/ID des Lebewesens eingeben
+
+# en: Enter player name
+gui.message.enter_player.name=Spielername eingeben
+
+# en: Player
+gui.message.player.name=Spieler
+
+# en: Closest
+gui.message.priority_closest.name=Am nächsten
+
+# en: Highest Health
+gui.message.priority_health_high.name=Meiste Gesundheit
+
+# en: Lowest Health
+gui.message.priority_health_low.name=Wenigste Gesundheit
+
+# en: Priority (Lowest first)
+gui.message.priority_low.name=Priorität (niedrigste zuerst)
+
+# en: Target Meteors
+gui.message.target_meteors.name=Meteore anvisieren
+
+# en: Target is disabled
+gui.message.telepad_target_disabled.name=Ziel ist deaktiviert
+
+# en: Solar Dust
+item.solar_dust.name=Solarstaub
+
+# en: Solar Array Panel
+item.solar_module_2.name=Solarfeld-Panel
+
+# en: Solar Array Wafer
+item.thin_solar_wafer.name=Solarfeld-Wafer
+
+# en: Can target meteors, players, and mobs
+tile.laser_turret.description=Kann Meteore, Spieler und Kreaturen anvisieren
+
+# en: Laser Turret
+tile.laser_turret.name=Lasergeschütz
+
+# en: Solar Array Controller
+tile.solar_array_controller.name=Solarfeld-Steuerung
+
+# en: Solar Array Module
+tile.solar_array_module.name=Solarfeld-Modul
+
+# en: Solar Ore
+tile.venus.venus_ore_solar.name=Solarerz

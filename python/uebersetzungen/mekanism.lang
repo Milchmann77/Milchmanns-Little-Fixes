@@ -1,0 +1,175 @@
+# mekanism (Mekanism-1.12.2-9.8.3.390.jar)
+
+# en: Multiblock Formed
+chat.mek.multiblockformed=Multiblock gebildet
+
+# en: %d chunks removed from watch list
+cmd.mek.chunk.clear=%d Chunks von der Beobachtungsliste entfernt
+
+# en: %d chunks unloaded
+cmd.mek.chunk.flush=%d Chunks entladen
+
+# en: Chunk %d,%d removed from watch list
+cmd.mek.chunk.unwatch=Chunk %d,%d von der Beobachtungsliste entfernt
+
+# en: Chunk %d,%d added to watch list
+cmd.mek.chunk.watch=Chunk %d,%d zur Beobachtungsliste hinzugefügt
+
+# en: Mob spawning, daylight cycle and weather disabled!
+cmd.mek.testrules=Spawnen von Kreaturen, Tageszeitwechsel und Wetter abgeschaltet!
+
+# en: Teleporting requires three coordinates: x, y, z
+cmd.mek.tp.missing.args=Zum Teleportieren braucht es drei Koordinaten: x, y, z
+
+# en: No positions on stack
+cmd.mek.tpop.empty.stack=Keine Positionen auf dem Stapel
+
+# en: Return to last position on stack
+cmd.mek.tpop.usage=Zur letzten Position auf dem Stapel zurück
+
+# en: Allow Default
+gui.allowDefault=Standard erlauben
+
+# en: Energy Contents
+gui.energyContents=Energieinhalt
+
+# en: Max Water Output
+gui.maxWaterOutput=Max. Wasserausgabe
+
+# en: No wind
+gui.noWind=Kein Wind
+
+# en: Redstone Output
+gui.redstoneOutput=Redstone-Output
+
+# en: Size Mode
+gui.sizeMode=Größenmodus
+
+# en: Stock Control
+gui.stockControl=Bestandssteuerung
+
+# en: Anchor Upgrade
+item.AnchorUpgrade.name=Anker-Upgrade
+
+# en: Bronze Nugget
+item.bronzeNugget.name=Bronzenugget
+
+# en: Copper Nugget
+item.copperNugget.name=Kupfernugget
+
+# en: Glowstone Nugget
+item.glowstoneNugget.name=Glowstone-Nugget
+
+# en: Refined Obsidian Nugget
+item.obsidianNugget.name=Raffiniertes Obsidiannugget
+
+# en: Osmium Nugget
+item.osmiumNugget.name=Osmiumnugget
+
+# en: Steel Nugget
+item.steelNugget.name=Stahlnugget
+
+# en: Tin Nugget
+item.tinNugget.name=Zinnnugget
+
+# en: General Settings
+mekanism.configgui.ctgy.generators.general=Allgemeine Einstellungen
+
+# en: Settings regarding MekanismGenerators' general configuration
+mekanism.configgui.ctgy.generators.general.tooltip=Allgemeine Einstellungen von MekanismGenerators
+
+# en: Generation Settings
+mekanism.configgui.ctgy.generators.generation=Einstellungen Erzeugung
+
+# en: Settings regarding the energy usage of generators
+mekanism.configgui.ctgy.generators.generation.tooltip=Einstellungen zum Energieverbrauch von Generatoren
+
+# en: Generator Settings
+mekanism.configgui.ctgy.generators.generators=Einstellungen Generatoren
+
+# en: Settings regarding enabling and disabling of specific generators
+mekanism.configgui.ctgy.generators.generators.tooltip=Einstellungen zum Ein- und Ausschalten einzelner Generatoren
+
+# en: Energy Storage Settings
+mekanism.configgui.ctgy.storage=Einstellungen Energiespeicher
+
+# en: Settings regarding machinery and their energy storage maximum
+mekanism.configgui.ctgy.storage.tooltip=Einstellungen zu Maschinen und ihrem maximalen Energiespeicher
+
+# en: Free Buffer
+mekanism.gui.bufferfree=Freier Puffer
+
+# en: Energy Capacity
+mekanism.gui.digitalMiner.capacity=Energiekapazität
+
+# en: Low Power
+mekanism.gui.digitalMiner.lowPower=Wenig Energie
+
+# en: Insufficient energy buffer!
+mekanism.gui.insufficientbuffer=Energiepuffer reicht nicht!
+
+# en: Ejects items automatically to connected inventories.
+mekanism.gui.logisticalSorter.autoEject.tooltip=Gibt Gegenstände automatisch an angeschlossene Inventare ab.
+
+# en: Single
+mekanism.gui.logisticalSorter.singleItem=Einzeln
+
+# en: Radius too big to display visuals
+mekanism.gui.visuals.toobig=Radius zu groß für die Anzeige
+
+# en: None
+mekanism.pipe.connectiontype.none=Keine
+
+# en: Normal
+mekanism.pipe.connectiontype.normal=Normal
+
+# en: Pull
+mekanism.pipe.connectiontype.pull=Ziehen
+
+# en: Push
+mekanism.pipe.connectiontype.push=Schieben
+
+# en: Bucket Mode: %s
+mekanism.tooltip.portableTank.bucketMode=Eimermodus: %s
+
+# en: Creative Bin
+tile.BasicBlock.BinCreative.name=Kreativ-Silo
+
+# en: Creative Fluid Tank
+tile.FluidTankCreative.name=Kreativ-Flüssigkeitstank
+
+# en: Creative Gas Tank
+tile.GasTankCreative.name=Kreativ-Gastank
+
+# en: Saturating Condenser
+tile.Generator.SaturatingCondenser.name=Sättigungskondensator
+
+# en: Conduction
+tooltip.conduction=Wärmeleitung
+
+# en: Connection type changed to
+tooltip.configurator.modeChange=Verbindungsart geändert auf
+
+# en: Toggled Reactor Port eject mode to
+tooltip.configurator.reactorPortEject=Auswurfmodus des Reaktoranschlusses umgeschaltet auf
+
+# en: Disabled
+tooltip.freerunner.disabled=Deaktiviert
+
+# en: Regular
+tooltip.freerunner.regular=Normal
+
+# en: Heat Capacity
+tooltip.heatCapacity=Wärmekapazität
+
+# en: Insulation
+tooltip.insulation=Isolierung
+
+# en: Voice server disabled.
+tooltip.walkie_disabled=Sprachserver abgeschaltet.
+
+# en: Anchor
+upgrade.anchor=Anker
+
+# en: Keeps a machine's chunk loaded.
+upgrade.anchor.desc=Hält den Chunk einer Maschine geladen.

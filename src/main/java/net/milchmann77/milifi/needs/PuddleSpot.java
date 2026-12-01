@@ -140,8 +140,12 @@ public final class PuddleSpot {
 
             @Override
             public boolean passable(BlockPos pos) {
-                return world.isBlockLoaded(pos)
-                        && world.getBlockState(pos).getBlock().isReplaceable(world, pos);
+                if (!world.isBlockLoaded(pos)) {
+                    return false;
+                }
+                // Eine Pfuetze ist keine Wand, auch wenn sie sich nicht ersetzen laesst.
+                IBlockState state = world.getBlockState(pos);
+                return state.getBlock() == MilifiBlocks.puddle || state.getBlock().isReplaceable(world, pos);
             }
 
             @Override

@@ -1,13 +1,19 @@
 """Bilder, Modelle, Blockzustaende und Sprachzeilen fuer die chemischen Elemente von milifi.
 
 Die Daten kommen aus src/main/java/net/milchmann77/milifi/element/Element.java - dort steht das
-Periodensystem; dieses Skript liest es nur. Aufruf aus dem Ordner python:
+Periodensystem (118 Elemente und das unbekannte Element 119); dieses Skript liest es nur. Aufruf aus dem Ordner python:
 
     python elemente.py            schreibt nach ../src/main/resources
     python elemente.py <ordner>   schreibt nach <ordner> (darin assets/milifi/...)
 
-Die Bilder sind graue Vorlagen: das Spiel faerbt sie mit der Farbe des Elements ein (Ebene 0).
-Das Gestein der Erze bleibt, wie es ist. Ob etwas radioaktiv ist, steht nur im Tooltip. Braucht Pillow.
+Barren, Staub und Bloecke haben je Element ein eigenes Bild (textures/items/element_ingot_<name>.png,
+element_dust_<name>.png, textures/blocks/element_block_<name>.png). Das Skript legt dafuer Platzhalter an -
+die grauen Vorlagen, fertig eingefaerbt - aber NUR, wenn es die Datei noch nicht gibt: selbst gemalte Bilder
+ueberschreibt es nie. Die Vorlagen selbst (element_ingot.png ...) schreibt es jedes Mal neu.
+
+Die Koerner der Erze bleiben eine graue Vorlage, die das Spiel mit der Farbe des Elements einfaerbt (Ebene 0);
+das Gestein bleibt, wie es ist. Radioaktive Erze haben eigene Koerner mit einem Leuchtbild (_e) fuer OptiFines
+Emissive Textures. Ob etwas radioaktiv ist, steht sonst nur im Tooltip. Braucht Pillow.
 """
 import json
 import math
@@ -26,6 +32,9 @@ ASSETS = os.path.join(ROOT, 'assets', 'milifi')
 
 MARK_BEGIN = '# Chemische Elemente (python/elemente.py)'
 MARK_END = '# Ende chemische Elemente'
+
+# Das Periodensystem bis Oganesson (118) und Element 119 aus der Thermal-Zentrifuge.
+EXPECTED = 119
 
 
 # --------------------------------------------------------------------------
@@ -48,8 +57,8 @@ def elements():
                             'german': unescape(m.group(5)), 'phase': m.group(6), 'kind': m.group(7),
                             'ppm': float(m.group(8)), 'origin': m.group(9), 'radiation': m.group(10),
                             'color': int(m.group(11), 16)})
-    if len(out) != 118:
-        raise SystemExit('Element.java: %d statt 118 Elemente gelesen' % len(out))
+    if len(out) != EXPECTED:
+        raise SystemExit('Element.java: %d statt %d Elemente gelesen' % (len(out), EXPECTED))
     for e in out:
         addable = e['origin'] != 'VANILLA'
         solid = e['phase'] == 'SOLID'
@@ -59,6 +68,7 @@ def elements():
         e['block'] = addable and solid
         e['ore'] = addable and solid and e['origin'] == 'ORE'
         e['fluid'] = addable and not solid
+        e['radioactive'] = e['radiation'] != 'NONE'
     return out
 
 
@@ -75,6 +85,27 @@ def save(img, *path):
     p = os.path.join(ASSETS, 'textures', *path)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     img.save(p)
+
+
+def placeholder(img, *path):
+    """Wie save, aber nur, wenn es die Datei noch nicht gibt - ein selbst gemaltes Bild bleibt."""
+    p = os.path.join(ASSETS, 'textures', *path)
+    if os.path.exists(p):
+        return False
+    save(img, *path)
+    return True
+
+
+def tint(img, color):
+    """Faerbt eine graue Vorlage ein wie das Spiel (Ebene 0): jeder Kanal mal Farbe / 255."""
+    r, g, b = (color >> 16) & 255, (color >> 8) & 255, color & 255
+    out = img.copy()
+    for y in range(out.height):
+        for x in range(out.width):
+            v = out.getpixel((x, y))
+            out.putpixel((x, y), (int(round(v[0] * r / 255.0)), int(round(v[1] * g / 255.0)),
+                                  int(round(v[2] * b / 255.0)), v[3]))
+    return out
 
 
 def inside(poly, x, y):
@@ -205,6 +236,21 @@ def ore_overlay():
     return img
 
 
+def ore_glow():
+    """Das Leuchtbild der radioaktiven Erze: die hellen Kerne der Koerner, ohne ihre dunklen Raender.
+
+    OptiFine legt es mit voller Helligkeit ueber die Koerner (Emissive Textures, Endung _e) und faerbt es
+    wie die Koerner mit der Farbe des Elements ein. Ohne OptiFine bleibt es unsichtbar."""
+    grains = ore_overlay()
+    img = Image.new('RGBA', (16, 16), (0, 0, 0, 0))
+    for y in range(16):
+        for x in range(16):
+            v = grains.getpixel((x, y))
+            if v[3] and v[0] >= 200:
+                img.putpixel((x, y), gray(255))
+    return img
+
+
 def fluid(frames, liquid, flowing):
     """Graue, bewegte Flaeche - Tanks und Eimer faerben sie mit der Farbe des Elements."""
     img = Image.new('RGBA', (16, 16 * frames))
@@ -222,18 +268,41 @@ def fluid(frames, liquid, flowing):
     return img
 
 
-def write_textures():
+def write_textures(data):
     save(ingot(), 'items', 'element_ingot.png')
     save(dust(), 'items', 'element_dust.png')
     save(metal_block(), 'blocks', 'element_block.png')
     save(powder_block(), 'blocks', 'element_powder.png')
     save(ore_overlay(), 'blocks', 'element_ore.png')
+    save(ore_overlay(), 'blocks', 'element_ore_radioactive.png')
+    save(ore_glow(), 'blocks', 'element_ore_radioactive_e.png')
+    write_emissive()
+    created = 0
+    for e in data:
+        if e['ingot']:
+            created += placeholder(tint(ingot(), e['color']), 'items', 'element_ingot_%s.png' % e['key'])
+        if e['dust']:
+            created += placeholder(tint(dust(), e['color']), 'items', 'element_dust_%s.png' % e['key'])
+        if e['block']:
+            template = metal_block() if e['kind'] == 'METAL' else powder_block()
+            created += placeholder(tint(template, e['color']), 'blocks', 'element_block_%s.png' % e['key'])
     for name, liquid, flowing in (('gas_still', False, False), ('gas_flow', False, True),
                                   ('liquid_still', True, False), ('liquid_flow', True, True)):
         save(fluid(8, liquid, flowing), 'blocks', 'element_' + name + '.png')
         meta = os.path.join(ASSETS, 'textures', 'blocks', 'element_' + name + '.png.mcmeta')
         with open(meta, 'w', newline='\r\n') as f:
             f.write(json.dumps({'animation': {'frametime': 3 if flowing else 4}}, indent=2) + '\n')
+    return created
+
+
+def write_emissive():
+    """OptiFines Emissive Textures: Bilder mit der Endung _e leuchten - wie in den gaengigen Ressourcenpaketen."""
+    p = os.path.join(ROOT, 'assets', 'minecraft', 'optifine', 'emissive.properties')
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8', newline='\r\n') as f:
+        f.write('# Emissive Textures (OptiFine): ein Bild <name>_e.png leuchtet ueber <name>.png.\n'
+                '# milifi nutzt es fuer die Koerner der radioaktiven Erze (element_ore_radioactive_e.png).\n'
+                'suffix.emissive=_e\n')
 
 
 # --------------------------------------------------------------------------
@@ -271,28 +340,42 @@ def write_models():
         tex = 'milifi:blocks/element_' + texture
         write_json({'parent': 'block/block', 'textures': {'particle': tex, 'all': tex},
                     'elements': [cube('#all', True)]}, 'models', 'block', name + '.json')
-    ore = {'particle': 'minecraft:blocks/stone', 'stone': 'minecraft:blocks/stone',
-           'grains': 'milifi:blocks/element_ore'}
-    write_json({'parent': 'block/block', 'textures': ore,
-                'elements': [cube('#stone', False), cube('#grains', True)]}, 'models', 'block', 'element_ore.json')
+    for name in ('element_ore', 'element_ore_radioactive'):
+        ore = {'particle': 'minecraft:blocks/stone', 'stone': 'minecraft:blocks/stone', 'grains': 'milifi:blocks/' + name}
+        write_json({'parent': 'block/block', 'textures': ore,
+                    'elements': [cube('#stone', False), cube('#grains', True)]}, 'models', 'block', name + '.json')
 
 
 def write_blockstates(data):
+    """Bloecke und Gegenstaende im Forge-Format (wie Thermal Foundation): ein Modell, das Bild je Variante."""
     by_z = {e['z']: e for e in data}
     groups = (max(e['z'] for e in data) >> 4) + 1
     ore_groups = (max(e['z'] for e in data if e['ore']) >> 4) + 1
     for group in range(groups):
+        values = {}
+        for meta in range(16):
+            e = by_z.get((group << 4) | meta)
+            values[str(meta)] = {'textures': {'all': 'milifi:blocks/element_block_' + e['key']}} if e and e['block'] else {}
+        write_json({'forge_marker': 1,
+                    'defaults': {'model': 'cube_all', 'textures': {'all': 'milifi:blocks/element_block'},
+                                 'transform': 'forge:default-block'},
+                    'variants': {'element': values}}, 'blockstates', 'element_block_%d.json' % group)
+    for group in range(ore_groups):
         variants = {}
         for meta in range(16):
             e = by_z.get((group << 4) | meta)
-            model = 'milifi:element_block'
-            if e is not None and e['block'] and e['kind'] != 'METAL':
-                model = 'milifi:element_powder'
-            variants['element=%d' % meta] = {'model': model}
-        write_json({'variants': variants}, 'blockstates', 'element_block_%d.json' % group)
-    for group in range(ore_groups):
-        variants = {'element=%d' % meta: {'model': 'milifi:element_ore'} for meta in range(16)}
+            glowing = e is not None and e['ore'] and e['radioactive']
+            variants['element=%d' % meta] = {'model': 'milifi:element_ore_radioactive' if glowing else 'milifi:element_ore'}
         write_json({'variants': variants}, 'blockstates', 'element_ore_%d.json' % group)
+    items = {}
+    for e in data:
+        for form in ('ingot', 'dust'):
+            if e[form]:
+                items['%s_%s' % (form, e['key'])] = {'textures': {'layer0': 'milifi:items/element_%s_%s' % (form, e['key'])}}
+    write_json({'forge_marker': 1,
+                'defaults': {'model': 'builtin/generated', 'textures': {'layer0': 'milifi:items/element_ingot'},
+                             'transform': 'forge:default-item'},
+                'variants': {'type': items}}, 'blockstates', 'element_items.json')
 
 
 # --------------------------------------------------------------------------
@@ -305,14 +388,26 @@ FORMS = {
 }
 TAB = {'de': 'Elemente', 'en': 'Elements'}
 
+# Ganze Namen, wo das Muster nicht passt: "Element 119barren" wird "Element-119-Barren"
+# (milifi.element.form.<form>.<element>, ElementNames nimmt das vor dem Muster).
+WHOLE_DE = (('ore', 'Erz'), ('ingot', 'Barren'), ('dust', 'Staub'), ('block', 'Block'))
+
+# Englische Anzeigenamen, die nicht der Elementname sind: Element 119 ist unbekannt -
+# Ununennium ist nur sein Platzhaltername (und bleibt der Schluessel: ingot_ununennium ...).
+DISPLAY_EN = {'ununennium': 'Element 119'}
+
 
 def lang_block(data, language):
     lines = [MARK_BEGIN, 'itemGroup.milifi_elements=' + TAB[language]]
     for form in ('ore', 'ingot', 'dust', 'block'):
         lines.append('milifi.element.form.%s=%s' % (form, FORMS[language][form]))
     for e in data:
-        name = e['german'] if language == 'de' else e['name']
+        name = e['german'] if language == 'de' else DISPLAY_EN.get(e['key'], e['name'])
         lines.append('milifi.element.%s=%s' % (e['key'], name))
+        if language == 'de' and ' ' in name:
+            for form, noun in WHOLE_DE:
+                if e[form]:
+                    lines.append('milifi.element.form.%s.%s=%s-%s' % (form, e['key'], name.replace(' ', '-'), noun))
     for e in data:
         if e['fluid']:
             name = e['german'] if language == 'de' else e['name']
@@ -346,8 +441,9 @@ def write_lang(data):
 
 if __name__ == '__main__':
     data = elements()
-    write_textures()
+    created = write_textures(data)
     write_models()
     write_blockstates(data)
     write_lang(data)
     print('%d Elemente: Bilder, Modelle, Blockzustaende und Sprachzeilen geschrieben nach %s' % (len(data), ASSETS))
+    print('%d Platzhalter neu angelegt (vorhandene Bilder bleiben, wie sie sind)' % created)

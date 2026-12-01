@@ -47,7 +47,15 @@ public class MilifiBlocks {
 	public static final Block blockOmegaCoal = new Block(Material.ROCK, MapColor.BLACK).setHardness(398832215384362549316805F).setResistance(797664430768725098633610F).setUnlocalizedName("blockOmegaCoal").setCreativeTab(CreativeTabs.BUILDING_BLOCKS);
 	public static final Block lightningRod = new BlockLightningRod().setCreativeTab(CreativeTabs.REDSTONE);
 	public static final Block snowMelter = new BlockSnowMelter().setCreativeTab(CreativeTabs.REDSTONE);
+	/** Verschmilzt zwei Elemente zu einem neuen - siehe accelerator/IonFusion. */
+	public static final Block ionAccelerator = new net.milchmann77.milifi.accelerator.BlockIonAccelerator()
+			.setRegistryName(new net.minecraft.util.ResourceLocation("milifi", "ion_accelerator"));
 	public static final Block puddle = new BlockPuddle();
+	/** Truhen mit Strahlenschutz - siehe chest/ChestType. */
+	public static final Block leadChest = new net.milchmann77.milifi.chest.BlockShieldedChest(net.milchmann77.milifi.chest.ChestType.LEAD);
+	public static final Block tungstenChest = new net.milchmann77.milifi.chest.BlockShieldedChest(net.milchmann77.milifi.chest.ChestType.TUNGSTEN);
+	/** Der Geldautomat - Konten fuer EMC, ForgeEssentials und Kryptowaehrungen, siehe atm/AtmBank. */
+	public static final Block atm = new net.milchmann77.milifi.atm.BlockAtm();
 
 	public static void init()
 	{
@@ -112,6 +120,10 @@ public class MilifiBlocks {
 		registry.register(blockOmegaCoal);
 		registry.register(lightningRod);
 		registry.register(snowMelter);
+		registry.register(ionAccelerator);
+		registry.register(leadChest);
+		registry.register(tungstenChest);
+		registry.register(atm);
 		// Die Pfuetze bekommt bewusst KEINEN ItemBlock - sonst koennte man
 		// sie im Kreativmodus setzen.
 		registry.register(puddle);
@@ -150,6 +162,10 @@ public class MilifiBlocks {
 		registry.register(new ItemBlock(blockOmegaCoal).setRegistryName(blockOmegaCoal.getRegistryName()));
 		registry.register(new ItemBlock(lightningRod).setRegistryName(lightningRod.getRegistryName()));
 		registry.register(new ItemBlockSnowMelter(snowMelter).setRegistryName(snowMelter.getRegistryName()));
+		registry.register(new ItemBlock(ionAccelerator).setRegistryName(ionAccelerator.getRegistryName()));
+		registry.register(new ItemBlock(leadChest).setRegistryName(leadChest.getRegistryName()));
+		registry.register(new ItemBlock(tungstenChest).setRegistryName(tungstenChest.getRegistryName()));
+		registry.register(new ItemBlock(atm).setRegistryName(atm.getRegistryName()));
 		ElementContent.registerItems(registry);
 	}
 	

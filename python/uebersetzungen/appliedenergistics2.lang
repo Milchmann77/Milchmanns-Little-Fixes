@@ -1,0 +1,214 @@
+# appliedenergistics2 (appliedenergistics2-rv6-stable-7.jar)
+
+# en: Applied Energistics
+achievement.ae2.Root=Applied Energistics
+
+# en: When a chest is simply not enough.
+achievement.ae2.Root.desc=Wenn eine Truhe einfach nicht reicht.
+
+# en: Cell ID
+gui.appliedenergistics2.CellId=Zellen-ID
+
+# en: HH:mm:ss
+gui.appliedenergistics2.ETAFormat=HH:mm:ss
+
+# en: ME Fluid Export Bus
+gui.appliedenergistics2.ExportBusFluids=ME-Flüssigkeits-Exportbus
+
+# en: Fluid Formation Plane
+gui.appliedenergistics2.FluidFormationPlane=Flüssigkeits-Formationsfläche
+
+# en: ME Fluid Interface
+gui.appliedenergistics2.FluidInterface=ME-Flüssigkeitsschnittstelle
+
+# en: ME Fluid Level Emitter
+gui.appliedenergistics2.FluidLevelEmitter=ME-Flüssigkeits-Füllstandsemitter
+
+# en: ME Fluid Import/Export Bus
+gui.appliedenergistics2.IOBusesFluids=ME-Flüssigkeits-Import-/Exportbus
+
+# en: ME Fluid Import Bus
+gui.appliedenergistics2.ImportBusFluids=ME-Flüssigkeits-Importbus
+
+# en: %1$d%% second, %2$d%% third output.
+gui.appliedenergistics2.MultipleOutputs=%1$d%% zweite, %2$d%% dritte Ausgabe.
+
+# en: Invalid
+gui.appliedenergistics2.SCSInvalid=Ungültig
+
+# en: SCS Size
+gui.appliedenergistics2.SCSSize=SCS-Größe
+
+# en: Fluid Storage Bus
+gui.appliedenergistics2.StorageBusFluids=Flüssigkeitsspeicherbus
+
+# en: Stored Fluids
+gui.appliedenergistics2.StoredFluids=Gespeicherte Flüssigkeiten
+
+# en: Search Filter Mode
+gui.tooltips.appliedenergistics2.FilterMode=Suchfiltermodus
+
+# en: Clear on each opening.
+gui.tooltips.appliedenergistics2.FilterModeClear=Bei jedem Öffnen leeren.
+
+# en: Restore previous search filter.
+gui.tooltips.appliedenergistics2.FilterModeKeep=Vorigen Suchfilter wiederherstellen.
+
+# en: Frequency: %s
+gui.tooltips.appliedenergistics2.P2PFrequency=Frequenz: %s
+
+# en: Report Inaccessible Fluids
+gui.tooltips.appliedenergistics2.ReportInaccessibleFluids=Unzugängliche Flüssigkeiten anzeigen
+
+# en: No: Only extractable fluids will be visible.
+gui.tooltips.appliedenergistics2.ReportInaccessibleFluidsNo=Nein: Nur entnehmbare Flüssigkeiten sind sichtbar.
+
+# en: Auto Search Keep
+gui.tooltips.appliedenergistics2.SearchMode_AutoKeep=Automatische Suche (behalten)
+
+# en: JEI Synchronized Auto Keep
+gui.tooltips.appliedenergistics2.SearchMode_JEIAutoKeep=Mit JEI abgeglichen, automatisch (behalten)
+
+# en: JEI Synchronized Standard Keep
+gui.tooltips.appliedenergistics2.SearchMode_JEIStandardKeep=Mit JEI abgeglichen, Standard (behalten)
+
+# en: Standard Search Keep
+gui.tooltips.appliedenergistics2.SearchMode_StandardKeep=Standard-Suche (behalten)
+
+# en: 16k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_16k.name=16k-ME-Flüssigkeitsspeicherzelle
+
+# en: 1k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_1k.name=1k-ME-Flüssigkeitsspeicherzelle
+
+# en: 4k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_4k.name=4k-ME-Flüssigkeitsspeicherzelle
+
+# en: 64k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_64k.name=64k-ME-Flüssigkeitsspeicherzelle
+
+# en: 16k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell16k_part.name=16k-ME-Flüssigkeitsspeicherkomponente
+
+# en: 1k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell1k_part.name=1k-ME-Flüssigkeitsspeicherkomponente
+
+# en: 4k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell4k_part.name=4k-ME-Flüssigkeitsspeicherkomponente
+
+# en: 64k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell64k_part.name=64k-ME-Flüssigkeitsspeicherkomponente
+
+# en: ME Dense Covered Cable
+item.appliedenergistics2.multi_part.cable_dense_covered.name=Dichtes verdecktes ME-Kabel
+
+# en: ME Fluid Annihilation Plane
+item.appliedenergistics2.multi_part.fluid_annihilation_plane.name=ME-Flüssigkeits-Annihilationsfeld
+
+# en: ME Fluid Export Bus
+item.appliedenergistics2.multi_part.fluid_export_bus.name=ME-Flüssigkeits-Exportbus
+
+# en: ME Fluid Formation Plane
+item.appliedenergistics2.multi_part.fluid_formation_plane.name=ME-Flüssigkeits-Formationsfläche
+
+# en: ME Fluid Import Bus
+item.appliedenergistics2.multi_part.fluid_import_bus.name=ME-Flüssigkeits-Importbus
+
+# en: ME Fluid Interface
+item.appliedenergistics2.multi_part.fluid_interface.name=ME-Flüssigkeitsschnittstelle
+
+# en: ME Fluid Level Emitter
+item.appliedenergistics2.multi_part.fluid_level_emitter.name=ME-Flüssigkeits-Füllstandsemitter
+
+# en: ME Fluid Storage Bus
+item.appliedenergistics2.multi_part.fluid_storage_bus.name=ME-Flüssigkeitsspeicherbus
+
+# en: ME Fluid Terminal
+item.appliedenergistics2.multi_part.fluid_terminal.name=ME-Flüssigkeitskonsole
+
+# en: Applied Energistics 2
+key.appliedenergistics2.category=Applied Energistics 2
+
+# en: Toggle search box focus
+key.toggle_focus.desc=Fokus auf die Suchleiste umschalten
+
+# en: %1$d of %2$d Channels
+theoneprobe.appliedenergistics2.channels=%1$d von %2$d Kanälen
+
+# en: Contains
+theoneprobe.appliedenergistics2.contains=Enthält
+
+# en: Crafting: %1$s
+theoneprobe.appliedenergistics2.crafting=Fertigt: %1$s
+
+# en: Device Missing Channel
+theoneprobe.appliedenergistics2.device_missing_channel=Gerät ohne Kanal
+
+# en: Device Offline
+theoneprobe.appliedenergistics2.device_offline=Gerät offline
+
+# en: Device Online
+theoneprobe.appliedenergistics2.device_online=Gerät online
+
+# en: Locked
+theoneprobe.appliedenergistics2.locked=Gesperrt
+
+# en: Frequency: %1$s
+theoneprobe.appliedenergistics2.p2p_frequency=Frequenz: %1$s
+
+# en: Linked (Input Side) - %d Outputs
+theoneprobe.appliedenergistics2.p2p_input_many_outputs=Verbunden (Eingangsseite) – %d Ausgänge
+
+# en: Linked (Input Side)
+theoneprobe.appliedenergistics2.p2p_input_one_output=Verbunden (Eingangsseite)
+
+# en: Linked (Output Side)
+theoneprobe.appliedenergistics2.p2p_output=Verbunden (Ausgangsseite)
+
+# en: Unlinked
+theoneprobe.appliedenergistics2.p2p_unlinked=Nicht verbunden
+
+# en: Showing
+theoneprobe.appliedenergistics2.showing=Zeigt
+
+# en: Unlocked
+theoneprobe.appliedenergistics2.unlocked=Entsperrt
+
+# en: Chiseled Certus Quartz Stairs
+tile.appliedenergistics2.chiseled_quartz_stairs.name=Gemeißelte Certusquarztreppe
+
+# en: ME Fluid Interface
+tile.appliedenergistics2.fluid_interface.name=ME-Flüssigkeitsschnittstelle
+
+# en: Fluix Stairs
+tile.appliedenergistics2.fluix_stairs.name=Fluixtreppe
+
+# en: Certus Quartz Pillar Stairs
+tile.appliedenergistics2.quartz_pillar_stairs.name=Certusquarzsäulentreppe
+
+# en: Certus Quartz Stairs
+tile.appliedenergistics2.quartz_stairs.name=Certusquarztreppe
+
+# en: Sky Stone Brick Stairs
+tile.appliedenergistics2.sky_stone_brick_stairs.name=Himmelssteinziegeltreppe
+
+# en: Sky Stone Small Brick Stairs
+tile.appliedenergistics2.sky_stone_small_brick_stairs.name=Himmelsstein-Kleinziegeltreppe
+
+# en: Sky Stone Stairs
+tile.appliedenergistics2.sky_stone_stairs.name=Himmelssteintreppe
+
+# en: Sky Stone Block Stairs
+tile.appliedenergistics2.smooth_sky_stone_stairs.name=Himmelssteinblocktreppe
+
+# en: Linked (Input Side) - %d Outputs
+waila.appliedenergistics2.P2PInputManyOutputs=Verbunden (Eingangsseite) – %d Ausgänge
+
+# en: Linked (Input Side)
+waila.appliedenergistics2.P2PInputOneOutput=Verbunden (Eingangsseite)
+
+# en: Linked (Output Side)
+waila.appliedenergistics2.P2POutput=Verbunden (Ausgangsseite)
+
+# en: Unlinked
+waila.appliedenergistics2.P2PUnlinked=Nicht verbunden

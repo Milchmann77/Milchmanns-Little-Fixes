@@ -1,0 +1,1231 @@
+# quark (Quark-r1.6-179.jar)
+
+# en: The category %s doesn't exist
+commands.quarkconfig.invalid_category=Die Kategorie %s gibt es nicht
+
+# en: The property %s.%s doesn't exist
+commands.quarkconfig.invalid_property=Die Eigenschaft %s.%s gibt es nicht
+
+# en: /quark-config <category> <key> <value> [player] [save?]
+commands.quarkconfig.usage=/quark-config <category> <key> <value> [player] [save?]
+
+# en: Archaeologist
+entity.quark:archaeologist.name=Archäologe
+
+# en: Boat Chest
+entity.quark:chest_passenger.name=Bootstruhe
+
+# en: Crab
+entity.quark:crab.name=Krabbe
+
+# en: Flat Item Frame
+entity.quark:flat_item_frame.name=Flacher Rahmen
+
+# en: Foxhound
+entity.quark:foxhound.name=Fuchshund
+
+# en: Frog
+entity.quark:frog.name=Frosch
+
+# en: Glass Item Frame
+entity.quark:glass_item_frame.name=Glasrahmen
+
+# en: Pickarang
+entity.quark:pickarang.name=Pickarang
+
+# en: Stoneling
+entity.quark:stoneling.name=Steinling
+
+# en: Totem of Holding
+entity.quark:totem_of_holding.name=Totem des Bewahrens
+
+# en: Black Tiny Potato Charge
+item.banner.quark_tiny_potato.black=Schwarze winzige Kartoffel
+
+# en: Blue Tiny Potato Charge
+item.banner.quark_tiny_potato.blue=Blaue winzige Kartoffel
+
+# en: Brown Tiny Potato Charge
+item.banner.quark_tiny_potato.brown=Braune winzige Kartoffel
+
+# en: Cyan Tiny Potato Charge
+item.banner.quark_tiny_potato.cyan=Türkise winzige Kartoffel
+
+# en: Gray Tiny Potato Charge
+item.banner.quark_tiny_potato.gray=Graue winzige Kartoffel
+
+# en: Green Tiny Potato Charge
+item.banner.quark_tiny_potato.green=Grüne winzige Kartoffel
+
+# en: Light Blue Tiny Potato Charge
+item.banner.quark_tiny_potato.lightBlue=Hellblaue winzige Kartoffel
+
+# en: Lime Tiny Potato Charge
+item.banner.quark_tiny_potato.lime=Hellgrüne winzige Kartoffel
+
+# en: Magenta Tiny Potato Charge
+item.banner.quark_tiny_potato.magenta=Magenta winzige Kartoffel
+
+# en: Orange Tiny Potato Charge
+item.banner.quark_tiny_potato.orange=Orange winzige Kartoffel
+
+# en: Pink Tiny Potato Charge
+item.banner.quark_tiny_potato.pink=Rosa winzige Kartoffel
+
+# en: Purple Tiny Potato Charge
+item.banner.quark_tiny_potato.purple=Violette winzige Kartoffel
+
+# en: Red Tiny Potato Charge
+item.banner.quark_tiny_potato.red=Rote winzige Kartoffel
+
+# en: Light Gray Tiny Potato Charge
+item.banner.quark_tiny_potato.silver=Hellgraue winzige Kartoffel
+
+# en: White Tiny Potato Charge
+item.banner.quark_tiny_potato.white=Weiße winzige Kartoffel
+
+# en: Yellow Tiny Potato Charge
+item.banner.quark_tiny_potato.yellow=Gelbe winzige Kartoffel
+
+# en: Archaeologist Hat
+item.quark:archaeologist_hat.name=Archäologenhut
+
+# en: Backpack
+item.quark:backpack.name=Rucksack
+
+# en: Blue Parrot Egg
+item.quark:blue_parrot_egg.name=Blaues Papageienei
+
+# en: Iron Chain
+item.quark:chain.name=Eisenkette
+
+# en: Cooked Crab Leg
+item.quark:cooked_crab_leg.name=Gekochtes Krabbenbein
+
+# en: Cooked Frog Leg
+item.quark:cooked_frog_leg.name=Gebratener Froschschenkel
+
+# en: Crab Leg
+item.quark:crab_leg.name=Krabbenbein
+
+# en: Crab Shell Fragment
+item.quark:crab_shell.name=Krabbenpanzerstück
+
+# en: Cyan Parrot Egg
+item.quark:cyan_parrot_egg.name=Türkises Papageienei
+
+# en: Heart of Diamond
+item.quark:diamond_heart.name=Diamantherz
+
+# en: Black Dye
+item.quark:dye_black.name=Schwarzer Farbstoff
+
+# en: Blue Dye
+item.quark:dye_blue.name=Blauer Farbstoff
+
+# en: White Dye
+item.quark:dye_white.name=Weißer Farbstoff
+
+# en: Dragon Scale
+item.quark:enderdragon_scale.name=Drachenschuppe
+
+# en: Frog Leg
+item.quark:frog_leg.name=Froschschenkel
+
+# en: Frog "Leg"
+item.quark:frog_maybe_leg.name=Frosch-„Schenkel“
+
+# en: Glass Item Frame
+item.quark:glass_item_frame.name=Glasrahmen
+
+# en: Golden Frog Leg
+item.quark:golden_frog_leg.name=Goldener Froschschenkel
+
+# en: Gray Parrot Egg
+item.quark:gray_parrot_egg.name=Graues Papageienei
+
+# en: Green Parrot Egg
+item.quark:green_parrot_egg.name=Grünes Papageienei
+
+# en: Horse Whistle
+item.quark:horse_whistle.name=Pferdepfeife
+
+# en: Pickarang
+item.quark:pickarang.name=Pickarang
+
+# en: Red Parrot Egg
+item.quark:red_parrot_egg.name=Rotes Papageienei
+
+# en: Cave Root
+item.quark:root.name=Höhlenwurzel
+
+# en: Black Sprout
+item.quark:root_black_flower.name=Schwarzer Spross
+
+# en: Blue Sprout
+item.quark:root_blue_flower.name=Blauer Spross
+
+# en: White Sprout
+item.quark:root_white_flower.name=Weißer Spross
+
+# en: Rainbow Rune
+item.quark:rune_rainbow.name=Regenbogenrune
+
+# en: %s in a Bucket
+item.quark:slime_bucket_named.name=%s im Eimer
+
+# en: Soul Compass
+item.quark:soul_compass.name=Seelenkompass
+
+# en: Tallow
+item.quark:tallow.name=Talg
+
+# en: Trowel
+item.quark:trowel.name=Maurerkelle
+
+# en: Lingering Potion of Danger Sight
+lingering_potion.effect.danger_sight=Verweiltrank der Gefahrensicht
+
+# en: Lingering Potion of Lagging
+lingering_potion.effect.mining_fatigue=Verweiltrank der Trägheit
+
+# en: Lingering Potion of Stability
+lingering_potion.effect.resilience=Verweiltrank der Stabilität
+
+# en: Potion of Danger Sight
+potion.effect.danger_sight=Trank der Gefahrensicht
+
+# en: Potion of Lagging
+potion.effect.mining_fatigue=Trank der Trägheit
+
+# en: Potion of Stability
+potion.effect.resilience=Trank der Stabilität
+
+# en: Desert Pathfinder Map
+quark.biomeMap.desert=Pfadfinderkarte (Wüste)
+
+# en: Extreme Hills Pathfinder Map
+quark.biomeMap.extreme_hills=Pfadfinderkarte (Extreme Berge)
+
+# en: Ice Plains Pathfinder Map
+quark.biomeMap.ice_flats=Pfadfinderkarte (Eisebene)
+
+# en: Jungle Pathfinder Map
+quark.biomeMap.jungle=Pfadfinderkarte (Dschungel)
+
+# en: Mesa Pathfinder Map
+quark.biomeMap.mesa=Pfadfinderkarte (Tafelberge)
+
+# en: Mushroom Island Pathfinder Map
+quark.biomeMap.mushroom_island=Pfadfinderkarte (Pilzinsel)
+
+# en: Flower Forest Pathfinder Map
+quark.biomeMap.mutated_forest=Pfadfinderkarte (Blumenwald)
+
+# en: Ice Spikes Pathfinder Map
+quark.biomeMap.mutated_ice_flats=Pfadfinderkarte (Eiszapfentundra)
+
+# en: Mega Taiga Pathfinder Map
+quark.biomeMap.redwood_taiga=Pfadfinderkarte (Riesenbaumtaiga)
+
+# en: Roofed Forest Pathfinder Map
+quark.biomeMap.roofed_forest=Pfadfinderkarte (Dichter Wald)
+
+# en: Savanna Pathfinder Map
+quark.biomeMap.savanna=Pfadfinderkarte (Savanne)
+
+# en: Swampland Pathfinder Map
+quark.biomeMap.swampland=Pfadfinderkarte (Sumpf)
+
+# en: Close Game
+quark.config.close=Spiel beenden
+
+# en: Configure Quark
+quark.config.configure=Quark einstellen
+
+# en: %d Features Disabled. Please Restart your game:
+quark.config.disabledcount=%d Funktionen abgeschaltet. Bitte starte das Spiel neu:
+
+# en: 1 Feature Disabled. Please Restart your game:
+quark.config.disabledcount1=1 Funktion abgeschaltet. Bitte starte das Spiel neu:
+
+# en: Donate
+quark.config.donate=Spenden
+
+# en: Enable "q" Button
+quark.config.enableq=„q“-Knopf aktivieren
+
+# en: First Load
+quark.config.firstload=Erster Start
+
+# en: WARNING
+quark.config.firstloadinfo5=WARNUNG
+
+# en: General Settings
+quark.config.general=Allgemeine Einstellungen
+
+# en: Import Config
+quark.config.import=Konfiguration importieren
+
+# en: Automation
+quark.config.module.automation=Automatisierung
+
+# en: Building
+quark.config.module.building=Bauen
+
+# en: Client
+quark.config.module.client=Client
+
+# en: Decoration
+quark.config.module.decoration=Dekoration
+
+# en: Experimental
+quark.config.module.experimental=Experimentell
+
+# en: Management
+quark.config.module.management=Verwaltung
+
+# en: Miscellaneous
+quark.config.module.misc=Verschiedenes
+
+# en: Oddities
+quark.config.module.oddities=Kuriositäten
+
+# en: Tweaks
+quark.config.module.tweaks=Anpassungen
+
+# en: Vanity
+quark.config.module.vanity=Kosmetik
+
+# en: World
+quark.config.module.world=Welt
+
+# en: Quark Site
+quark.config.opensite=Quark-Website
+
+# en: Reddit
+quark.config.reddit=Reddit
+
+# en: Skip to Main Menu
+quark.config.skip=Zum Hauptmenü
+
+# en: Quark Configuration
+quark.config.title=Quark-Konfiguration
+
+# en: Dab
+quark.emote.dab=Dab
+
+# en: Dance
+quark.emote.dance=Tanzen
+
+# en: Exorcist
+quark.emote.exorcist=Exorzist
+
+# en: Jet
+quark.emote.jet=Gagat
+
+# en: Think
+quark.emote.think=Denken
+
+# en: T-Pose
+quark.emote.tpose=T-Pose
+
+# en: Weep
+quark.emote.weep=Weinen
+
+# en: Zombie
+quark.emote.zombie=Zombie
+
+# en: Quark Inventory
+quark.gui.keygroupInv=Quark-Inventar
+
+# en: Deposit
+quark.keybind.chestDropoff=Einlagern
+
+# en: Extract
+quark.keybind.chestExtract=Entnehmen
+
+# en: Merge
+quark.keybind.chestMerge=Zusammenfügen
+
+# en: Restock
+quark.keybind.chestRestock=Auffüllen
+
+# en: Sort Container
+quark.keybind.chestSort=Behälter sortieren
+
+# en: Dropoff
+quark.keybind.dropoff=Abgeben
+
+# en: Sort Player
+quark.keybind.playerSort=Inventar sortieren
+
+# en: Darkening
+quark.potion.black.name=Verdunkeln
+
+# en: Blueberry
+quark.potion.blue.name=Heidelbeere
+
+# en: Danger Sight
+quark.potion.danger_sight.name=Gefahrensicht
+
+# en: Resilience
+quark.potion.resilience.name=Widerstandskraft
+
+# en: Whitening
+quark.potion.white.name=Aufhellen
+
+# en: Boat is decorated
+quark.subtitles.boat_add_item=Boot wird geschmückt
+
+# en: Pickarang clanks
+quark.subtitles.clank_pickarang=Pickarang klirrt
+
+# en: Something goes wrong
+quark.subtitles.cursed=Etwas geht schief
+
+# en: Motivation
+quark.subtitles.do_it=Motivation
+
+# en: Stoneling is fed
+quark.subtitles.feed_stoneling=Steinling wird gefüttert
+
+# en: Frog croaks
+quark.subtitles.frog_die=Frosch quakt
+
+# en: Frog squeaks
+quark.subtitles.frog_hurt=Frosch quiekt
+
+# en: Frog ribbits
+quark.subtitles.frog_idle=Frosch quarrt
+
+# en: Frog hops
+quark.subtitles.frog_jump=Frosch hüpft
+
+# en: Stoneling takes item
+quark.subtitles.give_stoneling=Steinling nimmt etwas
+
+# en: Monsters arise
+quark.subtitles.growl=Monster erheben sich
+
+# en: High-pitched screeching
+quark.subtitles.horse_whistle=Schrilles Kreischen
+
+# en: Wednesday is, my dudes
+quark.subtitles.hump_day=Wednesday is, my dudes
+
+# en: Stoneling cries
+quark.subtitles.hurt_stoneling=Steinling weint
+
+# en: Stoneling breaks
+quark.subtitles.kill_stoneling=Steinling zerbricht
+
+# en: Stoneling runs away
+quark.subtitles.meep=Steinling läuft weg
+
+# en: Michael is here
+quark.subtitles.michael_here=Michael ist da
+
+# en: Pickarang is taken
+quark.subtitles.pickup_pickarang=Pickarang wird gefangen
+
+# en: Pipe absorbs
+quark.subtitles.pipe_pickup=Rohr saugt auf
+
+# en: Pipe succ
+quark.subtitles.pipe_pickup_lenny=Rohr saugt
+
+# en: Pipe ejects
+quark.subtitles.pipe_shoot=Rohr wirft aus
+
+# en: Pipe nuts
+quark.subtitles.pipe_shoot_lenny=Rohr spinnt
+
+# en: Stoneling "purrs"
+quark.subtitles.purr=Steinling „schnurrt“
+
+# en: Soul escapes
+quark.subtitles.soulpowder_scream=Seele entweicht
+
+# en: Sponge dries
+quark.subtitles.sponge_hiss=Schwamm trocknet
+
+# en: Stoneling gives item
+quark.subtitles.take_stoneling=Steinling gibt etwas her
+
+# en: Pickarang is flung
+quark.subtitles.throw_pickarang=Pickarang wird geworfen
+
+# en: Buried Treasure Map
+quarkmisc.buried_chest_map=Schatzkarte
+
+# en: Extract
+quarkmisc.chestButton.extract=Entnehmen
+
+# en: Sort
+quarkmisc.chestButton.sort_player=Sortieren
+
+# en: The day has passed.
+quarkmisc.dayHasPassed=Der Tag ist vorüber.
+
+# en: Out of stock, check back later
+quarkmisc.item_out_of_stock=Ausverkauft, schau später wieder vorbei
+
+# en: %sPress %s
+quarkmisc.keyboundButton=%sDrücke %s
+
+# en: You are no longer AFK.
+quarkmisc.leftAfk=Du bist nicht mehr AFK.
+
+# en: Candle Influence: +%d%%
+quarkmisc.matrixInfluence=Kerzeneinfluss: +%d%%
+
+# en: Left Click to Select
+quarkmisc.matrixLeftClick=Linksklick zum Auswählen
+
+# en: Click to Upgrade
+quarkmisc.matrixMerge=Klicken zum Aufwerten
+
+# en: Min: %d
+quarkmisc.matrixMin=Min.: %d
+
+# en: Right Click to Rotate
+quarkmisc.matrixRightClick=Rechtsklick zum Drehen
+
+# en: Upgrade: %d/%d
+quarkmisc.matrixUpgrade=Aufwertung: %d/%d
+
+# en: Napping Players: %s
+quarkmisc.nappingListHeader=Dösende Spieler: %s
+
+# en: The night has passed.
+quarkmisc.nightHasPassed=Die Nacht ist vorüber.
+
+# en: You are now AFK (Away From Keyboard).
+quarkmisc.nowAfk=Du bist jetzt AFK (nicht an der Tastatur).
+
+# en: %s is out of stock, come back later
+quarkmisc.out_of_stock=%s ist ausverkauft, komm später wieder
+
+# en: Saved Panorama Screenshot as %s
+quarkmisc.panoramaSaved=Panorama-Bildschirmfoto als %s gespeichert
+
+# en: Has Pending Enchantments
+quarkmisc.pendingEnchants=Hat ausstehende Verzauberungen
+
+# en: %s is now napping.
+quarkmisc.personNapping=%s macht jetzt ein Nickerchen.
+
+# en: %s has stopped napping.
+quarkmisc.personNotNapping=%s macht kein Nickerchen mehr.
+
+# en: %s has stopped sleeping.
+quarkmisc.personNotSleeping=%s schläft nicht mehr.
+
+# en: %s is now sleeping.
+quarkmisc.personSleeping=%s schläft jetzt.
+
+# en: Right-click to Add
+quarkmisc.rightClickAdd=Rechtsklick zum Hinzufügen
+
+# en: Clear
+quarkmisc.signClear=Leeren
+
+# en: Shift
+quarkmisc.signShift=Shift
+
+# en: Sleeping Players: %s
+quarkmisc.sleepingListHeader=Schlafende Spieler: %s
+
+# en: Thank you for your support, %s!
+quarkmisc.supportMessage=Danke für deine Unterstützung, %s!
+
+# en: Click to Delete
+quarkmisc.trashButtonOpen=Klicken zum Löschen
+
+# en: Hold Shift to Open
+quarkmisc.trashButtonShift=Zum Öffnen Shift halten
+
+# en: Six letter word just to get me along
+quarkmisc.you_came_to_the_wrong_neighborhood.0=Six letter word just to get me along
+
+# en: They call me Vazki
+quarkmisc.you_came_to_the_wrong_neighborhood.10=Man nennt mich Vazki
+
+# en: They call me Voskii
+quarkmisc.you_came_to_the_wrong_neighborhood.11=Man nennt mich Voskii
+
+# en: They call me Vazkki
+quarkmisc.you_came_to_the_wrong_neighborhood.12=Man nennt mich Vazkki
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.13=Das ist nicht mein Name
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.14=Das ist nicht mein Name
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.15=Das ist nicht mein Name
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.16=Das ist nicht mein Name
+
+# en: I keep fixin', and keepin' it together
+quarkmisc.you_came_to_the_wrong_neighborhood.2=I keep fixin', and keepin' it together
+
+# en: People around gotta find something to play now
+quarkmisc.you_came_to_the_wrong_neighborhood.3=People around gotta find something to play now
+
+# en: Holding back, every mod's the same
+quarkmisc.you_came_to_the_wrong_neighborhood.4=Holding back, every mod's the same
+
+# en: Don't wanna be a loser
+quarkmisc.you_came_to_the_wrong_neighborhood.5=Don't wanna be a loser
+
+# en: 'ame, 'ame, 'ame
+quarkmisc.you_came_to_the_wrong_neighborhood.8='ame, 'ame, 'ame
+
+# en: They call me Vaskii
+quarkmisc.you_came_to_the_wrong_neighborhood.9=Man nennt mich Vaskii
+
+# en: Splash Potion of Danger Sight
+splash_potion.effect.danger_sight=Wurftrank der Gefahrensicht
+
+# en: Splash Potion of Lagging
+splash_potion.effect.mining_fatigue=Wurftrank der Trägheit
+
+# en: Splash Potion of Stability
+splash_potion.effect.resilience=Wurftrank der Stabilität
+
+# en: Green Slime Block
+tile.green_slime_block.name=Grüner Schleimblock
+
+# en: Oak Button
+tile.oak_button.name=Eichenholzknopf
+
+# en: Oak Pressure Plate
+tile.oak_pressure_plate.name=Eichenholzdruckplatte
+
+# en: Acacia Button
+tile.quark:acacia_button.name=Akazienholzknopf
+
+# en: Acacia Pressure Plate
+tile.quark:acacia_pressure_plate.name=Akazienholzdruckplatte
+
+# en: Andesite Speleothem
+tile.quark:andesite_speleothem.name=Andesit-Tropfstein
+
+# en: Acacia Bark Slab
+tile.quark:bark_acacia_slab.name=Akazienholzstamm-Stufe
+
+# en: Acacia Bark Stairs
+tile.quark:bark_acacia_stairs.name=Akazienholzstamm-Treppe
+
+# en: Birch Bark Slab
+tile.quark:bark_birch_slab.name=Birkenholzstamm-Stufe
+
+# en: Birch Bark Stairs
+tile.quark:bark_birch_stairs.name=Birkenholzstamm-Treppe
+
+# en: Dark Oak Bark Slab
+tile.quark:bark_dark_oak_slab.name=Schwarzeichenholzstamm-Stufe
+
+# en: Dark Oak Bark Stairs
+tile.quark:bark_dark_oak_stairs.name=Schwarzeichenholzstamm-Treppe
+
+# en: Jungle Bark Slab
+tile.quark:bark_jungle_slab.name=Tropenholzstamm-Stufe
+
+# en: Jungle Bark Stairs
+tile.quark:bark_jungle_stairs.name=Tropenholzstamm-Treppe
+
+# en: Oak Bark Slab
+tile.quark:bark_oak_slab.name=Eichenholzstamm-Stufe
+
+# en: Oak Bark Stairs
+tile.quark:bark_oak_stairs.name=Eichenholzstamm-Treppe
+
+# en: Spruce Bark Slab
+tile.quark:bark_spruce_slab.name=Fichtenholzstamm-Stufe
+
+# en: Spruce Bark Stairs
+tile.quark:bark_spruce_stairs.name=Fichtenholzstamm-Treppe
+
+# en: Basalt Speleothem
+tile.quark:basalt_speleothem.name=Basalt-Tropfstein
+
+# en: Birch Button
+tile.quark:birch_button.name=Birkenholzknopf
+
+# en: Birch Pressure Plate
+tile.quark:birch_pressure_plate.name=Birkenholzdruckplatte
+
+# en: Wither Ash
+tile.quark:black_ash.name=Wither-Asche
+
+# en: Blaze Rod (Block)
+tile.quark:blaze_rod.name=Lohenrute (Block)
+
+# en: Black Candle
+tile.quark:candle_black.name=Schwarze Kerze
+
+# en: Blue Candle
+tile.quark:candle_blue.name=Blaue Kerze
+
+# en: Brown Candle
+tile.quark:candle_brown.name=Braune Kerze
+
+# en: Cyan Candle
+tile.quark:candle_cyan.name=Türkise Kerze
+
+# en: Gray Candle
+tile.quark:candle_gray.name=Graue Kerze
+
+# en: Green Candle
+tile.quark:candle_green.name=Grüne Kerze
+
+# en: Light Blue Candle
+tile.quark:candle_light_blue.name=Hellblaue Kerze
+
+# en: Lime Candle
+tile.quark:candle_lime.name=Hellgrüne Kerze
+
+# en: Magenta Candle
+tile.quark:candle_magenta.name=Magenta Kerze
+
+# en: Orange Candle
+tile.quark:candle_orange.name=Orange Kerze
+
+# en: Pink Candle
+tile.quark:candle_pink.name=Rosa Kerze
+
+# en: Purple Candle
+tile.quark:candle_purple.name=Violette Kerze
+
+# en: Red Candle
+tile.quark:candle_red.name=Rote Kerze
+
+# en: Light Gray Candle
+tile.quark:candle_silver.name=Hellgraue Kerze
+
+# en: White Candle
+tile.quark:candle_white.name=Weiße Kerze
+
+# en: Yellow Candle
+tile.quark:candle_yellow.name=Gelbe Kerze
+
+# en: Chute
+tile.quark:chute.name=Rutsche
+
+# en: Cobbedstone
+tile.quark:cobbed_stone.name=Cobbedstone
+
+# en: Cobbedstone Slab
+tile.quark:cobbed_stone_slab.name=Cobbedstone-Stufe
+
+# en: Cobbedstone Stairs
+tile.quark:cobbed_stone_stairs.name=Cobbedstone-Treppe
+
+# en: Cobbedstone Wall
+tile.quark:cobbed_stone_wall.name=Cobbedstone-Mauer
+
+# en: Moss Stone Slab
+tile.quark:cobblestone_mossy_slab.name=Bemooste Bruchsteinstufe
+
+# en: Moss Stone Stairs
+tile.quark:cobblestone_mossy_stairs.name=Bemooste Bruchsteintreppe
+
+# en: Black Flower Pot
+tile.quark:colored_flowerpot_black.name=Schwarzer Blumentopf
+
+# en: Blue Flower Pot
+tile.quark:colored_flowerpot_blue.name=Blauer Blumentopf
+
+# en: Brown Flower Pot
+tile.quark:colored_flowerpot_brown.name=Brauner Blumentopf
+
+# en: Cyan Flower Pot
+tile.quark:colored_flowerpot_cyan.name=Türkiser Blumentopf
+
+# en: Gray Flower Pot
+tile.quark:colored_flowerpot_gray.name=Grauer Blumentopf
+
+# en: Green Flower Pot
+tile.quark:colored_flowerpot_green.name=Grüner Blumentopf
+
+# en: Light Blue Flower Pot
+tile.quark:colored_flowerpot_light_blue.name=Hellblauer Blumentopf
+
+# en: Lime Flower Pot
+tile.quark:colored_flowerpot_lime.name=Hellgrüner Blumentopf
+
+# en: Magenta Flower Pot
+tile.quark:colored_flowerpot_magenta.name=Magenta Blumentopf
+
+# en: Orange Flower Pot
+tile.quark:colored_flowerpot_orange.name=Oranger Blumentopf
+
+# en: Pink Flower Pot
+tile.quark:colored_flowerpot_pink.name=Rosa Blumentopf
+
+# en: Purple Flower Pot
+tile.quark:colored_flowerpot_purple.name=Violetter Blumentopf
+
+# en: Red Flower Pot
+tile.quark:colored_flowerpot_red.name=Roter Blumentopf
+
+# en: Light Gray Flower Pot
+tile.quark:colored_flowerpot_silver.name=Hellgrauer Blumentopf
+
+# en: White Flower Pot
+tile.quark:colored_flowerpot_white.name=Weißer Blumentopf
+
+# en: Yellow Flower Pot
+tile.quark:colored_flowerpot_yellow.name=Gelber Blumentopf
+
+# en: Black Cave Crystal
+tile.quark:crystal_black.name=Schwarzer Höhlenkristall
+
+# en: Black Cave Crystal Sheet
+tile.quark:crystal_black_pane.name=Schwarze Höhlenkristallscheibe
+
+# en: Blue Cave Crystal Sheet
+tile.quark:crystal_blue_pane.name=Blaue Höhlenkristallscheibe
+
+# en: Green Cave Crystal Sheet
+tile.quark:crystal_green_pane.name=Grüne Höhlenkristallscheibe
+
+# en: Indigo Cave Crystal Sheet
+tile.quark:crystal_indigo_pane.name=Indigofarbene Höhlenkristallscheibe
+
+# en: Orange Cave Crystal Sheet
+tile.quark:crystal_orange_pane.name=Orange Höhlenkristallscheibe
+
+# en: Red Cave Crystal Sheet
+tile.quark:crystal_red_pane.name=Rote Höhlenkristallscheibe
+
+# en: Violet Cave Crystal Sheet
+tile.quark:crystal_violet_pane.name=Violette Höhlenkristallscheibe
+
+# en: White Cave Crystal Sheet
+tile.quark:crystal_white_pane.name=Weiße Höhlenkristallscheibe
+
+# en: Yellow Cave Crystal Sheet
+tile.quark:crystal_yellow_pane.name=Gelbe Höhlenkristallscheibe
+
+# en: Dark Oak Button
+tile.quark:dark_oak_button.name=Schwarzeichenholzknopf
+
+# en: Dark Oak Pressure Plate
+tile.quark:dark_oak_pressure_plate.name=Schwarzeichenholzdruckplatte
+
+# en: Diorite Speleothem
+tile.quark:diorite_speleothem.name=Diorit-Tropfstein
+
+# en: Elder Prismarine
+tile.quark:elder_prismarine.name=Uralter Prismarin
+
+# en: Elder Prismarine Bricks
+tile.quark:elder_prismarine_bricks.name=Uralte Prismarinziegel
+
+# en: Elder Prismarine Brick Slab
+tile.quark:elder_prismarine_bricks_slab.name=Uralte Prismarinziegelstufe
+
+# en: Elder Prismarine Brick Stairs
+tile.quark:elder_prismarine_bricks_stairs.name=Uralte Prismarinziegeltreppe
+
+# en: Elder Prismarine Brick Wall
+tile.quark:elder_prismarine_bricks_wall.name=Uralte Prismarinziegelmauer
+
+# en: Dark Elder Prismarine
+tile.quark:elder_prismarine_dark.name=Dunkler uralter Prismarin
+
+# en: Dark Elder Prismarine Slab
+tile.quark:elder_prismarine_dark_slab.name=Dunkle uralte Prismarinstufe
+
+# en: Dark Elder Prismarine Stairs
+tile.quark:elder_prismarine_dark_stairs.name=Dunkle uralte Prismarintreppe
+
+# en: Dark Elder Prismarine Wall
+tile.quark:elder_prismarine_dark_wall.name=Dunkle uralte Prismarinmauer
+
+# en: Elder Prismarine Slab
+tile.quark:elder_prismarine_slab.name=Uralte Prismarinstufe
+
+# en: Elder Prismarine Stairs
+tile.quark:elder_prismarine_stairs.name=Uralte Prismarintreppe
+
+# en: Elder Prismarine Wall
+tile.quark:elder_prismarine_wall.name=Uralte Prismarinmauer
+
+# en: Elder Sea Lantern
+tile.quark:elder_sea_lantern.name=Uralte Seelaterne
+
+# en: Brimstone Bricks
+tile.quark:fire_stone_brick.name=Schwefelsteinziegel
+
+# en: Brimstone Bricks Slab
+tile.quark:fire_stone_brick_slab.name=Schwefelsteinziegelstufe
+
+# en: Brimstone Bricks Stairs
+tile.quark:fire_stone_brick_stairs.name=Schwefelsteinziegeltreppe
+
+# en: Brimstone Bricks Wall
+tile.quark:fire_stone_brick_wall.name=Schwefelsteinziegelmauer
+
+# en: Brimstone Wall
+tile.quark:fire_stone_wall.name=Schwefelsteinmauer
+
+# en: Frame
+tile.quark:frame.name=Rahmen
+
+# en: Frame Slab
+tile.quark:frame_slab.name=Rahmenstufe
+
+# en: Framed Glass
+tile.quark:framed_glass.name=Gerahmtes Glas
+
+# en: Framed Glass Pane
+tile.quark:framed_glass_pane.name=Gerahmte Glasscheibe
+
+# en: Glowshroom
+tile.quark:glowshroom_block.name=Leuchtpilz
+
+# en: Glowstone Dust
+tile.quark:glowstone_dust_block.name=Glowstonestaub
+
+# en: Gold Button
+tile.quark:gold_button.name=Goldknopf
+
+# en: Granite Speleothem
+tile.quark:granite_speleothem.name=Granit-Tropfstein
+
+# en: Iron Grate
+tile.quark:grate.name=Eisengitter
+
+# en: Gravisand
+tile.quark:gravisand.name=Gravisand
+
+# en: Gunpowder
+tile.quark:gunpowder_block.name=Schwarzpulver
+
+# en: Permafrost Bricks
+tile.quark:icy_stone_brick.name=Permafrostziegel
+
+# en: Permafrost Bricks Slab
+tile.quark:icy_stone_brick_slab.name=Permafrostziegelstufe
+
+# en: Permafrost Bricks Stairs
+tile.quark:icy_stone_brick_stairs.name=Permafrostziegeltreppe
+
+# en: Permafrost Bricks Wall
+tile.quark:icy_stone_brick_wall.name=Permafrostziegelmauer
+
+# en: Permafrost Wall
+tile.quark:icy_stone_wall.name=Permafrostmauer
+
+# en: Iron Button
+tile.quark:iron_button.name=Eisenknopf
+
+# en: Jasper Speleothem
+tile.quark:jasper_speleothem.name=Jaspis-Tropfstein
+
+# en: Jasper Wall
+tile.quark:jasper_wall.name=Jaspismauer
+
+# en: Jungle Button
+tile.quark:jungle_button.name=Tropenholzknopf
+
+# en: Jungle Pressure Plate
+tile.quark:jungle_pressure_plate.name=Tropenholzdruckplatte
+
+# en: Limestone Speleothem
+tile.quark:limestone_speleothem.name=Kalkstein-Tropfstein
+
+# en: Magma Bricks
+tile.quark:magma_bricks.name=Magmaziegel
+
+# en: Magma Brick Slab
+tile.quark:magma_bricks_slab.name=Magmaziegelstufe
+
+# en: Magma Brick Stairs
+tile.quark:magma_bricks_stairs.name=Magmaziegeltreppe
+
+# en: Marble Speleothem
+tile.quark:marble_speleothem.name=Marmor-Tropfstein
+
+# en: Monster Box
+tile.quark:monster_box.name=Monsterkiste
+
+# en: Netherrack Speleothem
+tile.quark:netherrack_speleothem.name=Netherrack-Tropfstein
+
+# en: Paper Lamp
+tile.quark:paper_lantern.name=Papierlampe
+
+# en: Decorated Paper Lamp
+tile.quark:paper_lantern_sakura.name=Verzierte Papierlampe
+
+# en: Big Paper Wall
+tile.quark:paper_wall_big.name=Große Papierwand
+
+# en: Decorated Paper Wall
+tile.quark:paper_wall_sakura.name=Verzierte Papierwand
+
+# en: Item Pipe
+tile.quark:pipe.name=Gegenstandsrohr
+
+# en: Redstone Inductor
+tile.quark:redstone_inductor.name=Redstone-Induktor
+
+# en: Redstone Randomizer
+tile.quark:redstone_randomizer.name=Redstone-Zufallsgeber
+
+# en: Cave Roots
+tile.quark:roots.name=Höhlenwurzeln
+
+# en: Cave Roots
+tile.quark:roots_black_flower.name=Höhlenwurzeln
+
+# en: Cave Roots
+tile.quark:roots_blue_flower.name=Höhlenwurzeln
+
+# en: Cave Roots
+tile.quark:roots_white_flower.name=Höhlenwurzeln
+
+# en: Rope Coil
+tile.quark:rope.name=Seilrolle
+
+# en: Rusty Iron Plate
+tile.quark:rusty_iron_plate.name=Rostige Eisenplatte
+
+# en: Blossoming Leaf Carpet
+tile.quark:sakura_leaf_carpet.name=Blühender Laubteppich
+
+# en: Blossoming Leaves
+tile.quark:sakura_leaves.name=Blühendes Laub
+
+# en: Blossoming Sapling
+tile.quark:sakura_sapling.name=Blühender Setzling
+
+# en: Slate Speleothem
+tile.quark:slate_speleothem.name=Schiefer-Tropfstein
+
+# en: Slate Wall
+tile.quark:slate_wall.name=Schiefermauer
+
+# en: Blue Slime Block
+tile.quark:slime_blue.name=Blauer Schleimblock
+
+# en: Cyan Slime Block
+tile.quark:slime_cyan.name=Türkiser Schleimblock
+
+# en: Magenta Slime Block
+tile.quark:slime_magenta.name=Magenta Schleimblock
+
+# en: Red Slime Block
+tile.quark:slime_red.name=Roter Schleimblock
+
+# en: Yellow Slime Block
+tile.quark:slime_yellow.name=Gelber Schleimblock
+
+# en: Nether Smoker
+tile.quark:smoker.name=Nether-Räucherofen
+
+# en: Spruce Button
+tile.quark:spruce_button.name=Fichtenholzknopf
+
+# en: Spruce Pressure Plate
+tile.quark:spruce_pressure_plate.name=Fichtenholzdruckplatte
+
+# en: Chiseled Andesite Bricks
+tile.quark:stone_andesite_carved.name=Gemeißelte Andesitziegel
+
+# en: Andesite Pavement
+tile.quark:stone_andesite_pavement.name=Andesitpflaster
+
+# en: Chiseled Basalt Bricks
+tile.quark:stone_basalt_carved.name=Gemeißelte Basaltziegel
+
+# en: Basalt Pavement
+tile.quark:stone_basalt_pavement.name=Basaltpflaster
+
+# en: Chiseled Diorite Bricks
+tile.quark:stone_diorite_carved.name=Gemeißelte Dioritziegel
+
+# en: Diorite Pavement
+tile.quark:stone_diorite_pavement.name=Dioritpflaster
+
+# en: Chiseled Granite Bricks
+tile.quark:stone_granite_carved.name=Gemeißelte Granitziegel
+
+# en: Granite Pavement
+tile.quark:stone_granite_pavement.name=Granitpflaster
+
+# en: Jasper
+tile.quark:stone_jasper.name=Jaspis
+
+# en: Jasper Bricks
+tile.quark:stone_jasper_bricks.name=Jaspisziegel
+
+# en: Jasper Brick Slab
+tile.quark:stone_jasper_bricks_slab.name=Jaspisziegelstufe
+
+# en: Jasper Brick Stairs
+tile.quark:stone_jasper_bricks_stairs.name=Jaspisziegeltreppe
+
+# en: Jasper Brick Wall
+tile.quark:stone_jasper_bricks_wall.name=Jaspisziegelmauer
+
+# en: Chiseled Jasper Bricks
+tile.quark:stone_jasper_carved.name=Gemeißelte Jaspisziegel
+
+# en: Jasper Pavement
+tile.quark:stone_jasper_pavement.name=Jaspispflaster
+
+# en: Jasper Slab
+tile.quark:stone_jasper_slab.name=Jaspisstufe
+
+# en: Polished Jasper
+tile.quark:stone_jasper_smooth.name=Polierter Jaspis
+
+# en: Jasper Stairs
+tile.quark:stone_jasper_stairs.name=Jaspistreppe
+
+# en: Chiseled Limestone Bricks
+tile.quark:stone_limestone_carved.name=Gemeißelte Kalksteinziegel
+
+# en: Limestone Pavement
+tile.quark:stone_limestone_pavement.name=Kalksteinpflaster
+
+# en: Chiseled Marble Bricks
+tile.quark:stone_marble_carved.name=Gemeißelte Marmorziegel
+
+# en: Marble Pavement
+tile.quark:stone_marble_pavement.name=Marmorpflaster
+
+# en: Slate
+tile.quark:stone_slate.name=Schiefer
+
+# en: Slate Bricks
+tile.quark:stone_slate_bricks.name=Schieferziegel
+
+# en: Slate Brick Slab
+tile.quark:stone_slate_bricks_slab.name=Schieferziegelstufe
+
+# en: Slate Brick Stairs
+tile.quark:stone_slate_bricks_stairs.name=Schieferziegeltreppe
+
+# en: Slate Brick Wall
+tile.quark:stone_slate_bricks_wall.name=Schieferziegelmauer
+
+# en: Chiseled Slate Bricks
+tile.quark:stone_slate_carved.name=Gemeißelte Schieferziegel
+
+# en: Slate Pavement
+tile.quark:stone_slate_pavement.name=Schieferpflaster
+
+# en: Slate Slab
+tile.quark:stone_slate_slab.name=Schieferstufe
+
+# en: Polished Slate
+tile.quark:stone_slate_smooth.name=Polierter Schiefer
+
+# en: Slate Stairs
+tile.quark:stone_slate_stairs.name=Schiefertreppe
+
+# en: Stone Speleothem
+tile.quark:stone_speleothem.name=Stein-Tropfstein
+
+# en: Mossy Stone Brick Slab
+tile.quark:stonebrick_mossy_slab.name=Bemooste Steinziegelstufe
+
+# en: Mossy Stone Brick Stairs
+tile.quark:stonebrick_mossy_stairs.name=Bemooste Steinziegeltreppe
+
+# en: Mossy Stone Brick Wall
+tile.quark:stonebrick_mossy_wall.name=Bemooste Steinziegelmauer
+
+# en: Sugar Block
+tile.quark:sugar_block.name=Zuckerblock
+
+# en: Swamp Oak Leaf Carpet
+tile.quark:swamp_leaf_carpet.name=Sumpfeichen-Laubteppich
+
+# en: Swamp Oak Leaves
+tile.quark:swamp_leaves.name=Sumpfeichenlaub
+
+# en: Swamp Oak Sapling
+tile.quark:swamp_sapling.name=Sumpfeichensetzling
+
+# en: Angry Potato
+tile.quark:tiny_potato.angry.name=Wütende Kartoffel
+
+# en: Tiny Potato
+tile.quark:tiny_potato.name=Winzige Kartoffel
+
+# en: Turf Block
+tile.quark:turf.name=Rasenblock
+
+# en: Turf Slab
+tile.quark:turf_slab.name=Rasenstufe
+
+# en: Turf Stairs
+tile.quark:turf_stairs.name=Rasentreppe
+
+# en: Black Quilted Wool
+tile.quark:wool_quilted_black.name=Schwarze gesteppte Wolle
+
+# en: Blue Quilted Wool
+tile.quark:wool_quilted_blue.name=Blaue gesteppte Wolle
+
+# en: Brown Quilted Wool
+tile.quark:wool_quilted_brown.name=Braune gesteppte Wolle
+
+# en: Cyan Quilted Wool
+tile.quark:wool_quilted_cyan.name=Türkise gesteppte Wolle
+
+# en: Gray Quilted Wool
+tile.quark:wool_quilted_gray.name=Graue gesteppte Wolle
+
+# en: Green Quilted Wool
+tile.quark:wool_quilted_green.name=Grüne gesteppte Wolle
+
+# en: Light Blue Quilted Wool
+tile.quark:wool_quilted_light_blue.name=Hellblaue gesteppte Wolle
+
+# en: Lime Quilted Wool
+tile.quark:wool_quilted_lime.name=Hellgrüne gesteppte Wolle
+
+# en: Magenta Quilted Wool
+tile.quark:wool_quilted_magenta.name=Magenta gesteppte Wolle
+
+# en: Orange Quilted Wool
+tile.quark:wool_quilted_orange.name=Orange gesteppte Wolle
+
+# en: Pink Quilted Wool
+tile.quark:wool_quilted_pink.name=Rosa gesteppte Wolle
+
+# en: Purple Quilted Wool
+tile.quark:wool_quilted_purple.name=Violette gesteppte Wolle
+
+# en: Red Quilted Wool
+tile.quark:wool_quilted_red.name=Rote gesteppte Wolle
+
+# en: Light Gray Quilted Wool
+tile.quark:wool_quilted_silver.name=Hellgraue gesteppte Wolle
+
+# en: White Quilted Wool
+tile.quark:wool_quilted_white.name=Weiße gesteppte Wolle
+
+# en: Yellow Quilted Wool
+tile.quark:wool_quilted_yellow.name=Gelbe gesteppte Wolle
+
+# en: Arrow of Danger Sight
+tipped_arrow.effect.danger_sight=Pfeil der Gefahrensicht
+
+# en: Arrow of Lagging
+tipped_arrow.effect.mining_fatigue=Pfeil der Trägheit
+
+# en: Arrow of Stability
+tipped_arrow.effect.resilience=Pfeil der Stabilität

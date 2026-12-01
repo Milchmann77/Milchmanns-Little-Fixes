@@ -1,5 +1,7 @@
 package net.milchmann77.milifi.block;
 
+import com.mojang.authlib.GameProfile;
+
 import java.util.ArrayList;
 
 import cofh.api.block.IDismantleable;
@@ -122,15 +124,29 @@ public class BlockSnowMelter extends Block implements IDismantleable {
         return stack;
     }
 
-    /** Aufgestellt: die mitgebrachte Energie kommt in den neuen Schmelzer. */
+    /**
+     * Aufgestellt: die mitgebrachte Energie kommt in den neuen Schmelzer, und
+     * wer ihn aufgestellt hat, dessen Rechte gelten fuer ihn.
+     */
     @Override
     public void onBlockPlacedBy(World world, BlockPos pos, IBlockState state, EntityLivingBase placer, ItemStack stack) {
         super.onBlockPlacedBy(world, pos, state, placer, stack);
+        if (world.isRemote) {
+            return;
+        }
+        TileEntity tile = world.getTileEntity(pos);
+        if (!(tile instanceof TileEntitySnowMelter)) {
+            return;
+        }
+        TileEntitySnowMelter melter = (TileEntitySnowMelter) tile;
         long energy = storedEnergy(stack);
-        if (energy > 0 && !world.isRemote) {
-            TileEntity tile = world.getTileEntity(pos);
-            if (tile instanceof TileEntitySnowMelter) {
-                ((TileEntitySnowMelter) tile).setEnergyStored(energy);
+        if (energy > 0) {
+            melter.setEnergyStored(energy);
+        }
+        if (placer instanceof EntityPlayer) {
+            GameProfile profile = ((EntityPlayer) placer).getGameProfile();
+            if (profile != null && profile.getId() != null) {
+                melter.setOwner(profile.getId(), profile.getName());
             }
         }
     }

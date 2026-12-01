@@ -1,0 +1,256 @@
+# netherendingores (Netherending-Ores-1.12.2-1.4.2.jar)
+
+# en: Netherfish
+entity.netherfish.name=Netherfisch
+
+# en: Netherending Ores
+itemGroup.netherendingores=Netherending Ores
+
+# en: Netherfish hisses
+subtitles.entity.netherfish.ambient=Netherfisch zischt
+
+# en: Netherfish dies
+subtitles.entity.netherfish.death=Netherfisch stirbt
+
+# en: Netherfish hurts
+subtitles.entity.netherfish.hurt=Netherfisch nimmt Schaden
+
+# en: End Stone Endermite Monster Egg
+tile.netherendingores:block_end_endermite.name=Befallener Endstein
+
+# en: Netherrack Netherfish Monster Egg
+tile.netherendingores:block_nether_netherfish.name=Befallener Netherrack
+
+# en: Creative Tab Block
+tile.netherendingores:creative_tab.name=Kreativ-Reiter-Block
+
+# en: End Aluminum Ore
+tile.netherendingores:ore_end_modded_1.aluminum_ore.name=End-Aluminiumerz
+
+# en: End Certus Quartz Ore
+tile.netherendingores:ore_end_modded_1.certus_quartz_ore.name=End-Certusquarzerz
+
+# en: End Charged Certus Quartz Ore
+tile.netherendingores:ore_end_modded_1.charged_certus_quartz_ore.name=Geladenes End-Certusquarzerz
+
+# en: End Copper Ore
+tile.netherendingores:ore_end_modded_1.copper_ore.name=End-Kupfererz
+
+# en: End Dilithium Ore
+tile.netherendingores:ore_end_modded_1.dilithium_ore.name=End-Dilithiumerz
+
+# en: End Iridium Ore
+tile.netherendingores:ore_end_modded_1.iridium_ore.name=End-Iridiumerz
+
+# en: End Lead Ore
+tile.netherendingores:ore_end_modded_1.lead_ore.name=End-Bleierz
+
+# en: End Mithril Ore
+tile.netherendingores:ore_end_modded_1.mithril_ore.name=End-Mithrilerz
+
+# en: End Nickel Ore
+tile.netherendingores:ore_end_modded_1.nickel_ore.name=End-Nickelerz
+
+# en: End Osmium Ore
+tile.netherendingores:ore_end_modded_1.osmium_ore.name=End-Osmiumerz
+
+# en: End Platinum Ore
+tile.netherendingores:ore_end_modded_1.platinum_ore.name=End-Platinerz
+
+# en: End Silver Ore
+tile.netherendingores:ore_end_modded_1.silver_ore.name=End-Silbererz
+
+# en: End Tin Ore
+tile.netherendingores:ore_end_modded_1.tin_ore.name=End-Zinnerz
+
+# en: End Tritanium Ore
+tile.netherendingores:ore_end_modded_1.tritanium_ore.name=End-Tritaniumerz
+
+# en: End Uranium Ore
+tile.netherendingores:ore_end_modded_1.uranium_ore.name=End-Uranerz
+
+# en: End Yellorite Ore
+tile.netherendingores:ore_end_modded_1.yellorite_ore.name=End-Yelloriterz
+
+# en: End Ambrosium Ore
+tile.netherendingores:ore_end_modded_2.ambrosium_ore.name=End-Ambrosiumerz
+
+# en: End Arkenium Ore
+tile.netherendingores:ore_end_modded_2.arkenium_ore.name=End-Arkeniumerz
+
+# en: End Electrotine Ore
+tile.netherendingores:ore_end_modded_2.electrotine_ore.name=End-Electrotin-Erz
+
+# en: End Gravitite Ore
+tile.netherendingores:ore_end_modded_2.gravitite_ore.name=End-Gravititerz
+
+# en: End Icestone Ore
+tile.netherendingores:ore_end_modded_2.icestone_ore.name=End-Eissteinerz
+
+# en: End Peridot Ore
+tile.netherendingores:ore_end_modded_2.peridot_ore.name=End-Peridoterz
+
+# en: End Ruby Ore
+tile.netherendingores:ore_end_modded_2.ruby_ore.name=End-Rubinerz
+
+# en: End Sapphire Ore
+tile.netherendingores:ore_end_modded_2.sapphire_ore.name=End-Saphirerz
+
+# en: End Zanite Ore
+tile.netherendingores:ore_end_modded_2.zanite_ore.name=End-Zaniterz
+
+# en: End Zinc Ore
+tile.netherendingores:ore_end_modded_2.zinc_ore.name=End-Zinkerz
+
+# en: End Coal Ore
+tile.netherendingores:ore_end_vanilla.coal_ore.name=End-Steinkohle
+
+# en: End Diamond Ore
+tile.netherendingores:ore_end_vanilla.diamond_ore.name=End-Diamanterz
+
+# en: End Emerald Ore
+tile.netherendingores:ore_end_vanilla.emerald_ore.name=End-Smaragderz
+
+# en: End Gold Ore
+tile.netherendingores:ore_end_vanilla.gold_ore.name=End-Golderz
+
+# en: End Iron Ore
+tile.netherendingores:ore_end_vanilla.iron_ore.name=End-Eisenerz
+
+# en: End Lapis Ore
+tile.netherendingores:ore_end_vanilla.lapis_ore.name=End-Lapislazulierz
+
+# en: End Redstone Ore
+tile.netherendingores:ore_end_vanilla.redstone_ore.name=End-Redstone-Erz
+
+# en: Nether Aluminum Ore
+tile.netherendingores:ore_nether_modded_1.aluminum_ore.name=Nether-Aluminiumerz
+
+# en: Nether Certus Quartz Ore
+tile.netherendingores:ore_nether_modded_1.certus_quartz_ore.name=Nether-Certusquarzerz
+
+# en: Nether Charged Certus Quartz Ore
+tile.netherendingores:ore_nether_modded_1.charged_certus_quartz_ore.name=Geladenes Nether-Certusquarzerz
+
+# en: Nether Copper Ore
+tile.netherendingores:ore_nether_modded_1.copper_ore.name=Nether-Kupfererz
+
+# en: Nether Dilithium Ore
+tile.netherendingores:ore_nether_modded_1.dilithium_ore.name=Nether-Dilithiumerz
+
+# en: Nether Iridium Ore
+tile.netherendingores:ore_nether_modded_1.iridium_ore.name=Nether-Iridiumerz
+
+# en: Nether Lead Ore
+tile.netherendingores:ore_nether_modded_1.lead_ore.name=Nether-Bleierz
+
+# en: Nether Mithril Ore
+tile.netherendingores:ore_nether_modded_1.mithril_ore.name=Nether-Mithrilerz
+
+# en: Nether Nickel Ore
+tile.netherendingores:ore_nether_modded_1.nickel_ore.name=Nether-Nickelerz
+
+# en: Nether Osmium Ore
+tile.netherendingores:ore_nether_modded_1.osmium_ore.name=Nether-Osmiumerz
+
+# en: Nether Platinum Ore
+tile.netherendingores:ore_nether_modded_1.platinum_ore.name=Nether-Platinerz
+
+# en: Nether Silver Ore
+tile.netherendingores:ore_nether_modded_1.silver_ore.name=Nether-Silbererz
+
+# en: Nether Tin Ore
+tile.netherendingores:ore_nether_modded_1.tin_ore.name=Nether-Zinnerz
+
+# en: Nether Tritanium Ore
+tile.netherendingores:ore_nether_modded_1.tritanium_ore.name=Nether-Tritaniumerz
+
+# en: Nether Uranium Ore
+tile.netherendingores:ore_nether_modded_1.uranium_ore.name=Nether-Uranerz
+
+# en: Nether Yellorite Ore
+tile.netherendingores:ore_nether_modded_1.yellorite_ore.name=Nether-Yelloriterz
+
+# en: Nether Ambrosium Ore
+tile.netherendingores:ore_nether_modded_2.ambrosium_ore.name=Nether-Ambrosiumerz
+
+# en: Nether Arkenium Ore
+tile.netherendingores:ore_nether_modded_2.arkenium_ore.name=Nether-Arkeniumerz
+
+# en: Nether Electrotine Ore
+tile.netherendingores:ore_nether_modded_2.electrotine_ore.name=Nether-Electrotin-Erz
+
+# en: Nether Gravitite Ore
+tile.netherendingores:ore_nether_modded_2.gravitite_ore.name=Nether-Gravititerz
+
+# en: Nether Icestone Ore
+tile.netherendingores:ore_nether_modded_2.icestone_ore.name=Nether-Eissteinerz
+
+# en: Nether Peridot Ore
+tile.netherendingores:ore_nether_modded_2.peridot_ore.name=Nether-Peridoterz
+
+# en: Nether Ruby Ore
+tile.netherendingores:ore_nether_modded_2.ruby_ore.name=Nether-Rubinerz
+
+# en: Nether Sapphire Ore
+tile.netherendingores:ore_nether_modded_2.sapphire_ore.name=Nether-Saphirerz
+
+# en: Nether Zanite Ore
+tile.netherendingores:ore_nether_modded_2.zanite_ore.name=Nether-Zaniterz
+
+# en: Nether Zinc Ore
+tile.netherendingores:ore_nether_modded_2.zinc_ore.name=Nether-Zinkerz
+
+# en: Nether Coal Ore
+tile.netherendingores:ore_nether_vanilla.coal_ore.name=Nether-Steinkohle
+
+# en: Nether Diamond Ore
+tile.netherendingores:ore_nether_vanilla.diamond_ore.name=Nether-Diamanterz
+
+# en: Nether Emerald Ore
+tile.netherendingores:ore_nether_vanilla.emerald_ore.name=Nether-Smaragderz
+
+# en: Nether Gold Ore
+tile.netherendingores:ore_nether_vanilla.gold_ore.name=Nether-Golderz
+
+# en: Nether Iron Ore
+tile.netherendingores:ore_nether_vanilla.iron_ore.name=Nether-Eisenerz
+
+# en: Nether Lapis Ore
+tile.netherendingores:ore_nether_vanilla.lapis_ore.name=Nether-Lapislazulierz
+
+# en: Nether Redstone Ore
+tile.netherendingores:ore_nether_vanilla.redstone_ore.name=Nether-Redstone-Erz
+
+# en: End Ardite Ore
+tile.netherendingores:ore_other_1.end_ardite_ore.name=End-Arditerz
+
+# en: End Cobalt Ore
+tile.netherendingores:ore_other_1.end_cobalt_ore.name=End-Kobalterz
+
+# en: End Quartz Ore
+tile.netherendingores:ore_other_1.end_quartz_ore.name=End-Quarzerz
+
+# en: Overworld Ambrosium Ore
+tile.netherendingores:ore_other_1.overworld_ambrosium_ore.name=Oberwelt-Ambrosiumerz
+
+# en: Overworld Ardite Ore
+tile.netherendingores:ore_other_1.overworld_ardite_ore.name=Oberwelt-Arditerz
+
+# en: Overworld Arkenium Ore
+tile.netherendingores:ore_other_1.overworld_arkenium_ore.name=Oberwelt-Arkeniumerz
+
+# en: Overworld Cobalt Ore
+tile.netherendingores:ore_other_1.overworld_cobalt_ore.name=Oberwelt-Kobalterz
+
+# en: Overworld Gravitite Ore
+tile.netherendingores:ore_other_1.overworld_gravitite_ore.name=Oberwelt-Gravititerz
+
+# en: Overworld Icestone Ore
+tile.netherendingores:ore_other_1.overworld_icestone_ore.name=Oberwelt-Eissteinerz
+
+# en: Overworld Quartz Ore
+tile.netherendingores:ore_other_1.overworld_quartz_ore.name=Oberwelt-Quarzerz
+
+# en: Overworld Zanite Ore
+tile.netherendingores:ore_other_1.overworld_zanite_ore.name=Oberwelt-Zaniterz

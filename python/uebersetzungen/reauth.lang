@@ -1,0 +1,181 @@
+# reauth (ReAuth-1.12-Forge-4.0.7.jar)
+
+# en: Login was cancelled
+reauth.error.cancelled=Anmeldung abgebrochen
+
+# en: Saved Profile is corrupted\nPlease login again
+reauth.error.crypto=Gespeichertes Profil ist beschädigt\nBitte neu anmelden
+
+# en: Saved Profile has expired\nPlease login again
+reauth.error.expired=Gespeichertes Profil ist abgelaufen\nBitte neu anmelden
+
+# en: Login failed successfully
+reauth.error.none=Anmeldung erfolgreich fehlgeschlagen
+
+# en: An unknown error occurred\nPlease try again
+reauth.error.unknown=Unbekannter Fehler\nBitte nochmal versuchen
+
+# en: ReAuthentication Screen
+reauth.gui.auth.title=Neu anmelden
+
+# en: §9Update available: %s
+reauth.gui.auth.update=§9Update verfügbar: %s
+
+# en: Username
+reauth.gui.auth.username=Benutzername
+
+# en: ReAuth Login
+reauth.gui.button=ReAuth-Anmeldung
+
+# en: This Device
+reauth.gui.button.authcode=Dieses Gerät
+
+# en: Any Device
+reauth.gui.button.devicecode=Anderes Gerät
+
+# en: Choose Username
+reauth.gui.button.offline=Benutzernamen wählen
+
+# en: Save Profile to Config
+reauth.gui.button.save=Profil in der Config speichern
+
+# en: Set Username
+reauth.gui.button.username=Benutzernamen setzen
+
+# en: Login with saved Profile
+reauth.gui.noProfile=Mit gespeichertem Profil anmelden
+
+# en: Login as %s
+reauth.gui.profile=Als %s anmelden
+
+# en: Login using a Xbox Account
+reauth.gui.text.microsoft=Mit einem Xbox-Konto anmelden
+
+# en: Choose an offline Username
+reauth.gui.text.offline=Offline-Benutzernamen wählen
+
+# en: Login using saved Profile
+reauth.gui.text.profile=Mit gespeichertem Profil anmelden
+
+# en: ReAuth
+reauth.gui.title.main=ReAuth
+
+# en: Choose a Username
+reauth.gui.title.offline=Benutzernamen wählen
+
+# en: §4Error: %s
+reauth.login.error=§4Fehler: %s
+
+# en: §4Login failed: %s
+reauth.login.fail=§4Anmeldung fehlgeschlagen: %s
+
+# en: §aLogin successful!
+reauth.login.success=§aAnmeldung erfolgreich!
+
+# en: Open Login-Page in Browser
+reauth.msauth.button.browser=Anmeldeseite im Browser öffnen
+
+# en: Error: This is not an error!?
+reauth.msauth.code.error.http200=Fehler: Das ist kein Fehler!?
+
+# en: Error: Authentication failed
+reauth.msauth.code.error.http400=Fehler: Anmeldung fehlgeschlagen
+
+# en: Error: This resource does not exist
+reauth.msauth.code.error.http404=Fehler: Diese Ressource gibt es nicht
+
+# en: Error: Incorrect request method
+reauth.msauth.code.error.http405=Fehler: Falsche Anfragemethode
+
+# en: Error: Authentication data has invalid format
+reauth.msauth.code.error.http415=Fehler: Anmeldedaten im falschen Format
+
+# en: Error: Unknown request method
+reauth.msauth.code.error.http501=Fehler: Unbekannte Anfragemethode
+
+# en: Authentication with Microsoft was cancelled at your request
+reauth.msauth.code.fail.cancelled=Anmeldung bei Microsoft auf deinen Wunsch abgebrochen
+
+# en: Authentication with Microsoft is temporarily unavailable
+reauth.msauth.code.fail.server=Anmeldung bei Microsoft gerade nicht möglich
+
+# en: Authentication with Microsoft failed
+reauth.msauth.code.fail.unknown=Anmeldung bei Microsoft fehlgeschlagen
+
+# en: Please click here to try again
+reauth.msauth.code.retry=Hier klicken, um es nochmal zu versuchen
+
+# en: Authentication with Microsoft was successful
+reauth.msauth.code.success=Anmeldung bei Microsoft erfolgreich
+
+# en: You may now close this page
+reauth.msauth.code.success.close=Du kannst diese Seite jetzt schließen
+
+# en: Initializing Profile encryption
+reauth.msauth.step.crypto=Profilverschlüsselung wird eingerichtet
+
+# en: Login failed
+reauth.msauth.step.failed=Anmeldung fehlgeschlagen
+
+# en: Retrieving Profile information
+reauth.msauth.step.fetch=Profildaten werden abgerufen
+
+# en: Login successful
+reauth.msauth.step.finished=Anmeldung erfolgreich
+
+# en: Starting authentication Process
+reauth.msauth.step.initial=Anmeldung startet
+
+# en: Please check your Browser to login
+reauth.msauth.step.microsoft.code.await=Bitte im Browser anmelden
+
+# en: Authenticating with Microsoft
+reauth.msauth.step.microsoft.code.redeem=Anmeldung bei Microsoft
+
+# en: Please enter code\n$%2$s\non %1$s
+reauth.msauth.step.microsoft.device.poll=Bitte Code\n$%2$s\nauf %1$s eingeben
+
+# en: Setting up Authentication with Microsoft
+reauth.msauth.step.microsoft.device.request=Anmeldung bei Microsoft wird vorbereitet
+
+# en: Refreshing Authentication with Microsoft
+reauth.msauth.step.microsoft.refresh=Anmeldung bei Microsoft wird erneuert
+
+# en: Authenticating with Mojang
+reauth.msauth.step.mojang=Anmeldung bei Mojang
+
+# en: Saving Profile
+reauth.msauth.step.profile=Profil wird gespeichert
+
+# en: Authenticating with Xbox Live
+reauth.msauth.step.xbox=Anmeldung bei Xbox Live
+
+# en: Authenticating with Xbox Live Token Service
+reauth.msauth.step.xsts=Anmeldung beim Xbox-Live-Tokendienst
+
+# en: Authenticating with Mojang
+reauth.msauth.step.yggdrasil=Anmeldung bei Mojang
+
+# en: Open ReAuth
+reauth.open=ReAuth öffnen
+
+# en: Login as %s and retry
+reauth.retry=Als %s anmelden und erneut versuchen
+
+# en: Login with saved Profile and retry
+reauth.retry.disabled=Mit gespeichertem Profil anmelden und erneut versuchen
+
+# en: Online: §l§c?
+reauth.status.error=Online: §l§c?
+
+# en: Online: §l§c✘
+reauth.status.invalid=Online: §l§c✘
+
+# en: Online: §l§b?
+reauth.status.refreshing=Online: §l§b?
+
+# en: Online: §l§7?
+reauth.status.unknown=Online: §l§7?
+
+# en: Online: §l§a✔
+reauth.status.valid=Online: §l§a✔

@@ -65,7 +65,7 @@ public final class ElementWorldGen {
     /** Von 255 Hoehen ist meist nur ein Viertel Stein. */
     static final double STONE_SHARE = 0.25;
 
-    /** Kleinste und groesste Ader. */
+    /** Kleinste und groesste Ader - groesser nur fuer mindere Erze, siehe richer. */
     static final int MIN_SIZE = 4;
     static final int MAX_SIZE = 8;
 
@@ -81,13 +81,15 @@ public final class ElementWorldGen {
     /**
      * Wer die Adern legt. Die beiden legen bei gleicher Groesse verschieden viele
      * Bloecke - im Mittel so viele (gemessen mit je 400 000 Adern im Stein, fuer
-     * die Groessen 4 bis 8).
+     * die Groessen 4 bis 32).
      */
     public enum Placer {
         /** Minecrafts WorldGenMinable - milifi selbst, ohne CoFH World */
-        MINECRAFT(2.00, 3.16, 4.06, 4.96, 5.70),
+        MINECRAFT(2.00, 3.16, 4.06, 4.96, 5.70, 6.78, 8.41, 10.02, 11.61, 13.42, 15.25, 17.26, 19.57, 22.15,
+                25.33, 29.03, 32.87, 36.81, 40.99, 45.67, 50.66, 55.87, 61.30, 67.23, 73.65, 80.52, 87.86, 95.69, 103.78),
         /** der "cluster" von CoFH World */
-        COFH_WORLD(2.39, 3.63, 4.40, 5.17, 5.80);
+        COFH_WORLD(2.39, 3.63, 4.40, 5.17, 5.80, 7.16, 9.01, 10.54, 11.99, 13.79, 15.56, 17.66, 20.08, 22.73,
+                25.97, 29.59, 33.29, 37.23, 41.54, 46.39, 51.43, 56.56, 61.87, 67.79, 74.31, 81.24, 88.66, 96.46, 104.53);
 
         private final double[] yield;
 
@@ -98,6 +100,11 @@ public final class ElementWorldGen {
         /** Bloecke, die eine Ader dieser Groesse im Mittel legt. */
         public double yield(int size) {
             return yield[size - MIN_SIZE];
+        }
+
+        /** Die groesste gemessene Ader. */
+        public int maxSize() {
+            return MIN_SIZE + yield.length - 1;
         }
     }
 
@@ -147,7 +154,11 @@ public final class ElementWorldGen {
      * in jedem 2. Chunk fuer 1,5, eine in jedem 7. fuer 0,14.
      */
     public static Vein vein(Element e, Placer placer) {
-        double blocks = blocksPerChunk(e);
+        return vein(blocksPerChunk(e), placer);
+    }
+
+    /** Die Adern fuer so viele Erzbloecke je Chunk (siehe oben) - auch fuer die Erzverteilung (OreBalance). */
+    public static Vein vein(double blocks, Placer placer) {
         int size = blocks >= 40 ? 8 : blocks >= 10 ? 6 : blocks >= 3 ? 5 : MIN_SIZE;
         double attempts = blocks / STONE_SHARE / placer.yield(size);
         int bestCount = 1;
@@ -183,8 +194,42 @@ public final class ElementWorldGen {
         return new Vein(size, bestCount, bestChance);
     }
 
+    /**
+     * Gleich viele Adern, nur legt jede factor-mal so viele Bloecke - so nah, wie
+     * es mit ganzen Groessen geht (bei 9 auf 10 % genau). Fuer mindere Erze
+     * (OreBalance): Sie sind 1/9 wert und bekommen Adern mit 9-mal so vielen Bloecken.
+     */
+    public static Vein richer(Vein vein, double factor, Placer placer) {
+        double target = placer.yield(vein.size) * factor;
+        int best = vein.size;
+        for (int size = MIN_SIZE; size <= placer.maxSize(); size++) {
+            if (Math.abs(placer.yield(size) - target) < Math.abs(placer.yield(best) - target)) {
+                best = size;
+            }
+        }
+        return new Vein(best, vein.count, vein.chunkChance);
+    }
+
     /** Die Datei fuer CoFH World, im selben Aufbau wie die von Thermal Foundation. */
     public static String cofhWorldJson(Collection<Element> ores) {
+        return cofhWorldJson(ores, java.util.Collections.<Element>emptySet());
+    }
+
+    /**
+     * @param notInOverworld Elemente, deren Erze in der Oberwelt aus der
+     *                       Erzverteilung kommen (OreBalance) - hier dann nur in
+     *                       den anderen Dimensionen
+     */
+    public static String cofhWorldJson(Collection<Element> ores, java.util.Set<Element> notInOverworld) {
+        return cofhWorldJson(ores, notInOverworld, java.util.Collections.<Integer>emptySet());
+    }
+
+    /**
+     * @param overworldLike Dimensionen wie die Oberwelt: Die Erze von
+     *                      notInOverworld kommen dort auch aus der Erzverteilung
+     */
+    public static String cofhWorldJson(Collection<Element> ores, java.util.Set<Element> notInOverworld,
+                                       Collection<Integer> overworldLike) {
         StringBuilder out = new StringBuilder();
         out.append("// Erze der chemischen Elemente, die das Modpack nicht hat - von milifi bei jedem Start neu geschrieben.\n");
         out.append("// Haeufigkeit nach der Erdkruste (CRC), siehe ElementWorldGen. Wer die Datei selbst pflegen\n");
@@ -223,6 +268,14 @@ public final class ElementWorldGen {
             out.append("\t\t\t\t\"restriction\": \"blacklist\",\n");
             out.append("\t\t\t\t\"value\": [\n");
             out.append("\t\t\t\t\t-1,\n");
+            if (notInOverworld.contains(e)) {
+                out.append("\t\t\t\t\t0,\n");
+                for (Integer dim : overworldLike) {
+                    if (dim != null && dim != -1 && dim != 0 && dim != 1) {
+                        out.append("\t\t\t\t\t").append(dim).append(",\n");
+                    }
+                }
+            }
             out.append("\t\t\t\t\t1\n");
             out.append("\t\t\t\t]\n");
             out.append("\t\t\t}\n");
@@ -240,6 +293,18 @@ public final class ElementWorldGen {
      * @return ob geschrieben wurde
      */
     public static boolean writeCofhWorld(File dir, Collection<Element> ores, Logger log) {
+        return writeCofhWorld(dir, ores, log, java.util.Collections.<Element>emptySet());
+    }
+
+    /** Wie oben; die Erze von notInOverworld nicht in der Oberwelt, siehe cofhWorldJson. */
+    public static boolean writeCofhWorld(File dir, Collection<Element> ores, Logger log,
+                                         java.util.Set<Element> notInOverworld) {
+        return writeCofhWorld(dir, ores, log, notInOverworld, java.util.Collections.<Integer>emptySet());
+    }
+
+    /** Wie oben; die Erze von notInOverworld auch nicht in den Dimensionen wie die Oberwelt. */
+    public static boolean writeCofhWorld(File dir, Collection<Element> ores, Logger log,
+                                         java.util.Set<Element> notInOverworld, Collection<Integer> overworldLike) {
         File file = new File(dir, FILE_NAME);
         if (file.isFile() && !autoManaged(file)) {
             log.info("Elemente: {} wird selbst gepflegt (\"{}\": false) - milifi laesst die Datei, wie sie ist.",
@@ -253,7 +318,7 @@ public final class ElementWorldGen {
             }
             Writer writer = Files.newBufferedWriter(file.toPath(), StandardCharsets.UTF_8);
             try {
-                writer.write(cofhWorldJson(ores));
+                writer.write(cofhWorldJson(ores, notInOverworld, overworldLike));
             } finally {
                 writer.close();
             }

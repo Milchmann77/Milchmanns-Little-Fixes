@@ -1,0 +1,967 @@
+# thaumcraft (Thaumcraft-1.12.2-6.1.BETA26.jar)
+
+# en: Scrap Theory
+button.scrap.theory=Theorie verwerfen
+
+# en: Celestial Studies
+card.celestial.name=Himmelsstudien
+
+# en: Lamplighter
+enchantment.infusion.LAMPLIGHT=Laternenanzünder
+
+# en: Alumentum
+entity.Alumentum.name=Alumentum
+
+# en: Arcane Bore
+entity.ArcaneBore.name=Arkaner Bohrer
+
+# en: Bottled Taint
+entity.BottleTaint.name=Abgefüllter Taint
+
+# en: Angry Zombie
+entity.BrainyZombie.name=Wütender Zombie
+
+# en: Crimson Cleric
+entity.CultistCleric.name=Karmesinkleriker
+
+# en: Crimson Knight
+entity.CultistKnight.name=Karmesinritter
+
+# en: Crimson Praetor
+entity.CultistLeader.name=Karmesinprätor
+
+# en: Praetor %s the %d
+entity.CultistLeader.name.custom=Prätor %s der %d.
+
+# en: Greater Crimson Portal
+entity.CultistPortalGreater.name=Großes Karmesinportal
+
+# en: Lesser Crimson Portal
+entity.CultistPortalLesser.name=Kleines Karmesinportal
+
+# en: Eldritch Crab
+entity.EldritchCrab.name=Unheimliche Krabbe
+
+# en: Eldritch Construct
+entity.EldritchGolem.name=Unheimliches Konstrukt
+
+# en: %s Eldritch Construct
+entity.EldritchGolem.name.custom=%s, unheimliches Konstrukt
+
+# en: Eldritch Guardian
+entity.EldritchGuardian.name=Unheimlicher Wächter
+
+# en: Eldritch Orb
+entity.EldritchOrb.name=Unheimliche Kugel
+
+# en: Eldritch Warden
+entity.EldritchWarden.name=Unheimlicher Aufseher
+
+# en: %s the %d
+entity.EldritchWarden.name.custom=%s der %d.
+
+# en: Explosive Fireball
+entity.ExplosiveOrb.name=Explosiver Feuerball
+
+# en: Tainted Crust
+entity.FallingTaint.name=Verseuchte Kruste
+
+# en: Firebat
+entity.Firebat.name=Feuerfledermaus
+
+# en: Flux Rift
+entity.FluxRift.name=Fluxriss
+
+# en: Focus Cloud
+entity.FocusCloud.name=Fokus: Wolke
+
+# en: Focus Mine
+entity.FocusMine.name=Fokus: Mine
+
+# en: Focus Projectile
+entity.FocusProjectile.name=Fokus: Geschoss
+
+# en: Following Item
+entity.FollowItem.name=Folgender Gegenstand
+
+# en: Frost Shard
+entity.FrostShard.name=Frostsplitter
+
+# en: Furious Zombie
+entity.GiantBrainyZombie.name=Rasender Zombie
+
+# en: Golem
+entity.Golem.name=Golem
+
+# en: Golem Dart
+entity.GolemDart.name=Golempfeil
+
+# en: Energy Orb
+entity.GolemOrb.name=Energiekugel
+
+# en: Shambling Husk
+entity.InhabitedZombie.name=Schlurfende Hülle
+
+# en: Mind Spider
+entity.MindSpider.name=Gedankenspinne
+
+# en: Pech Mage
+entity.Pech.1.name=Pech-Magier
+
+# en: Pech Stalker
+entity.Pech.2.name=Pech-Pirscher
+
+# en: Pech Forager
+entity.Pech.name=Pech-Sammler
+
+# en: Primal Arrow
+entity.PrimalArrow.name=Urpfeil
+
+# en: Orb of Primal Energy
+entity.PrimalOrb.name=Kugel der Urenergie
+
+# en: Shocking Orb
+entity.ShockOrb.name=Schockkugel
+
+# en: Magic Item
+entity.SpecialItem.name=Magischer Gegenstand
+
+# en: Spellbat
+entity.Spellbat.name=Zauberfledermaus
+
+# en: Tainted Crawler
+entity.TaintCrawler.name=Verseuchter Kriecher
+
+# en: Taint Seed
+entity.TaintSeed.name=Taintsamen
+
+# en: Giant Taint Seed
+entity.TaintSeedPrime.name=Riesiger Taintsamen
+
+# en: Taint Swarm
+entity.TaintSwarm.name=Taintschwarm
+
+# en: Taintacle
+entity.Taintacle.name=Taintakel
+
+# en: Giant Taintacle
+entity.TaintacleGiant.name=Riesiger Taintakel
+
+# en: Taint Tendril
+entity.TaintacleTiny.name=Taintranke
+
+# en: Thaumic Slime
+entity.ThaumSlime.name=Thaumischer Schleim
+
+# en: Advanced Automated Crossbow
+entity.TurretAdvanced.name=Erweiterte automatische Armbrust
+
+# en: Automated Crossbow
+entity.TurretBasic.name=Automatische Armbrust
+
+# en: Wisp
+entity.Wisp.name=Irrlicht
+
+# en: This book contains nothing but crazed ravings.
+fail.crimsonrites=Dieses Buch enthält nichts als irres Geschwafel.
+
+# en: Flux Goo
+fluid.flux_goo=Fluxschleim
+
+# en: Breaking strength
+focus.break.power=Abbaustärke
+
+# en: Duration (seconds)
+focus.common.duration=Dauer (Sekunden)
+
+# en: Non-friendly
+focus.common.enemy=Nicht freundlich
+
+# en: Fortune
+focus.common.fortune=Glück
+
+# en: Friendly
+focus.common.friend=Freundlich
+
+# en: No
+focus.common.no=Nein
+
+# en: None
+focus.common.none=Keine
+
+# en: Options
+focus.common.options=Optionen
+
+# en: Power
+focus.common.power=Stärke
+
+# en: Radius (blocks)
+focus.common.radius=Radius (Blöcke)
+
+# en: Silk Touch
+focus.common.silk=Behutsamkeit
+
+# en: Target Type
+focus.common.target=Zielart
+
+# en: Yes
+focus.common.yes=Ja
+
+# en: Burn duration (seconds)
+focus.fire.burn=Brenndauer (Sekunden)
+
+# en: Healing
+focus.heal.power=Heilung
+
+# en: Full
+focus.plan.full=Voll
+
+# en: Planning method
+focus.plan.method=Planungsmethode
+
+# en: Surface
+focus.plan.surface=Oberfläche
+
+# en: Bouncy
+focus.projectile.bouncy=Federnd
+
+# en: Seek friendly
+focus.projectile.seeking.friendly=Freundliche suchen
+
+# en: Seek hostile
+focus.projectile.seeking.hostile=Feindliche suchen
+
+# en: Projectile speed
+focus.projectile.speed=Geschossgeschwindigkeit
+
+# en: Depth
+focus.rift.depth=Tiefe
+
+# en: Spread angle (degrees)
+focus.scatter.cone=Streuwinkel (Grad)
+
+# en: Trajectory forks
+focus.scatter.forks=Flugbahnen-Gabelungen
+
+# en: Complexity:
+focuspart.com=Komplexität:
+
+# en: Use Silk Touch
+golem.prop.silk=Behutsamkeit nutzen
+
+# en: I should study infusion instability further.
+got.instability=Ich sollte die Instabilität der Infusion weiter erforschen.
+
+# en: You learn some more about projectiles.
+got.projectile=Du lernst mehr über Geschosse.
+
+# en: Causality Collapser
+item.causality_collapser.name=Kausalitätskollabierer
+
+# en: Lunar, Full
+item.celestial_notes.moon_1.text=Mond, Vollmond
+
+# en: Lunar, Waning Gibbous
+item.celestial_notes.moon_2.text=Mond, abnehmender Dreiviertelmond
+
+# en: Lunar, Third Quarter
+item.celestial_notes.moon_3.text=Mond, letztes Viertel
+
+# en: Lunar, Waning Crescent
+item.celestial_notes.moon_4.text=Mond, abnehmende Sichel
+
+# en: Lunar, New
+item.celestial_notes.moon_5.text=Mond, Neumond
+
+# en: Lunar, Waxing Crescent
+item.celestial_notes.moon_6.text=Mond, zunehmende Sichel
+
+# en: Lunar, First Quarter
+item.celestial_notes.moon_7.text=Mond, erstes Viertel
+
+# en: Lunar, Waxing Gibbous
+item.celestial_notes.moon_8.text=Mond, zunehmender Dreiviertelmond
+
+# en: Celestial Notes
+item.celestial_notes.name=Himmelsnotizen
+
+# en: Stellar, Northern Quadrant
+item.celestial_notes.stars_1.text=Stellar, nördlicher Quadrant
+
+# en: Stellar, Southern Quadrant
+item.celestial_notes.stars_2.text=Stellar, südlicher Quadrant
+
+# en: Stellar, Western Quadrant
+item.celestial_notes.stars_3.text=Stellar, westlicher Quadrant
+
+# en: Stellar, Eastern Quadrant
+item.celestial_notes.stars_4.text=Stellar, östlicher Quadrant
+
+# en: Solar
+item.celestial_notes.sun.text=Sonne
+
+# en: Charm of Undying
+item.charm_undying.name=Talisman der Unsterblichkeit
+
+# en: Cloudstepper Ring
+item.cloud_ring.name=Wolkenschreiter-Ring
+
+# en: Any enchanted item
+item.enchanted_placeholder.name=Beliebiger verzauberter Gegenstand
+
+# en: Must have at least these enchantments:
+item.enchanted_placeholder.text=Muss mindestens diese Verzauberungen haben:
+
+# en: Blank Lesser Focus
+item.focus_1.name=Leerer kleiner Fokus
+
+# en: Blank Advanced Focus
+item.focus_2.name=Leerer erweiterter Fokus
+
+# en: Blank Greater Focus
+item.focus_3.name=Leerer großer Fokus
+
+# en: Arcane Grappler
+item.grapple_gun.name=Arkaner Enterhaken
+
+# en: Grappler Spool
+item.grapple_gun_spool.name=Enterhakenspule
+
+# en: Grappler Head
+item.grapple_gun_tip.name=Enterhakenkopf
+
+# en: Complex Arcane Mechanism
+item.mechanism_complex.name=Komplexer arkaner Mechanismus
+
+# en: Simple Arcane Mechanism
+item.mechanism_simple.name=Einfacher arkaner Mechanismus
+
+# en: Control Seal: Advanced Block Breaker
+item.seal.breaker_advanced.name=Kontrollsiegel: Erweiterter Blockbrecher
+
+# en: Control Seal: Stock
+item.seal.stock.name=Kontrollsiegel: Vorrat
+
+# en: Thaumcraft
+key.categories.thaumcraft=Thaumcraft
+
+# en: Taint Poison
+potion.flux_taint=Taintgift
+
+# en: Flux Flu
+potion.vis_exhaust=Fluxgrippe
+
+# en: Void Seeds
+research.BASEELDRITCH.title=Leersamen
+
+# en: Basic Golemancy
+research.BASEGOLEMANCY.title=Grundlagen der Golemantik
+
+# en: Celestial Observation
+research.CELESTIALSCANNING.title=Himmelsbeobachtung
+
+# en: Charm of Undying
+research.CHARMUNDYING.title=Talisman der Unsterblichkeit
+
+# en: Cloudstepper Ring
+research.CLOUDRING.title=Wolkenschreiter-Ring
+
+# en: The Crimson Rites
+research.CrimsonRites.title=Die Karmesinriten
+
+# en: Flux Cleanup
+research.FLUXCLEANUP.title=Flux beseitigen
+
+# en: Flux Rifts
+research.FLUXRIFT.title=Fluxrisse
+
+# en: Advanced Foci
+research.FOCUSADVANCED.title=Erweiterte Foki
+
+# en: Focus Medium: Cloud
+research.FOCUSCLOUD.title=Fokusmedium: Wolke
+
+# en: Elemental Effects
+research.FOCUSELEMENTAL.title=Elementarwirkungen
+
+# en: Focus Effect: Flux
+research.FOCUSFLUX.title=Fokuswirkung: Flux
+
+# en: Greater Foci
+research.FOCUSGREATER.title=Große Foki
+
+# en: Focus Effect: Heal
+research.FOCUSHEAL.title=Fokuswirkung: Heilen
+
+# en: Focus Medium: Arcane Mine
+research.FOCUSMINE.title=Fokusmedium: Arkane Mine
+
+# en: Focus Medium: Plan
+research.FOCUSPLAN.title=Fokusmedium: Plan
+
+# en: Focus Modifier: Scatter
+research.FOCUSSCATTER.title=Fokusmodifikator: Streuung
+
+# en: Focus Medium: Spellbat
+research.FOCUSSPELLBAT.title=Fokusmedium: Zauberfledermaus
+
+# en: Focus Modifier: Split
+research.FOCUSSPLIT.title=Fokusmodifikator: Teilung
+
+# en: Golem Logistics
+research.GOLEMLOGISTICS.title=Golemlogistik
+
+# en: Arcane Grappler
+research.GRAPPLEGUN.title=Arkaner Enterhaken
+
+# en: Infusion Stabilization
+research.INFUSIONSTABLE.title=Infusionsstabilisierung
+
+# en: Potion Sprayer
+research.POTIONSPRAYER.title=Trankzerstäuber
+
+# en: Primal Crusher
+research.PRIMALCRUSHER.title=Arkaner Zermalmer
+
+# en: Primordial Pearls
+research.PRIMPEARL.title=Primordialperlen
+
+# en: Closing Flux Rifts
+research.RIFTCLOSER.title=Fluxrisse schließen
+
+# en: Control Seal: Stock
+research.SEALSTOCK.title=Kontrollsiegel: Vorrat
+
+# en: Discovering Infusion
+research.UNLOCKINFUSION.title=Infusion entdecken
+
+# en: Vis Battery
+research.VISBATTERY.title=Vis-Batterie
+
+# en: Vis Powered Generator
+research.VISGENERATOR.title=Vis-betriebener Generator
+
+# en: Void Thaumaturge Armor
+research.VOIDROBEARMOR.title=Leere-Thaumaturgenrüstung
+
+# en: Voidseer's Pearl
+research.VOIDSEERPEARL.title=Perle des Leerensehers
+
+# en: Void Siphon
+research.VOIDSIPHON.title=Leersiphon
+
+# en: Research Completed!
+research.complete=Forschung abgeschlossen!
+
+# en: Closely examine a flying creature.
+research.f_FLY.text=Untersuche eine fliegende Kreatur genau.
+
+# en: Study teleportation
+research.f_TELEPORT.text=Erforsche Teleportation
+
+# en: Examine something native to the Void 
+research.f_VOIDSEED.text=Untersuche etwas, das aus der Leere stammt 
+
+# en: A normal projectile
+research.f_arrow.text=Ein normales Geschoss
+
+# en: A firey projectile
+research.f_fireball.text=Ein feuriges Geschoss
+
+# en: Study an animated construct.
+research.f_golem.text=Erforsche ein belebtes Konstrukt.
+
+# en: A sticky projectile
+research.f_spit.text=Ein klebriges Geschoss
+
+# en: Let the the Flux build
+research.f_toomuchflux.text=Lass den Flux sich aufbauen
+
+# en: Stable
+stability.STABLE=Stabil
+
+# en: Unstable
+stability.UNSTABLE=Instabil
+
+# en: Very Stable
+stability.VERY_STABLE=Sehr stabil
+
+# en: Dangerously Unstable
+stability.VERY_UNSTABLE=Gefährlich instabil
+
+# en: gain / cycle
+stability.gain=Gewinn / Zyklus
+
+# en: loss / cycle
+stability.loss=Verlust / Zyklus
+
+# en: 0 to 
+stability.range=0 bis 
+
+# en: You have already studied that today.
+tc.celestial.fail.1=Das hast du heute schon studiert.
+
+# en: §dCost: %1$s essentia§0
+tc.condenser1=§dKosten: %1$s Essentia§0
+
+# en: §dTime: %1$s ticks (%2$s seconds)§0
+tc.condenser2=§dZeit: %1$s Ticks (%2$s Sekunden)§0
+
+# en: Inventory too large. Only scanning first 100 items.
+tc.invtoolarge=Inventar zu groß. Nur die ersten 100 Gegenstände werden gescannt.
+
+# en: You have gained some knowledge
+tc.knowledge.gained=Du hast etwas Wissen gewonnen
+
+# en: Knowledge Totals
+tc.knowledge.name=Wissen gesamt
+
+# en: Request
+tc.logistics.request=Anfordern
+
+# en: Search
+tc.logistics.search=Suche
+
+# en: Air
+thaumcraft.AIR.name=Luft
+
+# en: Bolt
+thaumcraft.BOLT.name=Bolzen
+
+# en: Break
+thaumcraft.BREAK.name=Abbauen
+
+# en: Summons disruptive energy that breaks down most materials.
+thaumcraft.BREAK.text=Beschwört zersetzende Energie, die die meisten Stoffe zerfallen lässt.
+
+# en: Cloud
+thaumcraft.CLOUD.name=Wolke
+
+# en: Curse
+thaumcraft.CURSE.name=Fluch
+
+# en: Earth
+thaumcraft.EARTH.name=Erde
+
+# en: Exchange
+thaumcraft.EXCHANGE.name=Austausch
+
+# en: Fire
+thaumcraft.FIRE.name=Feuer
+
+# en: Flux
+thaumcraft.FLUX.name=Flux
+
+# en: Frost
+thaumcraft.FROST.name=Frost
+
+# en: Heal
+thaumcraft.HEAL.name=Heilen
+
+# en: This effect heals living creatures and harms undead.
+thaumcraft.HEAL.text=Diese Wirkung heilt Lebewesen und schadet Untoten.
+
+# en: Arcane Mine
+thaumcraft.MINE.name=Arkane Mine
+
+# en: Plan
+thaumcraft.PLAN.name=Plan
+
+# en: Projectile
+thaumcraft.PROJECTILE.name=Geschoss
+
+# en: Rift
+thaumcraft.RIFT.name=Riss
+
+# en: Scatter
+thaumcraft.SCATTER.name=Streuung
+
+# en: Split a single trajectory into multiple random trajectories.
+thaumcraft.SCATTER.text=Teilt eine Flugbahn in mehrere zufällige Flugbahnen.
+
+# en: Summon Spellbat
+thaumcraft.SPELLBAT.name=Zauberfledermaus beschwören
+
+# en: Split Target
+thaumcraft.SPLITTARGET.name=Ziel teilen
+
+# en: Split a single target into two weaker ones.
+thaumcraft.SPLITTARGET.text=Teilt ein einzelnes Ziel in zwei schwächere.
+
+# en: Split Trajectory
+thaumcraft.SPLITTRAJECTORY.name=Flugbahn teilen
+
+# en: Split a single trajectory into two weaker ones.
+thaumcraft.SPLITTRAJECTORY.text=Teilt eine Flugbahn in zwei schwächere.
+
+# en: Touch
+thaumcraft.TOUCH.name=Berührung
+
+# en: Graphics Settings
+thaumcraft.config.graphics=Grafikeinstellungen
+
+# en: Miscellaneous Settings
+thaumcraft.config.misc=Sonstige Einstellungen
+
+# en: World Settings
+thaumcraft.config.world=Welteinstellungen
+
+# en: Arcane Alembic
+tile.alembic.name=Arkaner Destillierkolben
+
+# en: Amber Block
+tile.amber_block.name=Bernsteinblock
+
+# en: Amber Bricks
+tile.amber_brick.name=Bernsteinziegel
+
+# en: Arcane Ear (Toggle)
+tile.arcane_ear_toggle.name=Arkanes Ohr (Umschalter)
+
+# en: Black Banner
+tile.banner_black.name=Schwarzes Banner
+
+# en: Blue Banner
+tile.banner_blue.name=Blaues Banner
+
+# en: Brown Banner
+tile.banner_brown.name=Braunes Banner
+
+# en: Crimson Cult Banner
+tile.banner_crimson_cult.name=Karmesinkult-Banner
+
+# en: Cyan Banner
+tile.banner_cyan.name=Türkises Banner
+
+# en: Gray Banner
+tile.banner_gray.name=Graues Banner
+
+# en: Green Banner
+tile.banner_green.name=Grünes Banner
+
+# en: Light Blue Banner
+tile.banner_lightblue.name=Hellblaues Banner
+
+# en: Lime Banner
+tile.banner_lime.name=Hellgrünes Banner
+
+# en: Magenta Banner
+tile.banner_magenta.name=Magenta Banner
+
+# en: Orange Banner
+tile.banner_orange.name=Oranges Banner
+
+# en: Pink Banner
+tile.banner_pink.name=Rosa Banner
+
+# en: Purple Banner
+tile.banner_purple.name=Violettes Banner
+
+# en: Red Banner
+tile.banner_red.name=Rotes Banner
+
+# en: Light Gray Banner
+tile.banner_silver.name=Hellgraues Banner
+
+# en: White Banner
+tile.banner_white.name=Weißes Banner
+
+# en: Yellow Banner
+tile.banner_yellow.name=Gelbes Banner
+
+# en: Black Tallow Candle
+tile.candle_black.name=Schwarze Talgkerze
+
+# en: Blue Tallow Candle
+tile.candle_blue.name=Blaue Talgkerze
+
+# en: Brown Tallow Candle
+tile.candle_brown.name=Braune Talgkerze
+
+# en: Cyan Tallow Candle
+tile.candle_cyan.name=Türkise Talgkerze
+
+# en: Gray Tallow Candle
+tile.candle_gray.name=Graue Talgkerze
+
+# en: Green Tallow Candle
+tile.candle_green.name=Grüne Talgkerze
+
+# en: Light Blue Tallow Candle
+tile.candle_lightblue.name=Hellblaue Talgkerze
+
+# en: Lime Tallow Candle
+tile.candle_lime.name=Hellgrüne Talgkerze
+
+# en: Magenta Tallow Candle
+tile.candle_magenta.name=Magenta Talgkerze
+
+# en: Orange Tallow Candle
+tile.candle_orange.name=Orange Talgkerze
+
+# en: Pink Tallow Candle
+tile.candle_pink.name=Rosa Talgkerze
+
+# en: Purple Tallow Candle
+tile.candle_purple.name=Violette Talgkerze
+
+# en: Red Tallow Candle
+tile.candle_red.name=Rote Talgkerze
+
+# en: Light Gray Tallow Candle
+tile.candle_silver.name=Hellgraue Talgkerze
+
+# en: White Tallow Candle
+tile.candle_white.name=Weiße Talgkerze
+
+# en: Yellow Tallow Candle
+tile.candle_yellow.name=Gelbe Talgkerze
+
+# en: Flux Condenser
+tile.condenser.name=Fluxkondensator
+
+# en: Flux Condenser Lattice
+tile.condenser_lattice.name=Gitter des Fluxkondensators
+
+# en: Clogged Flux Condenser Lattice
+tile.condenser_lattice_dirty.name=Verstopftes Gitter des Fluxkondensators
+
+# en: Glimmer
+tile.effect_glimmer.name=Schimmer
+
+# en: Sapping Field
+tile.effect_sap.name=Zehrendes Feld
+
+# en: Static Field
+tile.effect_shock.name=Statisches Feld
+
+# en: Empty Space
+tile.empty.name=Leerer Raum
+
+# en: Everfull Urn
+tile.everfull_urn.name=Immervolle Urne
+
+# en: Infernal Furnace
+tile.infernal_furnace.name=Höllischer Ofen
+
+# en: Redstone Inlay
+tile.inlay.name=Redstone-Einlage
+
+# en: Greatwood Leaves
+tile.leaves_greatwood.name=Großholzlaub
+
+# en: Silverwood Leaves
+tile.leaves_silverwood.name=Silberholzlaub
+
+# en: Greatwood Log
+tile.log_greatwood.name=Großholzstamm
+
+# en: Silverwood Log
+tile.log_silverwood.name=Silberholzstamm
+
+# en: Common Crate
+tile.loot_crate_common.name=Gewöhnliche Kiste
+
+# en: Rare Crate
+tile.loot_crate_rare.name=Seltene Kiste
+
+# en: Uncommon Crate
+tile.loot_crate_uncommon.name=Ungewöhnliche Kiste
+
+# en: Common Urn
+tile.loot_urn_common.name=Gewöhnliche Urne
+
+# en: Rare Urn
+tile.loot_urn_rare.name=Seltene Urne
+
+# en: Uncommon Urn
+tile.loot_urn_uncommon.name=Ungewöhnliche Urne
+
+# en: Alchemical Construct
+tile.metal_alchemical.name=Alchemistisches Konstrukt
+
+# en: Advanced Alchemical Construct
+tile.metal_alchemical_advanced.name=Erweitertes alchemistisches Konstrukt
+
+# en: Brass Block
+tile.metal_brass.name=Messingblock
+
+# en: Thaumium Block
+tile.metal_thaumium.name=Thaumiumblock
+
+# en: Void Metal Block
+tile.metal_void.name=Leermetallblock
+
+# en: Black Nitor
+tile.nitor_black.name=Schwarzer Nitor
+
+# en: Blue Nitor
+tile.nitor_blue.name=Blauer Nitor
+
+# en: Brown Nitor
+tile.nitor_brown.name=Brauner Nitor
+
+# en: Cyan Nitor
+tile.nitor_cyan.name=Türkiser Nitor
+
+# en: Gray Nitor
+tile.nitor_gray.name=Grauer Nitor
+
+# en: Green Nitor
+tile.nitor_green.name=Grüner Nitor
+
+# en: Light Blue Nitor
+tile.nitor_lightblue.name=Hellblauer Nitor
+
+# en: Lime Nitor
+tile.nitor_lime.name=Hellgrüner Nitor
+
+# en: Magenta Nitor
+tile.nitor_magenta.name=Magenta Nitor
+
+# en: Orange Nitor
+tile.nitor_orange.name=Oranger Nitor
+
+# en: Pink Nitor
+tile.nitor_pink.name=Rosa Nitor
+
+# en: Purple Nitor
+tile.nitor_purple.name=Violetter Nitor
+
+# en: Red Nitor
+tile.nitor_red.name=Roter Nitor
+
+# en: Light Gray Nitor
+tile.nitor_silver.name=Hellgrauer Nitor
+
+# en: White Nitor
+tile.nitor_white.name=Weißer Nitor
+
+# en: Yellow Nitor
+tile.nitor_yellow.name=Gelber Nitor
+
+# en: Barrier Stone
+tile.paving_stone_barrier.name=Barrierestein
+
+# en: Paving Stone of Travel
+tile.paving_stone_travel.name=Pflasterstein des Reisens
+
+# en: Ancient Pedestal
+tile.pedestal_ancient.name=Uralter Sockel
+
+# en: Arcane Pedestal
+tile.pedestal_arcane.name=Arkaner Sockel
+
+# en: Eldritch Pedestal
+tile.pedestal_eldritch.name=Unheimlicher Sockel
+
+# en: Ancient Infusion Pillar
+tile.pillar_ancient.name=Uralte Infusionssäule
+
+# en: Infusion Pillar
+tile.pillar_arcane.name=Infusionssäule
+
+# en: Eldritch Infusion Pillar
+tile.pillar_eldritch.name=Unheimliche Infusionssäule
+
+# en: Golem Press
+tile.placeholder_anvil.name=Golempresse
+
+# en: Golem Press
+tile.placeholder_bars.name=Golempresse
+
+# en: Infernal Furnace
+tile.placeholder_brick.name=Höllischer Ofen
+
+# en: Golem Press
+tile.placeholder_cauldron.name=Golempresse
+
+# en: Infernal Furnace
+tile.placeholder_obsidian.name=Höllischer Ofen
+
+# en: Golem Press
+tile.placeholder_table.name=Golempresse
+
+# en: Greatwood Planks
+tile.plank_greatwood.name=Großholzbretter
+
+# en: Silverwood Planks
+tile.plank_silverwood.name=Silberholzbretter
+
+# en: Potion Sprayer
+tile.potion_sprayer.name=Trankzerstäuber
+
+# en: Greatwood Sapling
+tile.sapling_greatwood.name=Großholzsetzling
+
+# en: Silverwood Sapling
+tile.sapling_silverwood.name=Silberholzsetzling
+
+# en: Ancient Stone Slab
+tile.slab_ancient.name=Antike Steinstufe
+
+# en: Arcane Brick Slab
+tile.slab_arcane_brick.name=Arkane Ziegelstufe
+
+# en: Arcane Stone Slab
+tile.slab_arcane_stone.name=Arkane Steinstufe
+
+# en: Eldritch Stone Slab
+tile.slab_eldritch.name=Bizarre Steinstufe
+
+# en: Greatwood Slab
+tile.slab_greatwood.name=Großholzstufe
+
+# en: Silverwood Slab
+tile.slab_silverwood.name=Silberholzstufe
+
+# en: Stabilizer
+tile.stabilizer.name=Stabilisator
+
+# en: Ancient Stone Stairs
+tile.stairs_ancient.name=Antike Steintreppe
+
+# en: Arcane Stone Stairs
+tile.stairs_arcane.name=Arkane Steintreppe
+
+# en: Arcane Brick Stairs
+tile.stairs_arcane_brick.name=Arkane Ziegeltreppe
+
+# en: Greatwood Stairs
+tile.stairs_greatwood.name=Großholztreppe
+
+# en: Silverwood Stairs
+tile.stairs_silverwood.name=Silberholztreppe
+
+# en: Crusted Taint
+tile.taint_crust.name=Verkrusteter Taint
+
+# en: Taint Geyser
+tile.taint_geyser.name=Taint-Geysir
+
+# en: Tainted Rock
+tile.taint_rock.name=Verseuchter Fels
+
+# en: Tainted Soil
+tile.taint_soil.name=Verseuchter Boden
+
+# en: Vis Battery
+tile.vis_battery.name=Vis-Batterie
+
+# en: Vis Generator
+tile.vis_generator.name=Vis-Generator
+
+# en: Void Siphon
+tile.void_siphon.name=Leersiphon
+
+# en: Total Complexity
+wandtable.text5=Gesamtkomplexität
+
+# en: available
+workbench.available=verfügbar
+
+# en: vis
+workbench.cost=vis
+
+# en: discount
+workbench.discount=Rabatt

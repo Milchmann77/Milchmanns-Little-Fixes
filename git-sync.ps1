@@ -14,7 +14,8 @@
     Beim allerersten Start richtet das Skript das Repository ein: Es fragt
     nach der Adresse des leeren GitHub-Repos, zeigt, welche Dateien hochgehen,
     und lädt erst nach einem "j" hoch. Was nicht hochgehen soll, steht in
-    .gitignore.
+    .gitignore. Kommt dort etwas dazu, das schon auf GitHub liegt, nimmt das
+    Skript es beim nächsten Speichern von GitHub - auf der Festplatte bleibt es.
 #>
 
 $ErrorActionPreference = 'Continue'
@@ -71,8 +72,30 @@ function Test-Upstream {
 # Speichern, Holen, Hochladen
 # ---------------------------------------------------------------------------
 
+# Was schon im Repository ist, inzwischen aber in .gitignore steht (etwa der
+# Musikordner), kommt beim nächsten Speichern von GitHub weg. Auf der
+# Festplatte bleibt es.
+function Remove-Ignored {
+    $files = @(& $Git -c core.quotepath=false ls-files --cached --ignored --exclude-standard)
+    if ($files.Count -eq 0) { return }
+    Write-Host ''
+    Write-Host "Steht jetzt in .gitignore und kommt von GitHub weg ($($files.Count) Dateien, auf der Festplatte bleiben sie):" -ForegroundColor Cyan
+    foreach ($file in ($files | Select-Object -First 10)) {
+        Write-Host "         $file"
+    }
+    if ($files.Count -gt 10) {
+        Write-Host "         ... und $($files.Count - 10) weitere"
+    }
+    for ($i = 0; $i -lt $files.Count; $i += 100) {
+        $last = [Math]::Min($i + 99, $files.Count - 1)
+        $batch = $files[$i..$last]
+        & $Git --literal-pathspecs rm -q --cached --ignore-unmatch '--' $batch | Out-Null
+    }
+}
+
 # Nimmt alle Änderungen in einen Commit. $true, wenn es etwas zu speichern gab.
 function Save-Commit([string]$Message) {
+    Remove-Ignored
     & $Git add -A
     $pending = & $Git status --porcelain
     if (-not $pending) { return $false }

@@ -23,11 +23,13 @@ import net.milchmann77.milifi.item.ItemFlintHoe;
 import net.milchmann77.milifi.item.ItemFlintPickaxe;
 import net.milchmann77.milifi.item.ItemFlintSpade;
 import net.milchmann77.milifi.item.ItemFlintSword;
+import net.milchmann77.milifi.item.ItemGeigerCounter;
 import net.milchmann77.milifi.item.ItemIridiumAxe;
 import net.milchmann77.milifi.item.ItemIridiumHoe;
 import net.milchmann77.milifi.item.ItemIridiumPickaxe;
 import net.milchmann77.milifi.item.ItemIridiumSpade;
 import net.milchmann77.milifi.item.ItemIridiumSword;
+import net.milchmann77.milifi.item.ItemOreFilter;
 import net.milchmann77.milifi.item.ItemOrganicCharcoal;
 import net.milchmann77.milifi.item.ItemOrganicCoke;
 import net.milchmann77.milifi.item.ItemPlasticAxe;
@@ -37,14 +39,20 @@ import net.milchmann77.milifi.item.ItemPlasticSpade;
 import net.milchmann77.milifi.item.ItemPlasticSword;
 import net.milchmann77.milifi.item.ItemSnowShovel;
 import net.milchmann77.milifi.item.ItemStoneArmor;
+import net.milchmann77.milifi.item.ItemWallet;
+import net.milchmann77.milifi.item.ItemWaterWand;
 import net.milchmann77.milifi.item.ItemWoodArmor;
+import net.minecraft.init.Items;
 import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemDoor;
 import net.minecraft.item.ItemFood;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.event.RegistryEvent;
+import net.minecraftforge.fml.common.Loader;
+import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.common.registry.ForgeRegistries;
 import net.minecraftforge.oredict.OreDictionary;
 import net.minecraftforge.registries.IForgeRegistry;
 
@@ -99,10 +107,46 @@ public class MilifiItems {
 	public static final Item cactusCharcoal = new ItemOrganicCharcoal();
 	public static final Item cactusCoke = new ItemOrganicCoke();
 	public static final Item snowShovel = new ItemSnowShovel(Item.ToolMaterial.IRON);
+	/** Erzfilter Typ 2: alle Erze ausser denen fuer Mekanisms Fuenffach-Verarbeitung. */
+	public static final Item oreFilter = new ItemOreFilter(ItemOreFilter.Kind.OTHER);
+	/** Erzfilter Typ 1: die Erze fuer Mekanisms Fuenffach-Verarbeitung. */
+	public static final Item mekanismOreFilter = new ItemOreFilter(ItemOreFilter.Kind.MEKANISM);
+	public static final Item wallet = new ItemWallet();
+	public static final Item waterWand = new ItemWaterWand();
+	public static final Item geigerCounter = new ItemGeigerCounter();
 
+    /** Die Erzfilter gibt es nur mit Thermal Dynamics - nur dessen Filter fragen sie, siehe ItemOreFilter. */
+    public static boolean hasOreFilter() {
+    	return Loader.isModLoaded("thermaldynamics");
+    }
+    
+    /** Den Wasserstab gibt es nur mit ProjectE und ProjectEX - aus deren Amulett und Materie wird er gemacht. */
+    public static boolean hasWaterWand() {
+    	return Loader.isModLoaded("projecte") && Loader.isModLoaded("projectex");
+    }
+    
+    /** Den Geigerzaehler gibt es nur, wenn alle Mods da sind, aus deren Teilen er gebaut wird:
+     *  IC2, Immersive Engineering, Mekanism und ComputerCraft. */
+    public static boolean hasGeigerCounter() {
+    	return Loader.isModLoaded("ic2") && Loader.isModLoaded("immersiveengineering")
+    			&& Loader.isModLoaded("mekanism") && Loader.isModLoaded("computercraft");
+    }
+    
+    /** Die Geldboerse gibt es nur mit Thermal Foundation - von dort kommen 19 der 20 Muenzen, siehe ItemWallet. */
+    public static boolean hasWallet() {
+    	return Loader.isModLoaded("thermalfoundation");
+    }
+    
     public static void setName(Item item, String name) {
     	item.setRegistryName(new ResourceLocation(Milchmann77Constants.MODID, name));
     	item.setUnlocalizedName(name);
+    }
+    
+    /** Als letztes von allen: Heisst ein spaeter angelegtes Item - etwa ein ItemBlock - wie eine
+     *  Muenze, bricht der Start hier mit Namen ab statt spaeter bei Forge ohne (MilifiCoins). */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void checkCoinNames(RegistryEvent.Register<Item> event) {
+    	MilifiCoins.checkNames(event.getRegistry());
     }
     
     @SubscribeEvent
@@ -124,8 +168,22 @@ public class MilifiItems {
     	registry.register(snowShovel);
     	registry.register(itemBedrockDoor);
     	registry.registerAll(sugarCharcoal, sugarCoke, cactusCharcoal, cactusCoke);
+    	if (hasOreFilter()) {
+    		registry.register(oreFilter);
+    		registry.register(mekanismOreFilter);
+    	}
+    	if (hasWallet()) {
+    		registry.register(wallet);
+    	}
+    	if (hasWaterWand()) {
+    		registry.register(waterWand);
+    	}
+    	if (hasGeigerCounter()) {
+    		registry.register(geigerCounter);
+    	}
     	// Alle Kryptowaehrungen aus assets/milifi/coins.txt, siehe MilifiCoins.
     	for (ItemCrypto coin : MilifiCoins.all()) {
+    		MilifiCoins.checkFree(registry, coin);
     		registry.register(coin);
     	}
     	// Werkzeuge und Ruestungen aus den Materien von ProjectEX, siehe MilifiMatterTools.
@@ -136,9 +194,28 @@ public class MilifiItems {
     	for (Item boomerang : MatterBoomerangs.all()) {
     		registry.register(boomerang);
     	}
+    	// Brennstaebe der radioaktiven Elemente fuer den Reaktor von IC2 - nur mit IC2,
+    	// siehe compat/ic2/FuelRods.
+    	if (Loader.isModLoaded("ic2")) {
+    		net.milchmann77.milifi.compat.ic2.NuclearItems.register(registry);
+    	}
     	OreDictionary.registerOre("itemScrap", poop);
     }
-    
+
+    /** Der Duenger von Industrial Foregoing gilt wie der Kothaufen als Schrott (itemScrap): Jedes
+     *  Rezept, das itemScrap verlangt - etwa ein CraftTweaker-Rezept fuer den Schrottkasten von
+     *  IC2 -, nimmt ihn dann auch. Erst in init, denn im Register-Event ist nicht sicher, ob
+     *  Industrial Foregoing seine Items schon angelegt hat. */
+    public static void registerForeignScrap() {
+    	if (!Loader.isModLoaded("industrialforegoing")) {
+    		return;
+    	}
+    	Item fertilizer = ForgeRegistries.ITEMS.getValue(new ResourceLocation("industrialforegoing", "fertilizer"));
+    	if (fertilizer != null && fertilizer != Items.AIR) {
+    		OreDictionary.registerOre("itemScrap", fertilizer);
+    	}
+    }
+
     public static void init() {
     	setName(bedrockSpade, "bedrock_spade");
     	setName(bedrockPickaxe, "bedrock_pickaxe");
@@ -188,6 +265,11 @@ public class MilifiItems {
     	setName(sugarCoke, "sugar_coke");
     	setName(cactusCharcoal, "cactus_charcoal");
     	setName(cactusCoke, "cactus_coke");
+    	setName(oreFilter, "ore_filter");
+    	setName(mekanismOreFilter, "mekanism_ore_filter");
+    	setName(wallet, "wallet");
+    	setName(waterWand, "water_wand");
+    	setName(geigerCounter, "geiger_counter");
     }
     
 }

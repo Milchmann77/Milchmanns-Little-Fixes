@@ -22,9 +22,16 @@ import net.minecraftforge.client.model.ModelLoader;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
 /**
- * Wie die Elemente aussehen. Alle teilen sich wenige graue Vorlagen - Barren,
- * Staub, Block, Erz -, eingefaerbt mit der Farbe des Elements. Ob etwas
- * radioaktiv ist, steht nur im Tooltip (ElementTooltips).
+ * Wie die Elemente aussehen. Barren, Staub und Bloecke haben je Element ein
+ * eigenes Bild (textures/items/element_ingot_<name>.png, element_dust_<name>,
+ * textures/blocks/element_block_<name>) - die Platzhalter sind die alten
+ * grauen Vorlagen, fertig eingefaerbt. Welches Bild wohin gehoert, steht in
+ * blockstates/element_items.json und element_block_0 bis _7.
+ *
+ * Nur die Koerner der Erze teilen sich noch eine graue Vorlage, die das Spiel
+ * mit der Farbe des Elements einfaerbt. Radioaktive Erze haben ein eigenes
+ * Modell, dessen Koerner mit OptiFines Emissive Textures leuchten. Ob etwas
+ * radioaktiv ist, steht sonst nur im Tooltip (ElementTooltips).
  */
 public final class ElementClient {
 
@@ -33,14 +40,12 @@ public final class ElementClient {
 
     /** Modelle fuer jede Ordnungszahl - auch fuer die, die gerade nicht aktiv sind (/give). */
     public static void registerModels() {
-        ModelResourceLocation ingot = new ModelResourceLocation(Milchmann77Constants.MODID + ":element_ingot", "inventory");
-        ModelResourceLocation dust = new ModelResourceLocation(Milchmann77Constants.MODID + ":element_dust", "inventory");
         for (Element e : Element.values()) {
             if (e.hasIngot()) {
-                ModelLoader.setCustomModelResourceLocation(ElementContent.ingot, e.z, ingot);
+                ModelLoader.setCustomModelResourceLocation(ElementContent.ingot, e.z, itemModel("ingot", e));
             }
             if (e.hasDust()) {
-                ModelLoader.setCustomModelResourceLocation(ElementContent.dust, e.z, dust);
+                ModelLoader.setCustomModelResourceLocation(ElementContent.dust, e.z, itemModel("dust", e));
             }
         }
         for (BlockElement block : ElementContent.blocks()) {
@@ -52,7 +57,15 @@ public final class ElementClient {
         }
     }
 
-    /** Die Farbe zur Ebene 0 - die Vorlage. Das Gestein der Erze bleibt, wie es ist. */
+    /** Das Modell eines Barrens oder Staubs: eine Variante in blockstates/element_items.json. */
+    static ModelResourceLocation itemModel(String form, Element e) {
+        return new ModelResourceLocation(Milchmann77Constants.MODID + ":element_items", "type=" + form + "_" + e.key());
+    }
+
+    /**
+     * Die Farbe zur Ebene 0 - nur noch fuer die Koerner der Erze. Das Gestein
+     * bleibt, wie es ist; Barren, Staub und Bloecke bringen ihre Farbe im Bild mit.
+     */
     public static void registerColors() {
         IItemColor items = new IItemColor() {
             @Override
@@ -75,10 +88,9 @@ public final class ElementClient {
             }
         };
         Minecraft mc = Minecraft.getMinecraft();
-        mc.getItemColors().registerItemColorHandler(items, ElementContent.ingot, ElementContent.dust);
-        Block[] all = ElementContent.blocks();
-        mc.getBlockColors().registerBlockColorHandler(blocks, all);
-        for (Block block : all) {
+        Block[] ores = ElementContent.ores;
+        mc.getBlockColors().registerBlockColorHandler(blocks, ores);
+        for (Block block : ores) {
             mc.getItemColors().registerItemColorHandler(items, Item.getItemFromBlock(block));
         }
     }

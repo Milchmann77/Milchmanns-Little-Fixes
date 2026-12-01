@@ -170,7 +170,7 @@ public class FrameAPI implements ILuaAPI {
         return context.executeMainThreadTask(new ILuaTask() {
             @Override
             public Object[] execute() throws LuaException {
-                return FrameOps.run(world(args, dimIndex), target, op, key, value);
+                return FrameOps.run(world(args, dimIndex), target, op, key, value, system.getID());
             }
         });
     }

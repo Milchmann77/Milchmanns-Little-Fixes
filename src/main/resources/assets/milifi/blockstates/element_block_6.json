@@ -1,52 +1,94 @@
 {
+  "forge_marker": 1,
+  "defaults": {
+    "model": "cube_all",
+    "textures": {
+      "all": "milifi:blocks/element_block"
+    },
+    "transform": "forge:default-block"
+  },
   "variants": {
-    "element=0": {
-      "model": "milifi:element_block"
-    },
-    "element=1": {
-      "model": "milifi:element_block"
-    },
-    "element=2": {
-      "model": "milifi:element_block"
-    },
-    "element=3": {
-      "model": "milifi:element_block"
-    },
-    "element=4": {
-      "model": "milifi:element_block"
-    },
-    "element=5": {
-      "model": "milifi:element_block"
-    },
-    "element=6": {
-      "model": "milifi:element_block"
-    },
-    "element=7": {
-      "model": "milifi:element_block"
-    },
-    "element=8": {
-      "model": "milifi:element_block"
-    },
-    "element=9": {
-      "model": "milifi:element_block"
-    },
-    "element=10": {
-      "model": "milifi:element_block"
-    },
-    "element=11": {
-      "model": "milifi:element_block"
-    },
-    "element=12": {
-      "model": "milifi:element_block"
-    },
-    "element=13": {
-      "model": "milifi:element_block"
-    },
-    "element=14": {
-      "model": "milifi:element_block"
-    },
-    "element=15": {
-      "model": "milifi:element_block"
+    "element": {
+      "0": {
+        "textures": {
+          "all": "milifi:blocks/element_block_curium"
+        }
+      },
+      "1": {
+        "textures": {
+          "all": "milifi:blocks/element_block_berkelium"
+        }
+      },
+      "2": {
+        "textures": {
+          "all": "milifi:blocks/element_block_californium"
+        }
+      },
+      "3": {
+        "textures": {
+          "all": "milifi:blocks/element_block_einsteinium"
+        }
+      },
+      "4": {
+        "textures": {
+          "all": "milifi:blocks/element_block_fermium"
+        }
+      },
+      "5": {
+        "textures": {
+          "all": "milifi:blocks/element_block_mendelevium"
+        }
+      },
+      "6": {
+        "textures": {
+          "all": "milifi:blocks/element_block_nobelium"
+        }
+      },
+      "7": {
+        "textures": {
+          "all": "milifi:blocks/element_block_lawrencium"
+        }
+      },
+      "8": {
+        "textures": {
+          "all": "milifi:blocks/element_block_rutherfordium"
+        }
+      },
+      "9": {
+        "textures": {
+          "all": "milifi:blocks/element_block_dubnium"
+        }
+      },
+      "10": {
+        "textures": {
+          "all": "milifi:blocks/element_block_seaborgium"
+        }
+      },
+      "11": {
+        "textures": {
+          "all": "milifi:blocks/element_block_bohrium"
+        }
+      },
+      "12": {
+        "textures": {
+          "all": "milifi:blocks/element_block_hassium"
+        }
+      },
+      "13": {
+        "textures": {
+          "all": "milifi:blocks/element_block_meitnerium"
+        }
+      },
+      "14": {
+        "textures": {
+          "all": "milifi:blocks/element_block_darmstadtium"
+        }
+      },
+      "15": {
+        "textures": {
+          "all": "milifi:blocks/element_block_roentgenium"
+        }
+      }
     }
   }
 }

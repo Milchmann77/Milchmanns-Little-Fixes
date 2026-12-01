@@ -1,0 +1,814 @@
+# careerbees (careerbees-0.4.0.jar)
+
+# en: Career Bee Modifiers:
+beemod.text.career.bee.modifiers=Karrierebienen-Modifikatoren:
+
+# en: Confiscated Items:
+beemod.text.confiscated.items=Beschlagnahmte Gegenstände:
+
+# en: Empty
+beemod.text.empty=Leer
+
+# en: Honey Glazing: %s Absorbtion Hearts
+beemod.text.honey.glazing.s.absorbtion.hearts=Honigglasur: %s Absorptionsherzen
+
+# en: Killed at %s in %s
+beemod.text.killed.at.s.in.s=Getötet bei %s in %s
+
+# en: Lifespan: x%s
+beemod.text.lifespan.xs=Lebensdauer: x%s
+
+# en: Production: x%s
+beemod.text.production.xs=Produktion: x%s
+
+# en: Signed: Officer
+beemod.text.signed.officer=Gez.: Wachtmeister
+
+# en: Signed: Officer %s
+beemod.text.signed.officer.s=Gez.: Wachtmeister %s
+
+# en: Signed: Officer %s (#%s)
+beemod.text.signed.officer.s.s=Gez.: Wachtmeister %s (#%s)
+
+# en: Taxpayer: %s
+beemod.text.taxpayer.s=Steuerzahler: %s
+
+# en: Unknown Dimension
+beemod.text.unknown.dimension=Unbekannte Dimension
+
+# en: Agoraphobic
+careerbees.allele.agoraphobic=Agoraphobisch
+
+# en: Catholic
+careerbees.allele.catholic=Katholisch
+
+# en: Accelerate
+careerbees.allele.effect.accelerate=Beschleunigung
+
+# en: Increases the flow of time within their territory.
+careerbees.allele.effect.accelerate.desc=Beschleunigt den Lauf der Zeit in ihrem Gebiet.
+
+# en: Armorer
+careerbees.allele.effect.armorer=Rüstungsschmied
+
+# en: Buffs armors placed on nearby flower pedastals
+careerbees.allele.effect.armorer.desc=Verstärkt Rüstungen auf Blumensockeln in der Nähe
+
+# en: Assassin
+careerbees.allele.effect.assassin=Meuchelmörder
+
+# en: Business
+careerbees.allele.effect.buisness=Handel
+
+# en: Burning
+careerbees.allele.effect.burning=Brennen
+
+# en: Butcher
+careerbees.allele.effect.butcher=Metzger
+
+# en: Clockwinding
+careerbees.allele.effect.clockwinding=Aufziehen
+
+# en: Explosion "Prevention"
+careerbees.allele.effect.creeper=Explosions-„Verhütung“
+
+# en: Crusher
+careerbees.allele.effect.crusher=Brecher
+
+# en: Curative
+careerbees.allele.effect.curative=Heilsam
+
+# en: Retraining
+careerbees.allele.effect.effect.restore=Umschulung
+
+# en: Electrifying
+careerbees.allele.effect.electrifying=Elektrisierend
+
+# en: Science!!!!
+careerbees.allele.effect.exploding=Wissenschaft!!!!
+
+# en: Honey Glazing
+careerbees.allele.effect.glazing=Honigglasur
+
+# en: Healing
+careerbees.allele.effect.healing=Heilung
+
+# en: Iron Honeyfication
+careerbees.allele.effect.honey_comb=Eisenverhonigung
+
+# en: Infused iron ingots with a honey comb structure
+careerbees.allele.effect.honey_comb.desc=Versetzt Eisenbarren mit einer Honigwabenstruktur
+
+# en: Husbandry
+careerbees.allele.effect.husbandy=Viehzucht
+
+# en: Breeds animals together within its territory
+careerbees.allele.effect.husbandy.desc=Paart Tiere in ihrem Gebiet
+
+# en: Jazz
+careerbees.allele.effect.jazz=Jazz
+
+# en: Junk Sale
+careerbees.allele.effect.junk_sale=Ramschverkauf
+
+# en: Bark Biter
+careerbees.allele.effect.lumber=Rindenbeißer
+
+# en: Lumination
+careerbees.allele.effect.lumination=Beleuchtung
+
+# en: Lumination Description
+careerbees.allele.effect.lumination.desc=Beschreibung von Beleuchtung
+
+# en: Masonry
+careerbees.allele.effect.mason=Steinmetzarbeit
+
+# en: Chisels cobblestone into stone bricks.
+careerbees.allele.effect.mason.desc=Meißelt Bruchstein zu Steinziegeln.
+
+# en: Mining
+careerbees.allele.effect.miner=Bergbau
+
+# en: Mines ores within their territory (ignoring y restrictions).
+careerbees.allele.effect.miner.desc=Baut Erze in ihrem Gebiet ab (ohne Höhenbegrenzung).
+
+# en: Fortune Mining
+careerbees.allele.effect.miner.fortune=Bergbau mit Glück
+
+# en: Mines ores (with Fortune 3)
+careerbees.allele.effect.miner.fortune.desc=Baut Erze ab (mit Glück III)
+
+# en: Silky Mining
+careerbees.allele.effect.miner.silky=Behutsamer Bergbau
+
+# en: Mines ores (with Silk-touch)
+careerbees.allele.effect.miner.silky.desc=Baut Erze ab (mit Behutsamkeit)
+
+# en: Novabinovication
+careerbees.allele.effect.novabynova=Novabinovication
+
+# en: Build the ultimate in base aesthetics!
+careerbees.allele.effect.novabynova.desc=Baut die ultimative Basis-Ästhetik!
+
+# en: Painting
+careerbees.allele.effect.painting=Malen
+
+# en: Wombling
+careerbees.allele.effect.pickup=Aufsammeln
+
+# en: Picks up items in their territory.
+careerbees.allele.effect.pickup.desc=Sammelt Gegenstände in ihrem Gebiet auf.
+
+# en: Fund Raising
+careerbees.allele.effect.politics=Spendensammeln
+
+# en: Does nothing for you.
+careerbees.allele.effect.politics.desc=Tut nichts für dich.
+
+# en: Priest
+careerbees.allele.effect.priest=Priester
+
+# en: Repair
+careerbees.allele.effect.repair=Reparatur
+
+# en: Repairs items placed on nearby flower pedastals.
+careerbees.allele.effect.repair.desc=Repariert Gegenstände auf Blumensockeln in der Nähe.
+
+# en: RF Inducing
+careerbees.allele.effect.rf=RF-Induktion
+
+# en: Sharpening
+careerbees.allele.effect.sharpen=Schärfen
+
+# en: Sharpens weapons placed on nearby flower pedastals.
+careerbees.allele.effect.sharpen.desc=Schärft Waffen auf Blumensockeln in der Nähe.
+
+# en: Smelting
+careerbees.allele.effect.smelt=Schmelzen
+
+# en: Smelts items placed on nearby flower pedastals.
+careerbees.allele.effect.smelt.desc=Schmilzt Gegenstände auf Blumensockeln in der Nähe.
+
+# en: Soaring
+careerbees.allele.effect.soaring=Gleitflug
+
+# en: Makes bees practical
+careerbees.allele.effect.soaring.desc=Macht Bienen praktisch
+
+# en: Stealing
+careerbees.allele.effect.steal=Stehlen
+
+# en: Steal Description
+careerbees.allele.effect.steal.desc=Beschreibung von Stehlen
+
+# en: A nearby bee stole your "%1$s"
+careerbees.allele.effect.steal.message=Eine Biene in der Nähe hat dir „%1$s“ gestohlen
+
+# en: One of %2$s's bees stole your "%1$s"
+careerbees.allele.effect.steal.message.player=Eine Biene von %2$s hat dir „%1$s“ gestohlen
+
+# en: Policing
+careerbees.allele.effect.steal.mob=Polizeiarbeit
+
+# en: Yoink!
+careerbees.allele.effect.steal.player=Meins!
+
+# en: Steals items from nearby players.
+careerbees.allele.effect.steal.player.desc=Stiehlt Gegenstände von Spielern in der Nähe.
+
+# en: A nearby bee stole your "%1$s"
+careerbees.allele.effect.steal.player.message=Eine Biene in der Nähe hat dir „%1$s“ gestohlen
+
+# en: One of your thief bees stole your "%1$s"
+careerbees.allele.effect.steal.player.message.self=Eine deiner Diebesbienen hat dir „%1$s“ gestohlen
+
+# en: Taxation
+careerbees.allele.effect.taxation=Besteuerung
+
+# en: Teleposition
+careerbees.allele.effect.teleposition=Teleposition
+
+# en: Randomly swaps nearby blocks of a similar material
+careerbees.allele.effect.teleposition.desc=Vertauscht zufällig Blöcke aus ähnlichem Material in der Nähe
+
+# en: Eternal
+careerbees.allele.eternal=Ewig
+
+# en: immortal
+careerbees.allele.immortal=unsterblich
+
+# en: Lazy
+careerbees.allele.lazy=Faul
+
+# en: Prolific
+careerbees.allele.prolific=Fruchtbar
+
+# en: Robotic
+careerbees.allele.robotic=Robotisch
+
+# en: Temporal
+careerbees.bees.binomial.species.careerbees.acceleration=Temporal
+
+# en: Armorer
+careerbees.bees.binomial.species.careerbees.armorer=Rüstungsschmied
+
+# en: Artist
+careerbees.bees.binomial.species.careerbees.artist=Künstler
+
+# en: Assassin
+careerbees.bees.binomial.species.careerbees.assassin=Meuchelmörder
+
+# en: Bensen
+careerbees.bees.binomial.species.careerbees.bensen=Bensen
+
+# en: Buisness
+careerbees.bees.binomial.species.careerbees.buisnessman=Geschäft
+
+# en: Butcher
+careerbees.bees.binomial.species.careerbees.butcher=Metzger
+
+# en: Clock
+careerbees.bees.binomial.species.careerbees.clock=Uhr
+
+# en: Collector
+careerbees.bees.binomial.species.careerbees.collectors=Sammler
+
+# en: Cooking
+careerbees.bees.binomial.species.careerbees.cook=Kochkunst
+
+# en: Crafting
+careerbees.bees.binomial.species.careerbees.crafting=Handwerk
+
+# en: Crusher
+careerbees.bees.binomial.species.careerbees.crusher=Brecher
+
+# en: Devil
+careerbees.bees.binomial.species.careerbees.devil=Teufel
+
+# en: Mining
+careerbees.bees.binomial.species.careerbees.digging=Bergbau
+
+# en: Fortunate Mining
+careerbees.bees.binomial.species.careerbees.digging.fortune=Glücksbergbau
+
+# en: Silky Mining
+careerbees.bees.binomial.species.careerbees.digging.silky=Behutsamer Bergbau
+
+# en: Dire
+careerbees.bees.binomial.species.careerbees.dire=Dire
+
+# en: Doctor
+careerbees.bees.binomial.species.careerbees.doctor=Doktor
+
+# en: Electrician
+careerbees.bees.binomial.species.careerbees.electrician=Elektriker
+
+# en: Energy
+careerbees.bees.binomial.species.careerbees.energy=Energie
+
+# en: Engineer
+careerbees.bees.binomial.species.careerbees.engineer=Ingenieur
+
+# en: Graduate
+careerbees.bees.binomial.species.careerbees.graduate=Absolvent
+
+# en: Honey-Smelter
+careerbees.bees.binomial.species.careerbees.honey_smelter=Honigschmelzer
+
+# en: Husbandry
+careerbees.bees.binomial.species.careerbees.husbandry=Viehzucht
+
+# en: Junk Seller
+careerbees.bees.binomial.species.careerbees.junk_seller=Ramschhändler
+
+# en: Glowing
+careerbees.bees.binomial.species.careerbees.light=Leuchtend
+
+# en: Lumber
+careerbees.bees.binomial.species.careerbees.lumber=Holz
+
+# en: Mad Scientist
+careerbees.bees.binomial.species.careerbees.mad_scientist=Verrückter Wissenschaftler
+
+# en: Mason
+careerbees.bees.binomial.species.careerbees.mason=Freimaurer
+
+# en: Phd
+careerbees.bees.binomial.species.careerbees.phd=Doktorand
+
+# en: Plague Doctor
+careerbees.bees.binomial.species.careerbees.plaguedoctor=Pestdoktor
+
+# en: Police
+careerbees.bees.binomial.species.careerbees.police=Polizei
+
+# en: Politician
+careerbees.bees.binomial.species.careerbees.politician=Politiker
+
+# en: Priest
+careerbees.bees.binomial.species.careerbees.priest=Priester
+
+# en: Quantum Charming
+careerbees.bees.binomial.species.careerbees.quantum_charm=Quantencharmant
+
+# en: Quantum Strange
+careerbees.bees.binomial.species.careerbees.quantum_strange=Quantenseltsam
+
+# en: Rainbow
+careerbees.bees.binomial.species.careerbees.rainbow=Regenbogen
+
+# en: Repair
+careerbees.bees.binomial.species.careerbees.repair=Reparatur
+
+# en: Robot
+careerbees.bees.binomial.species.careerbees.robot=Roboter
+
+# en: Science
+careerbees.bees.binomial.species.careerbees.science=Wissenschaft
+
+# en: Sharpening
+careerbees.bees.binomial.species.careerbees.sharpening=Schärfen
+
+# en: Smelter
+careerbees.bees.binomial.species.careerbees.smelter=Schmelzer
+
+# en: Soaring
+careerbees.bees.binomial.species.careerbees.soaring=Gleitflug
+
+# en: Student
+careerbees.bees.binomial.species.careerbees.student=Student
+
+# en: Tax
+careerbees.bees.binomial.species.careerbees.taxcollector=Steuer
+
+# en: Thief
+careerbees.bees.binomial.species.careerbees.thief=Dieb
+
+# en: Yente
+careerbees.bees.binomial.species.careerbees.yente=Yente
+
+# en: Temporal
+careerbees.bees.species.careerbees.acceleration=Temporal
+
+# en: Armorer
+careerbees.bees.species.careerbees.armorer=Gepanzert
+
+# en: Artistic
+careerbees.bees.species.careerbees.artist=Künstlerisch
+
+# en: Assassin
+careerbees.bees.species.careerbees.assassin=Meuchlerisch
+
+# en: Bensen
+careerbees.bees.species.careerbees.bensen=Jazzig
+
+# en: Buisness
+careerbees.bees.species.careerbees.buisnessman=Geschäftstüchtig
+
+# en: Butcher
+careerbees.bees.species.careerbees.butcher=Schlachtend
+
+# en: Clockwork
+careerbees.bees.species.careerbees.clock=Mechanisch
+
+# en: Collecting
+careerbees.bees.species.careerbees.collectors=Sammelnd
+
+# en: Chef
+careerbees.bees.species.careerbees.cook=Kochend
+
+# en: Crafting
+careerbees.bees.species.careerbees.crafting=Handwerklich
+
+# en: Ore Crusher
+careerbees.bees.species.careerbees.crusher=Erzbrechend
+
+# en: Devil
+careerbees.bees.species.careerbees.devil=Höllisch
+
+# en: Miner
+careerbees.bees.species.careerbees.digging=Grabend
+
+# en: Fortunate Miner
+careerbees.bees.species.careerbees.digging.fortune=Glücklich grabend
+
+# en: Silky Miner
+careerbees.bees.species.careerbees.digging.silky=Behutsam grabend
+
+# en: Dire
+careerbees.bees.species.careerbees.dire=Schrecklich
+
+# en: Doctor
+careerbees.bees.species.careerbees.doctor=Ärztlich
+
+# en: Electrician
+careerbees.bees.species.careerbees.electrician=Elektrisch
+
+# en: Energy
+careerbees.bees.species.careerbees.energy=Energiegeladen
+
+# en: Engineer
+careerbees.bees.species.careerbees.engineer=Tüftelnd
+
+# en: Graduate
+careerbees.bees.species.careerbees.graduate=Graduiert
+
+# en: Honey-Smelter
+careerbees.bees.species.careerbees.honey_smelter=Honigschmelzend
+
+# en: Husbandry
+careerbees.bees.species.careerbees.husbandry=Züchtend
+
+# en: Junk Seller
+careerbees.bees.species.careerbees.junk_seller=Ramschend
+
+# en: Light
+careerbees.bees.species.careerbees.light=Hell
+
+# en: Lumber
+careerbees.bees.species.careerbees.lumber=Holzig
+
+# en: Mad Scientist
+careerbees.bees.species.careerbees.mad_scientist=Wahnsinnig
+
+# en: Mason
+careerbees.bees.species.careerbees.mason=Freimaurerisch
+
+# en: PHD
+careerbees.bees.species.careerbees.phd=Promoviert
+
+# en: Plague
+careerbees.bees.species.careerbees.plaguedoctor=Verpestet
+
+# en: Police
+careerbees.bees.species.careerbees.police=Polizeilich
+
+# en: Politician
+careerbees.bees.species.careerbees.politician=Politisch
+
+# en: Priest
+careerbees.bees.species.careerbees.priest=Priesterlich
+
+# en: Quantum Charming
+careerbees.bees.species.careerbees.quantum_charm=Quantencharmant
+
+# en: Quantum Strange
+careerbees.bees.species.careerbees.quantum_strange=Quantenseltsam
+
+# en: Rainbow
+careerbees.bees.species.careerbees.rainbow=Regenbogenfarben
+
+# en: Repair
+careerbees.bees.species.careerbees.repair=Reparierend
+
+# en: Robot
+careerbees.bees.species.careerbees.robot=Robotisch
+
+# en: Science
+careerbees.bees.species.careerbees.science=Wissenschaftlich
+
+# en: Sharpening
+careerbees.bees.species.careerbees.sharpening=Schärfend
+
+# en: Smelter
+careerbees.bees.species.careerbees.smelter=Schmelzend
+
+# en: Soaring
+careerbees.bees.species.careerbees.soaring=Schwebend
+
+# en: Student
+careerbees.bees.species.careerbees.student=Studentisch
+
+# en: Taxcollector
+careerbees.bees.species.careerbees.taxcollector=Steuereintreibend
+
+# en: Thief
+careerbees.bees.species.careerbees.thief=Diebisch
+
+# en: Yente
+careerbees.bees.species.careerbees.yente=Kupplerisch
+
+# en: Strange bees from another time and place.
+careerbees.description.careerbees.acceleration=Seltsame Bienen aus einer anderen Zeit und Welt.
+
+# en: Will keep you protected
+careerbees.description.careerbees.armorer=Sorgen für deinen Schutz
+
+# en: "It's good, but is it art?"
+careerbees.description.careerbees.artist=„Gut, aber ist das Kunst?“
+
+# en: Ya like jazz?
+careerbees.description.careerbees.bensen=Magst du Jazz?
+
+# en: Would sell their own grandmother for an emerald
+careerbees.description.careerbees.buisnessman=Würden ihre eigene Großmutter für einen Smaragd verkaufen
+
+# en: They love meat
+careerbees.description.careerbees.butcher=Sie lieben Fleisch
+
+# en: Bees made from mechanical parts.
+careerbees.description.careerbees.clock=Bienen aus mechanischen Teilen.
+
+# en: Bee our guest
+careerbees.description.careerbees.cook=Bienvenue, sei unser Gast!
+
+# en: Crafting Description
+careerbees.description.careerbees.crafting=Beschreibung von Handwerk
+
+# en: I've got a crush on ya
+careerbees.description.careerbees.crusher=Ich bin total verknallt in dich
+
+# en: Cigars are evil, you won't miss 'em.
+careerbees.description.careerbees.devil=Zigarren sind böse, du wirst sie nicht vermissen.
+
+# en: Diggy Diggy Hole!
+careerbees.description.careerbees.digging=Diggy Diggy Hole!
+
+# en: Lucky Lucky Dig!
+careerbees.description.careerbees.digging.fortune=Lucky Lucky Dig!
+
+# en: Silky Silky Dig!
+careerbees.description.careerbees.digging.silky=Silky Silky Dig!
+
+# en: Taking it easy
+careerbees.description.careerbees.dire=Ganz entspannt
+
+# en: State the nature of the medical emergency
+careerbees.description.careerbees.doctor=Nennen Sie die Art des medizinischen Notfalls
+
+# en: Power Overwhelming!
+careerbees.description.careerbees.energy=Power Overwhelming!
+
+# en: "Bit of Duct tape will fix that"
+careerbees.description.careerbees.engineer=„Ein bisschen Panzertape, dann hält das“
+
+# en: Loaded with student debt
+careerbees.description.careerbees.graduate=Bis zum Hals in Studienschulden
+
+# en: This honey tastes... metal-y?
+careerbees.description.careerbees.honey_smelter=Dieser Honig schmeckt... metallisch?
+
+# en: Starting a love train!
+careerbees.description.careerbees.husbandry=Ein Liebeszug fährt ab!
+
+# en: Cheap as free!
+careerbees.description.careerbees.junk_seller=Billig wie umsonst!
+
+# en: Let there be light
+careerbees.description.careerbees.light=Es werde Licht
+
+# en: "Buuurp"
+careerbees.description.careerbees.mad_scientist=„Buuurp“
+
+# en: *secret bee handshake* *wink*
+careerbees.description.careerbees.mason=*geheimer Bienenhandschlag* *zwinker*
+
+# en: Creepers don't damage blocks. Explosions damage blocks.
+careerbees.description.careerbees.nca=Creeper beschädigen keine Blöcke. Explosionen beschädigen Blöcke.
+
+# en: Not that kind of Doctor
+careerbees.description.careerbees.phd=Nicht diese Art von Doktor
+
+# en: "I prescribe leaches"
+careerbees.description.careerbees.plaguedoctor=„Ich verschreibe Blutegel“
+
+# en: Freeze!
+careerbees.description.careerbees.police=Keine Bewegung!
+
+# en: Wololoo
+careerbees.description.careerbees.priest=Wololoo
+
+# en: "err, Mr. Scientist, I feel really..."
+careerbees.description.careerbees.quantum_charm=„Äh, Herr Wissenschaftler, ich fühle mich echt...“
+
+# en: "...weird, is this normal?"
+careerbees.description.careerbees.quantum_strange=„...seltsam, ist das normal?“
+
+# en: Paint with all the colors...
+careerbees.description.careerbees.rainbow=Mal mit allen Farben...
+
+# en: Bite my shiny bee ass.
+careerbees.description.careerbees.robot=Beiß mich in meinen glänzenden Bienenarsch.
+
+# en: Burn, baby burn!
+careerbees.description.careerbees.smelter=Brenn, Baby, brenn!
+
+# en: "Will this be on the final test?"
+careerbees.description.careerbees.student=„Kommt das in der Abschlussprüfung dran?“
+
+# en: There's one for you, nineteen for me
+careerbees.description.careerbees.taxcollector=Eins für dich, neunzehn für mich
+
+# en: "You have shinies? No! I have shinies!"
+careerbees.description.careerbees.thief=„Du hast Glitzerdinge? Nein! Ich habe Glitzerdinge!“
+
+# en: Yente will make matches for your bees.
+careerbees.description.careerbees.yente=Yente verkuppelt deine Bienen.
+
+# en: Bea
+carrerbees.queen.names.0=Bea
+
+# en: Beetrice
+carrerbees.queen.names.1=Beetrice
+
+# en: Beeritany
+carrerbees.queen.names.10=Beeritany
+
+# en: Debee
+carrerbees.queen.names.11=Debee
+
+# en: Kolbee
+carrerbees.queen.names.12=Kolbee
+
+# en: Sabee
+carrerbees.queen.names.13=Sabee
+
+# en: Tabee
+carrerbees.queen.names.14=Tabee
+
+# en: Beeja
+carrerbees.queen.names.15=Beeja
+
+# en: Beetrix
+carrerbees.queen.names.16=Beetrix
+
+# en: Rebeeca
+carrerbees.queen.names.17=Rebeeca
+
+# en: Beetriss
+carrerbees.queen.names.18=Beetriss
+
+# en: Beetrissa
+carrerbees.queen.names.19=Beetrissa
+
+# en: Beeckett
+carrerbees.queen.names.2=Beeckett
+
+# en: Beetrise
+carrerbees.queen.names.20=Beetrise
+
+# en: Beetriz
+carrerbees.queen.names.21=Beetriz
+
+# en: Beeauty
+carrerbees.queen.names.22=Beeauty
+
+# en: Beeast
+carrerbees.queen.names.23=Beeast
+
+# en: Darbee
+carrerbees.queen.names.24=Darbee
+
+# en: Debeeorah
+carrerbees.queen.names.3=Debeeorah
+
+# en: Melisandbee
+carrerbees.queen.names.4=Melisandbee
+
+# en: Phoebee
+carrerbees.queen.names.5=Phoebee
+
+# en: Beeanca
+carrerbees.queen.names.6=Beeanca
+
+# en: Abbee
+carrerbees.queen.names.7=Abbee
+
+# en: Beetty
+carrerbees.queen.names.8=Beetty
+
+# en: Rubee
+carrerbees.queen.names.9=Rubee
+
+# en: Bee Armor Chestplate
+item.careerbees:bee.armor.chest.name=Bienenbrustpanzer
+
+# en: Bee Armor Boots
+item.careerbees:bee.armor.feet.name=Bienenstiefel
+
+# en: Bee Armor Helmet
+item.careerbees:bee.armor.head.name=Bienenhelm
+
+# en: Bee Armor Leggings
+item.careerbees:bee.armor.legs.name=Bienenhose
+
+# en: Bee-Bee Gun
+item.careerbees:beegun.name=Bienen-Luftgewehr
+
+# en: Eternal Frame
+item.careerbees:eternalframe.name=Ewiges Rähmchen
+
+# en: Tree Bark
+item.careerbees:ingredients.bark.name=Baumrinde
+
+# en: blank
+item.careerbees:ingredients.blank.name=leer
+
+# en: Bronze Dust
+item.careerbees:ingredients.dustbronze.name=Bronzestaub
+
+# en: Copper Dust
+item.careerbees:ingredients.dustcopper.name=Kupferstaub
+
+# en: Gold Dust
+item.careerbees:ingredients.dustgold.name=Goldstaub
+
+# en: Iron Dust
+item.careerbees:ingredients.dustiron.name=Eisenstaub
+
+# en: Tin Dust
+item.careerbees:ingredients.dusttin.name=Zinnstaub
+
+# en: Hydrophobic Wax
+item.careerbees:ingredients.hydrophobic_wax.name=Wasserabweisendes Wachs
+
+# en: Honey-Comb Ingot
+item.careerbees:ingredients.ingothoneycolm.name=Honigwabenbarren
+
+# en: Ingredients
+item.careerbees:ingredients.name=Zutaten
+
+# en: note
+item.careerbees:ingredients.note.name=Notiz
+
+# en: Vial of Pheremones
+item.careerbees:ingredients.pheremones.name=Phiole mit Pheromonen
+
+# en: Police Incident Report
+item.careerbees:ingredients.report.name=Polizeilicher Einsatzbericht
+
+# en: tax_receipt
+item.careerbees:ingredients.tax_receipt.name=Steuerquittung
+
+# en: Triquetra
+item.careerbees:ingredients.triquetra.name=Triquetra
+
+# en: Yang Essence
+item.careerbees:ingredients.yang.name=Yang-Essenz
+
+# en: Ying Essence
+item.careerbees:ingredients.ying.name=Yin-Essenz
+
+# en: Mutation Frame
+item.careerbees:mutationframe.name=Mutationsrähmchen
+
+# en: Pheremone Frame
+item.careerbees:pheremoneframe.name=Pheromonrähmchen
+
+# en: Poison Frame
+item.careerbees:poisonframe.name=Gifträhmchen
+
+# en: Settings Frame
+item.careerbees:settingsframe.name=Einstellungsrähmchen
+
+# en: Career Bees
+itemgroup.careerbees=Career Bees
+
+# en: Career Bees (Spam Items)
+itemgroup.careerbees.spam=Career Bees (Massenware)
+
+# en: Alveary Frame Holder
+tile.careerbees:alveary_frame.name=Rähmchenhalter (Bienenstock)
+
+# en: Flower Pedastal
+tile.careerbees:flower_pedastal.name=Blumensockel

@@ -1,0 +1,331 @@
+# jeresources (JustEnoughResources-1.12.2-0.9.3.203.jar)
+
+# en: Above Y Level %s
+jer.above.text=Über Y-Höhe %s
+
+# en: Looting above %s
+jer.aboveLooting.text=Plünderung über %s
+
+# en: Affected by Looting
+jer.affectedByLooting.text=Von Plünderung beeinflusst
+
+# en: Any
+jer.any=Beliebig
+
+# en: Day time before %s
+jer.beforeTime.text=Tageszeit vor %s
+
+# en: Before World Difficulty %s
+jer.beforeWorldDifficulty.text=Vor Weltschwierigkeit %s
+
+# en: World time before %s
+jer.beforeWorldTime.text=Weltzeit vor %s
+
+# en: Beheading increases chance
+jer.beheading.text=Enthaupten erhöht die Chance
+
+# en: Below Y Level %s
+jer.below.text=Unter Y-Höhe %s
+
+# en: Looting below %s
+jer.belowLooting.text=Plünderung unter %s
+
+# en: Further than %sm from spawn
+jer.beyond.text=Weiter als %s m vom Spawn
+
+# en: When on fire
+jer.burning.text=Wenn brennend
+
+# en: Blacklist dimensions from the JEI profiling scan
+jer.config.dimensionsBlacklist.description=Dimensionen, die der JEI-Profiling-Scan auslässt
+
+# en: Dimension Blacklist
+jer.config.dimensionsBlacklist.title=Ausgeschlossene Dimensionen
+
+# en: The build in compat code will not load and jsons will be loaded (requires MC restart)
+jer.config.diyData.description=Der eingebaute Kompatibilitätscode lädt nicht, stattdessen werden die JSON-Dateien geladen (Neustart nötig)
+
+# en: Use DIY data in the views
+jer.config.diyData.title=Eigene Daten (DIY) in den Ansichten verwenden
+
+# en: Blacklist enchants from the JEI Enchants View
+jer.config.enchantsBlacklist.description=Verzauberungen, die in der JEI-Verzauberungsansicht fehlen sollen
+
+# en: Enchants Blacklist
+jer.config.enchantsBlacklist.title=Ausgeschlossene Verzauberungen
+
+# en: Tabs added by JER are 'dungeon', 'enchantment', 'mob', 'villager', worldgen' and 'plant'
+jer.config.hiddenTabs.description=Die Reiter von JER heißen 'dungeon', 'enchantment', 'mob', 'villager', 'worldgen' und 'plant'
+
+# en: Hide tabs added by JER
+jer.config.hiddenTabs.title=Von JER hinzugefügte Reiter ausblenden
+
+# en: Changes the amount of items per column in the JEI dungeon and mob views
+jer.config.itemsPerColumn.description=Wie viele Items pro Spalte die JEI-Ansichten für Beutetruhen und Mobs zeigen
+
+# en: Items Per Column
+jer.config.itemsPerColumn.title=Items pro Spalte
+
+# en: Changes the amount of items per row in the JEI dungeon view
+jer.config.itemsPerRow.description=Wie viele Items pro Zeile die JEI-Ansicht für Beutetruhen zeigt
+
+# en: Items Per Row
+jer.config.itemsPerRow.title=Items pro Zeile
+
+# en: Mainly for pack devs. Features include but not limited to avg. blocks per chuck, entity ids, ...
+jer.config.showDevData.description=Vor allem für Modpack-Ersteller: u. a. durchschnittliche Blöcke pro Chunk, Entity-IDs, ...
+
+# en: Show extra information
+jer.config.showDevData.title=Zusätzliche Informationen zeigen
+
+# en: All
+jer.dim.all=Alle
+
+# en: No Valid Spawn Dimensions
+jer.dim.no=Keine gültigen Spawn-Dimensionen
+
+# en: Overworld
+jer.dim.overworld=Oberwelt
+
+# en: The End
+jer.dim.the_end=Das Ende
+
+# en: The Nether
+jer.dim.the_nether=Der Nether
+
+# en: When not raining
+jer.dry.text=Wenn es nicht regnet
+
+# en: Mineshaft
+jer.dungeon.abandonedMineshaftChest=Mine
+
+# en: Desert Temple
+jer.dungeon.desertPyramidChest=Wüstentempel
+
+# en: End City
+jer.dungeon.endCityTreasureChest=Endsiedlung
+
+# en: Igloo
+jer.dungeon.iglooChest=Iglu
+
+# en: Nether Fortress
+jer.dungeon.netherBridgeChest=Netherfestung
+
+# en: Jungle Temple
+jer.dungeon.pyramidJungleChest=Dschungeltempel
+
+# en: Dungeon
+jer.dungeon.simpleDungeonChest=Verlies
+
+# en: Bonus
+jer.dungeon.spawnBonusChest=Bonustruhe
+
+# en: Stronghold Corridor
+jer.dungeon.strongholdCorridorChest=Festung – Gang
+
+# en: Stronghold Crossing
+jer.dungeon.strongholdCrossingChest=Festung – Kreuzung
+
+# en: Stronghold Library
+jer.dungeon.strongholdLibraryChest=Festung – Bibliothek
+
+# en: Dungeon Chests
+jer.dungeon.title=Beutetruhen
+
+# en: Blacksmith
+jer.dungeon.villageBlacksmithChest=Schmied
+
+# en: Woodland Mansion
+jer.dungeon.woodlandMansion=Waldanwesen
+
+# en: Enchantments
+jer.enchantments.title=Verzauberungen
+
+# en: Dropped Equipment
+jer.equipmentDrop.text=Fallengelassene Ausrüstung
+
+# en: First Quarter
+jer.first_quarter.moon=Erstes Viertel
+
+# en: Full
+jer.full.moon=Vollmond
+
+# en: Difficulty %s
+jer.gameDifficulty.text=Schwierigkeit %s
+
+# en: When not affected by %s
+jer.hasNoPotion.text=Wenn nicht unter %s
+
+# en: When affected by %s
+jer.hasPotion.text=Wenn unter %s
+
+# en: In Biome %s
+jer.inBiome.text=Im Biom %s
+
+# en: In Dimension %s
+jer.inDimension.text=In Dimension %s
+
+# en: When killed by %s
+jer.killedBy.text=Wenn getötet von %s
+
+# en: King Slimes only
+jer.kingSlime.text=Nur Königsschleime
+
+# en: Light Level
+jer.lightLevel=Lichtlevel
+
+# en: Small and Large Magma Cubes
+jer.magmaCream.text=Kleine und große Magmawürfel
+
+# en: Spawn Biomes: Hover mouse here
+jer.mob.biome=Spawn-Biome: Maus hierher
+
+# en: Experience Dropped
+jer.mob.exp=Erfahrung
+
+# en: Spawn Biome:
+jer.mob.spawn=Spawn-Biom:
+
+# en: Mob Drops
+jer.mob.title=Mob-Drops
+
+# en: During %s Moon
+jer.moonPhase.text=Bei Mondphase %s
+
+# en: Closer than %sm from spawn
+jer.nearer.text=Näher als %s m am Spawn
+
+# en: New
+jer.new.moon=Neumond
+
+# en: Not
+jer.not=Nicht
+
+# en: When not on fire
+jer.notBurning.text=Wenn nicht brennend
+
+# en: Difficulty not %s
+jer.notGameDifficulty.text=Schwierigkeit nicht %s
+
+# en: Not in Biome %s
+jer.notInBiome.text=Nicht im Biom %s
+
+# en: Not in Dimension %s
+jer.notInDimension.text=Nicht in Dimension %s
+
+# en: When not killed by %s
+jer.notKilledBy.text=Wenn nicht getötet von %s
+
+# en: Out of %s Moon
+jer.notMoonPhase.text=Nicht bei Mondphase %s
+
+# en: Not on %s
+jer.notOnBlock.text=Nicht auf %s
+
+# en: Not killed by a Player
+jer.notPlayerKill.text=Nicht von einem Spieler getötet
+
+# en: When not storming
+jer.notThundering.text=Wenn kein Gewitter
+
+# en: When not wet
+jer.notWet.text=Wenn nicht nass
+
+# en: of
+jer.of=von
+
+# en: On %s
+jer.onBlock.text=Auf %s
+
+# en: Page
+jer.page=Seite
+
+# en: Day time past %s
+jer.pastTime.text=Tageszeit nach %s
+
+# en: Past World Difficulty %s
+jer.pastWorldDifficulty.text=Nach Weltschwierigkeit %s
+
+# en: World time past %s
+jer.pastWorldTime.text=Weltzeit nach %s
+
+# en: Plant Drops
+jer.plant.title=Pflanzen-Drops
+
+# en: Killed by a Player
+jer.playerKill.text=Von einem Spieler getötet
+
+# en: When Player %s offline
+jer.playerOffline.text=Wenn Spieler %s offline ist
+
+# en: When Player %s online
+jer.playerOnline.text=Wenn Spieler %s online ist
+
+# en: When powered
+jer.powered.text=Wenn aufgeladen
+
+# en: When raining
+jer.raining.text=Wenn es regnet
+
+# en: Random Aspect
+jer.randomAspect.text=Zufälliger Aspekt
+
+# en: Rare Drop
+jer.rareDrop.text=Seltener Drop
+
+# en: Tiny Slimes only
+jer.slimeBall.text=Nur winzige Schleime
+
+# en: Scales with Slime Size
+jer.slimeScale.text=Je nach Schleimgröße
+
+# en: %s Stacks
+jer.stacks=%s Stapel
+
+# en: Third Quarter
+jer.third_quarter.moon=Letztes Viertel
+
+# en: When storming
+jer.thundering.text=Bei Gewitter
+
+# en: Villager Trades
+jer.villager.title=Dorfbewohner-Handel
+
+# en: Waning Crescent
+jer.waning_crescent.moon=Abnehmender Sichelmond
+
+# en: Waning Gibbous
+jer.waning_gibbous.moon=Abnehmender Dreiviertelmond
+
+# en: Waxing Crescent
+jer.waxing_crescent.moon=Zunehmender Sichelmond
+
+# en: Waxing Gibbous
+jer.waxing_gibbous.moon=Zunehmender Dreiviertelmond
+
+# en: When wet
+jer.wet.text=Wenn nass
+
+# en: Avg. Drops
+jer.worldgen.average=Durchschn. Drops
+
+# en: Avg. blocks per chunk
+jer.worldgen.averageChunk=Durchschn. Blöcke pro Chunk
+
+# en: Normal
+jer.worldgen.base=Normal
+
+# en: Spawn Biomes
+jer.worldgen.biomes=Spawn-Biome
+
+# en: Valid Dimensions
+jer.worldgen.dimensions=Gültige Dimensionen
+
+# en: Drops
+jer.worldgen.drops=Drops
+
+# en: Silk Touch Needed
+jer.worldgen.silkTouch=Behutsamkeit nötig
+
+# en: World Gen
+jer.worldgen.title=Weltgenerierung
