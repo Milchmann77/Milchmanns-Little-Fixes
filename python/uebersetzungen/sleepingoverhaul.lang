@@ -1,0 +1,94 @@
+# sleepingoverhaul (SleepingOverhaul-1.12.2-1.0.0.jar)
+
+# en: Client Settings
+sleepingoverhaul.config.ClientSettings=Client-Einstellungen
+
+# en: Show clock in bed?
+sleepingoverhaul.config.ClientSettings.showClockInBed=Uhr im Bett zeigen?
+
+# en: Settings that only affect the current client
+sleepingoverhaul.config.ClientSettings.tooltip=Einstellungen, die nur den eigenen Client betreffen
+
+# en: Custom Night Detection
+sleepingoverhaul.config.CustomNightDetection=Eigene Nachterkennung
+
+# en: Custom start enabled
+sleepingoverhaul.config.CustomNightDetection.customStartEnabled=Eigener Beginn aktiv
+
+# en: Custom start value (ticks)
+sleepingoverhaul.config.CustomNightDetection.customStartValue=Eigener Beginn (Ticks)
+
+# en: Settings for custom night detection
+sleepingoverhaul.config.CustomNightDetection.tooltip=Einstellungen für die eigene Nachterkennung
+
+# en: Sleep Restrictions
+sleepingoverhaul.config.Restrictions=Schlafbeschränkungen
+
+# en: Sleep during day?
+sleepingoverhaul.config.Restrictions.allowSleepDuringDay=Tagsüber schlafen?
+
+# en: Mob Check X/Z Range
+sleepingoverhaul.config.Restrictions.safetyCheckXZ=Mob-Prüfung Reichweite X/Z
+
+# en: Mob Check Y Range
+sleepingoverhaul.config.Restrictions.safetyCheckY=Mob-Prüfung Reichweite Y
+
+# en: [CMC] Sleep anywhere?
+sleepingoverhaul.config.Restrictions.sleepAnywhere=[CMC] Überall schlafen?
+
+# en: Settings related to restricting sleep
+sleepingoverhaul.config.Restrictions.tooltip=Einstellungen zum Beschränken des Schlafens
+
+# en: Sleep-vote Configuration
+sleepingoverhaul.config.SleepVote=Schlafabstimmung
+
+# en: Vote Action selection
+sleepingoverhaul.config.SleepVote.action=Aktion der Abstimmung
+
+# en: Vote Action timeout
+sleepingoverhaul.config.SleepVote.actionTimeout=Zeitlimit der Abstimmung
+
+# en: All-asleep text
+sleepingoverhaul.config.SleepVote.allAsleepText=Text „alle schlafen“
+
+# en: Text displayed when all players are asleep.
+sleepingoverhaul.config.SleepVote.allAsleepText.tooltip=Text, wenn alle Spieler schlafen.
+
+# en: Action cancelled text
+sleepingoverhaul.config.SleepVote.cancelledText=Text bei Abbruch
+
+# en: Action kicked text
+sleepingoverhaul.config.SleepVote.kickedText=Text bei Rauswurf
+
+# en: Sleep Vote percent
+sleepingoverhaul.config.SleepVote.percent=Prozentsatz der Schlafabstimmung
+
+# en: Sleeping reminder text
+sleepingoverhaul.config.SleepVote.reminderText=Erinnerungstext zum Schlafen
+
+# en: Sleeping reminder time
+sleepingoverhaul.config.SleepVote.reminderTextDisplayTime=Anzeigedauer der Erinnerung
+
+# en: Sleeping reminder interval
+sleepingoverhaul.config.SleepVote.reminderTextRepeatTime=Abstand der Erinnerungen
+
+# en: How many seconds between successive reminder displays.
+sleepingoverhaul.config.SleepVote.reminderTextRepeatTime.tooltip=Sekunden zwischen zwei Erinnerungen.
+
+# en: Configuration options related to the sleep vote system.
+sleepingoverhaul.config.SleepVote.tooltip=Optionen zur Schlafabstimmung.
+
+# en: Vote-passed text
+sleepingoverhaul.config.SleepVote.votePassedText=Text bei angenommener Abstimmung
+
+# en: Text displayed when vote action has passed.
+sleepingoverhaul.config.SleepVote.votePassedText.tooltip=Text, wenn die Abstimmung angenommen wurde.
+
+# en: Timelapse Options
+sleepingoverhaul.config.TimelapseMode=Zeitraffer-Optionen
+
+# en: Timelapse max TPS
+sleepingoverhaul.config.TimelapseMode.rate=Max. TPS im Zeitraffer
+
+# en: Configure the Timelapse sleep function.
+sleepingoverhaul.config.TimelapseMode.tooltip=Zeitraffer beim Schlafen einstellen.

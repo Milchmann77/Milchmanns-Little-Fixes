@@ -1,0 +1,181 @@
+# worldeditcuife3 (WorldEdit-CUI-FE3-1.12.2-3.0.9.jar)
+
+# en: Complete
+worldeditcuife3.Chunk.renderer.mode.complete=Vollständig
+
+# en: Off
+worldeditcuife3.Chunk.renderer.mode.off=Aus
+
+# en: Surround
+worldeditcuife3.Chunk.renderer.mode.surround=Umgebung
+
+# en: Chunk delimiter
+worldeditcuife3.Chunk.renderer.name=Chunk-Grenzen
+
+# en: Far
+worldeditcuife3.distance.renderer.far=Weit
+
+# en: Complex
+worldeditcuife3.distance.renderer.mode.complex=Komplex
+
+# en: Off
+worldeditcuife3.distance.renderer.mode.off=Aus
+
+# en: Simple
+worldeditcuife3.distance.renderer.mode.simple=Einfach
+
+# en: Distance measurer
+worldeditcuife3.distance.renderer.name=Entfernungsmesser
+
+# en: §nChunk delimiter
+worldeditcuife3.gui.options.chunk=§nChunk-Grenzen
+
+# en: Chunks
+worldeditcuife3.gui.options.chunk.chunk=Chunks
+
+# en: Grid
+worldeditcuife3.gui.options.chunk.grid=Raster
+
+# en: Height indicator
+worldeditcuife3.gui.options.chunk.height=Höhenanzeige
+
+# en: §nWorldEdit selections
+worldeditcuife3.gui.options.cui=§nWorldEdit-Auswahl
+
+# en: §nConvex selection
+worldeditcuife3.gui.options.cui.convex=§nKonvexe Auswahl
+
+# en: Line
+worldeditcuife3.gui.options.cui.convex.line=Linie
+
+# en: Main
+worldeditcuife3.gui.options.cui.convex.main=Haupt
+
+# en: Secondary
+worldeditcuife3.gui.options.cui.convex.secondary=Neben
+
+# en: §nCuboïd selection
+worldeditcuife3.gui.options.cui.cuboid=§nQuaderauswahl
+
+# en: Border
+worldeditcuife3.gui.options.cui.cuboid.edge=Rand
+
+# en: First point
+worldeditcuife3.gui.options.cui.cuboid.first=Erster Punkt
+
+# en: Grid
+worldeditcuife3.gui.options.cui.cuboid.grid=Raster
+
+# en: Second point
+worldeditcuife3.gui.options.cui.cuboid.second=Zweiter Punkt
+
+# en: §nCylinder selection
+worldeditcuife3.gui.options.cui.cylinder=§nZylinderauswahl
+
+# en: Bottom
+worldeditcuife3.gui.options.cui.cylinder.bottom=Unten
+
+# en: Center
+worldeditcuife3.gui.options.cui.cylinder.center=Mitte
+
+# en: Middle
+worldeditcuife3.gui.options.cui.cylinder.middle=Mitte
+
+# en: Top
+worldeditcuife3.gui.options.cui.cylinder.top=Oben
+
+# en: §nEllipsoid selection
+worldeditcuife3.gui.options.cui.ellipsoid=§nEllipsoidauswahl
+
+# en: Center
+worldeditcuife3.gui.options.cui.ellipsoid.center=Mitte
+
+# en: Main
+worldeditcuife3.gui.options.cui.ellipsoid.main=Haupt
+
+# en: Radius X
+worldeditcuife3.gui.options.cui.ellipsoid.radx=Radius X
+
+# en: Radius Y
+worldeditcuife3.gui.options.cui.ellipsoid.rady=Radius Y
+
+# en: Radius z
+worldeditcuife3.gui.options.cui.ellipsoid.radz=Radius Z
+
+# en: Activate or deactivate
+worldeditcuife3.gui.options.cui.enable=Ein- oder ausschalten
+
+# en: Activate or deactivate selections
+worldeditcuife3.gui.options.cui.enable.tooltip=Auswahlen ein- oder ausschalten
+
+# en: §nPolygon selection
+worldeditcuife3.gui.options.cui.polygon=§nPolygonauswahl
+
+# en: grid
+worldeditcuife3.gui.options.cui.polygon.grid=Raster
+
+# en: Polygon
+worldeditcuife3.gui.options.cui.polygon.main=Polygon
+
+# en: A client-side user interface for the WorldEdit
+worldeditcuife3.gui.options.description=Eine clientseitige Oberfläche für WorldEdit
+
+# en: §nDistance measurer
+worldeditcuife3.gui.options.distance=§nEntfernungsmesser
+
+# en: Distance
+worldeditcuife3.gui.options.distance.distance=Entfernung
+
+# en: Activate or deactivate
+worldeditcuife3.gui.options.distance.enable=Ein- oder ausschalten
+
+# en: Activate or deactivate the distance measurer
+worldeditcuife3.gui.options.distance.enable.tooltip=Entfernungsmesser ein- oder ausschalten
+
+# en: §nGeneral :
+worldeditcuife3.gui.options.general=§nAllgemein:
+
+# en: Chunk renderer
+worldeditcuife3.gui.options.general.chunk.enable=Chunk-Anzeige
+
+# en: Enable or disable the chunk renderer
+worldeditcuife3.gui.options.general.chunk.enable.tooltip=Chunk-Anzeige ein- oder ausschalten
+
+# en: WorldEdit renderer
+worldeditcuife3.gui.options.general.cui.enable=WorldEdit-Anzeige
+
+# en: Enable or disable WorldEdit renderer
+worldeditcuife3.gui.options.general.cui.enable.tooltip=WorldEdit-Anzeige ein- oder ausschalten
+
+# en: Distance renderer
+worldeditcuife3.gui.options.general.distance.enable=Entfernungsanzeige
+
+# en: Enable or disable the distance renderer
+worldeditcuife3.gui.options.general.distance.enable.tooltip=Entfernungsanzeige ein- oder ausschalten
+
+# en: WorldEdit §2CUI§f 3
+worldeditcuife3.gui.options.general.wecui.enable=WorldEdit §2CUI§f 3
+
+# en: Enable or disable WorldEdit §2CUI§f 3
+worldeditcuife3.gui.options.general.wecui.enable.tooltip=WorldEdit §2CUI§f 3 ein- oder ausschalten
+
+# en: §fWorldEdit §2CUI§f 3 Forge Edition
+worldeditcuife3.gui.options.title=§fWorldEdit §2CUI§f 3 Forge Edition
+
+# en: Toggle chunk visibility
+worldeditcuife3.key.chunk.toggle.visibility=Chunk-Anzeige umschalten
+
+# en: Clear WorldEdit selection
+worldeditcuife3.key.cui.clear.selection=WorldEdit-Auswahl aufheben
+
+# en: Options
+worldeditcuife3.key.cui.options=Optionen
+
+# en: Toggle CUI visibility
+worldeditcuife3.key.cui.toggle.visibility=CUI-Anzeige umschalten
+
+# en: Toggle chunk measurer
+worldeditcuife3.key.distance.toggle.visibility=Entfernungsmesser umschalten
+
+# en: WorldEdit §2CUI§f 3
+worldeditcuife3.key.main_category=WorldEdit §2CUI§f 3

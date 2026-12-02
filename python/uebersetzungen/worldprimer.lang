@@ -1,0 +1,40 @@
+# worldprimer (worldprimer-1.12.2-0.6.0-dev.20200122.211517.jar)
+
+# en: Failed to create a schematic or structure file
+worldprimer.commands.error.create_schematic.failed=Schematic- oder Strukturdatei konnte nicht erstellt werden
+
+# en: Dimension %d is currently not loaded!
+worldprimer.commands.error.dimensionnotloaded=Dimension %d ist gerade nicht geladen!
+
+# en: File '%s' was not found
+worldprimer.commands.error.filenotfound=Datei '%s' nicht gefunden
+
+# en: Invalid mirror argument '%s'
+worldprimer.commands.error.invalid.argument.mirror=Ungültiges Spiegelungsargument '%s'
+
+# en: Invalid rotation argument '%s'
+worldprimer.commands.error.invalid.argument.rotation=Ungültiges Drehungsargument '%s'
+
+# en: Unknown function name '%s' in a Data block
+worldprimer.commands.error.placestructure.function.unknown=Unbekannter Funktionsname '%s' in einem Datenblock
+
+# en: Unknown structure format (file name extension) for '%s'
+worldprimer.commands.error.placestructure.unknown_format=Unbekanntes Strukturformat (Dateiendung) für '%s'
+
+# en: Unknown command argument: '%s'
+worldprimer.commands.error.unknowncommandargument=Unbekanntes Befehlsargument: '%s'
+
+# en: Unknown command variant: '%s'
+worldprimer.commands.error.unknowncommandvariant=Unbekannte Befehlsvariante: '%s'
+
+# en: Available command variants: %s
+worldprimer.commands.help.generic.availablevariants=Verfügbare Befehlsvarianten: %s
+
+# en: Run '%s' to see all the commands
+worldprimer.commands.help.generic.runhelpforallcommands='%s' ausführen, um alle Befehle zu sehen
+
+# en: Usage: %s
+worldprimer.commands.help.generic.usage=Verwendung: %s
+
+# en: Configs reloaded from file
+worldprimer.commands.info.configs.reloaded=Konfiguration aus Datei neu geladen

@@ -1,0 +1,97 @@
+# wolfarmor (WolfArmorAndStorage-3.8.1+1.12.2.alpha.1-SNAPSHOT-signed.jar)
+
+# en: Equip your wolf with some armor
+advancements.husbandry.armor_up.description=Rüste deinen Wolf mit einer Rüstung aus
+
+# en: Armor Up!
+advancements.husbandry.armor_up.title=Ausgerüstet!
+
+# en: Equip your wolf with a chest
+advancements.husbandry.wolf_pack.description=Rüste deinen Wolf mit einer Truhe aus
+
+# en: Wolf Pack
+advancements.husbandry.wolf_pack.title=Wolfsrudel
+
+# en: Enable Wild Wolf Howling
+config.wolfarmor.behavior.enableHowlingUntamedWolves=Heulen wilder Wölfe aktivieren
+
+# en: Enable Auto-Healing Wolves
+config.wolfarmor.behavior.shouldWolvesEatWhenDamaged=Selbstheilende Wölfe aktivieren
+
+# en: Show Wolf Armor in Inventory
+config.wolfarmor.client.enableWolfArmorDisplay=Wolfsrüstung im Inventar zeigen
+
+# en: Show Wolf Armor Model
+config.wolfarmor.client.enableWolfArmorRender=Wolfsrüstungsmodell zeigen
+
+# en: Enables or disables rendering of wolf armor.
+config.wolfarmor.client.enableWolfArmorRender.comment=Schaltet die Darstellung der Wolfsrüstung ein oder aus.
+
+# en: Show Wolf Chest Model
+config.wolfarmor.client.enableWolfChestRender=Wolfstruhenmodell zeigen
+
+# en: Enables or disables rendering of wolf backpacks.
+config.wolfarmor.client.enableWolfChestRender.comment=Schaltet die Darstellung der Wolfsrucksäcke ein oder aus.
+
+# en: Show Wolf Health in Inventory
+config.wolfarmor.client.enableWolfHealthDisplay=Wolfsgesundheit im Inventar zeigen
+
+# en: Horizontal Chest Size
+config.wolfarmor.general.chestSize.horizontal=Waagerechte Truhengröße
+
+# en: Sets the horizontal size of the wolf chest
+config.wolfarmor.general.chestSize.horizontal.comment=Legt die waagerechte Größe der Wolfstruhe fest
+
+# en: Vertical Chest Size
+config.wolfarmor.general.chestSize.vertical=Senkrechte Truhengröße
+
+# en: Sets the vertical size of the wolf chest
+config.wolfarmor.general.chestSize.vertical.comment=Legt die senkrechte Größe der Wolfstruhe fest
+
+# en: Enable Wolf Chests
+config.wolfarmor.general.enableChests=Wolfstruhen aktivieren
+
+# en: Enables or disables wolf backpacks.
+config.wolfarmor.general.enableChests.comment=Schaltet Wolfsrucksäcke ein oder aus.
+
+# en: Wolf
+entity.wolfarmor.wolf_armored.name=Wolf
+
+# en: Wolf Armor Mod
+gui.wolfarmor.config=Wolfsrüstungs-Mod
+
+# en: Custom Behaviors
+gui.wolfarmor.config.category.behavior=Eigenes Verhalten
+
+# en: Client-Side Settings
+gui.wolfarmor.config.category.client=Client-Einstellungen
+
+# en: UI Settings
+gui.wolfarmor.config.category.client.gui=Oberflächen-Einstellungen
+
+# en: Rendering Settings
+gui.wolfarmor.config.category.client.render=Darstellungs-Einstellungen
+
+# en: General Settings
+gui.wolfarmor.config.category.general=Allgemeine Einstellungen
+
+# en: Configuration Settings
+gui.wolfarmor.config.subtitle=Konfigurations-Einstellungen
+
+# en: Remove Chest
+gui.wolfarmor.inventory.remove_chest=Truhe entfernen
+
+# en: Chain Wolf Armor
+item.wolfarmor.chainWolfArmor.name=Kettenrüstung für Wölfe
+
+# en: Diamond Wolf Armor
+item.wolfarmor.diamondWolfArmor.name=Diamantrüstung für Wölfe
+
+# en: Gold Wolf Armor
+item.wolfarmor.goldWolfArmor.name=Goldrüstung für Wölfe
+
+# en: Iron Wolf Armor
+item.wolfarmor.ironWolfArmor.name=Eisenrüstung für Wölfe
+
+# en: Leather Wolf Armor
+item.wolfarmor.leatherWolfArmor.name=Lederrüstung für Wölfe

@@ -1,0 +1,52 @@
+# projecte (ProjectE-1.12.2-PE1.4.1.jar)
+
+# en: No such color %s
+pe.command.showbag.nocolor=Keine Farbe %s
+
+# en: Cannot show bag contents to a non-player
+pe.command.showbag.notplayer=Taschen-Inhalt kann nur Spielern gezeigt werden
+
+# en: UUID %s not found in playerdata/
+pe.command.showbag.offline.notfound=UUID %s nicht in playerdata/ gefunden
+
+# en: Malformed UUID
+pe.command.showbag.offline.uuid=Fehlerhafte UUID
+
+# en: /projecte showBag <color> <player selector>
+pe.command.showbag.usage=/projecte showBag <color> <player selector>
+
+# en: Transmutable
+pe.emc.has_knowledge=Umwandelbar
+
+# en: alchchest.png
+pe.manual.img_alchchest.header=alchchest.png
+
+# en: Introduction
+pe.manual.introduction.header=Einführung
+
+# en: Collector Fuel Upgrades
+pe.nei.collector=Brennstoff-Upgrades für den Sammler
+
+# en: Click in world, shift click for second output
+pe.nei.worldtransmute.description=Klick in der Welt, Shift-Klick für das zweite Ergebnis
+
+# en: Creation
+pe.pe_mercurial_eye.mode1=Erschaffung
+
+# en: Extension
+pe.pe_mercurial_eye.mode2=Erweiterung
+
+# en: Extension-Classic
+pe.pe_mercurial_eye.mode3=Erweiterung (klassisch)
+
+# en: Transmutation
+pe.pe_mercurial_eye.mode4=Umwandlung
+
+# en: Transmutation-Classic
+pe.pe_mercurial_eye.mode5=Umwandlung (klassisch)
+
+# en: Pillar
+pe.pe_mercurial_eye.mode6=Säule
+
+# en: Correspondent Commerce?
+projecte.desc=Entsprechender Handel?

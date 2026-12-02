@@ -1,0 +1,190 @@
+# cyclopscore (CyclopsCore-1.12.2-1.6.7.jar)
+
+# en: Invalid Arguments
+chat.cyclopscore.command.invalidArguments=Ungültige Argumente
+
+# en: Invalid new value
+chat.cyclopscore.command.invalidNewValue=Ungültiger neuer Wert
+
+# en: The player '%s' was not found
+chat.cyclopscore.command.invalidPlayer=Spieler '%s' nicht gefunden
+
+# en: Invalid Subcommand
+chat.cyclopscore.command.invalidSubcommand=Ungültiger Unterbefehl
+
+# en: Please define one new value
+chat.cyclopscore.command.onlyOneValue=Bitte genau einen neuen Wert angeben
+
+# en: Updated %s to: %s
+chat.cyclopscore.command.updatedValue=%s geändert auf: %s
+
+# en: %s configuration
+config.cyclopscore=Konfiguration von %s
+
+# en: Waila
+config.cyclopscore.Waila=Waila
+
+# en: Biome generation settings
+config.cyclopscore.biome=Einstellungen der Biomgenerierung
+
+# en: Biome generation settings
+config.cyclopscore.biome.tooltip=Einstellungen der Biomgenerierung
+
+# en: Block settings
+config.cyclopscore.block=Block-Einstellungen
+
+# en: Block settings
+config.cyclopscore.block.tooltip=Block-Einstellungen
+
+# en: Core settings
+config.cyclopscore.core=Grundeinstellungen
+
+# en: Core settings
+config.cyclopscore.core.tooltip=Grundeinstellungen
+
+# en: Enchantment settings
+config.cyclopscore.enchantment=Verzauberungs-Einstellungen
+
+# en: Enchantment settings
+config.cyclopscore.enchantment.tooltip=Verzauberungs-Einstellungen
+
+# en: Entity settings
+config.cyclopscore.entity=Kreatur-Einstellungen
+
+# en: Entity settings
+config.cyclopscore.entity.tooltip=Kreatur-Einstellungen
+
+# en: Fluid settings
+config.cyclopscore.fluid=Flüssigkeits-Einstellungen
+
+# en: Fluid settings
+config.cyclopscore.fluid.tooltip=Flüssigkeits-Einstellungen
+
+# en: General settings
+config.cyclopscore.general=Allgemeine Einstellungen
+
+# en: Send anonymous analytics
+config.cyclopscore.general.analytics=Anonyme Statistiken senden
+
+# en: Anonymous id
+config.cyclopscore.general.anonymousAnalyticsID=Anonyme ID
+
+# en: Crash on invalid Recipe
+config.cyclopscore.general.crashOnInvalidRecipe=Absturz bei ungültigem Rezept
+
+# en: Crash on Compatibility issue
+config.cyclopscore.general.crashOnModCompatCrash=Absturz bei Kompatibilitätsproblem
+
+# en: Develop mode
+config.cyclopscore.general.debug=Entwicklermodus
+
+# en: Dev World Button
+config.cyclopscore.general.devWorldButton=Knopf für Entwicklerwelt
+
+# en: Minimal size of potion array
+config.cyclopscore.general.minimumPotionTypesArraySize=Mindestgröße des Trank-Arrays
+
+# en: General settings
+config.cyclopscore.general.tooltip=Allgemeine Einstellungen
+
+# en: Version
+config.cyclopscore.general.version=Version
+
+# en: Version check
+config.cyclopscore.general.versionChecker=Versionsprüfung
+
+# en: Item settings
+config.cyclopscore.item=Gegenstand-Einstellungen
+
+# en: Item settings
+config.cyclopscore.item.tooltip=Gegenstand-Einstellungen
+
+# en: Machine settings
+config.cyclopscore.machine=Maschinen-Einstellungen
+
+# en: Machine settings
+config.cyclopscore.machine.tooltip=Maschinen-Einstellungen
+
+# en: Mob settings
+config.cyclopscore.mob=Mob-Einstellungen
+
+# en: Mob settings
+config.cyclopscore.mob.tooltip=Mob-Einstellungen
+
+# en: Mod compatibility settings
+config.cyclopscore.modcompat=Einstellungen zur Mod-Kompatibilität
+
+# en: Mod compatibility settings
+config.cyclopscore.modcompat.tooltip=Einstellungen zur Mod-Kompatibilität
+
+# en: Potion settings
+config.cyclopscore.potion=Trank-Einstellungen
+
+# en: Potion settings
+config.cyclopscore.potion.tooltip=Trank-Einstellungen
+
+# en: World generation settings
+config.cyclopscore.worldgeneration=Einstellungen der Weltgenerierung
+
+# en: World generation settings
+config.cyclopscore.worldgeneration.tooltip=Einstellungen der Weltgenerierung
+
+# en: Dev World
+general.cyclopscore.dev_world=Entwicklerwelt
+
+# en: Disabled
+general.cyclopscore.info.disabled=Aus
+
+# en: §aEnabled
+general.cyclopscore.info.enabled=§aAn
+
+# en: <Shift for info>
+general.cyclopscore.tooltip.info=<Shift für Infos>
+
+# en: Click to download
+general.cyclopscore.version.clickToDownload=Klicken zum Herunterladen
+
+# en: Download
+general.cyclopscore.version.download=Herunterladen
+
+# en: Update available
+general.cyclopscore.version.updateAvailable=Update verfügbar
+
+# en: Rewards
+gui.cyclopscore.rewards=Belohnungen
+
+# en: Logs
+gui.waila.cyclopscore.logConfig=Protokolle
+
+# en: Web version
+infobook.cyclopscore.external=Webversion
+
+# en: Key Binding
+infobook.cyclopscore.keybinding=Tastenbelegung
+
+# en: Key Bindings
+infobook.cyclopscore.keybindings=Tastenbelegungen
+
+# en: Last visited page
+infobook.cyclopscore.last_page=Zuletzt besuchte Seite
+
+# en: Next page
+infobook.cyclopscore.next_page=Nächste Seite
+
+# en: Parent section
+infobook.cyclopscore.parent_section=Übergeordneter Abschnitt
+
+# en: Previous page
+infobook.cyclopscore.previous_page=Vorherige Seite
+
+# en: Cyclops Core
+itemGroup.cyclopscore=Cyclops Core
+
+# en: Position %s must be hollow.
+multiblock.cyclopscore.error.hollow.air=Position %s muss leer sein.
+
+# en: %s contains an invalid block %s.
+multiblock.cyclopscore.error.invalidBlock=%s enthält einen ungültigen Block %s.
+
+# en: Found dimensions %s, while exactly %s was expected.
+multiblock.cyclopscore.error.size.exact=Gefundene Maße %s, erwartet waren genau %s.

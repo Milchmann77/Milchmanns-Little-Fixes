@@ -1,0 +1,277 @@
+# earth (terrarium-1.1.12.jar)
+
+# en: Compatibility Settings
+category.terrarium.compatibility.name=Kompatibilitätseinstellungen
+
+# en: Ecological Settings
+category.terrarium.ecological.name=Ökologische Einstellungen
+
+# en: Geological Settings
+category.terrarium.geological.name=Geologische Einstellungen
+
+# en: Structure Settings
+category.terrarium.structure.name=Struktureinstellungen
+
+# en: World Settings
+category.terrarium.world.name=Welteinstellungen
+
+# en: geodebug
+commands.earth.geodebug.usage=geodebug
+
+# en: Display Panorama
+commands.earth.geotool.display_panorama=Panorama anzeigen
+
+# en: Map
+commands.earth.geotool.locate=Karte
+
+# en: Preload World
+commands.earth.geotool.preload_world=Welt vorladen
+
+# en: geotool
+commands.earth.geotool.usage=geotool
+
+# en: An error occurred while finding "%s": %s: %s
+commands.earth.geotp.error=Beim Suchen von „%s“ ist ein Fehler aufgetreten: %s: %s
+
+# en: Could not find "%s"
+commands.earth.geotp.not_found=„%s“ nicht gefunden
+
+# en: Teleported %s to %.5f, %.5f
+commands.earth.geotp.success=%s nach %.5f, %.5f teleportiert
+
+# en: geotp <latitude> <longitude> OR geotp <place>
+commands.earth.geotp.usage=geotp <latitude> <longitude> ODER geotp <place>
+
+# en: Cannot use command in this world
+commands.earth.wrong_world=Dieser Befehl geht in dieser Welt nicht
+
+# en: Accepted Remote Data Warning
+config.earth.accept_remote_data=Warnung zu Online-Daten bestätigt
+
+# en: Use OpenStreetMap Geocoder
+config.earth.osm_geocoder=OpenStreetMap-Geocoder verwenden
+
+# en: Street View Zoom
+config.earth.street_view_zoom=Street-View-Zoom
+
+# en: Earth Debug Toolbox
+container.earth.geodebug.name=Erd-Debug-Werkzeugkasten
+
+# en: Earth Toolbox
+container.earth.geotool.name=Erd-Werkzeugkasten
+
+# en: Earth
+generator.terrarium.earth=Erde
+
+# en: Earth Debug
+generator.terrarium.earth_debug=Erde (Debug)
+
+# en: You are at %s
+geotool.earth.locate.success=Du bist bei %s
+
+# en: Teleport
+gui.button.earth.teleport=Teleportieren
+
+# en: Copied to clipboard!
+gui.copy_box.copied.name=In die Zwischenablage kopiert!
+
+# en: Terrarium data:
+gui.earth.credits=Terrarium-Daten:
+
+# en: Download
+gui.earth.download=Herunterladen
+
+# en: Initializing
+gui.earth.initializing=Wird gestartet
+
+# en: Locate Player
+gui.earth.locate=Spieler orten
+
+# en: Preload World
+gui.earth.preload=Welt vorladen
+
+# en: Downloading Chunks
+gui.earth.preload.downloading=Chunks werden heruntergeladen
+
+# en: Please Wait
+gui.earth.preparing=Bitte warten
+
+# en: Preparing Terrarium for use...
+gui.earth.preparing.desc.1=Terrarium wird vorbereitet …
+
+# en: This may take a minute
+gui.earth.preparing.desc.2=Das kann eine Minute dauern
+
+# en: An error occurred
+gui.earth.preparing.errored=Ein Fehler ist aufgetreten
+
+# en: Failed to prepare Terrarium for use!
+gui.earth.preparing.errored.desc.1=Terrarium konnte nicht vorbereitet werden!
+
+# en: Please check your internet connection and try again
+gui.earth.preparing.errored.desc.2=Bitte prüfe deine Internetverbindung und versuche es erneut
+
+# en: Retry
+gui.earth.retry=Erneut versuchen
+
+# en: Run in Background
+gui.earth.run_in_background=Im Hintergrund ausführen
+
+# en: Set Spawnpoint
+gui.earth.spawnpoint=Startpunkt setzen
+
+# en: Teleport Player
+gui.earth.teleport=Spieler teleportieren
+
+# en: Loading API keys...
+initializer.terrarium.api_keys=API-Schlüssel werden geladen …
+
+# en: Loading climate raster...
+initializer.terrarium.climate_raster=Klimaraster wird geladen …
+
+# en: Loading remote index...
+initializer.terrarium.remote_index=Online-Index wird geladen …
+
+# en: Downloading
+initializer.terrarium.remote_index.downloading=Wird heruntergeladen
+
+# en: Barren Earth
+preset.terrarium.earth.barren.name=Karge Erde
+
+# en: Intercontinental
+preset.terrarium.earth.intercontinental.name=Interkontinental
+
+# en: Modded Intercontinental
+preset.terrarium.earth.intercontinental_modded.name=Interkontinental mit Mods
+
+# en: Playable Earth
+preset.terrarium.earth.playable.name=Spielbare Erde
+
+# en: Modded Playable Earth
+preset.terrarium.earth.playable_modded.name=Spielbare Erde mit Mods
+
+# en: Scenic Earth
+preset.terrarium.earth.scenic.name=Malerische Erde
+
+# en: Add Cacti
+property.terrarium.add_cacti.name=Kakteen hinzufügen
+
+# en: If enabled, cacti will be generated
+property.terrarium.add_cacti.tooltip=Wenn aktiv, entstehen Kakteen
+
+# en: Add Flowers
+property.terrarium.add_flowers.name=Blumen hinzufügen
+
+# en: If enabled, flowers will be generated
+property.terrarium.add_flowers.tooltip=Wenn aktiv, entstehen Blumen
+
+# en: If enabled, pumpkins and melons will be generated
+property.terrarium.add_gourd.tooltip=Wenn aktiv, entstehen Kürbisse und Melonen
+
+# en: Add Pumpkins & Melons
+property.terrarium.add_gourds.name=Kürbisse und Melonen hinzufügen
+
+# en: Add Grass
+property.terrarium.add_grass.name=Gras hinzufügen
+
+# en: If enabled, grass will be generated
+property.terrarium.add_grass.tooltip=Wenn aktiv, entsteht Gras
+
+# en: Add Lava Pools
+property.terrarium.add_lava_pools.name=Lavaseen hinzufügen
+
+# en: Add Mineshafts
+property.terrarium.add_mineshafts.name=Minen hinzufügen
+
+# en: If enabled, mineshafts will be generated randomly
+property.terrarium.add_mineshafts.tooltip=Wenn aktiv, entstehen zufällig Minen
+
+# en: Add Ocean Monuments
+property.terrarium.add_ocean_monuments.name=Ozeanmonumente hinzufügen
+
+# en: If enabled, ocean monuments will be generated randomly
+property.terrarium.add_ocean_monuments.tooltip=Wenn aktiv, entstehen zufällig Ozeanmonumente
+
+# en: Add Strongholds
+property.terrarium.add_strongholds.name=Festungen hinzufügen
+
+# en: If enabled, strongholds will be generated randomly
+property.terrarium.add_strongholds.tooltip=Wenn aktiv, entstehen zufällig Festungen
+
+# en: Add Sugar Cane
+property.terrarium.add_sugar_cane.name=Zuckerrohr hinzufügen
+
+# en: If enabled, sugar cane will be generated
+property.terrarium.add_sugar_cane.tooltip=Wenn aktiv, entsteht Zuckerrohr
+
+# en: Add Temples
+property.terrarium.add_temples.name=Tempel hinzufügen
+
+# en: If enabled, temples will be generated randomly
+property.terrarium.add_temples.tooltip=Wenn aktiv, entstehen zufällig Tempel
+
+# en: Add Trees
+property.terrarium.add_trees.name=Bäume hinzufügen
+
+# en: If enabled, trees will be generated
+property.terrarium.add_trees.tooltip=Wenn aktiv, entstehen Bäume
+
+# en: Add Villages
+property.terrarium.add_villages.name=Dörfer hinzufügen
+
+# en: If enabled, villages will be generated randomly
+property.terrarium.add_villages.tooltip=Wenn aktiv, entstehen zufällig Dörfer
+
+# en: Add Woodland Mansions
+property.terrarium.add_woodland_mansions.name=Waldanwesen hinzufügen
+
+# en: If enabled, woodland mansions will be generated randomly
+property.terrarium.add_woodland_mansions.tooltip=Wenn aktiv, entstehen zufällig Waldanwesen
+
+# en: Add Biomes O' Plenty Biomes and Trees
+property.terrarium.bop_integration.name=Biome und Bäume von Biomes O' Plenty hinzufügen
+
+# en: Cave Generation
+property.terrarium.cave_generation.name=Höhlengenerierung
+
+# en: If enabled, caves will be generated randomly
+property.terrarium.cave_generation.tooltip=Wenn aktiv, entstehen zufällig Höhlen
+
+# en: Compatibility Mode (Experimental)
+property.terrarium.compatibility_mode.name=Kompatibilitätsmodus (experimentell)
+
+# en: Height Offset
+property.terrarium.height_offset.name=Höhenversatz
+
+# en: Oceanic Height Scale
+property.terrarium.oceanic_height_scale.name=Höhenmaßstab der Ozeane
+
+# en: Ore Generation
+property.terrarium.ore_generation.name=Erzgenerierung
+
+# en: If enabled, ores will be generated randomly
+property.terrarium.ore_generation.tooltip=Wenn aktiv, entstehen zufällig Erze
+
+# en: Ravine Generation
+property.terrarium.ravine_generation.name=Schluchtengenerierung
+
+# en: If enabled, ravines will be generated randomly
+property.terrarium.ravine_generation.tooltip=Wenn aktiv, entstehen zufällig Schluchten
+
+# en: Terrestrial Height Scale
+property.terrarium.terrestrial_height_scale.name=Höhenmaßstab an Land
+
+# en: World Scale
+property.terrarium.world_scale.name=Weltmaßstab
+
+# en: An error occurred locating nearby panoramas
+status.earth.panorama.error=Beim Suchen von Panoramen in der Nähe ist ein Fehler aufgetreten
+
+# en: Immersed in located panorama!
+status.earth.panorama.immersed=Mitten im gefundenen Panorama!
+
+# en: Found no nearby panoramas!
+status.earth.panorama.none_found=Keine Panoramen in der Nähe gefunden!
+
+# en: Searching for nearby panoramas...
+status.earth.panorama.searching=Suche Panoramen in der Nähe …

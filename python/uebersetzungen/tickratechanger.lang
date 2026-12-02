@@ -1,0 +1,85 @@
+# tickratechanger (TickrateChanger-1.0.14.jar)
+
+# en: All connected players tickrate successfully changed to %d
+tickratechanger.cmd.client.success=Tickrate aller verbundenen Spieler auf %d geändert
+
+# en: Default tickrate successfully changed to %d
+tickratechanger.cmd.default.success=Standard-Tickrate auf %d geändert
+
+# en: Something went wrong!
+tickratechanger.cmd.error=Etwas ist schiefgelaufen!
+
+# en: Tickrate successfully changed to %d
+tickratechanger.cmd.everything.success=Tickrate auf %d geändert
+
+# en: Map tickrate successfully changed to %d
+tickratechanger.cmd.map.success=Tickrate der Welt auf %d geändert
+
+# en: The player was not found!
+tickratechanger.cmd.player.error=Spieler nicht gefunden!
+
+# en: %s's client tickrate successfully changed to %d
+tickratechanger.cmd.player.success=Client-Tickrate von %s auf %d geändert
+
+# en: Server tickrate successfully changed to %d
+tickratechanger.cmd.server.success=Server-Tickrate auf %d geändert
+
+# en: Sets the server and client tickrate to 20
+tickratechanger.help.command.1=Setzt die Tickrate von Server und Client auf 20
+
+# en: Sets the server tickrate to 20
+tickratechanger.help.command.2=Setzt die Server-Tickrate auf 20
+
+# en: Sets all clients tickrate to 20
+tickratechanger.help.command.3=Setzt die Tickrate aller Clients auf 20
+
+# en: Sets the Notch's client tickrate to 20
+tickratechanger.help.command.4=Setzt die Client-Tickrate von Notch auf 20
+
+# en: Sets the default tickrate to 20
+tickratechanger.help.command.5=Setzt die Standard-Tickrate auf 20
+
+# en: Sets the default tickrate to 20 without updating players
+tickratechanger.help.command.7=Setzt die Standard-Tickrate auf 20, ohne die Spieler zu aktualisieren
+
+# en: Sets the map tickrate to 20
+tickratechanger.help.command.9=Setzt die Tickrate der Welt auf 20
+
+# en: Current Client Tickrate:
+tickratechanger.info.client=Aktuelle Client-Tickrate:
+
+# en: Default Tickrate:
+tickratechanger.info.default=Standard-Tickrate:
+
+# en: Use %s for more command info
+tickratechanger.info.help=Mehr Infos zum Befehl mit %s
+
+# en: Current Map Tickrate:
+tickratechanger.info.map=Aktuelle Tickrate der Welt:
+
+# en: Current Server Tickrate:
+tickratechanger.info.server=Aktuelle Server-Tickrate:
+
+# en: %d ticks per second
+tickratechanger.info.value=%d Ticks pro Sekunde
+
+# en: Tickrate 10
+tickratechanger.keybinding.10=Tickrate 10
+
+# en: Tickrate 100
+tickratechanger.keybinding.100=Tickrate 100
+
+# en: Tickrate 15
+tickratechanger.keybinding.15=Tickrate 15
+
+# en: Tickrate 20
+tickratechanger.keybinding.20=Tickrate 20
+
+# en: Tickrate 40
+tickratechanger.keybinding.40=Tickrate 40
+
+# en: Tickrate 5
+tickratechanger.keybinding.5=Tickrate 5
+
+# en: Tickrate 60
+tickratechanger.keybinding.60=Tickrate 60

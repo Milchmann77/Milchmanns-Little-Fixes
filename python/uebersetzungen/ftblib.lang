@@ -1,0 +1,49 @@
+# ftblib (FTBLib-5.4.7.2.jar)
+
+# en: /team create_server_team <id>
+commands.team.create_server_team.usage=/team create_server_team <id>
+
+# en: /team get <player>
+commands.team.get.usage=/team get <player>
+
+# en: ID: %s
+commands.team.info.id=ID: %s
+
+# en: Members: %s
+commands.team.info.members=Mitglieder: %s
+
+# en: Owner: %s
+commands.team.info.owner=Besitzer: %s
+
+# en: UID: %s
+commands.team.info.uid=UID: %s
+
+# en: /team info <team>
+commands.team.info.usage=/team info <team>
+
+# en: List of all teams (%d):
+commands.team.list.teams=Liste aller Teams (%d):
+
+# en: /team list
+commands.team.list.usage=/team list
+
+# en: No Team
+ftblib.lang.team.no_team=Kein Team
+
+# en: Copy
+gui.copy=Kopieren
+
+# en: Cut
+gui.cut=Ausschneiden
+
+# en: Move
+gui.move=Verschieben
+
+# en: Paste
+gui.paste=Einfügen
+
+# en: Like this mod? Click to support my projects!
+lat_support=Gefällt dir diese Mod? Klicke, um meine Projekte zu unterstützen!
+
+# en: Join another Team
+team_action.ftblib.change_team=Einem anderen Team beitreten

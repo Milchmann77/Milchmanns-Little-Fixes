@@ -1,0 +1,22 @@
+# computercraft (cc-tweaked-1.12.2-1.89.2.jar)
+
+# en: Command computers require creative
+gui.computercraft:config.command_require_creative=Befehlscomputer brauchen den Kreativmodus
+
+# en: Monitor bandwidth
+gui.computercraft:config.peripheral.monitor_bandwidth=Monitor-Bandbreite
+
+# en: Monitor renderer
+gui.computercraft:config.peripheral.monitor_renderer=Monitor-Darstellung
+
+# en: Best
+gui.computercraft:config.peripheral.monitor_renderer.best=Beste
+
+# en: Display Lists
+gui.computercraft:config.peripheral.monitor_renderer.display_list=Display Lists
+
+# en: Texture Buffers
+gui.computercraft:config.peripheral.monitor_renderer.tbo=Texturpuffer
+
+# en: Vertex Buffers
+gui.computercraft:config.peripheral.monitor_renderer.vbo=Vertexpuffer

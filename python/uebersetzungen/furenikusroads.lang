@@ -1,0 +1,1903 @@
+# furenikusroads (Furenikus_Roads-1.2.6.jar)
+
+# en: Red
+colour.red=Rot
+
+# en: White
+colour.white=Weiß
+
+# en: Yellow
+colour.yellow=Gelb
+
+# en: Red Paint
+fluid.red_paint=Rote Farbe
+
+# en: White Paint
+fluid.white_paint=Weiße Farbe
+
+# en: Yellow Paint
+fluid.yellow_paint=Gelbe Farbe
+
+# en: Cement Dust
+item.cement_dust.name=Zementstaub
+
+# en: Clinker Mix
+item.clinker_mix.name=Klinkermischung
+
+# en: Dried Coal
+item.coal_coke.name=Getrocknete Kohle
+
+# en: Large Glass Tank
+item.large_glass_tank.name=Großer Glastank
+
+# en: Limestone Dust
+item.limestone_dust.name=Kalksteinstaub
+
+# en: Machine Frame
+item.machine_frame.name=Maschinenrahmen
+
+# en: Electric Machine Frame
+item.machine_frame_electric.name=Elektrischer Maschinenrahmen
+
+# en: Paint Gun
+item.paint_gun.name=Farbpistole
+
+# en: Paint Gun Barrel
+item.paint_gun_barrel.name=Lauf der Farbpistole
+
+# en: Paint Gun Display
+item.paint_gun_display.name=Anzeige der Farbpistole
+
+# en: Paint Scraper
+item.paint_scraper.name=Farbschaber
+
+# en: Pneumatic Drill
+item.pneumatic_drill.name=Presslufthammer
+
+# en: Pneumatic Drill Bit
+item.pneumatic_drill_bit.name=Meißel für Presslufthammer
+
+# en: Clean Sidewalk Fragment
+item.sidewalk_fragment_clean.name=Sauberes Gehwegfragment
+
+# en: Dark Sidewalk Fragment
+item.sidewalk_fragment_dark.name=Dunkles Gehwegfragment
+
+# en: Sidewalk Fragment
+item.sidewalk_fragment_standard.name=Gehwegfragment
+
+# en: Tan Sidewalk Fragment
+item.sidewalk_fragment_tan.name=Hellbraunes Gehwegfragment
+
+# en: Small Glass Tank
+item.small_glass_tank.name=Kleiner Glastank
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_1_diamond.name=Diamant-Asphaltschneideblatt
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_1_gold.name=Gold-Asphaltschneideblatt
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_1_iron.name=Eisen-Asphaltschneideblatt
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_2_diamond.name=Diamant-Asphaltschneideblatt
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_2_gold.name=Gold-Asphaltschneideblatt
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_2_iron.name=Eisen-Asphaltschneideblatt
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_4_diamond.name=Diamant-Asphaltschneideblatt
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_4_gold.name=Gold-Asphaltschneideblatt
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_4_iron.name=Eisen-Asphaltschneideblatt
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_8_diamond.name=Diamant-Asphaltschneideblatt
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_8_gold.name=Gold-Asphaltschneideblatt
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_8_iron.name=Eisen-Asphaltschneideblatt
+
+# en: Blue Road Fragment
+item.tarmac_fragment_blue.name=Blaues Straßenfragment
+
+# en: Concrete Road Fragment
+item.tarmac_fragment_concrete_1.name=Beton-Straßenfragment
+
+# en: Concrete Road Fragment
+item.tarmac_fragment_concrete_2.name=Beton-Straßenfragment
+
+# en: Dark Road Fragment
+item.tarmac_fragment_dark.name=Dunkles Straßenfragment
+
+# en: Dirt Road Fragment
+item.tarmac_fragment_dirt.name=Erd-Straßenfragment
+
+# en: Fine Road Fragment
+item.tarmac_fragment_fine.name=Feines Straßenfragment
+
+# en: Grass Road Fragment
+item.tarmac_fragment_grass.name=Gras-Straßenfragment
+
+# en: Gravel Road Fragment
+item.tarmac_fragment_gravel.name=Schotter-Straßenfragment
+
+# en: Green Road Fragment
+item.tarmac_fragment_green.name=Grünes Straßenfragment
+
+# en: Light Road Fragment
+item.tarmac_fragment_light.name=Helles Straßenfragment
+
+# en: Mud Road Fragment
+item.tarmac_fragment_muddy.name=Schlamm-Straßenfragment
+
+# en: Pale Road Fragment
+item.tarmac_fragment_pale.name=Blasses Straßenfragment
+
+# en: Red Road Fragment
+item.tarmac_fragment_red.name=Rotes Straßenfragment
+
+# en: Sand Road Fragment
+item.tarmac_fragment_sand.name=Sand-Straßenfragment
+
+# en: Tarmac Road Fragment
+item.tarmac_fragment_standard.name=Asphalt-Straßenfragment
+
+# en: Stone Road Fragment
+item.tarmac_fragment_stone.name=Stein-Straßenfragment
+
+# en: White Road Fragment
+item.tarmac_fragment_white.name=Weißes Straßenfragment
+
+# en: Yellow Road Fragment
+item.tarmac_fragment_yellow.name=Gelbes Straßenfragment
+
+# en: Tarmac Rammer
+item.tarmac_rammer.name=Asphaltstampfer
+
+# en: Tool Handle
+item.tool_handle.name=Werkzeuggriff
+
+# en: Press Shift to see more information
+item.tooltip.more_info=Shift drücken für mehr Informationen
+
+# en: Color:
+item.tooltip.paint_gun.colour=Farbe:
+
+# en: Red level:
+item.tooltip.paint_gun.red=Rotanteil:
+
+# en: Selection:
+item.tooltip.paint_gun.selection=Auswahl:
+
+# en: White level:
+item.tooltip.paint_gun.white=Weißanteil:
+
+# en: Yellow level:
+item.tooltip.paint_gun.yellow=Gelbanteil:
+
+# en: Place paint in the world!
+item.tooltip.paint_gun_1=Malt Farbe in die Welt!
+
+# en: Shift right click to open UI.
+item.tooltip.paint_gun_2=Shift-Rechtsklick öffnet das Menü.
+
+# en: Used to increase the height of blocks
+item.tooltip.tarmac_rammer_1=Erhöht Blöcke
+
+# en: Right click, requires fragments in inventory
+item.tooltip.tarmac_rammer_2=Rechtsklick, braucht Fragmente im Inventar
+
+# en: Used to make minor adjustments to certain blocks
+item.tooltip.wrench_1=Für kleine Anpassungen an bestimmten Blöcken
+
+# en: Right-click the air to switch modes
+item.tooltip.wrench_2=Rechtsklick in die Luft wechselt den Modus
+
+# en: Current mode:
+item.tooltip.wrench_3=Aktueller Modus:
+
+# en: Wrench
+item.wrench.name=Schraubenschlüssel
+
+# en: [Fureniku's Roads] Diagonal Connectors
+itemGroup.tab_diagonals=[Fureniku's Roads] Diagonale Verbinder
+
+# en: [Fureniku's Roads] Custom Paints
+itemGroup.tab_paint_customs=[Fureniku's Roads] Eigene Markierungen
+
+# en: [Fureniku's Roads] Icon Paints
+itemGroup.tab_paint_icons=[Fureniku's Roads] Symbolmarkierungen
+
+# en: [Fureniku's Roads] Junction Paints
+itemGroup.tab_paint_junction=[Fureniku's Roads] Kreuzungsmarkierungen
+
+# en: [Fureniku's Roads] Letter Paints
+itemGroup.tab_paint_letters=[Fureniku's Roads] Buchstabenmarkierungen
+
+# en: [Fureniku's Roads] Line Paints
+itemGroup.tab_paint_lines=[Fureniku's Roads] Linienmarkierungen
+
+# en: [Fureniku's Roads] Text Paints
+itemGroup.tab_paint_text=[Fureniku's Roads] Textmarkierungen
+
+# en: [Fureniku's Roads] Road Parts
+itemGroup.tab_road_parts=[Fureniku's Roads] Straßenteile
+
+# en: [Fureniku's Roads] Roads
+itemGroup.tab_roads=[Fureniku's Roads] Straßen
+
+# en: [Fureniku's Roads] Sidewalks
+itemGroup.tab_sidewalks=[Fureniku's Roads] Gehwege
+
+# en: [Fureniku's Roads] Tools
+itemGroup.tab_tools=[Fureniku's Roads] Werkzeuge
+
+# en: Empty Bucket for fluid
+roads.gui.bucketInputSlot=Leerer Eimer für Flüssigkeit
+
+# en: Empty Bucket from fluid
+roads.gui.bucketOutputSlot=Leerer Eimer aus Flüssigkeit
+
+# en: Tarmac Fragments
+roads.gui.compactor.fragmentSlot=Asphaltfragmente
+
+# en: Compactor
+roads.gui.compactor.name=Verdichter
+
+# en: Size to compress to
+roads.gui.compactor.size=Verdichten auf Größe
+
+# en: Compacts Road Fragments into new Road Blocks
+roads.gui.compactor.tooltip_1=Verdichtet Straßenfragmente zu neuen Straßenblöcken
+
+# en: Compactor
+roads.gui.compactor_electric.name=Verdichter
+
+# en: Crusher
+roads.gui.crusher.name=Brecher
+
+# en: Crushes blocks to make different blocks!
+roads.gui.crusher.tooltip_1=Bricht Blöcke zu anderen Blöcken!
+
+# en: Crusher
+roads.gui.electric_crusher.name=Brecher
+
+# en: Fabricator
+roads.gui.electric_fabricator.name=Fabrikator
+
+# en: Paint Filler
+roads.gui.electric_paint_filler.name=Farbbefüller
+
+# en: Road Factory
+roads.gui.electric_road_factory.name=Straßenfabrik
+
+# en: Tar Distiller
+roads.gui.electric_tar_distiller.name=Teerdestille
+
+# en: Tarmac Cutter
+roads.gui.electric_tarmac_cutter.name=Asphaltschneider
+
+# en: Fabricator
+roads.gui.fabricator.name=Fabrikator
+
+# en: Click to select recipe
+roads.gui.fabricator.recipe_select=Klicken, um ein Rezept zu wählen
+
+# en: Requires: 
+roads.gui.fabricator.requirement=Benötigt: 
+
+# en: Crafts decorative blocks to prettify your roads!
+roads.gui.fabricator.tooltip_1=Stellt Dekoblöcke für schönere Straßen her!
+
+# en: Fluid Bucket Input
+roads.gui.fluidInputSlot=Eingang Flüssigkeitseimer
+
+# en: Fluid Bucket Output
+roads.gui.fluidOutputSlot=Ausgang Flüssigkeitseimer
+
+# en: Road Fragments
+roads.gui.fragment_generic_name=Straßenfragmente
+
+# en: Fuel
+roads.gui.fuelSlot=Brennstoff
+
+# en: Input
+roads.gui.inputSlot=Eingang
+
+# en: Output
+roads.gui.outputSlot=Ausgang
+
+# en: Paint Filler
+roads.gui.paint_filler.name=Farbbefüller
+
+# en: Paint Gun Mount
+roads.gui.paint_filler.paint_gun_slot=Halterung für Farbpistole
+
+# en: Red Dye Converter
+roads.gui.paint_filler.red_slot=Wandler für roten Farbstoff
+
+# en: White Dye Converter
+roads.gui.paint_filler.white_slot=Wandler für weißen Farbstoff
+
+# en: Yellow Dye Converter
+roads.gui.paint_filler.yellow_slot=Wandler für gelben Farbstoff
+
+# en: Dye
+roads.gui.paint_oven.dye_slot=Farbstoff
+
+# en: Mixes dyes with water for higher paint yields.
+roads.gui.paint_oven.tooltip_1=Mischt Farbstoffe mit Wasser für mehr Farbe.
+
+# en: Requires some method of transporting the paint!
+roads.gui.paint_oven.tooltip_2=Die Farbe muss irgendwie abtransportiert werden!
+
+# en: Tar Distiller not found.
+roads.gui.road_factory.connect_failed_1=Teerdestille nicht gefunden.
+
+# en: Place Tar Distiller to the left,
+roads.gui.road_factory.connect_failed_2=Stelle die Teerdestille links daneben
+
+# en: or manually add Tar.
+roads.gui.road_factory.connect_failed_3=oder fülle Teer von Hand ein.
+
+# en: Tar Distiller Linked
+roads.gui.road_factory.connect_pass=Teerdestille verbunden
+
+# en: Link
+roads.gui.road_factory.link=Verbinden
+
+# en: Modifier Slot
+roads.gui.road_factory.modifierSlot=Modifikatorplatz
+
+# en: Blue Dye
+roads.gui.road_factory.modifierSlot.blue_dye=Blauer Farbstoff
+
+# en: Green Dye
+roads.gui.road_factory.modifierSlot.green_dye=Grüner Farbstoff
+
+# en: Red Dye
+roads.gui.road_factory.modifierSlot.red_dye=Roter Farbstoff
+
+# en: Use Standard Tarmac or Crushed Rock & Tar with
+roads.gui.road_factory.modifierSlot.tooltip_1=Standardasphalt oder Schotter und Teer mit
+
+# en: a dye to craft coloured roads
+roads.gui.road_factory.modifierSlot.tooltip_2=einem Farbstoff ergeben farbige Straßen
+
+# en: White Dye
+roads.gui.road_factory.modifierSlot.white_dye=Weißer Farbstoff
+
+# en: Yellow Dye
+roads.gui.road_factory.modifierSlot.yellow_dye=Gelber Farbstoff
+
+# en: Road Factory
+roads.gui.road_factory.name=Straßenfabrik
+
+# en: All recipes require 1000mb of Tar per 8 blocks
+roads.gui.road_factory.tar_required=Alle Rezepte brauchen 1000 mB Teer je 8 Blöcke
+
+# en: Create road blocks from their base block.
+roads.gui.road_factory.tooltip_1=Stellt Straßenblöcke aus ihrem Grundblock her.
+
+# en: Road Block
+roads.gui.road_generic_name=Straßenblock
+
+# en: Road Block (Cut)
+roads.gui.road_generic_name_cut=Straßenblock (geschnitten)
+
+# en: Tar Bucket Input
+roads.gui.tarInputSlot=Eingang Teereimer
+
+# en: Tar Bucket Output
+roads.gui.tarOutputSlot=Ausgang Teereimer
+
+# en: Tar Distiller
+roads.gui.tar_distiller.name=Teerdestille
+
+# en: Creates tar from input items.
+roads.gui.tar_distiller.tooltip_1=Stellt Teer aus Gegenständen her.
+
+# en: Currently only takes coal. Fuel with lava.
+roads.gui.tar_distiller.tooltip_2=Nimmt bisher nur Kohle. Befeuerung mit Lava.
+
+# en: Cutter Blade
+roads.gui.tarmac_cutter.bladeSlot=Schneideblatt
+
+# en: Tarmac Cutter
+roads.gui.tarmac_cutter.name=Asphaltschneider
+
+# en: Cuts tarmac down to size
+roads.gui.tarmac_cutter.tooltip_1=Schneidet Asphalt zurecht
+
+# en: Currently unused
+roads.gui.unused=Derzeit unbenutzt
+
+# en: Valid Recipes:
+roads.gui.valid=Gültige Rezepte:
+
+# en: Bars (Edge)
+tile.furenikusroads.barrier_bars_edge.name=Gitter (Ende)
+
+# en: Bars (Edge)
+tile.furenikusroads.barrier_bars_edge_2.name=Gitter (Ende)
+
+# en: Bars (Edge)
+tile.furenikusroads.barrier_bars_edge_3.name=Gitter (Ende)
+
+# en: Bars with Concrete Post (Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_1.name=Gitter mit Betonpfosten (Ende)
+
+# en: Bars with Concrete Post (Double Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_1_double.name=Gitter mit Betonpfosten (Doppelende)
+
+# en: Bars with Concrete Post (Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_2.name=Gitter mit Betonpfosten (Ende)
+
+# en: Bars with Concrete Post (Double Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_2_double.name=Gitter mit Betonpfosten (Doppelende)
+
+# en: Bars (Double Edge)
+tile.furenikusroads.barrier_bars_edge_double.name=Gitter (Doppelende)
+
+# en: Bars (Double Edge)
+tile.furenikusroads.barrier_bars_edge_double_2.name=Gitter (Doppelende)
+
+# en: Bars (Double Edge)
+tile.furenikusroads.barrier_bars_edge_double_3.name=Gitter (Doppelende)
+
+# en: Bars (Mid)
+tile.furenikusroads.barrier_bars_mid.name=Gitter (Mitte)
+
+# en: Bars (Mid)
+tile.furenikusroads.barrier_bars_mid_2.name=Gitter (Mitte)
+
+# en: Bars (Mid)
+tile.furenikusroads.barrier_bars_mid_3.name=Gitter (Mitte)
+
+# en: Bars with Concrete Post (Mid)
+tile.furenikusroads.barrier_bars_mid_concrete_1.name=Gitter mit Betonpfosten (Mitte)
+
+# en: Bars with Concrete Post (Mid)
+tile.furenikusroads.barrier_bars_mid_concrete_2.name=Gitter mit Betonpfosten (Mitte)
+
+# en: Concrete Barrier (Mid)
+tile.furenikusroads.barrier_concrete_1_mid.name=Betonleitwand (Mitte)
+
+# en: Concrete Barrier (Mid)
+tile.furenikusroads.barrier_concrete_2_mid.name=Betonleitwand (Mitte)
+
+# en: Concrete Barrier (Edge)
+tile.furenikusroads.barrier_concrete_edge_1.name=Betonleitwand (Ende)
+
+# en: Concrete Barrier (Edge)
+tile.furenikusroads.barrier_concrete_edge_2.name=Betonleitwand (Ende)
+
+# en: Road Barrier Standard End (Mid)
+tile.furenikusroads.barrier_end.0.name=Leitplanke Standard Abschluss (Mitte)
+
+# en: Barrier Low (Edge)
+tile.furenikusroads.barrier_low_edge.name=Niedrige Leitplanke (Ende)
+
+# en: Barrier Low (Mid)
+tile.furenikusroads.barrier_low_mid.name=Niedrige Leitplanke (Mitte)
+
+# en: Road Barrier Standard (Edge)
+tile.furenikusroads.barrier_standard_edge.name=Leitplanke Standard (Ende)
+
+# en: Road Barrier Standard (Double Edge)
+tile.furenikusroads.barrier_standard_edge_double.name=Leitplanke Standard (Doppelende)
+
+# en: Road Barrier Standard (Mid)
+tile.furenikusroads.barrier_standard_mid.name=Leitplanke Standard (Mitte)
+
+# en: Road Barrier Tall (Edge)
+tile.furenikusroads.barrier_tall_edge.name=Hohe Leitplanke (Ende)
+
+# en: Road Barrier Tall (Double Edge)
+tile.furenikusroads.barrier_tall_edge_double.name=Hohe Leitplanke (Doppelende)
+
+# en: Road Barrier Tall (Mid)
+tile.furenikusroads.barrier_tall_mid.name=Hohe Leitplanke (Mitte)
+
+# en: Concrete Wall (Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_1.name=Betonmauer (Ende)
+
+# en: Concrete Wall (Double Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_1_double.name=Betonmauer (Doppelende)
+
+# en: Concrete Wall (Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_2.name=Betonmauer (Ende)
+
+# en: Concrete Wall (Double Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_2_double.name=Betonmauer (Doppelende)
+
+# en: Concrete Wall (Mid)
+tile.furenikusroads.barrier_wall_mid_concrete_1.name=Betonmauer (Mitte)
+
+# en: Concrete Wall (Mid)
+tile.furenikusroads.barrier_wall_mid_concrete_2.name=Betonmauer (Mitte)
+
+# en: Concrete Wall with Pole (Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_1.name=Betonmauer mit Pfosten (Ende)
+
+# en: Concrete Wall with Pole (Double Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_1_double.name=Betonmauer mit Pfosten (Doppelende)
+
+# en: Concrete Wall with Pole (Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_2.name=Betonmauer mit Pfosten (Ende)
+
+# en: Concrete Wall with Pole (Double Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_2_double.name=Betonmauer mit Pfosten (Doppelende)
+
+# en: Concrete Wall with Pole (Mid)
+tile.furenikusroads.barrier_wall_pole_mid_concrete_1.name=Betonmauer mit Pfosten (Mitte)
+
+# en: Concrete Wall with Pole (Mid)
+tile.furenikusroads.barrier_wall_pole_mid_concrete_2.name=Betonmauer mit Pfosten (Mitte)
+
+# en: Thick Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.0.name=Dicker Verkehrspoller (Linksverkehr)
+
+# en: Thick Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.1.name=Dicker Verkehrspoller (Linksverkehr)
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.10.name=nicht umgesetzt
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.11.name=nicht umgesetzt
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.12.name=nicht umgesetzt
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.13.name=nicht umgesetzt
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.14.name=nicht umgesetzt
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.15.name=nicht umgesetzt
+
+# en: Thick Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.2.name=Dicker Verkehrspoller (Rechtsverkehr)
+
+# en: Thick Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.3.name=Dicker Verkehrspoller (Rechtsverkehr)
+
+# en: Thin Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.4.name=Dünner Verkehrspoller (Linksverkehr)
+
+# en: Thin Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.5.name=Dünner Verkehrspoller (Linksverkehr)
+
+# en: Thin Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.6.name=Dünner Verkehrspoller (Rechtsverkehr)
+
+# en: Thin Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.7.name=Dünner Verkehrspoller (Rechtsverkehr)
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.8.name=nicht umgesetzt
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.9.name=nicht umgesetzt
+
+# en: Concrete Bollard 1
+tile.furenikusroads.bollard_2.0.name=Betonpoller 1
+
+# en: Concrete Bollard 2
+tile.furenikusroads.bollard_2.1.name=Betonpoller 2
+
+# en: Bollard (Topped)
+tile.furenikusroads.bollard_2.10.name=Poller (mit Kappe)
+
+# en: Bollard (Topped, Ring)
+tile.furenikusroads.bollard_2.11.name=Poller (mit Kappe, Ring)
+
+# en: Metal Bollard (Light)
+tile.furenikusroads.bollard_2.12.name=Metallpoller (Licht)
+
+# en: Metal Bollard (Black, Light)
+tile.furenikusroads.bollard_2.13.name=Metallpoller (schwarz, Licht)
+
+# en: Portable Bollard (Orange)
+tile.furenikusroads.bollard_2.14.name=Mobiler Poller (orange)
+
+# en: Portable Bollard (Yellow)
+tile.furenikusroads.bollard_2.15.name=Mobiler Poller (gelb)
+
+# en: Metal Bollard
+tile.furenikusroads.bollard_2.2.name=Metallpoller
+
+# en: Metal Bollard (Striped)
+tile.furenikusroads.bollard_2.3.name=Metallpoller (gestreift)
+
+# en: Metal Bollard (Rings)
+tile.furenikusroads.bollard_2.4.name=Metallpoller (Ringe)
+
+# en: Metal Bollard (Yellow)
+tile.furenikusroads.bollard_2.5.name=Metallpoller (gelb)
+
+# en: Thin Metal Bollard
+tile.furenikusroads.bollard_2.6.name=Dünner Metallpoller
+
+# en: Thin Metal Bollard (Striped)
+tile.furenikusroads.bollard_2.7.name=Dünner Metallpoller (gestreift)
+
+# en: Thin Metal Bollard (Rings)
+tile.furenikusroads.bollard_2.8.name=Dünner Metallpoller (Ringe)
+
+# en: Thin Metal Bollard (Yellow)
+tile.furenikusroads.bollard_2.9.name=Dünner Metallpoller (gelb)
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.0.name=Versenkbarer Metallpoller
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.1.name=Versenkbarer Metallpoller
+
+# en: Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.10.name=Versenkbarer Metallpoller (Ringe)
+
+# en: Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.11.name=Versenkbarer Metallpoller (Ringe)
+
+# en: Thin Metal Retractable Bollard
+tile.furenikusroads.bollard_3.12.name=Dünner versenkbarer Metallpoller
+
+# en: Thin Metal Retractable Bollard
+tile.furenikusroads.bollard_3.13.name=Dünner versenkbarer Metallpoller
+
+# en: Thin Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.14.name=Dünner versenkbarer Metallpoller (Ringe)
+
+# en: Thin Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.15.name=Dünner versenkbarer Metallpoller (Ringe)
+
+# en: Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.2.name=Versenkbarer Metallpoller (schwarz)
+
+# en: Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.3.name=Versenkbarer Metallpoller (schwarz)
+
+# en: Tall Metal Retractable Bollard
+tile.furenikusroads.bollard_3.4.name=Hoher versenkbarer Metallpoller
+
+# en: Tall Metal Retractable Bollard 
+tile.furenikusroads.bollard_3.5.name=Hoher versenkbarer Metallpoller 
+
+# en: Tall Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.6.name=Hoher versenkbarer Metallpoller (schwarz)
+
+# en: Tall Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.7.name=Hoher versenkbarer Metallpoller (schwarz)
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.8.name=Versenkbarer Metallpoller
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.9.name=Versenkbarer Metallpoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.0.name=Schwarzer Klapppoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.1.name=Schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.10.name=Breiter schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.11.name=Breiter schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.12.name=Breiter schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.13.name=Breiter schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.14.name=Breiter schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.15.name=Breiter schwarzer Klapppoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.2.name=Schwarzer Klapppoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.3.name=Schwarzer Klapppoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.4.name=Schwarzer Klapppoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.5.name=Schwarzer Klapppoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.6.name=Schwarzer Klapppoller
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.7.name=Schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.8.name=Breiter schwarzer Klapppoller
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.9.name=Breiter schwarzer Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.0.name=Metall-Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.1.name=Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.10.name=Breiter Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.11.name=Breiter Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.12.name=Breiter Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.13.name=Breiter Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.14.name=Breiter Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.15.name=Breiter Metall-Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.2.name=Metall-Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.3.name=Metall-Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.4.name=Metall-Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.5.name=Metall-Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.6.name=Metall-Klapppoller
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.7.name=Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.8.name=Breiter Metall-Klapppoller
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.9.name=Breiter Metall-Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.0.name=Gelber Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.1.name=Gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.10.name=Breiter gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.11.name=Breiter gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.12.name=Breiter gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.13.name=Breiter gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.14.name=Breiter gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.15.name=Breiter gelber Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.2.name=Gelber Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.3.name=Gelber Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.4.name=Gelber Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.5.name=Gelber Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.6.name=Gelber Klapppoller
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.7.name=Gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.8.name=Breiter gelber Klapppoller
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.9.name=Breiter gelber Klapppoller
+
+# en: Blue Reflector
+tile.furenikusroads.cats_eye_blue.name=Blauer Reflektor
+
+# en: Blue Reflectors
+tile.furenikusroads.cats_eye_blue_double.name=Blaue Reflektoren
+
+# en: Green Reflector
+tile.furenikusroads.cats_eye_green.name=Grüner Reflektor
+
+# en: Green Reflectors
+tile.furenikusroads.cats_eye_green_double.name=Grüne Reflektoren
+
+# en: Red Reflector
+tile.furenikusroads.cats_eye_red.name=Roter Reflektor
+
+# en: Red Reflectors
+tile.furenikusroads.cats_eye_red_double.name=Rote Reflektoren
+
+# en: Red/Green Reflector
+tile.furenikusroads.cats_eye_red_green.name=Rot/Grün Reflektor
+
+# en: Red/Green Reflectors
+tile.furenikusroads.cats_eye_red_green_double.name=Rot/Grün Reflektoren
+
+# en: White Reflector
+tile.furenikusroads.cats_eye_white.name=Weißer Reflektor
+
+# en: White Reflectors
+tile.furenikusroads.cats_eye_white_double.name=Weiße Reflektoren
+
+# en: White/Green Reflector
+tile.furenikusroads.cats_eye_white_green.name=Weiß/Grün Reflektor
+
+# en: White/Green Reflectors
+tile.furenikusroads.cats_eye_white_green_double.name=Weiß/Grün Reflektoren
+
+# en: White/Red Reflector
+tile.furenikusroads.cats_eye_white_red.name=Weiß/Rot Reflektor
+
+# en: White/Red Reflectors
+tile.furenikusroads.cats_eye_white_red_double.name=Weiß/Rot Reflektoren
+
+# en: White/Yellow Reflector
+tile.furenikusroads.cats_eye_white_yellow.name=Weiß/Gelb Reflektor
+
+# en: White/Yellow Reflectors
+tile.furenikusroads.cats_eye_white_yellow_double.name=Weiß/Gelb Reflektoren
+
+# en: Yellow Reflector
+tile.furenikusroads.cats_eye_yellow.name=Gelber Reflektor
+
+# en: Yellow Reflectors
+tile.furenikusroads.cats_eye_yellow_double.name=Gelbe Reflektoren
+
+# en: Yellow/Red Reflector
+tile.furenikusroads.cats_eye_yellow_red.name=Gelb/Rot Reflektor
+
+# en: Yellow/Red Reflectors
+tile.furenikusroads.cats_eye_yellow_red_double.name=Gelb/Rot Reflektoren
+
+# en: Compactor
+tile.furenikusroads.compactor.name=Verdichter
+
+# en: Electric Compactor
+tile.furenikusroads.compactor_electric.name=Elektrischer Verdichter
+
+# en: Crusher
+tile.furenikusroads.crusher.name=Brecher
+
+# en: Electric Crusher
+tile.furenikusroads.crusher_electric.name=Elektrischer Brecher
+
+# en: Drain Cover
+tile.furenikusroads.drain_cover_1.name=Gullydeckel
+
+# en: Drain Cover
+tile.furenikusroads.drain_cover_2.name=Gullydeckel
+
+# en: Fabricator
+tile.furenikusroads.fabricator.name=Fabrikator
+
+# en: Electric Fabricator
+tile.furenikusroads.fabricator_electric.name=Elektrischer Fabrikator
+
+# en: Crushed Rock
+tile.furenikusroads.generic_blocks.0.name=Schotter
+
+# en: Clinker
+tile.furenikusroads.generic_blocks.1.name=Klinker
+
+# en: Cement
+tile.furenikusroads.generic_blocks.2.name=Zement
+
+# en: Limestone
+tile.furenikusroads.generic_blocks.3.name=Kalkstein
+
+# en: Hatching Box
+tile.furenikusroads.hatch_box_white.0.name=Schraffurfeld
+
+# en: Curb (Unpainted)
+tile.furenikusroads.kerb_standard.0.name=Bordstein (unbemalt)
+
+# en: Curb (Red)
+tile.furenikusroads.kerb_standard.12.name=Bordstein (rot)
+
+# en: Curb (White)
+tile.furenikusroads.kerb_standard.4.name=Bordstein (weiß)
+
+# en: Curb (Yellow)
+tile.furenikusroads.kerb_standard.8.name=Bordstein (gelb)
+
+# en: Crossing Line
+tile.furenikusroads.line_white_crossing_diagonal.0.name=Querungslinie
+
+# en: Edge Side Line (Connecting)
+tile.furenikusroads.line_white_far_side.0.name=Randlinie außen (verbindend)
+
+# en: Edge Side Line
+tile.furenikusroads.line_white_far_side.6.name=Randlinie außen
+
+# en: Thick Edge Side Line (Connecting)
+tile.furenikusroads.line_white_far_side_thick.0.name=Dicke Randlinie außen (verbindend)
+
+# en: Thick Edge Side Line
+tile.furenikusroads.line_white_far_side_thick.6.name=Dicke Randlinie außen
+
+# en: Thick Straight Short Line
+tile.furenikusroads.line_white_filter_lane.0.name=Dicke gerade kurze Linie
+
+# en: Straight Double Line (Dashed)
+tile.furenikusroads.line_white_middle_dash_double.0.name=Gerade Doppellinie (gestrichelt)
+
+# en: Straight Double Line (Half)
+tile.furenikusroads.line_white_middle_half_double.0.name=Gerade Doppellinie (halb)
+
+# en: Straight Short Line
+tile.furenikusroads.line_white_middle_short.0.name=Gerade kurze Linie
+
+# en: Double Side Line (Connecting)
+tile.furenikusroads.line_white_side_double.0.name=Doppelte Seitenlinie (verbindend)
+
+# en: Double Side Line
+tile.furenikusroads.line_white_side_double.6.name=Doppelte Seitenlinie
+
+# en: Thick Double Side Line (Connecting)
+tile.furenikusroads.line_white_side_double_thick.0.name=Dicke doppelte Seitenlinie (verbindend)
+
+# en: Thick Double Side Line
+tile.furenikusroads.line_white_side_double_thick.6.name=Dicke doppelte Seitenlinie
+
+# en: Side Short Line
+tile.furenikusroads.line_white_side_short.0.name=Kurze Seitenlinie
+
+# en: Side Line (Connecting)
+tile.furenikusroads.line_white_side_single.0.name=Seitenlinie (verbindend)
+
+# en: Side Line
+tile.furenikusroads.line_white_side_single.6.name=Seitenlinie
+
+# en: Thick Side Line (Connecting)
+tile.furenikusroads.line_white_side_single_thick.0.name=Dicke Seitenlinie (verbindend)
+
+# en: Thick Side Line
+tile.furenikusroads.line_white_side_single_thick.6.name=Dicke Seitenlinie
+
+# en: Straight Double Line
+tile.furenikusroads.line_white_straight_double.0.name=Gerade Doppellinie
+
+# en: Straight Double Line (Connecting)
+tile.furenikusroads.line_white_straight_double.2.name=Gerade Doppellinie (verbindend)
+
+# en: Thick Straight Double Line
+tile.furenikusroads.line_white_straight_double_thick.0.name=Dicke gerade Doppellinie
+
+# en: Thick Straight Double Line (Connecting)
+tile.furenikusroads.line_white_straight_double_thick.2.name=Dicke gerade Doppellinie (verbindend)
+
+# en: Straight Line
+tile.furenikusroads.line_white_straight_full.0.name=Gerade Linie
+
+# en: Straight Line (Connecting)
+tile.furenikusroads.line_white_straight_full.2.name=Gerade Linie (verbindend)
+
+# en: Thick Straight Line
+tile.furenikusroads.line_white_straight_thick.0.name=Dicke gerade Linie
+
+# en: Thick Straight Line (Connecting)
+tile.furenikusroads.line_white_straight_thick.2.name=Dicke gerade Linie (verbindend)
+
+# en: Crossing (Thin)
+tile.furenikusroads.line_white_thin_crossing.0.name=Querung (dünn)
+
+# en: Crosswalk (Thin)
+tile.furenikusroads.line_white_thin_crossing.name=Zebrastreifen (dünn)
+
+# en: Manhole Cover
+tile.furenikusroads.manhole_cover_round.name=Kanaldeckel
+
+# en: Manhole Cover
+tile.furenikusroads.manhole_cover_square.name=Kanaldeckel
+
+# en: Paint Filler
+tile.furenikusroads.paint_filler.name=Farbbefüller
+
+# en: Electric Paint Filler
+tile.furenikusroads.paint_filler_electric.name=Elektrischer Farbbefüller
+
+# en: Paint Filler Hopper
+tile.furenikusroads.paint_filler_hopper.name=Trichter für Farbbefüller
+
+# en: Number 0
+tile.furenikusroads.paint_letter_white_01.0.name=Zahl 0
+
+# en: Number 1
+tile.furenikusroads.paint_letter_white_01.8.name=Zahl 1
+
+# en: Number 2
+tile.furenikusroads.paint_letter_white_23.0.name=Zahl 2
+
+# en: Number 3
+tile.furenikusroads.paint_letter_white_23.8.name=Zahl 3
+
+# en: Number 4
+tile.furenikusroads.paint_letter_white_45.0.name=Zahl 4
+
+# en: Number 5
+tile.furenikusroads.paint_letter_white_45.8.name=Zahl 5
+
+# en: Number 6
+tile.furenikusroads.paint_letter_white_67.0.name=Zahl 6
+
+# en: Number 7
+tile.furenikusroads.paint_letter_white_67.8.name=Zahl 7
+
+# en: Number 8
+tile.furenikusroads.paint_letter_white_89.0.name=Zahl 8
+
+# en: Number 9
+tile.furenikusroads.paint_letter_white_89.8.name=Zahl 9
+
+# en: Letter A
+tile.furenikusroads.paint_letter_white_ab.0.name=Buchstabe A
+
+# en: Letter B
+tile.furenikusroads.paint_letter_white_ab.8.name=Buchstabe B
+
+# en: Letter C
+tile.furenikusroads.paint_letter_white_cd.0.name=Buchstabe C
+
+# en: Letter D
+tile.furenikusroads.paint_letter_white_cd.8.name=Buchstabe D
+
+# en: Letter E
+tile.furenikusroads.paint_letter_white_ef.0.name=Buchstabe E
+
+# en: Letter F
+tile.furenikusroads.paint_letter_white_ef.8.name=Buchstabe F
+
+# en: Letter G
+tile.furenikusroads.paint_letter_white_gh.0.name=Buchstabe G
+
+# en: Letter H
+tile.furenikusroads.paint_letter_white_gh.8.name=Buchstabe H
+
+# en: Letter I
+tile.furenikusroads.paint_letter_white_ij.0.name=Buchstabe I
+
+# en: Letter J
+tile.furenikusroads.paint_letter_white_ij.8.name=Buchstabe J
+
+# en: Letter K
+tile.furenikusroads.paint_letter_white_kl.0.name=Buchstabe K
+
+# en: Letter L
+tile.furenikusroads.paint_letter_white_kl.8.name=Buchstabe L
+
+# en: Letter M
+tile.furenikusroads.paint_letter_white_mn.0.name=Buchstabe M
+
+# en: Letter N
+tile.furenikusroads.paint_letter_white_mn.8.name=Buchstabe N
+
+# en: Letter O
+tile.furenikusroads.paint_letter_white_op.0.name=Buchstabe O
+
+# en: Letter P
+tile.furenikusroads.paint_letter_white_op.8.name=Buchstabe P
+
+# en: Letter Q
+tile.furenikusroads.paint_letter_white_qr.0.name=Buchstabe Q
+
+# en: Letter R
+tile.furenikusroads.paint_letter_white_qr.8.name=Buchstabe R
+
+# en: Letter S
+tile.furenikusroads.paint_letter_white_st.0.name=Buchstabe S
+
+# en: Letter T
+tile.furenikusroads.paint_letter_white_st.8.name=Buchstabe T
+
+# en: Letter U
+tile.furenikusroads.paint_letter_white_uv.0.name=Buchstabe U
+
+# en: Letter V
+tile.furenikusroads.paint_letter_white_uv.8.name=Buchstabe V
+
+# en: Letter W
+tile.furenikusroads.paint_letter_white_wx.0.name=Buchstabe W
+
+# en: Letter X
+tile.furenikusroads.paint_letter_white_wx.8.name=Buchstabe X
+
+# en: Letter Y
+tile.furenikusroads.paint_letter_white_yz.0.name=Buchstabe Y
+
+# en: Letter Z
+tile.furenikusroads.paint_letter_white_yz.8.name=Buchstabe Z
+
+# en: Paint Oven
+tile.furenikusroads.paint_oven.name=Farbofen
+
+# en: Electric Paint Oven
+tile.furenikusroads.paint_oven_electric.name=Elektrischer Farbofen
+
+# en: Red Paint
+tile.furenikusroads.paint_red_fluid.name=Rote Farbe
+
+# en: White Paint
+tile.furenikusroads.paint_white_fluid.name=Weiße Farbe
+
+# en: Yellow Paint
+tile.furenikusroads.paint_yellow_fluid.name=Gelbe Farbe
+
+# en: Horizontal Post (Large)
+tile.furenikusroads.post_large_horizontal.name=Waagerechter Pfosten (groß)
+
+# en: Post (Large)
+tile.furenikusroads.post_large_vertical.name=Pfosten (groß)
+
+# en: Post (Large)
+tile.furenikusroads.post_large_vertical_2.name=Pfosten (groß)
+
+# en: Horizontal Post (Medium)
+tile.furenikusroads.post_medium_horizontal.name=Waagerechter Pfosten (mittel)
+
+# en: Post (Medium)
+tile.furenikusroads.post_medium_vertical.name=Pfosten (mittel)
+
+# en: Post (Medium)
+tile.furenikusroads.post_medium_vertical_2.name=Pfosten (mittel)
+
+# en: Horizontal Post (Small)
+tile.furenikusroads.post_small_horizontal.name=Waagerechter Pfosten (klein)
+
+# en: Post (Small)
+tile.furenikusroads.post_small_vertical.name=Pfosten (klein)
+
+# en: Post (Small)
+tile.furenikusroads.post_small_vertical_2.name=Pfosten (klein)
+
+# en: §cChevron (Left)
+tile.furenikusroads.red_chevron_left_a.name=§cWinkel (links)
+
+# en: §cChevron (Left, Thin)
+tile.furenikusroads.red_chevron_left_a_thin.name=§cWinkel (links, dünn)
+
+# en: §cChevron (Right)
+tile.furenikusroads.red_chevron_right_a.name=§cWinkel (rechts)
+
+# en: §cChevron (Right, Thin)
+tile.furenikusroads.red_chevron_right_a_thin.name=§cWinkel (rechts, dünn)
+
+# en: §cCentral Divider (Full)
+tile.furenikusroads.red_chevron_side_line.name=§cMittelstreifen (ganz)
+
+# en: §cFilter Lane (Left)
+tile.furenikusroads.red_junction_filter_left.name=§cAbbiegespur (links)
+
+# en: §cFilter Lane (Left, Hidden)
+tile.furenikusroads.red_junction_filter_left_empty.name=§cAbbiegespur (links, verdeckt)
+
+# en: §cFilter Lane (Left, Thin)
+tile.furenikusroads.red_junction_filter_left_thin.name=§cAbbiegespur (links, dünn)
+
+# en: §cFilter Lane (Right)
+tile.furenikusroads.red_junction_filter_right.name=§cAbbiegespur (rechts)
+
+# en: §cFilter Lane (Right, Hidden)
+tile.furenikusroads.red_junction_filter_right_empty.name=§cAbbiegespur (rechts, verdeckt)
+
+# en: §cFilter Lane (Right, Thin)
+tile.furenikusroads.red_junction_filter_right_thin.name=§cAbbiegespur (rechts, dünn)
+
+# en: Blue Tarmac Road
+tile.furenikusroads.road_block_blue.name=Blaue Asphaltstraße
+
+# en: Concrete Road
+tile.furenikusroads.road_block_concrete_1.name=Betonstraße
+
+# en: Concrete Road
+tile.furenikusroads.road_block_concrete_2.name=Betonstraße
+
+# en: Dark Tarmac Road
+tile.furenikusroads.road_block_dark.name=Dunkle Asphaltstraße
+
+# en: Diagonal Connector (1/1)
+tile.furenikusroads.road_block_diagonal_1_1.name=Diagonaler Verbinder (1/1)
+
+# en: Diagonal Connector (1/1 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_1_mirror.name=Diagonaler Verbinder (1/1, gespiegelt)
+
+# en: Diagonal Connector (1/2)
+tile.furenikusroads.road_block_diagonal_1_2.name=Diagonaler Verbinder (1/2)
+
+# en: Diagonal Connector (1/2 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_2_mirror.name=Diagonaler Verbinder (1/2, gespiegelt)
+
+# en: Diagonal Connector (1/4)
+tile.furenikusroads.road_block_diagonal_1_4.name=Diagonaler Verbinder (1/4)
+
+# en: Diagonal Connector (1/4 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_4_mirror.name=Diagonaler Verbinder (1/4, gespiegelt)
+
+# en: Diagonal Connector (1/8)
+tile.furenikusroads.road_block_diagonal_1_8.name=Diagonaler Verbinder (1/8)
+
+# en: Diagonal Connector (1/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_8_mirror.name=Diagonaler Verbinder (1/8, gespiegelt)
+
+# en: Diagonal Connector (2/4)
+tile.furenikusroads.road_block_diagonal_2_4.name=Diagonaler Verbinder (2/4)
+
+# en: Diagonal Connector (2/4 Mirrored)
+tile.furenikusroads.road_block_diagonal_2_4_mirror.name=Diagonaler Verbinder (2/4, gespiegelt)
+
+# en: Diagonal Connector (2/8)
+tile.furenikusroads.road_block_diagonal_2_8.name=Diagonaler Verbinder (2/8)
+
+# en: Diagonal Connector (2/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_2_8_mirror.name=Diagonaler Verbinder (2/8, gespiegelt)
+
+# en: Diagonal Connector (3/8)
+tile.furenikusroads.road_block_diagonal_3_8.name=Diagonaler Verbinder (3/8)
+
+# en: Diagonal Connector (3/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_3_8_mirror.name=Diagonaler Verbinder (3/8, gespiegelt)
+
+# en: Diagonal Connector (4/8)
+tile.furenikusroads.road_block_diagonal_4_8.name=Diagonaler Verbinder (4/8)
+
+# en: Diagonal Connector (4/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_4_8_mirror.name=Diagonaler Verbinder (4/8, gespiegelt)
+
+# en: Dirt Road
+tile.furenikusroads.road_block_dirt.name=Feldweg
+
+# en: Fine Tarmac Road
+tile.furenikusroads.road_block_fine.name=Feine Asphaltstraße
+
+# en: Grass Road
+tile.furenikusroads.road_block_grass.name=Grasweg
+
+# en: Gravel Road
+tile.furenikusroads.road_block_gravel.name=Schotterweg
+
+# en: Green Tarmac Road
+tile.furenikusroads.road_block_green.name=Grüne Asphaltstraße
+
+# en: Light Tarmac Road
+tile.furenikusroads.road_block_light.name=Helle Asphaltstraße
+
+# en: Mud Road
+tile.furenikusroads.road_block_muddy.name=Schlammweg
+
+# en: Dried Mud Road
+tile.furenikusroads.road_block_muddy_dried.name=Getrockneter Schlammweg
+
+# en: Pale Tarmac Road
+tile.furenikusroads.road_block_pale.name=Blasse Asphaltstraße
+
+# en: Red Tarmac Road
+tile.furenikusroads.road_block_red.name=Rote Asphaltstraße
+
+# en: Sand Road
+tile.furenikusroads.road_block_sand.name=Sandweg
+
+# en: Standard Tarmac Road
+tile.furenikusroads.road_block_standard.name=Standard-Asphaltstraße
+
+# en: Stone Road
+tile.furenikusroads.road_block_stone.name=Steinstraße
+
+# en: White Tarmac Road
+tile.furenikusroads.road_block_white.name=Weiße Asphaltstraße
+
+# en: Yellow Tarmac Road
+tile.furenikusroads.road_block_yellow.name=Gelbe Asphaltstraße
+
+# en: Road Factory
+tile.furenikusroads.road_factory.name=Straßenfabrik
+
+# en: Electric Road Factory
+tile.furenikusroads.road_factory_electric.name=Elektrische Straßenfabrik
+
+# en: Snow (But magic snow that settles on roads)
+tile.furenikusroads.road_snow.name=Schnee (magischer Schnee, der auf Straßen liegen bleibt)
+
+# en: Sidewalk
+tile.furenikusroads.sidewalk.name=Gehweg
+
+# en: Clean Sidewalk
+tile.furenikusroads.sidewalk_clean.name=Sauberer Gehweg
+
+# en: Dark Sidewalk
+tile.furenikusroads.sidewalk_dark.name=Dunkler Gehweg
+
+# en: Tan Sidewalk
+tile.furenikusroads.sidewalk_tan.name=Hellbrauner Gehweg
+
+# en: Black Speed Bump
+tile.furenikusroads.speed_bump.0.name=Schwarze Bodenschwelle
+
+# en: Black Speed Bump
+tile.furenikusroads.speed_bump.1.name=Schwarze Bodenschwelle
+
+# en: White Tarmac Speed Bump
+tile.furenikusroads.speed_bump.10.name=Weiße Asphalt-Bodenschwelle
+
+# en: White Tarmac Speed Bump
+tile.furenikusroads.speed_bump.11.name=Weiße Asphalt-Bodenschwelle
+
+# en: Yellow Tarmac Speed Bump
+tile.furenikusroads.speed_bump.12.name=Gelbe Asphalt-Bodenschwelle
+
+# en: Yellow Tarmac Speed Bump
+tile.furenikusroads.speed_bump.13.name=Gelbe Asphalt-Bodenschwelle
+
+# en: Red Tarmac Speed Bump
+tile.furenikusroads.speed_bump.14.name=Rote Asphalt-Bodenschwelle
+
+# en: Red Tarmac Speed Bump
+tile.furenikusroads.speed_bump.15.name=Rote Asphalt-Bodenschwelle
+
+# en: Yellow Speed Bump
+tile.furenikusroads.speed_bump.2.name=Gelbe Bodenschwelle
+
+# en: Yellow Speed Bump
+tile.furenikusroads.speed_bump.3.name=Gelbe Bodenschwelle
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.4.name=Beton-Bodenschwelle
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.5.name=Beton-Bodenschwelle
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.6.name=Beton-Bodenschwelle
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.7.name=Beton-Bodenschwelle
+
+# en: Standard Tarmac Speed Bump
+tile.furenikusroads.speed_bump.8.name=Standard-Asphalt-Bodenschwelle
+
+# en: Standard Tarmac Speed Bump
+tile.furenikusroads.speed_bump.9.name=Standard-Asphalt-Bodenschwelle
+
+# en: Sidewalk (Brick)
+tile.furenikusroads.street_block_a.0.name=Gehweg (Ziegel)
+
+# en: Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_a.1.name=Gehweg (Kreuzziegel)
+
+# en: Tan Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_a.10.name=Hellbrauner Gehweg (kleine Platten)
+
+# en: Tan Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_a.11.name=Hellbrauner Gehweg (mittlere Platte)
+
+# en: Tan Sidewalk (Large Tile)
+tile.furenikusroads.street_block_a.12.name=Hellbrauner Gehweg (große Platte)
+
+# en: Tan Sidewalk (Large Brick)
+tile.furenikusroads.street_block_a.13.name=Hellbrauner Gehweg (großer Ziegel)
+
+# en: Tan Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_a.14.name=Hellbrauner Gehweg (waagerechte Platte)
+
+# en: Tan Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_a.15.name=Hellbrauner Gehweg (senkrechte Platte)
+
+# en: Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_a.2.name=Gehweg (kleine Platten)
+
+# en: Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_a.3.name=Gehweg (mittlere Platte)
+
+# en: Sidewalk (Large Tile)
+tile.furenikusroads.street_block_a.4.name=Gehweg (große Platte)
+
+# en: Sidewalk (Large Brick)
+tile.furenikusroads.street_block_a.5.name=Gehweg (großer Ziegel)
+
+# en: Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_a.6.name=Gehweg (waagerechte Platte)
+
+# en: Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_a.7.name=Gehweg (senkrechte Platte)
+
+# en: Tan Sidewalk (Brick)
+tile.furenikusroads.street_block_a.8.name=Hellbrauner Gehweg (Ziegel)
+
+# en: Tan Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_a.9.name=Hellbrauner Gehweg (Kreuzziegel)
+
+# en: Clean Sidewalk (Brick)
+tile.furenikusroads.street_block_b.0.name=Sauberer Gehweg (Ziegel)
+
+# en: Clean Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_b.1.name=Sauberer Gehweg (Kreuzziegel)
+
+# en: Dark Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_b.10.name=Dunkler Gehweg (kleine Platten)
+
+# en: Dark Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_b.11.name=Dunkler Gehweg (mittlere Platte)
+
+# en: Dark Sidewalk (Large Tile)
+tile.furenikusroads.street_block_b.12.name=Dunkler Gehweg (große Platte)
+
+# en: Dark Sidewalk (Large Brick)
+tile.furenikusroads.street_block_b.13.name=Dunkler Gehweg (großer Ziegel)
+
+# en: Dark Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_b.14.name=Dunkler Gehweg (waagerechte Platte)
+
+# en: Dark Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_b.15.name=Dunkler Gehweg (senkrechte Platte)
+
+# en: Clean Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_b.2.name=Sauberer Gehweg (kleine Platten)
+
+# en: Clean Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_b.3.name=Sauberer Gehweg (mittlere Platte)
+
+# en: Clean Sidewalk (Large Tile)
+tile.furenikusroads.street_block_b.4.name=Sauberer Gehweg (große Platte)
+
+# en: Clean Sidewalk (Large Brick)
+tile.furenikusroads.street_block_b.5.name=Sauberer Gehweg (großer Ziegel)
+
+# en: Clean Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_b.6.name=Sauberer Gehweg (waagerechte Platte)
+
+# en: Clean Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_b.7.name=Sauberer Gehweg (senkrechte Platte)
+
+# en: Dark Sidewalk (Brick)
+tile.furenikusroads.street_block_b.8.name=Dunkler Gehweg (Ziegel)
+
+# en: Dark Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_b.9.name=Dunkler Gehweg (Kreuzziegel)
+
+# en: Street Light
+tile.furenikusroads.street_light_1.name=Straßenlaterne
+
+# en: Street Light (Long)
+tile.furenikusroads.street_light_2.name=Straßenlaterne (lang)
+
+# en: Street Light
+tile.furenikusroads.street_light_3.name=Straßenlaterne
+
+# en: Street Light (Long)
+tile.furenikusroads.street_light_4.name=Straßenlaterne (lang)
+
+# en: Street Light (Slant)
+tile.furenikusroads.street_light_5.name=Straßenlaterne (schräg)
+
+# en: Street Light (Slant)
+tile.furenikusroads.street_light_6.name=Straßenlaterne (schräg)
+
+# en: Tactile Sidewalk
+tile.furenikusroads.tactile_crossing_bumps.name=Taktiler Gehweg
+
+# en: Tar Distiller
+tile.furenikusroads.tar_distiller.name=Teerdestille
+
+# en: Electric Tar Distiller
+tile.furenikusroads.tar_distiller_electric.name=Elektrische Teerdestille
+
+# en: Tar
+tile.furenikusroads.tar_fluid.name=Teer
+
+# en: Tarmac Cutter
+tile.furenikusroads.tarmac_cutter.name=Asphaltschneider
+
+# en: Electric Tarmac Cutter
+tile.furenikusroads.tarmac_cutter_electric.name=Elektrischer Asphaltschneider
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.0.name=Beton-Radstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.1.name=Beton-Radstopper
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.10.name=Gelber Radstopper
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.11.name=Gelber Radstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.12.name=Schwarzer Radstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.13.name=Schwarzer Radstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.14.name=Schwarzer Radstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.15.name=Schwarzer Radstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.2.name=Beton-Radstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.3.name=Beton-Radstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.4.name=Beton-Radstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.5.name=Beton-Radstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.6.name=Beton-Radstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.7.name=Beton-Radstopper
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.8.name=Gelber Radstopper
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.9.name=Gelber Radstopper
+
+# en: Arrow (Forward)
+tile.furenikusroads.white_arrow.0.name=Pfeil (geradeaus)
+
+# en: Arrow (Side)
+tile.furenikusroads.white_arrow.4.name=Pfeil (seitlich)
+
+# en: Arrow (Diagonal)
+tile.furenikusroads.white_arrow_diagonal.0.name=Pfeil (diagonal)
+
+# en: Arrow (Diagonal Line)
+tile.furenikusroads.white_arrow_diagonal.4.name=Pfeil (diagonale Linie)
+
+# en: Arrow (Line)
+tile.furenikusroads.white_arrow_line.0.name=Pfeil (Linie)
+
+# en: Prefab Text: Bike (Small)
+tile.furenikusroads.white_bike.0.name=Fertigtext „BIKE“ (klein)
+
+# en: Prefab Text: Bike (Large)
+tile.furenikusroads.white_bike.4.name=Fertigtext „BIKE“ (groß)
+
+# en: Bike Icon (Small)
+tile.furenikusroads.white_bike_icon.0.name=Fahrradsymbol (klein)
+
+# en: Bike Icon (Large)
+tile.furenikusroads.white_bike_icon.4.name=Fahrradsymbol (groß)
+
+# en: Prefab Text: Bus (Small)
+tile.furenikusroads.white_bus.0.name=Fertigtext „BUS“ (klein)
+
+# en: Prefab Text: Bus (Large)
+tile.furenikusroads.white_bus.4.name=Fertigtext „BUS“ (groß)
+
+# en: Chevron Icon
+tile.furenikusroads.white_chevron.0.name=Winkelsymbol
+
+# en: Chevron (Left)
+tile.furenikusroads.white_chevron_left_a.0.name=Winkel (links)
+
+# en: Chevron (Left, Thin)
+tile.furenikusroads.white_chevron_left_a_thin.0.name=Winkel (links, dünn)
+
+# en: Chevron (Mid)
+tile.furenikusroads.white_chevron_mid.0.name=Winkel (Mitte)
+
+# en: Chevron (Mid, Thin)
+tile.furenikusroads.white_chevron_mid.12.name=Winkel (Mitte, dünn)
+
+# en: Chevron (Mid)
+tile.furenikusroads.white_chevron_mid.4.name=Winkel (Mitte)
+
+# en: Chevron (Mid, Thin)
+tile.furenikusroads.white_chevron_mid.8.name=Winkel (Mitte, dünn)
+
+# en: Central Divider (Half, Left)
+tile.furenikusroads.white_chevron_mid_left.0.name=Mittelstreifen (halb, links)
+
+# en: Central Divider (Half, Left, Thin)
+tile.furenikusroads.white_chevron_mid_left.12.name=Mittelstreifen (halb, links, dünn)
+
+# en: Central Divider (Half, Left)
+tile.furenikusroads.white_chevron_mid_left.4.name=Mittelstreifen (halb, links)
+
+# en: Central Divider (Half, Left, Thin)
+tile.furenikusroads.white_chevron_mid_left.8.name=Mittelstreifen (halb, links, dünn)
+
+# en: Central Divider (Half, Right)
+tile.furenikusroads.white_chevron_mid_right.0.name=Mittelstreifen (halb, rechts)
+
+# en: Central Divider (Half, Right, Thin)
+tile.furenikusroads.white_chevron_mid_right.12.name=Mittelstreifen (halb, rechts, dünn)
+
+# en: Central Divider (Half, Right)
+tile.furenikusroads.white_chevron_mid_right.4.name=Mittelstreifen (halb, rechts)
+
+# en: Central Divider (Half, Right, Thin)
+tile.furenikusroads.white_chevron_mid_right.8.name=Mittelstreifen (halb, rechts, dünn)
+
+# en: Chevron (Right)
+tile.furenikusroads.white_chevron_right_a.0.name=Winkel (rechts)
+
+# en: Chevron (Right, Thin)
+tile.furenikusroads.white_chevron_right_a_thin.0.name=Winkel (rechts, dünn)
+
+# en: Central Divider (Full)
+tile.furenikusroads.white_chevron_side_line.0.name=Mittelstreifen (ganz)
+
+# en: Prefab Text: City (Small)
+tile.furenikusroads.white_city.0.name=Fertigtext „CITY“ (klein)
+
+# en: Prefab Text: City (Large)
+tile.furenikusroads.white_city.4.name=Fertigtext „CITY“ (groß)
+
+# en: Prefab Text: Clear (Small)
+tile.furenikusroads.white_clear.0.name=Fertigtext „CLEAR“ (klein)
+
+# en: Prefab Text: Clear (Large)
+tile.furenikusroads.white_clear.4.name=Fertigtext „CLEAR“ (groß)
+
+# en: Crosswalk
+tile.furenikusroads.white_crossing_paint.0.name=Zebrastreifen
+
+# en: Prefab Text: C'tre (Small)
+tile.furenikusroads.white_ctre.0.name=Fertigtext „C'TRE“ (klein)
+
+# en: Prefab Text: C'tre (Large)
+tile.furenikusroads.white_ctre.4.name=Fertigtext „C'TRE“ (groß)
+
+# en: Prefab Text: Entry (Small)
+tile.furenikusroads.white_entry.0.name=Fertigtext „ENTRY“ (klein)
+
+# en: Prefab Text: Entry (Large)
+tile.furenikusroads.white_entry.4.name=Fertigtext „ENTRY“ (groß)
+
+# en: Give Way Icon
+tile.furenikusroads.white_give_way.0.name=Symbol Vorfahrt gewähren
+
+# en: Junction Enter Right
+tile.furenikusroads.white_junction_a.0.name=Einmündung rechts hinein
+
+# en: Junction Exit Left
+tile.furenikusroads.white_junction_a.4.name=Einmündung links hinaus
+
+# en: Junction Enter Right Mid
+tile.furenikusroads.white_junction_a.8.name=Einmündung rechts hinein (Mitte)
+
+# en: Junction Enter Left
+tile.furenikusroads.white_junction_b.0.name=Einmündung links hinein
+
+# en: Junction Exit Right
+tile.furenikusroads.white_junction_b.4.name=Einmündung rechts hinaus
+
+# en: Junction Enter Left Mid
+tile.furenikusroads.white_junction_b.8.name=Einmündung links hinein (Mitte)
+
+# en: Filter Lane (Left)
+tile.furenikusroads.white_junction_filter_left.0.name=Abbiegespur (links)
+
+# en: Filter Lane (Left, Hidden)
+tile.furenikusroads.white_junction_filter_left_empty.0.name=Abbiegespur (links, verdeckt)
+
+# en: Filter Lane (Left, Thin)
+tile.furenikusroads.white_junction_filter_left_thin.0.name=Abbiegespur (links, dünn)
+
+# en: Filter Lane (Right)
+tile.furenikusroads.white_junction_filter_right.0.name=Abbiegespur (rechts)
+
+# en: Filter Lane (Right, Hidden)
+tile.furenikusroads.white_junction_filter_right_empty.0.name=Abbiegespur (rechts, verdeckt)
+
+# en: Filter Lane (Right, Thin)
+tile.furenikusroads.white_junction_filter_right_thin.0.name=Abbiegespur (rechts, dünn)
+
+# en: Junction Fork (Chevron)
+tile.furenikusroads.white_junction_fork_chevron_mid.0.name=Gabelung (Winkel)
+
+# en: Junction Fork (Chevron, Thin)
+tile.furenikusroads.white_junction_fork_chevron_mid_thin.0.name=Gabelung (Winkel, dünn)
+
+# en: Junction Fork
+tile.furenikusroads.white_junction_fork_mid.0.name=Gabelung
+
+# en: Junction Fork (Thin)
+tile.furenikusroads.white_junction_fork_mid_thin.0.name=Gabelung (dünn)
+
+# en: Thin Mid Line to Thick Filter Line L
+tile.furenikusroads.white_junction_mid_line_connection.0.name=Dünne Mittellinie zu dicker Abbiegelinie L
+
+# en: Thick Mid Line to Thick Filter Line R
+tile.furenikusroads.white_junction_mid_line_connection.12.name=Dicke Mittellinie zu dicker Abbiegelinie R
+
+# en: Thin Mid Line to Thick Filter Line R
+tile.furenikusroads.white_junction_mid_line_connection.4.name=Dünne Mittellinie zu dicker Abbiegelinie R
+
+# en: Thick Mid Line to Thick Filter Line R
+tile.furenikusroads.white_junction_mid_line_connection.8.name=Dicke Mittellinie zu dicker Abbiegelinie R
+
+# en: Filter Lane Thin->Thick L Back Continuous
+tile.furenikusroads.white_junction_side_line_connection.0.name=Abbiegespur dünn->dick L hinten durchgehend
+
+# en: Filter Lane Thin->Thick L Forward
+tile.furenikusroads.white_junction_side_line_connection.12.name=Abbiegespur dünn->dick L vorn
+
+# en: Filter Lane Thin->Thick L Back
+tile.furenikusroads.white_junction_side_line_connection.4.name=Abbiegespur dünn->dick L hinten
+
+# en: Filter Lane Thin->Thick L Forward Continuous
+tile.furenikusroads.white_junction_side_line_connection.8.name=Abbiegespur dünn->dick L vorn durchgehend
+
+# en: Filter Lane Thick->Thick L Back Continuous
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.0.name=Abbiegespur dick->dick L hinten durchgehend
+
+# en: Filter Lane Thick->Thick L Forward
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.12.name=Abbiegespur dick->dick L vorn
+
+# en: Filter Lane Thick->Thick L Back
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.4.name=Abbiegespur dick->dick L hinten
+
+# en: Filter Lane Thick->Thick L Forward Continuous
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.8.name=Abbiegespur dick->dick L vorn durchgehend
+
+# en: Filter Lane Thin->Thin L Back Continuous
+tile.furenikusroads.white_junction_side_line_connection_thin.0.name=Abbiegespur dünn->dünn L hinten durchgehend
+
+# en: Filter Lane Thin->Thin L Forward
+tile.furenikusroads.white_junction_side_line_connection_thin.12.name=Abbiegespur dünn->dünn L vorn
+
+# en: Filter Lane Thin->Thin L Back
+tile.furenikusroads.white_junction_side_line_connection_thin.4.name=Abbiegespur dünn->dünn L hinten
+
+# en: Filter Lane Thin->Thin L Forward Continuous
+tile.furenikusroads.white_junction_side_line_connection_thin.8.name=Abbiegespur dünn->dünn L vorn durchgehend
+
+# en: Prefab Text: Keep (Small)
+tile.furenikusroads.white_keep.0.name=Fertigtext „KEEP“ (klein)
+
+# en: Prefab Text: Keep (Large)
+tile.furenikusroads.white_keep.4.name=Fertigtext „KEEP“ (groß)
+
+# en: Prefab Text: Lane (Small)
+tile.furenikusroads.white_lane.0.name=Fertigtext „LANE“ (klein)
+
+# en: Prefab Text: Lane (Large)
+tile.furenikusroads.white_lane.4.name=Fertigtext „LANE“ (groß)
+
+# en: Prefab Text: Left (Small)
+tile.furenikusroads.white_left.0.name=Fertigtext „LEFT“ (klein)
+
+# en: Prefab Text: Left (Large)
+tile.furenikusroads.white_left.4.name=Fertigtext „LEFT“ (groß)
+
+# en: Merge Arrow Icon
+tile.furenikusroads.white_merge_arrow.0.name=Einfädelpfeil
+
+# en: Prefab Text: No (Small)
+tile.furenikusroads.white_no.0.name=Fertigtext „NO“ (klein)
+
+# en: Prefab Text: No (Large)
+tile.furenikusroads.white_no.4.name=Fertigtext „NO“ (groß)
+
+# en: Prefab Text: Only (Small)
+tile.furenikusroads.white_only.0.name=Fertigtext „ONLY“ (klein)
+
+# en: Prefab Text: Only (Large)
+tile.furenikusroads.white_only.4.name=Fertigtext „ONLY“ (groß)
+
+# en: Pedestrian Icon
+tile.furenikusroads.white_pedestrian.0.name=Fußgängersymbol
+
+# en: Prefab Text: Right (Small)
+tile.furenikusroads.white_right.0.name=Fertigtext „RIGHT“ (klein)
+
+# en: Prefab Text: Right (Large)
+tile.furenikusroads.white_right.4.name=Fertigtext „RIGHT“ (groß)
+
+# en: Prefab Text: Slow (Small)
+tile.furenikusroads.white_slow.0.name=Fertigtext „SLOW“ (klein)
+
+# en: Prefab Text: Slow (Large)
+tile.furenikusroads.white_slow.4.name=Fertigtext „SLOW“ (groß)
+
+# en: Prefab Text: Stop (Small)
+tile.furenikusroads.white_stop.0.name=Fertigtext „STOP“ (klein)
+
+# en: Prefab Text: Stop (Large)
+tile.furenikusroads.white_stop.4.name=Fertigtext „STOP“ (groß)
+
+# en: Prefab Text: Taxi (Small)
+tile.furenikusroads.white_taxi.0.name=Fertigtext „TAXI“ (klein)
+
+# en: Prefab Text: Taxi (Large)
+tile.furenikusroads.white_taxi.4.name=Fertigtext „TAXI“ (groß)
+
+# en: Prefab Text: Town (Small)
+tile.furenikusroads.white_town.0.name=Fertigtext „TOWN“ (klein)
+
+# en: Prefab Text: Town (Large)
+tile.furenikusroads.white_town.4.name=Fertigtext „TOWN“ (groß)
+
+# en: Prefab Text: Turn (Small)
+tile.furenikusroads.white_turn.0.name=Fertigtext „TURN“ (klein)
+
+# en: Prefab Text: Turn (Large)
+tile.furenikusroads.white_turn.4.name=Fertigtext „TURN“ (groß)
+
+# en: Handicapped Icon
+tile.furenikusroads.white_wheelchair_icon.0.name=Rollstuhlsymbol
+
+# en: §eChevron (Left)
+tile.furenikusroads.yellow_chevron_left_a.name=§eWinkel (links)
+
+# en: §eChevron (Left, Thin)
+tile.furenikusroads.yellow_chevron_left_a_thin.name=§eWinkel (links, dünn)
+
+# en: §eChevron (Right)
+tile.furenikusroads.yellow_chevron_right_a.name=§eWinkel (rechts)
+
+# en: §eChevron (Right, Thin)
+tile.furenikusroads.yellow_chevron_right_a_thin.name=§eWinkel (rechts, dünn)
+
+# en: §eCentral Divider (Full)
+tile.furenikusroads.yellow_chevron_side_line.name=§eMittelstreifen (ganz)
+
+# en: §eFilter Lane (Left)
+tile.furenikusroads.yellow_junction_filter_left.name=§eAbbiegespur (links)
+
+# en: §eFilter Lane (Left, Hidden)
+tile.furenikusroads.yellow_junction_filter_left_empty.name=§eAbbiegespur (links, verdeckt)
+
+# en: §eFilter Lane (Left, Thin)
+tile.furenikusroads.yellow_junction_filter_left_thin.name=§eAbbiegespur (links, dünn)
+
+# en: §eFilter Lane (Right)
+tile.furenikusroads.yellow_junction_filter_right.name=§eAbbiegespur (rechts)
+
+# en: §eFilter Lane (Right, Hidden)
+tile.furenikusroads.yellow_junction_filter_right_empty.name=§eAbbiegespur (rechts, verdeckt)
+
+# en: §eFilter Lane (Right, Thin)
+tile.furenikusroads.yellow_junction_filter_right_thin.name=§eAbbiegespur (rechts, dünn)

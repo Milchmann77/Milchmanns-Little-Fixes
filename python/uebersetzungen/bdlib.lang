@@ -1,0 +1,64 @@
+# bdlib (bdlib-1.14.3.12-mc1.12.2.jar)
+
+# en: Disabled
+bdlib.multiblock.disabled=Aus
+
+# en: Bottom
+bdlib.multiblock.face.down=Unten
+
+# en: East
+bdlib.multiblock.face.east=Osten
+
+# en: North
+bdlib.multiblock.face.north=Norden
+
+# en: South
+bdlib.multiblock.face.south=Süden
+
+# en: Top
+bdlib.multiblock.face.up=Oben
+
+# en: West
+bdlib.multiblock.face.west=Westen
+
+# en: This machine is incomplete, it requires at least:
+bdlib.multiblock.incomplete=Diese Maschine ist unvollständig, sie braucht mindestens:
+
+# en: Not connected to a valid machine
+bdlib.multiblock.notconnected=Nicht mit einer gültigen Maschine verbunden
+
+# en: Possible modules:
+bdlib.multiblock.tip.controller=Mögliche Module:
+
+# en: Can be installed in:
+bdlib.multiblock.tip.module=Lässt sich einbauen in:
+
+# en:  * %s (up to %s)
+bdlib.multiblock.tip.module.max= * %s (bis zu %s)
+
+# en: Failed to save ore distribution dump: %s
+bdlib.oredistribution.error=Erzverteilung konnte nicht gespeichert werden: %s
+
+# en: Ore distribution dumped to %s
+bdlib.oredistribution.saved=Erzverteilung gespeichert in %s
+
+# en: Server may lag for a while
+bdlib.oredistribution.start2=Der Server kann eine Weile ruckeln
+
+# en: /oredistribution <radius> [<min height>] [<max height>] [--file]
+bdlib.oredistribution.usage=/oredistribution <radius> [<min height>] [<max height>] [--file]
+
+# en: %s Warning: %s has multiple variants generated:
+bdlib.oredistribution.warn=%s Achtung: Von %s entstehen mehrere Varianten:
+
+# en: Always ON
+bdlib.rsmode.always=Immer AN
+
+# en: Disabled
+bdlib.rsmode.never=Aus
+
+# en: Disable on redstone
+bdlib.rsmode.rs_off=Bei Redstone aus
+
+# en: Enable on redstone
+bdlib.rsmode.rs_on=Bei Redstone an

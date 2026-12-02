@@ -1,0 +1,106 @@
+# ichunutil (iChunUtil-1.12.2-7.2.2.jar)
+
+# en: Clear
+element.button.clear=Leeren
+
+# en: Block Entity
+entity.EntityBlock.name=Blockobjekt
+
+# en: These options affect the blocks in the mod.
+ichunutil.config.cat.block.comment=Diese Optionen betreffen die Blöcke der Mod.
+
+# en: Block
+ichunutil.config.cat.block.name=Block
+
+# en: Key Binds
+ichunutil.config.cat.keybind.name=Tastenbelegung
+
+# en: Compact Porkchop Block
+ichunutil.config.cat.module.compactPorkchop.name=Kompakter Koteletteblock
+
+# en: EULA settings.
+ichunutil.config.cat.module.eula.comment=EULA-Einstellungen.
+
+# en: EULA
+ichunutil.config.cat.module.eula.name=EULA
+
+# en: Head Model Tracking
+ichunutil.config.cat.module.headTracking.name=Kopfverfolgung des Modells
+
+# en: Patreon related configs.
+ichunutil.config.cat.module.patreon.comment=Einstellungen zu Patreon.
+
+# en: Patreon
+ichunutil.config.cat.module.patreon.name=Patreon
+
+# en: Update Checker
+ichunutil.config.cat.module.versionCheck.name=Update-Prüfung
+
+# en: World Portals related configs.
+ichunutil.config.cat.module.worldPortals.comment=Einstellungen zu World Portals.
+
+# en: World Portals
+ichunutil.config.cat.module.worldPortals.name=World Portals
+
+# en: iChunUtil Key Binds - Click Here
+ichunutil.config.controls.moreKeys=iChunUtil-Tastenbelegung – hier klicken
+
+# en: Setting key... Holding SHIFT/CTRL/ALT are optional
+ichunutil.config.gui.hitKeys=Taste festlegen … SHIFT/STRG/ALT halten ist optional
+
+# en: Options
+ichunutil.config.gui.options=Optionen
+
+# en: Set Integer Array
+ichunutil.config.gui.setIntArray=Ganzzahl-Array festlegen
+
+# en: Set Key Bind
+ichunutil.config.gui.setKeyBind=Tastenbelegung festlegen
+
+# en: Set Nested Integer Array
+ichunutil.config.gui.setNestedIntArray=Verschachteltes Ganzzahl-Array festlegen
+
+# en: Set String Array
+ichunutil.config.gui.setStringArray=Text-Array festlegen
+
+# en: Aggressive Head Tracking
+ichunutil.config.prop.aggressiveHeadTracking.name=Aggressive Kopfverfolgung
+
+# en: Enable the Compact Raw Porkchop block recipe?
+ichunutil.config.prop.enableCompactPorkchop.comment=Rezept für den kompakten rohen Koteletteblock aktivieren?
+
+# en: Allow Compact Raw Porkchop?
+ichunutil.config.prop.enableCompactPorkchop.name=Kompakten rohen Koteletteblock erlauben?
+
+# en: Enable Latched Renderer Spawn?
+ichunutil.config.prop.enableLatchedRendererSpawn.name=Verzögerte Renderer-Erzeugung aktivieren?
+
+# en: Enable Stencils?
+ichunutil.config.prop.enableStencils.name=Stencils aktivieren?
+
+# en: EULA acknowledged
+ichunutil.config.prop.eulaAcknowledged.name=EULA bestätigt
+
+# en: Enable Horse/Llama Easter Egg?
+ichunutil.config.prop.horseEasterEgg.name=Pferde-/Lama-Easter-Egg aktivieren?
+
+# en: Maximum Recursion
+ichunutil.config.prop.maxRecursion.name=Maximale Rekursion
+
+# en: Max Renders Per Frame
+ichunutil.config.prop.maxRendersPerTick.name=Max. Darstellungen pro Bild
+
+# en: Patron Reward Type
+ichunutil.config.prop.patronRewardType.name=Art der Patron-Belohnung
+
+# en: Render Distance (Chunks)
+ichunutil.config.prop.renderDistanceChunks.name=Sichtweite (Chunks)
+
+# en: Stencil Value
+ichunutil.config.prop.stencilValue.name=Stencil-Wert
+
+# en: By using iChunUtil
+ichunutil.eula.toast1=Mit der Nutzung von iChunUtil
+
+# en: you agree to its EULA
+ichunutil.eula.toast2=stimmst du dessen EULA zu

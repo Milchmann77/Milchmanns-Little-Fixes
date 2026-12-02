@@ -1,0 +1,115 @@
+# gendustry (gendustry-1.6.5.8-mc1.12.2.jar)
+
+# en: Derpious
+gendustry.bees.species.derpious=Derpious
+
+# en: Carbonization
+gendustry.chromosome.CARBONIZATION=Verkohlung
+
+# en: Cocoon
+gendustry.chromosome.COCOON=Kokon
+
+# en: Combustibility
+gendustry.chromosome.COMBUSTIBILITY=Brennbarkeit
+
+# en: Fireproof
+gendustry.chromosome.FIREPROOF=Feuerfest
+
+# en: Never Sleeps
+gendustry.chromosome.NEVER_SLEEPS=Schläft nie
+
+# en: Nocturnal
+gendustry.chromosome.NOCTURNAL=Nachtaktiv
+
+# en: pH tolerance
+gendustry.chromosome.PH_TOLERANCE=pH-Toleranz
+
+# en: Primary
+gendustry.chromosome.PRIMARY=Primär
+
+# en: Secondary
+gendustry.chromosome.SECONDARY=Sekundär
+
+# en: Stem
+gendustry.chromosome.STEM=Stängel
+
+# en: Tolerates Rain
+gendustry.chromosome.TOLERATES_RAIN=Verträgt Regen
+
+# en: Any Error
+gendustry.cover.error.any=Beliebiger Fehler
+
+# en: (Click cover with empty hand to change)
+gendustry.cover.error.hint=(Zum Ändern mit leerer Hand auf die Abdeckung klicken)
+
+# en: Will emit redstone signal if %s is detected
+gendustry.cover.error.message=Gibt ein Redstone-Signal, wenn %s erkannt wird
+
+# en: No Error
+gendustry.cover.error.none=Kein Fehler
+
+# en: Cover: %s
+gendustry.cover.label=Abdeckung: %s
+
+# en: Disabled
+gendustry.errorstate.disabled.description=Aus
+
+# en: The machine is disabled by it's configuration
+gendustry.errorstate.disabled.help=Die Maschine ist in ihrer Konfiguration abgeschaltet
+
+# en: No error
+gendustry.errorstate.ok=Kein Fehler
+
+# en: %s Items
+gendustry.label.items=%s Gegenstände
+
+# en: * Biome Override: %s
+gendustry.label.mod.biome=* Biom überschrieben: %s
+
+# en: Flower
+gendustry.label.sample.rootFlowers=Blume
+
+# en: <Press SHIFT for more info>
+gendustry.label.shift=<SHIFT drücken für mehr Infos>
+
+# en: Can be applied to a Flower
+gendustry.label.template.rootFlowers=Lässt sich auf eine Blume anwenden
+
+# en: Requires biome: %s
+gendustry.req.biome=Benötigt Biom: %s
+
+# en: Requires block: %s
+gendustry.req.block=Benötigt Block: %s
+
+# en: Special Requirements
+gendustry.req.message=Besondere Anforderungen
+
+# en: Ocean Emulation Upgrade
+gendustry.upgrades.ocean.name=Ozean-Emulations-Upgrade
+
+# en: Pollen Scrubber Upgrade
+gendustry.upgrades.scrubber.name=Pollenfilter-Upgrade
+
+# en: Winter Emulation Upgrade
+gendustry.upgrades.winter.name=Winter-Emulations-Upgrade
+
+# en: Error Sensor Cover
+item.gendustry.error_sensor_cover.name=Fehlersensor-Abdeckung
+
+# en: Hive Spawning Debugger
+item.gendustry.hive_spawn_debugger.name=Bienenstock-Debugger
+
+# en: Pollen Collection Kit
+item.gendustry.pollen_kit.name=Pollensammel-Set
+
+# en: Gendustry
+itemGroup.bdew.gendustry=Gendustry
+
+# en: Custom Beehives
+itemGroup.bdew.hives=Eigene Bienenstöcke
+
+# en: Genetic Samples
+itemGroup.bdew.samples=Genetische Proben
+
+# en: Genetic Templates
+itemGroup.bdew.templates=Genetische Vorlagen

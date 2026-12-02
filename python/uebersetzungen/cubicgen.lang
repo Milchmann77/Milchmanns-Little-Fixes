@@ -1,0 +1,304 @@
+# cubicgen (CubicWorldGen-1.12.2-0.0.152.0-SNAPSHOT-all.jar)
+
+# en: Actual height
+cubicgen.gui.cubicgen.actual_height=Tatsächliche Höhe
+
+# en: Add lake
+cubicgen.gui.cubicgen.add_lake=See hinzufügen
+
+# en: Add layer ^
+cubicgen.gui.cubicgen.add_layer=Schicht hinzufügen ^
+
+# en: Add ore
+cubicgen.gui.cubicgen.add_ore=Erz hinzufügen
+
+# en: Customize World Settings%nPage 4 of 4%nAdvanced settings
+cubicgen.gui.cubicgen.advanced_tab_title=Welteinstellungen anpassen%nSeite 4 von 4%nErweiterte Einstellungen
+
+# en: Biome
+cubicgen.gui.cubicgen.biome=Biom
+
+# en: Biome Size
+cubicgen.gui.cubicgen.biomeSize=Biomgröße
+
+# en: Preview biome offset
+cubicgen.gui.cubicgen.biome_offset=Biomversatz in der Vorschau
+
+# en: Preview biome size
+cubicgen.gui.cubicgen.biome_scale=Biomgröße in der Vorschau
+
+# en: Cancel
+cubicgen.gui.cubicgen.cancel=Abbrechen
+
+# en: Caves
+cubicgen.gui.cubicgen.caves=Höhlen
+
+# en: Delete
+cubicgen.gui.cubicgen.delete=Löschen
+
+# en: Factor
+cubicgen.gui.cubicgen.depth_noise_factor=Faktor
+
+# en: Depth noise:
+cubicgen.gui.cubicgen.depth_noise_group=Tiefenrauschen:
+
+# en: Octaves
+cubicgen.gui.cubicgen.depth_noise_octaves=Oktaven
+
+# en: Offset
+cubicgen.gui.cubicgen.depth_noise_offset=Versatz
+
+# en: Period X:
+cubicgen.gui.cubicgen.depth_noise_period_x=Periode X:
+
+# en: Period Z:
+cubicgen.gui.cubicgen.depth_noise_period_z=Periode Z:
+
+# en: Done
+cubicgen.gui.cubicgen.done=Fertig
+
+# en: Dungeon Count
+cubicgen.gui.cubicgen.dungeonCount=Anzahl Verliese
+
+# en: Dungeons
+cubicgen.gui.cubicgen.dungeons=Verliese
+
+# en: Expected base height
+cubicgen.gui.cubicgen.expected_base_height=Erwartete Grundhöhe
+
+# en: Expected height variation
+cubicgen.gui.cubicgen.expected_height_variation=Erwartete Höhenschwankung
+
+# en: Expected heights
+cubicgen.gui.cubicgen.expected_heights_group=Erwartete Höhen
+
+# en: From:
+cubicgen.gui.cubicgen.from=Von:
+
+# en: Factor
+cubicgen.gui.cubicgen.height_factor=Faktor
+
+# en: Height:
+cubicgen.gui.cubicgen.height_group=Höhe:
+
+# en: Offset
+cubicgen.gui.cubicgen.height_offset=Versatz
+
+# en: Height Std. Dev. Factor: %s%%%% (blocks: %s)
+cubicgen.gui.cubicgen.height_std_dev=Faktor Höhen-Standardabw.: %s%%%% (Blöcke: %s)
+
+# en: Factor
+cubicgen.gui.cubicgen.height_variation_factor_slider=Faktor
+
+# en: Height variation:
+cubicgen.gui.cubicgen.height_variation_group=Höhenschwankung:
+
+# en: Offset
+cubicgen.gui.cubicgen.height_variation_offset_slider=Versatz
+
+# en: Special
+cubicgen.gui.cubicgen.height_variation_special_factor_slider=Speziell
+
+# en: Factor
+cubicgen.gui.cubicgen.high_noise_factor=Faktor
+
+# en: High noise:
+cubicgen.gui.cubicgen.high_noise_group=Hohes Rauschen:
+
+# en: Octaves
+cubicgen.gui.cubicgen.high_noise_octaves=Oktaven
+
+# en: Offset
+cubicgen.gui.cubicgen.high_noise_offset=Versatz
+
+# en: Period X:
+cubicgen.gui.cubicgen.high_noise_period_x=Periode X:
+
+# en: Period Y:
+cubicgen.gui.cubicgen.high_noise_period_y=Periode Y:
+
+# en: Period Z:
+cubicgen.gui.cubicgen.high_noise_period_z=Periode Z:
+
+# en: Invert selection
+cubicgen.gui.cubicgen.invert_selection=Auswahl umkehren
+
+# en: Keep preview visible
+cubicgen.gui.cubicgen.keep_preview_visible=Vorschau sichtbar lassen
+
+# en: Customize World Settings%nPage 3 of 4%nLake settings
+cubicgen.gui.cubicgen.lake_tab_title=Welteinstellungen anpassen%nSeite 3 von 4%nSee-Einstellungen
+
+# en: Lake underground probability
+cubicgen.gui.cubicgen.lakes.main_probability=Wahrscheinlichkeit unterirdischer Seen
+
+# en: Lake surface probability
+cubicgen.gui.cubicgen.lakes.surface_probability=Wahrscheinlichkeit von Oberflächenseen
+
+# en: Lava Oceans
+cubicgen.gui.cubicgen.lavaOceans=Lavaozeane
+
+# en: Customize World Settings%nPage 1 of 1%nLayers
+cubicgen.gui.cubicgen.layers_title=Welteinstellungen anpassen%nSeite 1 von 1%nSchichten
+
+# en: Lock expected heights
+cubicgen.gui.cubicgen.lock_expected_heights=Erwartete Höhen sperren
+
+# en: Set period Z=X
+cubicgen.gui.cubicgen.lock_xz_together=Periode Z=X setzen
+
+# en: Factor
+cubicgen.gui.cubicgen.low_noise_factor=Faktor
+
+# en: Low noise:
+cubicgen.gui.cubicgen.low_noise_group=Niedriges Rauschen:
+
+# en: Octaves
+cubicgen.gui.cubicgen.low_noise_octaves=Oktaven
+
+# en: Offset
+cubicgen.gui.cubicgen.low_noise_offset=Versatz
+
+# en: Period X:
+cubicgen.gui.cubicgen.low_noise_period_x=Periode X:
+
+# en: Period Y:
+cubicgen.gui.cubicgen.low_noise_period_y=Periode Y:
+
+# en: Period Z:
+cubicgen.gui.cubicgen.low_noise_period_z=Periode Z:
+
+# en: Make flat edges
+cubicgen.gui.cubicgen.make_flat_edges=Flache Ränder erzeugen
+
+# en: Center of first belt: %s%%%% (blocks: %s)
+cubicgen.gui.cubicgen.mean_height=Mitte des ersten Gürtels: %s%%%% (Blöcke: %s)
+
+# en: Mineshafts*
+cubicgen.gui.cubicgen.mineshafts=Minen*
+
+# en: Next
+cubicgen.gui.cubicgen.next_page=Weiter
+
+# en: Ocean Monuments*
+cubicgen.gui.cubicgen.oceanMonuments=Ozeanmonumente*
+
+# en: Customize World Settings%nPage 2 of 4%nOre settings
+cubicgen.gui.cubicgen.ores_tab_title=Welteinstellungen anpassen%nSeite 2 von 4%nErz-Einstellungen
+
+# en: Presets
+cubicgen.gui.cubicgen.presets=Vorlagen
+
+# en: Cancel
+cubicgen.gui.cubicgen.presets.cancel=Abbrechen
+
+# en: Done
+cubicgen.gui.cubicgen.presets.done=Fertig
+
+# en: INVALID JSON
+cubicgen.gui.cubicgen.presets.invalid_json=UNGÜLTIGES JSON
+
+# en: (preview disabled)
+cubicgen.gui.cubicgen.preview_disabled=(Vorschau aus)
+
+# en: Show horizontal axis
+cubicgen.gui.cubicgen.preview_horizontal_axis=Waagerechte Achse zeigen
+
+# en: Previous
+cubicgen.gui.cubicgen.previous_page=Zurück
+
+# en: Ravines
+cubicgen.gui.cubicgen.ravines=Schluchten
+
+# en: Remove layer
+cubicgen.gui.cubicgen.remove_layer=Schicht entfernen
+
+# en: Reset
+cubicgen.gui.cubicgen.reset=Zurücksetzen
+
+# en: Reset view
+cubicgen.gui.cubicgen.reset_view=Ansicht zurücksetzen
+
+# en: River Size
+cubicgen.gui.cubicgen.riverSize=Flussgröße
+
+# en: Select all
+cubicgen.gui.cubicgen.select_all=Alle auswählen
+
+# en: Restrict to biomes...
+cubicgen.gui.cubicgen.select_biomes=Auf Biome beschränken …
+
+# en: Select biomes
+cubicgen.gui.cubicgen.select_biomes_label=Biome wählen
+
+# en: Select block
+cubicgen.gui.cubicgen.select_block=Block wählen
+
+# en: Factor
+cubicgen.gui.cubicgen.selector_noise_factor=Faktor
+
+# en: Selector noise:
+cubicgen.gui.cubicgen.selector_noise_group=Auswahlrauschen:
+
+# en: Octaves
+cubicgen.gui.cubicgen.selector_noise_octaves=Oktaven
+
+# en: Offset
+cubicgen.gui.cubicgen.selector_noise_offset=Versatz
+
+# en: Period X:
+cubicgen.gui.cubicgen.selector_noise_period_x=Periode X:
+
+# en: Period Y:
+cubicgen.gui.cubicgen.selector_noise_period_y=Periode Y:
+
+# en: Period Z:
+cubicgen.gui.cubicgen.selector_noise_period_z=Periode Z:
+
+# en: Show preview
+cubicgen.gui.cubicgen.show_preview=Vorschau zeigen
+
+# en: Height Spacing: %s%%%% (blocks: %s)
+cubicgen.gui.cubicgen.spacing_height=Höhenabstand: %s%%%% (Blöcke: %s)
+
+# en: Max. Probability:
+cubicgen.gui.cubicgen.spawn_maxprobability=Max. Wahrscheinlichkeit:
+
+# en: Probability:
+cubicgen.gui.cubicgen.spawn_probability=Wahrscheinlichkeit:
+
+# en: Height %s%%%% to %s%%%% (blocks: %s to %s)
+cubicgen.gui.cubicgen.spawn_range=Höhe %s%%%% bis %s%%%% (Blöcke: %s bis %s)
+
+# en: Spawn Size:
+cubicgen.gui.cubicgen.spawn_size=Adergröße:
+
+# en: Spawn Tries:
+cubicgen.gui.cubicgen.spawn_tries=Versuche je Chunk:
+
+# en: Strongholds
+cubicgen.gui.cubicgen.strongholds=Festungen
+
+# en: Temples*
+cubicgen.gui.cubicgen.temples=Tempel*
+
+# en: To (exclusively):
+cubicgen.gui.cubicgen.to_exclusively=Bis (ausschließlich):
+
+# en: Villages*
+cubicgen.gui.cubicgen.villages=Dörfer*
+
+# en: Ocean Level
+cubicgen.gui.cubicgen.water_level=Meeresspiegel
+
+# en: Woodland Mansions*
+cubicgen.gui.cubicgen.woodlandMansions=Waldanwesen*
+
+# en: Custom Cubic
+generator.CustomCubic=Angepasst kubisch
+
+# en: Flat Cubic
+generator.FlatCubic=Flach kubisch
+
+# en: Vanilla Cubic
+generator.VanillaCubic=Vanilla kubisch

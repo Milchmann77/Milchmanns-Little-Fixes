@@ -1,0 +1,28 @@
+# storagedrawers (StorageDrawers-1.12.2-5.4.2.jar)
+
+# en: Auto-converts compatible items
+item.storagedrawers.upgradeConversion.description=Wandelt passende Gegenstände automatisch um
+
+# en: Conversion Upgrade
+item.storagedrawers.upgradeConversion.name=Umwandlungs-Upgrade
+
+# en: Enable Quantity Display
+storageDrawers.config.prop.enableQuantifiableUpgrades=Mengenanzeige aktivieren
+
+# en: Quantity Visible by Default
+storagedrawers.config.prop.defaultQuantify=Menge standardmäßig sichtbar
+
+# en: Drawers display quantity numbers when placed.
+storagedrawers.config.prop.defaultQuantify.tooltip=Schubladen zeigen beim Platzieren die Menge an.
+
+# en: Enable Access Protection
+storagedrawers.config.prop.enablePersonalUpgrades=Zugriffsschutz aktivieren
+
+# en: Invert Hand
+storagedrawers.config.prop.invertClick=Hand umkehren
+
+# en: Inverts left and right click behavior.
+storagedrawers.config.prop.invertClick.tooltip=Vertauscht Links- und Rechtsklick.
+
+# en: Keep Contents on Break
+storagedrawers.config.prop.keepContentsOnBreak=Inhalt beim Abbauen behalten

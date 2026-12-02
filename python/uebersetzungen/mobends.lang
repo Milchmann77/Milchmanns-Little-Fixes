@@ -1,0 +1,109 @@
+# mobends (MoBends_1.12.2-1.2.1-19.12.21.jar)
+
+# en: Item attack classifications
+mobends.config.item_attack_classifications=Angriffsklassen der Gegenstände
+
+# en: A list of "item=classification" mappings.
+mobends.config.item_attack_classifications.tooltip=Eine Liste von "item=classification"-Zuordnungen.
+
+# en: Item use classifications
+mobends.config.item_use_classifications=Benutzungsklassen der Gegenstände
+
+# en: A list of "item=classification" mappings.
+mobends.config.item_use_classifications.tooltip=Eine Liste von "item=classification"-Zuordnungen.
+
+# en: Keep armor as vanilla
+mobends.config.keep_armor_as_vanilla=Rüstung wie in Vanilla lassen
+
+# en: Keep entity as vanilla
+mobends.config.keep_entity_as_vanilla=Kreatur wie in Vanilla lassen
+
+# en: Perform Spin Attack
+mobends.config.perform_spin_attack=Wirbelangriff ausführen
+
+# en: Show Arrow Trails
+mobends.config.show_arrow_trails=Pfeilspuren zeigen
+
+# en: If true, arrow trails will be shown
+mobends.config.show_arrow_trails.tooltip=Wenn an, werden Pfeilspuren gezeigt
+
+# en: Show Sword Trails
+mobends.config.show_sword_trails=Schwertspuren zeigen
+
+# en: If true, sword trails will be shown
+mobends.config.show_sword_trails.tooltip=Wenn an, werden Schwertspuren gezeigt
+
+# en: Applied Packs
+mobends.gui.appliedpacks=Aktive Pakete
+
+# en: Apply
+mobends.gui.apply=Anwenden
+
+# en: Back
+mobends.gui.back=Zurück
+
+# en: Create a pack
+mobends.gui.createpack=Paket erstellen
+
+# en: Disable
+mobends.gui.disable=Abschalten
+
+# en: Do you want to discard changes?
+mobends.gui.discardchanges=Änderungen verwerfen?
+
+# en: Done
+mobends.gui.done=Fertig
+
+# en: Edit
+mobends.gui.edit=Bearbeiten
+
+# en: Animation editor not found
+mobends.gui.editornotfound=Animationseditor nicht gefunden
+
+# en: Get Editor
+mobends.gui.geteditor=Editor holen
+
+# en: Help
+mobends.gui.help=Hilfe
+
+# en: Local Packs
+mobends.gui.localpacks=Lokale Pakete
+
+# en: Warning: This server doesn't allow body scaling.
+mobends.gui.noscaleallowed=Achtung: Dieser Server erlaubt keine Körperskalierung.
+
+# en: Open packs folder
+mobends.gui.openpacksfolder=Paketordner öffnen
+
+# en: Packs
+mobends.gui.packs=Pakete
+
+# en: Public Packs
+mobends.gui.publicpacks=Öffentliche Pakete
+
+# en: Search...
+mobends.gui.search=Suchen …
+
+# en: customize
+mobends.gui.section.customize=anpassen
+
+# en: packs
+mobends.gui.section.packs=Pakete
+
+# en: settings
+mobends.gui.section.settings=Einstellungen
+
+# en: Select a pack
+mobends.gui.selectpack=Paket wählen
+
+# en: Settings
+mobends.gui.settings=Einstellungen
+
+# en: Unused Packs
+mobends.gui.unusedpacks=Ungenutzte Pakete
+
+# en: Use
+mobends.gui.use=Verwenden
+
+# en: Player
+mobends.player=Spieler

@@ -1,0 +1,88 @@
+# jeiintegration (jeiintegration_1.12.2-1.6.0.jar)
+
+# en: Default
+config.jeiintegration.default=Standard
+
+# en: Handler Settings
+config.jeiintegration.handlers=Handler-Einstellungen
+
+# en: Miscellaneous Settings
+config.jeiintegration.miscellaneous=Sonstige Einstellungen
+
+# en: JEI Integration Configuration
+config.jeiintegration.title=JEI-Integration – Konfiguration
+
+# en: Tooltip Settings
+config.jeiintegration.tooltips=Tooltip-Einstellungen
+
+# en: Burn Time Tooltip
+config.jeiintegration.tooltips.burnTimeTooltipMode=Tooltip Brenndauer
+
+# en: Configure the state of the burn time tooltip.
+config.jeiintegration.tooltips.burnTimeTooltipMode.comment=Legt fest, wann der Tooltip zur Brenndauer erscheint.
+
+# en: No tooltip defined. How ironic.
+config.jeiintegration.tooltips.comment=Kein Tooltip festgelegt. Wie ironisch.
+
+# en: Enables or disables showing you items' durability.
+config.jeiintegration.tooltips.durabilityToolTipMode.comment=Zeigt die Haltbarkeit von Gegenständen an oder nicht.
+
+# en: Durability Tooltip
+config.jeiintegration.tooltips.durabilityTooltipMode=Tooltip Haltbarkeit
+
+# en: Fluid Registry Info Tooltip
+config.jeiintegration.tooltips.fluidRegInfoTooltipMode=Tooltip Flüssigkeitsregister
+
+# en: Max Stack Size Tooltip
+config.jeiintegration.tooltips.maxStackSizeTooltipMode=Tooltip maximale Stapelgröße
+
+# en: Metadata Tooltip
+config.jeiintegration.tooltips.metadataTooltipMode=Tooltip Metadaten
+
+# en: Configure the state of the metadata tooltip
+config.jeiintegration.tooltips.metadataTooltipMode.comment=Legt fest, wann der Tooltip zu den Metadaten erscheint
+
+# en: Ore Dictionary Entries Tooltip
+config.jeiintegration.tooltips.oreDictEntriesTooltipMode=Tooltip Erzwörterbuch-Einträge
+
+# en: Registry Name Tooltip
+config.jeiintegration.tooltips.registryNameTooltipMode=Tooltip Registry-Name
+
+# en: Configure the state of the registry name tooltip.
+config.jeiintegration.tooltips.registryNameTooltipMode.comment=Legt fest, wann der Tooltip zum Registry-Namen erscheint.
+
+# en: Unlocalized Name Tooltip
+config.jeiintegration.tooltips.unlocalizedNameTooltipMode=Tooltip unlokalisierter Name
+
+# en: Configure the state of the unlocalized name tooltip.
+config.jeiintegration.tooltips.unlocalizedNameTooltipMode.comment=Legt fest, wann der Tooltip zum unlokalisierten Namen erscheint.
+
+# en: Valid
+config.jeiintegration.valid=Gültig
+
+# en: Burn Time:
+tooltip.jeiintegration.burnTime=Brenndauer:
+
+# en: ticks
+tooltip.jeiintegration.burnTime.suffix=Ticks
+
+# en: Durability:
+tooltip.jeiintegration.durability=Haltbarkeit:
+
+# en: Max Stack Size:
+tooltip.jeiintegration.maxStackSize=Max. Stapelgröße:
+
+# en: Metadata:
+tooltip.jeiintegration.metadata=Metadaten:
+
+# en: NBT:
+tooltip.jeiintegration.nbtTagData=NBT:
+
+# en: Ore Dictionary Entries:
+tooltip.jeiintegration.oreDict=Erzwörterbuch-Einträge:
+
+# en: ID:
+tooltip.jeiintegration.registryName=ID:
+
+# en: Unloc. Name:
+tooltip.jeiintegration.unlocalizedName=Unlok. Name:

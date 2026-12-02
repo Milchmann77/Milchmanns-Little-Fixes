@@ -1,0 +1,37 @@
+# cubicchunks (CubicChunks-1.12.2-0.0.1301.0-SNAPSHOT-all.jar)
+
+# en: Cubic Chunks config has been reloaded
+cubicchunks.command.config.reload.done=Cubic-Chunks-Konfiguration neu geladen
+
+# en: Config option %s has been set to "%s"
+cubicchunks.command.config.set.done=Option %s auf "%s" gesetzt
+
+# en: Setting config option %s failed!
+cubicchunks.command.config.set.failed=Option %s konnte nicht gesetzt werden!
+
+# en: Changing config option %s requires world restart!
+cubicchunks.command.config.set.requires_restart=Die Änderung von %s braucht einen Neustart der Welt!
+
+# en: /cubicchunks config subcommand
+cubicchunks.command.usage.config=/cubicchunks config subcommand
+
+# en: /cubicchunks config reload
+cubicchunks.command.usage.config.reload=/cubicchunks config reload
+
+# en: /cubicchunks config set configOption value
+cubicchunks.command.usage.config.set=/cubicchunks config set configOption value
+
+# en: /cubicchunks config set %s value
+cubicchunks.command.usage.config.set_option=/cubicchunks config set %s value
+
+# en: /cubicchunks subcommand
+cubicchunks.command.usage.cubicchunks=/cubicchunks subcommand
+
+# en: Vertical Distance: %d cubes
+cubicchunks.gui.vertical_cube_load_distance=Senkrechte Entfernung: %d Würfel
+
+# en: CubicChunks: Default
+cubicchunks.gui.worldmenu.cc_default=CubicChunks: Standard
+
+# en: CubicChunks: No
+cubicchunks.gui.worldmenu.cc_disable=CubicChunks: Nein

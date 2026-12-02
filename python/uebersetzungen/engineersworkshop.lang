@@ -1,0 +1,106 @@
+# engineersworkshop (EngineersWorkshopReborn-1.12.2-1.0.9.40.jar)
+
+# en: Auto Crafter Upgrade
+engineersworkshop:upgrade.auto_crafter.name=Autocrafter-Upgrade
+
+# en: Enables auto transfer to and from the table
+engineersworkshop:upgrade.auto_transfer.description=Ermöglicht automatischen Transfer zum und vom Tisch
+
+# en: Auto Transfer Upgrade
+engineersworkshop:upgrade.auto_transfer.name=Auto-Transfer-Upgrade
+
+# en: Axe Upgrade
+engineersworkshop:upgrade.axe.name=Axt-Upgrade
+
+# en: Crafting component
+engineersworkshop:upgrade.blank.description=Crafting-Bauteil
+
+# en: Blank Upgrade
+engineersworkshop:upgrade.blank.name=Leeres Upgrade
+
+# en: Let idle components charge up for later
+engineersworkshop:upgrade.charged.description=Ungenutzte Bauteile laden für später auf
+
+# en: Charger Upgrade
+engineersworkshop:upgrade.charged.name=Lade-Upgrade
+
+# en: Improves the fuel efficiency of solid fuel types
+engineersworkshop:upgrade.efficiency.description=Verbessert die Effizienz fester Brennstoffe
+
+# en: Efficiency Upgrade
+engineersworkshop:upgrade.efficiency.name=Effizienz-Upgrade
+
+# en: EU Acceptor Upgrade
+engineersworkshop:upgrade.eu.name=EU-Empfänger-Upgrade
+
+# en: Enables transfer filters
+engineersworkshop:upgrade.filter.description=Ermöglicht Transferfilter
+
+# en: Filter Upgrade
+engineersworkshop:upgrade.filter.name=Filter-Upgrade
+
+# en: Decreases the time between fuel consummations
+engineersworkshop:upgrade.fuel_delay.description=Verkürzt die Zeit zwischen dem Verbrauch von Brennstoff
+
+# en: Fuel Burner Upgrade
+engineersworkshop:upgrade.fuel_delay.name=Brennstoff-Upgrade
+
+# en: Allows lava to be used as fuel
+engineersworkshop:upgrade.lava.description=Ermöglicht Lava als Brennstoff
+
+# en: Lava Power Upgrade
+engineersworkshop:upgrade.lava.name=Lava-Upgrade
+
+# en: Increases the max fuel capacities
+engineersworkshop:upgrade.max_power.description=Erhöht die maximale Brennstoffkapazität
+
+# en: Power Capacity Upgrade
+engineersworkshop:upgrade.max_power.name=Kapazitäts-Upgrade
+
+# en: Adds an input queue
+engineersworkshop:upgrade.queue.description=Fügt eine Eingangswarteschlange hinzu
+
+# en: Queuing Upgrade
+engineersworkshop:upgrade.queue.name=Warteschlangen-Upgrade
+
+# en: Allows RF to be used as fuel
+engineersworkshop:upgrade.rf.description=Ermöglicht RF als Brennstoff
+
+# en: RF Acceptor Upgrade
+engineersworkshop:upgrade.rf.name=RF-Empfänger-Upgrade
+
+# en: Allows sunlight to be used as fuel
+engineersworkshop:upgrade.solar.description=Ermöglicht Sonnenlicht als Brennstoff
+
+# en: Solar Power Upgrade
+engineersworkshop:upgrade.solar.name=Solar-Upgrade
+
+# en: Increase the production speed
+engineersworkshop:upgrade.speed.description=Erhöht die Produktionsgeschwindigkeit
+
+# en: Speed Upgrade
+engineersworkshop:upgrade.speed.name=Geschwindigkeits-Upgrade
+
+# en: Stacks up to %s
+engineersworkshop:upgrade.stackable=Stapelbar bis %s
+
+# en: Adds extra storage
+engineersworkshop:upgrade.storage.description=Fügt zusätzlichen Speicher hinzu
+
+# en: Storage Upgrade
+engineersworkshop:upgrade.storage.name=Speicher-Upgrade
+
+# en: Increases the automatic transfer capacities
+engineersworkshop:upgrade.transfer.description=Erhöht die automatischen Transfermengen
+
+# en: Transfer Capacity Upgrade
+engineersworkshop:upgrade.transfer.name=Transfermengen-Upgrade
+
+# en: Doesn't stack very well
+engineersworkshop:upgrade.unstackable=Lässt sich nicht gut stapeln
+
+# en: Engineer's Workshop
+itemGroup.engineersworkshop=Engineer's Workshop
+
+# en: Workshop Table
+tile.engineersworkshop:blockTable.name=Werkstatttisch

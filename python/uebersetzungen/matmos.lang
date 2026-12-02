@@ -1,0 +1,127 @@
+# matmos (matmos-1.12.2-36.0.1.jar)
+
+# en: Only %s (%d)
+mat.biome.biome=Nur %s (%d)
+
+# en: Disabled (use current biome)
+mat.biome.disabled=Aus (aktuelles Biom verwenden)
+
+# en: Override biome detection: %s
+mat.biome.override=Biomerkennung überschreiben: %s
+
+# en: Unnamed biome (%d)
+mat.biome.unamed=Unbenanntes Biom (%d)
+
+# en: Undefined biome (%d)
+mat.biome.undef=Undefiniertes Biom (%d)
+
+# en: No info.txt available.
+mat.expansion.noinfo=Keine info.txt vorhanden.
+
+# en: OFF
+mat.false=AUS
+
+# en: Create the minecraft/ folder first.
+mat.folders.mc=Erst den Ordner minecraft/ anlegen.
+
+# en: Create the sounds/ folder first.
+mat.folders.sounds=Erst den Ordner sounds/ anlegen.
+
+# en: File generated in %s
+mat.generator.done=Datei erzeugt in %s
+
+# en: §6Dev mode: Viewing §e§o%s (%s)
+mat.mode.dev=§6Entwicklermodus: Anzeige §e§o%s (%s)
+
+# en: Advanced options...
+mat.options.advanced=Erweiterte Optionen …
+
+# en: High-altitude ambiences
+mat.options.ambience.high=Höhenlagen-Klangkulissen
+
+# en: Low-altitude ambiences
+mat.options.ambience.low=Tieflagen-Klangkulissen
+
+# en: Close
+mat.options.close=Schließen
+
+# en: Deltas?
+mat.options.deltas=Deltas?
+
+# en: §6Dev/Editor mode
+mat.options.devmode=§6Entwickler-/Editormodus
+
+# en: Discard
+mat.options.discard=Verwerfen
+
+# en: Done
+mat.options.done=Fertig
+
+# en: Overrides...
+mat.options.editor=Überschreibungen …
+
+# en: §7Editor unavailable
+mat.options.editor.disabled=§7Editor nicht verfügbar
+
+# en: Next
+mat.options.next=Weiter
+
+# en: Open userconfig folder
+mat.options.openuserconfig=Ordner userconfig öffnen
+
+# en: §6Use in OSD
+mat.options.osd=§6Im OSD verwenden
+
+# en: Nothing to see here.
+mat.options.overridesection.nothing=Hier gibt es nichts zu sehen.
+
+# en: Other conditions
+mat.options.overridesection.other=Weitere Bedingungen
+
+# en: Conditions referring to player position
+mat.options.overridesection.pos=Bedingungen zur Spielerposition
+
+# en: Previous
+mat.options.prev=Zurück
+
+# en: Reload file
+mat.options.reload=Datei neu laden
+
+# en: Make sounds.json
+mat.options.sounds=sounds.json erzeugen
+
+# en: Start Enabled: OFF
+mat.options.start.false=Beim Start an: AUS
+
+# en: Start Enabled: ON
+mat.options.start.true=Beim Start an: AN
+
+# en: Global Volume Control: %d
+mat.options.volume=Gesamtlautstärke: %d
+
+# en: Minecraft base Ambient/Environment volume: %d
+mat.options.volume.ambient=Minecraft-Grundlautstärke Umgebung: %d
+
+# en: §7%dms
+mat.resources.lag=§7%d ms
+
+# en: Put the Resource Pack in the resourcepacks/ folder.
+mat.resources.none.2=Lege das Ressourcenpaket in den Ordner resourcepacks/.
+
+# en: Your MAtmos Resource Pack isn't enabled yet!
+mat.resources.off.1=Dein MAtmos-Ressourcenpaket ist noch nicht aktiviert!
+
+# en: MAtmos Advanced options
+mat.title.advanced=MAtmos – erweiterte Optionen
+
+# en: Condition overrides
+mat.title.conditionoverrides=Bedingungen überschreiben
+
+# en: §6Dev mode: On-screen Display
+mat.title.devmode.display=§6Entwicklermodus: Bildschirmanzeige
+
+# en: MAtmos Expansions
+mat.title.expansions=MAtmos-Erweiterungen
+
+# en: ON
+mat.true=AN

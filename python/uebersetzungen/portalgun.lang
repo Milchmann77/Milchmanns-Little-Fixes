@@ -1,0 +1,133 @@
+# portalgun (PortalGun-1.12.2-7.1.0.jar)
+
+# en: Portal Block
+block.portalgun.block.portal.name=Portalblock
+
+# en: Portal Projectile
+entity.EntityPortalProjectile.name=Portalgeschoss
+
+# en: Ender Pearl Dust
+item.portalgun.item.dustEnderPearl.name=Enderperlenstaub
+
+# en: Miniature Black Hole
+item.portalgun.item.miniatureBlackHole.name=Miniatur-Schwarzes-Loch
+
+# en: Portal Gun
+item.portalgun.item.portalgun.name=Portalkanone
+
+# en: Portal Gun Settings
+portalgun.config.cat.portalgun.name=Portalkanonen-Einstellungen
+
+# en: Portals Can Go Through Glass
+portalgun.config.prop.canFireThroughGlass.name=Portale gehen durch Glas
+
+# en: Portals Can Go Through Liquid
+portalgun.config.prop.canFireThroughLiquid.name=Portale gehen durch Flüssigkeiten
+
+# en: Portal Projectiles Can Chunk Load
+portalgun.config.prop.canPortalProjectilesChunkload.name=Portalgeschosse dürfen Chunks laden
+
+# en: Portals Can Be Resized When Created
+portalgun.config.prop.canPortalsResizeWhenCreated.name=Portale lassen sich beim Erzeugen in der Größe ändern
+
+# en: Entity Grab Weight Base
+portalgun.config.prop.entityGrabWeightBase.name=Grundgewicht beim Greifen von Kreaturen
+
+# en: Enable Portal Gun equip sound
+portalgun.config.prop.equipItemSound.name=Geräusch beim Ziehen der Portalkanone
+
+# en: Fancy Portals
+portalgun.config.prop.fancyPortals.name=Schöne Portale
+
+# en: Grab Key
+portalgun.config.prop.keyGrab.name=Greiftaste
+
+# en: Key to reset portals of your Portal Gun
+portalgun.config.prop.keyReset.comment=Taste zum Zurücksetzen der Portale deiner Portalkanone
+
+# en: Reset Portal Key
+portalgun.config.prop.keyReset.name=Taste: Portale zurücksetzen
+
+# en: Key to zoom and unzoom the Portal Gun
+portalgun.config.prop.keyZoom.comment=Taste zum Hinein- und Herauszoomen mit der Portalkanone
+
+# en: Zoom Key
+portalgun.config.prop.keyZoom.name=Zoomtaste
+
+# en: Maximum Portal Firing Distance
+portalgun.config.prop.maxShootDistance.name=Maximale Schussweite für Portale
+
+# en: Portal Gun Indicator Size
+portalgun.config.prop.portalgunIndicatorSize.name=Größe der Portalkanonen-Anzeige
+
+# en: See Through Portals
+portalgun.config.prop.seeThroughPortals.name=Durch Portale sehen
+
+# en: Channel: %s
+portalgun.info.channel=Kanal: %s
+
+# en: Global Portal Gun
+portalgun.info.global=Globale Portalkanone
+
+# en: Grab Strength: Errornous
+portalgun.info.grabStrength0=Greifkraft: Fehlerhaft
+
+# en: Grab Strength: Small Entities
+portalgun.info.grabStrength1=Greifkraft: kleine Kreaturen
+
+# en: Grab Strength: Blocks + Entities
+portalgun.info.grabStrength2=Greifkraft: Blöcke + Kreaturen
+
+# en: Grab Strength: Tile Entities + Large Entities
+portalgun.info.grabStrength3=Greifkraft: Blockobjekte + große Kreaturen
+
+# en: Grab Strength: Tile Entities + Very Large Entities
+portalgun.info.grabStrength4=Greifkraft: Blockobjekte + sehr große Kreaturen
+
+# en: Newly Crafted Portal Gun
+portalgun.info.newPortalGun=Neu hergestellte Portalkanone
+
+# en: %s's Portal Gun
+portalgun.info.owner=Portalkanone von %s
+
+# en: Size: %1$s x %2$s
+portalgun.info.size=Größe: %1$s x %2$s
+
+# en: Entering portal
+subtitles.portalgun.portal.portalenter=Portal wird betreten
+
+# en: Exiting portal
+subtitles.portalgun.portal.portalexit=Portal wird verlassen
+
+# en: Portal closing
+subtitles.portalgun.portal.portalfizzle=Portal schließt sich
+
+# en: Portal failing to place
+subtitles.portalgun.portal.portalinvalid=Portal kann nicht gesetzt werden
+
+# en: Portal opening
+subtitles.portalgun.portal.portalopen=Portal öffnet sich
+
+# en: Portal gun equipping
+subtitles.portalgun.portalgun.equip=Portalkanone wird gezogen
+
+# en: Portal gun firing
+subtitles.portalgun.portalgun.fire=Portalkanone feuert
+
+# en: Portal failing to place
+subtitles.portalgun.portalgun.invalidsurface=Portal kann nicht gesetzt werden
+
+# en: Portal gun resetting
+subtitles.portalgun.portalgun.reset=Portalkanone wird zurückgesetzt
+
+# en: Portal gun unable to lift
+subtitles.portalgun.portalgun.usefail=Portalkanone kann nicht heben
+
+# en: Portal gun humming
+subtitles.portalgun.portalgun.useloop=Portalkanone summt
+
+# en: Portal gun grabbing
+subtitles.portalgun.portalgun.usestart=Portalkanone greift
+
+# en: Portal gun releasing
+subtitles.portalgun.portalgun.usestop=Portalkanone lässt los

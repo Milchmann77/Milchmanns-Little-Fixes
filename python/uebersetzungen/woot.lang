@@ -1,0 +1,115 @@
+# woot (woot-1.12.2-1.4.11.jar)
+
+# en: Validating connected inputs
+chat.woot.validate.inputs=Verbundene Eingänge werden geprüft
+
+# en: Validating connected outputs
+chat.woot.validate.outputs=Verbundene Ausgänge werden geprüft
+
+# en: Mobs may drop their head when killed.
+enchantment.woot.headhunter.desc=Mobs lassen beim Tod vielleicht ihren Kopf fallen.
+
+# en: Can be cleared in a crafting table
+info.woot.endershard.3=Lässt sich in der Werkbank zurücksetzen
+
+# en: Validate exports
+info.woot.hammer.mode.validate_export=Exporte prüfen
+
+# en: Validate imports
+info.woot.hammer.mode.validate_import=Importe prüfen
+
+# en: Validate Tier I
+info.woot.hammer.mode.validate_t1=Stufe I prüfen
+
+# en: Validate Tier II
+info.woot.hammer.mode.validate_t2=Stufe II prüfen
+
+# en: Validate Tier III
+info.woot.hammer.mode.validate_t3=Stufe III prüfen
+
+# en: Validate Tier IV
+info.woot.hammer.mode.validate_t4=Stufe IV prüfen
+
+# en: Use on the Factory Heart
+info.woot.intern.0=Am Fabrikherz benutzen
+
+# en: The Intern
+item.woot.builder.name=Der Praktikant
+
+# en: Tier II Shard
+item.woot.shard.tier_ii.name=Splitter Stufe II
+
+# en: Tier III Shard
+item.woot.shard.tier_iii.name=Splitter Stufe III
+
+# en: Tier IV Shard
+item.woot.shard.tier_iv.name=Splitter Stufe IV
+
+# en: Ritual of the Cloned Soul
+ritual.woot.ritualClonedSoul=Ritual der geklonten Seele
+
+# en: Ritual of the Mechanical Altar
+ritual.woot.ritualLifeEssenceAltar=Ritual des mechanischen Altars
+
+# en: Ritual of the Sanguine Urn
+ritual.woot.ritualLifeEssenceTank=Ritual der blutroten Urne
+
+# en: Blood Magic Crystal I Upgrade
+tile.woot.upgradeb.bm_crystal_i.name=Blood-Magic-Kristall-Upgrade I
+
+# en: Blood Magic Crystal II Upgrade
+tile.woot.upgradeb.bm_crystal_ii.name=Blood-Magic-Kristall-Upgrade II
+
+# en: Blood Magic Crystal III Upgrade
+tile.woot.upgradeb.bm_crystal_iii.name=Blood-Magic-Kristall-Upgrade III
+
+# en: Blood Magic Life Essence Altar I Upgrade
+tile.woot.upgradeb.bm_le_altar_i.name=Blood-Magic-Lebensessenz-Altar-Upgrade I
+
+# en: Blood Magic Life Essence Altar II Upgrade
+tile.woot.upgradeb.bm_le_altar_ii.name=Blood-Magic-Lebensessenz-Altar-Upgrade II
+
+# en: Blood Magic Life Essence Altar III Upgrade
+tile.woot.upgradeb.bm_le_altar_iii.name=Blood-Magic-Lebensessenz-Altar-Upgrade III
+
+# en: Blood Magic Life Essence Tank I Upgrade
+tile.woot.upgradeb.bm_le_tank_i.name=Blood-Magic-Lebensessenz-Tank-Upgrade I
+
+# en: Blood Magic Life Essence Tank II Upgrade
+tile.woot.upgradeb.bm_le_tank_ii.name=Blood-Magic-Lebensessenz-Tank-Upgrade II
+
+# en: Blood Magic Life Essence Tank III Upgrade
+tile.woot.upgradeb.bm_le_tank_iii.name=Blood-Magic-Lebensessenz-Tank-Upgrade III
+
+# en: EvilCraft Blood Tank I Upgrade
+tile.woot.upgradeb.ec_blood_i.name=EvilCraft-Bluttank-Upgrade I
+
+# en: EvilCraft Blood Tank II Upgrade
+tile.woot.upgradeb.ec_blood_ii.name=EvilCraft-Bluttank-Upgrade II
+
+# en: EvilCraft Blood Tank III Upgrade
+tile.woot.upgradeb.ec_blood_iii.name=EvilCraft-Bluttank-Upgrade III
+
+# en: Blood Magic Altar %d: %dRF/tick, %d%% sacrifice
+ui.woot.bm_le_altar.desc=Blood-Magic-Altar %d: %d RF/Tick, %d%% Opfer
+
+# en: Decapitate %d: %dRF/tick, %d%% chance
+ui.woot.decapitate.desc=Enthaupten %d: %d RF/Tick, %d%% Chance
+
+# en: EvilCraft Blood %d: %dRF/tick, %d mBperHP
+ui.woot.ec_blood.desc=EvilCraft-Blut %d: %d RF/Tick, %d mB pro HP
+
+# en: Efficiency %d: %dRF/tick, %d power decrease
+ui.woot.efficiency.desc=Effizienz %d: %d RF/Tick, %d weniger Energie
+
+# en: Looting %d: %dRF/tick
+ui.woot.looting.desc=Plünderung %d: %d RF/Tick
+
+# en: Mass %d: %dRF/tick, %d mobs
+ui.woot.mass.desc=Masse %d: %d RF/Tick, %d Mobs
+
+# en: Rate %d: %dRF/tick, %d%% time decrease
+ui.woot.rate.desc=Tempo %d: %d RF/Tick, %d%% weniger Zeit
+
+# en: XP %d: %dRF/tick, %d%% generation
+ui.woot.xp.desc=EP %d: %d RF/Tick, %d%% Erzeugung

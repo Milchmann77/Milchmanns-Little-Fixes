@@ -1,0 +1,106 @@
+# littleframes (LittleFrames_NO_WATERMEDIA_by_Blake_v1.1.4_mc1.12.2.jar)
+
+# en: The maximum render distance (in blocks)
+config.littleframes.maxRenderDistance.comment=Die maximale Sichtweite (in Blöcken)
+
+# en: The maximum size (in blocks) for a frame
+config.littleframes.sizeLimitation.commment=Die maximale Größe (in Blöcken) eines Rahmens
+
+# en: Forbidden
+download.exception.forbidden=Verboten
+
+# en: Failed to parse GIF
+download.exception.gif=GIF konnte nicht gelesen werden
+
+# en: Could not download image
+download.exception.invalid=Bild konnte nicht heruntergeladen werden
+
+# en: Not found
+download.exception.notfound=Nicht gefunden
+
+# en: allways start again
+gui.creative_frame.allwaysstartagain=immer neu starten
+
+# en: both sides
+gui.creative_frame.bothSides=beide Seiten
+
+# en: brightness:
+gui.creative_frame.brightness=Helligkeit:
+
+# en: Customlinks setup in littleframes-client.json
+gui.creative_frame.customlinksinfo=Eigene Links in littleframes-client.json eingerichtet
+
+# en: distance:
+gui.creative_frame.distance=Entfernung:
+
+# en: flip (x-axis)
+gui.creative_frame.flipx=spiegeln (x-Achse)
+
+# en: flip (y-axis)
+gui.creative_frame.flipy=spiegeln (y-Achse)
+
+# en: loop
+gui.creative_frame.loop=Schleife
+
+# en: center (x)
+gui.creative_frame.posX.center=mittig (x)
+
+# en: left (x)
+gui.creative_frame.posX.left=links (x)
+
+# en: right (x)
+gui.creative_frame.posX.right=rechts (x)
+
+# en: bottom (y)
+gui.creative_frame.posY.bottom=unten (y)
+
+# en: center (y)
+gui.creative_frame.posY.center=mittig (y)
+
+# en: top (y)
+gui.creative_frame.posY.top=oben (y)
+
+# en: range (max)
+gui.creative_frame.range_max=Reichweite (max.)
+
+# en: range (min)
+gui.creative_frame.range_min=Reichweite (min.)
+
+# en: reload
+gui.creative_frame.reload=neu laden
+
+# en: Hold shift to reload all
+gui.creative_frame.reloadtooltip=Shift halten, um alle neu zu laden
+
+# en: save
+gui.creative_frame.save=speichern
+
+# en: transparency:
+gui.creative_frame.transparency=Transparenz:
+
+# en: visible frame
+gui.creative_frame.visibleFrame=sichtbarer Rahmen
+
+# en: volume:
+gui.creative_frame.volume=Lautstärke:
+
+# en: crop
+gui.little_frame.fitmode.CROP=zuschneiden
+
+# en: stretch
+gui.little_frame.fitmode.STRETCH=strecken
+
+# en: Remote Controller
+item.remote_control.name=Fernbedienung
+
+# en: URL not whitelisted, cannot save
+label.littleframes.not_whitelisted.name=URL nicht auf der Erlaubnisliste, kann nicht gespeichert werden
+
+# en: Warning: URL Whitelist not enabled
+label.littleframes.whitelist_warning.name=Achtung: URL-Erlaubnisliste nicht aktiviert
+
+# en: Little Frame NoClip
+structure.little_frame_noclip.name=Little Frame ohne Kollision
+
+# en: Creative Frame
+tile.creative_frame.name=Kreativ-Rahmen

@@ -1,0 +1,52 @@
+# torchmaster (torchmaster_1.12.2-1.8.5.0.jar)
+
+# en: Entities have been dumped to the log file.
+command.torchmaster.entity_dump.completed=Die Kreaturen wurden ins Protokoll geschrieben.
+
+# en: Torches have been dumped to the log file.
+command.torchmaster.torch_list.completed=Die Fackeln wurden ins Protokoll geschrieben.
+
+# en: Terrain Lighter
+container.torchmaster.terrain_lighter=Geländebeleuchter
+
+# en: No Redstone Signal
+gui.torchmaster.block.state.no_signal=Kein Redstone-Signal
+
+# en: The lantern will place lights everywhere
+gui.torchmaster.feral_flare_lantern.state.los_off.description=Die Laterne setzt überall Lichter
+
+# en: Line of Sight: §Cdisabled§r
+gui.torchmaster.feral_flare_lantern.state.los_off.short=Sichtlinie: §Caus§r
+
+# en: Line of Sight: §Aenabled§r
+gui.torchmaster.feral_flare_lantern.state.los_on.short=Sichtlinie: §Aan§r
+
+# en: Frozen Pearl
+item.torchmaster.frozen_pearl.name=Gefrorene Perle
+
+# en: Clears residual lights from a Feral Flare Lantern.
+item.torchmaster.frozen_pearl.tooltip=Entfernt übrige Lichter einer Wilden Leuchtlaterne.
+
+# en: TorchMaster
+itemGroup.torchmaster=TorchMaster
+
+# en: Dread Lamp
+tile.torchmaster.dread_lamp.name=Schreckenslampe
+
+# en: Feral Flare Lantern
+tile.torchmaster.feral_flare_lantern.name=Wilde Leuchtlaterne
+
+# en: Time left: %s.%s:%s:%s
+tile.torchmaster.mega_torch.lit.burntime_left=Restzeit: %s.%s:%s:%s
+
+# en: Mega Torch
+tile.torchmaster.mega_torch.lit.name=Megafackel
+
+# en: §2The torch is burning§r
+tile.torchmaster.mega_torch.torch_is_lit=§2Die Fackel brennt§r
+
+# en: Unlit Mega Torch
+tile.torchmaster.mega_torch.unlit.name=Unangezündete Megafackel
+
+# en: Terrain Lighter
+tile.torchmaster.terrain_lighter.name=Geländebeleuchter

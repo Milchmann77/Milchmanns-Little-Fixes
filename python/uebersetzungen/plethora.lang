@@ -1,0 +1,136 @@
+# plethora (plethora-1.12.2-1.2.3.jar)
+
+# en: A Frickin' laser
+entity.plethora.plethora:laser.name=Ein verdammter Laser
+
+# en: Minecart computer
+entity.plethora.plethora:minecartComputer.name=Lorencomputer
+
+# en: A Frickin' laser
+entity.plethora:laser.name=Ein verdammter Laser
+
+# en: Blacklisted modules
+gui.config.plethora.blacklist.blacklistModules=Gesperrte Module
+
+# en: Blacklisted pocket modules
+gui.config.plethora.blacklist.blacklistModulesPocket=Gesperrte Taschenmodule
+
+# en: Blacklisted tile modules
+gui.config.plethora.blacklist.blacklistModulesTile=Gesperrte Block-Module
+
+# en: Blacklisted turtle modules
+gui.config.plethora.blacklist.blacklistModulesTurtle=Gesperrte Turtle-Module
+
+# en: Blacklisted vehicle modules
+gui.config.plethora.blacklist.blacklistModulesVehicle=Gesperrte Fahrzeugmodule
+
+# en: Chat recorder
+gui.config.plethora.chat=Chat-Rekorder
+
+# en: Allow binding
+gui.config.plethora.chat.allowBinding=Bindung erlauben
+
+# en: Allow format codes
+gui.config.plethora.chat.allowFormatting=Formatcodes erlauben
+
+# en: Allow mobs in chat
+gui.config.plethora.chat.allowMobs=Mobs im Chat erlauben
+
+# en: Allow offline players in chat
+gui.config.plethora.chat.allowOffline=Offline-Spieler im Chat erlauben
+
+# en: Maximum length
+gui.config.plethora.chat.maxLength=Maximale Länge
+
+# en: Wait for regeneration
+gui.config.plethora.costsystem.awaitRegen=Auf Regeneration warten
+
+# en: Overlay glasses
+gui.config.plethora.glasses=Overlay-Brille
+
+# en: Framebuffer scale
+gui.config.plethora.glasses.framebufferScale=Framebuffer-Skalierung
+
+# en: Launch fall-distance reset
+gui.config.plethora.kinetic.launchFallReset=Fallstrecke beim Abheben zurücksetzen
+
+# en: Launch floating reset
+gui.config.plethora.kinetic.launchFloatReset=Schweben beim Abheben zurücksetzen
+
+# en: Minecart propulsion cost
+gui.config.plethora.kinetic.propelCost=Kosten für Loren-Antrieb
+
+# en: Maximum minecart propulsion
+gui.config.plethora.kinetic.propelMax=Maximaler Loren-Antrieb
+
+# en: Arrow shoot cost
+gui.config.plethora.kinetic.shootCost=Kosten für Pfeilschuss
+
+# en: Lifetime
+gui.config.plethora.laser.lifetime=Lebensdauer
+
+# en: Miscellaneous
+gui.config.plethora.miscellaneous=Verschiedenes
+
+# en: Fun rendering
+gui.config.plethora.miscellaneous.funRender=Lustige Darstellung
+
+# en: Maximum scan radius
+gui.config.plethora.scanner.maxRadius=Maximaler Scanradius
+
+# en: Additional scan() level cost
+gui.config.plethora.scanner.scanLevelCost=Zusätzliche Stufenkosten für scan()
+
+# en: Maximum sense radius
+gui.config.plethora.sensor.maxRadius=Maximaler Sensorradius
+
+# en: Additional sense() level cost
+gui.config.plethora.sensor.senseLevelCost=Zusätzliche Stufenkosten für sense()
+
+# en: Turtle
+gui.config.plethora.turtle=Turtle
+
+# en: FE to fuel ratio
+gui.config.plethora.turtle.feFuelRatio=Verhältnis FE zu Brennstoff
+
+# en: Accepts any item
+ingredient.plethora.enchanted.desc=Nimmt jeden Gegenstand an
+
+# en: Interactive
+item.plethora.keyboard.adjective=Interaktiv
+
+# en: Level %s (%s blocks)
+item.plethora.module.level=Stufe %s (%s Blöcke)
+
+# en: Bound to %s
+item.plethora.module.module_chat.binding=Gebunden an %s
+
+# en: Bound to %s
+item.plethora.module.module_chat.bound=Gebunden an %s
+
+# en: Binding cleared
+item.plethora.module.module_chat.cleared=Bindung aufgehoben
+
+# en: Snooping
+item.plethora.module.module_chat_creative.adjective=Lauschend
+
+# en: Allows listening and intercepting to all chat events
+item.plethora.module.module_chat_creative.desc=Hört alle Chat-Ereignisse mit und fängt sie ab
+
+# en: Creative chat recorder
+item.plethora.module.module_chat_creative.name=Kreativ-Chat-Rekorder
+
+# en: Renders an overlay over the world.
+item.plethora.module.module_glasses.desc=Zeichnet ein Overlay über die Welt.
+
+# en: Overlay glasses
+item.plethora.module.module_glasses.name=Overlay-Brille
+
+# en: Bound to %s
+item.plethora.module.module_introspection.binding=Gebunden an %s
+
+# en: Bound to %s
+item.plethora.module.module_introspection.bound=Gebunden an %s
+
+# en: Binding cleared
+item.plethora.module.module_introspection.cleared=Bindung aufgehoben

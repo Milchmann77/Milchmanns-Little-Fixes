@@ -1,0 +1,175 @@
+# terraplusplus (terraplusplus-1.1.0.619-1.12.2.jar)
+
+# en: %.1f °C; %.1f mm/yr; soil id: %d
+terraplusplus.command.terra.environment=%.1f °C; %.1f mm/Jahr; Boden-ID: %d
+
+# en:  ~%.5f blocks/meter ± %.5f°
+terraplusplus.command.terra.tissot= ~%.5f Blöcke/Meter ± %.5f°
+
+# en: Terra++ Commands
+terraplusplus.command.terra.title=Terra++-Befehle
+
+# en: Usage: /tpll [target player] <latitude> <longitude> [altitude]
+terraplusplus.command.tpll.others.usage=Verwendung: /tpll [Zielspieler] <latitude> <longitude> [Höhe]
+
+# en: Permissions or OP required to use this command!
+terraplusplus.error.notop=Für diesen Befehl brauchst du Rechte oder OP!
+
+# en: List all commands
+terraplusplus.fragment.help.purpose=Alle Befehle auflisten
+
+# en: Show distortion in current world
+terraplusplus.fragment.terra.distortion.purpose=Verzerrung der aktuellen Welt zeigen
+
+# en: Show data about the environment
+terraplusplus.fragment.terra.environment.purpose=Daten zur Umgebung zeigen
+
+# en: Info about Terra++
+terraplusplus.fragment.terra.info.purpose=Infos zu Terra++
+
+# en: Show current location on maps
+terraplusplus.fragment.terra.osm.purpose=Aktuellen Ort auf Karten zeigen
+
+# en: Location is not within the projection!
+terraplusplus.fragment.terra.where.notproj=Der Ort liegt nicht in der Projektion!
+
+# en: Shows where player is in the world
+terraplusplus.fragment.terra.where.purpose=Zeigt, wo der Spieler in der Welt ist
+
+# en: World Projection Settings:
+terraplusplus.fragment.terra.world.header=Projektionseinstellungen der Welt:
+
+# en: Shows projection settings of world
+terraplusplus.fragment.terra.world.purpose=Zeigt die Projektionseinstellungen der Welt
+
+# en: CubicWorldGen Preset
+terraplusplus.gui.cwg=CubicWorldGen-Vorlage
+
+# en: Terra++ World Options
+terraplusplus.gui.header=Terra++-Weltoptionen
+
+# en: Azimuthal Equidistant
+terraplusplus.gui.projection.azimuthal_equidistant=Mittabstandstreue Azimutalprojektion
+
+# en: Origin Longitude
+terraplusplus.gui.projection.azimuthal_equidistant.centerX=Länge des Ursprungs
+
+# en: Origin Latitude
+terraplusplus.gui.projection.azimuthal_equidistant.centerY=Breite des Ursprungs
+
+# en: BuildTheEarth Conformal Dymaxion
+terraplusplus.gui.projection.bte_conformal_dymaxion=BuildTheEarth Conformal Dymaxion
+
+# en: Mercator
+terraplusplus.gui.projection.centered_mercator=Mercator
+
+# en: Conformal Dymaxion
+terraplusplus.gui.projection.conformal_dymaxion=Konforme Dymaxion
+
+# en: Dymaxion (not BTE!)
+terraplusplus.gui.projection.dymaxion=Dymaxion (nicht BTE!)
+
+# en: Equal Earth
+terraplusplus.gui.projection.equal_earth=Equal Earth
+
+# en: Equirectangular
+terraplusplus.gui.projection.equirectangular=Plattkarte
+
+# en: Lambert Azimuthal
+terraplusplus.gui.projection.lambert_azimuthal=Lambertsche Azimutalprojektion
+
+# en: Origin Longitude
+terraplusplus.gui.projection.lambert_azimuthal.centerX=Länge des Ursprungs
+
+# en: Origin Latitude
+terraplusplus.gui.projection.lambert_azimuthal.centerY=Breite des Ursprungs
+
+# en: Sinusoidal
+terraplusplus.gui.projection.sinusoidal=Sinusoidal
+
+# en: Stereographic
+terraplusplus.gui.projection.stereographic=Stereografisch
+
+# en: Origin Longitude
+terraplusplus.gui.projection.stereographic.centerX=Länge des Ursprungs
+
+# en: Origin Latitude
+terraplusplus.gui.projection.stereographic.centerY=Breite des Ursprungs
+
+# en: Radius
+terraplusplus.gui.projection.stereographic.radius=Radius
+
+# en: Transverse Mercator
+terraplusplus.gui.projection.transverse_mercator=Transversale Mercator
+
+# en: Web Mercator
+terraplusplus.gui.projection.web_mercator=Web-Mercator
+
+# en: Zoom
+terraplusplus.gui.projection.web_mercator.zoom=Zoom
+
+# en: Vanilla biome decorators
+terraplusplus.gui.skip_biome_decoration=Vanilla-Biomdekoration
+
+# en: Vanilla chunk populators
+terraplusplus.gui.skip_chunk_population=Vanilla-Chunkbefüllung
+
+# en: Add Transform
+terraplusplus.gui.transformation.add=Transformation hinzufügen
+
+# en: Clamp
+terraplusplus.gui.transformation.clamp=Begrenzen
+
+# en: Maximum X
+terraplusplus.gui.transformation.clamp.maxX=Maximum X
+
+# en: Maximum Y
+terraplusplus.gui.transformation.clamp.maxY=Maximum Y
+
+# en: Minimum X
+terraplusplus.gui.transformation.clamp.minX=Minimum X
+
+# en: Minimum Y
+terraplusplus.gui.transformation.clamp.minY=Minimum Y
+
+# en: Horizontal Flip
+terraplusplus.gui.transformation.flip_horizontal=Waagerecht spiegeln
+
+# en: Vertical Flip
+terraplusplus.gui.transformation.flip_vertical=Senkrecht spiegeln
+
+# en: Offset
+terraplusplus.gui.transformation.offset=Versatz
+
+# en: Rotate
+terraplusplus.gui.transformation.rotate=Drehen
+
+# en: Angle
+terraplusplus.gui.transformation.rotate.by=Winkel
+
+# en: Scale
+terraplusplus.gui.transformation.scale=Skalieren
+
+# en: Swap Axes
+terraplusplus.gui.transformation.swap_axes=Achsen tauschen
+
+# en: Default Elevation Datasets
+terraplusplus.gui.use_default_heights=Standard-Höhendaten
+
+# en: Default Tree Cover Datasets
+terraplusplus.gui.use_default_trees=Standard-Baumbestandsdaten
+
+# en: Approximate world size:
+terraplusplus.gui.world_size_header=Ungefähre Weltgröße:
+
+# en: %s x %s blocks
+terraplusplus.gui.world_size_numbers=%s x %s Blöcke
+
+# en: Customize
+terraplusplus.preset.advanced=Anpassen
+
+# en: Build the Earth
+terraplusplus.preset.bte=Build the Earth
+
+# en: Default
+terraplusplus.preset.default=Standard

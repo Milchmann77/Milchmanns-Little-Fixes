@@ -1,0 +1,37 @@
+# thuttech (thuttech-1.12.2-6.1.6.jar)
+
+# en: Elevator
+entity.lift.name=Aufzug
+
+# en: Set is Call Panel to %s
+msg.callPanel.name=Rufpanel gesetzt auf %s
+
+# en: Edit Mode set to %s
+msg.editMode.name=Bearbeitungsmodus gesetzt auf %s
+
+# en: Floor Display Mode set to %s
+msg.floorDisplay.name=Stockwerksanzeige gesetzt auf %s
+
+# en: Successfully Made Elevator.
+msg.lift.create=Aufzug erstellt.
+
+# en: Failed to create the Elevator.
+msg.lift.fail=Aufzug konnte nicht erstellt werden.
+
+# en: Killed Elevator
+msg.lift.killed=Aufzug entfernt
+
+# en: This Elevator is owned by %s
+msg.lift.owner=Dieser Aufzug gehört %s
+
+# en: Set first corner of the Elevator to %s
+msg.lift.setcorner=Erste Ecke des Aufzugs auf %s gesetzt
+
+# en: You cannot make an Elevator this big.
+msg.lift.toobig=So groß kann ein Aufzug nicht sein.
+
+# en: Reset Device Linker
+msg.linker.reset=Geräteverbinder zurückgesetzt
+
+# en: Block Cannon
+tile.railgun.name=Blockkanone

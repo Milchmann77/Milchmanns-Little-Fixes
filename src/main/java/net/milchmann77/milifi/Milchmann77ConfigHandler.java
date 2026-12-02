@@ -519,10 +519,10 @@ public class Milchmann77ConfigHandler
           + "cap off: then only the loaded chunks set the limit. Beyond a few thousand chunks the "
           + "animals are looked up in the list of loaded entities instead of chunk by chunk, so "
           + "even a huge reach does not stall the server. Animals in unloaded chunks do not exist "
-          + "for the server and cannot be sheared. [Default: 128]"})
+          + "for the server and cannot be sheared. [Default: 0]"})
   @Name("Matter shears: reach cap in blocks?")
   @RangeInt(min = 0)
-  public static int matterShearsRange = 128;
+  public static int matterShearsRange = 0;
 
   //BIOME MUSIC
   @Comment({"Play music that fits the biome you are in. Client side only: on a server or in LAN "
@@ -639,15 +639,15 @@ public class Milchmann77ConfigHandler
   //WATER WAND
   @Comment({"How far the water wand reaches from the water you click, in blocks in every "
           + "direction. All flowing water connected to that spot within this distance becomes "
-          + "source blocks, one bucket from the wand each. [Default: 16]"})
+          + "source blocks, one bucket from the wand each. [Default: 64]"})
   @Name("Water wand radius?")
   @RangeInt(min = 1, max = 64)
-  public static int waterWandRadius = 16;
+  public static int waterWandRadius = 64;
 
-  @Comment({"How many source blocks the water wand makes with one click at most. [Default: 256]"})
+  @Comment({"How many source blocks the water wand makes with one click at most. [Default: 1000]"})
   @Name("Water wand sources per click?")
   @RangeInt(min = 1)
-  public static int waterWandMaxSources = 256;
+  public static int waterWandMaxSources = 1000;
 
   //GEIGER COUNTER
   @Comment({"How far the Geiger counter searches for radioactive ore, in blocks around the player. "
@@ -1018,11 +1018,11 @@ public class Milchmann77ConfigHandler
           + "Each step also needs four times as many tiles, so zooming out gets slower. milifi "
           + "copies the web map's files to .minecraft/milifi/journeymap-web with this limit and "
           + "lets JourneyMap use them. -2 = leave JourneyMap as it is. Reload the web map page "
-          + "with Ctrl+F5 after a change. [Default: -3]"})
+          + "with Ctrl+F5 after a change. [Default: -8]"})
   @Name("JourneyMap web map: furthest zoom out?")
   @RangeInt(min = -8, max = -2)
   @RequiresMcRestart
-  public static int journeyMapWebMinZoom = -3;
+  public static int journeyMapWebMinZoom = -8;
 
   //LOADING SCREEN
   @Comment({"Show an extra bar in Forge's loading screen that grows with the time the game has been "

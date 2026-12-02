@@ -1,0 +1,157 @@
+# fluidlogged_api (Fluidlogged-API-v3.2.0-mc1.12.2.jar)
+
+# en: Use /fluidlogged print [additional arguments]
+commands.fluidlogged_api.fluidlogged.print.usage=Verwendung: /fluidlogged print [weitere Argumente]
+
+# en: Use /fluidlogged reload
+commands.fluidlogged_api.fluidlogged.reload.usage=Verwendung: /fluidlogged reload
+
+# en: Use /fluidlogged <subcommand>
+commands.fluidlogged_api.fluidlogged.usage=Verwendung: /fluidlogged <subcommand>
+
+# en: Use /fluidlogged_api print [additional arguments]
+commands.fluidlogged_api.fluidlogged_api.print.usage=Verwendung: /fluidlogged_api print [weitere Argumente]
+
+# en: Use /fluidlogged_api reload
+commands.fluidlogged_api.fluidlogged_api.reload.usage=Verwendung: /fluidlogged_api reload
+
+# en: Use /fluidlogged_api <subcommand>
+commands.fluidlogged_api.fluidlogged_api.usage=Verwendung: /fluidlogged_api <subcommand>
+
+# en: Writing Fluidlogged API information...
+commands.fluidlogged_api.print.start=Fluidlogged-API-Infos werden geschrieben …
+
+# en: Reloading Fluidlogged API configs...
+commands.fluidlogged_api.reloadFluidloggedAPI.start=Fluidlogged-API-Konfiguration wird neu geladen …
+
+# en: Use /reloadFluidloggedAPI
+commands.fluidlogged_api.reloadFluidloggedAPI.usage=Verwendung: /reloadFluidloggedAPI
+
+# en: The fluid couldn't be placed
+commands.fluidlogged_api.setfluid.noChange=Die Flüssigkeit konnte nicht platziert werden
+
+# en: Cannot place fluid outside world
+commands.fluidlogged_api.setfluid.outOfWorld=Außerhalb der Welt kann keine Flüssigkeit platziert werden
+
+# en: Fluid drained
+commands.fluidlogged_api.setfluid.successAir=Flüssigkeit entfernt
+
+# en: Fluid placed
+commands.fluidlogged_api.setfluid.successFluid=Flüssigkeit platziert
+
+# en: Did not find fluidloggable block
+commands.fluidlogged_api.test.fail=Kein Block gefunden, der Flüssigkeit aufnehmen kann
+
+# en: Cannot test position outside world
+commands.fluidlogged_api.test.outOfWorld=Außerhalb der Welt kann nichts getestet werden
+
+# en: Found fluidloggable block
+commands.fluidlogged_api.test.success=Block gefunden, der Flüssigkeit aufnehmen kann
+
+# en: Blacklist
+configgui.fluidlogged_api.blacklist=Sperrliste
+
+# en: Must be edited externally.
+configgui.fluidlogged_api.blacklist.tooltip=Muss außerhalb des Spiels bearbeitet werden.
+
+# en: Fluidlogged API Configuration
+configgui.fluidlogged_api.configTitle=Fluidlogged-API-Konfiguration
+
+# en: Fluid Tags
+configgui.fluidlogged_api.fluidTags=Flüssigkeits-Tags
+
+# en: Must be edited externally.
+configgui.fluidlogged_api.fluidTags.tooltip=Muss außerhalb des Spiels bearbeitet werden.
+
+# en: General
+configgui.fluidlogged_api.general=Allgemein
+
+# en: Allow Defaults
+configgui.fluidlogged_api.general.allowDefaults=Standardwerte erlauben
+
+# en: Bucket Fluidlogging
+configgui.fluidlogged_api.general.bucketFluidlogging=Flüssigkeit per Eimer in Blöcke füllen
+
+# en: Always
+configgui.fluidlogged_api.general.bucketFluidlogging.ALWAYS=Immer
+
+# en: No Sneak
+configgui.fluidlogged_api.general.bucketFluidlogging.NO_SNEAK=Ohne Schleichen
+
+# en: On Sneak
+configgui.fluidlogged_api.general.bucketFluidlogging.ON_SNEAK=Beim Schleichen
+
+# en: Community Configs Mode
+configgui.fluidlogged_api.general.downloadModConfigs=Modus für Community-Konfigurationen
+
+# en: Disabled
+configgui.fluidlogged_api.general.downloadModConfigs.DISABLED=Aus
+
+# en: Ignore Updates
+configgui.fluidlogged_api.general.downloadModConfigs.IGNORE_UPDATES=Updates ignorieren
+
+# en: Keep Updated
+configgui.fluidlogged_api.general.downloadModConfigs.KEEP_UPDATED=Aktuell halten
+
+# en: Fancy Fluid Collision Mode
+configgui.fluidlogged_api.general.fancyFluidEntityCollision=Schöne Flüssigkeitskollision
+
+# en: Always
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.ALWAYS=Immer
+
+# en: Medium Entities
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.MEDIUM=Mittelgroße Kreaturen
+
+# en: Never
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.NEVER=Nie
+
+# en: Player Entities
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.PLAYERS=Spieler
+
+# en: Fancy Vanilla Fluid Rendering
+configgui.fluidlogged_api.general.fancyFluidRenderer=Schöne Vanilla-Flüssigkeitsdarstellung
+
+# en: Fix https://bugs.mojang.com/browse/MC-127108
+configgui.fluidlogged_api.general.fixBadFluidMixing=Fix https://bugs.mojang.com/browse/MC-127108
+
+# en: Fluids Protect Against Fire
+configgui.fluidlogged_api.general.fluidStateIsFireInsulator=Flüssigkeiten schützen vor Feuer
+
+# en: Prevent Shallow Fluid Swimming
+configgui.fluidlogged_api.general.ignoreLowFluidCollision=Kein Schwimmen in flachen Flüssigkeiten
+
+# en: Lava Vaporizing Mode
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable=Lava-Verdampfungsmodus
+
+# en: Flammable (All)
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable.FLAMMABLE=Brennbar (alle)
+
+# en: Flammable (Fluidloggable)
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable.FLUIDLOGGABLE=Brennbar (flüssigkeitsfähig)
+
+# en: Never
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable.NEVER=Nie
+
+# en: Non-Source Fluidlogging
+configgui.fluidlogged_api.general.nonSourceFluidlogging=Fließende Flüssigkeiten in Blöcken
+
+# en: General config settings.
+configgui.fluidlogged_api.general.tooltip=Allgemeine Einstellungen.
+
+# en: Whitelist
+configgui.fluidlogged_api.whitelist=Erlaubnisliste
+
+# en: Must be edited externally.
+configgui.fluidlogged_api.whitelist.tooltip=Muss außerhalb des Spiels bearbeitet werden.
+
+# en: fluid: %s
+debug.fluidlogged_api.fluid=Flüssigkeit: %s
+
+# en: level: %d
+debug.fluidlogged_api.level=Stufe: %d
+
+# en: False
+false=Falsch
+
+# en: True
+true=Wahr

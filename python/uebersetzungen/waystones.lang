@@ -1,0 +1,97 @@
+# waystones (Waystones_1.12.2-4.1.0.jar)
+
+# en: Bound to: %s
+gui.waystones:confirmReturn.boundTo=Gebunden an: %s
+
+# en: No waystone active.
+gui.waystones:confirmReturn.noWaystoneActive=Kein Wegstein aktiv.
+
+# en: Current Location:
+gui.waystones:current_location=Aktueller Ort:
+
+# en: Enter waystone name:
+gui.waystones:editWaystone.enterName=Name des Wegsteins eingeben:
+
+# en: is Global
+gui.waystones:editWaystone.isGlobal=ist global
+
+# en: Next
+gui.waystones:warpStone.nextPage=Weiter
+
+# en: Previous
+gui.waystones:warpStone.previousPage=Zurück
+
+# en: Select your destination:
+gui.waystones:warpStone.selectDestination=Ziel wählen:
+
+# en: Bound Scroll
+item.waystones:bound_scroll.name=Gebundene Schriftrolle
+
+# en: Return Scroll
+item.waystones:return_scroll.name=Schriftrolle der Rückkehr
+
+# en: Warp Scroll
+item.waystones:warp_scroll.name=Teleportschriftrolle
+
+# en: Warp Scroll (Bound)
+item.waystones:warp_scroll_bound.name=Teleportschriftrolle (gebunden)
+
+# en: Warp Stone
+item.waystones:warp_stone.name=Teleportstein
+
+# en: Waystones
+itemGroup.waystones=Wegsteine
+
+# en: Waystones Activated
+stat.waystones:waystonesActivated=Aktivierte Wegsteine
+
+# en: Waystone
+tile.waystones:waystone.name=Wegstein
+
+# en: Bound to: %s
+tooltip.waystones:boundTo=Gebunden an: %s
+
+# en: Cooldown: %d seconds
+tooltip.waystones:cooldownLeft=Abklingzeit: %d Sekunden
+
+# en: Level Requirement: %d
+tooltip.waystones:levelRequirement=Erforderliche Stufe: %d
+
+# en: None
+tooltip.waystones:none=Keine
+
+# en: Open Waystone Menu
+tooltip.waystones:openWaystoneMenu=Wegstein-Menü öffnen
+
+# en: Return to Waystone
+tooltip.waystones:returnToWaystone=Zum Wegstein zurückkehren
+
+# en: Interdim. Teleport (Global Waystones)
+waystones.general.globalinterdimension=Teleport zwischen Dimensionen (globale Wegsteine)
+
+# en: Custom Names
+waystones.worldgen.customnames=Eigene Namen
+
+# en: Activated Waystone: %s
+waystones:activatedWaystone=Wegstein aktiviert: %s
+
+# en: The name %s is already in use.
+waystones:nameOccupied=Der Name %s ist schon vergeben.
+
+# en: You cannot warp between worlds.
+waystones:noDimensionWarp=Zwischen Welten kann man sich nicht teleportieren.
+
+# en: You have not activated any waystones yet.
+waystones:returnImpossible=Du hast noch keinen Wegstein aktiviert.
+
+# en: Scroll bound: %s
+waystones:scrollBound=Schriftrolle gebunden: %s
+
+# en: This scroll is not bound to a waystone.
+waystones:scrollNotBound=Diese Schriftrolle ist an keinen Wegstein gebunden.
+
+# en: The Warp Stone is not fully charged yet.
+waystones:stoneNotCharged=Der Teleportstein ist noch nicht ganz aufgeladen.
+
+# en: The bound waystone has been moved or destroyed.
+waystones:waystoneBroken=Der gebundene Wegstein wurde versetzt oder zerstört.

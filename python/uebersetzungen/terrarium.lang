@@ -1,0 +1,37 @@
+# terrarium (terrarium-1.1.12.jar)
+
+# en: Accept
+gui.terrarium.accept=Annehmen
+
+# en: Set Preset
+gui.terrarium.preset=Vorlage setzen
+
+# en: Warning: Terrarium downloads data from the Internet!
+gui.terrarium.remote_data_warning.1=Achtung: Terrarium lädt Daten aus dem Internet!
+
+# en: Various data may be required for chunk generation.
+gui.terrarium.remote_data_warning.2=Für die Chunk-Generierung können verschiedene Daten nötig sein.
+
+# en: Select World Preset
+gui.terrarium.select_preset.name=Weltvorlage wählen
+
+# en: Customize World Generation
+options.terrarium.customize_world_title.name=Weltgenerierung anpassen
+
+# en: Preview World Generation
+options.terrarium.preview_world_title.name=Vorschau der Weltgenerierung
+
+# en: This feature is not currently available
+property.terrarium.locked.name=Diese Funktion ist derzeit nicht verfügbar
+
+# en: Hold SHIFT to fine tune
+property.terrarium.slider_fine.name=SHIFT halten zum Feineinstellen
+
+# en: Range: [%.2f-%.2f]
+property.terrarium.slider_range.name=Bereich: [%.2f-%.2f]
+
+# en: Failed to load %s data tiles
+toast.terrarium.data_failure.desc=%s-Datenkacheln konnten nicht geladen werden
+
+# en: Terrarium data failures
+toast.terrarium.data_failure.title=Fehler bei Terrarium-Daten

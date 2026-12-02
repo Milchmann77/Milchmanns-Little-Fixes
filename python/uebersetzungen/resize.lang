@@ -1,0 +1,124 @@
+# resize (resizingpotion-2.2.jar)
+
+# en: Potion Recipe Item
+config.resize.recipe=Zutat für Tränke
+
+# en: Ingredient for the Growth Potion
+config.resize.recipe.potion.growth=Zutat für den Wachstumstrank
+
+# en: default: minecraft:red_mushroom
+config.resize.recipe.potion.growth.tooltip=Standard: minecraft:red_mushroom
+
+# en: Ingredient for the Shrinking Potion
+config.resize.recipe.potion.shrinking=Zutat für den Schrumpftrank
+
+# en: default: minecraft:brown_mushroom
+config.resize.recipe.potion.shrinking.tooltip=Standard: minecraft:brown_mushroom
+
+# en: Change the items used to brew the potions
+config.resize.recipe.tooltip=Ändert die Zutaten zum Brauen der Tränke
+
+# en: Resizing Potion GUI Config
+config.resize.title=Resizing-Potion-Einstellungen
+
+# en: Growth
+effect.growth=Wachstum
+
+# en: Shrinking
+effect.shrinking=Schrumpfen
+
+# en: Potion of Growth
+growth.info=Trank des Wachstums
+
+# en: +50%% Attack Damage
+item.growth_bauble.attackdamage=+50%% Angriffsschaden
+
+# en: -20%% Attack Speed
+item.growth_bauble.attackspeed=-20%% Angriffsgeschwindigkeit
+
+# en:  - Grows the player up
+item.growth_bauble.info1= - Lässt den Spieler wachsen
+
+# en:     to 150%% their height.
+item.growth_bauble.info2=    auf 150%% seiner Größe.
+
+# en: +200%% Jump Height
+item.growth_bauble.jumpheight=+200%% Sprunghöhe
+
+# en: +50%% Knockback Resistance
+item.growth_bauble.knockbackresist=+50%% Rückstoßresistenz
+
+# en: Growth Trinket
+item.growth_bauble.name=Wachstumsamulett
+
+# en: +25%% Step Height
+item.growth_bauble.stepheight=+25%% Stufenhöhe
+
+# en: Use when the Shrinking or
+item.inert_bauble.info1=Benutzen, wenn der Schrumpf- oder
+
+# en: Growth potions are active.
+item.inert_bauble.info2=Wachstumstrank wirkt.
+
+# en: Empty Trinket
+item.inert_bauble.name=Leeres Amulett
+
+# en: -25%% Attack Damage
+item.shrinking_bauble.attackdamage=-25%% Angriffsschaden
+
+# en: +50%% Attack Speed
+item.shrinking_bauble.attackspeed=+50%% Angriffsgeschwindigkeit
+
+# en:  - Shrinks the player down
+item.shrinking_bauble.info1= - Lässt den Spieler schrumpfen
+
+# en:     to 50%% their height.
+item.shrinking_bauble.info2=    auf 50%% seiner Größe.
+
+# en: +250%% Jump Height
+item.shrinking_bauble.jumpheight=+250%% Sprunghöhe
+
+# en: -50%% Knockback Resistance
+item.shrinking_bauble.knockbackresist=-50%% Rückstoßresistenz
+
+# en: Shrinking Trinket
+item.shrinking_bauble.name=Schrumpfamulett
+
+# en: +50%% Speed
+item.shrinking_bauble.speed=+50%% Geschwindigkeit
+
+# en: -25%% Step Height
+item.shrinking_bauble.stepheight=-25%% Stufenhöhe
+
+# en: Lingering Potion of Resizing
+lingering_potion.effect.growth=Verweiltrank der Größenänderung
+
+# en: Lingering Potion of Resizing
+lingering_potion.effect.shrinking=Verweiltrank der Größenänderung
+
+# en: Potion of Resizing
+potion.effect.growth=Trank der Größenänderung
+
+# en: Potion of Resizing
+potion.effect.shrinking=Trank der Größenänderung
+
+# en: <<Press SHIFT For More Info>>
+shift.prompt=<<SHIFT drücken für mehr Infos>>
+
+# en: Potion of Shrinking
+shrinking.info=Trank des Schrumpfens
+
+# en: Splash Potion of Resizing
+splash_potion.effect.growth=Wurftrank der Größenänderung
+
+# en: Splash Potion of Resizing
+splash_potion.effect.shrinking=Wurftrank der Größenänderung
+
+# en: Arrow of Growth
+tipped_arrow.effect.growth=Pfeil des Wachstums
+
+# en: Arrow of Shrinking
+tipped_arrow.effect.shrinking=Pfeil des Schrumpfens
+
+# en: When Worn:
+whenworn.string=Wenn getragen:

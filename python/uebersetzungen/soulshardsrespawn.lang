@@ -1,0 +1,64 @@
+# soulshardsrespawn (SoulShardsRespawn-1.12.2-1.1.1-13.jar)
+
+# en: §cThe shard seems to refuse the trapped soul...
+chat.soulshardsrespawn.absorb_disabled=§cDer Splitter scheint die gefangene Seele abzulehnen …
+
+# en: %s is invalid or not registered.
+commands.soulshardsrespawn.error.not_a_entity=%s ist ungültig oder nicht registriert.
+
+# en: Held item is not a Soul Shard.
+commands.soulshardsrespawn.error.not_a_shard=Der Gegenstand in der Hand ist kein Seelensplitter.
+
+# en: Killed %d cage born entities.
+commands.soulshardsrespawn.kill_all.success=%d im Käfig geborene Kreaturen getötet.
+
+# en: /soulshards killall
+commands.soulshardsrespawn.kill_all.usage=/soulshards killall
+
+# en: Set bound entity of held shard to %s.
+commands.soulshardsrespawn.set_ent.success=Gebundene Kreatur des Splitters in der Hand auf %s gesetzt.
+
+# en: /soulshards setEnt <entityId>
+commands.soulshardsrespawn.set_ent.usage=/soulshards setEnt <entityId>
+
+# en: Set kill count of held shard to %d.
+commands.soulshardsrespawn.set_kills.success=Tötungszahl des Splitters in der Hand auf %d gesetzt.
+
+# en: /soulshards setKills <killCount>
+commands.soulshardsrespawn.set_kills.usage=/soulshards setKills <killCount>
+
+# en: Set owner of held shard to %s.
+commands.soulshardsrespawn.set_owner.success=Besitzer des Splitters in der Hand auf %s gesetzt.
+
+# en: /soulshards setOwner [owner]
+commands.soulshardsrespawn.set_owner.usage=/soulshards setOwner [owner]
+
+# en: /soulshards [setEnt|setKills|setOwner|killall]
+commands.soulshardsrespawn.usage=/soulshards [setEnt|setKills|setOwner|killall]
+
+# en: Molten Corruption
+fluid.soulshardsrespawn.corrupted.name=Geschmolzene Verderbnis
+
+# en: Soul Shards Respawn
+itemGroup.soulshardsrespawn=Soul Shards Respawn
+
+# en: Corrupted
+material.corrupted.name=Verdorben
+
+# en: Additional souls per kill for your Soul Shards
+modifier.soul_stealer.desc=Zusätzliche Seelen je Tötung für deine Seelensplitter
+
+# en: Obtained Souls: +%s
+modifier.soul_stealer.extra=Erhaltene Seelen: +%s
+
+# en: Soul Stealer
+modifier.soul_stealer.name=Seelendieb
+
+# en: Vile
+modifier.vile.name=Abscheulich
+
+# en: Cage Born
+tooltip.soulshardsrespawn.cage_born=Im Käfig geboren
+
+# en: Owner: %s
+tooltip.soulshardsrespawn.owner=Besitzer: %s

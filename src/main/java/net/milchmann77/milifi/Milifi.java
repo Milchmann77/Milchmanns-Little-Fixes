@@ -30,8 +30,42 @@ public class Milifi
 	// Eimer fuer Gase und Fluessigkeiten der Elemente - der Forge-Eimer muss frueh eingeschaltet sein.
 	static {
 		FluidRegistry.enableUniversalBucket();
+		erzlisteBeimErstenStart();
 	}
-	
+
+	/** Die mitgelieferte Erzliste (element/OreBalance), so wie sie ist. */
+	private static final String ERZLISTE = "/assets/milifi/defaults/" + net.milchmann77.milifi.element.OreBalance.LIST;
+
+	/**
+	 * Erster Start von milifi in dieser Instanz: Die Config-Datei fehlt noch, Forge legt
+	 * sie erst nach dem Laden dieser Klasse an. Dann kopiert milifi die mitgelieferte
+	 * Erzliste unveraendert nach config/milifi-erze.csv. Bei spaeteren Starts nicht mehr:
+	 * Wer die Datei loescht, will keine Erzverteilung.
+	 */
+	private static void erzlisteBeimErstenStart() {
+		org.apache.logging.log4j.Logger log = org.apache.logging.log4j.LogManager.getLogger(MODID);
+		try {
+			java.io.File config = net.minecraftforge.fml.common.Loader.instance().getConfigDir();
+			java.io.File liste = new java.io.File(config, net.milchmann77.milifi.element.OreBalance.LIST);
+			if (new java.io.File(config, "milchmannslittlefixes.cfg").exists() || liste.exists()) {
+				return;
+			}
+			java.io.InputStream daten = Milifi.class.getResourceAsStream(ERZLISTE);
+			if (daten == null) {
+				log.warn("Erze: die mitgelieferte {} fehlt in milifi.", liste.getName());
+				return;
+			}
+			try {
+				java.nio.file.Files.copy(daten, liste.toPath());
+			} finally {
+				daten.close();
+			}
+			log.info("Erze: erster Start von milifi - {} mit der mitgelieferten Erzliste angelegt.", liste.getName());
+		} catch (java.io.IOException | RuntimeException e) {
+			log.warn("Erze: die mitgelieferte Erzliste liess sich nicht anlegen.", e);
+		}
+	}
+
 	@SidedProxy(serverSide = "net.milchmann77.milifi.proxy.CommonProxy", clientSide = "net.milchmann77.milifi.proxy.ClientProxy")
 	private static CommonProxy common_proxy;
 	//private static ClientProxy client_proxy;

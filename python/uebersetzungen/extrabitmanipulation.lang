@@ -1,0 +1,166 @@
+# extrabitmanipulation (ExtraBitManipulation-1.12.2-3.4.1.jar)
+
+# en: Bit Wrench
+item.extrabitmanipulation:bit_wrench.name=Bit-Schraubenschlüssel
+
+# en: Bit Wrench Head
+item.extrabitmanipulation:bit_wrench_head.name=Bit-Schraubenschlüsselkopf
+
+# en: Chiseled Diamond Boots
+item.extrabitmanipulation:chiseled_boots.name=Gemeißelte Diamantstiefel
+
+# en: Chiseled Iron Boots
+item.extrabitmanipulation:chiseled_boots_iron.name=Gemeißelte Eisenstiefel
+
+# en: Chiseled Diamond Chestplate
+item.extrabitmanipulation:chiseled_chestplate.name=Gemeißelter Diamantharnisch
+
+# en: Chiseled Iron Chestplate
+item.extrabitmanipulation:chiseled_chestplate_iron.name=Gemeißelter Eisenharnisch
+
+# en: Chiseled Diamond Helmet
+item.extrabitmanipulation:chiseled_helmet.name=Gemeißelter Diamanthelm
+
+# en: Chiseled Iron Helmet
+item.extrabitmanipulation:chiseled_helmet_iron.name=Gemeißelter Eisenhelm
+
+# en: Chiseled Diamond Leggings
+item.extrabitmanipulation:chiseled_leggings.name=Gemeißelter Diamantbeinschutz
+
+# en: Chiseled Iron Leggings
+item.extrabitmanipulation:chiseled_leggings_iron.name=Gemeißelter Eisenbeinschutz
+
+# en: Diamond Nugget
+item.extrabitmanipulation:diamond_nugget.name=Diamantklumpen
+
+# en: Modeling Tool
+item.extrabitmanipulation:modeling_tool.name=Modellierwerkzeug
+
+# en: Modeling Tool Head
+item.extrabitmanipulation:modeling_tool_head.name=Modellierwerkzeugkopf
+
+# en: Curved Sculpting Wire
+item.extrabitmanipulation:sculpting_loop.name=Gebogener Modellierdraht
+
+# en: Curved Sculpting Wire Head
+item.extrabitmanipulation:sculpting_loop_head.name=Kopf für gebogenen Modellierdraht
+
+# en: Curved Sculpting Spade
+item.extrabitmanipulation:sculpting_spade_curved.name=Gebogener Modellierspaten
+
+# en: Curved Sculpting Spade Head
+item.extrabitmanipulation:sculpting_spade_curved_head.name=Kopf für gebogenen Modellierspaten
+
+# en: Flat Sculpting Spade
+item.extrabitmanipulation:sculpting_spade_squared.name=Flacher Modellierspaten
+
+# en: Flat Sculpting Spade Head
+item.extrabitmanipulation:sculpting_spade_squared_head.name=Kopf für flachen Modellierspaten
+
+# en: Straight Sculpting Wire
+item.extrabitmanipulation:sculpting_square.name=Gerader Modellierdraht
+
+# en: Straight Sculpting Wire Head
+item.extrabitmanipulation:sculpting_square_head.name=Kopf für geraden Modellierdraht
+
+# en: Chiseled Armor
+jei.extrabitmanipulation.category.chiseled_armor=Gemeißelte Rüstung
+
+# en: Modeling
+jei.extrabitmanipulation.category.model=Modellieren
+
+# en: C&B Sculpting Shapes
+jei.extrabitmanipulation.category.shape=C&B-Modellierformen
+
+# en: Chiseled Armor GUI
+jei.extrabitmanipulation.chiseled_armor.name.chiseled_armor_gui=Menü der gemeißelten Rüstung
+
+# en: Vanity Slots
+jei.extrabitmanipulation.chiseled_armor.name.chiseled_armor_slots_gui=Kosmetikplätze
+
+# en: Chiseled Armor
+jei.extrabitmanipulation.chiseled_armor.name.chiseled_helmet=Gemeißelte Rüstung
+
+# en: Block Collection
+jei.extrabitmanipulation.chiseled_armor.name.collection=Blocksammlung
+
+# en: Template Creation
+jei.extrabitmanipulation.chiseled_armor.name.creation=Vorlage erstellen
+
+# en:  Example of a 1:4\nscale helmet model
+jei.extrabitmanipulation.chiseled_armor.tooltip.chiseled_helmet= Beispiel eines Helmmodells\nim Maßstab 1:4
+
+# en:  Collecting the\nchiseled blocks 
+jei.extrabitmanipulation.chiseled_armor.tooltip.collection= Sammeln der\ngemeißelten Blöcke 
+
+# en:  Settings the\nhead template
+jei.extrabitmanipulation.chiseled_armor.tooltip.creation= Einstellen der\nKopfvorlage
+
+# en: Village
+jei.extrabitmanipulation.model.name.village=Dorf
+
+# en: Model of Village
+jei.extrabitmanipulation.model.name.village_model=Modell eines Dorfs
+
+# en:    Create Chisels & Bits\nBlock Models of the World
+jei.extrabitmanipulation.model.tooltip=   Chisels-&-Bits-Blockmodelle\nder Welt erstellen
+
+# en: Closed
+jei.extrabitmanipulation.shape.name.closed=Geschlossen
+
+# en: Cuboid
+jei.extrabitmanipulation.shape.name.cuboid=Quader
+
+# en: Ellipsoid
+jei.extrabitmanipulation.shape.name.ellipsoid=Ellipsoid
+
+# en: Elliptic Cone
+jei.extrabitmanipulation.shape.name.elliptic_cone=Elliptischer Kegel
+
+# en: Elliptic Cylinder
+jei.extrabitmanipulation.shape.name.elliptic_cylinder=Elliptischer Zylinder
+
+# en: Hollow
+jei.extrabitmanipulation.shape.name.hollow=Hohl
+
+# en: Open
+jei.extrabitmanipulation.shape.name.open=Offen
+
+# en: Rectangular Pyramid
+jei.extrabitmanipulation.shape.name.rectangular_pyramid=Rechteckige Pyramide
+
+# en: Solid
+jei.extrabitmanipulation.shape.name.solid=Voll
+
+# en: Bit Tool ALT Replacement
+keybinding.extrabitmanipulation.alt=Bit-Werkzeug: Ersatz für ALT
+
+# en: Open Modeling Tool GUI
+keybinding.extrabitmanipulation.bitmapping=Menü des Modellierwerkzeugs öffnen
+
+# en: Open Chiseled Armor GUI
+keybinding.extrabitmanipulation.chiseledarmor=Menü der gemeißelten Rüstung öffnen
+
+# en: Open Chiseled Armor Vanity Slots
+keybinding.extrabitmanipulation.chiseledarmor.slots=Kosmetikplätze der gemeißelten Rüstung öffnen
+
+# en: Open Chiseled Armor GUI Vanity
+keybinding.extrabitmanipulation.chiseledarmor.vanity=Kosmetik-Menü der gemeißelten Rüstung öffnen
+
+# en: Bit Tool CONTROL Replacement
+keybinding.extrabitmanipulation.control=Bit-Werkzeug: Ersatz für STRG
+
+# en: Edit Chisel Design
+keybinding.extrabitmanipulation.design=Meißel-Design bearbeiten
+
+# en: Bit Tool SHIFT Replacement
+keybinding.extrabitmanipulation.shift=Bit-Werkzeug: Ersatz für SHIFT
+
+# en: Throw Bit
+keybinding.extrabitmanipulation.throw.bit=Bit werfen
+
+# en: Throw Bit From Bit Bag
+keybinding.extrabitmanipulation.throw.bit.bitbag=Bit aus Bit-Beutel werfen
+
+# en: Bodypart Template
+tile.extrabitmanipulation:bodypart_template.name=Körperteil-Vorlage

@@ -1,0 +1,28 @@
+# rangedpumps (rangedpumps-0.5.jar)
+
+# en: Pump
+block.rangedpumps:pump.name=Pumpe
+
+# en: %d mB of %s - %d / %d FE
+block.rangedpumps:pump.state=%d mB %s - %d / %d FE
+
+# en: Done.
+block.rangedpumps:pump.state.done=Fertig.
+
+# en: Insufficient energy.
+block.rangedpumps:pump.state.energy=Nicht genug Energie.
+
+# en: Internal tank is full.
+block.rangedpumps:pump.state.full=Interner Tank ist voll.
+
+# en: Not working due to redstone signal.
+block.rangedpumps:pump.state.redstone=Arbeitet wegen Redstone-Signal nicht.
+
+# en: Scanning at %d, %d, %d (range: %d).
+block.rangedpumps:pump.state.working=Suche bei %d, %d, %d (Reichweite: %d).
+
+# en: Empty - %d / %d FE
+block.rangedpumps:pump.state_empty=Leer - %d / %d FE
+
+# en: Ranged Pumps
+itemGroup.rangedpumps=Ranged Pumps

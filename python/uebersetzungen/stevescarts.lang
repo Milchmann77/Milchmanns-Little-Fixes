@@ -1,0 +1,76 @@
+# stevescarts (StevesCarts-1.12.2-2.4.32.137.jar)
+
+# en: Santa
+entity.Villager.sc_santa=Weihnachtsmann
+
+# en: Reverse cart direction
+gui.SC2:returnButton=Fahrtrichtung der Lore umkehren
+
+# en: Have cake supplies
+gui.SC2:stateCake=Kuchenvorrat vorhanden
+
+# en: [%1] is not allowed to be added twice.
+info.SC2:presentDuplicateError=[%1] darf nicht zweimal hinzugefügt werden.
+
+# en: Press <[%1]> for more info
+info.SC2:shiftForMore=<[%1]> drücken für mehr Infos
+
+# en: Advanced Tank
+item.SC2:advanced_sctank.name=Erweiterter Tank
+
+# en: Color Randomizer
+item.SC2:color_randomizer.name=Farbmischer
+
+# en: Creative Tank
+item.SC2:creative_sctank.name=Kreativ-Tank
+
+# en: Egg Basket
+item.SC2:egg_basket.name=Eierkorb
+
+# en: Front Tank
+item.SC2:front_sctank.name=Vorderer Tank
+
+# en: Huge Tank Pane
+item.SC2:huge_sctank_pane.name=Riesige Tankwand
+
+# en: Internal Tank
+item.SC2:internal_sctank.name=Innerer Tank
+
+# en: Large Tank Pane
+item.SC2:large_sctank_pane.name=Große Tankwand
+
+# en: Open Tank
+item.SC2:open_sctank.name=Offener Tank
+
+# en: Tank Pane
+item.SC2:sctank_pane.name=Tankwand
+
+# en: Tank Valve
+item.SC2:sctank_valve.name=Tankventil
+
+# en: Solar Panel
+item.SC2:solar_panel_component.name=Solarmodul
+
+# en: Top Tank
+item.SC2:top_sctank.name=Oberer Tank
+
+# en: Tree Tap Module
+item.SC2:treetap.name=Baumzapf-Modul
+
+# en: Steve's Carts 2 Blocks
+itemGroup.SC2Blocks=Steve's Carts 2 – Blöcke
+
+# en: Steve's Carts 2 Components
+itemGroup.SC2Items=Steve's Carts 2 – Bauteile
+
+# en: Steve's Carts 2 Modules
+itemGroup.SC2Modules=Steve's Carts 2 – Module
+
+# en: Randomize Color
+modules.addons.SC2:buttonRandomize=Zufällige Farbe
+
+# en: Mining this block is restricted by config
+modules.addons.SC2:intelligenceRestricted=Das Abbauen dieses Blocks ist per Konfiguration beschränkt
+
+# en: Map Editor
+stories.beginning.SC2:mapEditor=Karteneditor

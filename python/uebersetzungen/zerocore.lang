@@ -1,0 +1,22 @@
+# zerocore (zerocore-1.12.2-0.1.2.9.jar)
+
+# en: False
+debug.zerocore.false=Falsch
+
+# en: True
+debug.zerocore.true=Wahr
+
+# en: Debug Tool
+item.zerocore:debugtool.name=Debug-Werkzeug
+
+# en: Machine validation was successful.
+zerocore:api.multiblock.validation.success=Maschinenprüfung erfolgreich.
+
+# en: Machine is too small.
+zerocore:api.multiblock.validation.too_few_parts=Maschine ist zu klein.
+
+# en: Right-click a block to show debug info
+zerocore:debugTool.block.tooltip1=Rechtsklick auf einen Block zeigt Debug-Infos
+
+# en: %1$sSneak: %2$squery on the client side
+zerocore:debugTool.block.tooltip3=%1$sSchleichen: %2$sAbfrage auf dem Client

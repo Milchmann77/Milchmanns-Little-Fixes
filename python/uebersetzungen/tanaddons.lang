@@ -1,0 +1,64 @@
+# tanaddons (ToughExpansion-1.12-3.4.24-revelation.jar)
+
+# en: Portable Temperature Regulator
+item.portable_temp_regulator.name=Tragbarer Temperaturregler
+
+# en: Thirst Quencher
+item.thirst_quencher.name=Durstlöscher
+
+# en: Tough Expansion
+itemGroup.tanaddons=Tough Expansion
+
+# en: Requires no redstone signal
+message.tanaddons.noredstonerequired=Benötigt kein Redstone-Signal
+
+# en: Redstone ignored
+message.tanaddons.redstoneignored=Redstone wird ignoriert
+
+# en: Requires redstone signal
+message.tanaddons.redstonerequired=Benötigt ein Redstone-Signal
+
+# en: Temperature Regulator
+tile.ac.name=Temperaturregler
+
+# en: Temperature Regulator
+tile.heater.name=Temperaturregler
+
+# en: Temperature Regulator
+tile.temp_regulator.name=Temperaturregler
+
+# en: Can be used in %s Baubles slot
+tooltip.tanaddons.baublesitem=Kann in den Baubles-Platz %s
+
+# en: Energy
+tooltip.tanaddons.energy=Energie
+
+# en: Energy/tick per player while adjusting temp
+tooltip.tanaddons.energy2=Energie/Tick je Spieler beim Temperieren
+
+# en: <Hold %s for Info>
+tooltip.tanaddons.holdshift=<%s halten für Infos>
+
+# en: Keeps player temperature at optimal level
+tooltip.tanaddons.ptempregulator.desc=Hält die Körpertemperatur auf dem besten Wert
+
+# en: Requires Forge Energy to function
+tooltip.tanaddons.ptempregulator.desc2=Braucht Forge Energy
+
+# en: Redstone Mode
+tooltip.tanaddons.redstone_mode=Redstone-Modus
+
+# en: (Crouch+Right-click for energy info)
+tooltip.tanaddons.redstone_rclick.desc2=(Schleichen+Rechtsklick für Energie-Infos)
+
+# en: Requires purified water
+tooltip.tanaddons.thirstquencher.desc2=Braucht gereinigtes Wasser
+
+# en: Automatically cleans water
+tooltip.tanaddons.thirstquencher.desc3=Reinigt Wasser automatisch
+
+# en: and Forge Energy
+tooltip.tanaddons.thirstquencher.desc4=und Forge Energy
+
+# en: to run.
+tooltip.tanaddons.thirstquencher.desc5=zum Betrieb.

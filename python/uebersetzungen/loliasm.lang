@@ -1,0 +1,109 @@
+# loliasm (censoredasm5.28.jar)
+
+# en: Crash Options
+loliasm.crashes=Absturz-Optionen
+
+# en: Disable Return to Main Menu
+loliasm.crashes.disableReturnToMainMenu=„Zurück zum Hauptmenü“ abschalten
+
+# en: Error Notification Duration
+loliasm.crashes.errorNotificationDuration=Anzeigedauer von Fehlermeldungen
+
+# en: Haste URL
+loliasm.crashes.hasteURL=Haste-URL
+
+# en: Crash
+loliasm.crashes.problemAction.crash=Absturz
+
+# en: Log
+loliasm.crashes.problemAction.log=Protokoll
+
+# en: Notification
+loliasm.crashes.problemAction.notification=Benachrichtigung
+
+# en: Warning Screen
+loliasm.crashes.problemAction.warningScreen=Warnbildschirm
+
+# en: Replace Error Notifications
+loliasm.crashes.replaceErrorNotifications=Fehlermeldungen ersetzen
+
+# en: Scheduled task exception action
+loliasm.crashes.scheduledTaskproblemAction=Reaktion auf Fehler in geplanten Aufgaben
+
+# en: Options on how crashes are handled
+loliasm.crashes.tooltip=Wie Abstürze behandelt werden
+
+# en: [Error identifying, report to LoliASM]
+loliasm.crashscreen.identificationErrored=[Fehler bei der Erkennung, bitte an LoliASM melden]
+
+# en: Unknown
+loliasm.crashscreen.unknownCause=Unbekannt
+
+# en: Using client profiler
+loliasm.debug.switch_profiler.client=Client-Profiler aktiv
+
+# en: F3 + S = Cycle client <-> integrated server profiler
+loliasm.debug.switch_profiler.help=F3 + S = Profiler wechseln: Client <-> integrierter Server
+
+# en: Using server profiler
+loliasm.debug.switch_profiler.server=Server-Profiler aktiv
+
+# en: Enable/Disable Fixes
+loliasm.fixes=Korrekturen an/aus
+
+# en: Optimizations and vanilla bug fixes
+loliasm.fixes.bugFixes=Optimierungen und Vanilla-Fehlerkorrekturen
+
+# en: Crash improvements
+loliasm.fixes.crashFixes=Verbesserungen bei Abstürzen
+
+# en: Mod support
+loliasm.fixes.modSupport=Mod-Unterstützung
+
+# en: Profiler improvements
+loliasm.fixes.profiler=Profiler-Verbesserungen
+
+# en: Texture optimizations
+loliasm.fixes.textureFixes=Textur-Optimierungen
+
+# en: Control which fixes are enabled and disabled.
+loliasm.fixes.tooltip=Legt fest, welche Korrekturen an oder aus sind.
+
+# en: Disabled by config
+loliasm.gui.disabledByConfig=In der Konfiguration abgeschaltet
+
+# en: Keep playing
+loliasm.gui.keepPlaying=Weiterspielen
+
+# en: Restart Minecraft
+loliasm.gui.restart=Minecraft neu starten
+
+# en: loading Minecraft due to this error.
+loliasm.initerrorscreen.paragraph3.line4=Minecraft wegen dieses Fehlers weiter zu laden.
+
+# en: An error during startup prevented Minecraft from starting
+loliasm.initerrorscreen.summary=Ein Fehler beim Start hat Minecraft am Starten gehindert
+
+# en: Minecraft failed to start!
+loliasm.initerrorscreen.title=Minecraft konnte nicht starten!
+
+# en: Press Ctrl + I for more info
+loliasm.notification.description=Strg + I für mehr Infos
+
+# en: %s ran into a problem!
+loliasm.notification.title.mod=%s hatte ein Problem!
+
+# en: An unknown problem occured!
+loliasm.notification.title.unknown=Ein unbekanntes Problem ist aufgetreten!
+
+# en: consequences such as world corruption or broken features.
+loliasm.warnscreen.paragraph1.line2=Folgen wie beschädigte Welten oder kaputte Funktionen.
+
+# en: can be disabled in Mods > LoliASM > Config > Crashes.
+loliasm.warnscreen.paragraph3.line5=lässt sich unter Mods > LoliASM > Config > Crashes abschalten.
+
+# en: Minecraft ran into a problem.
+loliasm.warnscreen.summary=Minecraft hatte ein Problem.
+
+# en: Potential problem found!
+loliasm.warnscreen.title=Mögliches Problem gefunden!
