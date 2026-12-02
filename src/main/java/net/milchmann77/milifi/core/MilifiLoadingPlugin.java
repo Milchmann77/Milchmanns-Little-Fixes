@@ -31,6 +31,9 @@ import net.minecraftforge.fml.relauncher.IFMLLoadingPlugin;
  *                          Wasserstoffs, nur 1000 mB gehen heraus (compat/eio/DeshAlloy)
  *   CraftingManagerTransformer  Rezeptwahl: passen mehrere Rezepte, gilt das, das der Spieler
  *                          gewaehlt hat (crafting/RecipeChoice)
+ *   EndTransformer         Ende mit den Ringen von 1.14 bis 26.2 (util/EndRings), mit Cubic Chunks
+ *                          als Planet mit Ringen (compat/cubic/EndPlanetGenerator), der Drachenkampf
+ *                          oben auf dem Planeten (util/EndShift)
  *
  * SortingIndex ueber 1000: Erst danach tragen Minecrafts Methoden ihre
  * SRG-Namen (func_...), nach denen der ItemIdTransformer sucht.
@@ -67,7 +70,8 @@ public class MilifiLoadingPlugin implements IFMLLoadingPlugin {
                 "net.milchmann77.milifi.core.QuarryPlusTransformer",
                 "net.milchmann77.milifi.core.ElectrolyzerTransformer",
                 "net.milchmann77.milifi.core.EnderIOAlloyTransformer",
-                "net.milchmann77.milifi.core.CraftingManagerTransformer"};
+                "net.milchmann77.milifi.core.CraftingManagerTransformer",
+                "net.milchmann77.milifi.core.EndTransformer"};
     }
 
     @Override

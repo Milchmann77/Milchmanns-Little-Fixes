@@ -166,6 +166,12 @@ dependencies {
     compileOnly files('libs/EnderIO-1.12.2-5.3.70.jar')
     compileOnly files('libs/EnderCore-1.12.2-0.5.76.jar')
 
+    // Cubic Chunks - ist das Ende eine Cubic-Chunks-Welt, wird es ein Planet mit
+    // Ringen (compat/cubic, core/EndTransformer). Wie oben nur zum Uebersetzen,
+    // die Jar liegt in libs. Ohne Cubic Chunks im Modordner bekommt das Ende nur
+    // die Ringe von 1.14 bis 26.2, compat/cubic bleibt ungenutzt.
+    compileOnly files('libs/CubicChunks-1.12.2-0.0.1301.0-SNAPSHOT-all.jar')
+
     // You may put jars on which you depend on in ./libs or you may define them like so..
     // compile "some.group:artifact:version:classifier"
     // compile "some.group:artifact:version"

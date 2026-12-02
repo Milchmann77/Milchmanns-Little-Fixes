@@ -1094,4 +1094,24 @@ public class Milchmann77ConfigHandler
   @Name("Crafting: choose between recipes for the same items?")
   public static boolean craftingRecipeChoice = true;
 
-}
+  //END
+  @Comment({"The End as in Minecraft 1.14 to 26.2: from 370,728 blocks out the outer islands stop, and further out "
+          + "islands and void take turns in rings, each narrower than the one before (MC-159283). If the End is a Cubic "
+          + "Chunks world, it becomes a planet with rings instead: a sphere of end stone in place of the main island, and "
+          + "where the islands come back, a torus of end stone with a perfectly round cross section, as wide as the ring "
+          + "(the first one, from 524,288 blocks out, is almost 118,000 blocks thick). Cubic Chunks leaves the End out by "
+          + "default: remove 1 from excludedDimensions in cubicchunks.cfg before the End is created. Only for chunks "
+          + "generated while this is on. Restart needed. [Default: true]"})
+  @Name("End: rings far out (with Cubic Chunks: planet and rings)?")
+  @RequiresMcRestart
+  public static boolean endRings = true;
+
+  @Comment({"Radius of the planet in the middle of the End, in blocks, if the End is a Cubic Chunks world. Its centre is "
+          + "exactly at 0/0/0, so its top is at Y=radius, and the dragon fight takes place up there: the obsidian pillars, "
+          + "the exit portal, the gateways and the platform you arrive on, which lies on the surface. Only for new worlds. "
+          + "[Default: 300]"})
+  @Name("End: planet radius?")
+  @RangeInt(min = 128, max = 900)
+  public static int endPlanetRadius = 300;
+
+}
