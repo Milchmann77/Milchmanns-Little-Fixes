@@ -29,3 +29,232 @@ tile.uranusDungeonBrickStoneStairs.name=Uranus-Verliesziegeltreppe
 
 # en: Venus Dungeon Brick Stairs
 tile.venusDungeonBrickStoneStairs.name=Venus-Verliesziegeltreppe
+
+# en: on Titan & Saturn
+# statt: on Titan & Saturn ##NEEDS TRANSLATE##
+gui.bucket.message.finding.2.methane_fluid=auf Titan & Saturn
+
+# en: on Ceres & Europa & Neptune
+# statt: on Ceres & Europa & Neptune ##NEEDS TRANSLATE##
+gui.bucket.message.finding.2.radioactive_water_fluid=auf Ceres & Europa & Neptun
+
+# en: on Ceres & Europa & Callisto
+# statt: on Ceres & Europa & Callisto ##NEEDS TRANSLATE##
+gui.bucket.message.finding.2.salt_fluid=auf Ceres & Europa & Kallisto
+
+# en: Slowly recharges your space suit during the day time
+# statt: Slowly recharges your space suit during the day time ##NEEDS TRANSLATE##
+gui.module.advanced_solar_panel.desc=Lädt deinen Raumanzug tagsüber langsam auf
+
+# en: Very slowly recharges your space suit during the day time
+# statt: Very slowly recharges your space suit during the day time ##NEEDS TRANSLATE##
+gui.module.basic_solar_panel.desc=Lädt deinen Raumanzug tagsüber sehr langsam auf
+
+# en: Unable to uninstall this module due to your inventory!
+# statt: Unable to uninstall this module due to your inventory! ##NEEDS TRANSLATE##
+gui.module.inventory_full.name=Dein Inventar ist zu voll, um dieses Modul auszubauen!
+
+# en: Naturally Your radiation damage will reduce slowly over time (1.5x on Planets/Moons), but to reduce large amounts use Sleeping, Decontamination Unit ,or Anti Rad Drinks
+# statt: Naturally Your radiation damage will reduce slowly over time (1.5x on Planets/Moons), but to reduce large amounts use Sleeping, Decontamination Unit ,or Anti Rad Drinks ##NEEDS TRANSLATE##
+gui.radiation.reverse.message=Deine Verstrahlung nimmt mit der Zeit langsam von selbst ab (1,5-mal so schnell auf Planeten/Monden). Viel davon wirst du los, wenn du schläfst, die Dekontaminationseinheit benutzt oder Anti-Verstrahlungs-Getränke trinkst
+
+# en: Right click to equip Temporary Space Suit. Warning: One time use!
+# statt: Right click to equip Temporary Space Suit. Warning: One time use! ##NEEDS TRANSLATE##
+item.enviro_emergency_kit.description=Rechtsklick, um den Notraumanzug anzulegen. Achtung: nur einmal verwendbar!
+
+# en: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.pressure_module_1.desc=Schützt dich vor dem Druck auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.pressure_module_2.desc=Schützt dich vor dem Druck auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.pressure_module_3.desc=Schützt dich vor dem Druck auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from pressure on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.pressure_module_4.desc=Schützt dich vor dem Druck auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.radiation_module_1.desc=Schützt dich vor der Strahlung auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.radiation_module_2.desc=Schützt dich vor der Strahlung auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.radiation_module_3.desc=Schützt dich vor der Strahlung auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations
+# statt: Protects you from radiation on ExtraPlanets or Galacticraft Planets/Moons/Stations ##NEEDS TRANSLATE##
+module.radiation_module_4.desc=Schützt dich vor der Strahlung auf Planeten/Monden/Stationen von ExtraPlanets und Galacticraft
+
+# en: Power is only required for modules
+# statt: Power is only required for modules ##NEEDS TRANSLATE##
+space.suit.power.info.3=Energie wird nur für Module gebraucht
+
+# en: Temporary/One Time Use, Obtained via Enviro Emergency Kit
+# statt: Temporary/One Time Use, Obtained via Enviro Emergency Kit ##NEEDS TRANSLATE##
+space.suit.temp.information=Nur vorübergehend/einmal verwendbar, aus dem Umwelt-Notfallset
+
+# en: Use Time Left
+# statt: Use Time Left ##NEEDS TRANSLATE##
+space.suit.temp.ticks=Verbleibende Nutzungsdauer
+
+# en: Mars Rover
+entity.extraplanets.EntityMarsRover.name=Marsrover
+
+# en: Venus Rover
+entity.extraplanets.EntityVenusRover.name=Venusrover
+
+# en: Mars Rover
+item.mars_rover.name=Marsrover
+
+# en: Venus Rover
+item.venus_rover.name=Venusrover
+
+# en: Mars Space Station
+satellite.space_station.mars=Mars-Raumstation
+
+# en: Mars Rover
+schematic.mars.rover.name=Marsrover
+
+# en: Venus Rover
+schematic.venus.rover.name=Venusrover
+
+# en: Reduces Radiation Level by {PERCENT} of the current amount
+# statt: Reduziert den Strahlungspegel um {PERCENT} der aktuellen Menge ##NEEDS TRANSLATE##
+anti_radiation.desc=Verringert die Verstrahlung um {PERCENT} der aktuellen Menge
+
+# en: Icy Water
+# statt: Icy Water ##NEEDS TRANSLATE##
+fluid.frozen_water_fluid=Eisiges Wasser
+
+# en: Mercury, deep underground
+# statt: Mercury, deep underground ##NEEDS TRANSLATE##
+gui.message.finding.potash=Merkur, tief unter der Erde
+
+# en: Advanced Portable Solar Panel
+# statt: Advanced Portable Solar Panel ##NEEDS TRANSLATE##
+gui.module.advanced_solar_panel.name=Erweitertes tragbares Solarmodul
+
+# en: Basic Portable Solar Panel
+# statt: Basic Portable Solar Panel ##NEEDS TRANSLATE##
+gui.module.basic_solar_panel.name=Einfaches tragbares Solarmodul
+
+# en: radiation exposure
+# statt: radiation exposure ##NEEDS TRANSLATE##
+gui.radiation.type.message=der Strahlung ausgesetzt
+
+# en: Icy Water Bucket
+# statt: Icy Water Bucket ##NEEDS TRANSLATE##
+item.bucket_frozen_water.name=Eisiges Wasser im Eimer
+
+# en: Environment Emergency Kit
+# statt: Environment Emergency Kit ##NEEDS TRANSLATE##
+item.enviro_emergency_kit.name=Umwelt-Notfallset
+
+# en: Temporary Space Suit Boots
+# statt: Temporary Space Suit Boots ##NEEDS TRANSLATE##
+item.tier0_space_suit_boots.name=Notraumanzug-Stiefel
+
+# en: Temporary Space Suit Chestplate
+# statt: Temporary Space Suit Chestplate ##NEEDS TRANSLATE##
+item.tier0_space_suit_chest.name=Notraumanzug-Brustschutz
+
+# en: Temporary Space Suit Helmet
+# statt: Temporary Space Suit Helmet ##NEEDS TRANSLATE##
+item.tier0_space_suit_helmet.name=Notraumanzug-Helm
+
+# en: Temporary Space Suit Leggings
+# statt: Temporary Space Suit Leggings ##NEEDS TRANSLATE##
+item.tier0_space_suit_legings.name=Notraumanzug-Hose
+
+# en: Remaining Uses
+# statt: Remaining Uses ##NEEDS TRANSLATE##
+item.tool.usage.name=Verbleibende Verwendungen
+
+# en: Tier 1 Pressure Module
+# statt: Tier 1 Pressure Module ##NEEDS TRANSLATE##
+module.pressure_module_1.name=Stufe 1 Druckmodul
+
+# en: Tier 2 Pressure Module
+# statt: Tier 2 Pressure Module ##NEEDS TRANSLATE##
+module.pressure_module_2.name=Stufe 2 Druckmodul
+
+# en: Tier 3 Pressure Module
+# statt: Tier 3 Pressure Module ##NEEDS TRANSLATE##
+module.pressure_module_3.name=Stufe 3 Druckmodul
+
+# en: Tier 4 Pressure Module
+# statt: Tier 4 Pressure Module ##NEEDS TRANSLATE##
+module.pressure_module_4.name=Stufe 4 Druckmodul
+
+# en: Tier 1 Radiation Module
+# statt: Tier 1 Radiation Module ##NEEDS TRANSLATE##
+module.radiation_module_1.name=Stufe 1 Strahlungsmodul
+
+# en: Tier 2 Radiation Module
+# statt: Tier 2 Radiation Module ##NEEDS TRANSLATE##
+module.radiation_module_2.name=Stufe 2 Strahlungsmodul
+
+# en: Tier 3 Radiation Module
+# statt: Tier 3 Radiation Module ##NEEDS TRANSLATE##
+module.radiation_module_3.name=Stufe 3 Strahlungsmodul
+
+# en: Tier 4 Radiation Module
+# statt: Tier 4 Radiation Module ##NEEDS TRANSLATE##
+module.radiation_module_4.name=Stufe 4 Strahlungsmodul
+
+# en: Icy Water
+# statt: Icy Water ##NEEDS TRANSLATE##
+tile.frozen_water.name=Eisiges Wasser
+
+# en: Icy Water
+# statt: Icy Water ##NEEDS TRANSLATE##
+tile.frozen_water_fluid.name=Eisiges Wasser
+
+# en: Mercury Carbon Ore
+# statt: Mercury Carbon Ore ##NEEDS TRANSLATE##
+tile.mercury.ore_carbon.name=Merkur-Kohlenstofferz
+
+# en: Place next to Vehicle Charging Pad or Powered Rocket Launch Pad to provide charging abilities
+# statt: Platziere es neben dem Ladedock für Fahrzeuge oder der Powered Raketenstartrampe, um die Ladefähigkeit zu verbessern ##NEEDS TRANSLATE##
+tile.vehicle_charger.description=Neben ein Ladedock für Fahrzeuge oder eine Raketenstartrampe mit Energie gestellt, lädt es sie auf
+
+# en: Tier 3 Un-Prepared Space Suit Helmet
+# statt: Stufe 3 Unvollständiger Raumanzug-Helmet
+item.tier3_un_prepared_space_suit_helmet.name=Stufe 3 Unvollständiger Raumanzug-Helm
+
+# en: Tier 5 Thermal Padding Boots
+# statt: Tier 5 Thermalpolsterstiefel
+item.tier5_thermal_boots.name=Stufe 5 Thermalpolsterstiefel
+
+# en: Tier 5 Thermal Padding Leggings
+# statt: Tier 5 Thermalpolsterbeinschutz
+item.tier5_thermal_leggings.name=Stufe 5 Thermalpolsterbeinschutz
+
+# en: Lime Candy Cane
+# statt: Limone Zuckerstange
+tile.candy_blocks.candy_cane_lime.name=Hellgrüne Zuckerstange
+
+# en: Lime Candy Cane (Horizontal)
+# statt: Limone Zuckerstange (Horizontal)
+tile.candy_blocks_horizontal.candy_cane_lime_horizontal.name=Hellgrüne Zuckerstange (Horizontal)
+
+# en: Liquid Magma
+# statt: Flüssige Magma
+tile.magma_fluid.name=Flüssiges Magma
+
+# en: Neptune Sub Surface Stairs
+# statt: Neptune Untergrundgesteintreppe
+tile.neptune_stairs_sub_surface.name=Neptun-Untergrundgesteintreppe
+
+# en: Neptune Surface Stairs
+# statt: Neptune Oberflächengesteintreppe
+tile.neptune_stairs_surface.name=Neptun-Oberflächengesteintreppe

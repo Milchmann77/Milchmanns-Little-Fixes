@@ -137,3 +137,23 @@ tile.solar_array_controller.description=Schließe Solarfeld-Module an diesen Blo
 
 # en: Connect several of these blocks to a Solar Array Controller to provide power. Most effective on space stations.
 tile.solar_array_module.description=Schließe mehrere dieser Blöcke an eine Solarfeld-Steuerung an, um Strom zu gewinnen. Am besten auf Raumstationen.
+
+# en: Gas                  #short name for Methane Gas contents level
+item.canister.gas.name=Gas
+
+# en: LOX                  #short name for Liquid Oxygen contents level
+item.canister.lox.name=LOX
+
+# en: Kills
+gui.slimeling.kills=Tötungen
+
+# en: Geothermal Generator
+tile.geothermal_generator.name=Geothermischer Generator
+
+# en: Liquid       #short name for Liquid Argon contents level
+# statt: Flüssigk.    #short name for Liquid Argon contents level
+item.canister.liquid_argon.name=Flüssigk.
+
+# en: Liquid    #short name for Liquid Nitrogen contents level
+# statt: Flüssigk. #short name for Liquid Nitrogen contents level
+item.canister.liquid_nitrogen.name=Flüssigk.

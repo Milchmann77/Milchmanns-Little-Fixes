@@ -116,3 +116,21 @@ itemGroup.bdew.templates=Genetische Vorlagen
 
 # en: A curious specimen, seems to be mostly interested in spreading flowers and derping around.
 gendustry.bees.species.derpious.description=Ein sonderbares Exemplar, das sich wohl vor allem dafür interessiert, Blumen zu verbreiten und herumzualbern.
+
+# en: Allele not found: %s
+gendustry.givesample.error.allele=Allel nicht gefunden: %s
+
+# en: Chromosome not found: %s
+gendustry.givesample.error.chromosome=Chromosom nicht gefunden: %s
+
+# en: Invalid allele for requested chromosome
+gendustry.givesample.error.invalid=Ungültiges Allel für das gewünschte Chromosom
+
+# en: Species root not found: %s
+gendustry.givesample.error.root=Artwurzel nicht gefunden: %s
+
+# en: Given sample (Species=%s, Chromosome=%s, Allele=%s) to %s
+gendustry.givesample.success=Probe (Art=%s, Chromosom=%s, Allel=%s) an %s gegeben
+
+# en: Given genetic template %s to %s
+gendustry.givetemplate.success=Genetische Vorlage %s an %s gegeben

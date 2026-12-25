@@ -384,3 +384,15 @@ jei.ironbackpacks.increaseTier.desc=Um einen Rucksack auf eine höhere Stufe zu 
 
 # en: Note that when upgrading to a new tier you automatically keep all items, upgrades, configurations, etc. present in the previous backpack!
 jei.ironbackpacks.increaseTier.desc2=Beim Aufrüsten auf eine neue Stufe bleiben alle Gegenstände, Upgrades, Einstellungen und so weiter des alten Rucksacks erhalten!
+
+# en: %d/%d configurable upgrades used.
+# statt: %d/%d alternative GUI-Upgrade benutzt.
+tooltip.ironbackpacks.backpack.upgrade.used.alt=%d/%d einstellbare Upgrades benutzt.
+
+# en: Adds another %s to the backpack.
+# statt: Fügt %s dem Rucksack hinzu. Kann %s auf den höchststufigen Rucksack angewendet werden.
+tooltip.ironbackpacks.upgrade.addUpgrades.desc=Fügt dem Rucksack weitere %s hinzu.
+
+# en: Costs %d upgrade point(s)
+# statt: Kostet %d Upgrade-Points%s
+tooltip.ironbackpacks.upgrade.cost=Kostet %d Upgrade-Punkt(e)

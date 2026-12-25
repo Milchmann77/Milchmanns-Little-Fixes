@@ -7,6 +7,7 @@ import java.util.Locale;
 import java.util.Map;
 
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
+import net.milchmann77.milifi.util.FrameAddress;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.nbt.NBTBase;
 import net.minecraft.nbt.NBTTagByteArray;
@@ -196,6 +197,10 @@ public final class FrameNBT {
         TileEntity te = world.getTileEntity(pos);
         if (te == null) {
             return "no tile entity at that position";
+        }
+        if (!FrameAddress.fits(value)) {
+            // Laenger geht nicht ins NBT - der ganze Chunk liesse sich dann nicht mehr speichern.
+            return "text too long - at most 65535 bytes fit into a frame";
         }
 
         NBTTagCompound tag = snapshot(te);

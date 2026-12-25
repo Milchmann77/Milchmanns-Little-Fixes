@@ -7,7 +7,1481 @@ tile.actuallyadditions.block_colored_lamp_light_blue.name=Hellblaue Lampe
 tile.actuallyadditions.block_colored_lamp_light_gray.name=Hellgraue Lampe
 
 # en: Advanced ESD
-tile.actuallyadditions.block_inputter_advanced.name=Erweiterter ESD
+tile.actuallyadditions.block_inputter_advanced.name=Hochwertiges ESG
 
 # en: Or "Booklet", if you will
 tooltip.actuallyadditions.item_booklet.desc=Oder „Heftchen“, wenn du so willst
+
+# en: Infusion Altar
+achievement.actuallyadditions.craftEmpowerer=Infusionsaltar
+
+# en: Bang Boom Bang
+achievement.actuallyadditions.craftFireworkBox=Bang Boom Bang
+
+# en: Zoom, Zoom, Items!
+achievement.actuallyadditions.craftPhantomface=Zack, zack, Items!
+
+# en: Sneaky!
+achievement.actuallyadditions.getUnProbed=Schleichweg!
+
+# en: Actually Additions
+achievement.page.actuallyadditions=Actually Additions
+
+# en: CF
+actuallyadditions.cf=CF
+
+# en: Crystal Flux
+actuallyadditions.cflong=Crystal Flux
+
+# en: CF/t
+actuallyadditions.cft=CF/t
+
+# en: Additional Recipes
+booklet.actuallyadditions.chapter.additionalRecipes.name=Weitere Rezepte
+
+# en: Additional Banners
+booklet.actuallyadditions.chapter.banners.name=Weitere Banner
+
+# en: Batteries
+booklet.actuallyadditions.chapter.batteries.name=Batterien
+
+# en: Battery Box
+booklet.actuallyadditions.chapter.batteryBox.name=Batteriekasten
+
+# en: Bio Reactor
+booklet.actuallyadditions.chapter.bioReactor.name=Bioreaktor
+
+# en: Splitting Enchanted Books
+booklet.actuallyadditions.chapter.bookSplitting.name=Verzauberte Bücher aufteilen
+
+# en: View Changelog
+booklet.actuallyadditions.chapter.changelog.button.1=Änderungen anzeigen
+
+# en: Changelog
+booklet.actuallyadditions.chapter.changelog.name=Änderungen
+
+# en: Coal Generator
+booklet.actuallyadditions.chapter.coalGen.name=Kohlegenerator
+
+# en: Coal Stuff
+booklet.actuallyadditions.chapter.coalStuff.name=Allerlei Kohle
+
+# en: Coffee Maker
+booklet.actuallyadditions.chapter.coffeeMachine.name=Kaffeemaschine
+
+# en: Crafting Ingredients
+booklet.actuallyadditions.chapter.craftingIngs.name=Zutaten
+
+# en: Storage Crates
+booklet.actuallyadditions.chapter.crate.name=Lagerkisten
+
+# en: Crystal Clusters
+booklet.actuallyadditions.chapter.crystalClusters.name=Kristallgruppen
+
+# en: Display Stand
+booklet.actuallyadditions.chapter.displayStand.name=Schauständer
+
+# en: Item Distributor
+booklet.actuallyadditions.chapter.distributorItem.name=Itemverteiler
+
+# en: Drills
+booklet.actuallyadditions.chapter.drill.name=Bohrer
+
+# en: Automatic Precision Dropper
+booklet.actuallyadditions.chapter.dropper.name=Automatischer Präzisionsspender
+
+# en: Empowerer
+booklet.actuallyadditions.chapter.empowerer.name=Energetisierer
+
+# en: Ender Star
+booklet.actuallyadditions.chapter.enderStar.name=Enderstern
+
+# en: <i>     Machines Primus
+booklet.actuallyadditions.chapter.engineerHouse.text.2=<i>     Machines Primus
+
+# en: ESDs
+booklet.actuallyadditions.chapter.esd.name=ESG
+
+# en: Farmer
+booklet.actuallyadditions.chapter.farmer.name=Farmer
+
+# en: Feeder
+booklet.actuallyadditions.chapter.feeder.name=Fütterer
+
+# en: Handheld Filler
+booklet.actuallyadditions.chapter.fillingWand.name=Tragbarer Filler
+
+# en: Firework Box
+booklet.actuallyadditions.chapter.fireworkBox.name=Feuerwerkskiste
+
+# en: Fishing Net
+booklet.actuallyadditions.chapter.fishingNet.name=Fischernetz
+
+# en: Fluid Laser Relays
+booklet.actuallyadditions.chapter.fluidLaser.name=Flüssigkeits-Laserrelais
+
+# en: Foodstuffs
+booklet.actuallyadditions.chapter.foods.name=Lebensmittel
+
+# en: Engineer's Goggles
+booklet.actuallyadditions.chapter.goggles.name=Ingenieursbrille
+
+# en: Greenhouse Glass
+booklet.actuallyadditions.chapter.greenhouseGlass.name=Gewächshausglas
+
+# en: <i>Greenhouse Gas
+booklet.actuallyadditions.chapter.greenhouseGlass.text.2=<i>Treibhausgas
+
+# en: Heat Collector
+booklet.actuallyadditions.chapter.heatCollector.name=Hitzekollektor
+
+# en: Item Filter
+booklet.actuallyadditions.chapter.itemFilter.name=Itemfilter
+
+# en: Hopping Item Interface
+booklet.actuallyadditions.chapter.itemInterfacesHopping.name=Iteminterface mit Trichter
+
+# en: Item Laser Relays
+booklet.actuallyadditions.chapter.itemRelays.name=Item-Laserrelais
+
+# en: Jams
+booklet.actuallyadditions.chapter.jams.name=Marmeladen
+
+# en: Lamps
+booklet.actuallyadditions.chapter.lamps.name=Lampen
+
+# en: Energy Laser Relays
+booklet.actuallyadditions.chapter.laserRelays.name=Energie-Laserrelais
+
+# en: Modifier: Invisibility
+booklet.actuallyadditions.chapter.laserUpgradeInvisibility.name=Modifikator: Unsichtbarkeit
+
+# en: Modifier: Range
+booklet.actuallyadditions.chapter.laserUpgradeRange.name=Modifikator: Reichweite
+
+# en: Lava Factory
+booklet.actuallyadditions.chapter.lavaFactory.name=Lavafabrik
+
+# en: Leaf Blowers
+booklet.actuallyadditions.chapter.leafBlower.name=Laubbläser
+
+# en: Leaf-Eating Generator
+booklet.actuallyadditions.chapter.leafGen.name=Blätteressender Generator
+
+# en: <i>Munchy
+booklet.actuallyadditions.chapter.leafGen.text.2=<i>Mampf
+
+# en: Long-Range Breaker
+booklet.actuallyadditions.chapter.longRangeBreaker.name=Abbauer (große Reichweite)
+
+# en: <i>Sequence Breaking
+booklet.actuallyadditions.chapter.longRangeBreaker.text.2=<i>Der Reihe nach
+
+# en: Lush Caves
+booklet.actuallyadditions.chapter.lushCaves.name=Üppige Höhlen
+
+# en: Vertical Digger
+booklet.actuallyadditions.chapter.miner.name=Senkrechter Miner
+
+# en: Patreon Support
+booklet.actuallyadditions.chapter.patreon.name=Unterstützung auf Patreon
+
+# en: Phantom Breakers & Placers
+booklet.actuallyadditions.chapter.phantomBreaker.name=Phantom-Abbauer & -Platzierer
+
+# en: Phantom Redstoneface
+booklet.actuallyadditions.chapter.phantomRedstoneface.name=Phantom-Redstoneface
+
+# en: Phantomfaces
+booklet.actuallyadditions.chapter.phantomfaces.name=Phantomfaces
+
+# en: Player Interface
+booklet.actuallyadditions.chapter.playerInterface.name=Spielerinterface
+
+# en: Player Probe
+booklet.actuallyadditions.chapter.playerProbe.name=Spielersonde
+
+# en: Potion Rings
+booklet.actuallyadditions.chapter.potionRings.name=Trankringe
+
+# en: Ranged Collector
+booklet.actuallyadditions.chapter.rangedCollector.name=Kollektor (große Reichweite)
+
+# en: Item Repairer
+booklet.actuallyadditions.chapter.repairer.name=Reparator
+
+# en: CF - Crystal Flux
+booklet.actuallyadditions.chapter.rf.name=CF - Crystal Flux
+
+# en: Shock Absorber
+booklet.actuallyadditions.chapter.shockSuppressor.name=Schockabsorber
+
+# en: Solar Panel
+booklet.actuallyadditions.chapter.solarPanel.name=Solarpanel
+
+# en: Spawner Changer
+booklet.actuallyadditions.chapter.spawnerChanger.name=Spawnerwechsler
+
+# en: Spawner Shards
+booklet.actuallyadditions.chapter.spawnerShard.name=Spawnerscherben
+
+# en: Staff
+booklet.actuallyadditions.chapter.staff.name=Stab
+
+# en: Tiny Torch
+booklet.actuallyadditions.chapter.tinyTorch.name=Kleine Fackel
+
+# en: <i>Yea.
+booklet.actuallyadditions.chapter.tinyTorch.text.1=<i>Jep.
+
+# en: Treasure Chests
+booklet.actuallyadditions.chapter.treasureChest.name=Schatzkisten
+
+# en: BootyToast's Video
+booklet.actuallyadditions.chapter.videoGuide.button.1=Video von BootyToast
+
+# en: Direwolf's Playlist
+booklet.actuallyadditions.chapter.videoGuide.button.2=Playlist von Direwolf
+
+# en: A Video Guide
+booklet.actuallyadditions.chapter.videoGuide.name=Eine Videoanleitung
+
+# en: Worms
+booklet.actuallyadditions.chapter.worms.name=Würmer
+
+# en: Experience Solidifier
+booklet.actuallyadditions.chapter.xpSolidifier.name=Erfahrungsverdichter
+
+# en: Mod Crossover
+booklet.actuallyadditions.indexEntry.crossover.name=Zusammenspiel mit anderen Mods
+
+# en: Laser Transport
+booklet.actuallyadditions.indexEntry.laserRelays.name=Transport per Laser
+
+# en: Auto-Disenchanter
+booklet.actuallyadditions.trials.autoDisenchanter.name=Automatischer Entzauberer
+
+# en: Automate Crystallized Oil
+booklet.actuallyadditions.trials.crystalOil.name=Kristallisiertes Öl automatisieren
+
+# en: Automated Crystallization
+booklet.actuallyadditions.trials.crystalProduction.name=Kristallisieren automatisieren
+
+# en: Empowerer Automation
+booklet.actuallyadditions.trials.empowererAutomation.name=Energetisierer automatisieren
+
+# en: Leather Production
+booklet.actuallyadditions.trials.leatherProduction.name=Lederherstellung
+
+# en: Monster Grinder
+booklet.actuallyadditions.trials.mobFarm.name=Monsterschredder
+
+# en: Traveler's Sack
+container.actuallyadditions.bag.name=Reisesack
+
+# en: Breaker
+container.actuallyadditions.breaker.name=Abbauer
+
+# en: Display Stand
+container.actuallyadditions.displayStand.name=Schauständer
+
+# en: Item Distributor
+container.actuallyadditions.distributorItem.name=Itemverteiler
+
+# en: Empowerer
+container.actuallyadditions.empowerer.name=Energetisierer
+
+# en: Energizer
+container.actuallyadditions.energizer.name=Auflader
+
+# en: Energyface
+container.actuallyadditions.energyface.name=Energyface
+
+# en: Enervator
+container.actuallyadditions.enervator.name=Entlader
+
+# en: Farmer
+container.actuallyadditions.farmer.name=Farmer
+
+# en: Crusher
+container.actuallyadditions.grinder.name=Brecher
+
+# en: Item Interface
+container.actuallyadditions.itemViewer.name=Iteminterface
+
+# en: Laser Relay
+container.actuallyadditions.laserRelay.name=Laserrelais
+
+# en: Advanced Laser Relay
+container.actuallyadditions.laserRelayAdvanced.name=Erweitertes Laserrelais
+
+# en: Extreme Laser Relay
+container.actuallyadditions.laserRelayExtreme.name=Extremes Laserrelais
+
+# en: Fluid Laser Relay
+container.actuallyadditions.laserRelayFluids.name=Flüssigkeits-Laserrelais
+
+# en: Item Laser Relay
+container.actuallyadditions.laserRelayItem.name=Item-Laserrelais
+
+# en: Laser Relay
+container.actuallyadditions.laserRelayItemWhitelist.name=Laserrelais
+
+# en: Liquiface
+container.actuallyadditions.liquiface.name=Liquiface
+
+# en: Phantom Booster
+container.actuallyadditions.phantomBooster.name=Phantom-Booster
+
+# en: Phantom Breaker
+container.actuallyadditions.phantomBreaker.name=Phantom-Abbauer
+
+# en: Phantom Placer
+container.actuallyadditions.phantomPlacer.name=Phantom-Platzierer
+
+# en: Phantomface
+container.actuallyadditions.phantomface.name=Phantomface
+
+# en: Phantom Redstoneface
+container.actuallyadditions.redstoneface.name=Phantom-Redstoneface
+
+# en: Void Sack
+container.actuallyadditions.voidBag.name=Voidsack
+
+# en: +01:00, -1 Level
+container.nei.actuallyadditions.coffee.extra.milk=+01:00, -1 Level
+
+# en: Crusher
+container.nei.actuallyadditions.crushing.name=Brecher
+
+# en: Empowerer
+container.nei.actuallyadditions.empowerer.name=Energetisierer
+
+# en: Powered Furnace
+container.nei.actuallyadditions.furnaceDouble.name=Energieofen
+
+# en: Actually Additions
+info.actuallyadditions.booklet.manualName.1.1=Actually Additions
+
+# en: Actual Additions
+info.actuallyadditions.booklet.manualName.1.2=Actual Additions
+
+# en: Actually Addiction
+info.actuallyadditions.booklet.manualName.1.3=Actually Addiction
+
+# en: Actual Edition
+info.actuallyadditions.booklet.manualName.1.4=Actual Edition
+
+# en: Actual Addition
+info.actuallyadditions.booklet.manualName.1.5=Actual Addition
+
+# en: Actually Addons
+info.actuallyadditions.booklet.manualName.1.6=Actually Addons
+
+# en: Additional Addons
+info.actuallyadditions.booklet.manualName.1.7=Additional Addons
+
+# en: Blacklist
+info.actuallyadditions.gui.blacklist=Blacklist
+
+# en: INBOUND
+info.actuallyadditions.gui.inbound=EINGEHEND
+
+# en: OUTBOUND
+info.actuallyadditions.gui.outbound=AUSGEHEND
+
+# en: Smart Whitelist
+info.actuallyadditions.gui.smart=Schlaue Whitelist
+
+# en: Whitelist
+info.actuallyadditions.gui.whitelist=Whitelist
+
+# en: Traveler's Sack
+item.actuallyadditions.item_bag.name=Reisesack
+
+# en: Bacon
+item.actuallyadditions.item_food_bacon.name=Bacon
+
+# en: Baguette
+item.actuallyadditions.item_food_baguette.name=Baguette
+
+# en: Fish 'N' Chips
+item.actuallyadditions.item_food_fish_n_chips.name=Fish 'N' Chips
+
+# en: Hamburger
+item.actuallyadditions.item_food_hamburger.name=Hamburger
+
+# en: Pizza
+item.actuallyadditions.item_food_pizza.name=Pizza
+
+# en: Spaghetti
+item.actuallyadditions.item_food_spaghetti.name=Spaghetti
+
+# en: Ring
+item.actuallyadditions.item_misc_ring.name=Ring
+
+# en: Blaze Stored
+item.actuallyadditions.item_misc_ring.storage=Lohe gespeichert
+
+# en: Phantom Connector
+item.actuallyadditions.item_phantom_connector.name=Phantomverbinder
+
+# en: Player Probe
+item.actuallyadditions.item_player_probe.name=Spielersonde
+
+# en: Void Sack
+item.actuallyadditions.item_void_bag.name=Voidsack
+
+# en: Actually Additions
+itemGroup.actuallyadditions=Actually Additions
+
+# en: Modulator
+tile.actuallyadditions.block_atomic_reconstructor.info.2.4=Modulator
+
+# en: Wall-Mount Manual
+tile.actuallyadditions.block_booklet_stand.name=Wandhandbuch
+
+# en: Compost
+tile.actuallyadditions.block_compost.name=Kompost
+
+# en: Display Stand
+tile.actuallyadditions.block_display_stand.name=Schauständer
+
+# en: Empowerer
+tile.actuallyadditions.block_empowerer.name=Energetisierer
+
+# en: Energizer
+tile.actuallyadditions.block_energizer.name=Auflader
+
+# en: Enervator
+tile.actuallyadditions.block_enervator.name=Entlader
+
+# en: Farmer
+tile.actuallyadditions.block_farmer.name=Farmer
+
+# en: Crusher
+tile.actuallyadditions.block_grinder.name=Brecher
+
+# en: Item Interface
+tile.actuallyadditions.block_item_viewer.name=Iteminterface
+
+# en: Hopping Item Interface
+tile.actuallyadditions.block_item_viewer_hopping.name=Iteminterface mit Trichter
+
+# en: Energy Laser Relay
+tile.actuallyadditions.block_laser_relay.name=Energie-Laserrelais
+
+# en: Fluid Laser Relay
+tile.actuallyadditions.block_laser_relay_fluids.name=Flüssigkeits-Laserrelais
+
+# en: Item Laser Relay
+tile.actuallyadditions.block_laser_relay_item.name=Item-Laserrelais
+
+# en: Phantom Breaker
+tile.actuallyadditions.block_phantom_breaker.name=Phantom-Abbauer
+
+# en: Phantom Energyface
+tile.actuallyadditions.block_phantom_energyface.name=Phantom-Energyface
+
+# en: Phantom Liquiface
+tile.actuallyadditions.block_phantom_liquiface.name=Phantom-Liquiface
+
+# en: Phantom Placer
+tile.actuallyadditions.block_phantom_placer.name=Phantom-Platzierer
+
+# en: Phantom Redstoneface
+tile.actuallyadditions.block_phantom_redstoneface.name=Phantom-Redstoneface
+
+# en: Phantomface
+tile.actuallyadditions.block_phantomface.name=Phantomface
+
+# en: Mad with power
+achievement.actuallyadditions.craftLaserRelayExtreme=Machtrausch
+
+# en: All-In-One-Tools (AIOTs)
+booklet.actuallyadditions.chapter.aiots.name=Alleskönner (AIOTs)
+
+# en: An <item>All-In-One-Tool<r> is a tool that is <item>Pickaxe<r>, <item>Axe<r>, <item>Shovel<r>, <item>Sword<r> and <item>Hoe<r> in one. They are available in every common material. <n>Additionally to being able to mine stone, wood and softer materials, when <imp>not sneaking<r>, they create <item>Farmland<r> on right-click, whereas when <imp>sneaking<r>, they create <item>Paths<r>.
+booklet.actuallyadditions.chapter.aiots.text.1=Ein <item>AIOT<r> (All-In-One-Tool) ist <item>Spitzhacke<r>, <item>Axt<r>, <item>Schaufel<r>, <item>Schwert<r> und <item>Feldhacke<r> in einem. Es gibt ihn aus jedem gängigen Material. <n>Er baut Stein, Holz und Weicheres ab und macht per Rechtsklick <imp>ohne Schleichen<r> <item>Ackerboden<r>, <imp>beim Schleichen<r> <item>Trampelpfade<r>.
+
+# en: Traveler's Sack and Void Sack
+booklet.actuallyadditions.chapter.bags.name=Reisesack und Voidsack
+
+# en: <item>Sacks<r> are an easy way to <imp>transport items around<r>, however, they have some additional functions. <n>First of all, in their GUI that is accessed by <imp>right-clicking<r>, they can be set to automatically <imp>suck up items on the ground<r>. Also, they have a couple of <imp>filter slots<r> where you can configure what can actually go into the sacks. <n><n><item>Void Sacks<r> have the same functionality as normal ones, however, they <imp>remove items<r> from the world instead of storing them.
+booklet.actuallyadditions.chapter.bags.text.1=<item>Säcke<r> sind ein einfacher Weg, <imp>Items zu transportieren<r>, können aber noch mehr. <n>Per <imp>Rechtsklick<r> öffnest du sie und kannst einstellen, dass sie <imp>Items vom Boden aufsaugen<r>. Auf ein paar <imp>Filterplätzen<r> legst du fest, was überhaupt hineindarf. <n><n><item>Voidsäcke<r> arbeiten genauso, <imp>vernichten die Items<r> aber, statt sie aufzubewahren.
+
+# en: Additionally, <item>Sacks<r> can be, when filled up with a lot of items, <imp>right-clicked on a container<r> like a Chest or a <item>Storage Crate<r> to quickly <imp>move all of the items<r> in the sack into the chest.
+booklet.actuallyadditions.chapter.bags.text.2=Mit einem vollen <item>Sack<r> kannst du außerdem <imp>einen Behälter rechts anklicken<r>, etwa eine Truhe oder <item>Lagerkiste<r>, und so schnell <imp>alle Items<r> aus dem Sack hineinlegen.
+
+# en: For <imp>special items<r> in <imp>Actually Additions<r>, there are also special <item>Banner<r> patterns. All of these just require the <imp>item next to the banner<r> in the crafting grid with, optionally, a <imp>color<r>. You can also combine them with a <item>Shield<r> like normal. <n>The items that have a banner pattern are: <n>The <item>Actually Additions Manual<r> <n>The <item>Phantom Connector<r> <n>The <item>Leaf Blower<r> (not the advanced version) <n>The <item>Drill<r> (only the white one works due to the way banners work)
+# statt: For <imp>special items<r> in <imp>Actually Additions<r>, there are also special <item>Banner<r> patterns. All of these just require the <imp>item next to the banner<r> in the crafting grid with, optionally, a <imp>color<r>. You can also combine them with a <item>Shield<r> like normal. <n>The items that have a banner pattern are: <n>The <item>Actually Additions Manual<r> <n>The <item>Phantom Connector<r> <n>The <item>Leaf Blower<r> (not the advanced version) <n>The <item>Drill<r> (only the Weißer one works due to the way banners work)
+booklet.actuallyadditions.chapter.banners.text.1=Zu <imp>besonderen Items<r> aus <imp>Actually Additions<r> gibt es auch besondere <item>Bannermuster<r>. Leg dafür nur das <imp>Item neben das Banner<r> ins Handwerksfeld, wenn du magst, mit einer <imp>Farbe<r>. Wie üblich lassen sie sich auch mit einem <item>Schild<r> verbinden. <n>Ein Muster haben: <n>das <item>Actually Additions Handbuch<r> <n>der <item>Phantomverbinder<r> <n>der <item>Laubbläser<r> (nicht der hochwertige) <n>der <item>Bohrer<r> (wegen der Art, wie Banner funktionieren, nur der weiße)
+
+# en: <item>Batteries<r> are a good way to store CF to move around. They can be <imp>charged in an Energizer<r> and <imp>discharged in an Enervator<r>. <n><n>When holding them in hand, they can be <imp>sneak-right-clicked<r> to put them into <imp>discharge mode<r>. This means that they will <imp>charge<r> any <imp>other items in your inventory<r>.
+booklet.actuallyadditions.chapter.batteries.text.1=In <item>Batterien<r> nimmst du CF bequem mit. Sie werden <imp>im Auflader geladen<r> und <imp>im Entlader entladen<r>. <n><n>Mit <imp>Schleichen + Rechtsklick<r> schaltest du sie in der Hand auf <imp>Entladen<r>. Dann <imp>laden<r> sie <imp>andere Items in deinem Inventar<r> auf.
+
+# en: The <item>Battery Box<r> is a great way to <imp>store your power<r>. However, for it to be able to <imp>use power<r>, you have to <imp>right-click<r> a <item>Battery<r> onto it. It will then be able to store energy on the battery itself. <n><n>If you set the battery to <imp>discharge mode<r> via <imp>sneak-right-clicking it<r> or by applying a <imp>redstone pulse<r> to the <item>Battery Box<r>, it will try to spread the power it receives equally to <imp>up to 15 adjacent<r> <item>Battery Boxes<r>.
+booklet.actuallyadditions.chapter.batteryBox.text.1=Der <item>Batteriekasten<r> ist ideal, um <imp>Energie zu speichern<r>. <imp>Benutzen<r> kannst du ihn aber erst, wenn du ihn mit einer <item>Batterie<r> <imp>rechts anklickst<r>. Er speichert die Energie dann in ihr. <n><n>Schaltest du die Batterie mit <imp>Schleichen + Rechtsklick<r> oder einem <imp>Redstone-Impuls<r> auf <imp>Entladen<r>, verteilt der <item>Batteriekasten<r> seine Energie gleichmäßig auf <imp>bis zu 15 angrenzende<r> <item>Batteriekästen<r>.
+
+# en: The <item>Bio Reactor<r> uses all types of <imp>seeds, foodstuffs and plants<r> to <imp>generate CF<r>! <n>To do this, just <imp>place<r> the items <imp>in its GUI<r>. If you try this out, you will notice that it doesn't generate that much power by default. However, the more <imp>different kinds<r> of plants, seeds and foodstuffs it has, the more power it will generate!
+booklet.actuallyadditions.chapter.bioReactor.text.1=Der <item>Bioreaktor<r> macht aus <imp>Samen, Lebensmitteln und Pflanzen<r> aller Art <imp>CF<r>! <n><imp>Leg<r> die Items dafür einfach <imp>in seine Oberfläche<r>. Du wirst merken, dass er zunächst nicht viel Energie liefert. Doch je mehr <imp>verschiedene<r> Pflanzen, Samen und Lebensmittel er hat, desto mehr wird es!
+
+# en: Think of this: <n>You need to craft <imp>black wool<r>, <imp>black clay<r> or anything else that <imp>needs black dye<r> but you are just guilty about killing so many <imp>innocent squids<r>? <n>Well, the <item>Black Lotus<r> is exactly the thing you need! <n>Just look around <imp>in the wild<r> a bit, and you will find one, then being able to craft some <item>Black Dye<r> that can be used <imp>instead of Ink Sacs<r> so that you don't need to kill poor squids and L any longer.
+# statt: Think of this: <n>You need to craft <imp>Schwarzer wool<r>, <imp>Schwarzer clay<r> or anything else that <imp>needs Schwarzer dye<r> but you are just guilty about killing so many <imp>innocent squids<r>? <n>Well, the <item>Schwarzer Lotus<r> is exactly the thing you need! <n>Just look around <imp>in the wild<r> a bit, and you will find one, then being able to craft some <item>Schwarzer Dye<r> that can be used <imp>instead of Ink Sacs<r> so that you don't need to kill poor squids and L any longer.
+booklet.actuallyadditions.chapter.blackLotus.text.1=Stell dir vor: <n>Du brauchst <imp>schwarze Wolle<r>, <imp>schwarze Keramik<r> oder sonst etwas, das <imp>schwarzen Farbstoff braucht<r>, hast aber ein schlechtes Gewissen, so viele <imp>unschuldige Tintenfische<r> zu töten? <n>Dann ist der <item>Schwarze Lotus<r> genau das Richtige! <n>Sieh dich <imp>in der Wildnis<r> ein wenig um, und du findest einen. Daraus machst du <item>Schwarzen Farbstoff<r>, den du <imp>statt Tintenbeuteln<r> benutzt. Kein armer Tintenfisch und kein L muss mehr sterben.
+
+# en: <i>Do the lotus pose
+booklet.actuallyadditions.chapter.blackLotus.text.2=<i>Mach den Lotussitz
+
+# en: The <item>Atomic Reconstructor<r> has the ability to split books with multiple enchantments into more books, with only a single enchantment each. This costs <imp>155000 CF<r>, so you will only ever be able to split a single book at a time. Be careful to not leave multiple books in the path of the reconstructor, or it might hit one with only a single enchantment, <imp>voiding 155000 CF<r>! As a side effect, this process generates enchanted books out of thin air to fulfill it's purpose. Magic, right?
+booklet.actuallyadditions.chapter.bookSplitting.text.1=Der <item>Atomare Rekonstruktor<r> kann Bücher mit mehreren Verzauberungen in Bücher mit je einer aufteilen. Das kostet <imp>155000 CF<r>, darum geht immer nur ein Buch auf einmal. Lass nicht mehrere Bücher im Strahl liegen, sonst trifft er vielleicht eines mit nur einer Verzauberung, und <imp>155000 CF sind futsch<r>! Nebenbei entstehen dabei verzauberte Bücher aus dem Nichts. Zauberei, was?
+
+# en: Intro to the Manual
+booklet.actuallyadditions.chapter.bookTutorial.name=Einführung ins Handbuch
+
+# en: The <item>Actually Additions Manual<r>, the book you are looking at right now, contains a variety of <imp>useful information about all of the items<r>. <n>Once you get the hang of it, it is very easy to navigate. Here is a quick rundown: <n><n>While you are in a <item>chapter<r>, like this one, you can use the <imp>white buttons at the bottom<r> to turn the page back or forwards. This can also be done by <imp>using the scroll wheel<r>. <n>Chapters, however, aren't the only thing that this book consists of.
+# statt: The <item>Actually Additions Manual<r>, the book you are looking at right now, contains a variety of <imp>useful information about all of the items<r>. <n>Once you get the hang of it, it is very easy to navigate. Here is a quick rundown: <n><n>While you are in a <item>chapter<r>, like this one, you can use the <imp>Weißer buttons at the bottom<r> to turn the page back or forwards. This can also be done by <imp>using the scroll wheel<r>. <n>Chapters, however, aren't the only thing that this book consists of.
+booklet.actuallyadditions.chapter.bookTutorial.text.1=Das <item>Actually Additions Handbuch<r>, das du gerade liest, enthält allerlei <imp>Nützliches über alle Items<r>. <n>Hat man den Dreh raus, findet man sich leicht darin zurecht. Hier das Wichtigste: <n><n>In einem <item>Kapitel<r> wie diesem blätterst du mit den <imp>weißen Knöpfen unten<r> vor und zurück. Das geht auch <imp>mit dem Mausrad<r>. <n>Das Buch besteht aber nicht nur aus Kapiteln.
+
+# en: Were you to <imp>go back<r> a level via the <imp>buttom on the top left<r> or via <imp>right-clicking<r>, you would find yourself inside an <item>entry<r>. Entries contain all chapters that are related to <imp>a specific topic<r>. Here, you can also <imp>turn pages<r> and click the items on the page. <n><n>Were you to <imp>go back another level<r> (again, via the button on the top left or right-clicking), you would find yourself on the <item>main page<r> of the manual. <n><n><i>Turn the page now via the button on the bottom right.
+booklet.actuallyadditions.chapter.bookTutorial.text.2=Gehst du mit dem <imp>Knopf oben links<r> oder per <imp>Rechtsklick<r> eine Ebene <imp>zurück<r>, landest du in einem <item>Eintrag<r>. Einträge enthalten alle Kapitel zu <imp>einem Thema<r>. Auch hier kannst du <imp>blättern<r> und die Items auf der Seite anklicken. <n><n>Gehst du <imp>noch eine Ebene zurück<r> (wieder mit dem Knopf oben links oder per Rechtsklick), bist du auf der <item>Hauptseite<r> des Handbuchs. <n><n><i>Blättere jetzt mit dem Knopf unten rechts um.
+
+# en: On the <item>main page<r>, you can see (and click on!) a list of <imp>all of the entries<r>. <n><n>The <item>bookmarks<r> are placed at the <imp>bottom of the booklet<r>. While you are <imp>in a chapter<r>, you can <imp>bookmark<r> the page you are currently on <imp>for later viewing<r>. <n><n>The booklet also has <imp>a lot of other functions<r>, though. Look around in the GUI to explore them all! <n><n><i>Now press the back button on the top left or right-click to leave this chapter.
+booklet.actuallyadditions.chapter.bookTutorial.text.3=Auf der <item>Hauptseite<r> siehst du eine Liste <imp>aller Einträge<r> (zum Anklicken!). <n><n>Die <item>Lesezeichen<r> sind <imp>unten am Buch<r>. <imp>In einem Kapitel<r> kannst du die aktuelle Seite <imp>für später<r> mit einem <imp>Lesezeichen<r> versehen. <n><n>Das Buch hat aber noch <imp>viele andere Funktionen<r>. Sieh dich um und entdecke sie alle! <n><n><i>Drück jetzt oben links auf Zurück oder mach einen Rechtsklick, um das Kapitel zu verlassen.
+
+# en: Breakers and Placers
+booklet.actuallyadditions.chapter.breaker.name=Abbauer und Platzierer
+
+# en: The <item>Breaker<r> breaks blocks in front of it. It can be oriented in every direction. <n>When right-clicking it with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>.
+booklet.actuallyadditions.chapter.breaker.text.1=Der <item>Abbauer<r> baut Blöcke vor sich ab. Er lässt sich in jede Richtung drehen. <n>Klickst du ihn mit einer <item>Redstone-Fackel<r> rechts an, wechselt er zwischen zwei Arten: Entweder <imp>schaltet Redstone ihn ab<r>, oder er <imp>reagiert auf Impulse<r>.
+
+# en: The <item>Placer<r> places blocks in front of it. It can be oriented in every direction. <n>When right-clicking it with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>.
+booklet.actuallyadditions.chapter.breaker.text.2=Der <item>Platzierer<r> setzt Blöcke vor sich. Er lässt sich in jede Richtung drehen. <n>Klickst du ihn mit einer <item>Redstone-Fackel<r> rechts an, wechselt er zwischen zwei Arten: Entweder <imp>schaltet Redstone ihn ab<r>, oder er <imp>reagiert auf Impulse<r>.
+
+# en: The <item>Fluid Placer<r> places liquids you supply it with. It needs <imp>1000mB<r> to place one block. When right-clicking it with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>. A Comparator will mesaure its <imp>Fluid Amount<r>.
+booklet.actuallyadditions.chapter.breaker.text.3=Der <item>Flüssigkeitsplatzierer<r> setzt Flüssigkeiten, die du ihm gibst. Ein Block braucht <imp>1000 mB<r>. Klickst du ihn mit einer <item>Redstone-Fackel<r> rechts an, wechselt er zwischen zwei Arten: Entweder <imp>schaltet Redstone ihn ab<r>, oder er <imp>reagiert auf Impulse<r>. Ein Komparator misst die <imp>Flüssigkeitsmenge<r>.
+
+# en: The <item>Fluid Collector<r> will collect <imp>1000mB<r> of liquids in front of it, that's a filled bucket. When right-clicking it with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>. A Comparator will mesaure its <imp>Fluid Amount<r>.
+booklet.actuallyadditions.chapter.breaker.text.4=Der <item>Flüssigkeitskollektor<r> nimmt vor sich <imp>1000 mB<r> Flüssigkeit auf, also einen vollen Eimer. Klickst du ihn mit einer <item>Redstone-Fackel<r> rechts an, wechselt er zwischen zwei Arten: Entweder <imp>schaltet Redstone ihn ab<r>, oder er <imp>reagiert auf Impulse<r>. Ein Komparator misst die <imp>Flüssigkeitsmenge<r>.
+
+# en: Canola and Oil
+booklet.actuallyadditions.chapter.canola.name=Raps und Öl
+
+# en: Using <item>Canola<r>, you can make a simple, yet effective power generation system from <imp>natural resources<r>. <n>To do this, first find some <item>Canola Plants<r> in the wild and plant them on your farm. <n><n>The <item>Canola<r> you get out of them can be used in a <item>Canola Press<r> to make <item>Canola Oil<r>. <n><n>This can be <imp>used in an<r> <item>Oil Generator<r>. It displays the amount of power it generates in its GUI, however, it can be <imp>upgraded further<r> to yield <imp>more power<r> than that!
+booklet.actuallyadditions.chapter.canola.text.1=Mit <item>Raps<r> gewinnst du einfach, aber wirksam Energie aus <imp>natürlichen Rohstoffen<r>. <n>Such dazu in der Wildnis <item>Rapspflanzen<r> und bau sie auf deiner Farm an. <n><n>Den <item>Raps<r> daraus machst du in einer <item>Rapspresse<r> zu <item>Rapsöl<r>. <n><n>Damit <imp>läuft ein<r> <item>Ölgenerator<r>. Wie viel Energie er liefert, siehst du in seiner Oberfläche, doch das Öl lässt sich noch <imp>veredeln<r> und bringt dann <imp>mehr Energie<r>!
+
+# en: For starters, you can use a <item>Fermenting Barrel<r> to convert the <item>Canola Oil<r> into <item>Refined Canola Oil<r>. <n><n>If you're still not satisfied with the power that generates, <imp>place the refined canola oil on the ground<r> and throw in a <item>Crystallized Canola Seed<r> to make <item>Crystallized Oil<r>.  <n><n>If that isn't enough for you either, make an <item>Empowered Canola Seed<r> and toss that into some <item>Crystallized Oil<r> to get <item>Empowered Oil<r>!
+# statt: For starters, you can use a <item>Fermenting Barrel<r> to convert the <item>Canola Oil<r> into <item>Refined Canola Oil<r>. <n><n>If you're still not satisfied with the power that generates, <imp>place the refined canola oil on the ground<r> and throw in a <item>Crystallized Canola Seed<r> to make <item>Crystallized Oil<r>.  <n><n>If that isn't enough for you either, make an <item>Energetisierter Canola Seed<r> and toss that into some <item>Crystallized Oil<r> to get <item>Energetisierter Oil<r>!
+booklet.actuallyadditions.chapter.canola.text.2=Für den Anfang machst du in einem <item>Fermentierungsfass<r> aus <item>Rapsöl<r> <item>Raffiniertes Rapsöl<r>. <n><n>Reicht dir die Energie daraus nicht, <imp>gieß das raffinierte Rapsöl auf den Boden<r> und wirf einen <item>Kristallisierten Rapssamen<r> hinein. So entsteht <item>Kristallisiertes Öl<r>.  <n><n>Ist dir auch das zu wenig, wirf einen <item>Energetisierten Rapssamen<r> in <item>Kristallisiertes Öl<r>, und du bekommst <item>Energetisiertes Öl<r>!
+
+# en: The <item>Fermenting Barrel<r> can have a <item>Comparator<r> attached to it which will result in the Redstone strength being equivalent to the <imp>percentage<r> of the <imp>output tank<r>.
+booklet.actuallyadditions.chapter.canola.text.4=An das <item>Fermentierungsfass<r> passt ein <item>Komparator<r>. Die Stärke seines Redstone-Signals entspricht dann dem <imp>Füllstand<r> des <imp>Ausgangstanks<r>.
+
+# en: If you break the <item>Oil Generator<r>, it will keep the liquid inside. <n>Place it in the <imp>crafting grid<r> to empty it out. <n>It will <imp>stop generating<r> when powered by <imp>Redstone<r>. <n>Additionally, using a <item>Comparator<r> will yield the percentage of <imp>energy stored<r>.
+# statt: If you break the <item>Oil Generator<r>, it will keep the liquid inside. <n>Place it in the <imp>crafting grid<r> to empty it out. <n>It will <imp>stop generating<r> when poweRoter by <imp>Redstone<r>. <n>Additionally, using a <item>Comparator<r> will yield the percentage of <imp>energy stored<r>.
+booklet.actuallyadditions.chapter.canola.text.5=Baust du den <item>Ölgenerator<r> ab, bleibt die Flüssigkeit darin. <n>Im <imp>Handwerksfeld<r> leerst du ihn. <n>Mit einem <imp>Redstone-Signal<r> <imp>schaltet er sich ab<r>. <n>Ein <item>Komparator<r> zeigt an, zu wie viel Prozent der <imp>Energiespeicher<r> voll ist.
+
+# en: Interested in everything that <imp>changed<r> over the course of all of the versions of <item>Actually Additions<r>? <n>If so, you can click the button below to view a very detailed <item>changelog<r> that contains <imp>every addition<r>, every <imp>bugfix<r> and all other types of <imp>changes<r>!
+booklet.actuallyadditions.chapter.changelog.text.1=Möchtest du wissen, was sich in all den Versionen von <item>Actually Additions<r> <imp>geändert<r> hat? <n>Dann klick unten auf den Knopf. In der sehr ausführlichen <item>Liste<r> steht <imp>alles Neue<r>, jede <imp>Fehlerbehebung<r> und jede andere <imp>Änderung<r>!
+
+# en: The <item>Coal Generator<r> generates <imp><rf> CF/t<r> through the use of everything that can be put into a furnace. <n>Note that it only starts burning something up if the buffer isn't already full of power. <n>It will <imp>stop generating<r> when powered by <imp>Redstone<r>. <n>Additionally, using a <item>Comparator<r> will yield the percentage of <imp>energy stored<r>.
+# statt: The <item>Coal Generator<r> generates <imp><rf> CF/t<r> through the use of everything that can be put into a furnace. <n>Note that it only starts burning something up if the buffer isn't already full of power. <n>It will <imp>stop generating<r> when poweRoter by <imp>Redstone<r>. <n>Additionally, using a <item>Comparator<r> will yield the percentage of <imp>energy stored<r>.
+booklet.actuallyadditions.chapter.coalGen.text.1=Der <item>Kohlegenerator<r> liefert <imp><rf> CF/t<r> und verbrennt dafür alles, was auch im Ofen brennt. <n>Er fängt aber nur dann etwas Neues an, wenn sein Speicher nicht schon voll ist. <n>Mit einem <imp>Redstone-Signal<r> <imp>schaltet er sich ab<r>. <n>Ein <item>Komparator<r> zeigt an, zu wie viel Prozent der <imp>Energiespeicher<r> voll ist.
+
+# en: Sometimes your <item>Coal<r> just <imp>burns for too long or too short<r>. <n>For that, you can craft <item>Tiny Coal<r>, <item>Tiny Charcoal<r> and <item>Blocks of Charcoal<r> for using them in a furnace. <n>While the <item>Block of Charcoal<r> burns for as long as a <item>Block of Coal<r>, the <item>Tiny Coal<r> and <item>Tiny Charcoal<r> will burn for <imp>one eighth of a piece of coal<r>, meaning it will <imp>smelt one item in a normal furnace<r>.
+booklet.actuallyadditions.chapter.coalStuff.text.1=Manchmal brennt deine <item>Kohle<r> einfach <imp>zu lang oder zu kurz<r>. <n>Dafür kannst du <item>Winzige Kohle<r>, <item>Winzige Holzkohle<r> und <item>Holzkohleblöcke<r> für den Ofen herstellen. <n>Ein <item>Holzkohleblock<r> brennt so lange wie ein <item>Kohleblock<r>, <item>Winzige Kohle<r> und <item>Winzige Holzkohle<r> dagegen nur <imp>ein Achtel so lange wie Kohle<r>. Das reicht, um <imp>im normalen Ofen ein Item zu schmelzen<r>.
+
+# en: The <item>Coffee Maker<r> is a block used to make <item>Coffee<r>, a <imp>potion-like<r> item that gives the user several buffs. <n>To use the coffee maker, you need a <item>Empty Cup<r>, <coffee> <item>Coffee Beans<r>, which can be found in the wild, harvested and <imp>planted on farmland<r> again, <rf> CF/t and <water>mB of Water per cup brewed. <n>On the coffee maker recipe pages at the back, to see what the item does, just hover over the Cup of Coffee.
+booklet.actuallyadditions.chapter.coffeeMachine.text.1=Die <item>Kaffeemaschine<r> macht <item>Kaffee<r>, eine Art <imp>Trank<r> mit mehreren guten Effekten. <n>Je Tasse brauchst du eine <item>Leere Tasse<r>, <coffee> <item>Kaffeebohnen<r>, <rf> CF/t und <water> mB Wasser. Die Bohnen findest du in der Wildnis und kannst sie <imp>auf Ackerboden anbauen<r>. <n>Was ein Item bewirkt, siehst du auf den Rezeptseiten weiter hinten, wenn du auf die Tasse Kaffee zeigst.
+
+# en: To actually give your coffee some buffs, <imp>put some of the items shown on the later pages into the slots on the right<r>. <n>The more slots are filled up with one item, the higher the <imp>Amplifier<r> of the effect will be. The <imp>Maximum Amplifier<r> is the max amount of items to be put into one coffee. <n>Order matters: When using, for example, <item>Milk<r> (to see what it does exactly, go to a later page), you are going to have to plan the items out inside the <imp>numbered slots<r> in such a way that it brews the coffee you want.
+# statt: To actually give your coffee some buffs, <imp>put some of the items shown on the later pages into the slots on the right<r>. <n>The more slots are filled up with one item, the higher the <imp>Amplifier<r> of the effect will be. The <imp>Maximum Amplifier<r> is the max amount of items to be put into one coffee. <n>Order matters: When using, for example, <item>Milk<r> (to see what it does exactly, go to a later page), you are going to have to plan the items out inside the <imp>numbeRoter slots<r> in such a way that it brews the coffee you want.
+booklet.actuallyadditions.chapter.coffeeMachine.text.2=Damit dein Kaffee auch wirkt, <imp>leg Items von den nächsten Seiten auf die Plätze rechts<r>. <n>Je mehr Plätze dasselbe Item belegt, desto höher ist die <imp>Stufe<r> des Effekts. Die <imp>Höchststufe<r> sagt, wie oft ein Item in einen Kaffee passt. <n>Auch die Reihenfolge zählt: Benutzt du zum Beispiel <item>Milch<r> (was sie genau tut, steht weiter hinten), musst du die Items so auf die <imp>nummerierten Plätze<r> verteilen, dass der gewünschte Kaffee herauskommt.
+
+# en: This is an example of a recipe making a coffee containing <imp>Fire Resistance 1 for 0:20<r> and <imp>Speed 1 for 2:30<r>.
+booklet.actuallyadditions.chapter.coffeeMachine.text.3=So entsteht zum Beispiel ein Kaffee mit <imp>Feuerschutz 1 für 0:20<r> und <imp>Schnelligkeit 1 für 2:30<r>.
+
+# en: <item>Milk<r> is an important item when brewing coffee: It <imp>adds 2 minutes<r> to all effects of items in slots with lower numbers while <imp>removing 1 amplifier<r>. When the amplifier of an effect is 1, however, it will remove the effect.
+booklet.actuallyadditions.chapter.coffeeMachine.text.6=<item>Milch<r> ist beim Kaffeekochen wichtig: Sie <imp>verlängert um 2 Minuten<r> alle Effekte von Items auf Plätzen mit kleinerer Nummer und <imp>senkt ihre Stufe um 1<r>. Ist die Stufe schon 1, verschwindet der Effekt.
+
+# en: <i>The fact that you're reading this means that you either have <imp>HarvestCraft<r><i> installed, or that you're looking at the lang file. <r><n>This does the same thing as <item>Milk<r>, but for veggie guys.
+booklet.actuallyadditions.chapter.coffeeMachine.text.7=<i>Dass du das liest, heißt, dass du entweder <imp>HarvestCraft<r><i> installiert hast oder gerade in der Sprachdatei stöberst. <r><n>Das hier wirkt wie <item>Milch<r>, nur für Veganer.
+
+# en: Compost and Fertilizer
+booklet.actuallyadditions.chapter.compost.name=Kompost und Dünger
+
+# en: The <item>Compost<r> is used to make <item>Fertilizer<r> from <item>Bio-Mash<r>. <item>Fertilizer<r> acts just like Bone Meal, but can be crafted in a much simpler manner just by crafting <item>Bio-Mash<r> and then putting those inside of a <item>Compost<r> and waiting for a bit. When the mash is composted, just take it out by right-clicking again. <n><n>This, however, also works for some other items, which will be explained when needed.
+booklet.actuallyadditions.chapter.compost.text.1=Im <item>Kompost<r> wird <item>Bio-Matsch<r> zu <item>Dünger<r>. <item>Dünger<r> wirkt wie Knochenmehl, ist aber viel einfacher herzustellen: Mach <item>Bio-Matsch<r>, gib ihn in den <item>Kompost<r> und warte ein wenig. Ist alles kompostiert, nimmst du es mit einem weiteren Rechtsklick heraus. <n><n>Das geht auch mit ein paar anderen Items. Sie werden an passender Stelle erklärt.
+
+# en: <item>Bio-Mash<r> can be crafted from <imp>any type of food item<r> by putting any number of it together in a crafting grid with a <item>Knife<r>. The resulting amount of <item>Bio-Mash<r> will <imp>vary depending on<r> the food's <imp>saturation<r> and <imp>healing<r> levels.
+booklet.actuallyadditions.chapter.compost.text.3=<item>Bio-Matsch<r> machst du aus <imp>Lebensmitteln jeder Art<r>: Leg beliebig viele davon mit einem <item>Messer<r> ins Handwerksfeld. Wie viel <item>Bio-Matsch<r> herauskommt, <imp>hängt davon ab<r>, wie <imp>sättigend<r> und <imp>nahrhaft<r> sie sind.
+
+# en: <imp>Actually Additions<r> has lots of items that use certain <imp>basic crafting items<r> to be crafted. This chapter has all of these basic items <imp>grouped up<r> so that you can see all of them at once.
+booklet.actuallyadditions.chapter.craftingIngs.text.1=Für viele Items aus <imp>Actually Additions<r> brauchst du bestimmte <imp>Grundzutaten<r>. In diesem Kapitel findest du sie alle <imp>auf einen Blick<r>.
+
+# en: <item>Storage Crates<r> are big. <imp>Really big<r>. They hold tons of items, more than 4 chests worth of them. <n>Not only that, but they can be <imp>upgraded in size<r>! View the following pages to get information on that and some other items regarding crates!
+booklet.actuallyadditions.chapter.crate.text.1=<item>Lagerkisten<r> sind groß. <imp>Richtig groß<r>. Sie fassen Unmengen von Items, mehr als 4 Truhen zusammen. <n>Und nicht nur das: Sie lassen sich auch noch <imp>vergrößern<r>! Auf den nächsten Seiten steht mehr dazu und zu anderen Items für Lagerkisten!
+
+# en: Placing a <item>Storage Crate Keeper<r> inside the Storage Crate before breaking it will cause it to <imp>keep all of its items<r>, however the Keeper will be destroyed in the process. <n>Once upgraded via crafting, they will not lose their contents either.
+booklet.actuallyadditions.chapter.crate.text.4=Legst du vor dem Abbauen einen <item>Lagerkistenhalter<r> in die Lagerkiste, <imp>behält sie alle ihre Items<r>. Der Halter geht dabei allerdings kaputt. <n>Auch beim Vergrößern im Handwerksfeld geht der Inhalt nicht verloren.
+
+# en: The <item>Chest To Storage Crate Upgrade<r> allows you to <imp>convert any wooden chest into a Storage Crate<r>, retaining its items! <n>Just <imp>sneak-right-click<r> onto the chest to apply it.
+booklet.actuallyadditions.chapter.crate.text.5=Das <item>Truhe-zu-Lagerkiste-Upgrade<r> <imp>macht aus jeder Holztruhe eine Lagerkiste<r>, und ihre Items bleiben erhalten! <n>Klick die Truhe damit einfach mit <imp>Schleichen + Rechtsklick<r> an.
+
+# en: Similar to the <item>Chest To Storage Crate Upgrade<r>, the <item>Small To Medium Storage Crate Upgrade<r> will convert any <imp>Small Storage Crate<r> into a <imp>Medium Storage Crate<r> by simply shift-right-clicking it. It will retain its items.
+booklet.actuallyadditions.chapter.crate.text.6=Ähnlich wie das <item>Truhe-zu-Lagerkiste-Upgrade<r> macht das <item>Klein-zu-Mittel-Upgrade<r> mit Umschalt + Rechtsklick aus einer <imp>Kleinen Lagerkiste<r> eine <imp>Mittlere Lagerkiste<r>. Ihre Items behält sie.
+
+# en: Similar to the <item>Chest To Storage Crate Upgrade<r>, the <item>Medium To Large Storage Crate Upgrade<r> will convert any <imp>Medium Storage Crate<r> into a <imp>Large Storage Crate<r> by simply shift-right-clicking it. It will retain its items.
+booklet.actuallyadditions.chapter.crate.text.7=Ähnlich wie das <item>Truhe-zu-Lagerkiste-Upgrade<r> macht das <item>Mittel-zu-Groß-Upgrade<r> mit Umschalt + Rechtsklick aus einer <imp>Mittleren Lagerkiste<r> eine <imp>Große Lagerkiste<r>. Ihre Items behält sie.
+
+# en: Crusher and Double Crusher
+booklet.actuallyadditions.chapter.crusher.name=Brecher und Doppelter Brecher
+
+# en: The <item>Crusher<r> turns every ore, ingot and gem into its corresponding <imp>dust<r> using <rf> CF/t. <n>When you put in <imp>Ores<r> however, they will yield <imp>2 pieces of dust<r>. <n>The <item>Double Crusher<r> basically does the same, however it can crush two ores at a time. <n>On the following pages, you can see some additional useful recipes for inside the crusher. <n><n><i>He's my crush
+booklet.actuallyadditions.chapter.crusher.text.1=Der <item>Brecher<r> macht mit <rf> CF/t aus jedem Erz, Barren und Edelstein den passenden <imp>Staub<r>. <n><imp>Erze<r> ergeben dabei sogar <imp>2-mal Staub<r>. <n>Der <item>Doppelte Brecher<r> kann im Grunde dasselbe, aber mit zwei Erzen auf einmal. <n>Auf den nächsten Seiten siehst du weitere nützliche Rezepte für den Brecher. <n><n><i>Ein echter Herzensbrecher
+
+# en: <item>Crystal Clusters<r> are blocks that generate naturally inside of <imp>Lush Caves<r>. <n>When broken, they <imp>drop<r> one or more <item>Crystal Shards<r> that can be crafted together to create <item>Crystals<r>. <n><item>Crystal Clusters<r> emit a bit of light, making them perfect for <imp>decoration<r>. To harvest them in their block form, <imp>Silk Touch<r> can be used.
+# statt: <item>Crystal Clusters<r> are blocks that generate naturally inside of <imp>Lush Caves<r>. <n>When broken, they <imp>drop<r> one or more <item>Kristallscherbes<r> that can be crafted together to create <item>Crystals<r>. <n><item>Crystal Clusters<r> emit a bit of light, making them perfect for <imp>decoration<r>. To harvest them in their block form, <imp>Silk Touch<r> can be used.
+booklet.actuallyadditions.chapter.crystalClusters.text.1=<item>Kristallgruppen<r> wachsen von selbst in <imp>Üppigen Höhlen<r>. <n>Beim Abbauen <imp>hinterlassen<r> sie eine oder mehrere <item>Kristallscherben<r>, aus denen du <item>Kristalle<r> machst. <n><item>Kristallgruppen<r> leuchten ein wenig und eignen sich darum gut als <imp>Deko<r>. Mit <imp>Behutsamkeit<r> bekommst du sie als Block.
+
+# en: Crystals and Reconstructor
+booklet.actuallyadditions.chapter.crystals.name=Kristalle und Rekonstruktor
+
+# en: The <item>Atomic Reconstructor<r> is used to craft <item>Crystals<r>, which are the main crafting ingredient in most items from <imp>Actually Additions<r>. <n>Upon being supplied with power, it shoots out a Laser. <tifisgrin>When the Laser hits a block<r>, it will convert all surrounding items and blocks, provided they can be converted. <n>When shooting a laser, it uses <imp><rf> CF<r>, but additional rates vary depending on the conversion.
+booklet.actuallyadditions.chapter.crystals.text.1=Der <item>Atomare Rekonstruktor<r> macht <item>Kristalle<r>, die wichtigste Zutat für fast alles aus <imp>Actually Additions<r>. <n>Mit Energie versorgt, schießt er einen Laser ab. <tifisgrin>Trifft der Laser einen Block<r>, verwandelt er alle Items und Blöcke ringsum, die sich verwandeln lassen. <n>Jeder Schuss kostet <imp><rf> CF<r>, dazu kommt je nach Umwandlung noch etwas.
+
+# en: There are various <item>Lenses<r> that can be attached to the Reconstructor that don't all follow the default behavior of the Reconstructor and are able to do some neat things. <n>See the <imp>Reconstruction section<r> in the booklet <imp>for more information<r>. <n><n>When right-clicking the Reconstructor with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>.
+booklet.actuallyadditions.chapter.crystals.text.2=An den Rekonstruktor passen verschiedene <item>Linsen<r>. Manche ändern, was er tut, und können ein paar feine Dinge. <n><imp>Mehr dazu<r> steht im Buch unter <imp>Rekonstruktion<r>. <n><n>Klickst du den Rekonstruktor mit einer <item>Redstone-Fackel<r> rechts an, wechselt er zwischen zwei Arten: Entweder <imp>schaltet Redstone ihn ab<r>, oder er <imp>reagiert auf Impulse<r>.
+
+# en: It should be noted that any recipes listed without information about Lenses <imp>don't use one<r>. <n><i>I thought that was obvious.
+booklet.actuallyadditions.chapter.crystals.text.3=Steht bei einem Rezept nichts von Linsen, <imp>braucht es auch keine<r>. <n><i>Dachte, das wäre klar.
+
+# en: When you have crafted a couple of items, you might want to find a way to <imp>automate this<r>. <n>There is a very simple way to do accomplish this: <n>Place the <item>Atomic Reconstructor<r> down facing into a <item>Precision Dropper<r> (to find it, look it up in the <imp>All Items<r> Entry!). <n>Next, place a <item>Ranged Collector<r> in the area that has the converted items set as a whitelist. <n>Now you can just chuck your raw materials into the Dropper to convert them!
+booklet.actuallyadditions.chapter.crystals.text.5=Hast du ein paar Items hergestellt, möchtest du das vielleicht <imp>automatisieren<r>. <n>Das geht ganz einfach: <n>Stell den <item>Atomaren Rekonstruktor<r> so auf, dass er auf einen <item>Präzisionsspender<r> zeigt (du findest ihn unter <imp>Alle Items<r>!). <n>Stell dann einen <item>Kollektor (große Reichweite)<r> daneben, mit den fertigen Items in der Whitelist. <n>Jetzt wirfst du deine Rohstoffe einfach in den Spender!
+
+# en: <n><n><n><i>Molecular Transformilator
+booklet.actuallyadditions.chapter.crystals.text.6=<n><n><n><i>Molekulartransformilator
+
+# en: View the page
+booklet.actuallyadditions.chapter.curse.button.1=Seite ansehen
+
+# en: The Mod's Website
+booklet.actuallyadditions.chapter.curse.name=Die Website des Mods
+
+# en: If you want to <imp>download<r> any new versions of the mod, <imp>view any infos<r> or recommend the mod to someone else, I'd highly suggest checking out <imp>its CurseForge page<r> by clicking the button below.
+booklet.actuallyadditions.chapter.curse.text.1=Möchtest du neue Versionen des Mods <imp>herunterladen<r>, <imp>mehr erfahren<r> oder ihn jemandem empfehlen, dann sieh dir mit dem Knopf unten <imp>seine Seite auf CurseForge<r> an.
+
+# en: The <item>Display Stand<r> is a block that can, for one, <imp>display any item or block<r> by right-clicking with it onto the display stand. It will then be floating around on top. <n>To take it out of there again, just right-click with an empty hand. <n><n>The other feature, however, is that some items can be put onto it, <imp>having special effects<r>. This, however, will require the stand to <imp>get CF<r>. Read more on the next page.
+booklet.actuallyadditions.chapter.displayStand.text.1=Auf dem <item>Schauständer<r> kannst du erstens <imp>jedes Item und jeden Block ausstellen<r>: Klick ihn damit rechts an, und es schwebt darüber. <n>Mit einem Rechtsklick mit leerer Hand nimmst du es wieder herunter. <n><n>Zweitens haben manche Items darauf <imp>besondere Wirkungen<r>. Dafür braucht der Schauständer aber <imp>CF<r>. Mehr dazu auf der nächsten Seite.
+
+# en: The <item>Leaf Blower<r> and <item>Advanced Leaf Blower<r> can be placed onto the display stand, resulting in the grass and leaves around it to be blown away. <n><n><item>Potion Rings<r> can be placed onto the display stand. The normal version will give the specified potion effect to <imp>only one<r> living entity in a small area, while the advanced version will <imp>give a potion effect to all living entities<r> in a <imp>big area<r> while using up a significant amount of <imp>CF<r>.
+booklet.actuallyadditions.chapter.displayStand.text.2=<item>Laubbläser<r> und <item>Hochwertiger Laubbläser<r> pusten auf dem Schauständer ringsum Gras und Laub weg. <n><n>Auch <item>Trankringe<r> passen darauf. Die normalen geben <imp>nur einem<r> Lebewesen in der Nähe ihren Trankeffekt, die hochwertigen <imp>allen Lebewesen<r> in einem <imp>großen Bereich<r>, verbrauchen dafür aber eine Menge <imp>CF<r>.
+
+# en: The <item>Item Distributor<r> is a simple way to split up items and make them go <imp>in different directions<r>. <n><n>The distributor will <imp>pull items into it from the top<r> by itself, and then split them up and <imp>put them<r> out into inventories connected to all of the <imp>other sides<r> of it. <n>It tries to do split the items <imp>equally<r>, however this works best when inputting <imp>one item at a time<r>, which its pulling feature does automatically.
+booklet.actuallyadditions.chapter.distributorItem.text.1=Mit dem <item>Itemverteiler<r> teilst du Items einfach auf und schickst sie <imp>in verschiedene Richtungen<r>. <n><n>Er <imp>zieht Items von selbst von oben herein<r>, teilt sie auf und <imp>legt sie<r> in die Inventare an all seinen <imp>anderen Seiten<r>. <n>Dabei verteilt er sie möglichst <imp>gleichmäßig<r>. Am besten klappt das, wenn <imp>immer nur ein Item<r> hineinkommt, so wie beim Einziehen von oben.
+
+# en: The <item>Drill<r> works like a Pickaxe and a Shovel. It uses <imp>CF<r> per block. It can be <imp>charged in an Energizer<r> and upgraded by <imp>sneak-right-clicking<r> with it in your hand. There are <imp>a lot of upgrades<r>, but here is an explanation of some of them: <n>The <item>Mining Upgrades<r> enlarge the hole which the Drill digs. <n>The <item>Placement Upgrade<r>, after you right-click it in any slot of your hotbar, will make the Drill able to <imp>place a block from that slot by right-clicking<r>.
+booklet.actuallyadditions.chapter.drill.text.1=Der <item>Bohrer<r> ist Spitzhacke und Schaufel in einem. Jeder Block kostet <imp>CF<r>. <imp>Im Auflader<r> lädst du ihn auf, mit <imp>Schleichen + Rechtsklick<r> verbesserst du ihn. Es gibt <imp>viele Verbesserungen<r>, zum Beispiel: <n><item>Abbau<r> vergrößert das Loch, das der Bohrer gräbt. <n>Klickst du mit <item>Blockplatzierung<r> auf einem Platz der Schnellleiste rechts, kann der Bohrer <imp>per Rechtsklick Blöcke von diesem Platz setzen<r>.
+
+# en: It should be noted that, in fact, the <item>Speed<r>, <item>Mining<r> and <item>Fortune Upgrades<r> <imp>need their previous tiers to be installed<r> for them to work. <n>This means that, if you want Speed III in the Drill, it needs Speed II and Speed I inside it as well.
+booklet.actuallyadditions.chapter.drill.text.2=Die Verbesserungen <item>Effizienz<r>, <item>Abbau<r> und <item>Glück<r> wirken nur, wenn auch <imp>die Stufen davor eingebaut sind<r>. <n>Für Effizienz III braucht der Bohrer also auch Effizienz II und Effizienz I.
+
+# en: The <item>Drill<r> can also be <imp>dyed<r> in Minecraft's 16 colors. <n>It's only cosmetic and won't have any effect other than it looking different, however.
+booklet.actuallyadditions.chapter.drill.text.4=Den <item>Bohrer<r> kannst du auch in den 16 Farben von Minecraft <imp>färben<r>. <n>Er sieht dann aber nur anders aus, sonst ändert sich nichts.
+
+# en: The <item>Automatic Precision Dropper<r> works much like a normal dropper, but it will drop items <imp>without needing a Redstone Signal<r>. <n>It also won't spit them out all over the ground, but it will <imp>drop them straight into the direction you point it at<r>! <n>When right-clicking it with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>.
+booklet.actuallyadditions.chapter.dropper.text.1=Der <item>Automatische Präzisionsspender<r> arbeitet fast wie ein normaler Spender, aber <imp>ganz ohne Redstone-Signal<r>. <n>Er spuckt die Items auch nicht wild durch die Gegend, sondern <imp>genau in die Richtung, in die er zeigt<r>! <n>Klickst du ihn mit einer <item>Redstone-Fackel<r> rechts an, wechselt er zwischen zwei Arten: Entweder <imp>schaltet Redstone ihn ab<r>, oder er <imp>reagiert auf Impulse<r>.
+
+# en: The <item>Empowerer<r> is a mid-tier block that can be used to <imp>empower<r> crystals and other items. <n>To use it, items that should be empowered can be <imp>right-clicked onto the Empowerer<r>, and empowering items need to be placed on <item>Display Stands<r> that are <imp>two blocks away<r>, like seen in the <imp>picture on the next page<r>. <n>To then activate the process, <imp>every Display Stand needs to be powered with a lot of CF<r> that is then drained to empower the item on the Empowerer.
+# statt: The <item>Empowerer<r> is a mid-tier block that can be used to <imp>empower<r> crystals and other items. <n>To use it, items that should be empoweRoter can be <imp>right-clicked onto the Empowerer<r>, and empowering items need to be placed on <item>Display Stands<r> that are <imp>two blocks away<r>, like seen in the <imp>picture on the next page<r>. <n>To then activate the process, <imp>every Display Stand needs to be poweRoter with a lot of CF<r> that is then drained to empower the item on the Empowerer.
+booklet.actuallyadditions.chapter.empowerer.text.1=Mit dem <item>Energetisierer<r> kannst du Kristalle und anderes <imp>energetisieren<r>. <n>Klick dazu den Energetisierer <imp>mit dem Item rechts an<r>. Die Zutaten kommen auf <item>Schauständer<r>, die <imp>zwei Blöcke entfernt<r> stehen, wie im <imp>Bild auf der nächsten Seite<r>. <n>Damit es losgeht, <imp>braucht jeder Schauständer viel CF<r>. Es fließt dann in das Item auf dem Energetisierer.
+
+# en: <i>The placement of the <item>Display Stands<r>
+booklet.actuallyadditions.chapter.empowerer.text.2=<i>So stehen die <item>Schauständer<r>
+
+# en: <n><n><n><i>Because every mod needs an Infusion Altar
+booklet.actuallyadditions.chapter.empowerer.text.3=<n><n><n><i>Weil jeder Mod einen Infusionsaltar braucht
+
+# en: The <item>Display Stand<r> can also be used for other things! See the <imp>Blocks that use CF<r> section for more info about it!
+booklet.actuallyadditions.chapter.empowerer.text.4=Der <item>Schauständer<r> taugt auch für anderes! Mehr dazu steht unter <imp>Blöcke, die CF benutzen<r>!
+
+# en: The <item>Ender Star<r> can be obtained by both killing a wither and going to the end to collect Dragon's Breath. The latter is obtained by using a bottle on the purple particles that the dragon spits out. <n>The <item>Ender Star<r> is used for <imp>multiple crafting recipes<r>.
+# statt: The <item>Ender Star<r> can be obtained by both killing a wither and going to the end to collect Dragon's Breath. The latter is obtained by using a bottle on the Violetter particles that the dragon spits out. <n>The <item>Ender Star<r> is used for <imp>multiple crafting recipes<r>.
+booklet.actuallyadditions.chapter.enderStar.text.1=Für den <item>Enderstern<r> musst du einen Wither töten und im Ende Drachenatem sammeln. Dazu hältst du eine Flasche in die violetten Partikel, die der Drache speit. <n>Den <item>Enderstern<r> brauchst du für <imp>mehrere Rezepte<r>.
+
+# en: Energizer and Enervator
+booklet.actuallyadditions.chapter.energizer.name=Auflader und Entlader
+
+# en: The <item>Energizer<r> <imp>charges items that hold CF<r> using its energy supply.
+booklet.actuallyadditions.chapter.energizer.text.1=Der <item>Auflader<r> <imp>lädt Items, die CF speichern<r>, aus seinem Energievorrat auf.
+
+# en: The <item>Enervator<r> <imp>discharges items that hold CF<r> and stores the energy in its energy supply.
+booklet.actuallyadditions.chapter.energizer.text.2=Der <item>Entlader<r> <imp>entlädt Items, die CF speichern<r>, und nimmt ihre Energie in seinen Vorrat auf.
+
+# en: A visit to the Engineers
+booklet.actuallyadditions.chapter.engineerHouse.name=Zu Besuch bei den Ingenieuren
+
+# en: If you want to know how to start, you can check out what the <imp>Engineers<r> are up to. <n>They are two friendly <imp>villagers<r> that sell you various goods: One is the <item>Crystallizer<r>, who will exchange <imp>Emeralds and Crystals<r> with you, and the <item>Engineer<r> will trade <imp>various machines<r> with you! <n>On the next page, you can see the <imp>house<r> they live in - which is also worth checking out! But be careful, the <imp>machines inside the house<r> are a little more <imp>fragile<r>, meaning they will shatter once you try to break them.
+booklet.actuallyadditions.chapter.engineerHouse.text.1=Weißt du nicht, wie du anfangen sollst, dann sieh nach, was die <imp>Ingenieure<r> so treiben. <n>Das sind zwei freundliche <imp>Dorfbewohner<r>, die dir allerlei verkaufen: Der <item>Kristallisator<r> tauscht <imp>Smaragde und Kristalle<r> mit dir, der <item>Ingenieur<r> handelt mit <imp>verschiedenen Maschinen<r>! <n>Auf der nächsten Seite siehst du ihr <imp>Haus<r>, auch das ist einen Besuch wert! Aber Vorsicht: Die <imp>Maschinen darin<r> sind etwas <imp>zerbrechlich<r> und zerfallen, wenn du sie abbauen willst.
+
+# en: The <item>ESD<r> is like a <item>Hopper<r> with a lot more functionality: You can choose the sides to input and output and you can <imp>precisely configure<r> the range of slots. <n>For more information, <imp>hover over the elements in their GUI<r>. <n><n>They will determine the <imp>amount of slots<r> an inventory has initially, however it <tifisgrin>won't adapt when the inventory changes<r>. When connecting an inventory whose slot amount can change, like the <item>Item Interface<r>, you can set the slot amount to a big number in the ESD's GUI to avoid slots being ignored.
+booklet.actuallyadditions.chapter.esd.text.1=Das <item>ESG<r> ist ein <item>Trichter<r>, der viel mehr kann: Du wählst die Seiten für Ein- und Ausgang und legst <imp>genau fest<r>, welche Plätze benutzt werden. <n>Mehr erfährst du, wenn du <imp>in der Oberfläche auf die Elemente zeigst<r>. <n><n>Wie viele <imp>Plätze<r> ein Inventar hat, stellt es nur am Anfang fest und <tifisgrin>merkt nicht, wenn sich das ändert<r>. Kann sich die Zahl ändern, wie beim <item>Iteminterface<r>, dann gib im ESG eine große Zahl ein, damit kein Platz übergangen wird.
+
+# en: The <item>Farmer<r> is a block that can, once placed in the world, <imp>plant and harvest<r> different types of <imp>crops<r> and <imp>other plants<r> which can all be seen <imp>on the following pages<r>. <n>The <imp>left side<r> of its GUI is reserved for <item>seeds<r> and other things that should be planted, while the <imp>right side<r> will contain the <imp>harvested goods<r>. <n>It will farm in a <imp>9x9 area<r> in front of it. <n>It uses varying amounts of CF per operation. <n><n><i>my fam
+booklet.actuallyadditions.chapter.farmer.text.1=Der <item>Farmer<r> <imp>pflanzt und erntet<r> verschiedene <imp>Feldfrüchte<r> und <imp>andere Pflanzen<r>. Welche, siehst du <imp>auf den nächsten Seiten<r>. <n>Die <imp>linke Seite<r> seiner Oberfläche ist für <item>Samen<r> und anderes zum Anpflanzen, auf die <imp>rechte<r> kommt die <imp>Ernte<r>. <n>Er bewirtschaftet eine Fläche von <imp>9x9 Blöcken<r> vor sich. <n>Wie viel CF er braucht, ist verschieden. <n><n><i>Alles im grünen Bereich
+
+# en: Farming basic crops <imp>crops<r> like <item>Wheat<r>, <item>Potatoes<r>, <item>Canola<r>, <item>Flax<r> and so on. Ground will be <imp>tilled<r> by the Farmer itself.
+booklet.actuallyadditions.chapter.farmer.text.2=Einfache <imp>Feldfrüchte<r> wie <item>Weizen<r>, <item>Kartoffeln<r>, <item>Raps<r>, <item>Flachs<r> und so weiter. Den Boden <imp>pflügt<r> der Farmer selbst.
+
+# en: Farming <item>Cactus<r>. Sand needs to be laid out for it to be planted. <imp><item>Cactus<r> higher than 2 blocks will have the <imp>top broken off<r> and placed inside of the Farmer.
+booklet.actuallyadditions.chapter.farmer.text.3=<item>Kakteen<r>. Dafür muss Sand ausgelegt sein. <imp><item>Kakteen<r> über 2 Blöcke Höhe werden <imp>oben gekappt<r>, und der Farmer sammelt das Stück ein.
+
+# en: Farming <item>Nether Wart<r>. Soul Sand needs to be laid out for it to be planted.
+booklet.actuallyadditions.chapter.farmer.text.4=<item>Netherwarzen<r>. Dafür muss Seelensand ausgelegt sein.
+
+# en: Farming <item>Sugar Cane<r>. Sand and water need to be laid out for it to be planted. Harvested in the same way as <item>Cactus<r>.
+booklet.actuallyadditions.chapter.farmer.text.5=<item>Zuckerrohr<r>. Dafür braucht es Sand und Wasser. Geerntet wird wie bei <item>Kakteen<r>.
+
+# en: Farming <item>Melons<r> and <item>Pumpkins<r>. There will be <imp>checkerboarded air spaces<r> left out inbetween the seeds for them to grow.
+booklet.actuallyadditions.chapter.farmer.text.6=<item>Melonen<r> und <item>Kürbisse<r>. Zwischen den Samen bleiben <imp>im Schachbrettmuster Lücken<r>, damit sie wachsen können.
+
+# en: Farming <item>Ender Lillies<r> from <imp>Extra Utilities 2<r>. They need to be placed on <imp>End Stone<r>, <imp>Grass<r> or <imp>Dirt<r>.
+booklet.actuallyadditions.chapter.farmer.text.7=<item>Enderlilien<r> aus <imp>Extra Utilities 2<r>. Sie brauchen <imp>Endstein<r>, <imp>Gras<r> oder <imp>Erde<r>.
+
+# en: Farming <item>Red Orchids<r> from <imp>Extra Utilities 2<r>. They need to be placed on <imp>Redstone Ore<r>.
+# statt: Farming <item>Roter Orchids<r> from <imp>Extra Utilities 2<r>. They need to be placed on <imp>Redstone Ore<r>.
+booklet.actuallyadditions.chapter.farmer.text.8=<item>Rote Orchideen<r> aus <imp>Extra Utilities 2<r>. Sie brauchen <imp>Redstone-Erz<r>.
+
+# en: The <item>Feeder<r> is a good alternative to a manual animal farm. Place it in the middle of an animal pen and supply it with some wheat, seeds or carrots, depending on the animal you want to feed, and just wait. It will <imp>automatically feed the animals<r> and if there are enough animals near it, it will <imp>shut off on its own<r> to prevent lag or animal overflow. <n><n><i>Greenpeace approves
+booklet.actuallyadditions.chapter.feeder.text.1=Mit dem <item>Fütterer<r> musst du deine Tiere nicht mehr selbst versorgen. Stell ihn mitten ins Gehege, gib ihm je nach Tier Weizen, Samen oder Karotten und warte einfach. Er <imp>füttert die Tiere von selbst<r>. Sind genug Tiere da, <imp>schaltet er sich ab<r>, damit es nicht zu viele werden und nichts ruckelt. <n><n><i>Von Greenpeace empfohlen
+
+# en: The <item>Handheld Filler<r> is a great way to <imp>fill any area<r> with blocks. <n>To do this, first <imp>sneak-right-click<r> a block in the world that you want to <imp>fill an area with<r>. <n><n>To actually fill an area, look at the <imp>first corner<r> and <imp>hold right-click<r>. Let go of right-click at the <imp>second corner<r>. The area you mark can be a flat plane or a cuboid. <n>This process requires <imp>some CF<r> for placing the blocks and you need to <imp>have the blocks<r> in your inventory.
+booklet.actuallyadditions.chapter.fillingWand.text.1=Mit dem <item>Tragbaren Filler<r> <imp>füllst du jeden Bereich<r> mit Blöcken. <n>Klick zuerst mit <imp>Schleichen + Rechtsklick<r> einen Block an, mit dem du <imp>füllen<r> möchtest. <n><n>Sieh dann auf die <imp>erste Ecke<r>, <imp>halt die rechte Maustaste<r> und lass sie an der <imp>zweiten Ecke<r> los. Der Bereich kann eine Fläche oder ein Quader sein. <n>Das kostet <imp>etwas CF<r>, und du musst <imp>die Blöcke<r> im Inventar haben.
+
+# en: The <item>Firework Box<r> is a perfect thing for New Year's! When placed down and supplied with some <imp>CF<r>, it will shoot out some <imp>randomly generated<r> <item>Fireworks<r> around it. <n>For each shot, it uses <rf> CF. You can <imp>right-click<r> the block to be able to <imp>precisely configure<r> the types of <item>Fireworks<r> you want to get and <imp>how often<r> you get them, along with a bunch of <imp>other options<r>. Just play around in the GUI to find out what every setting does. <n><n>This is a great way to set up cool looking Firework displays.
+booklet.actuallyadditions.chapter.fireworkBox.text.1=Die <item>Feuerwerkskiste<r> ist perfekt für Silvester! Mit <imp>CF<r> versorgt, schießt sie ringsum <imp>zufälliges<r> <item>Feuerwerk<r> ab. <n>Jeder Schuss kostet <rf> CF. Per <imp>Rechtsklick<r> stellst du <imp>genau ein<r>, welches <item>Feuerwerk<r> du möchtest, <imp>wie oft<r> und noch <imp>einiges mehr<r>. Probier einfach aus, was die Einstellungen bewirken. <n><n>So baust du dir ein tolles Feuerwerk.
+
+# en: This is a rarely known fact, but to craft a <item>Firework Rocket<r>, just put together a <item>Gunpowder<r> and a piece of <item>Paper<r>.
+booklet.actuallyadditions.chapter.fireworkBox.text.2=Kaum jemand weiß es: Für eine <item>Feuerwerksrakete<r> brauchst du nur <item>Schwarzpulver<r> und <item>Papier<r>.
+
+# en: The <item>Fishing Net<r> is a block that makes fishing a lot easier! Just <imp>place it above some water<r> and it will, given a little bit of time, automatically catch fish for you! To store the fish, just place a chest above the <item>Fishing Net<r> or let the items spew out of the top and collect them manually. <n><n><i>For the impatient
+booklet.actuallyadditions.chapter.fishingNet.text.1=Mit dem <item>Fischernetz<r> wird Angeln viel einfacher! Setz es einfach <imp>über Wasser<r>, und mit der Zeit fängt es von selbst Fische für dich! Stell eine Truhe über das <item>Fischernetz<r>, dann landen sie darin. Sonst springen sie oben heraus, und du sammelst sie selbst ein. <n><n><i>Für Ungeduldige
+
+# en: The <item>Fluid Laser Relays<r> work much in the same way that normal <item>Laser Relays<r> do, however the thing that makes the <item>Fluid Laser Relay<r> different from the <item>Energy Laser Relay<r>, however, is that it transfers <imp>fluids<r> from internal tanks of blocks into other blocks. <n><n><item>Fluid Laser Relays<r> can not be connected by Phantomfaces. <n><n>Note that when they are toggled to <imp>Only out of adjacent Blocks<r> mode, they will <imp>actively pull<r> fluids out of containers around them.
+booklet.actuallyadditions.chapter.fluidLaser.text.1=<item>Flüssigkeits-Laserrelais<r> arbeiten fast wie normale <item>Laserrelais<r>. Anders als das <item>Energie-Laserrelais<r> überträgt das <item>Flüssigkeits-Laserrelais<r> aber <imp>Flüssigkeiten<r> aus den Tanks von Blöcken in andere Blöcke. <n><n><item>Flüssigkeits-Laserrelais<r> lassen sich nicht mit Phantomfaces verbinden. <n><n>Stehen sie auf <imp>Nur aus benachbarten Blöcken<r>, <imp>ziehen<r> sie Flüssigkeiten selbst aus Behältern ringsum.
+
+# en: The <item>Powered Furnace<r> works like a furnace, however, it uses <rf> CF/t and can smelt <imp>two items at a time<r>.
+# statt: The <item>PoweRoter Furnace<r> works like a furnace, however, it uses <rf> CF/t and can smelt <imp>two items at a time<r>.
+booklet.actuallyadditions.chapter.furnaceDouble.text.1=Der <item>Energieofen<r> arbeitet wie ein Ofen, braucht aber <rf> CF/t und schmilzt <imp>zwei Items auf einmal<r>.
+
+# en: The <item>Engineer's Goggles<r> are a very useful item that can be <imp>equipped<r> on the <imp>player's head<r>. <n>They allow you to <imp>see certain information<r> that you wouldn't normally see, like the upgrades on Laser Relays and invisible beams. <n><n>The <item>Engineer's Infrared Goggles<r> are an upgraded version that additionally allows you to easily <imp>see any entity<r> in a small area around you, even when there are blocks in the way, by making them <imp>appear glowing<r>.
+# statt: The <item>Engineer's Goggles<r> are a very useful item that can be <imp>equipped<r> on the <imp>player's head<r>. <n>They allow you to <imp>see certain information<r> that you wouldn't normally see, like the upgrades on Laser Relays and invisible beams. <n><n>The <item>Engineer's InfraRoter Goggles<r> are an upgraded version that additionally allows you to easily <imp>see any entity<r> in a small area around you, even when there are blocks in the way, by making them <imp>appear glowing<r>.
+booklet.actuallyadditions.chapter.goggles.text.1=Die <item>Ingenieursbrille<r> <imp>trägst<r> du <imp>auf dem Kopf<r>, und sie ist sehr nützlich. <n>Mit ihr <imp>siehst du Dinge<r>, die sonst verborgen bleiben, etwa die Modifikatoren von Laserrelais und unsichtbare Strahlen. <n><n>Mit der besseren <item>Infrarotbrille<r> <imp>siehst du außerdem jedes Wesen<r> in deiner Nähe, selbst durch Blöcke hindurch, denn es <imp>leuchtet<r>.
+
+# en: <item>Greenhouse Glass<r> is a very effective way to <imp>speed up the growth of your plants<r>! When placed anywhere above the plant, as long as there are no blocks below obstructing the path, and there is sunlight above the glass, it will <imp>significantly speed up the growth of the plant<r>! <n>It obviously has to be daytime, too. Thought that was obvious.
+booklet.actuallyadditions.chapter.greenhouseGlass.text.1=<item>Gewächshausglas<r> lässt <imp>Pflanzen viel schneller wachsen<r>! Setz es irgendwo über die Pflanze. Ist dazwischen kein Block im Weg und scheint von oben die Sonne auf das Glas, <imp>wächst die Pflanze deutlich schneller<r>! <n>Tag muss es natürlich auch sein. Dachte, das wäre klar.
+
+# en: Ring Of Growth
+booklet.actuallyadditions.chapter.growthRing.name=Ring des Wachstums
+
+# en: The <item>Ring Of Growth<r>, when it is charged in an Energizer and in your hand, uses <imp>CF<r> to make plants around you grow much faster.
+booklet.actuallyadditions.chapter.growthRing.text.1=Der <item>Ring des Wachstums<r> lässt Pflanzen um dich herum viel schneller wachsen, wenn er im Auflader geladen wurde und du ihn in der Hand hältst. Das kostet <imp>CF<r>.
+
+# en: Ball of Fur-s
+booklet.actuallyadditions.chapter.hairBalls.name=Fellknäuel
+
+# en: <item>Balls of Fur<r> dropped by <imp>live<r> cats. <n>More information on the next page.
+booklet.actuallyadditions.chapter.hairBalls.text.1=<item>Fellknäuel<r> von <imp>lebenden<r> Katzen. <n>Mehr dazu auf der nächsten Seite.
+
+# en: <item>Balls of Fur<r> are an item rarely dropped by <imp>cats<r> which have been <imp>tamed<r> by the player. <n>Cats are very mysterious creatures as they <imp>appear to get everything stuck in their fur<r>. <item>Balls of Fur<r> may seem disgusting at first, but when removing all of the hair by <imp>right-clicking<r>, they will reveal some <imp>valuable items<r>. <n>Or just some String. <n><n><n><i>FUURRRRRR!!
+booklet.actuallyadditions.chapter.hairBalls.text.2=<item>Fellknäuel<r> verlieren hin und wieder <imp>Katzen<r>, die du <imp>gezähmt<r> hast. <n>Katzen sind sehr geheimnisvolle Wesen, denn <imp>in ihrem Fell bleibt offenbar alles hängen<r>. <item>Fellknäuel<r> wirken erst einmal eklig, doch entfernst du per <imp>Rechtsklick<r> die Haare, kommen <imp>wertvolle Dinge<r> zum Vorschein. <n>Oder bloß Fäden. <n><n><n><i>FEEELLLLL!!
+
+# en: The <item>Heat Collector<r> is a block that <imp>produces <rf> CF/t<r>. <n>To do that, it needs to be <imp>surrounded with at least <min> Lava Blocks<r> directly around it on any side except the top one. But watch out, it sometimes <imp>destroys some of these Lava Blocks<r>!
+booklet.actuallyadditions.chapter.heatCollector.text.1=Der <item>Hitzekollektor<r> <imp>liefert <rf> CF/t<r>. <n>Dafür müssen ihn <imp>mindestens <min> Lavablöcke<r> direkt umgeben, auf beliebigen Seiten außer oben. Aber Vorsicht, manchmal <imp>verschwindet einer dieser Lavablöcke<r>!
+
+# en: The <item>Item Filter<r> can be used in <item>Advanced Item Laser Relays<r>, <item>ESDs<r> and <item>Ranged Collectors<r> to <imp>enlargen the size of their whitelist<r>. This can be done by right-clicking with the filter in hand and placing items to be filtered inside of it. The filter can then be placed into any whitelist slot in the desired machine. <n>For more information on this, <imp>hover over the whitelist buttons in the GUIs of whitelistable machines<r>!
+# statt: The <item>Item Filter<r> can be used in <item>Advanced Item Laser Relays<r>, <item>ESDs<r> and <item>Ranged Collectors<r> to <imp>enlargen the size of their whitelist<r>. This can be done by right-clicking with the filter in hand and placing items to be filteRoter inside of it. The filter can then be placed into any whitelist slot in the desiRoter machine. <n>For more information on this, <imp>hover over the whitelist buttons in the GUIs of whitelistable machines<r>!
+booklet.actuallyadditions.chapter.itemFilter.text.1=Mit dem <item>Itemfilter<r> <imp>passt mehr in die Whitelist<r> von <item>Erweiterten Item-Laserrelais<r>, <item>ESG<r> und <item>Kollektoren (große Reichweite)<r>. Öffne ihn mit einem Rechtsklick und leg die Items hinein, die gefiltert werden sollen. Leg den Filter dann auf einen beliebigen Whitelist-Platz der Maschine. <n>Mehr erfährst du, wenn du <imp>in der Oberfläche solcher Maschinen auf die Whitelist-Knöpfe zeigst<r>!
+
+# en: The Item Interface
+booklet.actuallyadditions.chapter.itemInterfaces.name=Das Iteminterface
+
+# en: The <item>Item Interface<r> is the way to <imp>interact<r> with an <item>Item Laser Relay<r> network. On its own, such a network will just <imp>"know about"<r> all of the <imp>items and slots<r> that connected containers have. <n>The <item>Item Interface<r>, however, can be used to directly <imp>interact<r> with these items. The way the <item>Item Interface<r> works is that it basically <imp>pretends<r> to be a <imp>very large chest<r> containing <imp>every slot<r> of every container that is connected.
+booklet.actuallyadditions.chapter.itemInterfaces.text.1=Mit dem <item>Iteminterface<r> <imp>greifst<r> du auf ein Netzwerk aus <item>Item-Laserrelais<r> zu. Allein <imp>„kennt“<r> so ein Netzwerk nur alle <imp>Items und Plätze<r> der angeschlossenen Behälter. <n>Erst mit dem <item>Iteminterface<r> kommst du <imp>direkt<r> an diese Items. Im Grunde <imp>tut<r> das <item>Iteminterface<r> so, als wäre es eine <imp>riesige Truhe<r> mit <imp>allen Plätzen<r> aller angeschlossenen Behälter.
+
+# en: What this means is that you can <imp>use a Hopper<r> or any other item transport mechanic on the Item Interface and it will function like a chest, being able to <imp>accept items<r> and have items <imp>pulled out of it<r>. But instead of any items being stored inside of the <item>Item Interface<r> they will go to and be pulled from <imp>the Laser Relay network<r>. <n><n>To actually <imp>connect<r> an <item>Item Interface<r> to a network, just <imp>place<r> an <item>Item Laser Relay<r> next to one.
+# statt: What this means is that you can <imp>use a Hopper<r> or any other item transport mechanic on the Item Interface and it will function like a chest, being able to <imp>accept items<r> and have items <imp>pulled out of it<r>. But instead of any items being stoRoter inside of the <item>Item Interface<r> they will go to and be pulled from <imp>the Laser Relay network<r>. <n><n>To actually <imp>connect<r> an <item>Item Interface<r> to a network, just <imp>place<r> an <item>Item Laser Relay<r> next to one.
+booklet.actuallyadditions.chapter.itemInterfaces.text.2=Du kannst also <imp>einen Trichter<r> oder etwas anderes zum Transportieren an das Iteminterface anschließen, und es arbeitet wie eine Truhe: Es <imp>nimmt Items an<r>, und man kann welche <imp>herausholen<r>. Nur liegen sie nicht im <item>Iteminterface<r>, sondern kommen aus <imp>dem Netzwerk der Laserrelais<r> und gehen dorthin. <n><n>Um ein <item>Iteminterface<r> mit einem Netzwerk zu <imp>verbinden<r>, <imp>stell<r> einfach ein <item>Item-Laserrelais<r> daneben.
+
+# en: The <item>Hopping Item Interface<r> works the same as a normal <item>Item Interface<r>, meaning that you can <imp>connect<r> them to an <item>Item Laser Relay<r> network by placing one <imp>next to it<r>. <n>However, whereas you need to pipe items into the normal <item>Item Interface<r>, the <item>Hopping Item Interface<r> will <imp>pull and push<r> items <imp>on its own<r>. It has <imp>every functionality<r> that the <item>Hopper<r> has, but instead of storing items in an <imp>internal inventory<r>, it stores them in <imp>the network<r>.
+booklet.actuallyadditions.chapter.itemInterfacesHopping.text.1=Das <item>Iteminterface mit Trichter<r> arbeitet wie ein normales <item>Iteminterface<r>: Stell ein <item>Item-Laserrelais<r> <imp>daneben<r>, und es ist mit dem Netzwerk <imp>verbunden<r>. <n>Ins normale <item>Iteminterface<r> musst du Items aber erst leiten, das <item>Iteminterface mit Trichter<r> <imp>zieht und schiebt<r> sie <imp>von selbst<r>. Es kann <imp>alles<r>, was ein <item>Trichter<r> kann, legt die Items aber nicht in ein <imp>eigenes Inventar<r>, sondern <imp>ins Netzwerk<r>.
+
+# en: Before we start: The <item>Item Laser Relay<r> system is more <imp>complicated<r> than its Fluid and Energy counterpart, however, it is an <imp>extremely powerful<r> way to manage and transport your items. <n>When connecting an <item>Item Laser Relay<r> to any block that <imp>stores or handles items<r>, it will basically <imp>"know about"<r> the slots they have and what items are in them. <n>That alone isn't particularly useful, however the <item>Item Interface<r> can interact with those items. Check out <imp>its chapter<r> to find out how.
+booklet.actuallyadditions.chapter.itemRelays.text.1=Vorweg: <item>Item-Laserrelais<r> sind <imp>komplizierter<r> als die für Flüssigkeiten und Energie, dafür aber <imp>äußerst mächtig<r>, um Items zu verwalten und zu transportieren. <n>Schließt du ein <item>Item-Laserrelais<r> an einen Block an, der <imp>Items lagert oder verarbeitet<r>, <imp>„kennt“<r> es dessen Plätze und die Items darin. <n>Das allein nützt noch nicht viel, doch das <item>Iteminterface<r> kommt an diese Items heran. Wie, steht in <imp>seinem Kapitel<r>.
+
+# en: Advanced Item Laser Relays
+booklet.actuallyadditions.chapter.itemRelaysAdvanced.name=Erweiterte Item-Laserrelais
+
+# en: Soon you will find that sometimes you will need to <imp>white- and blacklist<r> what you actaully want to go into a container. <n>The <item>Advanced Item Laser Relay<r> is able to do just that. When <imp>right-clicking<r>, you can configure a <imp>Whitelist<r> or <imp>Blacklist<r> inside of the GUI. <n>This list has two sides, however. The <imp>INBOUND<r> side basically means "things that are trying to go into the container the Relay is attached to", while <imp>OUTBOUND<r> means "things that are trying to exit the attached container".
+booklet.actuallyadditions.chapter.itemRelaysAdvanced.text.1=Bald wirst du merken, dass du manchmal <imp>festlegen<r> musst, was in einen Behälter hineindarf. <n>Genau das kann das <item>Erweiterte Item-Laserrelais<r>. Per <imp>Rechtsklick<r> stellst du eine <imp>Whitelist<r> oder <imp>Blacklist<r> ein. <n>Die Liste hat zwei Seiten: <imp>EINGEHEND<r> heißt „was in den Behälter möchte, an dem das Relais hängt“, <imp>AUSGEHEND<r> heißt „was aus dem Behälter hinausmöchte“.
+
+# en: This doesn't only work on <imp>storage containers<r> in the network, but also for <item>Item Interfaces<r>, meaning that you are able to set up a storage system and only pull out specific items in certain places.
+booklet.actuallyadditions.chapter.itemRelaysAdvanced.text.2=Das geht nicht nur bei <imp>Behältern<r> im Netzwerk, sondern auch bei <item>Iteminterfaces<r>. So kannst du ein Lagersystem bauen, aus dem an bestimmten Stellen nur bestimmte Items kommen.
+
+# en: Once, there was a <imp>Kitty<r> who really wanted some Jam. <n>So I made some <item>Jam<r>. <n>Seriously, this is Jam. You can find it in Village Houses or buy it from the <imp>Jam Villager<r>. <n>Every Jam gives you two different <imp>potion effects<r>!
+booklet.actuallyadditions.chapter.jams.text.1=Es war einmal ein <imp>Kätzchen<r>, das unbedingt Marmelade wollte. <n>Also habe ich <item>Marmelade<r> gemacht. <n>Im Ernst, das ist Marmelade. Du findest sie in Dorfhäusern oder kaufst sie beim <imp>Marmeladenmann<r>. <n>Jede Marmelade hat zwei verschiedene <imp>Trankeffekte<r>!
+
+# en: A <imp>Jam House<r> and <n>its inhabitant
+booklet.actuallyadditions.chapter.jams.text.2=Ein <imp>Marmeladenhaus<r> und <n>sein Bewohner
+
+# en: So. <n>You're probably wondering what the names of the jams mean. <n>Now, let me tell you: <n><n><i>-Honeydew Melon and Kiwi <n>-Honeydew Melon and Coconut <n>-Pineapple and Coconut <n>-Cherry, Apple and Cinnamon <n>-Plum, Apple and Lemon <n>-Grape, Kiwi and Banana <n>-Currant, Banana and Raspberry <n><n><r>Now, which one is which, you may ask? Figure it out yourself.
+booklet.actuallyadditions.chapter.jams.text.3=So. <n>Bestimmt fragst du dich, was die Namen der Marmeladen bedeuten. <n>Das verrate ich dir: <n><n><i>-Honigmelone und Kiwi <n>-Honigmelone und Kokos <n>-Ananas und Kokos <n>-Kirsche, Apfel und Zimt <n>-Pflaume, Apfel und Zitrone <n>-Weintraube, Kiwi und Banane <n>-Johannisbeere, Banane und Himbeere <n><n><r>Und welche ist welche, fragst du? Finde es selbst heraus.
+
+# en: <item>Lamps<r> are a block providing lots of light, similar to the mystic Glowstone or Torches, but they can be <imp>dyed with all of the 16 different colors<r> either by <imp>crafting them<r> or by placing them on the ground and <imp>right-clicking them with a piece of dye<r>. <n>When <imp>right-clicking<r> them with an empty hand, they will <imp>turn on and off<r>.
+booklet.actuallyadditions.chapter.lamps.text.1=<item>Lampen<r> leuchten so hell wie Glowstone oder Fackeln, lassen sich aber <imp>in allen 16 Farben färben<r>: <imp>im Handwerksfeld<r> oder, wenn sie schon stehen, mit einem <imp>Rechtsklick mit Farbstoff<r>. <n>Mit einem <imp>Rechtsklick<r> mit leerer Hand <imp>schaltest du sie ein und aus<r>.
+
+# en: There is a way to toggle them with <imp>Redstone<r>, however. If you place a <item>Lamp Controller<r> facing into one and give it a <imp>redstone signal<r>, it will turn the lamp in front of it on and off. <n>The thing that makes this very expandable, though, is that it also <imp>toggles every lamp adjacent to that lamp<r> and every other lamp that gets touched. <n>That means you can have a huge field of lamps and toggle them all with <imp>just one<r> <item>Lamp Controller<r>.
+booklet.actuallyadditions.chapter.lamps.text.2=Auch mit <imp>Redstone<r> kannst du sie schalten. Zeigt ein <item>Lampencontroller<r> auf eine Lampe und bekommt ein <imp>Redstone-Signal<r>, schaltet er sie ein und aus. <n>Das Praktische daran: Er <imp>schaltet auch alle Lampen, die an sie grenzen<r>, und alle, die wiederum an diese grenzen. <n>So schaltest du ein riesiges Feld von Lampen mit <imp>nur einem<r> <item>Lampencontroller<r>.
+
+# en: Intro to Laser Relays
+booklet.actuallyadditions.chapter.laserIntro.name=Einführung in Laserrelais
+
+# en: <item>Laser Relays<r> exist in <imp>different variants<r>, however, they all have the same basic functionality. <n>A <item>Laser Relay<r> can be connected to one ore more other laser relays using a <item>Laser Wrench<r>. This can be achieved by <imp>right-clicking<r> the first relay and then right-clicking the second one. There can be an <imp>infinite number<r> of interconnected Laser Relays, making what is called a <item>Network<r> or <item>System<r>. Such a network will have no predefined starting or end point, but instead,
+booklet.actuallyadditions.chapter.laserIntro.text.1=<item>Laserrelais<r> gibt es in <imp>verschiedenen Arten<r>, doch im Grunde arbeiten alle gleich. <n>Mit einem <item>Laser-Schraubenschlüssel<r> verbindest du ein <item>Laserrelais<r> mit beliebig vielen anderen. Dafür <imp>klickst du<r> erst das eine rechts an, dann das andere. Es können <imp>unendlich viele<r> verbunden sein. Das nennt sich <item>Netzwerk<r> oder <item>System<r>. So ein Netzwerk hat keinen festen Anfang und kein festes Ende, sondern
+
+# en: every <item>Laser Relay<r> has <imp>access to interact with all of the other ones<r> in different ways. <n>Connecting two <item>Laser Relays<r> has some restrictions, however. First of all, two connected <item>Laser Relays<r> must be <imp>at most <range> blocks apart<r> from each other. <n>Additionally, two <item>Laser Relays<r> of a <imp>different type<r> cannot be connected to one another. <n><n><i>View the other items in this chapter to find out more about different types of Laser Relays!
+booklet.actuallyadditions.chapter.laserIntro.text.2=jedes <item>Laserrelais<r> <imp>kann mit allen anderen<r> auf verschiedene Weise zusammenarbeiten. <n>Für zwei <item>Laserrelais<r> gibt es aber Grenzen: Verbundene <item>Laserrelais<r> dürfen <imp>höchstens <range> Blöcke voneinander entfernt<r> sein. <n>Außerdem lassen sich <item>Laserrelais<r> <imp>verschiedener Art<r> nicht verbinden. <n><n><i>Sieh dir die anderen Items in diesem Kapitel an, um mehr über die Arten von Laserrelais zu erfahren!
+
+# en: <imp>Hovering over<r> Laser Relays with the <item>Laser Wrench<r> will also bring up useful information like the <imp>energy flow configuration<r> or the <imp>priority configuration<r>. <n><n>Additionally, linking two <imp>already connected<r> Laser Relays will cause them to <imp>disconnect<r>.
+booklet.actuallyadditions.chapter.laserIntro.text.3=<imp>Zeigst<r> du mit dem <item>Laser-Schraubenschlüssel<r> auf ein Laserrelais, siehst du auch Nützliches wie die Einstellung für <imp>Energiefluss<r> oder <imp>Priorität<r>. <n><n>Verbindest du zwei <imp>schon verbundene<r> Laserrelais noch einmal, werden sie wieder <imp>getrennt<r>.
+
+# en: The <item>Energy Laser Relay<r> is a block that can <imp>wirelessly transfer CF<r>. <n>When placing a Power Generator or Receiver next to the relay, it can receive Power <imp>from any other relay<r> in the network and send power <imp>to any other relay<r> as well. <n>During an energy transfer, they have a slight <imp>Energy Loss<r>, but nothing to worry about, especially because it's <imp>per transfer<r>, so it doesn't matter how many Lasers are inbetween two machines, the loss will <imp>always be the same amount<r>.
+booklet.actuallyadditions.chapter.laserRelays.text.1=Das <item>Energie-Laserrelais<r> <imp>überträgt CF kabellos<r>. <n>Stell einen Erzeuger oder Verbraucher daneben, und er bekommt Energie <imp>von jedem anderen Relais<r> im Netzwerk oder schickt sie <imp>zu jedem anderen<r>. <n>Dabei geht etwas <imp>Energie verloren<r>, aber das ist nicht schlimm, denn es zählt nur <imp>je Übertragung<r>. Wie viele Laser zwischen zwei Maschinen liegen, spielt keine Rolle, der Verlust ist <imp>immer gleich<r>.
+
+# en: There are <imp>three tiers<r> of Energy Laser Relay. They have different maximum amounts of energy to be transferred through them in one tick. The <imp>energy caps<r> are, in order, <cap1>, <cap2>, and <cap3>. <n>Additionally, the energy loss is a bit higher every tier. <n><imp>Interconnecting<r> different tiers is possible, however the <imp>lowest cap<r> and <imp>highest loss<r> of the two relays connected to the blocks involved in the transfer is considered. <n>Additionally, <item>Energy Laser Relays<r> can not be connected by Phantomfaces.
+# statt: There are <imp>three tiers<r> of Energy Laser Relay. They have different maximum amounts of energy to be transferRoter through them in one tick. The <imp>energy caps<r> are, in order, <cap1>, <cap2>, and <cap3>. <n>Additionally, the energy loss is a bit higher every tier. <n><imp>Interconnecting<r> different tiers is possible, however the <imp>lowest cap<r> and <imp>highest loss<r> of the two relays connected to the blocks involved in the transfer is considered. <n>Additionally, <item>Energy Laser Relays<r> can not be connected by Phantomfaces.
+booklet.actuallyadditions.chapter.laserRelays.text.2=Energie-Laserrelais gibt es in <imp>drei Stufen<r>. Sie unterscheiden sich darin, wie viel Energie sie pro Tick übertragen. Die <imp>Grenzen<r> sind der Reihe nach <cap1>, <cap2> und <cap3>. <n>Mit jeder Stufe geht auch etwas mehr Energie verloren. <n>Verschiedene Stufen lassen sich <imp>verbinden<r>. Dann gelten die <imp>niedrigere Grenze<r> und der <imp>höhere Verlust<r> der beiden Relais, an denen die beteiligten Blöcke hängen. <n><item>Energie-Laserrelais<r> lassen sich nicht mit Phantomfaces verbinden.
+
+# en: The <item>Laser Relay Modifier: Invisibility<r> makes the laser connection between <imp>two Laser Relays<r> that both have it <imp>installed<r> appear <imp>completely invisible<r>. <n>You can install it by <imp>right-clicking<r> a Laser Relay with it in hand and uninstall it again by <imp>sneak-right-clicking<r> the Relay. <n><n>By wearing <item>Engineer's Goggles<r>, you can make hidden beams <imp>appear visible<r>.
+booklet.actuallyadditions.chapter.laserUpgradeInvisibility.text.1=Haben <imp>zwei Laserrelais<r> beide den <item>Laserrelais-Modifikator: Unsichtbarkeit<r> <imp>eingebaut<r>, ist der Laser zwischen ihnen <imp>völlig unsichtbar<r>. <n>Mit einem <imp>Rechtsklick<r> auf ein Laserrelais baust du ihn ein, mit <imp>Schleichen + Rechtsklick<r> wieder aus. <n><n>Mit einer <item>Ingenieursbrille<r> kannst du versteckte Strahlen <imp>sehen<r>.
+
+# en: The <item>Laser Relay Modifier: Range<r> makes two Laser Relays that are <imp>more than <def> blocks away<r> from each other be able to be connected anyway by <imp>increasing the range to <upgraded> blocks<r>. For this to work, <imp>both<r> Relays have to have this modifier installed. <n>You can install it by <imp>right-clicking<r> a Laser Relay with it in hand and uninstall it again by <imp>sneak-right-clicking<r> the Relay.
+booklet.actuallyadditions.chapter.laserUpgradeRange.text.1=Mit dem <item>Laserrelais-Modifikator: Reichweite<r> verbindest du auch Laserrelais, die <imp>mehr als <def> Blöcke<r> auseinander sind, denn er <imp>erhöht die Reichweite auf <upgraded> Blöcke<r>. Dafür müssen ihn <imp>beide<r> Relais eingebaut haben. <n>Mit einem <imp>Rechtsklick<r> auf ein Laserrelais baust du ihn ein, mit <imp>Schleichen + Rechtsklick<r> wieder aus.
+
+# en: The <item>Lava Factory<r> can produce blocks of lava given <imp><rf> CF/block<r>. <n>The Block above it has to be surrounded with 4 Casing Blocks, otherwise it won't be able to produce Lava. <n>Right-Clicking on the <item>Lava Factory<r> will show you if it's able to produce Lava in its current setup. <n><n><i>Lava, for a fact. <n>                ory
+booklet.actuallyadditions.chapter.lavaFactory.text.1=Die <item>Lavafabrik<r> stellt Lavablöcke her, für <imp><rf> CF je Block<r>. <n>Um den Block über ihr müssen 4 Gehäuse stehen, sonst kommt keine Lava. <n>Ein Rechtsklick auf die <item>Lavafabrik<r> verrät, ob sie so, wie sie steht, Lava herstellen kann. <n><n><i>Lava vom Fließ- <n>                band
+
+# en: The <item>Leaf Blower<r> can blow away tall grass, flowers and other stuff around you when you <imp>hold right-click<r>. There is an <item>Advanced Leaf Blower<r>, which works like the basic one, except that it operates <imp>much faster<r> and <imp>also breaks Leaves<r>.
+booklet.actuallyadditions.chapter.leafBlower.text.1=Hältst du <imp>die rechte Maustaste<r>, pustet der <item>Laubbläser<r> hohes Gras, Blumen und anderes um dich herum weg. Der <item>Hochwertige Laubbläser<r> macht dasselbe, nur <imp>viel schneller<r>, und <imp>auch mit Laub<r>.
+
+# en: The <item>Leaf Generator<r> can generate <imp>CF<r> just by being placed alongside some <item>Leaves<r>. <n>It will destroy the leaves, generating <imp><rf> CF per leaf broken<r> in the process. <n>By right-clicking the generator, you can see how much CF it has stored. <n>It has a <imp>range of <range><r> blocks.
+booklet.actuallyadditions.chapter.leafGen.text.1=Der <item>Blätteressende Generator<r> erzeugt <imp>CF<r>, sobald er neben <item>Laub<r> steht. <n>Er zerstört das Laub und gewinnt dabei <imp><rf> CF je Laubblock<r>. <n>Ein Rechtsklick auf den Generator zeigt, wie viel CF er gespeichert hat. <n>Seine <imp>Reichweite ist <range><r> Blöcke.
+
+# en: Lens of Color
+booklet.actuallyadditions.chapter.lensColor.name=Farblinse
+
+# en: The <item>Lens of Color<r> changes the color of <imp>Stained Glass and Panes, Stained Clay, Carpet, Dye, Lamps, Wool<r> in its sight. <n>Contrary to using no lens, it goes <imp>through blocks<r> and only converts blocks it touches.
+booklet.actuallyadditions.chapter.lensColor.text.1=Die <item>Farblinse<r> ändert die Farbe von <imp>gefärbtem Glas, Glasscheiben, gefärbter Keramik, Teppich, Farbstoff, Lampen und Wolle<r> in ihrem Strahl. <n>Anders als ohne Linse geht der Strahl <imp>durch Blöcke hindurch<r> und verwandelt nur, was er berührt.
+
+# en: Lens of Certain Death
+booklet.actuallyadditions.chapter.lensDeath.name=Linse des sicheren Todes
+
+# en: The <item>Lens of Certain Death<r> will, <imp>deal lots of damage<r> to whatever steps into it, enough, in fact, to kill a player <imp>in a single hit<r>.
+booklet.actuallyadditions.chapter.lensDeath.text.1=Die <item>Linse des sicheren Todes<r> <imp>fügt allem, was in den Strahl gerät, großen Schaden zu<r>, genug, um einen Spieler <imp>mit einem Treffer<r> zu töten.
+
+# en: Lens of Detonation
+booklet.actuallyadditions.chapter.lensDetonation.name=Detonationslinse
+
+# en: The <item>Lens of Detonation<r> will create a fiery explosion <imp>around the block the laser hits<r>. <n>Be careful with this. Seriously. <n>(With this lens, the laser also goes 3 times as far!)
+booklet.actuallyadditions.chapter.lensDetonation.text.1=Die <item>Detonationslinse<r> löst <imp>dort, wo der Laser einen Block trifft<r>, eine feurige Explosion aus. <n>Vorsicht damit. Im Ernst. <n>(Mit dieser Linse reicht der Laser auch 3-mal so weit!)
+
+# en: Lens of Disenchanting
+booklet.actuallyadditions.chapter.lensDisenchanting.name=Linse der Entzauberung
+
+# en: The <item>Lens of Disenchanting<r> can be used to <imp>transfer<r> a single <imp>enchantment<r> from an enchanted item to either a <item>Book<r> or an already <item>Enchanted Book<r>. <n>This can be achieved by <imp>throwing the two items in front of the laser<r> (more than one of every type won't work!), but they have to be together <imp>in one blockspace<r>. <n>When they are hit by the laser, the <imp>topmost enchantment<r> from the non-book item is <imp>removed<r> and <imp>added onto the book<r>. <n><n>However, this uses <imp><energy> CF<r>.
+booklet.actuallyadditions.chapter.lensDisenchanting.text.1=Die <item>Linse der Entzauberung<r> <imp>überträgt<r> eine <imp>Verzauberung<r> von einem Item auf ein <item>Buch<r> oder <item>Verzaubertes Buch<r>. <n>Wirf dazu <imp>beide vor den Laser<r> (je nur eines, sonst klappt es nicht!), und zwar so, dass sie <imp>im selben Block<r> liegen. <n>Trifft der Laser sie, wird die <imp>oberste Verzauberung<r> vom Item <imp>entfernt<r> und <imp>kommt ins Buch<r>. <n><n>Das kostet allerdings <imp><energy> CF<r>.
+
+# en: Lens of the Miner
+booklet.actuallyadditions.chapter.lensMining.name=Linse des Miners
+
+# en: The <item>Lens of the Miner<r> can <imp>create ores<r> out of blocks in its sight. <n>When the laser hits a <item>block of stone<r>, it will convert it into <imp>different overworld ores<r>, whereas a <item>block of netherrack<r> will be converted into <imp>nether ores<r>. <n>Each operation uses <imp><energy> CF<r>, however each operation requires <imp>additional power<r> depending on the rarity of the ore that is generated.
+booklet.actuallyadditions.chapter.lensMining.text.1=Die <item>Linse des Miners<r> <imp>macht Erze<r> aus Blöcken in ihrem Strahl. <n>Trifft der Laser <item>Stein<r>, werden daraus <imp>verschiedene Erze der Oberwelt<r>, aus <item>Netherrack<r> dagegen <imp>Nethererze<r>. <n>Jedes Mal kostet das <imp><energy> CF<r> und <imp>zusätzliche Energie<r>, je nachdem, wie selten das Erz ist.
+
+# en: Lens of the Killer
+booklet.actuallyadditions.chapter.lensMoreDeath.name=Linse des Killers
+
+# en: The <item>Lens of the Killer<r> works much like the <item>Lens of Certain Death<r>, however it will also <imp>drop experience<r> and <imp>player-kill loot<r>. <n>This means, however, that it will use <imp>a lot more power<r>. <n><n>To pick up the experience it drops, you might want to try an <item>Experience Solidifier<r>.
+booklet.actuallyadditions.chapter.lensMoreDeath.text.1=Die <item>Linse des Killers<r> wirkt wie die <item>Linse des sicheren Todes<r>, bringt aber auch <imp>Erfahrung<r> und <imp>Beute, als hätte ein Spieler getötet<r>. <n>Dafür braucht sie <imp>viel mehr Energie<r>. <n><n>Zum Einsammeln der Erfahrung bietet sich ein <item>Erfahrungsverdichter<r> an.
+
+# en: The <item>Long-Range Breaker<r> works like a normal <item>Breaker<r>, but it can break <imp>up to <range> blocks in front of it<r>. <n>Per block broken, it uses <imp><rf> CF<r>. <n>When right-clicking it with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>. <n><n><i>Breaking the <range>th wall
+booklet.actuallyadditions.chapter.longRangeBreaker.text.1=Der <item>Abbauer (große Reichweite)<r> arbeitet wie ein normaler <item>Abbauer<r>, baut aber <imp>bis zu <range> Blöcke vor sich<r> ab. <n>Jeder Block kostet <imp><rf> CF<r>. <n>Klickst du ihn mit einer <item>Redstone-Fackel<r> rechts an, wechselt er zwischen zwei Arten: Entweder <imp>schaltet Redstone ihn ab<r>, oder er <imp>reagiert auf Impulse<r>. <n><n><i>Durchbricht die <range>. Wand
+
+# en: If you have ever done any <imp>Cave exploration<r>, you will have probably noticed some <imp>caves<r> that have <imp>trees and grass<r> inside of them. <n>These can be found at any height underground all over the world, and they can be very valuable when needing wood for torches and tools at some point. Sometimes, there might also be some <imp>treasure hidden in the trees<r>! <n><n>If you didn't ever see one before, look on the <imp>next page<r> for a <imp>picture<r>!
+booklet.actuallyadditions.chapter.lushCaves.text.1=Warst du schon einmal <imp>in Höhlen unterwegs<r>, hast du vielleicht <imp>welche<r> mit <imp>Bäumen und Gras<r> gesehen. <n>Es gibt sie unter der Erde überall und in jeder Tiefe. Brauchst du dort unten Holz für Fackeln und Werkzeug, sind sie viel wert. Manchmal ist sogar <imp>in den Bäumen ein Schatz versteckt<r>! <n><n>Hast du noch keine gesehen? Auf der <imp>nächsten Seite<r> ist ein <imp>Bild<r>!
+
+# en: Ring Of Magnetism
+booklet.actuallyadditions.chapter.magnetRing.name=Ring der Magnetisierung
+
+# en: The <item>Ring Of Magnetism<r>, when it has been charged in an Energizer and is inside your inventory, uses <imp>CF<r> to suck up items that are farther away than you can pick up by yourself. <n>You can enable and disable it by <imp>sneak-right-clicking<r> with it in hand.
+booklet.actuallyadditions.chapter.magnetRing.text.1=Der <item>Ring der Magnetisierung<r> zieht aus deinem Inventar heraus Items an, die du selbst nicht erreichst. Das kostet <imp>CF<r>, darum musst du ihn im Auflader laden. <n>Mit <imp>Schleichen + Rechtsklick<r> schaltest du ihn in der Hand ein und aus.
+
+# en: The <item>Vertical Digger<r> can be used to automatically <imp>mine blocks<r> from the world. <n>It has two modes: It can either <imp>only mine ores<r> or <imp>mine everything<r>. When mining a block, it uses about <rf> CF. <n>Mined items get stored in an internal buffer that can be accessed through right-clicking. <n><n>Its default radius is <range>, but much like Phantomfaces, the Digger's range can be upgraded by placing 3 or less <item>Phantom Boosters<r> above it.
+# statt: The <item>Vertical Digger<r> can be used to automatically <imp>mine blocks<r> from the world. <n>It has two modes: It can either <imp>only mine ores<r> or <imp>mine everything<r>. When mining a block, it uses about <rf> CF. <n>Mined items get stoRoter in an internal buffer that can be accessed through right-clicking. <n><n>Its default radius is <range>, but much like Phantomfaces, the Digger's range can be upgraded by placing 3 or less <item>Phantom Boosters<r> above it.
+booklet.actuallyadditions.chapter.miner.text.1=Der <item>Senkrechte Miner<r> <imp>baut automatisch Blöcke ab<r>. <n>Er kann <imp>nur Erze<r> oder <imp>alles<r> abbauen. Ein Block kostet etwa <rf> CF. <n>Die Items kommen in einen eigenen Speicher, den du mit einem Rechtsklick öffnest. <n><n>Sein Radius ist normal <range>, lässt sich aber wie bei Phantomfaces mit bis zu 3 <item>Phantom-Boostern<r> über ihm vergrößern.
+
+# en: (Works with any colored Drill) <n><n><n><n><n><i>I dig it
+# statt: (Works with any coloRoter Drill) <n><n><n><n><n><i>I dig it
+booklet.actuallyadditions.chapter.miner.text.2=(Geht mit Bohrern jeder Farbe) <n><n><n><n><n><i>Ein Grund zum Graben
+
+# en: Some Decor
+booklet.actuallyadditions.chapter.miscDecorStuffsAndThings.name=Etwas Deko
+
+# en: Sometimes, when you build, you notice there are just <imp>not enough decor blocks<r>. Well, we present to you: <item>Ethetic Blocks<r>! <n>These are some quartz-like decor blocks with lovely patterns that can also be <imp>converted<r> into <imp>Stairs<r>, <imp>Slabs<r> and <imp>Walls<r> using the usual, well-known recipe patterns.
+# statt: Sometimes, when you build, you notice there are just <imp>not enough decor blocks<r>. Well, we present to you: <item>Ethetischer Blocks<r>! <n>These are some quartz-like decor blocks with lovely patterns that can also be <imp>converted<r> into <imp>Stairs<r>, <imp>Slabs<r> and <imp>Walls<r> using the usual, well-known recipe patterns.
+booklet.actuallyadditions.chapter.miscDecorStuffsAndThings.text.1=Manchmal merkst du beim Bauen, dass es einfach <imp>nicht genug Dekoblöcke<r> gibt. Darf ich vorstellen: <item>Ethetische Blöcke<r>! <n>Sie ähneln Quarz, haben hübsche Muster und lassen sich nach den üblichen Rezepten auch zu <imp>Treppen<r>, <imp>Stufen<r> und <imp>Mauern<r> <imp>verarbeiten<r>.
+
+# en: View the Patreon
+booklet.actuallyadditions.chapter.patreon.button.1=Patreon ansehen
+
+# en: Do you <imp>really like<r> <item>Actually Additions<r>? If you do, you can <imp>support me<r>, Ellpeck, the author of the mod! <n>Do you think that's a thing for you? Well, then check out my <item>Patreon<r> page by clicking the button below! <n>As you can see on the next page, you can get things like <imp>floaty items above your head<r> as a reward! <n><n>Thanks a bunch <3
+booklet.actuallyadditions.chapter.patreon.text.1=<imp>Magst<r> du <item>Actually Additions<r> wirklich? Dann kannst du <imp>mich unterstützen<r>, Ellpeck, den Autor des Mods! <n>Wäre das etwas für dich? Dann sieh dir mit dem Knopf unten meine Seite auf <item>Patreon<r> an! <n>Wie du auf der nächsten Seite siehst, bekommst du zum Dank zum Beispiel <imp>schwebende Items über deinem Kopf<r>! <n><n>Vielen Dank <3
+
+# en: <item>3pixel<r> with his <imp>Patreon reward<r>
+booklet.actuallyadditions.chapter.patreon.text.2=<item>3pixel<r> mit seinem <imp>Dankeschön von Patreon<r>
+
+# en: <item>Phantom Breakers<r> and <item>Placers<r> work similarly to the normal <item>Phantomfaces<r>, except that they are used to <imp>break and place blocks from a distance<r>. Their default range is <imp><range> Blocks<r>. To connect them to blocks to break, do as described in the <imp>Phantomface Chapter<r>. When connecting them to air spaces, just place a block, store it and then break it again. <n>When right-clicking it with a <item>Redstone Torch<r> in hand, it will change between a mode where it <imp>gets deactivated by Redstone<r> and a mode where it <imp>responds to pulses<r>.
+booklet.actuallyadditions.chapter.phantomBreaker.text.1=<item>Phantom-Abbauer<r> und <item>-Platzierer<r> arbeiten ähnlich wie <item>Phantomfaces<r>, <imp>bauen aber aus der Ferne Blöcke ab oder setzen sie<r>. Normal reichen sie <imp><range> Blöcke<r> weit. Wie du sie verbindest, steht im <imp>Kapitel über Phantomfaces<r>. Für einen leeren Platz setz dort einen Block, speichere ihn und bau ihn wieder ab. <n>Ein Rechtsklick mit einer <item>Redstone-Fackel<r> wechselt zwischen zwei Arten: Entweder <imp>schaltet Redstone sie ab<r>, oder sie <imp>reagieren auf Impulse<r>.
+
+# en: <imp>If you don't know what Phantomfaces are, check the Phantomfaces Entry first.<r> <n><n>The <item>Phantom Redstoneface<r> can be used to transmit redstone signals. This one, however, <imp>works differently<r> to the other Phantomfaces as it <imp>only works in one direction<r>. What this means is that the <imp>connected block has to provide redstone power<r> for redstone next to the Redstoneface to become powered. It does <imp>not work<r> the <imp>other way<r> around.
+booklet.actuallyadditions.chapter.phantomRedstoneface.text.1=<imp>Weißt du nicht, was Phantomfaces sind, dann lies zuerst ihren Eintrag.<r> <n><n>Das <item>Phantom-Redstoneface<r> überträgt Redstone-Signale. Anders als die übrigen Phantomfaces <imp>arbeitet<r> es aber <imp>nur in eine Richtung<r>: Nur wenn der <imp>verbundene Block ein Redstone-Signal abgibt<r>, bekommt auch Redstone neben dem Redstoneface ein Signal. <imp>Umgekehrt<r> geht es <imp>nicht<r>.
+
+# en: <item>Phantomfaces<r> are a simple way to <imp>connect inventories together<r>, they have a very important twist however: Instead of just connecting two inventories, a <item>Phantomface<r> <imp>simulates the inventory it is connected to<r>, meaning you can put items into and pull out of the Phantomface itself. A <item>Phantomface<r> has a <imp>default range of <range> blocks<r>, but it can be upgraded with a <item>Phantom Booster<r>. <item>Phantomfaces<r> are connected by <imp>right-clicking<r> an inventory with a <item>Phantom Connector<r> and then <imp>right-clicking<r> the <item>Phantomface.
+booklet.actuallyadditions.chapter.phantomfaces.text.1=Mit <item>Phantomfaces<r> <imp>verbindest du einfach Inventare<r>, aber mit einer Besonderheit: Ein <item>Phantomface<r> <imp>stellt das verbundene Inventar selbst dar<r>. Du kannst also Items in das Phantomface legen und herausnehmen. Ein <item>Phantomface<r> reicht <imp>normal <range> Blöcke<r> weit, mit einem <item>Phantom-Booster<r> weiter. <item>Phantomfaces<r> verbindest du so: Mit einem <item>Phantomverbinder<r> erst das Inventar <imp>rechts anklicken<r>, <imp>dann<r> das <item>Phantomface.
+
+# en: <imp>Important Information:<r><n>It should be noted that the Phantomface is <imp>not<r> supposed to be <imp>used as a wireless transport<r> system. <n>The Phantomface should be used when, for example, wanting to input items into a machine that doesn't have enough space for the amount of cables you need around it, or when you want it to look nice in a room without needing any cables or other blocks around it. <n><n><i>It's not a short-range Tesseract.
+booklet.actuallyadditions.chapter.phantomfaces.text.2=<imp>Wichtig:<r><n>Das Phantomface ist <imp>nicht<r> als <imp>kabelloses Transportsystem<r> gedacht. <n>Es ist für Fälle da, in denen du zum Beispiel Items in eine Maschine leiten willst, um die herum kein Platz für all die Kabel ist, oder wenn ein Raum ohne Kabel und andere Blöcke hübsch aussehen soll. <n><n><i>Es ist kein Tesserakt mit kurzer Reichweite.
+
+# en: The default <item>Phantomface<r> works for items, like described on the first page.
+booklet.actuallyadditions.chapter.phantomfaces.text.3=Das normale <item>Phantomface<r> ist für Items, wie auf der ersten Seite beschrieben.
+
+# en: The <item>Phantom Liquiface<r> acts exactly like the normal <item>Phantomface<r>, but it <imp>works for liquid containing blocks<r>.
+booklet.actuallyadditions.chapter.phantomfaces.text.4=Das <item>Phantom-Liquiface<r> arbeitet genau wie das normale <item>Phantomface<r>, aber <imp>für Blöcke mit Flüssigkeiten<r>.
+
+# en: The <item>Phantom Energyface<r> acts exactly like the normal <item>Phantomface<r>, but it <imp>works for CF<r>, meaning you can connect it to things like Generators and Crushers.
+booklet.actuallyadditions.chapter.phantomfaces.text.5=Das <item>Phantom-Energyface<r> arbeitet genau wie das normale <item>Phantomface<r>, aber <imp>für CF<r>. Du kannst es also zum Beispiel mit Generatoren und Brechern verbinden.
+
+# en: The <item>Phantom Booster<r>, as explained on the first page, ups the range of <item>Phantomface<r>s by being placed <imp>on top of them<r>. The maximum amount above one <item>Phantomface<r> is <imp>3<r>.
+booklet.actuallyadditions.chapter.phantomfaces.text.7=Der <item>Phantom-Booster<r> erhöht, wie auf der ersten Seite erklärt, die Reichweite eines <item>Phantomface<r>, wenn er <imp>darauf<r> steht. Auf ein <item>Phantomface<r> passen höchstens <imp>3<r>.
+
+# en: The <item>Player Interface<r> works in a similar way to the <item>Phantomface<r>, except it is <imp>connected to a player<r> instead of a block, and the connection is established by <imp>placing it down<r>. <n>When <imp>inputting items<r>, they will <imp>move to the player's inventory<r>. Also, when <imp>inputting CF<r>, it will <imp>charge the items<r> in the player's inventory. <n>It has a default range of <range> blocks, however, it can be expanded by placing up to 3 <item>Phantom Boosters<r> on top of it.
+booklet.actuallyadditions.chapter.playerInterface.text.1=Das <item>Spielerinterface<r> arbeitet ähnlich wie das <item>Phantomface<r>, ist aber statt mit einem Block <imp>mit einem Spieler verbunden<r>, und zwar mit dem, der es <imp>aufstellt<r>. <n><imp>Items, die hineinkommen<r>, <imp>landen in seinem Inventar<r>. <imp>CF, das hineinkommt<r>, <imp>lädt die Items<r> darin auf. <n>Normal reicht es <range> Blöcke weit, mit bis zu 3 <item>Phantom-Boostern<r> darauf noch weiter.
+
+# en: The <item>Player Probe<r> can be used to change the player a <item>Player Interface<r> is connected to. If you don't know what the <item>Player Interface<r> does, look it up in here first! <n><n>To use the Player Probe, simply <imp>right-click any player<r> with it and then <imp>right-click the interface<r>. But watch out! <n>The Probe will <imp>notify the player and disconnect<r> from them whenever they sneak and will also do so when they <imp>leave the server<r>! <n><n><i>Shenanigans
+booklet.actuallyadditions.chapter.playerProbe.text.1=Mit der <item>Spielersonde<r> änderst du, mit welchem Spieler ein <item>Spielerinterface<r> verbunden ist. Weißt du nicht, was ein <item>Spielerinterface<r> tut, dann lies das zuerst nach! <n><n>Klick mit der Sonde <imp>einen Spieler rechts an<r> und danach <imp>das Interface<r>. Aber Vorsicht! <n>Schleicht der Spieler, <imp>bekommt er eine Nachricht, und die Verbindung ist weg<r>, ebenso, wenn er <imp>den Server verlässt<r>! <n><n><i>Allerlei Schabernack
+
+# en: <item>Potion Rings<r> can permanenty grant a set of potion effects. <n>A <item>Potion Ring<r> has <imp>two tiers<r>. The first tier needs to be <imp>held in any hand<r> and gives an effect of <imp>level one<r> while the second tier can be <imp>anywhere inside the inventory<r> and grants an effect of <imp>level two<r>. <n>To be able to use <item>Potion Rings<r> they first have to be <imp>filled up<r> with <item>Blaze Powder<r>. To do this, put the ring into a <imp>Crafting Grid<r> with <imp>one or more<r> Blaze Powder. <n>Over time, the powder inside the ring will be <imp>used up<r> to grant you the effect.
+booklet.actuallyadditions.chapter.potionRings.text.1=<item>Trankringe<r> geben dir dauerhaft einen Trankeffekt. <n>Ein <item>Trankring<r> hat <imp>zwei Stufen<r>. Die erste musst du <imp>in der Hand halten<r>, und der Effekt hat <imp>Stufe 1<r>. Die zweite wirkt <imp>überall im Inventar<r> und mit <imp>Stufe 2<r>. <n>Zuvor musst du <item>Trankringe<r> mit <item>Lohenstaub<r> <imp>füllen<r>. Leg dazu den Ring mit <imp>mindestens einem<r> Lohenstaub ins <imp>Handwerksfeld<r>. <n>Nach und nach wird der Staub im Ring für den Effekt <imp>verbraucht<r>.
+
+# en: The <item>Ranged Collector<r> works much like a hopper, in that it <imp>collects items around it<r>, having the power, however, to pick up items that are in an area of <imp><range> blocks<r> around it. <n>It has a <imp>filter<r> that can be set to <imp>white- or blacklist<r>. <n>This comes with a disadvantage, however: It doesn't auto-output its items.
+booklet.actuallyadditions.chapter.rangedCollector.text.1=Der <item>Kollektor (große Reichweite)<r> <imp>sammelt Items ein<r> wie ein Trichter, aber im Umkreis von <imp><range> Blöcken<r>. <n>Er hat einen <imp>Filter<r>, den du als <imp>Whitelist oder Blacklist<r> benutzen kannst. <n>Einen Nachteil gibt es allerdings: Er gibt seine Items nicht von selbst weiter.
+
+# en: Intro to Lenses
+booklet.actuallyadditions.chapter.reconstructorLenses.name=Einführung in Linsen
+
+# en: The <item>Atomic Reconstructor<r>, by default, can only convert some blocks. <n>This can be changed, however, with <item>Lenses<r>. They can be attached to the Reconstructor via <imp>right-clicking<r> with them in hand. To remove them, right-click with an empty hand. <n>They all use a different amount of power and will only activate <imp>once they have it<r>. <n><item>Lenses<r> have lots of different features and uses, as you can see in <imp>this chapter<r>. <n>However, there are also some <imp>other useful recipes<r> too.
+booklet.actuallyadditions.chapter.reconstructorLenses.text.1=Der <item>Atomare Rekonstruktor<r> kann normalerweise nur ein paar Blöcke umwandeln. <n>Mit <item>Linsen<r> ändert sich das. Du bringst sie per <imp>Rechtsklick<r> am Rekonstruktor an, mit leerer Hand nimmst du sie ebenso ab. <n>Jede braucht unterschiedlich viel Energie und wirkt erst, <imp>wenn genug da ist<r>. <n><item>Linsen<r> können vieles, wie du in <imp>diesem Kapitel<r> siehst. <n>Aber es gibt auch <imp>andere nützliche Rezepte<r>.
+
+# en: The <item>Item Repairer<r> uses <imp><rf> CF/t<r> to repair items that can be repaired in an Anvil <imp>without needing any materials<r>!
+# statt: The <item>Item Repairer<r> uses <imp><rf> CF/t<r> to repair items that can be repaiRoter in an Anvil <imp>without needing any materials<r>!
+booklet.actuallyadditions.chapter.repairer.text.1=Der <item>Reparator<r> repariert für <imp><rf> CF/t<r> alles, was sich auch am Amboss reparieren lässt, und das <imp>ganz ohne Material<r>!
+
+# en: Since the recent diminishment of what was known as Redstone Flux, a new way of storing power has arisen: <item>Crystal Flux<r>. <n>This stuff is generated by <imp>all<r> Actually Additions <imp>machines<r>, however, it is <imp>compatible<r> with <item>Tesla<r> and <item>Forge Units<r>, meaning machines that use <item>Crystal Flux<r> and machines that use any of the other systems mentioned can be <imp>interconnected without<r> needing any sort of <imp>conversion<r>.
+booklet.actuallyadditions.chapter.rf.text.1=Seit das, was einmal Redstone Flux hieß, auf dem Rückzug ist, gibt es eine neue Art, Energie zu speichern: <item>Crystal Flux<r>. <n>Damit arbeiten <imp>alle<r> <imp>Maschinen<r> von Actually Additions. Es ist aber mit <item>Tesla<r> und <item>Forge Units<r> <imp>verträglich<r>. Maschinen mit <item>Crystal Flux<r> und solche mit den anderen Systemen lassen sich also <imp>direkt verbinden<r>, ohne etwas <imp>umzuwandeln<r>.
+
+# en: To <imp>transfer<r> <item>Crystal Flux<r>, just place a thing that <imp>generates<r> or transfers it <imp>next to<r> one that <imp>uses<r> or stores it (or any one of the systems mentioned above). You can use an <item>Energizer<r> to <imp>charge up items<r>.
+booklet.actuallyadditions.chapter.rf.text.2=Um <item>Crystal Flux<r> zu <imp>übertragen<r>, stell einfach etwas, das es <imp>erzeugt<r> oder überträgt, <imp>neben<r> etwas, das es <imp>verbraucht<r> oder speichert (oder eines der anderen Systeme). Mit einem <item>Auflader<r> <imp>lädst du Items auf<r>.
+
+# en: The <item>Shock Absorber<r> is a block that, when supplied with <imp>CF<r>, it will protect an area of <imp>up to <range> blocks around it<r> from any type of <imp>Explosion<r>, be it ghasts, TNT or creepers. <n>Every block that is protected will result in a loss of <imp><rf> CF<r>.
+booklet.actuallyadditions.chapter.shockSuppressor.text.1=Mit <imp>CF<r> versorgt, schützt der <item>Schockabsorber<r> alles <imp>im Umkreis von <range> Blöcken<r> vor jeder <imp>Explosion<r>, ob durch Ghasts, TNT oder Creeper. <n>Jeder geschützte Block kostet <imp><rf> CF<r>.
+
+# en: <i>Credit where credit is due: <r><n><n>Or something like that. <n>Anyways, this thing was thought up and suggested to me by <imp>praetoras<r>. Thanks for that brilliant idea! <n><n><i>What's a fourth wall..?
+booklet.actuallyadditions.chapter.shockSuppressor.text.2=<i>Ehre, wem Ehre gebührt: <r><n><n>Oder so ähnlich. <n>Jedenfalls hat sich das hier <imp>praetoras<r> ausgedacht und mir vorgeschlagen. Danke für diese geniale Idee! <n><n><i>Was ist eine vierte Wand ...?
+
+# en: The <item>Solar Panel<r> <imp>produces <rf> CF/t<r> when it has direct daylight above it and it is daytime. Any blocks above it that are transparent will <imp>decrease its efficiency<r>, however. <n><n><i>Panelled walls
+booklet.actuallyadditions.chapter.solarPanel.text.1=Das <item>Solarpanel<r> <imp>liefert <rf> CF/t<r>, wenn es Tag ist und Tageslicht direkt darauf scheint. Durchsichtige Blöcke darüber <imp>senken die Leistung<r> allerdings. <n><n><i>Paneele mal anders
+
+# en: The <item>Spawner Changer<r> is an item that can be used to <imp>manipulate the mobs<r> that <imp>spawners spawn<r>. <n>This can be accomplished by first of all <imp>picking up<r> the desired mob to spawn with the Changer, killing it in the process. Next, the Changer can be <imp>right-clicked on the spawner<r>, causing the spawner to be changed and the changer itself to <imp>be destroyed<r>. <n><n>This process probably won't work with every type of mob though.
+# statt: The <item>Spawner Changer<r> is an item that can be used to <imp>manipulate the mobs<r> that <imp>spawners spawn<r>. <n>This can be accomplished by first of all <imp>picking up<r> the desiRoter mob to spawn with the Changer, killing it in the process. Next, the Changer can be <imp>right-clicked on the spawner<r>, causing the spawner to be changed and the changer itself to <imp>be destroyed<r>. <n><n>This process probably won't work with every type of mob though.
+booklet.actuallyadditions.chapter.spawnerChanger.text.1=Mit dem <item>Spawnerwechsler<r> bestimmst du, <imp>welche Kreatur<r> <imp>aus einem Spawner kommt<r>. <n>Zuerst <imp>nimmst du<r> mit ihm die gewünschte Kreatur auf, dabei stirbt sie. Dann <imp>klickst du den Spawner damit rechts an<r>. Er wird umgestellt, und der Spawnerwechsler <imp>geht kaputt<r>. <n><n>Mit jeder Kreatur klappt das aber wohl nicht.
+
+# en: The <item>Spawner Shards<r> are a crafting ingredient found by <imp>breaking spawners<r>. Once a spawner in the world is broken, it will always drop <imp>one<r> Shard.
+booklet.actuallyadditions.chapter.spawnerShard.text.1=<item>Spawnerscherben<r> sind eine Zutat, die du <imp>beim Abbauen von Spawnern<r> bekommst. Jeder Spawner hinterlässt immer genau <imp>eine<r>.
+
+# en: The <item>Teleport Staff<r>, when charged in an Energizer, can be <imp>right-clicked<r> to <imp>teleport you to where you're looking<r>. When you are looking at a block, it will teleport you there, however, when you aren't looking at a block, you can only be looking upwards up to <imp>5 degrees<r>, otherwise the teleport will fail.
+booklet.actuallyadditions.chapter.staff.text.1=Im Auflader geladen, <imp>teleportiert dich<r> der <item>Teleportationsstab<r> per <imp>Rechtsklick dorthin, wohin du siehst<r>. Siehst du einen Block an, landest du dort. Siehst du keinen an, darfst du höchstens <imp>5 Grad<r> nach oben blicken, sonst klappt es nicht.
+
+# en: A <item>Treasure Chest<r> found underwater.
+booklet.actuallyadditions.chapter.treasureChest.text.1=Eine <item>Schatzkiste<r> unter Wasser.
+
+# en: <item>Treasure Chests<r> are a semi-uncommon occurrence <imp>in Ocean Biomes<r>. They appear on the bottom of the sea, probably left there by bypassing Ships who threw off or lost some load. These Chests however, <imp>hold some valuable items<r>, if you're lucky. Breaking them won't yield you anything, though, you just have to <imp>right-click them<r> to receive some amazing goodies.
+booklet.actuallyadditions.chapter.treasureChest.text.2=<item>Schatzkisten<r> findest du gelegentlich <imp>in Ozeanen<r>. Sie liegen auf dem Meeresgrund, wohl von vorbeifahrenden Schiffen abgeworfen oder verloren. Mit etwas Glück <imp>enthalten sie Wertvolles<r>. Abbauen bringt dir aber nichts, nur mit einem <imp>Rechtsklick<r> bekommst du die tollen Sachen.
+
+# en: Intro to Trials
+booklet.actuallyadditions.chapter.trialsIntro.name=Einführung in Herausforderungen
+
+# en: <item>Trials<r> are a set of fun and interesting <imp>challenges<r> that you can use to <imp>get inspiration<r> on what to build next. <n>Once you <imp>complete<r> a <item>Trial<r>, you can <imp>press the button<r> in the bottom right to mark the trial as completed, turning its name in the list green. <n>Since there is <imp>no way to check<r> if a trial is actually completed, <item>Trials<r> are meant as <imp>personal goals<r>. <n><n>To <imp>visit<r> the <item>Trials<r> page, you can click the <imp>bookmark<r> in the <imp>top right<r> corner of the manual GUI.
+booklet.actuallyadditions.chapter.trialsIntro.text.1=<item>Herausforderungen<r> sind unterhaltsame <imp>Aufgaben<r>, die dich <imp>auf Ideen bringen<r>, was du als Nächstes bauen kannst. <n>Hast du eine <item>Herausforderung<r> <imp>bestanden<r>, <imp>drück den Knopf<r> unten rechts. Dann steht sie grün in der Liste. <n>Weil sich das <imp>nicht nachprüfen<r> lässt, sind <item>Herausforderungen<r> als <imp>persönliche Ziele<r> gedacht. <n><n>Zu den <item>Herausforderungen<r> <imp>kommst du<r> mit dem <imp>Lesezeichen<r> <imp>oben rechts<r> am Handbuch.
+
+# en: Note that <item>Trials<r> are designed in a way that they should be completed with the concepts of <imp>Minecraft<r> and <imp>Actually Additions<r> alone.
+booklet.actuallyadditions.chapter.trialsIntro.text.2=Die <item>Herausforderungen<r> sind so gedacht, dass du sie allein mit <imp>Minecraft<r> und <imp>Actually Additions<r> bestehen kannst.
+
+# en: If you want to have a <imp>visual introduction<r> to see what <item>Actually Additions<r> has to offer, you can watch this really awesome video by a friend of mine, <item>Booty Toast<r> (yes, weird name, I know). <n>His video covers most of the main stuff the mod has to offer, however it is <imp>a bit outdated<r> and doesn't cover everything. It's still a <imp>great introduction to the mod<r> though.
+booklet.actuallyadditions.chapter.videoGuide.text.1=Möchtest du lieber <imp>sehen<r>, was <item>Actually Additions<r> zu bieten hat, dann schau dir dieses großartige Video meines Freundes <item>Booty Toast<r> an (ja, komischer Name, ich weiß). <n>Es zeigt das meiste Wichtige aus dem Mod, ist aber <imp>etwas veraltet<r> und nicht vollständig. Trotzdem ist es ein <imp>toller Einstieg<r>.
+
+# en: There is also the second option, a <imp>playlist<r> consisting of a <imp>spotlight<r> by <item>Direwolf20<r>. It is a bit more recent than the other video, however, it is <imp>substantially longer<r> and provides a more detailed overview. So you have the choice: The quicker introduction on the left or the longer, more in-depth introduction down below.
+booklet.actuallyadditions.chapter.videoGuide.text.2=Oder du nimmst die <imp>Playlist<r> mit einer <imp>Vorstellung des Mods<r> von <item>Direwolf20<r>. Sie ist etwas neuer als das andere Video, aber <imp>deutlich länger<r> und ausführlicher. Du hast also die Wahl: links der schnelle Einstieg, unten der lange, gründliche.
+
+# en: Bowl of Water
+booklet.actuallyadditions.chapter.waterBowl.name=Wasserschüssel
+
+# en: The <item>Bowl of Water<r> can be obtained by <imp>right-cliking a bowl on water<r> anywhere in the world. When the <item>Bowl of Water<r> is then right-clicked onto a block, the water will be placed, much like a <item>Bucket<r>. <n><n>This can be used, for example, for early game farms. <n><n>If you don't move around <imp>carefully enough<r>, however, the water might <imp>spill out of it<r>!
+booklet.actuallyadditions.chapter.waterBowl.text.1=Eine <item>Wasserschüssel<r> bekommst du, wenn du <imp>Wasser mit einer Schüssel rechts anklickst<r>. Klickst du mit der <item>Wasserschüssel<r> einen Block an, landet das Wasser dort, wie aus einem <item>Eimer<r>. <n><n>Das ist zum Beispiel für die ersten Felder nützlich. <n><n>Bewegst du dich aber nicht <imp>vorsichtig genug<r>, <imp>schwappt<r> das Wasser vielleicht heraus!
+
+# en: Ring Of Liquid Banning
+booklet.actuallyadditions.chapter.waterRemovalRing.name=Ring der Flüssigkeitsverbannung
+
+# en: The <item>Ring Of Liquid Banning<r>, when it is charged in an Energizer and in your hand, uses <imp>CF<r> to remove <imp>Lava<r> and <imp>Water<r>.
+booklet.actuallyadditions.chapter.waterRemovalRing.text.1=Der <item>Ring der Flüssigkeitsverbannung<r> entfernt <imp>Lava<r> und <imp>Wasser<r>, wenn er im Auflader geladen wurde und du ihn in der Hand hältst. Das kostet <imp>CF<r>.
+
+# en: View the Website
+booklet.actuallyadditions.chapter.website.button.1=Website ansehen
+
+# en: The Author's Website
+booklet.actuallyadditions.chapter.website.name=Die Website des Autors
+
+# en: On the topic of self-advertisement, if you're interested in <imp>any of the other stuff<r> I, <item>Ellpeck<r>, the author of this mod, do, you can go check out my <imp>website<r> by clicking the button below. <n>On there, you will find links to all of the social medias I use, an FAQ, and information about Minecraft Mods and other stuff I make!
+booklet.actuallyadditions.chapter.website.text.1=Wo wir gerade bei Eigenwerbung sind: Möchtest du wissen, <imp>was ich sonst so mache<r>, ich, <item>Ellpeck<r>, der Autor dieses Mods, dann besuch mit dem Knopf unten meine <imp>Website<r>. <n>Dort findest du Links zu meinen Seiten in den sozialen Medien, häufige Fragen und Infos zu meinen Minecraft-Mods und anderem!
+
+# en: Wings Of The Bats
+booklet.actuallyadditions.chapter.wings.name=Flügel der Fledermäuse
+
+# en: Sometimes, bats will drop <item>Wings<r>. These wings can be used to make <item>Wings Of The Bats<r>, which allow you to <imp>fly<r> in a <imp>creative way<r>. <n>However, after about <secs> seconds, your weight won't be <imp>supported anymore<r> and you will <imp>drop to the ground<r>. <n>To remove exhaustion from your wings, either <imp>stand on the ground<r> to remove exhaustion <imp>slowly<r>, or hang on to the ceiling by <imp>flying up below a solid block<r> like a bat while the wings aren't fully exhausted to remove exhaustion <imp>fast<r>.
+booklet.actuallyadditions.chapter.wings.text.1=Fledermäuse hinterlassen manchmal <item>Flügel<r>. Daraus machst du <item>Flügel der Fledermäuse<r>, mit denen du <imp>wie im Kreativmodus<r> <imp>fliegst<r>. <n>Nach etwa <secs> Sekunden <imp>tragen sie dich aber nicht mehr<r>, und du <imp>fällst herunter<r>. <n>Erholen können sie sich <imp>langsam<r>, wenn du <imp>auf dem Boden stehst<r>, oder <imp>schnell<r>, wenn du dich wie eine Fledermaus an die Decke hängst: Flieg <imp>unter einen festen Block<r>, solange sie nicht ganz erschöpft sind.
+
+# en: The <item>Worms<r> are a pretty useful species. <n>They will, once <imp>placed down on dirt or grass<r>, help you <imp>till the land<r> around them in a 3x3 area and <imp>keep it wet<r>. <n>Additionally, they will help the crops <imp>grow faster<r> by making the ground nice and soft. <n><n><item>Worms<r> can be gotten by simply <imp>tilling grass<r> with a hoe. <n>If you want to <imp>remove<r> a worm, just <imp>break the block<r> it is on.
+booklet.actuallyadditions.chapter.worms.text.1=<item>Würmer<r> sind recht nützliche Tierchen. <n>Setzt du sie <imp>auf Erde oder Gras<r>, <imp>pflügen sie den Boden<r> ringsum (3x3) und <imp>halten ihn feucht<r>. <n>Weil sie ihn schön auflockern, <imp>wächst<r> dort auch alles schneller. <n><n><item>Würmer<r> findest du, wenn du mit der Feldhacke <imp>Gras pflügst<r>. <n>Um einen Wurm wieder <imp>loszuwerden<r>, <imp>bau den Block ab<r>, auf dem er sitzt.
+
+# en: <i>A worm at work
+booklet.actuallyadditions.chapter.worms.text.2=<i>Ein Wurm bei der Arbeit
+
+# en: The <item>Experience Solidifer<r> uses the player's experience and turns it into <item>Solidified Experience<r> which can later be used by <imp>right-clicking<r> (or sneak-right-clicking to use a full stack!) to get the experience back. <n>Additionally, you can put <item>Solidified Experience<r> into the solidifier, and it will <imp>pick up any XP Orbs<r> that are on the ground and turn them into <item>Solidified Experience<r>, provided they weren't created by it. <n><item>Solidified Experience<r> is also sometimes dropped from mobs.
+booklet.actuallyadditions.chapter.xpSolidifier.text.1=Der <item>Erfahrungsverdichter<r> macht aus deiner Erfahrung <item>Verdichtete Erfahrung<r>. Per <imp>Rechtsklick<r> bekommst du sie später zurück (mit Schleichen gleich den ganzen Stapel!). <n>Du kannst auch <item>Verdichtete Erfahrung<r> in den Verdichter legen. Außerdem <imp>sammelt er Erfahrungskugeln<r> vom Boden auf und macht <item>Verdichtete Erfahrung<r> daraus, sofern sie nicht von ihm stammen. <n><item>Verdichtete Erfahrung<r> lassen manchmal auch Kreaturen fallen.
+
+# en: Using the <item>Lens of Disenchanting<r> makes it really easy to get enchantments off of things that you don't want them on anymore, like <imp>loot from the Fishing Net<r> or dungeons and <imp>unlucky enchantments<r> on your favorite tools. <n>Automating this process would make things a lot easier.
+booklet.actuallyadditions.trials.autoDisenchanter.text.1=Mit der <item>Linse der Entzauberung<r> wirst du Verzauberungen leicht los, etwa auf <imp>Beute aus dem Fischernetz<r> oder aus Verliesen oder <imp>misslungene<r> auf deinem Lieblingswerkzeug. <n>Ginge das automatisch, wäre es noch viel einfacher.
+
+# en: The first and second tier of <item>Oil<r> are very easy to create, however, if you want to create <imp>a lot more power<r>, it gets <imp>more complicated<r> the higher tier you go with. <n>Creating <item>Crystallized Oil<r> requires an automated setup that converts <item>Oil<r> in-world, requiring a <imp>more advanced setup<r>.
+booklet.actuallyadditions.trials.crystalOil.text.1=Die ersten beiden Stufen von <item>Öl<r> sind sehr einfach herzustellen. Möchtest du aber <imp>viel mehr Energie<r>, wird es mit jeder Stufe <imp>schwieriger<r>. <n><item>Kristallisiertes Öl<r> braucht eine Anlage, die <item>Öl<r> automatisch in der Welt umwandelt, und damit einen <imp>aufwendigeren Aufbau<r>.
+
+# en: The different types of <item>Crystals<r> can be tedious to make, especially if you need a lot of them often. <n>Using a device to drop or place items, and a collector or a breaker, together with some Redstone, can probably help you with creating a nice system to <imp>automatically convert<r> raw materials into crystals.
+booklet.actuallyadditions.trials.crystalProduction.text.1=All die <item>Kristalle<r> herzustellen kann mühsam sein, vor allem wenn du oft viele brauchst. <n>Mit etwas, das Items fallen lässt oder setzt, einem Kollektor oder Abbauer und etwas Redstone baust du bestimmt eine schöne Anlage, die Rohstoffe <imp>automatisch in Kristalle verwandelt<r>.
+
+# en: The <imp>demand for power<r> has been rising and rising, yet building <imp>more farms<r> just doesn't cut it? <n>You should try to <imp>upgrade<r> your <item>Oil<r> production by creating <item>Empowered Oil<r>. However, this requires a pretty advanced <imp>in-world setup<r> to get working, so it might be tricky.
+# statt: The <imp>demand for power<r> has been rising and rising, yet building <imp>more farms<r> just doesn't cut it? <n>You should try to <imp>upgrade<r> your <item>Oil<r> production by creating <item>Energetisierter Oil<r>. However, this requires a pretty advanced <imp>in-world setup<r> to get working, so it might be tricky.
+booklet.actuallyadditions.trials.empoweredOil.text.1=Dein <imp>Energiebedarf<r> steigt und steigt, und <imp>noch mehr Felder<r> bringen es nicht? <n>Dann <imp>verbessere<r> deine <item>Ölproduktion<r> mit <item>Energetisiertem Öl<r>. Dafür brauchst du aber einen recht aufwendigen <imp>Aufbau in der Welt<r>, das kann knifflig werden.
+
+# en: The <item>Empowerer<r> requires a lot of resources to <imp>convert crystals<r>. There should be a pretty easy way to create a system that does this <imp>automatically<r>. Using some <item>Item Laser Relays<r> should provide an easy way to make the right items go onto the right display stands.
+booklet.actuallyadditions.trials.empowererAutomation.text.1=Der <item>Energetisierer<r> braucht viele Rohstoffe, um <imp>Kristalle umzuwandeln<r>. Das lässt sich bestimmt recht einfach <imp>automatisieren<r>. Mit ein paar <item>Item-Laserrelais<r> sollten die richtigen Items leicht auf die richtigen Schauständer kommen.
+
+# en: Automating the <item>Atomic Reconstructor<r> can be a nice thing, especially when trying to create <item>Leather<r> from <item>Rotten Flesh<r>, allowing you to finally get some use out of those nasty unwanted resources.
+booklet.actuallyadditions.trials.leatherProduction.text.1=Den <item>Atomaren Rekonstruktor<r> zu automatisieren lohnt sich, vor allem um <item>Leder<r> aus <item>Verrottetem Fleisch<r> zu machen. So hat dieses eklige Zeug endlich einen Nutzen.
+
+# en: Using the <item>Spawner Changer<r> or just a big empty space and some water can be a great way to <imp>get a bunch of mobs<r> to spawn. Using the <item>Lens of Death<r> or the <item>Lens of the Killer<r> allows you to efficiently kill mobs and even get <imp>special drops<r>, allowing you to create a pretty effective <imp>automatic mob farm<r>.
+booklet.actuallyadditions.trials.mobFarm.text.1=Mit dem <item>Spawnerwechsler<r> oder einfach einem großen, leeren Raum und etwas Wasser <imp>bekommst du viele Kreaturen<r> zusammen. Die <item>Linse des sicheren Todes<r> oder die <item>Linse des Killers<r> tötet sie zügig und bringt sogar <imp>besondere Beute<r>. So entsteht eine recht wirksame <imp>automatische Monsterfarm<r>.
+
+# en: Pull
+# statt: Pull                                                                                                                                                                                                                                                                                #line couldn't be translatet for grammatical reasons
+info.actuallyadditions.gui.pull=Entnehmen
+
+# en: Put
+# statt: Put                                                                                                                                                                                                                                                                                  #line couldn't be translatet for grammatical reasons
+info.actuallyadditions.gui.put=Einlegen
+
+# en: the
+# statt: the                                                                                                                                                                                                                                                                                  #line couldn't be translatet for grammatical reasons
+info.actuallyadditions.gui.the=die
+
+# en: This is the first Slot in the connected Inventory to <p> at.
+info.actuallyadditions.inputter.info.1=Der erste Platz zum <p> im angeschlossenen Inventar.
+
+# en: This is the slot after the last Slot in the connected Inventory to <p> at. What that means: If you, for example, write 2 in the field to the left and 5 in this one, it will <p> at Slot 2, 3, and 4.
+info.actuallyadditions.inputter.info.2=Der Platz nach dem letzten zum <p> im angeschlossenen Inventar. Das heißt: Steht zum Beispiel links 2 und hier 5, dienen die Plätze 2, 3 und 4 zum <p>.
+
+# en: Advanced Energy Laser Relay
+tile.actuallyadditions.block_laser_relay_advanced.name=Erweitertes Energie-Laserrelais
+
+# en: Extreme Energy Laser Relay
+tile.actuallyadditions.block_laser_relay_extreme.name=Extremes Energie-Laserrelais
+
+# en: Advanced Item Laser Relay
+tile.actuallyadditions.block_laser_relay_item_whitelist.name=Erweitertes Item-Laserrelais
+
+# en: A Botanist's Dream
+# statt: Actually a dream
+achievement.actuallyadditions.completeTrials=Der Traum eines Botanikers
+
+# en: Craft a Coal Generator
+# statt: Fertige einen Kohle-Generator an.
+achievement.actuallyadditions.craftCoalGen.desc=Fertige einen Kohlegenerator an.
+
+# en: Craft a Crusher
+# statt: Fertige einen Crusher an.
+achievement.actuallyadditions.craftCrusher.desc=Fertige einen Brecher an.
+
+# en: Craft a Double Crusher
+# statt: Fertige einen doppelten Crusher an.
+achievement.actuallyadditions.craftDoubleCrusher.desc=Fertige einen Doppelten Brecher an.
+
+# en: Craft an Empowerer
+# statt: Fertige einen Empowerer an.
+achievement.actuallyadditions.craftEmpowerer.desc=Fertige einen Energetisierer an.
+
+# en: Zoom, Zoom, CF!
+# statt: Zoom, Zoom, RF!
+achievement.actuallyadditions.craftEnergyface=Zack, zack, CF!
+
+# en: Craft a Phantom Energyface
+# statt: Fertige eine Phantom-Energie-Oberfläche an.
+achievement.actuallyadditions.craftEnergyface.desc=Fertige ein Phantom-Energyface an.
+
+# en: Craft an Item Interface
+# statt: Fertige ein Item Interface an.
+achievement.actuallyadditions.craftItemInterface.desc=Fertige ein Iteminterface an.
+
+# en: Craft a Laser Relay
+# statt: Fertige ein Laser Relay an.
+achievement.actuallyadditions.craftLaserRelay.desc=Fertige ein Laserrelais an.
+
+# en: Craft an Advanced Laser Relay
+# statt: Fertige ein Advanced Laser Relay an.
+achievement.actuallyadditions.craftLaserRelayAdvanced.desc=Fertige ein Erweitertes Laserrelais an.
+
+# en: Craft an Extreme Laser Relay
+# statt: Craft an Extreme Laser Relay.
+achievement.actuallyadditions.craftLaserRelayExtreme.desc=Fertige ein Extremes Laserrelais an.
+
+# en: Craft an Item Laser Relay
+# statt: Fertige ein Item Laser Relay an.
+achievement.actuallyadditions.craftLaserRelayItem.desc=Fertige ein Item-Laserrelais an.
+
+# en: Craft a Leaf-Eating Generator
+# statt: Fertige einen blätterfressenden Generator an.
+achievement.actuallyadditions.craftLeafGen.desc=Fertige einen Blätteressenden Generator an.
+
+# en: Zoom, Zoom, Fluids!
+# statt: Zoom, Zoom, Flüssigkeit!
+achievement.actuallyadditions.craftLiquiface=Zack, zack, Flüssigkeiten!
+
+# en: Craft a Phantom Liquiface
+# statt: Fertige eine Liqui-Oberfläche an.
+achievement.actuallyadditions.craftLiquiface.desc=Fertige ein Phantom-Liquiface an.
+
+# en: Craft a Phantomface
+# statt: Fertige eine Phantomoberfläche an.
+achievement.actuallyadditions.craftPhantomface.desc=Fertige ein Phantomface an.
+
+# en: Craft an Atomic Reconstructor
+# statt: Fertige einen Atomaren Umwandler an.
+achievement.actuallyadditions.craftReconstructor.desc=Fertige einen Atomaren Rekonstruktor an.
+
+# en: Open the Manual 50 times
+# statt: Öffne das Handbuch 50mal.
+achievement.actuallyadditions.openBookletMilestone.desc=Öffne das Handbuch 50-mal.
+
+# en: Open a Treasure Chest
+# statt: Offne eine Schatzkiste
+achievement.actuallyadditions.openTreasureChest.desc=Öffne eine Schatzkiste.
+
+# en: The <item>Smiley Cloud<r> is a magical floating cloud which is getting put to life through the piece of Solidified Experience inside it. It hovers up and down in its place all jolly and fun, and when <imp>right-clicking<r>, you can <imp>give it a name<r>. <n>When giving it certain <imp>special names<r> like <imp>"Ellpeck"<r> or <imp>"Etho"<r>, it will have some special items it carries!
+# statt: Die <item>Smiley-Wolke<r> ist eine magisch schwebende Wolke, in die Leben durch ein kleines Stück Verdichtete Erfahrung eingehaucht wird. Sie schwebt an ihrem Platz hoch und runter, ganz heiter und fröhlich, mit einem <imp>Rechtsklick<r>kannst du ihr <imp>einen Namen geben<r>. <n>Wenn du ihr <imp>besondere Namen bibst,<r> wie beispielsweise <imp>"Ellpeck"<r> oder <imp>"AcidBlues"<r>, trägt sie ein paar besondere Gegenstände!
+booklet.actuallyadditions.chapter.cloud.text.1=Die <item>Smiley-Wolke<r> ist eine magische schwebende Wolke, der ein Stück Verdichtete Erfahrung Leben eingehaucht hat. Vergnügt schwebt sie auf und ab. Per <imp>Rechtsklick<r> kannst du ihr <imp>einen Namen geben<r>. <n>Gibst du ihr <imp>besondere Namen<r> wie <imp>„Ellpeck“<r> oder <imp>„AcidBlues“<r>, trägt sie ein paar besondere Dinge!
+
+# en: Powered Furnace
+# statt: PoweRoter Furnace
+booklet.actuallyadditions.chapter.furnaceDouble.name=Energieofen
+
+# en: A story about ActAdd
+# statt: Die Geschichte von AcutallyAdditions
+booklet.actuallyadditions.chapter.intro.name=Die Geschichte von Actually Additions
+
+# en: <item>Black Quartz<r> is an <imp>Ore<r> that generates in the world <imp>between layer <lowest> and <highest><r>. When broken, it can be <imp>smelted in a furnace<r> or <imp>crushed in a crusher<r> to get broken down into <item>Black Quartz<r>.
+# statt: <item>Schwarzer Quarz<r> ist ein <imp>Erz<r> welches in der Welt <imp>zwischen Ebene <lowest> und <highest><r> generiert. Wenn es abgebaut wurde, kann es <imp>in einem Ofen geschmolzen<r> or <imp>in einem Brecher gebrochen<r> werden.
+booklet.actuallyadditions.chapter.quartz.text.1=<item>Schwarzer Quarz<r> ist ein <imp>Erz<r>, das du in der Welt <imp>zwischen Ebene <lowest> und <highest><r> findest. Wenn du es <imp>in einem Ofen schmilzt<r> oder <imp>in einem Brecher zerkleinerst<r>, bekommst du <item>Schwarzen Quarz<r>.
+
+# en: <item>Black Quartz<r> items are used in lots of <imp>Crafting Recipes<r> in <imp>Actually Additions<r>. They are very important for most of the Items and, thus, should be mined when found in the world. They can be crafted into a couple of different <imp>Decorative Blocks<r> shown on the following pages. <n>Every variant can also be crafted into <imp>Stairs, Slabs and Walls<r> using the well-known recipes. <n><n><i>Nether Quartz, but deadlier
+# statt: Der Gegenstand <item>Schwarzer Quarz<r> wird in der <imp>Herstellung<r> vieler Dinge in <imp>Actually Additions<r> gebraucht. Sie sind sehr wichtig, un solten deswegen abgebaut werden, wenn sie gefunden werden. Aus ihnen lassen sich einige <imp>dekorative Blöcke<r> produzieren, welche auf den folgenden Seiten gezeigt werden. <n>Jede Variante kann auch zu <imp>Treppen, Stufen oder Wänden<r> weiterverarbeitet werden, indem man die gängigen Rezepte nutzt. <n><n><i>Nether-Quarz, nur tödlicher
+booklet.actuallyadditions.chapter.quartz.text.2=<item>Schwarzen Quarz<r> brauchst du für viele <imp>Rezepte<r> in <imp>Actually Additions<r>. Für die meisten Items ist er sehr wichtig, also bau ihn ab, wenn du ihn findest. Du kannst daraus auch ein paar <imp>dekorative Blöcke<r> machen, die auf den nächsten Seiten stehen. <n>Aus jeder Variante werden nach den üblichen Rezepten auch <imp>Treppen, Stufen und Mauern<r>. <n><n><i>Netherquarz, nur tödlicher
+
+# en: Crusher Recipe
+# statt: Crusher-Rezept
+booklet.actuallyadditions.crusherRecipe=Brecher-Rezept
+
+# en: Empowerer Recipe
+# statt: Empowerer-Rezept
+booklet.actuallyadditions.empowererRecipe=Energetisierer-Rezept
+
+# en: Blocks that don't use CF
+# statt: Blöcke, die nicht RF benutzen
+booklet.actuallyadditions.indexEntry.functionalNoRF.name=Blöcke, die kein CF benutzen
+
+# en: Blocks that use CF
+# statt: Blöcke die RF benutzen
+booklet.actuallyadditions.indexEntry.functionalRF.name=Blöcke, die CF benutzen
+
+# en: Blocks that generate CF
+# statt: Blöcke die RF herstellen
+booklet.actuallyadditions.indexEntry.generatingRF.name=Blöcke, die CF erzeugen
+
+# en: Items that don't use CF
+# statt: Items die nicht RF benutzen
+booklet.actuallyadditions.indexEntry.itemsNoRF.name=Items, die kein CF benutzen
+
+# en: Items that use CF
+# statt: Items die RF benutzen
+booklet.actuallyadditions.indexEntry.itemsRF.name=Items, die CF benutzen
+
+# en: Automate Empowered Oil
+# statt: Automate Energetisierter Oil
+booklet.actuallyadditions.trials.empoweredOil.name=Energetisiertes Öl automatisieren
+
+# en: Parts of this feature are currently disabled or incomplete due to the not fully complete 1.8.9 and 1.9 Port. You may experience something that's missing or doesn't fully work. Please use this item with caution!
+# statt: Teile dieser Funktion sie momentan deaktiviert oder unvollständig, da die Portierung auf 1.8.9 und 1.9 noch nicht abgeschlossen ist. Eventuell fehlen Dinge oder funktionieren nicht. Bitte benutze dieses Item mit Vorsicht.
+booklet.actuallyadditions.unavailable=Teile dieser Funktion sind momentan deaktiviert oder unvollständig, da die Portierung auf 1.8.9 und 1.9 noch nicht abgeschlossen ist. Eventuell fehlen Dinge oder funktionieren nicht. Bitte benutze dieses Item mit Vorsicht.
+
+# en: Long-Range Breaker
+# statt: Breaker (große Reichweite)
+container.actuallyadditions.directionalBreaker.name=Abbauer (große Reichweite)
+
+# en: Precision Dropper
+# statt: Prezisionsspender
+container.actuallyadditions.dropper.name=Präzisionsspender
+
+# en: Feeder
+# statt: Automatischer Füterer
+container.actuallyadditions.feeder.name=Automatischer Fütterer
+
+# en: Fluid Placer
+# statt: Flüssigkeitenplatzierer
+container.actuallyadditions.fluidPlacer.name=Flüssigkeitsplatzierer
+
+# en: Powered Furnace
+# statt: Doppelter Ofen
+container.actuallyadditions.furnaceDouble.name=Energieofen
+
+# en: Double Crusher
+# statt: Doppelter Crusher
+container.actuallyadditions.grinderDouble.name=Doppelter Brecher
+
+# en: Double Crusher
+# statt: Doppelter Crusher
+container.nei.actuallyadditions.crushingDouble.name=Doppelter Brecher
+
+# en: Treasure Chest
+# statt: Schatztruhe
+container.nei.actuallyadditions.treasureChest.name=Schatzkiste
+
+# en: Crystallized Oil
+# statt: Krisstalisiertes Öl
+fluid.actuallyadditions.crystaloil=Kristallisiertes Öl
+
+# en: Enough to breed!
+# statt: Genügend um zu vermehren!
+info.actuallyadditions.gui.enoughToBreed=Genug zum Vermehren!
+
+# en: Ignoring NBT
+# statt: Vergleiche NBT
+info.actuallyadditions.gui.ignoreNBT=Ignoriere NBT
+
+# en: Not enough to breed!
+# statt: Nicht genügend, um zu vermehren!
+info.actuallyadditions.gui.notEnough=Nicht genug zum Vermehren!
+
+# en: Respecting NBT
+# statt: Überprüfe NBT
+info.actuallyadditions.gui.respectNBT=Vergleiche NBT
+
+# en: When pressing this, all items from inventories adjacent to this relay will be added to this part of the white- or blacklist. Adding Item Filters to the list before will cause them to also be filled.
+# statt: Drücke, um alle Items aus benachbarten Inventaren zum Filter hinzuzufügen. Wenn du voher Itemfilter einlegst, werden diese ebenfalls beschrieben.
+info.actuallyadditions.gui.smartInfo=Drücke, um alle Items aus benachbarten Inventaren zum Filter hinzuzufügen. Wenn du vorher Itemfilter einlegst, werden diese ebenfalls gefüllt.
+
+# en: Too many to breed!
+# statt: Zu viel, um vermehren zu können!
+info.actuallyadditions.gui.tooMany=Zu viele zum Vermehren!
+
+# en: [{"text":"The Update Check for "},{"text":"Actually Additions ","color":"dark_green"},{"text":"failed! Check Logs for more Info!","color":"none"}]
+# statt: [{"text":"Die Überprüfung nach "},{"text":"Actually Additions","color":"dark_green"},{"text":"-Updates ist fehlgeschlagen! In den Logs findest du weite Informationen!","color":"none"}]
+info.actuallyadditions.update.failed=[{"text":"Die Überprüfung nach "},{"text":"Actually Additions","color":"dark_green"},{"text":"-Updates ist fehlgeschlagen! In den Logs findest du weitere Informationen!","color":"none"}]
+
+# en: Chest To Storage Crate Upgrade
+# statt: Kiste auf Lagerkiste Upgrade
+item.actuallyadditions.item_chest_to_crate_upgrade.name=Truhe-zu-Lagerkiste-Upgrade
+
+# en: Drill Block Placing Augment
+# statt: Bohrerverbesserung: Blockplazierung
+item.actuallyadditions.item_drill_upgrade_block_placing.name=Bohrerverbesserung: Blockplatzierung
+
+# en: Laser Relay Modifier: Invisibility
+# statt: Laser Relay Modifier: Unsichtbarkeit
+item.actuallyadditions.item_laser_upgrade_invisibility.name=Laserrelais-Modifikator: Unsichtbarkeit
+
+# en: Laser Relay Modifier: Range
+# statt: Laser Relay Modifier: Reichweite
+item.actuallyadditions.item_laser_upgrade_range.name=Laserrelais-Modifikator: Reichweite
+
+# en: Medium To Large Storage Crate Upgrade
+# statt: Mittlere auf große Lagerkiste Upgrade
+item.actuallyadditions.item_medium_to_large_crate_upgrade.name=Mittel-zu-Groß-Upgrade für Lagerkisten
+
+# en: Rice Dough
+# statt: Krapfen
+item.actuallyadditions.item_misc_rice_dough.name=Reisteig
+
+# en: Small To Medium Storage Crate Upgrade
+# statt: Kleine auf mittlere Lagerkiste Upgrade
+item.actuallyadditions.item_small_to_medium_crate_upgrade.name=Klein-zu-Mittel-Upgrade für Lagerkisten
+
+# en: Auto-Breaker
+# statt: Automatischer Breaker
+tile.actuallyadditions.block_breaker.name=Automatischer Abbauer
+
+# en: Cyan Lamp
+# statt: Hellblaue Lampe
+tile.actuallyadditions.block_colored_lamp_cyan.name=Türkise Lampe
+
+# en: Void Crystal Block
+# statt: Void Kristallblock
+tile.actuallyadditions.block_crystal_black.name=Voidkristallblock
+
+# en: Palis Crystal Block
+# statt: Palis Kristallblock
+tile.actuallyadditions.block_crystal_blue.name=Paliskristallblock
+
+# en: Black Crystal Cluster
+# statt: Schwarzes Crystal Cluster
+tile.actuallyadditions.block_crystal_cluster_coal.name=Schwarze Kristallgruppe
+
+# en: Light Blue Crystal Cluster
+# statt: Hellblaues Crystal Cluster
+tile.actuallyadditions.block_crystal_cluster_diamond.name=Hellblaue Kristallgruppe
+
+# en: Green Crystal Cluster
+# statt: Grünes Crystal Cluster
+tile.actuallyadditions.block_crystal_cluster_emerald.name=Grüne Kristallgruppe
+
+# en: White Crystal Cluster
+# statt: Weißes Crystal Cluster
+tile.actuallyadditions.block_crystal_cluster_iron.name=Weiße Kristallgruppe
+
+# en: Blue Crystal Cluster
+# statt: Blaues Crystal Cluster
+tile.actuallyadditions.block_crystal_cluster_lapis.name=Blaue Kristallgruppe
+
+# en: Red Crystal Cluster
+# statt: Rotes Crystal Cluster
+tile.actuallyadditions.block_crystal_cluster_redstone.name=Rote Kristallgruppe
+
+# en: Empowered Void Crystal Block
+# statt: Energetisierter Void Kristallblock
+tile.actuallyadditions.block_crystal_empowered_black.name=Energetisierter Voidkristallblock
+
+# en: Empowered Palis Crystal Block
+# statt: Energetisierter Palis Kristallblock
+tile.actuallyadditions.block_crystal_empowered_blue.name=Energetisierter Paliskristallblock
+
+# en: Empowered Emeradic Crystal Block
+# statt: Energetisierter Emeradic Kristallblock
+tile.actuallyadditions.block_crystal_empowered_green.name=Energetisierter Emeradikkristallblock
+
+# en: Empowered Diamatine Crystal Block
+# statt: Energetisierter Diamatine Kristallblock
+tile.actuallyadditions.block_crystal_empowered_light_blue.name=Energetisierter Diamatinkristallblock
+
+# en: Empowered Restonia Crystal Block
+# statt: Energetisierter Restonia Kristallblock
+tile.actuallyadditions.block_crystal_empowered_red.name=Energetisierter Restoniakristallblock
+
+# en: Empowered Enori Crystal Block
+# statt: Energetisierter Enori Kristallblock
+tile.actuallyadditions.block_crystal_empowered_white.name=Energetisierter Enorikristallblock
+
+# en: Emeradic Crystal Block
+# statt: Emeradic Kristallblock
+tile.actuallyadditions.block_crystal_green.name=Emeradikkristallblock
+
+# en: Diamatine Crystal Block
+# statt: Diamatine Kristallblock
+tile.actuallyadditions.block_crystal_light_blue.name=Diamatinkristallblock
+
+# en: Crystallized Oil
+# statt: Kristallisiertes Oil
+tile.actuallyadditions.block_crystal_oil.name=Kristallisiertes Öl
+
+# en: Restonia Crystal Block
+# statt: Restonia Kristallblock
+tile.actuallyadditions.block_crystal_red.name=Restoniakristallblock
+
+# en: Enori Crystal Block
+# statt: Enori Kristallblock
+tile.actuallyadditions.block_crystal_white.name=Enorikristallblock
+
+# en: Long-Range Breaker
+# statt: Breaker (große Reichweite)
+tile.actuallyadditions.block_directional_breaker.name=Abbauer (große Reichweite)
+
+# en: Empowered Oil
+# statt: Energetisiertes Oil
+tile.actuallyadditions.block_empowered_oil.name=Energetisiertes Öl
+
+# en: Powered Furnace
+# statt: PoweRoter Furnace
+tile.actuallyadditions.block_furnace_double.name=Energieofen
+
+# en: Double Crusher
+# statt: Doppelter Crusher
+tile.actuallyadditions.block_grinder_double.name=Doppelter Brecher
+
+# en: Block of Black Quartz
+# statt: Block of Schwarzer Quarzblock
+tile.actuallyadditions.block_misc_black_quartz.name=Block aus Schwarzem Quarz
+
+# en: Not charging other items in inventory
+# statt: Lädt keine anderem Items im Inventar
+tooltip.actuallyadditions.battery.noDischarge=Lädt keine anderen Items im Inventar
+
+# en: Place in Crafting Grid to clear storage!
+# statt: Plaziere es in einer Werkbank, um den Speicher zu leeren!
+tooltip.actuallyadditions.clearStorage.desc=Leg es ins Handwerksfeld, um den Speicher zu leeren!
+
+# en: The Controller isn't part of the right Multi-Block! Look at the Controller's Description!
+# statt: Der Regler ist kein Teil des richtigen Multi-Blocks! Siehe dir die Regler-Beschreibung an!
+tooltip.actuallyadditions.factory.notPart.desc=Der Controller gehört nicht zum richtigen Multiblock! Sieh dir seine Beschreibung an!
+
+# en: has to offer.
+# statt: AcutallyAdditions bietet.
+tooltip.actuallyadditions.item_booklet.sub.3=Actually Additions bietet.
+
+# en: <Block connected!>
+# statt: <Block is angeschaltet!>
+tooltip.actuallyadditions.phantom.connected.desc=<Block verbunden!>
+
+# en: The player you were probing has broken the connection before you could strap them to the Player Interface! Data will be cleared!
+# statt: Den Spieler, den du scannen wolltest, hat die Verbindung getrennt. Daten werden gelöscht!
+tooltip.actuallyadditions.playerProbe.disconnect.1=Der Spieler, den du scannen wolltest, hat die Verbindung getrennt, bevor du ihn mit dem Spielerinterface verbinden konntest! Die Daten werden gelöscht!
+
+# en: The player you were probing has disconnected before you could strap them to the Player Interface! Data will be cleared!
+# statt: Den Spieler, den du scannen wolltest, hat sich abgemeldet. Daten werden gelöscht!
+tooltip.actuallyadditions.playerProbe.disconnect.2=Der Spieler, den du scannen wolltest, hat sich abgemeldet, bevor du ihn mit dem Spielerinterface verbinden konntest! Die Daten werden gelöscht!
+
+# en: Previously "Double Furnace"
+# statt: Previously "Doppelter Ofen"
+tooltip.actuallyadditions.previouslyDoubleFurnace=Früher „Doppelter Ofen“

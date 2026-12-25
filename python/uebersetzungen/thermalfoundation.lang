@@ -512,3 +512,13 @@ info.thermalfoundation.security.lock=Auf sicherbare Blöcke anwenden oder mit si
 
 # en: Actually a wrench, but anything is a hammer if you need it to be one.
 info.thermalfoundation.util.wrench.1=Eigentlich ein Schraubenschlüssel, aber wenn es sein muss, ist alles ein Hammer.
+
+# en: %1$s got all shook up!
+death.attack.petrotheum=%1$s wurde kräftig durchgeschüttelt!
+
+# en: %1$s shattered while trying to escape %2$s!
+death.attack.petrotheum.player=%1$s zersprang beim Versuch, %2$s zu entkommen!
+
+# en: Molten Constantan
+# statt: geschmolzenes Constantan
+fluid.constantan=Geschmolzenes Constantan

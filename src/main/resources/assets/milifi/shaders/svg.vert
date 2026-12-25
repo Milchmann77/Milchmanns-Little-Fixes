@@ -34,14 +34,18 @@ void main() {
     fogAt = fogRadial == 1 ? length(eye.xyz) : abs(eye.z);
     uv = (gl_TextureMatrix[0] * gl_MultiTexCoord0).st;
     uvLight = (gl_TextureMatrix[1] * gl_MultiTexCoord1).st;
-    vec2 at = uv * sheet.xy;
-    ivec2 field = ivec2(at / sheet.z);
-    int slot = field.y * int(sheet.w) + field.x;
-    float svg = at.x >= 0.0 && at.y >= 0.0 && at.x < sheet.x && at.y < sheet.y ? texel(slot >> 2)[slot & 3] : 0.0;
-    inside = vec2(0.0);
-    if (svg > 0.0) {
-        vec4 place = texel(int(svg));
-        inside = (at - place.xy) * place.zw;
+    if (sheet.w == 0.0) {
+        inside = uv;    // ein Bild im Rahmen: die SVG fuellt ihre Textur ganz
+    } else {
+        vec2 at = uv * sheet.xy;
+        ivec2 field = ivec2(at / sheet.z);
+        int slot = field.y * int(sheet.w) + field.x;
+        float svg = at.x >= 0.0 && at.y >= 0.0 && at.x < sheet.x && at.y < sheet.y ? texel(slot >> 2)[slot & 3] : 0.0;
+        inside = vec2(0.0);
+        if (svg > 0.0) {
+            vec4 place = texel(int(svg));
+            inside = (at - place.xy) * place.zw;
+        }
     }
     vec4 color = gl_Color;
     if (lighting == 1) {

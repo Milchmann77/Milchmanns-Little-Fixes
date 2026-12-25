@@ -35,6 +35,22 @@ Manche Mods fragen nach Schluesseln, die sie selbst gar nicht mitbringen - Tinke
 Beispiel nach material.iron.prefix, um aus "Eisen Hacke" eine "Eisen-Hacke" zu machen. So einen
 zusaetzlichen Text leitet statt "# en:" die Zeile "# neu: <wozu>" ein.
 
+Manche Mods haben in ihrer eigenen Datei der Zielsprache Texte stehen lassen, die noch englisch
+sind - ganze Handbuecher. Was ein Mod selbst mitbringt, gewinnt aber gegen jede Sprachdatei von
+milifi. Diese Texte tauscht deshalb milifi beim Laden aus (client/ReplacedTexts), aus
+
+    src/main/resources/assets/milifi/ersatztexte/de_de.lang    (no_no.lang ...)
+
+und nur, solange der Mod noch genau den Text mitbringt, den dieses Skript gesehen hat (sein
+Hashwert steht vor dem Schluessel): Uebersetzt ihn der Mod in einer neuen Version selbst, gilt
+wieder seiner. Uebersetzt werden sie wie alle anderen in python/uebersetzungen/<namensraum>.lang.
+Steht in der Datei des Mods nicht der heutige englische Text, sondern ein anderer (oft der einer
+aelteren Version), nennt ihn eine zweite Zeile, sonst bleibt der Text des Mods:
+
+    # en: Smelts ores twice as fast.
+    # statt: Smelts ores.
+    tile.example.desc=Schmilzt Erze doppelt so schnell.
+
 Aufruf im Ordner D:\MCP\python:
 
     python uebersetzungen.py               baut die Sprachdateien aus den Uebersetzungen
@@ -63,7 +79,7 @@ IC2_MEMORY = "ic2.properties"
 
 # Die Zielsprache und was an ihr haengt - gesetzt von use_language (Standard: Deutsch).
 LANG = None
-MEMORY = TODO = OUTPUT = OUTPUT_IC2 = None
+MEMORY = TODO = OUTPUT = OUTPUT_IC2 = OUTPUT_REPLACED = None
 
 # So heissen die Sprachen in den Kopfzeilen der erzeugten Dateien.
 LANG_NAMES = {"de_de": "Deutsche", "no_no": "Norwegische (Bokmaal)"}
@@ -77,12 +93,13 @@ OTHER_CODES = {"no_no": ("nb_no",)}
 def use_language(lang):
     """Zielsprache setzen: Deutsch wie bisher direkt in uebersetzungen/, andere Sprachen in
     uebersetzungen/<code>/."""
-    global LANG, MEMORY, TODO, OUTPUT, OUTPUT_IC2
+    global LANG, MEMORY, TODO, OUTPUT, OUTPUT_IC2, OUTPUT_REPLACED
     LANG = lang
     MEMORY = os.path.join(HERE, "uebersetzungen") if lang == "de_de" else os.path.join(HERE, "uebersetzungen", lang)
     TODO = os.path.join(MEMORY, "offen")
     OUTPUT = os.path.join("assets", "minecraft", "lang", lang + ".lang")
     OUTPUT_IC2 = os.path.join("assets", "ic2", "lang_ic2", lang + ".properties")
+    OUTPUT_REPLACED = os.path.join("assets", "milifi", "ersatztexte", lang + ".lang")
 
 
 use_language("de_de")
@@ -480,6 +497,57 @@ def missing(scan, vanilla):
     return out
 
 
+# Woran man erkennt, dass ein Text in der Datei der Zielsprache noch englisch ist: haeufige Woerter,
+# die es nur in einer der beiden Sprachen gibt.
+ENGLISH_WORDS = set((
+    "the of and to is are you your with this that for from it be can will when has have not by as or an into "
+    "which if at on its use used was were than then they their all any more must should would could what where "
+    "how one also only each other these those there his her him she he we our my me about them been being does "
+    "do did so up out off over per very just some such no yes make made get gets give gives let lets need needs "
+    "new old see way own after before while through between without within because").split())
+OWN_WORDS = {
+    "de_de": set((
+        "der die das und ist sind du dein deine mit dieser diese dieses von aus es im in den dem des ein eine "
+        "einen einem einer eines zu zum zur auf bei nicht wird werden kann wenn als oder auch nur sich durch "
+        "nach vor um an am hat haben ihr ihre sein seine wie was wo man mehr alle f\u00fcr k\u00f6nnen \u00fcber "
+        "unter").split()),
+    "no_no": set((
+        "er og i en et som med til av det den de du din ditt kan skal vil har ikke hvis eller bare seg gjennom "
+        "etter over under om ved deg dette disse alle mer p\u00e5 n\u00e5r ogs\u00e5").split()),
+}
+
+# "Titel (Englisch)": So kennzeichnet der Leitfaden von Blood Magic, was noch niemand uebersetzt hat.
+ENGLISH_NOTE = re.compile(r"\((Englisch|English|Engelsk)\)", re.I)
+
+
+def still_english(entry, own):
+    """Steht in der Datei der Zielsprache noch ein englischer Text? Gleich dem englischen sind auch viele
+    Namen - als Text gilt er erst, wenn englische Woerter darin stehen oder er laenger ist."""
+    if not needs_translation(entry.value):
+        return False
+    if ENGLISH_NOTE.search(own.value):
+        return True
+    foreign = OWN_WORDS.get(LANG, set())
+    found = re.findall("[A-Za-z\u00c0-\u024f']+", re.sub("\u00a7.", "", own.value).lower())
+    english = sum(w in ENGLISH_WORDS and w not in foreign for w in found)
+    target = sum(w in foreign and w not in ENGLISH_WORDS for w in found)
+    if own.value == entry.value:
+        return english > target or len(found) >= 4 and target == 0
+    return english >= 2 and english > 2 * target
+
+
+def leftovers(scan, vanilla):
+    """Was in den eigenen Dateien der Mods noch englisch ist: schluessel -> (Entry englisch, Entry eigen)."""
+    out = {}
+    for key, own in scan.target.items():
+        entry = scan.english.get(key)
+        if entry is None or key in vanilla or entry.domain in SKIP_DOMAINS:
+            continue
+        if still_english(entry, own):
+            out[key] = (entry, own)
+    return out
+
+
 def missing_ic2(scan):
     out = {}
     for key, entry in scan.ic2_english.items():
@@ -624,12 +692,13 @@ NEW = "\0neu"
 
 
 class Translation(object):
-    __slots__ = ("key", "raw", "english", "file", "line")
+    __slots__ = ("key", "raw", "english", "instead", "file", "line")
 
-    def __init__(self, key, raw, english, file, line):
+    def __init__(self, key, raw, english, instead, file, line):
         self.key = key
         self.raw = raw            # uebersetzt, geschrieben wie in der Sprachdatei des Mods
         self.english = english    # der englische Text aus "# en:", oder None
+        self.instead = instead    # der Text aus "# statt:", den der Mod selbst mitbringt, oder None
         self.file = file
         self.line = line
 
@@ -640,7 +709,7 @@ def read_memory_file(path):
         text = f.read()
     if text.startswith("\ufeff"):
         text = text[1:]
-    english = None
+    english = instead = None
     for number, line in enumerate(java_lines(text), 1):
         if line.startswith("# en:"):
             english = line[5:]
@@ -650,16 +719,21 @@ def read_memory_file(path):
         if line.startswith("# neu:"):
             english = NEW
             continue
+        if line.startswith("# statt:"):
+            instead = line[8:]
+            if instead.startswith(" "):
+                instead = instead[1:]
+            continue
         if not line.strip():
-            english = None
+            english = instead = None
             continue
         if line.startswith("#"):
             continue
         if "=" not in line:
             continue
         key, raw = line.split("=", 1)
-        out.append(Translation(key, raw, english, path, number))
-        english = None
+        out.append(Translation(key, raw, english, instead, path, number))
+        english = instead = None
     return out
 
 
@@ -687,15 +761,18 @@ class Memory(object):
 
 
 def write_memory_file(path, title, escaped, entries):
-    """Schreibt eine Uebersetzungsdatei: entries = [(schluessel, englisch_roh, deutsch_roh)]."""
+    """Schreibt eine Uebersetzungsdatei: entries = [(schluessel, englisch_roh, deutsch_roh, statt_roh)];
+    statt_roh ist None, wenn der Mod den Text selbst nicht hat oder dort der englische steht."""
     lines = ["# " + title]
     if escaped:
         lines.append("# Werte in .properties-Schreibweise (die Datei des Mods hat #PARSE_ESCAPES oder ist eine"
                      " .properties): \\n ist ein Zeilenumbruch, \\uXXXX ein Zeichen.")
     lines.append("")
-    for key, english, german in entries:
+    for key, english, german, instead in entries:
         if english is not None:
             lines.append("# en: " + english)
+        if instead is not None:
+            lines.append("# statt: " + instead)
         lines.append(key + "=" + german)
         lines.append("")
     with io.open(path, "w", encoding="utf-8", newline="\r\n") as f:
@@ -760,6 +837,25 @@ def header():
     ]
 
 
+def java_hash(text):
+    """String.hashCode() von Java, als acht Hexziffern."""
+    h = 0
+    data = text.encode("utf-16-be", "surrogatepass")
+    for i in range(0, len(data), 2):
+        h = (31 * h + (data[i] << 8 | data[i + 1])) & 0xFFFFFFFF
+    return "%08x" % h
+
+
+def header_replaced():
+    return [
+        "#PARSE_ESCAPES",
+        "# %s Texte (%s) fuer andere Mods, die in ihrer eigenen Datei noch englische stehen haben. Erzeugt von"
+        % (LANG_NAMES.get(LANG, ""), LANG),
+        "# python/uebersetzungen.py - dort aendern, nicht hier. client/ReplacedTexts tauscht sie beim Laden aus, wenn",
+        "# der Text des Mods noch der ist, dessen Hashwert (String.hashCode) vor dem Schluessel steht.",
+    ]
+
+
 def write_output(path, header, groups):
     """groups: [(ueberschrift, [(schluessel, wert_im_spiel)])]. Prueft danach, ob das Spiel genau
     diese Texte wieder herausliest."""
@@ -795,6 +891,7 @@ class Result(object):
     def __init__(self):
         self.used = []          # (domain, pack, key, value)
         self.repaired = []      # (domain, pack, key, value) aus Dateien der Zielsprache, die das Spiel nicht findet
+        self.replaced = []      # (domain, pack, key, text des Mods, value) statt eigener englischer Texte des Mods
         self.same = 0           # bleibt englisch
         self.outdated = []      # Translation, Entry
         self.invalid = []       # Translation, Entry, Probleme
@@ -834,13 +931,44 @@ def build(scan, vanilla, memory):
     for key, t in memory.lang.items():
         if key in gaps:
             continue
-        if key in scan.target or key in vanilla:
+        if key in scan.target and key not in vanilla and t.english is not NEW:
+            replace(scan, key, t, res)
+        elif key in scan.target or key in vanilla:
             res.taken += 1
         elif t.english is NEW:
             res.used.append((os.path.splitext(os.path.basename(t.file))[0], "zusaetzlich", key, runtime(t.raw, False)))
         elif key not in scan.english:
             res.gone.append(t)
     return res
+
+
+def replace(scan, key, t, res):
+    """Der Mod bringt den Text selbst mit. Ist es noch der englische (oder der aus "# statt:"), tauscht milifi ihn
+    aus; sonst hat der Mod inzwischen eine eigene Uebersetzung."""
+    own, entry = scan.target[key], scan.english.get(key)
+    if t.instead is not None:
+        known = own.raw.rstrip() == t.instead.rstrip()
+    else:
+        known = entry is not None and own.value == entry.value
+    if not known or entry is None:
+        res.taken += 1
+        return
+    if t.english is not None and t.english.rstrip() != entry.raw.rstrip():
+        res.outdated.append((t, entry))
+        return
+    try:
+        value = margins(entry.value, runtime(t.raw, entry.escaped))
+    except ValueError:
+        res.invalid.append((t, entry, ["kaputtes \\u-Escape"]))
+        return
+    if value == own.value:
+        res.same += 1
+        return
+    problems = check(entry.value, value, entry.domain) if value != entry.value else []
+    if problems:
+        res.invalid.append((t, entry, problems))
+        return
+    res.replaced.append((own.domain, own.pack.name, key, own.value, value))
 
 
 def build_ic2(scan, memory):
@@ -885,6 +1013,14 @@ def run_build(scan, vanilla, memory, resources):
     n = write_output(os.path.join(resources, OUTPUT), header(), grouped(rows))
     print("%s: %d Texte (%d aus Uebersetzungen, %d aus Sprachdateien, die das Spiel nicht findet)"
           % (OUTPUT.replace(os.sep, "/"), n, len(res.used), len(res.repaired)))
+    path = os.path.join(resources, OUTPUT_REPLACED)
+    if res.replaced:
+        rows = [(d, p, java_hash(old) + "/" + k, v) for d, p, k, old, v in res.replaced]
+        write_output(path, header_replaced(), grouped(rows))
+        print("%s: %d Texte statt der englischen in den Dateien der Mods"
+              % (OUTPUT_REPLACED.replace(os.sep, "/"), len(res.replaced)))
+    elif os.path.isfile(path):
+        print("Hinweis: %s wird nicht mehr gebraucht und kann geloescht werden." % OUTPUT_REPLACED.replace(os.sep, "/"))
     used, invalid, outdated, open_ = build_ic2(scan, memory)
     path = os.path.join(resources, OUTPUT_IC2)
     if used:
@@ -913,6 +1049,10 @@ def run_build(scan, vanilla, memory, resources):
         print("In keinem Mod mehr vorhanden: %d (stehen noch in python/%s)"
               % (len(res.gone), os.path.relpath(MEMORY, HERE).replace(os.sep, "/")))
     print("Noch offen: %d (IC2: %d)" % (len(res.open), len(open_)))
+    done = set(memory.lang)
+    left = [k for k in leftovers(scan, vanilla) if k not in done]
+    if left:
+        print("Noch englisch in den eigenen Dateien der Mods: %d (--bericht zeigt, wo)" % len(left))
     for e in scan.errors:
         print("Kann nicht gelesen werden: " + e)
     return 1 if res.invalid or invalid else 0
@@ -941,6 +1081,16 @@ def run_report(scan, vanilla, memory, short_words):
           % (len(res.used), res.same, len(res.repaired)))
     used, invalid, outdated, open_ = build_ic2(scan, memory)
     print("IC2 (lang_ic2): %d uebersetzt, %d offen" % (len(used), len(open_)))
+    per = {}
+    for key, (entry, own) in leftovers(scan, vanilla).items():
+        row = per.setdefault(own.pack.name, [0, 0])
+        row[0] += 1
+        row[1] += key in memory.lang
+    if per:
+        print("\nEnglische Texte in der eigenen Datei des Mods:")
+        print("%-58s %6s %7s" % ("Mod", "Texte", "fertig"))
+        for name, row in sorted(per.items(), key=lambda kv: -kv[1][0]):
+            print("%-58s %6d %7d" % (name[:58], row[0], row[1]))
     return 0
 
 
@@ -951,6 +1101,12 @@ def run_todo(scan, vanilla, memory, short_words):
     per = {}
     for key, entry in res.open.items():
         per.setdefault(entry.domain, []).append(entry)
+    # Englisches in der eigenen Datei des Mods; weicht es vom heutigen Englisch ab, kommt es nach "# statt:".
+    instead = {}
+    for key, (entry, own) in leftovers(scan, vanilla).items():
+        if key not in memory.lang:
+            per.setdefault(entry.domain, []).append(entry)
+            instead[key] = own.raw if own.value != entry.value else None
     if not os.path.isdir(TODO):
         os.makedirs(TODO)
     for name in os.listdir(TODO):
@@ -959,12 +1115,12 @@ def run_todo(scan, vanilla, memory, short_words):
     for domain, entries in sorted(per.items()):
         entries.sort(key=lambda e: (words(e.value) > short_words, e.key))
         packs = sorted(set(e.pack.name for e in entries))
-        rows = [(e.key, e.raw, e.raw) for e in entries]
+        rows = [(e.key, e.raw, e.raw, instead.get(e.key)) for e in entries]
         write_memory_file(os.path.join(TODO, domain + ".lang"),
                           "%s (%s) - noch nicht uebersetzt; der Wert ist erst einmal der englische Text"
                           % (domain, ", ".join(packs)),
                           any(e.escaped for e in entries), rows)
-    print("%d offene Texte in %d Dateien unter %s" % (len(res.open), len(per), TODO))
+    print("%d offene Texte in %d Dateien unter %s" % (len(res.open) + len(instead), len(per), TODO))
     return 0
 
 

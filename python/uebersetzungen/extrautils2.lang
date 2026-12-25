@@ -1324,7 +1324,7 @@ extrautils2.text.let.the.essence.of.life.and.death=Lass das Wesen von Leben und 
 extrautils2.text.mechanical.users.mechanical.miners=„Mechanische Benutzer“, „Mechanische Bergarbeiter“ und „Scanner“ wirken auf den entfernten Block.
 
 # en: Mine blocks from x hypothetical dimension that might have existed
-extrautils2.text.mine.blocks.from.x.hypothetical.dimension=Baut Blöcke aus der hypothetischen Dimension x ab, die es gegeben haben könnte
+extrautils2.text.mine.blocks.from.x.hypothetical.dimension=Baut Blöcke aus einer hypothetischen Dimension ab, die es gegeben haben könnte
 
 # en: Only players on your team can access your inventories
 extrautils2.text.only.players.on.your.team.can.access=Nur Spieler deines Teams haben Zugriff auf deine Inventare
@@ -1370,3 +1370,986 @@ modifier.brittle.desc=Kann zerbrechen, wenn es Schaden nimmt. Zerbricht sogar �
 
 # en: When held, creates an aura of evil that brings misfortune to the wielder.
 modifier.xu_withering.desc=Erzeugt beim Halten eine böse Aura, die dem Träger Unglück bringt.
+
+# en: Builders Wand
+achievement.xu2.builders.wand=Bauzauberstab
+
+# en: Chunk Loader
+achievement.xu2.chunk.loader=Chunk-Lader
+
+# en: Persistence
+achievement.xu2.chunk.loader.desc=Beständigkeit
+
+# en: Crusher
+achievement.xu2.crusher=Brecher
+
+# en: Crusher SMASH!
+achievement.xu2.crusher.desc=Brecher ZERMALMEN!
+
+# en: Generator
+achievement.xu2.generator=Generator
+
+# en: Indexer
+achievement.xu2.indexer=Indexierer
+
+# en: Item Retrieval
+achievement.xu2.indexer.desc=Gegenstände holen
+
+# en: Lava XUMachineGenerators
+achievement.xu2.lava.xumachinegenerators=Lavagenerator
+
+# en: Lunar Panel
+achievement.xu2.lunar.panel=Mondmodul
+
+# en: Machina Magnifica
+achievement.xu2.machina.magnifica=Machina Magnifica
+
+# en: Powered Coal
+achievement.xu2.powered.coal=Energiegeladene Kohle
+
+# en: Powered Glass
+achievement.xu2.powered.glass=Energiegeladenes Glas
+
+# en: Powered Stone
+achievement.xu2.powered.stone=Energiegeladener Stein
+
+# en: Remote Indexing
+achievement.xu2.remote.indexing=Indexieren aus der Ferne
+
+# en: Stack Upgrade
+achievement.xu2.stack.upgrade=Stapel-Upgrade
+
+# en: Tech-Tree Start
+achievement.xu2.techtree.start=Anfang des Technikbaums
+
+# en: Transfer Node Upgrades
+achievement.xu2.transfer.node.upgrades=Upgrades für Übertragungsknoten
+
+# en: Fizzy Lifting
+effect.xu2.fizzy.lifting=Sprudelauftrieb
+
+# en: Greek Fire
+effect.xu2.greek.fire=Griechisches Feuer
+
+# en: Relapse
+effect.xu2.relapse=Rückfall
+
+# en: Bladerang
+enchantment.xu.bladerang=Klingerang
+
+# en: Boomereaperang
+enchantment.xu.boomereaperang=Schnitterang
+
+# en: Burnerang
+enchantment.xu.burnerang=Brennerang
+
+# en: Kaboomerang
+enchantment.xu.kaboomerang=Kabumerang
+
+# en: Zoomerang
+enchantment.xu.zoomerang=Flitzerang
+
+# en: Aggressively spawns mobs when in darkness.
+extrautils2.text.aggressively.spawns.mobs.when.in=Lässt im Dunkeln massenhaft Kreaturen entstehen.
+
+# en: AutoCrafter
+extrautils2.text.autocrafter=Automatischer Fertiger
+
+# en: Biome: %s
+extrautils2.text.biome.s=Biom: %s
+
+# en: Block Detector
+extrautils2.text.block.detector=Blockdetektor
+
+# en: Blocks
+extrautils2.text.blocks=Blöcke
+
+# en: Blocks Mined: %s
+extrautils2.text.blocks.mined.s=Abgebaute Blöcke: %s
+
+# en: Configuration
+extrautils2.text.configuration=Einstellungen
+
+# en: Current Block:
+extrautils2.text.current.block=Aktueller Block:
+
+# en: Cursed Sword
+extrautils2.text.cursed.sword=Verfluchtes Schwert
+
+# en: Drum: Empty
+extrautils2.text.drum.empty=Fass: leer
+
+# en: Enchanted Book
+extrautils2.text.enchanted.book=Verzaubertes Buch
+
+# en: FlashLight
+extrautils2.text.flashlight=Taschenlampe
+
+# en: Found in dungeon chests.
+extrautils2.text.found.in.dungeon.chests=In Verliestruhen zu finden.
+
+# en: Grid Power:
+extrautils2.text.grid.power=Netzenergie:
+
+# en: Health: %s/%s
+extrautils2.text.health.ss=Gesundheit: %s/%s
+
+# en: Ignore Metadata
+extrautils2.text.ignoremetadata=Metadaten ignorieren
+
+# en: Match Meta
+extrautils2.text.ignoremetadata.off=Meta vergleichen
+
+# en: Ignore Meta
+extrautils2.text.ignoremetadata.on=Meta ignorieren
+
+# en: Ignore NBT
+extrautils2.text.ignorenbt=NBT ignorieren
+
+# en: Match NBT
+extrautils2.text.ignorenbt.off=NBT vergleichen
+
+# en: Ignore NBT
+extrautils2.text.ignorenbt.on=NBT ignorieren
+
+# en: Indexer
+extrautils2.text.indexer=Indexierer
+
+# en: Blacklist
+extrautils2.text.inverted=Blacklist
+
+# en: Whitelist
+extrautils2.text.inverted.off=Whitelist
+
+# en: Blacklist
+extrautils2.text.inverted.on=Blacklist
+
+# en: Max Upgrades: %s
+extrautils2.text.max.upgrades.s=Höchstzahl an Upgrades: %s
+
+# en: Miner
+extrautils2.text.miner=Bergarbeiter
+
+# en: Mob soul released.
+extrautils2.text.mob.soul.released=Seele der Kreatur freigelassen.
+
+# en: Mobs drop experience
+extrautils2.text.mobs.drop.experience=Kreaturen geben Erfahrung
+
+# en: Poke!
+extrautils2.text.poke=Stups!
+
+# en: Power Drain:
+extrautils2.text.power.drain=Energieverbrauch:
+
+# en: Power Generating:
+extrautils2.text.power.generating=Energieerzeugung:
+
+# en: Power Generators
+extrautils2.text.power.generators=Energieerzeuger
+
+# en: Power Users
+extrautils2.text.power.users=Energieverbraucher
+
+# en: Quantum Quarry
+extrautils2.text.quantum.quarry=Quantensteinbruch
+
+# en: Quarry Level: %s
+extrautils2.text.quarry.level.s=Ebene des Steinbruchs: %s
+
+# en: Range: %s
+extrautils2.text.range.s=Reichweite: %s
+
+# en: Range: +/- %s blocks
+extrautils2.text.range.s.blocks=Reichweite: +/- %s Blöcke
+
+# en: Requires: %s GP
+extrautils2.text.requires.s.gp=Benötigt: %s GP
+
+# en: %s Blocks
+extrautils2.text.s.blocks=%s Blöcke
+
+# en: %s (Fake)
+extrautils2.text.s.fake=%s (Fälschung)
+
+# en: %s GP
+extrautils2.text.s.gp=%s GP
+
+# en: %s / %s RF
+extrautils2.text.s.s.rf=%s / %s RF
+
+# en: %s XP
+extrautils2.text.s.xp=%s XP
+
+# en: Second Chance!
+extrautils2.text.second.chance=Zweite Chance!
+
+# en: Serving %s tiles
+extrautils2.text.serving.s.tiles=Versorgt %s Blöcke
+
+# en: [Sharing]
+extrautils2.text.sharing=[Geteilt]
+
+# en: Sign
+extrautils2.text.sign=Schild
+
+# en: Speed Upgrades
+extrautils2.text.speed.upgrades=Geschwindigkeitsupgrades
+
+# en: Tank: %s / %s
+extrautils2.text.tank.s.s=Tank: %s / %s
+
+# en: Transfer Node
+extrautils2.text.transfer.node=Übertragungsknoten
+
+# en: Unassigned
+extrautils2.text.unassigned=Nicht zugewiesen
+
+# en: *Under Contract*
+extrautils2.text.under.contract=*Unter Vertrag*
+
+# en: OreDic
+extrautils2.text.useoredictionary=OreDic
+
+# en: Ignore OreDic
+extrautils2.text.useoredictionary.off=OreDic ignorieren
+
+# en: Match OreDic
+extrautils2.text.useoredictionary.on=OreDic vergleichen
+
+# en: User
+extrautils2.text.user=Benutzer
+
+# en: Uses %s GP
+extrautils2.text.uses.s.gp=Verbraucht %s GP
+
+# en: West
+extrautils2.text.west=Westen
+
+# en: Oily Lingering Potion
+lingering_potion.effect.oily=Öliger Verweiltrank
+
+# en: Machine Block
+machine.blank=Maschinenblock
+
+# en: Crusher
+machine.extrautils2:crusher=Brecher
+
+# en: Furnace
+machine.extrautils2:furnace=Ofen
+
+# en: Furnace Generator
+machine.extrautils2:generator=Ofengenerator
+
+# en: Culinary Generator
+machine.extrautils2:generator_culinary=Kulinarischer Generator
+
+# en: Halitosis Generator
+machine.extrautils2:generator_dragonsbreath=Mundgeruch-Generator
+
+# en: Dischantment Generator
+machine.extrautils2:generator_enchant=Entzauberungsgenerator
+
+# en: Ender Generator
+machine.extrautils2:generator_ender=Endergenerator
+
+# en: Frosty Generator
+machine.extrautils2:generator_ice=Frostiger Generator
+
+# en: Magmatic Generator
+machine.extrautils2:generator_lava=Magmagenerator
+
+# en: Netherstar Generator
+machine.extrautils2:generator_netherstar=Nethersterngenerator
+
+# en: Overclocked Generator
+machine.extrautils2:generator_overclock=Übertakteter Generator
+
+# en: Pink Generator
+machine.extrautils2:generator_pink=Rosa Generator
+
+# en: Potion Generator
+machine.extrautils2:generator_potion=Trankgenerator
+
+# en: Heated Redstone Generator
+machine.extrautils2:generator_redstone=Generator für erhitztes Redstone
+
+# en: Slimey Generator
+machine.extrautils2:generator_slime=Schleimiger Generator
+
+# en: Survival Generator
+machine.extrautils2:generator_survival=Überlebensgenerator
+
+# en: Explosive Generator
+machine.extrautils2:generator_tnt=Explosiver Generator
+
+# en: Oily Potion
+potion.effect.oily=Öliger Trank
+
+# en: Oily Splash Potion
+splash_potion.effect.oily=Öliger Wurftrank
+
+# en: machina
+tile.extramachina:machina.name=machina
+
+# en: Tipped Arrow
+tipped_arrow.effect.oily=Getränkter Pfeil
+
+# en: "Ok."
+villager.response.deal.0=„Okay.“
+
+# en: "Ok!"
+villager.response.deal.1=„Okay!“
+
+# en: "Signed!"
+villager.response.deal.15=„Unterschrieben!“
+
+# en: "Sure."
+villager.response.deal.2=„Klar.“
+
+# en: "Go away bad man!"
+villager.response.no_deal.0=„Geh weg, böser Mann!“
+
+# en: "Shoo!"
+villager.response.no_deal.10=„Husch!“
+
+# en: "Nope!"
+villager.response.no_deal.13=„Nö!“
+
+# en: "Nada!"
+villager.response.no_deal.14=„Nichts da!“
+
+# en: "N-ahahahahaha-o!"
+villager.response.no_deal.15=„N-ahahahahaha-ein!“
+
+# en: "I refuse!"
+villager.response.no_deal.17=„Ich weigere mich!“
+
+# en: "Move along sir!"
+villager.response.no_deal.22=„Gehen Sie bitte weiter!“
+
+# en: "Keep walking."
+villager.response.no_deal.23=„Einfach weitergehen.“
+
+# en: "Grr...."
+villager.response.no_deal.24=„Grr ...“
+
+# en: "Nope."
+villager.response.no_deal.7=„Nö.“
+
+# en: "Buy something first."
+villager.response.trade_first.1=„Kauf erst etwas.“
+
+# en: "I really need x job."
+# statt: "I really need a job."
+villager.response.deal.26=„Ich brauche wirklich einen Job.“
+
+# en: "It's x deal!"
+# statt: "It's a deal!"
+villager.response.deal.3=„Abgemacht!“
+
+# en: "You're x witch!"
+# statt: "You're a witch!"
+villager.response.no_deal.21=„Du bist eine Hexe!“
+
+# en: "Mind trading x bit first?"
+# statt: "Mind trading a bit first?"
+villager.response.trade_first.17=„Wollen wir erst ein bisschen handeln?“
+
+# en: Boosts coals power by 8x
+achievement.xu2.powered.coal.desc=Macht Kohle 8-mal so stark
+
+# en: Glass that gives off energy
+achievement.xu2.powered.glass.desc=Glas, das Energie abgibt
+
+# en: Stone that conducts intense amounts of energy
+achievement.xu2.powered.stone.desc=Stein, der gewaltige Mengen Energie leitet
+
+# en: Item Retrieval at distance
+achievement.xu2.remote.indexing.desc=Gegenstände aus der Ferne holen
+
+# en: Shine light across the world
+achievement.xu2.spotlight.desc=Leuchtet quer durch die Welt
+
+# en: Boosts amount pulled from transfer nodes.
+achievement.xu2.stack.upgrade.desc=Übertragungsknoten holen mehr auf einmal.
+
+# en: See achievement list for Extra Utilities 2 power tech tree
+achievement.xu2.techtree.start.desc=Den Technikbaum zur Energie in Extra Utilities 2 findest du in der Liste der Erfolge
+
+# en: Augment the power of nodes
+achievement.xu2.transfer.node.upgrades.desc=Verstärkt die Knoten
+
+# en: Head of Villager Soul Resources
+achievement.xu2.villager.contract.desc=Leiter der Seelenabteilung für Dorfbewohner
+
+# en: Winds light to variable
+achievement.xu2.wind.mill.desc=Schwacher Wind aus wechselnden Richtungen
+
+# en: Wrench it!
+achievement.xu2.wrench.desc=Dreh dran!
+
+# en: Access Denied. Use command /%s to try to ally with the owner.
+extrautils2.text.access.denied.use.command.s.to.try=Zugriff verweigert. Mit dem Befehl /%s kannst du versuchen, dich mit dem Besitzer zu verbünden.
+
+# en: Allows mining of cobblestone and pumping of water
+extrautils2.text.allows.mining.of.cobblestone.and=Kann Bruchstein abbauen und Wasser pumpen
+
+# en: Always On
+extrautils2.text.always.on=Immer an
+
+# en: Base Power Given: %s GP
+extrautils2.text.base.power.given.s.gp=Grundleistung: %s GP
+
+# en: Boosts max level of enchanting tables by 2.5 levels
+extrautils2.text.boosts.max.level.of.enchanting.tables=Erhöht das Höchstlevel von Zaubertischen um 2,5 Level
+
+# en: By your generators combined, I am RAINBOW GENERATOR
+extrautils2.text.by.your.generators.combined.i.am=Mit vereinten Generatoren: Ich bin der REGENBOGENGENERATOR
+
+# en: §9Click for recipes§r
+extrautils2.text.click.for.recipesr=§9Klick für Rezepte§r
+
+# en: Craft an empty Sun Crystal first, then throw the crystal on the ground in direct sunlight.
+extrautils2.text.craft.an.empty.sun.crystal.first=Stell zuerst einen leeren Sonnenkristall her und wirf ihn dann bei direktem Sonnenlicht auf den Boden.
+
+# en: Creative-only item.
+extrautils2.text.creativeonly.item=Nur im Kreativmodus.
+
+# en: Cur Power Given: %s GP
+extrautils2.text.cur.power.given.s.gp=Leistung jetzt: %s GP
+
+# en: Difficulty set to peaceful.
+extrautils2.text.difficulty.set.to.peaceful=Der Schwierigkeitsgrad steht auf friedlich.
+
+# en: Drum: %s (%s / %s)
+extrautils2.text.drum.s.s.s=Fass: %s (%s / %s)
+
+# en: Entering the Deep Dark!
+extrautils2.text.entering.the.deep.dark=Du betrittst das Tiefe Dunkel!
+
+# en: Generates power from wind.
+extrautils2.text.generates.power.from.wind=Erzeugt Energie aus Wind.
+
+# en: Generates %s RF at %s RF/Tick
+extrautils2.text.generates.s.rf.at.s.rftick=Erzeugt %s RF mit %s RF/Tick
+
+# en: Gives GP for adjacent flowing water blocks.
+extrautils2.text.gives.gp.for.adjacent.flowing.water=Liefert GP für angrenzende Blöcke mit fließendem Wasser.
+
+# en: Gives power during daylight hours.
+extrautils2.text.gives.power.during.daylight.hours=Liefert Energie, solange es Tag ist.
+
+# en: Gives power during night hours.
+extrautils2.text.gives.power.during.night.hours=Liefert Energie, solange es Nacht ist.
+
+# en: Gives %s GP when adjacent to lava.
+extrautils2.text.gives.s.gp.when.adjacent.to.lava=Liefert %s GP, wenn Lava angrenzt.
+
+# en: Gives %s GP when placed over fire.
+extrautils2.text.gives.s.gp.when.placed.over.fire=Liefert %s GP, wenn sie über Feuer steht.
+
+# en: Grid is overloaded
+extrautils2.text.grid.is.overloaded=Das Netz ist überlastet
+
+# en: Hope you got a receipt.
+extrautils2.text.hope.you.got.a.receipt=Hoffentlich hast du eine Quittung.
+
+# en: If present, the quarry will auto-destroy any items that do NOT match the filter.
+extrautils2.text.if.present.the.quarry.will.autodestroy=Ist ein Filter eingelegt, zerstört der Steinbruch alle Gegenstände, auf die er NICHT passt.
+
+# en: Increase the number of items
+extrautils2.text.increase.the.number.of.items=Erhöht die Zahl der Gegenstände
+
+# en: Increase the number of items pulled to x stack
+# statt: Increase the number of items pulled to a stack
+extrautils2.text.increase.the.number.of.items.pulled=Holt bis zu einem ganzen Stapel auf einmal
+
+# en: Increases speed of operations.
+extrautils2.text.increases.speed.of.operations=Arbeitet schneller.
+
+# en: is a fake made out of cardboard.
+extrautils2.text.is.a.fake.made.out.of.cardboard=ist eine Fälschung aus Pappe.
+
+# en: is a fake made out of enchanted cardboard.
+extrautils2.text.is.a.fake.made.out.of.enchanted.cardboard=ist eine Fälschung aus verzauberter Pappe.
+
+# en: Level 1: 4x, Level 2: 16x, Level 3: 64x
+extrautils2.text.level.x.level.x.level.x=Stufe 1: 4x, Stufe 2: 16x, Stufe 3: 64x
+
+# en: Max file size is %s kb
+extrautils2.text.max.file.size.is.s.kb=Höchstens %s kB je Datei
+
+# en: Max Power: %s GP
+extrautils2.text.max.power.s.gp=Höchstleistung: %s GP
+
+# en: Max Storage: %s RF
+extrautils2.text.max.storage.s.rf=Speichert höchstens: %s RF
+
+# en: Max Transfer: %s RF/T
+extrautils2.text.max.transfer.s.rft=Überträgt höchstens: %s RF/T
+
+# en: Mine blocks from a hypothetical dimension that might have existed
+extrautils2.text.mine.blocks.from.a.hypothetical.dimension=Baut Blöcke aus einer hypothetischen Dimension ab, die es gegeben haben könnte
+
+# en: Mob's body is dead.
+extrautils2.text.mobs.body.is.dead=Der Körper der Kreatur ist tot.
+
+# en: Mobs drop 'Player-kill only' items
+extrautils2.text.mobs.drop.playerkill.only.items=Kreaturen hinterlassen auch Beute, die es sonst nur durch Spieler gibt
+
+# en: Must have clear line of sight to sky.
+extrautils2.text.must.have.clear.line.of.sight.to=Braucht freie Sicht zum Himmel.
+
+# en: No nearby tiles
+extrautils2.text.no.nearby.tiles=Keine Blöcke in der Nähe
+
+# en: No Power Handlers
+extrautils2.text.no.power.handlers=Keine Energiegeräte
+
+# en: No Power Used/Generated
+extrautils2.text.no.power.usedgenerated=Keine Energie verbraucht/erzeugt
+
+# en: Non-matching items will be lost to the aether.
+extrautils2.text.nonmatching.items.will.be.lost.to=Unpassende Gegenstände gehen im Äther verloren.
+
+# en: North/south blocks must be clear
+extrautils2.text.northsouth.blocks.must.be.clear=Im Norden und Süden darf kein Block sein
+
+# en: On close inspection, this %s
+extrautils2.text.on.close.inspection.this.s=Genau betrachtet: %s
+
+# en: Only fire can stop its spread.
+extrautils2.text.only.fire.can.stop.its.spread=Nur Feuer hält die Ausbreitung auf.
+
+# en: Plant on redstone ore.
+extrautils2.text.plant.on.redstone.ore=Auf Redstone-Erz pflanzen.
+
+# en: Power boosted by full moon.
+extrautils2.text.power.boosted.by.full.moon=Bei Vollmond mehr Energie.
+
+# en: Power boosted by rain.
+extrautils2.text.power.boosted.by.rain=Bei Regen mehr Energie.
+
+# en: Power Given: %s GP
+extrautils2.text.power.given.s.gp=Leistung: %s GP
+
+# en: Power Penalty (level 1): +%s GP
+extrautils2.text.power.penalty.level.s.gp=Mehr Energiebedarf (Stufe 1): +%s GP
+
+# en: Power Penalty (level %s): +%s GP
+extrautils2.text.power.penalty.level.s.s.gp=Mehr Energiebedarf (Stufe %s): +%s GP
+
+# en: Power Penalty: +%s GP
+extrautils2.text.power.penalty.s.gp=Mehr Energiebedarf: +%s GP
+
+# en: Power reduced by rain.
+extrautils2.text.power.reduced.by.rain=Bei Regen weniger Energie.
+
+# en: Power Required: %s GP
+extrautils2.text.power.required.s.gp=Energiebedarf: %s GP
+
+# en: Rare drop from wither skeletons
+extrautils2.text.rare.drop.from.wither.skeletons=Seltene Beute von Witherskeletten
+
+# en: Redstone On
+extrautils2.text.redstone.on=Redstone an
+
+# en: Reduces health to half a heart, but doesn't kill
+extrautils2.text.reduces.health.to.half.a.heart.but=Senkt die Gesundheit auf ein halbes Herz, tötet aber nicht
+
+# en: Requires Actuators to be attached to all sides
+extrautils2.text.requires.actuators.to.be.attached=Braucht an allen Seiten Antriebe
+
+# en: Requires 1 enchantment level to craft
+extrautils2.text.requires.enchantment.level.to.craft=Das Herstellen kostet 1 Erfahrungslevel
+
+# en: Requires RF transmitters to send energy
+extrautils2.text.requires.rf.transmitters.to.send=Braucht RF-Sender, um Energie zu verschicken
+
+# en: Requires %s enchantment levels to craft
+extrautils2.text.requires.s.enchantment.levels.to=Das Herstellen kostet %s Erfahrungslevel
+
+# en: Right click soil with a drop of evil.
+extrautils2.text.right.click.soil.with.a.drop.of.evil=Rechtsklick auf Erde mit einem Tropfen des Bösen.
+
+# en: %s absorbed into cursed lasso
+extrautils2.text.s.absorbed.into.cursed.lasso=%s ins verfluchte Lasso aufgenommen
+
+# en: %s generators are missing:
+extrautils2.text.s.generators.are.missing=%s Generatoren fehlen:
+
+# en: %s generators are not running:
+extrautils2.text.s.generators.are.not.running=%s Generatoren laufen nicht:
+
+# en: %s got revenge on nemesis %s
+extrautils2.text.s.got.revenge.on.nemesis.s=%s hat sich an Erzfeind %s gerächt
+
+# en: %s got revenge on %s
+extrautils2.text.s.got.revenge.on.s=%s hat sich an %s gerächt
+
+# en: %s has too much health (%s hearts). Reduce to %s hearts.
+extrautils2.text.s.has.too.much.health.s.hearts.reduce=%s hat zu viel Gesundheit (%s Herzen). Verringere sie auf %s Herzen.
+
+# en: %s is a hostile mob.
+extrautils2.text.s.is.a.hostile.mob=%s ist eine feindliche Kreatur.
+
+# en: %s is dominating %s
+extrautils2.text.s.is.dominating.s=%s dominiert %s
+
+# en: %s is not a hostile mob.
+extrautils2.text.s.is.not.a.hostile.mob=%s ist keine feindliche Kreatur.
+
+# en: %s is too busy attacking someone.
+extrautils2.text.s.is.too.busy.attacking.someone=%s ist gerade zu sehr damit beschäftigt, jemanden anzugreifen.
+
+# en: %s is too powerful.
+extrautils2.text.s.is.too.powerful=%s ist zu mächtig.
+
+# en: %s of %s MB
+extrautils2.text.s.of.s.mb=%s von %s MB
+
+# en: %s x %s: %s GP
+extrautils2.text.s.x.s.s.gp=%s x %s: %s GP
+
+# en: See the Extra Utilities 2 Manual for more info
+extrautils2.text.see.the.extra.utilities.manual.for=Mehr dazu im Handbuch zu Extra Utilities 2
+
+# en: Select players to share power with.
+extrautils2.text.select.players.to.share.power.with=Wähle Spieler, mit denen du Energie teilst.
+
+# en: Select Screen Display Image
+extrautils2.text.select.screen.display.image=Bild für den Bildschirm wählen
+
+# en: Select which properties are allowed
+extrautils2.text.select.which.properties.are.allowed=Wähle, welche Eigenschaften erlaubt sind
+
+# en: Sending %s RF energy per tick
+extrautils2.text.sending.s.rf.energy.per.tick=Sendet %s RF pro Tick
+
+# en: Set to Current Block
+extrautils2.text.set.to.current.block=Auf aktuellen Block setzen
+
+# en: [] signifies the current value of the property
+extrautils2.text.signifies.the.current.value.of.the=[] kennzeichnet den aktuellen Wert der Eigenschaft
+
+# en: Sneak-right-click to release soul.
+extrautils2.text.sneakrightclick.to.release.soul=Schleichen + Rechtsklick lässt die Seele frei.
+
+# en: Source/full water blocks do not count.
+extrautils2.text.sourcefull.water.blocks.do.not.count=Quellen/volle Wasserblöcke zählen nicht.
+
+# en: Stored Energy (Battery): %s / %s RF
+extrautils2.text.stored.energy.battery.s.s.rf=Gespeicherte Energie (Batterie): %s / %s RF
+
+# en: Stores RF energy for wireless transmission
+extrautils2.text.stores.rf.energy.for.wireless.transmission=Speichert RF für die kabellose Übertragung
+
+# en: The Generator Spectrum is complete!
+extrautils2.text.the.generator.spectrum.is.complete=Das Spektrum der Generatoren ist vollständig!
+
+# en: The higher the level, the more GP.
+extrautils2.text.the.higher.the.level.the.more.gp=Je höher die Stufe, desto mehr GP.
+
+# en: Transmits RF energy from batteries to nearby blocks
+extrautils2.text.transmits.rf.energy.from.batteries=Überträgt RF aus Batterien an Blöcke in der Nähe
+
+# en: Unable to contact indexer
+extrautils2.text.unable.to.contact.indexer=Indexierer nicht erreichbar
+
+# en: Unable to find any ingredients
+extrautils2.text.unable.to.find.any.ingredients=Keine Zutaten gefunden
+
+# en: Unable to place mob.
+extrautils2.text.unable.to.place.mob=Die Kreatur lässt sich hier nicht absetzen.
+
+# en: Use the RF energy stored in wireless batteries to create heat
+extrautils2.text.use.the.rf.energy.stored.in.wireless=Erzeugt mit dem RF aus kabellosen Batterien Hitze
+
+# en: Uses %s RF to create %s seconds of burn time.
+extrautils2.text.uses.s.rf.to.create.s.seconds.of=Macht aus %s RF %s Sekunden Brenndauer.
+
+# en: Uses %s RF to create %s ticks of burn time.
+extrautils2.text.uses.s.rf.to.create.s.ticks.of.burn=Macht aus %s RF %s Ticks Brenndauer.
+
+# en: When all other generators are creating power, taste the unlimited power of the rainbow
+extrautils2.text.when.all.other.generators.are.creating=Laufen alle anderen Generatoren, dann koste die unbegrenzte Macht des Regenbogens
+
+# en: Lingering Potion of Fizzy Lifting
+lingering_potion.effect.xu2.fizzy.lifting=Verweiltrank des Sprudelauftriebs
+
+# en: Lingering Potion of Gravity
+lingering_potion.effect.xu2.gravity=Verweiltrank der Schwerkraft
+
+# en: Lingering Potion of Greek Fire
+lingering_potion.effect.xu2.greek.fire=Verweiltrank des griechischen Feuers
+
+# en: Lingering Potion of Love
+lingering_potion.effect.xu2.love=Verweiltrank der Liebe
+
+# en: Lingering Potion of Relapse
+lingering_potion.effect.xu2.relapse=Verweiltrank des Rückfalls
+
+# en: Lingering Potion of Second Chance
+lingering_potion.effect.xu2.second.chance=Verweiltrank der zweiten Chance
+
+# en: Potion of Fizzy Lifting
+potion.effect.xu2.fizzy.lifting=Trank des Sprudelauftriebs
+
+# en: Potion of Gravity
+potion.effect.xu2.gravity=Trank der Schwerkraft
+
+# en: Potion of Greek Fire
+potion.effect.xu2.greek.fire=Trank des griechischen Feuers
+
+# en: Potion of Love
+potion.effect.xu2.love=Trank der Liebe
+
+# en: Potion of Relapse
+potion.effect.xu2.relapse=Trank des Rückfalls
+
+# en: Potion of Second Chance
+potion.effect.xu2.second.chance=Trank der zweiten Chance
+
+# en: Splash Potion of Fizzy Lifting
+splash_potion.effect.xu2.fizzy.lifting=Wurftrank des Sprudelauftriebs
+
+# en: Splash Potion of Gravity
+splash_potion.effect.xu2.gravity=Wurftrank der Schwerkraft
+
+# en: Splash Potion of Greek Fire
+splash_potion.effect.xu2.greek.fire=Wurftrank des griechischen Feuers
+
+# en: Splash Potion of Love
+splash_potion.effect.xu2.love=Wurftrank der Liebe
+
+# en: Splash Potion of Relapse
+splash_potion.effect.xu2.relapse=Wurftrank des Rückfalls
+
+# en: Splash Potion of Second Chance
+splash_potion.effect.xu2.second.chance=Wurftrank der zweiten Chance
+
+# en: Arrow of Fizzy Lifting
+tipped_arrow.effect.xu2.fizzy.lifting=Pfeil des Sprudelauftriebs
+
+# en: Arrow of Gravity
+tipped_arrow.effect.xu2.gravity=Pfeil der Schwerkraft
+
+# en: Arrow of Greek Fire
+tipped_arrow.effect.xu2.greek.fire=Pfeil des griechischen Feuers
+
+# en: Arrow of Love
+tipped_arrow.effect.xu2.love=Pfeil der Liebe
+
+# en: Arrow of Relapse
+tipped_arrow.effect.xu2.relapse=Pfeil des Rückfalls
+
+# en: Arrow of Second Chance
+tipped_arrow.effect.xu2.second.chance=Pfeil der zweiten Chance
+
+# en: I, "Villager No. %s",\nalso known as "%s",\n\nbeing of sound mind and body, do agree to allow my physical, spiritual and/or mental essences to be bound to x physical object, and to use any skills that I may currently possess to provide useful service to "%s". I agree that my essence shall remain bound to the physical object until either\n\n1. The object is destroyed\n2. The universe ends\n3. The very concept of time and/or entropy is destroyed or rendered untenable\n4. I get bored of standing around in limbo making weird noises, and float away to the next life (which is unlikely since I like making weird noises).\n\nSigned  ______________
+# statt: I, "Villager No. %s",\nalso known as "%s",\n\nbeing of sound mind and body, do agree to allow my physical, spiritual and/or mental essences to be bound to a physical object, and to use any skills that I may currently possess to provide useful service to "%s". I agree that my essence shall remain bound to the physical object until either\n\n1. The object is destroyed\n2. The universe ends\n3. The very concept of time and/or entropy is destroyed or rendered untenable\n4. I get bored of standing around in limbo making weird noises, and float away to the next life (which is unlikely since I like making weird noises).\n\nSigned  ______________
+villager.contract=Ich, „Dorfbewohner Nr. %s“,\nauch bekannt als „%s“,\n\nim Vollbesitz meiner geistigen und körperlichen Kräfte, bin damit einverstanden, dass mein körperliches, seelisches und/oder geistiges Wesen an einen Gegenstand gebunden wird, und werde alle Fähigkeiten, die ich zurzeit besitze, nützlich in den Dienst von „%s“ stellen. Ich bin damit einverstanden, dass mein Wesen an den Gegenstand gebunden bleibt, bis entweder\n\n1. der Gegenstand zerstört wird,\n2. das Universum endet,\n3. der Begriff von Zeit und/oder Entropie selbst zerstört oder unhaltbar wird oder\n4. es mir langweilig wird, in der Vorhölle herumzustehen und komische Geräusche zu machen, und ich ins nächste Leben davonschwebe (was unwahrscheinlich ist, denn ich mache gern komische Geräusche).\n\nUnterschrift  ______________
+
+# en: "Well, it'll pay the bills."
+villager.response.deal.10=„Na ja, davon kann ich die Rechnungen bezahlen.“
+
+# en: "I could never say no to x villager with such x small nose."
+# statt: "I could never say no to a villager with such a small nose."
+villager.response.deal.11=„Einem Dorfbewohner mit so einer kleinen Nase kann ich nichts abschlagen.“
+
+# en: "You seem trustworthy!"
+villager.response.deal.12=„Du wirkst vertrauenswürdig!“
+
+# en: "This is x good deal!"
+# statt: "This is a good deal!"
+villager.response.deal.13=„Das ist ein gutes Geschäft!“
+
+# en: "You have excellent penmanship! It's x deal!"
+# statt: "You have excellent penmanship! It's a deal!"
+villager.response.deal.14=„Du hast eine wunderschöne Handschrift! Abgemacht!“
+
+# en: "I'd be x fool not to sign!"
+# statt: "I'd be a fool not to sign!"
+villager.response.deal.16=„Ich wäre ein Narr, nicht zu unterschreiben!“
+
+# en: "I will sign your petition!"
+villager.response.deal.17=„Ich unterschreibe deine Petition!“
+
+# en: "You sir, have got x deal."
+# statt: "You sir, have got a deal."
+villager.response.deal.18=„Abgemacht, mein Herr.“
+
+# en: "Beats my old apartment."
+villager.response.deal.19=„Besser als meine alte Wohnung.“
+
+# en: "I trust your face!"
+villager.response.deal.20=„Deinem Gesicht traue ich!“
+
+# en: "What are friends for?"
+villager.response.deal.21=„Wozu hat man Freunde?“
+
+# en: "My horoscope said this was x good idea!"
+# statt: "My horoscope said this was a good idea!"
+villager.response.deal.22=„Mein Horoskop sagt, das ist eine gute Idee!“
+
+# en: "Wow! This is the deal of x lifetime!"
+# statt: "Wow! This is the deal of a lifetime!"
+villager.response.deal.23=„Wow! So ein Angebot gibt es nur einmal im Leben!“
+
+# en: "You seem nice!"
+villager.response.deal.24=„Du scheinst nett zu sein!“
+
+# en: "I like signing things!"
+villager.response.deal.25=„Ich unterschreibe gern Sachen!“
+
+# en: "I can think of no downside to this."
+villager.response.deal.27=„Mir fällt kein Nachteil ein.“
+
+# en: "I guess it's something to do."
+villager.response.deal.28=„Na ja, so habe ich was zu tun.“
+
+# en: "Free room and board? Sign me up!"
+villager.response.deal.4=„Freie Kost und Logis? Ich bin dabei!“
+
+# en: "Sounds great! When do I start?"
+villager.response.deal.5=„Klingt toll! Wann fange ich an?“
+
+# en: "This is the best deal I've ever heard!"
+villager.response.deal.6=„Das ist das beste Angebot, das ich je gehört habe!“
+
+# en: "Meh, it's not like I was doing anything with my soul. Okay!"
+villager.response.deal.7=„Pah, ich hatte mit meiner Seele eh nichts vor. Okay!“
+
+# en: <Villager noise>*\n\n*"Okay"
+villager.response.deal.8=<Geräusch eines Dorfbewohners>*\n\n*„Okay“
+
+# en: "Let's do this thing!"
+villager.response.deal.9=„Packen wir es an!“
+
+# en: "NO NOTCH! NO NOTCH PLEASE NO! NOOOOOOO!"
+villager.response.no_deal.1=„NEIN, NOTCH! NEIN, NOTCH, BITTE NICHT! NEEEEEIIIN!“
+
+# en: "Sorry I already owe my soul to Villager Student Loans (ltd)"
+villager.response.no_deal.11=„Tut mir leid, meine Seele gehört schon der Dorfbewohner-Studienkredit GmbH“
+
+# en: "What is that mouse cursor doing? Also No!"
+villager.response.no_deal.12=„Was macht denn dieser Mauszeiger da? Außerdem: Nein!“
+
+# en: "Yes! wait, I mean the other one... No!"
+villager.response.no_deal.16=„Ja! Halt, ich meine das andere ... Nein!“
+
+# en: "Sure, why not? I mean apart from.. wait... NO!"
+villager.response.no_deal.18=„Klar, warum nicht? Ich meine, abgesehen von ... Moment ... NEIN!“
+
+# en: "I don't trust your face!"
+villager.response.no_deal.19=„Deinem Gesicht traue ich nicht!“
+
+# en: "No Deal!"
+villager.response.no_deal.2=„Kein Handel!“
+
+# en: "Your eyes are too shifty, and your nose is too small!"
+villager.response.no_deal.20=„Dein Blick ist zu verschlagen und deine Nase zu klein!“
+
+# en: "I have to go to the bathroom."
+villager.response.no_deal.25=„Ich muss mal.“
+
+# en: "That paper is evil!"
+villager.response.no_deal.26=„Dieses Papier ist böse!“
+
+# en: "I'm sorry, but that paper is too rectangular."
+villager.response.no_deal.27=„Tut mir leid, aber dieses Papier ist zu rechteckig.“
+
+# en: "I'm sorry, but no"
+villager.response.no_deal.28=„Tut mir leid, aber nein“
+
+# en: "Thanks... but no thanks."
+villager.response.no_deal.29=„Danke ... aber nein danke.“
+
+# en: "No thank you."
+villager.response.no_deal.3=„Nein, danke.“
+
+# en: "You are shady!"
+villager.response.no_deal.30=„Du bist zwielichtig!“
+
+# en: "My villager parents warned me about paper."
+villager.response.no_deal.4=„Meine Dorfbewohnereltern haben mich vor Papier gewarnt.“
+
+# en: "Thanks but no thanks but no but really no but go away weirdo."
+villager.response.no_deal.5=„Danke, aber nein danke, aber nein, aber wirklich nein, aber geh weg, du Spinner.“
+
+# en: "Nether No."
+villager.response.no_deal.6=„Nether im Leben.“
+
+# en: <Villager noise>*\n\n*"No."
+villager.response.no_deal.8=<Geräusch eines Dorfbewohners>*\n\n*„Nein.“
+
+# en: "umm... I must go... I left my fridge."
+villager.response.no_deal.9=„Ähm ... ich muss los ... ich habe meinen Kühlschrank angelassen.“
+
+# en: "Trade with me first."
+villager.response.trade_first.0=„Handle erst mit mir.“
+
+# en: "I want to trade some things first."
+villager.response.trade_first.10=„Ich möchte erst etwas handeln.“
+
+# en: <Villager noise>*\n\n*"Let's trade first."
+villager.response.trade_first.11=<Geräusch eines Dorfbewohners>*\n\n*„Handeln wir erst.“
+
+# en: "First, let's do some trading."
+villager.response.trade_first.12=„Erst einmal handeln wir ein bisschen.“
+
+# en: "Trade with me."
+villager.response.trade_first.13=„Handle mit mir.“
+
+# en: "Maybe if you traded x bit more..."
+# statt: "Maybe if you traded a bit more..."
+villager.response.trade_first.14=„Vielleicht, wenn du etwas mehr handelst ...“
+
+# en: "I need to get rid of some junk first"
+villager.response.trade_first.15=„Erst muss ich etwas Krempel loswerden“
+
+# en: "BUY MY STUFF"
+villager.response.trade_first.16=„KAUF MEIN ZEUG“
+
+# en: "Gotta sell some stuff first..."
+villager.response.trade_first.18=„Muss erst was verkaufen ...“
+
+# en: "Let's talk trading first."
+villager.response.trade_first.19=„Reden wir erst übers Geschäft.“
+
+# en: "Maybe if you bought something."
+villager.response.trade_first.2=„Vielleicht, wenn du etwas kaufst.“
+
+# en: "You trade with me, then I *might* trade with you"
+villager.response.trade_first.20=„Handle du mit mir, dann handle ich *vielleicht* mit dir“
+
+# en: "Hmm... I've got to sell my stock first."
+villager.response.trade_first.3=„Hm ... erst muss ich meine Ware loswerden.“
+
+# en: "Throw in some trading first and then you got x deal."
+# statt: "Throw in some trading first and then you got a deal."
+villager.response.trade_first.4=„Handle erst ein bisschen mit mir, dann sind wir im Geschäft.“
+
+# en: "Let's trade some things first."
+villager.response.trade_first.5=„Handeln wir erst ein paar Sachen.“
+
+# en: "I need to clear my inventory..."
+villager.response.trade_first.6=„Ich muss mein Inventar leeren ...“
+
+# en: "I only sell my soul to loyal customers..."
+villager.response.trade_first.7=„Meine Seele verkaufe ich nur an Stammkunden ...“
+
+# en: "No selling souls to non-paying customers (store policy)""
+villager.response.trade_first.8=„Kein Seelenverkauf an Nichtkäufer (Geschäftspolitik)“
+
+# en: "Let's trade goods first!"
+villager.response.trade_first.9=„Tauschen wir erst Waren!“
+
+# en: Villager Contract
+# statt: Dorfbewohner Auftragsmord
+achievement.xu2.villager.contract=Dorfbewohnervertrag
+
+# en: Death Generator
+# statt: Undeath Generator
+machine.extrautils2:generator_death=Todesgenerator

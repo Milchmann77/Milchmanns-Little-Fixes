@@ -128,3 +128,86 @@ commands.bloodmagic.teleposer.rmrf.help=Folgt den Teleposer-Foki und entfernt al
 
 # en: Teleports to the location stored in the specified teleposer's focus.
 commands.bloodmagic.teleposer.teleportfocus.help=Teleportiert zu dem Ort, der im Fokus des angegebenen Teleposers gespeichert ist.
+
+# en: Amount must be a positive Integer.
+commands.bloodmagic.error.negative=Die Menge muss eine positive ganze Zahl sein.
+
+# en: Given integer is too large (must be within list ID boundaries).
+commands.bloodmagic.error.outofbounds=Die Zahl ist zu groß (sie muss innerhalb der Listennummern liegen).
+
+# en: Reverence of the Condor
+ritual.bloodmagic.condorRitual=Anbetung des Kondors
+
+# en: Cry of the Eternal Soul
+ritual.bloodmagic.eternalSoulRitual=Schrei der ewigen Seele
+
+# en: Capable of transferring Life Essence from a Network back into an Altar at a cost.
+ritual.bloodmagic.eternalSoulRitual.info=Überträgt gegen einen Preis Lebensessenz aus einem Netzwerk zurück in einen Altar.
+
+# en: Ritual of the Feathered Earth
+ritual.bloodmagic.featheredEarthRitual=Ritual der gefederten Erde
+
+# en: Ritual of Grounding
+ritual.bloodmagic.groundingRitual=Ritual der Erdung
+
+# en: (Corrosive) Disables gravity (+Vengeful) Applies Levitation.
+ritual.bloodmagic.groundingRitual.corrosive.info=(Korrosiv) Hebt die Schwerkraft auf (+Rachsüchtig) Lässt schweben.
+
+# en: (Destructive) Applies Heavy Heart (increases fall damage) (+Vengeful) Stronger effect.
+ritual.bloodmagic.groundingRitual.destructive.info=(Zerstörerisch) Macht das Herz schwer (mehr Fallschaden) (+Rachsüchtig) Stärkere Wirkung.
+
+# en: Forces entities on the ground and prevents jumping.
+ritual.bloodmagic.groundingRitual.info=Zwingt Wesen auf den Boden und verhindert Springen.
+
+# en: (Steadfast) Affects Bosses. Doesn't affect bosses that are immune against motion change or immune against potions (except Wither and Ender Dragon).
+ritual.bloodmagic.groundingRitual.steadfast.info=(Standhaft) Wirkt auf Bosse, aber nicht auf solche, die gegen Bewegungsänderungen oder Tränke immun sind (außer Wither und Enderdrache).
+
+# en: (Vengeful) Makes effects stronger. (+Corrosive) Applies Levitation. (+Destructive) Higher Heavy Heart amplifier.
+ritual.bloodmagic.groundingRitual.vengeful.info=(Rachsüchtig) Verstärkt die Wirkungen. (+Korrosiv) Lässt schweben. (+Zerstörerisch) Macht das Herz noch schwerer.
+
+# en: Veil of Evil
+ritual.bloodmagic.veilOfEvilRitual=Schleier des Bösen
+
+# en: Ward of Sacrosanctity
+ritual.bloodmagic.wardOfSacrosanctityRitual=Schutz der Unantastbarkeit
+
+# en: &6Upgrade points: %s / %s
+tooltip.bloodmagic.livingArmour.upgrade.points=&6Upgrade-Punkte: %s / %s
+
+# en: Peering into the soul of %s
+tooltip.bloodmagic.sigil.divination.otherNetwork=Blick in die Seele von %s
+
+# en: Bound: %s at %d, %d, %d
+tooltip.bloodmagic.telepositionFocus.bound=Gebunden: %s bei %d, %d, %d
+
+# en: Inactive
+hud.bloodmagic.inactive=Inaktiv
+
+# en: Saltpeter
+item.bloodmagic.baseComponent.saltpeter.name=Salpeter
+
+# en: Aether
+item.bloodmagic.reagent.aether.name=Äther
+
+# en: Ritual Dismantler
+item.bloodmagic.ritualDismantler.name=Ritualabbauer
+
+# en: Provides flight in an area around the ritual.
+ritual.bloodmagic.condorRitual.info=Lässt dich im Umkreis des Rituals fliegen.
+
+# en: Prevents falldamage in an area.
+ritual.bloodmagic.featheredEarthRitual.info=Verhindert Fallschaden in einem Bereich.
+
+# en: (Raw) Affects players.
+ritual.bloodmagic.groundingRitual.default.info=(Roh) Wirkt auf Spieler.
+
+# en: Body Builder
+tooltip.bloodmagic.livingArmour.upgrade.knockback=Bodybuilder
+
+# en: Successfully bound to %d.
+# statt: Gegenstand erfolgreich gebunden!
+commands.bloodmagic.bind.success=Erfolgreich an %s gebunden.
+
+# en: Current Ritual: %s
+# statt: Ritual:
+tooltip.bloodmagic.diviner.currentRitual=Aktuelles Ritual: %s

@@ -773,3 +773,83 @@ placement.mode.replace.tooltip=Setzt Teile nur im überlappenden Bereich.\nKann 
 
 # en: Will remove all tiles at the overlapping space.\nDoes not place anything.
 placement.mode.stencil.tooltip=Entfernt alle Teile im überlappenden Bereich.\nSetzt nichts.
+
+# en: Little Chisel
+# statt: Kleiner Mei�el
+item.LTChisel.name=Kleiner Meißel
+
+# en: Little Bag
+# statt: Kleiner Beh�lter
+item.LTContainer.name=Kleiner Behälter
+
+# en: Little Saw
+# statt: Kleine S�ge
+item.LTSaw.name=Kleine Säge
+
+# en: Little Wrench
+# statt: Kleiner Schraubenschl�ssel
+item.LTWrench.name=Kleiner Schraubenschlüssel
+
+# en: Dyeable Bordered
+# statt: Gef�rbter Block Eingefasst
+tile.LTColoredBlock.bordered.name=Färbbarer Block (eingefasst)
+
+# en: Dyeable Brick
+# statt: Gef�rbter Block Ziegel
+tile.LTColoredBlock.brick.name=Färbbarer Block (Ziegel)
+
+# en: Dyeable Brick Big
+# statt: Gef�rbter Block Ziegel Gro�
+tile.LTColoredBlock.brick_big.name=Färbbarer Block (große Ziegel)
+
+# en: Dyeable Broken Brick Big
+# statt: Gef�rbter Block Rissiger Ziegel Gro�
+tile.LTColoredBlock.broken_brick_big.name=Färbbarer Block (große rissige Ziegel)
+
+# en: Dyeable Clay
+# statt: Gef�rbter Block Lehm
+tile.LTColoredBlock.clay.name=Färbbarer Block (Lehm)
+
+# en: Dyeable Clean
+# statt: Gef�rbter Block Rein
+tile.LTColoredBlock.clean.name=Färbbarer Block (glatt)
+
+# en: Dyeable Floor
+# statt: Gef�rbter Block Boden
+tile.LTColoredBlock.floor.name=Färbbarer Block (Boden)
+
+# en: Dyeable Grainy
+# statt: Gef�rbter Block K�rnig
+tile.LTColoredBlock.grainy.name=Färbbarer Block (körnig)
+
+# en: Dyeable Grainy Big
+# statt: Gef�rbter Block K�rnig Gro�
+tile.LTColoredBlock.grainy_big.name=Färbbarer Block (grobkörnig)
+
+# en: Dyeable Grainy Low
+# statt: Gef�rbter Block K�rnig Tief
+tile.LTColoredBlock.grainy_low.name=Färbbarer Block (feinkörnig)
+
+# en: Dyeable Lighting Clean
+# statt: Gef�rbter Block Leuchtend
+tile.LTColoredBlock.light_clean.name=Färbbarer Block (leuchtend)
+
+# en: Dyeable Clean
+# statt: Gef�rbtes Glass
+tile.LTTransparentColoredBlock.clean.name=Färbbares Glas
+
+# en: Dyeable Thick
+# statt: Gef�rbtes Glass Dick
+tile.LTTransparentColoredBlock.thick.name=Färbbares Glas (dick)
+
+# en: Dyeable Thin
+# statt: Gef�rbtes Glass D�nn
+tile.LTTransparentColoredBlock.thin.name=Färbbares Glas (dünn)
+
+# en: Dyeable Thinner
+# statt: Gef�rbtes Glass Sehr D�nn
+tile.LTTransparentColoredBlock.thinner.name=Färbbares Glas (sehr dünn)
+
+# en: Dyeable Thinnest
+# statt: Gef�rbtes Glass Am D�nnsten
+tile.LTTransparentColoredBlock.thinnest.name=Färbbares Glas (am dünnsten)

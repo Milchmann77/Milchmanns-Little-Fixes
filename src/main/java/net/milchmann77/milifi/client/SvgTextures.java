@@ -45,9 +45,8 @@ import org.apache.logging.log4j.Logger;
  * Wie gross, steht in der Einstellung svgResolution (seit 25.12.2026), siehe {@link #size}: Block- und Item-Texturen
  * (alles, was Minecraft waehrend des Aufbaus eines Textur-Atlas anfragt) werden genau so breit; alle anderen wachsen im
  * selben Verhaeltnis gegenueber dem PNG, das die SVG ersetzt. Aus der Naehe zeichnet auf Bloecken und Items die
- * Grafikkarte die Formen selbst ({@link SvgVectors}). Das Zeichnen hier macht {@link SvgRenderer} mit svgSalamander.
- * Laesst sich eine SVG nicht zeichnen, gilt, was ohne sie gaelte (das PNG darunter oder die fehlende Textur), mit einer
- * Warnung im Log.
+ * Grafikkarte die Formen selbst ({@link SvgVectors}). Das Zeichnen hier macht {@link SvgRenderer}. Laesst sich eine SVG
+ * nicht zeichnen, gilt, was ohne sie gaelte (das PNG darunter oder die fehlende Textur), mit einer Warnung im Log.
  * <p>
  * Haken: am Anfang von FallbackResourceManager.getResource (core/SvgTextureTransformer). Fertige PNGs merkt sich
  * milifi nach dem Inhalt der SVG (bis 32 MB) - Minecraft fragt jede Block- und Item-Textur beim Laden dreimal an.
@@ -246,7 +245,7 @@ public final class SvgTextures {
         } catch (VirtualMachineError e) {
             throw e;
         } catch (Exception | Error e) {
-            // auch AWTError: svgSalamander fragt fuer Masseinheiten AWT nach der Bildschirmaufloesung
+            // auch AWTError: Text braucht die Schriften des Computers
             OWN.put(digest, new float[2]);
             if (FAILED.add(pack.getPackName() + "|" + svg)) {
                 int count = FAILED.size();

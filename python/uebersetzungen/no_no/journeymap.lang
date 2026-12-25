@@ -629,3 +629,75 @@ jm.waypoint.teleport_command.tooltip=Angi teleportkommandoen for tjeneren din. B
 
 # en: This is the unique identifier so player's map data does not overwrite if you are using a multi-world setup or if the user does not give their servers a unique name.
 jm.server.edit.label.worldId.tooltip=Dette er den unike ID-en som hindrer at spillerens kartdata overskrives hvis du har et oppsett med flere verdener, eller hvis brukeren ikke gir tjenerne sine unike navn.
+
+# en: Lateral distance (in blocks) to search for and display entities on Radar. Larger numbers may cause significant lag.
+jm.common.radar_lateral_distance.tooltip=Vannrett avstand (i blokker) der radaren leter etter skapninger og viser dem. Større tall kan gi kraftig lagg.
+
+# en: Vertical distance (in blocks) to search for and display entities on Radar. Larger numbers may cause significant lag.
+jm.common.radar_vertical_distance.tooltip=Loddrett avstand (i blokker) der radaren leter etter skapninger og viser dem. Større tall kan gi kraftig lagg.
+
+# en: UI Theme applied. Go to §bOptions > MiniMap Preset #§f to customize the MiniMap appearance.
+jm.common.ui_theme_applied=Temaet er tatt i bruk. Gå til §bInnstillinger > Minikart-forvalg #§f for å tilpasse utseendet på minikartet.
+
+# en: Incompatability error running %1$s for Forge %2$s. Ensure your version of Forge is compatible.
+jm.error.compatability=Kompatibilitetsfeil med %1$s for Forge %2$s. Sørg for at Forge-versjonen din er kompatibel.
+
+# en: Radar Range Lateral
+jm.common.radar_lateral_distance=Vannrett radarrekkevidde
+
+# en: Radar Range Vertical
+jm.common.radar_vertical_distance=Loddrett radarrekkevidde
+
+# en: Name: §b%1$s§f
+jm.common.ui_theme_name=Navn: §b%1$s§f
+
+# en: Reset
+jm.config.reset=Tilbakestill
+
+# en: Reset
+jm.waypoint.reset=Tilbakestill
+
+# en: Teleport
+jm.waypoint.teleport=Teleporter
+
+# en: Biome:
+jm.webmap.biome_text=Biom:
+
+# en: World Time:
+jm.webmap.worldtime_text=Verdenstid:
+
+# en: Biome Colors
+# statt: Biome farger
+jm.colorpalette.biome_colors=Biomfarger
+
+# en: Format of how location coordinates are displayed. Note: 'v' stands for vertical chunk.
+# statt: Format av hvordan plasseringskoordinater vises. Notering: 'v' står for vannrett skive (eller vannrett chunk).
+jm.common.location_format.tooltip=Hvordan koordinatene vises. Merk: 'v' står for loddrett verdensbit.
+
+# en: JourneyMap is disabled by jm.common.properties file
+# statt: JourneyMap er deaktivert av jm.common.properties filen
+jm.common.webserver_and_mapgui_disabled=JourneyMap er slått av i filen jm.common.properties
+
+# en: Show Biome
+# statt: Vis Biome
+jm.minimap.show_biome=Vis biom
+
+# en: Google Maps API Domain
+# statt: Google Maps API Domene
+jm.webmap.google_domain=Domene for Google Maps API
+
+# en: If your country blocks maps.google.com, select a different domain for the Google Maps API.
+# statt: Hvis ditt land blokker maps.google.com, velge et annet domene for Google Maps API.
+jm.webmap.google_domain.tooltip=Hvis landet ditt blokkerer maps.google.com, velger du et annet domene for Google Maps API.
+
+# en: Subscribe to JourneyMap news by RSS feed
+# statt: Abonner til JourneyMap Nyheter ved RSS feed
+jm.webmap.rss_feed_title=Abonner på nyheter om JourneyMap via RSS
+
+# en: World Name:
+# statt: World Navn:
+jm.webmap.worldname_text=Verdensnavn:
+
+# en: Create Waypoint
+# statt: Ny Waypoint
+key.journeymap.create_waypoint=Nytt veipunkt

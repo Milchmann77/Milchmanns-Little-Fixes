@@ -200,3 +200,15 @@ gui.immersiverailroading:item.switch_key=Ein Rechtsklick auf eine Weiche wechsel
 
 # en: Right-Click in air to open the selection gui. Right-Click on a track to change it's track type to the one defined in the gui
 gui.immersiverailroading:item.track_exchanger=Ein Rechtsklick in die Luft öffnet die Auswahl. Ein Rechtsklick auf ein Gleis gibt ihm den dort gewählten Gleistyp
+
+# en: Config
+ir_keys.config=Einstellung
+
+# en: Lifting Link
+part.immersiverailroading:component.lifting_link=Hängeeisen
+
+# en: Reversing Arm
+part.immersiverailroading:component.reversing_arm=Aufwerfhebel
+
+# en: Walcherts Linkage
+part.immersiverailroading:component.walcherts_linkage=Heusingersteuerung

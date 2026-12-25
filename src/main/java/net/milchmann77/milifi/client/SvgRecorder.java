@@ -14,6 +14,7 @@ import java.awt.Rectangle;
 import java.awt.RenderingHints;
 import java.awt.Shape;
 import java.awt.Stroke;
+import java.awt.Transparency;
 import java.awt.font.FontRenderContext;
 import java.awt.font.GlyphVector;
 import java.awt.geom.AffineTransform;
@@ -33,15 +34,16 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 /**
- * Eine Zeichenflaeche ohne Bild: schreibt auf, welche Formen svgSalamander womit fuellt (von unten nach oben) - die
- * Grundlage fuer echte Vektoren auf Bloecken und Items ({@link SvgVectorData}). Linien reicht svgSalamander schon als
- * Umriss zum Fuellen, Text als Form.
+ * Eine Zeichenflaeche ohne Bild: schreibt auf, welche Formen {@link SvgPainter} womit fuellt (von unten nach oben) - die
+ * Grundlage fuer echte Vektoren ({@link SvgVectorData}). Striche und Text kommen schon als Umriss zum Fuellen.
  * <p>
- * Alles, was sich so nicht aufschreiben laesst - Bilder, Masken und Filter (die zeichnet svgSalamander in ein Bild) -
- * wirft {@link UnsupportedOperationException}: Diese SVG bleibt dann ueberall eine Pixeltextur.
+ * Alles, was sich so nicht aufschreiben laesst - Bilder, Masken mit Graustufen, Filter -, wirft
+ * {@link UnsupportedOperationException}: Diese SVG bleibt dann ueberall eine Pixeltextur.
  */
 @SideOnly(Side.CLIENT)
 final class SvgRecorder extends Graphics2D {
+
+    private static final int MAX_COVERED = 1500;
 
     /** Eine gefuellte Form in Pixeln der Zeichenflaeche. */
     static final class Fill {
@@ -84,6 +86,32 @@ final class SvgRecorder extends Graphics2D {
         if (!area.isEmpty() && alpha > 0.0F && paint != null) {
             fills.add(new Fill(area, paint, new AffineTransform(transform), alpha));
         }
+    }
+
+    /**
+     * Eine Gruppe, die als Ganzes durchscheint: Von jeder Form bleibt nur, was keine deckende darueber verbirgt - sonst
+     * schiene das Verborgene mit durch. Bei sehr vielen Formen einfach jede fuer sich.
+     */
+    void add(List<Fill> group, float opacity) {
+        List<Fill> kept = new ArrayList<Fill>();
+        Area covered = new Area();
+        for (int i = group.size() - 1; i >= 0; i--) {
+            Fill f = group.get(i);
+            Area seen = f.shape;
+            if (group.size() <= MAX_COVERED && opacity < 1.0F) {
+                if (!covered.isEmpty() && covered.intersects(f.shape.getBounds2D())) {
+                    seen = new Area(f.shape);
+                    seen.subtract(covered);
+                }
+                if (f.alpha >= 1.0F && f.paint.getTransparency() == Transparency.OPAQUE) {
+                    covered.add(f.shape);
+                }
+            }
+            if (!seen.isEmpty()) {
+                kept.add(0, new Fill(seen, f.paint, f.transform, f.alpha * opacity));
+            }
+        }
+        fills.addAll(kept);
     }
 
     @Override
@@ -272,7 +300,7 @@ final class SvgRecorder extends Graphics2D {
     }
 
     // ------------------------------------------------------------------
-    // Alles andere benutzt svgSalamander nur fuer Bilder, Masken und Filter - oder gar nicht
+    // Alles andere braucht SvgPainter nicht - oder nur fuer Bilder, Masken und Filter
     // ------------------------------------------------------------------
 
     private static UnsupportedOperationException no(String what) {

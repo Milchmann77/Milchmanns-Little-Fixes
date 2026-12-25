@@ -500,3 +500,33 @@ tile.railcraft.battery.zinc.silver.desc=Eine Batterie für das Ladungsnetz. Gut 
 
 # en: Locks a train for a few ticks before releasing it\n§o§9- Hit with Crowbar to change delay time -\n§o§c- Apply Redstone to enable -
 track_kit.railcraft.railcraft_delayed.tips=Hält einen Zug einige Ticks lang fest und lässt ihn dann los\n§o§9- Verzögerung mit dem Brecheisen ändern -\n§o§c- Wirkt nur mit Redstone-Signal -
+
+# en: Example Script:\n   Dest=TheFarLands\n   Color=Black,Red\n   AND\n   NOT\n   Owner=RichardG\n   Dest=SecretHideout/OceanEntrance
+# statt: Beispielskript:\n   Dest=TheFarLands\n   Color=Black,Red\n   AND\n   NOT\n   Owner=RichardG\n   Dest=SecretHideout/OceanEntrance
+gui.railcraft.routing.table.manual.page9=Beispielskript:\n   Dest=TheFarLands\n   Color=Black,Red\n   AND\n   NOT\n   Owner=RichardG\n   Dest=SecretHideout/OceanEntrance
+
+# en: Designed by Railcraft, Inc.
+item.railcraft.backpack.tips=Entworfen von Railcraft, Inc.
+
+# en: Ballast
+gui.railcraft.bore.ballast=Schotter
+
+# en: Tracking
+gui.railcraft.goggles.aura.tracking=Verfolgung
+
+# en: Tuning
+gui.railcraft.goggles.aura.tuning=Abstimmung
+
+# en: Ticket
+gui.railcraft.routing.track.slot.label=Fahrkarte
+
+# en: ticks
+gui.railcraft.ticks=Ticks
+
+# en: Error: Outdated API, please check your log for more info.
+# statt: Error: Veraltete API, bitte überprüfe das Log für mehr Info.
+chat.railcraft.api.error=Fehler: Veraltete API, mehr dazu steht im Log.
+
+# en: Nothing to paste. %s is not a valid target.
+# statt: Nichts zu übertragen. Ziel ist ungültig.
+item.railcraft.tool.notepad.action.paste.fail=Nichts zu übertragen. %s ist kein gültiges Ziel.

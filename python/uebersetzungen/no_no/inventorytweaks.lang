@@ -11,3 +11,19 @@ invtweaks.settings.moddedtreefile=Bla gjennom gjenstandstrær fra mods
 
 # en: [17] Failed to open Modded Tree Repository
 invtweaks.settings.moddedtreefile.error=[17] Kunne ikke åpne arkivet med gjenstandstrær fra mods
+
+# en: [13] Failed to manage 'Convenient Inventory' compatibility
+# statt: [13] Feilet å administrere 'Convenient Inventory' kompatibilitet
+invtweaks.modcompat.ci.error=[13] Klarte ikke å håndtere kompatibiliteten med 'Convenient Inventory'
+
+# en: Enable using server assistance for item movement while sorting.
+# statt: Aktiver bruk av Server assistanse for Item forflyttelse under sortering
+invtweaks.settings.advanced.serverassist.tooltip=Lar serveren hjelpe til med å flytte gjenstander under sorteringen.
+
+# en: In conflict with Convenient Inventory
+# statt: I konflikt med Convenient Inventory
+invtweaks.settings.disableci.tooltip=I konflikt med modden Convenient Inventory
+
+# en: Note: On PvP servers, the auto-refill & auto-equip armor
+# statt: Merk: På PvP servere kan auto-fylling & auto-utstyre rustning
+invtweaks.settings.pvpwarning.pt1=Merk: På PvP-servere kan automatisk påfylling og påkledning av rustning

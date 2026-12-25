@@ -41,7 +41,7 @@ import net.minecraftforge.fml.relauncher.SideOnly;
  * <ul>
  * <li>ein Shaderpack an ist (OptiFine; auch "(intern)") oder Kantenglaettung/anisotroper Filter von OptiFine,</li>
  * <li>die Grafikkarte kein OpenGL 3.0 kann,</li>
- * <li>die SVG etwas enthaelt, das keine Form ist: Bilder, Masken, Filter, Muster.</li>
+ * <li>die SVG etwas enthaelt, das keine Form ist: eingebettete Bilder, weiche Masken, Filter, Mischfarben.</li>
  * </ul>
  * Ablauf: Nach jedem Aufbau des Block-Atlas werden aus den SVGs darin Vektordaten ({@link SvgVectorData}) und kommen auf
  * die Grafikkarte ({@link SvgVectorShader}). core/SvgVectorTransformer ruft beginTerrain/end um das Zeichnen jeder
@@ -264,8 +264,12 @@ public final class SvgVectors {
             }
         }
 
+        static boolean shaders() {
+            return yes(SHADERS);
+        }
+
         static boolean busy() {
-            return yes(SHADERS) || yes(MULTI);
+            return shaders() || yes(MULTI);
         }
 
         private static boolean yes(Method m) {
@@ -275,6 +279,11 @@ public final class SvgVectors {
                 return true;
             }
         }
+    }
+
+    /** Zeichnet gerade ein Shaderpack (OptiFine) die Welt? Dann hat milifis Programm dort nichts verloren. */
+    static boolean shaderPack() {
+        return OptiFine.shaders();
     }
 
     /** Fuer Tests: alle Sprites, die gerade als Vektoren gezeichnet werden. */

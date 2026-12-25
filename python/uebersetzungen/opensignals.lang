@@ -8,3 +8,22 @@ info.usage.trainnumber.desc=Hier gibst du dem Zug auf der Fahrstraße eine Zugnu
 
 # en: This option can be used to increase the 'costs' for certain path elements so that the path algorithm avoids this path if possible. This is particularly helpful if you want to influence the pathway manually.
 property.pathway_costs.desc=Damit erhöhst du die „Kosten“ bestimmter Fahrstraßenelemente, sodass die Wegsuche diesen Weg möglichst meidet. Das ist vor allem dann praktisch, wenn du die Fahrstraße von Hand beeinflussen willst.
+
+# en: All
+property.value.ALL=Alle
+
+# en: RS Output
+info.usage.manuel=RS-Ausgang
+
+# en: Redstone Input
+property.value.INPUT=Redstone-Eingang
+
+# en: Redstone Output
+property.value.OUTPUT=Redstone-Ausgang
+
+# en: ETCS Signal
+tile.etcssignal.name=ETCS-Signal
+
+# en: Change to Edit Mode?
+# statt: In den Edit Mode wechseln?
+sb.editmode=In den Bearbeitungsmodus wechseln?

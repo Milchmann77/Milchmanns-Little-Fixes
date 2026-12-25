@@ -5385,3 +5385,19 @@ tile.block_wireless_charger_extension.tooltip.detailed.line1=Verdoppelt die Reic
 
 # en: Pulls nearby XP orbs and pushes them into adjacent tanks/conduits.
 tile.block_xp_vacuum.tooltip.detailed.line1=Saugt Erfahrungskugeln aus der Nähe an und drückt sie in angrenzende Tanks und Leitungen.
+
+# en: The One Probe Integration
+# statt: Inetgartion mit "The One Probe"
+enderio.config.top=Integration von „The One Probe“
+
+# en: %s°C per bucket
+# statt: °C pro Eimer
+enderio.coolant.tooltip.degreesPerBucket=%s°C pro Eimer
+
+# en: Burn time %s ticks
+# statt: Brenndauer {0,number} Ticks
+enderio.fuel.tooltip.burnTime=Brenndauer %s Ticks
+
+# en: More than 75% Damaged
+# statt: Mehr als 75 beschädigt
+enderio.gui.item_filter.damage.damage_75_00=Mehr als 75% beschädigt

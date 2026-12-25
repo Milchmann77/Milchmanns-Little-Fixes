@@ -168,6 +168,18 @@ public class Milchmann77ConfigHandler
   public static int dogWhistleRadius = 64;
   
   //PICTURE FRAMES
+  @Comment({"Picture frames from LittleFrames (and those from LittleTiles) also show SVG files, and pictures that are "
+          + "part of the address itself: Base64 (data:image/png;base64,... or just the Base64 of a PNG, JPEG, GIF or "
+          + "SVG) and SVGs as text. Paste one into the address field of a frame and it replaces the old address - up "
+          + "to 60,000 characters, about 43 KB; an SVG is packed if it needs to be. Up close, SVGs are true vectors "
+          + "(see textures: true vectors), otherwise a texture whose longer side is as wide as 16 blocks in the "
+          + "resolution of SVG textures, at most 2048 pixels. Files on your computer: "
+          + "minecraft://folder/picture.svg is in the game folder. If LittleFrames only allows certain sites, "
+          + "pictures in the address are not allowed either. Takes effect when a frame loads its picture (its "
+          + "reload button, with Shift for all frames). [Default: true]"})
+  @Name("Picture frames: SVG and Base64?")
+  public static boolean frameSvg = true;
+
   @Comment({"Blocks the ComputerCraft peripheral attaches to. Leave empty to let the mod "
           + "recognise a frame by its data instead, which also covers other frame mods. "
           + "One registry name per line. [Default: empty]"})
@@ -1243,9 +1255,9 @@ public class Milchmann77ConfigHandler
           + "blocks, items, GUIs, entities, fonts, color maps. How large, see the resolution below. In the same "
           + "pack the SVG wins, so the PNG can stay there for players without milifi. Animations and other "
           + "settings still come from name.png.mcmeta (an animation is a strip of frames, one below the other). "
-          + "Simple CSS in <style> works (type, class and id selectors); nothing is loaded from outside the SVG. "
-          + "An SVG that cannot be drawn is skipped with a warning in the log. Takes effect with the next "
-          + "resource reload (F3+T). [Default: true]"})
+          + "Drawn like in a browser, including CSS, gradients, masks and filters; animations inside the SVG stand "
+          + "still, and nothing is loaded from outside it. An SVG that cannot be drawn is skipped with a warning in "
+          + "the log. Takes effect with the next resource reload (F3+T). [Default: true]"})
   @Name("Textures: SVG instead of PNG?")
   public static boolean svgTextures = true;
 
@@ -1255,17 +1267,20 @@ public class Milchmann77ConfigHandler
           + "An SVG that is not square is centered in the square of the block or item. svg: exactly as large as the "
           + "SVG says itself (width and height, otherwise the viewBox). If too many large ones do not fit into the "
           + "texture atlas, milifi draws the rest smaller. With true vectors (below) this only matters at a "
-          + "distance, in windows and for animations - 64 is plenty then. Takes effect with the next resource "
-          + "reload (F3+T). [Default: 64]"})
+          + "distance, in windows and for animations - 64 is plenty then. In picture frames, the longer side of an "
+          + "SVG is as wide as 16 blocks, at most 2048 pixels. Takes effect with the next resource reload (F3+T). "
+          + "[Default: 64]"})
   @Name("Textures: resolution of SVG textures")
   public static String svgResolution = "64";
 
-  @Comment({"Up close, the graphics card draws SVG textures on blocks and items directly from their shapes instead of "
-          + "pixels: perfectly sharp no matter how near you are. At a distance (where the block covers fewer than "
-          + "about 15 to 25 pixels on the screen), for animations, particles and in Farplane Two the texture in the "
-          + "resolution above is used. Not with a shader pack or OptiFine's antialiasing / anisotropic filtering, "
-          + "and not for SVGs with images, masks, filters or patterns - they stay textures. Needs OpenGL 3.0. "
-          + "Switching off works right away, switching on with the next resource reload (F3+T). [Default: true]"})
+  @Comment({"Up close, the graphics card draws SVG textures on blocks and items, and SVGs in picture frames, directly "
+          + "from their shapes instead of pixels: perfectly sharp no matter how near you are. At a distance (where "
+          + "the block covers fewer than about 15 to 25 pixels on the screen), for animations, particles and in "
+          + "Farplane Two the texture in the resolution above is used. Not with a shader pack or OptiFine's "
+          + "antialiasing / anisotropic filtering, and not for SVGs with embedded images, soft masks, filters or "
+          + "blended colors (mix-blend-mode) - they stay textures. Needs OpenGL 3.0. Switching off works right away, "
+          + "switching on with the next resource reload (F3+T), in picture frames when they load their picture. "
+          + "[Default: true]"})
   @Name("Textures: true vectors on blocks and items?")
   public static boolean svgVectors = true;
 

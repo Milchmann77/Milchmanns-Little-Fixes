@@ -20,3 +20,6 @@ gui.computercraft:config.peripheral.monitor_renderer.tbo=Texturpuffer
 
 # en: Vertex Buffers
 gui.computercraft:config.peripheral.monitor_renderer.vbo=Vertexpuffer
+
+# en: Computer ID: %s
+gui.computercraft.tooltip.computer_id=Computer-ID: %s

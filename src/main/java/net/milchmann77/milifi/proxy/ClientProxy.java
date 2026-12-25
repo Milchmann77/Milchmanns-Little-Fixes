@@ -58,6 +58,8 @@ public class ClientProxy extends CommonProxy {
 		// Eigene Musikstuecke aus dem Netz statt aus der Jar - eingehaengt vor dem ersten
 		// Laden der Ressourcen, heruntergeladen im Hintergrund (client/MusicPack).
 		MusicPack.start();
+		// Englische Texte, die andere Mods in ihrer eigenen deutschen Datei haben, durch uebersetzte ersetzen.
+		net.milchmann77.milifi.client.ReplacedTexts.install();
 		// Die WebMap von JourneyMap weiter herauszoomen - vor deren Start in postInit (client/JourneyMapWebZoom).
 		if (Loader.isModLoaded("journeymap")) {
 			net.milchmann77.milifi.client.JourneyMapWebZoom.prepare();

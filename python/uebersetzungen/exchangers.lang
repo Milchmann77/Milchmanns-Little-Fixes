@@ -209,3 +209,15 @@ key.exchangers.open_gui=GUI des Austauschers öffnen
 
 # en: Void Items Mode Toggle
 key.exchangers.void_items_mode_toggle=Items vernichten an/aus
+
+# en: §cError: Exchange event cancelled by other mods!
+# statt: §cFehler: Exchange event cancelled by other mods!
+exchangers.error.event_cancelled=§cFehler: Ein anderer Mod hat den Austausch abgebrochen!
+
+# en: §cError: Invalid block! (Tile Entities)
+# statt: §cFehler: Ungültiger Block! (Tile Entities)
+exchangers.error.invalid_block.te=§cFehler: Ungültiger Block! (Blöcke mit Tile Entity)
+
+# en: §cError: Invalid block! (Unbreakable Blocks)
+# statt: §cFehler: Ungültiger Block! (Unbreakable Blocks)
+exchangers.error.invalid_block.unbreakable=§cFehler: Ungültiger Block! (unzerstörbare Blöcke)

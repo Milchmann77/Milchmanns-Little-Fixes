@@ -4,14 +4,8 @@ import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
-import java.util.ArrayList;
+import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
-import java.util.Collections;
-import java.util.Comparator;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Locale;
-import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.zip.GZIPInputStream;
@@ -20,16 +14,8 @@ import javax.xml.XMLConstants;
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
-import javax.xml.transform.OutputKeys;
-import javax.xml.transform.Transformer;
-import javax.xml.transform.TransformerException;
-import javax.xml.transform.TransformerFactory;
-import javax.xml.transform.dom.DOMSource;
-import javax.xml.transform.stream.StreamResult;
 
 import org.w3c.dom.Document;
-import org.w3c.dom.Element;
-import org.w3c.dom.NodeList;
 import org.xml.sax.ErrorHandler;
 import org.xml.sax.InputSource;
 import org.xml.sax.SAXException;
@@ -39,15 +25,8 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 /**
- * Bereitet eine SVG fuer svgSalamander vor: entpackt gzip, prueft das XML (mit Zeile und Spalte im Fehler) und setzt
- * CSS aus style-Elementen in die Elemente ein - svgSalamander kennt kein CSS, Illustrator und viele andere schreiben
- * die Farben aber genau so.
- * <p>
- * CSS: Selektoren aus Typ, Klassen und id (rect, .cls-1, #a, rect.cls-1, *), auch mehrere durch Kommas; die Reihenfolge
- * wie im Browser (id vor Klasse vor Typ, sonst die spaetere Regel; style am Element vor dem Stylesheet, !important
- * davor). Kombinatoren (g rect, g > rect), Pseudoklassen und @media werden uebergangen.
- * <p>
- * Das XML laedt nichts nach: keine DTD, keine externen Entities.
+ * Liest SVG-Dateien: entpackt gzip (.svgz) und prueft das XML, mit Zeile und Spalte im Fehler. Das XML laedt nichts nach:
+ * keine DTD, keine externen Entities.
  */
 @SideOnly(Side.CLIENT)
 final class SvgSource {
@@ -55,11 +34,10 @@ final class SvgSource {
     /** So gross darf eine SVG (auch entpackt) hoechstens sein. */
     static final int MAX_BYTES = 16 << 20;
 
-    private static final Pattern COMMENT = Pattern.compile("/\\*.*?\\*/|<!--|-->", Pattern.DOTALL);
-    private static final Pattern COMPOUND = Pattern.compile(
-            "(\\*|[A-Za-z_][\\w\\-]*)?((?:[.#][\\w\\-\\u0080-\\uFFFF]+)*)");
-    private static final Pattern PART = Pattern.compile("([.#])([\\w\\-\\u0080-\\uFFFF]+)");
-    private static final Pattern IMPORTANT = Pattern.compile("!\\s*important\\s*$", Pattern.CASE_INSENSITIVE);
+    /** So weit wird nach dem ersten Element gesucht (Illustrator schreibt lange Kommentare davor). */
+    private static final int HEAD = 1 << 16;
+    /** Name des Elements ohne Kuerzel des Namensraums. */
+    private static final Pattern ELEMENT = Pattern.compile("<(?:[\\w.\\-]+:)?([\\w.\\-]+)(?=[\\s/>])");
 
     /** Fehler werfen statt auf die Konsole schreiben; Warnungen uebergehen. */
     private static final ErrorHandler QUIET = new ErrorHandler() {
@@ -82,38 +60,80 @@ final class SvgSource {
     private SvgSource() {
     }
 
-    /** Die SVG, bereit fuer svgSalamander; wirft mit lesbarer Meldung, wenn es kein gueltiges XML ist. */
-    static byte[] prepare(byte[] svg) throws IOException {
-        byte[] xml = gunzip(svg);
-        Document document = parse(xml);
-        List<Element> styles = new ArrayList<>();
-        NodeList all = document.getElementsByTagNameNS("*", "*");
-        StringBuilder css = new StringBuilder();
-        for (int i = 0; i < all.getLength(); i++) {
-            Element element = (Element) all.item(i);
-            if ("style".equals(name(element))) {
-                styles.add(element);
-                css.append(element.getTextContent()).append('\n');
+    /** Die SVG als Baum; wirft mit lesbarer Meldung, wenn es kein gueltiges XML ist. */
+    static Document read(byte[] svg) throws IOException {
+        return parse(gunzip(svg));
+    }
+
+    /**
+     * Ist das eine SVG, auch gepackt? Entscheidend ist das erste Element: HTML-Seiten und anderes XML sind keine. Fuer
+     * alles, was schon am ersten Byte als etwas anderes zu erkennen ist, kostet die Frage nichts.
+     */
+    static boolean isSvg(byte[] data) {
+        if (data.length < 5) {
+            return false;
+        }
+        int first = data[0] & 0xFF;
+        int second = data[1] & 0xFF;
+        byte[] head = data;
+        if (first == 0x1F && second == 0x8B) {
+            head = new byte[HEAD];
+            int have = 0;
+            try (InputStream in = new GZIPInputStream(new ByteArrayInputStream(data))) {
+                int read;
+                while (have < HEAD && (read = in.read(head, have, HEAD - have)) > 0) {
+                    have += read;
+                }
+            } catch (IOException e) {
+                return false;
             }
+            head = Arrays.copyOf(head, have);
+        } else if (first != '<' && first > ' ' && first != 0xEF && !(first == 0xFE && second == 0xFF)
+                && !(first == 0xFF && second == 0xFE)) {
+            return false;
         }
-        if (styles.isEmpty()) {
-            return xml;
+        boolean wide = head.length > 1 && (head[0] == (byte) 0xFE && head[1] == (byte) 0xFF
+                || head[0] == (byte) 0xFF && head[1] == (byte) 0xFE);
+        String text = new String(head, 0, Math.min(head.length, HEAD), wide ? StandardCharsets.UTF_16
+                : StandardCharsets.ISO_8859_1);
+        int i = text.startsWith("\u00EF\u00BB\u00BF") ? 3 : 0;
+        while (true) {
+            while (i < text.length() && text.charAt(i) <= ' ') {
+                i++;
+            }
+            int end;
+            if (text.startsWith("<?", i)) {
+                end = text.indexOf("?>", i) + 1;
+            } else if (text.startsWith("<!--", i)) {
+                end = text.indexOf("-->", i) + 2;
+            } else if (text.startsWith("<!", i)) {
+                end = text.indexOf('>', i);
+                int inner = text.indexOf('[', i);
+                if (inner >= 0 && inner < end) {
+                    end = text.indexOf('>', Math.max(inner, text.indexOf(']', inner)));
+                }
+            } else {
+                break;
+            }
+            if (end <= i) {
+                return false;
+            }
+            i = end + 1;
         }
-        List<Rule> rules = rules(css.toString());
-        for (Element style : styles) {
-            style.getParentNode().removeChild(style);
-        }
-        if (!rules.isEmpty()) {
-            apply(document, rules);
-        }
-        return write(document);
+        Matcher element = ELEMENT.matcher(text).region(i, text.length());
+        return element.lookingAt() && "svg".equals(element.group(1));
+    }
+
+    /** Beginnt mit dem Kennzeichen von gzip (.svgz). */
+    static boolean isPacked(byte[] data) {
+        return data.length > 2 && (data[0] & 0xFF) == 0x1F && (data[1] & 0xFF) == 0x8B;
     }
 
     private static byte[] gunzip(byte[] data) throws IOException {
         if (data.length > MAX_BYTES) {
             throw new IOException("Datei zu gross (" + data.length / 1024 + " KB)");
         }
-        if (data.length < 2 || (data[0] & 0xFF) != 0x1F || (data[1] & 0xFF) != 0x8B) {
+        if (!isPacked(data)) {
             return data;
         }
         try (InputStream in = new GZIPInputStream(new ByteArrayInputStream(data))) {
@@ -172,205 +192,6 @@ final class SvgSource {
             f.setFeature(name, value);
         } catch (ParserConfigurationException e) {
             // anderer XML-Leser: der EntityResolver oben haelt trotzdem alles fern
-        }
-    }
-
-    private static byte[] write(Document document) throws IOException {
-        try {
-            Transformer transformer = TransformerFactory.newInstance().newTransformer();
-            transformer.setOutputProperty(OutputKeys.ENCODING, "UTF-8");
-            ByteArrayOutputStream out = new ByteArrayOutputStream();
-            transformer.transform(new DOMSource(document), new StreamResult(out));
-            return out.toByteArray();
-        } catch (TransformerException e) {
-            throw new IOException("SVG nach dem CSS nicht schreibbar: " + e.getMessage(), e);
-        }
-    }
-
-    private static String name(Element element) {
-        return element.getLocalName() != null ? element.getLocalName() : element.getTagName();
-    }
-
-    /** Regeln aus dem CSS, nach Gewicht sortiert (spaetere gewinnen). */
-    static List<Rule> rules(String text) {
-        String css = COMMENT.matcher(text).replaceAll(" ");
-        List<Rule> rules = new ArrayList<>();
-        int i = 0;
-        int n = css.length();
-        while (i < n) {
-            while (i < n && (Character.isWhitespace(css.charAt(i)) || css.charAt(i) == ';' || css.charAt(i) == '}')) {
-                i++;
-            }
-            if (i >= n) {
-                break;
-            }
-            int open = css.indexOf('{', i);
-            if (css.charAt(i) == '@') {
-                int semi = css.indexOf(';', i);
-                if (semi >= 0 && (open < 0 || semi < open)) {
-                    i = semi + 1;
-                } else {
-                    i = open < 0 ? n : close(css, open) + 1;
-                }
-                continue;
-            }
-            if (open < 0) {
-                break;
-            }
-            int end = close(css, open);
-            String prelude = css.substring(i, open).trim();
-            List<String[]> declarations = declarations(css.substring(open + 1, Math.min(end, n)));
-            i = end + 1;
-            if (declarations.isEmpty()) {
-                continue;
-            }
-            for (String selector : prelude.split(",")) {
-                Rule rule = Rule.of(selector.trim(), declarations, rules.size());
-                if (rule != null) {
-                    rules.add(rule);
-                }
-            }
-        }
-        Collections.sort(rules, Comparator.comparingInt((Rule r) -> r.weight).thenComparingInt(r -> r.order));
-        return rules;
-    }
-
-    /** Index der schliessenden Klammer zu der bei {@code open}, verschachtelt; Ende des Textes, wenn sie fehlt. */
-    private static int close(String css, int open) {
-        int depth = 0;
-        for (int i = open; i < css.length(); i++) {
-            char c = css.charAt(i);
-            if (c == '{') {
-                depth++;
-            } else if (c == '}' && --depth == 0) {
-                return i;
-            }
-        }
-        return css.length();
-    }
-
-    /** Name, Wert und "!" fuer !important. */
-    static List<String[]> declarations(String body) {
-        List<String[]> list = new ArrayList<>();
-        for (String part : split(body)) {
-            int colon = part.indexOf(':');
-            if (colon <= 0) {
-                continue;
-            }
-            String name = part.substring(0, colon).trim().toLowerCase(Locale.ROOT);
-            String value = part.substring(colon + 1).trim();
-            Matcher important = IMPORTANT.matcher(value);
-            boolean strong = important.find();
-            if (strong) {
-                value = value.substring(0, important.start()).trim();
-            }
-            if (!name.isEmpty() && !value.isEmpty()) {
-                list.add(new String[] {name, value, strong ? "!" : ""});
-            }
-        }
-        return list;
-    }
-
-    /** Teilt an Semikolons, aber nicht in Klammern oder Anfuehrungszeichen. */
-    private static List<String> split(String body) {
-        List<String> parts = new ArrayList<>();
-        int depth = 0;
-        char quote = 0;
-        int start = 0;
-        for (int i = 0; i < body.length(); i++) {
-            char c = body.charAt(i);
-            if (quote != 0) {
-                if (c == quote) {
-                    quote = 0;
-                }
-            } else if (c == '"' || c == '\'') {
-                quote = c;
-            } else if (c == '(') {
-                depth++;
-            } else if (c == ')') {
-                depth = Math.max(0, depth - 1);
-            } else if (c == ';' && depth == 0) {
-                parts.add(body.substring(start, i));
-                start = i + 1;
-            }
-        }
-        parts.add(body.substring(start));
-        return parts;
-    }
-
-    private static void apply(Document document, List<Rule> rules) {
-        NodeList all = document.getElementsByTagNameNS("*", "*");
-        for (int i = 0; i < all.getLength(); i++) {
-            Element element = (Element) all.item(i);
-            String type = name(element);
-            String id = element.getAttribute("id");
-            Set<String> classes = new HashSet<>(Arrays.asList(element.getAttribute("class").trim().split("\\s+")));
-            StringBuilder normal = new StringBuilder();
-            StringBuilder strong = new StringBuilder();
-            for (Rule rule : rules) {
-                if (rule.matches(type, id, classes)) {
-                    for (String[] d : rule.declarations) {
-                        (d[2].isEmpty() ? normal : strong).append(d[0]).append(':').append(d[1]).append(';');
-                    }
-                }
-            }
-            if (normal.length() == 0 && strong.length() == 0) {
-                continue;
-            }
-            // spaeter gewinnt: Stylesheet, dann style am Element, dann !important
-            String inline = element.getAttribute("style").trim();
-            element.setAttribute("style", normal + inline + (inline.isEmpty() || inline.endsWith(";") ? "" : ";")
-                    + strong);
-        }
-    }
-
-    /** Eine Regel mit einem einfachen Selektor (Typ, Klassen, id). */
-    static final class Rule {
-        final String type;
-        final String id;
-        final List<String> classes;
-        final List<String[]> declarations;
-        final int weight;
-        final int order;
-
-        private Rule(String type, String id, List<String> classes, List<String[]> declarations, int order) {
-            this.type = type;
-            this.id = id;
-            this.classes = classes;
-            this.declarations = declarations;
-            this.weight = (id != null ? 10000 : 0) + classes.size() * 100 + (type != null ? 1 : 0);
-            this.order = order;
-        }
-
-        /** {@code null} fuer Selektoren, die milifi nicht kennt (Kombinatoren, Pseudoklassen, Attribute). */
-        static Rule of(String selector, List<String[]> declarations, int order) {
-            if (selector.isEmpty()) {
-                return null;
-            }
-            Matcher m = COMPOUND.matcher(selector);
-            if (!m.matches()) {
-                return null;
-            }
-            String type = m.group(1) == null || m.group(1).equals("*") ? null : m.group(1);
-            String id = null;
-            List<String> classes = new ArrayList<>();
-            Matcher part = PART.matcher(m.group(2));
-            while (part.find()) {
-                if (part.group(1).equals("#")) {
-                    if (id != null && !id.equals(part.group(2))) {
-                        return null;
-                    }
-                    id = part.group(2);
-                } else {
-                    classes.add(part.group(2));
-                }
-            }
-            return new Rule(type, id, classes, declarations, order);
-        }
-
-        boolean matches(String elementType, String elementId, Set<String> elementClasses) {
-            return (type == null || type.equals(elementType)) && (id == null || id.equals(elementId))
-                    && elementClasses.containsAll(classes);
         }
     }
 }

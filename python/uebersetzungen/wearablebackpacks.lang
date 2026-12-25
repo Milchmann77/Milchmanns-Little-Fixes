@@ -5,3 +5,6 @@ config.wearablebackpacks.general.enableMachineInteraction=Maschinen-Interaktion 
 
 # en: Controls whether machines (such as hoppers) can interact with placed backpacks.
 config.wearablebackpacks.general.enableMachineInteraction.tooltip=Legt fest, ob Maschinen (etwa Trichter) mit abgestellten Rucksäcken arbeiten können.
+
+# en: Loot Table
+config.wearablebackpacks.entity.lootTable=Beutetabelle

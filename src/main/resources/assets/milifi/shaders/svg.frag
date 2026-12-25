@@ -7,7 +7,8 @@
 uniform sampler2D atlas;
 uniform sampler2D lightmap;
 uniform sampler2D shapes;   // RGBA32F: erst das Verzeichnis, dann die SVGs hintereinander
-uniform vec4 sheet;         // Atlas-Breite und -Hoehe in Texeln, Kante eines Felds im Verzeichnis, Felder je Zeile
+uniform vec4 sheet;         // Atlas-Breite und -Hoehe in Texeln, Kante eines Felds im Verzeichnis, Felder je Zeile;
+                            // bei einem Bild im Rahmen 1, 1, 2, 0: dann ist es immer das erste Feld
 uniform int rowBits;        // log2 der Texel je Zeile von shapes
 uniform int useLightmap;
 uniform int fogMode;        // 0 aus, 1 linear, 2 exp, 3 exp2

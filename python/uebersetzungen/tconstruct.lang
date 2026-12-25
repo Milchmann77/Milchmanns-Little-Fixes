@@ -167,3 +167,11 @@ material.string.prefix=Faden-%s
 
 # neu: Material vor dem Namen des Werkzeugs oder Teils ("Eisen-Hammer")
 material.vine.prefix=Ranken-%s
+
+# en: Molten Bronze
+# statt: Geschmolzenes Bronze
+fluid.tconstruct.bronze.name=Geschmolzene Bronze
+
+# en: §oThis side up!§r\nProjectiles have a 50% chance to break on impact.
+# statt: §oDiese Seite nach oben!§r\Projektile haben eine 50%-Wahrscheinlichkeit, beim Einschlag zu zerbrechen.
+modifier.breakable.desc=§oDiese Seite nach oben!§r\nProjektile zerbrechen beim Einschlag mit 50% Wahrscheinlichkeit.

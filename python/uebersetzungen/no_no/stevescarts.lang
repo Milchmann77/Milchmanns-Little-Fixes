@@ -356,3 +356,47 @@ stories.beginning.SC2:end=... men alt går ikke alltid som planlagt. Mens du ven
 
 # en: You are The Track Operator, your job is to make sure that the rails are set up properly. Click on the junctions to change their directions before pressing the Start button.
 stories.beginning.SC2:trackOperator=Du er skinneoperatøren, og jobben din er å sørge for at skinnene er riktig satt opp. Klikk på sporkryssene for å skifte retning på dem før du trykker på startknappen.
+
+# en: AND
+gui.SC2:operatorAnd=OG
+
+# en: NOT
+gui.SC2:operatorNot=IKKE
+
+# en: OR
+gui.SC2:operatorOr=ELLER
+
+# en: OUTPUT
+gui.SC2:operatorOutput=UT
+
+# en: Track removing
+gui.SC2:optionRemover=Sporfjerning
+
+# en: Hydrator
+item.SC2:hydrator.name=Vanner
+
+# en: Cakes: [%1] / [%2]
+modules.attachments.SC2:cakesLabel=Kaker: [%1] / [%2]
+
+# en: TRIP
+modules.attachments.SC2:controlSystemTripMeter=TUR
+
+# en: Experience
+modules.attachments.SC2:experienceTitle=Erfaring
+
+# en: Slices: [%1] / [%2]
+modules.attachments.SC2:slicesLabel=Stykker: [%1] / [%2]
+
+# en: Fuel: [%1]
+modules.engines.SC2:fuelLevel=Drivstoff: [%1]
+
+# en: Power: [%1]
+modules.engines.SC2:powerLevel=Strøm: [%1]
+
+# en: Is Power Observer[Red] active
+# statt: Er [Red] aktiv
+gui.SC2:statePowerRed=Er strømvakten [rød] aktiv
+
+# en: Experience level: [%1] / [%2]
+# statt: Experience nivå: [%1] / [%2]
+modules.attachments.SC2:experienceLevel=Erfaringsnivå: [%1] / [%2]

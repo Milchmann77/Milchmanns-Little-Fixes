@@ -11,3 +11,23 @@ key.refinedstorage.openWirelessFluidGrid=Drahtloses Flüssigkeitsraster öffnen
 
 # en: Open Wireless Grid
 key.refinedstorage.openWirelessGrid=Drahtloses Raster öffnen
+
+# en: Storing items
+# statt: Items Speichern
+advancements.refinedstorage:storing_items=Items speichern
+
+# en: Viewing items
+# statt: Items Betrachten
+advancements.refinedstorage:viewing_items=Items betrachten
+
+# en: Normal (autoselected)
+# statt: Normal (Autoselektiert)
+sidebutton.refinedstorage:grid.search_box_mode.1=Normal (automatisch ausgewählt)
+
+# en: Missing: %d
+# statt: Fehlt
+gui.refinedstorage:crafting_monitor.missing=Fehlt: %s
+
+# en: Processing: %d
+# statt: Verarbeitung
+gui.refinedstorage:crafting_monitor.processing=Verarbeitung: %s

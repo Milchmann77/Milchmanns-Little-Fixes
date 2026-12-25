@@ -122,3 +122,7 @@ message.voicechat.onboarding.voice.description=Slå på mikrofontesten, og pass 
 
 # en: How listening to other players should work when using freecam mods.\nCAMERA: You will hear the voice chat around your camera. Whether you will still be able to hear the voice chat when the camera is far away from your character depends on the voice chat broadcast range of the server.\nPLAYER: You will hear the voice chat around your character no matter where your camera is.
 cloth_config.voicechat.config.freecam_mode.description=Hvordan du hører andre spillere når du bruker frikameramodder.\nCAMERA: Du hører talechatten rundt kameraet. Om du fortsatt hører talechatten når kameraet er langt unna figuren din, avhenger av tjenerens rekkevidde for talechat.\nPLAYER: Du hører talechatten rundt figuren din uansett hvor kameraet er.
+
+# en: Got a response in %s ms
+# statt: Got a response in %sms
+message.voicechat.ping_received=Fikk svar etter %s ms

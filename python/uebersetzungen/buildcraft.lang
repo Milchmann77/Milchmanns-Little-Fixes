@@ -836,3 +836,21 @@ tile.programmingTableBlock.tip=Roboter kommen nicht für 1.12.2, dieser Tisch is
 
 # en: Robots aren't coming to 1.12.2, so this is useless :(
 tile.zonePlannerBlock.tip=Roboter kommen nicht für 1.12.2, das hier ist also nutzlos :(
+
+# en: AND
+gate.logic.and=UND
+
+# en: OR
+gate.logic.or=ODER
+
+# en: - %s : Changelog
+command.buildcraft.buildcraft.changelog.desc=- %s : Änderungen
+
+# en: Networking
+config.network=Netzwerk
+
+# en: Loop
+gate.action.machine.loop=Schleife
+
+# en: Redstone Level %d
+gate.trigger.redstone.input.level=Redstone-Stärke %d

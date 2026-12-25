@@ -23,13 +23,14 @@ import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 /**
- * Die Grafikkarten-Seite der echten Vektoren: eine Textur mit den Daten aller SVGs ({@link SvgVectorData}) und das
- * Shader-Programm, das sie zeichnet (assets/milifi/shaders/svg.vert und svg.frag). Kennt Minecraft nicht;
- * {@link SvgVectors} sagt, wann was gezeichnet wird.
+ * Die Grafikkarten-Seite der echten Vektoren: eine Textur mit den Daten aller SVGs ({@link SvgVectorData}) - eine fuer
+ * den Block-Atlas ({@link SvgVectors}), eine je Bild in einem Bilderrahmen ({@link FramePictures}) - und das eine
+ * Shader-Programm, das sie zeichnet (assets/milifi/shaders/svg.vert und svg.frag). Kennt Minecraft nicht.
  * <p>
  * Die Datentextur faengt mit einem Verzeichnis an: Der Atlas ist in Felder geteilt, so gross, dass jede SVG aus ganzen
  * Feldern besteht; je Feld eine Zahl, vier je Texel - wo die Daten der SVG anfangen, 0 = dort liegt keine. Danach kommen
- * die SVGs hintereinander.
+ * die SVGs hintereinander. Ein Bild im Rahmen fuellt seine Textur allein: ein Feld, und der Ort in der SVG ist der in
+ * der Textur.
  * <p>
  * Das Programm ersetzt, solange es an ist, Minecrafts Zeichnen ohne Shader ganz und rechnet darum auch Licht, Lichtkarte
  * und Nebel genauso; welche davon gerade an sind, fragt {@link #begin} OpenGL.
@@ -66,19 +67,24 @@ final class SvgVectorShader {
     }
 
     private int texture;
-    private int program;
-    private boolean broken;
-    private boolean fogDistance;
+    /** Atlas-Breite und -Hoehe, Kante eines Felds, Felder je Zeile (0 = ein einziges Bild). */
+    private float[] sheet;
 
-    private int uLighting;
-    private int uColorMaterial;
-    private int uLight0;
-    private int uLight1;
-    private int uFogRadial;
-    private int uUseLightmap;
-    private int uFogMode;
+    private static int program;
+    private static boolean broken;
+    private static boolean fogDistance;
+
+    private static int uSheet;
+    private static int uLighting;
+    private static int uColorMaterial;
+    private static int uLight0;
+    private static int uLight1;
+    private static int uFogRadial;
+    private static int uUseLightmap;
+    private static int uFogMode;
     /** Zuletzt gesetzte Werte, damit nur Aenderungen zur Grafikkarte gehen. */
-    private final int[] last = new int[7];
+    private static final int[] LAST = new int[7];
+    private static float[] lastSheet;
 
     /** Kann diese Grafikkarte das? Texturen mit Kommazahlen und ganze Zahlen im Shader gibt es ab OpenGL 3.0. */
     static boolean supported() {
@@ -149,6 +155,36 @@ final class SvgVectorShader {
             data.put(start * 4 + 2, 1.0F / p.width);
             data.put(start * 4 + 3, 1.0F / p.height);
         }
+        store(data, ROW, rows);
+        sheet = new float[] {atlasWidth, atlasHeight, field, columns};
+        LOG.info("SVG-Vektoren: {} SVGs auf der Grafikkarte ({} KB)", taken.size(), rows * ROW * 16 / 1024);
+        return taken.size();
+    }
+
+    /** Dasselbe fuer eine SVG, die ihre Textur ganz ausfuellt. false = geht nicht, sie bleibt eine Textur. */
+    boolean upload(SvgVectorData shapes) {
+        delete();
+        int texels = 1 + shapes.texels();
+        if (texels > MAX_ROWS * ROW || !link()) {
+            return false;
+        }
+        int width = Math.min(texels, ROW);
+        int rows = (texels + ROW - 1) / ROW;
+        FloatBuffer data = BufferUtils.createFloatBuffer(width * rows * 4);
+        for (int i = 0; i < 4; i++) {
+            data.put(1.0F);
+        }
+        data.put(shapes.data);
+        data.put(4, 0.0F);
+        data.put(5, 0.0F);
+        data.put(6, 1.0F);
+        data.put(7, 1.0F);
+        store(data, width, rows);
+        sheet = new float[] {1.0F, 1.0F, 2.0F, 0.0F};
+        return true;
+    }
+
+    private void store(FloatBuffer data, int width, int rows) {
         data.clear();
         texture = GL11.glGenTextures();
         int bound = GL11.glGetInteger(GL11.GL_TEXTURE_BINDING_2D);
@@ -160,15 +196,8 @@ final class SvgVectorShader {
         GL11.glPixelStorei(GL11.GL_UNPACK_ROW_LENGTH, 0);
         GL11.glPixelStorei(GL11.GL_UNPACK_SKIP_ROWS, 0);
         GL11.glPixelStorei(GL11.GL_UNPACK_SKIP_PIXELS, 0);
-        GL11.glTexImage2D(GL11.GL_TEXTURE_2D, 0, GL30.GL_RGBA32F, ROW, rows, 0, GL11.GL_RGBA, GL11.GL_FLOAT, data);
+        GL11.glTexImage2D(GL11.GL_TEXTURE_2D, 0, GL30.GL_RGBA32F, width, rows, 0, GL11.GL_RGBA, GL11.GL_FLOAT, data);
         GL11.glBindTexture(GL11.GL_TEXTURE_2D, bound);
-
-        int current = GL11.glGetInteger(GL20.GL_CURRENT_PROGRAM);
-        GL20.glUseProgram(program);
-        GL20.glUniform4f(uniform("sheet"), atlasWidth, atlasHeight, field, columns);
-        GL20.glUseProgram(current);
-        LOG.info("SVG-Vektoren: {} SVGs auf der Grafikkarte ({} KB)", taken.size(), rows * ROW * 16 / 1024);
-        return taken.size();
     }
 
     private static int gcd(int a, int b) {
@@ -216,6 +245,10 @@ final class SvgVectorShader {
             return false;
         }
         GL20.glUseProgram(program);
+        if (lastSheet != sheet) {
+            lastSheet = sheet;
+            GL20.glUniform4f(uSheet, sheet[0], sheet[1], sheet[2], sheet[3]);
+        }
         boolean lighting = GL11.glIsEnabled(GL11.GL_LIGHTING);
         set(0, uLighting, lighting ? 1 : 0);
         if (lighting) {
@@ -239,9 +272,9 @@ final class SvgVectorShader {
         GL20.glUseProgram(0);
     }
 
-    private void set(int slot, int uniform, int value) {
-        if (last[slot] != value) {
-            last[slot] = value;
+    private static void set(int slot, int uniform, int value) {
+        if (LAST[slot] != value) {
+            LAST[slot] = value;
             GL20.glUniform1i(uniform, value);
         }
     }
@@ -250,9 +283,9 @@ final class SvgVectorShader {
     // Programm
     // ------------------------------------------------------------------
 
-    private boolean link() {
-        if (program != 0) {
-            return true;
+    private static boolean link() {
+        if (program != 0 || broken) {
+            return program != 0;
         }
         int vertex = 0;
         int fragment = 0;
@@ -276,6 +309,7 @@ final class SvgVectorShader {
             GL20.glUniform1i(uniform("lightmap"), 1);
             GL20.glUniform1i(uniform("shapes"), UNIT);
             GL20.glUniform1i(uniform("rowBits"), ROW_BITS);
+            uSheet = uniform("sheet");
             uLighting = uniform("lighting");
             uColorMaterial = uniform("colorMaterial");
             uLight0 = uniform("light0");
@@ -302,7 +336,7 @@ final class SvgVectorShader {
         }
     }
 
-    private int uniform(String name) {
+    private static int uniform(String name) {
         return GL20.glGetUniformLocation(program, name);
     }
 

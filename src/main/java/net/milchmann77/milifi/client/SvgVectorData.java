@@ -12,7 +12,9 @@ import java.awt.geom.PathIterator;
 import java.awt.geom.Point2D;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.IdentityHashMap;
 import java.util.List;
+import java.util.Map;
 
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
@@ -59,6 +61,21 @@ final class SvgVectorData {
     private static final int MAX_EDGES_PER_CELL = 400;
     /** So viele Kanten je belegter Zelle sind im Schnitt recht; sonst wird das Raster feiner. */
     private static final double WANTED_EDGES = 7.0;
+    private static final int[] GRIDS = {8, 16, 32};
+    private static final double[] MARGINS = {0.035, 0.03, 0.02};
+    /** In Bilderrahmen haengen auch Karten und Plaene, viele Bloecke gross: mehr Kanten, feinere Raster. */
+    private static final int PICTURE_EDGES = 250000;
+    private static final int[] PICTURE_GRIDS = {8, 16, 32, 64, 128, 256};
+    private static final double[] PICTURE_MARGINS = {0.035, 0.03, 0.02, 0.01, 0.005, 0.0025};
+    /** 16 MB im Grafikspeicher. */
+    private static final int PICTURE_TEXELS = 1 << 20;
+    /** So viele Texel muss der Shader fuer einen Bildpunkt hoechstens lesen. */
+    private static final int PICTURE_TEXELS_PER_CELL = 1000;
+    /** Recht sind im Schnitt aller Zellen und in der vollsten so viele; sonst wird das Raster feiner, ... */
+    private static final double WANTED_TEXELS = 8.0;
+    private static final int WANTED_MOST = 150;
+    /** ... solange das wenigstens eines von beiden auf diesen Teil drueckt. */
+    private static final double WORTHWHILE = 0.85;
     static final int HEADER = 2;
     static final int RAMP = 256;
 
@@ -70,7 +87,10 @@ final class SvgVectorData {
     final float[] data;
     final int grid;
     final double margin;
-    /** Umriss alles Sichtbaren (0 bis 1 von oben links), geschlossene Zuege: aussen herum und Loecher andersherum. */
+    /**
+     * Umriss alles Sichtbaren (0 bis 1 von oben links), geschlossene Zuege: aussen herum und Loecher andersherum. Nur
+     * fuer Items; bei Bilderrahmen leer.
+     */
     final List<double[]> outline;
 
     private SvgVectorData(float[] data, int grid, double margin, List<double[]> outline) {
@@ -91,12 +111,39 @@ final class SvgVectorData {
      */
     static SvgVectorData build(byte[] svg, int size) throws Exception {
         SvgRecorder recorder = new SvgRecorder();
-        SvgRenderer.read(svg).draw(recorder, size, size);
+        SvgRenderer.read(svg).record(recorder, size, size);
         return build(recorder.fills, size);
     }
 
+    /**
+     * Die Vektordaten eines ganzen Bildes fuer Bilderrahmen ({@link FramePictures}) in jedem Seitenverhaeltnis: Auch
+     * hier laufen die Koordinaten in beiden Richtungen von 0 bis 1.
+     */
+    static SvgVectorData picture(SvgRenderer.Drawing drawing, int width, int height) throws Exception {
+        SvgRecorder recorder = new SvgRecorder();
+        drawing.record(recorder, width, height);
+        SvgVectorData data = build(recorder.fills, width, height, true);
+        if (data.texels() > PICTURE_TEXELS) {
+            throw new UnsupportedOperationException("zu viele Formen (" + data.texels() / 65536 + " MB)");
+        }
+        return data;
+    }
+
     static SvgVectorData build(List<SvgRecorder.Fill> fills, int size) {
-        AffineTransform unit = AffineTransform.getScaleInstance(1.0 / size, 1.0 / size);
+        return build(fills, size, size, false);
+    }
+
+    private static SvgVectorData build(List<SvgRecorder.Fill> fills, int width, int height, boolean picture) {
+        try {
+            return data(fills, width, height, picture);
+        } catch (InternalError e) {
+            throw new IllegalStateException("Java verrechnet sich an einer der Formen", e);
+        }
+    }
+
+    private static SvgVectorData data(List<SvgRecorder.Fill> fills, int width, int height, boolean picture) {
+        AffineTransform unit = AffineTransform.getScaleInstance(1.0 / width, 1.0 / height);
+        int limit = picture ? PICTURE_EDGES : MAX_EDGES;
         List<Layer> layers = new ArrayList<Layer>();
         Area visible = new Area();
         int edges = 0;
@@ -106,35 +153,42 @@ final class SvgVectorData {
             for (List<double[]> loop : layer.loops) {
                 edges += loop.size();
             }
-            if (edges > MAX_EDGES) {
-                throw new UnsupportedOperationException("zu viele Kanten (mehr als " + MAX_EDGES + ")");
+            if (edges > limit) {
+                throw new UnsupportedOperationException("zu viele Kanten (mehr als " + limit + ")");
             }
             paint(layer, fill, unit);
             if (layer.alpha <= 0.0F || layer.loops.isEmpty()) {
                 continue;
             }
             layers.add(layer);
-            if (layer.alpha > 0.1F) {
+            if (layer.alpha > 0.1F && !picture) {
                 visible.add(fill.shape);
             }
         }
         Cells best = null;
-        int[] grids = {8, 16, 32};
-        double[] margins = {0.035, 0.03, 0.02};
+        int[] grids = picture ? PICTURE_GRIDS : GRIDS;
+        double[] margins = picture ? PICTURE_MARGINS : MARGINS;
         for (int i = 0; i < grids.length; i++) {
             Cells cells = new Cells(grids[i], margins[i]);
             for (int l = 0; l < layers.size(); l++) {
                 cells.split(layers.get(l), layers.get(l).loops, 0, grids[i], 0, grids[i]);
             }
+            if (picture && best != null && !cells.better(best)) {
+                break;
+            }
             best = cells;
-            if (cells.average() <= WANTED_EDGES) {
+            if (picture ? cells.mean() <= WANTED_TEXELS && cells.heaviest() <= WANTED_MOST
+                    : cells.average() <= WANTED_EDGES) {
                 break;
             }
         }
         if (best.most() > MAX_EDGES_PER_CELL) {
             throw new UnsupportedOperationException("zu viele Kanten auf einem Fleck (" + best.most() + ")");
         }
-        visible.intersect(new Area(new java.awt.geom.Rectangle2D.Double(0, 0, size, size)));
+        if (picture && best.heaviest() > PICTURE_TEXELS_PER_CELL) {
+            throw new UnsupportedOperationException("zu viele Formen auf einem Fleck (" + best.heaviest() + ")");
+        }
+        visible.intersect(new Area(new java.awt.geom.Rectangle2D.Double(0, 0, width, height)));
         return new SvgVectorData(best.pack(), best.grid, best.margin, loops(visible, unit, OUTLINE_FLATNESS));
     }
 
@@ -562,10 +616,40 @@ final class SvgVectorData {
             return used == 0 ? 0.0 : (double) edges / used;
         }
 
+        /** Texel, die der Shader im Schnitt aller Zellen lesen muss. */
+        double mean() {
+            long texels = 0;
+            for (List<Piece> cell : cells) {
+                for (Piece piece : cell) {
+                    texels += piece.texels();
+                }
+            }
+            return (double) texels / cells.size();
+        }
+
+        /** Lohnt sich dieses Raster gegenueber dem groeberen? Es darf auch nicht zu viel Speicher brauchen. */
+        boolean better(Cells coarser) {
+            return mean() * cells.size() + cells.size() <= PICTURE_TEXELS && (mean() <= coarser.mean() * WORTHWHILE
+                    || heaviest() <= coarser.heaviest() * WORTHWHILE);
+        }
+
         int most() {
             int most = 0;
             for (List<Piece> cell : cells) {
                 most = Math.max(most, count(cell));
+            }
+            return most;
+        }
+
+        /** Texel der Zelle, die am meisten hat. */
+        int heaviest() {
+            int most = 0;
+            for (List<Piece> cell : cells) {
+                int n = 0;
+                for (Piece piece : cell) {
+                    n += piece.texels();
+                }
+                most = Math.max(most, n);
             }
             return most;
         }
@@ -579,22 +663,21 @@ final class SvgVectorData {
         }
 
         float[] pack() {
-            List<Layer> gradients = new ArrayList<Layer>();
+            Map<Layer, Integer> gradients = new IdentityHashMap<Layer, Integer>();
             int texels = HEADER + grid * grid;
             for (List<Piece> cell : cells) {
                 for (Piece piece : cell) {
                     if (kind(cell) == CELL_LIST) {
                         texels += piece.texels();
                     }
-                    if (piece.layer.gradient != null && !gradients.contains(piece.layer)) {
-                        gradients.add(piece.layer);
+                    if (piece.layer.gradient != null) {
+                        gradients.put(piece.layer, null);
                     }
                 }
             }
-            int[] places = new int[gradients.size()];
-            for (int i = 0; i < places.length; i++) {
-                places[i] = texels;
-                texels += gradients.get(i).gradient.length / 4;
+            for (Map.Entry<Layer, Integer> entry : gradients.entrySet()) {
+                entry.setValue(Integer.valueOf(texels));
+                texels += entry.getKey().gradient.length / 4;
             }
             float[] out = new float[texels * 4];
             out[4] = grid;
@@ -613,7 +696,7 @@ final class SvgVectorData {
                     out[t + 1] = cell.size();
                     for (Piece piece : cell) {
                         boolean gradient = piece.layer.gradient != null;
-                        out[at * 4] = gradient ? places[gradients.indexOf(piece.layer)] : piece.layer.color;
+                        out[at * 4] = gradient ? gradients.get(piece.layer).intValue() : piece.layer.color;
                         out[at * 4 + 1] = piece.layer.alpha;
                         out[at * 4 + 2] = piece.lines.size();
                         out[at * 4 + 3] = piece.arcs.size() * 2 + (gradient ? 1 : 0);
@@ -627,9 +710,9 @@ final class SvgVectorData {
                     }
                 }
             }
-            for (int i = 0; i < places.length; i++) {
-                float[] g = gradients.get(i).gradient;
-                System.arraycopy(g, 0, out, places[i] * 4, g.length);
+            for (Map.Entry<Layer, Integer> entry : gradients.entrySet()) {
+                float[] g = entry.getKey().gradient;
+                System.arraycopy(g, 0, out, entry.getValue().intValue() * 4, g.length);
             }
             return out;
         }

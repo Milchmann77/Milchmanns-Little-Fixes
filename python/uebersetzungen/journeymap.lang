@@ -527,3 +527,62 @@ jm.waypoint.show_death_point_label_on_map.tooltip=Blendet die Beschriftung des T
 
 # en: Set the teleport command for your server. Create the custom command for your server with these keys. Player Name:{name} - Waypoint Coordinates:{x} {y} {z} - Target Dimension:{dim}.
 jm.waypoint.teleport_command.tooltip=Lege den Teleportbefehl deines Servers fest. Baue ihn aus diesen Platzhaltern: Spielername:{name} - Koordinaten des Wegpunkts:{x} {y} {z} - Zieldimension:{dim}.
+
+# en: Wall of Fame
+jm.common.splash_walloffame=Ruhmeshalle
+
+# en: Auto-Map
+jm.common.automap_dialog=Auto-Mapping
+
+# en: Dimension %1$s
+jm.common.dimension=Dimension %1$s
+
+# en: Hot Keys...
+jm.common.hotkeys=Hotkeys...
+
+# en: Map Style...
+jm.common.map_style_button=Kartenstil...
+
+# en: Author: §b%1$s§f
+jm.common.ui_theme_author=Autor: §b%1$s§f
+
+# en: Web Map
+jm.config.category.webmap=Webkarte
+
+# en: Unlimited
+jm.feature.unlimited=Unbegrenzt
+
+# en: JourneyMap news RSS
+jm.webmap.rss_feed_text=RSS mit Neuigkeiten zu JourneyMap
+
+# en: Cache Mobs
+# statt: Mobs suchen
+jm.advanced.cache_mobs=Mobs zwischenspeichern
+
+# en: Map Style Options
+# statt: Map Style Optionen
+jm.common.map_style_title=Kartenstil-Optionen
+
+# en: Fullscreen Map Hot Keys
+# statt: Fullscreen-Map Hot Keys
+jm.fullscreen.hotkeys_title=Hotkeys der Fullscreen-Map
+
+# en: Minimap Hot Keys
+# statt: MiniMap Hot Keys
+jm.minimap.hotkeys_title=MiniMap Hotkeys
+
+# en: Map Opacity
+# statt: Map Dunkelheit
+jm.minimap.terrain_alpha=Deckkraft der Karte
+
+# en: Configure the appearance of MiniMap Preset 1. (Switch between presets in-game using the '%1$s' key)
+# statt: Konfiguriere das Aussehen von MiniMap Standard 1. (Wechseln zwischen den Standards erfolgt durch die '\'-Taste)
+jm.config.category.minimap.tooltip=Konfiguriere das Aussehen von MiniMap Standard 1. (Wechseln zwischen den Standards erfolgt durch die Taste '%1$s')
+
+# en: Configure the appearance of MiniMap Preset 2. (Switch between presets in-game using the '%1$s' key)
+# statt: Konfiguriere das Aussehen von MiniMap Standard 2. (Wechseln zwischen den Standards erfolgt durch die '\'-Taste)
+jm.config.category.minimap2.tooltip=Konfiguriere das Aussehen von MiniMap Standard 2. (Wechseln zwischen den Standards erfolgt durch die Taste '%1$s')
+
+# en: The font scale used for compass point labels
+# statt: Die Schriftgröße, die für die Himmelsrichtungen verwendet wird The font scale used for compass point labels
+jm.minimap.compass_font_scale.tooltip=Die Schriftgröße, die für die Himmelsrichtungen verwendet wird

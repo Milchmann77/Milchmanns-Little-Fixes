@@ -212,3 +212,59 @@ tooltip.SaturatingCondenser=Ein Block, der den Dampf aus einer Industrieturbine 
 
 # en: A portable machine that uses seismic vibrations to provide information on differing layers of the world.
 tooltip.mekanism.SeismicReader=Eine tragbare Maschine, die mit seismischen Schwingungen zeigt, welche Schichten unter dir liegen.
+
+# en: Out
+gui.out=Aus
+
+# en: off
+mekanism.tooltip.disassembler.off=aus
+
+# en: High
+control.high=Hoch
+
+# en: Low
+control.low=Niedrig
+
+# en: Key
+gui.key=Eintrag
+
+# en: Teleport
+gui.teleport=Teleportieren
+
+# en: Links > 2
+gui.teleporter.exceeds=Verbindungen > 2
+
+# en: Fungi
+infuse.fungi=Pilze
+
+# en: fast
+mekanism.tooltip.disassembler.fast=schnell
+
+# en: slow
+mekanism.tooltip.disassembler.slow=langsam
+
+# en: vein
+mekanism.tooltip.disassembler.vein=Ader
+
+# en: Tile
+tooltip.tile=Block
+
+# en: No key.
+# statt: Kein Key.
+gui.dictionary.noKey=Kein Eintrag.
+
+# en: Cycles between all connected inventories when sending items.
+# statt: Round-Robin
+mekanism.gui.logisticalSorter.roundRobin.tooltip=Verteilt Items reihum auf alle verbundenen Inventare.
+
+# en: extended vein mining
+# statt: Erweitertes vein mining
+mekanism.tooltip.disassembler.extended_vein=erweiterter Aderabbau
+
+# en: Key(s) found
+# statt: Key(s) gefunden
+tooltip.keysFound=Eintrag/Einträge gefunden
+
+# en: No key
+# statt: Kein key
+tooltip.noKey=Kein Eintrag

@@ -383,3 +383,39 @@ oc:tooltip.Wrench=Halb Schraubendreher, halb Schraubenschlüssel: Dieses Werkzeu
 
 # en: This upgrade can push and pull. It allows moving blocks, similar to a sticky piston. It does §lnot§7 pull entities, however.
 oc:tooltip.upgradestickypiston=Dieses Upgrade kann schieben und ziehen. Es bewegt Blöcke ähnlich wie ein klebriger Kolben. Wesen zieht es aber §lnicht§7.
+
+# en: Keep calm and nuke it from orbit.
+achievement.oc.drone.desc=Ruhe bewahren und aus dem Orbit einäschern.
+
+# en: The way it's meant to be... uh... rendered. Yeah. That.
+# statt: The way it's meant to be... äh... rendered. Ja. So ungefähr.
+achievement.oc.graphicsCard.desc=So, wie es gemeint ist ... äh ... gerendert zu werden. Ja. Das.
+
+# en: Got the Moves
+achievement.oc.motionSensor=Hat den Dreh raus
+
+# en: Congratulations, you're Doin' It Right.
+achievement.oc.ram.desc=Glückwunsch, du machst es richtig.
+
+# en: Like Steve Swagger.
+achievement.oc.motionSensor.desc=Wie Steve Swagger.
+
+# en: False
+nei.options.inventory.oredict.false=Aus
+
+# en: True
+nei.options.inventory.oredict.true=An
+
+# en: Managed
+oc:gui.Drive.Managed=Verwaltet
+
+# en: Unmanaged
+oc:gui.Drive.Unmanaged=Unverwaltet
+
+# en: Mode: Managed
+# statt: Modus: Managed
+oc:tooltip.diskmodemanaged=Modus: Verwaltet
+
+# en: Mode: Unmanaged
+# statt: Modus: Unmanaged
+oc:tooltip.diskmodeunmanaged=Modus: Unverwaltet

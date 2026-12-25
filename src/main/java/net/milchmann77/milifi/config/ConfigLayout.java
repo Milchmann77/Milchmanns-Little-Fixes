@@ -286,7 +286,8 @@ public final class ConfigLayout {
             sec("quarryplus", "minecraft:diamond_pickaxe",
                 e("chunkDestroyerMinesAll", "minecraft:diamond_pickaxe")),
             sec("picture_frames", "minecraft:painting",
-                e("frameBlocks", "minecraft:painting"),
+                e("frameSvg", "minecraft:painting"),
+                e("frameBlocks", "minecraft:item_frame"),
                 e("frameUrlKeys", "minecraft:name_tag"),
                 e("frameSearchRadius", "minecraft:compass"))),
 

@@ -311,3 +311,11 @@ tile.icbmclassic:launcherframe.name=Startplattform-Stützgestell
 
 # en: Launcher Screen
 tile.icbmclassic:launcherscreen.name=Abschuss-Steuerpult
+
+# en: Explosive Cart
+# statt: Explosive Lore
+bombcart.icbmclassic:condensed.name=Sprengstofflore
+
+# en: Acc: %1$sm
+# statt: Ungenauigkeit: %p Blöcke
+gui.launcherscreen.inaccuracy=Abweichung: %1$sm

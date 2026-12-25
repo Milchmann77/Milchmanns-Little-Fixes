@@ -152,6 +152,10 @@ import net.minecraftforge.fml.relauncher.IFMLLoadingPlugin;
  *   SvgVectorTransformer   Texturen, die als SVG vorliegen, zeichnet die Grafikkarte auf Bloecken und Items aus ihren
  *                          Formen statt aus Pixeln (client/SvgVectors)
  *   PlaceNameTransformer   OpenStreetCraft: Ortsnamen ohne Fragezeichen, dafuer aus einer anderen Sprache
+ *   LittleFramesTransformer  Bilderrahmen von LittleFrames zeigen auch SVG-Dateien und Bilder, die als Base64 oder
+ *                          Text in der Adresse stecken (client/FramePictures, util/FrameAddress)
+ *   PlotSizeTransformer    ForgeEssentials: Grundstuecke ab 2,1 km3 kosten ihren richtigen Preis - FE rechnet die
+ *                          Groesse mit int, sie lief ueber, und riesige Grundstuecke waren umsonst (compat/PlotSize)
  *
  * SortingIndex ueber 1000: Erst danach tragen Minecrafts Methoden ihre
  * SRG-Namen (func_...), nach denen der ItemIdTransformer sucht.
@@ -235,7 +239,9 @@ public class MilifiLoadingPlugin implements IFMLLoadingPlugin {
                 "net.milchmann77.milifi.core.MekanismVoiceTransformer",
                 "net.milchmann77.milifi.core.WorldLoadTransformer",
                 "net.milchmann77.milifi.core.SvgVectorTransformer",
-                "net.milchmann77.milifi.core.PlaceNameTransformer"};
+                "net.milchmann77.milifi.core.PlaceNameTransformer",
+                "net.milchmann77.milifi.core.LittleFramesTransformer",
+                "net.milchmann77.milifi.core.PlotSizeTransformer"};
     }
 
     @Override

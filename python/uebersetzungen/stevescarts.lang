@@ -77,3 +77,55 @@ stories.beginning.SC2:mapEditor=Karteneditor
 
 # en: This module will accumulate small amount of water when it rains
 info.SC2:openExtraMessage=Dieses Modul sammelt bei Regen kleine Mengen Wasser
+
+# en: AND
+gui.SC2:operatorAnd=UND
+
+# en: NOT
+gui.SC2:operatorNot=NICHT
+
+# en: OR
+gui.SC2:operatorOr=ODER
+
+# en: High Scores
+arcade.SC2:creeperHighScores=Highscores
+
+# en: High Score: [%1]
+arcade.SC2:highScore=Highscore: [%1]
+
+# en: Score: [%1]
+arcade.SC2:score=Punkte: [%1]
+
+# en: Track Operator
+arcade.SC2:trackOperator=Weichensteller
+
+# en: OUTPUT
+gui.SC2:operatorOutput=AUSGANG
+
+# en: Redstone Input
+gui.SC2:operatorRedstone=Redstone-Eingang
+
+# en: Track removing
+gui.SC2:optionRemover=Schienen entfernen
+
+# en: Side: [%1]
+gui.SC2:sideToolTip=Seite: [%1]
+
+# en: Reset trip-meter
+modules.attachments.SC2:controlSystemReset=Tageszähler zurücksetzen
+
+# en: Create Level
+# statt: Erstellt Level
+arcade.SC2:buttonCreateLevel=Level erstellen
+
+# en: Edit Level
+# statt: Bearbeitet Level
+arcade.SC2:buttonEditLevel=Level bearbeiten
+
+# en: Start Level
+# statt: Startet Level
+arcade.SC2:buttonStartLevel=Level starten
+
+# en: [%1:Tool|Tools] or [%1:Shooter|Shooters]
+# statt: [%1:Werkzeug|Werkzeuge] or [%1:Kanone|Kanonen]
+info.SC2:moduleGroupToolShooter=[%1:Werkzeug|Werkzeuge] oder [%1:Kanone|Kanonen]

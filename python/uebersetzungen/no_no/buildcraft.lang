@@ -1070,3 +1070,1086 @@ command.buildcraft.buildcraft.deop.help=Tar operatørrettigheter fra den falske 
 
 # en: Gives OP rights to the BC FakePlayer (acts in the name of quarries, robots, etc.)
 command.buildcraft.buildcraft.op.help=Gir operatørrettigheter til den falske BC-spilleren (som handler for steinbrudd, roboter osv.)
+
+# en: A lot of crafting
+achievement.aLotOfCraftingAchievement=Mengder av fremstilling
+
+# en: Craft an auto workbench
+achievement.aLotOfCraftingAchievement.desc=Lag et autoarbeidsbord
+
+# en: Craft an architect table
+achievement.architectAchievement.desc=Lag et arkitektbord
+
+# en: Ideas live on
+achievement.blueprintLibraryAchievement=Ideer lever videre
+
+# en: Craft an electronic library
+achievement.blueprintLibraryAchievement.desc=Lag et elektronisk bibliotek
+
+# en: I've got better things to do
+achievement.builderAchievement=Jeg har bedre ting å gjøre
+
+# en: Upgrade a gold gear to a diamond gear
+achievement.diamondGearAchievement.desc=Oppgrader et gulltannhjul til et diamanttannhjul
+
+# en: The start of something big
+achievement.engineAchievement1=Begynnelsen på noe stort
+
+# en: Craft a redstone engine
+achievement.engineAchievement1.desc=Lag en redstonemotor
+
+# en: Craft a stirling engine
+achievement.engineAchievement2.desc=Lag en stirlingmotor
+
+# en: Craft a combustion engine
+achievement.engineAchievement3.desc=Lag en forbrenningsmotor
+
+# en: Make a filler
+achievement.fasterFillingAchievement.desc=Lag en fyller
+
+# en: No, it isn't made of honey
+achievement.goldGearAchievement=Nei, det er ikke laget av honning
+
+# en: Upgrade an iron gear to a gold gear
+achievement.goldGearAchievement.desc=Oppgrader et jerntannhjul til et gulltannhjul
+
+# en: Is it stainless?
+achievement.ironGearAchievement=Er det rustfritt?
+
+# en: Upgrade a stone gear to an iron gear
+achievement.ironGearAchievement.desc=Oppgrader et steintannhjul til et jerntannhjul
+
+# en: Refine and redefine
+achievement.refineAndRedefineAchievement=Raffiner og redefiner
+
+# en: Make a refinery
+achievement.refineAndRedefineAchievement.desc=Lag et raffineri
+
+# en: Hard as a rock
+achievement.stoneGearAchievement=Hard som stein
+
+# en: Upgrade a wooden gear to a stone gear
+achievement.stoneGearAchievement.desc=Oppgrader et tretannhjul til et steintannhjul
+
+# en: Make a mining well
+achievement.straightDownAchievement.desc=Lag en gruvebrønn
+
+# en: Time for some logic
+achievement.timeForSomeLogicAchievement=Tid for litt logikk
+
+# en: Craft an assembly table
+achievement.timeForSomeLogicAchievement.desc=Lag et samlebord
+
+# en: A bit rough around the edges
+achievement.woodenGearAchievement=Litt ru i kantene
+
+# en: Craft a wooden gear
+achievement.woodenGearAchievement.desc=Lag et tretannhjul
+
+# en: Just hit it!
+achievement.wrenchAchievement=Bare slå på det!
+
+# en: Make a wrench
+achievement.wrenchAchievement.desc=Lag en skiftenøkkel
+
+# en: Type '/buildcraft version' if you want to see it again
+bc_update.again=Skriv '/buildcraft version' hvis du vil se den igjen
+
+# en: §cDownload from http://www.mod-buildcraft.com/download
+bc_update.download=§cLast ned fra http://www.mod-buildcraft.com/download
+
+# en: §cNew version of BuildCraft available: %s for Minecraft %s
+bc_update.new_version=§cNy versjon av BuildCraft er tilgjengelig: %s for Minecraft %s
+
+# en: This message only displays once
+bc_update.once=Denne meldingen vises bare én gang
+
+# en: Moves items between inventories
+buildcraft.boardRobotCarrier.desc=Flytter gjenstander mellom lagre
+
+# en: Delivers items upon request
+buildcraft.boardRobotDelivery.desc=Leverer gjenstander på forespørsel
+
+# en: Moves fluids between tanks
+buildcraft.boardRobotFluidCarrier.desc=Flytter væsker mellom tanker
+
+# en: Picks up items
+buildcraft.boardRobotPicker.desc=Plukker opp gjenstander
+
+# en: Pumps out liquids
+buildcraft.boardRobotPump.desc=Pumper ut væsker
+
+# en: Copied gate information to copier.
+chat.gateCopier.gateCopied=Kopierte portinformasjonen til portkopiereren.
+
+# en: Pasted copied data to gate.
+chat.gateCopier.gatePasted=Limte inn de kopierte dataene i porten.
+
+# en: No gate found on this side!
+chat.gateCopier.noGate=Fant ingen port på denne siden!
+
+# en: No gate information stored!
+chat.gateCopier.noInformation=Ingen portinformasjon er lagret!
+
+# en: §6Warning: Target has less action parameters!
+chat.gateCopier.warning.actionParameters=§6Advarsel: Målet har færre handlingsparametere!
+
+# en: §6Warning: Gate triggers/actions might be missing!
+chat.gateCopier.warning.load=§6Advarsel: Porten kan mangle utløsere/handlinger!
+
+# en: §6Warning: Target has different logic type!
+chat.gateCopier.warning.logic=§6Advarsel: Målet har en annen logikktype!
+
+# en: §6Warning: Target has less slots!
+chat.gateCopier.warning.slots=§6Advarsel: Målet har færre plasser!
+
+# en: §6Warning: Target has less trigger parameters!
+chat.gateCopier.warning.triggerParameters=§6Advarsel: Målet har færre utløserparametere!
+
+# en: Very Low
+chat.pipe.power.iron.level.20=Svært lav
+
+# en: Switched to %s limit
+chat.pipe.power.iron.mode.numberless=Byttet til grensen %s
+
+# en: BuildCraft %s for Minecraft %s (Latest: %s).
+command.buildcraft.version=BuildCraft %s for Minecraft %s (nyeste: %s).
+
+# en: Maximum relative mining depth
+config.general.miningDepth=Største relative gravedybde
+
+# en: One-time use
+config.general.quarry.oneTimeUse=Engangsbruk
+
+# en: Client synchronization factor (ticks)
+config.network.longUpdateFactor=Faktor for klientsynkronisering (tikk)
+
+# en: Packet sending factor (ticks)
+config.network.updateFactor=Faktor for sending av pakker (tikk)
+
+# en: Oil well generation rate
+config.worldgen.oilWellGenerationRate=Hyppighet av oljebrønner
+
+# en: Off
+gate.action.machine.off=Av
+
+# en: On
+gate.action.machine.on=På
+
+# en: Input Only
+gate.action.pipe.valve.input_only=Bare inn
+
+# en: Output Only
+gate.action.pipe.valve.output_only=Bare ut
+
+# en: Load/Unload in Area
+gate.action.robot.load_unload_area=Last/avlast i området
+
+# en: Wake Up
+gate.action.robot.wakeup=Våkn opp
+
+# en: Drop Items In Pipe
+gate.action.station.drop_items_in_pipe=Slipp gjenstander i rør
+
+# en: AND
+gate.logic.and=OG
+
+# en: OR
+gate.logic.or=ELLER
+
+# en: Gate Side Only
+gate.parameter.redstone.gateSideOnly=Bare på portens side
+
+# en: Has Work
+gate.trigger.machine.scheduled=Har arbeid
+
+# en: %s Pipe Signal On
+gate.trigger.pipe.wire.active=Rørsignal (%s) på
+
+# en: %s Pipe Signal Off
+gate.trigger.pipe.wire.inactive=Rørsignal (%s) av
+
+# en: Redstone Signal On
+gate.trigger.redstone.input.active=Redstone-signal på
+
+# en: Redstone Signal Off
+gate.trigger.redstone.input.inactive=Redstone-signal av
+
+# en: -Click to Craft-
+gui.clickcraft=-Klikk for å lage-
+
+# en: Extraction is blocked if one element in filter is missing
+gui.pipes.emerald.blocking.tip=Uttaket stanser hvis ett element i filteret mangler
+
+# en: Extraction continues with the next element in filter if one element is missing
+gui.pipes.emerald.nonblocking.tip=Mangler ett element, fortsetter uttaket med neste element i filteret
+
+# en: by
+item.blueprint.author=av
+
+# en: Creative Only
+item.blueprint.creative_only=Bare i kreativ modus
+
+# en: No Building
+item.blueprint.no_build=Ingen bygging
+
+# en: Use only for testing! Leaks secrets.
+item.debugger.warning=Bare til testing! Røper hemmeligheter.
+
+# en: Excavate: On
+tile.architect.excavate=Grav ut: På
+
+# en: Excavate: Off
+tile.architect.noexcavate=Grav ut: Av
+
+# en: Rotate: Off
+tile.architect.norotate=Roter: Av
+
+# en: Rotate: On
+tile.architect.rotate=Roter: På
+
+# en: Creative allows all blocks - Creative Mode only!
+tile.architect.tooltip.allowCreative.1=Kreativ tillater alle blokker – bare i kreativ modus!
+
+# en: Survival ignores all unsupported blocks
+tile.architect.tooltip.allowCreative.2=Overlevelse ser bort fra alle blokker som ikke støttes
+
+# en: Only connects to other pipes
+tip.PipeFluidsSandstone=Kobler seg bare til andre rør
+
+# en: Round-robin extraction pipe
+tip.PipeItemsEmerald=Uttaksrør på rundgang
+
+# en: Gate controlled extraction pipe
+tip.PipeItemsEmzuli=Portstyrt uttaksrør
+
+# en: Speeds up items
+tip.PipeItemsGold=Får fart på gjenstander
+
+# en: Sucks up items
+tip.PipeItemsObsidian=Suger opp gjenstander
+
+# en: Only connects to other pipes
+tip.PipeItemsSandstone=Kobler seg bare til andre rør
+
+# en: Only connects to other pipes
+tip.PipePowerSandstone=Kobler seg bare til andre rør
+
+# en: Red, Blue, Green, Yellow
+tip.gate.wires.diamond=Rød, blå, grønn, gul
+
+# en: Red, Blue, Green, Yellow
+tip.gate.wires.emerald=Rød, blå, grønn, gul
+
+# en: GUI accepts any fluid containers
+tip.shift.PipeFluidsDiamond=Grensesnittet godtar alle væskebeholdere
+
+# en: GUI accepts any fluid container
+tip.shift.PipeFluidsEmerald=Grensesnittet godtar alle væskebeholdere
+
+# en: Prioritizes machines and chests\nover neighbouring pipes.
+tip.shift.PipeItemsClay=Foretrekker maskiner og kister\nfremfor naborør.
+
+# en: Sneak-click to change color
+tip.shift.PipeItemsDaizuli=Snik og klikk for å endre farge
+
+# en: Set extraction preset filters in GUI\nA preset can paint extracted items\nSwitch extraction presets via gates
+tip.shift.PipeItemsEmzuli=Still inn filtrene for uttaksforvalg i grensesnittet\nEt forvalg kan farge gjenstandene som tas ut\nBytt uttaksforvalg med porter
+
+# en: Sneak-click to change color
+tip.shift.PipeItemsLapis=Snik og klikk for å endre farge
+
+# en: Power with an engine\nMore power - greater distance
+tip.shift.PipeItemsObsidian=Drives av en motor\nMer strøm – større rekkevidde
+
+# en: Architecture
+achievement.architectAchievement=Arkitektur
+
+# en: Building reference
+achievement.blueprintAchievement=Byggereferanse
+
+# en: Craft a blueprint
+achievement.blueprintAchievement.desc=Lag en blåkopi
+
+# en: Craft a builder
+achievement.builderAchievement.desc=Lag en bygger
+
+# en: Chunk destroyer
+achievement.chunkDestroyerAchievement=Verdensbitknuser
+
+# en: Craft a quarry
+achievement.chunkDestroyerAchievement.desc=Lag et steinbrudd
+
+# en: Shiny!
+achievement.diamondGearAchievement=Skinnende!
+
+# en: High efficiency
+achievement.engineAchievement2=Høy virkningsgrad
+
+# en: Powerhouse
+achievement.engineAchievement3=Kraftstasjon
+
+# en: Faster filling
+achievement.fasterFillingAchievement=Raskere fylling
+
+# en: Straight down
+achievement.straightDownAchievement=Rett ned
+
+# en: Basis
+achievement.templateAchievement=Grunnlag
+
+# en: Craft a template
+achievement.templateAchievement.desc=Lag en mal
+
+# en: Tingly laser
+achievement.tinglyLaserAchievement=Kriblende laser
+
+# en: Craft a laser
+achievement.tinglyLaserAchievement.desc=Lag en laser
+
+# en: Bomber
+buildcraft.boardRobotBomber=Bombemann
+
+# en: Bombs locations
+buildcraft.boardRobotBomber.desc=Bomber steder
+
+# en: Builder
+buildcraft.boardRobotBuilder=Bygger
+
+# en: Builds structures
+buildcraft.boardRobotBuilder.desc=Bygger strukturer
+
+# en: Butcher
+buildcraft.boardRobotButcher=Slakter
+
+# en: Fights animals
+buildcraft.boardRobotButcher.desc=Slåss mot dyr
+
+# en: Carrier
+buildcraft.boardRobotCarrier=Bærer
+
+# en: Crafter
+buildcraft.boardRobotCrafter=Håndverker
+
+# en: Crafts items
+buildcraft.boardRobotCrafter.desc=Lager gjenstander
+
+# en: Delivery
+buildcraft.boardRobotDelivery=Levering
+
+# en: Farmer
+buildcraft.boardRobotFarmer=Bonde
+
+# en: Harvester
+buildcraft.boardRobotHarvester=Høster
+
+# en: Harvests mature crops
+buildcraft.boardRobotHarvester.desc=Høster modne avlinger
+
+# en: Knight
+buildcraft.boardRobotKnight=Ridder
+
+# en: Fights mobs
+buildcraft.boardRobotKnight.desc=Slåss mot monstre
+
+# en: Leaf Cutter
+buildcraft.boardRobotLeaveCutter=Løvkutter
+
+# en: Cuts leaves
+buildcraft.boardRobotLeaveCutter.desc=Klipper løv
+
+# en: Lumberjack
+buildcraft.boardRobotLumberjack=Tømmerhugger
+
+# en: Breaks logs
+buildcraft.boardRobotLumberjack.desc=Hugger trestammer
+
+# en: Miner
+buildcraft.boardRobotMiner=Gruvearbeider
+
+# en: Mines ores
+buildcraft.boardRobotMiner.desc=Graver ut malm
+
+# en: Picker
+buildcraft.boardRobotPicker=Plukker
+
+# en: Planter
+buildcraft.boardRobotPlanter=Sår
+
+# en: Plants crops
+buildcraft.boardRobotPlanter.desc=Planter avlinger
+
+# en: Pump
+buildcraft.boardRobotPump=Pumpe
+
+# en: Shovelman
+buildcraft.boardRobotShovelman=Spadearbeider
+
+# en: Shovels area
+buildcraft.boardRobotShovelman.desc=Spar opp et område
+
+# en: Stripes
+buildcraft.boardRobotStripes=Striper
+
+# en: Uhh... Stripes!
+buildcraft.boardRobotStripes.desc=Øh … striper!
+
+# en: Gate information cleared.
+chat.gateCopier.clear=Portinformasjonen er slettet.
+
+# en: Medium
+chat.pipe.power.iron.level.160=Middels
+
+# en: Low
+chat.pipe.power.iron.level.40=Lav
+
+# en: Medium-Low
+chat.pipe.power.iron.level.80=Middels lav
+
+# en: Light Blue
+color.light.blue=Lyseblå
+
+# en: Light Gray
+color.light.gray=Lysegrå
+
+# en: Blueprints
+config.blueprints=Blåkopier
+
+# en: Client directory
+config.blueprints.clientDatabaseDirectory=Mappe for klienten
+
+# en: Excluded blocks
+config.blueprints.excludedBlocks=Utelatte blokker
+
+# en: Excluded mods
+config.blueprints.excludedMods=Utelatte mods
+
+# en: BuildCraft Configuration
+config.buildcraft=Innstillinger for BuildCraft
+
+# en: Display
+config.display=Visning
+
+# en: Colorblind mode
+config.display.colorBlindMode=Fargeblindmodus
+
+# en: Hide fluid numbers
+config.display.hideFluidValues=Skjul væsketall
+
+# en: Hide power numbers
+config.display.hidePowerValues=Skjul strømtall
+
+# en: General
+config.general=Generelt
+
+# en: Engines explode
+config.general.canEnginesExplode=Motorer eksploderer
+
+# en: Item lifespan (seconds)
+config.general.itemLifespan=Levetid for gjenstander (sekunder)
+
+# en: Burning oil
+config.general.oilCanBurn=Brennende olje
+
+# en: Dense oil
+config.general.oilIsDense=Tykk olje
+
+# en: Pipes
+config.general.pipes=Rør
+
+# en: Pump dimension control
+config.general.pumpDimensionControl=Dimensjonsstyring for pumper
+
+# en: Pumps consume water
+config.general.pumpsConsumeWater=Pumper bruker opp vann
+
+# en: Quarry Options
+config.general.quarry=Innstillinger for steinbrudd
+
+# en: Automatic chunk loading
+config.general.quarry.doChunkLoading=Automatisk lasting av verdensbiter
+
+# en: Check for updates
+config.general.updateCheck=Se etter oppdateringer
+
+# en: Networking
+config.network=Nettverk
+
+# en: Power Usage
+config.power=Strømforbruk
+
+# en: Chipset cost multiplier
+config.power.chipsetCostMultiplier=Prisfaktor for brikkesett
+
+# en: Mining usage multiplier
+config.power.miningUsageMultiplier=Forbruksfaktor for graving
+
+# en: World Generation
+config.worldgen=Verdensgenerering
+
+# en: Enable
+config.worldgen.enable=Slå på
+
+# en: Spawn oil springs
+config.worldgen.spawnOilSprings=Lag oljekilder
+
+# en: Bottom
+direction.down=Bunn
+
+# en: East
+direction.east=Øst
+
+# en: North
+direction.north=Nord
+
+# en: South
+direction.south=Sør
+
+# en: Top
+direction.up=Topp
+
+# en: West
+direction.west=Vest
+
+# en: Box
+fillerpattern.box=Boks
+
+# en: Clear
+fillerpattern.clear=Rydd
+
+# en: Fill
+fillerpattern.fill=Fyll
+
+# en: Flatten
+fillerpattern.flatten=Jevn ut
+
+# en: Frame
+fillerpattern.frame=Ramme
+
+# en: Horizon
+fillerpattern.horizon=Horisont
+
+# en: Pyramid
+fillerpattern.pyramid=Pyramide
+
+# en: Stairs
+fillerpattern.stairs=Trapp
+
+# en: %s Extraction Preset
+gate.action.extraction=Uttaksforvalg %s
+
+# en: Loop
+gate.action.machine.loop=Sløyfe
+
+# en: Paint Items %s
+gate.action.pipe.item.color=Farg gjenstander %s
+
+# en: Closed
+gate.action.pipe.valve.closed=Lukket
+
+# en: Open
+gate.action.pipe.valve.open=Åpen
+
+# en: %s Pipe Signal
+gate.action.pipe.wire=Rørsignal (%s)
+
+# en: Redstone Signal
+gate.action.redstone.signal=Redstone-signal
+
+# en: Filter Tool
+gate.action.robot.filter_tool=Filtrer verktøy
+
+# en: Goto Station
+gate.action.robot.goto_station=Gå til stasjon
+
+# en: Work in Area
+gate.action.robot.work_in_area=Arbeid i området
+
+# en: Accept Fluids
+gate.action.station.accept_fluids=Godta væsker
+
+# en: Accept Items
+gate.action.station.accept_items=Godta gjenstander
+
+# en: Allow Craft
+gate.action.station.allow_craft=Tillat fremstilling
+
+# en: Forbid Robot
+gate.action.station.forbid_robot=Forby robot
+
+# en: Force Robot
+gate.action.station.force_robot=Tving robot
+
+# en: Provide Fluids
+gate.action.station.povide_fluids=Tilby væsker
+
+# en: Provide Items
+gate.action.station.provide_items=Tilby gjenstander
+
+# en: Request Items
+gate.action.station.request_items=Be om gjenstander
+
+# en: Gold
+gate.material.gold=Gull
+
+# en: Iron
+gate.material.iron=Jern
+
+# en: %s %s Gate
+gate.name=%s %s-port
+
+# en: Basic Gate
+gate.name.basic=Enkel port
+
+# en: Engine Blue
+gate.trigger.engine.blue=Motor blå
+
+# en: Engine Green
+gate.trigger.engine.green=Motor grønn
+
+# en: Engine Overheat
+gate.trigger.engine.overheat=Motor overopphetet
+
+# en: Engine Red
+gate.trigger.engine.red=Motor rød
+
+# en: Engine Yellow
+gate.trigger.engine.yellow=Motor gul
+
+# en: Fluid in Tank
+gate.trigger.fluid.contains=Væske i tanken
+
+# en: Tank Empty
+gate.trigger.fluid.empty=Tank tom
+
+# en: Tank Full
+gate.trigger.fluid.full=Tank full
+
+# en: Space for Fluid
+gate.trigger.fluid.space=Plass til væske
+
+# en: Contains < %d%%
+gate.trigger.fluidlevel.below=Inneholder < %d%%
+
+# en: Items in Inventory
+gate.trigger.inventory.contains=Gjenstander i lageret
+
+# en: Inventory Empty
+gate.trigger.inventory.empty=Lager tomt
+
+# en: Inventory Full
+gate.trigger.inventory.full=Lager fullt
+
+# en: Space in Inventory
+gate.trigger.inventory.space=Plass i lageret
+
+# en: Contains < %d%%
+gate.trigger.inventorylevel.below=Inneholder < %d%%
+
+# en: Bright
+gate.trigger.light.bright=Lyst
+
+# en: Dark
+gate.trigger.light.dark=Mørkt
+
+# en: Work Done
+gate.trigger.machine.done=Arbeid ferdig
+
+# en: Power Traversing
+gate.trigger.pipe.containsEnergy=Strøm passerer
+
+# en: Fluid Traversing
+gate.trigger.pipe.containsFluids=Væske passerer
+
+# en: Items Traversing
+gate.trigger.pipe.containsItems=Gjenstander passerer
+
+# en: Pipe Empty
+gate.trigger.pipe.empty=Rør tomt
+
+# en: Power Requested
+gate.trigger.pipe.requestsEnergy=Strøm etterspurt
+
+# en: Power Overloaded
+gate.trigger.pipe.tooMuchEnergy=Strøm overbelastet
+
+# en: Redstone Level %d
+gate.trigger.redstone.input.level=Redstone-nivå %d
+
+# en: Robot In Station
+gate.trigger.robot.in.station=Robot på stasjonen
+
+# en: Station Linked
+gate.trigger.robot.linked=Stasjon koblet
+
+# en: Station Reserved
+gate.trigger.robot.reserved=Stasjon reservert
+
+# en: Sleep
+gate.trigger.robot.sleep=Sov
+
+# en: Night
+gate.trigger.time.0=Natt
+
+# en: Afternoon
+gate.trigger.time.12=Ettermiddag
+
+# en: Evening
+gate.trigger.time.18=Kveld
+
+# en: Morning
+gate.trigger.time.6=Morgen
+
+# en: %s Sec Timer
+gate.trigger.timer=Tidsur på %s s
+
+# en: Fluid Tanks
+gui.building.fluids=Væsketanker
+
+# en: Blocking
+gui.pipes.emerald.blocking=Blokkerende
+
+# en: Non Blocking
+gui.pipes.emerald.nonblocking=Ikke-blokkerende
+
+# en: Filters
+gui.pipes.emerald.title=Filtre
+
+# en: Don't Paint Items
+gui.pipes.emzuli.nopaint=Ikke farg gjenstander
+
+# en: Paint Items %s
+gui.pipes.emzuli.paint=Farg gjenstander %s
+
+# en: Extraction Presets
+gui.pipes.emzuli.title=Uttaksforvalg
+
+# en: Hollow
+item.Facade.state_hollow=Hul
+
+# en: Phased Facade
+item.FacadePhased.name=Fasefasade
+
+# en: Default: %s
+item.FacadePhased.state_default=Standard: %s
+
+# en: Transparent
+item.FacadePhased.state_transparent=Gjennomsiktig
+
+# en: Lens
+item.Lens.name=Linse
+
+# en: Diamond Fluid Pipe
+item.PipeFluidsDiamond.name=Vanntett Diamantrør
+
+# en: Quartz Fluid Pipe
+item.PipeFluidsQuartz.name=Vanntett Kvartsrør
+
+# en: Clay Transport Pipe
+item.PipeItemsClay.name=Leire-Transportrør
+
+# en: Daizuli Transport Pipe
+item.PipeItemsDaizuli.name=Daizuli-Transportrør
+
+# en: Emzuli Transport Pipe
+item.PipeItemsEmzuli.name=Emzuli-Transportrør
+
+# en: Lazuli Transport Pipe
+item.PipeItemsLapis.name=Lapis-Transportrør
+
+# en: Quartz Transport Pipe
+item.PipeItemsQuartz.name=Kvarts-Transportrør
+
+# en: Pipe Plug
+item.PipePlug.name=Rørplugg
+
+# en: Cobblestone Kinesis Pipe
+item.PipePowerCobblestone.name=Strømførende Brosteinrør
+
+# en: Diamond Kinesis Pipe
+item.PipePowerDiamond.name=Strømførende Diamantrør
+
+# en: Emerald Kinesis Pipe
+item.PipePowerEmerald.name=Strømførende Smaragdrør
+
+# en: Iron Kinesis Pipe
+item.PipePowerIron.name=Strømførende Jernrør
+
+# en: Quartz Kinesis Pipe
+item.PipePowerQuartz.name=Strømførende Kvartsrør
+
+# en: Sandstone Kinesis Pipe
+item.PipePowerSandstone.name=Strømførende Sandsteinrør
+
+# en: Docking Station
+item.PipeRobotStation.name=Dokkingstasjon
+
+# en: Blank
+item.blueprint.blank=Tom
+
+# en: Incomplete
+item.blueprint.incomplete=Ufullstendig
+
+# en: Debugger
+item.debugger.name=Feilsøker
+
+# en: Gate Copier
+item.gateCopier.name=Portkopierer
+
+# en: List
+item.list.name=Liste
+
+# en: Map Location
+item.mapLocation.name=Kartposisjon
+
+# en: Package
+item.package.name=Pakke
+
+# en: Paintbrush
+item.paintbrush.name=Malerpensel
+
+# en: Redstone Crystal
+item.redstoneCrystal.name=Redstonekrystall
+
+# en: Redstone Board
+item.redstone_board.name=Redstonekort
+
+# en: Redstone Comp Chipset
+item.redstone_comp_chipset.name=Komparatorbrikkesett
+
+# en: Diamond Chipset
+item.redstone_diamond_chipset.name=Diamantbrikkesett
+
+# en: Emerald Chipset
+item.redstone_emerald_chipset.name=Smaragdbrikkesett
+
+# en: Golden Chipset
+item.redstone_gold_chipset.name=Gullbrikkesett
+
+# en: Iron Chipset
+item.redstone_iron_chipset.name=Jernbrikkesett
+
+# en: Pulsating Chipset
+item.redstone_pulsating_chipset.name=Pulserende brikkesett
+
+# en: Quartz Chipset
+item.redstone_quartz_chipset.name=Kvartsbrikkesett
+
+# en: Redstone Chipset
+item.redstone_red_chipset.name=Redstonebrikkesett
+
+# en: Tablet
+item.tablet.name=Nettbrett
+
+# en: BuildCraft Robots
+itemGroup.buildcraft.boards=BuildCraft-roboter
+
+# en: BuildCraft Facades
+itemGroup.buildcraft.facades=BuildCraft-fasader
+
+# en: BuildCraft Pipes
+itemGroup.buildcraft.pipes=BuildCraft-rør
+
+# en: Mode: Creative
+tile.architect.allowCreative=Modus: Kreativ
+
+# en: Mode: Survival
+tile.architect.noallowCreative=Modus: Overlevelse
+
+# en: Advanced Crafting Table
+tile.assemblyWorkbenchBlock.name=Avansert arbeidsbenk
+
+# en: Oil
+tile.blockOil.name=Olje
+
+# en: Charging Table
+tile.chargingTableBlock.name=Ladebord
+
+# en: Construction Mark
+tile.constructionMarkerBlock.name=Konstruksjonsmerke
+
+# en: Creative Engine
+tile.engineCreative.name=Kreativ motor
+
+# en: Filtered Buffer
+tile.filteredBufferBlock.name=Filtrert buffer
+
+# en: Flood Gate
+tile.floodGateBlock.name=Sluseport
+
+# en: Integration Table
+tile.integrationTableBlock.name=Integrasjonsbord
+
+# en: Recipe Packager
+tile.packagerBlock.name=Oppskriftspakker
+
+# en: Programming Table
+tile.programmingTableBlock.name=Programmeringsbord
+
+# en: Requester
+tile.requester.name=Bestiller
+
+# en: Oil Spring
+tile.spring.oil.name=Oljekilde
+
+# en: Water Spring
+tile.spring.water.name=Vannkilde
+
+# en: Stamping Table
+tile.stampingTableBlock.name=Stansebord
+
+# en: Sorts fluids
+tip.PipeFluidsDiamond=Sorterer væsker
+
+# en: Extraction pipe
+tip.PipeFluidsEmerald=Uttaksrør
+
+# en: Valve pipe
+tip.PipeFluidsIron=Ventilrør
+
+# en: Destroys fluids
+tip.PipeFluidsVoid=Ødelegger væsker
+
+# en: Extraction pipe
+tip.PipeFluidsWood=Uttaksrør
+
+# en: Insertion pipe
+tip.PipeItemsClay=Innleggingsrør
+
+# en: Routes painted items
+tip.PipeItemsDaizuli=Leder fargede gjenstander
+
+# en: Sorts items
+tip.PipeItemsDiamond=Sorterer gjenstander
+
+# en: Routes items
+tip.PipeItemsIron=Leder gjenstander
+
+# en: Paints items
+tip.PipeItemsLapis=Farger gjenstander
+
+# en: Destroys items
+tip.PipeItemsVoid=Ødelegger gjenstander
+
+# en: Extraction pipe
+tip.PipeItemsWood=Uttaksrør
+
+# en: Power Input Pipe
+tip.PipePowerEmerald=Rør for strøminntak
+
+# en: Power Input Pipe
+tip.PipePowerWood=Rør for strøminntak
+
+# en: Support pipe
+tip.PipeStructureCobblestone=Støtterør
+
+# en: §9§oInstalled Expansions:
+tip.gate.expansions=§9§oInstallerte utvidelser:
+
+# en: §9§oCompatible Wires:
+tip.gate.wires=§9§oKompatible ledninger:
+
+# en: Red, Blue, Green
+tip.gate.wires.gold=Rød, blå, grønn
+
+# en: Red, Blue
+tip.gate.wires.iron=Rød, blå
+
+# en: Red, Blue, Green
+tip.gate.wires.quartz=Rød, blå, grønn
+
+# en: Red
+tip.gate.wires.redstone=Rød
+
+# en: Add
+tip.tool.add=Legg til
+
+# en: Fullscreen
+tip.tool.fullscreen=Fullskjerm
+
+# en: Remove
+tip.tool.remove=Fjern
+
+# en: Hoes dirt
+# statt: Farms animals
+buildcraft.boardRobotFarmer.desc=Hakker jord
+
+# en: Very High
+# statt: Full Capacity
+chat.pipe.power.iron.level.1280=Svært høy
+
+# en: Medium-High
+# statt: High
+chat.pipe.power.iron.level.320=Middels høy
+
+# en: High
+# statt: Very High
+chat.pipe.power.iron.level.640=Høy
+
+# en: Switched to %d MJ/t limit
+# statt: Switched to %d RF/t limit
+chat.pipe.power.iron.mode=Byttet til grensen %s MJ/t
+
+# en: Power Pulsar
+# statt: Energy Pulsar
+gate.action.pulsar.constant=Energipulsator
+
+# en: Single Power Pulse
+# statt: Single Energy Pulse
+gate.action.pulsar.single=Enkelt energipuls
+
+# en: Request Needed Items
+# statt: Provide Computed Items
+gate.action.station.provide_machine_request=Be om gjenstander som trengs
+
+# en: Power < 25%
+# statt: Energy < 25%
+gate.trigger.machine.energyStored.below25=Energi < 25%
+
+# en: Power < 50%
+# statt: Energy < 50%
+gate.trigger.machine.energyStored.below50=Energi < 50%
+
+# en: Power < 75%
+# statt: Energy < 75%
+gate.trigger.machine.energyStored.below75=Energi < 75%
+
+# en: High Power Stored
+# statt: High Energy Stored
+gate.trigger.machine.energyStored.high=Mye energi lagret
+
+# en: Low Power Stored
+# statt: Low Energy Stored
+gate.trigger.machine.energyStored.low=Lite energi lagret
+
+# en: Required
+# statt: Energy Required
+gui.assemblyCurrentRequired=Kreves
+
+# en: Rate
+# statt: Energy Rate
+gui.assemblyRate=Fart
+
+# en: Accept Variations\n§7(Same Type)
+# statt: Accept Variations
+gui.list.metadata=Godta varianter\n§7(samme type)
+
+# en: Accept Equivalents\n§7(Same Material)
+# statt: Accept Equivalents
+gui.list.oredict=Godta tilsvarende\n§7(samme materiale)
+
+# en: Cobblestone Structure Pipe
+# statt: Brostienstrukturrør
+item.PipeStructureCobblestone.name=Brosteinstrukturrør
+
+# en: Wood Gear
+# statt: Tretannhjil
+item.woodenGearItem.name=Tretannhjul
+
+# en: Stirling Engine
+# statt: Steinmotor
+tile.engineStone.name=Stirlingmotor
+
+# en: Electronic Library
+# statt: Blåkopibiblotek
+tile.libraryBlock.name=Elektronisk bibliotek

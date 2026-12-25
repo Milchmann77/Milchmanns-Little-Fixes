@@ -815,3 +815,48 @@ for.jei.description.worktable=Verbesserte Werkbank mit eigenem Inventar. Merkt s
 
 # en: Place in crafting grid to get some resources back
 tile.for.greenhouse.deprecated2=Ins Fertigungsfeld legen, um einen Teil der Rohstoffe zurückzubekommen
+
+# en: Drone
+for.bees.grammar.drone.type=Drohne
+
+# en: Farming
+for.jei.farming.name=Landwirtschaft
+
+# en: Aggress.
+forestry.allele.effect.aggressive=Aggressiv
+
+# en: Increases output by 10 RF/t
+# statt: Erhöht Output um 20 RF/t
+for.circuit.electric.boost.1.description.1=Erhöht Output um 10 RF/t
+
+# en: Increases intake by 4 EU/t
+# statt: Erhöht Verbrauch um 7 EU/t
+for.circuit.electric.boost.1.description.2=Erhöht Verbrauch um 4 EU/t
+
+# en: Increases output by 20 RF/t
+# statt: Erhöht Output um 40 RF/t
+for.circuit.electric.boost.2.description.1=Erhöht Output um 20 RF/t
+
+# en: Increases intake by 7 EU/t
+# statt: Erhöht Verbrauch um 15 EU/t
+for.circuit.electric.boost.2.description.2=Erhöht Verbrauch um 7 EU/t
+
+# en: Reduces output by 5 RF/t
+# statt: Reduziert Output um 10 RF/t
+for.circuit.electric.choke.1.description.1=Reduziert Output um 5 RF/t
+
+# en: Reduces intake by 1 EU/t
+# statt: Reduziert Verbrauch um 2 EU/t
+for.circuit.electric.choke.1.description.2=Reduziert Verbrauch um 1 EU/t
+
+# en: Halves mutation rate, increases lifespan of individual queens by 500%% and reduces fertility by 20%%.
+# statt: Halbiert Mutationsrate, erhöht Lebensdauer von Königinnen um 500% und reduziert Fruchtbarkeit um 20%.
+for.beemode.hardcore.desc=Halbiert Mutationsrate, erhöht Lebensdauer von Königinnen um 500%% und reduziert Fruchtbarkeit um 20%%.
+
+# en: Cuts mutation rate to 20%%, increases lifespan tenfold and reduces fertility by 40%%.
+# statt: Reduziert Mutationsrate auf 20%, verzehnfacht Lebensdauer von Bienen und reduziert Fruchtbarkeit um 40%.
+for.beemode.insane.desc=Reduziert Mutationsrate auf 20%%, verzehnfacht Lebensdauer von Bienen und reduziert Fruchtbarkeit um 40%%.
+
+# en: %1$s was given a %2$s %3$s.
+# statt: %1$s wurde eine %2$se %3$ gegeben.
+for.chat.command.forestry.bee.give.given=%1$s hat eine %2$s %3$s bekommen.
