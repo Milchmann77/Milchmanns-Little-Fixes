@@ -74,3 +74,21 @@ tile.thermaldynamics.duct.itemEnergyFast.name=Energiegeladener Impuls-Itemdukt
 
 # en: Structuralduct
 tile.thermaldynamics.duct.structure.opaque.name=Strukturdukt
+
+# en: Place in a crafting grid to convert to a Stone Cover.
+info.thermaldynamics.info.invalidCover=Im Fertigungsfeld wird daraus eine Steinabdeckung.
+
+# en: Hold Shift and use either mouse button to fine tune quantities.
+tab.thermaldynamics.conChange=Halte Shift und benutze eine der Maustasten, um die Mengen fein einzustellen.
+
+# en: Control which items are allowed in the attached inventory.
+tab.thermaldynamics.filterItem.0=Legt fest, welche Gegenstände in das angeschlossene Inventar dürfen.
+
+# en: Pull items into the attached inventory from other inventories on this network.
+tab.thermaldynamics.retrieverItem.0=Holt Gegenstände aus anderen Inventaren dieses Netzwerks in das angeschlossene Inventar.
+
+# en: Use filter options to control which items are retrieved.
+tab.thermaldynamics.retrieverItem.1=Mit den Filtern legst du fest, welche Gegenstände geholt werden.
+
+# en: Use the filter options to control which items are extracted.
+tab.thermaldynamics.servoItem.1=Mit den Filtern legst du fest, welche Gegenstände entnommen werden.

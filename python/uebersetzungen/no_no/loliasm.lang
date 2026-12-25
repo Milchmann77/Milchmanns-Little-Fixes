@@ -1,0 +1,202 @@
+# loliasm (censoredasm5.28.jar)
+
+# en: Crash Options
+loliasm.crashes=Krasjvalg
+
+# en: Disable Return to Main Menu
+loliasm.crashes.disableReturnToMainMenu=Slå av retur til hovedmenyen
+
+# en: Error Notification Duration
+loliasm.crashes.errorNotificationDuration=Hvor lenge feilvarsler vises
+
+# en: The time in milliseconds to display error notifications for
+loliasm.crashes.errorNotificationDuration.tooltip=Tiden i millisekunder som feilvarsler vises for
+
+# en: Haste URL
+loliasm.crashes.hasteURL=Haste-URL
+
+# en: Crash
+loliasm.crashes.problemAction.crash=Krasj
+
+# en: Log
+loliasm.crashes.problemAction.log=Loggfør
+
+# en: Notification
+loliasm.crashes.problemAction.notification=Varsel
+
+# en: Warning Screen
+loliasm.crashes.problemAction.warningScreen=Advarselsskjerm
+
+# en: Replace Error Notifications
+loliasm.crashes.replaceErrorNotifications=Erstatt feilvarsler
+
+# en: Scheduled task exception action
+loliasm.crashes.scheduledTaskproblemAction=Handling ved unntak i planlagte oppgaver
+
+# en: What should happen when a scheduled task throws an exception
+loliasm.crashes.scheduledTaskproblemAction.tooltip=Hva som skal skje når en planlagt oppgave gir et unntak
+
+# en: Options on how crashes are handled
+loliasm.crashes.tooltip=Valg for hvordan krasj håndteres
+
+# en: [Error identifying, report to LoliASM]
+loliasm.crashscreen.identificationErrored=[Feil under identifisering, meld fra til LoliASM]
+
+# en: The following mod(s) have been identified as potential causes:
+loliasm.crashscreen.paragraph1.line1=Disse modene ser ut til å være mulige årsaker:
+
+# en: report has been generated with this name in your crash folder.
+loliasm.crashscreen.paragraph2.line2=rapport er laget med dette navnet i krasjmappen din.
+
+# en: encouraged to send this report to the mod's author to help
+loliasm.crashscreen.paragraph3.line2=sende denne rapporten til den som laget modden, så
+
+# en: them fix the issue. Since LoliASM is installed, you can keep
+loliasm.crashscreen.paragraph3.line3=problemet kan rettes. Siden LoliASM er installert, kan du
+
+# en: playing despite the crash.
+loliasm.crashscreen.paragraph3.line4=spille til tross for krasjet.
+
+# en: [Error saving report, see log]
+loliasm.crashscreen.reportSaveFailed=[Feil under lagring av rapporten, se loggen]
+
+# en: Minecraft ran into a problem and crashed.
+loliasm.crashscreen.summary=Minecraft støtte på et problem og krasjet.
+
+# en: Minecraft crashed!
+loliasm.crashscreen.title=Minecraft krasjet!
+
+# en: Unknown
+loliasm.crashscreen.unknownCause=Ukjent
+
+# en: Using client profiler
+loliasm.debug.switch_profiler.client=Bruker klientprofilering
+
+# en: F3 + S = Cycle client <-> integrated server profiler
+loliasm.debug.switch_profiler.help=F3 + S = Bytt mellom profilering av klient <-> integrert tjener
+
+# en: Using server profiler
+loliasm.debug.switch_profiler.server=Bruker tjenerprofilering
+
+# en: Enable/Disable Fixes
+loliasm.fixes=Slå rettinger av/på
+
+# en: Optimizations and vanilla bug fixes
+loliasm.fixes.bugFixes=Optimaliseringer og feilrettinger for vanlig Minecraft
+
+# en: Enable or disable small optimizations and vanilla bug fixes
+loliasm.fixes.bugFixes.tooltip=Slå små optimaliseringer og feilrettinger av eller på
+
+# en: Crash improvements
+loliasm.fixes.crashFixes=Forbedringer ved krasj
+
+# en: Mod support
+loliasm.fixes.modSupport=Støtte for mods
+
+# en: Profiler improvements
+loliasm.fixes.profiler=Forbedringer av profileringen
+
+# en: Texture optimizations
+loliasm.fixes.textureFixes=Teksturoptimaliseringer
+
+# en: Control which fixes are enabled and disabled.
+loliasm.fixes.tooltip=Bestem hvilke rettinger som er av og på.
+
+# en: Disabled by config
+loliasm.gui.disabledByConfig=Slått av i oppsettet
+
+# en: [Failed]
+loliasm.gui.failed=[Mislyktes]
+
+# en: Get link
+loliasm.gui.getLink=Hent lenke
+
+# en: Keep playing
+loliasm.gui.keepPlaying=Fortsett å spille
+
+# en: Restart Minecraft
+loliasm.gui.restart=Start Minecraft på nytt
+
+# en: encouraged to send this report to the mod's author to help
+loliasm.initerrorscreen.paragraph3.line2=sende denne rapporten til den som laget modden, så
+
+# en: them fix the issue. Unfortunately, it is not possible to keep
+loliasm.initerrorscreen.paragraph3.line3=problemet kan rettes. Dessverre er det ikke mulig å
+
+# en: loading Minecraft due to this error.
+loliasm.initerrorscreen.paragraph3.line4=fortsette å laste Minecraft på grunn av denne feilen.
+
+# en: An error during startup prevented Minecraft from starting
+loliasm.initerrorscreen.summary=En feil under oppstarten hindret Minecraft i å starte
+
+# en: Minecraft failed to start!
+loliasm.initerrorscreen.title=Minecraft kunne ikke starte!
+
+# en: Press Ctrl + I for more info
+loliasm.notification.description=Trykk Ctrl + I for mer info
+
+# en: %s ran into a problem!
+loliasm.notification.title.mod=%s støtte på et problem!
+
+# en: An unknown problem occured!
+loliasm.notification.title.unknown=Det oppsto et ukjent problem!
+
+# en: This did not cause a crash, but there will likely still be
+loliasm.warnscreen.paragraph1.line1=Dette førte ikke til et krasj, men det får trolig likevel
+
+# en: consequences such as world corruption or broken features.
+loliasm.warnscreen.paragraph1.line2=følger som ødelagte verdener eller funksjoner.
+
+# en: The following mod(s) have been identified as potential causes:
+loliasm.warnscreen.paragraph1.line3=Disse modene ser ut til å være mulige årsaker:
+
+# en: encouraged to send this report to the mod's author to help
+loliasm.warnscreen.paragraph3.line2=sende denne rapporten til den som laget modden, så
+
+# en: them fix the issue. You can keep playing, but be aware that
+loliasm.warnscreen.paragraph3.line3=problemet kan rettes. Du kan spille videre, men vær klar over at
+
+# en: you will likely encounter some problems later on. This warning
+loliasm.warnscreen.paragraph3.line4=du trolig møter problemer senere. Denne advarselen
+
+# en: can be disabled in Mods > LoliASM > Config > Crashes.
+loliasm.warnscreen.paragraph3.line5=kan slås av i Mods > LoliASM > Config > Crashes.
+
+# en: Minecraft ran into a problem.
+loliasm.warnscreen.summary=Minecraft støtte på et problem.
+
+# en: Potential problem found!
+loliasm.warnscreen.title=Mulig problem funnet!
+
+# en: The URL to the root of the haste instance to upload crash reports to, without a trailing slash.
+loliasm.crashes.hasteURL.tooltip=URL-en til haste-tjenesten der krasjrapporter lastes opp, uten skråstrek på slutten.
+
+# en: When several errors occur in a row, replace the notification rather than queuing more notifications
+loliasm.crashes.replaceErrorNotifications.tooltip=Når flere feil kommer på rad, erstattes varselet i stedet for at det stilles flere varsler i kø
+
+# en: Click any mod in the list to go to their website for support. A
+loliasm.crashscreen.paragraph2.line1=Klikk på en mod i listen for å gå til nettsiden og få hjelp. En
+
+# en: Click the "Get link" button to open it in your browser. You're
+loliasm.crashscreen.paragraph3.line1=Klikk på "Hent lenke" for å åpne den i nettleseren. Du bør gjerne
+
+# en: Enable or disable crash improvements (crash screen, mod identification, crash report formatting). Note that you can disable only the "Return to Main Menu" button from the "Crash Options config section".
+loliasm.fixes.crashFixes.tooltip=Slå forbedringer ved krasj av eller på (krasjskjerm, gjenkjenning av mods, formatering av krasjrapporter). Du kan slå av bare knappen "Retur til hovedmenyen" under "Krasjvalg".
+
+# en: Enable or disable support for other mods. Important: This will break some mods' animated textures. Don't disable this unless mod support is causing crashes.
+loliasm.fixes.modSupport.tooltip=Slå støtten for andre mods av eller på. Viktig: Dette ødelegger animerte teksturer i noen mods. Ikke slå det av med mindre støtten fører til krasj.
+
+# en: Enable or disable improvements to the profiler (Alt + F3 pie chart): Split entities and tile entities by mod, add F3 + S for server profiler pie chart
+loliasm.fixes.profiler.tooltip=Slå forbedringer av profileringen av eller på (sektordiagrammet med Alt + F3): deler entiteter og blokkentiteter etter mod, og F3 + S viser tjenerprofilering
+
+# en: Enable or disable texture optimizations. This is the feature that increases the game's FPS, so it's not recommended to disable this.
+loliasm.fixes.textureFixes.tooltip=Slå teksturoptimaliseringer av eller på. Det er denne funksjonen som øker bildefrekvensen, så den bør ikke slås av.
+
+# en: Click the "Get link" button to open it in your browser. You're
+loliasm.initerrorscreen.paragraph3.line1=Klikk på "Hent lenke" for å åpne den i nettleseren. Du bør gjerne
+
+# en: Click the "Get link" button to open it in your browser. You're
+loliasm.warnscreen.paragraph3.line1=Klikk på "Hent lenke" for å åpne den i nettleseren. Du bør gjerne
+
+# en: Disables the "Return to Main Menu" button on the crash screen, forcing the user to close the game after a crash. The crash screen will still show the suspected mods and offer to upload the crash report.
+loliasm.crashes.disableReturnToMainMenu.tooltip=Slår av knappen "Tilbake til hovedmenyen" på krasjskjermen, så brukeren må lukke spillet etter et krasj. Krasjskjermen viser fortsatt de mistenkte moddene og tilbyr å laste opp krasjrapporten.

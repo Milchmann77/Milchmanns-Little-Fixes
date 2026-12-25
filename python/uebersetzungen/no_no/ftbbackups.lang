@@ -1,0 +1,88 @@
+# ftbbackups (FTBBackups-1.1.0.1.jar)
+
+# en: /backup size
+commands.backup.size.usage=/backup size
+
+# en: /backup start [custom name]
+commands.backup.start.usage=/backup start [custom name]
+
+# en: /backup time
+commands.backup.time.usage=/backup time
+
+# en: /backup
+commands.backup.usage=/backup
+
+# en: General
+ftbbackups.general=Generelt
+
+# en: Backup Timer
+ftbbackups.general.backup_timer=Tid mellom sikkerhetskopier
+
+# en: Backups to Keep
+ftbbackups.general.backups_to_keep=Antall sikkerhetskopier som beholdes
+
+# en: Buffer Size
+ftbbackups.general.buffer_size=Bufferstørrelse
+
+# en: Compression Level
+ftbbackups.general.compression_level=Komprimeringsnivå
+
+# en: Disable Level Saving
+ftbbackups.general.disable_level_saving=Slå av lagring av verdenen underveis
+
+# en: Display File Size
+ftbbackups.general.display_file_size=Vis filstørrelse
+
+# en: Extra Files
+ftbbackups.general.extra_files=Ekstra filer
+
+# en: Folder
+ftbbackups.general.folder=Mappe
+
+# en: Force Backup on Shutdown
+ftbbackups.general.force_on_shutdown=Tving sikkerhetskopi ved avslutning
+
+# en: Maximum Total Size
+ftbbackups.general.max_total_size=Største samlede størrelse
+
+# en: Backup Only If Players are Online
+ftbbackups.general.only_if_players_online=Ta bare sikkerhetskopi når spillere er pålogget
+
+# en: Silent
+ftbbackups.general.silent=Stille
+
+# en: Use Separate Thread
+ftbbackups.general.use_separate_thread=Bruk egen tråd
+
+# en: Backup in progress!
+ftbbackups.lang.already_running=Sikkerhetskopiering pågår!
+
+# en: Server backup done in %s!
+ftbbackups.lang.end_1=Sikkerhetskopien av tjeneren ble ferdig på %s!
+
+# en: Server backup done in %s! (%s)
+ftbbackups.lang.end_2=Sikkerhetskopien av tjeneren ble ferdig på %s! (%s)
+
+# en: Failed to save world! (%s)
+ftbbackups.lang.fail=Kunne ikke lagre verdenen! (%s)
+
+# en: %s launched a manual backup!
+ftbbackups.lang.manual_launch=%s startet en manuell sikkerhetskopi!
+
+# en: World saving failed!
+ftbbackups.lang.saving_failed=Lagringen av verdenen mislyktes!
+
+# en: Current world size: %s
+ftbbackups.lang.size.1=Verdenens størrelse nå: %s
+
+# en: Total backups folder size: %s
+ftbbackups.lang.size.2=Samlet størrelse på mappen med sikkerhetskopier: %s
+
+# en: Available: %s
+ftbbackups.lang.size.3=Tilgjengelig: %s
+
+# en: Server Backup started!
+ftbbackups.lang.start=Sikkerhetskopieringen av tjeneren har startet!
+
+# en: Server backup in: %s
+ftbbackups.lang.timer=Sikkerhetskopi av tjeneren om: %s

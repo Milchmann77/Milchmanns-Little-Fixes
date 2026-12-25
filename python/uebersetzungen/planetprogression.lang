@@ -149,3 +149,15 @@ tile.satellite_launcher.name=Startmodul für Satellitenraketen
 
 # en: Telescope
 tile.telescope.name=Teleskop
+
+# en: Cargo Loader can be used for auto launching rockets
+gui.satellite_pad_extras.2.desc=Mit dem Frachtlader lassen sich Raketen automatisch starten
+
+# en: Right Click on Communication Dish from Galacticraft to Link
+keycard.use.desc=Zum Verbinden mit Rechtsklick auf eine Kommunikationsschüssel aus Galacticraft klicken
+
+# en: Use within an Anvil to get a custom name
+satellite.use.desc.rename=Im Amboss lässt sich ein eigener Name vergeben
+
+# en: Used to launch Satellite Rocket. To be placed in a 5x5 square
+tile.advanced_launch_pad.satelliteLandingPad.desc=Startplatz für die Satellitenrakete. In einem Quadrat von 5x5 Blöcken setzen

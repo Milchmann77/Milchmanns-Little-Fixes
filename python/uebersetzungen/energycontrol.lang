@@ -983,3 +983,81 @@ tile.thermal_monitor.name=Temperaturmonitor
 
 # en: Timer
 tile.timer.name=Zeitgeber
+
+# en:   EU average counter by period. Should be connected with cables. 5 input sides, one output. Output tier can be increased using IC2 Transformer Upgrade.
+ec.jei.blockAverageCounter=  Zähler für den EU-Durchschnitt eines Zeitraums. Wird mit Kabeln angeschlossen. 5 Eingangsseiten, ein Ausgang. Die Spannungsstufe des Ausgangs steigt mit Transformator-Upgrades aus IC2.
+
+# en:   EU counter by period. Should be connected with cables. 5 input sides, one output. Output tier can be increased using IC2 Transformer Upgrade.
+ec.jei.blockEnergyCounter=  Zähler für die EU eines Zeitraums. Wird mit Kabeln angeschlossen. 5 Eingangsseiten, ein Ausgang. Die Spannungsstufe des Ausgangs steigt mit Transformator-Upgrades aus IC2.
+
+# en:   Works in the same way as Information Panel. Put Advanced Circuits to increase panel height.
+ec.jei.blockHoloPanel=  Arbeitet wie die Infotafel. Lege Erweiterte Schaltkreise hinein, um die Tafel höher zu machen.
+
+# en:   Redstone variable distance audible howling alarm with pulsating light.
+ec.jei.blockIndustrialAlarm=  Heulender Alarm mit pulsierendem Licht, über Redstone ausgelöst; die Hörweite ist einstellbar.
+
+# en:   Single entity information panel that will display information of source when a sensor card is present.
+ec.jei.blockInfoPanel=  Infotafel für eine einzelne Quelle. Sie zeigt deren Daten an, sobald eine Sensorkarte darin steckt.
+
+# en:   Multiple entity information panel with custom color background and text color and screen angle. Information will display from a source when sensor card is present.
+ec.jei.blockInfoPanelAdvanced=  Infotafel für mehrere Quellen, mit frei wählbarer Hintergrund- und Textfarbe und Neigung. Sie zeigt deren Daten an, sobald eine Sensorkarte darin steckt.
+
+# en:   When connected to a advanced industrial information panel a seamless monitor will form.
+ec.jei.blockInfoPanelAdvancedExtender=  Mit einer Erweiterten Infotafel verbunden, entsteht ein nahtloser Bildschirm.
+
+# en:   When connected to a industrial information panel a seamless monitor will form.
+ec.jei.blockInfoPanelExtender=  Mit einer Industriellen Infotafel verbunden, entsteht ein nahtloser Bildschirm.
+
+# en:   Creates kits from cards and components for crafting. To charge put in energy slot bucket with lava or any Forge Energy item.
+ec.jei.blockKitAssembler=  Baut aus Karten und Bauteilen Bausätze für die Herstellung. Zum Aufladen lege einen Eimer Lava oder einen Gegenstand mit Forge Energy in den Energieplatz.
+
+# en:   Much like the thermal monitor when it yields a source temperature greater than the desired temperature it will emit a redstone signal. This block requires power, beware! Its not so passive if you hook it up to the reactor you're monitoring!
+ec.jei.blockRemoteThermo=  Arbeitet wie der Temperaturmonitor: Ist die Quelle heißer als eingestellt, gibt er ein Redstone-Signal aus. Vorsicht, dieser Block braucht Strom! Hängst du ihn an den Reaktor, den er überwacht, ist er nicht mehr ganz so passiv!
+
+# en:   Place on a reactor chamber/core to monitor temperature. Once set temperature is reached the device will emit a redstone signal.
+ec.jei.blockThermalMonitor=  Setze ihn an eine Reaktorkammer oder den Reaktor, um die Temperatur zu überwachen. Ist die eingestellte Temperatur erreicht, gibt er ein Redstone-Signal aus.
+
+# en:   To get specific card click with kit on corresponding block. For example, to get Energy Sensor Card click with Energy Sensor Kit on any Energy Storage.
+ec.jei.cards=  Für eine bestimmte Karte klickst du mit dem Bausatz auf den passenden Block. Die Energie-Sensorkarte bekommst du zum Beispiel, wenn du mit dem Energie-Sensorbausatz auf einen Energiespeicher klickst.
+
+# en:   Used for to get info from Applied Energistics 2 network. 
+ec.jei.kitAppEng=  Liest Daten aus dem Netzwerk von Applied Energistics 2. 
+
+# en:   Used to get info from Reactor and Turbine from Extreme Reactors mod.
+ec.jei.kitBigReactors=  Liest Daten aus Reaktor und Turbine des Mods Extreme Reactors.
+
+# en:   Used to get info from Average and Energy Counters.
+ec.jei.kitCounter=  Liest Daten aus Durchschnitts- und Energiezählern.
+
+# en:   Used for energy storages and reactors from Draconic Evolution mod.
+ec.jei.kitDraconic=  Für Energiespeicher und Reaktoren des Mods Draconic Evolution.
+
+# en:   Used to get info from energy storages. Should work with blocks from many different mods.
+ec.jei.kitEnergy=  Liest Daten aus Energiespeichern. Sollte mit Blöcken aus vielen verschiedenen Mods klappen.
+
+# en:   Used to get info from all devices from Galacticraft mod. 
+ec.jei.kitGalacticraft=  Liest Daten aus allen Geräten des Mods Galacticraft. 
+
+# en:   Used to get info from generators. Should work with blocks from many different mods.
+ec.jei.kitGenerator=  Liest Daten aus Generatoren. Sollte mit Blöcken aus vielen verschiedenen Mods klappen.
+
+# en:   Used to get info from first block tank. Should work with blocks from many different mods.
+ec.jei.kitLiquid=  Liest Daten aus dem ersten Tank eines Blocks. Sollte mit Blöcken aus vielen verschiedenen Mods klappen.
+
+# en:   Used to get info from all block tanks. Should work with blocks from many different mods.
+ec.jei.kitLiquidAdv=  Liest Daten aus allen Tanks eines Blocks. Sollte mit Blöcken aus vielen verschiedenen Mods klappen.
+
+# en:   Used to get info from IC2 reactors. Works with small and 5x5 reactors.
+ec.jei.kitReactor=  Liest Daten aus IC2-Reaktoren. Klappt mit kleinen und mit 5x5-Reaktoren.
+
+# en:   Used to remotely switch levers. Put card in information panel, add touch screen upgrade. Click on panel's screen with Alt key pressed.
+ec.jei.kitToggle=  Legt Hebel aus der Ferne um. Stecke die Karte in die Infotafel und baue ein Touchscreen-Upgrade ein. Klicke dann bei gedrückter Alt-Taste auf den Bildschirm der Tafel.
+
+# en:   Used to change the font and background color in information panel.
+ec.jei.upgradeColor=  Damit änderst du Schrift- und Hintergrundfarbe der Infotafel.
+
+# en:   Used to increase working range in information, advanced and portable panels.
+ec.jei.upgradeRange=  Vergrößert die Reichweite von Infotafel, Erweiterter Infotafel und Tragbarer Tafel.
+
+# en:   Used to enable touch screen functionality in information panel.
+ec.jei.upgradeTouch=  Macht den Bildschirm der Infotafel berührungsempfindlich.

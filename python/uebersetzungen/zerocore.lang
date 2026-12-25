@@ -20,3 +20,51 @@ zerocore:debugTool.block.tooltip1=Rechtsklick auf einen Block zeigt Debug-Infos
 
 # en: %1$sSneak: %2$squery on the client side
 zerocore:debugTool.block.tooltip3=%1$sSchleichen: %2$sAbfrage auf dem Client
+
+# en: Block at %1$d, %2$d, %3$d belong to another machine
+zerocore:api.multiblock.validation.invalid_foreign_part=Der Block bei %1$d, %2$d, %3$d gehört zu einer anderen Maschine
+
+# en: Part at %1$d, %2$d, %3$d is incompatible with this machine
+zerocore:api.multiblock.validation.invalid_part=Das Teil bei %1$d, %2$d, %3$d verträgt sich nicht mit dieser Maschine
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's bottom layer
+zerocore:api.multiblock.validation.invalid_part_for_bottom=Der Block bei %1$d, %2$d, %3$d ist in der untersten Schicht der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's frame
+zerocore:api.multiblock.validation.invalid_part_for_frame=Der Block bei %1$d, %2$d, %3$d ist im Rahmen der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's interior
+zerocore:api.multiblock.validation.invalid_part_for_interior=Der Block bei %1$d, %2$d, %3$d ist im Inneren der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's sides
+zerocore:api.multiblock.validation.invalid_part_for_sides=Der Block bei %1$d, %2$d, %3$d ist in den Seiten der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's top layer
+zerocore:api.multiblock.validation.invalid_part_for_top=Der Block bei %1$d, %2$d, %3$d ist in der obersten Schicht der Maschine nicht erlaubt
+
+# en: Machine is too large, it may be at most %1$d blocks in the %2$s dimension.
+zerocore:api.multiblock.validation.machine_too_large=Die Maschine ist zu groß, in der Richtung %2$s sind höchstens %1$d Blöcke erlaubt.
+
+# en: Machine is too small, it must be at least %1$d blocks in the %2$s dimension.
+zerocore:api.multiblock.validation.machine_too_small=Die Maschine ist zu klein, in der Richtung %2$s sind mindestens %1$d Blöcke nötig.
+
+# en: %1$s side debug analysis report of block at %2$d, %3$d, %4$d
+zerocore:debugTool.block.header=%1$s-seitiger Debug-Bericht zum Block bei %2$d, %3$d, %4$d
+
+# en: Found %1$d name(s) in the Ore Dictionary for block %2$s
+zerocore:debugTool.block.intro=%1$d Name(n) im OreDict für den Block %2$s gefunden
+
+# en: The block is not registered in the Ore Dictionary
+zerocore:debugTool.block.notfound=Der Block steht nicht im OreDict
+
+# en: %1$sQueries are performed on the server side by default
+zerocore:debugTool.block.tooltip2=%1$sAbgefragt wird normalerweise auf dem Server
+
+# en: %1$s side debug analysis report of Tile Entity at %2$d, %3$d, %4$d
+zerocore:debugTool.tile.header=%1$s-seitiger Debug-Bericht zur Block-Entity bei %2$d, %3$d, %4$d
+
+# en: §6A §lNEW§r§6 version of§f %2$s §6is available (§f%1$s§6):§f please update!!!
+zerocore:vercheck.update1=§6Eine §lNEUE§r§6 Version von§f %2$s §6ist da (§f%1$s§6):§f bitte aktualisieren!!!
+
+# en: §6A §lNEW§r§6 version of§f %2$s §6is available (§f%1$s§6):§f %3$s
+zerocore:vercheck.update2=§6Eine §lNEUE§r§6 Version von§f %2$s §6ist da (§f%1$s§6):§f %3$s

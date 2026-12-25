@@ -1,0 +1,562 @@
+# inspirations (Inspirations-1.12.2-0.2.9.jar)
+
+# en: %s was boiled alive
+death.attack.inspirations.boiling=%s ble kokt levende
+
+# en: Aether
+dimension.aetheri.name=Aether
+
+# en: Hunting Dimension
+dimension.hunting_dim.name=Jaktdimensjonen
+
+# en: Lost Cities
+dimension.lostcities.name=Lost Cities
+
+# en: Overworld
+dimension.overworld.name=Oververdenen
+
+# en: End
+dimension.the_end.name=Enden
+
+# en: Nether
+dimension.the_nether.name=Nether
+
+# en: Arrow
+entity.inspirations.arrow.name=Pil
+
+# en: Apple Juice
+fluid.inspirations.apple_juice=Eplejuice
+
+# en: Beetroot Juice
+fluid.inspirations.beetroot_juice=Rødbetejuice
+
+# en: Beetroot Soup
+fluid.inspirations.beetroot_soup=Rødbetesuppe
+
+# en: Cactus Juice
+fluid.inspirations.cactus_juice=Kaktusjuice
+
+# en: Carrot Juice
+fluid.inspirations.carrot_juice=Gulrotjuice
+
+# en: Chorus Fruit Juice
+fluid.inspirations.chorus_fruit_juice=Refrengfruktjuice
+
+# en: Dirty Water
+fluid.inspirations.dirty_water=Skittent vann
+
+# en: Filtered Water
+fluid.inspirations.filtered_water=Filtrert vann
+
+# en: Glistering Melon Juice
+fluid.inspirations.glistering_melon_juice=Glitrende melonjuice
+
+# en: Golden Apple Juice
+fluid.inspirations.golden_apple_juice=Gulleplejuice
+
+# en: Golden Carrot Juice
+fluid.inspirations.golden_carrot_juice=Gyllen gulrotjuice
+
+# en: Melon Juice
+fluid.inspirations.melon_juice=Melonjuice
+
+# en: Milk
+fluid.inspirations.milk=Melk
+
+# en: Mushroom Stew
+fluid.inspirations.mushroom_stew=Soppstuing
+
+# en: Potato Soup
+fluid.inspirations.potato_soup=Potetsuppe
+
+# en: Pumpkin Juice
+fluid.inspirations.pumpkin_juice=Gresskarjuice
+
+# en: Rabbit Stew
+fluid.inspirations.rabbit_stew=Kaninlapskaus
+
+# en: Sweetened Water
+fluid.inspirations.sweetened_water=Søtet vann
+
+# en: Bookshelf
+gui.inspirations.bookshelf.name=Bokhylle
+
+# en: Color: %s
+gui.inspirations.cauldron.color=Farge: %s
+
+# en: Dyed Water
+gui.inspirations.cauldron.dye=Fargevann
+
+# en: Collector
+gui.inspirations.collector.name=Samler
+
+# en: Pipe
+gui.inspirations.pipe.name=Rør
+
+# en: Anvil Smashing
+gui.jei.anvil_smashing.title=Amboltknusing
+
+# en: Cauldron must be placed above fire
+gui.jei.cauldron.boiling=Gryten må stå over ild
+
+# en: %s Dyed Water
+gui.jei.cauldron.color=Fargevann (%s)
+
+# en: %s bottles
+gui.jei.cauldron.level=%s flasker
+
+# en: Empty
+gui.jei.cauldron.level.empty=Tom
+
+# en: 1 bottle
+gui.jei.cauldron.level.singular=1 flaske
+
+# en: Cauldron
+gui.jei.cauldron.title=Gryte
+
+# en: bottles
+gui.top.inspirations.cauldron.bottles=flasker
+
+# en: %s / %s bottles
+gui.waila.inspirations.cauldron.bottles=%s / %s flasker
+
+# en: This container is already locked
+inspirations.lock.fail.locked=Denne beholderen er allerede låst
+
+# en: Container locked
+inspirations.lock.success=Beholderen er låst
+
+# en: This key does not fit the lock
+inspirations.unlock.fail.no_match=Denne nøkkelen passer ikke i låsen
+
+# en: The container is not locked
+inspirations.unlock.fail.unlocked=Beholderen er ikke låst
+
+# en: Container unlocked
+inspirations.unlock.success=Beholderen er låst opp
+
+# en: Charged Arrow
+item.inspirations.arrow.charged.name=Ladet pil
+
+# en: Barometer
+item.inspirations.barometer.name=Barometer
+
+# en: Blaze Rod Crook
+item.inspirations.blaze_crook.name=Gjeterstav av flammestav
+
+# en: Bone Crook
+item.inspirations.bone_crook.name=Gjeterstav av bein
+
+# en: Black Book
+item.inspirations.books.black.name=Svart bok
+
+# en: Blue Book
+item.inspirations.books.blue.name=Blå bok
+
+# en: Brown Book
+item.inspirations.books.brown.name=Brun bok
+
+# en: Cyan Book
+item.inspirations.books.cyan.name=Turkis bok
+
+# en: Gray Book
+item.inspirations.books.gray.name=Grå bok
+
+# en: Green Book
+item.inspirations.books.green.name=Grønn bok
+
+# en: Light Blue Book
+item.inspirations.books.light_blue.name=Lyseblå bok
+
+# en: Lime Book
+item.inspirations.books.lime.name=Limegrønn bok
+
+# en: Magenta Book
+item.inspirations.books.magenta.name=Lyselilla bok
+
+# en: Orange Book
+item.inspirations.books.orange.name=Oransje bok
+
+# en: Pink Book
+item.inspirations.books.pink.name=Rosa bok
+
+# en: Purple Book
+item.inspirations.books.purple.name=Lilla bok
+
+# en: Red Book
+item.inspirations.books.red.name=Rød bok
+
+# en: Trapped Book
+item.inspirations.books.redstone.name=Redstone-bok
+
+# en: Light Gray Book
+item.inspirations.books.silver.name=Lysegrå bok
+
+# en: White Book
+item.inspirations.books.white.name=Hvit bok
+
+# en: Yellow Book
+item.inspirations.books.yellow.name=Gul bok
+
+# en: Cactus Seeds
+item.inspirations.cactus_seeds.name=Kaktusfrø
+
+# en: Carrot Seeds
+item.inspirations.carrot_seeds.name=Gulrotfrø
+
+# en: Black Dyed Water Bottle
+item.inspirations.dyed_bottle.black.name=Flaske med svart fargevann
+
+# en: Blue Dyed Water Bottle
+item.inspirations.dyed_bottle.blue.name=Flaske med blått fargevann
+
+# en: Brown Dyed Water Bottle
+item.inspirations.dyed_bottle.brown.name=Flaske med brunt fargevann
+
+# en: Cyan Dyed Water Bottle
+item.inspirations.dyed_bottle.cyan.name=Flaske med turkis fargevann
+
+# en: Gray Dyed Water Bottle
+item.inspirations.dyed_bottle.gray.name=Flaske med grått fargevann
+
+# en: Green Dyed Water Bottle
+item.inspirations.dyed_bottle.green.name=Flaske med grønt fargevann
+
+# en: Light Blue Dyed Water Bottle
+item.inspirations.dyed_bottle.light_blue.name=Flaske med lyseblått fargevann
+
+# en: Lime Dyed Water Bottle
+item.inspirations.dyed_bottle.lime.name=Flaske med limegrønt fargevann
+
+# en: Magenta Dyed Water Bottle
+item.inspirations.dyed_bottle.magenta.name=Flaske med lyselilla fargevann
+
+# en: Dyed Water Bottle
+item.inspirations.dyed_bottle.name=Flaske med fargevann
+
+# en: Orange Dyed Water Bottle
+item.inspirations.dyed_bottle.orange.name=Flaske med oransje fargevann
+
+# en: Pink Dyed Water Bottle
+item.inspirations.dyed_bottle.pink.name=Flaske med rosa fargevann
+
+# en: Purple Dyed Water Bottle
+item.inspirations.dyed_bottle.purple.name=Flaske med lilla fargevann
+
+# en: Red Dyed Water Bottle
+item.inspirations.dyed_bottle.red.name=Flaske med rødt fargevann
+
+# en: Light Gray Dyed Water Bottle
+item.inspirations.dyed_bottle.silver.name=Flaske med lysegrått fargevann
+
+# en: White Dyed Water Bottle
+item.inspirations.dyed_bottle.white.name=Flaske med hvitt fargevann
+
+# en: Yellow Dyed Water Bottle
+item.inspirations.dyed_bottle.yellow.name=Flaske med gult fargevann
+
+# en: Heartbeet
+item.inspirations.edibles.heartbeet.name=Hjertebete
+
+# en: Glass Door
+item.inspirations.glass_door.name=Glassdør
+
+# en: Blank Key
+item.inspirations.materials.key.name=Blank nøkkel
+
+# en: Used to remove matching locks
+item.inspirations.materials.key.tooltip=Fjerner låser som passer
+
+# en: Lingering Potion Bottle
+item.inspirations.materials.lingering_bottle.name=Flaske for vedvarende eliksir
+
+# en: Blank Lock
+item.inspirations.materials.lock.name=Blank lås
+
+# en: Mushrooms
+item.inspirations.materials.mushrooms.name=Sopp
+
+# en: Used in brewing mushroom stew
+item.inspirations.materials.mushrooms.tooltip=Brukes til å brygge soppstuing
+
+# en: Rabbit Stew Mix
+item.inspirations.materials.rabbit_stew_mix.name=Blanding til kaninlapskaus
+
+# en: Used in brewing rabbit stew
+item.inspirations.materials.rabbit_stew_mix.tooltip=Brukes til å brygge kaninlapskaus
+
+# en: Silverfish Powder
+item.inspirations.materials.silverfish_powder.name=Sølvkrepulver
+
+# en: Splash Potion Bottle
+item.inspirations.materials.splash_bottle.name=Flaske for kastbart brygg
+
+# en: Stone Rod
+item.inspirations.materials.stone_rod.name=Steinstav
+
+# en: Withered Bone
+item.inspirations.materials.wither_bone.name=Visnet bein
+
+# en: North Compass
+item.inspirations.north_compass.name=Nordkompass
+
+# en: Origin Compass
+item.inspirations.origin_compass.name=Opprinnelseskompass
+
+# en: Photometer
+item.inspirations.photometer.name=Fotometer
+
+# en: Potato Seeds
+item.inspirations.potato_seeds.name=Potetfrø
+
+# en: Potato Soup
+item.inspirations.potato_soup.name=Potetsuppe
+
+# en: Redstone Charger
+item.inspirations.redstone_charger.name=Redstone-lader
+
+# en: Stone Crook
+item.inspirations.stone_crook.name=Gjeterstav av stein
+
+# en: Sugar Cane Seeds
+item.inspirations.sugar_cane_seeds.name=Sukkerrørfrø
+
+# en: Use on an active beacon to set target
+item.inspirations.waypoint_compass.blank.tooltip=Bruk på en aktiv varde for å sette mål
+
+# en: Beacon Compass
+item.inspirations.waypoint_compass.name=Vardekompass
+
+# en: %s at (%s, %s)
+item.inspirations.waypoint_compass.pos.tooltip=%s ved (%s, %s)
+
+# en: Withered Bone Crook
+item.inspirations.wither_crook.name=Gjeterstav av visnet bein
+
+# en: Wooden Crook
+item.inspirations.wooden_crook.name=Gjeterstav av tre
+
+# en: Lingering Potion of Blindness
+lingering_potion.effect.blindness=Vedvarende blindhetsbrygg
+
+# en: Lingering Potion of Decay
+lingering_potion.effect.decay=Vedvarende forfallsbrygg
+
+# en: Lingering Potion of Fatigue
+lingering_potion.effect.fatigue=Vedvarende utmattelsesbrygg
+
+# en: Lingering Potion of Hunger
+lingering_potion.effect.hunger=Vedvarende sultbrygg
+
+# en: Cauldron
+options.inspirations.cauldron=Gryte
+
+# en: Potion of Blindness
+potion.effect.blindness=Blindhetsbrygg
+
+# en: Potion of Decay
+potion.effect.decay=Forfallsbrygg
+
+# en: Potion of Fatigue
+potion.effect.fatigue=Utmattelsesbrygg
+
+# en: Potion of Hunger
+potion.effect.hunger=Sultbrygg
+
+# en: Splash Potion of Blindness
+splash_potion.effect.blindness=Kastbart blindhetsbrygg
+
+# en: Splash Potion of Decay
+splash_potion.effect.decay=Kastbart forfallsbrygg
+
+# en: Splash Potion of Fatigue
+splash_potion.effect.fatigue=Kastbart utmattelsesbrygg
+
+# en: Splash Potion of Hunger
+splash_potion.effect.hunger=Kastbart sultbrygg
+
+# en: Ancient Bookshelf
+tile.inspirations.bookshelf.ancient.name=Eldgammel bokhylle
+
+# en: Bookshelf
+tile.inspirations.bookshelf.normal.name=Bokhylle
+
+# en: Rainbow Bookshelf
+tile.inspirations.bookshelf.rainbow.name=Regnbuebokhylle
+
+# en: Tomes Bookshelf
+tile.inspirations.bookshelf.tomes.name=Bokhylle med folianter
+
+# en: Bricks Button
+tile.inspirations.bricks_button.bricks.name=Murknapp
+
+# en: Nether Brick Button
+tile.inspirations.bricks_button.nether.name=Nethermurknapp
+
+# en: Black Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_black.name=Svart teppelem
+
+# en: Blue Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_blue.name=Blå teppelem
+
+# en: Brown Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_brown.name=Brun teppelem
+
+# en: Cyan Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_cyan.name=Turkis teppelem
+
+# en: Gray Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_gray.name=Grå teppelem
+
+# en: Green Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_green.name=Grønn teppelem
+
+# en: Light Blue Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_light_blue.name=Lyseblå teppelem
+
+# en: Lime Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_lime.name=Limegrønn teppelem
+
+# en: Magenta Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_magenta.name=Lyselilla teppelem
+
+# en: Orange Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_orange.name=Oransje teppelem
+
+# en: Pink Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_pink.name=Rosa teppelem
+
+# en: Purple Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_purple.name=Lilla teppelem
+
+# en: Red Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_red.name=Rød teppelem
+
+# en: Light Gray Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_silver.name=Lysegrå teppelem
+
+# en: White Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_white.name=Hvit teppelem
+
+# en: Yellow Carpeted Trapdoor
+tile.inspirations.carpeted_trapdoor_yellow.name=Gul teppelem
+
+# en: Collector
+tile.inspirations.collector.name=Samler
+
+# en: Blue Enlightened Bush
+tile.inspirations.enlightened_bush.blue.name=Blå lysbusk
+
+# en: Christmas Enlightened Bush
+tile.inspirations.enlightened_bush.christmas.name=Julelysbusk
+
+# en: Green Enlightened Bush
+tile.inspirations.enlightened_bush.green.name=Grønn lysbusk
+
+# en: Rainbow Enlightened Bush
+tile.inspirations.enlightened_bush.rainbow.name=Regnbuelysbusk
+
+# en: Red Enlightened Bush
+tile.inspirations.enlightened_bush.red.name=Rød lysbusk
+
+# en: White Enlightened Bush
+tile.inspirations.enlightened_bush.white.name=Hvit lysbusk
+
+# en: Cyan Flower
+tile.inspirations.flower.cyan.name=Turkis blomst
+
+# en: Paeonia
+tile.inspirations.flower.paeonia.name=Peon
+
+# en: Rose
+tile.inspirations.flower.rose.name=Rose
+
+# en: Syringa
+tile.inspirations.flower.syringa.name=Syrin
+
+# en: Glass Door
+tile.inspirations.glass_door.name=Glassdør
+
+# en: Glass Trapdoor
+tile.inspirations.glass_trapdoor.name=Glassfallem
+
+# en: Amber Mulch
+tile.inspirations.mulch.amber.name=Ravgul barkflis
+
+# en: Black Mulch
+tile.inspirations.mulch.black.name=Svart barkflis
+
+# en: Blue Mulch
+tile.inspirations.mulch.blue.name=Blå barkflis
+
+# en: Brown Mulch
+tile.inspirations.mulch.brown.name=Brun barkflis
+
+# en: Mulch
+tile.inspirations.mulch.plain.name=Barkflis
+
+# en: Red Mulch
+tile.inspirations.mulch.red.name=Rød barkflis
+
+# en: Ruby Mulch
+tile.inspirations.mulch.ruby.name=Rubinrød barkflis
+
+# en: Yellow Mulch
+tile.inspirations.mulch.yellow.name=Gul barkflis
+
+# en: Bricks Path
+tile.inspirations.path.bricks.name=Mursteinssti
+
+# en: Cobble Path
+tile.inspirations.path.rocks.name=Brosteinssti
+
+# en: Round Path
+tile.inspirations.path.round.name=Rund sti
+
+# en: Path Tiles
+tile.inspirations.path.tiles.name=Flisesti
+
+# en: Pipe
+tile.inspirations.pipe.name=Rør
+
+# en: Redstone Barrel
+tile.inspirations.redstone_barrel.name=Redstone-tønne
+
+# en: Redstone Charge
+tile.inspirations.redstone_charge.name=Redstone-ladning
+
+# en: Redstone Torch Lever
+tile.inspirations.redstone_torch_lever.name=Redstone-fakkelspak
+
+# en: Chain
+tile.inspirations.rope.chain.name=Kjetting
+
+# en: Rope
+tile.inspirations.rope.rope.name=Tau
+
+# en: Vine Rope
+tile.inspirations.rope.vine.name=Tau av lianer
+
+# en: Torch Lever
+tile.inspirations.torch_lever.name=Fakkelspak
+
+# en: Arrow of Blindness
+tipped_arrow.effect.blindness=Blindhetspil
+
+# en: Arrow of Decay
+tipped_arrow.effect.decay=Forfallspil
+
+# en: Arrow of Fatigue
+tipped_arrow.effect.fatigue=Utmattelsespil
+
+# en: Arrow of Hunger
+tipped_arrow.effect.hunger=Sultpil
+
+# en: The lock is blank, it must be named in an anvil
+inspirations.lock.fail.blank=Låsen er tom, den må få et navn i en ambolt
+
+# en: Used to lock containers\nMust first be named in an anvil
+item.inspirations.materials.lock.tooltip=Låser beholdere\nMå først få et navn i en ambolt
+
+# en: Use a %s on an active beacon to obtain
+item.inspirations.waypoint_compass.vanilla.tooltip=Bruk %s på en aktiv varde for å få

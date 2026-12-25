@@ -104,3 +104,18 @@ structure.little_frame_noclip.name=Little Frame ohne Kollision
 
 # en: Creative Frame
 tile.creative_frame.name=Kreativ-Rahmen
+
+# en: If true, players in adventure mode will not be able to edit frames
+config.littleframes.disableAdventure.comment=Bei true können Spieler im Abenteuermodus keine Rahmen bearbeiten
+
+# en: If true, only players in creative mode can edit frames
+config.littleframes.onlyCreative.comment=Bei true können nur Spieler im Kreativmodus Rahmen bearbeiten
+
+# en: True if only operators (opped players) are allowed to edit a frame
+config.littleframes.onlyOps.comment=Bei true dürfen nur Operatoren (Spieler mit OP-Rechten) einen Rahmen bearbeiten
+
+# en: A list of URLs that can be used for frames
+config.littleframes.whitelist.comment=Eine Liste der Adressen, die für Rahmen erlaubt sind
+
+# en: If true, only URLs listed in the whitelist can be used for a frame
+config.littleframes.whitelistEnabled.comment=Bei true sind für Rahmen nur Adressen aus der Erlaubnisliste möglich

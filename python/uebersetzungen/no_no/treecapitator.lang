@@ -1,0 +1,352 @@
+# treecapitator ([1.12]TreeCapitator-client-1.43.0.jar)
+
+# en: Enable Auto Axe Detection
+bspkrs.tc.configgui.allowAutoAxeDetection=Finn økser automatisk
+
+# en: Enable Auto Tree Detection
+bspkrs.tc.configgui.allowAutoTreeDetection=Finn trær automatisk
+
+# en: Enable Debug Logging
+bspkrs.tc.configgui.allowDebugLogging=Slå på feilsøkingslogg
+
+# en: Enable Item Damage
+bspkrs.tc.configgui.allowItemDamage=Gi verktøyet skade
+
+# en: [Global] Enable to cause item damage based on number of blocks destroyed.
+bspkrs.tc.configgui.allowItemDamage.tooltip=[Globalt] Slå på for å gi skade på verktøyet ut fra antall ødelagte blokker.
+
+# en: Allow More Blocks Than Damage Left
+bspkrs.tc.configgui.allowMoreBlocksThanDamage=Tillat flere blokker enn verktøyet har holdbarhet igjen til
+
+# en: Enable Ore Dictionary Block Scan
+bspkrs.tc.configgui.allowOreDictionaryLookup=Søk etter blokker i malmordboken
+
+# en: Enable Smart Tree Detection
+bspkrs.tc.configgui.allowSmartTreeDetection=Smart gjenkjenning av trær
+
+# en: Axe Item ID List
+bspkrs.tc.configgui.axeIDList=Liste over gjenstands-ID-er for økser
+
+# en: Log Block ID Blacklist
+bspkrs.tc.configgui.blockIDBlacklist=Svarteliste for blokk-ID-er for stammer
+
+# en: Break Speed Multiplier
+bspkrs.tc.configgui.breakSpeedModifier=Faktor for hoggefart
+
+# en: General Settings
+bspkrs.tc.configgui.ctgy.general_settings=Generelle innstillinger
+
+# en: Break Speed Settings
+bspkrs.tc.configgui.ctgy.general_settings.break_speed_settings=Innstillinger for hoggefart
+
+# en: Settings that affect the block break speed when Treecapitating a tree.
+bspkrs.tc.configgui.ctgy.general_settings.break_speed_settings.tooltip=Innstillinger for hvor raskt blokkene brytes når et tre felles.
+
+# en: Enchantment Mode
+bspkrs.tc.configgui.ctgy.general_settings.enchantment_mode_settings=Fortryllelsesmodus
+
+# en: Settings to tune how Enchantment Mode works.
+bspkrs.tc.configgui.ctgy.general_settings.enchantment_mode_settings.tooltip=Innstillinger for hvordan fortryllelsesmodus virker.
+
+# en: Item Settings
+bspkrs.tc.configgui.ctgy.general_settings.item_settings=Gjenstandsinnstillinger
+
+# en: Miscellaneous Settings
+bspkrs.tc.configgui.ctgy.general_settings.miscellaneous_settings=Diverse innstillinger
+
+# en: Mod Settings Used to Tune How Treecapitator Works
+bspkrs.tc.configgui.ctgy.general_settings.tooltip=Modinnstillinger som bestemmer hvordan Treecapitator virker
+
+# en: Tree Chop Behavior
+bspkrs.tc.configgui.ctgy.general_settings.tree_chop_behavior_settings=Hvordan trær hogges
+
+# en: Tree and Mod Configuration
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs=Oppsett for trær og mods
+
+# en: Vanilla Trees and Items
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs.1_vanilla_trees_and_items=Trær og gjenstander fra vanlig Minecraft
+
+# en: Increasing Item Damage Amount
+bspkrs.tc.configgui.damageIncreaseAmount=Økning av skaden på verktøyet
+
+# en: Item Damage Multiplier
+bspkrs.tc.configgui.damageMultiplier=Faktor for skade på verktøyet
+
+# en: Destroy Leaves
+bspkrs.tc.configgui.destroyLeaves=Ødelegg løv
+
+# en: [Global] Enabling this will make leaves be destroyed when trees are chopped.
+bspkrs.tc.configgui.destroyLeaves.tooltip=[Globalt] Når dette er på, ødelegges løvet når trær hogges.
+
+# en: Disable Drops in Creative Mode
+bspkrs.tc.configgui.disableCreativeDrops=Ikke slipp noe i kreativ modus
+
+# en: [Global] Flag to disable drops from Treecapitation in Creative mode.
+bspkrs.tc.configgui.disableCreativeDrops.tooltip=[Globalt] Slår av det som faller når trær felles i kreativ modus.
+
+# en: Disable in Creative Mode
+bspkrs.tc.configgui.disableInCreative=Slå av i kreativ modus
+
+# en: [Global] Flag to disable Treecapitation in Creative mode.
+bspkrs.tc.configgui.disableInCreative.tooltip=[Globalt] Slår av hogging av hele trær i kreativ modus.
+
+# en: Enable Enchantment Mode
+bspkrs.tc.configgui.enableEnchantmentMode=Slå på fortryllelsesmodus
+
+# en: Enabled
+bspkrs.tc.configgui.enabled=På
+
+# en: [Global] Set to true to enable Treecapitator, false to disable.
+bspkrs.tc.configgui.enabled.tooltip=[Globalt] Sett til true for å slå på Treecapitator, false for å slå av.
+
+# en: Treecapitating Enchantment ID
+bspkrs.tc.configgui.enchantmentID=ID til hoggefortryllelsen
+
+# en: Increase Damage Every X Blocks
+bspkrs.tc.configgui.increaseDamageEveryXBlocks=Øk skaden for hver X blokker
+
+# en: Axe/Shears Item ID Blacklist
+bspkrs.tc.configgui.itemIDBlacklist=Svarteliste for gjenstands-ID-er for økser/sakser
+
+# en: Items Drop In Place
+bspkrs.tc.configgui.itemsDropInPlace=Gjenstander faller der de er
+
+# en: Leaves
+bspkrs.tc.configgui.leaves=Løv
+
+# en: Logs
+bspkrs.tc.configgui.logs=Stammer
+
+# en: Max Horizontal Leaf Break Dist
+bspkrs.tc.configgui.maxHorLeafBreakDist=Maks. vannrett avstand for løv
+
+# en: Max Horizontal Log Break Dist
+bspkrs.tc.configgui.maxHorLogBreakDist=Maks. vannrett avstand for stammer
+
+# en: Max Tree ID Leaf Search Dist
+bspkrs.tc.configgui.maxLeafIDDist=Maks. avstand i søket etter løv
+
+# en: Max # of logs in trees
+bspkrs.tc.configgui.maxNumberOfBlocksInTree=Maks. antall stammer i trær
+
+# en: Max Vertical Log Break Dist
+bspkrs.tc.configgui.maxVerLogBreakDist=Maks. loddrett avstand for stammer
+
+# en: Min # Leaves to Identify a Tree
+bspkrs.tc.configgui.minLeavesToID=Min. antall løv for å gjenkjenne et tre
+
+# en: Mod ID
+bspkrs.tc.configgui.modID=Mod-ID
+
+# en: The mod ID value for the mod being configured.
+bspkrs.tc.configgui.modID.tooltip=Mod-ID-en til modden som settes opp.
+
+# en: Multi-Mine Mod ID
+bspkrs.tc.configgui.multiMineID=Mod-ID for Multi-Mine
+
+# en: Require an Item to Chop
+bspkrs.tc.configgui.needItem=Krev en gjenstand for å hogge
+
+# en: Treecapitation Only Travels Upwards
+bspkrs.tc.configgui.onlyDestroyUpwards=Hogg bare oppover
+
+# en: Ore Dictionary Leaf Strings
+bspkrs.tc.configgui.oreDictionaryLeafStrings=Navn på løv i malmordboken
+
+# en: Ore Dictionary Log Strings
+bspkrs.tc.configgui.oreDictionaryLogStrings=Navn på stammer i malmordboken
+
+# en: Local Config Overrides IMC Msg
+bspkrs.tc.configgui.overrideIMC=Lokalt oppsett overstyrer IMC-meldinger
+
+# en: Require Item In Axe List to Enchant
+bspkrs.tc.configgui.requireItemInAxeListForEnchant=Bare gjenstander i økselisten kan fortrylles
+
+# en: Check Leaf Decay When Breaking
+bspkrs.tc.configgui.requireLeafDecayCheck=Sjekk om løvet visner ved hogging
+
+# en: Save IMC Msgs to Local Config
+bspkrs.tc.configgui.saveIMCConfigsToFile=Lagre IMC-meldinger i det lokale oppsettet
+
+# en: Shear Leaves
+bspkrs.tc.configgui.shearLeaves=Klipp løv
+
+# en: Shear Vines
+bspkrs.tc.configgui.shearVines=Klipp lianer
+
+# en: Shears Item ID List
+bspkrs.tc.configgui.shearsIDList=Liste over gjenstands-ID-er for sakser
+
+# en: Sneak Action
+bspkrs.tc.configgui.sneakAction=Virkning av å snike
+
+# en: Stack Dropped Items
+bspkrs.tc.configgui.stackDrops=Stable gjenstander som faller
+
+# en: Break Speed is Linked to Tree Height
+bspkrs.tc.configgui.treeHeightDecidesBreakSpeed=Hoggefarten avhenger av trehøyden
+
+# en: Tree Height Multiplier
+bspkrs.tc.configgui.treeHeightModifier=Faktor for trehøyde
+
+# en: [Global] See description for treeHeightDecidesBreakSpeed.
+bspkrs.tc.configgui.treeHeightModifier.tooltip=[Globalt] Se beskrivelsen av treeHeightDecidesBreakSpeed.
+
+# en: Enable Advanced Top Log Logic
+bspkrs.tc.configgui.useAdvancedTopLogLogic=Avansert beregning av øverste stamme
+
+# en: Enable Increasing Item Damage
+bspkrs.tc.configgui.useIncreasingItemDamage=Økende skade på verktøyet
+
+# en: Enable Strict Log/Leaf Pairing
+bspkrs.tc.configgui.useStrictBlockPairing=Streng kobling mellom stamme og løv
+
+# en: Local Cfg Overrides IMC Msg Default
+bspkrs.tc.configgui.userConfigOverridesIMC=Standard for om lokalt oppsett overstyrer IMC-meldinger
+
+# en: Treecapitating
+enchantment.treecapitating=Trefelling
+
+# en: [Global] Enable to allow chopping down the entire tree even if your item does not have enough damage remaining to cover the number of blocks.
+bspkrs.tc.configgui.allowMoreBlocksThanDamage.tooltip=[Globalt] Slå på for å kunne hogge ned hele treet selv om verktøyet ikke har holdbarhet nok til alle blokkene.
+
+# en: [Global, PerTree] When using an item that can chop trees, the break speed will by multiplied by this value THIS OPTION IS IGNORED WHEN treeHeightDecidesBreakSpeed=true.
+bspkrs.tc.configgui.breakSpeedModifier.tooltip=[Globalt, per tre] Når du bruker et verktøy som kan hogge trær, ganges hoggefarten med denne verdien. VALGET IGNORERES NÅR treeHeightDecidesBreakSpeed=true.
+
+# en: Settings to tune how item damage works and whether an item is required.
+bspkrs.tc.configgui.ctgy.general_settings.item_settings.tooltip=Innstillinger for skaden på verktøyet og om det kreves et verktøy.
+
+# en: Various flags and settings such as debug logging, debug output, block/item blacklists, Ore Dictionary Scan settings, and how to handle sneak chopping.
+bspkrs.tc.configgui.ctgy.general_settings.miscellaneous_settings.tooltip=Ulike valg, som feilsøkingslogg, feilsøkingsutskrift, svartelister for blokker og gjenstander, søk i malmordboken og hva som skjer når du hogger mens du sniker.
+
+# en: [Global] When useIncreasingItemDamage=true the damage applied per block broken will increase by this amount every increaseDamageEveryXBlocks blocks broken in a tree.
+bspkrs.tc.configgui.damageIncreaseAmount.tooltip=[Globalt] Når useIncreasingItemDamage=true, øker skaden per blokk med denne verdien for hver increaseDamageEveryXBlocks blokker i et tre.
+
+# en: [Global] Axes and shears will take damage this many times for each log broken. Remaining damage is rounded and applied to tools when a tree is finished.
+bspkrs.tc.configgui.damageMultiplier.tooltip=[Globalt] Økser og sakser tar skade så mange ganger per stamme. Resten av skaden rundes av og legges til når treet er ferdig.
+
+# en: [Global] Toggle for whether or not to use the Treecapitating enchantment as opposed to only requiring an item to be in the axeIDList to chop a tree.
+bspkrs.tc.configgui.enableEnchantmentMode.tooltip=[Globalt] Om hoggefortryllelsen skal brukes, i stedet for at det er nok at verktøyet står i axeIDList for å hogge et tre.
+
+# en: [Global] The internal ID for the Treecapitating enchantment. Change this if the default ID is conflicting with another mod.
+bspkrs.tc.configgui.enchantmentID.tooltip=[Globalt] Den interne ID-en til hoggefortryllelsen. Endre den hvis standard-ID-en er i konflikt med en annen mod.
+
+# en: [Global] When useIncreasingItemDamage=true the damage applied per block broken will increase each time this many blocks are broken in a tree.
+bspkrs.tc.configgui.increaseDamageEveryXBlocks.tooltip=[Globalt] Når useIncreasingItemDamage=true, øker skaden per blokk hver gang så mange blokker er hogd i et tre.
+
+# en: [Global] Set to true to have items drop in place, false to have them drop at the player's position.
+bspkrs.tc.configgui.itemsDropInPlace.tooltip=[Globalt] Sett til true for at gjenstander skal falle der de er, false for at de skal falle der spilleren er.
+
+# en: [Global, PerTree] The maximum horizontal distance that the leaf breaking effect will travel from the tree (use -1 for no limit).
+bspkrs.tc.configgui.maxHorLeafBreakDist.tooltip=[Globalt, per tre] Største vannrette avstand løvet brytes fra treet (-1 for ingen grense).
+
+# en: [Global, PerTree] The maximum horizontal distance that the log breaking effect will travel (use -1 for no limit).
+bspkrs.tc.configgui.maxHorLogBreakDist.tooltip=[Globalt, per tre] Største vannrette avstand stammene brytes (-1 for ingen grense).
+
+# en: [Gloabl] The maximum number of blocks allowed in a tree to be chopped. If a tree has more blocks than this chopping will be canceled. Set to -1 for no limit.
+bspkrs.tc.configgui.maxNumberOfBlocksInTree.tooltip=[Globalt] Største antall blokker i et tre som kan hogges. Har treet flere blokker, avbrytes hoggingen. Sett til -1 for ingen grense.
+
+# en: [Global, PerTree] The maximum vertical distance that the log breaking effect will travel (use -1 for no limit).
+bspkrs.tc.configgui.maxVerLogBreakDist.tooltip=[Globalt, per tre] Største loddrette avstand stammene brytes (-1 for ingen grense).
+
+# en: [Global, PerTree] The minimum number of leaves within maxLeafIDDist of the top log block required to identify a tree.
+bspkrs.tc.configgui.minLeavesToID.tooltip=[Globalt, per tre] Minste antall løv innenfor maxLeafIDDist fra den øverste stammen som trengs for å gjenkjenne et tre.
+
+# en: The mod ID value for Multi-Mine. Set to blank to disable the Multi-Mine code.
+bspkrs.tc.configgui.multiMineID.tooltip=Mod-ID-en til Multi-Mine. La den stå tom for å slå av Multi-Mine-koden.
+
+# en: [Global] Whether you need an item from the axeIDList to chop down a tree. Disabling will let you chop trees with any item.
+bspkrs.tc.configgui.needItem.tooltip=[Globalt] Om du trenger et verktøy fra axeIDList for å hogge et tre. Slå av for å kunne hogge trær med hva som helst.
+
+# en: [Global, PerTree] Setting this to false will allow the chopping to move downward as well as upward (and blocks below the one you break will be chopped).
+bspkrs.tc.configgui.onlyDestroyUpwards.tooltip=[Globalt, per tre] Sett til false for at det også skal hogges nedover (blokker under den du bryter, hogges da også).
+
+# en: [Global] The list of leaf type values to check for in the Forge Ore Dictionary. Entries are comma (,) separated.
+bspkrs.tc.configgui.oreDictionaryLeafStrings.tooltip=[Globalt] Listen over navn på løv som det letes etter i malmordboken. Oppføringene skilles med komma (,).
+
+# en: [Global] The list of log type values to check for in the Forge Ore Dictionary. Entries are comma (,) separated.
+bspkrs.tc.configgui.oreDictionaryLogStrings.tooltip=[Globalt] Listen over navn på stammer som det letes etter i malmordboken. Oppføringene skilles med komma (,).
+
+# en: This setting controls whether or not the mod config section it appears in will override an IMC message sent by that mod.
+bspkrs.tc.configgui.overrideIMC.tooltip=Bestemmer om dette oppsettet for modden går foran en IMC-melding fra den samme modden.
+
+# en: [Global] Enabling this will cause destroyed leaves to be sheared when a shearing item is in the hotbar (ignored if destroyLeaves is false).
+bspkrs.tc.configgui.shearLeaves.tooltip=[Globalt] Når dette er på, klippes ødelagt løv når du har en saks på verktøylinjen (ignoreres hvis destroyLeaves er false).
+
+# en: [Global] Enabling this will shear /some/ of the vines on a tree when a shearing item is in the hotbar (ignored if destroyLeaves is false).
+bspkrs.tc.configgui.shearVines.tooltip=[Globalt] Når dette er på, klippes /noen/ av lianene på et tre når du har en saks på verktøylinjen (ignoreres hvis destroyLeaves er false).
+
+# en: [Global] Set to true to enable the stacking of dropped items, false to disable.
+bspkrs.tc.configgui.stackDrops.tooltip=[Globalt] Sett til true for å stable gjenstander som faller, false for å slå av.
+
+# en: [Global] When true, the log break speed is equal to original break speed / (tree height * <treeHeightModifier>) When false, the original break speed is multiplied by the breakSpeedModifier value.
+bspkrs.tc.configgui.treeHeightDecidesBreakSpeed.tooltip=[Globalt] Når true, er hoggefarten lik vanlig fart / (trehøyde * <treeHeightModifier>). Når false, ganges den vanlige farten med breakSpeedModifier.
+
+# en: [Global] Set to true to have the per-block item damage amount increase after every increaseDamageEveryXBlocks blocks are broken.
+bspkrs.tc.configgui.useIncreasingItemDamage.tooltip=[Globalt] Sett til true for at skaden per blokk skal øke for hver increaseDamageEveryXBlocks blokker som brytes.
+
+# en: This setting controls the default behavior when a mod is both configured manually (in the config file) and by the mod itself via IMC (inter-mod communication).
+bspkrs.tc.configgui.userConfigOverridesIMC.tooltip=Bestemmer hva som gjelder når en mod både er satt opp for hånd (i oppsettsfilen) og av modden selv via IMC (meldinger mellom mods).
+
+# en: [Global] This setting controls whether or not Treecapitator will automatically detect axe-type items. This is done by checking the effectiveness of the tool against logs. Set to true to enable this feature, false to disable.
+bspkrs.tc.configgui.allowAutoAxeDetection.tooltip=[Globalt] Bestemmer om Treecapitator automatisk skal finne økser. Det gjøres ved å sjekke hvor godt verktøyet virker på stammer. Sett til true for å slå på funksjonen, false for å slå den av.
+
+# en: [Global] This setting controls whether or not Treecapitator will automatically detect new trees when they are chopped. This is done by first checking Block.isLog() for the block broken, finding the highest connected block of the same type above the block broken, and checking Block.isLeaves() for the blocks around the top log. If enough leaf blocks are found the structure is considered a tree and is added to the TreeRegistry. Trees will also be added to your local config file to allow for tweaking of settings if desired. Set to true to enable this feature, false to disable.
+bspkrs.tc.configgui.allowAutoTreeDetection.tooltip=[Globalt] Bestemmer om Treecapitator automatisk skal finne nye trær når de hogges. Først sjekkes Block.isLog() for blokken som brytes, så finnes den høyeste sammenhengende blokken av samme type over den, og Block.isLeaves() sjekkes for blokkene rundt den øverste stammen. Finnes det nok løvblokker, regnes byggverket som et tre og legges til i TreeRegistry. Trær legges også til i den lokale oppsettsfilen, så du kan finjustere innstillingene om du vil. Sett til true for å slå på funksjonen, false for å slå den av.
+
+# en: [Global] Set to true if you want Treecapitator to log info about what it's doing, false to disable. If you are having an issue with the mod, set this option to true and post the resulting log to the Treecapitator Minecraftforum.net thread along with a detailed description of the issue.
+bspkrs.tc.configgui.allowDebugLogging.tooltip=[Globalt] Sett til true hvis du vil at Treecapitator skal loggføre hva den gjør, false for å slå det av. Har du et problem med modden, setter du dette valget til true og legger ut loggen i Treecapitator-tråden på Minecraftforum.net sammen med en detaljert beskrivelse av problemet.
+
+# en: [Global] When true, Treecapitator will scan the Forge Ore Dictionary for blocks with an ore name matching one of the strings in oreDictionaryLogStrings and generate a generic tree definition for them on the fly. When false oreDictionaryLogStrings and oreDictionaryLeafStrings will be ignored.
+bspkrs.tc.configgui.allowOreDictionaryLookup.tooltip=[Globalt] Når dette er true, leter Treecapitator gjennom Forges malmordbok etter blokker med et navn som stemmer med en av tekstene i oreDictionaryLogStrings, og lager en generell tredefinisjon for dem underveis. Når det er false, ignoreres oreDictionaryLogStrings og oreDictionaryLeafStrings.
+
+# en: [Global, PerTree] Set to false to disable Treecapitator Smart Tree Detection. Smart Tree Detection counts the number of leaf blocks that are adjacent to the top-most connected log block at the x, z location of a log you've broken. If there are at least minLeavesToID leaf blocks within maxLeafIDDist blocks then Treecapitator considers it a tree and allows chopping. WARNING: Disabling Smart Tree Detection will remove the only safeguard against accidentally destroying a log structure.  Make sure you know what you're doing!
+bspkrs.tc.configgui.allowSmartTreeDetection.tooltip=[Globalt, per tre] Sett til false for å slå av den smarte tregjenkjenningen til Treecapitator. Den teller løvblokkene ved siden av den øverste sammenhengende stammeblokken på x, z-posisjonen til stammen du har brutt. Er det minst minLeavesToID løvblokker innenfor maxLeafIDDist blokker, regner Treecapitator det som et tre og tillater hogging. ADVARSEL: Slår du av den smarte tregjenkjenningen, fjerner du den eneste sikringen mot å ødelegge et byggverk av stammer ved et uhell.  Vær sikker på at du vet hva du gjør!
+
+# en: [Global] Add unique item names to this list if you want to have them registered as axes. Use ',' to split item name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.axeIDList.tooltip=[Globalt] Legg til unike gjenstandsnavn i denne listen hvis du vil at de skal registreres som økser. Bruk ',' for å skille gjenstandsnavn fra metadata og ';' for å skille oppføringer. Se filen UniqueNames.txt i oppsettsmappen for en liste over verdier.
+
+# en: [Global] Add unique block names to this list if you want to keep them from being registered as logs. This list will override the local user configuration, inter-mod communication (IMC) configuration, and the Ore Dictionary scanning feature. Use ',' to split block name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.blockIDBlacklist.tooltip=[Globalt] Legg til unike blokknavn i denne listen hvis du vil hindre at de registreres som stammer. Listen overstyrer det lokale brukeroppsettet, oppsettet fra andre modder (IMC) og søket i malmordboken. Bruk ',' for å skille blokknavn fra metadata og ';' for å skille oppføringer. Se filen UniqueNames.txt i oppsettsmappen for en liste over verdier.
+
+# en: Settings that tune the Treecapitation algorithm such as Smart Tree Detection, how to identify trees (versus a log house), how far to break blocks, whether to destroy leaves, whether to shear leaves/vines, and whether to check for the leaf decay bit before destroying leaves.
+bspkrs.tc.configgui.ctgy.general_settings.tree_chop_behavior_settings.tooltip=Innstillinger som finjusterer algoritmen til Treecapitator, for eksempel smart tregjenkjenning, hvordan trær gjenkjennes (i motsetning til en tømmerhytte), hvor langt det skal brytes blokker, om løv skal ødelegges, om løv/lianer skal klippes, og om det skal sjekkes at løvet visner før det ødelegges.
+
+# en: This special category is the home of the vanilla tree block and item configurations. You can change the values in this category to suit your preferences. WARNING: This config category must not be removed! If this category is renamed or removed Treecapitator will assume your config file is new and reload the default user mod config settings!
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs.1_vanilla_trees_and_items.tooltip=Denne spesielle kategorien inneholder oppsettet for trær og gjenstander i vanlig Minecraft. Du kan endre verdiene her slik du vil. ADVARSEL: Denne oppsettskategorien må ikke fjernes! Hvis kategorien får nytt navn eller fjernes, antar Treecapitator at oppsettsfilen er ny, og laster standardinnstillingene for modder på nytt!
+
+# en: This category is where all your settings live that are related to 3rd party mods. NOTE: Using item or block number IDs WILL NOT WORK. Refer to the UniqueNames.txt file in the config folder for a list of values. Keep in mind that you can also include settings marked with [PerTree] on a per-tree basis to override the global default values.
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs.tooltip=I denne kategorien ligger alle innstillingene som gjelder modder fra andre. MERK: Tall-ID-er for gjenstander eller blokker VIRKER IKKE. Se filen UniqueNames.txt i oppsettsmappen for en liste over verdier. Husk at du også kan ta med innstillinger merket [Per tre] for enkelte trær for å overstyre de globale standardverdiene.
+
+# en: [Global] Add unique item names to this list if you want to keep them from being registered as axes. This list will override the local user configuration and inter-mod communication (IMC) configuration. Use ',' to split item name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.itemIDBlacklist.tooltip=[Globalt] Legg til unike gjenstandsnavn i denne listen hvis du vil hindre at de registreres som økser. Listen overstyrer det lokale brukeroppsettet og oppsettet fra andre modder (IMC). Bruk ',' for å skille gjenstandsnavn fra metadata og ';' for å skille oppføringer. Se filen UniqueNames.txt i oppsettsmappen for en liste over verdier.
+
+# en: [Global] Add unique block names to this list if you want to have them registered as leaves. Use ',' to split block name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.leaves.tooltip=[Globalt] Legg til unike blokknavn i denne listen hvis du vil at de skal registreres som løv. Bruk ',' for å skille blokknavn fra metadata og ';' for å skille oppføringer. Se filen UniqueNames.txt i oppsettsmappen for en liste over verdier.
+
+# en: [Global] Add unique block names to this list if you want to have them registered as logs. Use ',' to split block name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.logs.tooltip=[Globalt] Legg til unike blokknavn i denne listen hvis du vil at de skal registreres som stammer. Bruk ',' for å skille blokknavn fra metadata og ';' for å skille oppføringer. Se filen UniqueNames.txt i oppsettsmappen for en liste over verdier.
+
+# en: [Global, PerTree] If a tree's top log is not close enough to leaf blocks, the tree will not be chopped. Increasing this value will search further.  I would try to keep it at or below 3.
+bspkrs.tc.configgui.maxLeafIDDist.tooltip=[Globalt, per tre] Er ikke den øverste stammen i et tre nær nok løvblokker, hogges ikke treet. Med en høyere verdi letes det lenger unna.  Jeg ville prøvd å holde den på 3 eller lavere.
+
+# en: [Global] Whether or not to check the axe ID list for an item when determining if a given item can be imbued with the Treecapitating enchantment. NOTE: when set to false, any ItemTool type item (pickaxes, shovels, etc) with a high enough enchantability level can get the enchantment, not just axes.
+bspkrs.tc.configgui.requireItemInAxeListForEnchant.tooltip=[Globalt] Om listen over økse-ID-er skal sjekkes når det avgjøres om en gjenstand kan få fortryllelsen Treecapitating. MERK: Er dette false, kan alle gjenstander av typen ItemTool (hakker, spader osv.) med høy nok fortryllbarhet få fortryllelsen, ikke bare økser.
+
+# en: [Global, PerTree] When true Treecapitator will only instantly decay leaves that have actually been marked for decay. Set to false if you want leaves to be destroyed regardless of their decay status (hint: or for "leaf" blocks that are not really leaves).
+bspkrs.tc.configgui.requireLeafDecayCheck.tooltip=[Globalt, per tre] Når dette er true, lar Treecapitator bare løv som faktisk er merket for å visne, visne med en gang. Sett til false hvis du vil at løv skal ødelegges uansett om det visner (hint: eller for "løvblokker" som egentlig ikke er løv).
+
+# en: This setting controls whether or not IMC config messages sent by other mods will be saved to the local config file when they are processed by Treecapitator. The message will only be saved if your local config for a given mod is not set to override the IMC message.
+bspkrs.tc.configgui.saveIMCConfigsToFile.tooltip=Bestemmer om IMC-oppsettsmeldinger fra andre modder skal lagres i den lokale oppsettsfilen når Treecapitator behandler dem. Meldingen lagres bare hvis det lokale oppsettet for modden ikke er satt til å overstyre IMC-meldingen.
+
+# en: [Global] Add unique item names to this list if you want to have them registered as shears. Use ',' to split item name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.shearsIDList.tooltip=[Globalt] Legg til unike gjenstandsnavn i denne listen hvis du vil at de skal registreres som sakser. Bruk ',' for å skille gjenstandsnavn fra metadata og ';' for å skille oppføringer. Se filen UniqueNames.txt i oppsettsmappen for en liste over verdier.
+
+# en: [Global] Set sneakAction = "disable" to disable tree chopping while sneaking, set sneakAction = "enable" to only enable tree chopping while sneaking, set sneakAction = "none" to have tree chopping enabled regardless of sneaking.
+bspkrs.tc.configgui.sneakAction.tooltip=[Globalt] Sett sneakAction = "disable" for å slå av trehogging mens du sniker, sneakAction = "enable" for bare å slå på trehogging mens du sniker, og sneakAction = "none" for å ha trehogging på uansett om du sniker.
+
+# en: [Global, PerTree] Set to false to use the older "top log" algorithm for finding the top log of a tree. The old algorithm searches only the vertical column of blocks above the log you are chopping, the newer algorithm is able to branch out to find the true top log of a tree.
+bspkrs.tc.configgui.useAdvancedTopLogLogic.tooltip=[Globalt, per tre] Sett til false for å bruke den eldre algoritmen for å finne den øverste stammen i et tre. Den gamle algoritmen leter bare i den loddrette søylen av blokker over stammen du hogger, mens den nyere kan følge greinene for å finne den virkelige øverste stammen i treet.
+
+# en: [Global] Set to true if you want only the log/leaf blocks listed with each log in a tree to break when that log type is chopped.  When set to false it will break any log/leaf type blocks connected to the tree, not just the types for that tree.
+bspkrs.tc.configgui.useStrictBlockPairing.tooltip=[Globalt] Sett til true hvis du vil at bare stamme- og løvblokkene som er oppført sammen med hver stamme i et tre, skal brytes når den stammetypen hogges.  Er dette false, brytes alle stamme- og løvblokker som henger sammen med treet, ikke bare typene som hører til det treet.

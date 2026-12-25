@@ -1,0 +1,835 @@
+# ftbutilities (FTBUtilities-5.4.1.131.jar)
+
+# en: View All Claimed Chunks
+admin_panel.ftbutilities.claimed_chunks=Vis alle eide verdensbiter
+
+# en: Edit Config
+admin_panel.ftbutilities.config=Rediger oppsettet
+
+# en: View Crash Reports
+admin_panel.ftbutilities.crash_reports=Vis krasjrapporter
+
+# en: Edit World
+admin_panel.ftbutilities.edit_world=Rediger verdenen
+
+# en: File Browser
+admin_panel.ftbutilities.file_browser=Filutforsker
+
+# en: View All Loaded Chunks
+admin_panel.ftbutilities.loaded_chunks=Vis alle lastede verdensbiter
+
+# en: Edit OPs
+admin_panel.ftbutilities.ops=Rediger operatører
+
+# en: Edit Ranks
+admin_panel.ftbutilities.ranks=Rediger ranger
+
+# en: Chat Formatting
+admin_panel.ftbutilities.ranks.edit.chat_formatting=Chatformatering
+
+# en: ID
+admin_panel.ftbutilities.ranks.edit.id=ID
+
+# en: Parent
+admin_panel.ftbutilities.ranks.edit.parent=Overordnet
+
+# en: Permissions
+admin_panel.ftbutilities.ranks.edit.permissions=Rettigheter
+
+# en: Player Ranks
+admin_panel.ftbutilities.ranks.player_ranks=Spillernes ranger
+
+# en: Select Rank
+admin_panel.ftbutilities.ranks.select_rank=Velg rang
+
+# en: Edit Whitelist
+admin_panel.ftbutilities.whitelist=Rediger hvitelisten
+
+# en: /back
+commands.back.usage=/back
+
+# en: /chunks claim
+commands.chunks.claim.usage=/chunks claim
+
+# en: /chunks claim_as <server team> [radius in chunks]
+commands.chunks.claim_as.usage=/chunks claim_as <server team> [radius in chunks]
+
+# en: Not claimed
+commands.chunks.info.not_claimed=Ikke eid av noen
+
+# en: Chunk %d:%d in %s: %s
+commands.chunks.info.text=Verdensbit %d:%d i %s: %s
+
+# en: /chunks info
+commands.chunks.info.usage=/chunks info
+
+# en: /chunks load
+commands.chunks.load.usage=/chunks load
+
+# en: /chunks unclaim
+commands.chunks.unclaim.usage=/chunks unclaim
+
+# en: /chunks unclaim_all [dimension] [player]
+commands.chunks.unclaim_all.usage=/chunks unclaim_all [dimension] [player]
+
+# en: /chunks unclaim_everything [dimension]
+commands.chunks.unclaim_everything.usage=/chunks unclaim_everything [dimension]
+
+# en: /chunks unload [player]
+commands.chunks.unload.usage=/chunks unload [player]
+
+# en: /chunks unload_all [dimension] [player]
+commands.chunks.unload_all.usage=/chunks unload_all [dimension] [player]
+
+# en: /chunks unload_everything [dimension]
+commands.chunks.unload_everything.usage=/chunks unload_everything [dimension]
+
+# en: /chunks
+commands.chunks.usage=/chunks
+
+# en: /cycle_block_state
+commands.cycle_block_state.usage=/cycle_block_state
+
+# en: /delhome [home]
+commands.delhome.usage=/delhome [home]
+
+# en: /delwarp <warp>
+commands.delwarp.usage=/delwarp <warp>
+
+# en: /fly
+commands.fly.usage=/fly
+
+# en: /heal [player]
+commands.heal.usage=/heal [player]
+
+# en: /home [list|list_all|home] [player]
+commands.home.usage=/home [list|list_all|home] [player]
+
+# en: /inv list
+commands.inv.list.usage=/inv list
+
+# en: /inv load <player> <id>
+commands.inv.load.usage=/inv load <player> <id>
+
+# en: /inv save <player> <id>
+commands.inv.save.usage=/inv save <player> <id>
+
+# en: /inv
+commands.inv.usage=/inv
+
+# en: /inv view <player>
+commands.inv.view.usage=/inv view <player>
+
+# en: /kickme
+commands.kickme.usage=/kickme
+
+# en: /killall [type] [dimension]
+commands.killall.usage=/killall [type] [dimension]
+
+# en: /leaderboards [id]
+commands.leaderboards.usage=/leaderboards [id]
+
+# en: /loaded_chunks_list
+commands.loaded_chunks_list.usage=/loaded_chunks_list
+
+# en: You are muted!
+commands.mute.muted=Du er dempet!
+
+# en: /mute <player>
+commands.mute.usage=/mute <player>
+
+# en: /nbtedit block <x> <y> <z>
+commands.nbtedit.block.usage=/nbtedit block <x> <y> <z>
+
+# en: /nbtedit entity <id>
+commands.nbtedit.entity.usage=/nbtedit entity <id>
+
+# en: /nbtedit item
+commands.nbtedit.item.usage=/nbtedit item
+
+# en: /nbtedit player <player>
+commands.nbtedit.player.usage=/nbtedit player <player>
+
+# en: NBT size too large!
+commands.nbtedit.too_large=NBT-størrelsen er for stor!
+
+# en: /nbtedit
+commands.nbtedit.usage=/nbtedit
+
+# en: /nick <name...>
+commands.nick.usage=/nick <name...>
+
+# en: /nickfor <player> <name...>
+commands.nickfor.usage=/nickfor <player> <name...>
+
+# en: Integrated Server
+commands.ping.integrated_server=Integrert tjener
+
+# en: Ping %s
+commands.ping.ping=Ping %s
+
+# en: Unknown
+commands.ping.unknown=Ukjent
+
+# en: /print_item
+commands.print_item.usage=/print_item
+
+# en: Added rank %s as parent for %s
+commands.ranks.add.text=La til rangen %s som overordnet for %s
+
+# en: /ranks add <rank|player> <rank>
+commands.ranks.add.usage=/ranks add <rank|player> <rank>
+
+# en: Rank %s added!
+commands.ranks.create.added=Rangen %s er lagt til!
+
+# en: Rank '%s' already exists!
+commands.ranks.create.id_exists=Rangen '%s' finnes allerede!
+
+# en: Invalid rank ID: '%s'. It must be alphanumeric & lowercase!
+commands.ranks.create.id_invalid=Ugyldig rang-ID: '%s'. Den må bestå av tall og små bokstaver!
+
+# en: /ranks create <id> [parent]
+commands.ranks.create.usage=/ranks create <id> [parent]
+
+# en: Rank %s deleted
+commands.ranks.delete.deleted=Rangen %s er slettet
+
+# en: /ranks delete <rank>
+commands.ranks.delete.usage=/ranks delete <rank>
+
+# en: %s for %s is %s
+commands.ranks.get_permission.text=%s for %s er %s
+
+# en: /ranks get_permission <rank|player> <permission>
+commands.ranks.get_permission.usage=/ranks get_permission <rank|player> <permission>
+
+# en: /ranks info <rank|player>
+commands.ranks.info.usage=/ranks info <rank|player>
+
+# en: None
+commands.ranks.none=Ingen
+
+# en: Rank '%s' not found!
+commands.ranks.not_found=Fant ikke rangen '%s'!
+
+# en: Removed rank %s as parent from %s
+commands.ranks.remove.text=Fjernet rangen %s som overordnet for %s
+
+# en: /ranks remove <rank|player> [rank]
+commands.ranks.remove.usage=/ranks remove <rank|player> [rank]
+
+# en: %s for %s set to %s
+commands.ranks.set_permission.set=%s for %s er satt til %s
+
+# en: /ranks set_permission <rank> <permission> <true|false|value|none>
+commands.ranks.set_permission.usage=/ranks set_permission <rank> <permission> <true|false|value|none>
+
+# en: /ranks
+commands.ranks.usage=/ranks
+
+# en: %s is no longer recording!
+commands.rec.not_recording=%s tar ikke lenger opp!
+
+# en: %s is now recording!
+commands.rec.recording=%s tar opp nå!
+
+# en: /rec
+commands.rec.usage=/rec
+
+# en: /scan_items
+commands.scan_items.usage=/scan_items
+
+# en: /server_info
+commands.server_info.usage=/server_info
+
+# en: /sethome [home]
+commands.sethome.usage=/sethome [home]
+
+# en: /setwarp <warp> <player>|{<x> <y> <z> [dim]}
+commands.setwarp.usage=/setwarp <warp> <player>|{<x> <y> <z> [dim]}
+
+# en: /shrug [text...]
+commands.shrug.usage=/shrug [text...]
+
+# en: /shutdown
+commands.shutdown.usage=/shutdown
+
+# en: /spawn
+commands.spawn.usage=/spawn
+
+# en: /tpa <player>
+commands.tpa.usage=/tpa <player>
+
+# en: /tpaccept <player>
+commands.tpaccept.usage=/tpaccept <player>
+
+# en: /tpdeny <player>
+commands.tpdeny.usage=/tpdeny <player>
+
+# en: /tpl (<x> <y> <z>) | ([who] <player>)
+commands.tpl.usage=/tpl (<x> <y> <z>) | ([who] <player>)
+
+# en: /trash_can
+commands.trash_can.usage=/trash_can
+
+# en: /unmute <player>
+commands.unmute.usage=/unmute <player>
+
+# en: /upload_crash_report <file>
+commands.upload_crash_report.usage=/upload_crash_report <file>
+
+# en: /warp <warp>
+commands.warp.usage=/warp <warp>
+
+# en: FTB Utilities Common
+ftbutilities=FTB Utilities – felles
+
+# en: AFK
+ftbutilities.afk=Borte (AFK)
+
+# en: Enabled in Singleplayer
+ftbutilities.afk.enabled_singleplayer=På i enspiller
+
+# en: Log AFK
+ftbutilities.afk.log_afk=Loggfør borte (AFK)
+
+# en: Notification Timer
+ftbutilities.afk.notification_timer=Tid før varsel
+
+# en: You will be kicked after: %s
+ftbutilities.afk_kicked=Du blir kastet ut etter: %s
+
+# en: Auto Shutdown
+ftbutilities.auto_shutdown=Automatisk avslutning
+
+# en: Enabled in Singleplayer
+ftbutilities.auto_shutdown.enabled_singleplayer=På i enspiller
+
+# en: Shutdown Times
+ftbutilities.auto_shutdown.times=Avslutningstider
+
+# en: Chat
+ftbutilities.chat=Nettprat
+
+# en: Add Nickname Tilde
+ftbutilities.chat.add_nickname_tilde=Sett tilde foran kallenavn
+
+# en: Commands
+ftbutilities.commands=Kommandoer
+
+# en: Log Chunkloading
+ftbutilities.debugging.log_chunkloading=Loggfør lasting av verdensbiter
+
+# en: Button Daytime
+ftbutilities.general.button_daytime=Knapp for dag
+
+# en: Button Nighttime
+ftbutilities.general.button_nighttime=Knapp for natt
+
+# en: Enable Journeymap Integration
+ftbutilities.general.journeymap_overlay=Slå på JourneyMap-støtte
+
+# en: Show Badges
+ftbutilities.general.render_badges=Vis merker
+
+# en: /scan_items Blacklist
+ftbutilities.general.scan_items_blacklist=Svarteliste for /scan_items
+
+# en: /scan_items Whitelist
+ftbutilities.general.scan_items_whitelist=Hviteliste for /scan_items
+
+# en: Show Shutdown Timer
+ftbutilities.general.show_shutdown_timer=Vis nedtelling til avslutning
+
+# en: Shutdown Timer Start
+ftbutilities.general.shutdown_timer_start=Start på nedtellingen til avslutning
+
+# en: Can't modify this chunk!
+ftbutilities.lang.chunks.cant_modify_chunk=Kan ikke endre denne verdensbiten!
+
+# en: Chunk claimed
+ftbutilities.lang.chunks.chunk_claimed=Verdensbiten er din nå
+
+# en: Chunk loaded
+ftbutilities.lang.chunks.chunk_loaded=Verdensbiten er lastet
+
+# en: Chunk unclaimed
+ftbutilities.lang.chunks.chunk_unclaimed=Verdensbiten er gitt fri
+
+# en: Chunk unloaded
+ftbutilities.lang.chunks.chunk_unloaded=Verdensbiten er lastet ut
+
+# en: Claimed Area
+ftbutilities.lang.chunks.claimed_area=Eid område
+
+# en: Claimed Chunks: %d / %s
+ftbutilities.lang.chunks.claimed_count=Eide verdensbiter: %d / %s
+
+# en: Can't claim chunks in this dimension
+ftbutilities.lang.chunks.claims_invalid_dim=Kan ikke ta verdensbiter i eie i denne dimensjonen
+
+# en: Loaded Chunks: %d / %s
+ftbutilities.lang.chunks.loaded_count=Lastede verdensbiter: %d / %s
+
+# en: Unclaim all chunks
+ftbutilities.lang.chunks.unclaim_all=Gi fra deg alle verdensbiter
+
+# en: Unclaim all chunks in %s
+ftbutilities.lang.chunks.unclaim_all_dim=Gi fra deg alle verdensbiter i %s
+
+# en: Unclaim all chunks in %s?
+ftbutilities.lang.chunks.unclaim_all_dim_q=Gi fra deg alle verdensbiter i %s?
+
+# en: Unclaim all chunks?
+ftbutilities.lang.chunks.unclaim_all_q=Gi fra deg alle verdensbiter?
+
+# en: Unclaimed all chunks
+ftbutilities.lang.chunks.unclaimed_all=Alle verdensbiter er gitt fri
+
+# en: Unloaded all chunks
+ftbutilities.lang.chunks.unloaded_all=Alle verdensbiter er lastet ut
+
+# en: Chunkloaded
+ftbutilities.lang.chunks.upgrade.loaded=Holdes lastet
+
+# en: Explosions Disabled
+ftbutilities.lang.chunks.upgrade.no_explosions=Eksplosjoner er slått av
+
+# en: Ally PVP Disabled
+ftbutilities.lang.chunks.upgrade.no_pvp=Kamp mellom allierte er slått av
+
+# en: Wilderness
+ftbutilities.lang.chunks.wilderness=Villmark
+
+# en: You can only use home in %s!
+ftbutilities.lang.homes.cooldown=Du kan bare bruke home i %s!
+
+# en: You can't teleport to another dimension!
+ftbutilities.lang.homes.cross_dim=Du kan ikke teleportere til en annen dimensjon!
+
+# en: Home '%s' deleted!
+ftbutilities.lang.homes.del=Hjemmet '%s' er slettet!
+
+# en: You can't set any more home locations!
+ftbutilities.lang.homes.limit=Du kan ikke lage flere hjem!
+
+# en: Unknown Home: '%s'!
+ftbutilities.lang.homes.not_set=Ukjent hjem: '%s'!
+
+# en: Home '%s' set!
+ftbutilities.lang.homes.set=Hjemmet '%s' er satt!
+
+# en: Exit spectator mode first!
+ftbutilities.lang.homes.spectator=Gå ut av tilskuermodus først!
+
+# en: You kicked yourself!
+ftbutilities.lang.kickme=Du kastet ut deg selv!
+
+# en: Killed %d entities with type '%s'
+ftbutilities.lang.killed_entities=Drepte %d entiteter av typen '%s'
+
+# en: Nickname changed to '%s'
+ftbutilities.lang.nickname_changed=Kallenavnet er endret til '%s'
+
+# en: Nickname reset
+ftbutilities.lang.nickname_reset=Kallenavnet er nullstilt
+
+# en: Could not find a valid location to teleport to!
+ftbutilities.lang.rtp.fail=Fant ikke noe gyldig sted å teleportere til!
+
+# en: Server shuts down in %s
+ftbutilities.lang.timer.shutdown=Tjeneren slås av om %s
+
+# en: Can't request TPA!
+ftbutilities.lang.tpa.cant_request=Kan ikke be om TPA!
+
+# en: %s is not requesting TPA!
+ftbutilities.lang.tpa.no_request=%s ber ikke om TPA!
+
+# en: TPA Request accepted!
+ftbutilities.lang.tpa.request_accepted=TPA-forespørselen er godtatt!
+
+# en: TPA request expired!
+ftbutilities.lang.tpa.request_expired=TPA-forespørselen er utløpt!
+
+# en: %s requests TPA! %s to accept.
+ftbutilities.lang.tpa.request_received=%s ber om TPA! %s for å godta.
+
+# en: Request sent!
+ftbutilities.lang.tpa.request_sent=Forespørselen er sendt!
+
+# en: Upload Crash Report
+ftbutilities.lang.upload_crash=Last opp krasjrapport
+
+# en: Crash Report Uploaded! %s
+ftbutilities.lang.uploaded_crash=Krasjrapporten er lastet opp! %s
+
+# en: You can only use warp in %s!
+ftbutilities.lang.warps.cooldown=Du kan bare bruke warp i %s!
+
+# en: Warp '%s' deleted!
+ftbutilities.lang.warps.del=Warp-punktet '%s' er slettet!
+
+# en: You can only go back once!
+ftbutilities.lang.warps.no_dp=Du kan bare gå tilbake én gang!
+
+# en: Unknown Warp: '%s'!
+ftbutilities.lang.warps.not_set=Ukjent warp-punkt: '%s'!
+
+# en: Warp '%s' set!
+ftbutilities.lang.warps.set=Warp-punktet '%s' er satt!
+
+# en: Teleported to '%s'!
+ftbutilities.lang.warps.tp=Teleporterte til '%s'!
+
+# en: Login
+ftbutilities.login=Innlogging
+
+# en: Enable Event Badges
+ftbutilities.login.enable_event_badges=Slå på arrangementsmerker
+
+# en: Enable Global Badges
+ftbutilities.login.enable_global_badges=Slå på globale merker
+
+# en: Enable MOTD
+ftbutilities.login.enable_motd=Slå på dagens melding (MOTD)
+
+# en: Enable Starting Items
+ftbutilities.login.enable_starting_items=Slå på startgjenstander
+
+# en: MOTD
+ftbutilities.login.motd=Dagens melding (MOTD)
+
+# en: Starting Items
+ftbutilities.login.starting_items=Startgjenstander
+
+# en: Ranks
+ftbutilities.ranks=Ranger
+
+# en: Crash Client-Side Permissions
+ftbutilities.ranks.crash_client_side_permissions=La spillet krasje ved klientsidige rettigheter
+
+# en: Enabled
+ftbutilities.ranks.enabled=På
+
+# en: Load From Config Folder
+ftbutilities.ranks.load_from_config_folder=Last fra oppsettsmappen
+
+# en: Override Chat
+ftbutilities.ranks.override_chat=Overstyr chatten
+
+# en: Override Commands
+ftbutilities.ranks.override_commands=Overstyr kommandoer
+
+# en: Print Command Errors
+ftbutilities.ranks.print_command_errors=Skriv ut kommandofeil
+
+# en: Default OP Rank
+ftbutilities.ranks.tags.default_op_rank=Standardrang for operatører
+
+# en: Default Player Rank
+ftbutilities.ranks.tags.default_player_rank=Standardrang for spillere
+
+# en: Server Info
+ftbutilities.server_info=Tjenerinformasjon
+
+# en: Admin Quick Access
+ftbutilities.server_info.admin_quick_access=Hurtigtilgang for administratorer
+
+# en: Difficulty
+ftbutilities.server_info.difficulty=Vanskelighetsgrad
+
+# en: Deaths Per Hour
+ftbutilities.stat.dph=Dødsfall per time
+
+# en: Last Seen
+ftbutilities.stat.last_seen=Sist sett
+
+# en: World
+ftbutilities.world=Verden
+
+# en: Blocked Claiming Dimensions
+ftbutilities.world.blocked_claiming_dimensions=Dimensjoner der verdensbiter ikke kan eies
+
+# en: Chunk Claiming
+ftbutilities.world.chunk_claiming=Eie av verdensbiter
+
+# en: Chunk Loading
+ftbutilities.world.chunk_loading=Lasting av verdensbit
+
+# en: Disable Player Suffocation Damage
+ftbutilities.world.disable_player_suffocation_damage=Slå av kvelningsskade for spillere
+
+# en: Forced Spawn Dimension Time
+ftbutilities.world.forced_spawn_dimension_time=Fast klokkeslett i startdimensjonen
+
+# en: Forced Spawn Dimension Weather
+ftbutilities.world.forced_spawn_dimension_weather=Fast vær i startdimensjonen
+
+# en: Logging
+ftbutilities.world.logging=Loggføring
+
+# en: Block Broken
+ftbutilities.world.logging.block_broken=Ødelagt blokk
+
+# en: Block Placed
+ftbutilities.world.logging.block_placed=Plassert blokk
+
+# en: Include Creative Players
+ftbutilities.world.logging.include_creative_players=Ta med spillere i kreativ
+
+# en: Include Fake Players
+ftbutilities.world.logging.include_fake_players=Ta med falske spillere
+
+# en: Item Clicked in Air
+ftbutilities.world.logging.item_clicked_in_air=Klikk med gjenstand i luften
+
+# en: Max /rtp Distance
+ftbutilities.world.rtp_max_distance=Største avstand for /rtp
+
+# en: Min /rtp Distance
+ftbutilities.world.rtp_min_distance=Minste avstand for /rtp
+
+# en: Safe Spawn
+ftbutilities.world.safe_spawn=Trygt startområde
+
+# en: Show Playtime in Top-Left Corner
+ftbutilities.world.show_playtime=Vis spilletiden øverst til venstre
+
+# en: Spawn Area In Singleplayer
+ftbutilities.world.spawn_area_in_sp=Startområde i enspiller
+
+# en: Spawn Dimension
+ftbutilities.world.spawn_dimension=Startdimensjon
+
+# en: Spawn Radius
+ftbutilities.world.spawn_radius=Radius for startområdet
+
+# en: Unload Erroring Chunks
+ftbutilities.world.unload_erroring_chunks=Last ut verdensbiter med feil
+
+# en: FTB Utilities Client
+ftbutilities_client=FTB Utilities – klient
+
+# en: Gamerules
+gamerules=Spilleregler
+
+# en: Edit NBT
+key.ftbutilities.nbt=Rediger NBT
+
+# en: Trash Can
+key.ftbutilities.trash=Søppelbøtte
+
+# en: AFK Timer
+permission.ftbutilities.afk.timer=Tid før borte (AFK)
+
+# en: %s is now AFK
+permission.ftbutilities.afk.timer.is_afk=%s er borte (AFK)
+
+# en: %s is no longer AFK
+permission.ftbutilities.afk.timer.isnt_afk=%s er ikke lenger borte
+
+# en: /back Cooldown Timer
+permission.ftbutilities.back.cooldown=Ventetid for /back
+
+# en: /back Warmup Timer
+permission.ftbutilities.back.warmup=Forsinkelse for /back
+
+# en: Badge
+permission.ftbutilities.badge=Merke
+
+# en: Badge (icon on chest). Must be an URL
+permission.ftbutilities.badge.tooltip=Merke (ikon på brystet). Må være en URL
+
+# en: Chat Name Color
+permission.ftbutilities.chat.name.color=Navnefarge i chatten
+
+# en: Chat Prefix Color
+permission.ftbutilities.chat.prefix.base.color=Farge på prefikset i chatten
+
+# en: Chat Prefix Text
+permission.ftbutilities.chat.prefix.base.text=Tekst i prefikset i chatten
+
+# en: Chat Prefix Color
+permission.ftbutilities.chat.prefix.left.color=Farge på prefikset i chatten
+
+# en: Chat Prefix Text
+permission.ftbutilities.chat.prefix.left.text=Tekst i prefikset i chatten
+
+# en: Chat Prefix Color
+permission.ftbutilities.chat.prefix.right.color=Farge på prefikset i chatten
+
+# en: Chat Prefix Text
+permission.ftbutilities.chat.prefix.right.text=Tekst i prefikset i chatten
+
+# en: Chat Suffix Color [Base]
+permission.ftbutilities.chat.suffix.base.color=Farge på suffikset i chatten [grunnfarge]
+
+# en: Chat Suffix Text [Base]
+permission.ftbutilities.chat.suffix.base.text=Tekst i suffikset i chatten [grunntekst]
+
+# en: Chat Suffix Color [Left]
+permission.ftbutilities.chat.suffix.left.color=Farge på suffikset i chatten [venstre]
+
+# en: Chat Suffix Text [Left]
+permission.ftbutilities.chat.suffix.left.text=Tekst i suffikset i chatten [venstre]
+
+# en: Chat Suffix Color [Right]
+permission.ftbutilities.chat.suffix.right.color=Farge på suffikset i chatten [høyre]
+
+# en: Chat Suffix Text [Right]
+permission.ftbutilities.chat.suffix.right.text=Tekst i suffikset i chatten [høyre]
+
+# en: Chat Text Color
+permission.ftbutilities.chat.text.color=Tekstfarge i chatten
+
+# en: Max Loadable Chunks
+permission.ftbutilities.chunkloader.max_chunks=Maks. antall verdensbiter som kan holdes lastet
+
+# en: Max amount of chunks that player can load\n0 - Disabled
+permission.ftbutilities.chunkloader.max_chunks.tooltip=Hvor mange verdensbiter spilleren kan holde lastet\n0 - slått av
+
+# en: Chunkloader Offline Timer
+permission.ftbutilities.chunkloader.offline_timer=Hvor lenge verdensbiter holdes lastet når du er frakoblet
+
+# en: Blocked Claiming Dimensions
+permission.ftbutilities.claims.blocked_dimensions=Dimensjoner der verdensbiter ikke kan eies
+
+# en: Dimensions where chunk claiming is not allowed
+permission.ftbutilities.claims.blocked_dimensions.tooltip=Dimensjoner der verdensbiter ikke kan tas i eie
+
+# en: Max Claimable Chunks
+permission.ftbutilities.claims.max_chunks=Maks. antall verdensbiter du kan eie
+
+# en: Max amount of chunks that player can claim\n0 - Disabled
+permission.ftbutilities.claims.max_chunks.tooltip=Hvor mange verdensbiter spilleren kan eie\n0 - slått av
+
+# en: /home Cooldown Timer
+permission.ftbutilities.homes.cooldown=Ventetid for /home
+
+# en: Max Homes
+permission.ftbutilities.homes.max=Maks. antall hjem
+
+# en: /home Warmup Timer
+permission.ftbutilities.homes.warmup=Forsinkelse for /home
+
+# en: /spawn Cooldown Timer
+permission.ftbutilities.spawn.cooldown=Ventetid for /spawn
+
+# en: /spawn Warmup Timer
+permission.ftbutilities.spawn.warmup=Forsinkelse for /spawn
+
+# en: /tpa Cooldown Timer
+permission.ftbutilities.tpa.cooldown=Ventetid for /tpa
+
+# en: /tpa Warmup Timer
+permission.ftbutilities.tpa.warmup=Forsinkelse for /tpa
+
+# en: /warp Cooldown Timer
+permission.ftbutilities.warps.cooldown=Ventetid for /warp
+
+# en: /warp Warmup Timer
+permission.ftbutilities.warps.warmup=Forsinkelse for /warp
+
+# en: AFK Notification Position
+player_config.ftbutilities.afk=Plassering av AFK-varselet
+
+# en: Chat Links
+player_config.ftbutilities.chat_links=Lenker i chatten
+
+# en: Disable Global Badge
+player_config.ftbutilities.disable_global_badge=Slå av det globale merket
+
+# en: Enable PVP
+player_config.ftbutilities.enable_pvp=Slå på PVP
+
+# en: Nickname
+player_config.ftbutilities.nickname=Kallenavn
+
+# en: Render My Badge
+player_config.ftbutilities.render_badge=Vis merket mitt
+
+# en: Chats
+sidebar_button.ftbutilities.chats=Chatter
+
+# en: Admin Chat
+sidebar_button.ftbutilities.chats.admin=Administratorchat
+
+# en: General Chat
+sidebar_button.ftbutilities.chats.general=Felleschat
+
+# en: Team Chat
+sidebar_button.ftbutilities.chats.team=Lagchat
+
+# en: Claimed Chunks
+sidebar_button.ftbutilities.claimed_chunks=Eide verdensbiter
+
+# en: Heal
+sidebar_button.ftbutilities.heal=Helbred
+
+# en: Leaderboards
+sidebar_button.ftbutilities.leaderboards=Ledertavler
+
+# en: Mail
+sidebar_button.ftbutilities.mail=Post
+
+# en: Server Info
+sidebar_button.ftbutilities.server_info=Tjenerinformasjon
+
+# en: Set time to Day
+sidebar_button.ftbutilities.toggle.day=Gjør det til dag
+
+# en: Sets daytime
+sidebar_button.ftbutilities.toggle.day.tooltip=Setter klokken til dag
+
+# en: Toggle Gamemode
+sidebar_button.ftbutilities.toggle.gamemode=Bytt spillmodus
+
+# en: Toggles between survival and creative mode
+sidebar_button.ftbutilities.toggle.gamemode.tooltip=Bytter mellom overlevelses- og kreativ modus
+
+# en: Set time to Night
+sidebar_button.ftbutilities.toggle.night=Gjør det til natt
+
+# en: Sets nighttime
+sidebar_button.ftbutilities.toggle.night.tooltip=Setter klokken til natt
+
+# en: Toggle Rain
+sidebar_button.ftbutilities.toggle.rain=Slå regnet av/på
+
+# en: Toggles weather between clear and raining
+sidebar_button.ftbutilities.toggle.rain.tooltip=Bytter mellom klarvær og regn
+
+# en: Trash Can
+sidebar_button.ftbutilities.trash_can=Søppelbøtte
+
+# en: Required Level for Attacking Entities
+team_config.ftbutilities.attack_entities=Nivå som kreves for å angripe entiteter
+
+# en: Required Level for Block Editing
+team_config.ftbutilities.blocks_edit=Nivå som kreves for å endre blokker
+
+# en: Required Level for Block Interactions
+team_config.ftbutilities.blocks_interact=Nivå som kreves for å bruke blokker
+
+# en: Enable Explosions in Claimed Chunks
+team_config.ftbutilities.explosions=Tillat eksplosjoner i eide verdensbiter
+
+# en: Allow Fake Players to Interact With Blocks
+team_config.ftbutilities.fake_players=La falske spillere bruke blokker
+
+# en: Required Level for Using Items
+team_config.ftbutilities.use_items=Nivå som kreves for å bruke gjenstander
+
+# en: Team %s is not a server team! Use /team create_server_team <name>
+commands.chunks.claim_as.not_server_team=Laget %s er ikke et tjenerlag! Bruk /team create_server_team <name>
+
+# en: Max hours player can be offline until he's chunks unload\n0 - Disabled, will unload instantly when he disconnects\n-1 - Chunk will always be loaded
+permission.ftbutilities.chunkloader.offline_timer.tooltip=Hvor mange timer en spiller kan være frakoblet før verdensbitene lastes ut\n0 - slått av, lastes ut med en gang spilleren kobler fra\n-1 - verdensbiten er alltid lastet
+
+# en: Heals player to max health and saturation, and extinguishes if player is on fire
+sidebar_button.ftbutilities.heal.tooltip=Gir spilleren full helse og metning, og slukker spilleren hvis han brenner
+
+# en: Opens a trash can. Items from it disappear after you close the GUI, but will remain there as long as it's open
+sidebar_button.ftbutilities.trash_can.tooltip=Åpner en søppelbøtte. Innholdet forsvinner når du lukker vinduet, men blir der så lenge det er åpent

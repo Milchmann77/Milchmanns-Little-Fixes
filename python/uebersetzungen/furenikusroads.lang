@@ -1901,3 +1901,21 @@ tile.furenikusroads.yellow_junction_filter_right_empty.name=§eAbbiegespur (rech
 
 # en: §eFilter Lane (Right, Thin)
 tile.furenikusroads.yellow_junction_filter_right_thin.name=§eAbbiegespur (rechts, dünn)
+
+# en: Used to destroy tarmac blocks (left click). Can also reduce the height by one (right click)
+item.tooltip.pneumatic_drill=Zerstört Asphaltblöcke (Linksklick). Kann sie auch um eine Stufe niedriger machen (Rechtsklick)
+
+# en: Used to create paint, then fill a paint gun.
+roads.gui.paint_filler.tooltip_1=Stellt Farbe her und füllt damit eine Farbpistole.
+
+# en: Fuel, then add white, yellow or red dye to begin!
+roads.gui.paint_filler.tooltip_2=Lege Brennstoff und dann weißen, gelben oder roten Farbstoff ein!
+
+# en: Allows pumping of items and paints in/out of the Paint Filler.
+roads.gui.paint_filler_hopper.tooltip_1=Pumpt Gegenstände und Farben in den Farbbefüller hinein oder heraus.
+
+# en: Tip: Place to the right of a Tar Distiller!
+roads.gui.road_factory.tooltip_2=Tipp: Stelle sie rechts neben eine Teerdestille!
+
+# en: Use Tarmac Cutter Blades to set the required size.
+roads.gui.tarmac_cutter.tooltip_2=Mit Schneideblättern für den Asphaltschneider legst du die Größe fest.

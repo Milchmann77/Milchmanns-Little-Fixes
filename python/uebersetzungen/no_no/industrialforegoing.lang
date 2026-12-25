@@ -1,0 +1,1084 @@
+# industrialforegoing (industrialforegoing-1.12.2-1.12.13-237.jar)
+
+# en: Invalid Conveyor Upgrade
+conveyor.upgrade.error.name=Ugyldig transportbåndoppgradering
+
+# en: Blinking Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.blinking.name=Transportbåndoppgradering: blinking
+
+# en: Bouncing Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.bouncing.name=Transportbåndoppgradering: sprett
+
+# en: Detection Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.detection.name=Transportbåndoppgradering: oppdagelse
+
+# en: Dropping Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.dropping.name=Transportbåndoppgradering: slipp
+
+# en: Extraction Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.extraction.name=Transportbåndoppgradering: uttak
+
+# en: Insertion Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.insertion.name=Transportbåndoppgradering: innlegging
+
+# en: Splitting Conveyor Upgrade
+conveyor.upgrade.industrialforegoing.splitting.name=Transportbåndoppgradering: fordeling
+
+# en: Blacklist
+conveyor.upgrade.industrialforegoing.tooltip.blacklist=Svarteliste
+
+# en: Horizontal strength
+conveyor.upgrade.industrialforegoing.tooltip.bouncing_horizontal=Vannrett styrke
+
+# en: Vertical strength
+conveyor.upgrade.industrialforegoing.tooltip.bouncing_vertical=Loddrett styrke
+
+# en: Decrease
+conveyor.upgrade.industrialforegoing.tooltip.decrease=Senk
+
+# en: Horizontal distance
+conveyor.upgrade.industrialforegoing.tooltip.distance_horizontal=Vannrett avstand
+
+# en: Vertical distance
+conveyor.upgrade.industrialforegoing.tooltip.distance_vertical=Loddrett avstand
+
+# en: Increase
+conveyor.upgrade.industrialforegoing.tooltip.increase=Øk
+
+# en: Inserting items in all the conveyor
+conveyor.upgrade.industrialforegoing.tooltip.insert_all=Legger inn gjenstander på hele båndet
+
+# en: Inserting items touching the upgrade
+conveyor.upgrade.industrialforegoing.tooltip.insert_near=Legger inn gjenstander som berører oppgraderingen
+
+# en: Redstone inverted
+conveyor.upgrade.industrialforegoing.tooltip.redstone_inverted=Redstone invertert
+
+# en: Redstone not inverted
+conveyor.upgrade.industrialforegoing.tooltip.redstone_normal=Redstone ikke invertert
+
+# en: Splitting ratio
+conveyor.upgrade.industrialforegoing.tooltip.splitting_ratio=Fordelingsforhold
+
+# en: Whitelist
+conveyor.upgrade.industrialforegoing.tooltip.whitelist=Hviteliste
+
+# en: Pink Slime
+entity.pink_slime.name=Rosa slim
+
+# en: Biofuel
+fluid.biofuel=Biodrivstoff
+
+# en: Essence
+fluid.essence=Essens
+
+# en: Fermented Ore Meat
+fluid.if.ore_fluid_fermented=Gjæret malmkjøtt
+
+# en: Raw Ore Meat
+fluid.if.ore_fluid_raw=Rått malmkjøtt
+
+# en: Pink Slime
+fluid.if.pink_slime=Rosa slim
+
+# en: Protein
+fluid.if.protein=Protein
+
+# en: Latex
+fluid.latex=Lateks
+
+# en: Liquid Meat
+fluid.meat=Flytende kjøtt
+
+# en: Sewage
+fluid.sewage=Kloakk
+
+# en: Sludge
+fluid.sludge=Slam
+
+# en: Biofuel Tank
+gui.industrialforegoing.side_config.biofuel_tank=Biodrivstofftank
+
+# en: Black Hole Units
+gui.industrialforegoing.side_config.black_hole_units=Svart hull-enheter
+
+# en: Transformed Items
+gui.industrialforegoing.side_config.change=Omformede gjenstander
+
+# en: Crafting Grid
+gui.industrialforegoing.side_config.crafting=Fremstillingsrutenett
+
+# en: Crops Output
+gui.industrialforegoing.side_config.crops_output=Uttak for avlinger
+
+# en: Dye Items
+gui.industrialforegoing.side_config.dye_items=Fargestoffer
+
+# en: Enchanted Books Output
+gui.industrialforegoing.side_config.enchanted_books=Uttak for fortryllede bøker
+
+# en: Enchanted Items
+gui.industrialforegoing.side_config.enchanted_items=Fortryllede gjenstander
+
+# en: Non Enchanted Items Output
+gui.industrialforegoing.side_config.enchantless_items=Uttak for ufortryllede gjenstander
+
+# en: Essence Tank
+gui.industrialforegoing.side_config.essence_tank=Essenstank
+
+# en: Essence Tank
+gui.industrialforegoing.side_config.experience_tank=Essenstank
+
+# en: Fertilizer Input
+gui.industrialforegoing.side_config.fertilizer_input=Inntak for gjødsel
+
+# en: Item Type Filter
+gui.industrialforegoing.side_config.filter=Filter for gjenstandstype
+
+# en: Fish Output
+gui.industrialforegoing.side_config.fish_output=Uttak for fisk
+
+# en: Food Items Input
+gui.industrialforegoing.side_config.food_items=Inntak for mat
+
+# en: Fuel Input
+gui.industrialforegoing.side_config.fuel_input=Inntak for drivstoff
+
+# en: Glass Bottles Input
+gui.industrialforegoing.side_config.glass_bottles_input=Inntak for glassflasker
+
+# en: Ingredients Items Input
+gui.industrialforegoing.side_config.ingredients_items=Inntak for ingredienser
+
+# en: Input
+gui.industrialforegoing.side_config.input=Inn
+
+# en: Input Books
+gui.industrialforegoing.side_config.input_books=Inntak for bøker
+
+# en: Enchanted Books Input
+gui.industrialforegoing.side_config.input_enchanted_books=Inntak for fortryllede bøker
+
+# en: Enchanted Items Input
+gui.industrialforegoing.side_config.input_enchanted_items=Inntak for fortryllede gjenstander
+
+# en: Input Items
+gui.industrialforegoing.side_config.input_items=Inntak for gjenstander
+
+# en: Latex Tank
+gui.industrialforegoing.side_config.latex_tank=Latekstank
+
+# en: Lava Tank
+gui.industrialforegoing.side_config.lava_tank=Lavatank
+
+# en: Lens Items
+gui.industrialforegoing.side_config.lens_items=Linser
+
+# en: Material Process
+gui.industrialforegoing.side_config.material_process=Materialbehandling
+
+# en: Meat Tank
+gui.industrialforegoing.side_config.meat_tank=Kjøttank
+
+# en: Mob Drop Output
+gui.industrialforegoing.side_config.mob_drops=Uttak for bytte
+
+# en: Mob Imprisonment Tool
+gui.industrialforegoing.side_config.mob_imprisonment_tool=Skapningsfangeverktøy
+
+# en: No Enchanted Items
+gui.industrialforegoing.side_config.no_enchanted_items=Ingen fortryllede gjenstander
+
+# en: Ores Input
+gui.industrialforegoing.side_config.ores_input=Inntak for malmer
+
+# en: Output
+gui.industrialforegoing.side_config.output=Ut
+
+# en: Output Items
+gui.industrialforegoing.side_config.output_items=Uttak for gjenstander
+
+# en: Output Tank
+gui.industrialforegoing.side_config.output_tank=Uttakstank
+
+# en: Pink Slime Tank
+gui.industrialforegoing.side_config.pink_slime_tank=Tank med rosa slim
+
+# en: Potions Items Output
+gui.industrialforegoing.side_config.potions_items=Uttak for eliksirer
+
+# en: Processed Ores Output
+gui.industrialforegoing.side_config.processed_ores_output=Uttak for behandlet malm
+
+# en: Seeds Input
+gui.industrialforegoing.side_config.seeds_input=Inntak for frø
+
+# en: Sewage Tank
+gui.industrialforegoing.side_config.sewage_tank=Kloakktank
+
+# en: Sludge Tank
+gui.industrialforegoing.side_config.sludge_tank=Slamtank
+
+# en: Soulsand
+gui.industrialforegoing.side_config.soulsand=Sjelesand
+
+# en: Tank
+gui.industrialforegoing.side_config.tank=Tank
+
+# en: Trade Input
+gui.industrialforegoing.side_config.trade_input=Inntak for handel
+
+# en: Trade Output
+gui.industrialforegoing.side_config.trade_output=Uttak for handel
+
+# en: Villager Mob Imprisonment Tool
+gui.industrialforegoing.side_config.villager_mob_imprisonment_tool=Fangeverktøy med landsbyboer
+
+# en: Water Input
+gui.industrialforegoing.side_config.water=Inntak for vann
+
+# en: Water Tank
+gui.industrialforegoing.side_config.water_tank=Vanntank
+
+# en: Wither Skulls
+gui.industrialforegoing.side_config.wither_skulls=Witherhodeskaller
+
+# en: Adult Filter
+item.industrialforegoing.adult_filter.name=Voksenfilter
+
+# en: Energy Field Addon
+item.industrialforegoing.energy_field_addon.name=Tillegg: energifelt
+
+# en: Fluid Transfer Addon
+item.industrialforegoing.fluid_transfer_addon.name=Tillegg: væskeoverføring
+
+# en: Fortune Addon
+item.industrialforegoing.fortune_addon.name=Tillegg: formue
+
+# en: Itemstack Transfer Addon
+item.industrialforegoing.itemstack_transfer_addon.name=Tillegg: gjenstandsoverføring
+
+# en: Leaf Shearing Addon
+item.industrialforegoing.leaf_shearing.name=Tillegg: løvklipping
+
+# en: Range Addon
+item.industrialforegoing.range_addon.name=Tillegg: rekkevidde
+
+# en: Artificial Dye
+item.industrialforegoing_artificial_dye.name=Kunstig fargestoff
+
+# en: Industrial Foregoing's Manual
+item.industrialforegoing_book_manual.name=Håndbok for Industrial Foregoing
+
+# en: Dry Rubber
+item.industrialforegoing_dryrubber.name=Tørr gummi
+
+# en: Fertilizer
+item.industrialforegoing_fertilizer.name=Gjødsel
+
+# en: Infinity Drill
+item.industrialforegoing_infinity_drill.name=Uendelighetsbor
+
+# en: Laser Lens
+item.industrialforegoing_laser_lens.name=Laserlinse
+
+# en: Laser Lens (Inverted)
+item.industrialforegoing_laser_lens_inverted.name=Laserlinse (invertert)
+
+# en: Machine Hull
+item.industrialforegoing_machinehull.name=Maskinskrog
+
+# en: Meat Feeder
+item.industrialforegoing_meat_feeder.name=Kjøttmater
+
+# en: Mob Imprisonment Tool
+item.industrialforegoing_mob_imprisonment_tool.name=Skapningsfangeverktøy
+
+# en: Pink Slime
+item.industrialforegoing_pink_slime.name=Rosa slim
+
+# en: Pink Slime Ingot
+item.industrialforegoing_pink_slime_ingot.name=Rosa slimbarre
+
+# en: Plastic
+item.industrialforegoing_plastic.name=Plast
+
+# en: Inverted Redstone Control
+item.industrialforegoing_redstone_inverted.name=Invertert redstone-styring
+
+# en: Straw
+item.industrialforegoing_straw.name=Sugerør
+
+# en: Tiny Dry Rubber
+item.industrialforegoing_tinydryrubber.name=Bitteliten tørr gummi
+
+# en: Industrial Foregoing
+itemGroup.industrialforegoing=Industrial Foregoing
+
+# en: Action:
+text.industrialforegoing.action=Handling:
+
+# en: Biomes
+text.industrialforegoing.biomes=Biomer
+
+# en: Accepted items:
+text.industrialforegoing.book.accepted_items=Godtatte gjenstander:
+
+# en: Deprecated use the Black Hole Controller v2.0
+text.industrialforegoing.book.black_hole_controller=Utgått, bruk Svart hull-kontroller v2.0
+
+# en: It can can hold up to {2,147,483,647}mb of one fluid.
+text.industrialforegoing.book.black_hole_tank=Rommer opptil {2,147,483,647} mB av én væske.
+
+# en: It can can hold up to {2,147,483,647} of one item.
+text.industrialforegoing.book.black_hole_unit=Rommer opptil {2,147,483,647} av én gjenstand.
+
+# en: Agriculture
+text.industrialforegoing.book.category.agriculture=Landbruk
+
+# en: Animal Husbandry
+text.industrialforegoing.book.category.animal_husbandry=Husdyrhold
+
+# en: Conveyor Belts
+text.industrialforegoing.book.category.conveyors=Transportbånd
+
+# en: Generators
+text.industrialforegoing.book.category.generators=Generatorer
+
+# en: Getting Started
+text.industrialforegoing.book.category.getting_started=Kom i gang
+
+# en: Items
+text.industrialforegoing.book.category.items=Gjenstander
+
+# en: Magic
+text.industrialforegoing.book.category.magic=Magi
+
+# en: Mob Interaction
+text.industrialforegoing.book.category.mob_interaction=Skapninger
+
+# en: Resource Production
+text.industrialforegoing.book.category.resource_production=Ressursproduksjon
+
+# en: Storage
+text.industrialforegoing.book.category.storage=Lager
+
+# en: When provided with large amounts of power, it will produce {lava}.
+text.industrialforegoing.book.lava_fabricator=Med store mengder strøm lager den {lava}.
+
+# en: Produced items:
+text.industrialforegoing.book.produced_items=Produserte gjenstander:
+
+# en: Industrial Foregoing's Manual
+text.industrialforegoing.book.title=Håndbok for Industrial Foregoing
+
+# en: Empty player inventory
+text.industrialforegoing.button.blackhole.empty=Tøm spillerens inventar
+
+# en: Fill player inventory with items
+text.industrialforegoing.button.blackhole.fill=Fyll spillerens inventar med gjenstander
+
+# en: Select Previous
+text.industrialforegoing.button.decrease=Velg forrige
+
+# en: Decrease Drill Depth
+text.industrialforegoing.button.decrease_depth=Senk boredybden
+
+# en: Select Previous Fluid
+text.industrialforegoing.button.decrease_fluid=Velg forrige væske
+
+# en: Decrease Stack Size
+text.industrialforegoing.button.decrease_stack=Senk stabelstørrelsen
+
+# en: Select Previous Trade
+text.industrialforegoing.button.decrease_trade=Velg forrige bytte
+
+# en: Gathering anything
+text.industrialforegoing.button.gather.any=Samler alt
+
+# en: Gathering plants
+text.industrialforegoing.button.gather.plant=Samler planter
+
+# en: Gathering trees
+text.industrialforegoing.button.gather.tree=Samler trær
+
+# en: Hide working area
+text.industrialforegoing.button.hide_area=Skjul arbeidsområdet
+
+# en: Select Next
+text.industrialforegoing.button.increase=Velg neste
+
+# en: Increase Drill Depth
+text.industrialforegoing.button.increase_depth=Øk boredybden
+
+# en: Select Next Fluid
+text.industrialforegoing.button.increase_fluid=Velg neste væske
+
+# en: Increase Stack Size
+text.industrialforegoing.button.increase_stack=Øk stabelstørrelsen
+
+# en: Select Next Trade
+text.industrialforegoing.button.increase_trade=Velg neste bytte
+
+# en: Next Rarity Information
+text.industrialforegoing.button.jei.next_rarity=Info om neste sjeldenhet
+
+# en: Previous Rarity Information
+text.industrialforegoing.button.jei.prev_rarity=Info om forrige sjeldenhet
+
+# en: None Selected
+text.industrialforegoing.button.none=Ingen valgt
+
+# en: Show working area
+text.industrialforegoing.button.show_area=Vis arbeidsområdet
+
+# en: Crop hoeing disabled
+text.industrialforegoing.button.sower.hoe.false=Pløying av
+
+# en: Crop hoeing enabled
+text.industrialforegoing.button.sower.hoe.true=Pløying på
+
+# en: Furnace Mode
+text.industrialforegoing.button.stone.furnace=Smelteovnsmodus
+
+# en: Grind Mode
+text.industrialforegoing.button.stone.grind=Kvernemodus
+
+# en: Stopped
+text.industrialforegoing.button.stone.stopped=Stoppet
+
+# en: 3x3 Craft
+text.industrialforegoing.button.stone.three_craft=3x3-fremstilling
+
+# en: 2x2 Craft
+text.industrialforegoing.button.stone.two_craft=2x2-fremstilling
+
+# en: * Can harvest:
+text.industrialforegoing.can_harvest=* Kan høste:
+
+# en:  %s%d was ground to bits.
+text.industrialforegoing.chat.crusher_kill= %s%d ble malt til småbiter.
+
+# en:  %s%d was slaughtered to bits.
+text.industrialforegoing.chat.slaughter_kill= %s%d ble slaktet til småbiter.
+
+# en: Direction:
+text.industrialforegoing.direction=Retning:
+
+# en: Amount:
+text.industrialforegoing.display.amount=Mengde:
+
+# en: Block:
+text.industrialforegoing.display.block=Blokk:
+
+# en: Burning time:
+text.industrialforegoing.display.burning=Brenntid:
+
+# en: Current Area:
+text.industrialforegoing.display.current_area=Nåværende område:
+
+# en: Dye Amount:
+text.industrialforegoing.display.dye_amount=Mengde fargestoff:
+
+# en: Efficiency:
+text.industrialforegoing.display.efficiency=Effektivitet:
+
+# en: Empty
+text.industrialforegoing.display.empty=Tom
+
+# en: Filter:
+text.industrialforegoing.display.filter=Filter:
+
+# en: Fluid:
+text.industrialforegoing.display.fluid=Væske:
+
+# en: Item:
+text.industrialforegoing.display.item=Gjenstand:
+
+# en: Max Area:
+text.industrialforegoing.display.max_area=Maks. område:
+
+# en: for next tier
+text.industrialforegoing.display.next_tier=til neste nivå
+
+# en: No Laser Base
+text.industrialforegoing.display.no_laser_base=Ingen laserbase
+
+# en: Power:
+text.industrialforegoing.display.power=Kraft:
+
+# en: Producing:
+text.industrialforegoing.display.producing=Produserer:
+
+# en: Shiny
+text.industrialforegoing.display.special=Skinnende
+
+# en: Stack Size:
+text.industrialforegoing.display.stacksize=Stabelstørrelse:
+
+# en: Tier:
+text.industrialforegoing.display.tier=Nivå:
+
+# en: Work:
+text.industrialforegoing.display.work=Arbeid:
+
+# en: Down
+text.industrialforegoing.down=Ned
+
+# en: East
+text.industrialforegoing.east=Øst
+
+# en: * Accepts Leaf Shearing Addon
+text.industrialforegoing.leaf_shearing_addon=* Godtar tillegget løvklipping
+
+# en: Max Y:
+text.industrialforegoing.maxy=Maks. Y:
+
+# en: Min Y:
+text.industrialforegoing.miny=Min. Y:
+
+# en: North
+text.industrialforegoing.north=Nord
+
+# en:  - Any Minecraft style crop
+text.industrialforegoing.plant.any= - Alle avlinger i Minecraft-stil
+
+# en:  - Any Minecraft style tree
+text.industrialforegoing.plant.any_tree= - Alle trær i Minecraft-stil
+
+# en:  - Cactus §o(No need for replanting)
+text.industrialforegoing.plant.cactus= - Kaktus §o(trenger ikke plantes på nytt)
+
+# en:  - Chorus Plant
+text.industrialforegoing.plant.chorus= - Refrengplante
+
+# en:  - Melon §o(No need for replanting)
+text.industrialforegoing.plant.melon= - Melon §o(trenger ikke plantes på nytt)
+
+# en:  - Nether Wart
+text.industrialforegoing.plant.nether_wart= - Nethervorte
+
+# en:  - Pumpkin §o(No need for replanting)
+text.industrialforegoing.plant.pumpkin= - Gresskar §o(trenger ikke plantes på nytt)
+
+# en:  - Tinker's construct slime trees
+text.industrialforegoing.plant.slime_tree= - Slimtrær fra Tinkers' Construct
+
+# en:  - Sugar cane §o(No need for replanting)
+text.industrialforegoing.plant.sugar_cane= - Sukkerrør §o(trenger ikke plantes på nytt)
+
+# en: Pull
+text.industrialforegoing.pull=Trekk
+
+# en: Push
+text.industrialforegoing.push=Skyv
+
+# en: South
+text.industrialforegoing.south=Sør
+
+# en: * Accepts Range Addon
+text.industrialforegoing.tooltip.accepts_range_addons=* Godtar tillegget rekkevidde
+
+# en: * Accepts Adult Filters
+text.industrialforegoing.tooltip.adult_filter=* Godtar voksenfiltre
+
+# en: Blacklisted Biomes
+text.industrialforegoing.tooltip.blacklisted_biomes=Svartelistede biomer
+
+# en: Charge:
+text.industrialforegoing.tooltip.energy_field_charge=Ladning:
+
+# en: Linked Pos:
+text.industrialforegoing.tooltip.energy_field_linked=Koblet posisjon:
+
+# en: Right Click into Energy Field Provider to link
+text.industrialforegoing.tooltip.energy_field_right_click=Høyreklikk på energifeltgiveren for å koble til
+
+# en: * Accepts Fortune Addon
+text.industrialforegoing.tooltip.fortune_addon=* Godtar tillegget formue
+
+# en: Cold Source available
+text.industrialforegoing.tooltip.found_cold=Kuldekilde tilgjengelig
+
+# en: Heat Source available
+text.industrialforegoing.tooltip.found_heat=Varmekilde tilgjengelig
+
+# en: Hold §e§oShift §7for Details
+text.industrialforegoing.tooltip.hold_shift=Hold §e§oShift §7for detaljer
+
+# en: Artifact
+text.industrialforegoing.tooltip.infinitydrill.artifact=Artefakt
+
+# en: Common
+text.industrialforegoing.tooltip.infinitydrill.common=Vanlig
+
+# en: Epic
+text.industrialforegoing.tooltip.infinitydrill.epic=Episk
+
+# en: Legendary
+text.industrialforegoing.tooltip.infinitydrill.legendary=Legendarisk
+
+# en: Poor
+text.industrialforegoing.tooltip.infinitydrill.poor=Dårlig
+
+# en: Rare
+text.industrialforegoing.tooltip.infinitydrill.rare=Sjelden
+
+# en: Uncommon
+text.industrialforegoing.tooltip.infinitydrill.uncommon=Uvanlig
+
+# en: items
+text.industrialforegoing.tooltip.items=gjenstander
+
+# en: Max Tier:
+text.industrialforegoing.tooltip.max_tier=Maks. nivå:
+
+# en: Max Transfer Amount:
+text.industrialforegoing.tooltip.max_transfer_amount=Maks. overføring:
+
+# en: mb
+text.industrialforegoing.tooltip.mb=mb
+
+# en: Missing cold source
+text.industrialforegoing.tooltip.missing_cold=Mangler kuldekilde
+
+# en: Missing hot source
+text.industrialforegoing.tooltip.missing_heat=Mangler varmekilde
+
+# en: * Base Area: {0}x{1} (Width x Height)
+text.industrialforegoing.tooltip.range=* Grunnområde: {0}x{1} (bredde x høyde)
+
+# en: 10 ticks
+text.industrialforegoing.tooltip.tick_time=10 tikk
+
+# en: Whitelisted Biomes
+text.industrialforegoing.tooltip.whitelisted_biomes=Hvitelistede biomer
+
+# en: Up
+text.industrialforegoing.up=Opp
+
+# en: Weight:
+text.industrialforegoing.weight=Vekt:
+
+# en: West
+text.industrialforegoing.west=Vest
+
+# en: Biofuel
+tile.biofuel.name=Biodrivstoff
+
+# en: Essence
+tile.essence.name=Essens
+
+# en: Pink Slime
+tile.if.pink_slime.name=Rosa slim
+
+# en: Protein
+tile.if.protein.name=Protein
+
+# en: Animal Sewer
+tile.industrialforegoing.animal_byproduct_recolector.name=Dyrekloakk
+
+# en: Animal Grower
+tile.industrialforegoing.animal_growth_increaser.name=Dyrevekster
+
+# en: Animal Baby Separator
+tile.industrialforegoing.animal_independence_selector.name=Skiller for dyreunger
+
+# en: Animal Rancher
+tile.industrialforegoing.animal_resource_harvester.name=Dyregårdsmaskin
+
+# en: Animal Feeder
+tile.industrialforegoing.animal_stock_increaser.name=Dyrefôrer
+
+# en: Biofuel Generator
+tile.industrialforegoing.biofuel_generator.name=Biodrivstoffgenerator
+
+# en: Bioreactor
+tile.industrialforegoing.bioreactor.name=Bioreaktor
+
+# en: Black Hole Controller (DEPRECATED)
+tile.industrialforegoing.black_hole_controller.name=Svart hull-kontroller (UTGÅTT)
+
+# en: Black Hole Controller v2.0
+tile.industrialforegoing.black_hole_controller_reworked.name=Svart hull-kontroller v2.0
+
+# en: Black Hole Label
+tile.industrialforegoing.black_hole_label.name=Svart hull-etikett
+
+# en: Black Hole Tank
+tile.industrialforegoing.black_hole_tank.name=Svart hull-tank
+
+# en: Black Hole Unit
+tile.industrialforegoing.black_hole_unit.name=Svart hull-enhet
+
+# en: Block Breaker
+tile.industrialforegoing.block_destroyer.name=Blokkbryter
+
+# en: Block Placer
+tile.industrialforegoing.block_placer.name=Blokkplasserer
+
+# en: Conveyor Belt
+tile.industrialforegoing.conveyor.name=Transportbånd
+
+# en: Plant Fertilizer
+tile.industrialforegoing.crop_enrich_material_injector.name=Plantegjødsler
+
+# en: Plant Gatherer
+tile.industrialforegoing.crop_recolector.name=Plantehøster
+
+# en: Plant Sower
+tile.industrialforegoing.crop_sower.name=Plantesåer
+
+# en: Dye Mixer
+tile.industrialforegoing.dye_mixer.name=Fargemikser
+
+# en: Enchantment Applicator
+tile.industrialforegoing.enchantment_aplicator.name=Fortryllelsespåfører
+
+# en: Enchantment Extractor
+tile.industrialforegoing.enchantment_extractor.name=Fortryllelsesuttrekker
+
+# en: Enchantment Factory
+tile.industrialforegoing.enchantment_invoker.name=Fortryllelsesfabrikk
+
+# en: Enchantment Sorter
+tile.industrialforegoing.enchantment_refiner.name=Fortryllelsessorterer
+
+# en: Energy Field Provider
+tile.industrialforegoing.energy_field_provider.name=Energifeltgiver
+
+# en: Fluid Crafter
+tile.industrialforegoing.fluid_crafter.name=Væskefremstiller
+
+# en: Fluid Pump
+tile.industrialforegoing.fluid_pump.name=Væskepumpe
+
+# en: Fluid Dictionary Converter
+tile.industrialforegoing.fluiddictionary_converter.name=Væskeordbokomformer
+
+# en: Froster
+tile.industrialforegoing.froster.name=Fryser
+
+# en: Hydrator
+tile.industrialforegoing.hydrator.name=Vanner
+
+# en: Item Splitter
+tile.industrialforegoing.item_splitter.name=Gjenstandsfordeler
+
+# en: Laser Base
+tile.industrialforegoing.laser_base.name=Laserbase
+
+# en: Laser Drill
+tile.industrialforegoing.laser_drill.name=Laserbor
+
+# en: Latex Processing Unit
+tile.industrialforegoing.latex_processing_unit.name=Lateksbehandler
+
+# en: Lava Fabricator
+tile.industrialforegoing.lava_fabricator.name=Lavafabrikator
+
+# en: Material StoneWork Factory
+tile.industrialforegoing.material_stonework_factory.name=Steinverkfabrikk
+
+# en: Mob Detector
+tile.industrialforegoing.mob_detector.name=Skapningsdetektor
+
+# en: Mob Duplicator
+tile.industrialforegoing.mob_duplicator.name=Skapningskopierer
+
+# en: Mob Crusher
+tile.industrialforegoing.mob_relocator.name=Skapningsknuser
+
+# en: Mob Slaughter Factory
+tile.industrialforegoing.mob_slaughter_factory.name=Skapningsslakteri
+
+# en: Fermentation Station
+tile.industrialforegoing.ore_fermenter.name=Gjæringsstasjon
+
+# en: Ore Processor
+tile.industrialforegoing.ore_processor.name=Malmbehandler
+
+# en: Fluid Sieving Machine
+tile.industrialforegoing.ore_sieve.name=Væskesil
+
+# en: Washing Factory
+tile.industrialforegoing.ore_washer.name=Vaskefabrikk
+
+# en: Ore Dictionary Converter
+tile.industrialforegoing.oredictionary_converter.name=Malmordbokomformer
+
+# en: Petrified Fuel Generator
+tile.industrialforegoing.petrified_fuel_generator.name=Generator for forstenet brensel
+
+# en: Pitiful Fuel Generator
+tile.industrialforegoing.pitiful_fuel_generator.name=Ynkelig brenselgenerator
+
+# en: Plant Interactor
+tile.industrialforegoing.plant_interactor.name=Plantebruker
+
+# en: Potion Brewer
+tile.industrialforegoing.potion_enervator.name=Eliksirbrygger
+
+# en: Protein Generator
+tile.industrialforegoing.protein_generator.name=Proteingenerator
+
+# en: Protein Reactor
+tile.industrialforegoing.protein_reactor.name=Proteinreaktor
+
+# en: Resourceful Furnace
+tile.industrialforegoing.resourceful_furnace.name=Ressursovn
+
+# en: Sewage Composter
+tile.industrialforegoing.sewage_composter_solidifier.name=Kloakk-kompostør
+
+# en: Sludge Refiner
+tile.industrialforegoing.sludge_refiner.name=Slamraffineri
+
+# en: Spores Recreator
+tile.industrialforegoing.spores_recreator.name=Sporegjenskaper
+
+# en: Tree Fluid Extractor
+tile.industrialforegoing.tree_fluid_extractor.name=Treuttapper
+
+# en: Villager Trade Exchanger
+tile.industrialforegoing.villager_trade_exchanger.name=Handelsmaskin for landsbyboere
+
+# en: Water Condensator
+tile.industrialforegoing.water_condensator.name=Vannkondensator
+
+# en: Resources Fisher
+tile.industrialforegoing.water_resources_collector.name=Ressursfisker
+
+# en: Wither Builder
+tile.industrialforegoing.wither_builder.name=Witherbygger
+
+# en: Latex
+tile.latex.name=Lateks
+
+# en: Liquid Meat
+tile.meat.name=Flytende kjøtt
+
+# en: Milk
+tile.milk.name=Melk
+
+# en: Sewage
+tile.sewage.name=Kloakk
+
+# en: Sludge
+tile.sludge.name=Slam
+
+# en: When provided with power it will collect {Sewage} from the animals in top.
+text.industrialforegoing.book.animal_byproduct_recolector=Samler med strøm {kloakk} fra dyrene som står oppå.
+
+# en: When provided with power and {breeding} food, it will feed baby animals to make them {grow} faster.
+text.industrialforegoing.book.animal_growth_increaser=Mater med strøm og {avlsfôr} dyreunger, så de {vokser} raskere.
+
+# en: When provided with power it will try to interact animals with {buckets} and {shears} to milk cows and shear sheeps.@L@@L@It will also get {ink sacks} from squids.
+text.industrialforegoing.book.animal_resource_harvester=Behandler med strøm dyr med {bøtter} og {sakser}, så kuer melkes og sauer klippes.@L@@L@Den får også {blekkposer} fra blekkspruter.
+
+# en: Produces power when provided with Biofuel. A {bucket} of biofuel will produce 160RF/t, a total {640,000}RF. About {28} generators can be run from 1 {Bioreactor}.
+text.industrialforegoing.book.biofuel_generator=Lager strøm av biodrivstoff. En {bøtte} biodrivstoff gir 160RF/t, til sammen {640 000}RF. Omtrent {28} generatorer kan gå på 1 {bioreaktor}.
+
+# en: It can hold 12 {Black Hole Units} and {Black Hole Tanks} and access their contents.
+text.industrialforegoing.book.black_hole_controller_reworked=Rommer 12 {svart hull-enheter} og {svart hull-tanker} og gir tilgang til innholdet.
+
+# en: When provided with power, it will {break} any block in front of it and move it to its inventory.
+text.industrialforegoing.book.block_destroyer={Bryter} med strøm blokken foran seg og legger den i inventaret sitt.
+
+# en: When provided with power, it will {place} in front of it the blocks in its inventory.
+text.industrialforegoing.book.block_placer={Plasserer} med strøm blokkene fra inventaret sitt foran seg.
+
+# en: When provided with power and fertilizer it will bonemeal crops and saplings.@L@@L@Accepted fertilizers: {bonemeal}, {Industrial Foregoing's} and {Forestry} fertilizer.
+text.industrialforegoing.book.crop_enrich_material_injector=Gjødsler med strøm og gjødsel avlinger og spirer.@L@@L@Godtatt gjødsel: {beinmel}, gjødsel fra {Industrial Foregoing} og fra {Forestry}.
+
+# en: When provided with power it will act like an {anvil} but instead of player experience levels it will use {Essence} to achieve it.
+text.industrialforegoing.book.enchantment_aplicator=Virker med strøm som en {ambolt}, men bruker {essens} i stedet for spillerens erfaringsnivåer.
+
+# en: This machine will transform similar fluids from different mods. You can check {JEI} for possible recipes. You simply need to click on the buttons to select the fluid.
+text.industrialforegoing.book.fluiddictionary_converter=Denne maskinen gjør om lignende væsker fra ulike mods. Se mulige oppskrifter i {JEI}. Klikk bare på knappene for å velge væske.
+
+# en: It will add {fortune/looting} to the machines that accept the addon. It needs to be enchanted with {Fortune} and it will use the enchantment level for the machine actions.
+text.industrialforegoing.book.fortune_addon=Gir {formue/plyndring} til maskiner som godtar tillegget. Det må fortrylles med {Formue}, og maskinen bruker nivået på fortryllelsen.
+
+# en: The froster allows you to create cold substances by spinning the supplied {water} at very fast speeds and reducing the temperature using {power}.
+text.industrialforegoing.book.froster=Fryseren lar deg lage kalde stoffer ved å snurre {vann} svært raskt og senke temperaturen med {strøm}.
+
+# en: When provided with power it will increase the {grow speed} of the crops in the working area.
+text.industrialforegoing.book.hydrator=Øker med strøm {vekstfarten} til avlingene i arbeidsområdet.
+
+# en: It will {split} the defined stack size on each slot of the allowed sides of the {output}.
+text.industrialforegoing.book.item_splitter={Fordeler} den valgte stabelstørrelsen på hver plass på de tillatte sidene av {uttaket}.
+
+# en: When provided with {power}, {water} and {latex} will produce tiny dry rubber.@L@@L@It will consume {75}mb of latex and {1000}mb of water to produce {1} tiny dry rubber.
+text.industrialforegoing.book.latex_processing_unit=Lager bitteliten tørr gummi av {strøm}, {vann} og {lateks}.@L@@L@Bruker {75} mB lateks og {1000} mB vann på {1} bitteliten tørr gummi.
+
+# en: When the Meat Feeder is in your {inventory} and has some {Liquid Meat} in it, will automatically {feed} you.@L@@L@It acts like a normal fluid container.
+text.industrialforegoing.book.meat_feeder=Når kjøttmateren ligger i {inventaret} ditt med litt {flytende kjøtt} i, {mater} den deg automatisk.@L@@L@Den virker som en vanlig væskebeholder.
+
+# en: It will emit a {Redstone Signal} to the back depending on the amount of entities in front of it.
+text.industrialforegoing.book.mob_detector=Sender et {redstone-signal} bakover etter hvor mange skapninger som er foran den.
+
+# en: When right clicked an entity with the item in the hand it will {hold} the entity inside it.
+text.industrialforegoing.book.mob_imprisonment_tool=Høyreklikk på en skapning med den i hånden for å {fange} skapningen i den.
+
+# en: It will break down {Silk Touched} ores into its drops.@L@@L@Providing it with {Essence} break them with fortune.
+text.industrialforegoing.book.ore_processor=Deler malmer utvunnet med {silkeberøring} opp i det de vanligvis gir.@L@@L@Med {essens} virker det som med formue.
+
+# en: When provided with {fermented ore meat} and a little bit of {sand}, it will filter the ore from the meat and transform it into {dust}.
+text.industrialforegoing.book.ore_sieve=Filtrerer malmen ut av {gjæret malmkjøtt} ved hjelp av litt {sand} og gjør den om til {støv}.
+
+# en: When provided with {liquid meat} and an {ore} it will wash the ore bits with meat into {raw ore meat} for further processing.
+text.industrialforegoing.book.ore_washer=Vasker malmbitene fra en {malm} med {flytende kjøtt} til {rått malmkjøtt}, som kan behandles videre.
+
+# en: It will transform items with the same {oredicted} entry into the filtered item.
+text.industrialforegoing.book.oredictionary_converter=Gjør gjenstander med samme navn i {malmordboken} om til den valgte gjenstanden.
+
+# en: Can be obtained by killing a {Pink Slime} that will spawned when placing some {Pink Slime Fluid} in the world.
+text.industrialforegoing.book.pink_slime=Fås ved å drepe et {rosa slim} som dukker opp når du heller ut litt {flytende rosa slim} i verdenen.
+
+# en: Works the same as the Petrified Fuel Generator but it only accepts {wood} stuf.
+text.industrialforegoing.book.pitiful_fuel_generator=Virker som generatoren for forsteinet drivstoff, men tar bare ting av {tre}.
+
+# en: "Produces power when provided with Protein. A {bucket} of protein will produce 320RF/t, a total {1,280,000}RF.
+text.industrialforegoing.book.protein_generator="Lager strøm av protein. En {bøtte} protein gir 320RF/t, til sammen {1 280 000}RF.
+
+# en: It will increase the working {range} of some machines. Not all of the machines will accept them.
+text.industrialforegoing.book.range_addon=Øker {rekkevidden} til noen maskiner. Ikke alle maskiner godtar det.
+
+# en: It acts like a normal {furnace} but it can burn {3} items at a time and will produce a bit of {Essence} each time a item is smelted.
+text.industrialforegoing.book.resourceful_furnace=Virker som en vanlig {smelteovn}, men kan smelte {3} gjenstander om gangen og lager litt {essens} hver gang.
+
+# en: When provided with power and {2} buckets of Sewage, it will solidify it into {Fertilizer}.
+text.industrialforegoing.book.sewage_composter_solidifier=Gjør med strøm {2} bøtter kloakk om til fast {gjødsel}.
+
+# en: When provided with power, {1} bucket of water and a {mushroom} of any kind it will grow them internally.
+text.industrialforegoing.book.spores_recreator=Dyrker {sopp} av alle slag inni seg med strøm og {1} bøtte vann.
+
+# en: When provided with power and a {Mob Imprisonent Tool} with a {Villager} in it, will give you access to automatically trade with the villager.
+text.industrialforegoing.book.villager_trade_exchanger=Med strøm og et {skapningsfangeverktøy} med en {landsbyboer} i kan du handle automatisk med landsbyboeren.
+
+# en: When having {2} of more sides with water sources blocks it will start collecting water.@L@@L@The more sides with source blocks the more water it will produce.
+text.industrialforegoing.book.water_condensator=Samler vann når {2} eller flere sider har en vannkildeblokk.@L@@L@Jo flere sider med kildeblokker, desto mer vann.
+
+# en: When placed over a pool of {3x3} pool of water it will automatically {fish}.
+text.industrialforegoing.book.water_resources_collector={Fisker} automatisk når den står over et basseng på {3x3} vann.
+
+# en: When provided with power, {3} Wither Skulls and {4} soulsand, it will completely build the wither spawning structure in the working area.
+text.industrialforegoing.book.wither_builder=Bygger med strøm, {3} witherhodeskaller og {4} sjelesand hele witherstrukturen i arbeidsområdet.
+
+# en: It seems that you can't place this, maybe a machine can do it.
+text.industrialforegoing.tooltip.no_wither_skull=Du kan visst ikke plassere denne, kanskje en maskin kan gjøre det.
+
+# en: When provided with power it will move {baby} animals from the back to the front.@L@@L@If {Adult Filter} is installed it will move adult animals instead of baby animals.
+text.industrialforegoing.book.animal_independence_selector=Når den får strøm, flytter den {dyreunger} bakfra og forover.@L@@L@Er {voksenfilteret} installert, flytter den voksne dyr i stedet for dyreunger.
+
+# en: When provided with power and {food} for the animals it will feed them and put them in the mood. It needs the breeding item for the animal.\@L@\@L@There can only be {35} animals at the same time in the working area.
+text.industrialforegoing.book.animal_stock_increaser=Når den får strøm og {mat} til dyrene, forer den dem og setter dem i stemning. Den trenger avlsmaten til dyret.\@L@\@L@Det kan bare være {35} dyr samtidig i arbeidsområdet.
+
+# en: When provided with {power} and {bio materials} will produce {biofuel}.@L@@L@Each item will increase the efficiency of all the items by {10}mb, at maximum efficiency, the reactor will produce {1440}mb consuming {9} different items.
+text.industrialforegoing.book.bioreactor=Når den får {strøm} og {biomaterialer}, lager den {biodrivstoff}.@L@@L@Hver gjenstand øker utbyttet av alle gjenstandene med {10}mb. Ved størst effektivitet lager reaktoren {1440}mb og bruker {9} ulike gjenstander.
+
+# en: The blinking upgrade is placed in the center part of the conveyor and it will {teleport} entities in a short range in front of the conveyor. @L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it. The teleport {distance} can be configured in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_blinking=Blinkoppgraderingen settes på midten av transportbåndet og {teleporterer} skapninger et kort stykke fremover foran båndet. @L@@L@Den har et {filter} med hviteliste eller svarteliste, og du kan filtrere skapninger med et {skapningsfangeverktøy} som inneholder en skapning. {Avstanden} for teleporteringen kan stilles inn i vinduet.
+
+# en: The bouncing upgrade is placed in the center part of the conveyor and it will {launch} entites in the air in the direction the conveyor is facing.@L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it. The {velocity} values (horizontal and vertical) can be changed in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_bouncing=Sprettoppgraderingen settes på midten av transportbåndet og {slynger} skapninger opp i luften i retningen båndet går.@L@@L@Den har et {filter} med hviteliste eller svarteliste, og du kan filtrere skapninger med et {skapningsfangeverktøy} som inneholder en skapning. {Farten} (vannrett og loddrett) kan endres i vinduet.
+
+# en: The detection upgrade is placed in the center part of the conveyor and will emmit a {redstone} signal when triggered by an entity.@L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it. The {redstone control} can be inverted in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_detection=Oppdagelsesoppgraderingen settes på midten av transportbåndet og gir et {redstone}-signal når en skapning utløser den.@L@@L@Den har et {filter} med hviteliste eller svarteliste, og du kan filtrere skapninger med et {skapningsfangeverktøy} som inneholder en skapning. {Redstone-styringen} kan inverteres i vinduet.
+
+# en: The dropping upgrade is placed in the center part of the conveyor and it will {drop} entities directly below it or insert items in inventories below it.@L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it.
+text.industrialforegoing.book.conveyor_upgrade_dropping=Slippoppgraderingen settes på midten av transportbåndet og {slipper} skapninger rett ned eller legger gjenstander i inventarer under det.@L@@L@Den har et {filter} med hviteliste eller svarteliste, og du kan filtrere skapninger med et {skapningsfangeverktøy} som inneholder en skapning.
+
+# en: The extraction upgrade will try to {extract} items from the inventories that are touching the upgrade and place them inside of the conveyor. @L@@L@It has a {filter} with whitelist or blacklist and it can be upgraded with {glowstone dust} to speed up the extaction. (It will stop extracting if it extracted too many items that aren't picked up)
+text.industrialforegoing.book.conveyor_upgrade_extraction=Uttaksoppgraderingen prøver å {hente} gjenstander ut av inventarene som berører den, og legger dem på transportbåndet. @L@@L@Den har et {filter} med hviteliste eller svarteliste og kan oppgraderes med {glødesteinspulver} for å gå raskere. (Den stopper hvis den har hentet ut for mange gjenstander som ikke plukkes opp.)
+
+# en: The insertion upgrade will try to {insert} items that are touching the upgrade into the inventory touching the upgrade side. @L@@L@It has a {filter} with whitelist or blacklist for the insertion. The {range} can be increased in the GUI so it will pick up all the items in the conveyor instead of the items just touching the upgrade.
+text.industrialforegoing.book.conveyor_upgrade_insertion=Innleggingsoppgraderingen prøver å {legge} gjenstander som berører den, inn i inventaret på den siden den står. @L@@L@Den har et {filter} med hviteliste eller svarteliste for innleggingen. {Rekkevidden} kan økes i vinduet, så den plukker opp alle gjenstandene på båndet i stedet for bare dem som berører oppgraderingen.
+
+# en: The splitting upgrade will {distribute} entities evenly, or with the configured ratio, to the side the upgrade is placed.@L@@L@The more {ratio} it has the more entities will go that way. The ratio can be configured in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_splitting=Delingsoppgraderingen {fordeler} skapninger jevnt, eller med det innstilte forholdet, til den siden den står på.@L@@L@Jo høyere {forhold} den har, desto flere skapninger går den veien. Forholdet kan stilles inn i vinduet.
+
+# en: Conveyors will {push} any entites to the direction they are facing. They come on different colors and verticality.@L@@L@They can be upgraded by right-clicking them with {glowstone dust} and the will move entities faster. Right-clicking them with {plastic} will prevent the items from being picked up.@PAGE@It also has a different {upgrades} that can be attached to the sides or the center of the conveyor. They will be placed on the {further} side of the conveyor. Upgrades can be removed by sneak + right clicking on it.
+text.industrialforegoing.book.conveyors=Transportbånd {skyver} alle skapninger i retningen de går. De finnes i ulike farger og kan gå på skrå.@L@@L@De kan oppgraderes ved å høyreklikke på dem med {glødesteinspulver}, så flytter de skapninger raskere. Høyreklikk med {plast} hindrer at gjenstandene plukkes opp.@PAGE@Det finnes også ulike {oppgraderinger} som kan festes på sidene eller på midten av båndet. De settes på den {fjerneste} siden av båndet. Oppgraderinger fjernes ved å snike og høyreklikke på dem.
+
+# en: When provided with power it will {harvest} fully grown crops and chop down trees, this includes pumpkins, melons and nether wart. Each operation will produce a bit of {sludge} that can be used in the {Sludge Refiner} to obtain some material. (Having the tank full will {not} slow the machine)
+text.industrialforegoing.book.crop_recolector=Når den får strøm, {høster} den ferdigvokste avlinger og feller trær, også gresskar, meloner og nethervorter. Hver operasjon gir litt {slam} som kan brukes i {slamraffineriet} for å få noen materialer. (Maskinen går {ikke} saktere når tanken er full.)
+
+# en: Plants seeds and saplings to be gathered in the {Plant Gatherer}. You can {lock} the slots by clicking in the lock and it will {filter} the inputs.@L@@L@The {colored} background represents the colored parts in the {top} of the block.
+text.industrialforegoing.book.crop_sower=Planter frø og spirer som kan samles med {plantehøsteren}. Du kan {låse} plassene ved å klikke på låsen, så {filtreres} det som kommer inn.@L@@L@Den {fargede} bakgrunnen tilsvarer de fargede delene {oppå} blokken.
+
+# en: It will produce {dye} more efficiently that normal crafting.@L@@L@Giving it {red} dye, {green} dye and {blue} dye will fill the color buffers. When given a {Laser Lens} will focus that color and produce the specified dye.
+text.industrialforegoing.book.dye_mixer=Den lager {fargestoff} mer effektivt enn vanlig fremstilling.@L@@L@Gir du den {rødt}, {grønt} og {blått} fargestoff, fylles fargebufferne. Får den en {laserlinse}, konsentrerer den seg om den fargen og lager det angitte fargestoffet.
+
+# en: When provided with power, a {book} and a {enchanted} item it will remove {1} enchantment from the item and apply it to the book.@L@@L@The enchanted item won't be damaged in the process.
+text.industrialforegoing.book.enchantment_extractor=Når den får strøm, en {bok} og en {fortryllet} gjenstand, tar den {1} fortryllelse av gjenstanden og legger den på boken.@L@@L@Den fortryllede gjenstanden tar ikke skade av det.
+
+# en: When provided with power, an {enchanteable} item and {Essence} it will enchant the item just like an {enchanting table} does.@L@@L@It will use {3} buckets of Essence to do a {30} level enchant.
+text.industrialforegoing.book.enchantment_invoker=Når den får strøm, en gjenstand som {kan fortrylles}, og {essens}, fortryller den gjenstanden akkurat som et {trolldomsbord}.@L@@L@Den bruker {3} bøtter essens på en fortryllelse på nivå {30}.
+
+# en: When provided with power and {any} item it will {sort} enchanted items from non enchanted items.@L@@L@Enchanted items will go to the {top} row and the non enchanted ones will go to the {bottom} row.
+text.industrialforegoing.book.enchantment_refiner=Når den får strøm og {hvilke som helst} gjenstander, {sorterer} den fortryllede gjenstander fra dem som ikke er fortryllet.@L@@L@Fortryllede gjenstander går til den {øverste} raden, de andre til den {nederste}.
+
+# en: The {Energy Field Addon} is an item that will go into the addon slots of any working machine. It will give {power} to the machines from its internal buffer.@L@@L@The {Energy Field Provider} will charge the internal buffer of the addons that are {linked} to it and are in its {range}.
+text.industrialforegoing.book.energy_field_provider={Energifelttillegget} er en gjenstand som legges i tilleggsplassen til en hvilken som helst arbeidende maskin. Det gir maskinene {strøm} fra den interne bufferen sin.@L@@L@{Energifeltgiveren} lader den interne bufferen i tillegg som er {koblet} til den og er innenfor {rekkevidden}.
+
+# en: The {fluid crafter} will craft anything that needs {one} fluid type instead of using the {buckets} in the recipe. To make it work you need to put the items in the grid and {lock it}. After that you can supply the items in the grid and the fluid in the tank.@L@@L@If the recipe has multiple of one item you can use {Item Splitter} to use it easier.
+text.industrialforegoing.book.fluid_crafter={Væskefremstilleren} fremstiller alt som trenger {én} type væske, uten å bruke {bøttene} i oppskriften. For å få den til å virke legger du gjenstandene i rutenettet og {låser det}. Deretter tilfører du gjenstandene til rutenettet og væsken til tanken.@L@@L@Har oppskriften flere av samme gjenstand, gjør {gjenstandsfordeleren} det enklere.
+
+# en: When placed above a fluid, the Fluid Pump will take that fluid as a {filter} and begin to drain all fluids of the same type in the working area, it will search all the fluids {below} the fluids in the working area and drain them too. @L@@L@All the drained fluids will be replaced with {cobblestone}.
+text.industrialforegoing.book.fluid_pump=Står væskepumpen over en væske, bruker den væsken som {filter} og begynner å tømme all væske av samme type i arbeidsområdet. Den leter også etter væske {under} arbeidsområdet og tømmer den. @L@@L@All væske som tømmes, erstattes med {brostein}.
+
+# en: A powerful drill that has lost all of it's power. By recharging it will allow you to destroy worlds at a bigger rates. The more power it has, the bigger areas it can mine. In order to preserve that energy it can use {Biofuel} at a more efficient rate. Shift+Right Clicking it will allow you to change the mining area. @L@@L@{It holds secrets that can be easily achieved by Patreons and some rare mobs in the world.}
+text.industrialforegoing.book.infinity_drill=Et kraftig bor som har mistet all kraften sin. Lader du det opp, kan du ødelegge verdener i større tempo. Jo mer energi det har, desto større områder kan det grave ut. For å spare energi kan det bruke {biodrivstoff}, som er mer effektivt. Shift + høyreklikk for å endre graveområdet. @L@@L@{Det skjuler hemmeligheter som er lette å få tak i for støttespillere på Patreon og noen sjeldne skapninger i verdenen.}
+
+# en: When fully charged with {Laser Drills} it will produce ores based on depth and biome.@L@@L@You can increase the chance of producing an ore by adding {Laser Lens} to it.@L@@L@You can decrease the chance of an ore by using an {Laser Lens (Inverted)}, that will increase the chance of the other ores a bit.@L@@L@{Check JEI for chances}.
+text.industrialforegoing.book.laser_base=Når den er helt ladet av {laserbor}, lager den malmer ut fra dybde og biom.@L@@L@Du kan øke sjansen for en malm ved å legge til en {laserlinse}.@L@@L@Du kan senke sjansen for en malm med en {laserlinse (invertert)}, og da øker sjansen for de andre malmene litt.@L@@L@{Se sjansene i JEI}.
+
+# en: When placed {1} block away of a {Laser Base} it will charge it with power.@L@@L@If it is wrongly placed it will have a name tag on top telling you so.
+text.industrialforegoing.book.laser_drill=Står det {1} blokk unna en {laserbase}, lader det den med strøm.@L@@L@Er det plassert feil, vises det i et navneskilt over det.
+
+# en: When provided with power it will start generating {cobblestone}. It has {4} operations that the machine can do. It can {smelt} items, {2x2} craft them, it can {grind} them and it can {3x3} craft them.@L@@L@For example, the first slot has cobble and the first operation is 'Smelt', then the cobble will turn into stone, the second operation is 2x2 craft, then the stone will turn into stone bricks, etc.
+text.industrialforegoing.book.material_stonework_factory=Når den får strøm, begynner den å lage {brostein}. Maskinen kan utføre {4} operasjoner: {smelte} gjenstander, sette dem sammen {2x2}, {male} dem og sette dem sammen {3x3}.@L@@L@Et eksempel: Den første plassen har brostein, og den første operasjonen er «smelt», så blir brosteinen til stein. Den andre operasjonen er 2x2-fremstilling, så blir steinen til steinmurstein osv.
+
+# en: When provided with power, {Essence} and any entity in a {Mob Imprisonment Tool} it will spawn them around it.@L@@L@It will {count} the entities nearby and stop spawning if there are too many.
+text.industrialforegoing.book.mob_duplicator=Når den får strøm, {essens} og en hvilken som helst skapning i et {skapningsfangeverktøy}, fremkaller den slike skapninger rundt seg.@L@@L@Den {teller} skapningene i nærheten og slutter å fremkalle hvis det er for mange.
+
+# en: When provided with power it will {kill} any entity in front of it as if a player would.@L@@L@It will {collect} the dropped items and it will transform the experience orbs into {Essence}". When having the {Adult Filter Addon} it will kill only adult mobs.
+text.industrialforegoing.book.mob_relocator=Når den får strøm, {dreper} den alle skapninger foran seg som om en spiller gjorde det.@L@@L@Den {samler} gjenstandene som slippes, og gjør erfaringskulene om til {essens}. Med {voksenfilteret} dreper den bare voksne skapninger.
+
+# en: When provided with power it will {grind} any entity in front of it and produce {Liquid Meat} from it.@L@@L@It will {not} drop items or experience in the process.@L@@L@It will also produce some {pink} slime in the process.
+text.industrialforegoing.book.mob_slaughter_factory=Når den får strøm, {maler} den opp alle skapninger foran seg og lager {flytende kjøtt} av dem.@L@@L@Det gir {ikke} gjenstander eller erfaring.@L@@L@Det blir også litt {rosa} slim av det.
+
+# en: When provided with {raw ore meat} it will be processed into {fermented ore meat} and growing it's size. It needs a {hot source}(hot fluids, fire, magma blocks) on the bottom and a {cold fluid}(cold fluids, ice, ...) in any other side.
+text.industrialforegoing.book.ore_fermenter=Når den får {rått malmkjøtt}, blir det til {gjæret malmkjøtt} og vokser i mengde. Den trenger en {varmekilde} (varme væsker, ild, magmablokker) på undersiden og en {kald væske} (kalde væsker, is ...) på en annen side.
+
+# en: When provided with any {solid fuel} will produce power. The {RF}/tick is decided from its burn time, the more {burn time} the fuel has the more {RF}/tick it will produce.@L@@L@NOTE: All fuels burn the same time.
+text.industrialforegoing.book.petrified_fuel_generator=Når den får et {fast brensel}, lager den strøm. {RF}/tikk avhenger av brenntiden: Jo lengre {brenntid} brenselet har, desto mer {RF}/tikk gir det.@L@@L@MERK: Alt brensel brenner like lenge.
+
+# en: When provided with power, it will {right click} crops and fruits to harvest them and store them in its inventory or drop them in the ground if they can't be stored. @L@@L@{*It works with Pam's Fruits and Plants by default.}
+text.industrialforegoing.book.plant_interactor=Når den får strøm, {høyreklikker} den på avlinger og frukt for å høste dem, og lagrer dem i inventaret sitt eller slipper dem på bakken hvis det ikke er plass. @L@@L@{*Den virker med frukter og planter fra Pam som standard.}
+
+# en: When provided with power it will act like an advanced version of the {brewing stand}.@L@@L@First of all it will {fill} glass bottles with water then it will start {brewing} all the ingredients in the top row in {order}, from left to right.@L@@L@Follow the {arrow} to check the current operation.
+text.industrialforegoing.book.potion_enervator=Når den får strøm, virker den som en avansert utgave av {bryggeapparatet}.@L@@L@Først {fyller} den glassflasker med vann, så begynner den å {brygge} alle ingrediensene i den øverste raden i {rekkefølge}, fra venstre til høyre.@L@@L@Følg {pilen} for å se hvilken operasjon som pågår.
+
+# en: When provided with {power} and {some animals drops} will produce {protein}.@L@@L@Each item will increase the efficiency of all the items by {10}mb, at maximum efficiency, the reactor will produce {1440}mb consuming {9} different items.
+text.industrialforegoing.book.protein_reactor=Når den får {strøm} og {visse ting fra dyr}, lager den {protein}.@L@@L@Hver gjenstand øker utbyttet av alle gjenstandene med {10}mb. Ved størst effektivitet lager reaktoren {1440}mb og bruker {9} ulike gjenstander.
+
+# en: When provided with power and {1} bucket of Sludge (Produced in the Plant Gatherer), it will produce {earth like} materials.@L@@L@{If JEI is installed look the uses of the Sludge Refiner to check the chance of the produced materials}.
+text.industrialforegoing.book.sludge_refiner=Når det får strøm og {1} bøtte slam (lages i plantehøsteren), lager det {jordlignende} materialer.@L@@L@{Er JEI installert, kan du se på bruken av slamraffineriet for å finne sjansen for hvert materiale}.
+
+# en: It allows you to {drink} in world fluids or in tanks. It can cause different {effects} depending on the fluid.@L@@L@@L@@L@@L@(I'm not responsible of the bad effects that the straw can cause)
+text.industrialforegoing.book.straw=Med det kan du {drikke} væsker i verdenen eller fra tanker. Det kan gi ulike {virkninger}, avhengig av væsken.@L@@L@@L@@L@@L@(Jeg er ikke ansvarlig for de dårlige virkningene sugerøret kan gi.)
+
+# en: Transfer addons come in all the shapes and forms but only can transfer {items} and {fluids}, and they can pull and they can push.@L@@L@To change the direction of the action simply {right click} it to cycle between the directions or {shift right click} a side of a block to select that direction. You can enchant the addon with {Efficiency} to increase its transfer amount.
+text.industrialforegoing.book.transfer_addon=Overføringstillegg finnes i alle former, men kan bare overføre {gjenstander} og {væsker}, og de kan både trekke og skyve.@L@@L@For å endre retningen {høyreklikker} du for å bla gjennom retningene, eller {Shift-høyreklikker} på siden av en blokk for å velge den retningen. Du kan fortrylle tillegget med {Effektivitet} for å overføre mer.
+
+# en: When placed in front of any {log} it will produce {Liquid Latex}.@L@@L@It will slowly {consume} the log, each Tree Fluid Extractor contributes to the consuming of the log.
+text.industrialforegoing.book.tree_fluid_extractor=Står den foran en {stokk}, lager den {flytende lateks}.@L@@L@Den {bruker} langsomt opp stokken, og hver treuttapper bidrar til det.
+
+# en: Industrial Foregoing doesn't have speed upgrades but you can used {Energy Upgrades} and {Speed Upgrades} from Tesla Core Lib to speed up machines. They need the previous tier to be installed to be able to add the next one.
+text.industrialforegoing.book.upgrades=Industrial Foregoing har ingen fartsoppgraderinger, men du kan bruke {energioppgraderinger} og {fartsoppgraderinger} fra Tesla Core Lib for å få maskinene til å gå raskere. Det forrige nivået må være installert før du kan legge til det neste.
+
+# en: Welcome to Industrial Foregoing's Manual!@L@@L@To get started you need to place a Tree Fluid Extractor in front of a log to collect Latex and pump into Latex Processing Unit with some water to get Tiny Rubber. @L@@L@{NOTE: Machines don't auto eject, neither they pull! Machines accept RF, FE, Tesla and Mek power.}
+text.industrialforegoing.book.welcome_manual=Velkommen til håndboken for Industrial Foregoing!@L@@L@For å komme i gang setter du en treuttapper foran en stokk for å samle lateks og pumper den inn i en lateksbehandler sammen med litt vann for å få bittelitt tørr gummi. @L@@L@{MERK: Maskinene støter ikke ut noe automatisk, og de trekker heller ikke inn noe! Maskinene tar imot strøm i form av RF, FE, Tesla og Mek.}

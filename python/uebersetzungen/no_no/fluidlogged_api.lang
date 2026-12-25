@@ -1,0 +1,214 @@
+# fluidlogged_api (Fluidlogged-API-v3.2.0-mc1.12.2.jar)
+
+# en: Use /fluidlogged print [additional arguments]
+commands.fluidlogged_api.fluidlogged.print.usage=Bruk /fluidlogged print [additional arguments]
+
+# en: Use /fluidlogged reload
+commands.fluidlogged_api.fluidlogged.reload.usage=Bruk /fluidlogged reload
+
+# en: Use /fluidlogged setfluid <x> <y> <z> <air|fluid block> [dataValue|state]
+commands.fluidlogged_api.fluidlogged.setfluid.usage=Bruk /fluidlogged setfluid <x> <y> <z> <air|fluid block> [dataValue|state]
+
+# en: Use /fluidlogged test <x> <y> <z> [fluid block] [dataValue|state]
+commands.fluidlogged_api.fluidlogged.test.usage=Bruk /fluidlogged test <x> <y> <z> [fluid block] [dataValue|state]
+
+# en: Use /fluidlogged <subcommand>
+commands.fluidlogged_api.fluidlogged.usage=Bruk /fluidlogged <subcommand>
+
+# en: Use /fluidlogged_api print [additional arguments]
+commands.fluidlogged_api.fluidlogged_api.print.usage=Bruk /fluidlogged_api print [additional arguments]
+
+# en: Use /fluidlogged_api reload
+commands.fluidlogged_api.fluidlogged_api.reload.usage=Bruk /fluidlogged_api reload
+
+# en: Use /fluidlogged_api setfluid <x> <y> <z> <air|fluid block> [dataValue|state]
+commands.fluidlogged_api.fluidlogged_api.setfluid.usage=Bruk /fluidlogged_api setfluid <x> <y> <z> <air|fluid block> [dataValue|state]
+
+# en: Use /fluidlogged_api test <x> <y> <z> [fluid block] [dataValue|state]
+commands.fluidlogged_api.fluidlogged_api.test.usage=Bruk /fluidlogged_api test <x> <y> <z> [fluid block] [dataValue|state]
+
+# en: Use /fluidlogged_api <subcommand>
+commands.fluidlogged_api.fluidlogged_api.usage=Bruk /fluidlogged_api <subcommand>
+
+# en: Command finished! Check the console for any potential errors
+commands.fluidlogged_api.generic.finished=Kommandoen er ferdig! Se i konsollen etter mulige feil
+
+# en: Command must be executed by either a Player or the Server
+commands.fluidlogged_api.print.badSender=Kommandoen må utføres av en spiller eller av tjeneren
+
+# en: Writing Fluidlogged API information...
+commands.fluidlogged_api.print.start=Skriver ut informasjon om Fluidlogged API …
+
+# en: Reloading Fluidlogged API configs...
+commands.fluidlogged_api.reloadFluidloggedAPI.start=Laster oppsettet til Fluidlogged API på nytt …
+
+# en: Use /reloadFluidloggedAPI
+commands.fluidlogged_api.reloadFluidloggedAPI.usage=Bruk /reloadFluidloggedAPI
+
+# en: The fluid couldn't be placed
+commands.fluidlogged_api.setfluid.noChange=Væsken kunne ikke plasseres
+
+# en: Cannot place fluid outside world
+commands.fluidlogged_api.setfluid.outOfWorld=Kan ikke plassere væske utenfor verdenen
+
+# en: Fluid drained
+commands.fluidlogged_api.setfluid.successAir=Væsken er tømt ut
+
+# en: Fluid placed
+commands.fluidlogged_api.setfluid.successFluid=Væsken er plassert
+
+# en: Use /setfluid <x> <y> <z> <fluid block> [dataValue|state]
+commands.fluidlogged_api.setfluid.usage=Bruk /setfluid <x> <y> <z> <fluid block> [dataValue|state]
+
+# en: Did not find fluidloggable block
+commands.fluidlogged_api.test.fail=Fant ingen blokk som kan romme væske
+
+# en: Cannot test position outside world
+commands.fluidlogged_api.test.outOfWorld=Kan ikke teste en posisjon utenfor verdenen
+
+# en: Found fluidloggable block
+commands.fluidlogged_api.test.success=Fant en blokk som kan romme væske
+
+# en: Blacklist
+configgui.fluidlogged_api.blacklist=Svarteliste
+
+# en: Must be edited externally.
+configgui.fluidlogged_api.blacklist.tooltip=Må redigeres utenfor spillet.
+
+# en: Fluidlogged API Configuration
+configgui.fluidlogged_api.configTitle=Oppsett for Fluidlogged API
+
+# en: Fluid Tags
+configgui.fluidlogged_api.fluidTags=Væsketagger
+
+# en: Must be edited externally.
+configgui.fluidlogged_api.fluidTags.tooltip=Må redigeres utenfor spillet.
+
+# en: General
+configgui.fluidlogged_api.general=Generelt
+
+# en: Allow Defaults
+configgui.fluidlogged_api.general.allowDefaults=Tillat standardverdier
+
+# en: Bucket Fluidlogging
+configgui.fluidlogged_api.general.bucketFluidlogging=Fyll blokker med bøtte
+
+# en: Always
+configgui.fluidlogged_api.general.bucketFluidlogging.ALWAYS=Alltid
+
+# en: No Sneak
+configgui.fluidlogged_api.general.bucketFluidlogging.NO_SNEAK=Uten å snike
+
+# en: On Sneak
+configgui.fluidlogged_api.general.bucketFluidlogging.ON_SNEAK=Ved sniking
+
+# en: Community Configs Mode
+configgui.fluidlogged_api.general.downloadModConfigs=Modus for fellesskapets oppsett
+
+# en: Disabled
+configgui.fluidlogged_api.general.downloadModConfigs.DISABLED=Slått av
+
+# en: Ignore Updates
+configgui.fluidlogged_api.general.downloadModConfigs.IGNORE_UPDATES=Ignorer oppdateringer
+
+# en: Keep Updated
+configgui.fluidlogged_api.general.downloadModConfigs.KEEP_UPDATED=Hold oppdatert
+
+# en: Fancy Fluid Collision Mode
+configgui.fluidlogged_api.general.fancyFluidEntityCollision=Modus for finere væskekollisjon
+
+# en: Always
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.ALWAYS=Alltid
+
+# en: Medium Entities
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.MEDIUM=Middels store entiteter
+
+# en: Never
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.NEVER=Aldri
+
+# en: Player Entities
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.PLAYERS=Spillere
+
+# en: Fancy Vanilla Fluid Rendering
+configgui.fluidlogged_api.general.fancyFluidRenderer=Finere tegning av vanlige væsker
+
+# en: Fix https://bugs.mojang.com/browse/MC-127108
+configgui.fluidlogged_api.general.fixBadFluidMixing=Rett opp https://bugs.mojang.com/browse/MC-127108
+
+# en: Fluids Protect Against Fire
+configgui.fluidlogged_api.general.fluidStateIsFireInsulator=Væsker beskytter mot ild
+
+# en: While enabled, flammable blocks cannot ignite while fluidlogged with fireproof fluids.
+configgui.fluidlogged_api.general.fluidStateIsFireInsulator.tooltip=Når dette er på, kan ikke brennbare blokker ta fyr mens de rommer en brannsikker væske.
+
+# en: Prevent Shallow Fluid Swimming
+configgui.fluidlogged_api.general.ignoreLowFluidCollision=Hindre svømming i grunt vann
+
+# en: Lava Vaporizing Mode
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable=Modus for lavafordamping
+
+# en: Flammable (All)
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable.FLAMMABLE=Brennbar (alle)
+
+# en: Flammable (Fluidloggable)
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable.FLUIDLOGGABLE=Brennbar (kan romme væske)
+
+# en: Never
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable.NEVER=Aldri
+
+# en: Non-Source Fluidlogging
+configgui.fluidlogged_api.general.nonSourceFluidlogging=Rennende væske i blokker
+
+# en: While enabled, allow fluids that are not source blocks to be fluidloggable.
+configgui.fluidlogged_api.general.nonSourceFluidlogging.tooltip=Når dette er på, kan også væsker som ikke er kildeblokker, stå i blokker.
+
+# en: General config settings.
+configgui.fluidlogged_api.general.tooltip=Generelle oppsettsinnstillinger.
+
+# en: Whitelist
+configgui.fluidlogged_api.whitelist=Hviteliste
+
+# en: Must be edited externally.
+configgui.fluidlogged_api.whitelist.tooltip=Må redigeres utenfor spillet.
+
+# en: fluid: %s
+debug.fluidlogged_api.fluid=væske: %s
+
+# en: level: %d
+debug.fluidlogged_api.level=nivå: %d
+
+# en: False
+false=Usant
+
+# en: Fluidlogged API is a library mod that adds highly customizable fluidlogging to 1.12.2!
+mod.fluidlogged_api.description=Fluidlogged API er en biblioteksmod som gir svært tilpassbar væske i blokker i 1.12.2!
+
+# en: True
+true=Sant
+
+# en: While enabled, players cannot swim in shallow fluids (like in Vanilla 1.13+).\nThis setting stacks with "Fancy Fluid Collision Mode", and has no performance impact while enabled.
+configgui.fluidlogged_api.general.ignoreLowFluidCollision.tooltip=Når dette er på, kan spillere ikke svømme i grunne væsker (som i vanlig 1.13+).\nVirker sammen med "Modus for finere væskekollisjon" og påvirker ikke ytelsen.
+
+# en: \n- jbredwards: creator and maintainer\n- embeddedt: compatibility with legacy pre-v1.7 worlds\n- meldexun: compatibility with newer Nothirium versions\n- rongmario: fluid chunk storage optimizations
+mod.fluidlogged_api.credits=\n- jbredwards: utvikler og vedlikeholder\n- embeddedt: kompatibilitet med gamle verdener før v1.7\n- meldexun: kompatibilitet med nyere Nothirium-versjoner\n- rongmario: optimalisert lagring av væsker i verdensbiter
+
+# en: While enabled, this setting allows a default set of blocks to be fluidloggable. Other mods may also add their own blocks.\n§c§lOnly disable this setting if you really know what you're doing!\nThe full set of default fluidloggable blocks added by Fluidlogged API can be viewed on its source page, linked below (click anywhere)\nhttps://github.com/jbredwards/Fluidlogged-API
+configgui.fluidlogged_api.general.allowDefaults.tooltip=Når dette er på, kan et standardsett av blokker romme væske. Andre modder kan også legge til egne blokker.\n§c§lSlå bare av denne innstillingen hvis du virkelig vet hva du gjør!\nHele standardsettet av blokker som Fluidlogged API lar romme væske, finner du på kildesiden, lenket under (klikk hvor som helst)\nhttps://github.com/jbredwards/Fluidlogged-API
+
+# en: This setting controls how sneaking affects the player's ability to fluidlog blocks with a bucket.\n- Always: Players are always able to fluidlog blocks, regardless of whether they're sneaking. This is the Vanilla 1.13+ behavior.\n- No Sneak: Players cannot fluidlog blocks while sneaking. This is the legacy Fluidlogged API (pre-v3.0.0) behavior.\n- On Sneak: Players can only fluidlog blocks while sneaking.
+configgui.fluidlogged_api.general.bucketFluidlogging.tooltip=Denne innstillingen bestemmer hvordan sniking påvirker om spilleren kan fylle væske i blokker med en bøtte.\n- Alltid: Spillere kan alltid fylle væske i blokker, enten de sniker eller ikke. Slik er det i Vanilla 1.13+.\n- Uten å snike: Spillere kan ikke fylle væske i blokker mens de sniker. Slik var det i gamle Fluidlogged API (før v3.0.0).\n- Ved sniking: Spillere kan bare fylle væske i blokker mens de sniker.
+
+# en: This setting controls how the online configs are handled.\n- Disabled: Prevents Fluidlogged API from updating its internal online config cache, and prevents it from being used in-game.\n- Ignore Updates: Prevents Fluidlogged API from updating its internal online config cache, but still allows the existing cache to be applied in-game.\n- Keep Updated: Allows Fluidlogged API to keep its internal online config cache up-to-date, and allows it to be applied in-game.\n§eSee the following link for more info (click anywhere)\nhttps://github.com/jbredwards/Fluidlogged-API-Configs
+configgui.fluidlogged_api.general.downloadModConfigs.tooltip=Denne innstillingen bestemmer hvordan oppsettene på nett håndteres.\n- Slått av: Fluidlogged API oppdaterer ikke det interne lageret av nettoppsett, og det brukes ikke i spillet.\n- Ignorer oppdateringer: Fluidlogged API oppdaterer ikke det interne lageret av nettoppsett, men det som allerede finnes, kan fortsatt brukes i spillet.\n- Hold oppdatert: Fluidlogged API holder det interne lageret av nettoppsett oppdatert, og det kan brukes i spillet.\n§eSe denne lenken for mer info (klikk hvor som helst)\nhttps://github.com/jbredwards/Fluidlogged-API-Configs
+
+# en: While enabled, fluid blocks have significantly more accurate collision with entities.\n- Never: Fancy fluid collision is never applied.\n§2  - Performance impact: None\n- Player Entities: Only apply fancy fluid collision to player entities.\n§2  - Performance impact: Negligible\n- Medium Entities: Only apply fancy fluid collision to medium-sized entities (whose bounding box has no side greater than 3 blocks).\n§2  - Performance impact: Small to Medium\n- Always: Universally apply fancy fluid collision to all entities (this should never be used).\n§2  - Performance impact: Small to Very Large
+configgui.fluidlogged_api.general.fancyFluidEntityCollision.tooltip=Når dette er på, kolliderer væskeblokker mye mer nøyaktig med entiteter.\n- Aldri: Finere væskekollisjon brukes aldri.\n§2  - Virkning på ytelsen: ingen\n- Spillere: Bruk finere væskekollisjon bare for spillere.\n§2  - Virkning på ytelsen: ubetydelig\n- Middels store entiteter: Bruk finere væskekollisjon bare for middels store entiteter (der ingen side av rammen er større enn 3 blokker).\n§2  - Virkning på ytelsen: liten til middels\n- Alltid: Bruk finere væskekollisjon for alle entiteter (dette bør aldri brukes).\n§2  - Virkning på ytelsen: liten til svært stor
+
+# en: While enabled, force water and lava to use the same fluid renderer that modded fluids use.\nThis setting has a Medium to Large performance impact, but this can almost always be fixed by using certain optimization mods, like CensoredASM, Nothirium, and VintageFix.\n§eThis setting should only be disabled as a last resort, as it fixes MANY bugs, primarily:\n- MC-4533: §7§oWater and lava graphical glitch when connecting diagonally\n- MC-100886: §7§oFalling sand with an ID of water or lava does not render\n- MC-127030: §7§oWater and lava attempt to connect to fluidlogged blocks when they shouldn't, causing several issues\n- MC-127270: §7§oVisual water and lava level inside fluidlogged blocks do not adjust correctly\n- MC-227302: §7§oSmooth lighting does not work properly on the water surface
+configgui.fluidlogged_api.general.fancyFluidRenderer.tooltip=Når dette er på, må vann og lava bruke samme væsketegner som væsker fra modder.\nInnstillingen har middels til stor virkning på ytelsen, men det kan nesten alltid rettes opp med visse optimaliseringsmodder, som CensoredASM, Nothirium og VintageFix.\n§eInnstillingen bør bare slås av som siste utvei, for den retter MANGE feil, først og fremst:\n- MC-4533: §7§oGrafikkfeil når vann og lava møtes på skrå\n- MC-100886: §7§oFallende sand med ID-en til vann eller lava tegnes ikke\n- MC-127030: §7§oVann og lava prøver å koble seg til blokker med væske når de ikke skal, noe som gir flere problemer\n- MC-127270: §7§oDet synlige vann- og lavanivået i blokker med væske justeres ikke riktig\n- MC-227302: §7§oMyk belysning virker ikke som den skal på vannflaten
+
+# en: While enabled, waterlogged blocks cannot turn lava into obsidian or cobblestone on physically unconnected sides.\nThis fix is also applied to many modded fluid interactions. Please submit a bug report to Fluidlogged API's issue tracker if you find any incompatible mods!
+configgui.fluidlogged_api.general.fixBadFluidMixing.tooltip=Når dette er på, kan blokker med vann ikke gjøre lava til obsidian eller brostein på sider som ikke er fysisk forbundet.\nRettelsen gjelder også mange blandinger av væsker fra modder. Meld fra i feilsporeren til Fluidlogged API hvis du finner modder som ikke er kompatible!
+
+# en: While enabled, any lava-like fluid (has the lava material) flowing into a flammable block will cause the block to be vaporized.\n- Never: This setting is disabled.\n- Flammable (Fluidloggable): Vaporize flammable blocks that can be fluidlogged.\n- Flammable (All): Vaporize blocks that are flammable.
+configgui.fluidlogged_api.general.lavalogVaporizeFlammable.tooltip=Når dette er på, vil en lavalignende væske (med materialet lava) som renner inn i en brennbar blokk, få blokken til å fordampe.\n- Aldri: Innstillingen er slått av.\n- Brennbar (kan romme væske): Brennbare blokker som kan romme væske, fordamper.\n- Brennbar (alle): Alle brennbare blokker fordamper.

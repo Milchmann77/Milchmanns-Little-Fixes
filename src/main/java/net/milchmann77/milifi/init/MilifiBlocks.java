@@ -56,6 +56,8 @@ public class MilifiBlocks {
 	public static final Block tungstenChest = new net.milchmann77.milifi.chest.BlockShieldedChest(net.milchmann77.milifi.chest.ChestType.TUNGSTEN);
 	/** Der Geldautomat - Konten fuer EMC, ForgeEssentials und Kryptowaehrungen, siehe atm/AtmBank. */
 	public static final Block atm = new net.milchmann77.milifi.atm.BlockAtm();
+	/** Das Unterwerk speist den Fahrdraht fuer elektrische Loks von Immersive Railroading (compat/ir/ElectricTrains). */
+	public static final Block substation = new net.milchmann77.milifi.block.BlockSubstation();
 
 	public static void init()
 	{
@@ -124,6 +126,9 @@ public class MilifiBlocks {
 		registry.register(leadChest);
 		registry.register(tungstenChest);
 		registry.register(atm);
+		if (hasSubstation()) {
+			registry.register(substation);
+		}
 		// Die Pfuetze bekommt bewusst KEINEN ItemBlock - sonst koennte man
 		// sie im Kreativmodus setzen.
 		registry.register(puddle);
@@ -166,7 +171,15 @@ public class MilifiBlocks {
 		registry.register(new ItemBlock(leadChest).setRegistryName(leadChest.getRegistryName()));
 		registry.register(new ItemBlock(tungstenChest).setRegistryName(tungstenChest.getRegistryName()));
 		registry.register(new ItemBlock(atm).setRegistryName(atm.getRegistryName()));
+		if (hasSubstation()) {
+			registry.register(new ItemBlock(substation).setRegistryName(substation.getRegistryName()));
+		}
 		ElementContent.registerItems(registry);
+	}
+	
+	/** Das Unterwerk gibt es nur mit Immersive Railroading. */
+	public static boolean hasSubstation() {
+		return net.minecraftforge.fml.common.Loader.isModLoaded("immersiverailroading");
 	}
 	
 	public static void setName(Block block, String name)

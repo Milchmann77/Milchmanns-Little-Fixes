@@ -1,0 +1,112 @@
+# soulshardsrespawn (SoulShardsRespawn-1.12.2-1.1.1-13.jar)
+
+# en: §cThe shard seems to refuse the trapped soul...
+chat.soulshardsrespawn.absorb_disabled=§cSkåret ser ut til å avvise den fangede sjelen...
+
+# en: §2Killed §2%d §2entities
+chat.soulshardsrespawn.command_killed=§2Drepte §2%d §2entiteter
+
+# en: §cDid not find any spawned entities
+chat.soulshardsrespawn.command_not_found=§cFant ingen fremkalte entiteter
+
+# en: %s is invalid or not registered.
+commands.soulshardsrespawn.error.not_a_entity=%s er ugyldig eller ikke registrert.
+
+# en: Held item is not a Soul Shard.
+commands.soulshardsrespawn.error.not_a_shard=Gjenstanden i hånden er ikke et sjeleskår.
+
+# en: Killed %d cage born entities.
+commands.soulshardsrespawn.kill_all.success=Drepte %d burfødte entiteter.
+
+# en: /soulshards killall
+commands.soulshardsrespawn.kill_all.usage=/soulshards killall
+
+# en: Set bound entity of held shard to %s.
+commands.soulshardsrespawn.set_ent.success=Skåret i hånden er bundet til %s.
+
+# en: /soulshards setEnt <entityId>
+commands.soulshardsrespawn.set_ent.usage=/soulshards setEnt <entityId>
+
+# en: Set kill count of held shard to %d.
+commands.soulshardsrespawn.set_kills.success=Antall drap på skåret i hånden er satt til %d.
+
+# en: /soulshards setKills <killCount>
+commands.soulshardsrespawn.set_kills.usage=/soulshards setKills <killCount>
+
+# en: Set owner of held shard to %s.
+commands.soulshardsrespawn.set_owner.success=Eieren av skåret i hånden er satt til %s.
+
+# en: /soulshards setOwner [owner]
+commands.soulshardsrespawn.set_owner.usage=/soulshards setOwner [owner]
+
+# en: /soulshards [setEnt|setKills|setOwner|killall]
+commands.soulshardsrespawn.usage=/soulshards [setEnt|setKills|setOwner|killall]
+
+# en: Soul Stealer
+enchantment.soul_stealer=Sjeletyv
+
+# en: Increases the souls collected per kill by one per level.
+enchantment.soulshardsrespawn.soul_stealer.desc=Gir én sjel mer per drap for hvert nivå.
+
+# en: Molten Corruption
+fluid.soulshardsrespawn.corrupted.name=Smeltet korrupsjon
+
+# en: Corrupted Essence
+item.soulshardsrespawn.corrupted_essence.name=Korrumpert essens
+
+# en: Corrupted Ingot
+item.soulshardsrespawn.corrupted_ingot.name=Korrumpert barre
+
+# en: Soul Shard
+item.soulshardsrespawn.soul_shard.name=Sjeleskår
+
+# en: Unbound Soul Shard
+item.soulshardsrespawn.soul_shard_unbound.name=Ubundet sjeleskår
+
+# en: Vile Dust
+item.soulshardsrespawn.vile_dust.name=Fordervet støv
+
+# en: Vile Sword
+item.soulshardsrespawn.vile_sword.name=Fordervet sverd
+
+# en: Soul Shards Respawn
+itemGroup.soulshardsrespawn=Soul Shards Respawn
+
+# en: Corrupted
+material.corrupted.name=Korrumpert
+
+# en: Additional souls per kill for your Soul Shards
+modifier.soul_stealer.desc=Ekstra sjeler per drap til sjeleskårene dine
+
+# en: Obtained Souls: +%s
+modifier.soul_stealer.extra=Sjeler samlet: +%s
+
+# en: Soul Stealer
+modifier.soul_stealer.name=Sjeletyv
+
+# en: Adds an additional soul per kill to your Soul Shard
+modifier.vile.desc=Gir sjeleskåret ditt en ekstra sjel per drap
+
+# en: Vile
+modifier.vile.name=Fordervet
+
+# en: Soul Cage
+tile.soulshardsrespawn.soul_cage.name=Sjelebur
+
+# en: Bound to: %s
+tooltip.soulshardsrespawn.bound=Bundet til: %s
+
+# en: Cage Born
+tooltip.soulshardsrespawn.cage_born=Burfødt
+
+# en: Souls: %d
+tooltip.soulshardsrespawn.kills=Sjeler: %d
+
+# en: Owner: %s
+tooltip.soulshardsrespawn.owner=Eier: %s
+
+# en: Tier: %d
+tooltip.soulshardsrespawn.tier=Nivå: %d
+
+# en: A vessel for the Souls of the slain.\n\nObtained by creating a structure in the world and using a %s on the origin block.
+jei.soulshardsrespawn.soul_shard.desc=Et kar for sjelene til de drepte.\n\nFås ved å bygge en struktur i verdenen og bruke %s på midtblokken.

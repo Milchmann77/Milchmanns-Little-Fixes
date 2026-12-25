@@ -644,3 +644,45 @@ tile.exoplanets.yzd_metamorphic.name=(§bYz Ceti D§r) Metamorphes Gestein
 
 # en: (§bYz Ceti D§r) Sedimentary Rock
 tile.exoplanets.yzd_sedimentary_rock.name=(§bYz Ceti D§r) Sedimentgestein
+
+# en: There was a problem while trying to open Discord Invite Link
+exoplanets.gui.failed=Beim Öffnen des Discord-Einladungslinks gab es ein Problem
+
+# en: Finished downloading . . . . . Delete your old Exoplanets jar and reload your game to update.
+exoplanets.versions.doneDownloading=Download fertig . . . . . Lösche deine alte Exoplanets-Jar und starte das Spiel neu, um zu aktualisieren.
+
+# en: You already downloaded the latest version. Close your game, delete the old version from your mods folder and load it again to update!
+exoplanets.versions.downloadedAlready=Du hast die neueste Version schon heruntergeladen. Schließe das Spiel, lösche die alte Version aus dem Mods-Ordner und starte es neu, um zu aktualisieren!
+
+# en: The update is already downloading, give it some time, will you?
+exoplanets.versions.downloadingAlready=Das Update wird schon heruntergeladen, lass ihm etwas Zeit, ja?
+
+# en: [{"text":"Starting download . . . . . Please do not remove your hard disk. Enjoying ","color":"aqua"},{"text":"Exoplanets?","color":"green"}]
+exoplanets.versions.startingDownload=[{"text":"Download beginnt . . . . . Bitte nicht die Festplatte entfernen. Gefällt dir ","color":"aqua"},{"text":"Exoplanets?","color":"green"}]
+
+# en: [{"text":" Consider supporting ","color":"aqua"},{"text":"ROMVoid95","color":"light_purple"},{"text":" on [","color":"aqua"},{"text":"Patreon","color":"gold","hoverEvent":{"action":"show_text","value":{"text":"Click this to go to ROMVoid95's Patreon","color":"light_purple"}},"clickEvent":{"action":"open_url","value":"http://www.patreon.com/romvoid95"}},{"text":"]!","color":"aqua"}]
+exoplanets.versions.startingDownload2=[{"text":" Unterstütze doch ","color":"aqua"},{"text":"ROMVoid95","color":"light_purple"},{"text":" auf [","color":"aqua"},{"text":"Patreon","color":"gold","hoverEvent":{"action":"show_text","value":{"text":"Hier klicken, um zu ROMVoid95 auf Patreon zu kommen","color":"light_purple"}},"clickEvent":{"action":"open_url","value":"http://www.patreon.com/romvoid95"}},{"text":"]!","color":"aqua"}]
+
+# en: ["Click To... [",{"text":"Download","color":"green","hoverEvent":{"action":"show_text","value":{"text":"Click this to automatically download the latest version","color":"green"}},"clickEvent":{"action":"run_command","value":"/download-latest-exoplanets %version%"}},"]"]
+exoplanets.versions.updateMessage=["Hier klicken: [",{"text":"Herunterladen","color":"green","hoverEvent":{"action":"show_text","value":{"text":"Hier klicken, um die neueste Version automatisch herunterzuladen","color":"green"}},"clickEvent":{"action":"run_command","value":"/download-latest-exoplanets %version%"}},"]"]
+
+# en: §cBy Continuing you agree on the terms that you will
+information.dev.exoplanets:beta.1=§cWenn du fortfährst, stimmst du zu: Du darfst
+
+# en: §bThe Current ExoPlanets version Is in Early Beta!§r
+information.exoplanets:beta.1=§bDie aktuelle ExoPlanets-Version ist eine frühe Beta!§r
+
+# en: This means that there may be things in the mod that do not work as intended.
+information.exoplanets:beta.2=Im Mod funktioniert also vielleicht manches nicht wie gedacht,
+
+# en: as it may not be finished and/or optimized.
+information.exoplanets:beta.3=weil es noch nicht fertig und/oder optimiert ist.
+
+# en: If there are any bugs that are found with compatibility please visit my discord.
+information.exoplanets:beta.4=Findest du Fehler bei der Verträglichkeit, komm bitte auf meinen Discord
+
+# en: §e(To disable this from appearing, set §6B:warnOnBetaBuild§r§e to false in §bcore.cfg§r§e file in configs)§r
+information.exoplanets:beta.6=§e(Um das auszublenden, setze §6B:warnOnBetaBuild§r§e in der Datei §bcore.cfg§r§e im Config-Ordner auf false)§r
+
+# en: Ores cook more slowly and with more fuel, but will produce dust in addition to the usual ingot.
+jei.exoplanets.desc.metal_furnace=Erze brennen langsamer und mit mehr Brennstoff, ergeben zum üblichen Barren aber noch Staub.

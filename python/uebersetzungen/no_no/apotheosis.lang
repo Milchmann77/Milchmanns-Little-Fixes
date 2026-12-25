@@ -1,0 +1,883 @@
+# apotheosis (Apotheosis-1.12.2-1.12.5.jar)
+
+# en: Bloodseeking %s
+affix.apotheosis:always_crit=Blodtørstig %s
+
+# en: Your attacks always critically strike.
+affix.apotheosis:always_crit.desc=Angrepene dine er alltid kritiske.
+
+# en: Bloodseeking %s
+affix.apotheosis:always_crit.double=Blodtørstig %s
+
+# en: Ironclad %s
+affix.apotheosis:armor=Jernkledd %s
+
+# en: Steelclad %s
+affix.apotheosis:armor.double=Stålkledd %s
+
+# en: %s of Defiance
+affix.apotheosis:armor_toughness=%s av trass
+
+# en: %s of Anarchy
+affix.apotheosis:armor_toughness.double=%s av anarki
+
+# en: Quick-Striking %s
+affix.apotheosis:attack_speed=Kjapt slående %s
+
+# en: Swift-Striking %s
+affix.apotheosis:attack_speed.double=Lynraskt slående %s
+
+# en: Icy %s
+affix.apotheosis:cold_damage=Iset %s
+
+# en: Frostbitten %s
+affix.apotheosis:cold_damage.double=Forfrossen %s
+
+# en: %s of Domination
+affix.apotheosis:crit_damage=%s av herredømme
+
+# en: %s of Subjugationn
+affix.apotheosis:crit_damage.double=%s av underkastelse
+
+# en: Eternal %s
+affix.apotheosis:eternal=Evig %s
+
+# en: Truly-Eternal %s
+affix.apotheosis:eternal.double=Virkelig evig %s
+
+# en: Burning %s
+affix.apotheosis:fire_damage=Brennende %s
+
+# en: Blazing %s
+affix.apotheosis:fire_damage.double=Flammende %s
+
+# en: % of Great Fortune
+affix.apotheosis:fortunate=% av stor lykke
+
+# en: % of Cosmic Fortunes
+affix.apotheosis:fortunate.double=% av kosmisk lykke
+
+# en: %s of the Moon
+affix.apotheosis:lunar_damage=Månens %s
+
+# en: %s of the Two Moons
+affix.apotheosis:lunar_damage.double=De to månenes %s
+
+# en: %s of the Mages
+affix.apotheosis:magic_resist=Magikernes %s
+
+# en: %s of the Archmage
+affix.apotheosis:magic_resist.double=Erkemagikerens %s
+
+# en: %s of Vitality
+affix.apotheosis:max_health=%s av livskraft
+
+# en: %s of Enhanced Vitality
+affix.apotheosis:max_health.double=%s av forbedret livskraft
+
+# en: Energetic %s
+affix.apotheosis:movement_speed=Energisk %s
+
+# en: Energized %s
+affix.apotheosis:movement_speed.double=Energisert %s
+
+# en: Dwarven-Forged %s
+affix.apotheosis:power=Dvergsmidd %s
+
+# en: Elven-Forged %s
+affix.apotheosis:power.double=Alvesmidd %s
+
+# en: Quartz-Fused %s
+affix.apotheosis:quartz_fused=Kvartssmeltet %s
+
+# en: Quartz-Bifused %s
+affix.apotheosis:quartz_fused.double=Dobbelt kvartssmeltet %s
+
+# en: %s of Infinity
+affix.apotheosis:reach_distance=Uendelighetens %s
+
+# en: %s of Infinity
+affix.apotheosis:reach_distance.double=Uendelighetens %s
+
+# en: %s the Spiked Barricade
+affix.apotheosis:reflective=%s den piggete barrikaden
+
+# en: %s the Vengeful Barricade
+affix.apotheosis:reflective.double=%s den hevngjerrige barrikaden
+
+# en: Regenerative %s
+affix.apotheosis:regeneration=Regenererende %s
+
+# en: Regenerative %s
+affix.apotheosis:regeneration.double=Regenererende %s
+
+# en: %s of the Defender
+affix.apotheosis:resistance=Forsvarerens %s
+
+# en: You gain resistance while blocking.
+affix.apotheosis:resistance.desc=Du får motstand mens du blokkerer.
+
+# en: %s of the Bastille
+affix.apotheosis:resistance.double=Bastillens %s
+
+# en: %s of the Deadeye
+affix.apotheosis:sharpshooter=Skarpskytterens %s
+
+# en: Enemies more than 30 blocks away take more damage.
+affix.apotheosis:sharpshooter.desc=Fiender mer enn 30 blokker unna tar mer skade.
+
+# en: %s of the First Deadeye
+affix.apotheosis:sharpshooter.double=Den første skarpskytterens %s
+
+# en: Orebound %s
+affix.apotheosis:sifting=Malmbundet %s
+
+# en: You may find metal nuggets.
+affix.apotheosis:sifting.desc=Du kan finne metallklumper.
+
+# en: Fortunate Orebound %s
+affix.apotheosis:sifting.double=Heldig malmbundet %s
+
+# en: %s of the Sun
+affix.apotheosis:solar_damage=Solens %s
+
+# en: %s of the Two Suns
+affix.apotheosis:solar_damage.double=De to solenes %s
+
+# en: %s of the Sea
+affix.apotheosis:swim_speed=Havets %s
+
+# en: %s of the Seven Seas
+affix.apotheosis:swim_speed.double=De syv havs %s
+
+# en: Polished %s
+affix.apotheosis:weak_armor=Polert %s
+
+# en: Sharp %s
+affix.apotheosis:weak_damage=Skarp %s
+
+# en: Cold Damage
+attribute.name.apoth.colddmg=Kuldeskade
+
+# en: Critical Damage
+attribute.name.apoth.critdmg=Kritisk skade
+
+# en: Fire Damage
+attribute.name.apoth.firedmg=Ildskade
+
+# en: Longshot Damage
+attribute.name.apoth.longshot=Langskuddskade
+
+# en: Lunar Damage
+attribute.name.apoth.lunardmg=Måneskade
+
+# en: Magic Resistance
+attribute.name.apoth.magicresist=Magimotstand
+
+# en: Solar Damage
+attribute.name.apoth.solardmg=Solskade
+
+# en: %1$s was drained by a corrupted enchantment.
+death.apotheosis.corrupted=%1$s ble tappet av en korrumpert fortryllelse.
+
+# en: Knowledge
+effect.apotheosis.knowledge=Kunnskap
+
+# en: Sundering
+effect.apotheosis.sundering=Kløyving
+
+# en: Berserker's Fury
+enchantment.apotheosis.berserk=Berserkerens raseri
+
+# en: Become enraged when taking damage.
+enchantment.apotheosis.berserk.desc=Bli rasende når du tar skade.
+
+# en: Makes mobs have a chance to drop their spawn egg.
+enchantment.apotheosis.capturing.desc=Gir skapninger en sjanse til å slippe egget sitt.
+
+# en: Miner's Fervor
+enchantment.apotheosis.depth_miner=Gruvearbeiderens iver
+
+# en: Adjusts mining speed based on Y-level.
+enchantment.apotheosis.depth_miner.desc=Tilpasser gravefarten til høyden (Y).
+
+# en: Hell Infusion
+enchantment.apotheosis.hell_infusion=Helvetesladning
+
+# en: Deals extra magic damage in the Nether.
+enchantment.apotheosis.hell_infusion.desc=Gir ekstra magisk skade i Nether.
+
+# en: Icy Thorns
+enchantment.apotheosis.icy_thorns=Istorner
+
+# en: Slows attackers.
+enchantment.apotheosis.icy_thorns.desc=Gjør angripere langsommere.
+
+# en: Knowledge of the Ages
+enchantment.apotheosis.knowledge=Tidsaldrenes kunnskap
+
+# en: Enemy drops are directly converted to experience.
+enchantment.apotheosis.knowledge.desc=Bytte fra fiender blir direkte til erfaring.
+
+# en: Life-Mending
+enchantment.apotheosis.life_mending=Livsreparasjon
+
+# en: Converts health into durability.
+enchantment.apotheosis.life_mending.desc=Gjør helse om til holdbarhet.
+
+# en: Occult Aversion
+enchantment.apotheosis.magic_protection=Okkult aversjon
+
+# en: Magic damage dealt by and to the user is reduced.
+enchantment.apotheosis.magic_protection.desc=Magisk skade til og fra brukeren blir mindre.
+
+# en: Mounted Strike
+enchantment.apotheosis.mounted_strike=Angrep fra hesteryggen
+
+# en: Deals extra damage when on a horse.
+enchantment.apotheosis.mounted_strike.desc=Gir ekstra skade når du sitter på en hest.
+
+# en: Nature's Blessing
+enchantment.apotheosis.natures_blessing=Naturens velsignelse
+
+# en: Hoes may be used to bonemeal crops.
+enchantment.apotheosis.natures_blessing.desc=Grev kan brukes som beinmel på avlinger.
+
+# en: Rebounding
+enchantment.apotheosis.rebounding=Tilbakesprett
+
+# en: Melee attackers may find themselves much further away.
+enchantment.apotheosis.rebounding.desc=Den som angriper i nærkamp, kan havne mye lenger unna.
+
+# en: Reflective Defenses
+enchantment.apotheosis.reflective=Reflekterende forsvar
+
+# en: Blocked attacks may harm the attacker.
+enchantment.apotheosis.reflective.desc=Blokkerte angrep kan skade angriperen.
+
+# en: Scavenger
+enchantment.apotheosis.scavenger=Åtseleter
+
+# en: Mobs killed may roll their loot tables twice.
+enchantment.apotheosis.scavenger.desc=Drepte skapninger kan slippe bytte to ganger.
+
+# en: Shield Bash
+enchantment.apotheosis.shield_bash=Skjoldslag
+
+# en: Empowers damage done by shields.
+enchantment.apotheosis.shield_bash.desc=Skjold gir mer skade.
+
+# en: Splitting
+enchantment.apotheosis.splitting=Splitting
+
+# en: Allows anvils to split multiple enchantments from books they fall upon.
+enchantment.apotheosis.splitting.desc=Lar ambolter dele flere fortryllelser fra bøker de faller på.
+
+# en: Stable Footing
+enchantment.apotheosis.stable_footing=Stø fot
+
+# en: Negates the mining speed penalty for flying.
+enchantment.apotheosis.stable_footing.desc=Opphever den lavere gravefarten når du flyr.
+
+# en: Temptation
+enchantment.apotheosis.tempting=Fristelse
+
+# en: Entices nearby farm animals.
+enchantment.apotheosis.tempting.desc=Lokker til seg husdyr i nærheten.
+
+# en: Endless Quiver
+enchantment.apotheosis.true_infinity=Endeløst kogger
+
+# en: Makes all arrows infinite.
+enchantment.apotheosis.true_infinity.desc=Gjør alle piler uendelige.
+
+# en: CI
+enchantment.level.101=CI
+
+# en: CII
+enchantment.level.102=CII
+
+# en: CIII
+enchantment.level.103=CIII
+
+# en: CIV
+enchantment.level.104=CIV
+
+# en: CV
+enchantment.level.105=CV
+
+# en: CVI
+enchantment.level.106=CVI
+
+# en: CVII
+enchantment.level.107=CVII
+
+# en: CVIII
+enchantment.level.108=CVIII
+
+# en: CIX
+enchantment.level.109=CIX
+
+# en: XI
+enchantment.level.11=XI
+
+# en: CX
+enchantment.level.110=CX
+
+# en: CXI
+enchantment.level.111=CXI
+
+# en: CXII
+enchantment.level.112=CXII
+
+# en: CXIII
+enchantment.level.113=CXIII
+
+# en: CXIV
+enchantment.level.114=CXIV
+
+# en: CXV
+enchantment.level.115=CXV
+
+# en: CXVI
+enchantment.level.116=CXVI
+
+# en: CXVII
+enchantment.level.117=CXVII
+
+# en: CXVIII
+enchantment.level.118=CXVIII
+
+# en: CXIX
+enchantment.level.119=CXIX
+
+# en: XII
+enchantment.level.12=XII
+
+# en: CXX
+enchantment.level.120=CXX
+
+# en: CXXI
+enchantment.level.121=CXXI
+
+# en: CXXII
+enchantment.level.122=CXXII
+
+# en: CXXIII
+enchantment.level.123=CXXIII
+
+# en: CXXIV
+enchantment.level.124=CXXIV
+
+# en: CXXV
+enchantment.level.125=CXXV
+
+# en: CXXVI
+enchantment.level.126=CXXVI
+
+# en: CXXVII
+enchantment.level.127=CXXVII
+
+# en: XIII
+enchantment.level.13=XIII
+
+# en: XIV
+enchantment.level.14=XIV
+
+# en: XV
+enchantment.level.15=XV
+
+# en: XVI
+enchantment.level.16=XVI
+
+# en: XVII
+enchantment.level.17=XVII
+
+# en: XVIII
+enchantment.level.18=XVIII
+
+# en: XIX
+enchantment.level.19=XIX
+
+# en: XX
+enchantment.level.20=XX
+
+# en: XXI
+enchantment.level.21=XXI
+
+# en: XXII
+enchantment.level.22=XXII
+
+# en: XXIII
+enchantment.level.23=XXIII
+
+# en: XXIV
+enchantment.level.24=XXIV
+
+# en: XXV
+enchantment.level.25=XXV
+
+# en: XXVI
+enchantment.level.26=XXVI
+
+# en: XXVII
+enchantment.level.27=XXVII
+
+# en: XXVIII
+enchantment.level.28=XXVIII
+
+# en: XXIX
+enchantment.level.29=XXIX
+
+# en: XXX
+enchantment.level.30=XXX
+
+# en: XXXI
+enchantment.level.31=XXXI
+
+# en: XXXII
+enchantment.level.32=XXXII
+
+# en: XXXIII
+enchantment.level.33=XXXIII
+
+# en: XXXIV
+enchantment.level.34=XXXIV
+
+# en: XXXV
+enchantment.level.35=XXXV
+
+# en: XXXVI
+enchantment.level.36=XXXVI
+
+# en: XXXVII
+enchantment.level.37=XXXVII
+
+# en: XXXVIII
+enchantment.level.38=XXXVIII
+
+# en: XXXIX
+enchantment.level.39=XXXIX
+
+# en: XL
+enchantment.level.40=XL
+
+# en: XLI
+enchantment.level.41=XLI
+
+# en: XLII
+enchantment.level.42=XLII
+
+# en: XLIII
+enchantment.level.43=XLIII
+
+# en: XLIV
+enchantment.level.44=XLIV
+
+# en: XLV
+enchantment.level.45=XLV
+
+# en: XLVI
+enchantment.level.46=XLVI
+
+# en: XLVII
+enchantment.level.47=XLVII
+
+# en: XLVIII
+enchantment.level.48=XLVIII
+
+# en: XLIX
+enchantment.level.49=XLIX
+
+# en: LI
+enchantment.level.51=LI
+
+# en: LII
+enchantment.level.52=LII
+
+# en: LIII
+enchantment.level.53=LIII
+
+# en: LIV
+enchantment.level.54=LIV
+
+# en: LV
+enchantment.level.55=LV
+
+# en: LVI
+enchantment.level.56=LVI
+
+# en: LVII
+enchantment.level.57=LVII
+
+# en: LVIII
+enchantment.level.58=LVIII
+
+# en: LIX
+enchantment.level.59=LIX
+
+# en: LX
+enchantment.level.60=LX
+
+# en: LXI
+enchantment.level.61=LXI
+
+# en: LXII
+enchantment.level.62=LXII
+
+# en: LXIII
+enchantment.level.63=LXIII
+
+# en: LXIV
+enchantment.level.64=LXIV
+
+# en: LXV
+enchantment.level.65=LXV
+
+# en: LXVI
+enchantment.level.66=LXVI
+
+# en: LXVII
+enchantment.level.67=LXVII
+
+# en: LXVIII
+enchantment.level.68=LXVIII
+
+# en: LXIX
+enchantment.level.69=LXIX
+
+# en: LXX
+enchantment.level.70=LXX
+
+# en: LXXI
+enchantment.level.71=LXXI
+
+# en: LXXII
+enchantment.level.72=LXXII
+
+# en: LXXIII
+enchantment.level.73=LXXIII
+
+# en: LXXIV
+enchantment.level.74=LXXIV
+
+# en: LXXV
+enchantment.level.75=LXXV
+
+# en: LXXVI
+enchantment.level.76=LXXVI
+
+# en: LXXVII
+enchantment.level.77=LXXVII
+
+# en: LXXVIII
+enchantment.level.78=LXXVIII
+
+# en: LXXIX
+enchantment.level.79=LXXIX
+
+# en: LXXX
+enchantment.level.80=LXXX
+
+# en: LXXXI
+enchantment.level.81=LXXXI
+
+# en: LXXXII
+enchantment.level.82=LXXXII
+
+# en: LXXXIII
+enchantment.level.83=LXXXIII
+
+# en: LXXXIV
+enchantment.level.84=LXXXIV
+
+# en: LXXXV
+enchantment.level.85=LXXXV
+
+# en: LXXXVI
+enchantment.level.86=LXXXVI
+
+# en: LXXXVII
+enchantment.level.87=LXXXVII
+
+# en: LXXXVIII
+enchantment.level.88=LXXXVIII
+
+# en: LXXXIX
+enchantment.level.89=LXXXIX
+
+# en: XC
+enchantment.level.90=XC
+
+# en: XCI
+enchantment.level.91=XCI
+
+# en: XCII
+enchantment.level.92=XCII
+
+# en: XCIII
+enchantment.level.93=XCIII
+
+# en: XCIV
+enchantment.level.94=XCIV
+
+# en: XCV
+enchantment.level.95=XCV
+
+# en: XCVI
+enchantment.level.96=XCVI
+
+# en: XCVII
+enchantment.level.97=XCVII
+
+# en: XCVIII
+enchantment.level.98=XCVIII
+
+# en: XCIX
+enchantment.level.99=XCIX
+
+# en: Capturing
+enchantment.spw.capturing=Fange
+
+# en: Can be enchanted.
+info.apotheosis.anvil=Kan fortrylles.
+
+# en: Accepts chestplate enchantments.
+info.apotheosis.armor_chest_book=Tar imot brystplatefortryllelser.
+
+# en: Accepts boot enchantments
+info.apotheosis.armor_feet_book=Tar imot støvelfortryllelser
+
+# en: Accepts helmet enchantments.
+info.apotheosis.armor_head_book=Tar imot hjelmfortryllelser.
+
+# en: Accepts legplate enchantments.
+info.apotheosis.armor_legs_book=Tar imot benplatefortryllelser.
+
+# en: Accepts bow enchantments.
+info.apotheosis.bow_book=Tar imot buefortryllelser.
+
+# en: Can be used to remove enchantments.
+info.apotheosis.cobweb=Kan brukes til å fjerne fortryllelser.
+
+# en: Held Entity: %s
+info.apotheosis.containedentity=Entitet i hånden: %s
+
+# en: Corrupted
+info.apotheosis.corrupted=Ødelagt
+
+# en: Accepts mining enchantments.
+info.apotheosis.digger_book=Tar imot gravefortryllelser.
+
+# en: Accepts fishing pole enchantments.
+info.apotheosis.fishing_rod_book=Tar imot fiskestangfortryllelser.
+
+# en: Provides %s enchanting power.
+info.apotheosis.hellshelf=Gir %s fortryllelseskraft.
+
+# en: A rare find
+info.apotheosis.lucky=Et sjeldent funn
+
+# en: Masterwork
+info.apotheosis.masterwork=Mesterverk
+
+# en: Held Entity: Nothing
+info.apotheosis.noentity=Entitet i hånden: ingen
+
+# en: Accepts miscellaneous enchantments.
+info.apotheosis.null_book=Tar imot ulike fortryllelser.
+
+# en: Can be used to remove curses.
+info.apotheosis.prismatic_cobweb=Kan brukes til å fjerne forbannelser.
+
+# en: Can remove enchantments, taking some of them as it's own.
+info.apotheosis.scrap_tome=Kan fjerne fortryllelser og ta noen av dem som sine egne.
+
+# en: Will consume the item in the process.
+info.apotheosis.scrap_tome2=Bruker opp gjenstanden.
+
+# en: Twisted
+info.apotheosis.twisted=Vridd
+
+# en: Accepts weapon enchantments.
+info.apotheosis.weapon_book=Tar imot våpenfortryllelser.
+
+# en: Entity: %s
+info.spw.entity=Entitet: %s
+
+# en: Tome of Chestplates
+item.apotheosis.armor_chest_book.name=Brystplatenes bok
+
+# en: Tome of Boots
+item.apotheosis.armor_feet_book.name=Støvlenes bok
+
+# en: Tome of Helmets
+item.apotheosis.armor_head_book.name=Hjelmenes bok
+
+# en: Tome of Legplates
+item.apotheosis.armor_legs_book.name=Benplatenes bok
+
+# en: Tome of the Archers
+item.apotheosis.bow_book.name=Bueskytternes bok
+
+# en: Tome of the Miners
+item.apotheosis.digger_book.name=Gruvearbeidernes bok
+
+# en: Ender-Farmer's Lead
+item.apotheosis.farmers_leash.name=Enderbondens leiesnor
+
+# en: Tome of the Fishers
+item.apotheosis.fishing_rod_book.name=Fiskernes bok
+
+# en: Lucky Rabbit's Foot
+item.apotheosis.lucky_foot.name=Lykkelig kaninfot
+
+# en: Tome of the Others
+item.apotheosis.null_book.name=De andres bok
+
+# en: Prismatic Cobweb
+item.apotheosis.prismatic_web.name=Prismatisk spindelvev
+
+# en: Tome of Scrapping
+item.apotheosis.scrap_tome.name=Skrotingens bok
+
+# en: Tome of Weaponry
+item.apotheosis.weapon_book.name=Våpnenes bok
+
+# en: Changes entity spawned
+jei.spw.changeentity=Endrer hvilken skapning som dukker opp
+
+# en: Decreases maximum spawn delay
+jei.spw.editmaxdelay=Senker den lengste ventetiden
+
+# en: Decreases minimum spawn delay
+jei.spw.editmindelay=Senker den korteste ventetiden
+
+# en: Increases max nearby entities
+jei.spw.editnearby=Øker maks. antall skapninger i nærheten
+
+# en: Increases required player range
+jei.spw.editplayer=Øker hvor nær spilleren må være
+
+# en: Increases spawn range
+jei.spw.editspawn=Øker området skapninger dukker opp i
+
+# en: Increases spawn count
+jei.spw.editspawncount=Øker antall skapninger om gangen
+
+# en: Ignores spawn cap
+jei.spw.ignorecap=Ser bort fra skapningsgrensen
+
+# en: Ignores spawn conditions
+jei.spw.ignoreconditions=Ser bort fra kravene til omgivelsene
+
+# en: Ignores nearby players
+jei.spw.ignoreplayers=Ser bort fra spillere i nærheten
+
+# en: Inverts the behavior of modifiers
+jei.spw.invert=Snur virkningen av modifikatorene
+
+# en: Must be held in opposite hand
+jei.spw.invert2=Må holdes i den andre hånden
+
+# en: Enables redstone control
+jei.spw.redstone=Slår på redstone-styring
+
+# en: Spawner Modification
+jei.spw.title=Endring av spawner
+
+# en: Lingering Potion of Ancient Knowledge
+lingering_potion.effect.knowledge=Vedvarende brygg av eldgammel kunnskap
+
+# en: Lingering Potion of Sundering
+lingering_potion.effect.sundering=Vedvarende kløyvingsbrygg
+
+# en: Potion of Ancient Knowledge
+potion.effect.knowledge=Brygg av eldgammel kunnskap
+
+# en: Potion of Sundering
+potion.effect.sundering=Kløyvingsbrygg
+
+# en: Ancient
+rarity.apoth.ancient=Eldgammel
+
+# en: Common
+rarity.apoth.common=Vanlig
+
+# en: Epic
+rarity.apoth.epic=Episk
+
+# en: Rare
+rarity.apoth.rare=Sjelden
+
+# en: Uncommon
+rarity.apoth.uncommon=Uvanlig
+
+# en: Unique
+rarity.apoth.unique=Unik
+
+# en: Splash Potion of Ancient Knowledge
+splash_potion.effect.knowledge=Kastbart brygg av eldgammel kunnskap
+
+# en: Splash Potion of Sundering
+splash_potion.effect.sundering=Kastbart kløyvingsbrygg
+
+# en: Hellshelf
+tile.apotheosis.hellshelf.name=Helveteshylle
+
+# en: Altar of the Sea
+tile.apotheosis.prismatic_altar.name=Havets alter
+
+# en: Arrow of Ancient Knowledge
+tipped_arrow.effect.knowledge=Pil av eldgammel kunnskap
+
+# en: Arrow of Sundering
+tipped_arrow.effect.sundering=Kløyvingspil
+
+# en: Ignores Spawn Cap
+waila.spw.ignorecap=Ser bort fra skapningsgrensen
+
+# en: Ignores Spawn Conditions
+waila.spw.ignoreconditions=Ser bort fra krav til omgivelsene
+
+# en: Ignores Players
+waila.spw.ignoreplayers=Ser bort fra spillere
+
+# en: Max Delay: %s
+waila.spw.maxdelay=Lengste ventetid: %s
+
+# en: Max Nearby Entities: %s
+waila.spw.maxnearby=Maks. skapninger i nærheten: %s
+
+# en: Min Delay: %s
+waila.spw.mindelay=Korteste ventetid: %s
+
+# en: Player Range: %s
+waila.spw.playerrange=Spillerrekkevidde: %s
+
+# en: Requires Redstone
+waila.spw.redstone=Krever redstone
+
+# en: Sneak for Info
+waila.spw.sneak=Snik for info
+
+# en: Spawn Count: %s
+waila.spw.spawncount=Antall om gangen: %s
+
+# en: Spawn Range: %s
+waila.spw.spawnrange=Område: %s
+
+# en: Enchanting tables can now exceed 30 levels.  Some enchantments may only show up past level 30.
+info.apotheosis.enchanting=Trolldomsbord kan nå gå over 30 nivåer. Noen fortryllelser dukker kanskje bare opp over nivå 30.
+
+# en: The capturing enchantment gives monsters a chance to drop their spawn egg.\n+0.4% chance per level.
+jei.spw.capturing=Fangefortryllelsen gir monstre en sjanse til å slippe fremkallingsegget sitt.\n+0.4% sjanse per nivå.
+
+# en: The Altar of the Sea is a focus for conversion of enchanted items.\n\nTo begin, place one enchanted item on each pillar. Once all items are provided, the altar will drain experience from nearby players.\nIf experience cannot be drained, white particles will spawn.\n\nOnce complete, all items are consumed, and an enchanted book is generated.  Treasure enchantments can be obtained.
+info.apotheosis.altar=Havets alter er et brennpunkt for å omdanne fortryllede gjenstander.\n\nBegynn med å legge én fortryllet gjenstand på hver søyle. Når alle gjenstandene er på plass, tapper alteret erfaring fra spillere i nærheten.\nHvis det ikke er erfaring å tappe, vises hvite partikler.\n\nNår det er ferdig, brukes alle gjenstandene opp, og det lages en fortryllet bok.  Du kan få skattefortryllelser.
+
+# en: The Farmer's Leash is an item that can be used to move animals around.  Capture an animal with left click, and release it with right click.  The leash will not work on other types of entities.
+info.apotheosis.farmleash=Enderbondens leiesnor er en gjenstand som kan brukes til å flytte dyr.  Fang et dyr med venstreklikk, og slipp det med høyreklikk.  Leiesnoren virker ikke på andre typer entiteter.
+
+# en: Spawners can be modified with various items via right clicking on them.\nA certain item can invert this behavior, causing modifiers to change stats in the opposite direction.\nSpawners will also be dropped by %s.
+jei.spw.instructions=Spawnere kan endres ved å høyreklikke på dem med ulike gjenstander.\nEn bestemt gjenstand kan snu dette, så egenskapene endres i motsatt retning.\nSpawnere slippes også av %s.

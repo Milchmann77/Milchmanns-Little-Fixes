@@ -146,6 +146,57 @@ public final class ElementSetup {
         forEachOreName(e, OreDictionary::registerOre);
     }
 
+    /**
+     * Fuer ein Element, das es im Modpack gibt, aber nicht als Staub (Magnesium: nur Erz und Barren):
+     * milifis Staub dazu - im OreDict (auch bei CoFH Core), im Kreativmenue und in JEI, und im Ofen
+     * Staub -> Barren des Modpacks, wenn es einen gibt. Fuer die Zentrifuge (compat/te/CentrifugeMinerals).
+     * false, wenn milifi das Element nicht als Staub hat oder es ohnehin hinzufuegt.
+     */
+    public static boolean addDust(Element e) {
+        if (!e.hasDust() || Elements.isActive(e) || Elements.hasExtraDust(e)) {
+            return false;
+        }
+        ItemStack dust = ElementContent.stack(e, ElementForm.DUST, 1);
+        boolean cofh = Loader.isModLoaded("cofhcore");
+        for (String name : e.oreNames()) {
+            OreDictionary.registerOre(ElementForm.DUST.prefix + name, dust);
+            if (cofh) {
+                try {
+                    net.milchmann77.milifi.compat.CofhOreDictionary.register(ElementForm.DUST.prefix + name, dust);
+                } catch (RuntimeException | LinkageError ex) {
+                    cofh = false;
+                }
+            }
+        }
+        Elements.addDust(e);
+        ItemStack ingot = firstIngot(e);
+        boolean smelt = !ingot.isEmpty() && net.minecraft.item.crafting.FurnaceRecipes.instance()
+                .getSmeltingResult(dust).isEmpty();
+        if (smelt) {
+            GameRegistry.addSmelting(dust, ingot, 0.0F);
+        }
+        LOG.info("Elemente: {} gibt es im Modpack nicht als Staub - milifis Staub kommt dazu{}.", e.oreName,
+                smelt ? ", im Ofen wird er zu " + ingot.getItem().getRegistryName() : "");
+        return true;
+    }
+
+    /** Der erste Barren des Elements im OreDict, egal von wem - sonst leer. */
+    static ItemStack firstIngot(Element e) {
+        for (String name : e.oreNames()) {
+            for (ItemStack stack : OreDictionary.getOres(ElementForm.INGOT.prefix + name, false)) {
+                if (!stack.isEmpty()) {
+                    ItemStack copy = stack.copy();
+                    if (copy.getMetadata() == OreDictionary.WILDCARD_VALUE) {
+                        copy.setItemDamage(0);
+                    }
+                    copy.setCount(1);
+                    return copy;
+                }
+            }
+        }
+        return ItemStack.EMPTY;
+    }
+
     /** Jeder OreDict-Eintrag eines Elements: Name (Vorsilbe und Schreibweise) und Gegenstand. */
     static void forEachOreName(Element e, BiConsumer<String, ItemStack> action) {
         for (ElementForm form : ElementForm.values()) {

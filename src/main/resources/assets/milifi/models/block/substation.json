@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "milifi:blocks/substation_side",
+    "north": "milifi:blocks/substation_side",
+    "south": "milifi:blocks/substation_side",
+    "east": "milifi:blocks/substation_side",
+    "west": "milifi:blocks/substation_side",
+    "up": "milifi:blocks/substation_top",
+    "down": "milifi:blocks/substation_bottom"
+  }
+}

@@ -1,0 +1,352 @@
+# rftoolsdim (rftoolsdim-1.12-5.71.jar)
+
+# en: Dimlet Master!
+achievement.dimletMaster=Dimletmester!
+
+# en: Construct a new dimlet out of parts
+achievement.dimletMaster.desc=Sett sammen en ny dimlet av deler
+
+# en: A New World Awaits
+achievement.firstDimension=En ny verden venter
+
+# en: Build a new dimension
+achievement.firstDimension.desc=Bygg en ny dimensjon
+
+# en: Doctor Dimlet!
+achievement.researching=Doktor Dimlet!
+
+# en: Research an unknown dimlet
+achievement.researching.desc=Forsk på en ukjent dimlet
+
+# en: Scrambled!
+achievement.scrambled=Omrørt!
+
+# en: Scramble three dimlets
+achievement.scrambled.desc=Rør sammen tre dimleter
+
+# en: All Those Parts!
+achievement.smallBits=Så mange deler!
+
+# en: Deconstruct a dimlet into parts
+achievement.smallBits.desc=Ta en dimlet fra hverandre
+
+# en: Exotic Miner!
+achievement.specialOres=Eksotisk gruvearbeider!
+
+# en: Mine dimensional shards
+achievement.specialOres.desc=Utvinn dimensjonsskår
+
+# en: Small Step to a Big World
+achievement.theFirstStep=Et lite steg til en stor verden
+
+# en: Find your first unknown dimlet
+achievement.theFirstStep.desc=Finn din første ukjente dimlet
+
+# en: %s dies in a collapsing world!
+death.dimension.powerfailure=%s dør i en verden som bryter sammen!
+
+# en: Dimension Module
+item.DimensionModule.name=Dimensjonsmodul
+
+# en: Dimlet Storage Module
+item.DimletModule.name=Dimletlagermodul
+
+# en: Infused Diamond
+item.InfusedDiamond.name=Ladet diamant
+
+# en: Dimension Screen Module
+item.dimension_module.name=Skjermmodul: dimensjon
+
+# en: Dimension Monitor
+item.dimension_monitor.name=Dimensjonsovervåker
+
+# en: Dimlet Base Part
+item.dimlet_base.name=Grunndel til dimlet
+
+# en: Dimlet Control Circuit Rarity 0
+item.dimlet_control_circuit0.name=Dimletstyrekrets sjeldenhet 0
+
+# en: Dimlet Control Circuit Rarity 1
+item.dimlet_control_circuit1.name=Dimletstyrekrets sjeldenhet 1
+
+# en: Dimlet Control Circuit Rarity 2
+item.dimlet_control_circuit2.name=Dimletstyrekrets sjeldenhet 2
+
+# en: Dimlet Control Circuit Rarity 3
+item.dimlet_control_circuit3.name=Dimletstyrekrets sjeldenhet 3
+
+# en: Dimlet Control Circuit Rarity 4
+item.dimlet_control_circuit4.name=Dimletstyrekrets sjeldenhet 4
+
+# en: Dimlet Control Circuit Rarity 5
+item.dimlet_control_circuit5.name=Dimletstyrekrets sjeldenhet 5
+
+# en: Dimlet Control Circuit Rarity 6
+item.dimlet_control_circuit6.name=Dimletstyrekrets sjeldenhet 6
+
+# en: Dimlet Basic Energy Module
+item.dimlet_energy_module0.name=Enkel dimletenergimodul
+
+# en: Dimlet Regular Energy Module
+item.dimlet_energy_module1.name=Vanlig dimletenergimodul
+
+# en: Dimlet Advanced Energy Module
+item.dimlet_energy_module2.name=Avansert dimletenergimodul
+
+# en: Dimlet Basic Memory Unit
+item.dimlet_memory_unit0.name=Enkel dimletminneenhet
+
+# en: Dimlet Regular Memory Unit
+item.dimlet_memory_unit1.name=Vanlig dimletminneenhet
+
+# en: Dimlet Advanced Memory Unit
+item.dimlet_memory_unit2.name=Avansert dimletminneenhet
+
+# en: Dimlet Parcel
+item.dimlet_parcel.name=Dimletpakke
+
+# en: Dimlet Template
+item.dimlet_template.name=Dimletmal
+
+# en: Dimlet Biome Type Controller
+item.dimlet_type_controller_biome.name=Dimletkontroller: biom
+
+# en: Dimlet Controller Type Controller
+item.dimlet_type_controller_controller.name=Dimletkontroller: kontroller
+
+# en: Dimlet Digit Type Controller
+item.dimlet_type_controller_digit.name=Dimletkontroller: siffer
+
+# en: Dimlet Effect Type Controller
+item.dimlet_type_controller_effect.name=Dimletkontroller: virkning
+
+# en: Dimlet Feature Type Controller
+item.dimlet_type_controller_feature.name=Dimletkontroller: særtrekk
+
+# en: Dimlet Liquid Type Controller
+item.dimlet_type_controller_liquid.name=Dimletkontroller: væske
+
+# en: Dimlet Material Type Controller
+item.dimlet_type_controller_material.name=Dimletkontroller: materiale
+
+# en: Dimlet Mob Type Controller
+item.dimlet_type_controller_mob.name=Dimletkontroller: skapning
+
+# en: Dimlet Patreon Type Controller
+item.dimlet_type_controller_patreon.name=Dimletkontroller: Patreon
+
+# en: Dimlet Sky Type Controller
+item.dimlet_type_controller_sky.name=Dimletkontroller: himmel
+
+# en: Dimlet Special Type Controller
+item.dimlet_type_controller_special.name=Dimletkontroller: spesial
+
+# en: Dimlet Structure Type Controller
+item.dimlet_type_controller_structure.name=Dimletkontroller: struktur
+
+# en: Dimlet Terrain Type Controller
+item.dimlet_type_controller_terrain.name=Dimletkontroller: terreng
+
+# en: Dimlet Time Type Controller
+item.dimlet_type_controller_time.name=Dimletkontroller: tid
+
+# en: Dimlet Weather Type Controller
+item.dimlet_type_controller_weather.name=Dimletkontroller: vær
+
+# en: Efficiency Essence
+item.efficiency_essence.name=Effektivitetsessens
+
+# en: Empty Dimension Tab
+item.empty_dimension_tab.name=Tom dimensjonsbrikke
+
+# en: Biome Dimlet
+item.known_dimlet_biome.name=Biomdimlet
+
+# en: Controller Dimlet
+item.known_dimlet_controller.name=Kontrollerdimlet
+
+# en: Digit Dimlet
+item.known_dimlet_digit.name=Sifferdimlet
+
+# en: Effect Dimlet
+item.known_dimlet_effect.name=Virkningsdimlet
+
+# en: Feature Dimlet
+item.known_dimlet_feature.name=Særtrekksdimlet
+
+# en: Liquid Dimlet
+item.known_dimlet_liquid.name=Væskedimlet
+
+# en: Material Dimlet
+item.known_dimlet_material.name=Materialdimlet
+
+# en: Mob Dimlet
+item.known_dimlet_mob.name=Skapningsdimlet
+
+# en: Patreon Dimlet
+item.known_dimlet_patreon.name=Patreon-dimlet
+
+# en: Sky Dimlet
+item.known_dimlet_sky.name=Himmeldimlet
+
+# en: Special Dimlet
+item.known_dimlet_special.name=Spesialdimlet
+
+# en: Structure Dimlet
+item.known_dimlet_structure.name=Strukturdimlet
+
+# en: Terrain Dimlet
+item.known_dimlet_terrain.name=Terrengdimlet
+
+# en: Time Dimlet
+item.known_dimlet_time.name=Tidsdimlet
+
+# en: Weather Dimlet
+item.known_dimlet_weather.name=Værdimlet
+
+# en: Mediocre Efficiency Essence
+item.mediocre_efficiency_essence.name=Middelmådig effektivitetsessens
+
+# en: Peace Essence
+item.peace_essence.name=Fredsessens
+
+# en: Phased Field Generator
+item.phased_field_generator.name=Fasefeltgenerator
+
+# en: Realized Dimension Tab
+item.realized_dimension_tab.name=Virkeliggjort dimensjonsbrikke
+
+# en: RFTools Dimension Manual
+item.rftoolsdim_manual.name=Håndbok for RFTools Dimensions
+
+# en: Structure Desert Temple Essence
+item.structure_essence_desertTemple.name=Strukturessens: ørkentempel
+
+# en: Structure Dungeon Essence
+item.structure_essence_dungeon.name=Strukturessens: fangehull
+
+# en: Structure Fortress Essence
+item.structure_essence_fortress.name=Strukturessens: Nether-festning
+
+# en: Structure Igloo Essence
+item.structure_essence_igloo.name=Strukturessens: iglo
+
+# en: Structure Jungle Temple Essence
+item.structure_essence_jungleTemple.name=Strukturessens: jungeltempel
+
+# en: Structure Mineshaft Essence
+item.structure_essence_mineshaft.name=Strukturessens: gruvesjakt
+
+# en: Structure None Essence
+item.structure_essence_none.name=Strukturessens: ingen
+
+# en: Structure Ocean Monument Essence
+item.structure_essence_oceanMonument.name=Strukturessens: havmonument
+
+# en: Structure Scattered Essence
+item.structure_essence_scattered.name=Strukturessens: spredt
+
+# en: Structure Stronghold Essence
+item.structure_essence_stronghold.name=Strukturessens: festning
+
+# en: Structure Swamp Hut Essence
+item.structure_essence_swampHut.name=Strukturessens: sumphytte
+
+# en: Structure Village Essence
+item.structure_essence_village.name=Strukturessens: landsby
+
+# en: RFTools Dimensions
+itemGroup.RfToolsDim=RFTools Dimensions
+
+# en: Activity Probe
+tile.rftoolsdim.activity_probe.name=Aktivitetssonde
+
+# en: Biome Absorber
+tile.rftoolsdim.biome_absorber.name=Biomoppsuger
+
+# en: Creative Dimension Builder
+tile.rftoolsdim.creativeDimensionBuilderBlock.name=Kreativ dimensjonsbygger
+
+# en: Dimension Editor
+tile.rftoolsdim.dimensionEditorBlock.name=Dimensjonsredigerer
+
+# en: Dimension Monitor
+tile.rftoolsdim.dimensionMonitorBlock.name=Dimensjonsovervåker
+
+# en: Dimension Builder
+tile.rftoolsdim.dimension_builder.name=Dimensjonsbygger
+
+# en: Dimension Editor
+tile.rftoolsdim.dimension_editor.name=Dimensjonsredigerer
+
+# en: Dimension Enscriber
+tile.rftoolsdim.dimension_enscriber.name=Dimensjonsskriver
+
+# en: Dimensional Blank Block
+tile.rftoolsdim.dimensional_blank_block.name=Tom dimensjonsblokk
+
+# en: Dimensional Block
+tile.rftoolsdim.dimensional_block.name=Dimensjonsblokk
+
+# en: Dimensional Cross 2 Block
+tile.rftoolsdim.dimensional_cross2_block.name=Dimensjonsblokk med kryss 2
+
+# en: Dimensional Cross Block
+tile.rftoolsdim.dimensional_cross_block.name=Dimensjonsblokk med kryss
+
+# en: Dimensional Pattern 1 Block
+tile.rftoolsdim.dimensional_pattern1_block.name=Dimensjonsblokk med mønster 1
+
+# en: Dimensional Pattern 2 Block
+tile.rftoolsdim.dimensional_pattern2_block.name=Dimensjonsblokk med mønster 2
+
+# en: Dimensional Small Blocks
+tile.rftoolsdim.dimensional_small_blocks.name=Små dimensjonsblokker
+
+# en: Dimlet Filter
+tile.rftoolsdim.dimletFilterBlock.name=Dimletfilter
+
+# en: Dimlet Workbench
+tile.rftoolsdim.dimlet_workbench.name=Dimletarbeidsbenk
+
+# en: Energy Extractor
+tile.rftoolsdim.energy_extractor.name=Energiuttrekker
+
+# en: Essence Painter
+tile.rftoolsdim.essence_painter.name=Essensmaler
+
+# en: levarG
+tile.rftoolsdim.fake_gravel.name=surG
+
+# en: dnaS
+tile.rftoolsdim.fake_sand.name=dnaS
+
+# en: retaW
+tile.rftoolsdim.fake_water.name=nnaV
+
+# en: Feature Absorber
+tile.rftoolsdim.feature_absorber.name=Særtrekksoppsuger
+
+# en: Liquid Absorber
+tile.rftoolsdim.liquid_absorber.name=Væskeoppsuger
+
+# en: Machine Infuser
+tile.rftoolsdim.machineInfuserBlock.name=Maskinlader
+
+# en: Material Absorber
+tile.rftoolsdim.material_absorber.name=Materialoppsuger
+
+# en: Terrain Absorber
+tile.rftoolsdim.terrain_absorber.name=Terrengoppsuger
+
+# en: Time Absorber
+tile.rftoolsdim.timeAbsorberBlock.name=Tidsoppsuger
+
+# en: Time Absorber
+tile.rftoolsdim.time_absorber.name=Tidsoppsuger
+
+# en: Volcanic Block
+tile.rftoolsdim.volcanicBlock.name=Vulkanblokk
+
+# en: Volcanic Core
+tile.rftoolsdim.volcanicCoreBlock.name=Vulkankjerne

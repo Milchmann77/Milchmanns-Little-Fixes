@@ -854,3 +854,30 @@ waila.spw.spawncount=Spawnanzahl: %s
 
 # en: Spawn Range: %s
 waila.spw.spawnrange=Spawnreichweite: %s
+
+# en: Makes mobs have a chance to drop their spawn egg.
+enchantment.apotheosis.capturing.desc=Kreaturen lassen vielleicht ihr Spawn-Ei fallen.
+
+# en: Magic damage dealt by and to the user is reduced.
+enchantment.apotheosis.magic_protection.desc=Verringert den magischen Schaden, den der Träger zufügt und erleidet.
+
+# en: Allows anvils to split multiple enchantments from books they fall upon.
+enchantment.apotheosis.splitting.desc=Ambosse können mehrere Verzauberungen von Büchern trennen, auf die sie fallen.
+
+# en: The Altar of the Sea is a focus for conversion of enchanted items.\n\nTo begin, place one enchanted item on each pillar. Once all items are provided, the altar will drain experience from nearby players.\nIf experience cannot be drained, white particles will spawn.\n\nOnce complete, all items are consumed, and an enchanted book is generated.  Treasure enchantments can be obtained.
+info.apotheosis.altar=Der Altar des Meeres verwandelt verzauberte Gegenstände.\n\nLege zu Beginn auf jede Säule einen verzauberten Gegenstand. Liegen alle bereit, zieht der Altar Erfahrung von Spielern in der Nähe.\nKann er keine Erfahrung ziehen, erscheinen weiße Partikel.\n\nAm Ende sind alle Gegenstände verbraucht, und ein verzaubertes Buch entsteht.  Dabei können auch Schatzverzauberungen herauskommen.
+
+# en: Enchanting tables can now exceed 30 levels.  Some enchantments may only show up past level 30.
+info.apotheosis.enchanting=Zaubertische kommen jetzt über Stufe 30 hinaus.  Manche Verzauberungen erscheinen vielleicht erst jenseits von Stufe 30.
+
+# en: The Farmer's Leash is an item that can be used to move animals around.  Capture an animal with left click, and release it with right click.  The leash will not work on other types of entities.
+info.apotheosis.farmleash=Mit der Bauernleine bringst du Tiere von einem Ort zum anderen.  Mit Linksklick fängst du ein Tier ein, mit Rechtsklick lässt du es wieder frei.  Bei anderen Wesen wirkt die Leine nicht.
+
+# en: Can remove enchantments, taking some of them as it's own.
+info.apotheosis.scrap_tome=Kann Verzauberungen entfernen und übernimmt einige davon selbst.
+
+# en: The capturing enchantment gives monsters a chance to drop their spawn egg.\n+0.4% chance per level.
+jei.spw.capturing=Mit der Verzauberung „Einfangen“ lassen Monster vielleicht ihr Spawn-Ei fallen.\n+0.4% Chance je Stufe.
+
+# en: Spawners can be modified with various items via right clicking on them.\nA certain item can invert this behavior, causing modifiers to change stats in the opposite direction.\nSpawners will also be dropped by %s.
+jei.spw.instructions=Monsterspawner lassen sich mit verschiedenen Gegenständen per Rechtsklick verändern.\nEin bestimmter Gegenstand kehrt das um, dann ändern sich die Werte in die andere Richtung.\nMonsterspawner bekommst du auch mit %s.

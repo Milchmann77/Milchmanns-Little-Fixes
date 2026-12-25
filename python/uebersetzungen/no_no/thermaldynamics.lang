@@ -1,0 +1,490 @@
+# thermaldynamics (ThermalDynamics-1.12.2-2.5.6.1-universal.jar)
+
+# en: Config
+gui.thermaldynamics.transport.config=Oppsett
+
+# en: Viaduct Network
+gui.thermaldynamics.transport.name=Viaduktnettverk
+
+# en: No Destinations
+gui.thermaldynamics.transport.noDest=Ingen mål
+
+# en: Unnamed
+gui.thermaldynamics.transport.unnamed=Uten navn
+
+# en: Waiting for Info
+gui.thermaldynamics.transport.waiting=Venter på info
+
+# en: Capacitance
+info.thermaldynamics.capacitance=Kapasitans
+
+# en: Combine with a Block to create Covers.
+info.thermaldynamics.duct.cover=Sett sammen med en blokk for å lage deksler.
+
+# en: Crafting Item.
+info.thermaldynamics.duct.crafting=Gjenstand til fremstilling.
+
+# en: Increases path length dramatically.
+info.thermaldynamics.duct.dense=Gjør veien mye lengre.
+
+# en: Transfers Redstone Flux (RF).
+info.thermaldynamics.duct.energy=Overfører Redstone Flux (RF).
+
+# en: Transfers Fluids.
+info.thermaldynamics.duct.fluid=Overfører væsker.
+
+# en: Transfers Fluids and Redstone Flux (RF).
+info.thermaldynamics.duct.fluidEnergy=Overfører væsker og Redstone Flux (RF).
+
+# en: Transfers Items.
+info.thermaldynamics.duct.item=Overfører gjenstander.
+
+# en: Transfers Items and Redstone Flux (RF).
+info.thermaldynamics.duct.itemEnergy=Overfører gjenstander og Redstone Flux (RF).
+
+# en: Emits light when given a Redstone signal.
+info.thermaldynamics.duct.light=Lyser når den får et redstone-signal.
+
+# en: Provides Structure.
+info.thermaldynamics.duct.structure=Gir struktur.
+
+# en: Transfers Players. Whoosh.
+info.thermaldynamics.duct.transport=Overfører spillere. Svosj.
+
+# en: End points for Long Range Viaducts. Required.
+info.thermaldynamics.duct.transportCrossover=Endepunkter for fjernviadukter. Påkrevd.
+
+# en: Fast transport between two specific locations.
+info.thermaldynamics.duct.transportLongRange=Rask transport mellom to bestemte steder.
+
+# en: Decreases path length dramatically.
+info.thermaldynamics.duct.vacuum=Gjør veien mye kortere.
+
+# en: Allow Over-sending
+info.thermaldynamics.filter.antiSpam.0=Tillat oversending
+
+# en: Prevent Over-sending
+info.thermaldynamics.filter.antiSpam.1=Hindre oversending
+
+# en: Dec. Max Total Items in Inventory
+info.thermaldynamics.filter.decRetainSize=Senk øvre grense for gjenstander i lageret
+
+# en: Inc. Max Total Items in Inventory
+info.thermaldynamics.filter.incRetainSize=Øk øvre grense for gjenstander i lageret
+
+# en: Metadata
+info.thermaldynamics.filter.metadata=Metadata
+
+# en: Use Metadata
+info.thermaldynamics.filter.metadata.off=Bruk metadata
+
+# en: Ignore Metadata
+info.thermaldynamics.filter.metadata.on=Ignorer metadata
+
+# en: Mod Owner
+info.thermaldynamics.filter.modSorting=Mod-eier
+
+# en: Use Mod Owner
+info.thermaldynamics.filter.modSorting.off=Bruk mod-eier
+
+# en: Ignore Mod Owner
+info.thermaldynamics.filter.modSorting.on=Ignorer mod-eier
+
+# en: NBT
+info.thermaldynamics.filter.nbt=NBT
+
+# en: Use NBT
+info.thermaldynamics.filter.nbt.off=Bruk NBT
+
+# en: Ignore NBT
+info.thermaldynamics.filter.nbt.on=Ignorer NBT
+
+# en: Filter Options
+info.thermaldynamics.filter.options=Filtervalg
+
+# en: Ore Dictionary
+info.thermaldynamics.filter.oreDict=Malmordbok
+
+# en: Use Ore Dictionary
+info.thermaldynamics.filter.oreDict.off=Bruk malmordboken
+
+# en: Ignore Ore Dictionary
+info.thermaldynamics.filter.oreDict.on=Ignorer malmordboken
+
+# en: Nearest-First
+info.thermaldynamics.filter.routeType.0=Nærmest først
+
+# en: Furthest-First
+info.thermaldynamics.filter.routeType.1=Lengst borte først
+
+# en: Random
+info.thermaldynamics.filter.routeType.2=Tilfeldig
+
+# en: Round Robin
+info.thermaldynamics.filter.routeType.3=Etter tur
+
+# en: Blacklist
+info.thermaldynamics.filter.whiteList=Svarteliste
+
+# en: Whitelist
+info.thermaldynamics.filter.whiteList.off=Hviteliste
+
+# en: Blacklist
+info.thermaldynamics.filter.whiteList.on=Svarteliste
+
+# en: Infinite
+info.thermaldynamics.filter.zeroRetainSize=Uendelig
+
+# en: -Attachment Info-
+info.thermaldynamics.info.attachment=-Info om tilkobling-
+
+# en: -Duct Info-
+info.thermaldynamics.info.duct=-Info om rør-
+
+# en: RF
+info.thermaldynamics.info.energy=RF
+
+# en: Fluid
+info.thermaldynamics.info.fluid=Væske
+
+# en: Max Fluid Throughput
+info.thermaldynamics.info.fluidThroughput=Største væskestrøm
+
+# en: Invalid
+info.thermaldynamics.info.invalid=Ugyldig
+
+# en: Place in a crafting grid to convert to a Stone Cover.
+info.thermaldynamics.info.invalidCover=Legg den i arbeidsrutene for å gjøre den om til et steindeksel.
+
+# en: Items
+info.thermaldynamics.info.items=Gjenstander
+
+# en: Redstone
+info.thermaldynamics.info.redstone=Redstone
+
+# en: Size
+info.thermaldynamics.info.size=Størrelse
+
+# en: Starting tracking
+info.thermaldynamics.info.tracker.activate=Starter måling
+
+# en: 5 Sec. Avg. Level
+info.thermaldynamics.info.tracker.avg=Snittnivå 5 sek.
+
+# en: 5 Sec. Avg. In/Out
+info.thermaldynamics.info.tracker.avgInOut=Snitt inn/ut 5 sek.
+
+# en: Current Level
+info.thermaldynamics.info.tracker.cur=Nåværende nivå
+
+# en: Red
+info.thermaldynamics.relay.color.0=Rød
+
+# en: Green
+info.thermaldynamics.relay.color.1=Grønn
+
+# en: Yellow
+info.thermaldynamics.relay.color.10=Gul
+
+# en: Light Blue
+info.thermaldynamics.relay.color.11=Lyseblå
+
+# en: Magenta
+info.thermaldynamics.relay.color.12=Lyselilla
+
+# en: Orange
+info.thermaldynamics.relay.color.13=Oransje
+
+# en: White
+info.thermaldynamics.relay.color.14=Hvit
+
+# en: Black
+info.thermaldynamics.relay.color.15=Svart
+
+# en: Brown
+info.thermaldynamics.relay.color.2=Brun
+
+# en: Blue
+info.thermaldynamics.relay.color.3=Blå
+
+# en: Purple
+info.thermaldynamics.relay.color.4=Lilla
+
+# en: Cyan
+info.thermaldynamics.relay.color.5=Turkis
+
+# en: Light Gray
+info.thermaldynamics.relay.color.6=Lysegrå
+
+# en: Gray
+info.thermaldynamics.relay.color.7=Grå
+
+# en: Pink
+info.thermaldynamics.relay.color.8=Rosa
+
+# en: Lime
+info.thermaldynamics.relay.color.9=Limegrønn
+
+# en: Duct Power
+info.thermaldynamics.relay.gridRS=Rørstrøm
+
+# en: Scaled
+info.thermaldynamics.relay.invert.0=Skalert
+
+# en: Inverted Scaled
+info.thermaldynamics.relay.invert.1=Omvendt skalert
+
+# en: Threshold
+info.thermaldynamics.relay.invert.2=Terskel
+
+# en: Inverted Threshold
+info.thermaldynamics.relay.invert.3=Omvendt terskel
+
+# en: Relay Power
+info.thermaldynamics.relay.relayRS=Reléstrøm
+
+# en: Threshold >=
+info.thermaldynamics.relay.threshold=Terskel >=
+
+# en: Redstone Input
+info.thermaldynamics.relay.type.0=Redstone-inngang
+
+# en: Redstone Output
+info.thermaldynamics.relay.type.1=Redstone-utgang
+
+# en: Comparator Input
+info.thermaldynamics.relay.type.2=Sammenligner-inngang
+
+# en: Dec. Stack Size Extracted
+info.thermaldynamics.servo.decStackSize=Ta ut mindre stabler
+
+# en: Extraction Rate
+info.thermaldynamics.servo.extractRate=Uttaksfart
+
+# en: Inc. Stack Size Extracted
+info.thermaldynamics.servo.incStackSize=Ta ut større stabler
+
+# en: Max Stack Size
+info.thermaldynamics.servo.maxStackSize=Største stabel
+
+# en: Requires Redstone Signal
+info.thermaldynamics.servo.redstoneExt=Krever redstone-signal
+
+# en: Internal Redstone Control
+info.thermaldynamics.servo.redstoneInt=Intern redstone-styring
+
+# en: Extracts from multiple slots.
+info.thermaldynamics.servo.slotMulti=Tar ut fra flere ruter.
+
+# en: Extracts from a single slot.
+info.thermaldynamics.servo.slotSingle=Tar ut fra én rute.
+
+# en: Speed Boost
+info.thermaldynamics.servo.speedBoost=Fartsøkning
+
+# en: Right click to toggle mode.
+info.thermaldynamics.toggle=Høyreklikk for å bytte modus.
+
+# en: Transfer
+info.thermaldynamics.transfer=Overføring
+
+# en: Transfer amount is per connection.
+info.thermaldynamics.transferConnection=Overført mengde gjelder per tilkobling.
+
+# en: Transfer rate varies by fluid.
+info.thermaldynamics.transferFluid=Overføringsfarten varierer med væsken.
+
+# en: %s Cover
+item.thermaldynamics.cover.name=Deksel: %s
+
+# en: Filter
+item.thermaldynamics.filter.0.name=Filter
+
+# en: Hardened Filter
+item.thermaldynamics.filter.1.name=Herdet filter
+
+# en: Reinforced Filter
+item.thermaldynamics.filter.2.name=Forsterket filter
+
+# en: Signalum Filter
+item.thermaldynamics.filter.3.name=Signalumfilter
+
+# en: Resonant Filter
+item.thermaldynamics.filter.4.name=Resonant filter
+
+# en: Restricts what may pass through it.
+item.thermaldynamics.filter.info=Begrenser hva som slipper gjennom.
+
+# en: Transmits redstone signals.
+item.thermaldynamics.relay.info=Overfører redstone-signaler.
+
+# en: Redstone Relay
+item.thermaldynamics.relay.name=Redstone-relé
+
+# en: Retriever
+item.thermaldynamics.retriever.0.name=Henter
+
+# en: Hardened Retriever
+item.thermaldynamics.retriever.1.name=Herdet henter
+
+# en: Reinforced Retriever
+item.thermaldynamics.retriever.2.name=Forsterket henter
+
+# en: Signalum Retriever
+item.thermaldynamics.retriever.3.name=Signalumhenter
+
+# en: Resonant Retriever
+item.thermaldynamics.retriever.4.name=Resonant henter
+
+# en: Pulls distant items/fluids to itself.
+item.thermaldynamics.retriever.info=Trekker gjenstander og væsker langt borte til seg.
+
+# en: Servo
+item.thermaldynamics.servo.0.name=Servo
+
+# en: Hardened Servo
+item.thermaldynamics.servo.1.name=Herdet servo
+
+# en: Reinforced Servo
+item.thermaldynamics.servo.2.name=Forsterket servo
+
+# en: Signalum Servo
+item.thermaldynamics.servo.3.name=Signalumservo
+
+# en: Resonant Servo
+item.thermaldynamics.servo.4.name=Resonant servo
+
+# en: Extracts items/fluids from something.
+item.thermaldynamics.servo.info=Tar ut gjenstander og væsker fra noe.
+
+# en: Thermal Dynamics
+itemGroup.thermaldynamics.creativeTab=Thermal Dynamics
+
+# en: Thermal Dynamics: Covers
+itemGroup.thermaldynamics.creativeTabCovers=Thermal Dynamics: Deksler
+
+# en: Cover Crafting
+recipe.thermaldynamics.covers=Deksellaging
+
+# en: Hold Shift and use either mouse button to fine tune quantities.
+tab.thermaldynamics.conChange=Hold Shift og bruk en av museknappene for å finjustere mengden.
+
+# en: Control which items are allowed in the attached inventory.
+tab.thermaldynamics.filterItem.0=Bestem hvilke gjenstander som slipper inn i det tilkoblede lageret.
+
+# en: Pull items into the attached inventory from other inventories on this network.
+tab.thermaldynamics.retrieverItem.0=Hent gjenstander til det tilkoblede lageret fra andre lagre i nettverket.
+
+# en: Use filter options to control which items are retrieved.
+tab.thermaldynamics.retrieverItem.1=Bruk filtervalgene for å bestemme hvilke gjenstander som hentes.
+
+# en: Extract items from the attached inventory.
+tab.thermaldynamics.servoItem.0=Ta ut gjenstander fra det tilkoblede lageret.
+
+# en: Use the filter options to control which items are extracted.
+tab.thermaldynamics.servoItem.1=Bruk filtervalgene for å bestemme hvilke gjenstander som tas ut.
+
+# en: Duct
+tile.thermaldynamics.duct=Rør
+
+# en: Dense %s
+tile.thermaldynamics.duct.dense.name=Tett %s
+
+# en: Leadstone Fluxduct
+tile.thermaldynamics.duct.energyBasic.name=Fluxrør av blystein
+
+# en: Hardened Fluxduct
+tile.thermaldynamics.duct.energyHardened.name=Herdet fluxrør
+
+# en: Redstone Energy Fluxduct
+tile.thermaldynamics.duct.energyReinforced.name=Fluxrør for redstone-energi
+
+# en: Redstone Energy Fluxduct (Empty)
+tile.thermaldynamics.duct.energyReinforcedEmpty.name=Fluxrør for redstone-energi (tomt)
+
+# en: Resonant Fluxduct
+tile.thermaldynamics.duct.energyResonant.name=Resonant fluxrør
+
+# en: Resonant Fluxduct (Empty)
+tile.thermaldynamics.duct.energyResonantEmpty.name=Resonant fluxrør (tomt)
+
+# en: Signalum Fluxduct
+tile.thermaldynamics.duct.energySignalum.name=Fluxrør av signalum
+
+# en: Signalum Fluxduct (Empty)
+tile.thermaldynamics.duct.energySignalumEmpty.name=Fluxrør av signalum (tomt)
+
+# en: Has no residual capacitance.
+tile.thermaldynamics.duct.energySuper.info=Har ingen restkapasitans.
+
+# en: Cryo-Stabilized Fluxduct
+tile.thermaldynamics.duct.energySuper.name=Kryostabilisert fluxrør
+
+# en: Cryo-Stabilized Fluxduct (Empty)
+tile.thermaldynamics.duct.energySuperEmpty.name=Kryostabilisert fluxrør (tomt)
+
+# en: Will break if contents are extremely hot or cold.
+tile.thermaldynamics.duct.fluidBasic.info=Sprekker hvis innholdet er svært varmt eller kaldt.
+
+# en: Fluiduct
+tile.thermaldynamics.duct.fluidBasic.name=Væskerør
+
+# en: Signalum-Plated Fluiduct
+tile.thermaldynamics.duct.fluidEnergy.name=Signalumbelagt væskerør
+
+# en: Contents may be any temperature.
+tile.thermaldynamics.duct.fluidHardened.info=Innholdet kan ha alle temperaturer.
+
+# en: Hardened Fluiduct
+tile.thermaldynamics.duct.fluidHardened.name=Herdet væskerør
+
+# en: Limitless transfer rate when pressurized.
+tile.thermaldynamics.duct.fluidSuper.info=Ubegrenset overføringsfart under trykk.
+
+# en: Super-Laminar Fluiduct
+tile.thermaldynamics.duct.fluidSuper.name=Superlaminært væskerør
+
+# en: Itemduct
+tile.thermaldynamics.duct.itemBasic.name=Gjenstandsrør
+
+# en: Warp Itemduct
+tile.thermaldynamics.duct.itemEnder.name=Varp-gjenstandsrør
+
+# en: Signalum-Plated Itemduct
+tile.thermaldynamics.duct.itemEnergy.name=Signalumbelagt gjenstandsrør
+
+# en: Signalum-Plated Impulse Itemduct
+tile.thermaldynamics.duct.itemEnergyFast.name=Signalumbelagt impuls-gjenstandsrør
+
+# en: Items travel more rapidly.
+tile.thermaldynamics.duct.itemFast.info=Gjenstandene går raskere.
+
+# en: Impulse Itemduct
+tile.thermaldynamics.duct.itemFast.name=Impuls-gjenstandsrør
+
+# en: %s (Opaque)
+tile.thermaldynamics.duct.opaque.name=%s (ugjennomsiktig)
+
+# en: Provides Structure.
+tile.thermaldynamics.duct.structure.info=Gir struktur.
+
+# en: Structuralduct
+tile.thermaldynamics.duct.structure.opaque.name=Strukturrør
+
+# en: Luxduct
+tile.thermaldynamics.duct.structureLight.name=Lysrør
+
+# en: Viaduct
+tile.thermaldynamics.duct.transportBasic.name=Viadukt
+
+# en: Viaduct (Untreated)
+tile.thermaldynamics.duct.transportFrame.name=Viadukt (ubehandlet)
+
+# en: Long Range Linking Viaduct
+tile.thermaldynamics.duct.transportLinking.name=Forbindelsesviadukt for fjerntransport
+
+# en: Long Range Viaduct
+tile.thermaldynamics.duct.transportLongRange.name=Fjernviadukt
+
+# en: Vacuum %s
+tile.thermaldynamics.duct.vacuum.name=Vakuum-%s

@@ -2,3 +2,6 @@
 
 # en: Mod Name Format
 config.modnametooltip.formatting.modNameFormat=Format des Mod-Namens
+
+# en: How the mod name should be formatted in the tooltip. Leave blank to disable. Valid modifiers: %s
+config.modnametooltip.formatting.modNameFormat.comment=So sieht der Modname im Tooltip aus. Leer lassen, um ihn abzuschalten. Mögliche Formatierungen: %s

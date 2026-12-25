@@ -1,0 +1,1249 @@
+# biomesoplenty (BiomesOPlenty-1.12.2-7.0.1.2444-universal.jar)
+
+# en: Discover every biome in Biomes O' Plenty
+advancements.biomesoplenty.all_biomes.description=Oppdag alle biomene i Biomes O' Plenty
+
+# en: Wanderer
+advancements.biomesoplenty.all_biomes.title=Vandrer
+
+# en: Craft a Biome Finder to guide your path
+advancements.biomesoplenty.craft_biome_finder.description=Lag en biomfinner som viser deg veien
+
+# en: Search Party
+advancements.biomesoplenty.craft_biome_finder.title=Letemannskap
+
+# en: Harvest flesh from the Visceral Heap
+advancements.biomesoplenty.flesh_and_blood.description=Høst kjøtt fra Visceral Heap
+
+# en: Flesh and Blood
+advancements.biomesoplenty.flesh_and_blood.title=Kjøtt og blod
+
+# en: Honey Hell
+advancements.biomesoplenty.honey_hell.title=Honninghelvete
+
+# en: Life Finds a Way
+advancements.biomesoplenty.miners_delight.title=Livet finner en vei
+
+# en: The explorer's dream...
+advancements.biomesoplenty.root.description=Oppdagerens drøm ...
+
+# en: Biomes O' Plenty
+advancements.biomesoplenty.root.title=Biomes O' Plenty
+
+# en: Plant a mighty Sacred Oak sapling
+advancements.biomesoplenty.sacred_oak_sapling.description=Plant en mektig hellig eikespire
+
+# en: Yggdrasil
+advancements.biomesoplenty.sacred_oak_sapling.title=Yggdrasil
+
+# en: Find one of each biome-exclusive gem
+advancements.biomesoplenty.terrestrial_artifact.description=Finn én av hver edelstein som bare finnes i ett biom
+
+# en: By Your Powers Combined
+advancements.biomesoplenty.terrestrial_artifact.title=Når kreftene forenes
+
+# en: Yin and Yang
+advancements.biomesoplenty.yin_and_yang.title=Yin og yang
+
+# en: Found %s!
+biome_finder.found=Fant %s!
+
+# en: Not found, maybe %s is too far away
+biome_finder.not_found=Ikke funnet, kanskje %s er for langt unna
+
+# en: Searching for %s
+biome_finder.searching=Leter etter %s
+
+# en: Biome ID %s is associated with %s
+commands.biomesoplenty.biomename.success=Biom-ID %s hører til %s
+
+# en: /biomesoplenty biomename [biomeId]
+commands.biomesoplenty.biomename.usage=/biomesoplenty biomename [biomeId]
+
+# en: Biomes: %s
+commands.biomesoplenty.stats.biomes=Biomer: %s
+
+# en: Blocks: %s
+commands.biomesoplenty.stats.blocks=Blokker: %s
+
+# en: Entities: %s
+commands.biomesoplenty.stats.entities=Entiteter: %s
+
+# en: Items: %s
+commands.biomesoplenty.stats.items=Gjenstander: %s
+
+# en: /biomesoplenty stripchunk [radius] <include|exclude> [block] [metadata]
+commands.biomesoplenty.stripchunk.usage=/biomesoplenty stripchunk [radius] <include|exclude> [block] [metadata]
+
+# en: Couldn't find biome %s!
+commands.biomesoplenty.tpbiome.error=Fant ikke biomet %s!
+
+# en: /biomesoplenty tpbiome [biomeId]
+commands.biomesoplenty.tpbiome.usage=/biomesoplenty tpbiome [biomeId]
+
+# en: /biomesoplenty <tpbiome|biomename|stripchunk> [args]
+commands.biomesoplenty.usage=/biomesoplenty <tpbiome|biomename|stripchunk> [argumenter]
+
+# en: Convenience Settings
+config.category.convenienceSettings.title=Komfortinnstillinger
+
+# en: Settings for convenience.
+config.category.convenienceSettings.tooltip=Innstillinger for komfort.
+
+# en: GUI Settings
+config.category.guiSettings.title=Grensesnittinnstillinger
+
+# en: GUI related settings.
+config.category.guiSettings.tooltip=Innstillinger for grensesnittet.
+
+# en: Texture Settings
+config.category.textureSettings.title=Teksturinnstillinger
+
+# en: Texture related settings.
+config.category.textureSettings.tooltip=Innstillinger for teksturer.
+
+# en: Trail Settings
+config.category.trailSettings.title=Spor-innstillinger
+
+# en: Settings to modify trail visibility.
+config.category.trailSettings.tooltip=Innstillinger for hvor synlige spor er.
+
+# en: Flower Basket
+container.flower_basket=Blomsterkurv
+
+# en: Boat
+entity.bop_boat.name=Båt
+
+# en: Mudball
+entity.mudball.name=Gjørmeball
+
+# en: Nether Wasp
+entity.wasp.name=Netherveps
+
+# en: Blood
+fluid.blood=Blod
+
+# en: Hot Spring Water
+fluid.hot_spring_water=Varmt kildevann
+
+# en: Quicksand
+fluid.sand=Kvikksand
+
+# en: Biomes O' Plenty
+generator.BIOMESOP=Biomes O' Plenty
+
+# en: Pile of Ashes
+item.ash.name=Askehaug
+
+# en: Berry
+item.berries.name=Bær
+
+# en: Biome Essence
+item.biome_essence.name=Biomessens
+
+# en: Biome Finder
+item.biome_finder.name=Biomfinner
+
+# en: Black Dye
+item.black_dye.name=Svart fargestoff
+
+# en: Cherry Boat
+item.boat_cherry.name=Kirsebærbåt
+
+# en: Ebony Boat
+item.boat_ebony.name=Ibenholtbåt
+
+# en: Ethereal Boat
+item.boat_ethereal.name=Eterisk båt
+
+# en: Eucalyptus Boat
+item.boat_eucalyptus.name=Eukalyptusbåt
+
+# en: Fir Boat
+item.boat_fir.name=Edelgranbåt
+
+# en: Hellbark Boat
+item.boat_hellbark.name=Helvetesbarkbåt
+
+# en: Jacaranda Boat
+item.boat_jacaranda.name=Jakarandabåt
+
+# en: Magic Boat
+item.boat_magic.name=Magisk båt
+
+# en: Mahogany Boat
+item.boat_mahogany.name=Mahognibåt
+
+# en: Mangrove Boat
+item.boat_mangrove.name=Mangrovebåt
+
+# en: Palm Boat
+item.boat_palm.name=Palmebåt
+
+# en: Pine Boat
+item.boat_pine.name=Furubåt
+
+# en: Redwood Boat
+item.boat_redwood.name=Sequoiabåt
+
+# en: Sacred Oak Boat
+item.boat_sacred_oak.name=Båt av hellig eik
+
+# en: Umbran Boat
+item.boat_umbran.name=Umbranbåt
+
+# en: Willow Boat
+item.boat_willow.name=Pilebåt
+
+# en: Brown Dye
+item.brown_dye.name=Brunt fargestoff
+
+# en: Cherry Door
+item.cherry_door.name=Kirsebærdør
+
+# en: Celestial Crystal Shard
+item.crystal_shard.name=Himmelsk krystallskår
+
+# en: Earth
+item.earth.name=Jord
+
+# en: Ebony Door
+item.ebony_door.name=Ibenholtdør
+
+# en: Ethereal Door
+item.ethereal_door.name=Eterisk dør
+
+# en: Eucalyptus Door
+item.eucalyptus_door.name=Eukalyptusdør
+
+# en: Filled Honeycomb
+item.filled_honeycomb.name=Fylt bikake
+
+# en: Fir Door
+item.fir_door.name=Edelgrandør
+
+# en: Chunk of Flesh
+item.fleshchunk.name=Kjøttstykke
+
+# en: %s Bucket
+item.forge.bucketFilled.name=Bøtte med %s
+
+# en: Amber
+item.gem_amber.name=Rav
+
+# en: Ender Amethyst
+item.gem_amethyst.name=Enderametyst
+
+# en: Malachite
+item.gem_malachite.name=Malakitt
+
+# en: Peridot
+item.gem_peridot.name=Peridot
+
+# en: Ruby
+item.gem_ruby.name=Rubin
+
+# en: Sapphire
+item.gem_sapphire.name=Safir
+
+# en: Tanzanite
+item.gem_tanzanite.name=Tanzanitt
+
+# en: Topaz
+item.gem_topaz.name=Topas
+
+# en: Green Dye
+item.green_dye.name=Grønt fargestoff
+
+# en: Hellbark Door
+item.hellbark_door.name=Helvetesbarkdør
+
+# en: Empty Honeycomb
+item.honeycomb.name=Tom bikake
+
+# en: Jacaranda Door
+item.jacaranda_door.name=Jakarandadør
+
+# en: Empty Jar
+item.jar_empty.name=Tom krukke
+
+# en: Blue Fire Jar
+item.jar_filled_blue_fire.name=Krukke med blå ild
+
+# en: Honey Jar
+item.jar_filled_honey.name=Honningkrukke
+
+# en: Magic Door
+item.magic_door.name=Magisk dør
+
+# en: Mahogany Door
+item.mahogany_door.name=Mahognidør
+
+# en: Mangrove Door
+item.mangrove_door.name=Mangrovedør
+
+# en: Mud Brick
+item.mud_brick.name=Gjørmemurstein
+
+# en: Mud Ball
+item.mudball.name=Gjørmeball
+
+# en: Palm Door
+item.palm_door.name=Palmedør
+
+# en: Peach
+item.peach.name=Fersken
+
+# en: Pear
+item.pear.name=Pære
+
+# en: Persimmon
+item.persimmon.name=Persimon
+
+# en: Pine Door
+item.pine_door.name=Furudør
+
+# en: Tim Rurkowski - Wanderer
+item.record.wanderer.desc=Tim Rurkowski - Wanderer
+
+# en: Music Disc
+item.record_wanderer.name=Musikkdisk
+
+# en: Redwood Door
+item.redwood_door.name=Sequoiadør
+
+# en: Bowl of Rice
+item.ricebowl.name=Risbolle
+
+# en: Sacred Oak Door
+item.sacred_oak_door.name=Dør av hellig eik
+
+# en: Shroom Powder
+item.shroompowder.name=Soppulver
+
+# en: Terrestrial Artifact
+item.terrestrial_artifact.name=Jordisk artefakt
+
+# en: Umbran Door
+item.umbran_door.name=Umbrandør
+
+# en: White Dye
+item.white_dye.name=Hvitt fargestoff
+
+# en: Willow Door
+item.willow_door.name=Piledør
+
+# en: Biomes O' Plenty
+itemGroup.tabBiomesOPlenty=Biomes O' Plenty
+
+# en: Curse
+potion.curse=Forbannelse
+
+# en: Ash Block
+tile.ash_block.name=Askeblokk
+
+# en: Bamboo Thatching
+tile.bamboo_thatching.name=Bambustak
+
+# en: Biome Essence Ore
+tile.biome_block.name=Biomessensmalm
+
+# en: Blue Fire
+tile.blue_fire.name=Blå ild
+
+# en: Bramble
+tile.bramble_plant.name=Tornekratt
+
+# en: Cherry Fence
+tile.cherry_fence.name=Kirsebærgjerde
+
+# en: Cherry Fence Gate
+tile.cherry_fence_gate.name=Kirsebærgrind
+
+# en: Cherry Wood Stairs
+tile.cherry_stairs.name=Kirsebærtrapp
+
+# en: Cherry Wood Slab
+tile.cherry_wood_slab.name=Kirsebærhelle
+
+# en: Algae
+tile.coral.algae.name=Alger
+
+# en: Blue Coral
+tile.coral.blue_coral.name=Blå korall
+
+# en: Glowing Coral
+tile.coral.glowing_coral.name=Lysende korall
+
+# en: Orange Coral
+tile.coral.orange_coral.name=Oransje korall
+
+# en: Pink Coral
+tile.coral.pink_coral.name=Rosa korall
+
+# en: Coarse Loamy Dirt
+tile.dirt.coarse_loamy_dirt.name=Grov moldjord
+
+# en: Coarse Sandy Dirt
+tile.dirt.coarse_sandy_dirt.name=Grov sandjord
+
+# en: Coarse Silty Dirt
+tile.dirt.coarse_silty_dirt.name=Grov siltjord
+
+# en: Loamy Dirt
+tile.dirt.loamy_dirt.name=Moldjord
+
+# en: Sandy Dirt
+tile.dirt.sandy_dirt.name=Sandjord
+
+# en: Silty Dirt
+tile.dirt.silty_dirt.name=Siltjord
+
+# en: Eyebulb
+tile.double_plant.eyebulb.name=Øyeløk
+
+# en: Flax
+tile.double_plant.flax.name=Lin
+
+# en: Sea Oats
+tile.double_plant.sea_oats.name=Strandhavre
+
+# en: Tall Cattail
+tile.double_plant.tall_cattail.name=Høy dunkjevle
+
+# en: Dried Sand
+tile.dried_sand.name=Tørket sand
+
+# en: Ebony Fence
+tile.ebony_fence.name=Ibenholtgjerde
+
+# en: Ebony Fence Gate
+tile.ebony_fence_gate.name=Ibenholtgrind
+
+# en: Ebony Wood Stairs
+tile.ebony_stairs.name=Ibenholttrapp
+
+# en: Ebony Wood Slab
+tile.ebony_wood_slab.name=Ibenholthelle
+
+# en: Ethereal Fence
+tile.ethereal_fence.name=Eterisk gjerde
+
+# en: Ethereal Fence Gate
+tile.ethereal_fence_gate.name=Eterisk grind
+
+# en: Ethereal Wood Stairs
+tile.ethereal_stairs.name=Eterisk trapp
+
+# en: Ethereal Wood Slab
+tile.ethereal_wood_slab.name=Eterisk helle
+
+# en: Eucalyptus Fence
+tile.eucalyptus_fence.name=Eukalyptusgjerde
+
+# en: Eucalyptus Fence Gate
+tile.eucalyptus_fence_gate.name=Eukalyptusgrind
+
+# en: Eucalyptus Wood Stairs
+tile.eucalyptus_stairs.name=Eukalyptustrapp
+
+# en: Eucalyptus Wood Slab
+tile.eucalyptus_wood_slab.name=Eukalyptushelle
+
+# en: Loamy Farmland
+tile.farmland_0.loamy_farmland.name=Åkerland (moldjord)
+
+# en: Sandy Farmland
+tile.farmland_0.sandy_farmland.name=Åkerland (sandjord)
+
+# en: Silty Farmland
+tile.farmland_1.silty_farmland.name=Åkerland (siltjord)
+
+# en: Fir Fence
+tile.fir_fence.name=Edelgrangjerde
+
+# en: Fir Fence Gate
+tile.fir_fence_gate.name=Edelgrangrind
+
+# en: Fir Wood Stairs
+tile.fir_stairs.name=Edelgrantrapp
+
+# en: Fir Wood Slab
+tile.fir_wood_slab.name=Edelgranhelle
+
+# en: Flesh
+tile.flesh.name=Kjøtt
+
+# en: Blue Hydrangea
+tile.flower_0.blue_hydrangea.name=Blå hortensia
+
+# en: Bromeliad
+tile.flower_0.bromeliad.name=Bromelia
+
+# en: Burning Blossom
+tile.flower_0.burning_blossom.name=Brennende blomst
+
+# en: Clover
+tile.flower_0.clover.name=Kløver
+
+# en: Deathbloom
+tile.flower_0.deathbloom.name=Dødsblomst
+
+# en: Enderlotus
+tile.flower_0.enderlotus.name=Enderlotus
+
+# en: Glowflower
+tile.flower_0.glowflower.name=Glødeblomst
+
+# en: Lily of the Valley
+tile.flower_0.lily_of_the_valley.name=Liljekonvall
+
+# en: Orange Cosmos
+tile.flower_0.orange_cosmos.name=Oransje kosmos
+
+# en: Pink Dafodil
+tile.flower_0.pink_daffodil.name=Rosa påskelilje
+
+# en: Pink Hibiscus
+tile.flower_0.pink_hibiscus.name=Rosa hibiskus
+
+# en: Swampflower
+tile.flower_0.swampflower.name=Myrblomst
+
+# en: Violet
+tile.flower_0.violet.name=Fiol
+
+# en: White Anemone
+tile.flower_0.white_anemone.name=Kvitveis
+
+# en: Wildflower
+tile.flower_0.wildflower.name=Villblomst
+
+# en: Wilted Lily
+tile.flower_0.wilted_lily.name=Visnet lilje
+
+# en: Bluebells
+tile.flower_1.bluebells.name=Blåklokker
+
+# en: Goldenrod
+tile.flower_1.goldenrod.name=Gullris
+
+# en: Icy Iris
+tile.flower_1.icy_iris.name=Isiris
+
+# en: Lavender
+tile.flower_1.lavender.name=Lavendel
+
+# en: Miner's Delight
+tile.flower_1.miners_delight.name=Gruvearbeiderens fryd
+
+# en: Rose
+tile.flower_1.rose.name=Rose
+
+# en: Block of Amber
+tile.gem_block.amber_block.name=Ravblokk
+
+# en: Block of Amethyst
+tile.gem_block.amethyst_block.name=Ametystblokk
+
+# en: Block of Malachite
+tile.gem_block.malachite_block.name=Malakittblokk
+
+# en: Block of Peridot
+tile.gem_block.peridot_block.name=Peridotblokk
+
+# en: Block of Ruby
+tile.gem_block.ruby_block.name=Rubinblokk
+
+# en: Block of Sapphire
+tile.gem_block.sapphire_block.name=Safirblokk
+
+# en: Block of Tanzanite
+tile.gem_block.tanzanite_block.name=Tanzanittblokk
+
+# en: Block of Topaz
+tile.gem_block.topaz_block.name=Topasblokk
+
+# en: Amber Ore
+tile.gem_ore.amber_ore.name=Ravmalm
+
+# en: Ender Amethyst Ore
+tile.gem_ore.amethyst_ore.name=Enderametystmalm
+
+# en: Malachite Ore
+tile.gem_ore.malachite_ore.name=Malakittmalm
+
+# en: Peridot Ore
+tile.gem_ore.peridot_ore.name=Peridotmalm
+
+# en: Ruby Ore
+tile.gem_ore.ruby_ore.name=Rubinmalm
+
+# en: Sapphire Ore
+tile.gem_ore.sapphire_ore.name=Safirmalm
+
+# en: Tanzanite Ore
+tile.gem_ore.tanzanite_ore.name=Tanzanittmalm
+
+# en: Topaz Ore
+tile.gem_ore.topaz_ore.name=Topasmalm
+
+# en: Flowering Grass Block
+tile.grass.daisy_grass_block.name=Blomstrende gressblokk
+
+# en: Loamy Grass Block
+tile.grass.loamy_grass_block.name=Gressblokk (moldjord)
+
+# en: Mycelial Netherrack
+tile.grass.mycelial_netherrack.name=Netherrack med mycel
+
+# en: Origin Grass Block
+tile.grass.origin_grass_block.name=Opprinnelsesgressblokk
+
+# en: Overgrown Netherrack
+tile.grass.overgrown_netherrack.name=Overgrodd netherrack
+
+# en: Overgrown Stone
+tile.grass.overgrown_stone.name=Overgrodd stein
+
+# en: Sandy Grass Block
+tile.grass.sandy_grass_block.name=Gressblokk (sandjord)
+
+# en: Silty Grass Block
+tile.grass.silty_grass_block.name=Gressblokk (siltjord)
+
+# en: Spectral Moss
+tile.grass.spectral_moss.name=Spektralmose
+
+# en: Loamy Grass Path
+tile.grass_path.grass_loamy_path.name=Gressti (moldjord)
+
+# en: Sandy Grass Path
+tile.grass_path.grass_sandy_path.name=Gressti (sandjord)
+
+# en: Silty Grass Path
+tile.grass_path.grass_silty_path.name=Gressti (siltjord)
+
+# en: Hardened Ice
+tile.hard_ice.name=Herdet is
+
+# en: Hellbark Fence
+tile.hellbark_fence.name=Helvetesbarkgjerde
+
+# en: Hellbark Fence Gate
+tile.hellbark_fence_gate.name=Helvetesbarkgrind
+
+# en: Hellbark Wood Stairs
+tile.hellbark_stairs.name=Helvetesbarktrapp
+
+# en: Hellbark Wood Slab
+tile.hellbark_wood_slab.name=Helvetesbarkhelle
+
+# en: Empty Honeycomb Block
+tile.hive.empty_honeycomb_block.name=Tom bikakeblokk
+
+# en: Filled Honeycomb Block
+tile.hive.filled_honeycomb_block.name=Fylt bikakeblokk
+
+# en: Hive Block
+tile.hive.hive_block.name=Bikubeblokk
+
+# en: Honeycomb Block
+tile.hive.honeycomb_block.name=Bikakeblokk
+
+# en: Honey Block
+tile.honey_block.name=Honningblokk
+
+# en: Ivy
+tile.ivy.name=Eføy
+
+# en: Jacaranda Fence
+tile.jacaranda_fence.name=Jakarandagjerde
+
+# en: Jacaranda Fence Gate
+tile.jacaranda_fence_gate.name=Jakarandagrind
+
+# en: Jacaranda Wood Stairs
+tile.jacaranda_stairs.name=Jakarandatrapp
+
+# en: Jacaranda Wood Slab
+tile.jacaranda_wood_slab.name=Jakarandahelle
+
+# en: Bamboo Leaves
+tile.leaves_0.bamboo_leaves.name=Bambusløv
+
+# en: Magic Leaves
+tile.leaves_0.magic_leaves.name=Magisk løv
+
+# en: Orange Autumn Leaves
+tile.leaves_0.orange_autumn_leaves.name=Oransje høstløv
+
+# en: Yellow Autumn Leaves
+tile.leaves_0.yellow_autumn_leaves.name=Gult høstløv
+
+# en: Dead Leaves
+tile.leaves_1.dead_leaves.name=Dødt løv
+
+# en: Ethereal Leaves
+tile.leaves_1.ethereal_leaves.name=Eterisk løv
+
+# en: Fir Leaves
+tile.leaves_1.fir_leaves.name=Edelgranbar
+
+# en: Umbran Leaves
+tile.leaves_1.umbran_leaves.name=Umbranløv
+
+# en: Maple Leaves
+tile.leaves_2.maple_leaves.name=Lønneløv
+
+# en: Origin Leaves
+tile.leaves_2.origin_leaves.name=Opprinnelsesløv
+
+# en: Pink Cherry Leaves
+tile.leaves_2.pink_cherry_leaves.name=Rosa kirsebærløv
+
+# en: White Cherry Leaves
+tile.leaves_2.white_cherry_leaves.name=Hvitt kirsebærløv
+
+# en: Flowering Oak Leaves
+tile.leaves_3.flowering_leaves.name=Blomstrende eikeløv
+
+# en: Hellbark Leaves
+tile.leaves_3.hellbark_leaves.name=Helvetesbarkløv
+
+# en: Jacaranda Leaves
+tile.leaves_3.jacaranda_leaves.name=Jakarandaløv
+
+# en: Sacred Oak Leaves
+tile.leaves_3.sacred_oak_leaves.name=Hellig eikeløv
+
+# en: Mangrove Leaves
+tile.leaves_4.mangrove_leaves.name=Mangroveløv
+
+# en: Palm Leaves
+tile.leaves_4.palm_leaves.name=Palmeløv
+
+# en: Redwood Leaves
+tile.leaves_4.redwood_leaves.name=Sequoiabar
+
+# en: Willow Leaves
+tile.leaves_4.willow_leaves.name=Pileløv
+
+# en: Ebony Leaves
+tile.leaves_5.ebony_leaves.name=Ibenholtløv
+
+# en: Eucalyptus Leaves
+tile.leaves_5.eucalyptus_leaves.name=Eukalyptusløv
+
+# en: Mahogany Leaves
+tile.leaves_5.mahogany_leaves.name=Mahogniløv
+
+# en: Pine Leaves
+tile.leaves_5.pine_leaves.name=Furubar
+
+# en: Giant Red Flower Petal
+tile.leaves_6.red_big_flower_petal.name=Stort rødt kronblad
+
+# en: Giant Yellow Flower Petal
+tile.leaves_6.yellow_big_flower_petal.name=Stort gult kronblad
+
+# en: Cherry Wood
+tile.log_0.cherry_log.name=Kirsebærtre
+
+# en: Fir Wood
+tile.log_0.fir_log.name=Edelgrantre
+
+# en: Sacred Oak Wood
+tile.log_0.sacred_oak_log.name=Hellig eiketre
+
+# en: Umbran Wood
+tile.log_0.umbran_log.name=Umbrantre
+
+# en: Ethereal Wood
+tile.log_1.ethereal_log.name=Eterisk tre
+
+# en: Magic Wood
+tile.log_1.magic_log.name=Magisk tre
+
+# en: Mangrove Wood
+tile.log_1.mangrove_log.name=Mangrovetre
+
+# en: Palm Wood
+tile.log_1.palm_log.name=Palmetre
+
+# en: Hellbark Wood
+tile.log_2.hellbark_log.name=Helvetesbarktre
+
+# en: Pine Wood
+tile.log_2.pine_log.name=Furutre
+
+# en: Redwood Wood
+tile.log_2.redwood_log.name=Sequoiatre
+
+# en: Willow Wood
+tile.log_2.willow_log.name=Piletre
+
+# en: Ebony Wood
+tile.log_3.ebony_log.name=Ibenholttre
+
+# en: Eucalyptus Wood
+tile.log_3.eucalyptus_log.name=Eukalyptustre
+
+# en: Jacaranda Wood
+tile.log_3.jacaranda_log.name=Jakarandatre
+
+# en: Mahogany Wood
+tile.log_3.mahogany_log.name=Mahognitre
+
+# en: Dead Wood
+tile.log_4.dead_log.name=Dødt tre
+
+# en: Giant Flower Stem
+tile.log_4.giant_flower_stem.name=Kjempeblomsterstilk
+
+# en: Magic Fence
+tile.magic_fence.name=Magisk gjerde
+
+# en: Magic Fence Gate
+tile.magic_fence_gate.name=Magisk grind
+
+# en: Magic Wood Stairs
+tile.magic_stairs.name=Magisk trapp
+
+# en: Magic Wood Slab
+tile.magic_wood_slab.name=Magisk helle
+
+# en: Mahogany Fence
+tile.mahogany_fence.name=Mahognigjerde
+
+# en: Mahogany Fence Gate
+tile.mahogany_fence_gate.name=Mahognigrind
+
+# en: Mahogany Wood Stairs
+tile.mahogany_stairs.name=Mahognitrapp
+
+# en: Mahogany Wood Slab
+tile.mahogany_wood_slab.name=Mahognihelle
+
+# en: Mangrove Fence
+tile.mangrove_fence.name=Mangrovegjerde
+
+# en: Mangrove Fence Gate
+tile.mangrove_fence_gate.name=Mangrovegrind
+
+# en: Mangrove Wood Stairs
+tile.mangrove_stairs.name=Mangrovetrapp
+
+# en: Mangrove Wood Slab
+tile.mangrove_wood_slab.name=Mangrovehelle
+
+# en: Mud
+tile.mud.mud.name=Gjørme
+
+# en: Mud Bricks
+tile.mud_brick.name=Gjørmemur
+
+# en: Mud Bricks
+tile.mud_brick_block.name=Gjørmemur
+
+# en: Mud Bricks Slab
+tile.mud_brick_slab.name=Gjørmemurhelle
+
+# en: Mud Bricks Stairs
+tile.mud_brick_stairs.name=Gjørmemurtrapp
+
+# en: Blue Milk Cap
+tile.mushroom.blue_milk_cap.name=Blå riske
+
+# en: Flat Mushroom
+tile.mushroom.flat_mushroom.name=Flat sopp
+
+# en: Glowshroom
+tile.mushroom.glowshroom.name=Glødesopp
+
+# en: Portobello
+tile.mushroom.portobello.name=Portobello
+
+# en: Shadow Shroom
+tile.mushroom.shadow_shroom.name=Skyggesopp
+
+# en: Toadstool
+tile.mushroom.toadstool.name=Fluesopp
+
+# en: Palm Fence
+tile.palm_fence.name=Palmegjerde
+
+# en: Palm Fence Gate
+tile.palm_fence_gate.name=Palmegrind
+
+# en: Palm Wood Stairs
+tile.palm_stairs.name=Palmetrapp
+
+# en: Palm Wood Slab
+tile.palm_wood_slab.name=Palmehelle
+
+# en: Pine Fence
+tile.pine_fence.name=Furugjerde
+
+# en: Pine Fence Gate
+tile.pine_fence_gate.name=Furugrind
+
+# en: Pine Wood Stairs
+tile.pine_stairs.name=Furutrapp
+
+# en: Pine Wood Slab
+tile.pine_wood_slab.name=Furuhelle
+
+# en: Bamboo Thatching
+tile.planks_0.bamboo_thatching.name=Bambustak
+
+# en: Cherry Wood Planks
+tile.planks_0.cherry_planks.name=Kirsebærplanker
+
+# en: Ebony Wood Planks
+tile.planks_0.ebony_planks.name=Ibenholtplanker
+
+# en: Ethereal Wood Planks
+tile.planks_0.ethereal_planks.name=Eteriske planker
+
+# en: Eucalyptus Wood Planks
+tile.planks_0.eucalyptus_planks.name=Eukalyptusplanker
+
+# en: Fir Wood Planks
+tile.planks_0.fir_planks.name=Edelgranplanker
+
+# en: Hellbark Wood Planks
+tile.planks_0.hellbark_planks.name=Helvetesbarkplanker
+
+# en: Jacaranda Wood Planks
+tile.planks_0.jacaranda_planks.name=Jakarandaplanker
+
+# en: Magic Wood Planks
+tile.planks_0.magic_planks.name=Magiske planker
+
+# en: Mahogany Wood Planks
+tile.planks_0.mahogany_planks.name=Mahogniplanker
+
+# en: Mangrove Wood Planks
+tile.planks_0.mangrove_planks.name=Mangroveplanker
+
+# en: Palm Wood Planks
+tile.planks_0.palm_planks.name=Palmeplanker
+
+# en: Pine Wood Planks
+tile.planks_0.pine_planks.name=Furuplanker
+
+# en: Redwood Wood Planks
+tile.planks_0.redwood_planks.name=Sequoiaplanker
+
+# en: Sacred Oak Wood Planks
+tile.planks_0.sacred_oak_planks.name=Planker av hellig eik
+
+# en: Umbran Wood Planks
+tile.planks_0.umbran_planks.name=Umbranplanker
+
+# en: Willow Wood Planks
+tile.planks_0.willow_planks.name=Pileplanker
+
+# en: Berry Bush
+tile.plant_0.berrybush.name=Bærbusk
+
+# en: Bush
+tile.plant_0.bush.name=Busk
+
+# en: Clover Patch
+tile.plant_0.cloverpatch.name=Kløverflekk
+
+# en: Damp Grass
+tile.plant_0.dampgrass.name=Fuktig gress
+
+# en: Dead Grass
+tile.plant_0.deadgrass.name=Dødt gress
+
+# en: Dead Leaf Pile
+tile.plant_0.deadleafpile.name=Haug med døde blader
+
+# en: Desert Grass
+tile.plant_0.desertgrass.name=Ørkengress
+
+# en: Desert Sprouts
+tile.plant_0.desertsprouts.name=Ørkenspirer
+
+# en: Koru
+tile.plant_0.koru.name=Koru
+
+# en: Leaf Pile
+tile.plant_0.leafpile.name=Løvhaug
+
+# en: Medium Grass
+tile.plant_0.mediumgrass.name=Middels gress
+
+# en: Poison Ivy
+tile.plant_0.poisonivy.name=Giftsumak
+
+# en: Short Grass
+tile.plant_0.shortgrass.name=Kort gress
+
+# en: Shrub
+tile.plant_0.shrub.name=Småbusk
+
+# en: Sprout
+tile.plant_0.sprout.name=Skudd
+
+# en: Wheat Grass
+tile.plant_0.wheatgrass.name=Hvetegress
+
+# en: Barley
+tile.plant_1.barley.name=Bygg
+
+# en: Cattail
+tile.plant_1.cattail.name=Dunkjevle
+
+# en: Devilweed
+tile.plant_1.devilweed.name=Djevelugress
+
+# en: Dune Grass
+tile.plant_1.dunegrass.name=Dynegress
+
+# en: Rafflesia
+tile.plant_1.rafflesia.name=Rafflesia
+
+# en: Reed
+tile.plant_1.reed.name=Takrør
+
+# en: River Cane
+tile.plant_1.rivercane.name=Elverør
+
+# en: Root
+tile.plant_1.root.name=Rot
+
+# en: Spectral Fern
+tile.plant_1.spectralfern.name=Spektralbregne
+
+# en: Thorns
+tile.plant_1.thorn.name=Torner
+
+# en: Tiny Cactus
+tile.plant_1.tinycactus.name=Bitte liten kaktus
+
+# en: Wild Rice
+tile.plant_1.wildrice.name=Villris
+
+# en: Redwood Fence
+tile.redwood_fence.name=Sequoiagjerde
+
+# en: Redwood Fence Gate
+tile.redwood_fence_gate.name=Sequoiagrind
+
+# en: Redwood Wood Stairs
+tile.redwood_stairs.name=Sequoiatrapp
+
+# en: Redwood Wood Slab
+tile.redwood_wood_slab.name=Sequoiahelle
+
+# en: Sacred Oak Fence
+tile.sacred_oak_fence.name=Gjerde av hellig eik
+
+# en: Sacred Oak Fence Gate
+tile.sacred_oak_fence_gate.name=Grind av hellig eik
+
+# en: Sacred Oak Wood Stairs
+tile.sacred_oak_stairs.name=Trapp av hellig eik
+
+# en: Sacred Oak Wood Slab
+tile.sacred_oak_wood_slab.name=Helle av hellig eik
+
+# en: Bamboo Sapling
+tile.sapling_0.bamboo_sapling.name=Bambusspire
+
+# en: Dead Sapling
+tile.sapling_0.dead_sapling.name=Død spire
+
+# en: Ethereal Sapling
+tile.sapling_0.ethereal_sapling.name=Eterisk spire
+
+# en: Fir Sapling
+tile.sapling_0.fir_sapling.name=Edelgranspire
+
+# en: Magic Sapling
+tile.sapling_0.magic_sapling.name=Magisk spire
+
+# en: Orange Autumn Sapling
+tile.sapling_0.orange_autumn_sapling.name=Oransje høstspire
+
+# en: Umbran Sapling
+tile.sapling_0.umbran_sapling.name=Umbranspire
+
+# en: Yellow Autumn Sapling
+tile.sapling_0.yellow_autumn_sapling.name=Gul høstspire
+
+# en: Flowering Oak Sapling
+tile.sapling_1.flowering_sapling.name=Blomstrende eikespire
+
+# en: Hellbark Sapling
+tile.sapling_1.hellbark_sapling.name=Helvetesbarkspire
+
+# en: Jacaranda Sapling
+tile.sapling_1.jacaranda_sapling.name=Jakarandaspire
+
+# en: Maple Sapling
+tile.sapling_1.maple_sapling.name=Lønnespire
+
+# en: Origin Sapling
+tile.sapling_1.origin_sapling.name=Opprinnelsesspire
+
+# en: Pink Cherry Sapling
+tile.sapling_1.pink_cherry_sapling.name=Rosa kirsebærspire
+
+# en: Sacred Oak Sapling
+tile.sapling_1.sacred_oak_sapling.name=Hellig eikespire
+
+# en: White Cherry Sapling
+tile.sapling_1.white_cherry_sapling.name=Hvit kirsebærspire
+
+# en: Ebony Sapling
+tile.sapling_2.ebony_sapling.name=Ibenholtspire
+
+# en: Eucalyptus Sapling
+tile.sapling_2.eucalyptus_sapling.name=Eukalyptusspire
+
+# en: Mahogany Sapling
+tile.sapling_2.mahogany_sapling.name=Mahognispire
+
+# en: Mangrove Sapling
+tile.sapling_2.mangrove_sapling.name=Mangrovespire
+
+# en: Palm Sapling
+tile.sapling_2.palm_sapling.name=Palmespire
+
+# en: Pine Sapling
+tile.sapling_2.pine_sapling.name=Furuspire
+
+# en: Redwood Sapling
+tile.sapling_2.redwood_sapling.name=Sequoiaspire
+
+# en: Willow Sapling
+tile.sapling_2.willow_sapling.name=Pilespire
+
+# en: Kelp
+tile.seaweed.kelp.name=Tare
+
+# en: Bamboo Terrarium
+tile.terrarium.terrarium_bamboo.name=Bambusterrarium
+
+# en: Beach Terrarium
+tile.terrarium.terrarium_beach.name=Strandterrarium
+
+# en: Cactus Terrarium
+tile.terrarium.terrarium_cactus.name=Kaktusterrarium
+
+# en: Dead Terrarium
+tile.terrarium.terrarium_dead.name=Dødt terrarium
+
+# en: Ender Terrarium
+tile.terrarium.terrarium_ender.name=Enderterrarium
+
+# en: Fern Terrarium
+tile.terrarium.terrarium_fern.name=Bregneterrarium
+
+# en: Flax Terrarium
+tile.terrarium.terrarium_flax.name=Linterrarium
+
+# en: Flower Terrarium
+tile.terrarium.terrarium_flower.name=Blomsterterrarium
+
+# en: Glowshroom Terrarium
+tile.terrarium.terrarium_glowshroom.name=Glødesoppterrarium
+
+# en: Koru Terrarium
+tile.terrarium.terrarium_koru.name=Koruterrarium
+
+# en: Mushroom Terrarium
+tile.terrarium.terrarium_mushroom.name=Soppterrarium
+
+# en: Mystic Terrarium
+tile.terrarium.terrarium_mystic.name=Mystisk terrarium
+
+# en: Nether Terrarium
+tile.terrarium.terrarium_nether.name=Netherterrarium
+
+# en: Ominous Terrarium
+tile.terrarium.terrarium_ominous.name=Illevarslende terrarium
+
+# en: Origin Terrarium
+tile.terrarium.terrarium_origin.name=Opprinnelsesterrarium
+
+# en: Wasteland Terrarium
+tile.terrarium.terrarium_wasteland.name=Ødemarksterrarium
+
+# en: Umbran Fence
+tile.umbran_fence.name=Umbrangjerde
+
+# en: Umbran Fence Gate
+tile.umbran_fence_gate.name=Umbrangrind
+
+# en: Umbran Wood Stairs
+tile.umbran_stairs.name=Umbrantrapp
+
+# en: Umbran Wood Slab
+tile.umbran_wood_slab.name=Umbranhelle
+
+# en: Flowered Lily 
+tile.waterlily.lily_flower.name=Blomstrende vannlilje 
+
+# en: Medium Lily Pad
+tile.waterlily.lily_medium.name=Middels vannliljeblad
+
+# en: Small Lily Pad
+tile.waterlily.lily_small.name=Lite vannliljeblad
+
+# en: Tiny Lily Pad
+tile.waterlily.lily_tiny.name=Bitte lite vannliljeblad
+
+# en: White Sand
+tile.white_sand.name=Hvit sand
+
+# en: Chiseled White Sandstone
+tile.white_sandstone.chiseled_white_sandstone.name=Meislet hvit sandstein
+
+# en: Smooth White Sandstone
+tile.white_sandstone.smooth_white_sandstone.name=Glatt hvit sandstein
+
+# en: White Sandstone
+tile.white_sandstone.white_sandstone.name=Hvit sandstein
+
+# en: White Sandstone Slab
+tile.white_sandstone_slab.name=Hvit sandsteinhelle
+
+# en: White Sandstone Stairs
+tile.white_sandstone_stairs.name=Hvit sandsteintrapp
+
+# en: Willow Fence
+tile.willow_fence.name=Pilegjerde
+
+# en: Willow Fence Gate
+tile.willow_fence_gate.name=Pilegrind
+
+# en: Willow Wood Stairs
+tile.willow_stairs.name=Piletrapp
+
+# en: Willow Vine
+tile.willow_vine.name=Pileranker
+
+# en: Willow Wood Slab
+tile.willow_wood_slab.name=Pilehelle
+
+# en: Steal some sweet honey from a Nether Wasp hive
+advancements.biomesoplenty.honey_hell.description=Stjel litt søt honning fra et nethervepsebol
+
+# en: Find a miner's delight flower deep in a cave
+advancements.biomesoplenty.miners_delight.description=Finn blomsten Gruvearbeiderens fryd dypt nede i en hule
+
+# en: Teleported %s to biome %s at (%s, %s, %s)
+commands.biomesoplenty.tpbiome.success=Teleporterte %s til biomet %s på (%s, %s, %s)
+
+# en: Notice: Biomes O' Plenty 1.8 is in a very early state
+generator.BIOMESOP.info=Merk: Biomes O' Plenty 1.8 er på et svært tidlig stadium
+
+# en: Plant a glowflower in the Ominous Woods, and a deathbloom in the Mystic Grove
+advancements.biomesoplenty.yin_and_yang.description=Plant en glødeblomst i den illevarslende skogen og en dødsblomst i den mystiske lunden

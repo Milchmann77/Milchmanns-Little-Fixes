@@ -1469,3 +1469,195 @@ tile.watergrass_thick_green.name=Dicke Algen
 
 # en: Wind Turbine
 tile.wind_generator.name=Windturbine
+
+# en: Galaxy Space in an addon for Galacticraft, adding an impressive amount of content. !n!nThe development of the addon has been going on for over 4 years, gradually introducing more and more game content. !n!nAll star systems are based on real data and are as close to reality as the Minecraft engine allows. This addon's tends to lay onto realistic side in other aspecs as well. 
+book.page.about_addon.text=Galaxy Space ist ein Addon für Galacticraft und bringt beeindruckend viele Inhalte mit. !n!nAn dem Addon wird seit über 4 Jahren gearbeitet, nach und nach kommen immer mehr Spielinhalte dazu. !n!nAlle Sternsysteme beruhen auf echten Daten und sind so wirklichkeitsnah, wie es Minecraft erlaubt. Auch sonst setzt dieses Addon eher auf Realismus. 
+
+# en: Atmospheric pressure is one of the main problems when colonizing planets with atmosphere. !nWith a !c_rhigh !c_watmospheric pressure you'll experience various negative effects, such as: nausea, blindness and slowness. !n!nWith !c_oeven higher !c_watmospheric pressure you'll start to loose health. !nIf the pressure scale is !c_ymaxed out !c_wyou'll die instantly. !nProtect yourself from radiation by wearing a !c_oSpacesuit !c_wor being inside a !c_oGravity Module's !c_wrange. 
+book.page.atmosphere_pressure.text=Der Luftdruck ist eines der größten Probleme beim Besiedeln von Planeten mit Atmosphäre. !nBei !c_rhohem !c_wLuftdruck treten verschiedene schlechte Wirkungen auf, etwa Übelkeit, Blindheit und Langsamkeit. !n!nBei !c_onoch höherem !c_wLuftdruck verlierst du Leben. !nIst die Druckanzeige !c_yganz voll!c_w, stirbst du sofort. !nSchütze dich vor der Strahlung mit einem !c_oRaumanzug !c_woder bleib in der Reichweite eines !c_oSchwerkraftmoduls!c_w. 
+
+# en: Solar Radiation - a negative effect that gradually kills the player. !nWhen the radiation scale crosses the !c_rred !c_wborder effect is activated. !nIf a player is in a shelter or underground the radiation does not accumulate and decreases if the scale is above the !c_rred !c_wborder. !n!nYou can get rid of the remaining radiation by using !c_gAntiradiation Tablets. !c_w!nProtect yourself from radiation by wearing a !c_oSpacesuit !c_wor being inside a bubble from a !c_oMagnetic Field Generator.
+book.page.solar_radiation.text=Sonnenstrahlung – eine schlechte Wirkung, die den Spieler nach und nach tötet. !nSie setzt ein, sobald die Strahlungsanzeige die !c_rrote !c_wGrenze überschreitet. !nIn einem Unterschlupf oder unter der Erde sammelt sich keine Strahlung an, und über der !c_rroten !c_wGrenze nimmt sie wieder ab. !n!nDie restliche Strahlung wirst du mit !c_gStrahlenschutz-Tabletten !c_wlos. !nSchütze dich vor der Strahlung mit einem !c_oRaumanzug !c_woder bleib in der Blase eines !c_oMagnetfeldgenerators.
+
+# en: Barnarda B - Gas giant located close to its star. It has a ring made of tiny stones.
+book.page.solarsystem.barnards.barnarda_b=Barnarda B – Gasriese dicht bei seinem Stern. Er hat einen Ring aus winzigen Steinen.
+
+# en: Barnarda C - Planet located in the !c_ghabitable zone !c_wof its star. It has suitable conditions for humans.
+book.page.solarsystem.barnards.barnarda_c=Barnarda C – Planet in der !c_gbewohnbaren Zone !c_wseines Sterns. Die Bedingungen sind für Menschen geeignet.
+
+# en: Barnarda C1 - Frozen moon. It's too cold for humans.
+book.page.solarsystem.barnards.barnarda_c1=Barnarda C1 – gefrorener Mond. Zu kalt für Menschen.
+
+# en: Asteroid belt is a massive cluster of asteroids orbiting the star. Many asteroids contain a large amount of minerals.
+book.page.solarsystem.barnards.barnarda_d=Ein Asteroidengürtel ist eine gewaltige Ansammlung von Asteroiden, die um den Stern kreisen. Viele Asteroiden enthalten große Mengen Mineralien.
+
+# en: Asteroid belt is a massive cluster of asteroids orbiting the sun. Many asteroids contain a large amount of minerals.
+book.page.solarsystem.sol.asteroids=Ein Asteroidengürtel ist eine gewaltige Ansammlung von Asteroiden, die um die Sonne kreisen. Viele Asteroiden enthalten große Mengen Mineralien.
+
+# en: Ceres is a dwarf planet in the Asteroid Belt. It contains copious amounts of meteoric iron and dolomite crystals.
+book.page.solarsystem.sol.ceres=Ceres ist ein Zwergplanet im Asteroidengürtel. Er enthält reichlich Meteoreisen und Dolomitkristalle.
+
+# en: Jupiter - Gas giant with many moons that can be explored.
+book.page.solarsystem.sol.jupiter=Jupiter – Gasriese mit vielen Monden, die sich erforschen lassen.
+
+# en: !c_yBarnarda A - Orange dwarf. !c_wA star close to the sun.
+book.page.star.barnarda_a.desc=!c_yBarnarda A – oranger Zwerg. !c_wEin Stern in der Nähe der Sonne.
+
+# en: !c_ySol - Yellow dwarf. !c_wHumanity's home star.
+book.page.star.sol.desc=!c_ySonne – gelber Zwerg. !c_wDer Heimatstern der Menschheit.
+
+# en: With GalaxySpace temperature place a much larger role. !nYou no longer can plant crops in space since they'll die instantly. Now you'll have to protect your farms by isolating them from environment. !n!n!nAdditionally, you can only take !c_gcanned food !c_wwhile in vacuum. !nLiquids in space will either freeze or varporize (depends on temperature of a planet).
+book.page.temp_on_planet.text=Mit GalaxySpace spielt die Temperatur eine viel größere Rolle. !nIm Weltraum kannst du nichts mehr anpflanzen, denn die Pflanzen sterben sofort. Deine Farmen musst du nun schützen, indem du sie von der Umgebung abschirmst. !n!n!nAußerdem kannst du im Vakuum nur !c_gNahrung aus Dosen !c_wessen. !nFlüssigkeiten gefrieren oder verdampfen im Weltraum (je nach Temperatur des Planeten).
+
+# en: Allows you to transport animals. It is destroyed when the animal is released.
+gui.animal_cage.desc=Damit transportierst du Tiere. Wird beim Freilassen des Tieres zerstört.
+
+# en: Place the Atmospheric Value to make the mechanism work.
+gui.atmospheric_value_work.desc=Setze das Atmosphärenventil ein, damit der Mechanismus arbeitet.
+
+# en: It seems that this item works similarly to bone meal.
+gui.bonemeal.desc=Dieser Gegenstand wirkt offenbar ähnlich wie Knochenmehl.
+
+# en: Emergency teleport to anchor point. Triggers with HP below 6. Shift+Right Click to set destination point, Right Click to turn on/off.
+gui.emergency_portable_teleport.desc=Notteleport zu einem Ankerpunkt. Löst bei weniger als 6 Lebenspunkten aus. Umschalt + Rechtsklick setzt den Zielpunkt, Rechtsklick schaltet ihn ein und aus.
+
+# en: Collects gases in the canisters located in the inventory.
+gui.gas_extractor.desc=Sammelt Gase in den Kanistern im Inventar.
+
+# en: Allows you to determine the rock within the radius of work, scan the depth for the presence of oil, lava, gas.
+gui.geological_scanner.desc=Bestimmt das Gestein im Umkreis und sucht in der Tiefe nach Öl, Lava und Gas.
+
+# en: You can obtain it by Right Clicking on ice with an empty bucket.
+gui.ice_bucket.desc=Du bekommst ihn mit einem Rechtsklick mit einem leeren Eimer auf Eis.
+
+# en: Oxygen is required to use traditional food. You can use canned food instead.
+gui.message.needoxygen.food=Für normales Essen brauchst du Sauerstoff. Stattdessen kannst du Nahrung aus Dosen essen.
+
+# en: You don't have solar radiation! It's a good thing!
+gui.message.noradiation=Du hast keine Sonnenstrahlung abbekommen! Das ist gut!
+
+# en: The layer of magnesium plates, as it turns out, gives the effect of gravity. Adaptation on the planets is now much better!
+gui.module.gravity.desc=Eine Schicht aus Magnesiumplatten sorgt, wie sich zeigt, für Schwerkraft. Auf fremden Planeten kommst du damit viel besser zurecht!
+
+# en: Integrated jetpack. Allows you to flutter like a butterfly until the charge in chestplate runs out.
+gui.module.jetpack.desc=Eingebautes Jetpack. Damit flatterst du wie ein Schmetterling, bis die Ladung im Harnisch aufgebraucht ist.
+
+# en: Installing pistons was a good idea! Now you can jump 2 times higher than usual!
+gui.module.jump.desc=Der Einbau von Kolben war eine gute Idee! Jetzt springst du doppelt so hoch wie sonst!
+
+# en: Allows you to see in the darkness. Useful for studying dark places without torches.
+gui.module.nightvision.desc=Damit siehst du im Dunkeln. Praktisch, um finstere Orte ohne Fackeln zu erforschen.
+
+# en: Cobalt inserts in the suit give you extra protection against damage.
+gui.module.protection.desc=Kobalteinlagen im Anzug schützen dich zusätzlich vor Schaden.
+
+# en: Adds Sensor Glasses to helmet. Displays nearby ores and monsters.
+gui.module.sensor.desc=Baut eine Sensorbrille in den Helm ein. Zeigt Erze und Monster in der Nähe.
+
+# en: Installing boosters slightly increases your running speed. Now you can run away from the enemy even faster!
+gui.module.speed.desc=Eingebaute Schubdüsen machen dich beim Laufen etwas schneller. Jetzt läufst du Gegnern noch besser davon!
+
+# en: It would seem that the installing slimeball wouldn't do anything... But now you can run up blocks like a staircase!
+gui.module.stepassist.desc=Man sollte meinen, ein eingebauter Schleimball bringt nichts ... Aber jetzt läufst du Blöcke hinauf wie eine Treppe!
+
+# en: Next generation spacecraft engine. Allows space travel between Solar Systems.
+gui.module.sublight_engine.desc=Raumschiffantrieb der nächsten Generation. Ermöglicht Reisen zwischen Sonnensystemen.
+
+# en: This module will allow you to be underwater much longer, consuming oxygen from your tanks.
+gui.module.water_breathing.desc=Mit diesem Modul bleibst du viel länger unter Wasser und atmest dabei Sauerstoff aus deinen Tanks.
+
+# en: Slot for the module "Expander". Increases the range of the magnetic field.
+gui.module_expander.desc=Platz für das Modul „Erweiterung“. Vergrößert die Reichweite des Magnetfelds.
+
+# en: High-tech instruments using plasma. When used, they consume a plasma charge and heat up. Automatically replenish the charge from the capsules in the inventory. Do not break.
+gui.plasma_tools.desc=Hochmoderne Werkzeuge mit Plasma. Beim Benutzen verbrauchen sie Plasmaladung und erhitzen sich. Laden sich von selbst aus den Kapseln im Inventar nach. Gehen nicht kaputt.
+
+# en: The better the rotor, the more energy it generates.
+gui.rotor_slot_desc.1=Je besser der Rotor, desto mehr Energie erzeugt er.
+
+# en: Contains basic rocket schematics. Use Right Click to open it.
+gui.schematic_box.desc=Enthält die grundlegenden Raketenbaupläne. Zum Öffnen rechtsklicken.
+
+# en: Heavy spacesuit provides protection from solar radiation and stabilizes atmospheric pressure.
+gui.spacesuit.desc.heavy=Der schwere Raumanzug schützt vor Sonnenstrahlung und gleicht den Luftdruck aus.
+
+# en: if the player is in oxygen filled area (bubble, sealed room).
+gui.tank.passive_oxygen_regen.desc2=, wenn der Spieler von Sauerstoff umgeben ist (Blase, luftdichter Raum).
+
+# en: Provides protection against atmospheric corrosion, but degrades over time.
+gui.temp_shield_control.desc=Schützt vor Zersetzung durch die Atmosphäre, nutzt sich aber mit der Zeit ab.
+
+# en: Advanced version of the Circuit Fabricator that is two times more effective. Supports modules.
+tile.adv_circuit_fabricator.desc=Bessere Ausführung des Schaltkreisfabrikators, doppelt so leistungsfähig. Nimmt Module auf.
+
+# en: Advanced version of the Electric Compressor that is two times more effective. Supports modules.
+tile.adv_electric_compressor.desc=Bessere Ausführung des elektrischen Kompressors, doppelt so leistungsfähig. Nimmt Module auf.
+
+# en: Advanced launch pad for higher tier rockets. Should be placed as 5x5 square.
+tile.advanced_landing_pad.desc=Fortgeschrittene Startrampe für Raketen höherer Stufen. Muss als Quadrat aus 5x5 Blöcken gebaut werden.
+
+# en: Modified compressor. Welds materials together with a high-precision laser.
+tile.assembly_machine.desc=Abgewandelter Kompressor. Verschweißt Werkstoffe mit einem hochpräzisen Laser.
+
+# en: Charges all electrical items on player and in their inventory.
+tile.energy_pad.desc=Lädt alle elektrischen Gegenstände, die der Spieler trägt und im Inventar hat.
+
+# en: Fuel Generator uses fuel to produce a decent amount of energy. A good option for fuel magnates.
+tile.fuel_generator.desc=Der Brennstoffgenerator erzeugt aus Treibstoff ordentlich Energie. Eine gute Wahl für Treibstoffbarone.
+
+# en: Collects gases in the radius of its work. The radius can be increased by a module.
+tile.gas_collector.desc=Sammelt Gase in seinem Umkreis. Ein Modul kann den Umkreis vergrößern.
+
+# en: Creates Earth-like gravity within custom radius in all directions.
+tile.gravitation_module.desc=Schafft in einem einstellbaren Umkreis nach allen Seiten erdähnliche Schwerkraft.
+
+# en: Base block for Hydroponic Farm. Install the Hydroponic Farm Block on top of this machine.
+tile.hydroponic_base.desc=Grundblock der Hydrokultur-Farm. Setze den Hydrokultur-Farmblock oben auf diese Maschine.
+
+# en: Install up to three of those above Hydroponic Base. Required for operation of Hydroponic Farm.
+tile.hydroponic_farm.desc=Setze bis zu drei davon über eine Hydrokultur-Basis. Ohne sie läuft die Hydrokultur-Farm nicht.
+
+# en: More efficient panel than normal one. Requires Mini-Panels Controller.
+tile.modern_single_solarpanel.desc=Leistungsfähiger als das normale Panel. Braucht eine Minipanel-Steuerung.
+
+# en: A Hybrid Solar Panel using gold-platted panels, produces twice as much energy as the Advanced panel.
+tile.modern_solarpanel.desc=Ein Hybrid-Solarpanel mit vergoldeten Flächen, erzeugt doppelt so viel Energie wie das Fortgeschrittene Panel.
+
+# en: Modern version of the Energy Cluster. It can store a large amount of energy.
+tile.modern_storage_module.desc=Moderne Ausführung des Energiespeicher-Clusters. Speichert sehr viel Energie.
+
+# en: Allows you to install modules into items that support them.
+tile.modification_table.desc=Hier baust du Module in Gegenstände ein, die sie aufnehmen können.
+
+# en: Improved Oxygen Storage. It can store four times more oxygen.
+tile.oxygen_module_storage.desc=Verbesserter Sauerstoffspeicher. Fasst viermal so viel Sauerstoff.
+
+# en: Collects energy from the nearby Solar Mini-Panels. Press Shift + Right Click on it to see effective range.
+tile.panel_controller.desc=Sammelt Energie von Solar-Minipanels in der Nähe. Umschalt + Rechtsklick zeigt die Reichweite.
+
+# en: Advanced energy generator that uses uranium as fuel. Water or nitrogen cooling is required.
+tile.port_nuclear_reactor.desc=Hochentwickelter Generator, der Uran als Brennstoff nutzt. Muss mit Wasser oder Stickstoff gekühlt werden.
+
+# en: Creates a field that protects against solar radiation. Range can be extended by installing modules.
+tile.radiation_stabiliser.desc=Erzeugt ein Feld, das vor Sonnenstrahlung schützt. Module vergrößern die Reichweite.
+
+# en: Assembles rockets from components made in the NASA workbench.
+tile.rocket_assembler.desc=Setzt Raketen aus Teilen zusammen, die in der Raketenwerkbank gefertigt wurden.
+
+# en: A single variant of a solar panel. Requires Mini-Panels Controller.
+tile.single_solarpanel.desc=Ein einzelnes Solarpanel. Braucht eine Minipanel-Steuerung.
+
+# en: Converts solar wind into energy. Does not work on a planets with atmosphere.
+tile.solarwind_panel.desc=Wandelt Sonnenwind in Energie um. Funktioniert nicht auf Planeten mit Atmosphäre.
+
+# en: Treasure Chests 4th tier generate in Ceres Dungeons. Unlocked after killing the final boss.
+tile.treasure_t4.desc=Schatztruhen der 4. Stufe stehen in den Verliesen auf Ceres. Aufschließen lassen sie sich, wenn der Endboss besiegt ist.
+
+# en: Treasure Chests 5th tier generate in Io Dungeons. Unlocked after killing the final boss.
+tile.treasure_t5.desc=Schatztruhen der 5. Stufe stehen in den Verliesen auf Io. Aufschließen lassen sie sich, wenn der Endboss besiegt ist.
+
+# en: Recycles one resource into another. Sometimes resulting resource is liquid.
+tile.universal_recycler.desc=Macht aus einem Rohstoff einen anderen. Manchmal ist das Ergebnis flüssig.
+
+# en: Generates energy from wind streams, providing some energy on planets with atmosphere.
+tile.wind_generator.desc=Erzeugt Energie aus dem Wind und liefert so auf Planeten mit Atmosphäre etwas Strom.

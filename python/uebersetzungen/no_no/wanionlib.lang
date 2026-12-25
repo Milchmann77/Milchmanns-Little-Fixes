@@ -1,0 +1,91 @@
+# wanionlib (WanionLib-1.12.2-2.91.jar)
+
+# en: Amount:
+wanionlib.amount=Mengde:
+
+# en: Consumes %1$s FE
+wanionlib.consumes=Bruker %1$s FE
+
+# en: Failure
+wanionlib.failure=Feil
+
+# en: You cannot use this field while %1$s is using it.
+wanionlib.field.occupied=Du kan ikke bruke dette feltet mens %1$s bruker det.
+
+# en: Found
+wanionlib.found.plural=Funnet
+
+# en: Found
+wanionlib.found.singular=Funnet
+
+# en: How to Use:
+wanionlib.how-to-use=Slik bruker du den:
+
+# en: Matching Control
+wanionlib.matching.control=Sammenligning
+
+# en: Right click to change mode
+wanionlib.matching.desc=Høyreklikk for å bytte modus
+
+# en: Any Damage
+wanionlib.matching.matcher.any_damage=Uansett skade
+
+# en: Damaged
+wanionlib.matching.matcher.damaged=Skadet
+
+# en: Disabled
+wanionlib.matching.matcher.disabled=Slått av
+
+# en: Empty
+wanionlib.matching.matcher.empty=Tom
+
+# en: ENUM
+wanionlib.matching.matcher.enum=ENUM
+
+# en: ItemStack
+wanionlib.matching.matcher.item_stack=ItemStack
+
+# en: Mod:
+wanionlib.matching.matcher.mod=Mod:
+
+# en: NBT
+wanionlib.matching.matcher.nbt=NBT
+
+# en: Ore Dict:
+wanionlib.matching.matcher.ore_dict=Malmordbok:
+
+# en: Vanilla
+wanionlib.matching.matcher.vanilla=Vanlig
+
+# en: per operation
+wanionlib.per.operation=per operasjon
+
+# en: Problems
+wanionlib.problem.plural=Problemer
+
+# en: Problem
+wanionlib.problem.singular=Problem
+
+# en: Redstone Control
+wanionlib.redstone.control=Redstone-styring
+
+# en: Ignored
+wanionlib.redstone.control.state.ignored=Ignoreres
+
+# en: it will Ignore Redstone Signals
+wanionlib.redstone.control.state.ignored.desc=den ignorerer redstone-signaler
+
+# en: Off
+wanionlib.redstone.control.state.off=Av
+
+# en: it will run only if it is not receiving a Redstone Signal
+wanionlib.redstone.control.state.off.desc=den går bare når den ikke får et redstone-signal
+
+# en: On
+wanionlib.redstone.control.state.on=På
+
+# en: it will run only if a Redstone Signal is Applied
+wanionlib.redstone.control.state.on.desc=den går bare når den får et redstone-signal
+
+# en: Success!
+wanionlib.success=Vellykket!

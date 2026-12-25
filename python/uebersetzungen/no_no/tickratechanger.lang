@@ -1,0 +1,97 @@
+# tickratechanger (TickrateChanger-1.0.14.jar)
+
+# en: All connected players tickrate successfully changed to %d
+tickratechanger.cmd.client.success=Tikkfarten til alle tilkoblede spillere er endret til %d
+
+# en: Default tickrate successfully changed to %d
+tickratechanger.cmd.default.success=Standardtikkfarten er endret til %d
+
+# en: Something went wrong!
+tickratechanger.cmd.error=Noe gikk galt!
+
+# en: Tickrate successfully changed to %d
+tickratechanger.cmd.everything.success=Tikkfarten er endret til %d
+
+# en: Map tickrate successfully changed to %d
+tickratechanger.cmd.map.success=Tikkfarten til kartet er endret til %d
+
+# en: The player was not found!
+tickratechanger.cmd.player.error=Fant ikke spilleren!
+
+# en: %s's client tickrate successfully changed to %d
+tickratechanger.cmd.player.success=Klienttikkfarten til %s er endret til %d
+
+# en: Server tickrate successfully changed to %d
+tickratechanger.cmd.server.success=Tjenertikkfarten er endret til %d
+
+# en: Sets the server and client tickrate to 20
+tickratechanger.help.command.1=Setter tikkfarten til tjener og klient til 20
+
+# en: Sets the map tickrate to 20 without updating the server and client
+tickratechanger.help.command.10=Setter tikkfarten til kartet til 20 uten å oppdatere tjener og klient
+
+# en: Sets the server tickrate to 20
+tickratechanger.help.command.2=Setter tikkfarten til tjeneren til 20
+
+# en: Sets all clients tickrate to 20
+tickratechanger.help.command.3=Setter tikkfarten til alle klienter til 20
+
+# en: Sets the Notch's client tickrate to 20
+tickratechanger.help.command.4=Setter klienttikkfarten til Notch til 20
+
+# en: Sets the default tickrate to 20
+tickratechanger.help.command.5=Setter standardtikkfarten til 20
+
+# en: Sets the default tickrate to 20 without saving in the config
+tickratechanger.help.command.6=Setter standardtikkfarten til 20 uten å lagre den i oppsettet
+
+# en: Sets the default tickrate to 20 without updating players
+tickratechanger.help.command.7=Setter standardtikkfarten til 20 uten å oppdatere spillerne
+
+# en: Sets the default tickrate to 20 without saving or updating anything
+tickratechanger.help.command.8=Setter standardtikkfarten til 20 uten å lagre eller oppdatere noe
+
+# en: Sets the map tickrate to 20
+tickratechanger.help.command.9=Setter tikkfarten til kartet til 20
+
+# en: Mouse over the command to see what it does
+tickratechanger.help.desc=Hold musepekeren over kommandoen for å se hva den gjør
+
+# en: Current Client Tickrate:
+tickratechanger.info.client=Klientens tikkfart nå:
+
+# en: Default Tickrate:
+tickratechanger.info.default=Standardtikkfart:
+
+# en: Use %s for more command info
+tickratechanger.info.help=Bruk %s for mer informasjon om kommandoen
+
+# en: Current Map Tickrate:
+tickratechanger.info.map=Kartets tikkfart nå:
+
+# en: Current Server Tickrate:
+tickratechanger.info.server=Tjenerens tikkfart nå:
+
+# en: %d ticks per second
+tickratechanger.info.value=%d tikk per sekund
+
+# en: Tickrate 10
+tickratechanger.keybinding.10=Tikkfart 10
+
+# en: Tickrate 100
+tickratechanger.keybinding.100=Tikkfart 100
+
+# en: Tickrate 15
+tickratechanger.keybinding.15=Tikkfart 15
+
+# en: Tickrate 20
+tickratechanger.keybinding.20=Tikkfart 20
+
+# en: Tickrate 40
+tickratechanger.keybinding.40=Tikkfart 40
+
+# en: Tickrate 5
+tickratechanger.keybinding.5=Tikkfart 5
+
+# en: Tickrate 60
+tickratechanger.keybinding.60=Tikkfart 60

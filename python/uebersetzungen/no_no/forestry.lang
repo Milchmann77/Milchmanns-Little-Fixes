@@ -1,0 +1,4858 @@
+# forestry (forestry_1.12.2-5.8.2.422.jar)
+
+# en: %1$s encountered a swarm of bees. That had to sting.
+death.bee.aggressive=%1$s møtte en bisverm. Det må ha svidd.
+
+# en: %1$s encountered a swarm of bees. %2$s stole their apiarist's suit.
+death.bee.aggressive.player=%1$s møtte en bisverm. %2$s stjal birøkterdrakten.
+
+# en: %1$s was ended by an unfriendly sting.
+death.bee.end=%1$s møtte slutten ved et uvennlig stikk.
+
+# en: %1$s was ended by an unfriendly sting while fighting %2$s.
+death.bee.end.player=%1$s møtte slutten ved et uvennlig stikk i kamp med %2$s.
+
+# en: %1$s was slain by heroic bees!
+death.bee.heroic=%1$s ble felt av heroiske bier!
+
+# en: %1$s was slain by heroic bees! %2$s is forever in their debt.
+death.bee.heroic.player=%1$s ble felt av heroiske bier! %2$s står i evig gjeld til dem.
+
+# en: %1$s was killed by wild bees. They should have used a Smoker.
+death.bee.hive=%1$s ble drept av ville bier. En birøyker hadde vært lurt.
+
+# en: %1$s was killed by wild bees. %2$s stole their apiarist's suit.
+death.bee.hive.player=%1$s ble drept av ville bier. %2$s stjal birøkterdrakten.
+
+# en: %1$s walked into Chernobyl without their helmet on.
+death.bee.radioactive=%1$s gikk inn i Tsjernobyl uten hjelm.
+
+# en: %1$s walked into Chernobyl without their helmet on. %2$s watched and cackled.
+death.bee.radioactive.player=%1$s gikk inn i Tsjernobyl uten hjelm. %2$s så på og knegget.
+
+# en: %1$s was stabbed by a loose spring.
+death.engine.clockwork=%1$s ble stukket av en løs fjær.
+
+# en: %1$s was stabbed by a loose spring. %2$s was the negligent watchmaker.
+death.engine.clockwork.player=%1$s ble stukket av en løs fjær. %2$s var den uforsiktige urmakeren.
+
+# en: Apiarist
+entity.Villager.apiarist=Birøkter
+
+# en: Arborist
+entity.Villager.arborist=Treekspert
+
+# en: Ethanol
+fluid.bio.ethanol=Etanol
+
+# en: Honey
+fluid.for.honey=Honning
+
+# en: Liquid Glass
+fluid.glass=Flytende glass
+
+# en: Crushed Ice
+fluid.ice=Knust is
+
+# en: Fruit Juice
+fluid.juice=Fruktjuice
+
+# en: Seed Oil
+fluid.seed.oil=Frøolje
+
+# en: Short Mead
+fluid.short.mead=Kort mjød
+
+# en: None
+for.arboriculture.effect.none=Ingen
+
+# en: Reducing mutation rate slightly while increasing lifespan of individual queens by 50%%.
+for.beemode.hard.desc=Senker mutasjonsraten litt og øker levetiden til hver dronning med 50%%.
+
+# en: Cuts mutation rate to 20%%, increases lifespan tenfold and reduces fertility by 40%%.
+for.beemode.insane.desc=Senker mutasjonsraten til 20%%, tidobler levetiden og senker fruktbarheten med 40%%.
+
+# en: Recommended mode for the normal player.
+for.beemode.normal.desc=Anbefalt modus for vanlige spillere.
+
+# en: %SPECIES %TYPE
+for.bees.grammar.drone=%TYPE (%SPECIES)
+
+# en: Drone
+for.bees.grammar.drone.type=Drone
+
+# en: %SPECIES %TYPE
+for.bees.grammar.larvae=%TYPE (%SPECIES)
+
+# en: Larvae
+for.bees.grammar.larvae.type=Larver
+
+# en: %SPECIES %TYPE
+for.bees.grammar.princess=%TYPE (%SPECIES)
+
+# en: Princess
+for.bees.grammar.princess.type=Prinsesse
+
+# en: %SPECIES %TYPE
+for.bees.grammar.queen=%TYPE (%SPECIES)
+
+# en: Queen
+for.bees.grammar.queen.type=Dronning
+
+# en: %PRIMARY-%SECONDARY Hybrid
+for.bees.hybrid=Hybrid av %PRIMARY og %SECONDARY
+
+# en: Agrarian
+for.bees.species.agrarian=Agrar
+
+# en: Austere
+for.bees.species.austere=Asketisk
+
+# en: Avenging
+for.bees.species.avenging=Hevnende
+
+# en: Boggy
+for.bees.species.boggy=Myrete
+
+# en: Common
+for.bees.species.common=Vanlig
+
+# en: Cultivated
+for.bees.species.cultivated=Kultivert
+
+# en: Darkened
+for.bees.species.darkened=Formørket
+
+# en: Demonic
+for.bees.species.demonic=Demonisk
+
+# en: Diligent
+for.bees.species.diligent=Flittig
+
+# en: Edenic
+for.bees.species.edenic=Edensk
+
+# en: Ender
+for.bees.species.ended=Ender
+
+# en: Exotic
+for.bees.species.exotic=Eksotisk
+
+# en: Farmerly
+for.bees.species.farmerly=Bondsk
+
+# en: Fiendish
+for.bees.species.fiendish=Djevelsk
+
+# en: Forest
+for.bees.species.forest=Skog
+
+# en: Frugal
+for.bees.species.frugal=Nøysom
+
+# en: Glacial
+for.bees.species.glacial=Glasial
+
+# en: Hermitic
+for.bees.species.hermitic=Eneboersk
+
+# en: Heroic
+for.bees.species.heroic=Heltemodig
+
+# en: Icy
+for.bees.species.icy=Iset
+
+# en: Imperial
+for.bees.species.imperial=Keiserlig
+
+# en: Industrious
+for.bees.species.industrious=Arbeidsom
+
+# en: Leporine
+for.bees.species.leporine=Hareaktig
+
+# en: Majestic
+for.bees.species.majestic=Majestetisk
+
+# en: Marshy
+for.bees.species.marshy=Myrlendt
+
+# en: Meadows
+for.bees.species.meadows=Eng
+
+# en: Merry
+for.bees.species.merry=Lystig
+
+# en: Miry
+for.bees.species.miry=Gjørmete
+
+# en: Modest
+for.bees.species.modest=Beskjeden
+
+# en: Monastic
+for.bees.species.monastic=Klosterlig
+
+# en: Noble
+for.bees.species.noble=Edel
+
+# en: Omega
+for.bees.species.omega=Omega
+
+# en: Phantasmal
+for.bees.species.phantasmal=Spøkelsesaktig
+
+# en: Reddened
+for.bees.species.reddened=Rødlig
+
+# en: Rural
+for.bees.species.rural=Landlig
+
+# en: Secluded
+for.bees.species.secluded=Avsondret
+
+# en: Sinister
+for.bees.species.sinister=Ondsinnet
+
+# en: Spectral
+for.bees.species.spectral=Spektral
+
+# en: Steadfast
+for.bees.species.steadfast=Standhaftig
+
+# en: Tipsy
+for.bees.species.tipsy=Bedugget
+
+# en: Tricky
+for.bees.species.tricky=Lur
+
+# en: Tropical
+for.bees.species.tropical=Tropisk
+
+# en: Unweary
+for.bees.species.unweary=Utrettelig
+
+# en: Valiant
+for.bees.species.valiant=Tapper
+
+# en: Vengeful
+for.bees.species.vengeful=Hevngjerrig
+
+# en: Vindictive
+for.bees.species.vindictive=Hevngjerrig
+
+# en: Wintry
+for.bees.species.wintry=Vinterlig
+
+# en: Ignoble Stock
+for.bees.stock.ignoble=Uedel stamme
+
+# en: Pristine Stock
+for.bees.stock.pristine=Uberørt stamme
+
+# en: %SPECIES %TYPE
+for.butterflies.grammar.butterfly=%TYPE (%SPECIES)
+
+# en: Butterfly
+for.butterflies.grammar.butterfly.type=Sommerfugl
+
+# en: %SPECIES %TYPE
+for.butterflies.grammar.caterpillar=%TYPE (%SPECIES)
+
+# en: Caterpillar
+for.butterflies.grammar.caterpillar.type=Kålorm
+
+# en: %SPECIES %TYPE
+for.butterflies.grammar.cocoon=%TYPE (%SPECIES)
+
+# en: Cocoon
+for.butterflies.grammar.cocoon.type=Kokong
+
+# en: %SPECIES %TYPE
+for.butterflies.grammar.serum=%TYPE (%SPECIES)
+
+# en: Serum
+for.butterflies.grammar.serum.type=Serum
+
+# en: Hybrid: %PRIMARY-%SECONDARY
+for.butterflies.hybrid=Hybrid: %PRIMARY-%SECONDARY
+
+# en: Bombyx Mori Moth
+for.butterflies.species.bombycidae.bombyxMori=Silkespinner
+
+# en: Brimstone Moth
+for.butterflies.species.geometridae.brimstone=Hagtornmåler
+
+# en: Latticed Heath
+for.butterflies.species.geometridae.latticedHeath=Rutemåler
+
+# en: Blue Duke
+for.butterflies.species.nymphalidae.blueDuke=Blå hertug
+
+# en: Menelaus Blue Morpho
+for.butterflies.species.nymphalidae.blueMorphoM=Blå Menelaus-morfo
+
+# en: Peleides Blue Morpho
+for.butterflies.species.nymphalidae.blueMorphoP=Blå Peleides-morfo
+
+# en: Rhetenor Blue Morpho
+for.butterflies.species.nymphalidae.blueMorphoR=Blå Rhetenor-morfo
+
+# en: Blue Wing
+for.butterflies.species.nymphalidae.blueWing=Blåvinge
+
+# en: Comma
+for.butterflies.species.nymphalidae.comma=Hvit C
+
+# en: Diana Fritillary
+for.butterflies.species.nymphalidae.dianaFritillary=Dianaperlemorvinge
+
+# en: Glasswing
+for.butterflies.species.nymphalidae.glasswing=Glassvinge
+
+# en: Glassy Tiger
+for.butterflies.species.nymphalidae.glassyTiger=Glasstiger
+
+# en: Leopard Lacewing
+for.butterflies.species.nymphalidae.leopardLacewing=Leopardnettvinge
+
+# en: Malachite
+for.butterflies.species.nymphalidae.malachite=Malakitt
+
+# en: Monarch
+for.butterflies.species.nymphalidae.monarch=Monark
+
+# en: Painted Beauty
+for.butterflies.species.nymphalidae.paintedBeauty=Amerikansk tistelsommerfugl
+
+# en: Postman
+for.butterflies.species.nymphalidae.postman=Postbud
+
+# en: Speckled Wood
+for.butterflies.species.nymphalidae.speckledWood=Skogringvinge
+
+# en: Canary Speckled Wood
+for.butterflies.species.nymphalidae.speckledWoodC=Kanariøyskogringvinge
+
+# en: Madeiran Speckled Wood
+for.butterflies.species.nymphalidae.speckledWoodM=Madeiraskogringvinge
+
+# en: Emerald Peacock
+for.butterflies.species.papilionidae.emeraldPeacock=Smaragdsvalestjert
+
+# en: Black Swallowtail
+for.butterflies.species.papilionidae.swallowtailB=Svart svalestjert
+
+# en: Citrus Swallowtail
+for.butterflies.species.papilionidae.swallowtailC=Sitrussvalestjert
+
+# en: Spicebush Swallowtail
+for.butterflies.species.papilionidae.swallowtailS=Krydderbusksvalestjert
+
+# en: Thoas Swallowtail
+for.butterflies.species.papilionidae.swallowtailT=Thoas-svalestjert
+
+# en: Zebra Swallowtail
+for.butterflies.species.papilionidae.swallowtailZ=Sebrasvalestjert
+
+# en: Brimstone
+for.butterflies.species.pieridae.brimstone=Sitronsommerfugl
+
+# en: Cabbage White
+for.butterflies.species.pieridae.cabbageWhite=Kålsommerfugl
+
+# en: Gozora Azure
+for.butterflies.species.pieridae.gozoraAzure=Gozora-blåvinge
+
+# en: Orange Tip
+for.butterflies.species.pieridae.orangeTip=Aurorasommerfugl
+
+# en: Palaeno Sulphur
+for.butterflies.species.pieridae.palaenoSulphur=Myrgulvinge
+
+# en: Common Clouded Yellow
+for.butterflies.species.pieridae.postillion=Høstgulvinge
+
+# en: Eastern Bath White
+for.butterflies.species.pieridae.reseda=Østlig resedasommerfugl
+
+# en: Holly Blue
+for.butterflies.species.pieridae.springAzure=Vårblåvinge
+
+# en: Atlas Moth
+for.butterflies.species.saturniidae.atlas=Atlasspinner
+
+# en: You already memorized this information.
+for.chat.cannotmemorizeagain=Du har allerede lært deg denne informasjonen.
+
+# en: Aliases: %s
+for.chat.command.aliases=Andre navn: %s
+
+# en: - %s : Beekeeping Commands
+for.chat.command.forestry.bee.desc=- %s : Birøktkommandoer
+
+# en: Format: /%s <sub-command>
+for.chat.command.forestry.bee.format=Format: /%s <sub-command>
+
+# en: Available bee types: %s
+for.chat.command.forestry.bee.give.available=Tilgjengelige typer bier: %s
+
+# en: - %s : Give Bees
+for.chat.command.forestry.bee.give.desc=- %s : Gi bier
+
+# en: Format: /%s <species-name> <bee-type> [<player-name>]
+for.chat.command.forestry.bee.give.format=Format: /%s <species-name> <bee-type> [<player-name>]
+
+# en: %1$s was given a %2$s %3$s.
+for.chat.command.forestry.bee.give.given=%1$s fikk en %3$s (%2$s).
+
+# en: Give a player drones, princesses, queens, or larvae.
+for.chat.command.forestry.bee.give.help=Gi en spiller droner, prinsesser, dronninger eller larver.
+
+# en: Commands relating to beekeeping.
+for.chat.command.forestry.bee.help=Kommandoer for birøkt.
+
+# en: - %s : Beekeeping Mode Commands
+for.chat.command.forestry.bee.mode.desc=- %s : Kommandoer for birøktmodus
+
+# en: Format: /%s <sub-command>
+for.chat.command.forestry.bee.mode.format=Format: /%s <sub-command>
+
+# en: Commands relating to Beekeeping Modes.
+for.chat.command.forestry.bee.mode.help=Kommandoer for birøktmoduser.
+
+# en: - %s : Beekeeping Mode Info
+for.chat.command.forestry.bee.mode.info.desc=- %s : Info om birøktmodus
+
+# en: Format: /%s <mode-name>
+for.chat.command.forestry.bee.mode.info.format=Format: /%s <mode-name>
+
+# en: Information about current and available beekeeping modes.
+for.chat.command.forestry.bee.mode.info.help=Informasjon om nåværende og tilgjengelige birøktmoduser.
+
+# en: - %s : Beekeeping Mode Set
+for.chat.command.forestry.bee.mode.set.desc=- %s : Angi birøktmodus
+
+# en: Format: /%s [<world-#>] <mode-name>
+for.chat.command.forestry.bee.mode.set.format=Format: /%s [<world-#>] <mode-name>
+
+# en: Set the beekeeping mode for world.
+for.chat.command.forestry.bee.mode.set.help=Angi birøktmodus for verdenen.
+
+# en: - %s : Save Beekeeping Statistics
+for.chat.command.forestry.bee.save.desc=- %s : Lagre birøktstatistikk
+
+# en: Format: /%s [<player-name>]
+for.chat.command.forestry.bee.save.format=Format: /%s [<player-name>]
+
+# en: Save beekeeping statistics to file.
+for.chat.command.forestry.bee.save.help=Lagre birøktstatistikk i en fil.
+
+# en: Beekeeping statistics for %s on %s:
+for.chat.command.forestry.bee.save.stats=Birøktstatistikk for %s på %s:
+
+# en: - %s : Butterfly Commands
+for.chat.command.forestry.butterfly.desc=- %s : Sommerfuglkommandoer
+
+# en: Format: /%s <sub-command>
+for.chat.command.forestry.butterfly.format=Format: /%s <sub-command>
+
+# en: Various commands related to butterflies
+for.chat.command.forestry.butterfly.help=Ulike kommandoer for sommerfugler
+
+# en: - %s : Kills all Butterflies
+for.chat.command.forestry.butterfly.kill.desc=- %s : Dreper alle sommerfugler
+
+# en: Format: /%s [<dimension#>]
+for.chat.command.forestry.butterfly.kill.format=Format: /%s [<dimension#>]
+
+# en: Kills all Butterflies in loaded chunks
+for.chat.command.forestry.butterfly.kill.help=Dreper alle sommerfugler i lastede verdensbiter
+
+# en: Killed %d butterflies
+for.chat.command.forestry.butterfly.kill.response=Drepte %d sommerfugler
+
+# en: Format: /%s <sub-command>
+for.chat.command.forestry.format=Format: /%s <sub-command>
+
+# en: Various commands for Forestry
+for.chat.command.forestry.help=Ulike kommandoer for Forestry
+
+# en: - %s : Mail System Commands
+for.chat.command.forestry.mail.desc=- %s : Kommandoer for postsystemet
+
+# en: Format: /%s <sub-command>
+for.chat.command.forestry.mail.format=Format: /%s <sub-command>
+
+# en: Various commands related to the mail system
+for.chat.command.forestry.mail.help=Ulike kommandoer for postsystemet
+
+# en: - %s : A list of all trade stations.
+for.chat.command.forestry.mail.trades.desc=- %s : Liste over alle handelsstasjoner.
+
+# en: Format: /%s
+for.chat.command.forestry.mail.trades.format=Format: /%s
+
+# en: Lists all trade stations and their available trades.
+for.chat.command.forestry.mail.trades.help=Viser alle handelsstasjoner og byttene de tilbyr.
+
+# en: - %s : Toggle virtual mode on a specified trade station.
+for.chat.command.forestry.mail.virtualize.desc=- %s : Slå virtuell modus av/på for en handelsstasjon.
+
+# en: Format: /%s <trade-station-name>
+for.chat.command.forestry.mail.virtualize.format=Format: /%s <trade-station-name>
+
+# en: No trade station by the name of '%s' was found.
+for.chat.command.forestry.mail.virtualize.no_tradestation=Fant ingen handelsstasjon som heter «%s».
+
+# en: Set virtualization for '%s' to %s.
+for.chat.command.forestry.mail.virtualize.set=Satte virtualisering for «%s» til %s.
+
+# en: Available modes: %s
+for.chat.command.forestry.mode.info.available=Tilgjengelige moduser: %s
+
+# en: Current: %1$s (#%2$s)
+for.chat.command.forestry.mode.info.current=Nå: %1$s (nr. %2$s)
+
+# en: No mode called '%s' is available.
+for.chat.command.forestry.mode.info.error=Ingen modus som heter «%s», er tilgjengelig.
+
+# en: A mode called '%s' is not available.
+for.chat.command.forestry.mode.set.error=Modusen «%s» er ikke tilgjengelig.
+
+# en: Mode set to %s.
+for.chat.command.forestry.mode.set.success=Modusen er satt til %s.
+
+# en: - %s : List of Forestry Modules
+for.chat.command.forestry.modules.desc=- %s : Liste over Forestry-moduler
+
+# en: Format: /%s
+for.chat.command.forestry.modules.format=Format: /%s
+
+# en: Lists all Forestry Modules. Green are active, red disabled.
+for.chat.command.forestry.modules.help=Viser alle Forestry-moduler. Grønne er på, røde er av.
+
+# en: - %s : Information on a specific Module
+for.chat.command.forestry.modules.info.desc=- %s : Informasjon om en bestemt modul
+
+# en: Format: /%s <module-name>
+for.chat.command.forestry.modules.info.format=Format: /%s <module-name>
+
+# en: Prints information on a specific Module
+for.chat.command.forestry.modules.info.help=Skriver ut informasjon om en bestemt modul
+
+# en: Log file could not be created. Failed to save statistics.
+for.chat.command.forestry.stats.save.error1=Kunne ikke lage loggfilen. Statistikken ble ikke lagret.
+
+# en: Cannot write to log file. Failed to save statistics.
+for.chat.command.forestry.stats.save.error2=Kan ikke skrive til loggfilen. Statistikken ble ikke lagret.
+
+# en: Write operation threw an exception. Failed to save statistics.
+for.chat.command.forestry.stats.save.error3=Det oppsto en feil under skrivingen. Statistikken ble ikke lagret.
+
+# en: No statistics found.
+for.chat.command.forestry.stats.save.error4=Fant ingen statistikk.
+
+# en: Blacklisted
+for.chat.command.forestry.stats.save.key.blacklisted=Svartelistet
+
+# en: BL
+for.chat.command.forestry.stats.save.key.blacklisted.symbol=SL
+
+# en: Discovered
+for.chat.command.forestry.stats.save.key.discovered=Oppdaget
+
+# en: Not counted for the species total
+for.chat.command.forestry.stats.save.key.notCounted=Teller ikke med i antall arter
+
+# en: NC
+for.chat.command.forestry.stats.save.key.notCounted.symbol=TI
+
+# en: Mode: %s
+for.chat.command.forestry.stats.save.mode=Modus: %s
+
+# en: Saved statistics for player %s
+for.chat.command.forestry.stats.save.saved=Lagret statistikk for spilleren %s
+
+# en: - %s : Treekeeping Commands
+for.chat.command.forestry.tree.desc=- %s : Kommandoer for trær
+
+# en: Format:/%s <sub-command>
+for.chat.command.forestry.tree.format=Format:/%s <sub-command>
+
+# en: Commands relating to trees.
+for.chat.command.forestry.tree.help=Kommandoer for trær.
+
+# en: - %s : Treekeeping Mode Commands
+for.chat.command.forestry.tree.mode.desc=- %s : Kommandoer for tremodus
+
+# en: Format: /%s <sub-command>
+for.chat.command.forestry.tree.mode.format=Format: /%s <sub-command>
+
+# en: Commands relating to Treekeeping Modes.
+for.chat.command.forestry.tree.mode.help=Kommandoer for tremoduser.
+
+# en: - %s : Treekeeping Mode Info
+for.chat.command.forestry.tree.mode.info.desc=- %s : Info om tremodus
+
+# en: Format: /%s <mode-name>
+for.chat.command.forestry.tree.mode.info.format=Format: /%s <mode-name>
+
+# en: Information about current and available treekeeping modes.
+for.chat.command.forestry.tree.mode.info.help=Informasjon om nåværende og tilgjengelige tremoduser.
+
+# en: - %s : Treekeeping Mode Set
+for.chat.command.forestry.tree.mode.set.desc=- %s : Angi tremodus
+
+# en: Format: /%s [<world-#>] <mode-name>
+for.chat.command.forestry.tree.mode.set.format=Format: /%s [<world-#>] <mode-name>
+
+# en: Set the treekeeping mode for world.
+for.chat.command.forestry.tree.mode.set.help=Angi tremodus for verdenen.
+
+# en: - %s : Save Treekeeping Statistics
+for.chat.command.forestry.tree.save.desc=- %s : Lagre trestatistikk
+
+# en: Format: /%s [<player-name>]
+for.chat.command.forestry.tree.save.format=Format: /%s [<player-name>]
+
+# en: Save treekeeping statistics to file.
+for.chat.command.forestry.tree.save.help=Lagre trestatistikk i en fil.
+
+# en: Treekeeping statistics for %s on %s:
+for.chat.command.forestry.tree.save.stats=Trestatistikk for %s på %s:
+
+# en: - %s : Spawn Forest
+for.chat.command.forestry.tree.spawnForest.desc=- %s : Lag skog
+
+# en: Format:/%s <species-name> [<player-name>]
+for.chat.command.forestry.tree.spawnForest.format=Format:/%s <species-name> [<player-name>]
+
+# en: Spawn a small forest of trees near the player.
+for.chat.command.forestry.tree.spawnForest.help=Lag en liten skog i nærheten av spilleren.
+
+# en: - %s : Spawn Tree
+for.chat.command.forestry.tree.spawnTree.desc=- %s : Lag tre
+
+# en: Format:/%s <species-name> [<player-name>]
+for.chat.command.forestry.tree.spawnTree.format=Format:/%s <species-name> [<player-name>]
+
+# en: Spawn a tree near the player.
+for.chat.command.forestry.tree.spawnTree.help=Lag et tre i nærheten av spilleren.
+
+# en: - %s : Version information
+for.chat.command.forestry.version.desc=- %s : Versjonsinformasjon
+
+# en: Format: /%s
+for.chat.command.forestry.version.format=Format: /%s
+
+# en: Prints current version
+for.chat.command.forestry.version.help=Skriver ut nåværende versjon
+
+# en: Available Sub-Commands:
+for.chat.command.list=Tilgjengelige underkommandoer:
+
+# en: You do not have permission to use this command.
+for.chat.command.noperms=Du har ikke tilgang til denne kommandoen.
+
+# en: Permission Level: %s
+for.chat.command.permlevel=Tilgangsnivå: %s
+
+# en: Type '%s' for help.
+for.chat.help=Skriv '%s' for hjelp.
+
+# en: Cannot resend letter.
+for.chat.mail.already_mailed=Kan ikke sende brevet på nytt.
+
+# en: Trade station is full.
+for.chat.mail.insufficient.buffer=Handelsstasjonen er full.
+
+# en: Trade station demands more.
+for.chat.mail.insufficient.offer=Handelsstasjonen krever mer.
+
+# en: Trade station ran out of paper.
+for.chat.mail.insufficient.paper=Handelsstasjonen er tom for papir.
+
+# en: Trade station ran out of stamps.
+for.chat.mail.insufficient.stamps=Handelsstasjonen er tom for frimerker.
+
+# en: Trade station has run out of supplies.
+for.chat.mail.insufficient.trade.good=Handelsstasjonen er tom for varer.
+
+# en: Recipient's mailbox is full.
+for.chat.mail.mailbox.full=Postkassen til mottakeren er full.
+
+# en: Recipient has no mailbox.
+for.chat.mail.no.mailbox=Mottakeren har ingen postkasse.
+
+# en: Letter is not sendable.
+for.chat.mail.not.mailable=Brevet kan ikke sendes.
+
+# en: Letter is not sufficiently stamped.
+for.chat.mail.not.postpaid=Brevet har for lite porto.
+
+# en: Trade is available.
+for.chat.mail.ok=Byttet er tilgjengelig.
+
+# en: Trade station cannot send the response letter. %s
+for.chat.mail.response.not.mailable.format=Handelsstasjonen kan ikke sende svarbrevet. %s
+
+# en: Can only write one letter at a time.
+for.chat.mail.wrongstacksize=Kan bare skrive ett brev om gangen.
+
+# en: You memorize the note and dispose of the crumpled scrap of paper.
+for.chat.memorizednote=Du lærer deg notatet og kaster den krøllete papirlappen.
+
+# en: No information available for module %s.
+for.chat.modules.error=Ingen informasjon om modulen %s.
+
+# en: Forestry %1$s for Minecraft %2$s (Latest: %3$s).
+for.chat.version=Forestry %1$s for Minecraft %2$s (nyeste: %3$s).
+
+# en: Fire Dampener
+for.circuit.dampener.1=Branndemper
+
+# en: Reduces maximum output to 10 RF/t
+for.circuit.dampener.1.description.1=Senker største ytelse til 10 RF/t
+
+# en: Preserves fuel output
+for.circuit.dampener.1.description.2=Bevarer drivstoffets utbytte
+
+# en: Electric Boost I
+for.circuit.electric.boost.1=Elektrisk forsterkning I
+
+# en: Increases output by 10 RF/t
+for.circuit.electric.boost.1.description.1=Øker ytelsen med 10 RF/t
+
+# en: Increases intake by 4 EU/t
+for.circuit.electric.boost.1.description.2=Øker inntaket med 4 EU/t
+
+# en: Electric Boost II
+for.circuit.electric.boost.2=Elektrisk forsterkning II
+
+# en: Increases output by 20 RF/t
+for.circuit.electric.boost.2.description.1=Øker ytelsen med 20 RF/t
+
+# en: Increases intake by 7 EU/t
+for.circuit.electric.boost.2.description.2=Øker inntaket med 7 EU/t
+
+# en: Electric Choke
+for.circuit.electric.choke.1=Elektrisk struper
+
+# en: Reduces output by 5 RF/t
+for.circuit.electric.choke.1.description.1=Senker ytelsen med 5 RF/t
+
+# en: Reduces intake by 1 EU/t
+for.circuit.electric.choke.1.description.2=Senker inntaket med 1 EU/t
+
+# en: Electric Efficiency
+for.circuit.electric.efficiency.1=Elektrisk effektivitet
+
+# en: Reduces intake by 1 EU/t
+for.circuit.electric.efficiency.1.description.1=Senker inntaket med 1 EU/t
+
+# en: Not Available
+for.circuit.layout.dummy.name=Ikke tilgjengelig
+
+# en: Nothing
+for.circuit.layout.dummy.usage=Ingenting
+
+# en: Electrical Engine
+for.circuit.layout.engine.tin.name=Elektrisk motor
+
+# en: In Electrical Engines
+for.circuit.layout.engine.tin.usage=I elektriske motorer
+
+# en: Automatic Farm
+for.circuit.layout.farms.managed.name=Automatisk gård
+
+# en: Automatic Farms
+for.circuit.layout.farms.managed.usage=Automatiske gårder
+
+# en: Manual Farm
+for.circuit.layout.farms.manual.name=Manuell gård
+
+# en: Manual Farms
+for.circuit.layout.farms.manual.usage=Manuelle gårder
+
+# en: Machine Upgrade
+for.circuit.layout.machine.upgrade.name=Maskinoppgradering
+
+# en: Socketed Machines
+for.circuit.layout.machine.upgrade.usage=Maskiner med sokkel
+
+# en: Machine Efficiency
+for.circuit.machine.efficiency.1=Maskineffektivitet
+
+# en: Decreases Power Use by 10%
+for.circuit.machine.efficiency.1.description.1=Senker strømforbruket med 10%
+
+# en: Speed Boost I
+for.circuit.machine.speed.boost.1=Fartsøkning I
+
+# en: Increases Speed by 12.5%
+for.circuit.machine.speed.boost.1.description.1=Øker farten med 12,5%
+
+# en: Increases Power Use by 5%
+for.circuit.machine.speed.boost.1.description.2=Øker strømforbruket med 5%
+
+# en: Speed Boost II
+for.circuit.machine.speed.boost.2=Fartsøkning II
+
+# en: Increases Speed by 25%
+for.circuit.machine.speed.boost.2.description.1=Øker farten med 25%
+
+# en: Increases Power Use by 10%
+for.circuit.machine.speed.boost.2.description.2=Øker strømforbruket med 10%
+
+# en: Accepted Flowers
+for.config.beekeeping.flowers.accepted=Godtatte blomster
+
+# en: Plantable Flowers
+for.config.beekeeping.flowers.plantable=Plantbare blomster
+
+# en: Max Flowers Spawned
+for.config.beekeeping.flowers.spawn=Maks. nye blomster
+
+# en: The maximum number of flowers for hives to spawn nearby over time.
+for.config.beekeeping.flowers.spawn.comment=Største antall blomster som dukker opp rundt kuber over tid.
+
+# en: Defend Hive Damage
+for.config.beekeeping.hivedamage.onlyAfterAttack=Skade når kuben forsvares
+
+# en: Player Hive Damage
+for.config.beekeeping.hivedamage.onlyPlayers=Kubeskade mot spillere
+
+# en: Whether bees can damage other entities than the player.
+for.config.beekeeping.hivedamage.onlyPlayers.comment=Om bier kan skade andre entiteter enn spilleren.
+
+# en: Peaceful Hive Damage
+for.config.beekeeping.hivedamage.peaceful=Kubeskade i fredelig
+
+# en: Whether bees can damage a player playing on peaceful mode.
+for.config.beekeeping.hivedamage.peaceful.comment=Om bier kan skade en spiller i fredelig modus.
+
+# en: Underwater Hive Damage
+for.config.beekeeping.hivedamage.underwater=Kubeskade under vann
+
+# en: Whether bees can damage a player while they are underwater.
+for.config.beekeeping.hivedamage.underwater.comment=Om bier kan skade en spiller under vann.
+
+# en: Ignoble Decay
+for.config.beekeeping.ignoble.decay=Uedel svekkelse
+
+# en: Whether ignoble bees will eventually die out.
+for.config.beekeeping.ignoble.decay.comment=Om uedle bier dør ut til slutt.
+
+# en: Beekeeping Mode
+for.config.beekeeping.mode=Birøktmodus
+
+# en: Change the beekeeping mode.
+for.config.beekeeping.mode.comment=Endre birøktmodus.
+
+# en: Second Princess Chance
+for.config.beekeeping.second.princess=Sjanse for ekstra prinsesse
+
+# en: Percent chance of a second princess drop, for limited/skyblock maps.
+for.config.beekeeping.second.princess.comment=Prosentsjanse for en ekstra prinsesse, for begrensede kart og skyblock-kart.
+
+# en: Leaf Self Pollination
+for.config.beekeeping.self.pollination=Selvbestøvning av løv
+
+# en: Ticks per Cycle
+for.config.beekeeping.ticks.work=Tikk per syklus
+
+# en: The number of ticks per bee work cycle.
+for.config.beekeeping.ticks.work.comment=Antall tikk per arbeidssyklus for bier.
+
+# en: Loot drops from cocoons. Format is modid:name:meta;chance
+for.config.butterfly.alleles.loot=Bytte fra kokonger. Formatet er modid:navn:meta;sjanse
+
+# en: Get the butterfly spawn rarity by their uid, one per line.
+for.config.butterfly.alleles.rarity=Hvor sjeldne sommerfuglene er etter uid, én per linje.
+
+# en: Butterfly Cocoon Frequency
+for.config.butterfly.cocoons.amount=Hyppighet av kokonger
+
+# en: How often butterfly cocoons should generate
+for.config.butterfly.cocoons.amount.comment=Hvor ofte sommerfuglkokonger skal dukke opp
+
+# en: Generate Butterfly Cocoons
+for.config.butterfly.cocoons.generate=Lag sommerfuglkokonger
+
+# en: Whether cocoons containing butterfiles should generate in the world
+for.config.butterfly.cocoons.generate.comment=Om kokonger med sommerfugler skal dukke opp i verdenen
+
+# en: Second Serum Drop Chance
+for.config.butterfly.cocoons.second.serum=Sjanse for ekstra serum
+
+# en: How often cocoons should drop a second serum
+for.config.butterfly.cocoons.second.serum.comment=Hvor ofte kokonger skal slippe et ekstra serum
+
+# en: Serum Drop Chance
+for.config.butterfly.cocoons.serum=Sjanse for serum
+
+# en: How often cocoons should drop a serum
+for.config.butterfly.cocoons.serum.comment=Hvor ofte kokonger skal slippe et serum
+
+# en: Maximum Distance To Home
+for.config.butterfly.entities.maxDistance=Største avstand til hjemmet
+
+# en: Butterflies will fly home if they are too far away from it.
+for.config.butterfly.entities.maxDistance.comment=Sommerfugler flyr hjem hvis de er for langt unna.
+
+# en: Butterfly Maximum
+for.config.butterfly.entities.maximum=Maks. antall sommerfugler
+
+# en: Butterfly Pollination
+for.config.butterfly.entities.pollination=Bestøvning med sommerfugler
+
+# en: Allow butterflies to pollinate leaves.
+for.config.butterfly.entities.pollination.comment=La sommerfugler bestøve løv.
+
+# en: Spawn Butterflies From Leaves
+for.config.butterfly.entities.spawn.leaves=La sommerfugler komme fra løv
+
+# en: Whether butterflies should spawn from the leaves of trees.
+for.config.butterfly.entities.spawn.leaves.comment=Om sommerfugler skal komme fra løvet på trær.
+
+# en: Butterfly Spawn Limit
+for.config.butterfly.entities.spawn.limit=Grense for nye sommerfugler
+
+# en: Butterflies will stop natural spawning once this limit is reached.
+for.config.butterfly.entities.spawn.limit.comment=Sommerfugler slutter å dukke opp når denne grensen er nådd.
+
+# en: Crafting
+for.config.crafting=Fremstilling
+
+# en: Craft Bronze
+for.config.crafting.bronze=Lag bronse
+
+# en: Enables the crafting recipe for bronze.
+for.config.crafting.bronze.comment=Slår på oppskriften for bronse.
+
+# en: Disabled Stamps
+for.config.crafting.stamps.disabled=Frimerker som er slått av
+
+# en: Disables the crafting recipe for certain stamps.
+for.config.crafting.stamps.disabled.comment=Slår av oppskriften for enkelte frimerker.
+
+# en: Craft Stamps
+for.config.crafting.stamps.enabled=Lag frimerker
+
+# en: Debug Mode
+for.config.debug.enabled=Feilsøkingsmodus
+
+# en: Enable Debug mode (only useful to developers).
+for.config.debug.enabled.comment=Slår på feilsøkingsmodus (bare nyttig for utviklere).
+
+# en: Difficulty
+for.config.difficulty=Vanskelighetsgrad
+
+# en: Game Mode
+for.config.difficulty.game.mode=Spillmodus
+
+# en: Recreate Definitions
+for.config.difficulty.recreate.definitions=Lag definisjonene på nytt
+
+# en: Forces recreation of the game mode definitions in config/forestry/gamemodes.
+for.config.difficulty.recreate.definitions.comment=Tvinger fram nye spillmodusdefinisjoner i config/forestry/gamemodes.
+
+# en: Fluid Blocks
+for.config.fluid.blocks=Væskeblokker
+
+# en: Enables %s in-world fluid block.
+for.config.fluid.blocks.enable.format=Slår på væskeblokken %s i verdenen.
+
+# en: Fluids
+for.config.fluids=Væsker
+
+# en: Enables %s fluid.
+for.config.fluids.enable.format=Slår på væsken %s.
+
+# en: Game Mode
+for.config.gamemode=Spillmodus
+
+# en: Enable the clockwork engine.
+for.config.gamemode.energy.engine.clockwork.comment=Slår på urverksmotoren.
+
+# en: Modifies the time a piece of fertilizer lasts in a farm.
+for.config.gamemode.farms.fertilizer.modifier.value.comment=Endrer hvor lenge et stykke gjødsel varer på en gård.
+
+# en: modifies the amount of cycles compost can keep a fermenter going.
+for.config.gamemode.fermenter.cycles.compost.comment=endrer hvor mange sykluser kompost holder en fermentor i gang.
+
+# en: modifies the amount of cycles fertilizer can keep a fermenter going.
+for.config.gamemode.fermenter.cycles.fertilizer.comment=endrer hvor mange sykluser gjødsel holder en fermentor i gang.
+
+# en: modifies the amount of cycles mulch can keep a fermenter going.
+for.config.gamemode.fermenter.cycles.mulch.comment=endrer hvor mange sykluser barkflis holder en fermentor i gang.
+
+# en: modifies the amount of biomass a mushroom will yield in a fermenter.
+for.config.gamemode.fermenter.yield.mushroom.comment=endrer hvor mye biomasse en sopp gir i en fermentor.
+
+# en: modifies the energy provided by Biomass in Biogas Engines.
+for.config.gamemode.fuel.biomass.biogas.comment=endrer hvor mye energi biomasse gir i biogassmotorer.
+
+# en: modifies the energy provided by Biomass in a Bio Generator.
+for.config.gamemode.fuel.biomass.generator.comment=endrer hvor mye energi biomasse gir i en biogenerator.
+
+# en: modifies the energy provided by ethanol in Buildcraft Combustion Engines.
+for.config.gamemode.fuel.ethanol.combustion.comment=endrer hvor mye energi etanol gir i forbrenningsmotorer fra BuildCraft.
+
+# en: modifies the energy provided by ethanol in a Bio Generator.
+for.config.gamemode.fuel.ethanol.generator.comment=endrer hvor mye energi etanol gir i en biogenerator.
+
+# en: amount of bog earth yielded by the recipe using buckets.
+for.config.gamemode.recipe.output.bogearth.bucket.comment=mengde myrjord fra oppskriften med bøtter.
+
+# en: amount yielded by the recipe for tin cans.
+for.config.gamemode.recipe.output.can.comment=antall tinnbokser oppskriften gir.
+
+# en: amount yielded by the recipe for wax capsules.
+for.config.gamemode.recipe.output.capsule.comment=antall vokskapsler oppskriften gir.
+
+# en: amount of compost yielded by the recipe using ash.
+for.config.gamemode.recipe.output.compost.ash.comment=mengde kompost fra oppskriften med aske.
+
+# en: amount of compost yielded by the recipe using wheat.
+for.config.gamemode.recipe.output.compost.wheat.comment=mengde kompost fra oppskriften med hvete.
+
+# en: amount of fertilizer yielded by the recipe using apatite.
+for.config.gamemode.recipe.output.fertilizer.apatite.comment=mengde gjødsel fra oppskriften med apatitt.
+
+# en: amount of fertilizer yielded by the recipe using ash.
+for.config.gamemode.recipe.output.fertilizer.ash.comment=mengde gjødsel fra oppskriften med aske.
+
+# en: amount of humus yielded by the recipe using compost.
+for.config.gamemode.recipe.output.humus.compost.comment=mengde humus fra oppskriften med kompost.
+
+# en: amount of humus yielded by the recipe using fertilizer.
+for.config.gamemode.recipe.output.humus.fertilizer.comment=mengde humus fra oppskriften med gjødsel.
+
+# en: amount yielded by the recipe for refractory capsules.
+for.config.gamemode.recipe.output.refractory.comment=antall ildfaste kapsler oppskriften gir.
+
+# en: modifies the chance of mulch per squeezed apple.
+for.config.gamemode.squeezer.mulch.apple.comment=endrer sjansen for barkflis per presset eple.
+
+# en: Genetics
+for.config.genetics=Genetikk
+
+# en: Analyzer Block Energy Usage
+for.config.genetics.analyzerblock.energy.use=Energiforbruk til analysatorblokken
+
+# en: Energy use of Analyzer Block per work cycle.
+for.config.genetics.analyzerblock.energy.use.comment=Energiforbruk til analysatorblokken per arbeidssyklus.
+
+# en: Pollinate Vanilla Trees
+for.config.genetics.pollinate.vanilla.trees=Bestøv vanlige trær
+
+# en: Research Mutation Max
+for.config.genetics.research.boost.max.percent=Maks. forskningsmutasjon
+
+# en: Research Mutation Multiplier
+for.config.genetics.research.boost.multiplier=Faktor for forskningsmutasjon
+
+# en: Enabled machines.
+for.config.machines.enabled=Maskiner som er slått på.
+
+# en: Performance
+for.config.performance=Ytelse
+
+# en: Backpack Resupply
+for.config.performance.backpacks.resupply=Etterfylling fra ryggsekk
+
+# en: Particle Effects
+for.config.performance.particleFX=Partikkeleffekter
+
+# en: Power Display Mode
+for.config.power.display.mode=Visning av strøm
+
+# en: The format power will be displayed in in engine/machine interfaces.
+for.config.power.display.mode.comment=Hvordan strøm vises i motor- og maskinvinduer.
+
+# en: MJ
+for.config.power.types.mj=MJ
+
+# en: Enable MJ power support.
+for.config.power.types.mj.comment=Slår på støtte for MJ-strøm.
+
+# en: Redstone Flux
+for.config.power.types.rf=Redstone Flux
+
+# en: Enable Redstone Flux power support.
+for.config.power.types.rf.comment=Slår på støtte for Redstone Flux-strøm.
+
+# en: Tesla
+for.config.power.types.tesla=Tesla
+
+# en: Enable Tesla power support.
+for.config.power.types.tesla.comment=Slår på støtte for Tesla-strøm.
+
+# en: Species Blacklist
+for.config.species.blacklist=Svarteliste for arter
+
+# en: Add species to blacklist identified by their uid, one per line.
+for.config.species.blacklist.comment=Legg arter til svartelisten med uid, én per linje.
+
+# en: Structures
+for.config.structures=Strukturer
+
+# en: Disabled Structures
+for.config.structures.disabled=Strukturer som er slått av
+
+# en: List specific structures to disable them.
+for.config.structures.disabled.comment=Før opp bestemte strukturer for å slå dem av.
+
+# en: Tweaks
+for.config.tweaks=Finjusteringer
+
+# en: Forester's Manual
+for.config.tweaks.book.spawn=Skogbrukerens håndbok
+
+# en: Capsule Pickup
+for.config.tweaks.capsule.capsulePickup=Plukk opp kapsler
+
+# en: Reuseable Capsules
+for.config.tweaks.capsule.capsuleReuseable=Gjenbrukbare kapsler
+
+# en: Capsules are no longer consumed after being emptied.
+for.config.tweaks.capsule.capsuleReuseable.comment=Kapsler brukes ikke lenger opp når de tømmes.
+
+# en: Amount Base
+for.config.tweaks.charcoal.amount.base=Grunnmengde
+
+# en: Wall Check Range
+for.config.tweaks.charcoal.check.range=Rekkevidde for veggsjekk
+
+# en: Cultivation Farm Size
+for.config.tweaks.cultivation.extend=Størrelse på dyrkingsgårder
+
+# en: Ring Cultivation Farms
+for.config.tweaks.cultivation.ring=Ringformede dyrkingsgårder
+
+# en: Inner Ring Size
+for.config.tweaks.cultivation.ring_size=Størrelse på indre ring
+
+# en: Sets the size of the inner ring of the ring layout.
+for.config.tweaks.cultivation.ring_size.comment=Angir størrelsen på den indre ringen i ringoppsettet.
+
+# en: EnderLily Farm Support
+for.config.tweaks.farms.enderlily=Støtte for enderliljer på gårder
+
+# en: Enables farm support for Extra Utilities Ender-lily seeds.
+for.config.tweaks.farms.enderlily.comment=Slår på gårdsstøtte for enderliljefrø fra Extra Utilities.
+
+# en: Farm Fertilizer
+for.config.tweaks.farms.fertilizer=Gjødsel til gårder
+
+# en: Magical Crops Farm Support
+for.config.tweaks.farms.magicalcrops=Støtte for Magical Crops på gårder
+
+# en: Enables farm support for Magical Crops.
+for.config.tweaks.farms.magicalcrops.comment=Slår på gårdsstøtte for Magical Crops.
+
+# en: Red Orchid Farm Support
+for.config.tweaks.farms.redorchid=Støtte for rød orkidé på gårder
+
+# en: Enables farm support for Extra Utilities Red Orchid.
+for.config.tweaks.farms.redorchid.comment=Slår på gårdsstøtte for rød orkidé fra Extra Utilities.
+
+# en: Farm Size
+for.config.tweaks.farms.size=Gårdsstørrelse
+
+# en: Sets the size multiplier of the farmland.
+for.config.tweaks.farms.size.comment=Angir størrelsesfaktoren for jordene.
+
+# en: Square Farms
+for.config.tweaks.farms.square=Firkantede gårder
+
+# en: Makes farms use a square layout instead of a diamond one.
+for.config.tweaks.farms.square.comment=Får gårder til å bruke et firkantet oppsett i stedet for et diamantformet.
+
+# en: Mail Alert
+for.config.tweaks.gui.mail.alert.enabled=Postvarsel
+
+# en: Enables the new mail alert box.
+for.config.tweaks.gui.mail.alert.enabled.comment=Slår på varselet om ny post.
+
+# en: Horizontal Position
+for.config.tweaks.gui.mail.alert.xPosition=Vannrett plassering
+
+# en: Horizontal Position of the mail alert box on the screen.
+for.config.tweaks.gui.mail.alert.xPosition.comment=Vannrett plassering av postvarselet på skjermen.
+
+# en: Vertical Position
+for.config.tweaks.gui.mail.alert.yPosition=Loddrett plassering
+
+# en: Vertical Position of the mail alert box on the screen.
+for.config.tweaks.gui.mail.alert.yPosition.comment=Loddrett plassering av postvarselet på skjermen.
+
+# en: Energy Tab
+for.config.tweaks.gui.tabs.energy=Energifane
+
+# en: Display the energy statistics tab on energy consumers.
+for.config.tweaks.gui.tabs.energy.comment=Viser fanen med energistatistikk på maskiner som bruker energi.
+
+# en: Hints
+for.config.tweaks.gui.tabs.hints=Hint
+
+# en: Enables the hints tab on machine and engine guis.
+for.config.tweaks.gui.tabs.hints.comment=Slår på fanen med hint i maskin- og motorvinduer.
+
+# en: Tab Speed
+for.config.tweaks.gui.tabs.speed=Fanefart
+
+# en: Set the speed at which the gui side tabs open and close.
+for.config.tweaks.gui.tabs.speed.comment=Angir hvor raskt sidefanene åpnes og lukkes.
+
+# en: Liquid Tooltip
+for.config.tweaks.gui.tooltip.liquidamount=Verktøytips for væske
+
+# en: Display liquid amounts in tank tooltips.
+for.config.tweaks.gui.tooltip.liquidamount.comment=Viser væskemengden i verktøytipset til tanker.
+
+# en: Humus Degrade Delimiter
+for.config.tweaks.humus.degradeDelimiter=Grense for nedbryting av humus
+
+# en: Set how many stages humus has before it turns into sand.
+for.config.tweaks.humus.degradeDelimiter.comment=Angir hvor mange stadier humus har før den blir til sand.
+
+# en: Permissions
+for.config.tweaks.permissions=Rettigheter
+
+# en: Enables access restrictions on Forestry machines.
+for.config.tweaks.permissions.comment=Slår på tilgangsbegrensning for Forestry-maskiner.
+
+# en: Version Check
+for.config.tweaks.version.check=Versjonssjekk
+
+# en: Enables update and version check notice.
+for.config.tweaks.version.check.comment=Slår på melding om oppdateringer og versjoner.
+
+# en: World Generation
+for.config.world.generate=Verdensgenerering
+
+# en: Beehives Generation Amount
+for.config.world.generate.beehives.amount=Antall bikuber som lages
+
+# en: Sets how many beehives spawn in the world.
+for.config.world.generate.beehives.amount.comment=Angir hvor mange bikuber som dukker opp i verdenen.
+
+# en: Debug Beehive Generation
+for.config.world.generate.beehives.debug=Feilsøk bikubegenerering
+
+# en: Beehive Generation Dimension Blacklist
+for.config.world.generate.beehives.dimBlacklist=Svarteliste for dimensjoner med bikuber
+
+# en: Generate Apatite
+for.config.world.generate.ore.apatite=Lag apatitt
+
+# en: Generates apatite ore blocks in the world.
+for.config.world.generate.ore.apatite.comment=Lager apatittmalm i verdenen.
+
+# en: Generate Copper
+for.config.world.generate.ore.copper=Lag kobber
+
+# en: Generates copper ore blocks in the world.
+for.config.world.generate.ore.copper.comment=Lager kobbermalm i verdenen.
+
+# en: Ore generation Dimension Blacklist
+for.config.world.generate.ore.dimBlacklist=Svarteliste for dimensjoner med malm
+
+# en: Generate Tin
+for.config.world.generate.ore.tin=Lag tinn
+
+# en: Generates tin ore blocks in the world.
+for.config.world.generate.ore.tin.comment=Lager tinnmalm i verdenen.
+
+# en: Forced Retrogen
+for.config.world.generate.retrogen.forced=Tvungen etterfylling av malm
+
+# en: Retrogen
+for.config.world.generate.retrogen.normal=Etterfylling av malm
+
+# en: Generate Villagers
+for.config.world.generate.villagers=Lag landsbyboere
+
+# en: Generates Forestry villagers and their houses.
+for.config.world.generate.villagers.comment=Lager Forestry-landsbyboere og husene deres.
+
+# en: Considered the beginner apiarist's badge of participation.|Beekeeping 101
+for.description.speciesCommon=Regnes som nybegynnerens deltakermedalje.|Birøkt for nybegynnere
+
+# en: Fast working bee; Thinks anything but opera is beneath it.|Beekeeping 101
+for.description.speciesCultivated=Raskt arbeidende bie; mener at alt annet enn opera er under dens verdighet.|Birøkt for nybegynnere
+
+# en: Commonly seen in large expanses of prairie, the breadbasket of nations.|Beekeeping 101
+for.description.speciesFarmerly=Vanlig på store prærier, nasjonenes kornkammer.|Birøkt for nybegynnere
+
+# en: One of the most common pests in forests; Mostly docile.|Beekeeping 101
+for.description.speciesForest=Et av de vanligste skadedyrene i skogen; som regel fredelig.|Birøkt for nybegynnere
+
+# en: Generations of bees baked in the sun to produce this species.|Beekeeping 101
+for.description.speciesFrugal=Generasjoner av bier stekte i solen for å frembringe denne arten.|Birøkt for nybegynnere
+
+# en: "Winter is coming!"|E. Stark, beekeeper
+for.description.speciesGlacial="Vinteren kommer!"|E. Stark, birøkter
+
+# en: Highly sought after bee; Specialises in the production of exquisite pollen.|Beekeeping 101
+for.description.speciesIndustrious=En svært ettertraktet bie; spesialist på utsøkt pollen.|Birøkt for nybegynnere
+
+# en: "Off with their heads!"|Queen of Hearts
+for.description.speciesMajestic="Hodet av ham!"|Hjerterdronningen
+
+# en: "Seriously? Mushrooms? Get out of here!"|Beekeeping 101
+for.description.speciesMarshy="Seriøst? Sopp? Kom deg ut!"|Birøkt for nybegynnere
+
+# en: Infests mostly plains in temperate climates; Mostly docile.|Beekeeping 101
+for.description.speciesMeadows=Holder mest til på sletter i temperert klima; som regel fredelig.|Birøkt for nybegynnere
+
+# en: "Hohoho!"|Merry bee
+for.description.speciesMerry="Hohoho!"|Lystig bie
+
+# en: "How do bees even pollinate fungi?"|Mezz, Junior Apiarist
+for.description.speciesMiry="Hvordan bestøver egentlig bier sopp?"|Mezz, birøkterlærling
+
+# en: "Rain in May promises much hay."|M. Ages, Rural Beekeeper
+for.description.speciesRural="Regn i mai gir mye høy."|M. Ages, birøkter på landet
+
+# en: "Dance my pretties! Dance!"|Tipsy Witch of the East
+for.description.speciesTipsy="Dans, mine kjære! Dans!"|Den beduggede heksen fra øst
+
+# en: "Trick or Tricky Treat!"|Tricky Bee
+for.description.speciesTricky="Knask eller lurt knep!"|Lur bie
+
+# en: Unweary. Then they die.|Beekeeping 101
+for.description.speciesUnweary=Utrettelige. Så dør de.|Birøkt for nybegynnere
+
+# en: A rare subspecies rarely seen cohabiting in mundane hives.|Apiarist's Grimoire
+for.description.speciesValiant=En sjelden underart som sjelden lever i vanlige kuber.|Birøkterens grimoar
+
+# en: "Veni, vidi, vici!"|Apinus Julius Caesar
+for.description.speciesVengeful="Veni, vidi, vici!"|Apinus Julius Cæsar
+
+# en: "It ate my face! It ate my face!"|K.M.
+for.description.speciesVindictive="Den spiste ansiktet mitt! Den spiste ansiktet mitt!"|K.M.
+
+# en: Widespread birch tree, which on average is of smaller height.|Codex Lignum
+for.description.treeBirch=Vidt utbredt bjørk, som i snitt er lavere enn andre.|Codex Lignum
+
+# en: %TYPE Door
+for.door.grammar=%TYPEdør
+
+# en: Layout Mismatch
+for.errors.circuit_mismatch.desc=Oppsettet stemmer ikke
+
+# en: Amount of tubes does not match size of circuit board.
+for.errors.circuit_mismatch.help=Antall rør passer ikke til størrelsen på kretskortet.
+
+# en: Disabled by Redstone
+for.errors.disabled_redstone.desc=Slått av med redstone
+
+# en: This machine is being disabled by a redstone signal.
+for.errors.disabled_redstone.help=Denne maskinen er slått av med et redstone-signal.
+
+# en: Forced Cooldown
+for.errors.forced_cooldown.desc=Tvungen nedkjøling
+
+# en: Rain
+for.errors.is_raining.desc=Regn
+
+# en: Only tolerant fliers can work in the rain.
+for.errors.is_raining.help=Bare tolerante flygere kan arbeide i regn.
+
+# en: Board Missing
+for.errors.no_circuit_board.desc=Kretskort mangler
+
+# en: Insert a circuit board to solder the selected tubes onto it.
+for.errors.no_circuit_board.help=Sett inn et kretskort for å lodde de valgte rørene på det.
+
+# en: No Layouts Found
+for.errors.no_circuit_layout.desc=Fant ingen oppsett
+
+# en: No layouts available due to the current game settings.
+for.errors.no_circuit_layout.help=Ingen oppsett tilgjengelig med de nåværende innstillingene.
+
+# en: No drone
+for.errors.no_drone.desc=Ingen drone
+
+# en: Mating requires a drone present.
+for.errors.no_drone.help=Paringen krever en drone.
+
+# en: No electricity
+for.errors.no_energy_net.desc=Ingen strøm
+
+# en: Your world is barren of any electricity. (Install IndustrialCraft\u00b2.)
+for.errors.no_energy_net.help=Verdenen din er helt uten strøm. (Installer IndustrialCraft\u00b2.)
+
+# en: No Farmland
+for.errors.no_farmland.desc=Ikke noe åkerland
+
+# en: No Fertilizer
+for.errors.no_fertilizer.desc=Ingen gjødsel
+
+# en: Farms require fertilizer for function. Compost is insufficient.
+for.errors.no_fertilizer.help=Gårder krever gjødsel for å virke. Kompost er ikke nok.
+
+# en: No flowers
+for.errors.no_flower.desc=Ingen blomster
+
+# en: No fuel
+for.errors.no_fuel.desc=Ikke noe drivstoff
+
+# en: This engine requires fuel to run. Replenish this machine's fuel supplies.
+for.errors.no_fuel.help=Denne motoren trenger drivstoff for å gå. Fyll på mer.
+
+# en: Not warmed up
+for.errors.no_heat.desc=Ikke varmet opp
+
+# en: This engine requires a heat source to run. Refill the heating tank.
+for.errors.no_heat.help=Denne motoren trenger en varmekilde for å gå. Fyll varmetanken.
+
+# en: Honey required
+for.errors.no_honey.desc=Honning kreves
+
+# en: This gadget requires honey drops or honeydew for operation.
+for.errors.no_honey.help=Denne innretningen trenger honningdråper eller honningdugg.
+
+# en: No Water
+for.errors.no_liquid.desc=Ikke noe vann
+
+# en: Need Paper
+for.errors.no_paper.desc=Trenger papir
+
+# en: The trade station requires more paper to send letters.
+for.errors.no_paper.help=Handelsstasjonen trenger mer papir for å sende brev.
+
+# en: No Power
+for.errors.no_power.desc=Ingen strøm
+
+# en: This machine requires RF energy from an engine to function.
+for.errors.no_power.help=Denne maskinen trenger RF-energi fra en motor for å virke.
+
+# en: No queen
+for.errors.no_queen.desc=Ingen dronning
+
+# en: Supply this hive with a queen or a princess and a drone.
+for.errors.no_queen.help=Gi denne kuben en dronning, eller en prinsesse og en drone.
+
+# en: Never rains
+for.errors.no_rain_biome.desc=Regner aldri
+
+# en: This location never receives rain.
+for.errors.no_rain_biome.help=På dette stedet regner det aldri.
+
+# en: No recipe
+for.errors.no_recipe.desc=Ingen oppskrift
+
+# en: No matching recipe was found for the supplied resources.
+for.errors.no_recipe.help=Fant ingen oppskrift som passer til ressursene.
+
+# en: No Recipient
+for.errors.no_recipient.desc=Ingen mottaker
+
+# en: You need to address your letter to a recipient to send it.
+for.errors.no_recipient.help=Du må adressere brevet til en mottaker for å sende det.
+
+# en: Requires Redstone
+for.errors.no_redstone.desc=Krever redstone
+
+# en: This machine requires a redstone signal to activate it.
+for.errors.no_redstone.help=Denne maskinen trenger et redstone-signal for å starte.
+
+# en: Missing resources
+for.errors.no_resource.desc=Mangler ressurser
+
+# en: More resources need to be supplied for operation.
+for.errors.no_resource.help=Det trengs flere ressurser.
+
+# en: Inventory needs resources
+for.errors.no_resource_inventory.desc=Inventaret trenger ressurser
+
+# en: Missing liquid resources
+for.errors.no_resource_liquid.desc=Mangler flytende ressurser
+
+# en: More liquid resources need to be supplied for operation.
+for.errors.no_resource_liquid.help=Det trengs mer væske.
+
+# en: Sky obstructed
+for.errors.no_sky.desc=Himmelen er dekket
+
+# en: The hive requires direct sunlight from above.
+for.errors.no_sky.help=Kuben trenger direkte sollys ovenfra.
+
+# en: Sky obstructed
+for.errors.no_sky_rain_tank.desc=Himmelen er dekket
+
+# en: Clear the area above this machine so it can gather rain.
+for.errors.no_sky_rain_tank.help=Gjør det fritt over maskinen, så den kan samle regn.
+
+# en: No inventory space
+for.errors.no_space.desc=Ingen plass i inventaret
+
+# en: Empty this machine's inventory.
+for.errors.no_space.help=Tøm inventaret til denne maskinen.
+
+# en: Tank Full
+for.errors.no_space_tank.desc=Tanken er full
+
+# en: Empty this machine's liquid tank.
+for.errors.no_space_tank.help=Tøm væsketanken til denne maskinen.
+
+# en: Nothing to analyze
+for.errors.no_specimen.desc=Ingenting å analysere
+
+# en: Supply a specimen to analyze.
+for.errors.no_specimen.help=Legg inn noe å analysere.
+
+# en: Need Stamps
+for.errors.no_stamps.desc=Trenger frimerker
+
+# en: The trade station requires more stamps to pay postage.
+for.errors.no_stamps.help=Handelsstasjonen trenger flere frimerker til porto.
+
+# en: Need Supplies
+for.errors.no_supplies.desc=Trenger varer
+
+# en: The trade station requires more supplies to send.
+for.errors.no_supplies.help=Handelsstasjonen trenger flere varer å sende.
+
+# en: No Trade Set
+for.errors.no_trade.desc=Ikke valgt noe bytte
+
+# en: The trade station requires items to Send and Receive.
+for.errors.no_trade.help=Handelsstasjonen trenger gjenstander å sende og motta.
+
+# en: Invalid Name
+for.errors.not_alpha_numeric.desc=Ugyldig navn
+
+# en: A Trade Station name must consist of letters and numbers only.
+for.errors.not_alpha_numeric.help=Navnet på en handelsstasjon kan bare ha bokstaver og tall.
+
+# en: Not dark enough
+for.errors.not_dark.desc=Ikke mørkt nok
+
+# en: A lower light level is required for operation.
+for.errors.not_dark.help=Det må være mørkere for å virke.
+
+# en: Not daytime
+for.errors.not_day.desc=Ikke dag
+
+# en: The bees can only work during the daytime.
+for.errors.not_day.help=Biene kan bare arbeide om dagen.
+
+# en: Not dark enough
+for.errors.not_gloomy.desc=Ikke mørkt nok
+
+# en: The bees can only work in darkness.
+for.errors.not_gloomy.help=Biene kan bare arbeide i mørket.
+
+# en: Not bright enough
+for.errors.not_lucid.desc=Ikke lyst nok
+
+# en: The bees have trouble navigating in the dark.
+for.errors.not_lucid.help=Biene har vansker med å finne veien i mørket.
+
+# en: Not nighttime
+for.errors.not_night.desc=Ikke natt
+
+# en: The bees can only work during the night.
+for.errors.not_night.help=Biene kan bare arbeide om natten.
+
+# en: Stamps Needed
+for.errors.not_postpaid.desc=Trenger frimerker
+
+# en: Apply more stamps to pay the postal service.
+for.errors.not_postpaid.help=Sett på flere frimerker for å betale posten.
+
+# en: No rain
+for.errors.not_raining.desc=Ikke noe regn
+
+# en: Operation is only possible when it is raining.
+for.errors.not_raining.help=Virker bare når det regner.
+
+# en: Not Unique
+for.errors.not_unique.desc=Ikke unikt
+
+# en: Trade Station names must be unique and this name is already taken.
+for.errors.not_unique.help=Navn på handelsstasjoner må være unike, og dette er allerede i bruk.
+
+# en: Too Dry
+for.errors.too_arid.desc=For tørt
+
+# en: Too Cold
+for.errors.too_cold.desc=For kaldt
+
+# en: Too Hot
+for.errors.too_hot.desc=For varmt
+
+# en: Too Humid
+for.errors.too_humid.desc=For fuktig
+
+# en: Wrong Resource
+for.errors.wrong_resource.desc=Feil ressurs
+
+# en: The habitat former cannot reach the targeted humidity with the inserted fluid.
+for.errors.wrong_resource.help=Habitatformeren kan ikke nå ønsket luftfuktighet med denne væsken.
+
+# en: Jungle
+for.family.jungle=Jungel
+
+# en: Nuts
+for.family.nuts=Nøtter
+
+# en: Pomes
+for.family.pomes=Kjernefrukt
+
+# en: Prunes
+for.family.prunes=Steinfrukt
+
+# en: Arboretum
+for.farm.arboretum=Arboret
+
+# en: Cocoa Plantation
+for.farm.cocoa=Kakaoplantasje
+
+# en: Crop Farm
+for.farm.crops=Plantegård
+
+# en: Ender Farm
+for.farm.ender=Endergård
+
+# en: Gourd Farm
+for.farm.gourd=Gresskargård
+
+# en: Managed %s
+for.farm.grammar.managed=Automatisk %s
+
+# en: Manual %s
+for.farm.grammar.manual=Manuell %s
+
+# en: Infernal Farm
+for.farm.infernal=Infernalsk gård
+
+# en: Orchard
+for.farm.orchard=Frukthage
+
+# en: Orchid Farm
+for.farm.orchid=Orkidégård
+
+# en: Peat Bog
+for.farm.peat=Torvmyr
+
+# en: Reed Farm
+for.farm.reed=Sukkerrørgård
+
+# en: Rubber Plantation
+for.farm.rubber=Gummiplantasje
+
+# en: Shroom Farm
+for.farm.shroom=Soppgård
+
+# en: Succulent Farm
+for.farm.succulent=Sukkulentgård
+
+# en: %TYPE Fence
+for.fence.grammar=%TYPEgjerde
+
+# en: %TYPE Fence Gate
+for.fence_gate.grammar=%TYPEgrind
+
+# en: Cacti
+for.flowers.cacti=Kaktuser
+
+# en: End
+for.flowers.end=End
+
+# en: Gourds
+for.flowers.gourd=Gresskar
+
+# en: Jungle
+for.flowers.jungle=Jungel
+
+# en: Mushroom
+for.flowers.mushrooms=Sopp
+
+# en: Nether
+for.flowers.nether=Nether
+
+# en: Snow
+for.flowers.snow=Snø
+
+# en: Flowers
+for.flowers.vanilla=Blomster
+
+# en: Wheat
+for.flowers.wheat=Hvete
+
+# en: Apple
+for.fruits.apple=Eple
+
+# en: Cherry
+for.fruits.cherry=Kirsebær
+
+# en: Chestnut
+for.fruits.chestnut=Kastanje
+
+# en: Cocoa
+for.fruits.cocoa=Kakao
+
+# en: Dates
+for.fruits.dates=Dadler
+
+# en: Lemon
+for.fruits.lemon=Sitron
+
+# en: None
+for.fruits.none=Ingen
+
+# en: Papaya
+for.fruits.papaya=Papaya
+
+# en: Plum
+for.fruits.plum=Plomme
+
+# en: Walnut
+for.fruits.walnut=Valnøtt
+
+# en: Agrarian
+for.genus.bees.agrarian=Agrar
+
+# en: Austere
+for.genus.bees.austere=Asketisk
+
+# en: Boggy
+for.genus.bees.boggy=Myrete
+
+# en: Common
+for.genus.bees.common=Vanlig
+
+# en: End
+for.genus.bees.end=End
+
+# en: Festive
+for.genus.bees.festive=Festlig
+
+# en: Frozen
+for.genus.bees.frozen=Frossen
+
+# en: Heroic
+for.genus.bees.heroic=Heltemodig
+
+# en: Industrious
+for.genus.bees.industrious=Arbeidsom
+
+# en: Infernal
+for.genus.bees.infernal=Infernalsk
+
+# en: Monastic
+for.genus.bees.monastic=Klosterlig
+
+# en: Noble
+for.genus.bees.noble=Edel
+
+# en: Reddened
+for.genus.bees.reddened=Rødlig
+
+# en: Tropical
+for.genus.bees.tropical=Tropisk
+
+# en: Vengeful
+for.genus.bees.vengeful=Hevngjerrig
+
+# en: Access
+for.gui.access=Tilgang
+
+# en: Active
+for.gui.active=Aktiv
+
+# en: Player
+for.gui.addressee.player=Spiller
+
+# en: Trader Station
+for.gui.addressee.trader=Handelsstasjon
+
+# en: Authority
+for.gui.alyzer.authority=Autoritet
+
+# en: Classification
+for.gui.alyzer.classification=Klassifisering
+
+# en: Extinct
+for.gui.alyzer.extinct=Utdødd
+
+# en: Encyclopedia Minecraftia could not provide an entry for this specimen.
+for.gui.alyzer.nodescription=Encyclopedia Minecraftia har ikke noe oppslag om dette eksemplaret.
+
+# en: Analytics available
+for.gui.alyzer.overview=Analyse tilgjengelig
+
+# en: Territory
+for.gui.area=Territorium
+
+# en: Arid
+for.gui.arid=Tørr
+
+# en: Beach
+for.gui.beach=Strand
+
+# en: Artificial Origin
+for.gui.beealyzer.artificial=Kunstig opphav
+
+# en: Behaviour
+for.gui.beealyzer.behaviour=Atferd
+
+# en: %s Generations in Captivity
+for.gui.beealyzer.generations=%s generasjoner i fangenskap
+
+# en: Possible Mutations
+for.gui.beealyzer.mutations=Mulige mutasjoner
+
+# en: Natural Origin
+for.gui.beealyzer.natural=Naturlig opphav
+
+# en: Possible Produce
+for.gui.beealyzer.produce=Mulige produkter
+
+# en: Possible Specialty
+for.gui.beealyzer.specialty=Mulig spesialitet
+
+# en: Blank
+for.gui.blank=Tom
+
+# en: | Binnie, Editor
+for.gui.book.about.author=| Binnie, redaktør
+
+# en: About the book
+for.gui.book.about.title=Om boken
+
+# en: Categories
+for.gui.book.categories=Kategorier
+
+# en: Arboriculture
+for.gui.book.category.arboriculture.title=Trekultur
+
+# en: Beekeeping
+for.gui.book.category.beekeeping.title=Birøkt
+
+# en: Core
+for.gui.book.category.core.title=Kjerne
+
+# en: Farming
+for.gui.book.category.farming.title=Jordbruk
+
+# en: Genetics
+for.gui.book.category.genetics.title=Genetikk
+
+# en: Habitat Former
+for.gui.book.category.habitat_former.title=Habitatformer
+
+# en: Lepidopterology
+for.gui.book.category.lepidopterology.title=Lepidopterologi
+
+# en: Mail
+for.gui.book.category.mail.title=Post
+
+# en: Crafting
+for.gui.book.element.crafting=Fremstilling
+
+# en: Camouflage Spray Can
+for.gui.camouflage_spray_can=Kamuflasjespray
+
+# en: Carbonization
+for.gui.carbonization=Forkulling
+
+# en: Cave Dwelling
+for.gui.cave=Huleboer
+
+# en: Climate
+for.gui.climate=Klima
+
+# en: Cold
+for.gui.cold=Kald
+
+# en: Combustibility
+for.gui.combustibility=Brennbarhet
+
+# en: Crop
+for.gui.crop=Plante
+
+# en: Current Biome
+for.gui.currentBiome=Nåværende biom
+
+# en: Current Output
+for.gui.currentOutput=Nåværende produksjon
+
+# en: Damp
+for.gui.damp=Fuktig
+
+# en: Further Mutations
+for.gui.database.mutations.further=Videre mutasjoner
+
+# en: Resultant Mutations
+for.gui.database.mutations.resultant=Resulterende mutasjoner
+
+# en: This individual has currently no integration for the database.
+for.gui.database.support=Dette individet har foreløpig ingen plass i databasen.
+
+# en: Active Species
+for.gui.database.tab.active_species.name=Aktiv art
+
+# en: Inactive Species
+for.gui.database.tab.inactive_species.name=Inaktiv art
+
+# en: Mutations
+for.gui.database.tab.mutations.name=Mutasjoner
+
+# en: Products
+for.gui.database.tab.products.name=Produkter
+
+# en: Derelict
+for.gui.derelict=Forlatt
+
+# en: Desert
+for.gui.desert=Ørken
+
+# en: Did you know
+for.gui.didyouknow=Visste du at
+
+# en: Diurnal
+for.gui.diurnal=Dagaktiv
+
+# en: Drones
+for.gui.drones=Droner
+
+# en: Effect
+for.gui.effect=Virkning
+
+# en: Empty
+for.gui.empty=Tom
+
+# en: Camouflage Slot
+for.gui.empty.slot.camouflage=Kamuflasjeplass
+
+# en: Multiblock Camouflage Slot
+for.gui.empty.slot.camouflage.multiblock=Kamuflasjeplass for flerblokkstruktur
+
+# en: Empty Socket
+for.gui.emptysocket=Tom sokkel
+
+# en: Energy
+for.gui.energy=Energi
+
+# en: Environment
+for.gui.environment=Miljø
+
+# en: Attempt No. %s
+for.gui.escritoire.attempt.number=Forsøk nr. %s
+
+# en: All is lost.
+for.gui.escritoire.notes.failure.1=Alt er tapt.
+
+# en: I consign my notes to the fire.
+for.gui.escritoire.notes.failure.2=Jeg overgir notatene mine til flammene.
+
+# en: Why? I had made such great strides at first...
+for.gui.escritoire.notes.failure.3=Hvorfor? Jeg hadde gjort så store fremskritt i begynnelsen …
+
+# en: Failed. Again.
+for.gui.escritoire.notes.failure.4=Mislykket. Igjen.
+
+# en: Oh my...
+for.gui.escritoire.notes.failure.5=Å nei …
+
+# en: I have found a curious specimen on my travels.
+for.gui.escritoire.notes.level1.1=Jeg har funnet et merkelig eksemplar på reisene mine.
+
+# en: This strange fellow needs further investigation.
+for.gui.escritoire.notes.level1.2=Denne merkelige karen må undersøkes nærmere.
+
+# en: Elated, I wanted to start at once with my research.
+for.gui.escritoire.notes.level1.3=Oppspilt ville jeg begynne på forskningen med en gang.
+
+# en: I was amazed at the wondrous nature of it.
+for.gui.escritoire.notes.level2.1=Jeg ble forbløffet over hvor vidunderlig det var.
+
+# en: The specimen twitched, while I inspected it more closely.
+for.gui.escritoire.notes.level2.2=Eksemplaret rykket til da jeg så nærmere på det.
+
+# en: Strange markings on the underside made me curious.
+for.gui.escritoire.notes.level2.3=Merkelige tegn på undersiden gjorde meg nysgjerrig.
+
+# en: After some prodding I discovered an interesting new lead.
+for.gui.escritoire.notes.level3.1=Etter litt pirking fant jeg et spennende nytt spor.
+
+# en: I scratched my head at this discovery and questioned everything.
+for.gui.escritoire.notes.level3.2=Jeg klødde meg i hodet over oppdagelsen og tvilte på alt.
+
+# en: I thought my eyes deceived me, but there it was.
+for.gui.escritoire.notes.level3.3=Jeg trodde ikke mine egne øyne, men der var det.
+
+# en: A previously unseen dot led me to question the specimen's classification.
+for.gui.escritoire.notes.level3.4=En prikk jeg ikke hadde sett før, fikk meg til å tvile på klassifiseringen.
+
+# en: This... just doesn't make any sense!
+for.gui.escritoire.notes.level4.3=Dette … gir bare ingen mening!
+
+# en: It just cannot be. It didn't do that before!
+for.gui.escritoire.notes.level4.4=Det kan bare ikke stemme. Det gjorde det ikke før!
+
+# en: The sledgehammer barely made a dent, so I sent for the chainsaw.
+for.gui.escritoire.notes.level4.5=Sleggen laget knapt en bulk, så jeg sendte bud etter motorsagen.
+
+# en: Is that laughter? Do I hear laughter? Who is laughing here?
+for.gui.escritoire.notes.level4.7=Er det latter? Hører jeg latter? Hvem er det som ler her?
+
+# en: EUREKA!
+for.gui.escritoire.notes.success.1=EUREKA!
+
+# en: Wondrous! My name will go down in history!
+for.gui.escritoire.notes.success.2=Vidunderlig! Navnet mitt går inn i historien!
+
+# en: My colleagues will be impressed!
+for.gui.escritoire.notes.success.3=Kollegene mine blir imponert!
+
+# en: I will be the envy of everyone at the society!
+for.gui.escritoire.notes.success.4=Alle i selskapet kommer til å misunne meg!
+
+# en: Yes!
+for.gui.escritoire.notes.success.5=Ja!
+
+# en: Examine Specimens
+for.gui.escritoire.probe=Undersøk eksemplarer
+
+# en: Evolution
+for.gui.evolution=Evolusjon
+
+# en: Family
+for.gui.family=Familie
+
+# en: Farm
+for.gui.farm.title=Gård
+
+# en: Mated
+for.gui.fecundated=Paret
+
+# en: Fertility
+for.gui.fertility=Fruktbarhet
+
+# en: Any Bees
+for.gui.filter.forestry.apiculture.bee=Alle bier
+
+# en: Drones
+for.gui.filter.forestry.apiculture.drone=Droner
+
+# en: Princesses
+for.gui.filter.forestry.apiculture.princess=Prinsesser
+
+# en: Queen
+for.gui.filter.forestry.apiculture.queen=Dronning
+
+# en: Pollen
+for.gui.filter.forestry.arboriculture.pollen=Pollen
+
+# en: Sapling
+for.gui.filter.forestry.arboriculture.sapling=Spire
+
+# en: Any Tree
+for.gui.filter.forestry.arboriculture.tree=Alle trær
+
+# en: Anything
+for.gui.filter.forestry.default.anything=Hva som helst
+
+# en: Cave-Dwellers
+for.gui.filter.forestry.default.cave=Huleboere
+
+# en: Closed
+for.gui.filter.forestry.default.closed=Lukket
+
+# en: Strong Flyers
+for.gui.filter.forestry.default.flyer=Sterke flygere
+
+# en: Items
+for.gui.filter.forestry.default.item=Gjenstander
+
+# en: Nocturnal
+for.gui.filter.forestry.default.nocturnal=Nattaktiv
+
+# en: Pure-Bred
+for.gui.filter.forestry.default.pure_breed=Raseren
+
+# en: Pure Cave-Dwellers
+for.gui.filter.forestry.default.pure_cave=Raserene huleboere
+
+# en: Pure Flyers
+for.gui.filter.forestry.default.pure_flyer=Raserene flygere
+
+# en: Pure Nocturnal
+for.gui.filter.forestry.default.pure_nocturnal=Raserene nattaktive
+
+# en: Butterfly
+for.gui.filter.forestry.lepidopterology.butterfly=Sommerfugl
+
+# en: Caterpillar
+for.gui.filter.forestry.lepidopterology.caterpillar=Kålorm
+
+# en: Cocoon
+for.gui.filter.forestry.lepidopterology.cocoon=Kokong
+
+# en: Any Butterfly
+for.gui.filter.forestry.lepidopterology.flutter=Alle sommerfugler
+
+# en: Serum
+for.gui.filter.forestry.lepidopterology.serum=Serum
+
+# en: Filter Selection
+for.gui.filter.seletion=Filtervalg
+
+# en: Fireproof
+for.gui.fireproof=Brannsikker
+
+# en: Fireproof
+for.gui.fireresist=Brannsikker
+
+# en: Flower Type
+for.gui.flowers=Blomstertype
+
+# en: Tolerant Flyer
+for.gui.flyer=Tolerant flyger
+
+# en: Tolerant Flyer
+for.gui.flyer.tooltip=Tolerant flyger
+
+# en: Fruits
+for.gui.fruits=Frukt
+
+# en: General
+for.gui.general=Generelt
+
+# en: Girth
+for.gui.girth=Omkrets
+
+# en: Habitat Former
+for.gui.habitat_former=Habitatformer
+
+# en: Circular Mode Disabled
+for.gui.habitat_former.climate.circle.disabled=Sirkelmodus av
+
+# en: Circular Mode Enabled
+for.gui.habitat_former.climate.circle.enabled=Sirkelmodus på
+
+# en: Default: %s
+for.gui.habitat_former.climate.default=Standard: %s
+
+# en: Habitats
+for.gui.habitat_former.climate.habitats=Habitater
+
+# en: Humidity
+for.gui.habitat_former.climate.humidity=Luftfuktighet
+
+# en: Preview Mode Disabled
+for.gui.habitat_former.climate.preview.disabled=Forhåndsvisning av
+
+# en: Preview Mode Enabled
+for.gui.habitat_former.climate.preview.enabled=Forhåndsvisning på
+
+# en: Range
+for.gui.habitat_former.climate.range=Rekkevidde
+
+# en: %s Blocks
+for.gui.habitat_former.climate.range.blocks=%s blokker
+
+# en: Selection
+for.gui.habitat_former.climate.selection=Valg
+
+# en: Targeted: %s
+for.gui.habitat_former.climate.target=Mål: %s
+
+# en: Temperature
+for.gui.habitat_former.climate.temperature=Temperatur
+
+# en: Value: %s
+for.gui.habitat_former.climate.value=Verdi: %s
+
+# en: Range
+for.gui.habitat_former.range=Rekkevidde
+
+# en: Resources
+for.gui.habitat_former.resources=Ressurser
+
+# en: Speed
+for.gui.habitat_former.speed=Fart
+
+# en: Heat
+for.gui.heat=Varme
+
+# en: Height
+for.gui.height=Høyde
+
+# en: Hellish
+for.gui.hellish=Helvetesvarm
+
+# en: Hot
+for.gui.hot=Varm
+
+# en: Humidity
+for.gui.humidity=Luftfuktighet
+
+# en: Humidity Tolerance
+for.gui.humidtol=Fuktighetstoleranse
+
+# en: Hybrid
+for.gui.hybrid=Hybrid
+
+# en: By Heat
+for.gui.hydr.heat=Etter varme
+
+# en: By Humidity
+for.gui.hydr.humid=Etter fuktighet
+
+# en: Overall
+for.gui.hydr.overall=Samlet
+
+# en: By Rainfall
+for.gui.hydr.rainfall=Etter nedbør
+
+# en: Hydration Required
+for.gui.hydration=Trenger væske
+
+# en: Icy
+for.gui.icy=Iset
+
+# en: (You Cheater!)
+for.gui.imprinter.cheater=(Din juksemaker!)
+
+# en: GENOME IMPRINTER
+for.gui.imprinter.name=GENOMPREGER
+
+# en: Inactive
+for.gui.inactive=Inaktiv
+
+# en: Life
+for.gui.life=Liv
+
+# en: Lifespan
+for.gui.lifespan=Levetid
+
+# en: Possible Butterfly Loot
+for.gui.loot.butterfly=Mulig bytte fra sommerfugl
+
+# en: Possible Caterpillar Loot
+for.gui.loot.caterpillar=Mulig bytte fra kålorm
+
+# en: Possible Cocoon Loot
+for.gui.loot.cocoon=Mulig bytte fra kokong
+
+# en: Use
+for.gui.mail.address.copy=Bruk
+
+# en: Close
+for.gui.mail.catalogue.close=Lukk
+
+# en: Trade
+for.gui.mail.catalogue.trade=Handel
+
+# en: All
+for.gui.mail.filter.all=Alle
+
+# en: Offline
+for.gui.mail.filter.offline=Frakoblet
+
+# en: Online
+for.gui.mail.filter.online=I drift
+
+# en: for every attached
+for.gui.mail.foreveryattached=for hver vedlagt
+
+# en: From
+for.gui.mail.from=Fra
+
+# en: Name your trade station
+for.gui.mail.nametrader=Gi handelsstasjonen din et navn
+
+# en: No trade station of that name available.
+for.gui.mail.no.trader=Ingen handelsstasjon med det navnet.
+
+# en: Trade station has nothing to trade.
+for.gui.mail.nothing.to.trade=Handelsstasjonen har ingenting å bytte.
+
+# en: No trades available.
+for.gui.mail.notrades=Ingen bytter tilgjengelig.
+
+# en: Please find your order attached.
+for.gui.mail.order.attached=Vedlagt følger bestillingen din.
+
+# en: %COUNT orders from %SENDER were filled.
+for.gui.mail.order.filled.multiple=%COUNT bestillinger fra %SENDER er ekspedert.
+
+# en: 1 order from %SENDER was filled.
+for.gui.mail.order.filled.one=1 bestilling fra %SENDER er ekspedert.
+
+# en: Please send
+for.gui.mail.pleasesend=Vennligst send
+
+# en: Receive
+for.gui.mail.receive=Motta
+
+# en: Send
+for.gui.mail.send=Send
+
+# en: To
+for.gui.mail.to=Til
+
+# en: for
+for.gui.mail.tradefor=for
+
+# en: %s will trade
+for.gui.mail.willtrade=%s bytter
+
+# en: Matures
+for.gui.maturity=Modnes
+
+# en: Maximum Energy
+for.gui.maxenergy=Maks. energi
+
+# en: Maximum Input
+for.gui.maxenergyreceive=Maks. inn
+
+# en: Maximum
+for.gui.maxspeed=Maks.
+
+# en: Metabolism
+for.gui.metabolism=Stoffskifte
+
+# en: Soil
+for.gui.native=Jordsmonn
+
+# en: Nether
+for.gui.nether=Nether
+
+# en: Nocturnal
+for.gui.nocturnal=Nattaktiv
+
+# en: No effect
+for.gui.noeffect=Ingen virkning
+
+# en: Normal
+for.gui.normal=Normal
+
+# en: Owner
+for.gui.owner=Eier
+
+# en: Page
+for.gui.page=Side
+
+# en: Plains
+for.gui.plains=Slette
+
+# en: Pollination
+for.gui.pollination=Bestøvning
+
+# en: Portable Genetic Analyzer
+for.gui.portablealyzer=Bærbar genetisk analysator
+
+# en: Princ.
+for.gui.princesses=Prins.
+
+# en: Produce
+for.gui.produce=Produkter
+
+# en: Queens
+for.gui.queens=Dronninger
+
+# en: Saplings
+for.gui.saplings=Spirer
+
+# en: Sappiness
+for.gui.sappiness=Sevjeinnhold
+
+# en: Size
+for.gui.size=Størrelse
+
+# en: %USED/%SIZE Slots
+for.gui.slots=%USED/%SIZE plasser
+
+# en: Removable with a Soldering Iron
+for.gui.socket.remove=Kan tas ut med en loddebolt
+
+# en: Species
+for.gui.species=Art
+
+# en: Species
+for.gui.speciescount=Art
+
+# en: Production
+for.gui.speed=Produksjon
+
+# en: Stored
+for.gui.stored=Lagret
+
+# en: Supports
+for.gui.supports=Tåler
+
+# en: Temperature
+for.gui.temperature=Temperatur
+
+# en: Temperature Tol.
+for.gui.temptol=Temperaturtol.
+
+# en: Tolerance
+for.gui.tolerance=Toleranse
+
+# en: %,d / %,d mB
+for.gui.tooltip.liquid.amount=%,d / %,d mB
+
+# en: Hold shift for details
+for.gui.tooltip.tmi=Hold Shift for detaljer
+
+# en: Triple
+for.gui.triple=Trippel
+
+# en: Unknown genome
+for.gui.unknown=Ukjent genom
+
+# en: Warm
+for.gui.warm=Varm
+
+# en: Water
+for.gui.water=Vann
+
+# en: Worker
+for.gui.worker=Arbeider
+
+# en: Yield
+for.gui.yield=Avkastning
+
+# en: Humidity: %s
+for.habitat_screen.humidity=Luftfuktighet: %s
+
+# en: Preview Mode: Active
+for.habitat_screen.mode.active=Forhåndsvisning: på
+
+# en: Preview Mode: Inactive
+for.habitat_screen.mode.inactive=Forhåndsvisning: av
+
+# en: Not Linked
+for.habitat_screen.state.fail=Ikke koblet til
+
+# en: Position '%s, %s, %s', Dimension '%s'
+for.habitat_screen.state.linked=Posisjon «%s, %s, %s», dimensjon «%s»
+
+# en: No State Found
+for.habitat_screen.status.nostate=Fant ingen tilstand
+
+# en: Temperature: %s, Humidity: %s
+for.habitat_screen.status.state=Temperatur: %s, luftfuktighet: %s
+
+# en: Temperature: %s
+for.habitat_screen.temperature=Temperatur: %s
+
+# en: Bee Suits!
+for.hints.apiaristsuit.tag=Birøkterdrakter!
+
+# en: Choose your biome!
+for.hints.beebiomes.tag=Velg biomet ditt!
+
+# en: Breed your bees!
+for.hints.beebreeding.tag=Avl biene dine!
+
+# en: Bees need flowers
+for.hints.beeflowers.tag=Bier trenger blomster
+
+# en: Make your bee happy!
+for.hints.beejubilance.tag=Gjør bien din glad!
+
+# en: Program your farms!
+for.hints.circuitboard.tag=Programmer gårdene dine!
+
+# en: Cooldown means energy loss!
+for.hints.cooldownloss.tag=Nedkjøling betyr energitap!
+
+# en: Crate your Surplus!
+for.hints.crating.tag=Legg overskuddet i kasser!
+
+# en: Buffering Energy!
+for.hints.energybuffer.tag=Mellomlagrer energi!
+
+# en: Say Redstone Flux!
+for.hints.energyunit.tag=Si Redstone Flux!
+
+# en: Use all the fuels!
+for.hints.enginebronzefuels.tag=Bruk alle slags drivstoff!
+
+# en: Careful with water!
+for.hints.enginebronzeheatloss.tag=Forsiktig med vann!
+
+# en: Choose your fuel!
+for.hints.enginebronzeoutput.tag=Velg drivstoffet ditt!
+
+# en: Fuel is conserved
+for.hints.enginebronzewaste.tag=Drivstoffet spares
+
+# en: Use all the fuels!
+for.hints.enginecopperfuels.tag=Bruk alle slags drivstoff!
+
+# en: Beware wasting energy!
+for.hints.enginecopperwaste.tag=Ikke kast bort energi!
+
+# en: Charge those batteries!
+for.hints.enginetinbatteries.tag=Lad batteriene!
+
+# en: Regulate Output
+for.hints.enginetinchoke.tag=Regulerer ytelsen
+
+# en: Soil goes left, seeds go right!
+for.hints.farmgui.tag=Jord til venstre, frø til høyre!
+
+# en: Lay out your farmland!
+for.hints.farmland.tag=Planlegg jordene dine!
+
+# en: All farms need fertilizer to work. Compost or mulch will not suffice.
+for.hints.fertilizer.desc=Alle gårder trenger gjødsel for å virke. Kompost eller barkflis er ikke nok.
+
+# en: Fertilizer needed!
+for.hints.fertilizer.tag=Trenger gjødsel!
+
+# en: Jungle flowers are ferns or vines.
+for.hints.flowerjungle.desc=Jungelblomster er bregner eller lianer.
+
+# en: What's a jungle flower?
+for.hints.flowerjungle.tag=Hva er en jungelblomst?
+
+# en: Netherwart are the nether flowers.
+for.hints.flowernether.desc=Netherblomstene er nethervorter.
+
+# en: What's a nether flower?
+for.hints.flowernether.tag=Hva er en netherblomst?
+
+# en: Beware Overheating!
+for.hints.forcedcooldown.tag=Pass deg for overoppheting!
+
+# en: Click and done!
+for.hints.formergui.tag=Klikk, så er det gjort!
+
+# en: What do you need?
+for.hints.formerresources.tag=Hva trenger du?
+
+# en: Everything you want
+for.hints.formersettings.tag=Alt du ønsker deg
+
+# en: Use gearboxes to attach engines or power lines to your farm.
+for.hints.gearbox.desc=Bruk girkasser for å koble motorer eller strømledninger til gården.
+
+# en: Supply power!
+for.hints.gearbox.tag=Gi den strøm!
+
+# en: Use all the fuels!
+for.hints.generatorfuels.tag=Bruk alle slags drivstoff!
+
+# en: Habitat Locator 101!
+for.hints.habitatlocatoruse.tag=Habitatsøker for nybegynnere!
+
+# en: Batten down the hatches!
+for.hints.hatch.tag=Skalk lukene!
+
+# en: Grab foodstuff!
+for.hints.honeyfood.tag=Skaff mat!
+
+# en: Manual farms!
+for.hints.manualfarms.tag=Manuelle gårder!
+
+# en: No Bog Needed!
+for.hints.manualpeat.tag=Trenger ingen myr!
+
+# en: Want some mossy cobble?
+for.hints.moistenerproducts.tag=Vil du ha mosegrodd brostein?
+
+# en: Machines of this type do not require any power to operate.
+for.hints.nopowerrequired.desc=Maskiner av denne typen trenger ikke strøm.
+
+# en: No power required
+for.hints.nopowerrequired.tag=Trenger ikke strøm
+
+# en: Harvest Peat!
+for.hints.peatharvest.tag=Høst torv!
+
+# en: Empty tanks with the pipette
+for.hints.pipette.tag=Tøm tanker med pipetten
+
+# en: Pay the Ferryman
+for.hints.postage.tag=Betal fergemannen
+
+# en: Bottling Requires Energy!
+for.hints.powerraintank.tag=Tapping krever energi!
+
+# en: Get your energy drink!
+for.hints.shortmead.tag=Ta deg en energidrikk!
+
+# en: Use your ash!
+for.hints.usesofash.tag=Bruk asken din!
+
+# en: Almost all farms require water. Use valve blocks for automation.
+for.hints.valve.desc=Nesten alle gårder trenger vann. Bruk ventilblokker for å automatisere det.
+
+# en: Supply water!
+for.hints.valve.tag=Gi den vann!
+
+# en: Crated %s
+for.item.crated.grammar=Kasse med %s
+
+# en: Crate with unknown content
+for.item.crated.unknown=Kasse med ukjent innhold
+
+# en: Chance: %s
+for.jei.chance=Sjanse: %s
+
+# en: Charcoal Pile
+for.jei.charcoal.pile.name=Trekullmile
+
+# en: Block version of the Portable Genetic Analyzer. Requires power and liquid honey.
+for.jei.description.analyzer=Blokkutgaven av den bærbare genetiske analysatoren. Trenger strøm og flytende honning.
+
+# en: Extra inventory that automatically picks up bees.
+for.jei.description.apiarist_bag=Ekstra inventar som automatisk plukker opp bier.
+
+# en: Extra inventory that automatically picks up building-related items.
+for.jei.description.builder_bag=Ekstra inventar som automatisk plukker opp ting til bygging.
+
+# en: Extra inventory that automatically picks up plants and related items.
+for.jei.description.forester_bag=Ekstra inventar som automatisk plukker opp planter og lignende.
+
+# en: Extra inventory that automatically picks up mob drops and related items.
+for.jei.description.hunter_bag=Ekstra inventar som automatisk plukker opp bytte fra skapninger.
+
+# en: Creative-only. Creates hybrid bees of any type.
+for.jei.description.imprinter=Bare kreativ. Lager hybridbier av alle slag.
+
+# en: Used to infuse Mead with Pollen Clusters and create Curative Mead.
+for.jei.description.infuser=Tilsetter pollenklynger til mjød og lager helbredende mjød.
+
+# en: Extra inventory that automatically picks up butterflies.
+for.jei.description.lepidopterist_bag=Ekstra inventar som automatisk plukker opp sommerfugler.
+
+# en: Extra inventory that automatically picks up ores and valuable mining-related items.
+for.jei.description.miner_bag=Ekstra inventar som automatisk plukker opp malmer og verdifulle ting fra gruven.
+
+# en: An automatic mailbox that lets players set up a trading deal.
+for.jei.description.trade_station=En automatisk postkasse der spillere kan sette opp et bytte.
+
+# en: Germlings
+for.jei.farming.germlings=Spirer
+
+# en: Farming
+for.jei.farming.name=Jordbruk
+
+# en: Products
+for.jei.farming.products=Produkter
+
+# en: Soil
+for.jei.farming.soil=Jordsmonn
+
+# en: The amount of this item is affected by the fortune enchantment.
+for.jei.fortune=Formue påvirker hvor mye du får av denne.
+
+# en: Causes Rain
+for.jei.rainmaker.causes.rain=Får det til å regne
+
+# en: Duration: %s ticks
+for.jei.rainmaker.duration=Varighet: %s tikk
+
+# en: Speed: %s
+for.jei.rainmaker.speed=Fart: %s
+
+# en: Stops Rain
+for.jei.rainmaker.stops.rain=Stopper regn
+
+# en: None
+for.lepidopterology.effect.none=Ingen
+
+# en: %TYPE Wood
+for.log.grammar=%TYPEstokk
+
+# en: Compatibility module for Actually Additions.
+for.module.actuallyadditions.description=Samspill med Actually Additions.
+
+# en: Adds bees, beekeeping and bee products. Affects world generation.
+for.module.apiculture.description=Gir bier, birøkt og biprodukter. Påvirker verdensgenereringen.
+
+# en: Adds additional tree species and products.
+for.module.arboriculture.description=Gir flere treslag og produkter.
+
+# en: Adds backpacks.
+for.module.backpacks.description=Gir ryggsekker.
+
+# en: Compatibility module for Better With Mods. Enables farming hemp.
+for.module.betterwithmods.description=Samspill med Better With Mods. Gjør det mulig å dyrke hamp.
+
+# en: Compatibility module for Biomes O Plenty. Enables farming BoP saplings.
+for.module.biomesoplenty.description=Samspill med Biomes O' Plenty. Gjør det mulig å dyrke spirer fra BoP.
+
+# en: Adds a guide book that contains information about all other modules.
+for.module.book.description=Gir en håndbok med informasjon om alle de andre modulene.
+
+# en: Compatibility module for BuildCraft. Currently version 7.99.
+for.module.buildcraft6.description=Samspill med BuildCraft. For tiden versjon 7.99.
+
+# en: Adds wood piles, loam and a charcoal production.
+for.module.charcoal.description=Gir vedstabler, leirjord og trekullproduksjon.
+
+# en: Core mechanics for Forestry. Required by all other modules.
+for.module.core.description=Grunnmekanikken i Forestry. Alle andre moduler krever den.
+
+# en: Adds crates.
+for.module.crates.description=Gir kasser.
+
+# en: Adds automatic farms for a wide variety of products.
+for.module.cultivation.description=Gir automatiske gårder for mange ulike produkter.
+
+# en: Adds a new storage block for bees / trees and butterflies.
+for.module.database.description=Gir en ny lagerblokk for bier, trær og sommerfugler.
+
+# en: Compatibility module for EnderIO.
+for.module.enderIO.description=Samspill med EnderIO.
+
+# en: Adds several RF engines.
+for.module.energy.description=Gir flere RF-motorer.
+
+# en: Compatibility module for Extra Utilities. Enables farming ender lilies and red orchid.
+for.module.extrautilities.description=Samspill med Extra Utilities. Gjør det mulig å dyrke enderliljer og rød orkidé.
+
+# en: Adds a wide variety of machines to craft, produce and process products.
+for.module.factory.description=Gir mange maskiner for fremstilling og behandling av produkter.
+
+# en: Adds automatic multiblock farm for a wide variety of products.
+for.module.farming.description=Gir automatiske gårder av flere blokker for mange ulike produkter.
+
+# en: Adds fluids, fluid blocks, and fluid containers.
+for.module.fluids.description=Gir væsker, væskeblokker og væskebeholdere.
+
+# en: Adds food.
+for.module.food.description=Gir mat.
+
+# en: Adds a greenhouse multiblock.
+for.module.greenhouse.description=Gir et drivhus av flere blokker.
+
+# en: Compatibility module for HarvestCraft. Enables farming HarvestCraft plants and trees.
+for.module.harvestcraft.description=Samspill med HarvestCraft. Gjør det mulig å dyrke planter og trær fra HarvestCraft.
+
+# en: Compatibility module for IC2. Adds electrical engine and generator for power conversion.
+for.module.ic2.description=Samspill med IC2. Gir elektrisk motor og generator som omformer strøm.
+
+# en: Compatibility module for Immersive Engineering.
+for.module.immersiveengineering.description=Samspill med Immersive Engineering.
+
+# en: Butterflies. Shiny.
+for.module.lepidopterology.description=Sommerfugler. Skinnende.
+
+# en: Adds Forestry's mail and trade system.
+for.module.mail.description=Gir post- og handelssystemet i Forestry.
+
+# en: Compatibility module for Mystical Agriculture. Enables farming Mystical Agriculture crops.
+for.module.mysticalagriculture.description=Samspill med Mystical Agriculture. Gjør det mulig å dyrke avlinger fra Mystical Agriculture.
+
+# en: Compatibility module for Natura. Enables farming Natura saplings.
+for.module.natura.description=Samspill med Natura. Gjør det mulig å dyrke spirer fra Natura.
+
+# en: Compatibility module for Roots.
+for.module.roots.description=Samspill med Roots.
+
+# en: Compatibility module for Rustic.
+for.module.rustic.description=Samspill med Rustic.
+
+# en: Adds a filter for sorting items with genetic material
+for.module.sorting.description=Gir et filter som sorterer gjenstander med arvestoff
+
+# en: Compatibility module for Tech reborn. Enables harvesting rubber from rubber trees.
+for.module.techreborn.description=Samspill med Tech Reborn. Gjør det mulig å høste gummi fra gummitrær.
+
+# en: Adds a crafting table that can save 8 recipes.
+for.module.worktable.description=Gir en arbeidsbenk som husker 8 oppskrifter.
+
+# en: The Alveary must have plain alveary blocks for the interior.
+for.multiblock.alveary.error.needPlainInterior=Storbikuben må ha vanlige storbikubeblokker innvendig.
+
+# en: The Alveary must have plain alveary blocks for the top level.
+for.multiblock.alveary.error.needPlainOnTop=Storbikuben må ha vanlige storbikubeblokker i øverste lag.
+
+# en: The Alveary must have wooden slabs on top.
+for.multiblock.alveary.error.needSlabs=Storbikuben må ha treheller øverst.
+
+# en: Alveary
+for.multiblock.alveary.type=Storbikube
+
+# en: (%s) - Block is not valid for use in the machine's interior.
+for.multiblock.error.invalid.interior=(%s) - Blokken kan ikke brukes inne i maskinen.
+
+# en: A multiblock part is incompatible with this type (%s).
+for.multiblock.error.invalid.part=En del av strukturen passer ikke til denne typen (%s).
+
+# en: The farm must have a gearbox to accept power and do work.
+for.multiblock.farm.error.needGearbox=Gården må ha en girkasse for å ta imot strøm og arbeide.
+
+# en: The Farm must have plain farm blocks for the third level.
+for.multiblock.farm.error.needPlainBand=Gården må ha vanlige gårdsblokker i tredje lag.
+
+# en: The Farm must have plain farm blocks for the interior.
+for.multiblock.farm.error.needPlainInterior=Gården må ha vanlige gårdsblokker innvendig.
+
+# en: Farm
+for.multiblock.farm.type=Gård
+
+# en: Occurs within biomes like: %s
+for.mutation.condition.biome.multiple=Finnes i biomer som: %s
+
+# en: Occurs within a %s biome.
+for.mutation.condition.biome.single=Finnes i biomet %s.
+
+# en: Occurs between %START and %END.
+for.mutation.condition.date=Finnes mellom %START og %END.
+
+# en: During the day.
+for.mutation.condition.daytime.day=Om dagen.
+
+# en: During the night.
+for.mutation.condition.daytime.night=Om natten.
+
+# en: Requires humidity between %LOW and %HIGH.
+for.mutation.condition.humidity.range=Krever luftfuktighet mellom %LOW og %HIGH.
+
+# en: Requires %s humidity.
+for.mutation.condition.humidity.single=Krever luftfuktighet: %s.
+
+# en: Requires %s as a foundation.
+for.mutation.condition.resource=Krever %s som underlag.
+
+# en: Requires temperature between %LOW and %HIGH.
+for.mutation.condition.temperature.range=Krever temperatur mellom %LOW og %HIGH.
+
+# en: Requires %s temperature.
+for.mutation.condition.temperature.single=Krever temperatur: %s.
+
+# en: No
+for.no=Nei
+
+# en: %TYPE Wood Planks
+for.planks.grammar=%TYPEplanker
+
+# en: HIGH
+for.researchNote.chance.high=HØY
+
+# en: HIGHER
+for.researchNote.chance.higher=HØYERE
+
+# en: HIGHEST
+for.researchNote.chance.highest=HØYEST
+
+# en: LOW
+for.researchNote.chance.low=LAV
+
+# en: LOWEST
+for.researchNote.chance.lowest=LAVEST
+
+# en: NORMAL
+for.researchNote.chance.normal=NORMAL
+
+# en: §aSpecies researched!
+for.researchNote.discovered.0=§aArten er utforsket!
+
+# en: §aMutation discovered!
+for.researchNote.discovery.0=§aMutasjon oppdaget!
+
+# en: §e'%SPEC1'§7 and §e'%SPEC2'§7.
+for.researchNote.discovery.1=§e'%SPEC1'§7 og §e'%SPEC2'§7.
+
+# en: Chance for success is §9%s§7.
+for.researchNote.discovery.2=Sjansen for å lykkes er §9%s§7.
+
+# en: New species is §d'%s'§7.
+for.researchNote.discovery.3=Den nye arten er §d'%s'§7.
+
+# en: It is impossible to decipher the washed out scribbles.
+for.researchNote.error.0=Det er umulig å tyde den utvaskede skriblingen.
+
+# en: The note has become unreadable and is worthless.
+for.researchNote.error.1=Notatet er blitt uleselig og verdiløst.
+
+# en: %TYPE Wood Slab
+for.slab.double.grammar=%TYPEhelle
+
+# en: %TYPE Wood Slab
+for.slab.grammar=%TYPEhelle
+
+# en: %TYPE Stairs
+for.stairs.grammar=%TYPEtrapp
+
+# en: (Locked Mode)
+for.storage.backpack.mode.locked=(låst modus)
+
+# en: (Receiving Mode)
+for.storage.backpack.mode.receiving=(mottaksmodus)
+
+# en: (Resupply Mode)
+for.storage.backpack.mode.resupply=(etterfyllingsmodus)
+
+# en: %SPECIES %TYPE
+for.trees.grammar.blossom=%TYPE (%SPECIES)
+
+# en: Blossom
+for.trees.grammar.blossom.type=Blomst
+
+# en: %SPECIES %TYPE
+for.trees.grammar.germling=%TYPE (%SPECIES)
+
+# en: Germling
+for.trees.grammar.germling.type=Spire
+
+# en: %SPECIES %TYPE
+for.trees.grammar.leaves=%TYPE (%SPECIES)
+
+# en: Leaves
+for.trees.grammar.leaves.type=Løv
+
+# en: %SPECIES %TYPE
+for.trees.grammar.pile=%TYPE (%SPECIES)
+
+# en: Wood Pile
+for.trees.grammar.pile.type=Vedstabel
+
+# en: %SPECIES %TYPE
+for.trees.grammar.pollen=%TYPE (%SPECIES)
+
+# en: Pollen
+for.trees.grammar.pollen.type=Pollen
+
+# en: %SPECIES %TYPE
+for.trees.grammar.sapling=%TYPE (%SPECIES)
+
+# en: Sapling
+for.trees.grammar.sapling.type=Spire
+
+# en: %PRIMARY-%SECONDARY Hybrid
+for.trees.hybrid=Hybrid av %PRIMARY og %SECONDARY
+
+# en: Acacia
+for.trees.species.acacia=Akasie
+
+# en: Apple Oak
+for.trees.species.appleOak=Epleeik
+
+# en: Balsa
+for.trees.species.balsa=Balsa
+
+# en: Blue Mahoe
+for.trees.species.blueMahoe=Blå mahoe
+
+# en: Bull Pine
+for.trees.species.bullPine=Vestamerikansk gulfuru
+
+# en: Coast Sequoia
+for.trees.species.coastSequoia=Kystsequoia
+
+# en: Cocobolo
+for.trees.species.cocobolo=Cocobolo
+
+# en: Common Walnut
+for.trees.species.commonWalnut=Vanlig valnøtt
+
+# en: Dark Oak
+for.trees.species.darkOak=Mørk eik
+
+# en: Date Palm
+for.trees.species.datePalm=Daddelpalme
+
+# en: Desert Acacia
+for.trees.species.desertAcacia=Ørkenakasie
+
+# en: Giant Sequoia
+for.trees.species.giantSequoia=Kjempesequoia
+
+# en: Grandidier's Baobab
+for.trees.species.grandidierBaobab=Grandidiers baobab
+
+# en: Hill Cherry
+for.trees.species.hillCherry=Fuglekirsebær
+
+# en: Ipe
+for.trees.species.ipe=Ipe
+
+# en: Jungle
+for.trees.species.jungle=Jungel
+
+# en: Kapok
+for.trees.species.kapok=Kapok
+
+# en: Lemon
+for.trees.species.lemon=Sitron
+
+# en: Mundane Larch
+for.trees.species.mundaneLarch=Vanlig lerk
+
+# en: Myrtle Ebony
+for.trees.species.myrtleEbony=Myrteibenholt
+
+# en: Padauk
+for.trees.species.padauk=Padauk
+
+# en: Papaya
+for.trees.species.papaya=Papaya
+
+# en: Plum
+for.trees.species.plum=Plomme
+
+# en: Red Spruce
+for.trees.species.redSpruce=Rødgran
+
+# en: Silver Birch
+for.trees.species.silverBirch=Hengebjørk
+
+# en: Silver Lime
+for.trees.species.silverLime=Sølvlind
+
+# en: Sipiri
+for.trees.species.sipiri=Sipiri
+
+# en: Sugar Maple
+for.trees.species.sugarMaple=Sukkerlønn
+
+# en: Sweet Chestnut
+for.trees.species.sweetChestnut=Edelkastanje
+
+# en: Teak
+for.trees.species.teak=Teak
+
+# en: Wenge
+for.trees.species.wenge=Wenge
+
+# en: White Poplar
+for.trees.species.whitePoplar=Sølvpoppel
+
+# en: White Willow
+for.trees.species.whiteWillow=Hvitpil
+
+# en: Yellow Meranti
+for.trees.species.yellowMeranti=Gul meranti
+
+# en: Zebrawood
+for.trees.species.zebrawood=Sebratre
+
+# en: Desert Acacia
+for.trees.woodType.acacia=Ørkenakasie
+
+# en: Balsa
+for.trees.woodType.balsa=Balsa
+
+# en: Baobab
+for.trees.woodType.baobab=Baobab
+
+# en: Cherry
+for.trees.woodType.cherry=Kirsebær
+
+# en: Chestnut
+for.trees.woodType.chestnut=Kastanje
+
+# en: Citrus
+for.trees.woodType.citrus=Sitrus
+
+# en: Cocobolo
+for.trees.woodType.cocobolo=Cocobolo
+
+# en: Ebony
+for.trees.woodType.ebony=Ibenholt
+
+# en: Giant Sequoia
+for.trees.woodType.giganteum=Kjempesequoia
+
+# en: Greenheart
+for.trees.woodType.greenheart=Greenheart
+
+# en: Ipe
+for.trees.woodType.ipe=Ipe
+
+# en: Kapok
+for.trees.woodType.kapok=Kapok
+
+# en: Larch
+for.trees.woodType.larch=Lerke
+
+# en: Lime
+for.trees.woodType.lime=Linde
+
+# en: Mahoe
+for.trees.woodType.mahoe=Mahoe
+
+# en: Mahogany
+for.trees.woodType.mahogany=Mahogni
+
+# en: Maple
+for.trees.woodType.maple=Lønne
+
+# en: Padauk
+for.trees.woodType.padauk=Padauk
+
+# en: Palm
+for.trees.woodType.palm=Palme
+
+# en: Papaya
+for.trees.woodType.papaya=Papaya
+
+# en: Pine
+for.trees.woodType.pine=Furu
+
+# en: Plum
+for.trees.woodType.plum=Plomme
+
+# en: Poplar
+for.trees.woodType.poplar=Poppel
+
+# en: Sequoia
+for.trees.woodType.sequoia=Sequoia
+
+# en: Teak
+for.trees.woodType.teak=Teak
+
+# en: Walnut
+for.trees.woodType.walnut=Valnøtte
+
+# en: Wenge
+for.trees.woodType.wenge=Wenge
+
+# en: Willow
+for.trees.woodType.willow=Pile
+
+# en: Zebrawood
+for.trees.woodType.zebrawood=Sebratre
+
+# en: Has Mail
+for.trigger.hasMail=Har post
+
+# en: Has Work
+for.trigger.hasWork=Har arbeid
+
+# en: Fertilizer
+for.trigger.lowFertilizer=Gjødsel
+
+# en: Fuel
+for.trigger.lowFuel=Drivstoff
+
+# en: Germlings
+for.trigger.lowGermlings=Spirer
+
+# en: Input
+for.trigger.lowInput=Inn
+
+# en: Water Tank
+for.trigger.lowLiquid=Vanntank
+
+# en: Paper
+for.trigger.lowPaper=Papir
+
+# en: Resources
+for.trigger.lowResources=Ressurser
+
+# en: Soil
+for.trigger.lowSoil=Jordsmonn
+
+# en: Stamps
+for.trigger.lowStamps=Frimerker
+
+# en: Buffer
+for.trigger.mailBuffer=Buffer
+
+# en: Missing Drone
+for.trigger.missingDrone=Mangler drone
+
+# en: Missing Queen or Princess
+for.trigger.missingQueen=Mangler dronning eller prinsesse
+
+# en: No Frames
+for.trigger.noFrames=Ingen rammer
+
+# en: Yes
+for.yes=Ja
+
+# en: Average
+forestry.allele.average=Gjennomsnittlig
+
+# en: Aggress.
+forestry.allele.effect.aggressive=Aggressiv
+
+# en: Beatific
+forestry.allele.effect.beatific=Lyksalig
+
+# en: Creeper
+forestry.allele.effect.creeper=Creeper
+
+# en: Drunkard
+forestry.allele.effect.drunkard=Fyllebøtte
+
+# en: Explorer
+forestry.allele.effect.exploration=Utforsker
+
+# en: Fertile
+forestry.allele.effect.fertile=Fruktbar
+
+# en: Freezing
+forestry.allele.effect.glacial=Frysende
+
+# en: Heroic
+forestry.allele.effect.heroic=Heltemodig
+
+# en: Flammable
+forestry.allele.effect.ignition=Brennbar
+
+# en: Poison
+forestry.allele.effect.miasmic=Gift
+
+# en: Ends
+forestry.allele.effect.misanthrope=Ender
+
+# en: Mycophilic
+forestry.allele.effect.mycophilic=Soppelskende
+
+# en: None
+forestry.allele.effect.none=Ingen
+
+# en: Radioact.
+forestry.allele.effect.radioactive=Radioakt.
+
+# en: Reanimation
+forestry.allele.effect.reanimation=Gjenoppliving
+
+# en: Repulsion
+forestry.allele.effect.repulsion=Frastøtning
+
+# en: Resurrection
+forestry.allele.effect.resurrection=Gjenoppstandelse
+
+# en: Snow
+forestry.allele.effect.snowing=Snø
+
+# en: Fast
+forestry.allele.fast=Rask
+
+# en: Faster
+forestry.allele.faster=Raskere
+
+# en: Fastest
+forestry.allele.fastest=Raskest
+
+# en: Gigantic
+forestry.allele.gigantic=Gigantisk
+
+# en: High
+forestry.allele.high=Høy
+
+# en: Higher
+forestry.allele.higher=Høyere
+
+# en: Highest
+forestry.allele.highest=Høyest
+
+# en: Large
+forestry.allele.large=Stor
+
+# en: Larger
+forestry.allele.larger=Større
+
+# en: Largest
+forestry.allele.largest=Størst
+
+# en: Elongated
+forestry.allele.lifespan.elongated=Forlenget
+
+# en: Long
+forestry.allele.lifespan.long=Lang
+
+# en: Longer
+forestry.allele.lifespan.longer=Lengre
+
+# en: Longest
+forestry.allele.lifespan.longest=Lengst
+
+# en: Normal
+forestry.allele.lifespan.normal=Normal
+
+# en: Short
+forestry.allele.lifespan.short=Kort
+
+# en: Shortened
+forestry.allele.lifespan.shortened=Forkortet
+
+# en: Shorter
+forestry.allele.lifespan.shorter=Kortere
+
+# en: Shortest
+forestry.allele.lifespan.shortest=Kortest
+
+# en: Low
+forestry.allele.low=Lav
+
+# en: Lower
+forestry.allele.lower=Lavere
+
+# en: Lowest
+forestry.allele.lowest=Lavest
+
+# en: Maximum
+forestry.allele.maximum=Maks.
+
+# en: Normal
+forestry.allele.normal=Normal
+
+# en: Slow
+forestry.allele.slow=Langsom
+
+# en: Slower
+forestry.allele.slower=Langsommere
+
+# en: Slowest
+forestry.allele.slowest=Langsomst
+
+# en: Small
+forestry.allele.small=Liten
+
+# en: Smaller
+forestry.allele.smaller=Mindre
+
+# en: Smallest
+forestry.allele.smallest=Minst
+
+# en: Both 1
+forestry.allele.tolerance.both1=Begge 1
+
+# en: Both 2
+forestry.allele.tolerance.both2=Begge 2
+
+# en: Both 3
+forestry.allele.tolerance.both3=Begge 3
+
+# en: Both 4
+forestry.allele.tolerance.both4=Begge 4
+
+# en: Both 5
+forestry.allele.tolerance.both5=Begge 5
+
+# en: Down 1
+forestry.allele.tolerance.down1=Ned 1
+
+# en: Down 2
+forestry.allele.tolerance.down2=Ned 2
+
+# en: Down 3
+forestry.allele.tolerance.down3=Ned 3
+
+# en: Down 4
+forestry.allele.tolerance.down4=Ned 4
+
+# en: Down 5
+forestry.allele.tolerance.down5=Ned 5
+
+# en: None
+forestry.allele.tolerance.none=Ingen
+
+# en: Up 1
+forestry.allele.tolerance.up1=Opp 1
+
+# en: Up 2
+forestry.allele.tolerance.up2=Opp 2
+
+# en: Up 3
+forestry.allele.tolerance.up3=Opp 3
+
+# en: Up 4
+forestry.allele.tolerance.up4=Opp 4
+
+# en: Up 5
+forestry.allele.tolerance.up5=Opp 5
+
+# en: Apiarist's Pipe
+item.PipeItemsPropolis.name=Birøkterens rør
+
+# en: Adventuring Backpack
+item.for.adventurer_bag.name=Eventyrerens ryggsekk
+
+# en: Woven Adventuring Backpack
+item.for.adventurer_bag_t2.name=Eventyrerens vevde ryggsekk
+
+# en: Ambrosia
+item.for.ambrosia.name=Ambrosia
+
+# en: Apatite
+item.for.apatite.name=Apatitt
+
+# en: Apiarist's Backpack
+item.for.apiarist_bag.name=Birøkterens ryggsekk
+
+# en: Apiarist's Shoes
+item.for.apiarist_boots.name=Birøktersko
+
+# en: Apiarist's Shirt
+item.for.apiarist_chest.name=Birøkterskjorte
+
+# en: Apiarist's Hat
+item.for.apiarist_helmet.name=Birøkterhatt
+
+# en: Apiarist's Pants
+item.for.apiarist_legs.name=Birøkterbukser
+
+# en: Ash
+item.for.ash.name=Aske
+
+# en: Genetic Decay: %.2fx
+item.for.bee.modifier.genetic.decay=Genetisk svekkelse: %.2fx
+
+# en: Production: %.2fx
+item.for.bee.modifier.production=Produksjon: %.2fx
+
+# en: Cocoa Comb
+item.for.bee_combs.cocoa.name=Kakaobikake
+
+# en: Darkened Comb
+item.for.bee_combs.darkened.name=Formørket bikake
+
+# en: Dripping Comb
+item.for.bee_combs.dripping.name=Dryppende bikake
+
+# en: Frozen Comb
+item.for.bee_combs.frozen.name=Frossen bikake
+
+# en: Honey Comb
+item.for.bee_combs.honey.name=Honningbikake
+
+# en: Irradiated Comb
+item.for.bee_combs.irradiated.name=Bestrålt bikake
+
+# en: Mellow Comb
+item.for.bee_combs.mellow.name=Myk bikake
+
+# en: Mossy Comb
+item.for.bee_combs.mossy.name=Mosegrodd bikake
+
+# en: Mysterious Comb
+item.for.bee_combs.mysterious.name=Mystisk bikake
+
+# en: Omega Comb
+item.for.bee_combs.omega.name=Omegabikake
+
+# en: Parched Comb
+item.for.bee_combs.parched.name=Uttørket bikake
+
+# en: Powdery Comb
+item.for.bee_combs.powdery.name=Pudderaktig bikake
+
+# en: Reddened Comb
+item.for.bee_combs.reddened.name=Rødlig bikake
+
+# en: Silky Comb
+item.for.bee_combs.silky.name=Silkeaktig bikake
+
+# en: Simmering Comb
+item.for.bee_combs.simmering.name=Ulmende bikake
+
+# en: Stringy Comb
+item.for.bee_combs.stringy.name=Trådete bikake
+
+# en: Wheaten Comb
+item.for.bee_combs.wheaten.name=Hvetebikake
+
+# en: Drone
+item.for.bee_drone_ge.name=Drone
+
+# en: Princess
+item.for.bee_princess_ge.name=Prinsesse
+
+# en: Queen
+item.for.bee_queen_ge.name=Dronning
+
+# en: Beeswax
+item.for.beeswax.name=Bivoks
+
+# en: Habitat Locator
+item.for.biome_finder.name=Habitatsøker
+
+# en: Bituminous Peat
+item.for.bituminous_peat.name=Bituminøs torv
+
+# en: Forester's Manual
+item.for.book_forester.name=Skogbrukerens håndbok
+
+# en: Broken Pickaxe
+item.for.broken_bronze_pickaxe.name=Ødelagt hakke
+
+# en: Broken Shovel
+item.for.broken_bronze_shovel.name=Ødelagt spade
+
+# en: Survivalist's Pickaxe
+item.for.bronze_pickaxe.name=Overleverens hakke
+
+# en: Survivalist's Shovel
+item.for.bronze_shovel.name=Overleverens spade
+
+# en: Building Backpack
+item.for.builder_bag.name=Byggerens ryggsekk
+
+# en: Woven Building Backpack
+item.for.builder_bag_t2.name=Byggerens vevde ryggsekk
+
+# en: Butterfly
+item.for.butterfly.name=Sommerfugl
+
+# en: Camouflage Spray Can
+item.for.camouflage_spray_can.name=Kamuflasjespray
+
+# en: Can
+item.for.can.empty.name=Boks
+
+# en: %s Can
+item.for.can.grammar=Boks med %s
+
+# en: Wax Capsule
+item.for.capsule.empty.name=Vokskapsel
+
+# en: %s Capsule
+item.for.capsule.grammar=Kapsel med %s
+
+# en: Can't hold hot liquids.
+item.for.capsule.tooltip=Tåler ikke varme væsker.
+
+# en: Minecart with Apiary
+item.for.cart.apiary.name=Gruvevogn med bigård
+
+# en: Minecart with Bee House
+item.for.cart.beehouse.name=Gruvevogn med bihus
+
+# en: Carton
+item.for.carton.name=Kartong
+
+# en: Catalogue
+item.for.catalogue.name=Katalog
+
+# en: Lists all available Trade Station trades.
+item.for.catalogue.tooltip=Viser alle tilgjengelige bytter i handelsstasjoner.
+
+# en: Basic Circuit Board
+item.for.circuitboard.basic.name=Enkelt kretskort
+
+# en: Enhanced Circuit Board
+item.for.circuitboard.enhanced.name=Forbedret kretskort
+
+# en: Intricate Circuit Board
+item.for.circuitboard.intricate.name=Innfløkt kretskort
+
+# en: Refined Circuit Board
+item.for.circuitboard.refined.name=Raffinert kretskort
+
+# en: Fits %s Electron Tubes.
+item.for.circuitboard.tooltip.plural=Plass til %s elektronrør.
+
+# en: Fits %s Electron Tube.
+item.for.circuitboard.tooltip.singular=Plass til %s elektronrør.
+
+# en: Camouflaged Paneling
+item.for.crafting_material.camouflaged_paneling.name=Kamuflert panel
+
+# en: Dissipation Charge
+item.for.crafting_material.dissipation_charge.name=Spredningsladning
+
+# en: Use on a Rainmaker to stop the rain.
+item.for.crafting_material.dissipation_charge.tooltip=Bruk den på en regnmaker for å stoppe regnet.
+
+# en: Ice Shard
+item.for.crafting_material.ice_shard.name=Isskår
+
+# en: Pulsating Dust
+item.for.crafting_material.pulsating_dust.name=Pulserende støv
+
+# en: Pulsating Mesh
+item.for.crafting_material.pulsating_mesh.name=Pulserende nett
+
+# en: Scented Paneling
+item.for.crafting_material.scented_paneling.name=Duftende panel
+
+# en: Silk Wisp
+item.for.crafting_material.silk_wisp.name=Silketrevl
+
+# en: Woven Silk
+item.for.crafting_material.woven_silk.name=Vevd silke
+
+# en: Crate
+item.for.crate.name=Kasse
+
+# en: Decaying Wheat
+item.for.decaying_wheat.name=Råtnende hvete
+
+# en: Digging Backpack
+item.for.digger_bag.name=Graverens ryggsekk
+
+# en: Woven Digging Backpack
+item.for.digger_bag_t2.name=Graverens vevde ryggsekk
+
+# en: Durability: %,d
+item.for.durability=Holdbarhet: %,d
+
+# en: Compost
+item.for.fertilizer_bio.name=Kompost
+
+# en: Fertilizer
+item.for.fertilizer_compound.name=Gjødsel
+
+# en: Flexible Casing
+item.for.flexible_casing.name=Fleksibelt kabinett
+
+# en: Foresting Backpack
+item.for.forester_bag.name=Skogbrukerens ryggsekk
+
+# en: Woven Foresting Backpack
+item.for.forester_bag_t2.name=Skogbrukerens vevde ryggsekk
+
+# en: Impregnated Frame
+item.for.frame_impregnated.name=Impregnert ramme
+
+# en: Proven Frame
+item.for.frame_proven.name=Velprøvd ramme
+
+# en: Untreated Frame
+item.for.frame_untreated.name=Ubehandlet ramme
+
+# en: Cherry
+item.for.fruits.cherry.name=Kirsebær
+
+# en: Chestnut
+item.for.fruits.chestnut.name=Kastanje
+
+# en: Date
+item.for.fruits.dates.name=Daddel
+
+# en: Lemon
+item.for.fruits.lemon.name=Sitron
+
+# en: Papaya
+item.for.fruits.papaya.name=Papaya
+
+# en: Plum
+item.for.fruits.plum.name=Plomme
+
+# en: Walnut
+item.for.fruits.walnut.name=Valnøtt
+
+# en: Bronze Gear
+item.for.gear_bronze.name=Bronsetannhjul
+
+# en: Copper Gear
+item.for.gear_copper.name=Kobbertannhjul
+
+# en: Tin Gear
+item.for.gear_tin.name=Tinntannhjul
+
+# en: Grafter
+item.for.grafter.name=Podekniv
+
+# en: Proven Grafter
+item.for.grafter_proven.name=Velprøvd podekniv
+
+# en: Habitat Locator
+item.for.habitat_locator.name=Habitatsøker
+
+# en: Habitat Screen
+item.for.habitat_screen.name=Habitatskjerm
+
+# en: Hardened Casing
+item.for.hardened_machine.name=Herdet kabinett
+
+# en: Charged Drop
+item.for.honey_drop.charged.name=Ladet dråpe
+
+# en: Honey Drop
+item.for.honey_drop.honey.name=Honningdråpe
+
+# en: Omega Drop
+item.for.honey_drop.omega.name=Omegadråpe
+
+# en: Honey Pot
+item.for.honey_pot.name=Honningkrukke
+
+# en: Honeydew
+item.for.honeydew.name=Honningdugg
+
+# en: Honeyed Slice
+item.for.honeyed_slice.name=Honningskive
+
+# en: Hunting Backpack
+item.for.hunter_bag.name=Jegerens ryggsekk
+
+# en: Woven Hunting Backpack
+item.for.hunter_bag_t2.name=Jegerens vevde ryggsekk
+
+# en: Impregnated Casing
+item.for.impregnated_casing.name=Impregnert kabinett
+
+# en: Imprinter
+item.for.imprinter.name=Preger
+
+# en: Infuser
+item.for.infuser.name=Infusjonsapparat
+
+# en: Bronze Ingot
+item.for.ingot_bronze.name=Bronsebarre
+
+# en: Copper Ingot
+item.for.ingot_copper.name=Kobberbarre
+
+# en: Tin Ingot
+item.for.ingot_tin.name=Tinnbarre
+
+# en: Iodine Capsule
+item.for.iodine_capsule.name=Jodkapsel
+
+# en: Use on a Rainmaker to make it rain.
+item.for.iodine_capsule.tooltip=Bruk den på en regnmaker for å få det til å regne.
+
+# en: Pickaxe Kit
+item.for.kit_pickaxe.name=Hakkesett
+
+# en: Shovel Kit
+item.for.kit_shovel.name=Spadesett
+
+# en: Lepidopterist's Backpack
+item.for.lepidopterist_bag.name=Sommerfuglsamlerens ryggsekk
+
+# en: Letter
+item.for.letters.name=Brev
+
+# en: Mining Backpack
+item.for.miner_bag.name=Gruveryggsekk
+
+# en: Woven Mining Backpack
+item.for.miner_bag_t2.name=Vevd gruveryggsekk
+
+# en: Moth
+item.for.moth.name=Møll
+
+# en: Mouldy Wheat
+item.for.mouldy_wheat.name=Muggen hvete
+
+# en: Mulch
+item.for.mulch.name=Barkflis
+
+# en: Spectacles
+item.for.naturalist_helmet.name=Briller
+
+# en: Wear to see pollinated leaves and errors on multiblocks.
+item.for.naturalist_helmet.tooltip=Ta dem på for å se bestøvet løv og feil i strukturer.
+
+# en: Impregnated Stick
+item.for.oak_stick.name=Impregnert pinne
+
+# en: Peat
+item.for.peat.name=Torv
+
+# en: Phosphor
+item.for.phosphor.name=Fosfor
+
+# en: Pipette
+item.for.pipette.name=Pipette
+
+# en: Crystalline Pollen Cluster
+item.for.pollen.crystalline.name=Krystallisert pollenklynge
+
+# en: Pollen Cluster
+item.for.pollen.normal.name=Pollenklynge
+
+# en: %s Charges
+item.for.portable_alyzer.charges=%s ladninger
+
+# en: Portable Analyzer
+item.for.portable_alyzer.name=Bærbar analysator
+
+# en: Handheld Genetic Analyzer for bees, saplings, and butterflies.
+item.for.portable_alyzer.tooltip=Håndholdt genetisk analysator for bier, spirer og sommerfugler.
+
+# en: Propolis
+item.for.propolis.normal.name=Propolis
+
+# en: Pulsating Propolis
+item.for.propolis.pulsating.name=Pulserende propolis
+
+# en: Silky Propolis
+item.for.propolis.silky.name=Silkeaktig propolis
+
+# en: Sticky Propolis
+item.for.propolis.sticky.name=Klebrig propolis
+
+# en: Refractory Capsule
+item.for.refractory.empty.name=Ildfast kapsel
+
+# en: %s Capsule
+item.for.refractory.grammar=Kapsel med %s
+
+# en: Refractory Wax
+item.for.refractory_wax.name=Ildfast voks
+
+# en: Wax with a high melting point.
+item.for.refractory_wax.tooltip=Voks med høyt smeltepunkt.
+
+# en: %s's Notes
+item.for.research_note.name=Notatene til %s
+
+# en: Use this note in your hand to gain its knowledge.
+item.for.research_note.tooltip=Bruk dette notatet i hånden for å lære det du kan av det.
+
+# en: Royal Jelly
+item.for.royal_jelly.name=Dronninggelé
+
+# en: Scoop
+item.for.scoop.name=Øse
+
+# en: Break hives to collect bees.
+item.for.scoop.tooltip=Bryt kuber for å samle bier.
+
+# en: Bee Smoker
+item.for.smoker.name=Birøyker
+
+# en: Calms wild bees
+item.for.smoker.tooltip=Beroliger ville bier
+
+# en: Soldering Iron
+item.for.soldering_iron.name=Loddebolt
+
+# en: Solders Electron Tubes to Circuit Boards.
+item.for.soldering_iron.tooltip=Lodder elektronrør på kretskort.
+
+# en: Stamp (100n)
+item.for.stamps.100n.name=Frimerke (100n)
+
+# en: Stamp (10n)
+item.for.stamps.10n.name=Frimerke (10n)
+
+# en: Stamp (1n)
+item.for.stamps.1n.name=Frimerke (1n)
+
+# en: Stamp (20n)
+item.for.stamps.20n.name=Frimerke (20n)
+
+# en: Stamp (2n)
+item.for.stamps.2n.name=Frimerke (2n)
+
+# en: Stamp (50n)
+item.for.stamps.50n.name=Frimerke (50n)
+
+# en: Stamp (5n)
+item.for.stamps.5n.name=Frimerke (5n)
+
+# en: Stamp
+item.for.stamps.name=Frimerke
+
+# en: Sturdy Casing
+item.for.sturdy_machine.name=Solid kabinett
+
+# en: Apatine Electron Tube
+item.for.thermionic_tubes.apatite.name=Elektronrør av apatitt
+
+# en: Blazing Electron Tube
+item.for.thermionic_tubes.blaze.name=Elektronrør av flammepulver
+
+# en: Bronze Electron Tube
+item.for.thermionic_tubes.bronze.name=Elektronrør av bronse
+
+# en: Copper Electron Tube
+item.for.thermionic_tubes.copper.name=Elektronrør av kobber
+
+# en: Diamantine Electron Tube
+item.for.thermionic_tubes.diamond.name=Elektronrør av diamant
+
+# en: Emerald Electron Tube
+item.for.thermionic_tubes.emerald.name=Elektronrør av smaragd
+
+# en: Ender Electron Tube
+item.for.thermionic_tubes.ender.name=Elektronrør av ender
+
+# en: Golden Electron Tube
+item.for.thermionic_tubes.gold.name=Elektronrør av gull
+
+# en: Iron Electron Tube
+item.for.thermionic_tubes.iron.name=Elektronrør av jern
+
+# en: Lapis Electron Tube
+item.for.thermionic_tubes.lapis.name=Elektronrør av lasurstein
+
+# en: Obsidian Electron Tube
+item.for.thermionic_tubes.obsidian.name=Elektronrør av obsidian
+
+# en: Orchid Electron Tube
+item.for.thermionic_tubes.orchid.name=Elektronrør av orkidé
+
+# en: Rubberised Electron Tube
+item.for.thermionic_tubes.rubber.name=Elektronrør av gummi
+
+# en: Tin Electron Tube
+item.for.thermionic_tubes.tin.name=Elektronrør av tinn
+
+# en: Used to program circuit boards.
+item.for.thermionic_tubes.tooltip=Brukes til å programmere kretskort.
+
+# en: Uses: %,d
+item.for.uses=Bruk: %,d
+
+# en: Wax Cast
+item.for.wax_cast.name=Voksform
+
+# en: Wood Pulp
+item.for.wood_pulp.name=Tremasse
+
+# en: Wrench
+item.for.wrench.name=Skiftenøkkel
+
+# en: Shift-Use to rotate blocks.
+item.for.wrench.tooltip=Bruk med Shift for å dreie blokker.
+
+# en: Forestry Agriculture
+itemGroup.agriculture=Forestry: jordbruk
+
+# en: Forestry Apiculture
+itemGroup.apiculture=Forestry: birøkt
+
+# en: Forestry Arboriculture
+itemGroup.arboriculture=Forestry: trekultur
+
+# en: Forestry
+itemGroup.forestry=Forestry
+
+# en: Forestry Lepidopterology
+itemGroup.lepidopterology=Forestry: lepidopterologi
+
+# en: Alveary Fan
+tile.for.alveary.fan.name=Storbikubevifte
+
+# en: Alveary Heater
+tile.for.alveary.heater.name=Storbikubevarmer
+
+# en: Alveary Hygroregulator
+tile.for.alveary.hygro.name=Storbikube-hygroregulator
+
+# en: Alveary
+tile.for.alveary.plain.name=Storbikube
+
+# en: Alveary Sieve
+tile.for.alveary.sieve.name=Storbikubesil
+
+# en: Alveary Stabiliser
+tile.for.alveary.stabiliser.name=Storbikubestabilisator
+
+# en: Alveary Swarmer
+tile.for.alveary.swarmer.name=Storbikubesvermer
+
+# en: Multi-Block: 3x3x3 with 3x1x3 wood slabs on the top
+tile.for.alveary.tooltip=Flerblokkstruktur: 3x3x3 med 3x1x3 treheller øverst
+
+# en: Analyzer
+tile.for.analyzer.name=Analysator
+
+# en: Apiary
+tile.for.apiary.name=Bigård
+
+# en: Arboretum
+tile.for.arboretum.name=Arboret
+
+# en: Tree Farm
+tile.for.arboretum.tooltip=Tregård
+
+# en: Ash Block
+tile.for.ash_block.name=Askeblokk
+
+# en: Ash Block
+tile.for.ash_block_0.name=Askeblokk
+
+# en: Ash Block
+tile.for.ash_block_1.name=Askeblokk
+
+# en: Ash Block
+tile.for.ash_block_2.name=Askeblokk
+
+# en: Ash Block
+tile.for.ash_block_3.name=Askeblokk
+
+# en: Ash Bricks
+tile.for.ash_brick.name=Askemur
+
+# en: Ash Brick Stairs
+tile.for.ash_stairs.name=Askemurtrapp
+
+# en: Apiarist's Chest
+tile.for.bee_chest.name=Birøkterens kiste
+
+# en: Cocoa Comb Block
+tile.for.bee_combs.cocoa.name=Kakaobikakeblokk
+
+# en: Darkened Comb Block
+tile.for.bee_combs.darkened.name=Formørket bikakeblokk
+
+# en: Dripping Comb Block
+tile.for.bee_combs.dripping.name=Dryppende bikakeblokk
+
+# en: Frozen Comb Block
+tile.for.bee_combs.frozen.name=Frossen bikakeblokk
+
+# en: Honey Comb Block
+tile.for.bee_combs.honey.name=Honningbikakeblokk
+
+# en: Irradiated Comb Block
+tile.for.bee_combs.irradiated.name=Bestrålt bikakeblokk
+
+# en: Mellow Comb Block
+tile.for.bee_combs.mellow.name=Myk bikakeblokk
+
+# en: Mossy Comb Block
+tile.for.bee_combs.mossy.name=Mosegrodd bikakeblokk
+
+# en: Mysterious Comb Block
+tile.for.bee_combs.mysterious.name=Mystisk bikakeblokk
+
+# en: Omega Comb Block
+tile.for.bee_combs.omega.name=Omegabikakeblokk
+
+# en: Parched Comb Block
+tile.for.bee_combs.parched.name=Uttørket bikakeblokk
+
+# en: Powdery Comb Block
+tile.for.bee_combs.powdery.name=Pudderaktig bikakeblokk
+
+# en: Reddened Comb Block
+tile.for.bee_combs.reddened.name=Rødlig bikakeblokk
+
+# en: Silky Comb Block
+tile.for.bee_combs.silky.name=Silkeaktig bikakeblokk
+
+# en: Simmering Comb Block
+tile.for.bee_combs.simmering.name=Ulmende bikakeblokk
+
+# en: Stringy Comb Block
+tile.for.bee_combs.stringy.name=Trådete bikakeblokk
+
+# en: Wheaten Comb Block
+tile.for.bee_combs.wheaten.name=Hvetebikakeblokk
+
+# en: Bee House
+tile.for.bee_house.name=Bihus
+
+# en: Modest Hive
+tile.for.beehives.desert.name=Beskjeden kube
+
+# en: Ender Hive
+tile.for.beehives.end.name=Enderkube
+
+# en: Forest Hive
+tile.for.beehives.forest.name=Skogskube
+
+# en: Tropical Hive
+tile.for.beehives.jungle.name=Tropisk kube
+
+# en: Meadows Hive
+tile.for.beehives.meadows.name=Engkube
+
+# en: Wintry Hive
+tile.for.beehives.snow.name=Vinterlig kube
+
+# en: Marshy Hive
+tile.for.beehives.swamp.name=Myrlendt kube
+
+# en: Swarm Hive
+tile.for.beehives.swarm.name=Svermkube
+
+# en: Bog Earth
+tile.for.bog_earth.bog_earth.name=Myrjord
+
+# en: Peat
+tile.for.bog_earth.peat.name=Torv
+
+# en: Bottler
+tile.for.bottler.name=Tapper
+
+# en: Lepidopterist's Chest
+tile.for.butterfly_chest.name=Sommerfuglsamlerens kiste
+
+# en: Lit Dyed Candle
+tile.for.candle.dyed.lit.name=Tent farget stearinlys
+
+# en: Unlit Dyed Candle
+tile.for.candle.dyed.stump.name=Utent farget stearinlys
+
+# en: Lit Candle
+tile.for.candle.lit.name=Tent stearinlys
+
+# en: Unlit Candle
+tile.for.candle.stump.name=Utent stearinlys
+
+# en: Carpenter
+tile.for.carpenter.name=Snekkermaskin
+
+# en: Centrifuge
+tile.for.centrifuge.name=Sentrifuge
+
+# en: Block of Charcoal
+tile.for.charcoal.name=Trekullblokk
+
+# en: Greenhouse Dehumidifier
+tile.for.climatiser.dehumidifier.name=Drivhusavfukter
+
+# en: Greenhouse Fan
+tile.for.climatiser.fan.name=Drivhusvifte
+
+# en: Greenhouse Heater
+tile.for.climatiser.heater.name=Drivhusvarmer
+
+# en: Greenhouse Humidifier
+tile.for.climatiser.humidifier.name=Drivhusfukter
+
+# en: Greenhouse Hygroregulator
+tile.for.climatiser.hygro.name=Drivhushygroregulator
+
+# en: Database
+tile.for.database.name=Database
+
+# en: Biogas Engine
+tile.for.engine_biogas.name=Biogassmotor
+
+# en: Generates RF from organic fluids and lava.
+tile.for.engine_biogas.tooltip=Lager RF av organiske væsker og lava.
+
+# en: Clockwork Engine
+tile.for.engine_clockwork.name=Urverksmotor
+
+# en: Generates small amounts of RF. Right-click to wind it up.
+tile.for.engine_clockwork.tooltip=Lager litt RF. Høyreklikk for å trekke den opp.
+
+# en: Electrical Engine
+tile.for.engine_electrical.name=Elektrisk motor
+
+# en: Converts EU to RF.
+tile.for.engine_electrical.tooltip=Gjør EU om til RF.
+
+# en: Bio Generator
+tile.for.engine_generator.name=Biogenerator
+
+# en: Generates EU from Biomass or Ethanol.
+tile.for.engine_generator.tooltip=Lager EU av biomasse eller etanol.
+
+# en: Peat-fired Engine
+tile.for.engine_peat.name=Torvfyrt motor
+
+# en: Generates RF from peat.
+tile.for.engine_peat.tooltip=Lager RF av torv.
+
+# en: Escritoire
+tile.for.escritoire.name=Skrivepult
+
+# en: Thermionic Fabricator
+tile.for.fabricator.name=Termionisk fabrikator
+
+# en: Farm
+tile.for.farm_crops.name=Gård
+
+# en: Crop Farm
+tile.for.farm_crops.tooltip=Plantegård
+
+# en: Ender Farm
+tile.for.farm_ender.name=Endergård
+
+# en: Chorus Flower and Ender Lily Farm
+tile.for.farm_ender.tooltip=Gård for refrengblomster og enderliljer
+
+# en: Gourd Farm
+tile.for.farm_gourd.name=Gresskargård
+
+# en: Melon and Pumpkin Farm
+tile.for.farm_gourd.tooltip=Gård for meloner og gresskar
+
+# en: Mushroom Farm
+tile.for.farm_mushroom.name=Soppgård
+
+# en: Infernal Farm
+tile.for.farm_nether.name=Infernalsk gård
+
+# en: Netherwart Farm
+tile.for.farm_nether.tooltip=Gård for nethervorter
+
+# en: Fermenter
+tile.for.fermenter.name=Fermentor
+
+# en: Farm Block
+tile.for.ffarm.0.name=Gårdsblokk
+
+# en: Farm Gearbox
+tile.for.ffarm.2.name=Gårdsgirkasse
+
+# en: Farm Hatch
+tile.for.ffarm.3.name=Gårdsluke
+
+# en: Farm Valve
+tile.for.ffarm.4.name=Gårdsventil
+
+# en: Farm Control
+tile.for.ffarm.5.name=Gårdsstyring
+
+# en: Material:
+tile.for.ffarm.material.tooltip=Materiale:
+
+# en: Multi-Block: 3x4x3 - 5x4x5
+tile.for.ffarm.tooltip=Flerblokkstruktur: 3x4x3 – 5x4x5
+
+# en: %s (Fireproof)
+tile.for.fireproof=%s (brannsikker)
+
+# en: Genetic Filter
+tile.for.genetic_filter.0.name=Genetisk filter
+
+# en: Genetic Filter
+tile.for.genetic_filter.name=Genetisk filter
+
+# en: Greenhouse Control
+tile.for.greenhouse.control.name=Drivhusstyring
+
+# en: This item has been deprecated
+tile.for.greenhouse.deprecated1=Denne gjenstanden er utgått
+
+# en: Place in crafting grid to get some resources back
+tile.for.greenhouse.deprecated2=Legg den i fremstillingsrutenettet for å få igjen noen ressurser
+
+# en: Greenhouse Energy Distributor
+tile.for.greenhouse.gearbox.name=Energifordeler for drivhus
+
+# en: Greenhouse Block
+tile.for.greenhouse.plain.name=Drivhusblokk
+
+# en: Greenhouse Screen
+tile.for.greenhouse.screen.name=Drivhusskjerm
+
+# en: Greenhouse Window
+tile.for.greenhouse.window.name=Drivhusvindu
+
+# en: Greenhouse Roof Window
+tile.for.greenhouse.window_up.name=Takvindu til drivhus
+
+# en: Habitat Former
+tile.for.habitat_former.name=Habitatformer
+
+# en: Humus
+tile.for.humus.name=Humus
+
+# en: Leaves
+tile.for.leaves.0.name=Løv
+
+# en: Loam
+tile.for.loam.name=Leirjord
+
+# en: Mailbox
+tile.for.mailbox.name=Postkasse
+
+# en: Moistener
+tile.for.moistener.name=Fukter
+
+# en: Mushroom
+tile.for.mushroom.0.name=Sopp
+
+# en: Mushroom
+tile.for.mushroom.1.name=Sopp
+
+# en: Peat Bog
+tile.for.peat_bog.name=Torvmyr
+
+# en: Peat Farm
+tile.for.peat_bog.tooltip=Torvgård
+
+# en: Rubber Farm
+tile.for.plantation.name=Gummigård
+
+# en: %s (Managed)
+tile.for.planter.managed=%s (automatisk)
+
+# en: %s (Manual)
+tile.for.planter.manual=%s (manuell)
+
+# en: Pod
+tile.for.pods.0.name=Belg
+
+# en: Rainmaker
+tile.for.rainmaker.name=Regnmaker
+
+# en: Rain Tank
+tile.for.raintank.name=Regntank
+
+# en: Block of Apatite
+tile.for.resource_storage.apatite.name=Apatittblokk
+
+# en: Block of Bronze
+tile.for.resource_storage.bronze.name=Bronseblokk
+
+# en: Block of Copper
+tile.for.resource_storage.copper.name=Kobberblokk
+
+# en: Block of Tin
+tile.for.resource_storage.tin.name=Tinnblokk
+
+# en: Apatite Ore
+tile.for.resources.apatite.name=Apatittmalm
+
+# en: Copper Ore
+tile.for.resources.copper.name=Kobbermalm
+
+# en: Tin Ore
+tile.for.resources.tin.name=Tinnmalm
+
+# en: Sapling
+tile.for.saplingGE.0.name=Spire
+
+# en: Squeezer
+tile.for.squeezer.name=Presse
+
+# en: Stamp Collector
+tile.for.stamp_collector.name=Frimerkesamler
+
+# en: Still
+tile.for.still.name=Destillasjonsapparat
+
+# en: Candle Stump
+tile.for.stump.name=Stearinlysstump
+
+# en: Trade Station
+tile.for.trade_station.name=Handelsstasjon
+
+# en: Arborist's Chest
+tile.for.tree_chest.name=Treekspertens kiste
+
+# en: Wood Pile
+tile.for.wood_pile.name=Vedstabel
+
+# en: Decorative Wood Pile
+tile.for.wood_pile_decorative.name=Dekorativ vedstabel
+
+# en: Worktable
+tile.for.worktable.name=Arbeidsbord
+
+# en: Ethanol
+tile.forestry.fluid.bio.ethanol.name=Etanol
+
+# en: Biomass
+tile.forestry.fluid.biomass.name=Biomasse
+
+# en: Honey
+tile.forestry.fluid.for.honey.name=Honning
+
+# en: Liquid Glass
+tile.forestry.fluid.glass.name=Flytende glass
+
+# en: Crushed Ice
+tile.forestry.fluid.ice.name=Knust is
+
+# en: Fruit Juice
+tile.forestry.fluid.juice.name=Fruktjuice
+
+# en: Milk
+tile.forestry.fluid.milk.name=Melk
+
+# en: Seed Oil
+tile.forestry.fluid.seed.oil.name=Frøolje
+
+# en: Short Mead
+tile.forestry.fluid.short.mead.name=Kort mjød
+
+# en: Simplifies beebreeding by drastically increasing mutation rate and removing the chance for genetic fatigue.
+for.beemode.easy.desc=Gjør birøkt enklere ved å øke mutasjonsraten kraftig og fjerne faren for genetisk utmattelse.
+
+# en: Halves mutation rate, increases lifespan of individual queens by 500%% and reduces fertility by 20%%.
+for.beemode.hardcore.desc=Halverer mutasjonsraten, øker levetiden til hver dronning med 500%% og senker fruktbarheten med 20%%.
+
+# en: Toggles virtual mode on a specified trade station. This mode does not consume items.
+for.chat.command.forestry.mail.virtualize.help=Slår virtuell modus av eller på for en handelsstasjon. I denne modusen brukes ingen gjenstander opp.
+
+# en: You feel more confident in your ability to breed %1$s with %2$s to make %3$s!
+for.chat.memorizednote2=Du føler deg tryggere på at du kan krysse %1$s med %2$s og få %3$s!
+
+# en: Add itemStacks for the %s's backpack here in the format 'modid:name:meta'. For wildcard metadata the format is 'modid:name'.
+for.config.backpacks.item.stacks.format=Legg til gjenstander for ryggsekken til %s her på formen 'modid:name:meta'. For alle metadata er formen 'modid:name'.
+
+# en: Add ore dictionary names for the %s's backpack here in the format 'oreDictName'. Regular expressions may also be used.
+for.config.backpacks.ore.dict.format=Legg til navn fra malmordboken for ryggsekken til %s her på formen 'oreDictName'. Regulære uttrykk kan også brukes.
+
+# en: Accepted flowers allow bees to work. Format is 'modid:name:meta', one per line. The format for wildcard  metadata is 'modid:name'.
+for.config.beekeeping.flowers.accepted.comment=Godkjente blomster lar bier arbeide. Formen er 'modid:name:meta', én per linje. For alle metadata er formen 'modid:name'.
+
+# en: Plantable flowers are placed by bees. All plantable flowers are automatically accepted flowers. Format is 'modid:name:meta', one per line. The format for wildcard  metadata is 'modid:name'.
+for.config.beekeeping.flowers.plantable.comment=Plantbare blomster settes ut av bier. Alle plantbare blomster er automatisk godkjente blomster. Formen er 'modid:name:meta', én per linje. For alle metadata er formen 'modid:name'.
+
+# en: The bees only attack the player if he starts to destroy the hive.
+for.config.beekeeping.hivedamage.onlyAfterAttack.comment=Biene angriper bare spilleren hvis han begynner å ødelegge kuben.
+
+# en: If true bees will pollinate leaves with themselves to speed up getting a homozgous genome.
+for.config.beekeeping.self.pollination.comment=Når dette er på, bestøver bier løv med seg selv, så du raskere får et homozygot genom.
+
+# en: New butterflies will stay in item form and will not take flight once this limit is reached.
+for.config.butterfly.entities.maximum.comment=Nye sommerfugler forblir gjenstander og flyr ikke av sted når denne grensen er nådd.
+
+# en: Enables the crafting recipe for stamps. Disable to use stamps as a currency.
+for.config.crafting.stamps.enabled.comment=Slår på oppskriften på frimerker. Slå av for å bruke frimerker som valuta.
+
+# en: Added items. The format is 'modid:meta:name'. For wildcard metadata the format is 'modid:name'.
+for.config.crates.items.accepted.comment=Gjenstander som legges til. Formen er 'modid:meta:name'. For alle metadata er formen 'modid:name'.
+
+# en: Blacklisted items. The format is 'modid:meta:name'. For wildcard metadata the format is 'modid:name'.
+for.config.crates.items.rejected.comment=Svartelistede gjenstander. Formen er 'modid:meta:name'. For alle metadata er formen 'modid:name'.
+
+# en: Added oredict. Format is 'oreDictName'. Regular expressions may also be used. See backpack config for more information.
+for.config.crates.oredict.accepted.comment=Navn fra malmordboken som legges til. Formen er 'oreDictName'. Regulære uttrykk kan også brukes. Se ryggsekkoppsettet for mer informasjon.
+
+# en: Blacklisted oredict. Format is 'oreDictName'. Regular expressions may also be used. See backpack config for more information.
+for.config.crates.oredict.rejected.comment=Svartelistede navn fra malmordboken. Formen er 'oreDictName'. Regulære uttrykk kan også brukes. Se ryggsekkoppsettet for mer informasjon.
+
+# en: Set to your preferred game mode. Mismatch with the server may cause visual glitches with recipes.
+for.config.difficulty.game.mode.comment=Velg ønsket spillmodus. Stemmer den ikke med tjeneren, kan oppskrifter vises feil.
+
+# en: Modifies the energy required to activate machines, as well as the max amount of energy stored and accepted.
+for.config.gamemode.energy.demand.modifier.comment=Endrer energien som trengs for å starte maskiner, og hvor mye energi de kan lagre og ta imot.
+
+# en: modifies the amount of biomass per cycle a fermenter will produce using compost.
+for.config.gamemode.fermenter.value.compost.comment=endrer hvor mye biomasse en fermentor lager per omgang med kompost.
+
+# en: modifies the amount of biomass per cycle a fermenter will produce using fertilizer.
+for.config.gamemode.fermenter.value.fertilizer.comment=endrer hvor mye biomasse en fermentor lager per omgang med gjødsel.
+
+# en: modifies the amount of biomass per cycle a fermenter will produce using mulch.
+for.config.gamemode.fermenter.value.mulch.comment=endrer hvor mye biomasse en fermentor lager per omgang med barkflis.
+
+# en: modifies the amount of biomass a piece of cactus will yield in a fermenter.
+for.config.gamemode.fermenter.yield.cactus.comment=endrer hvor mye biomasse en bit kaktus gir i en fermentor.
+
+# en: modifies the amount of biomass a piece of sugar cane will yield in a fermenter.
+for.config.gamemode.fermenter.yield.cane.comment=endrer hvor mye biomasse en bit sukkerrør gir i en fermentor.
+
+# en: modifies the base amount of biomass a sapling will yield in a fermenter, affected by sappiness trait.
+for.config.gamemode.fermenter.yield.sapling.comment=endrer hvor mye biomasse en spire i utgangspunktet gir i en fermentor. Påvirkes av saftigheten.
+
+# en: modifies the amount of biomass a piece of wheat will yield in a fermenter.
+for.config.gamemode.fermenter.yield.wheat.comment=endrer hvor mye biomasse en bit hvete gir i en fermentor.
+
+# en: amount of bog earth yielded by the recipes using cans, cells or capsules.
+for.config.gamemode.recipe.output.bogearth.can.comment=hvor mye myrjord oppskriftene med bokser, celler eller kapsler gir.
+
+# en: modifies the amount of juice squeezed from a single apple. other sources are based off this.
+for.config.gamemode.squeezer.liquid.apple.comment=endrer hvor mye juice som presses av ett eple. Andre kilder regnes ut fra dette.
+
+# en: modifies the amount of seed oil squeezed from a single seed. other sources are based off this.
+for.config.gamemode.squeezer.liquid.seed.comment=endrer hvor mye frøolje som presses av ett frø. Andre kilder regnes ut fra dette.
+
+# en: Allow bees to pollinate vanilla tree leaves. When disabled, vanilla trees must be analyzed before they can be pollinated.
+for.config.genetics.pollinate.vanilla.trees.comment=Lar bier bestøve løvet på vanlige trær. Når dette er av, må vanlige trær analyseres før de kan bestøves.
+
+# en: The maximum percentage boost that can be applied by researching a mutation in the Escritoire.
+for.config.genetics.research.boost.max.percent.comment=Den største økningen i prosent du kan få ved å forske på en mutasjon i skrivepulten.
+
+# en: Multiplies the chance of a mutation when it has been discovered in the Escritoire.
+for.config.genetics.research.boost.multiplier.comment=Øker sjansen for en mutasjon når den er oppdaget i skrivepulten.
+
+# en: List of enabled machines. Note that some things may be impossible to do if you change this!
+for.config.machines.enabled.comment=Liste over maskiner som er på. Merk at noe kan bli umulig å gjøre hvis du endrer dette!
+
+# en: Enable backpack resupply. You may want to set this to false on busy servers.
+for.config.performance.backpacks.resupply.comment=Slår på etterfylling fra ryggsekken. Kan være lurt å slå av på travle tjenere.
+
+# en: Enables particle effects. Note that Forestry respects Minecraft's reduced particle video settings.
+for.config.performance.particleFX.comment=Slår på partikkeleffekter. Forestry følger innstillingen for færre partikler i Minecraft.
+
+# en: Players who enter the world for the first time get a Forester's Manual.
+for.config.tweaks.book.spawn.comment=Spillere som kommer inn i verdenen for første gang, får en skogbrukerhåndbok.
+
+# en: Enables the function that cans and capsules can pick up fluids from the world.
+for.config.tweaks.capsule.capsulePickup.comment=Lar bokser og kapsler hente væske rett fra verdenen.
+
+# en: The base amount that the wood pile will drop if the wall blocks are no registered pile waal blocks.
+for.config.tweaks.charcoal.amount.base.comment=Hvor mye trekullmilen i utgangspunktet gir når veggblokkene ikke er registrert som mileveggblokker.
+
+# en: Sets the amount of blocks that the wood pile will check if it is a valid charcoal pile wall block.
+for.config.tweaks.charcoal.check.range.comment=Hvor mange blokker trekullmilen sjekker for å se om de er gyldige veggblokker.
+
+# en: Sets the size of the farmland that is used by all cultivation farms.
+for.config.tweaks.cultivation.extend.comment=Størrelsen på jordet som alle dyrkingsgårder bruker.
+
+# en: Makes cultivation farms use a ring layout like the layout of the old farms. The farmland size of the ring layout is always one block smaller.
+for.config.tweaks.cultivation.ring.comment=Gir dyrkingsgårder en ringform som de gamle gårdene. Jordet i ringformen er alltid én blokk mindre.
+
+# en: Sets the multiplier of the multifarm and the cultivation farms. All cultivation farms alway use the double amount of fertilizer.
+for.config.tweaks.farms.fertilizer.comment=Faktor for flergården og dyrkingsgårdene. Alle dyrkingsgårder bruker alltid dobbelt så mye gjødsel.
+
+# en: Force Forestry to generate a beehive at every possible location. (This will break your world. Only useful to developers)
+for.config.world.generate.beehives.debug.comment=Tvinger Forestry til å lage en bikube på hvert mulig sted. (Dette ødelegger verdenen din. Bare nyttig for utviklere)
+
+# en: Disables the generation of all hives in the specified dimensions. Enter one dimension id per line.
+for.config.world.generate.beehives.dimBlacklist.comment=Slår av alle bikuber i de angitte dimensjonene. Skriv én dimensjons-ID per linje.
+
+# en: Disables the generation of all ore in the specified dimensions. Enter one dimension id per line.
+for.config.world.generate.ore.dimBlacklist.comment=Slår av all malm i de angitte dimensjonene. Skriv én dimensjons-ID per linje.
+
+# en: Creates Forestry world generation in all chunks, even if they were generated there before.
+for.config.world.generate.retrogen.forced.comment=Lager Forestry-verdensgenerering i alle verdensbiter, også der den er laget før.
+
+# en: Creates Forestry world generation in chunks that were created before the mod was added.
+for.config.world.generate.retrogen.normal.comment=Lager Forestry-verdensgenerering i verdensbiter som ble laget før modden ble lagt til.
+
+# en: "Doesn't reek as much as the alternative. Gets the job done, eh?"|Myrathi, Cannie Beekeeper
+for.description.speciesAgrarian="Stinker ikke like ille som alternativet. Gjør jobben, hva?"|Myrathi, lur birøkter
+
+# en: Dangerous and volatile; Beekeepers are advised to stay in full suit whenever near.|Beekeeping 101
+for.description.speciesAustere=Farlig og ustabil; birøktere bør alltid bruke full drakt i nærheten.|Birøkt for nybegynnere
+
+# en: "I saw a cow get stung by one of these once. Seconds later, it started sprouting mushrooms all over! ... A photo? Uh, didn't take one."|"Sir" Sengir, madman
+for.description.speciesBoggy="Jeg så en gang en ku bli stukket av en av disse. Sekunder senere begynte det å gro sopp over hele den! ... Et bilde? Eh, jeg tok ikke noe."|"Sir" Sengir, galning
+
+# en: Attracted by the power of alchemically bound matter, this species was a powerful source of energy.|Beekeeper's Lexicon
+for.description.speciesDarkened=Denne arten ble tiltrukket av kraften i alkymistisk bundet materie og var en mektig energikilde.|Birøkterens leksikon
+
+# en: Born in the fires of the nether and being a descendant of generations of nether bees has caused this species to turn into a true demon.|Beekeeping 101
+for.description.speciesDemonic=Født i Nethers flammer og etterkommer av generasjoner av netherbier har denne arten blitt en ekte demon.|Birøkt for nybegynnere
+
+# en: Mostly noted as a stepping stone for the industrious line of bees.|Beekeeping 101
+for.description.speciesDiligent=Mest kjent som et trinn på veien mot de flittige biene.|Birøkt for nybegynnere
+
+# en: "I furiously scribbled in my notebook, drawing sketches of the images I felt seeping into my brain while I was watching the insects perform their strange little dance."|Beekeeping 101
+for.description.speciesEdenic="Jeg skriblet rasende i notatboken og tegnet skisser av bildene jeg følte sive inn i hjernen, mens jeg så insektene danse sin merkelige lille dans."|Birøkt for nybegynnere
+
+# en: "I found one of these seemingly hermitical insects in a villager's apiary. It was torpid, obviously ripped from its world and longing for a fragment from it."|Beekeeping 101
+for.description.speciesEnded="Jeg fant et av disse eneboeraktige insektene i bigården til en landsbyboer. Det var sløvt, tydelig revet ut av sin egen verden og lengtet etter et stykke av den."|Birøkt for nybegynnere
+
+# en: "The fever shook me and my apiarist's suit was drenched with cold sweat, but with trembling hands I finally managed to pull one of these from my apiary."|Beekeeping 101
+for.description.speciesExotic="Feberen ristet meg, og birøkterdrakten var gjennomvåt av kaldsvette, men med skjelvende hender klarte jeg til slutt å få en av disse ut av bigården."|Birøkt for nybegynnere
+
+# en: Experienced nether apiarist's have been reporting severe attacks by their bees. Caution is advised.|Beekeeping 101
+for.description.speciesFiendish=Erfarne netherbirøktere melder om alvorlige angrep fra biene sine. Vær forsiktig.|Birøkt for nybegynnere
+
+# en: "My dear colleague! I noticed the bees you sent me refuse to wash and are growing full beards. Care to explain?"|Binnie, Apiarist
+for.description.speciesHermitic="Kjære kollega! Jeg legger merke til at biene du sendte meg, nekter å vaske seg og får fullskjegg. Kan du forklare det?"|Binnie, birøkter
+
+# en: Elaborate legends have surrounded this species. Will defend its hive to its death against any hostiles.|Apiarist's Grimoire
+for.description.speciesHeroic=Det går utallige sagn om denne arten. Den forsvarer kuben til døden mot alle fiender.|Birøkterens grimoar
+
+# en: Temperatures inside hives inhabited by this species will drop until ice shards form.|Beekeeping 101
+for.description.speciesIcy=Temperaturen i kuber med denne arten synker til det dannes isflak.|Birøkt for nybegynnere
+
+# en: Highly sought after bee; Specialises in the production of precious royal jelly.|Beekeeping 101
+for.description.speciesImperial=Svært ettertraktet bie; spesialist på kostbar dronninggelé.|Birøkt for nybegynnere
+
+# en: "I swear! It was tiny, had wings and I definitely saw fluffy little rabbit ears! ... No! I am not drunk!"|"Sir" Sengir, madman
+for.description.speciesLeporine="Jeg sverger! Den var bitte liten, hadde vinger, og jeg så helt sikkert små, myke kaninører! ... Nei! Jeg er ikke full!"|"Sir" Sengir, galning
+
+# en: Hot and arid climates have forced this species to adapt to a degree which will not allow it to survive in significantly friendlier climates.|Beekeeping 101
+for.description.speciesModest=Et varmt og tørt klima har tvunget denne arten til å tilpasse seg så mye at den ikke overlever i vesentlig mildere klima.|Birøkt for nybegynnere
+
+# en: "I remained austere and said to him: 'Not only a princess, but also a whole pile of emeralds for a measly drone? That's extortion!'|Beekeeping 101
+for.description.speciesMonastic="Jeg var steil og sa til ham: 'Ikke bare en prinsesse, men også en hel haug smaragder for en ussel drone? Det er ren utpressing!'|Birøkt for nybegynnere
+
+# en: "There is no more noble occupation in the world than to breed another bee."|Binnie, Apiarist
+for.description.speciesNoble="Det finnes ikke noe edlere yrke i verden enn å avle frem enda en bie."|Binnie, birøkter
+
+# en: "I am Alpha and Omega, the beginning and the end, the first and the last."|Pahimar, beekeeper
+for.description.speciesOmega="Jeg er Alfa og Omega, begynnelsen og enden, den første og den siste."|Pahimar, birøkter
+
+# en: "Whatever you do, do not, I repeat, DO NOT drop the dragon e..."|"Sir" Sengir, Last Words
+for.description.speciesPhantasmal="Hva du enn gjør, må du ikke, jeg gjentar, IKKE slippe drage-e..."|"Sir" Sengir, siste ord
+
+# en: Requiring massive amounts of alchemically bound matter, these little fellows could flood a world in energy.|Beekeeper's Lexicon
+for.description.speciesReddened=Disse små krabatene krever enorme mengder alkymistisk bundet materie, men kan oversvømme en verden med energi.|Birøkterens leksikon
+
+# en: "Crossbreeding with the desert kind was a mistake. My bees withdrew more and more from the outside world."|Beekeeping 101
+for.description.speciesSecluded="Å krysse dem med ørkenslaget var en feil. Biene mine trakk seg mer og mer unna omverdenen."|Birøkt for nybegynnere
+
+# en: Not many bee species are able to survive in the nether. And even those are severly affected by their hellish environment.|Beekeeping 101
+for.description.speciesSinister=Ikke mange biearter overlever i Nether. Og selv de lider hardt under de helvetiske omgivelsene.|Birøkt for nybegynnere
+
+# en: Considered extinct until some were found by adventurers in a deep dungeon.|Apiarist's Grimoire
+for.description.speciesSteadfast=Regnet som utdødd til noen ble funnet av eventyrere i et dypt fangehull.|Birøkterens grimoar
+
+# en: "My travels along the jungle river allowed me to catch many of these poisonous specimen. Unfortunately I had lost my only austere branch to crocodiles a while back."|Beekeeping 101
+for.description.speciesTropical="Reisene langs jungelelven lot meg fange mange av disse giftige eksemplarene. Dessverre hadde jeg mistet den eneste steile grenen min til krokodillene en stund før."|Birøkt for nybegynnere
+
+# en: Common, but winter-hardened bee tribe; Cultivation in warmer climates is a challenge.|Beekeeping 101
+for.description.speciesWintry=Vanlig, men vinterherdet biestamme; det er en utfordring å holde den i varmere klima.|Birøkt for nybegynnere
+
+# en: Small tree. In its natural form it will bear cherries which will need to undergo a ripening period.|Codex Lignum
+for.description.treeCherry=Lite tre. I sin naturlige form bærer det kirsebær som må modnes en stund.|Codex Lignum
+
+# en: Tall, deciduous tree with large trunk. Naturally occuring chestnut trees carry fruits which require some time to ripe.|Codex Lignum
+for.description.treeChestnut=Høyt løvtre med tykk stamme. Kastanjetrær i naturen bærer frukter som trenger litt tid på å modnes.|Codex Lignum
+
+# en: Tall, deciduous tree. It has been reclassified recently as being in the Malvaceae family.|Codex Lignum
+for.description.treeLime=Høyt løvtre. Det er nylig blitt regnet til kattostfamilien (Malvaceae).|Codex Lignum
+
+# en: Common tree species whose apple-bearing properties are the subject of much song and dance.|Codex Lignum
+for.description.treeOak=Vanlig treslag som er mye besunget for eplene det bærer.|Codex Lignum
+
+# en: Tall, evergreen trees with valuable timber. Wood and bark are pleasantly scented. Will only thrive in tropical climes.|Codex Lignum
+for.description.treeSipiri=Høye, eviggrønne trær med verdifullt tømmer. Ved og bark dufter godt. Trives bare i tropisk klima.|Codex Lignum
+
+# en: Tall, deciduous tree with large trunk. Naturally occuring walnut trees carry fruits which require some time to ripe.|Codex Lignum
+for.description.treeWalnut=Høyt løvtre med tykk stamme. Valnøttrær i naturen bærer frukter som trenger litt tid på å modnes.|Codex Lignum
+
+# en: Large, deciduous tree. White willows are fast-growing. Have only been observed to occur in damp climates.|Codex Lignum
+for.description.treeWillow=Stort løvtre. Hvitpilen vokser raskt. Er bare observert i fuktig klima.|Codex Lignum
+
+# en: The engine has overheated and must cool down before it can start again.
+for.errors.forced_cooldown.help=Motoren er overopphetet og må kjøles ned før den kan starte igjen.
+
+# en: Smooth sandstone, bricks or stone bricks create a platform the farm will build on.
+for.errors.no_farmland.help=Glatt sandstein, murstein eller steinmurstein danner en plattform som gården bygges på.
+
+# en: Hive members are not finding the right flowers. Use the portable analyzer to learn their flower preference.
+for.errors.no_flower.help=Biene finner ikke de rette blomstene. Bruk den bærbare analysatoren for å se hvilke blomster de liker.
+
+# en: Depending on rainfall, temperature and humidity farms need to be supplied with varying amounts of water.
+for.errors.no_liquid.help=Avhengig av nedbør, temperatur og fuktighet trenger gårder ulik mengde vann.
+
+# en: Resources need to be added to the machine's inventory to begin crafting this recipe.
+for.errors.no_resource_inventory.help=Ressursene må legges i maskinen før denne oppskriften kan lages.
+
+# en: The dry climate here has made the bees parched and unable to work. Use a Habitat Locator to find a wetter climate.
+for.errors.too_arid.help=Det tørre klimaet har gjort biene for tørste til å arbeide. Bruk en habitatsøker for å finne et fuktigere klima.
+
+# en: The bees are huddled together to survive the freezing cold here. Use a Habitat Locator to find a warmer climate.
+for.errors.too_cold.help=Biene klumper seg sammen for å overleve kulden her. Bruk en habitatsøker for å finne et varmere klima.
+
+# en: The bees are melting in the heat here and unable to work. Use a Habitat Locator to find a cooler climate.
+for.errors.too_hot.help=Biene smelter i varmen her og kan ikke arbeide. Bruk en habitatsøker for å finne et kjøligere klima.
+
+# en: The climate here has made the bees' wings too damp to fly. Use a Habitat Locator to find a dryer climate.
+for.errors.too_humid.help=Klimaet her har gjort bievingene for fuktige til å fly. Bruk en habitatsøker for å finne et tørrere klima.
+
+# en: Place a genetic sample in the center to begin. Place more in the left slots and examine them for help.
+for.gui.escritoire.instructions=Legg en genprøve i midten for å begynne. Legg flere i plassene til venstre og undersøk dem for å få hjelp.
+
+# en: This will be the talk of the society when I am done investigating.
+for.gui.escritoire.notes.level2.4=Dette blir samtaleemnet i alle kretser når jeg er ferdig med å granske.
+
+# en: My screams of frustration had the housekeeper look into my study in worry.
+for.gui.escritoire.notes.level4.1=Frustrasjonsskrikene mine fikk husholdersken til å titte bekymret inn i arbeidsværelset.
+
+# en: In a frenzy and on the verge of despair, I ripped up all the notes!
+for.gui.escritoire.notes.level4.2=I vilt raseri og på randen av fortvilelse rev jeg i stykker alle notatene!
+
+# en: I swear it was looking at me, with its beady, cruel, little eyes.
+for.gui.escritoire.notes.level4.6=Jeg sverger på at den så på meg med de små, grusomme perleøynene sine.
+
+# en: Supply bee, sapling, butterfly or an other individual and provide honey or honeydew as a pacifier.
+for.gui.portablealyzer.help=Legg inn en bie, en spire, en sommerfugl eller et annet individ, og gi honning eller honningdugg for å roe det ned.
+
+# en: A full apiarist's suit will protect you from all negative bee effects.
+for.hints.apiaristsuit.desc=En full birøkterdrakt beskytter deg mot alle skadelige bievirkninger.
+
+# en: Bees only work in biomes that suit their species. Use your portable analyzer and habitat locator to find out in which.
+for.hints.beebiomes.desc=Bier arbeider bare i biomer som passer arten. Bruk den bærbare analysatoren og habitatsøkeren for å finne ut hvilke.
+
+# en: Crossbreeding drones and princesses of different species may net you offspring with a new species.
+for.hints.beebreeding.desc=Krysser du droner og prinsesser av ulike arter, kan avkommet bli en ny art.
+
+# en: Any bee will need some type of flower in the vicinity. Some rather mundane flowers, others very exotic ones.
+for.hints.beeflowers.desc=Alle bier trenger en eller annen blomst i nærheten. Noen vil ha helt vanlige blomster, andre svært eksotiske.
+
+# en: Only jubilant bees will produce their specialty. Make sure to have them in their preferred climate.
+for.hints.beejubilance.desc=Bare lykkelige bier lager spesialiteten sin. Sørg for at de har det klimaet de liker best.
+
+# en: Use a soldering iron to turn your tree farm into any kind of farm you like.
+for.hints.circuitboard.desc=Bruk en loddebolt for å gjøre tregården om til hvilken gård du vil.
+
+# en: Engines going into forced cooldown will also lose a significant chunk of their stored energy.
+for.hints.cooldownloss.desc=Motorer som må kjøles ned, mister også en stor del av energien de har lagret.
+
+# en: Main task of carpenters is the compression of your surplus resources. Many bulk blocks and items can be packaged into crates.
+for.hints.crating.desc=Snekkermaskinens viktigste oppgave er å presse sammen overskuddet ditt. Mange blokker og gjenstander kan pakkes i kasser.
+
+# en: Engines are capable of buffering a lesser amount of energy if it cannot be transmitted to the target.
+for.hints.energybuffer.desc=Motorer kan lagre en mindre mengde energi hvis den ikke kan sendes videre til målet.
+
+# en: An engine's energy output is measured in RF/t, which stands for "Redstone Flux per tick". Each second has 20 ticks.
+for.hints.energyunit.desc=Energien en motor gir, måles i RF/t, altså «Redstone Flux per tikk». Hvert sekund har 20 tikk.
+
+# en: You can use a wide variety of fuels for your biogas engine: Biomass, seed oil, honey, milk and even water!
+for.hints.enginebronzefuels.desc=Biogassmotoren går på mye forskjellig: biomasse, frøolje, honning, melk og til og med vann!
+
+# en: Though you can use water in a biogas engine, it is terribly inefficient and will constantly consume lava.
+for.hints.enginebronzeheatloss.desc=Du kan bruke vann i en biogassmotor, men det er svært lite effektivt og bruker stadig lava.
+
+# en: Different fuels will net you different energy outputs in a biogas engine. Outputs range from 10 RF/t to 50 RF/t.
+for.hints.enginebronzeoutput.desc=Ulike drivstoffer gir ulik mengde energi i en biogassmotor, fra 10 RF/t til 50 RF/t.
+
+# en: Contrary to peat-fired engines disabled biogas engines will not waste the biomass currently in the system.
+for.hints.enginebronzewaste.desc=I motsetning til torvfyrte motorer sløser ikke biogassmotorer bort biomassen når de er slått av.
+
+# en: Peat-fired engines can use untreated peat, but they can also use bituminous peat to double their energy output.
+for.hints.enginecopperfuels.desc=Torvfyrte motorer kan bruke ubehandlet torv, men med bituminøs torv gir de dobbelt så mye energi.
+
+# en: Disabled peat-fired engines continue to burn peat already removed from the stash without generating energy from it.
+for.hints.enginecopperwaste.desc=Torvfyrte motorer som er slått av, fortsetter å brenne torven som alt er tatt ut av lageret, uten å lage energi av den.
+
+# en: You can use batteries to run your electrical engines without needing to wire them up.
+for.hints.enginetinbatteries.desc=Du kan drive elektriske motorer med batterier uten å trekke ledninger.
+
+# en: Electrical engines can be outfitted with circuit boards to choke their power output to 10 RF/t and also reduce their energy demand.
+for.hints.enginetinchoke.desc=Elektriske motorer kan få kretskort som struper dem til 10 RF/t og samtidig senker strømforbruket.
+
+# en: Soil goes into the left slots, seeds or saplings into the right slots of the reservoir on the top right part.
+for.hints.farmgui.desc=Jord legges i plassene til venstre, frø eller spirer i plassene til høyre i lageret øverst til høyre.
+
+# en: Smooth sandstone, bricks or stone bricks create a platform the farm will build on.
+for.hints.farmland.desc=Glatt sandstein, murstein eller steinmurstein danner en plattform som gården bygges på.
+
+# en: Engines can overheat if the energy they produce is not consumed. Reaching melting point will force them into cooldown.
+for.hints.forcedcooldown.desc=Motorer kan bli overopphetet hvis energien de lager, ikke blir brukt. Når de smeltepunktet, må de kjøles ned.
+
+# en: You can use the habitat buttons, the two climate bars in the upper center or the two text fields to change the targeted climate.
+for.hints.formergui.desc=Du kan bruke habitatknappene, de to klimasøylene øverst i midten eller de to tekstfeltene for å endre ønsket klima.
+
+# en: The habitat former uses energy to alter its temperature. And fluids like lava, water or crushed ice to alter its humidity and a small amount of its temperature.
+for.hints.formerresources.desc=Habitatformeren bruker energi til å endre temperaturen, og væsker som lava, vann eller knust is til å endre fuktigheten og litt av temperaturen.
+
+# en: Bio generators accept both biomass and biofuel. They are at their most efficient with biofuel.
+for.hints.generatorfuels.desc=Biogeneratorer tar både biomasse og biodrivstoff. De er mest effektive med biodrivstoff.
+
+# en: After some time, the Habitat Locator will point straight to the nearest suitable biome. When found, the indicator will spin.
+for.hints.habitatlocatoruse.desc=Etter en stund peker habitatsøkeren rett mot det nærmeste biomet som passer. Er du fremme, snurrer viseren.
+
+# en: Hatches are a pipe or tube's best friend. Use them to automate transport.
+for.hints.hatch.desc=Luker er rørenes beste venn. Bruk dem til å automatisere transporten.
+
+# en: Many different kinds of foods can be made from honey and other bee products.
+for.hints.honeyfood.desc=Mange ulike matvarer kan lages av honning og andre bieprodukter.
+
+# en: Apart from the automatic farms there are manual farms which will only maintain the farm, but not build it.
+for.hints.manualfarms.desc=I tillegg til de automatiske gårdene finnes det manuelle gårder, som bare passer gården, men ikke bygger den.
+
+# en: Peat can be farmed in automatic peat bogs, but when you start out, you might want to try harvesting a bit of peat by hand.
+for.hints.manualpeat.desc=Torv kan høstes i automatiske torvmyrer, men i begynnelsen lønner det seg å høste litt torv for hånd.
+
+# en: Given the correct ingredients, your moistener can also create mossy cobblestone or mossy stone bricks.
+for.hints.moistenerproducts.desc=Med de rette ingrediensene kan fukteren også lage mosegrodd brostein eller mosegrodd steinmurstein.
+
+# en: Bog earth directly adjacent to water will mature to peat. Use a shovel to harvest it.
+for.hints.peatharvest.desc=Myrjord rett ved siden av vann modnes til torv. Bruk en spade for å høste den.
+
+# en: If you are stuck with remaining liquid in a machine's tank, you can click the tank with a pipette to empty it.
+for.hints.pipette.desc=Sitter du fast med en rest væske i tanken til en maskin, kan du klikke på tanken med en pipette for å tømme den.
+
+# en: Sending letters costs stamps. To a base fee of 1n, every attachment adds another 1n of cost.
+for.hints.postage.desc=Det koster frimerker å sende brev. I tillegg til grunnprisen på 1n koster hvert vedlegg 1n til.
+
+# en: Even an unpowered raintank will collect rain. However to bottle the water, energy from an engine is required.
+for.hints.powerraintank.desc=Selv en regntank uten strøm samler regn. Men for å tappe vannet trengs det energi fra en motor.
+
+# en: Your fermenter can not only create biomass, you can also use honeydew and liquid honey to make some short mead.
+for.hints.shortmead.desc=Fermentoren kan ikke bare lage biomasse, du kan også bruke honningdugg og flytende honning for å lage kort mjød.
+
+# en: Ash can be used to create fertilizer and is required to refine bituminous peat.
+for.hints.usesofash.desc=Aske kan brukes til å lage gjødsel og trengs for å foredle bituminøs torv.
+
+# en: Extra inventory that can hold whatever is set in the configs in /config/forestry/backpacks.cfg
+for.jei.description.adventurer_bag=Ekstra inventar som rommer det som er satt opp i /config/forestry/backpacks.cfg
+
+# en: Pieces of the Apiarist's Suit protect the wearer from negative bee effects. A full suit offers complete protection.
+for.jei.description.apiarist.suit=Hver del av birøkterdrakten beskytter mot skadelige bievirkninger. Full drakt gir full beskyttelse.
+
+# en: Slowly turns into peat if left to soak near water for a while.
+for.jei.description.bog_earth=Blir langsomt til torv hvis den får stå og trekke ved vann en stund.
+
+# en: Extra inventory that automatically picks up dirt, cobble, and other low-value mining-related items.
+for.jei.description.digger_bag=Ekstra inventar som automatisk plukker opp jord, brostein og andre lite verdifulle ting fra gruvedrift.
+
+# en: Play a matching mini-game to research bee, tree, and butterfly mutations. Gives research notes that boost mutation rates, and other rewards.
+for.jei.description.escritoire=Spill et minispill med parvise kort for å forske på mutasjoner hos bier, trær og sommerfugler. Gir forskningsnotater som øker mutasjonsraten, og andre belønninger.
+
+# en: Rich fertilizer. Can be used as bonemeal on crops and saplings. Required in order to run a Forestry farm.
+for.jei.description.fertilizer_compound=Fyldig gjødsel. Kan brukes som beinmel på avlinger og spirer. Trengs for å drive en Forestry-gård.
+
+# en: Place Forestry Frames in an Apiary to improve the bees' production rate and reduce the genetic decay of Ignoble bees.
+for.jei.description.frames=Sett Forestry-rammer i en bigård for at biene skal produsere raskere og uedle bier svekkes mindre.
+
+# en: Guarantees a sapling drop when breaking Forestry leaves. Has a very limited number of uses.
+for.jei.description.grafter=Gir garantert en spire når du bryter Forestry-løv. Kan bare brukes noen få ganger.
+
+# en: Guarantees a sapling drop when breaking Forestry leaves. They can only be purchased from villagers.
+for.jei.description.grafter_proven=Gir garantert en spire når du bryter Forestry-løv. Kan bare kjøpes av landsbyboere.
+
+# en: Rich soil that can grow plants and doesn't require water. Degrades into sand over time.
+for.jei.description.humus=Fyldig jord som planter kan gro i uten vann. Blir til sand med tiden.
+
+# en: A stackable package that contains a bronze pickaxe. Use it in your hand to open.
+for.jei.description.kit_pickaxe=En pakke som kan stables, med en bronsehakke i. Bruk den i hånden for å åpne den.
+
+# en: A stackable package that contains a bronze shovel. Use it in your hand to open.
+for.jei.description.kit_shovel=En pakke som kan stables, med en bronsespade i. Bruk den i hånden for å åpne den.
+
+# en: Allows players to send letters to trade stations and other players. Opening any mailbox will show the player their own mail.
+for.jei.description.mailbox=Lar spillere sende brev til handelsstasjoner og andre spillere. Alle postkasser viser spilleren sin egen post.
+
+# en: Can pick up small amounts of liquid. In Forestry GUIs, you can hold a pipette and click the tanks to fill or drain them directly.
+for.jei.description.pipette=Kan suge opp små mengder væske. I Forestry-vinduer kan du holde en pipette og klikke på tankene for å fylle eller tømme dem.
+
+# en: Collects water when it rains. Can automatically output water from the bottom side.
+for.jei.description.raintank=Samler vann når det regner. Kan gi fra seg vannet automatisk på undersiden.
+
+# en: The Scoop is used to break bee hives found in the world, it will collect the bees inside. It can also be used to catch butterflies by right-clicking them.
+for.jei.description.scoop=Øsen brukes til å bryte bikuber du finner i verdenen, og samler biene som er inni. Du kan også fange sommerfugler med høyreklikk.
+
+# en: Creative-only. Collects all the stamps used by mailing letters. Useful for servers with a stamp economy.
+for.jei.description.stamp_collector=Bare kreativ. Samler alle frimerkene som brukes på brev. Nyttig på tjenere der frimerker er valuta.
+
+# en: Advanced crafting table with an inventory. Remembers up to 9 recipes. Has the ability to choose the crafting result when there is a recipe conflict.
+for.jei.description.worktable=Avansert arbeidsbord med inventar. Husker opptil 9 oppskrifter. Lar deg velge resultatet når flere oppskrifter passer.
+
+# en: The alveary needs space around the top for the bees to enter and exit.
+for.multiblock.alveary.error.needSpace=Storbikuben trenger plass rundt toppen så biene kommer inn og ut.
+
+# en: The multiblock is too large, it may be at most %d blocks wide.
+for.multiblock.error.large.x=Flerblokkstrukturen er for stor, den kan være høyst %d blokker bred.
+
+# en: The multiblock is too large, it may be at most %d blocks high.
+for.multiblock.error.large.y=Flerblokkstrukturen er for stor, den kan være høyst %d blokker høy.
+
+# en: The multiblock is too large, it may be at most %d blocks deep.
+for.multiblock.error.large.z=Flerblokkstrukturen er for stor, den kan være høyst %d blokker dyp.
+
+# en: The MultiBlock is not connected to a controller. This could be due to lag, or a bug. If the problem persists, try breaking and re-placing the block.
+for.multiblock.error.notConnected=Flerblokkstrukturen er ikke koblet til en kontroller. Det kan skyldes forsinkelse eller en feil. Prøv å bryte blokken og sette den ned igjen hvis problemet fortsetter.
+
+# en: The multiblock is too small. It must be at least %dx%dx%d in size.
+for.multiblock.error.small=Flerblokkstrukturen er for liten. Den må være minst %dx%dx%d stor.
+
+# en: The multiblock is too small, it must be at least %d blocks wide.
+for.multiblock.error.small.x=Flerblokkstrukturen er for liten, den må være minst %d blokker bred.
+
+# en: The multiblock is too small, it must be at least %d blocks high.
+for.multiblock.error.small.y=Flerblokkstrukturen er for liten, den må være minst %d blokker høy.
+
+# en: The multiblock is too small, it must be at least %d blocks deep.
+for.multiblock.error.small.z=Flerblokkstrukturen er for liten, den må være minst %d blokker dyp.
+
+# en: Add fertilizers to Forestry. An entry has to look like this: modID:itemName:MetaData;fertilizerValue. You need to separate every entry in a separate line. You can't remove auto generated entries you only can deactivate them if you set their value to 0.
+for.config.farm.fertilizers.items=Legg til gjødsel i Forestry. En oppføring må se slik ut: modID:itemName:MetaData;fertilizerValue. Hver oppføring må stå på en egen linje. Du kan ikke fjerne automatisk lagde oppføringer, bare slå dem av ved å sette verdien til 0.
+
+# en: Disables the generation of a specific hive in a specific biome or in a biome with a specific biome type. Just add the registry name of the biome or the name of the biome type to the property of the hive. Every biome type / registry name has to be in a seperate line. The global type can be used to blacklist a biome from all hive generation.
+for.config.world.generate.beehives.blacklist.category_comment=Hindrer at en bestemt kube genereres i et bestemt biom eller i biomer av en bestemt biomtype. Legg bare til registernavnet på biomet eller navnet på biomtypen i egenskapen til kuben. Hver biomtype / hvert registernavn må stå på en egen linje. Med den globale typen kan du utelukke et biom fra all generering av kuber.
+
+# en: "The walls of my house began to crumble and I heard the roof creaking over my head, but I cared not! I felt the stabs of a thousand little insects on my glove as I grabbed the new queen."|Anonymous
+for.description.speciesAvenging="Veggene i huset mitt begynte å smuldre, og jeg hørte taket knirke over hodet mitt, men jeg brydde meg ikke! Jeg kjente stikkene fra tusen små insekter på hansken da jeg grep den nye dronningen."|Anonym
+
+# en: "I was unsure whether it was alive as it lay there in the palm of my hand, glimmering and pulsating, oozing a coldness I never felt before. Then I heard the pile of bones behind me rattle..."|Beekeeping 101
+for.description.speciesSpectral="Jeg var ikke sikker på om den levde der den lå i håndflaten min, skimrende og pulserende, og oste av en kulde jeg aldri hadde kjent før. Så hørte jeg haugen av bein bak meg rasle ..."|Birøkt for nybegynnere
+
+# en: §oThese scraps of knowledge have been obtained and compiled by Binnie, and represent the remains of Beekeeping 101 and Forester's Almanac, two books by a mad apiarist know only as 'Sir' Sengir.§r
+for.gui.book.about=§oDisse kunnskapsbitene er samlet og satt sammen av Binnie og er det som er igjen av «Birøkt for nybegynnere» og «Skogbrukerens almanakk», to bøker av en gal birøkter bare kjent som 'Sir' Sengir.§r
+
+# en: Additional to the other options you can use the slot next to the habitat buttons to change the targeted climate to the preferred climate of a bee. Simply click with a bee on it.
+for.hints.formersettings.desc=I tillegg til de andre valgene kan du bruke plassen ved siden av habitatknappene til å endre målklimaet til det klimaet en bie foretrekker. Klikk bare på den med en bie.
+
+# en: Circuit Boards can be fitted with Electron Tubes by using a Soldering Iron. Once complete, they can be placed in the sockets on machine guis. Use a Soldering Iron to remove them from a socket.
+for.jei.description.chipsets=Kretskort kan utstyres med elektronrør ved hjelp av en loddebolt. Når de er ferdige, kan de settes i soklene i maskinvinduene. Bruk en loddebolt for å ta dem ut av en sokkel.
+
+# en: The Habitat Locator searches for the closest ideal habitat for a bee. When it has located a spot, it will point the way there. When the current location is ideal, it will spin steadily.
+for.jei.description.habitat_locator=Habitatsøkeren leter etter det nærmeste ideelle habitatet for en bie. Når den har funnet et sted, viser den vei dit. Er stedet du står på ideelt, snurrer den jevnt rundt.
+
+# en: Right click with the Soldering Iron in hand to open the soldering gui. There, you can select the type of circuit to make and attach Electron Tubes to Circuit Boards. Can be used to remove a circuit board from a socket.
+for.jei.description.soldering_iron=Høyreklikk med loddebolten i hånden for å åpne loddevinduet. Der kan du velge hvilken krets du vil lage, og feste elektronrør til kretskort. Kan også brukes til å ta et kretskort ut av en sokkel.
+
+# en: Electron Tubes can be attached to Circuit Boards using a Soldering Iron. They have many purposes displayed on the tooltip, which depend on the circuit type selected in the Soldering Iron. Once soldered, they cannot be removed from a Circuit Board.
+for.jei.description.thermionic_tubes=Elektronrør kan festes til kretskort med en loddebolt. De har mange bruksområder, som vises i verktøytipset og avhenger av kretstypen du har valgt i loddebolten. Når de først er loddet fast, kan de ikke fjernes fra kretskortet.

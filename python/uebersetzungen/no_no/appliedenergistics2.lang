@@ -1,0 +1,1753 @@
+# appliedenergistics2 (appliedenergistics2-rv6-stable-7.jar)
+
+# en: Shocking
+achievement.ae2.ChargedQuartz=Støtende
+
+# en: Find Charged Quartz
+achievement.ae2.ChargedQuartz.desc=Finn ladet kvarts
+
+# en: Fluix Production
+achievement.ae2.Charger=Fluix-produksjon
+
+# en: Craft a Charger
+achievement.ae2.Charger.desc=Lag en lader
+
+# en: Meteorite Hunter
+achievement.ae2.Compass=Meteorittjeger
+
+# en: Craft a Meteorite Compass
+achievement.ae2.Compass.desc=Lag et meteorittkompass
+
+# en: Networking Switchboard
+achievement.ae2.Controller=Nettverkssentral
+
+# en: Craft a Controller
+achievement.ae2.Controller.desc=Lag en kontroller
+
+# en: Next Gen Crafting
+achievement.ae2.CraftingCPU=Neste generasjons fremstilling
+
+# en: Craft a Crafting Unit
+achievement.ae2.CraftingCPU.desc=Lag en fremstillingsenhet
+
+# en: A (Much) Bigger Table
+achievement.ae2.CraftingTerminal=Et (mye) større bord
+
+# en: Craft a Crafting Terminal
+achievement.ae2.CraftingTerminal.desc=Lag en fremstillingsterminal
+
+# en: Accelerator is an understatement
+achievement.ae2.CrystalGrowthAccelerator=Akselerator er et understatement
+
+# en: Craft a Crystal Growth Accelerator
+achievement.ae2.CrystalGrowthAccelerator.desc=Lag en krystallvekstakselerator
+
+# en: Network Aesthetics
+achievement.ae2.Facade=Nettverksestetikk
+
+# en: Craft a Cable Facade
+achievement.ae2.Facade.desc=Lag en kabelfasade
+
+# en: Unnatural
+achievement.ae2.Fluix=Unaturlig
+
+# en: Create Fluix Crystals
+achievement.ae2.Fluix.desc=Lag fluixkrystaller
+
+# en: Fluix Energy Connection
+achievement.ae2.GlassCable=Fluixenergiforbindelse
+
+# en: Craft ME Glass Cable
+achievement.ae2.GlassCable.desc=Lag ME-glasskabel
+
+# en: Storage Cell Shuffle
+achievement.ae2.IOPort=Lagringscellerokade
+
+# en: Craft an IO Port
+achievement.ae2.IOPort.desc=Lag en IO-port
+
+# en: Network Diagnostics
+achievement.ae2.NetworkTool=Nettverksdiagnostikk
+
+# en: Craft a Network Tool
+achievement.ae2.NetworkTool.desc=Lag et nettverksverktøy
+
+# en: Network Apprentice
+achievement.ae2.Networking1=Nettverkslærling
+
+# en: Reach 8 channels using devices on a network.
+achievement.ae2.Networking1.desc=Bruk 8 kanaler til enheter i et nettverk.
+
+# en: Network Engineer
+achievement.ae2.Networking2=Nettverksingeniør
+
+# en: Reach 128 channels using devices on a network.
+achievement.ae2.Networking2.desc=Bruk 128 kanaler til enheter i et nettverk.
+
+# en: Network Administrator
+achievement.ae2.Networking3=Nettverksadministrator
+
+# en: Reach 2048 channels using devices on a network.
+achievement.ae2.Networking3.desc=Bruk 2048 kanaler til enheter i et nettverk.
+
+# en: Point to Point Networking
+achievement.ae2.P2P=Punkt-til-punkt-nettverk
+
+# en: Craft a P2P Tunnel
+achievement.ae2.P2P.desc=Lag en P2P-tunnel
+
+# en: Crafting Maestro
+achievement.ae2.PatternTerminal=Fremstillingsmaestro
+
+# en: Craft a Pattern Terminal
+achievement.ae2.PatternTerminal.desc=Lag en mønsterterminal
+
+# en: Storage Nomad
+achievement.ae2.PortableCell=Lagernomade
+
+# en: Craft a Portable Cell
+achievement.ae2.PortableCell.desc=Lag en bærbar celle
+
+# en: Unknown Technology
+achievement.ae2.Presses=Ukjent teknologi
+
+# en: Find a Processor Press
+achievement.ae2.Presses.desc=Finn en prosessorpresse
+
+# en: Quantum Tunneling
+achievement.ae2.QNB=Kvantetunnelering
+
+# en: Craft a Quantum Link
+achievement.ae2.QNB.desc=Lag en kvantekobling
+
+# en: Recursive Networking
+achievement.ae2.Recursive=Rekursivt nettverk
+
+# en: Place an Interface on a storage Bus.
+achievement.ae2.Recursive.desc=Plasser et grensesnitt på en lagerbuss.
+
+# en: Applied Energistics
+achievement.ae2.Root=Applied Energistics
+
+# en: When a chest is simply not enough.
+achievement.ae2.Root.desc=Når en kiste rett og slett ikke er nok.
+
+# en: Spatial Coordination
+achievement.ae2.SpatialIO=Romlig koordinering
+
+# en: Craft a Spatial IO Port
+achievement.ae2.SpatialIO.desc=Lag en romlig IO-port
+
+# en: To boldly go
+achievement.ae2.SpatialIOExplorer=Å dristig dra
+
+# en: Get stored in a spatial storage cell
+achievement.ae2.SpatialIOExplorer.desc=Bli lagret i en romlagringscelle
+
+# en: Limitless Potential
+achievement.ae2.StorageBus=Ubegrenset potensial
+
+# en: Craft a Storage Bus
+achievement.ae2.StorageBus.desc=Lag en lagerbuss
+
+# en: Better Than Chests
+achievement.ae2.StorageCell=Bedre enn kister
+
+# en: Craft a Storage Cell
+achievement.ae2.StorageCell.desc=Lag en lagringscelle
+
+# en: Ammo Depleted.
+chat.appliedenergistics2.AmmoDepleted=Tom for ammunisjon.
+
+# en: ME Chest cannot read storage cell.
+chat.appliedenergistics2.ChestCannotReadStorageCell=ME-kisten kan ikke lese lagringscellen.
+
+# en: Error Communicating with Network.
+chat.appliedenergistics2.CommunicationError=Feil i kontakten med nettverket.
+
+# en: Device is not linked.
+chat.appliedenergistics2.DeviceNotLinked=Enheten er ikke koblet til.
+
+# en: Device is low on power.
+chat.appliedenergistics2.DeviceNotPowered=Enheten har lite strøm.
+
+# en: Device is not a wireless terminal.
+chat.appliedenergistics2.DeviceNotWirelessTerminal=Enheten er ikke en trådløs terminal.
+
+# en: Invalid Machine.
+chat.appliedenergistics2.InvalidMachine=Ugyldig maskin.
+
+# en: Loaded device configuration from memory card.
+chat.appliedenergistics2.LoadedSettings=Hentet enhetsoppsettet fra minnekortet.
+
+# en: Machine is not powered.
+chat.appliedenergistics2.MachineNotPowered=Maskinen har ikke strøm.
+
+# en: Wireless Out Of Range.
+chat.appliedenergistics2.OutOfRange=Utenfor trådløs rekkevidde.
+
+# en: New device configuration created and copied to memory card.
+chat.appliedenergistics2.ResetSettings=Nytt enhetsoppsett er laget og kopiert til minnekortet.
+
+# en: Copied current device configuration to memory card.
+chat.appliedenergistics2.SavedSettings=Kopierte enhetsoppsettet til minnekortet.
+
+# en: Memory card cleared.
+chat.appliedenergistics2.SettingCleared=Minnekortet er tømt.
+
+# en: Station can not be located.
+chat.appliedenergistics2.StationCanNotBeLocated=Fant ikke stasjonen.
+
+# en: Monitor is now Locked.
+chat.appliedenergistics2.isNowLocked=Skjermen er nå låst.
+
+# en: Monitor is now Unlocked.
+chat.appliedenergistics2.isNowUnlocked=Skjermen er nå låst opp.
+
+# en: Toggles Chunk Loading and unloading to the server log. ( OP )
+commands.ae2.ChunkLogger=Slår logging av lasting og utlasting av verdensbiter i serverloggen av/på. ( OP )
+
+# en: Chunk Logging is now off
+commands.ae2.ChunkLoggerOff=Logging av verdensbiter er nå av
+
+# en: Chunk Logging is now on
+commands.ae2.ChunkLoggerOn=Logging av verdensbiter er nå på
+
+# en: Displays a list of AE2 Supporters
+commands.ae2.Supporters=Viser en liste over støttespillere for AE2
+
+# en: You do not have adequate permissions to run this command.
+commands.ae2.permissions=Du har ikke tilgang til å kjøre denne kommandoen.
+
+# en: and
+gui.appliedenergistics2.And=og
+
+# en: Automatic
+gui.appliedenergistics2.Automatic=Automatisk
+
+# en: Black
+gui.appliedenergistics2.Black=Svart
+
+# en: Blank
+gui.appliedenergistics2.Blank=Tom
+
+# en: Blue
+gui.appliedenergistics2.Blue=Blå
+
+# en: Brown
+gui.appliedenergistics2.Brown=Brun
+
+# en: Storage
+gui.appliedenergistics2.Bytes=Lager
+
+# en: Bytes Used
+gui.appliedenergistics2.BytesUsed=Byte brukt
+
+# en: CPU
+gui.appliedenergistics2.CPUs=CPU
+
+# en: Calculating Please Wait...
+gui.appliedenergistics2.CalculatingWait=Beregner, vent litt …
+
+# en: Cancel
+gui.appliedenergistics2.Cancel=Avbryt
+
+# en: Cell ID
+gui.appliedenergistics2.CellId=Celle-ID
+
+# en: Cell Workbench
+gui.appliedenergistics2.CellWorkbench=Cellearbeidsbenk
+
+# en: ME Chest
+gui.appliedenergistics2.Chest=ME-kiste
+
+# en: Clean
+gui.appliedenergistics2.Clean=Rydd
+
+# en: Co Processors
+gui.appliedenergistics2.CoProcessors=Koprosessorer
+
+# en: Matter Condenser
+gui.appliedenergistics2.Condenser=Materiekondensator
+
+# en: Config
+gui.appliedenergistics2.Config=Oppsett
+
+# en: Copy Mode
+gui.appliedenergistics2.CopyMode=Kopimodus
+
+# en: Controls if the contents of the configuration pane are cleared when you remove the cell.
+gui.appliedenergistics2.CopyModeDesc=Bestemmer om innholdet i oppsettfeltet tømmes når du tar ut cellen.
+
+# en: Crafting
+gui.appliedenergistics2.Crafting=Fremstilling
+
+# en: Crafting CPU
+gui.appliedenergistics2.CraftingCPU=Fremstillings-CPU
+
+# en: Crafting Pattern
+gui.appliedenergistics2.CraftingPattern=Fremstillingsmønster
+
+# en: Crafting Plan
+gui.appliedenergistics2.CraftingPlan=Fremstillingsplan
+
+# en: Crafting Status
+gui.appliedenergistics2.CraftingStatus=Fremstillingsstatus
+
+# en: Crafting Terminal
+gui.appliedenergistics2.CraftingTerminal=Fremstillingsterminal
+
+# en: Crafts
+gui.appliedenergistics2.Crafts=Lager
+
+# en: Creates
+gui.appliedenergistics2.Creates=Oppretter
+
+# en: Cyan
+gui.appliedenergistics2.Cyan=Turkis
+
+# en: ME Drive
+gui.appliedenergistics2.Drive=ME-diskstasjon
+
+# en: HH:mm:ss
+gui.appliedenergistics2.ETAFormat=HH:mm:ss
+
+# en: EU
+gui.appliedenergistics2.EUTunnel=EU
+
+# en: Efficiency
+gui.appliedenergistics2.Efficiency=Virkningsgrad
+
+# en: Empty
+gui.appliedenergistics2.Empty=Tom
+
+# en: Encoded
+gui.appliedenergistics2.Encoded=Kodet
+
+# en: Passive Drain
+gui.appliedenergistics2.EnergyDrain=Tomgangsforbruk
+
+# en: Excluded
+gui.appliedenergistics2.Excluded=Utelatt
+
+# en: ME Export Bus
+gui.appliedenergistics2.ExportBus=ME-eksportbuss
+
+# en: ME Fluid Export Bus
+gui.appliedenergistics2.ExportBusFluids=ME-væskeeksportbuss
+
+# en: FE
+gui.appliedenergistics2.FETunnel=FE
+
+# en: Facade Crafting
+gui.appliedenergistics2.FacadeCrafting=Fasadefremstilling
+
+# en: Fluid Formation Plane
+gui.appliedenergistics2.FluidFormationPlane=Væskeformasjonsplan
+
+# en: ME Fluid Interface
+gui.appliedenergistics2.FluidInterface=ME-væskegrensesnitt
+
+# en: ME Fluid Level Emitter
+gui.appliedenergistics2.FluidLevelEmitter=ME-væskenivåsender
+
+# en: Fluid
+gui.appliedenergistics2.FluidTunnel=Væske
+
+# en: Fluix
+gui.appliedenergistics2.Fluix=Fluix
+
+# en: Formation Plane
+gui.appliedenergistics2.FormationPlane=Formasjonsplan
+
+# en: Available
+gui.appliedenergistics2.FromStorage=Tilgjengelig
+
+# en: Fuzzy
+gui.appliedenergistics2.Fuzzy=Uskarp
+
+# en: Gray
+gui.appliedenergistics2.Gray=Grå
+
+# en: Green
+gui.appliedenergistics2.Green=Grønn
+
+# en: Grindstone
+gui.appliedenergistics2.GrindStone=Slipestein
+
+# en: ME Import/Export Bus
+gui.appliedenergistics2.IOBuses=ME-import-/eksportbuss
+
+# en: ME Fluid Import/Export Bus
+gui.appliedenergistics2.IOBusesFluids=ME-import-/eksportbuss for væske
+
+# en: ME IO Port
+gui.appliedenergistics2.IOPort=ME-IO-port
+
+# en: ME Import Bus
+gui.appliedenergistics2.ImportBus=ME-importbuss
+
+# en: ME Fluid Import Bus
+gui.appliedenergistics2.ImportBusFluids=ME-væskeimportbuss
+
+# en: AE2 In World Crafting
+gui.appliedenergistics2.InWorldCrafting=AE2: Fremstilling i verden
+
+# en: Included
+gui.appliedenergistics2.Included=Inkludert
+
+# en: Inscriber
+gui.appliedenergistics2.Inscriber=Preger
+
+# en: Installed
+gui.appliedenergistics2.Installed=Installert
+
+# en: ME Interface
+gui.appliedenergistics2.Interface=ME-grensesnitt
+
+# en: Interface Terminal
+gui.appliedenergistics2.InterfaceTerminal=Grensesnitterminal
+
+# en: Show Or Hide on Interface Terminal.
+gui.appliedenergistics2.InterfaceTerminalHint=Vis eller skjul i grensesnitterminalen.
+
+# en: Invalid Pattern
+gui.appliedenergistics2.InvalidPattern=Ugyldig mønster
+
+# en: Item
+gui.appliedenergistics2.ItemTunnel=Gjenstand
+
+# en: ME Level Emitter
+gui.appliedenergistics2.LevelEmitter=ME-nivåsender
+
+# en: Light Blue
+gui.appliedenergistics2.LightBlue=Lyseblå
+
+# en: Light Gray
+gui.appliedenergistics2.LightGray=Lysegrå
+
+# en: Light
+gui.appliedenergistics2.LightTunnel=Lys
+
+# en: Lime
+gui.appliedenergistics2.Lime=Limegrønn
+
+# en: Linked
+gui.appliedenergistics2.Linked=Koblet til
+
+# en: Lumen
+gui.appliedenergistics2.Lumen=Lumen
+
+# en: ME
+gui.appliedenergistics2.METunnel=ME
+
+# en: Magenta
+gui.appliedenergistics2.Magenta=Lyselilla
+
+# en: Max Power
+gui.appliedenergistics2.MaxPower=Maks. strøm
+
+# en: Missing
+gui.appliedenergistics2.Missing=Mangler
+
+# en: Molecular Assembler
+gui.appliedenergistics2.MolecularAssembler=Molekylmontør
+
+# en: %1$d%% second, %2$d%% third output.
+gui.appliedenergistics2.MultipleOutputs=%1$d%% andre, %2$d%% tredje utbytte.
+
+# en: Network Details
+gui.appliedenergistics2.NetworkDetails=Nettverksdetaljer
+
+# en: Network Tool
+gui.appliedenergistics2.NetworkTool=Nettverksverktøy
+
+# en: Next
+gui.appliedenergistics2.Next=Neste
+
+# en: No
+gui.appliedenergistics2.No=Nei
+
+# en: No Crafting CPUs are Available
+gui.appliedenergistics2.NoCraftingCPUs=Ingen fremstillings-CPU-er ledige
+
+# en: No Crafting Job Active
+gui.appliedenergistics2.NoCraftingJobs=Ingen aktiv fremstillingsjobb
+
+# en: No Permissions Selected
+gui.appliedenergistics2.NoPermissions=Ingen tillatelser valgt
+
+# en: No Secondary Output
+gui.appliedenergistics2.NoSecondOutput=Ikke noe andre utbytte
+
+# en: Nothing
+gui.appliedenergistics2.Nothing=Ingenting
+
+# en: OpenComputers
+gui.appliedenergistics2.OCTunnel=OpenComputers
+
+# en: of
+gui.appliedenergistics2.Of=av
+
+# en: %1$d%% Chance for second output.
+gui.appliedenergistics2.OfSecondOutput=%1$d%% sjanse for andre utbytte.
+
+# en: Orange
+gui.appliedenergistics2.Orange=Oransje
+
+# en: Partitioned
+gui.appliedenergistics2.Partitioned=Partisjonert
+
+# en: Pattern Terminal
+gui.appliedenergistics2.PatternTerminal=Mønsterterminal
+
+# en: Patterns
+gui.appliedenergistics2.Patterns=Mønstre
+
+# en: Pink
+gui.appliedenergistics2.Pink=Rosa
+
+# en: Portable Cell
+gui.appliedenergistics2.PortableCell=Bærbar celle
+
+# en: Energy Generation
+gui.appliedenergistics2.PowerInputRate=Energiproduksjon
+
+# en: Energy Usage
+gui.appliedenergistics2.PowerUsageRate=Energiforbruk
+
+# en: Precise
+gui.appliedenergistics2.Precise=Nøyaktig
+
+# en: Pressure
+gui.appliedenergistics2.PressureTunnel=Trykk
+
+# en: Priority
+gui.appliedenergistics2.Priority=Prioritet
+
+# en: Processing Pattern
+gui.appliedenergistics2.ProcessingPattern=Behandlingsmønster
+
+# en: Purple
+gui.appliedenergistics2.Purple=Lilla
+
+# en: Quantum Link Chamber
+gui.appliedenergistics2.QuantumLinkChamber=Kvantekoblingskammer
+
+# en: Quartz Cutting Knife
+gui.appliedenergistics2.QuartzCuttingKnife=Kvartsskjærekniv
+
+# en: Range
+gui.appliedenergistics2.Range=Rekkevidde
+
+# en: Red
+gui.appliedenergistics2.Red=Rød
+
+# en: Redstone
+gui.appliedenergistics2.RedstoneTunnel=Redstone
+
+# en: Required Power
+gui.appliedenergistics2.RequiredPower=Nødvendig strøm
+
+# en: Invalid
+gui.appliedenergistics2.SCSInvalid=Ugyldig
+
+# en: SCS Size
+gui.appliedenergistics2.SCSSize=SCS-størrelse
+
+# en: Scheduled
+gui.appliedenergistics2.Scheduled=Planlagt
+
+# en: Security Term
+gui.appliedenergistics2.Security=Sikkerhetsterminal
+
+# en: Biometric Card Editor
+gui.appliedenergistics2.SecurityCardEditor=Redigering av biometrisk kort
+
+# en: Select Amount
+gui.appliedenergistics2.SelectAmount=Velg mengde
+
+# en: Simulation
+gui.appliedenergistics2.Simulation=Simulering
+
+# en: Sky Stone Chest
+gui.appliedenergistics2.SkyChest=Himmelsteinskiste
+
+# en: Craft
+gui.appliedenergistics2.SmallFontCraft=Lag
+
+# en: Spatial IO Port
+gui.appliedenergistics2.SpatialIOPort=Romlig IO-port
+
+# en: Start
+gui.appliedenergistics2.Start=Start
+
+# en: Storage Bus
+gui.appliedenergistics2.StorageBus=Lagerbuss
+
+# en: Fluid Storage Bus
+gui.appliedenergistics2.StorageBusFluids=Væskelagerbuss
+
+# en: ME Storage Cells
+gui.appliedenergistics2.StorageCells=ME-lagringsceller
+
+# en: Stored
+gui.appliedenergistics2.Stored=Lagret
+
+# en: Stored Energy
+gui.appliedenergistics2.StoredEnergy=Lagret energi
+
+# en: Stored Fluids
+gui.appliedenergistics2.StoredFluids=Lagrede væsker
+
+# en: Stored Items
+gui.appliedenergistics2.StoredItems=Lagrede gjenstander
+
+# en: Stored Power
+gui.appliedenergistics2.StoredPower=Lagret strøm
+
+# en: Stored Size
+gui.appliedenergistics2.StoredSize=Lagret størrelse
+
+# en: Stores
+gui.appliedenergistics2.Stores=Lagrer
+
+# en: Using Substitutions:
+gui.appliedenergistics2.Substitute=Med erstatninger:
+
+# en: Terminal
+gui.appliedenergistics2.Terminal=Terminal
+
+# en: To Craft
+gui.appliedenergistics2.ToCraft=Skal lages
+
+# en: Transparent Facades
+gui.appliedenergistics2.TransparentFacades=Gjennomsiktige fasader
+
+# en: Controls visibility of facades while the network tool is on your toolbar.
+gui.appliedenergistics2.TransparentFacadesHint=Bestemmer om fasader vises mens nettverksverktøyet ligger i verktøylinjen.
+
+# en: Types
+gui.appliedenergistics2.Types=Typer
+
+# en: Unlinked
+gui.appliedenergistics2.Unlinked=Ikke koblet til
+
+# en: Vibration Chamber
+gui.appliedenergistics2.VibrationChamber=Vibrasjonskammer
+
+# en: White
+gui.appliedenergistics2.White=Hvit
+
+# en: Wireless Access Point
+gui.appliedenergistics2.Wireless=Trådløst tilgangspunkt
+
+# en: Wireless Term
+gui.appliedenergistics2.WirelessTerminal=Trådløs terminal
+
+# en: with
+gui.appliedenergistics2.With=med
+
+# en: Yellow
+gui.appliedenergistics2.Yellow=Gul
+
+# en: Yes
+gui.appliedenergistics2.Yes=Ja
+
+# en: To create drop 1 Singularity and 1 Ender Dust and cause an explosion within range of the items.
+gui.appliedenergistics2.inWorldSingularity=Lages ved å slippe 1 singularitet og 1 enderstøv og sette av en eksplosjon i nærheten av dem.
+
+# en: Build
+gui.appliedenergistics2.security.build.name=Bygge
+
+# en: User can modify the physical structure of the network, and make configuration changes.
+gui.appliedenergistics2.security.build.tip=Brukeren kan endre den fysiske oppbygningen av nettverket og innstillingene.
+
+# en: Craft
+gui.appliedenergistics2.security.craft.name=Lag
+
+# en: User can initiate new crafting jobs.
+gui.appliedenergistics2.security.craft.tip=Brukeren kan starte nye fremstillingsjobber.
+
+# en: Withdraw
+gui.appliedenergistics2.security.extract.name=Ta ut
+
+# en: User is allowed to remove items from storage.
+gui.appliedenergistics2.security.extract.tip=Brukeren kan ta gjenstander ut av lageret.
+
+# en: Deposit
+gui.appliedenergistics2.security.inject.name=Sette inn
+
+# en: User is allowed to store new items into storage.
+gui.appliedenergistics2.security.inject.tip=Brukeren kan legge nye gjenstander på lager.
+
+# en: Security
+gui.appliedenergistics2.security.security.name=Sikkerhet
+
+# en: User can access and modify the security terminal of the network.
+gui.appliedenergistics2.security.security.tip=Brukeren kan åpne og endre sikkerhetsterminalen i nettverket.
+
+# en: AE
+gui.appliedenergistics2.units.appliedenergstics=AE
+
+# en: Energy Units
+gui.appliedenergistics2.units.ic2=Energy Units
+
+# en: Redstone Flux
+gui.appliedenergistics2.units.rf=Redstone Flux
+
+# en: Activate once per pulse
+gui.tooltips.appliedenergistics2.ActiveOnPulse=Aktiver én gang per puls
+
+# en: Active with signal
+gui.tooltips.appliedenergistics2.ActiveWithSignal=Aktiv med signal
+
+# en: Active without signal
+gui.tooltips.appliedenergistics2.ActiveWithoutSignal=Aktiv uten signal
+
+# en: Always active
+gui.tooltips.appliedenergistics2.AlwaysActive=Alltid aktiv
+
+# en: Block Placement
+gui.tooltips.appliedenergistics2.BlockPlacement=Blokkplassering
+
+# en: Blocks will be dropped as item.
+gui.tooltips.appliedenergistics2.BlockPlacementNo=Blokker slippes som gjenstander.
+
+# en: Blocks will be placed as block.
+gui.tooltips.appliedenergistics2.BlockPlacementYes=Blokker plasseres som blokker.
+
+# en: Do not push crafting items if inventory contains items.
+gui.tooltips.appliedenergistics2.Blocking=Ikke skyv inn ingredienser hvis lageret inneholder noe.
+
+# en: Clear
+gui.tooltips.appliedenergistics2.Clear=Tøm
+
+# en: Clear Config/Settings
+gui.tooltips.appliedenergistics2.ClearSettings=Tøm oppsett/innstillinger
+
+# en: ME Condenser - Output
+gui.tooltips.appliedenergistics2.CondenserOutput=ME-kondensator - Uttak
+
+# en: Crafting Behavior
+gui.tooltips.appliedenergistics2.Craft=Fremstillingsmåte
+
+# en: Use stocked items, or craft items while exporting.
+gui.tooltips.appliedenergistics2.CraftEither=Bruk gjenstander på lager, eller lag nye under eksport.
+
+# en: Do not use stocked items, only craft items while exporting.
+gui.tooltips.appliedenergistics2.CraftOnly=Ikke bruk gjenstander på lager, bare lag nye under eksport.
+
+# en: Emit Redstone to craft item.
+gui.tooltips.appliedenergistics2.CraftViaRedstone=Send redstone for å lage gjenstanden.
+
+# en: Craftable
+gui.tooltips.appliedenergistics2.Craftable=Kan lages
+
+# en: Disabled
+gui.tooltips.appliedenergistics2.Disabled=Slått av
+
+# en: This item won't de-spawn.
+gui.tooltips.appliedenergistics2.DoesntDespawn=Denne gjenstanden forsvinner ikke.
+
+# en: Emit when levels are above or equal to limit.
+gui.tooltips.appliedenergistics2.EmitLevelAbove=Send når nivået er over eller lik grensen.
+
+# en: Emit when levels are below limit.
+gui.tooltips.appliedenergistics2.EmitLevelsBelow=Send når nivået er under grensen.
+
+# en: Emit Redstone while item is crafting.
+gui.tooltips.appliedenergistics2.EmitWhenCrafting=Send redstone mens gjenstanden lages.
+
+# en: Crafting Emitter Mode
+gui.tooltips.appliedenergistics2.EmitterMode=Fremstillingssignalmodus
+
+# en: Enabled
+gui.tooltips.appliedenergistics2.Enable=Slått på
+
+# en: Encode Pattern
+gui.tooltips.appliedenergistics2.Encode=Kod mønster
+
+# en: Write the entered pattern to the current encoded pattern, or to available blank pattern.
+gui.tooltips.appliedenergistics2.EncodeDescription=Skriv mønsteret til det kodede mønsteret som ligger der, eller til et tomt mønster.
+
+# en: Match Any
+gui.tooltips.appliedenergistics2.FZIgnoreAll=Treff alt
+
+# en: Split Damage at 25%
+gui.tooltips.appliedenergistics2.FZPercent_25=Skill ved 25% skade
+
+# en: Split Damage at 50%
+gui.tooltips.appliedenergistics2.FZPercent_50=Skill ved 50% skade
+
+# en: Split Damage at 75%
+gui.tooltips.appliedenergistics2.FZPercent_75=Skill ved 75% skade
+
+# en: Split Damage at 99%
+gui.tooltips.appliedenergistics2.FZPercent_99=Skill ved 99% skade
+
+# en: Search Filter Mode
+gui.tooltips.appliedenergistics2.FilterMode=Søkefiltermodus
+
+# en: Clear on each opening.
+gui.tooltips.appliedenergistics2.FilterModeClear=Tøm hver gang den åpnes.
+
+# en: Restore previous search filter.
+gui.tooltips.appliedenergistics2.FilterModeKeep=Hent fram forrige søkefilter.
+
+# en: Fuzzy Comparison
+gui.tooltips.appliedenergistics2.FuzzyMode=Uskarp sammenligning
+
+# en: Input/Output Mode
+gui.tooltips.appliedenergistics2.IOMode=Inn-/ut-modus
+
+# en: Blocking Mode
+gui.tooltips.appliedenergistics2.InterfaceBlockingMode=Blokkeringsmodus
+
+# en: Crafting Mode
+gui.tooltips.appliedenergistics2.InterfaceCraftingMode=Fremstillingsmodus
+
+# en: Inventory Tweaks
+gui.tooltips.appliedenergistics2.InventoryTweaks=Inventory Tweaks
+
+# en: Item name
+gui.tooltips.appliedenergistics2.ItemName=Gjenstandsnavn
+
+# en: Items Requestable: %s
+gui.tooltips.appliedenergistics2.ItemsRequestable=Gjenstander som kan bestilles: %s
+
+# en: Items Stored: %s
+gui.tooltips.appliedenergistics2.ItemsStored=Lagrede gjenstander: %s
+
+# en: Level Type
+gui.tooltips.appliedenergistics2.LevelType=Nivåtype
+
+# en: Energy
+gui.tooltips.appliedenergistics2.LevelType_Energy=Energi
+
+# en: Item
+gui.tooltips.appliedenergistics2.LevelType_Item=Gjenstand
+
+# en: Condense Into Matter Balls\n%s per item
+gui.tooltips.appliedenergistics2.MatterBalls=Kondenser til materiekuler\n%s per gjenstand
+
+# en: Mod
+gui.tooltips.appliedenergistics2.Mod=Mod
+
+# en: Move to output when empty.
+gui.tooltips.appliedenergistics2.MoveWhenEmpty=Flytt til uttak når den er tom.
+
+# en: Move to output when full.
+gui.tooltips.appliedenergistics2.MoveWhenFull=Flytt til uttak når den er full.
+
+# en: Move to output when work is done.
+gui.tooltips.appliedenergistics2.MoveWhenWorkIsDone=Flytt til uttak når arbeidet er ferdig.
+
+# en: Ignore the contents of the target inventory.
+gui.tooltips.appliedenergistics2.NonBlocking=Se bort fra innholdet i mållageret.
+
+# en: Number of items
+gui.tooltips.appliedenergistics2.NumberOfItems=Antall gjenstander
+
+# en: Operation Mode
+gui.tooltips.appliedenergistics2.OperationMode=Driftsmodus
+
+# en: Frequency: %s
+gui.tooltips.appliedenergistics2.P2PFrequency=Frekvens: %s
+
+# en: Partition Storage
+gui.tooltips.appliedenergistics2.PartitionStorage=Partisjoner lageret
+
+# en: Configures Partition based on currently stored items.
+gui.tooltips.appliedenergistics2.PartitionStorageHint=Lager partisjonen etter det som ligger på lager nå.
+
+# en: Power Units
+gui.tooltips.appliedenergistics2.PowerUnits=Strømenheter
+
+# en: Extract Only
+gui.tooltips.appliedenergistics2.Read=Bare ta ut
+
+# en: Bi-Directional
+gui.tooltips.appliedenergistics2.ReadWrite=Begge veier
+
+# en: Redstone Mode
+gui.tooltips.appliedenergistics2.RedstoneMode=Redstone-modus
+
+# en: Report Inaccessible Fluids
+gui.tooltips.appliedenergistics2.ReportInaccessibleFluids=Vis utilgjengelige væsker
+
+# en: No: Only extractable fluids will be visible.
+gui.tooltips.appliedenergistics2.ReportInaccessibleFluidsNo=Nei: Bare væsker som kan tas ut, vises.
+
+# en: Yes: Fluids that cannot be extracted will be visible.
+gui.tooltips.appliedenergistics2.ReportInaccessibleFluidsYes=Ja: Væsker som ikke kan tas ut, vises.
+
+# en: Report Inaccessible Items
+gui.tooltips.appliedenergistics2.ReportInaccessibleItems=Vis utilgjengelige gjenstander
+
+# en: No: Only extractable items will be visible.
+gui.tooltips.appliedenergistics2.ReportInaccessibleItemsNo=Nei: Bare gjenstander som kan tas ut, vises.
+
+# en: Yes: Items that cannot be extracted will be visible.
+gui.tooltips.appliedenergistics2.ReportInaccessibleItemsYes=Ja: Gjenstander som ikke kan tas ut, vises.
+
+# en: Scheduling Mode
+gui.tooltips.appliedenergistics2.SchedulingMode=Rekkefølgemodus
+
+# en: Export the first item until the network is empty, then try the next ones.
+gui.tooltips.appliedenergistics2.SchedulingModeDefault=Eksporter den første gjenstanden til nettverket er tomt, og prøv så de neste.
+
+# en: Export items in random mode.
+gui.tooltips.appliedenergistics2.SchedulingModeRandom=Eksporter gjenstander i tilfeldig rekkefølge.
+
+# en: Export using round robin mode.
+gui.tooltips.appliedenergistics2.SchedulingModeRoundRobin=Eksporter etter tur.
+
+# en: Search Box Mode
+gui.tooltips.appliedenergistics2.SearchMode=Søkefeltmodus
+
+# en: Auto Search
+gui.tooltips.appliedenergistics2.SearchMode_Auto=Autosøk
+
+# en: Auto Search Keep
+gui.tooltips.appliedenergistics2.SearchMode_AutoKeep=Autosøk, behold
+
+# en: JEI Synchronized Auto
+gui.tooltips.appliedenergistics2.SearchMode_JEIAuto=Synkronisert med JEI, auto
+
+# en: JEI Synchronized Auto Keep
+gui.tooltips.appliedenergistics2.SearchMode_JEIAutoKeep=Synkronisert med JEI, auto, behold
+
+# en: JEI Synchronized Standard
+gui.tooltips.appliedenergistics2.SearchMode_JEIStandard=Synkronisert med JEI, standard
+
+# en: JEI Synchronized Standard Keep
+gui.tooltips.appliedenergistics2.SearchMode_JEIStandardKeep=Synkronisert med JEI, standard, behold
+
+# en: Standard Search
+gui.tooltips.appliedenergistics2.SearchMode_Standard=Standardsøk
+
+# en: Standard Search Keep
+gui.tooltips.appliedenergistics2.SearchMode_StandardKeep=Standardsøk, behold
+
+# en: Condense Into Singularities\n%s per item
+gui.tooltips.appliedenergistics2.Singularity=Kondenser til singulariteter\n%s per gjenstand
+
+# en: Sort By
+gui.tooltips.appliedenergistics2.SortBy=Sorter etter
+
+# en: Sort Order
+gui.tooltips.appliedenergistics2.SortOrder=Sorteringsrekkefølge
+
+# en: Store Items
+gui.tooltips.appliedenergistics2.Stash=Lagre gjenstander
+
+# en: Return items on the crafting grid to network storage.
+gui.tooltips.appliedenergistics2.StashDesc=Legg gjenstandene i rutenettet tilbake i nettverkslageret.
+
+# en: Stored / Craftable
+gui.tooltips.appliedenergistics2.StoredCraftable=Lagret / kan lages
+
+# en: Stored Items
+gui.tooltips.appliedenergistics2.StoredItems=Lagrede gjenstander
+
+# en: Ore-Dict Substitutions
+gui.tooltips.appliedenergistics2.Substitutions=Erstatninger fra malmordboken
+
+# en: Prevent substitutions of input components.
+gui.tooltips.appliedenergistics2.SubstitutionsDescDisabled=Ikke tillat erstatning av ingredienser.
+
+# en: Allow substitutions of input components.
+gui.tooltips.appliedenergistics2.SubstitutionsDescEnabled=Tillat erstatning av ingredienser.
+
+# en: Substitutions Disabled
+gui.tooltips.appliedenergistics2.SubstitutionsOff=Erstatninger slått av
+
+# en: Substitutions Enabled
+gui.tooltips.appliedenergistics2.SubstitutionsOn=Erstatninger slått på
+
+# en: Terminal Style
+gui.tooltips.appliedenergistics2.TerminalStyle=Terminalstil
+
+# en: Full Screen Terminal
+gui.tooltips.appliedenergistics2.TerminalStyle_Full=Fullskjermsterminal
+
+# en: Small Centered Terminal
+gui.tooltips.appliedenergistics2.TerminalStyle_Small=Liten sentrert terminal
+
+# en: Tall Centered Terminal
+gui.tooltips.appliedenergistics2.TerminalStyle_Tall=Høy sentrert terminal
+
+# en: Toggle sorting direction
+gui.tooltips.appliedenergistics2.ToggleSortDirection=Bytt sorteringsretning
+
+# en: Transfer Direction
+gui.tooltips.appliedenergistics2.TransferDirection=Overføringsretning
+
+# en: Transfer data to Network
+gui.tooltips.appliedenergistics2.TransferToNetwork=Overfør data til nettverket
+
+# en: Transfer data to Storage Cell
+gui.tooltips.appliedenergistics2.TransferToStorageCell=Overfør data til lagringscellen
+
+# en: Destroy Items
+gui.tooltips.appliedenergistics2.Trash=Ødelegg gjenstander
+
+# en: Deletion via Shift / Space Clicking.
+gui.tooltips.appliedenergistics2.TrashController=Slettes med Shift-/mellomromsklikk.
+
+# en: View
+gui.tooltips.appliedenergistics2.View=Vis
+
+# en: Insert Only
+gui.tooltips.appliedenergistics2.Write=Bare sett inn
+
+# en: Biometric Card
+item.appliedenergistics2.biometric_card.name=Biometrisk kort
+
+# en: Certus Quartz Axe
+item.appliedenergistics2.certus_quartz_axe.name=Certuskvartsøks
+
+# en: Certus Quartz Cutting Knife
+item.appliedenergistics2.certus_quartz_cutting_knife.name=Certuskvartsskjærekniv
+
+# en: Certus Quartz Hoe
+item.appliedenergistics2.certus_quartz_hoe.name=Certuskvartsgrev
+
+# en: Certus Quartz Pickaxe
+item.appliedenergistics2.certus_quartz_pickaxe.name=Certuskvartshakke
+
+# en: Certus Quartz Shovel
+item.appliedenergistics2.certus_quartz_spade.name=Certuskvartsspade
+
+# en: Certus Quartz Sword
+item.appliedenergistics2.certus_quartz_sword.name=Certuskvartssverd
+
+# en: Certus Quartz Wrench
+item.appliedenergistics2.certus_quartz_wrench.name=Certuskvartsskiftenøkkel
+
+# en: Charged Staff
+item.appliedenergistics2.charged_staff.name=Ladet stav
+
+# en: Color Applicator
+item.appliedenergistics2.color_applicator.name=Fargepåfører
+
+# en: Creative ME Storage Cell
+item.appliedenergistics2.creative_storage_cell.name=Kreativ ME-lagringscelle
+
+# en: Certus Quartz Seed
+item.appliedenergistics2.crystal_seed.certus.name=Certuskvartsfrø
+
+# en: Fluix Seed
+item.appliedenergistics2.crystal_seed.fluix.name=Fluixfrø
+
+# en: Nether Quartz Seed
+item.appliedenergistics2.crystal_seed.nether.name=Netherkvartsfrø
+
+# en: Dev.DebugCard
+item.appliedenergistics2.debug_card.name=Dev.DebugCard
+
+# en: Dev.ReplicatorCard
+item.appliedenergistics2.debug_replicator_card.name=Dev.ReplicatorCard
+
+# en: Encoded Pattern
+item.appliedenergistics2.encoded_pattern.name=Kodet mønster
+
+# en: Entropy Manipulator
+item.appliedenergistics2.entropy_manipulator.name=Entropimanipulator
+
+# en: Cable Facade
+item.appliedenergistics2.facade.name=Kabelfasade
+
+# en: 16k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_16k.name=16k-ME-væskelagringscelle
+
+# en: 1k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_1k.name=1k-ME-væskelagringscelle
+
+# en: 4k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_4k.name=4k-ME-væskelagringscelle
+
+# en: 64k ME Fluid Storage Cell
+item.appliedenergistics2.fluid_storage_cell_64k.name=64k-ME-væskelagringscelle
+
+# en: Advanced Card
+item.appliedenergistics2.material.advanced_card.name=Avansert kort
+
+# en: Annihilation Core
+item.appliedenergistics2.material.annihilation_core.name=Utslettelseskjerne
+
+# en: Basic Card
+item.appliedenergistics2.material.basic_card.name=Enkelt kort
+
+# en: Blank Pattern
+item.appliedenergistics2.material.blank_pattern.name=Tomt mønster
+
+# en: Calculation Processor
+item.appliedenergistics2.material.calculation_processor.name=Beregningsprosessor
+
+# en: Inscriber Calculation Press
+item.appliedenergistics2.material.calculation_processor_press.name=Pregestempel: beregning
+
+# en: Printed Calculation Circuit
+item.appliedenergistics2.material.calculation_processor_print.name=Trykt beregningskrets
+
+# en: Capacity Card
+item.appliedenergistics2.material.card_capacity.name=Kapasitetskort
+
+# en: Crafting Card
+item.appliedenergistics2.material.card_crafting.name=Fremstillingskort
+
+# en: Fuzzy Card
+item.appliedenergistics2.material.card_fuzzy.name=Uskarpt kort
+
+# en: Inverter Card
+item.appliedenergistics2.material.card_inverter.name=Inverteringskort
+
+# en: Redstone Card
+item.appliedenergistics2.material.card_redstone.name=Redstone-kort
+
+# en: Acceleration Card
+item.appliedenergistics2.material.card_speed.name=Akselerasjonskort
+
+# en: 128³ Spatial Component
+item.appliedenergistics2.material.cell128_spatial_part.name=128³-romkomponent
+
+# en: 16³ Spatial Component
+item.appliedenergistics2.material.cell16_spatial_part.name=16³-romkomponent
+
+# en: 16k ME Storage Component
+item.appliedenergistics2.material.cell16k_part.name=16k-ME-lagringskomponent
+
+# en: 1k ME Storage Component
+item.appliedenergistics2.material.cell1k_part.name=1k-ME-lagringskomponent
+
+# en: 2³ Spatial Component
+item.appliedenergistics2.material.cell2_spatial_part.name=2³-romkomponent
+
+# en: 4k ME Storage Component
+item.appliedenergistics2.material.cell4k_part.name=4k-ME-lagringskomponent
+
+# en: 64k ME Storage Component
+item.appliedenergistics2.material.cell64k_part.name=64k-ME-lagringskomponent
+
+# en: Certus Quartz Crystal
+item.appliedenergistics2.material.certus_quartz_crystal.name=Certuskvartskrystall
+
+# en: Charged Certus Quartz Crystal
+item.appliedenergistics2.material.certus_quartz_crystal_charged.name=Ladet certuskvartskrystall
+
+# en: Certus Quartz Dust
+item.appliedenergistics2.material.certus_quartz_dust.name=Certuskvartsstøv
+
+# en: ME Storage Housing
+item.appliedenergistics2.material.empty_storage_cell.name=ME-lagringskabinett
+
+# en: Ender Dust
+item.appliedenergistics2.material.ender_dust.name=Enderstøv
+
+# en: Engineering Processor
+item.appliedenergistics2.material.engineering_processor.name=Ingeniørprosessor
+
+# en: Inscriber Engineering Press
+item.appliedenergistics2.material.engineering_processor_press.name=Pregestempel: ingeniør
+
+# en: Printed Engineering Circuit
+item.appliedenergistics2.material.engineering_processor_print.name=Trykt ingeniørkrets
+
+# en: Flour
+item.appliedenergistics2.material.flour.name=Mel
+
+# en: 16k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell16k_part.name=16k-ME-væskelagringskomponent
+
+# en: 1k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell1k_part.name=1k-ME-væskelagringskomponent
+
+# en: 4k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell4k_part.name=4k-ME-væskelagringskomponent
+
+# en: 64k ME Fluid Storage Component
+item.appliedenergistics2.material.fluid_cell64k_part.name=64k-ME-væskelagringskomponent
+
+# en: Fluix Crystal
+item.appliedenergistics2.material.fluix_crystal.name=Fluixkrystall
+
+# en: Fluix Dust
+item.appliedenergistics2.material.fluix_dust.name=Fluixstøv
+
+# en: Fluix Pearl
+item.appliedenergistics2.material.fluix_pearl.name=Fluixperle
+
+# en: Formation Core
+item.appliedenergistics2.material.formation_core.name=Formasjonskjerne
+
+# en: Gold Dust
+item.appliedenergistics2.material.gold_dust.name=Gullstøv
+
+# en: This Item Is Disabled.
+item.appliedenergistics2.material.invalid_type.name=Denne gjenstanden er slått av.
+
+# en: Iron Dust
+item.appliedenergistics2.material.iron_dust.name=Jernstøv
+
+# en: Logic Processor
+item.appliedenergistics2.material.logic_processor.name=Logikkprosessor
+
+# en: Unfinished Logic Processor
+item.appliedenergistics2.material.logic_processor_asm.name=Uferdig logikkprosessor
+
+# en: Inscriber Logic Press
+item.appliedenergistics2.material.logic_processor_press.name=Pregestempel: logikk
+
+# en: Printed Logic Circuit
+item.appliedenergistics2.material.logic_processor_print.name=Trykt logikkrets
+
+# en: Matter Ball
+item.appliedenergistics2.material.matter_ball.name=Materiekule
+
+# en: Inscriber Name Press
+item.appliedenergistics2.material.name_press.name=Pregestempel: navn
+
+# en: Nether Quartz Dust
+item.appliedenergistics2.material.nether_quartz_dust.name=Netherkvartsstøv
+
+# en: Pure Certus Quartz Crystal
+item.appliedenergistics2.material.purified_certus_quartz_crystal.name=Ren certuskvartskrystall
+
+# en: Pure Fluix Crystal
+item.appliedenergistics2.material.purified_fluix_crystal.name=Ren fluixkrystall
+
+# en: Pure Nether Quartz Crystal
+item.appliedenergistics2.material.purified_nether_quartz_crystal.name=Ren netherkvartskrystall
+
+# en: Quantum Entangled Singularity
+item.appliedenergistics2.material.quantum_entangled_singularity.name=Kvantesammenfiltret singularitet
+
+# en: Silicon
+item.appliedenergistics2.material.silicon.name=Silisium
+
+# en: Inscriber Silicon Press
+item.appliedenergistics2.material.silicon_press.name=Pregestempel: silisium
+
+# en: Printed Silicon
+item.appliedenergistics2.material.silicon_print.name=Trykt silisium
+
+# en: Singularity
+item.appliedenergistics2.material.singularity.name=Singularitet
+
+# en: Sky Stone Dust
+item.appliedenergistics2.material.sky_dust.name=Himmelsteinsstøv
+
+# en: Wireless Receiver
+item.appliedenergistics2.material.wireless.name=Trådløs mottaker
+
+# en: Wireless Booster
+item.appliedenergistics2.material.wireless_booster.name=Trådløs forsterker
+
+# en: Wooden Gear
+item.appliedenergistics2.material.wooden_gear.name=Tretannhjul
+
+# en: Matter Cannon
+item.appliedenergistics2.matter_cannon.name=Materiekanon
+
+# en: Memory Card
+item.appliedenergistics2.memory_card.name=Minnekort
+
+# en: ME Annihilation Plane
+item.appliedenergistics2.multi_part.annihilation_plane.name=ME-utslettelsesplan
+
+# en: Cable Anchor
+item.appliedenergistics2.multi_part.cable_anchor.name=Kabelanker
+
+# en: ME Covered Cable
+item.appliedenergistics2.multi_part.cable_covered.name=ME-kappekabel
+
+# en: ME Dense Covered Cable
+item.appliedenergistics2.multi_part.cable_dense_covered.name=Tett ME-kappekabel
+
+# en: ME Dense Smart Cable
+item.appliedenergistics2.multi_part.cable_dense_smart.name=Tett ME-smartkabel
+
+# en: ME Glass Cable
+item.appliedenergistics2.multi_part.cable_glass.name=ME-glasskabel
+
+# en: ME Smart Cable
+item.appliedenergistics2.multi_part.cable_smart.name=ME-smartkabel
+
+# en: ME Conversion Monitor
+item.appliedenergistics2.multi_part.conversion_monitor.name=ME-konverteringsskjerm
+
+# en: ME Crafting Monitor
+item.appliedenergistics2.multi_part.crafting_monitor.name=ME-fremstillingsskjerm
+
+# en: ME Crafting Terminal
+item.appliedenergistics2.multi_part.crafting_terminal.name=ME-fremstillingsterminal
+
+# en: Dark Illuminated Panel
+item.appliedenergistics2.multi_part.dark_monitor.name=Mørkt lyspanel
+
+# en: ME Export Bus
+item.appliedenergistics2.multi_part.export_bus.name=ME-eksportbuss
+
+# en: ME Fluid Annihilation Plane
+item.appliedenergistics2.multi_part.fluid_annihilation_plane.name=ME-væskeutslettelsesplan
+
+# en: ME Fluid Export Bus
+item.appliedenergistics2.multi_part.fluid_export_bus.name=ME-væskeeksportbuss
+
+# en: ME Fluid Formation Plane
+item.appliedenergistics2.multi_part.fluid_formation_plane.name=ME-væskeformasjonsplan
+
+# en: ME Fluid Import Bus
+item.appliedenergistics2.multi_part.fluid_import_bus.name=ME-væskeimportbuss
+
+# en: ME Fluid Interface
+item.appliedenergistics2.multi_part.fluid_interface.name=ME-væskegrensesnitt
+
+# en: ME Fluid Level Emitter
+item.appliedenergistics2.multi_part.fluid_level_emitter.name=ME-væskenivåsender
+
+# en: ME Fluid Storage Bus
+item.appliedenergistics2.multi_part.fluid_storage_bus.name=ME-væskelagerbuss
+
+# en: ME Fluid Terminal
+item.appliedenergistics2.multi_part.fluid_terminal.name=ME-væsketerminal
+
+# en: ME Formation Plane
+item.appliedenergistics2.multi_part.formation_plane.name=ME-formasjonsplan
+
+# en: ME Identity Annihilation Plane
+item.appliedenergistics2.multi_part.identity_annihilation_plane.name=ME-identitetsutslettelsesplan
+
+# en: ME Import Bus
+item.appliedenergistics2.multi_part.import_bus.name=ME-importbuss
+
+# en: ME Interface
+item.appliedenergistics2.multi_part.interface.name=ME-grensesnitt
+
+# en: ME Interface Terminal
+item.appliedenergistics2.multi_part.interface_terminal.name=ME-grensesnitterminal
+
+# en: Disabled Item
+item.appliedenergistics2.multi_part.invalid_type.name=Gjenstand slått av
+
+# en: ME Inverted Toggle Bus
+item.appliedenergistics2.multi_part.inverted_toggle_bus.name=Invertert ME-vekselbuss
+
+# en: ME Level Emitter
+item.appliedenergistics2.multi_part.level_emitter.name=ME-nivåsender
+
+# en: Bright Illuminated Panel
+item.appliedenergistics2.multi_part.monitor.name=Lyst lyspanel
+
+# en: P2P Tunnel
+item.appliedenergistics2.multi_part.p2p_tunnel.name=P2P-tunnel
+
+# en: ME Pattern Terminal
+item.appliedenergistics2.multi_part.pattern_terminal.name=ME-mønsterterminal
+
+# en: Quartz Fiber
+item.appliedenergistics2.multi_part.quartz_fiber.name=Kvartsfiber
+
+# en: Illuminated Panel
+item.appliedenergistics2.multi_part.semi_dark_monitor.name=Lyspanel
+
+# en: ME Storage Bus
+item.appliedenergistics2.multi_part.storage_bus.name=ME-lagerbuss
+
+# en: ME Storage Monitor
+item.appliedenergistics2.multi_part.storage_monitor.name=ME-lagerskjerm
+
+# en: ME Terminal
+item.appliedenergistics2.multi_part.terminal.name=ME-terminal
+
+# en: ME Toggle Bus
+item.appliedenergistics2.multi_part.toggle_bus.name=ME-vekselbuss
+
+# en: Nether Quartz Axe
+item.appliedenergistics2.nether_quartz_axe.name=Netherkvartsøks
+
+# en: Nether Quartz Cutting Knife
+item.appliedenergistics2.nether_quartz_cutting_knife.name=Netherkvartsskjærekniv
+
+# en: Nether Quartz Hoe
+item.appliedenergistics2.nether_quartz_hoe.name=Netherkvartsgrev
+
+# en: Nether Quartz Pickaxe
+item.appliedenergistics2.nether_quartz_pickaxe.name=Netherkvartshakke
+
+# en: Nether Quartz Shovel
+item.appliedenergistics2.nether_quartz_spade.name=Netherkvartsspade
+
+# en: Nether Quartz Sword
+item.appliedenergistics2.nether_quartz_sword.name=Netherkvartssverd
+
+# en: Nether Quartz Wrench
+item.appliedenergistics2.nether_quartz_wrench.name=Netherkvartsskiftenøkkel
+
+# en: Network Tool
+item.appliedenergistics2.network_tool.name=Nettverksverktøy
+
+# en: Paint Ball
+item.appliedenergistics2.paint_ball.name=Malingskule
+
+# en: Portable Cell
+item.appliedenergistics2.portable_cell.name=Bærbar celle
+
+# en: 128³ Spatial Storage Cell
+item.appliedenergistics2.spatial_storage_cell_128_cubed.name=128³-romlagringscelle
+
+# en: 16³ Spatial Storage Cell
+item.appliedenergistics2.spatial_storage_cell_16_cubed.name=16³-romlagringscelle
+
+# en: 2³ Spatial Storage Cell
+item.appliedenergistics2.spatial_storage_cell_2_cubed.name=2³-romlagringscelle
+
+# en: 16k ME Storage Cell
+item.appliedenergistics2.storage_cell_16k.name=16k-ME-lagringscelle
+
+# en: 1k ME Storage Cell
+item.appliedenergistics2.storage_cell_1k.name=1k-ME-lagringscelle
+
+# en: 4k ME Storage Cell
+item.appliedenergistics2.storage_cell_4k.name=4k-ME-lagringscelle
+
+# en: 64k ME Storage Cell
+item.appliedenergistics2.storage_cell_64k.name=64k-ME-lagringscelle
+
+# en: View Cell
+item.appliedenergistics2.view_cell.name=Visningscelle
+
+# en: Wireless Terminal
+item.appliedenergistics2.wireless_terminal.name=Trådløs terminal
+
+# en: Applied Energistics 2
+itemGroup.appliedenergistics2=Applied Energistics 2
+
+# en: Applied Energistics 2 - Facades
+itemGroup.appliedenergistics2.facades=Applied Energistics 2 - Fasader
+
+# en: Applied Energistics 2
+key.appliedenergistics2.category=Applied Energistics 2
+
+# en: Toggle search box focus
+key.toggle_focus.desc=Søkefeltfokus av/på
+
+# en: Items extracted from ME Storage
+stat.ae2.ItemsExtracted=Gjenstander tatt ut av ME-lager
+
+# en: Items added to ME Storage
+stat.ae2.ItemsInserted=Gjenstander lagt i ME-lager
+
+# en: Turned Cranks
+stat.ae2.TurnedCranks=Sveiver dreid
+
+# en: %1$d of %2$d Channels
+theoneprobe.appliedenergistics2.channels=%1$d av %2$d kanaler
+
+# en: Contains
+theoneprobe.appliedenergistics2.contains=Inneholder
+
+# en: Crafting: %1$s
+theoneprobe.appliedenergistics2.crafting=Lager: %1$s
+
+# en: Device Missing Channel
+theoneprobe.appliedenergistics2.device_missing_channel=Enheten mangler kanal
+
+# en: Device Offline
+theoneprobe.appliedenergistics2.device_offline=Enheten er frakoblet
+
+# en: Device Online
+theoneprobe.appliedenergistics2.device_online=Enheten er tilkoblet
+
+# en: Locked
+theoneprobe.appliedenergistics2.locked=Låst
+
+# en: Frequency: %1$s
+theoneprobe.appliedenergistics2.p2p_frequency=Frekvens: %1$s
+
+# en: Linked (Input Side) - %d Outputs
+theoneprobe.appliedenergistics2.p2p_input_many_outputs=Koblet til (inngangsside) - %d utganger
+
+# en: Linked (Input Side)
+theoneprobe.appliedenergistics2.p2p_input_one_output=Koblet til (inngangsside)
+
+# en: Linked (Output Side)
+theoneprobe.appliedenergistics2.p2p_output=Koblet til (utgangsside)
+
+# en: Unlinked
+theoneprobe.appliedenergistics2.p2p_unlinked=Ikke koblet til
+
+# en: Showing
+theoneprobe.appliedenergistics2.showing=Viser
+
+# en: Unlocked
+theoneprobe.appliedenergistics2.unlocked=Låst opp
+
+# en: AE2 Cable and/or Bus
+tile.appliedenergistics2.cable_bus.name=AE2-kabel og/eller -buss
+
+# en: Cell Workbench
+tile.appliedenergistics2.cell_workbench.name=Cellearbeidsbenk
+
+# en: Charged Certus Quartz Ore
+tile.appliedenergistics2.charged_quartz_ore.name=Ladet certuskvartsmalm
+
+# en: Charger
+tile.appliedenergistics2.charger.name=Lader
+
+# en: ME Chest
+tile.appliedenergistics2.chest.name=ME-kiste
+
+# en: Chiseled Certus Quartz Block
+tile.appliedenergistics2.chiseled_quartz_block.name=Meislet certuskvartsblokk
+
+# en: Chiseled Certus Quartz Slabs
+tile.appliedenergistics2.chiseled_quartz_slab.name=Meislet certuskvartshelle
+
+# en: Chiseled Certus Quartz Stairs
+tile.appliedenergistics2.chiseled_quartz_stairs.name=Meislet certuskvartstrapp
+
+# en: Matter Condenser
+tile.appliedenergistics2.condenser.name=Materiekondensator
+
+# en: ME Controller
+tile.appliedenergistics2.controller.name=ME-kontroller
+
+# en: Crafting Co-Processing Unit
+tile.appliedenergistics2.crafting_accelerator.name=Koprosessorenhet for fremstilling
+
+# en: Crafting Monitor
+tile.appliedenergistics2.crafting_monitor.name=Fremstillingsskjerm
+
+# en: 16k Crafting Storage
+tile.appliedenergistics2.crafting_storage_16k.name=16k-fremstillingslager
+
+# en: 1k Crafting Storage
+tile.appliedenergistics2.crafting_storage_1k.name=1k-fremstillingslager
+
+# en: 4k Crafting Storage
+tile.appliedenergistics2.crafting_storage_4k.name=4k-fremstillingslager
+
+# en: 64k Crafting Storage
+tile.appliedenergistics2.crafting_storage_64k.name=64k-fremstillingslager
+
+# en: Crafting Unit
+tile.appliedenergistics2.crafting_unit.name=Fremstillingsenhet
+
+# en: Wooden Crank
+tile.appliedenergistics2.crank.name=Tresveiv
+
+# en: Creative Energy Cell
+tile.appliedenergistics2.creative_energy_cell.name=Kreativ energicelle
+
+# en: Dense Energy Cell
+tile.appliedenergistics2.dense_energy_cell.name=Tett energicelle
+
+# en: ME Drive
+tile.appliedenergistics2.drive.name=ME-diskstasjon
+
+# en: Energy Acceptor
+tile.appliedenergistics2.energy_acceptor.name=Energimottaker
+
+# en: Energy Cell
+tile.appliedenergistics2.energy_cell.name=Energicelle
+
+# en: ME Fluid Interface
+tile.appliedenergistics2.fluid_interface.name=ME-væskegrensesnitt
+
+# en: Fluix Block
+tile.appliedenergistics2.fluix_block.name=Fluixblokk
+
+# en: Fluix Slabs
+tile.appliedenergistics2.fluix_slab.name=Fluixhelle
+
+# en: Fluix Stairs
+tile.appliedenergistics2.fluix_stairs.name=Fluixtrapp
+
+# en: Quartz Grindstone
+tile.appliedenergistics2.grindstone.name=Kvartsslipestein
+
+# en: Inscriber
+tile.appliedenergistics2.inscriber.name=Preger
+
+# en: ME Interface
+tile.appliedenergistics2.interface.name=ME-grensesnitt
+
+# en: ME IO Port
+tile.appliedenergistics2.io_port.name=ME-IO-port
+
+# en: Light Detecting Fixture
+tile.appliedenergistics2.light_detector.name=Lysdetektor
+
+# en: Matrix Frame
+tile.appliedenergistics2.matrix_frame.name=Matriseramme
+
+# en: Molecular Assembler
+tile.appliedenergistics2.molecular_assembler.name=Molekylmontør
+
+# en: ME Quantum Link Chamber
+tile.appliedenergistics2.quantum_link.name=ME-kvantekoblingskammer
+
+# en: ME Quantum Ring
+tile.appliedenergistics2.quantum_ring.name=ME-kvantering
+
+# en: Certus Quartz Block
+tile.appliedenergistics2.quartz_block.name=Certuskvartsblokk
+
+# en: Charged Quartz Fixture
+tile.appliedenergistics2.quartz_fixture.name=Ladet kvartslampe
+
+# en: Quartz Glass
+tile.appliedenergistics2.quartz_glass.name=Kvartsglass
+
+# en: Crystal Growth Accelerator
+tile.appliedenergistics2.quartz_growth_accelerator.name=Krystallvekstakselerator
+
+# en: Certus Quartz Ore
+tile.appliedenergistics2.quartz_ore.name=Certuskvartsmalm
+
+# en: Certus Quartz Pillar
+tile.appliedenergistics2.quartz_pillar.name=Certuskvartssøyle
+
+# en: Certus Quartz Pillar Slabs
+tile.appliedenergistics2.quartz_pillar_slab.name=Certuskvartssøylehelle
+
+# en: Certus Quartz Pillar Stairs
+tile.appliedenergistics2.quartz_pillar_stairs.name=Certuskvartssøyletrapp
+
+# en: Certus Quartz Slabs
+tile.appliedenergistics2.quartz_slab.name=Certuskvartshelle
+
+# en: Certus Quartz Stairs
+tile.appliedenergistics2.quartz_stairs.name=Certuskvartstrapp
+
+# en: Vibrant Quartz Glass
+tile.appliedenergistics2.quartz_vibrant_glass.name=Vibrerende kvartsglass
+
+# en: ME Security Terminal
+tile.appliedenergistics2.security_station.name=ME-sikkerhetsterminal
+
+# en: Meteorite Compass
+tile.appliedenergistics2.sky_compass.name=Meteorittkompass
+
+# en: Sky Stone
+tile.appliedenergistics2.sky_stone_block.name=Himmelstein
+
+# en: Sky Stone Brick
+tile.appliedenergistics2.sky_stone_brick.name=Himmelsteinsmurstein
+
+# en: Sky Stone Brick Slabs
+tile.appliedenergistics2.sky_stone_brick_slab.name=Himmelsteinsmurhelle
+
+# en: Sky Stone Brick Stairs
+tile.appliedenergistics2.sky_stone_brick_stairs.name=Himmelsteinsmurtrapp
+
+# en: Sky Stone Chest
+tile.appliedenergistics2.sky_stone_chest.name=Himmelsteinskiste
+
+# en: Sky Stone Slabs
+tile.appliedenergistics2.sky_stone_slab.name=Himmelsteinshelle
+
+# en: Sky Stone Small Brick
+tile.appliedenergistics2.sky_stone_small_brick.name=Liten himmelsteinsmurstein
+
+# en: Sky Stone Small Brick Slabs
+tile.appliedenergistics2.sky_stone_small_brick_slab.name=Liten himmelsteinsmurhelle
+
+# en: Sky Stone Small Brick Stairs
+tile.appliedenergistics2.sky_stone_small_brick_stairs.name=Liten himmelsteinsmurtrapp
+
+# en: Sky Stone Stairs
+tile.appliedenergistics2.sky_stone_stairs.name=Himmelsteinstrapp
+
+# en: Sky Stone Block
+tile.appliedenergistics2.smooth_sky_stone_block.name=Himmelsteinsblokk
+
+# en: Sky Stone Block Chest
+tile.appliedenergistics2.smooth_sky_stone_chest.name=Himmelsteinsblokk-kiste
+
+# en: Sky Stone Block Slabs
+tile.appliedenergistics2.smooth_sky_stone_slab.name=Himmelsteinsblokkhelle
+
+# en: Sky Stone Block Stairs
+tile.appliedenergistics2.smooth_sky_stone_stairs.name=Himmelsteinsblokktrapp
+
+# en: Spatial IO Port
+tile.appliedenergistics2.spatial_io_port.name=Romlig IO-port
+
+# en: Spatial Pylon
+tile.appliedenergistics2.spatial_pylon.name=Rompylon
+
+# en: Tiny TNT
+tile.appliedenergistics2.tiny_tnt.name=Bitteliten TNT
+
+# en: Vibration Chamber
+tile.appliedenergistics2.vibration_chamber.name=Vibrasjonskammer
+
+# en: ME Wireless Access Point
+tile.appliedenergistics2.wireless_access_point.name=Trådløst ME-tilgangspunkt
+
+# en: %1$d of %2$d Channels
+waila.appliedenergistics2.Channels=%1$d av %2$d kanaler
+
+# en: Contains
+waila.appliedenergistics2.Contains=Inneholder
+
+# en: Crafting
+waila.appliedenergistics2.Crafting=Fremstilling
+
+# en: Device Missing Channel
+waila.appliedenergistics2.DeviceMissingChannel=Enheten mangler kanal
+
+# en: Device Offline
+waila.appliedenergistics2.DeviceOffline=Enheten er frakoblet
+
+# en: Device Online
+waila.appliedenergistics2.DeviceOnline=Enheten er tilkoblet
+
+# en: Locked
+waila.appliedenergistics2.Locked=Låst
+
+# en: Linked (Input Side) - %d Outputs
+waila.appliedenergistics2.P2PInputManyOutputs=Koblet til (inngangsside) - %d utganger
+
+# en: Linked (Input Side)
+waila.appliedenergistics2.P2PInputOneOutput=Koblet til (inngangsside)
+
+# en: Linked (Output Side)
+waila.appliedenergistics2.P2POutput=Koblet til (utgangsside)
+
+# en: Unlinked
+waila.appliedenergistics2.P2PUnlinked=Ikke koblet til
+
+# en: Showing
+waila.appliedenergistics2.Showing=Viser
+
+# en: Unlocked
+waila.appliedenergistics2.Unlocked=Låst opp
+
+# en: Commands provided by Applied Energistics 2 - use /ae2 list for a list, and /ae2 help _____ for help with a command.
+commands.ae2.usage=Kommandoer fra Applied Energistics 2 - bruk /ae2 list for en liste og /ae2 help _____ for hjelp med en kommando.
+
+# en: Charged Certus Quartz is crafted by inserting an uncharged Certus Quartz Crystal into the Charger, and powering it.
+gui.appliedenergistics2.ChargedQuartz=Ladet certuskvarts lages ved å legge en uladet certuskvartskrystall i laderen og gi den strøm.
+
+# en: Charged Certus Quartz can be found in world semi rarely, it appears similar to normal Certus Quartz, except it sparkles.
+gui.appliedenergistics2.ChargedQuartzFind=Ladet certuskvarts finnes ganske sjelden i verdenen. Den ligner på vanlig certuskvarts, men glitrer.
+
+# en: Crafting Presses are found in the center of meteorites which can be found in around the world, they can be located by using a meteorite compass.
+gui.appliedenergistics2.inWorldCraftingPresses=Fremstillingspresser finnes midt i meteoritter rundt om i verdenen. Et meteorittkompass viser vei til dem.
+
+# en: Drop 1 Charged Certus Quartz + 1 Nether Quartz + Redstone Dust into a puddle next to one another and wait a moment to receive 2 Fluix Crystals.
+gui.appliedenergistics2.inWorldFluix=Slipp 1 ladet certuskvarts + 1 netherkvarts + redstone-støv i en vanndam ved siden av hverandre, og vent et øyeblikk for å få 2 fluixkrystaller.
+
+# en: Drop a Certus Quartz Seed made from Certus Quartz Dust and Sand into a puddle of water; to make the process faster add Crystal Growth Accelerators.
+gui.appliedenergistics2.inWorldPurificationCertus=Slipp et certuskvartsfrø av certuskvartsstøv og sand i en vanndam. Krystallvekstakseleratorer gjør at det går raskere.
+
+# en: Drop a Fluix Seed made from Fluix Dust and Sand into a puddle of water; to make the process faster add Crystal Growth Accelerators.
+gui.appliedenergistics2.inWorldPurificationFluix=Slipp et fluixfrø av fluixstøv og sand i en vanndam. Krystallvekstakseleratorer gjør at det går raskere.
+
+# en: Drop a Nether Quartz Seed made from Nether Quartz Dust and Sand into a puddle of water; to make the process faster add Crystal Growth Accelerators.
+gui.appliedenergistics2.inWorldPurificationNether=Slipp et netherkvartsfrø av netherkvartsstøv og sand i en vanndam. Krystallvekstakseleratorer gjør at det går raskere.

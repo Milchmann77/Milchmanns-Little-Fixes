@@ -434,3 +434,18 @@ tooltip.machinery.fuel.in.total=%s Ticks.
 
 # en: BurnTime: %s
 tooltip.machinery.fuel.item=Brenndauer: %s
+
+# en: Please hold an item to get the data from.
+command.modularmachinery.hand.empty=Halte bitte einen Gegenstand, dessen Daten du haben möchtest.
+
+# en: Sneak to freeze the current preview to be able to preview it in world.
+gui.blueprint.popout.info=Schleiche, um die aktuelle Vorschau festzuhalten und in der Welt ansehen zu können.
+
+# en: Rightclick to place preview; move away from the placed one or open another structure preview (blueprint) to remove the one in-world.
+gui.blueprint.popout.place=Rechtsklick setzt die Vorschau in die Welt; sie verschwindet, wenn du dich entfernst oder eine andere Strukturvorschau (einen anderen Bauplan) öffnest.
+
+# en: Failed to save the machine to a file! Check the log for more information!
+message.structurebuild.fail=Die Maschine konnte nicht in eine Datei gespeichert werden! Mehr dazu steht im Log!
+
+# en: You're saving the machine on a dedicated server! Be sure to download it from the server!
+message.structurebuild.warndedicated=Du speicherst die Maschine auf einem eigenständigen Server! Lade sie dir von dort herunter!

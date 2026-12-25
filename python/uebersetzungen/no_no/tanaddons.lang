@@ -1,0 +1,70 @@
+# tanaddons (ToughExpansion-1.12-3.4.24-revelation.jar)
+
+# en: Portable Temperature Regulator
+item.portable_temp_regulator.name=Bærbar temperaturregulator
+
+# en: Thirst Quencher
+item.thirst_quencher.name=Tørsteslukker
+
+# en: Tough Expansion
+itemGroup.tanaddons=Tough Expansion
+
+# en: Requires no redstone signal
+message.tanaddons.noredstonerequired=Krever ikke redstone-signal
+
+# en: Redstone ignored
+message.tanaddons.redstoneignored=Redstone ignoreres
+
+# en: Requires redstone signal
+message.tanaddons.redstonerequired=Krever redstone-signal
+
+# en: Temperature Regulator
+tile.ac.name=Temperaturregulator
+
+# en: Temperature Regulator
+tile.heater.name=Temperaturregulator
+
+# en: Temperature Regulator
+tile.temp_regulator.name=Temperaturregulator
+
+# en: Can be used in %s Baubles slot
+tooltip.tanaddons.baublesitem=Kan brukes i Baubles-plassen: %s
+
+# en: Energy
+tooltip.tanaddons.energy=Energi
+
+# en: Energy/tick per player while adjusting temp
+tooltip.tanaddons.energy2=Energi/tick per spiller mens temperaturen justeres
+
+# en: <Hold %s for Info>
+tooltip.tanaddons.holdshift=<Hold %s inne for info>
+
+# en: Keeps player temperature at optimal level
+tooltip.tanaddons.ptempregulator.desc=Holder spillerens temperatur på optimalt nivå
+
+# en: Requires Forge Energy to function
+tooltip.tanaddons.ptempregulator.desc2=Trenger Forge Energy for å virke
+
+# en: Redstone Mode
+tooltip.tanaddons.redstone_mode=Redstone-modus
+
+# en: (Crouch+Right-click for energy info)
+tooltip.tanaddons.redstone_rclick.desc2=(Snik + høyreklikk for energiinfo)
+
+# en: Requires purified water
+tooltip.tanaddons.thirstquencher.desc2=Trenger renset vann
+
+# en: Automatically cleans water
+tooltip.tanaddons.thirstquencher.desc3=Renser vann automatisk
+
+# en: and Forge Energy
+tooltip.tanaddons.thirstquencher.desc4=og Forge Energy
+
+# en: to run.
+tooltip.tanaddons.thirstquencher.desc5=for å virke.
+
+# en: Right-click with empty hand to set redstone mode
+tooltip.tanaddons.redstone_rclick.desc=Høyreklikk med tom hånd for å velge redstone-modus
+
+# en: Right-click on a purified water source block or a tank of purified water to fill
+tooltip.tanaddons.thirstquencher.desc=Høyreklikk på en kildeblokk med renset vann eller en tank med renset vann for å fylle den

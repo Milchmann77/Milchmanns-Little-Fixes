@@ -1,0 +1,331 @@
+# jeresources (JustEnoughResources-1.12.2-0.9.3.203.jar)
+
+# en: Above Y Level %s
+jer.above.text=Over Y-nivå %s
+
+# en: Looting above %s
+jer.aboveLooting.text=Plyndring over %s
+
+# en: Affected by Looting
+jer.affectedByLooting.text=Påvirkes av plyndring
+
+# en: Any
+jer.any=Alle
+
+# en: Day time before %s
+jer.beforeTime.text=Klokkeslett før %s
+
+# en: Before World Difficulty %s
+jer.beforeWorldDifficulty.text=Før verdensvanskelighet %s
+
+# en: World time before %s
+jer.beforeWorldTime.text=Verdenstid før %s
+
+# en: Beheading increases chance
+jer.beheading.text=Halshugging øker sjansen
+
+# en: Below Y Level %s
+jer.below.text=Under Y-nivå %s
+
+# en: Looting below %s
+jer.belowLooting.text=Plyndring under %s
+
+# en: Further than %sm from spawn
+jer.beyond.text=Lenger enn %sm fra startstedet
+
+# en: When on fire
+jer.burning.text=Når den brenner
+
+# en: Blacklist dimensions from the JEI profiling scan
+jer.config.dimensionsBlacklist.description=Svarteliste dimensjoner fra JEI-profileringen
+
+# en: Dimension Blacklist
+jer.config.dimensionsBlacklist.title=Svarteliste for dimensjoner
+
+# en: Use DIY data in the views
+jer.config.diyData.title=Bruk egne data i visningene
+
+# en: Blacklist enchants from the JEI Enchants View
+jer.config.enchantsBlacklist.description=Svarteliste fortryllelser fra JEI-visningen
+
+# en: Enchants Blacklist
+jer.config.enchantsBlacklist.title=Svarteliste for fortryllelser
+
+# en: Tabs added by JER are 'dungeon', 'enchantment', 'mob', 'villager', worldgen' and 'plant'
+jer.config.hiddenTabs.description=Fanene fra JER er 'dungeon', 'enchantment', 'mob', 'villager', worldgen' og 'plant'
+
+# en: Hide tabs added by JER
+jer.config.hiddenTabs.title=Skjul faner fra JER
+
+# en: Items Per Column
+jer.config.itemsPerColumn.title=Gjenstander per kolonne
+
+# en: Changes the amount of items per row in the JEI dungeon view
+jer.config.itemsPerRow.description=Endrer antall gjenstander per rad i JEI-visningen av fangehull
+
+# en: Items Per Row
+jer.config.itemsPerRow.title=Gjenstander per rad
+
+# en: Show extra information
+jer.config.showDevData.title=Vis ekstra informasjon
+
+# en: All
+jer.dim.all=Alle
+
+# en: No Valid Spawn Dimensions
+jer.dim.no=Ingen gyldige dimensjoner
+
+# en: Overworld
+jer.dim.overworld=Oververdenen
+
+# en: The End
+jer.dim.the_end=Enden
+
+# en: The Nether
+jer.dim.the_nether=Nether
+
+# en: When not raining
+jer.dry.text=Når det ikke regner
+
+# en: Mineshaft
+jer.dungeon.abandonedMineshaftChest=Gruvesjakt
+
+# en: Desert Temple
+jer.dungeon.desertPyramidChest=Ørkentempel
+
+# en: End City
+jer.dungeon.endCityTreasureChest=End-by
+
+# en: Igloo
+jer.dungeon.iglooChest=Iglo
+
+# en: Nether Fortress
+jer.dungeon.netherBridgeChest=Nether-festning
+
+# en: Jungle Temple
+jer.dungeon.pyramidJungleChest=Jungeltempel
+
+# en: Dungeon
+jer.dungeon.simpleDungeonChest=Fangehull
+
+# en: Bonus
+jer.dungeon.spawnBonusChest=Bonus
+
+# en: Stronghold Corridor
+jer.dungeon.strongholdCorridorChest=Korridor i festning
+
+# en: Stronghold Crossing
+jer.dungeon.strongholdCrossingChest=Kryss i festning
+
+# en: Stronghold Library
+jer.dungeon.strongholdLibraryChest=Bibliotek i festning
+
+# en: Dungeon Chests
+jer.dungeon.title=Fangehullskister
+
+# en: Blacksmith
+jer.dungeon.villageBlacksmithChest=Smed
+
+# en: Woodland Mansion
+jer.dungeon.woodlandMansion=Skogvilla
+
+# en: Enchantments
+jer.enchantments.title=Fortryllelser
+
+# en: Dropped Equipment
+jer.equipmentDrop.text=Mistet utstyr
+
+# en: First Quarter
+jer.first_quarter.moon=første kvarter
+
+# en: Full
+jer.full.moon=fullmåne
+
+# en: Difficulty %s
+jer.gameDifficulty.text=Vanskelighet %s
+
+# en: When not affected by %s
+jer.hasNoPotion.text=Når den ikke er påvirket av %s
+
+# en: When affected by %s
+jer.hasPotion.text=Når den er påvirket av %s
+
+# en: In Biome %s
+jer.inBiome.text=I biomet %s
+
+# en: In Dimension %s
+jer.inDimension.text=I dimensjonen %s
+
+# en: When killed by %s
+jer.killedBy.text=Når den er drept av %s
+
+# en: King Slimes only
+jer.kingSlime.text=Bare kongeslimer
+
+# en: Light Level
+jer.lightLevel=Lysnivå
+
+# en: Small and Large Magma Cubes
+jer.magmaCream.text=Små og store magmakuber
+
+# en: Spawn Biomes: Hover mouse here
+jer.mob.biome=Biomer: hold musepekeren her
+
+# en: Experience Dropped
+jer.mob.exp=Erfaring
+
+# en: Spawn Biome:
+jer.mob.spawn=Biom:
+
+# en: Mob Drops
+jer.mob.title=Bytte fra skapninger
+
+# en: During %s Moon
+jer.moonPhase.text=Ved %s
+
+# en: Closer than %sm from spawn
+jer.nearer.text=Nærmere enn %sm fra startstedet
+
+# en: New
+jer.new.moon=nymåne
+
+# en: Not
+jer.not=Ikke
+
+# en: When not on fire
+jer.notBurning.text=Når den ikke brenner
+
+# en: Difficulty not %s
+jer.notGameDifficulty.text=Vanskelighet ikke %s
+
+# en: Not in Biome %s
+jer.notInBiome.text=Ikke i biomet %s
+
+# en: Not in Dimension %s
+jer.notInDimension.text=Ikke i dimensjonen %s
+
+# en: When not killed by %s
+jer.notKilledBy.text=Når den ikke er drept av %s
+
+# en: Out of %s Moon
+jer.notMoonPhase.text=Ikke ved %s
+
+# en: Not on %s
+jer.notOnBlock.text=Ikke på %s
+
+# en: Not killed by a Player
+jer.notPlayerKill.text=Ikke drept av en spiller
+
+# en: When not storming
+jer.notThundering.text=Når det ikke er uvær
+
+# en: When not wet
+jer.notWet.text=Når den ikke er våt
+
+# en: of
+jer.of=av
+
+# en: On %s
+jer.onBlock.text=På %s
+
+# en: Page
+jer.page=Side
+
+# en: Day time past %s
+jer.pastTime.text=Klokkeslett etter %s
+
+# en: Past World Difficulty %s
+jer.pastWorldDifficulty.text=Etter verdensvanskelighet %s
+
+# en: World time past %s
+jer.pastWorldTime.text=Verdenstid etter %s
+
+# en: Plant Drops
+jer.plant.title=Utbytte fra planter
+
+# en: Killed by a Player
+jer.playerKill.text=Drept av en spiller
+
+# en: When Player %s offline
+jer.playerOffline.text=Når spilleren %s er frakoblet
+
+# en: When Player %s online
+jer.playerOnline.text=Når spilleren %s er pålogget
+
+# en: When powered
+jer.powered.text=Når den er ladet
+
+# en: When raining
+jer.raining.text=Når det regner
+
+# en: Random Aspect
+jer.randomAspect.text=Tilfeldig aspekt
+
+# en: Rare Drop
+jer.rareDrop.text=Sjeldent bytte
+
+# en: Tiny Slimes only
+jer.slimeBall.text=Bare bitte små slimer
+
+# en: Scales with Slime Size
+jer.slimeScale.text=Øker med slimens størrelse
+
+# en: %s Stacks
+jer.stacks=%s stabler
+
+# en: Third Quarter
+jer.third_quarter.moon=siste kvarter
+
+# en: When storming
+jer.thundering.text=Når det er uvær
+
+# en: Villager Trades
+jer.villager.title=Handel med landsbyboere
+
+# en: Waning Crescent
+jer.waning_crescent.moon=minkende månesigd
+
+# en: Waning Gibbous
+jer.waning_gibbous.moon=minkende måne
+
+# en: Waxing Crescent
+jer.waxing_crescent.moon=voksende månesigd
+
+# en: Waxing Gibbous
+jer.waxing_gibbous.moon=voksende måne
+
+# en: When wet
+jer.wet.text=Når den er våt
+
+# en: Avg. Drops
+jer.worldgen.average=Bytte i snitt
+
+# en: Avg. blocks per chunk
+jer.worldgen.averageChunk=Blokker per verdensbit i snitt
+
+# en: Normal
+jer.worldgen.base=Normal
+
+# en: Spawn Biomes
+jer.worldgen.biomes=Biomer
+
+# en: Valid Dimensions
+jer.worldgen.dimensions=Gyldige dimensjoner
+
+# en: Drops
+jer.worldgen.drops=Bytte
+
+# en: Silk Touch Needed
+jer.worldgen.silkTouch=Krever silkeberøring
+
+# en: World Gen
+jer.worldgen.title=Verdensgenerering
+
+# en: The build in compat code will not load and jsons will be loaded (requires MC restart)
+jer.config.diyData.description=Den innebygde kompatibilitetskoden lastes ikke, og json-filer lastes i stedet (krever at MC startes på nytt)
+
+# en: Changes the amount of items per column in the JEI dungeon and mob views
+jer.config.itemsPerColumn.description=Endrer antall gjenstander per kolonne i JEI-visningene av fangehull og skapninger
+
+# en: Mainly for pack devs. Features include but not limited to avg. blocks per chuck, entity ids, ...
+jer.config.showDevData.description=Mest for dem som lager modpakker. Omfatter blant annet blokker per verdensbit i snitt, entitets-ID-er, ...

@@ -1,0 +1,1048 @@
+# icbmclassic (ICBM-classic-1.12.2-5.3.0.jar)
+
+# en: Anti-Gravitational Minecart
+bombcart.icbmclassic:antigravitational.name=Antigravitasjonsgruvevogn
+
+# en: Antimatter Minecart
+bombcart.icbmclassic:antimatter.name=Antimateriegruvevogn
+
+# en: Anvil Minecart
+bombcart.icbmclassic:anvil.name=Amboltgruvevogn
+
+# en: Attractive Minecart
+bombcart.icbmclassic:attractive.name=Tiltrekningsgruvevogn
+
+# en: Breaching Minecart
+bombcart.icbmclassic:breaching.name=Gjennombruddsgruvevogn
+
+# en: Chemical Minecart
+bombcart.icbmclassic:chemical.name=Kjemisk gruvevogn
+
+# en: Colorful Minecart
+bombcart.icbmclassic:colors.name=Fargerik gruvevogn
+
+# en: Explosive Cart
+bombcart.icbmclassic:condensed.name=Eksplosiv vogn
+
+# en: Contagious Minecart
+bombcart.icbmclassic:contagious.name=Smittegruvevogn
+
+# en: Debilitation Minecart
+bombcart.icbmclassic:debilitation.name=Svekkelsesgruvevogn
+
+# en: EMP Minecart
+bombcart.icbmclassic:emp.name=EMP-gruvevogn
+
+# en: Ender Minecart
+bombcart.icbmclassic:ender.name=Endergruvevogn
+
+# en: Endothermic Minecart
+bombcart.icbmclassic:endothermic.name=Endotermisk gruvevogn
+
+# en: Exothermic Minecart
+bombcart.icbmclassic:exothermic.name=Eksotermisk gruvevogn
+
+# en: Fragmentation Minecart
+bombcart.icbmclassic:fragmentation.name=Splintgruvevogn
+
+# en: Hypersonic Minecart
+bombcart.icbmclassic:hypersonic.name=Hypersonisk gruvevogn
+
+# en: Incendiary Minecart
+bombcart.icbmclassic:incendiary.name=Branngruvevogn
+
+# en: Nightmare Minecart
+bombcart.icbmclassic:nightmare.name=Marerittgruvevogn
+
+# en: Nuclear Minecart
+bombcart.icbmclassic:nuclear.name=Atomgruvevogn
+
+# en: Red Matter Minecart
+bombcart.icbmclassic:redmatter.name=Rød materie-gruvevogn
+
+# en: Repulsive Minecart
+bombcart.icbmclassic:repulsive.name=Frastøtningsgruvevogn
+
+# en: Shrapnel Minecart
+bombcart.icbmclassic:shrapnel.name=Shrapnelgruvevogn
+
+# en: Smoke Marking Minecart
+bombcart.icbmclassic:smoke.name=Røykmarkeringsgruvevogn
+
+# en: Sonic Minecart
+bombcart.icbmclassic:sonic.name=Sonisk gruvevogn
+
+# en: Thermobaric Minecart
+bombcart.icbmclassic:thermobaric.name=Termobarisk gruvevogn
+
+# en: Warning: Cannot fire missile due to status error!
+chat.launcher.failedToFire=Advarsel: Missilet kan ikke avfyres på grunn av en statusfeil!
+
+# en: Tool does not contain any target data!
+chat.launcher.noTargetInTool=Verktøyet inneholder ingen måldata!
+
+# en: Status: %s
+chat.launcher.status=Status: %s
+
+# en: Frequency set to %s
+chat.launcher.toolFrequencySet=Frekvensen er satt til %s
+
+# en: Target data transferred from tool.
+chat.launcher.toolTargetSet=Måldata er overført fra verktøyet.
+
+# en: Target data's world is not the same as this one!
+chat.launcher.toolWorldNotMatch=Måldataene er fra en annen verden enn denne!
+
+# en: Unexpect error creating blast, see console for details.
+command.icbmclassic:icbm.blast.error=Uventet feil under oppretting av eksplosjonen, se konsollen for detaljer.
+
+# en: Blast was blocked by a forge event, see console for details.
+command.icbmclassic:icbm.blast.error.blocked=Eksplosjonen ble hindret av en Forge-hendelse, se konsollen for detaljer.
+
+# en: Explosive with ID '%1$s' could not be found
+command.icbmclassic:icbm.blast.error.explosive.id=Fant ikke sprengstoffet med ID '%1$s'
+
+# en: BlastFactory did not generate a blast, see console for details.
+command.icbmclassic:icbm.blast.error.null=BlastFactory laget ingen eksplosjon, se konsollen for detaljer.
+
+# en: Scale must be greater than zero!
+command.icbmclassic:icbm.blast.error.scale.zero=Skaleringen må være større enn null!
+
+# en: Blast was already triggered, this should never happen and is a bug.
+command.icbmclassic:icbm.blast.error.triggered=Eksplosjonen var allerede utløst. Det skal aldri skje og er en feil.
+
+# en: Command received an unknown blast status code, see console for details.
+command.icbmclassic:icbm.blast.error.unknown=Kommandoen fikk en ukjent statuskode for eksplosjonen, se konsollen for detaljer.
+
+# en: Unknown command. See %s help for more info.
+command.icbmclassic:icbm.error.unknown.command=Ukjent kommando. Se %s help for mer info.
+
+# en: Removed %1$d blast and %2$d entities within %3$d meters
+command.icbmclassic:icbm.lag.remove=Fjernet %1$d eksplosjoner og %2$d entiteter innenfor %3$d meter
+
+# en: Removed %1%d entities within %2$d meters
+command.icbmclassic:icbm.remove=Fjernet %1%d entiteter innenfor %2$d meter
+
+# en: Battery
+config.icbmclassic:battery.title=Batteri
+
+# en: Bomb Carts
+config.icbmclassic:blast.fusetimes.bombcarts.title=Bombevogner
+
+# en: Explosives
+config.icbmclassic:blast.fusetimes.explosives.title=Sprengstoff
+
+# en: Grenades
+config.icbmclassic:blast.fusetimes.grenades.title=Granater
+
+# en: Fuse Times
+config.icbmclassic:blast.fusetimes.title=Lunteider
+
+# en: Blast
+config.icbmclassic:blast.title=Eksplosjon
+
+# en: Debug
+config.icbmclassic:debug.title=Feilsøking
+
+# en: EMP
+config.icbmclassic:emp.title=EMP
+
+# en: Industrial Craft 2
+config.icbmclassic:ic2.title=Industrial Craft 2
+
+# en: Item
+config.icbmclassic:item.title=Gjenstand
+
+# en: Launcher
+config.icbmclassic:launcher.title=Utskyter
+
+# en: General
+config.icbmclassic:main.title=Generelt
+
+# en: Surface to Air Missile
+config.icbmclassic:missile.sam.title=Bakke-til-luft-missil
+
+# en: Missile
+config.icbmclassic:missile.title=Missil
+
+# en: Thread
+config.icbmclassic:thread.title=Tråd
+
+# en: %s suddenly started feeling not so well.
+death.attack.icbm.chemical=%s begynte plutselig å føle seg uvel.
+
+# en: %s breathed in too much of the green stuff.
+death.attack.icbm.contagious=%s pustet inn for mye av det grønne.
+
+# en: %s was crushed by the immense mass of the mighty black hole.
+death.attack.icbm.redmatter=%s ble knust av den enorme massen til det mektige sorte hullet.
+
+# en: I think your base looks better floating
+explosive.icbmclassic:antigravitational.info=Jeg synes basen din ser bedre ut når den svever
+
+# en: Anti-Gravitational Explosives
+explosive.icbmclassic:antigravitational.name=Antigravitasjonssprengstoff
+
+# en: Matter + antimatter = No matter
+explosive.icbmclassic:antimatter.info=Materie + antimaterie = ingen materie
+
+# en: Antimatter Explosives
+explosive.icbmclassic:antimatter.name=Antimateriesprengstoff
+
+# en: What's up doc
+explosive.icbmclassic:anvil.info=Hva skjer, dokke
+
+# en: Anvil Explosives
+explosive.icbmclassic:anvil.name=Amboltsprengstoff
+
+# en: Pulls everyone in
+explosive.icbmclassic:attractive.info=Trekker alle inn
+
+# en: Attractive Explosives
+explosive.icbmclassic:attractive.name=Tiltrekningssprengstoff
+
+# en: When you need a door
+explosive.icbmclassic:breaching.info=Når du trenger en dør
+
+# en: Breaching Explosives
+explosive.icbmclassic:breaching.name=Gjennombruddssprengstoff
+
+# en: Can't fight if you can't breathe
+explosive.icbmclassic:chemical.info=Kan ikke slåss når du ikke får puste
+
+# en: Chemical Explosives
+explosive.icbmclassic:chemical.name=Kjemisk sprengstoff
+
+# en: So many colors!!!
+explosive.icbmclassic:colors.info=Så mange farger!!!
+
+# en: Colorful Explosives
+explosive.icbmclassic:colors.name=Fargerikt sprengstoff
+
+# en: Slightly more destructive version of TNT
+explosive.icbmclassic:condensed.info=Litt mer ødeleggende utgave av TNT
+
+# en: Condensed Explosives
+explosive.icbmclassic:condensed.name=Kondensert sprengstoff
+
+# en: Have you ever heard of the plague?
+explosive.icbmclassic:contagious.info=Har du noen gang hørt om pesten?
+
+# en: Contagious Explosives
+explosive.icbmclassic:contagious.name=Smittesprengstoff
+
+# en: Confusion and disorientation for all around
+explosive.icbmclassic:debilitation.info=Forvirring og desorientering for alle rundt
+
+# en: Debilitation Explosives
+explosive.icbmclassic:debilitation.name=Svekkelsessprengstoff
+
+# en: Over 9000? Not anymore
+explosive.icbmclassic:emp.info=Over 9000? Ikke nå lenger
+
+# en: EMP Explosives
+explosive.icbmclassic:emp.name=EMP-sprengstoff
+
+# en: Let's relocate that base of yours
+explosive.icbmclassic:ender.info=La oss flytte den basen din
+
+# en: Ender Explosives
+explosive.icbmclassic:ender.name=Endersprengstoff
+
+# en: They call me Mr. Freeze
+explosive.icbmclassic:endothermic.info=De kaller meg Mr. Freeze
+
+# en: Endothermic Explosives
+explosive.icbmclassic:endothermic.name=Endotermisk sprengstoff
+
+# en: You thought the sun was hot
+explosive.icbmclassic:exothermic.info=Du trodde solen var varm
+
+# en: Exothermic Explosives
+explosive.icbmclassic:exothermic.name=Eksotermisk sprengstoff
+
+# en: Devastates the landscape with high velocity fragments
+explosive.icbmclassic:fragmentation.info=Herjer landskapet med splinter i høy fart
+
+# en: Fragmentation Explosives
+explosive.icbmclassic:fragmentation.name=Splintsprengstoff
+
+# en: I feel bad for your ears
+explosive.icbmclassic:hypersonic.info=Jeg synes synd på ørene dine
+
+# en: Hypersonic Explosives
+explosive.icbmclassic:hypersonic.name=Hypersonisk sprengstoff
+
+# en: Catches the place on fire
+explosive.icbmclassic:incendiary.info=Setter fyr på stedet
+
+# en: Incendiary Explosives
+explosive.icbmclassic:incendiary.name=Brannsprengstoff
+
+# en: Nightmare Explosives
+explosive.icbmclassic:nightmare.name=Marerittsprengstoff
+
+# en: Hi! I'm a nuclearholic..
+explosive.icbmclassic:nuclear.info=Hei! Jeg er atomholiker ..
+
+# en: Nuclear Explosives
+explosive.icbmclassic:nuclear.name=Atomsprengstoff
+
+# en: Yogscast? Diggy diggy hole
+explosive.icbmclassic:redMatter.info.0=Yogscast? Diggy diggy hole
+
+# en: Be a shame if your base was compacted into nothing
+explosive.icbmclassic:redMatter.info.1=Det ville vært synd om basen din ble presset sammen til ingenting
+
+# en: Oh baby come back
+explosive.icbmclassic:redMatter.info.10=Å, kom tilbake, kjære
+
+# en: Voltz special... The Bomb
+explosive.icbmclassic:redMatter.info.2=Voltz-spesial … Bomben
+
+# en: The wheels on the bus go round and round
+explosive.icbmclassic:redMatter.info.3=Hjulene på bussen går rundt og rundt
+
+# en: Did a cow just fly by the window?
+explosive.icbmclassic:redMatter.info.4=Fløy det nettopp en ku forbi vinduet?
+
+# en: Oh god it's sucking me in
+explosive.icbmclassic:redMatter.info.5=Å nei, den suger meg inn
+
+# en: There is no escape
+explosive.icbmclassic:redMatter.info.6=Det finnes ingen utvei
+
+# en: Not even light....
+explosive.icbmclassic:redMatter.info.7=Ikke engang lys ….
+
+# en: Into the void
+explosive.icbmclassic:redMatter.info.8=Inn i tomrommet
+
+# en: Oh? You think you can escape
+explosive.icbmclassic:redMatter.info.9=Nå? Tror du at du kan slippe unna
+
+# en: Red Matter Explosives
+explosive.icbmclassic:redmatter.name=Rød materie-sprengstoff
+
+# en: Pushes everyone away
+explosive.icbmclassic:repulsive.info=Skyver alle bort
+
+# en: Repulsive Explosives
+explosive.icbmclassic:repulsive.name=Frastøtningssprengstoff
+
+# en: Erupts in a barrage of metal fragments
+explosive.icbmclassic:shrapnel.info=Eksploderer i et regn av metallsplinter
+
+# en: Shrapnel Explosives
+explosive.icbmclassic:shrapnel.name=Shrapnelsprengstoff
+
+# en: Short smoke signal for target testing
+explosive.icbmclassic:smoke.info=Kort røyksignal til måltesting
+
+# en: Smoke Marking Explosives
+explosive.icbmclassic:smoke.name=Røykmarkeringssprengstoff
+
+# en: Sonic Explosives
+explosive.icbmclassic:sonic.name=Sonisk sprengstoff
+
+# en: Thermobaric Explosives
+explosive.icbmclassic:thermobaric.name=Termobarisk sprengstoff
+
+# en: GPS data cleared
+gps.cleared.name=GPS-data er slettet
+
+# en: Data transferred
+gps.data.transferred.name=Data er overført
+
+# en: Invalid location
+gps.error.pos.invalid.name=Ugyldig sted
+
+# en: No target set
+gps.error.pos.invalid.null.name=Ikke satt noe mål
+
+# en: Can't target another world
+gps.error.pos.invalid.world.name=Kan ikke sikte på en annen verden
+
+# en: GPS data saved
+gps.pos.set.name=GPS-data er lagret
+
+# en: Anvil Grenade
+grenade.icbmclassic:anvil.name=Amboltgranat
+
+# en: Attractive Grenade
+grenade.icbmclassic:attractive.name=Tiltrekningsgranat
+
+# en: Chemical Grenade
+grenade.icbmclassic:chemical.name=Kjemisk granat
+
+# en: Colorful Grenade
+grenade.icbmclassic:colors.name=Fargerik granat
+
+# en: Conventional Grenade
+grenade.icbmclassic:condensed.name=Konvensjonell granat
+
+# en: Debilitation Grenade
+grenade.icbmclassic:debilitation.name=Svekkelsesgranat
+
+# en: Incendiary Grenade
+grenade.icbmclassic:incendiary.name=Branngranat
+
+# en: Repulsive Grenade
+grenade.icbmclassic:repulsive.name=Frastøtningsgranat
+
+# en: Shrapnel Grenade
+grenade.icbmclassic:shrapnel.name=Shrapnelgranat
+
+# en: Smoke Marking Grenade
+grenade.icbmclassic:smoke.name=Røykmarkeringsgranat
+
+# en: Arc: %p meters
+gui.coordinator.arc=Bue: %p meter
+
+# en: Direction:
+gui.coordinator.direction=Retning:
+
+# en: Displacement: %p meters
+gui.coordinator.displace=Forskyvning: %p meter
+
+# en: From:
+gui.coordinator.from=Fra:
+
+# en: Missile Coordinator
+gui.coordinator.name=Missilkoordinator
+
+# en: Path Simulator
+gui.coordinator.sim=Banesimulator
+
+# en: Time: %p seconds
+gui.coordinator.time=Tid: %p sekunder
+
+# en: To:
+gui.coordinator.to=Til:
+
+# en: More features coming soon!
+gui.coordinator.wip=Flere funksjoner kommer snart!
+
+# en: Firing Safety: \n \t  Cooling... %1$s
+gui.icbmclassic:empTower.cooling=Avfyringssikring: \n \t  Kjøler ned ... %1$s
+
+# en: EMP Tower
+gui.icbmclassic:empTower.name=EMP-tårn
+
+# en: Firing Safety: \n \t  Charging... %1$s
+gui.icbmclassic:empTower.power=Avfyringssikring: \n \t  Lader ... %1$s
+
+# en: Ready to fire
+gui.icbmclassic:empTower.ready=Klar til avfyring
+
+# en: §aEnergy:§r %1$s / §a%2$s FE
+gui.icbmclassic:energy=§aEnergi:§r %1$s / §a%2$s FE
+
+# en: §aEnergy:§r %1$s / %2$s FE \n §cAction:§r %4$s FE
+gui.icbmclassic:energy.withAction=§aEnergi:§r %1$s / %2$s FE \n §cHandling:§r %4$s FE
+
+# en: §aEnergy:§r %1$s / %2$s FE \n §dUpkeep:§r %3$s FE/t
+gui.icbmclassic:energy.withCost=§aEnergi:§r %1$s / %2$s FE \n §dVedlikehold:§r %3$s FE/t
+
+# en: Unknown Error; Check console for more information.
+gui.icbmclassic:error=Ukjent feil. Se konsollen for mer informasjon.
+
+# en: Invalid format: \n \t  Requires decimal number. \n Example: 45.678
+gui.icbmclassic:error.format.number.float=Ugyldig format: \n \t  Krever et desimaltall. \n Eksempel: 45.678
+
+# en: Invalid format: \n \t  Requires whole number \n Example: 4578
+gui.icbmclassic:error.format.number.int=Ugyldig format: \n \t  Krever et helt tall \n Eksempel: 4578
+
+# en: Invalid format: \n \t  Requires 2 positional coordinates separated by commas. \n Example: 4567, 5678
+gui.icbmclassic:error.format.vector.2d=Ugyldig format: \n \t  Krever 2 koordinater skilt med komma. \n Eksempel: 4567, 5678
+
+# en: Invalid format: \n \t  Requires 3 positional coordinates separated by commas. \n Example: 4567, 5678, 8974
+gui.icbmclassic:error.format.vector.3d=Ugyldig format: \n \t  Krever 3 koordinater skilt med komma. \n Eksempel: 4567, 5678, 8974
+
+# en: Failed to connect to launcher network
+gui.icbmclassic:error.no_network=Fikk ikke koblet til utskytningsnettverket
+
+# en: Invalid format: \n \t  Input required
+gui.icbmclassic:error.null=Ugyldig format: \n \t  Må fylles ut
+
+# en: Group ID: \n \t  Used to group missiles for fire missions
+gui.icbmclassic:launcherbase.group_id=Gruppe-ID: \n \t  Brukes til å gruppere missiler for oppdrag
+
+# en: Launcher Platform
+gui.icbmclassic:launcherbase.name=Utskytningsplattform
+
+# en: Radar Station
+gui.icbmclassic:radar.name=Radarstasjon
+
+# en: Redstone Off: \n \t  Click to enable outputting redstone for incoming threats
+gui.icbmclassic:radar.redstone.off=Redstone av: \n \t  Klikk for å sende redstone-signal ved trusler på vei
+
+# en: Redstone On: \n \t  Click to disable outputting redstone for incoming threats
+gui.icbmclassic:radar.redstone.on=Redstone på: \n \t  Klikk for å slutte å sende redstone-signal ved trusler på vei
+
+# en: Cruise Launcher
+gui.launcher.cruise.name=Kryssermissilrampe
+
+# en: Acc: %1$sm
+gui.launcherscreen.inaccuracy=Nøy.: %1$sm
+
+# en: Launcher Control Panel
+gui.launcherscreen.name=Kontrollpanel for utskytning
+
+# en: User Access
+gui.platform.access=Brukertilgang
+
+# en: Ammunition
+gui.platform.ammo=Ammunisjon
+
+# en: of %j
+gui.platform.joules=av %j
+
+# en: Upgrades
+gui.platform.upgrades=Oppgraderinger
+
+# en: Terminal
+gui.terminal.name=Terminal
+
+# en: Frequency: Not set
+info.designator.noFreq=Frekvens: ikke satt
+
+# en: Linked explosive:
+info.detonator.linked=Koblet sprengstoff:
+
+# en: No Linked explosive
+info.detonator.noLink=Ikke noe koblet sprengstoff
+
+# en: Unknown Error
+info.icbmclassic:launcher.error=Ukjent feil
+
+# en: Firing Safety; Not enough fuel
+info.icbmclassic:launcher.error.fuel=Avfyringssikring: ikke nok drivstoff
+
+# en: Firing Failure; Null launcher detected
+info.icbmclassic:launcher.error.launcher=Avfyringsfeil: fant ingen utskyter
+
+# en: Firing Safety; %s launchers not ready
+info.icbmclassic:launcher.error.missile.multi=Avfyringssikring: %s utskytere er ikke klare
+
+# en: Firing Safety; No missile
+info.icbmclassic:launcher.error.missile.none=Avfyringssikring: ikke noe missil
+
+# en: Guidance Safety; launcher collision detected.
+info.icbmclassic:launcher.error.missile.space=Styringssikring: fare for kollisjon med utskyteren.
+
+# en: Firing Failure; Missile Spawn Prevented
+info.icbmclassic:launcher.error.missile.spawn=Avfyringsfeil: missilet ble hindret i å dukke opp
+
+# en: Self Check; No launcher network
+info.icbmclassic:launcher.error.network=Selvtest: ikke noe utskytningsnettverk
+
+# en: Self Check; No launcher(s) connected
+info.icbmclassic:launcher.error.network.launchers=Selvtest: ingen utskyter(e) tilkoblet
+
+# en: Dev Bug; No status data
+info.icbmclassic:launcher.error.network.status.missing=Utviklerfeil: ingen statusdata
+
+# en: Firing Safety; Not enough power
+info.icbmclassic:launcher.error.power=Avfyringssikring: ikke nok strøm
+
+# en: Guidance Safety; Aiming angle limits hit
+info.icbmclassic:launcher.error.target.angle=Styringssikring: siktevinkelen er nådd grensen
+
+# en: Guidance safety; Target too far
+info.icbmclassic:launcher.error.target.max=Styringssikring: målet er for langt unna
+
+# en: Guidance safety; Target too close
+info.icbmclassic:launcher.error.target.min=Styringssikring: målet er for nært
+
+# en: Guidance Safety; No target set
+info.icbmclassic:launcher.error.target.none=Styringssikring: ikke satt noe mål
+
+# en: Unknown Status
+info.icbmclassic:launcher.status=Ukjent status
+
+# en: Launch Canceled
+info.icbmclassic:launcher.status.canceled=Oppskytningen er avbrutt
+
+# en: Launch Triggered; Starting process
+info.icbmclassic:launcher.status.firing=Oppskytning utløst: starter prosessen
+
+# en: Launch Triggered; Aiming at target
+info.icbmclassic:launcher.status.firing.aiming=Oppskytning utløst: sikter på målet
+
+# en: Launch Triggered; Firing in %s
+info.icbmclassic:launcher.status.firing.delayed=Oppskytning utløst: avfyres om %s
+
+# en: Launch Triggered
+info.icbmclassic:launcher.status.launched=Oppskytning utløst
+
+# en: Ready to fire
+info.icbmclassic:launcher.status.ready=Klar til avfyring
+
+# en: Frequency:
+info.misc.freq=Frekvens:
+
+# en: Explosive tier
+info.misc.tier=Sprengstoffnivå
+
+# en: Meters
+info.radarGun.meters=Meter
+
+# en: Saved coordinates:
+info.radarGun.savedCoords=Lagrede koordinater:
+
+# en: Tracking:
+info.tracker.tracking=Følger:
+
+# en: Cures all effects
+item.icbmclassic:antidote.info=Kurerer alle virkninger
+
+# en: Antidote
+item.icbmclassic:antidote.name=Motgift
+
+# en: Used to store and transport power
+item.icbmclassic:battery.info=Brukes til å lagre og frakte strøm
+
+# en: Battery
+item.icbmclassic:battery.name=Batteri
+
+# en: Advanced Circuit
+item.icbmclassic:circuit.advanced.name=Avansert krets
+
+# en: Basic Circuit
+item.icbmclassic:circuit.basic.name=Enkel krets
+
+# en: Elite Circuit
+item.icbmclassic:circuit.elite.name=Elitekrets
+
+# en: Coal Encased Iron
+item.icbmclassic:clump.steel.name=Kullbelagt jern
+
+# en: Used to disarm explosive devices (blocks, entities)
+item.icbmclassic:defuser.info=Brukes til å uskadeliggjøre sprengladninger (blokker, entiteter)
+
+# en: Defuse Kit
+item.icbmclassic:defuser.name=Desarmeringssett
+
+# en: Copper Ingot
+item.icbmclassic:ingot.copper.name=Kobberbarre
+
+# en: Steel Ingot
+item.icbmclassic:ingot.steel.name=Stålbarre
+
+# en: Sends a radio signal to trigger devices with the target information
+item.icbmclassic:laserDetonator.info.info=Sender et radiosignal som utløser enheter med målinformasjonen
+
+# en: Laser event canceled
+item.icbmclassic:laserDetonator.laser.canceled=Laserhendelsen er avbrutt
+
+# en: Laser Designator
+item.icbmclassic:laserDetonator.name=Lasermålmerker
+
+# en: Target set (%1$s, %2$s, %3$s)
+item.icbmclassic:laserDetonator.target=Målet er satt (%1$s, %2$s, %3$s)
+
+# en: Iron Plate
+item.icbmclassic:plate.iron.name=Jernplate
+
+# en: Steel Plate
+item.icbmclassic:plate.steel.name=Stålplate
+
+# en: Used in the creation of explosives
+item.icbmclassic:poisonPowder.info=Brukes til å lage sprengstoff
+
+# en: Poison Powder
+item.icbmclassic:poisonPowder.name=Giftpulver
+
+# en: Laser Range Finder
+item.icbmclassic:radarGun.name=Laseravstandsmåler
+
+# en: Sends a radio signal to trigger devices
+item.icbmclassic:remoteDetonator.info=Sender et radiosignal som utløser enheter
+
+# en: Remote Detonator
+item.icbmclassic:remoteDetonator.name=Fjernutløser
+
+# en: Missile %1 doesn't implement IMissileAiming to allow for use in handheld launchers
+item.icbmclassic:rocketLauncher.error.IMissileAiming=Missilet %1 mangler IMissileAiming og kan ikke brukes i håndholdte utskytere
+
+# en: Missile spawning was canceled by world
+item.icbmclassic:rocketLauncher.error.spawning=Verdenen hindret missilet i å dukke opp
+
+# en: This rocket launcher can fire up to Tier %s rockets
+item.icbmclassic:rocketLauncher.info=Denne rakettkasteren kan skyte raketter opptil nivå %s
+
+# en: Creative: Bypasses tier restriction
+item.icbmclassic:rocketLauncher.info.creative=Kreativ: omgår nivåbegrensningen
+
+# en: Rocket Launcher
+item.icbmclassic:rocketLauncher.name=Rakettkaster
+
+# en: Used in the creation of gunpowder
+item.icbmclassic:saltpeter.info=Brukes til å lage krutt
+
+# en: Saltpeter
+item.icbmclassic:saltpeter.name=Salpeter
+
+# en: Use in furnace to extract saltpeter
+item.icbmclassic:saltpeter_ball.info=Bruk den i smelteovnen for å utvinne salpeter
+
+# en: Saltpeter Starter
+item.icbmclassic:saltpeter_ball.name=Salpeterforstadium
+
+# en: Used in the creation of gunpowder
+item.icbmclassic:sulfurDust.info=Brukes til å lage krutt
+
+# en: Organic Sulfur
+item.icbmclassic:sulfurDust.name=Organisk svovel
+
+# en: Missile designed to fire from the ground to attack flying targets
+item.icbmclassic:surface_to_air_missile.info=Missil som skytes fra bakken mot flygende mål
+
+# en: Surface to Air Missile
+item.icbmclassic:surface_to_air_missile.name=Bakke-til-luft-missil
+
+# en: Copper Wire
+item.icbmclassic:wire.copper.name=Kobberledning
+
+# en: Gold Wire
+item.icbmclassic:wire.gold.name=Gulledning
+
+# en: ICBM-Classic
+itemGroup.icbmclassic=ICBM-Classic
+
+# en: Incoming air strike!
+message.designator.blast=Luftangrep på vei!
+
+# en: Calling air strike into designated position!
+message.designator.callBlast=Tilkaller luftangrep mot det angitte stedet!
+
+# en: Calling air strike in:
+message.designator.callTime=Tilkaller luftangrep om:
+
+# en: Frequency must be greater than zero.
+message.designator.failFreq=Frekvensen må være større enn null.
+
+# en: Laser designator frequency not set!
+message.designator.noFreq=Lasermålmerkeren har ingen frekvens!
+
+# en: Laser designator out of electricity!
+message.designator.nopower=Lasermålmerkeren er tom for strøm!
+
+# en: Laser Designator frequency set:
+message.designator.setFreq=Frekvensen til lasermålmerkeren er satt:
+
+# en: Remote locked to: X:%x Y:%y Z:%z
+message.detonator.locked=Fjernutløseren er låst til: X:%x Y:%y Z:%z
+
+# en: Remote out of electricity!
+message.detonator.nopower=Fjernutløseren er tom for strøm!
+
+# en: Region is being protected.
+message.launcher.protected=Området er beskyttet.
+
+# en: Radar set to not emit redstone
+message.radar.redstone.off=Radaren sender ikke redstone-signal
+
+# en: Radar set to emit redstone
+message.radar.redstone.on=Radaren sender redstone-signal
+
+# en: You must scan a coordinate!
+message.radarGun.noCoords=Du må skanne en koordinat!
+
+# en: Radar Gun out of electricity!
+message.radarGun.nopower=Radarpistolen er tom for strøm!
+
+# en: Scanned coordinates: X:%x Y:%y Z:%z - Distance: %d
+message.radarGun.scanned=Skannede koordinater: X:%x Y:%y Z:%z - avstand: %d
+
+# en: Coordinate information transferred!
+message.radarGun.transfer=Koordinatene er overført!
+
+# en: Anti-ballistic Missile
+missile.icbmclassic:antiBallistic.name=Antiballistisk missil
+
+# en: Anti-Gravitational Missile
+missile.icbmclassic:antigravitational.name=Antigravitasjonsmissil
+
+# en: Antimatter Missile
+missile.icbmclassic:antimatter.name=Antimateriemissil
+
+# en: Anvil Missile
+missile.icbmclassic:anvil.name=Amboltmissil
+
+# en: Attractive Missile
+missile.icbmclassic:attractive.name=Tiltrekningsmissil
+
+# en: Breaching Missile
+missile.icbmclassic:breaching.name=Gjennombruddsmissil
+
+# en: Chemical Missile
+missile.icbmclassic:chemical.name=Kjemisk missil
+
+# en: Cluster Missile
+missile.icbmclassic:cluster.name=Klasemissil
+
+# en: Colorful Missile
+missile.icbmclassic:colors.name=Fargerikt missil
+
+# en: Conventional Missile
+missile.icbmclassic:condensed.name=Konvensjonelt missil
+
+# en: Contagious Missile
+missile.icbmclassic:contagious.name=Smittemissil
+
+# en: Debilitation Missile
+missile.icbmclassic:debilitation.name=Svekkelsesmissil
+
+# en: EMP Missile
+missile.icbmclassic:emp.name=EMP-missil
+
+# en: Ender Missile
+missile.icbmclassic:ender.name=Endermissil
+
+# en: Endothermic Missile
+missile.icbmclassic:endothermic.name=Endotermisk missil
+
+# en: Exothermic Missile
+missile.icbmclassic:exothermic.name=Eksotermisk missil
+
+# en: Fragmentation Missile
+missile.icbmclassic:fragmentation.name=Splintmissil
+
+# en: Missile
+missile.icbmclassic:generic.name=Missil
+
+# en: Homing Missile
+missile.icbmclassic:homing.name=Målsøkende missil
+
+# en: Hypersonic Missile
+missile.icbmclassic:hypersonic.name=Hypersonisk missil
+
+# en: Incendiary Missile
+missile.icbmclassic:incendiary.name=Brannmissil
+
+# en: Missile Module
+missile.icbmclassic:missile.name=Missilmodul
+
+# en: Nuclear Missile
+missile.icbmclassic:nuclear.name=Atommissil
+
+# en: Nuclear Cluster Missile
+missile.icbmclassic:nuclearCluster.name=Atomklasemissil
+
+# en: Red Matter Missile
+missile.icbmclassic:redmatter.name=Rød materie-missil
+
+# en: Repulsive Missile
+missile.icbmclassic:repulsive.name=Frastøtningsmissil
+
+# en: Shrapnel Missile
+missile.icbmclassic:shrapnel.name=Shrapnelmissil
+
+# en: Smoke Marking Missile
+missile.icbmclassic:smoke.name=Røykmarkeringsmissil
+
+# en: Sonic Missile
+missile.icbmclassic:sonic.name=Sonisk missil
+
+# en: Thermobaric Missile
+missile.icbmclassic:thermobaric.name=Termobarisk missil
+
+# en: Frost Bite
+potion.frostBite=Frostskade
+
+# en: Radiation
+potion.radiation=Stråling
+
+# en: Toxin
+potion.toxin=Giftstoff
+
+# en: Virus
+potion.virus=Virus
+
+# en: Failed to fire missile(s)
+radio.icbmclassic:message.launch.failed=Kunne ikke avfyre missil(er)
+
+# en: Firing missile(s) at (%1$f %2$f %3$f) with range %4$f
+radio.icbmclassic:message.launch.success=Avfyrer missil(er) mot (%1$f %2$f %3$f) med rekkevidde %4$f
+
+# en: Firing missile(s), aiming launcher(s)
+radio.icbmclassic:message.launch.triggered=Avfyrer missil(er), sikter med utskyter(e)
+
+# en: Target data missing
+radio.icbmclassic:message.target.null=Måldata mangler
+
+# en: Target set to (%1$f %2$f %3$f)
+radio.icbmclassic:message.target.set=Målet er satt til (%1$f %2$f %3$f)
+
+# en: Missile Launch
+subtitle.icbmclassic:missile.launch=Missiloppskytning
+
+# en: Missile Engine
+subtitle.icbmclassic:missile.movement=Missilmotor
+
+# en: Four
+tier.icbmclassic.four=Fire
+
+# en: One
+tier.icbmclassic.one=Én
+
+# en: Three
+tier.icbmclassic.three=Tre
+
+# en: Two
+tier.icbmclassic.two=To
+
+# en: Battery Box
+tile.icbmclassic:batterybox.0.name=Batteriboks
+
+# en: Camouflage
+tile.icbmclassic:camouflage.name=Kamuflasje
+
+# en: Concrete
+tile.icbmclassic:concrete.0.name=Betong
+
+# en: Compact Concrete
+tile.icbmclassic:concrete.1.name=Kompakt betong
+
+# en: Reinforced Concrete
+tile.icbmclassic:concrete.2.name=Armert betong
+
+# en: Dummy-fires a missile without target data
+tile.icbmclassic:cruiselauncher.info=Avfyrer et missil på prøve uten måldata
+
+# en: Cruise Launcher
+tile.icbmclassic:cruiselauncher.name=Kryssermissilrampe
+
+# en: Generates an emp blast using power
+tile.icbmclassic:emptower.0.info=Lager en EMP-eksplosjon med strøm
+
+# en: EMP Tower
+tile.icbmclassic:emptower.0.name=EMP-tårn
+
+# en: Increases max range of emp tower by %1$s
+tile.icbmclassic:emptower.1.info=Øker rekkevidden til EMP-tårnet med %1$s
+
+# en: EMP Tower Extender
+tile.icbmclassic:emptower.1.name=Forlenger til EMP-tårn
+
+# en: Glass Button
+tile.icbmclassic:glassButton.name=Glassknapp
+
+# en: Glass Pressure Plate
+tile.icbmclassic:glassPressurePlate.name=Glasstrykkplate
+
+# en: Optional decorative launcher connection block
+tile.icbmclassic:launcher_connector.info=Valgfri dekorasjonsblokk som kobler utskytere sammen
+
+# en: Launcher Connector
+tile.icbmclassic:launcher_connector.name=Utskyterkobling
+
+# en: Hold missiles in place before launch
+tile.icbmclassic:launcherbase.info=Holder missiler på plass før oppskytning
+
+# en: Launcher Pad
+tile.icbmclassic:launcherbase.name=Utskytningsrampe
+
+# en: Optional decorative launcher connection block
+tile.icbmclassic:launcherframe.info=Valgfri dekorasjonsblokk som kobler utskytere sammen
+
+# en: Launcher Frame
+tile.icbmclassic:launcherframe.name=Utskytningsstativ
+
+# en: Used to fire missiles from launchers
+tile.icbmclassic:launcherscreen.info=Brukes til å avfyre missiler fra utskytere
+
+# en: Launcher Screen
+tile.icbmclassic:launcherscreen.name=Utskytningsskjerm
+
+# en: Oversized calculator. Calculates flight paths
+tile.icbmclassic:missilecoordinator.info=Overdimensjonert kalkulator. Beregner flybaner
+
+# en: Missile Coordinator
+tile.icbmclassic:missilecoordinator.name=Missilkoordinator
+
+# en: Proximity Detector
+tile.icbmclassic:proximityDetector.name=Nærhetsdetektor
+
+# en: Detects missiles in flight
+tile.icbmclassic:radarstation.info=Oppdager missiler i luften
+
+# en: Radar Station
+tile.icbmclassic:radarstation.name=Radarstasjon
+
+# en: Redmatter Ore
+tile.icbmclassic:redmatter.ore.name=Rød materie-malm
+
+# en: Reinforced Glass
+tile.icbmclassic:reinforcedGlass.name=Forsterket glass
+
+# en: Hardened against explosives
+tile.icbmclassic:reinforcedRail.info=Forsterket mot sprengstoff
+
+# en: Reinforced Rail
+tile.icbmclassic:reinforcedRail.name=Forsterket skinne
+
+# en: Spikes
+tile.icbmclassic:spikes.0.name=Pigger
+
+# en: Poison Spikes
+tile.icbmclassic:spikes.1.name=Giftpigger
+
+# en: Flammable Spikes
+tile.icbmclassic:spikes.2.name=Brennbare pigger
+
+# en: Blast sent queue with explosive %1$s and scale %2$f. When done processing it will trigger at [%3$s@%4$d, %5$d, %6$d, %7$d].
+command.icbmclassic:icbm.blast.threaded=Eksplosjonen er satt i kø med sprengstoff %1$s og skala %2$f. Når den er behandlet, utløses den på [%3$s@%4$d, %5$d, %6$d, %7$d].
+
+# en: Blast triggered with explosive %1$s and scale %2$f at [%3$s@%4$d, %5$d, %6$d, %7$d].
+command.icbmclassic:icbm.blast.triggered=Eksplosjonen er utløst med sprengstoff %1$s og skala %2$f på [%3$s@%4$d, %5$d, %6$d, %7$d].
+
+# en: Triggering %10$d blasts with explosive %1$s and scale %2$f at [%3$s@%4$d, %5$d, %6$d, %7$d] with a spread of %8$d over a distance %9$d.
+command.icbmclassic:icbm.spread.started=Utløser %10$d eksplosjoner med sprengstoff %1$s og skala %2$f på [%3$s@%4$d, %5$d, %6$d, %7$d] med en spredning på %8$d over en avstand på %9$d.
+
+# en: Who needs to be a ninja to sneak in after that much noise?
+explosive.icbmclassic:sonic.info=Hvem trenger å være ninja for å snike seg inn etter så mye bråk?
+
+# en: Mini-nuke in a can. Or at least as close as the North can get
+explosive.icbmclassic:thermobaric.info=Miniatombombe på boks. Eller i alle fall så nær som Norden kommer
+
+# en: §aEnergy:§r %1$s / %2$s FE \n §dUpkeep:§r %3$s FE/t \n §cAction:§r %4$s FE
+gui.icbmclassic:energy.withCostAndAction=§aEnergi:§r %1$s / %2$s FE \n §dVedlikehold:§r %3$s FE/t \n §cHandling:§r %4$s FE
+
+# en: Firing Delay: \n \t  Time in ticks before firing. Useful for chain firing delay. 20 ticks in a second.
+gui.icbmclassic:launcherbase.firing_delay=Avfyringsforsinkelse: \n \t  Tid i tikk før avfyring. Nyttig for å avfyre etter hverandre. 20 tikk per sekund.
+
+# en: Group Index: \n \t  Index of the missile in the group. Used for chain firing and other group firing features
+gui.icbmclassic:launcherbase.group_index=Gruppeindeks: \n \t  Missilets nummer i gruppen. Brukes til å avfyre etter hverandre og til andre gruppefunksjoner
+
+# en: Lock Height: \n \t  Distance the missile will travel up before changing course.
+gui.icbmclassic:launcherbase.lock_height=Låsehøyde: \n \t  Hvor langt missilet stiger før det endrer kurs.
+
+# en: Range Settings: \n \t  Trigger range & Detection range. \n \n §bShift§r for more info
+gui.icbmclassic:radar.range=Rekkevidde: \n \t  Utløsningsrekkevidde og oppdagelsesrekkevidde. \n \n §bShift§r for mer info
+
+# en: Trigger range will define threat area. Detection range will define radar max area of operation. Only detects flying entities of known type. Will trigger redstone and SAM missiles in response.
+gui.icbmclassic:radar.range.shift=Utløsningsrekkevidden avgrenser trusselområdet. Oppdagelsesrekkevidden er radarens største arbeidsområde. Oppdager bare kjente flygende entiteter. Utløser redstone-signal og SAM-missiler som svar.
+
+# en: Radio Channel: \n \t Set to a shared alpha-numeric value to connect devices. \n \n §bAlt§r + Click to toggle active
+gui.icbmclassic:tooltip.radio.channel=Radiokanal: \n \t Sett den til samme verdi av bokstaver og tall for å koble sammen enheter. \n \n §bAlt§r + klikk for å slå av/på
+
+# en: Target: \n \t Current aim position. Can be set by tools or manually using format 'x, y, z'. \n Example: 56.5, 40, 89
+gui.icbmclassic:tooltip.target=Mål: \n \t Nåværende siktepunkt. Kan settes med verktøy eller for hånd på formen 'x, y, z'. \n Eksempel: 56.5, 40, 89
+
+# en: Radius in meters from target the missile could land. Driven by a range of factors, such as: number of launchers, and distances.
+gui.launcherscreen.inaccuracy.info=Radius i meter rundt målet der missilet kan lande. Avhenger av flere ting, som antall utskytere og avstander.
+
+# en: Left-click on a mob (players aswell) and I will point to it.
+info.tracker.tooltip=Venstreklikk på en skapning (også spillere), så peker jeg på den.
+
+# en: Old method for steel creation using coal casing to enrich the iron with carbon
+item.icbmclassic:clump.steel.info=Gammel metode for å lage stål: Et lag av kull tilfører jernet karbon
+
+# en: Traces up to 200m to calculate and store positional data. Can transfer data to machines.
+item.icbmclassic:radarGun.info=Måler opptil 200 m for å beregne og lagre posisjonsdata. Kan overføre data til maskiner.
+
+# en: Oh shiz, how did you get that? Put it down, it could explode!
+tile.icbmclassic:redmatter.ore.info=Oi sann, hvordan fikk du tak i den? Legg den fra deg, den kan eksplodere!

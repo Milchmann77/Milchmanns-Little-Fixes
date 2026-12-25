@@ -131,3 +131,39 @@ subtitles.portalgun.portalgun.usestart=Portalkanone greift
 
 # en: Portal gun releasing
 subtitles.portalgun.portalgun.usestop=Portalkanone lässt los
+
+# en: Config options relating to the use of the Portal Gun
+portalgun.config.cat.portalgun.comment=Einstellungen zur Benutzung der Portalkanone
+
+# en: Can the projectile fired by the Portal Gun go through glass?
+portalgun.config.prop.canFireThroughGlass.comment=Fliegt das Geschoss der Portalkanone durch Glas?
+
+# en: Can the projectile fired by the Portal Gun go through liquid?
+portalgun.config.prop.canFireThroughLiquid.comment=Fliegt das Geschoss der Portalkanone durch Flüssigkeiten?
+
+# en: Can the portal projectile (that you fire from the portal gun) chunk load?\nDisabling this might cause issues.
+portalgun.config.prop.canPortalProjectilesChunkload.comment=Darf das Portalgeschoss (das du mit der Portalkanone abfeuerst) Chunks laden?\nAusschalten kann Probleme machen.
+
+# en: Can the portal that spawns from the projectile be resized downwards if the full size won't fit?
+portalgun.config.prop.canPortalsResizeWhenCreated.comment=Darf das Portal, das aus dem Geschoss entsteht, kleiner werden, wenn die volle Größe nicht passt?
+
+# en: Base Weight that the Portal Gun is allowed to carry, in percentile (%)\nSet this to 0 to disable grabbing of blocks and entities which are not part of this mod.
+portalgun.config.prop.entityGrabWeightBase.comment=Gewicht, das die Portalkanone tragen kann, in Prozent (%)\nBei 0 lassen sich nur Blöcke und Wesen dieses Mods greifen.
+
+# en: Play a sound when the Portal Gun is equipped?
+portalgun.config.prop.equipItemSound.comment=Einen Ton abspielen, wenn man die Portalkanone in die Hand nimmt?
+
+# en: Enable rendering portals with shaders?\n\nIf your PC does not support this, shaders will not be used even if this was enabled.
+portalgun.config.prop.fancyPortals.comment=Portale mit Shadern darstellen?\n\nKann dein PC das nicht, werden auch dann keine Shader benutzt, wenn dies an ist.
+
+# en: Key to grab blocks/entities with the Portal Gun
+portalgun.config.prop.keyGrab.comment=Taste, mit der die Portalkanone Blöcke/Wesen greift
+
+# en: Maximum distance to fire portals from the Portal Gun.
+portalgun.config.prop.maxShootDistance.comment=Größte Entfernung, aus der die Portalkanone Portale setzt.
+
+# en: The size of the indicator around the crosshairs when you hold the Portal Gun.\nValue is in percentage\n0 to disable.
+portalgun.config.prop.portalgunIndicatorSize.comment=Größe der Anzeige um das Fadenkreuz, wenn du die Portalkanone hältst.\nAngabe in Prozent\n0 schaltet sie ab.
+
+# en: Enable rendering to see through portals?\n\nIf your PC does not support this, you will not be able to see through portals even if this was enabled.
+portalgun.config.prop.seeThroughPortals.comment=Soll man durch Portale hindurchsehen können?\n\nKann dein PC das nicht, siehst du auch dann nicht hindurch, wenn dies an ist.

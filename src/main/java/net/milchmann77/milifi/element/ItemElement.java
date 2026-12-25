@@ -39,14 +39,14 @@ public class ItemElement extends Item implements IElementItem {
         return form;
     }
 
-    /** Im Reiter und in JEI nur die Elemente, die milifi hinzufuegt. */
+    /** Im Reiter und in JEI nur die Elemente, die milifi hinzufuegt - und Staeube, die es sonst nicht gibt. */
     @Override
     public void getSubItems(CreativeTabs tab, NonNullList<ItemStack> items) {
         if (!isInCreativeTab(tab)) {
             return;
         }
         for (Element e : Element.values()) {
-            if (form.has(e) && Elements.isActive(e)) {
+            if (form.has(e) && (Elements.isActive(e) || form == ElementForm.DUST && Elements.hasExtraDust(e))) {
                 items.add(new ItemStack(this, 1, e.z));
             }
         }

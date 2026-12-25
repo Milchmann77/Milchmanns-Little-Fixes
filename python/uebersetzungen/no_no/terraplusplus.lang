@@ -1,0 +1,226 @@
+# terraplusplus (terraplusplus-1.1.0.619-1.12.2.jar)
+
+# en: Planet Earth
+generator.EarthCubic=Planeten Jorden
+
+# en: %.1f °C; %.1f mm/yr; soil id: %d
+terraplusplus.command.terra.environment=%.1f °C; %.1f mm/år; jord-ID: %d
+
+# en: Generator Settings:
+terraplusplus.command.terra.gensettings=Generatorinnstillinger:
+
+# en: lat lon: %.7f %.7f
+terraplusplus.command.terra.latlon=bredde lengde: %.7f %.7f
+
+# en:  ~%.5f blocks/meter ± %.5f°
+terraplusplus.command.terra.tissot= ~%.5f blokker/meter ± %.5f°
+
+# en: Terra++ Commands
+terraplusplus.command.terra.title=Terra++-kommandoer
+
+# en: /terra
+terraplusplus.command.terra.usage=/terra
+
+# en: Usage: /tpll [target player] <latitude> <longitude> [altitude]
+terraplusplus.command.tpll.others.usage=Bruk: /tpll [target player] <latitude> <longitude> [altitude]
+
+# en: Usage: /tpll <latitude> <longitude> [altitude]
+terraplusplus.command.tpll.usage=Bruk: /tpll <latitude> <longitude> [altitude]
+
+# en: Failed to get Coordinates!
+terraplusplus.error.getcoords=Fikk ikke tak i koordinatene!
+
+# en: Must be in a Cubic Chunks world!
+terraplusplus.error.notcc=Du må være i en Cubic Chunks-verden!
+
+# en: Permissions or OP required to use this command!
+terraplusplus.error.notop=Du trenger rettigheter eller OP for å bruke denne kommandoen!
+
+# en: OP required for info on other players!
+terraplusplus.error.notopothers=Du trenger OP for å se informasjon om andre spillere!
+
+# en: You are not a player, please specify one!
+terraplusplus.error.notplayer=Du er ikke en spiller, angi en!
+
+# en: Must be in a Terra 1 to 1 world!
+terraplusplus.error.notterra=Du må være i en Terra 1 til 1-verden!
+
+# en: All arguments must be numbers!
+terraplusplus.error.numbers=Alle argumentene må være tall!
+
+# en: Please specify a player or execute from a player!
+terraplusplus.error.playeronly=Angi en spiller, eller kjør kommandoen som spiller!
+
+# en: That player could not be found on the server!
+terraplusplus.error.unknownplayer=Fant ikke den spilleren på tjeneren!
+
+# en: List all commands
+terraplusplus.fragment.help.purpose=Lister opp alle kommandoer
+
+# en: Convert [x,z] to [lat,lon], and [lat,lon] to [x,z]
+terraplusplus.fragment.terra.convert.purpose=Regner om [x,z] til [bredde,lengde] og [bredde,lengde] til [x,z]
+
+# en: Show distortion in current world
+terraplusplus.fragment.terra.distortion.purpose=Viser forvrengningen i denne verdenen
+
+# en: Show data about the environment
+terraplusplus.fragment.terra.environment.purpose=Viser data om miljøet
+
+# en: Info about Terra++
+terraplusplus.fragment.terra.info.purpose=Informasjon om Terra++
+
+# en: Show current location on maps
+terraplusplus.fragment.terra.osm.purpose=Viser posisjonen din på kart
+
+# en: Location is not within the projection!
+terraplusplus.fragment.terra.where.notproj=Stedet er ikke innenfor projeksjonen!
+
+# en: Shows where player is in the world
+terraplusplus.fragment.terra.where.purpose=Viser hvor spilleren er i verden
+
+# en: World Projection Settings:
+terraplusplus.fragment.terra.world.header=Innstillinger for verdensprojeksjon:
+
+# en: Shows projection settings of world
+terraplusplus.fragment.terra.world.purpose=Viser projeksjonsinnstillingene til verdenen
+
+# en: CubicWorldGen Preset
+terraplusplus.gui.cwg=CubicWorldGen-forvalg
+
+# en: Terra++ World Options
+terraplusplus.gui.header=Verdensvalg for Terra++
+
+# en: Projection
+terraplusplus.gui.projection=Projeksjon
+
+# en: Azimuthal Equidistant
+terraplusplus.gui.projection.azimuthal_equidistant=Asimutal med rette avstander
+
+# en: Origin Longitude
+terraplusplus.gui.projection.azimuthal_equidistant.centerX=Lengdegrad for origo
+
+# en: Origin Latitude
+terraplusplus.gui.projection.azimuthal_equidistant.centerY=Breddegrad for origo
+
+# en: BuildTheEarth Conformal Dymaxion
+terraplusplus.gui.projection.bte_conformal_dymaxion=BuildTheEarth konform dymaxion
+
+# en: Mercator
+terraplusplus.gui.projection.centered_mercator=Mercator
+
+# en: Conformal Dymaxion
+terraplusplus.gui.projection.conformal_dymaxion=Konform dymaxion
+
+# en: Dymaxion (not BTE!)
+terraplusplus.gui.projection.dymaxion=Dymaxion (ikke BTE!)
+
+# en: Equal Earth
+terraplusplus.gui.projection.equal_earth=Equal Earth
+
+# en: Equirectangular
+terraplusplus.gui.projection.equirectangular=Ekvirektangulær
+
+# en: Lambert Azimuthal
+terraplusplus.gui.projection.lambert_azimuthal=Lamberts asimutale
+
+# en: Origin Longitude
+terraplusplus.gui.projection.lambert_azimuthal.centerX=Lengdegrad for origo
+
+# en: Origin Latitude
+terraplusplus.gui.projection.lambert_azimuthal.centerY=Breddegrad for origo
+
+# en: Sinusoidal
+terraplusplus.gui.projection.sinusoidal=Sinusoidal
+
+# en: Stereographic
+terraplusplus.gui.projection.stereographic=Stereografisk
+
+# en: Origin Longitude
+terraplusplus.gui.projection.stereographic.centerX=Lengdegrad for origo
+
+# en: Origin Latitude
+terraplusplus.gui.projection.stereographic.centerY=Breddegrad for origo
+
+# en: Radius
+terraplusplus.gui.projection.stereographic.radius=Radius
+
+# en: Transverse Mercator
+terraplusplus.gui.projection.transverse_mercator=Transversal Mercator
+
+# en: Web Mercator
+terraplusplus.gui.projection.web_mercator=Web Mercator
+
+# en: Zoom
+terraplusplus.gui.projection.web_mercator.zoom=Zoom
+
+# en: Vanilla biome decorators
+terraplusplus.gui.skip_biome_decoration=Vanlige biomdekoratører
+
+# en: Vanilla chunk populators
+terraplusplus.gui.skip_chunk_population=Vanlige verdensbitfyllere
+
+# en: Add Transform
+terraplusplus.gui.transformation.add=Legg til omforming
+
+# en: Clamp
+terraplusplus.gui.transformation.clamp=Begrens
+
+# en: Maximum X
+terraplusplus.gui.transformation.clamp.maxX=Maks. X
+
+# en: Maximum Y
+terraplusplus.gui.transformation.clamp.maxY=Maks. Y
+
+# en: Minimum X
+terraplusplus.gui.transformation.clamp.minX=Min. X
+
+# en: Minimum Y
+terraplusplus.gui.transformation.clamp.minY=Min. Y
+
+# en: Horizontal Flip
+terraplusplus.gui.transformation.flip_horizontal=Speilvend vannrett
+
+# en: Vertical Flip
+terraplusplus.gui.transformation.flip_vertical=Speilvend loddrett
+
+# en: Offset
+terraplusplus.gui.transformation.offset=Forskyvning
+
+# en: Rotate
+terraplusplus.gui.transformation.rotate=Roter
+
+# en: Angle
+terraplusplus.gui.transformation.rotate.by=Vinkel
+
+# en: Scale
+terraplusplus.gui.transformation.scale=Størrelse
+
+# en: Swap Axes
+terraplusplus.gui.transformation.swap_axes=Bytt om akser
+
+# en: Default Elevation Datasets
+terraplusplus.gui.use_default_heights=Standard høydedatasett
+
+# en: Default Tree Cover Datasets
+terraplusplus.gui.use_default_trees=Standard datasett for tredekke
+
+# en: Directions are those of minecraft, pink dot is minecraft 0,0.
+terraplusplus.gui.world_info=Retningene er de i Minecraft, den rosa prikken er 0,0 i Minecraft.
+
+# en: Approximate world size:
+terraplusplus.gui.world_size_header=Omtrentlig verdensstørrelse:
+
+# en: %s x %s blocks
+terraplusplus.gui.world_size_numbers=%s x %s blokker
+
+# en: Customize
+terraplusplus.preset.advanced=Tilpass
+
+# en: Build the Earth
+terraplusplus.preset.bte=Build the Earth
+
+# en: Default
+terraplusplus.preset.default=Standard
+
+# en: Choose a world preset to begin, and / or select Customize for more options
+terraplusplus.presetscreen.title=Velg et verdensforvalg for å begynne, og/eller velg Tilpass for flere valg

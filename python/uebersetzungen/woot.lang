@@ -113,3 +113,30 @@ ui.woot.rate.desc=Tempo %d: %d RF/Tick, %d%% weniger Zeit
 
 # en: XP %d: %dRF/tick, %d%% generation
 ui.woot.xp.desc=EP %d: %d RF/Tick, %d%% Erzeugung
+
+# en: Checks that tanks and inventories and valid export blocks
+info.woot.hammer.mode.validate_export.desc=Prüft, ob Tanks und Inventare gültige Exportblöcke sind
+
+# en: Checks that tanks and inventories and valid import blocks
+info.woot.hammer.mode.validate_import.desc=Prüft, ob Tanks und Inventare gültige Importblöcke sind
+
+# en: Checks that the structure and controller are valid for Tier I
+info.woot.hammer.mode.validate_t1.desc=Prüft, ob Aufbau und Steuerung für Stufe I passen
+
+# en: Checks that the structure and controller are valid for Tier II
+info.woot.hammer.mode.validate_t2.desc=Prüft, ob Aufbau und Steuerung für Stufe II passen
+
+# en: Checks that the structure and controller are valid for Tier III
+info.woot.hammer.mode.validate_t3.desc=Prüft, ob Aufbau und Steuerung für Stufe III passen
+
+# en: Checks that the structure and controller are valid for Tier IV
+info.woot.hammer.mode.validate_t4.desc=Prüft, ob Aufbau und Steuerung für Stufe IV passen
+
+# en: I/O blocks and controller must be placed manually
+info.woot.intern.1=E/A-Blöcke und Steuerung musst du selbst setzen
+
+# en: Blood Magic Crystal %d: %dRF/tick %d%% mob health
+ui.woot.bm_crystal.desc=Blood-Magic-Kristall %d: %dRF/Tick %d%% Kreaturengesundheit
+
+# en: Blood Magic Tank %d: %dRF/tick, %d sacrifice runes
+ui.woot.bm_le_tank.desc=Blood-Magic-Tank %d: %dRF/Tick, %d Opferrunen

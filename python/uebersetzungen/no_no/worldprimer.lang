@@ -1,0 +1,49 @@
+# worldprimer (worldprimer-1.12.2-0.6.0-dev.20200122.211517.jar)
+
+# en: Failed to create a schematic or structure file
+worldprimer.commands.error.create_schematic.failed=Kunne ikke lage skjema- eller strukturfilen
+
+# en: File '%s' already exists and the override option was not given!
+worldprimer.commands.error.create_schematic.file_exists_no_override=Filen '%s' finnes allerede, og valget for å skrive over ble ikke oppgitt!
+
+# en: Dimension %d is currently not loaded!
+worldprimer.commands.error.dimensionnotloaded=Dimensjonen %d er ikke lastet akkurat nå!
+
+# en: File '%s' was not found
+worldprimer.commands.error.filenotfound=Fant ikke filen '%s'
+
+# en: Invalid mirror argument '%s'
+worldprimer.commands.error.invalid.argument.mirror=Ugyldig speilingsargument '%s'
+
+# en: Invalid rotation argument '%s'
+worldprimer.commands.error.invalid.argument.rotation=Ugyldig dreieargument '%s'
+
+# en: Dimension %d could not be loaded or does not exist!
+worldprimer.commands.error.invaliddimension=Dimensjonen %d kunne ikke lastes eller finnes ikke!
+
+# en: Unknown function name '%s' in a Data block
+worldprimer.commands.error.placestructure.function.unknown=Ukjent funksjonsnavn '%s' i en datablokk
+
+# en: Unknown structure format (file name extension) for '%s'
+worldprimer.commands.error.placestructure.unknown_format=Ukjent strukturformat (filendelse) for '%s'
+
+# en: Unknown command argument: '%s'
+worldprimer.commands.error.unknowncommandargument=Ukjent kommandoargument: '%s'
+
+# en: Unknown command variant: '%s'
+worldprimer.commands.error.unknowncommandvariant=Ukjent kommandovariant: '%s'
+
+# en: Available command variants: %s
+worldprimer.commands.help.generic.availablevariants=Tilgjengelige kommandovarianter: %s
+
+# en: Run '%s' to see all the commands
+worldprimer.commands.help.generic.runhelpforallcommands=Kjør '%s' for å se alle kommandoene
+
+# en: Usage: %s
+worldprimer.commands.help.generic.usage=Bruk: %s
+
+# en: Configs reloaded from file
+worldprimer.commands.info.configs.reloaded=Oppsettet er lastet på nytt fra fil
+
+# en: Successfully created a new schematic or structure file '%s'
+worldprimer.commands.info.create_schematic.success=Laget den nye skjema- eller strukturfilen '%s'

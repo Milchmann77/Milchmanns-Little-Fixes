@@ -92,3 +92,39 @@ gui.bloodmagic.toggle=Umschalten
 
 # en: Blood Magic
 itemGroup.bloodmagic.creativeTab=Blood Magic
+
+# en: Shows the soul ticket history containing information about LP consumers for the player
+commands.bloodmagic.network.tickethistory.help=Zeigt den Verlauf der Seelentickets mit allem, was beim Spieler LP verbraucht hat
+
+# en: Used to get the Player's max Blood Orb tier.
+commands.bloodmagic.orb.get.help=Zeigt die höchste Blutkugel-Stufe des Spielers.
+
+# en: Used to set the Player's max Blood Orb tier.
+commands.bloodmagic.orb.set.help=Legt die höchste Blutkugel-Stufe des Spielers fest.
+
+# en: Created or repaired ritual would be out of world boundaries.
+commands.bloodmagic.ritual.create.error.outOfWorldBoundaries=Das erstellte oder reparierte Ritual läge außerhalb der Welt.
+
+# en: Creates the specified ritual with the MRS at your feet, ignores other blocks by default. (Optional parameters: ([<player> (safe|true|false)] | [safe|true|false]))
+commands.bloodmagic.ritual.create.help=Erstellt das angegebene Ritual mit dem Meisterritualstein zu deinen Füßen, andere Blöcke werden normalerweise ignoriert. (Weitere Angaben möglich: ([<player> (safe|true|false)] | [safe|true|false]))
+
+# en: You must select a ritual. (Tab-completions are available!)
+commands.bloodmagic.ritual.create.noRitual=Du musst ein Ritual auswählen. (Mit Tab vervollständigen!)
+
+# en: You need to stand on a Master Ritual Stone to execute the command!
+commands.bloodmagic.ritual.error.noMRS=Für diesen Befehl musst du auf einem Meisterritualstein stehen!
+
+# en: Repairs the ritual with the closest match to the remaining ritual stones, ignores other blocks by default. (Optional parameters: ([<player> (safe|true|false)] | [safe|true|false]))
+commands.bloodmagic.ritual.repair.help=Repariert das Ritual, das am besten zu den übrigen Ritualsteinen passt, andere Blöcke werden normalerweise ignoriert. (Weitere Angaben möglich: ([<player> (safe|true|false)] | [safe|true|false]))
+
+# en: Returns a list of all valid teleposers, optionally possessed by [player].
+commands.bloodmagic.teleposer.list.help=Listet alle gültigen Teleposer auf, auf Wunsch nur die von [player].
+
+# en: Removes all teleposers or all teleposers containing a focus bound to [player], if specified.
+commands.bloodmagic.teleposer.removeall.help=Entfernt alle Teleposer oder nur jene mit einem Fokus, der an [player] gebunden ist.
+
+# en: Follows teleposer foci and removes all teleposers along the path, starting with the specified teleposer.
+commands.bloodmagic.teleposer.rmrf.help=Folgt den Teleposer-Foki und entfernt alle Teleposer auf dem Weg, angefangen beim angegebenen.
+
+# en: Teleports to the location stored in the specified teleposer's focus.
+commands.bloodmagic.teleposer.teleportfocus.help=Teleportiert zu dem Ort, der im Fokus des angegebenen Teleposers gespeichert ist.

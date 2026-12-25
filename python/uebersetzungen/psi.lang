@@ -83,3 +83,24 @@ tile.psi:psimetal_plate_white.name=Helle Psimetallplatte
 
 # en: Bright Psimetal Flow Plate
 tile.psi:psimetal_plate_white_light.name=Helle Psimetall-Flussplatte
+
+# en: The console can't learn Psi. Try specifying a player! /psi-learn <group> [player]
+command.psi.learn.console=Die Konsole kann Psi nicht lernen. Gib einen Spieler an! /psi-learn <group> [player]
+
+# en: %s isn't a player, only players can have Psi knowledge
+command.psi.learn.players=%s ist kein Spieler, nur Spieler können Psi-Wissen haben
+
+# en: This player has no Psi data. Report this to the mod author.
+command.psi.learn.unknown=Dieser Spieler hat keine Psi-Daten. Melde das dem Mod-Autor.
+
+# en: The console can't learn Psi. Try specifying a player! /psi-unlearn <group> [player]
+command.psi.unlearn.console=Die Konsole kann Psi nicht lernen. Gib einen Spieler an! /psi-unlearn <group> [player]
+
+# en: %s isn't a player, only players can have Psi knowledge
+command.psi.unlearn.players=%s ist kein Spieler, nur Spieler können Psi-Wissen haben
+
+# en: This player has no Psi data. Report this to the mod author.
+command.psi.unlearn.unknown=Dieser Spieler hat keine Psi-Daten. Melde das dem Mod-Autor.
+
+# en: This spell was made on a newer version of Psi, it may or may not work as intended.
+psimisc.spellOnNewerVersion=Dieser Zauber stammt aus einer neueren Version von Psi. Vielleicht wirkt er wie gedacht, vielleicht nicht.

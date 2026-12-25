@@ -2375,3 +2375,81 @@ tile.zyptorium_block.name=Zyptoriumblock
 
 # en: Zyptorium Ore
 tile.zyptorium_ore.name=Zyptoriumerz
+
+# en: Obtains Glowing Iron Block that spawn around the Diona!
+advancements.diona.obtain_glowing_iron.description=Beschaffe einen Block aus leuchtendem Eisen, wie sie überall auf Diona vorkommen!
+
+# en: Survival Planet Selection message disabled, you can type /mpcelestial command anytime if you want!
+command.mpcelestial.1=Die Meldung zur Auswahl des Überlebensplaneten ist aus. Mit dem Befehl /mpcelestial kommst du jederzeit wieder dorthin!
+
+# en: Sorry. You are already choose survival planet and cannot be changed!
+command.mpcelestial.2=Du hast deinen Überlebensplaneten leider schon gewählt und kannst das nicht mehr ändern!
+
+# en: Dark Energy Storage Cluster is used to store large amounts of energy for later use. Stores and outputs more energy than its predecessors.
+dark_energy_storage_cluster.description=Der Dunkle-Energie-Speichercluster speichert große Energiemengen für später. Er fasst mehr als seine Vorgänger und gibt auch mehr ab.
+
+# en: Press Shift and right-click to set a teleport coordinate
+desc.space_warper_core=Mit Shift + Rechtsklick legst du ein Teleportziel fest
+
+# en: Your Black Hole Storage has been destroyed by something!
+gui.black_hole_disappear.message=Dein Schwarzes-Loch-Lager wurde von irgendetwas zerstört!
+
+# en: Based More Planets Configuration. Version Checker, Debug, Mod Option. etc.
+gui.config.mp.general=Grundeinstellungen von More Planets: Versionsprüfung, Debug, Mod-Optionen und so weiter.
+
+# en: Dark Energy Receiver Malfunction, machine will explode in %s
+gui.dark_energy_malfunction.message=Störung im Dunkle-Energie-Empfänger, die Maschine explodiert in %s
+
+# en: Dark Energy Receiver needs a large power source to run!
+gui.dark_energy_no_power.message=Der Dunkle-Energie-Empfänger braucht zum Laufen eine starke Stromquelle!
+
+# en: A Space Warp Pad can be placed only in the Space or Overworld dimension!
+gui.place_only_space.message=Ein Raumkrümmungs-Feld kann nur in der Weltraum-Dimension oder in der Oberwelt stehen!
+
+# en: place here to increase max damage of shield protection
+gui.shield_damage_upgrade.desc.1=hier einsetzen, um den maximalen Schildschaden zu erhöhen
+
+# en: Space Warper Core can collect data only in the Space or Overworld dimension!
+gui.space_dimension_only.message=Der Raumkrümmungskern kann nur in der Weltraum-Dimension oder in der Oberwelt Daten sammeln!
+
+# en: %s is valid Dungeon Key to unlock the chest!
+gui.valid_key.message=%s ist der richtige Verliesschlüssel für diese Truhe!
+
+# en: Can be obtained by throwing a normal arrow into infected water.
+item.infected_arrow.description=Entsteht, wenn man einen normalen Pfeil in infiziertes Wasser wirft.
+
+# en: Want to start survival on other planets? Click here to open
+message.survival_planet.1=Willst du dein Überleben auf einem anderen Planeten beginnen? Klicke hier
+
+# en: Nuclear Waste Energy Storage Cluster is used to store large amounts of energy for later use. Stores and outputs more energy than its predecessors.
+nuclear_waste_energy_storage_cluster.description=Der Atommüll-Energiespeichercluster speichert große Energiemengen für später. Er fasst mehr als seine Vorgänger und gibt auch mehr ab.
+
+# en: Black Hole Storage is a large item storage that uses gravity from a Black Hole to pull Item/EXP into itself. Items and EXP will not drop when break the block.
+tile.black_hole_storage.description=Das Schwarzes-Loch-Lager ist ein großes Lager, das mit der Schwerkraft eines Schwarzen Lochs Gegenstände und EP einsaugt. Beim Abbauen des Blocks fallen Gegenstände und EP nicht heraus.
+
+# en: Cheese Milk Cakes are created from Cheese Milk Curds from Chalos, placeable and edible.
+tile.cheese_milk_cake.description=Käsemilchkuchen werden aus Käsemilch-Quark von Chalos gemacht. Man kann sie hinstellen und essen.
+
+# en: A powerful block from an unknown distant planet. Used for transform items into impossible things in the universe, by tossing item on top of the block.
+tile.dark_energy_core.description=Ein mächtiger Block von einem unbekannten fernen Planeten. Wirf einen Gegenstand darauf, und er verwandelt sich in etwas, das im Universum eigentlich unmöglich ist.
+
+# en: Dark Energy Generator will collect dark energy from an unknown distant planet or produce energy from a Dark Energy Pearl, storing it for further use.
+tile.dark_energy_generator.description=Der Dunkle-Energie-Generator sammelt Dunkle Energie von einem unbekannten fernen Planeten oder gewinnt Energie aus einer Dunkle-Energie-Perle und speichert sie für später.
+
+# en: Dark Energy Receivers will collect dark energy from a unknown distant planet in the galaxy, and can be used to create machine that handle dark energy. Dangerous!
+tile.dark_energy_receiver.description=Dunkle-Energie-Empfänger sammeln Dunkle Energie von einem unbekannten fernen Planeten der Galaxie. Aus ihnen baut man Maschinen, die mit Dunkler Energie arbeiten. Gefährlich!
+
+# en: The Nuclear Waste Generator will collect nuclear waste radiation in the area to produce power.
+tile.nuclear_waste_generator.description=Der Atommüll-Generator sammelt die Strahlung von Atommüll in der Umgebung und macht daraus Energie.
+
+# en: Rocket Crusher will turn rockets into the advanced Heavy-Duty Plates. It is required to use in the rocket crafting bench.
+tile.rocket_crusher.description=Der Raketenzerkleinerer macht aus Raketen die Hochleistungsplatten höherer Stufen, die man auf der Raketenwerkbank braucht.
+
+# en: Sealable blocks should be used where air cannot pass, such as space base walls.
+tile.sealable_nuclear_waste_rod.description=Abdichtbare Blöcke gehören dorthin, wo keine Luft hindurchdarf, etwa in die Wände einer Raumbasis.
+
+# en: Shield Generator will protect players from dangerous things (monsters, projectiles).
+tile.shield_generator.description=Der Schildgenerator schützt Spieler vor Gefahren (Monstern, Geschossen).
+
+# en: The Warp Pad allows you to travel in the space dimension, when placed in a 3x3 configuration.
+tile.space_warp_pad.description=Mit dem Raumkrümmungs-Feld reist du durch die Weltraum-Dimension, wenn es in einer 3x3-Anordnung steht.

@@ -146,3 +146,66 @@ modifier.travel_sneak_armor.desc=§oSchleich, schleich~§r\nMacht dich unsichtba
 
 # en: Traveller's Cloak (Invisibility)
 modifier.travel_sneak_armor.name=Reiseumhang (Unsichtbarkeit)
+
+# en: Set to true to disable the armor preview panel in the Armor Station/Forge GUI
+conarm.general.compactview.tooltip=true blendet die Rüstungsvorschau im Fenster von Rüstungsstation/Rüstungsschmiede aus
+
+# en: Multiplier to calculate xp from damage (e.g 0.25 means 25% of damage will be given as XP)
+conarm.general.leveling.damagetoxp.tooltip=Faktor, mit dem Schaden in EP umgerechnet wird (0.25 heißt zum Beispiel: 25% des Schadens gibt es als EP)
+
+# en: How much to multiply the experience needed for each level
+conarm.general.leveling.levelingmultiplier.tooltip=Faktor für die Erfahrung, die für jede weitere Stufe nötig ist
+
+# en: Maximum achievable levels. If set to 0 or lower there is no upper limit.
+conarm.general.leveling.maximumlevels.tooltip=Höchste erreichbare Stufe. Bei 0 oder weniger gibt es keine Obergrenze.
+
+# en: Reduces the amount of modifiers a newly built armor gets if the value is lower than the regular amount of modifiers the armor would have.
+conarm.general.leveling.newarmorminmodifiers.tooltip=Verringert die Modifikatoren einer neu gebauten Rüstung, wenn der Wert kleiner ist als die Zahl, die sie sonst hätte.
+
+# en: Maximum amount of XP that a single hit can give
+conarm.general.leveling.xpgaincap.tooltip=So viele EP gibt ein einzelner Treffer höchstens
+
+# en: Set to true to give an Armory Book to players who enter a world for the first time
+conarm.general.spawnwithbook.tooltip=true gibt Spielern beim ersten Betreten einer Welt ein Rüstungsbuch
+
+# en: §oUnderwater fashion.§r\nAllows you to breath underwater for a limited time.
+modifier.amphibious_armor.desc=§oMode für unter Wasser.§r\nDu kannst eine Zeit lang unter Wasser atmen.
+
+# en: §oWhat are you wearing?§r\nYour armor becomes invisible.
+modifier.concealed_armor.desc=§oWas trägst du da?§r\nDeine Rüstung wird unsichtbar.
+
+# en: §oShine bright§r\nWhenever it gets too dark, your boots sacrifice a part of themselves to light up your way.
+modifier.glowing_armor.desc=§oStrahle hell§r\nWird es zu dunkel, opfern deine Stiefel einen Teil von sich, um dir den Weg zu erhellen.
+
+# en: §oJumping is for barbarians.§r\nYou can walk up higher steps.
+modifier.high_stride_armor.desc=§oSpringen ist etwas für Barbaren.§r\nDu kannst höhere Stufen hinaufgehen.
+
+# en: §oI am the night.§r\nYou can see in the dark.
+modifier.night_vision_armor.desc=§oIch bin die Nacht.§r\nDu kannst im Dunkeln sehen.
+
+# en: §oFor potion lovers.§r\nGives you a special potion storage.
+modifier.potion_belt_armor.desc=§oFür Freunde von Tränken.§r\nGibt dir einen eigenen Platz für Tränke.
+
+# en: §oThis hand of mine is burning red...ish white!§r\nAttack damage increased.
+modifier.powerful_armor.desc=§oMeine Hand glüht feuerrot ... na ja, weißlich!§r\nDer Angriffsschaden steigt.
+
+# en: §oLook, up in the sky!§r\nIncreases your jumping power.
+modifier.shulkerweight_armor.desc=§oSieh nur, da oben am Himmel!§r\nDu springst höher.
+
+# en: §oHeart is a great power.§r\nYou can see the souls of nearby creatures.
+modifier.soul_sight_armor.desc=§oDas Herz ist eine große Kraft.§r\nDu kannst die Seelen von Wesen in der Nähe sehen.
+
+# en: §oGet it off, get it off!§r\nSlows down anyone who attacks you.
+modifier.sticky_armor.desc=§oMach das weg, mach das weg!§r\nWer dich angreift, wird langsamer.
+
+# en: §oNo longer bound by reality.§r\nYou can reach further.
+modifier.telekinetic_armor.desc=§oNicht länger an die Wirklichkeit gebunden.§r\nDeine Reichweite steigt.
+
+# en: §oStraiiight through your armor.§r\nYou can zoom in on far sights.
+modifier.travel_goggles_armor.desc=§oMitten durch die Rüstung.§r\nDu kannst weit Entferntes heranzoomen.
+
+# en: §oKeep your valuables together!§r\nGives you a second storage space.
+modifier.travel_sack_armor.desc=§oHalte deine Wertsachen zusammen!§r\nGibt dir einen zweiten Stauraum.
+
+# en: §oLet the wind carry you.§r\nYou fall much slower.
+modifier.travel_slowfall_armor.desc=§oLass dich vom Wind tragen.§r\nDu fällst viel langsamer.

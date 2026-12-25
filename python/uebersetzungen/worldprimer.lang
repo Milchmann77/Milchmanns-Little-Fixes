@@ -38,3 +38,12 @@ worldprimer.commands.help.generic.usage=Verwendung: %s
 
 # en: Configs reloaded from file
 worldprimer.commands.info.configs.reloaded=Konfiguration aus Datei neu geladen
+
+# en: File '%s' already exists and the override option was not given!
+worldprimer.commands.error.create_schematic.file_exists_no_override=Die Datei „%s“ gibt es schon, und das Überschreiben wurde nicht angegeben!
+
+# en: Dimension %d could not be loaded or does not exist!
+worldprimer.commands.error.invaliddimension=Die Dimension %d konnte nicht geladen werden oder existiert nicht!
+
+# en: Successfully created a new schematic or structure file '%s'
+worldprimer.commands.info.create_schematic.success=Neue Schematic- oder Bauwerksdatei „%s“ erstellt

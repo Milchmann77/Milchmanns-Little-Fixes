@@ -614,3 +614,162 @@ volume.unit.small.multiple=Pixel
 
 # en: pixel
 volume.unit.small.single=Pixel
+
+# en: Convert all loaded tileentites to vanilla blocks if possible
+commands.open.tovanilla=Alle geladenen LittleTiles-Blöcke wenn möglich in normale Blöcke umwandeln
+
+# en: Whether tiles should stick to the vanilla grid when second mode is enabled or disabled.
+config.littletiles.building.invertStickToGrid.comment=Ob Teile am normalen Raster einrasten, wenn der zweite Modus an oder aus ist.
+
+# en: Second mode will be activated if 'ALT' is pressed (default: sneaking).
+config.littletiles.building.useALTForEverything.comment=Der zweite Modus wird mit gedrückter ALT-Taste eingeschaltet (Standard: Schleichen).
+
+# en: Press 'ALT' when flying instead of sneaking to activate second mode.
+config.littletiles.building.useAltWhenFlying.comment=Schaltet den zweiten Modus beim Fliegen mit ALT statt mit Schleichen ein.
+
+# en: How many blocks can painted with one dye\nassuming the tile has the exact same color
+config.littletiles.creative.dyeVolume.comment=Wie viele Blöcke sich mit einem Farbstoff färben lassen,\nwenn das Teil genau dieselbe Farbe hat
+
+# en: If you can edit an unbreakable block (bedrock) in survival.
+config.littletiles.creative.editUnbreakable.comment=Ob man unzerstörbare Blöcke (Grundgestein) im Überlebensmodus bearbeiten kann.
+
+# en: Whether the amount of converting vanilla blocks should limited.
+config.littletiles.creative.limitAffectedBlocks.comment=Ob begrenzt wird, wie viele normale Blöcke umgewandelt werden.
+
+# en: If the amount a player can destroy or paint at once should be limited in survival.
+config.littletiles.creative.limitEditBlocks.comment=Ob begrenzt wird, wie viel ein Spieler im Überlebensmodus auf einmal abbauen oder färben kann.
+
+# en: If the amount a player can place at once should be limited in survival.
+config.littletiles.creative.limitPlaceBlocks.comment=Ob begrenzt wird, wie viel ein Spieler im Überlebensmodus auf einmal setzen kann.
+
+# en: Maximum amount of vanilla blocks which can be converted at once.
+config.littletiles.creative.maxAffectedBlocks.comment=Wie viele normale Blöcke höchstens auf einmal umgewandelt werden.
+
+# en: Only affects the range if edit/remove limitation is enabled.
+config.littletiles.creative.maxEditBlocks.comment=Gilt nur, wenn das Bearbeiten und Entfernen begrenzt ist.
+
+# en: Only affects the range if place limitation is enabled.
+config.littletiles.creative.maxPlaceBlocks.comment=Gilt nur, wenn das Setzen begrenzt ist.
+
+# en: Transparency will be enabled if the minimum is smaller than 255.
+config.littletiles.creative.minimumTransparency.comment=Durchsichtigkeit ist möglich, wenn der Mindestwert kleiner als 255 ist.
+
+# en: If disabled the bucket cannot be used to change the lava flow.
+config.littletiles.general.allowFlowingLava.comment=Wenn aus, kann man mit dem Eimer die Fließrichtung von Lava nicht ändern.
+
+# en: If disabled the bucket cannot be used to change the water flow.
+config.littletiles.general.allowFlowingWater.comment=Wenn aus, kann man mit dem Eimer die Fließrichtung von Wasser nicht ändern.
+
+# en: Whether players should be allowed to sleep in LT beds or not.
+config.littletiles.general.enableBed.comment=Ob Spieler in LT-Betten schlafen dürfen.
+
+# en: Motion is applied to an entity when its moved by an animation
+config.littletiles.general.enableCollisionMotion.comment=Wird ein Wesen von einer Animation bewegt, bekommt es deren Schwung mit
+
+# en: Each pixel in default grid makes space for one itemstack (stacksize of one).\n64 pixel add up to one slot
+config.littletiles.general.storagePerPixel.comment=Jeder Pixel im Standardraster schafft Platz für einen Gegenstandsstapel (Stapelgröße eins).\n64 Pixel ergeben einen Platz
+
+# en: When set to true sand, gravel and redstone ore will spawn particles (also support other mods)
+config.littletiles.rendering.enableRandomDisplayTick.comment=Wenn an, erzeugen Sand, Kies und Redstone-Erz Partikel (gilt auch für andere Mods)
+
+# en: Whether a tile of structure should render its own selection box or that of the entire structure
+config.littletiles.rendering.highlightStructureBox.comment=Ob ein Teil einer Struktur seinen eigenen Auswahlrahmen zeigt oder den der ganzen Struktur
+
+# en: When set to true lines will be used to render the preview
+config.littletiles.rendering.previewLines.comment=Wenn an, wird die Vorschau mit Linien gezeichnet
+
+# en: Significantly increases RAM usage, but reduces rerendering time. (Requires world restart)
+config.littletiles.rendering.useCubeCache.comment=Braucht deutlich mehr Arbeitsspeicher, zeichnet aber schneller neu. (Welt muss neu gestartet werden)
+
+# en: Significantly increases RAM usage, but reduces rerendering time. Only effective if useCubeCache is true (Requires world restart)
+config.littletiles.rendering.useQuadCache.comment=Braucht deutlich mehr Arbeitsspeicher, zeichnet aber schneller neu. Wirkt nur, wenn useCubeCache an ist (Welt muss neu gestartet werden)
+
+# en: How many blocks can painted with one dye\nassuming the tile has the exact same color
+config.littletiles.survival.dyeVolume.comment=Wie viele Blöcke sich mit einem Farbstoff färben lassen,\nwenn das Teil genau dieselbe Farbe hat
+
+# en: If you can edit an unbreakable block (bedrock) in survival.
+config.littletiles.survival.editUnbreakable.comment=Ob man unzerstörbare Blöcke (Grundgestein) im Überlebensmodus bearbeiten kann.
+
+# en: Whether the amount of converting vanilla blocks should limited.
+config.littletiles.survival.limitAffectedBlocks.comment=Ob begrenzt wird, wie viele normale Blöcke umgewandelt werden.
+
+# en: If the amount a player can destroy or paint at once should be limited in survival.
+config.littletiles.survival.limitEditBlocks.comment=Ob begrenzt wird, wie viel ein Spieler im Überlebensmodus auf einmal abbauen oder färben kann.
+
+# en: If the amount a player can place at once should be limited in survival.
+config.littletiles.survival.limitPlaceBlocks.comment=Ob begrenzt wird, wie viel ein Spieler im Überlebensmodus auf einmal setzen kann.
+
+# en: Maximum amount of vanilla blocks which can be converted at once.
+config.littletiles.survival.maxAffectedBlocks.comment=Wie viele normale Blöcke höchstens auf einmal umgewandelt werden.
+
+# en: Only affects the range if edit/remove limitation is enabled.
+config.littletiles.survival.maxEditBlocks.comment=Gilt nur, wenn das Bearbeiten und Entfernen begrenzt ist.
+
+# en: Only affects the range if place limitation is enabled.
+config.littletiles.survival.maxPlaceBlocks.comment=Gilt nur, wenn das Setzen begrenzt ist.
+
+# en: Transparency will be enabled if the minimum is smaller than 255.
+config.littletiles.survival.minimumTransparency.comment=Durchsichtigkeit ist möglich, wenn der Mindestwert kleiner als 255 ist.
+
+# en: Cannot interact with door (not all tiles are loaded)
+exception.door.notloaded=Die Tür lässt sich nicht benutzen (nicht alle Teile sind geladen)
+
+# en: You are not allowed to edit more than %s blocks
+exception.permission.edit=Du darfst nicht mehr als %s Blöcke bearbeiten
+
+# en: You are not allowed to place more than %s blocks
+exception.permission.place=Du darfst nicht mehr als %s Blöcke setzen
+
+# en: You are not allowed to place something with alpha below %s
+exception.permission.place.color=Du darfst nichts setzen, dessen Alpha-Wert unter %s liegt
+
+# en: Recipe area is too large (maximum %s blocks allowed)
+exception.permission.recipe.size=Der Bereich für das Rezept ist zu groß (höchstens %s Blöcke erlaubt)
+
+# en: Only use if necessary, it will affect your FPS
+gui.door.stayAnimatedTooltip=Nur benutzen, wenn nötig – das kostet Bilder pro Sekunde
+
+# en: %s\n'%s' to pick block\nHold 'CTRL' to place more points\n'%s' to mark the position\n'%s' to configure tool\n'%s' to configure grid size
+littletiles.chisel.tooltip=%s\n'%s', um einen Block aufzunehmen\n'STRG' halten, um mehr Punkte zu setzen\n'%s', um die Stelle zu markieren\n'%s', um das Werkzeug einzustellen\n'%s', um das Raster einzustellen
+
+# en: %s\n'%s' to pick color\nHold 'CTRL' to place more points\n'%s' to mark the position\n'%s' to configure tool\n'%s' to configure grid size and filter
+littletiles.colortube.tooltip=%s\n'%s', um eine Farbe aufzunehmen\n'STRG' halten, um mehr Punkte zu setzen\n'%s', um die Stelle zu markieren\n'%s', um das Werkzeug einzustellen\n'%s', um Raster und Filter einzustellen
+
+# en: %s\n'%s' to configure tool\n'%s' to configure grid size
+littletiles.grabber.tooltip=%s\n'%s', um das Werkzeug einzustellen\n'%s', um das Raster einzustellen
+
+# en: %s\nHold 'CTRL' to place more points\n'%s' to mark the position\n'%s' to configure tool\n'%s' to configure grid size and filter
+littletiles.hammer.tooltip=%s\n'STRG' halten, um mehr Punkte zu setzen\n'%s', um die Stelle zu markieren\n'%s', um das Werkzeug einzustellen\n'%s', um Raster und Filter einzustellen
+
+# en: '%s' first position\n'%s' second position\n'%s' pick shape/ structure\n'%s' confirm/ configure selection
+littletiles.recipeadvanced.tooltip='%s' erste Position\n'%s' zweite Position\n'%s' Form/Struktur aufnehmen\n'%s' Auswahl bestätigen/einstellen
+
+# en: '%s' extend tile\n'%s' shrink tile\nHold 'CTRL' to go further
+littletiles.saw.tooltip='%s' Teil verlängern\n'%s' Teil verkürzen\n'STRG' halten, um weiter zu gehen
+
+# en: '%s' first position\n'%s' second position\n'%s' modify selection
+littletiles.screwdriver.tooltip='%s' erste Position\n'%s' zweite Position\n'%s' Auswahl ändern
+
+# en: Can only be placed if there is space for all tiles.
+placement.mode.all.tooltip=Lässt sich nur setzen, wenn für alle Teile Platz ist.
+
+# en: Will color all tiles at the overlapping space.\nDoes not place anything.
+placement.mode.colorize.tooltip=Färbt alle Teile im überlappenden Bereich.\nSetzt nichts.
+
+# en: Can only be placed if there is space for all tiles in the aimed block.
+placement.mode.default.tooltip=Lässt sich nur setzen, wenn im anvisierten Block für alle Teile Platz ist.
+
+# en: Will try to fill in the tiles if they don't fit.
+placement.mode.fill.tooltip=Versucht, die Teile einzupassen, wenn sie nicht hineinpassen.
+
+# en: Will place all tiles and remove the overlapping space.\nCannot remove structure tiles.
+placement.mode.overwrite.tooltip=Setzt alle Teile und entfernt den überlappenden Bereich.\nKann keine Teile von Strukturen entfernen.
+
+# en: Will place all tiles and remove the entire block.\nCannot remove structure tiles.
+placement.mode.overwriteall.tooltip=Setzt alle Teile und entfernt den ganzen Block.\nKann keine Teile von Strukturen entfernen.
+
+# en: Will only place the tiles at the overlapping space.\nCannot removed structure tiles.
+placement.mode.replace.tooltip=Setzt Teile nur im überlappenden Bereich.\nKann keine Teile von Strukturen entfernen.
+
+# en: Will remove all tiles at the overlapping space.\nDoes not place anything.
+placement.mode.stencil.tooltip=Entfernt alle Teile im überlappenden Bereich.\nSetzt nichts.

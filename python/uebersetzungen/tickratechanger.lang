@@ -83,3 +83,15 @@ tickratechanger.keybinding.5=Tickrate 5
 
 # en: Tickrate 60
 tickratechanger.keybinding.60=Tickrate 60
+
+# en: Sets the map tickrate to 20 without updating the server and client
+tickratechanger.help.command.10=Setzt die Tickrate der Welt auf 20, ohne Server und Clients zu aktualisieren
+
+# en: Sets the default tickrate to 20 without saving in the config
+tickratechanger.help.command.6=Setzt die Standard-Tickrate auf 20, ohne sie in der Konfiguration zu speichern
+
+# en: Sets the default tickrate to 20 without saving or updating anything
+tickratechanger.help.command.8=Setzt die Standard-Tickrate auf 20, ohne etwas zu speichern oder zu aktualisieren
+
+# en: Mouse over the command to see what it does
+tickratechanger.help.desc=Fahre mit der Maus über den Befehl, um zu sehen, was er macht

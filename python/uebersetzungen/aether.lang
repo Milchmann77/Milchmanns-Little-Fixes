@@ -3296,3 +3296,342 @@ tile.aether.zanite_block.name=Zanitblock
 
 # en: Zanite Ore
 tile.aether.zanite_ore.name=Zaniterz
+
+# en: If unlocked, each time you click on a new stock item, the amount you're trying to buy will reset to 1.
+aether.shop.lockTooltip=Wenn nicht gesperrt, springt die Kaufmenge bei jedem Klick auf eine andere Ware auf 1 zurück.
+
+# en: The Highlands Taegore are very sociable creatures, they roam in small packs usually lead by the eldest parents.\n\nWhile the Taegore can be friendly, they're equipped with robust armor and sharp tusks which can make them difficult to overpower in a fight.\n\nTheir fur is a sturdy material used in clothing
+aether.taegore.discovery.description=Die Taegore des Hochlands sind sehr gesellige Tiere. Sie ziehen in kleinen Rudeln umher, meist angeführt von den ältesten Eltern.\n\nTaegore können zwar freundlich sein, haben aber einen dicken Panzer und scharfe Hauer und sind im Kampf nur schwer zu bezwingen.\n\nIhr Fell ist ein robustes Material für Kleidung
+
+# en: You have already sent a trade invitation to %s.
+aether.trade.chat.failsent=Du hast %s schon eine Handelseinladung geschickt.
+
+# en: %s wants to trade with you! Interact with them to begin trading!
+aether.trade.chat.request=%s möchte mit dir handeln! Klicke den Spieler an, um zu beginnen!
+
+# en: You do not have enough space in your inventory to accept this trade!
+aether.trade.message.inventorywarn=In deinem Inventar ist nicht genug Platz, um diesen Handel anzunehmen!
+
+# en: They do not have enough space in their inventory to accept your trade!
+aether.trade.message.tradewarn=Im Inventar deines Gegenübers ist nicht genug Platz, um deinen Handel anzunehmen!
+
+# en: %s unlocked their trade! Check their trade before locking in again!
+aether.trade.message.unlockwarn=%s hat den Handel wieder freigegeben! Sieh dir das Angebot an, bevor du wieder bestätigst!
+
+# en: Did you run into an issue? If you'd like, you can help contribute to the Aether by visiting our issue tracker.
+bug_report.line2=Bist du auf ein Problem gestoßen? Wenn du möchtest, kannst du zum Aether beitragen und unseren Issue-Tracker besuchen.
+
+# en: Issues are an easy way to report bugs and other problems with the mod, giving you direct access to developer help and our amazing community of volunteers.
+bug_report.line3=Dort meldest du ganz einfach Fehler und andere Probleme des Mods und bekommst direkte Hilfe von den Entwicklern und unserer großartigen Gemeinschaft aus Freiwilligen.
+
+# en: Clicking the button below will take you to an external website in your browser where our issue tracker is located. Register an account today, and help us squash bugs faster than ever!
+bug_report.line4=Der Knopf unten öffnet in deinem Browser die externe Webseite mit unserem Issue-Tracker. Leg dir heute noch ein Konto an und hilf uns, Fehler schneller denn je zu beseitigen!
+
+# en: Ah well this here is an old traveller's outpost! One built many years ago by the Valkyries as a burial ground.
+edison.greet.building1=Ah, nun ja, das hier ist ein alter Außenposten für Reisende! Die Walküren haben ihn vor vielen Jahren als Grabstätte gebaut.
+
+# en: Since then many people have taken it upon themselves to maintain these areas, making them a truly safe place for anyone wandering the Aether's landscape to rest.
+edison.greet.building2=Seitdem haben viele Leute es auf sich genommen, diese Orte zu pflegen. So sind sie wirklich sichere Rastplätze für alle, die durch den Aether wandern.
+
+# en: So did I! When my employee dragged you in here I wasn’t sure you were gonna wake up.
+edison.greet.died1=Dachte ich auch! Als mein Angestellter dich hier hereingeschleppt hat, war ich mir nicht sicher, ob du noch einmal aufwachst.
+
+# en: Of course! I’m being paid good money by our "mutual friend” to watch your back.
+edison.greet.expecting1=Natürlich! Unser „gemeinsamer Freund“ zahlt mir gutes Geld, damit ich auf dich aufpasse.
+
+# en: Wait, did he not explain our little arrangement? Typical...
+edison.greet.expecting2=Moment, hat er dir unsere kleine Abmachung nicht erklärt? Typisch ...
+
+# en: Well then... What do I need to explain to you?
+edison.greet.expecting3=Na dann ... Was muss ich dir erklären?
+
+# en: Well that was passive aggressive considering me and my men just saved your skin.
+edison.greet.fine1=Na, das war ganz schön schnippisch, dafür dass meine Leute und ich dir gerade die Haut gerettet haben.
+
+# en: Hope you're feeling festive, friend! Take a peek at our exclusive stock for this holiday season.
+edison.greet.holiday_sale=Hoffentlich bist du in Feststimmung, mein Freund! Wirf einen Blick auf unsere besonderen Waren zu den Feiertagen.
+
+# en: Haha! Snarky one aren’t ya? Maybe I should’ve expected a bit of a wait.
+edison.greet.map1=Haha! Ganz schön frech, was? Vielleicht hätte ich damit rechnen müssen, dass es etwas dauert.
+
+# en: Not exactly hard to find these places though. Would’ve thought you’d be dropped off nearby anyway.
+edison.greet.map2=Schwer zu finden sind diese Orte allerdings nicht. Ich hätte gedacht, man setzt dich ohnehin in der Nähe ab.
+
+# en: That’s right! International entrepreneur, salesman and master of persuasion!
+edison.greet.no_we_talked1=Ganz genau! Internationaler Unternehmer, Verkäufer und Meister der Überredungskunst!
+
+# en: But to you, due to our little agreement with The Necromancer, I am also your contact in these strange lands.
+edison.greet.no_we_talked2=Aber für dich bin ich dank unserer kleinen Abmachung mit dem Nekromanten auch dein Ansprechpartner in diesen seltsamen Landen.
+
+# en: Basically that means I’ve got to look after you.
+edison.greet.no_we_talked3=Das heißt im Grunde, dass ich auf dich aufpassen muss.
+
+# en: Now I’m a strong believer in knowledge being the best tool in this world. So in the interest of keeping you from, well, dying...
+edison.greet.no_we_talked4=Ich bin fest davon überzeugt, dass Wissen das beste Werkzeug dieser Welt ist. Damit du also nicht, nun ja, stirbst ...
+
+# en: Do you have special stock for this holiday season?
+edison.greet.option.holiday_sale=Hast du besondere Waren zu den Feiertagen?
+
+# en: I'm good. Do you have a special stock for this holiday season?
+edison.greet.option.okay_holiday_sale=Mir geht es gut. Hast du besondere Waren zu den Feiertagen?
+
+# en: I'll be okay, you got anything for sale?
+edison.greet.option.okay_sale=Es geht schon. Hast du etwas zu verkaufen?
+
+# en: You okay? You were found pretty beat up back there.
+edison.greet.respawn=Alles in Ordnung? Man hat dich ganz schön zugerichtet da draußen gefunden.
+
+# en: You should really take better care of yourself, friend. You’re lucky you were found in one piece.
+edison.greet.respawn_not_introduced=Du solltest wirklich besser auf dich aufpassen, mein Freund. Du hast Glück, dass man dich an einem Stück gefunden hat.
+
+# en: Sure thing, let’s take a look at my stock.
+edison.greet.sale=Aber klar, werfen wir einen Blick auf meine Waren.
+
+# en: Hey there friend, how's it going? You need anything?
+edison.greet.start=Hallo, mein Freund, wie geht’s? Brauchst du etwas?
+
+# en: You’re late, newby. Been waiting here for a couple hours now.
+edison.greet.start_not_introduced=Du bist spät dran, Neuling. Ich warte hier schon ein paar Stunden.
+
+# en: Don’t mention it. We’ve all got a role to play here, mine’s to keep you safe.
+edison.greet.thanks1=Keine Ursache. Jeder von uns hat hier seine Aufgabe, und meine ist es, dich zu beschützen.
+
+# en: You need anything or are you good to set off?
+edison.greet.thanks2=Brauchst du noch etwas, oder kann es losgehen?
+
+# en: They're kinda like the city guards of this world but err... Heh... Much more powerful. A solo legionnaire could rip you to shreds if you gave it reason to.
+edison.greet.valkyries1=Sie sind so etwas wie die Stadtwachen dieser Welt, nur, äh ... Heh ... viel mächtiger. Eine einzige Legionärin könnte dich in Fetzen reißen, wenn du ihr einen Grund gibst.
+
+# en: Luckily they're rather friendly, not big talkers though. You should find them wandering around most towns and villages. They have some sort of holy pact to protect people or something.
+edison.greet.valkyries2=Zum Glück sind sie recht freundlich, wenn auch nicht sehr gesprächig. Du triffst sie in den meisten Städten und Dörfern. Sie haben wohl irgendeinen heiligen Schwur geleistet, die Leute zu beschützen.
+
+# en: Honestly I'm not entirely sure what they are, you're better off asking one of the natives. Or a Valkyrie in person! They're kinda hard to miss.
+edison.greet.valkyries3=Ehrlich gesagt weiß ich nicht so genau, was sie sind, da fragst du besser einen der Einheimischen. Oder gleich eine Walküre! Zu übersehen sind sie kaum.
+
+# en: "This place?" King of vague questions aren’t you?
+edison.greet.what1=„Dieser Ort?“ Du bist wohl der König der ungenauen Fragen, was?
+
+# en: I would assume you knew at least a little about what you were getting into coming here, but I’ll need you to be a bit more specific than that.
+edison.greet.what2=Ich nehme an, du weißt wenigstens ein bisschen, worauf du dich hier eingelassen hast, aber etwas genauer musst du schon werden.
+
+# en: Do you mean this building we’re standing in? Or the actual world around us?
+edison.greet.what3=Meinst du das Gebäude, in dem wir stehen? Oder die Welt um uns herum?
+
+# en: I’m Eddy! International entrepreneur, salesman and master of persuasion!
+edison.greet.who1=Ich bin Eddy! Internationaler Unternehmer, Verkäufer und Meister der Überredungskunst!
+
+# en: But to you, due to our little agreement with "you know who”, I am also your contact in these strange lands.
+edison.greet.who2=Aber für dich bin ich dank unserer kleinen Abmachung mit „du weißt schon wem“ auch dein Ansprechpartner in diesen seltsamen Landen.
+
+# en: Basically, that means I’ve got to look after you.
+edison.greet.who3=Das heißt im Grunde, dass ich auf dich aufpassen muss.
+
+# en: Now I’m a strong believer in knowledge being the best tool in this world. So in the interest of keeping you from, well, dying...
+edison.greet.who4=Ich bin fest davon überzeugt, dass Wissen das beste Werkzeug dieser Welt ist. Damit du also nicht, nun ja, stirbst ...
+
+# en: Okay then, not been told much? This here is The Aether! It's a world that exists high above our own, so high it has its own flora and fauna.
+edison.greet.world1=Na gut, viel hat man dir wohl nicht erzählt? Das hier ist der Aether! Eine Welt hoch über unserer eigenen, so hoch, dass sie ihre eigenen Pflanzen und Tiere hat.
+
+# en: What you stand in now is one of many ancient Valkyrie outposts, they were set up originally as sacred burial grounds if I recall correctly, but since have served as a place of resting for many travellers.
+edison.greet.world2=Du stehst in einem von vielen uralten Außenposten der Walküren. Wenn ich mich recht erinnere, waren sie ursprünglich heilige Grabstätten, inzwischen dienen sie aber vielen Reisenden als Rastplatz.
+
+# en: The Necromancer. You know - Mr. Tall, Dark and Creepy?
+edison.greet.you_know_who1=Der Nekromant. Du weißt schon – der große, finstere, unheimliche Kerl?
+
+# en: Him and I have been in contact quite regularly, and he’s paying me quite a lot of coin to ensure if you’re ever in a pinch you’ll be taken to a safe place.
+edison.greet.you_know_who2=Er und ich stehen in regelmäßigem Kontakt, und er zahlt mir eine Menge Geld dafür, dass man dich an einen sicheren Ort bringt, wenn du in der Klemme steckst.
+
+# en: Thinking about it though, he usually leaves a note in with his little "gifts” he hands out. Maybe take a look through your Guidebook for one.
+edison.greet.you_know_who3=Wenn ich so darüber nachdenke: Meistens legt er seinen kleinen „Geschenken“ einen Zettel bei. Schau doch mal in deinem Handbuch nach.
+
+# en: Now this stuff is truly special, truly multipurpose material. It can repair equipment, enhance food, fuel fire. It's even known to treat diseases with the right application.
+edison.shop.ambrosium_shard=Also das hier ist etwas wirklich Besonderes, ein echtes Allzweckmaterial. Es repariert Ausrüstung, verbessert Essen und nährt Feuer. Richtig angewandt soll es sogar Krankheiten heilen.
+
+# en: Festive treats, those ones. Not to be confused with actual canes, people from far and wide tend to decorate them on my Mutant Trees - and lucky for you, those saplings are on sale!
+edison.shop.candy_cane=Festliche Leckereien sind das. Nicht mit echten Spazierstöcken zu verwechseln. Leute von nah und fern schmücken damit meine Mutantenbäume – und zum Glück für dich sind die Setzlinge im Angebot!
+
+# en: Have you ever just thought "Wow, I really need to crush up a bunch of candy and make a monstrous slab out of it"? Me neither. Regardless, it's on sale - why not give it a shot while stocks last?
+edison.shop.candy_cane_block=Hast du schon einmal gedacht: „Wow, ich muss unbedingt einen Haufen Süßigkeiten zerstampfen und daraus eine riesige Platte machen“? Ich auch nicht. Trotzdem ist sie im Angebot – probier es doch aus, solange der Vorrat reicht!
+
+# en: I guess you could... fend off the non-sweet-tooths of the world? I'm stumped, but these things are all the rage these days. I don't get it, and frankly I don't want to because they sell like crazy.
+edison.shop.candy_cane_wall=Damit könntest du wohl ... alle abwehren, die nichts Süßes mögen? Ich bin ratlos, aber die Dinger sind gerade der letzte Schrei. Ich verstehe es nicht, und ehrlich gesagt will ich es auch gar nicht, denn sie verkaufen sich wie verrückt.
+
+# en: Here's the thing: I like Eggnog, it tastes great - but once I've had a few, those Aerbunnies simply refuse to leave me alone! It's crazy. Am I the only one?
+edison.shop.eggnog=Es ist so: Ich mag Eierpunsch, er schmeckt großartig – aber sobald ich ein paar getrunken habe, lassen mich diese Aerhasen einfach nicht mehr in Ruhe! Verrückt. Bin ich der Einzige?
+
+# en: Blueberries are pretty easily found but these ones are enchanted with Ambrosium, good stuff if you're feeling a little under the weather.
+edison.shop.enchanted_blueberry=Blaubeeren findet man ja leicht, aber diese hier sind mit Ambrosium verzaubert – genau das Richtige, wenn du dich etwas angeschlagen fühlst.
+
+# en: I have a guy who picks these from the Carrion plants, dangerous little things they are. He also enriches them with Ambrosium for an extra kick!
+edison.shop.enchanted_wyndberry=Ich habe da jemanden, der sie von den Aassprossen pflückt, gefährliche kleine Dinger sind das. Außerdem reichert er sie mit Ambrosium an, für die Extraportion Schwung!
+
+# en: Here we are, great stock today. Got some real unique treasures mixed in, take a look.
+edison.shop.greetings1=Da sind wir, tolle Waren heute. Ein paar wirklich einzigartige Schätze sind dabei, sieh dich um.
+
+# en: Fair prices I assure you, but err... no refunds. Company policy.
+edison.shop.greetings2=Faire Preise, das versichere ich dir, aber, äh ... kein Umtausch. Firmengrundsatz.
+
+# en: Welcome to my holiday wares! This stock is only here for a limited time, so catch it while you can. Don't be the fool who didn't take the chance!
+edison.shop.greetings_holiday=Willkommen bei meinen Feiertagswaren! Es gibt sie nur für kurze Zeit, also greif zu, solange du kannst. Sei nicht der Dummkopf, der die Gelegenheit verpasst hat!
+
+# en: This brings back memories. Too bad I can't tell you how these wonderous trees were made. Let's just say they're a holiday treat, ones which have a tendency to grow "lightbulbs".
+edison.shop.mutant_sapling=Das weckt Erinnerungen. Schade, dass ich dir nicht verraten darf, wie diese wundersamen Bäume entstanden sind. Sagen wir einfach, sie sind eine Feiertagsspezialität, an der gern mal „Glühbirnen“ wachsen.
+
+# en: Feels a bit wrong, chopping down trees with trees. Ah well. It's a good axe to get you off your feet with woodwork.
+edison.shop.skyroot_axe=Fühlt sich ein bisschen falsch an, Bäume mit Bäumen zu fällen. Na ja. Für den Einstieg in die Holzarbeit ist es eine gute Axt.
+
+# en: Great for whacking away at some stone, locals revere Skyroot as a material for its supposed "unparalleled accuracy". Load of bunk if you ask me but it's a good starter if you plan on mining.
+edison.shop.skyroot_pickaxe=Prima, um auf Stein einzuhauen. Die Einheimischen verehren Himmelswurzel wegen ihrer angeblich „unvergleichlichen Genauigkeit“. Blödsinn, wenn du mich fragst, aber für den Anfang im Bergbau taugt sie.
+
+# en: If the offensive route fails, why not dig yourself a little hidey-hole! Shovel will come in handy for sure.
+edison.shop.skyroot_shovel=Wenn es mit dem Angreifen nichts wird, grab dir doch ein kleines Versteck! Eine Schaufel ist bestimmt nützlich.
+
+# en: I'm going to be straight with you, these aren't really part of my stock. But you're free to buy them if you like.
+edison.shop.skyroot_stick=Ich will ehrlich zu dir sein: Die gehören eigentlich nicht zu meinen Waren. Aber wenn du magst, kannst du sie gern kaufen.
+
+# en: Looking to protect yourself? Wildlife around these parts can be a bit feisty. Carrying a sword would be a smart investment.
+edison.shop.skyroot_sword=Willst du dich schützen? Die Tiere in dieser Gegend können etwas ungemütlich werden. Ein Schwert wäre eine kluge Anschaffung.
+
+# en: My little pet project, I wanted to see how the geology of this world is compared to back home so I cultivated some dirt of similar composition to Thera's. Utter waste of time but it looks nostalgic!
+edison.shop.thera_dirt=Mein kleines Lieblingsprojekt: Ich wollte den Boden dieser Welt mit dem von zu Hause vergleichen und habe Erde angelegt, die der auf Thera ähnelt. Reine Zeitverschwendung, aber sie weckt Heimweh!
+
+# en: Managed to grow something resembling Thera's grass. Always did think the grass was greener down there.
+edison.shop.thera_grass=Ich habe es geschafft, etwas wachsen zu lassen, das Theras Gras ähnelt. Fand schon immer, dass das Gras dort unten grüner ist.
+
+# en: Now these I made to replicate old tall dark and scary's Tower. They're just simple Agretite but with enough wear and tear I got them looking just about right.
+edison.shop.therastone_brick=Die habe ich gemacht, um den Turm des alten großen Finsterlings nachzubauen. Es ist nur einfaches Agretit, aber mit genug Abnutzung sehen sie ziemlich echt aus.
+
+# en: I actually had a fella make these from Brettl cane, painted them up nicely to resemble the leaves from Grinstol's forests.
+edison.shop.therawood_leaves=Die hat mir jemand aus Brettl-Rohr gemacht und hübsch bemalt, damit sie aussehen wie die Blätter aus den Wäldern von Grinstol.
+
+# en: Our friend let me take a few saplings with me for growing trees, little experiment of his. The leaves came out bleached from the gasses in the air but the logs are just fine.
+edison.shop.therawood_log=Unser Freund ließ mich ein paar Setzlinge mitnehmen, um hier Bäume zu ziehen, ein kleines Experiment von ihm. Die Blätter sind durch die Gase in der Luft ausgeblichen, aber die Stämme sind in Ordnung.
+
+# en: Townsfolk downstairs love these. Come to think of it, there's not been a festive night where I haven't seen at least one person wearing it. It doesn't do much, but I've heard it's a stylish addition to your wardrobe.
+edison.shop.winter_hat=Die Städter unten lieben sie. Wenn ich so darüber nachdenke, gab es keinen Festabend, an dem ich nicht mindestens einen damit gesehen hätte. Sie kann nicht viel, soll aber jede Garderobe schmücken.
+
+# en: Ever wanted to eat a log? Well you're in luck. This is your one chance to eat a log and not feel bad about it!
+edison.shop.yule_log=Wolltest du schon immer mal einen Holzscheit essen? Du hast Glück. Das ist deine einzige Gelegenheit, es ohne schlechtes Gewissen zu tun!
+
+# en: Thank you for your interest in the mod! Before we proceed, we'd like to clarify a few things. The version of the Aether you're playing is an in-development preview. This means you may encounter serious problems, such as:
+indev.line2=Danke für dein Interesse an dem Mod! Bevor es weitergeht, möchten wir ein paar Dinge klarstellen. Du spielst eine Vorschau des Aether, die noch in Entwicklung ist. Du kannst also auf ernste Probleme stoßen, etwa:
+
+# en: We're very happy to let you play an early glimpse of the Aether, but we ask kindly for your patience and support in return as we continue development.
+indev.line7=Wir freuen uns sehr, dir einen frühen Blick auf den Aether zu geben, bitten dich dafür aber um Geduld und Unterstützung, während wir weiterentwickeln.
+
+# en: By pressing the button below, you're acknowledging that you understand the terms above, and that you will not hold us responsible if your game grows legs and runs off with your coffee.
+indev.line8=Mit dem Knopf unten bestätigst du, dass du das alles verstanden hast und uns nicht verantwortlich machst, wenn deinem Spiel Beine wachsen und es mit deinem Kaffee davonläuft.
+
+# en: 200 years after a lone adventurer defeated the tyrannical Sun Spirit, Karthuul, a new traveller is about to enter the Aether...
+intro.prologue=200 Jahre nachdem ein einsamer Abenteurer den tyrannischen Sonnengeist Karthuul besiegt hat, steht ein neuer Reisender kurz davor, den Aether zu betreten ...
+
+# en: DISCLAIMER:\n\nThis indev build is an UNFINISHED, BUGGY,\n\nPOOR PERFORMANCE iteration of the official Highlands release (date not decided yet).\n\nIF YOU DO NOT WANT TO SPOIL YOUR EXPERIENCE, we HIGHLY RECOMMEND you DO NOT PLAY THIS until the official release.\n\nMany features are missing, some are experimental, etc. We have released these indev builds for those who want to help test and who cannot wait to get their Aether fix.
+intro.tip1=HINWEIS:\n\nDiese Entwicklungsversion ist UNFERTIG, FEHLERHAFT\n\nund LANGSAM – eine Vorstufe der offiziellen Highlands-Veröffentlichung (Termin steht noch nicht fest).\n\nWENN DU DIR DAS ERLEBNIS NICHT VERDERBEN WILLST, raten wir DRINGEND, bis zur offiziellen Veröffentlichung ZU WARTEN.\n\nViele Funktionen fehlen, manche sind Experimente und so weiter. Wir veröffentlichen diese Versionen für alle, die beim Testen helfen wollen oder es ohne den Aether nicht mehr aushalten.
+
+# en: DUNGEONS ARE NOT IN THE MOD YET. We're still designing and developing the technology for them through our other tech/tool mod called Orbis. It will take some time for this content to get into the mod. The prime experience you can mess around with right now is exploring the new biomes and terrain generation, as well as the new art assets and models we've developed.
+intro.tip2=VERLIESE GIBT ES IN DIESEM MOD NOCH NICHT. Wir entwerfen und entwickeln die Technik dafür noch mit Orbis, unserem anderen Technik- und Werkzeugmod. Es wird eine Weile dauern, bis diese Inhalte hier ankommen. Am schönsten ist es im Moment, die neuen Biome und Landschaften zu erkunden und die neuen Grafiken und Modelle anzusehen, die wir gemacht haben.
+
+# en: The world you're about to enter is completely separate from Minecraft, in both lore, time and space...
+intro.tip3=Die Welt, die du gleich betrittst, ist völlig getrennt von Minecraft – in Geschichte, Zeit und Raum ...
+
+# en: Of course! That’s what he’s been trained for. I raise Moas as part of my work. They’re very friendly creatures if you treat them right.
+josediya.greet.fly=Natürlich! Dafür ist er ausgebildet. Moas aufzuziehen gehört zu meiner Arbeit. Wenn man sie gut behandelt, sind es sehr freundliche Tiere.
+
+# en: Eddy and I get along fine, he’s proved helpful over the years I’ve known him, but I still don’t trust him much. It’s just mutually beneficial for us to work together.
+josediya.greet.friends=Eddy und ich kommen gut miteinander aus. In den Jahren, die ich ihn kenne, war er oft hilfreich, aber so recht traue ich ihm trotzdem nicht. Wir haben einfach beide etwas davon, zusammenzuarbeiten.
+
+# en: I’m not taking you back to Thera, if that’s what you mean. You’ll have to find a new place to rest here in the Aether first.
+josediya.greet.home=Ich bringe dich nicht nach Thera zurück, falls du das meinst. Du musst dir erst einen neuen Platz zum Ausruhen hier im Aether suchen.
+
+# en: You’d need to raise one yourself for it to trust you enough to ride it, getting an egg isn’t an easy task though; Moas are very defensive of their nests.
+josediya.greet.moa=Damit er dir genug vertraut, um dich reiten zu lassen, musst du selbst einen aufziehen. An ein Ei zu kommen, ist aber nicht leicht; Moas verteidigen ihre Nester sehr entschlossen.
+
+# en: No this is me repaying a favour. You’re the one who’s gonna pay me. And I don’t take coin from your world, Gilt only.
+josediya.greet.paying=Nein, damit begleiche ich eine Schuld. Bezahlen wirst du mich. Und Münzen aus deiner Welt nehme ich nicht, nur Gilt.
+
+# en: If you ever find yourself setting up shop somewhere, I can take you back to your home from any outpost. I will expect payment though.
+josediya.greet.services=Solltest du dich irgendwo niederlassen, bringe ich dich von jedem Außenposten aus zu dir nach Hause. Bezahlen musst du mich dafür allerdings.
+
+# en: So you’re finally here. I don’t see what’s so important about you, let’s get this over with.
+josediya.greet.start_not_introduced=Da bist du also endlich. Ich verstehe nicht, was an dir so wichtig sein soll. Bringen wir es hinter uns.
+
+# en: I don’t think you have the coin, human. Veradex is about 3 weeks of swift travel away from here, dangerous route too. I can’t take you there.
+josediya.greet.take_me=Ich glaube nicht, dass du genug Geld hast, Mensch. Veradex ist etwa 3 Wochen schnelle Reise von hier entfernt, und der Weg ist gefährlich. Dorthin kann ich dich nicht bringen.
+
+# en: I won’t stop you but the Aether’s islands can be pretty far apart. Travelling in my carriage is going to be a lot faster and a lot smoother for you. The cloud bed is sturdy enough to walk between islands on foot, but it can be pretty dangerous without proper protection.
+josediya.greet.walk_home=Ich halte dich nicht auf, aber die Inseln des Aether liegen oft weit auseinander. In meiner Kutsche reist du viel schneller und angenehmer. Das Wolkenbett trägt zwar, wenn man zu Fuß von Insel zu Insel geht, ohne richtigen Schutz kann das aber ziemlich gefährlich werden.
+
+# en: Wow not very smart are you? I’m a person, like you or that bald idiot over there. Never seen an Angel before? Valkyries save us all.
+josediya.greet.what=Wow, besonders klug bist du nicht, was? Ich bin eine Person, so wie du oder dieser glatzköpfige Trottel da drüben. Noch nie einen Engel gesehen? Die Walküren mögen uns beistehen.
+
+# en: I come from a nation far south from here called Veradex. It’s where I get most of my work from.
+josediya.greet.where=Ich komme aus Veradex, einem Land weit im Süden. Von dort bekomme ich die meiste Arbeit.
+
+# en: That’s your problem. I don’t care how you get it, but I need to be paid for my work. Go help some farmers or something.
+josediya.greet.white_gold=Das ist dein Problem. Mir egal, woher du es nimmst, aber meine Arbeit muss bezahlt werden. Hilf ein paar Bauern oder so.
+
+# en: The girl who’s going to be taking you places. My name is Josediya, I run a carriage business and baldy over there has brought me in to help you.
+josediya.greet.who=Das Mädchen, das dich herumbringen wird. Ich heiße Josediya, habe ein Kutschgeschäft, und der Glatzkopf da drüben hat mich geholt, um dir zu helfen.
+
+# en: That is my friend Tivalier, actually. He’s a Moa, a strong one too; he could fly both of us on his back and not break a sweat.
+josediya.greet.winged_beast=Das ist übrigens mein Freund Tivalier. Er ist ein Moa, und ein starker noch dazu; er könnte uns beide auf dem Rücken tragen und käme dabei nicht ins Schwitzen.
+
+# en: Why are you holding a plumproot over your shoulder?
+mysterious_figure.greet.option.why_plumproots=Warum trägst du eine Pflaumenwurzel über der Schulter?
+
+# en: Good, good! Plumproots you shall give, candies I shall weave.
+mysterious_figure.greet.sale=Gut, gut! Pflaumenwurzeln gibst du mir, und Süßes webe ich dafür.
+
+# en: A new traveller I see! Welcome, welcome... Behold my wondrous wares from a realm beyond - an assortment of sweets shall correspond!
+mysterious_figure.greet.start=Ein neuer Reisender, wie ich seh! Willkommen, willkommen ... Bestaune meine Wunderwaren aus einer Welt weit fort – Süßes aller Art gibt es an diesem Ort!
+
+# en: You want a name, ‘tis but a mystery! All forgotten, even through history!
+mysterious_figure.greet.who_are_you=Einen Namen willst du? Der bleibt geheim! Vergessen seit jeher, das soll so sein!
+
+# en: Do you not know the marvelous things you can do with such beautiful plumproots? You can broth it, you can stew it, for my wares you must pursue it! Has your mouth graced the taste of plumproot pie? It’s something you must have before you die!
+mysterious_figure.greet.why_plumproots=Weißt du nicht, was man aus so schönen Pflaumenwurzeln Herrliches machen kann? Man kann sie kochen, man kann sie schmoren, für meine Waren sind sie auserkoren! Hat dein Mund je Pflaumenwurzelkuchen geschmeckt? Den musst du probiert haben, bevor man dich zudeckt!
+
+# en: Children from far and wide love these little suckers. May or may not turn you into a giant blueberry.
+mysterious_figure.shop.blueberry_lollipop=Kinder von nah und fern lieben diese kleinen Lutscher. Verwandeln dich vielleicht in eine riesige Blaubeere, vielleicht auch nicht.
+
+# en: Try using this as walking cane. Go on, I dare you.
+mysterious_figure.shop.candy_cane=Versuch doch mal, sie als Spazierstock zu benutzen. Los, trau dich.
+
+# en: You know what goes good with corn? Plumproots! ...and candy too, I guess.
+mysterious_figure.shop.candy_corn=Weißt du, was gut zu Mais passt? Pflaumenwurzeln! ... und Süßigkeiten wohl auch.
+
+# en: No Cockatrices were harmed in the making of this product.
+mysterious_figure.shop.cocoatrice=Bei der Herstellung dieses Produkts kamen keine Kokatrixe zu Schaden.
+
+# en: I once heard a story of a man made gingerbread. Legend says, on the eve of this sacred month, they ate gingerbread in the shape of a man and turned into the very thing they consumed. Feeling lucky?
+mysterious_figure.shop.ginger_bread_man=Ich hörte einmal die Geschichte von einem Mann, der zu Lebkuchen wurde. Der Legende nach aß jemand am Vorabend dieses heiligen Monats Lebkuchen in Menschengestalt und wurde selbst zu dem, was er verspeiste. Traust du dich?
+
+# en: Plumproots, plumproots, plumproots! My candies I will trade for plumproots - anything else as good as gumboots!
+mysterious_figure.shop.greetings=Pflaumenwurzeln, Pflaumenwurzeln, Pflaumenwurzeln! Mein Süßes tausch ich nur gegen Pflaumenwurzeln – alles andere kannst du dir an den Hut schnurzeln!
+
+# en: I’m not sure if you could tell, but these are by far my favourite supplies.
+mysterious_figure.shop.jelly_plumproot=Falls du es nicht gemerkt hast: Das hier sind mit Abstand meine Lieblingswaren.
+
+# en: Tastes like oranges! P.S: This candy contains zero traces of oranges.
+mysterious_figure.shop.orange_lollipop=Schmeckt nach Orangen! PS: Diese Süßigkeit enthält keinerlei Spuren von Orangen.
+
+# en: I hand wrap these chocolates myself! Don’t be surprised if you find trace amounts of bones.
+mysterious_figure.shop.wrapped_chocolates=Diese Pralinen verpacke ich eigenhändig! Wundere dich nicht, wenn du Spuren von Knochen darin findest.
+
+# en: I'm glad to see you here safe, traveller. I'm sure you have many questions but time is of the essence.
+necromancer.them.start1=Ich bin froh, dich hier sicher zu sehen, Reisender. Du hast gewiss viele Fragen, doch die Zeit drängt.
+
+# en: Through this Rift in space you will find a man with a scar over his eye, his name is Eddy. He is a friend of sorts.
+necromancer.them.start2=Jenseits dieses Risses im Raum wirst du einem Mann mit einer Narbe über dem Auge begegnen. Er heißt Eddy und ist so etwas wie ein Freund.
+
+# en: He will answer any questions you have, he has been contracted to assist you in your quest. He may seem strange but... well...
+necromancer.them.start3=Er wird dir alle Fragen beantworten; er hat den Auftrag, dir bei deiner Aufgabe beizustehen. Er mag dir seltsam vorkommen, aber ... nun ja ...
+
+# en: We're in the company of strangers here, aren't we?
+necromancer.them.start4=Wir sind hier in Gesellschaft von Fremden, nicht wahr?
+
+# en: You must be a returning player.\n\nIn Aether II, travelling to the Aether is no longer done with a Glowstone Portal.\n\nInstead, craft an Aether Portal block.
+notice.body=Du hast bestimmt schon früher gespielt.\n\nIn Aether II reist man nicht mehr mit einem Portal aus Glowstone in den Aether.\n\nStelle stattdessen einen Aether-Portalblock her.
+
+# en: You can't bring mobs with you outside of the Aether.
+tile.aether.campfire.mobNotification=Kreaturen kannst du nicht aus dem Aether mitnehmen.

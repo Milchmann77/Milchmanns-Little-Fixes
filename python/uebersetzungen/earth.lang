@@ -275,3 +275,54 @@ status.earth.panorama.none_found=Keine Panoramen in der Nähe gefunden!
 
 # en: Searching for nearby panoramas...
 status.earth.panorama.searching=Suche Panoramen in der Nähe …
+
+# en: If true, you will no longer be warned about remote data usage. (Automatically set through GUI)
+config.earth.accept_remote_data.tooltip=Bei „true“ wirst du nicht mehr vor der Nutzung von Online-Daten gewarnt. (Wird im Menü von selbst gesetzt)
+
+# en: If true, the Nominatim OpenStreetMap Geocoder will be used instead of Google's
+config.earth.osm_geocoder.tooltip=Bei „true“ sucht der OpenStreetMap-Dienst Nominatim die Orte statt Google
+
+# en: The zoom level to load street view images at. Higher values means higher resolution
+config.earth.street_view_zoom.tooltip=Die Zoomstufe für Street-View-Bilder. Höhere Werte bedeuten eine höhere Auflösung
+
+# en: The bare surface of the earth at 1:40m scale with no additional generation
+preset.terrarium.earth.barren.desc=Die nackte Erdoberfläche im Maßstab 1:40, ohne weitere Generierung
+
+# en: Survival-friendly earth at 1:2000m scale where continents are fairly small
+preset.terrarium.earth.intercontinental.desc=Eine Erde zum Überleben im Maßstab 1:2000, auf der die Kontinente recht klein sind
+
+# en: Survival & mod-friendly earth at 1:2000m where continents are fairly small
+preset.terrarium.earth.intercontinental_modded.desc=Eine Erde zum Überleben mit Mods im Maßstab 1:2000, auf der die Kontinente recht klein sind
+
+# en: Survival-friendly earth at 1:70m scale with all vanilla generation
+preset.terrarium.earth.playable.desc=Eine Erde zum Überleben im Maßstab 1:70 mit der ganzen Vanilla-Generierung
+
+# en: Survival & mod-friendly earth at 1:70m scale with all vanilla & modded generation
+preset.terrarium.earth.playable_modded.desc=Eine Erde zum Überleben mit Mods im Maßstab 1:70 mit der ganzen Generierung von Vanilla und Mods
+
+# en: A scenic, but not survival-friendly representation of the Earth
+preset.terrarium.earth.scenic.desc=Eine malerische Erde, die sich aber nicht zum Überleben eignet
+
+# en: If enabled, lava pools will be generated underground randomly
+property.terrarium.add_lava_pools.tooltip=Damit entstehen unter der Erde hier und da Lavabecken
+
+# en: Generate biomes and trees from the BoP mod. This should probably be used in addition to Compatibility Mode
+property.terrarium.bop_integration.tooltip=Erzeugt Biome und Bäume aus dem Mod BoP. Am besten zusammen mit dem Kompatibilitätsmodus benutzen
+
+# en: Experimental modded compatibility mode: may slow down generation or break altogether!
+property.terrarium.compatibility_mode.tooltip=Experimenteller Kompatibilitätsmodus für Mods: kann die Generierung bremsen oder ganz lahmlegen!
+
+# en: The height in-game that corresponds to sea-level
+property.terrarium.height_offset.tooltip=Die Höhe im Spiel, die dem Meeresspiegel entspricht
+
+# en: Elevation multiplier from meters to blocks for terrain below sea level
+property.terrarium.oceanic_height_scale.tooltip=Umrechnung von Metern in Blöcke für Gelände unter dem Meeresspiegel
+
+# en: Elevation multiplier from meters to blocks for terrain above sea level
+property.terrarium.terrestrial_height_scale.tooltip=Umrechnung von Metern in Blöcke für Gelände über dem Meeresspiegel
+
+# en: The amount of meters in real life representing one block in-game
+property.terrarium.world_scale.tooltip=So viele Meter in Wirklichkeit entsprechen einem Block im Spiel
+
+# en: Found a panorama nearby! Move into the marked area to display it!
+status.earth.panorama.found=Ein Panorama in der Nähe gefunden! Geh in den markierten Bereich, um es anzuzeigen!

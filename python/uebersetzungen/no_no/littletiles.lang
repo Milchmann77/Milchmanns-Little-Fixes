@@ -1,0 +1,871 @@
+# littletiles (LittleTiles_v1.5.87_mc1.12.2.jar)
+
+# en: Entity not found
+action.entity.notfound=Fant ikke entiteten
+
+# en: Action cannot be reverted
+action.revert.notavailable=Handlingen kan ikke angres
+
+# en: Structure is not loaded
+action.structure.notloaded=Strukturen er ikke lastet
+
+# en: Tile not found
+action.tile.notfound=Fant ikke flisen
+
+# en: Tile is missing
+action.tile.notthere=Flisen mangler
+
+# en: TileEntity not found
+action.tileentity.notfound=Fant ikke blokkenheten
+
+# en: Activate Child
+animation.event.child.name=Aktiver underdel
+
+# en: Play Sound Event
+animation.event.sound-event.name=Spill av lydhendelse
+
+# en: black
+color.unit.black=svart
+
+# en: cyan
+color.unit.cyan=turkis
+
+# en: magenta
+color.unit.magenta=lyselilla
+
+# en: units
+color.unit.multiple=enheter
+
+# en: unit
+color.unit.single=enhet
+
+# en: yellow
+color.unit.yellow=gul
+
+# en: Structure is not loaded
+commands.open.notloaded=Strukturen er ikke lastet
+
+# en: Convert all loaded tileentites to vanilla blocks if possible
+commands.open.tovanilla=Gjør alle lastede blokkenheter om til vanlige blokker hvis mulig
+
+# en: Opens all doors at the given coordinate
+commands.open.usage=Åpner alle dører på koordinatet
+
+# en: Number of actions which can be reverted.
+config.littletiles.building.maxSavedActions.comment=Antall handlinger som kan angres.
+
+# en: Second mode will be activated if 'ALT' is pressed (default: sneaking).
+config.littletiles.building.useALTForEverything.comment=Den andre modusen slås på når ALT er trykket (standard: snik).
+
+# en: Press 'ALT' when flying instead of sneaking to activate second mode.
+config.littletiles.building.useAltWhenFlying.comment=Trykk ALT mens du flyr i stedet for å snike for å slå på den andre modusen.
+
+# en: If you can edit an unbreakable block (bedrock) in survival.
+config.littletiles.creative.editUnbreakable.comment=Om du kan redigere en uknuselig blokk (grunnfjell) i overlevelse.
+
+# en: 0: any, 1: stone, 2: iron, 3: dimanond.
+config.littletiles.creative.harvestLevelBlock.comment=0: alle, 1: stein, 2: jern, 3: diamant.
+
+# en: Whether the amount of converting vanilla blocks should limited.
+config.littletiles.creative.limitAffectedBlocks.comment=Om antallet vanlige blokker som omgjøres, skal begrenses.
+
+# en: Maximum amount of vanilla blocks which can be converted at once.
+config.littletiles.creative.maxAffectedBlocks.comment=Største antall vanlige blokker som kan gjøres om på én gang.
+
+# en: Only affects the range if edit/remove limitation is enabled.
+config.littletiles.creative.maxEditBlocks.comment=Påvirker bare rekkevidden hvis grensen for redigering/fjerning er på.
+
+# en: Only affects the range if place limitation is enabled.
+config.littletiles.creative.maxPlaceBlocks.comment=Påvirker bare rekkevidden hvis grensen for plassering er på.
+
+# en: Transparency will be enabled if the minimum is smaller than 255.
+config.littletiles.creative.minimumTransparency.comment=Gjennomsiktighet slås på hvis minimum er mindre enn 255.
+
+# en: If disabled the bucket cannot be used to change the lava flow.
+config.littletiles.general.allowFlowingLava.comment=Når dette er av, kan bøtten ikke endre lavastrømmen.
+
+# en: If disabled the bucket cannot be used to change the water flow.
+config.littletiles.general.allowFlowingWater.comment=Når dette er av, kan bøtten ikke endre vannstrømmen.
+
+# en: Whether animations should push entities (has performance impact)
+config.littletiles.general.enableAnimationCollision.comment=Om animasjoner skal skyve entiteter (påvirker ytelsen)
+
+# en: Whether players should be allowed to sleep in LT beds or not.
+config.littletiles.general.enableBed.comment=Om spillere skal få sove i LT-senger eller ikke.
+
+# en: Motion is applied to an entity when its moved by an animation
+config.littletiles.general.enableCollisionMotion.comment=En entitet får bevegelse når en animasjon flytter den
+
+# en: Whether the particle block is visible or not
+config.littletiles.rendering.hideParticleBlock.comment=Om partikkelblokken er synlig eller ikke
+
+# en: When set to true lines will be used to render the preview
+config.littletiles.rendering.previewLines.comment=Når dette er på, tegnes forhåndsvisningen med linjer
+
+# en: Number of threads for rendering blocks
+config.littletiles.rendering.renderingThreadCount.comment=Antall tråder for tegning av blokker
+
+# en: Used to smooth out placement of doors
+config.littletiles.rendering.uploadToVBODirectly.comment=Jevner ut plasseringen av dører
+
+# en: Significantly increases RAM usage, but reduces rerendering time. (Requires world restart)
+config.littletiles.rendering.useCubeCache.comment=Øker RAM-bruken mye, men gir raskere tegning. (Krever at verdenen startes på nytt)
+
+# en: If you can edit an unbreakable block (bedrock) in survival.
+config.littletiles.survival.editUnbreakable.comment=Om du kan redigere en uknuselig blokk (grunnfjell) i overlevelse.
+
+# en: 0: any, 1: stone, 2: iron, 3: dimanond.
+config.littletiles.survival.harvestLevelBlock.comment=0: alle, 1: stein, 2: jern, 3: diamant.
+
+# en: Whether the amount of converting vanilla blocks should limited.
+config.littletiles.survival.limitAffectedBlocks.comment=Om antallet vanlige blokker som omgjøres, skal begrenses.
+
+# en: Maximum amount of vanilla blocks which can be converted at once.
+config.littletiles.survival.maxAffectedBlocks.comment=Største antall vanlige blokker som kan gjøres om på én gang.
+
+# en: Only affects the range if edit/remove limitation is enabled.
+config.littletiles.survival.maxEditBlocks.comment=Påvirker bare rekkevidden hvis grensen for redigering/fjerning er på.
+
+# en: Only affects the range if place limitation is enabled.
+config.littletiles.survival.maxPlaceBlocks.comment=Påvirker bare rekkevidden hvis grensen for plassering er på.
+
+# en: Transparency will be enabled if the minimum is smaller than 255.
+config.littletiles.survival.minimumTransparency.comment=Gjennomsiktighet slås på hvis minimum er mindre enn 255.
+
+# en: Cannot interact with door (broken connection to child)
+exception.door.brokenchild=Kan ikke bruke døren (brutt forbindelse til underdel)
+
+# en: Cannot interact with door (broken connection to parent)
+exception.door.brokenparent=Kan ikke bruke døren (brutt forbindelse til overdel)
+
+# en: Something is in the way
+exception.door.notenoughspace=Noe er i veien
+
+# en: Cannot interact with door (not all tiles are loaded)
+exception.door.notloaded=Kan ikke bruke døren (ikke alle fliser er lastet)
+
+# en: Not enough ingredients
+exception.ingredient.missing=For få ingredienser
+
+# en: Not enough space for
+exception.ingredient.space=Ikke nok plass til
+
+# en: circular reference
+exception.pattern.circular=sirkelreferanse
+
+# en: empty
+exception.pattern.empty=tom
+
+# en: broken children
+exception.pattern.novalidchildren=ødelagte underdeler
+
+# en: area protected
+exception.permission.area-protected=området er beskyttet
+
+# en: Cannot edit more than %s blocks
+exception.permission.convert=Kan ikke redigere mer enn %s blokker
+
+# en: Only %s tiles are allowed in block
+exception.permission.density=Bare %s fliser er tillatt i blokken
+
+# en: You are not allowed to edit more than %s blocks
+exception.permission.edit=Du har ikke lov til å redigere mer enn %s blokker
+
+# en: You are not allowed to place more than %s blocks
+exception.permission.place=Du har ikke lov til å plassere mer enn %s blokker
+
+# en: You are not allowed to place something with alpha below %s
+exception.permission.place.color=Du har ikke lov til å plassere noe med alfa under %s
+
+# en: Recipe area is too large (maximum %s blocks allowed)
+exception.permission.recipe.size=Oppskriftsområdet er for stort (maks. %s blokker er tillatt)
+
+# en: Pixel Mode
+grabber.mode.pixel=Pikselmodus
+
+# en: Recipe Mode
+grabber.mode.place_preview=Oppskriftsmodus
+
+# en: Replace Mode
+grabber.mode.replace=Erstatningsmodus
+
+# en: right click to drain
+gui.color.rightclick=høyreklikk for å tappe
+
+# en: right-turning
+gui.door.axis.clockwise=høyredreiende
+
+# en: left-turning
+gui.door.axis.counterclockwise=venstredreiende
+
+# en: Children
+gui.door.children=Underdeler
+
+# en: Closing
+gui.door.close=Lukker
+
+# en: Duration
+gui.door.duration=Varighet
+
+# en: Events
+gui.door.events=Hendelser
+
+# en: No-Clip
+gui.door.noClip=Uten kollisjon
+
+# en: Opening
+gui.door.open=Åpner
+
+# en: Pick Sound
+gui.door.pick-sound=Velg lyd
+
+# en: Play Place Sounds
+gui.door.playPlaceSounds=Spill av plasseringslyder
+
+# en: Allow right click
+gui.door.rightclick=Tillat høyreklikk
+
+# en: Settings
+gui.door.settings=Innstillinger
+
+# en: Stay Animated
+gui.door.stayAnimated=Forbli animert
+
+# en: Only use if necessary, it will affect your FPS
+gui.door.stayAnimatedTooltip=Bruk det bare hvis det er nødvendig, det går ut over FPS
+
+# en: Listen to signal
+gui.door.useInternalOutput=Lytt på signal
+
+# en: Craft
+gui.frame_builder.craft=Lag
+
+# en: Missing blueprint
+gui.frame_builder.failed=Mangler byggetegning
+
+# en: Height:
+gui.frame_builder.height=Høyde:
+
+# en: Thickness:
+gui.frame_builder.thickness=Tykkelse:
+
+# en: Width:
+gui.frame_builder.width=Bredde:
+
+# en: Okay
+gui.ok=Greit
+
+# en: Age
+gui.particle.age=Alder
+
+# en: Deviation
+gui.particle.agedeviation=Avvik
+
+# en: Count
+gui.particle.count=Antall
+
+# en: Gravity
+gui.particle.gravity=Tyngdekraft
+
+# en: load preset
+gui.particle.load=last inn forhåndsvalg
+
+# en: per
+gui.particle.per=per
+
+# en: Presets
+gui.particle.preset=Forhåndsvalg
+
+# en: big smoke
+gui.particle.preset.big_smoke=mye røyk
+
+# en: confetti
+gui.particle.preset.confetti=konfetti
+
+# en: flame
+gui.particle.preset.flame=flamme
+
+# en: note
+gui.particle.preset.note=note
+
+# en: sand
+gui.particle.preset.sand=sand
+
+# en: smoke
+gui.particle.preset.smoke=røyk
+
+# en: water drop
+gui.particle.preset.water_drop=vanndråpe
+
+# en: Random Color
+gui.particle.randomcolor=Tilfeldig farge
+
+# en: Size
+gui.particle.size=Størrelse
+
+# en: Deviation
+gui.particle.sizedeviation=Avvik
+
+# en: Radius
+gui.particle.spread.radius=Radius
+
+# en: X-Side
+gui.particle.spread.speedx=X-side
+
+# en: Velocity
+gui.particle.spread.speedy=Hastighet
+
+# en: Z-Side
+gui.particle.spread.speedz=Z-side
+
+# en: Deviation
+gui.particle.spread.spread=Avvik
+
+# en: Steps
+gui.particle.spread.steps=Steg
+
+# en: Textures
+gui.particle.texture=Teksturer
+
+# en: tick(s)
+gui.particle.tick=tikk
+
+# en: equation
+gui.signal.configuration.input.operation.type.equation=ligning
+
+# en: none
+gui.signal.configuration.input.operation.type.none=ingen
+
+# en: operation
+gui.signal.configuration.input.operation.type.operation=operasjon
+
+# en: pattern
+gui.signal.configuration.input.operation.type.pattern=mønster
+
+# en: result:
+gui.signal.configuration.result=resultat:
+
+# en: save
+gui.signal.configuration.save=lagre
+
+# en: Signals
+gui.signal.events=Signaler
+
+# en: Pitch
+gui.sound.pitch=Tonehøyde
+
+# en: Volume
+gui.sound.volume=Volum
+
+# en: Hierarchy
+gui.structure.hierarchy=Hierarki
+
+# en: Little Chisel
+item.LTChisel.name=Liten meisel
+
+# en: Black Bottle
+item.LTColorBottleBlack.name=Svart flaske
+
+# en: Cyan Bottle
+item.LTColorBottleCyan.name=Turkis flaske
+
+# en: Magenta Bottle
+item.LTColorBottleMagenta.name=Lyselilla flaske
+
+# en: Yellow Bottle
+item.LTColorBottleYellow.name=Gul flaske
+
+# en: Little Paint Brush
+item.LTColorTube.name=Liten malepensel
+
+# en: Little Bag
+item.LTContainer.name=Liten pose
+
+# en: Little Glove
+item.LTGrabber.name=Liten hanske
+
+# en: Little Hammer
+item.LTHammer.name=Liten hammer
+
+# en: Multi-Tile-Structure
+item.LTMultiTiles.name=Struktur av flere fliser
+
+# en: Blank-o-matic
+item.LTPremade.blankomatic.name=Blank-o-matic
+
+# en: Little Exporter
+item.LTPremade.exporter.name=Liten eksportør
+
+# en: Little Importer
+item.LTPremade.importer.name=Liten importør
+
+# en: Item Holder
+item.LTPremade.item_holder.name=Gjenstandsholder
+
+# en: Particle Emitter
+item.LTPremade.particle_emitter.name=Partikkelsender
+
+# en: Signal Display (16 bit)
+item.LTPremade.signal_display_16.name=Signalskjerm (16 bit)
+
+# en: Single Cable (1-bit)
+item.LTPremade.single_cable1.name=Enkel kabel (1 bit)
+
+# en: Single Cable (16-bit)
+item.LTPremade.single_cable16.name=Enkel kabel (16 bit)
+
+# en: Single Cable (4-bit)
+item.LTPremade.single_cable4.name=Enkel kabel (4 bit)
+
+# en: Single Input (1-bit)
+item.LTPremade.single_input1.name=Enkel inngang (1 bit)
+
+# en: Single Input (16-bit)
+item.LTPremade.single_input16.name=Enkel inngang (16 bit)
+
+# en: Single Input (4-bit)
+item.LTPremade.single_input4.name=Enkel inngang (4 bit)
+
+# en: Single Output (1-bit)
+item.LTPremade.single_output1.name=Enkel utgang (1 bit)
+
+# en: Single Output (16-bit)
+item.LTPremade.single_output16.name=Enkel utgang (16 bit)
+
+# en: Single Output (4-bit)
+item.LTPremade.single_output4.name=Enkel utgang (4 bit)
+
+# en: Structure Builder
+item.LTPremade.structure_builder.name=Strukturbygger
+
+# en: Little Workbench
+item.LTPremade.workbench.name=Liten arbeidsbenk
+
+# en: Little Recipe
+item.LTRecipe.name=Liten oppskrift
+
+# en: Little Blueprint
+item.LTRecipeAdvanced.name=Liten byggetegning
+
+# en: Little Rubber Mallet
+item.LTRubberMallet.name=Liten gummiklubbe
+
+# en: Little Saw
+item.LTSaw.name=Liten sag
+
+# en: Little Screwdriver
+item.LTScrewdriver.name=Lite skrujern
+
+# en: Little Utility Knife
+item.LTUtilityKnife.name=Liten universalkniv
+
+# en: Little Wrench
+item.LTWrench.name=Liten skiftenøkkel
+
+# en: LittleTiles
+itemGroup.littletiles=LittleTiles
+
+# en: LittleTiles Settings
+key.categories.littletiles=LittleTiles-innstillinger
+
+# en: Configure Advanced
+key.little.config=Avansert oppsett
+
+# en: Configure Tool
+key.little.config.item=Still inn verktøy
+
+# en: Flip Preview
+key.little.flip=Snu forhåndsvisning
+
+# en: Mark Preview
+key.little.mark=Merk forhåndsvisning
+
+# en: Redo
+key.little.redo=Gjør om
+
+# en: Undo
+key.little.undo=Angre
+
+# en: Rotate down
+key.rotatedown=Roter nedover
+
+# en: Rotate left
+key.rotateleft=Roter mot venstre
+
+# en: Rotate right
+key.rotateright=Roter mot høyre
+
+# en: Rotate up
+key.rotateup=Roter oppover
+
+# en: %s\n'%s' to configure tool\n'%s' to configure grid size
+littletiles.grabber.tooltip=%s\n«%s» for å stille inn verktøyet\n«%s» for å stille inn rutenettet
+
+# en: '%s' extend tile\n'%s' shrink tile\nHold 'CTRL' to go further
+littletiles.saw.tooltip=«%s» utvid flis\n«%s» krymp flis\nHold «CTRL» for større steg
+
+# en: '%s' first position\n'%s' second position\n'%s' modify selection
+littletiles.screwdriver.tooltip=«%s» første posisjon\n«%s» andre posisjon\n«%s» endre utvalget
+
+# en: Low resolution
+markmode.gui.allowlowresolution=Lav oppløsning
+
+# en: Switch Position
+markmode.gui.switchpos=Bytt posisjon
+
+# en: Area
+mode.selection.area=Område
+
+# en: All Mode
+placement.mode.all=Alt-modus
+
+# en: Can only be placed if there is space for all tiles.
+placement.mode.all.tooltip=Kan bare plasseres hvis det er plass til alle flisene.
+
+# en: Colorize Mode
+placement.mode.colorize=Fargemodus
+
+# en: Will color all tiles at the overlapping space.\nDoes not place anything.
+placement.mode.colorize.tooltip=Farger alle flisene der de overlapper.\nPlasserer ingenting.
+
+# en: Default Mode
+placement.mode.default=Standardmodus
+
+# en: Fill Mode
+placement.mode.fill=Fyllmodus
+
+# en: Will try to fill in the tiles if they don't fit.
+placement.mode.fill.tooltip=Prøver å fylle inn flisene hvis de ikke får plass.
+
+# en: Overwrite Mode
+placement.mode.overwrite=Overskrivingsmodus
+
+# en: Overwrite All Mode
+placement.mode.overwriteall=Overskriv alt-modus
+
+# en: Can place structures.
+placement.mode.placestructure=Kan plassere strukturer.
+
+# en: Replace Mode
+placement.mode.replace=Erstatningsmodus
+
+# en: Stencil Mode
+placement.mode.stencil=Sjablongmodus
+
+# en: Will remove all tiles at the overlapping space.\nDoes not place anything.
+placement.mode.stencil.tooltip=Fjerner alle flisene der de overlapper.\nPlasserer ingenting.
+
+# en: clear
+selection.clear=tøm
+
+# en: Do you really want to clear all content?
+selection.dialog.clear=Vil du virkelig slette alt innhold?
+
+# en: C&B Blocks
+selection.include.cb=C&B-blokker
+
+# en: LittleTiles Blocks
+selection.include.lt=LittleTiles-blokker
+
+# en: Remember Structures
+selection.include.structure=Husk strukturer
+
+# en: Regular Blocks
+selection.include.vanilla=Vanlige blokker
+
+# en: First position selected [%s,%s,%s]
+selection.mode.area.pos.first=Første posisjon valgt [%s,%s,%s]
+
+# en: Second position selected [%s,%s,%s]
+selection.mode.area.pos.second=Andre posisjon valgt [%s,%s,%s]
+
+# en: Save
+selection.save=Lagre
+
+# en: Scale
+selection.scale=Størrelse
+
+# en: structure name
+selection.structure.name=navn på strukturen
+
+# en: tile
+selection.structure.tile=flis
+
+# en: tiles
+selection.structure.tiles=fliser
+
+# en: Ingredients
+selector.ingredients=Ingredienser
+
+# en: Box
+shape.box=Boks
+
+# en: Connected Tiles
+shape.connected=Sammenhengende fliser
+
+# en: Curve
+shape.curve=Kurve
+
+# en: Curved Wall
+shape.curvewall=Buet vegg
+
+# en: Cylinder
+shape.cylinder=Sylinder
+
+# en: Inner Slope Corner
+shape.inner_corner=Innvendig skråhjørne
+
+# en: Outer Slope Corner
+shape.outer_corner=Utvendig skråhjørne
+
+# en: Pillar
+shape.pillar=Søyle
+
+# en: Pixel Polygon
+shape.polygon=Pikselpolygon
+
+# en: Pyramid
+shape.pyramid=Pyramide
+
+# en: Slope
+shape.slice=Skråning
+
+# en: Sphere
+shape.sphere=Kule
+
+# en: Tile
+shape.tile=Flis
+
+# en: Tiles of Type
+shape.type=Fliser av typen
+
+# en: Wall
+shape.wall=Vegg
+
+# en: EQUAL
+signal.mode.equal=LIK
+
+# en: EXTENDER
+signal.mode.extender=FORLENGER
+
+# en: PULSE
+signal.mode.pulse=PULS
+
+# en: STABILIZER
+signal.mode.stabilizer=STABILISATOR
+
+# en: THRESHOLD
+signal.mode.threshold=TERSKEL
+
+# en: TOGGLE
+signal.mode.toggle=BRYTER
+
+# en: Advanced Door
+structure.advancedDoor.name=Avansert dør
+
+# en: Bed
+structure.bed.name=Seng
+
+# en: Doors
+structure.category.door=Dører
+
+# en: Simple
+structure.category.simple=Enkel
+
+# en: Chair
+structure.chair.name=Stol
+
+# en: Axis Door
+structure.door.name=Aksedør
+
+# en: Door Activator
+structure.doorActivator.name=Døraktivator
+
+# en: Fixed
+structure.fixed.name=Fast
+
+# en: Item Holder
+structure.item_holder.name=Gjenstandsholder
+
+# en: Ladder
+structure.ladder.name=Stige
+
+# en: Light
+structure.light.name=Lys
+
+# en: Little Frame
+structure.little_frame.name=Liten ramme
+
+# en: Message
+structure.message.name=Melding
+
+# en: No-clip
+structure.noclip.name=Uten kollisjon
+
+# en: None
+structure.none.name=Ingen
+
+# en: Sliding Door
+structure.slidingDoor.name=Skyvedør
+
+# en: Storage
+structure.storage.name=Lager
+
+# en: Dyeable Bordered
+tile.LTColoredBlock.bordered.name=Fargbar med kant
+
+# en: Dyeable Brick
+tile.LTColoredBlock.brick.name=Fargbar murstein
+
+# en: Dyeable Brick Big
+tile.LTColoredBlock.brick_big.name=Fargbar stor murstein
+
+# en: Dyeable Broken Brick Big
+tile.LTColoredBlock.broken_brick_big.name=Fargbar stor ødelagt murstein
+
+# en: Dyeable Chiseled
+tile.LTColoredBlock.chiseled.name=Fargbar meislet
+
+# en: Dyeable Clay
+tile.LTColoredBlock.clay.name=Fargbar leire
+
+# en: Dyeable Clean
+tile.LTColoredBlock.clean.name=Fargbar ren
+
+# en: Dyeable Floor
+tile.LTColoredBlock.floor.name=Fargbart gulv
+
+# en: Dyeable Grainy
+tile.LTColoredBlock.grainy.name=Fargbar kornete
+
+# en: Dyeable Grainy Big
+tile.LTColoredBlock.grainy_big.name=Fargbar kornete (stor)
+
+# en: Dyeable Grainy Low
+tile.LTColoredBlock.grainy_low.name=Fargbar kornete (lav)
+
+# en: Lava Block
+tile.LTColoredBlock.lava.name=Lavablokk
+
+# en: Dyeable Lighting Clean
+tile.LTColoredBlock.light_clean.name=Fargbar lysende ren
+
+# en: Dyeable Strips
+tile.LTColoredBlock.strips.name=Fargbare striper
+
+# en: White Lava Block
+tile.LTColoredBlock.white_lava.name=Hvit lavablokk
+
+# en: Dyeable Cork
+tile.LTColoredBlock2.cork.name=Fargbar kork
+
+# en: Dyeable Gravel
+tile.LTColoredBlock2.gravel.name=Fargbar grus
+
+# en: Dyeable Sand
+tile.LTColoredBlock2.sand.name=Fargbar sand
+
+# en: Dyeable Stone
+tile.LTColoredBlock2.stone.name=Fargbar stein
+
+# en: White Opaque Water
+tile.LTColoredBlock2.white_opaque_water.name=Hvitt ugjennomsiktig vann
+
+# en: Little Particle Block
+tile.LTParticleBlock.name=Liten partikkelblokk
+
+# en: Little Storage Block
+tile.LTStorageBlockTile.name=Liten lagerblokk
+
+# en: Dyeable Clean
+tile.LTTransparentColoredBlock.clean.name=Fargbar ren
+
+# en: Dyeable Thick
+tile.LTTransparentColoredBlock.thick.name=Fargbar tykk
+
+# en: Dyeable Thin
+tile.LTTransparentColoredBlock.thin.name=Fargbar tynn
+
+# en: Dyeable Thinner
+tile.LTTransparentColoredBlock.thinner.name=Fargbar tynnere
+
+# en: Dyeable Thinnest
+tile.LTTransparentColoredBlock.thinnest.name=Fargbar tynnest
+
+# en: Water
+tile.LTTransparentColoredBlock.water.name=Vann
+
+# en: White Water
+tile.LTTransparentColoredBlock.white_water.name=Hvitt vann
+
+# en: Signal Converter
+tile.signal_converter.name=Signalomformer
+
+# en: blocks
+volume.unit.big.multiple=blokker
+
+# en: block
+volume.unit.big.single=blokk
+
+# en: pixels
+volume.unit.small.multiple=piksler
+
+# en: pixel
+volume.unit.small.single=piksel
+
+# en: Whether tiles should stick to the vanilla grid when second mode is enabled or disabled.
+config.littletiles.building.invertStickToGrid.comment=Om fliser skal følge det vanlige Minecraft-rutenettet når den andre modusen er av eller på.
+
+# en: How many blocks can painted with one dye\nassuming the tile has the exact same color
+config.littletiles.creative.dyeVolume.comment=Hvor mange blokker som kan males med ett fargestoff,\nnår flisen har nøyaktig samme farge
+
+# en: If the amount a player can destroy or paint at once should be limited in survival.
+config.littletiles.creative.limitEditBlocks.comment=Om det skal være en grense for hvor mye en spiller kan ødelegge eller male på én gang i overlevelsesmodus.
+
+# en: If the amount a player can place at once should be limited in survival.
+config.littletiles.creative.limitPlaceBlocks.comment=Om det skal være en grense for hvor mye en spiller kan plassere på én gang i overlevelsesmodus.
+
+# en: Each pixel in default grid makes space for one itemstack (stacksize of one).\n64 pixel add up to one slot
+config.littletiles.general.storagePerPixel.comment=Hver piksel i standardrutenettet gir plass til én gjenstand (stabelstørrelse én).\n64 piksler blir én plass
+
+# en: When set to true sand, gravel and redstone ore will spawn particles (also support other mods)
+config.littletiles.rendering.enableRandomDisplayTick.comment=Når dette er på, lager sand, grus og redstone-malm partikler (gjelder også andre mods)
+
+# en: Whether a tile of structure should render its own selection box or that of the entire structure
+config.littletiles.rendering.highlightStructureBox.comment=Om en flis i en struktur skal vise sin egen utvalgsramme eller rammen til hele strukturen
+
+# en: Significantly increases RAM usage, but reduces rerendering time. Only effective if useCubeCache is true (Requires world restart)
+config.littletiles.rendering.useQuadCache.comment=Øker minnebruken betydelig, men gjør at ting tegnes raskere på nytt. Virker bare når useCubeCache er på (krever at verdenen startes på nytt)
+
+# en: How many blocks can painted with one dye\nassuming the tile has the exact same color
+config.littletiles.survival.dyeVolume.comment=Hvor mange blokker som kan males med ett fargestoff,\nnår flisen har nøyaktig samme farge
+
+# en: If the amount a player can destroy or paint at once should be limited in survival.
+config.littletiles.survival.limitEditBlocks.comment=Om det skal være en grense for hvor mye en spiller kan ødelegge eller male på én gang i overlevelsesmodus.
+
+# en: If the amount a player can place at once should be limited in survival.
+config.littletiles.survival.limitPlaceBlocks.comment=Om det skal være en grense for hvor mye en spiller kan plassere på én gang i overlevelsesmodus.
+
+# en: %s\n'%s' to pick block\nHold 'CTRL' to place more points\n'%s' to mark the position\n'%s' to configure tool\n'%s' to configure grid size
+littletiles.chisel.tooltip=%s\n'%s' for å velge blokk\nHold 'CTRL' for å sette flere punkter\n'%s' for å merke posisjonen\n'%s' for å stille inn verktøyet\n'%s' for å stille inn rutenettet
+
+# en: %s\nHold 'CTRL' to place more points\n'%s' to mark the position\n'%s' to configure tool\n'%s' to configure grid size and filter
+littletiles.hammer.tooltip=%s\nHold 'CTRL' for å sette flere punkter\n'%s' for å merke posisjonen\n'%s' for å stille inn verktøyet\n'%s' for å stille inn rutenett og filter
+
+# en: '%s' first position\n'%s' second position\n'%s' pick shape/ structure\n'%s' confirm/ configure selection
+littletiles.recipeadvanced.tooltip='%s' første posisjon\n'%s' andre posisjon\n'%s' velg form/struktur\n'%s' bekreft/still inn utvalget
+
+# en: Can only be placed if there is space for all tiles in the aimed block.
+placement.mode.default.tooltip=Kan bare plasseres hvis det er plass til alle flisene i blokken du sikter på.
+
+# en: Will place all tiles and remove the overlapping space.\nCannot remove structure tiles.
+placement.mode.overwrite.tooltip=Plasserer alle flisene og fjerner det som overlapper.\nKan ikke fjerne strukturfliser.
+
+# en: Will place all tiles and remove the entire block.\nCannot remove structure tiles.
+placement.mode.overwriteall.tooltip=Plasserer alle flisene og fjerner hele blokken.\nKan ikke fjerne strukturfliser.
+
+# en: Will only place the tiles at the overlapping space.\nCannot removed structure tiles.
+placement.mode.replace.tooltip=Plasserer bare flisene der de overlapper.\nKan ikke fjerne strukturfliser.
+
+# en: %s\n'%s' to pick color\nHold 'CTRL' to place more points\n'%s' to mark the position\n'%s' to configure tool\n'%s' to configure grid size and filter
+littletiles.colortube.tooltip=%s\n«%s» for å velge farge\nHold CTRL for å plassere flere punkter\n«%s» for å merke posisjonen\n«%s» for å stille inn verktøyet\n«%s» for å stille inn rutenettstørrelsen og filteret

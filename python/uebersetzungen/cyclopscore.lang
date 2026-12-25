@@ -188,3 +188,27 @@ multiblock.cyclopscore.error.invalidBlock=%s enthält einen ungültigen Block %s
 
 # en: Found dimensions %s, while exactly %s was expected.
 multiblock.cyclopscore.error.size.exact=Gefundene Maße %s, erwartet waren genau %s.
+
+# en: The player '%s' was lit on fire for %s seconds
+chat.cyclopscore.command.ignitedPlayer=Der Spieler „%s“ wurde für %s Sekunden in Brand gesetzt
+
+# en: There were no config values found that can be set
+chat.cyclopscore.command.noConfigsFound=Es gibt keine Einstellungen, die sich ändern lassen
+
+# en: Expected exactly %s of %s, while %s were found.
+multiblock.cyclopscore.error.blockCount.exact=Es müssen genau %s Blöcke der Art %s sein, gefunden wurden %s.
+
+# en: Expected at most %s of %s, while %s were found.
+multiblock.cyclopscore.error.blockCount.max=Es dürfen höchstens %s Blöcke der Art %s sein, gefunden wurden %s.
+
+# en: Expected at least %s of %s, while %s were found.
+multiblock.cyclopscore.error.blockCount.min=Es müssen mindestens %s Blöcke der Art %s sein, gefunden wurden %s.
+
+# en: Dimensions %s forms no cube, dimensions are not equal.
+multiblock.cyclopscore.error.size.cube=Die Maße %s ergeben keinen Würfel, die Seiten sind nicht gleich lang.
+
+# en: Found dimensions %s, while a maximum of %s was expected.
+multiblock.cyclopscore.error.size.max=Die Maße sind %s, erlaubt sind höchstens %s.
+
+# en: Found dimensions %s, while a minimum of %s was expected.
+multiblock.cyclopscore.error.size.min=Die Maße sind %s, nötig sind mindestens %s.

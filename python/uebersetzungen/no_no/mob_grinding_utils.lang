@@ -1,0 +1,214 @@
+# mob_grinding_utils (MobGrindingUtils-0.3.13.jar)
+
+# en: %1$s was impaled on spikes.
+death.attack.spikes=%1$s ble spiddet på pigger.
+
+# en: %1$s was impaled on spikes %2$s.
+death.attack.spikes.player=%1$s ble spiddet på pigger %2$s.
+
+# en: Mob Masher
+fakeplayer.mob_masher=Skapningsknuser
+
+# en: Fluid XP
+fluid.mob_grinding_utils.fluid_xp=Flytende XP
+
+# en: Absorption Radius Upgrade
+item.mob_grinding_utils.absorption_upgrade.name=Oppgradering: absorpsjonsradius
+
+# en: Mob Fan Upgrade
+item.mob_grinding_utils.fan_upgrade.name=Skapningsvifteoppgradering
+
+# en: GM Chicken Feed
+item.mob_grinding_utils.gm_chicken_feed.name=GM-hønsefôr
+
+# en: Mob Swab
+item.mob_grinding_utils.mob_swab.name=Skapningspinne
+
+# en: Imaginary Not Here Sword
+item.mob_grinding_utils.null_sword.name=Innbilt ikke-her-sverd
+
+# en: Mob Masher Upgrade
+item.mob_grinding_utils.saw_upgrade.name=Skapningsknuseroppgradering
+
+# en: Mob Grinding Utils
+itemGroup.mob_grinding_utils=Mob Grinding Utils
+
+# en: Absorption Hopper
+tile.mob_grinding_utils.absorption_hopper.name=Absorpsjonstrakt
+
+# en: Offset D/U
+tile.mob_grinding_utils.absorption_hopper_d_u.name=Forskyvning N/O
+
+# en: Offset N/S
+tile.mob_grinding_utils.absorption_hopper_n_s.name=Forskyvning N/S
+
+# en: Offset W/E
+tile.mob_grinding_utils.absorption_hopper_w_e.name=Forskyvning V/Ø
+
+# en: Dark Oak Stone
+tile.mob_grinding_utils.dark_oak_stone.name=Mørk eikestein
+
+# en: Ender Dragon Death Muffler
+tile.mob_grinding_utils.dragon_muffler.name=Lyddemper for enderdragens død
+
+# en: Ender Inhibitor Inactive
+tile.mob_grinding_utils.ender_inhibitor_off.name=Enderhemmer (av)
+
+# en: Ender Inhibitor Active
+tile.mob_grinding_utils.ender_inhibitor_on.name=Enderhemmer (på)
+
+# en: Entity Conveyor
+tile.mob_grinding_utils.entity_conveyor.name=Skapningstransportbånd
+
+# en: Mob Fan
+tile.mob_grinding_utils.fan.name=Skapningsvifte
+
+# en: Mob Masher
+tile.mob_grinding_utils.saw.name=Skapningsknuser
+
+# en: Iron Spikes
+tile.mob_grinding_utils.spikes.name=Jernpigger
+
+# en: Singularity Tank
+tile.mob_grinding_utils.tank.name=Singularitetstank
+
+# en: XP Drain Singularity Tank
+tile.mob_grinding_utils.tank_sink.name=Singularitetstank med XP-avløp
+
+# en: Wither Boss Death Muffler
+tile.mob_grinding_utils.wither_muffler.name=Lyddemper for Wither-sjefens død
+
+# en: XP Tap
+tile.mob_grinding_utils.xp_tap.name=XP-kran
+
+# en: Feed to Chickens.
+tooltip.chickenfeed_1=Mat høner med det.
+
+# en: Single use for the Chicken...
+tooltip.chickenfeed_2=Engangsbruk for hønen ...
+
+# en: Contains:
+tooltip.chickenfeed_3=Inneholder:
+
+# en: And they said it couldn't be done...
+tooltip.darkoakstone=Og de sa at det ikke gikk an ...
+
+# en: Stops Ender Dragon Death sounds
+tooltip.dragonmuffler_1=Stopper dødslydene fra enderdragen
+
+# en: within an 32 Block radius.
+tooltip.dragonmuffler_2=innenfor en radius på 32 blokker.
+
+# en: Right Click to hide Boss Bar.
+tooltip.dragonmuffler_3=Høyreklikk for å skjule helselinjen til sjefen.
+
+# en: Inhibits Teleportation for Entities up to 8 Blocks away.
+tooltip.enderinhibitor_1=Hindrer teleportering for entiteter opptil 8 blokker unna.
+
+# en: Can be attached on ANY side of Solid Blocks.
+tooltip.enderinhibitor_2=Kan festes på ALLE sider av faste blokker.
+
+# en: Right Click to Deactivate/Activate.
+tooltip.enderinhibitor_3=Høyreklikk for å slå den av/på.
+
+# en: Conveyer to move Mobs and Items along a Horizontal Vector.
+tooltip.entityconveyor_1=Transportbånd som flytter skapninger og gjenstander vannrett.
+
+# en: Mobs Can Spawn on this Block.
+tooltip.entityconveyor_2=Skapninger kan dukke opp på denne blokken.
+
+# en: Pushes Mobs in the facing direction.
+tooltip.fan_1=Skyver skapninger i retningen den peker.
+
+# en: Can be modified with Mob Fan Upgrades.
+tooltip.fan_2=Kan endres med skapningsvifteoppgraderinger.
+
+# en: Area of Effect can be toggled in it's gui.
+tooltip.fan_3=Virkeområdet kan slås av/på i vinduet.
+
+# en: Distance Modifier: +1. Max of 10.
+tooltip.fanupgrade_distance=Avstand: +1. Maks. 10.
+
+# en: Height Modifier: +1. Max of 3.
+tooltip.fanupgrade_height=Høyde: +1. Maks. 3.
+
+# en: Width Modifier: +1. Max of 3.
+tooltip.fanupgrade_width=Bredde: +1. Maks. 3.
+
+# en: Vacuums up Items and XP Orbs in a 7x7x7 area.
+tooltip.hopper_1=Suger opp gjenstander og XP-kuler i et område på 7x7x7.
+
+# en: Can be configured to push out on any side.
+tooltip.hopper_2=Kan stilles inn til å gi fra seg på alle sider.
+
+# en: Fluids will insert to Tanks and Items to Inventories.
+tooltip.hopper_3=Væsker går til tanker og gjenstander til beholdere.
+
+# en: Range is increased by Absorption Radius Upgrades.
+tooltip.hopper_4=Rekkevidden økes med oppgraderinger for absorpsjonsradius.
+
+# en: Area of Effect can be toggled in it's gui.
+tooltip.hopper_5=Virkeområdet kan slås av/på i vinduet.
+
+# en: Position can be offset in it's gui.
+tooltip.hopper_6=Posisjonen kan forskyves i vinduet.
+
+# en: Radius Modifier: +1. Max of 6.
+tooltip.hopperupgrade=Radius: +1. Maks. 6.
+
+# en: Use on mobs to collect 'DNA'.
+tooltip.mobswab_1=Bruk den på skapninger for å samle «DNA».
+
+# en: Craft with a Bucket of XP and Seeds.
+tooltip.mobswab_2=Lages med en bøtte XP og frø.
+
+# en: Contains:
+tooltip.mobswab_3=Inneholder:
+
+# en: Advanced Modular Mob grinder.
+tooltip.saw_1=Avansert modulær skapningskvern.
+
+# en: Can be enhanced with Mob Masher Upgrades.
+tooltip.saw_2=Kan forbedres med skapningsknuseroppgraderinger.
+
+# en: Mobs Mashed DO count as Player Kills.
+tooltip.saw_3=Knuste skapninger TELLER som drept av spilleren.
+
+# en: Bane of Arthropods: +1. Max of 10.
+tooltip.sawupgrade_arthropods=Leddyrets skrekk: +1. Maks. 10.
+
+# en: Beheading: +1. Max of 10.
+tooltip.sawupgrade_beheading=Halshugging: +1. Maks. 10.
+
+# en: Fire Aspect: +1. Max of 10.
+tooltip.sawupgrade_fire=Flamme: +1. Maks. 10.
+
+# en: Looting: +1. Max of 10.
+tooltip.sawupgrade_looting=Plyndring: +1. Maks. 10.
+
+# en: Sharpness: +1. Max of 10.
+tooltip.sawupgrade_sharpness=Skarphet: +1. Maks. 10.
+
+# en: Smite: +1. Max of 10.
+tooltip.sawupgrade_smite=De vandødes skrekk: +1. Maks. 10.
+
+# en: Basic spikes - will also drop Mob's XP.
+tooltip.spikes_1=Enkle pigger - gir også XP fra skapningen.
+
+# en: Mobs killed by spikes DO NOT count as Player Kills.
+tooltip.spikes_2=Skapninger drept av pigger teller IKKE som drept av spilleren.
+
+# en: Stops Wither Boss Death sounds
+tooltip.withermuffler_1=Stopper dødslydene fra Wither-sjefen
+
+# en: within an 8 Block radius.
+tooltip.withermuffler_2=innenfor en radius på 8 blokker.
+
+# en: Right Click to hide Boss Bar.
+tooltip.withermuffler_3=Høyreklikk for å skjule helselinjen til sjefen.
+
+# en: Attach to the side of a Singularity Tank.
+tooltip.xptap_1=Festes på siden av en singularitetstank.
+
+# en: Will turn XP Fluid back to Orbs.
+tooltip.xptap_2=Gjør flytende XP om til kuler igjen.

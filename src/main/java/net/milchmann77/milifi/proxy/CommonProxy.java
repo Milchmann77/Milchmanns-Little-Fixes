@@ -28,6 +28,7 @@ import net.milchmann77.milifi.tileentity.TileEntitySnowMelter;
 import net.milchmann77.milifi.util.CommandBlockGuard;
 import net.milchmann77.milifi.util.FoodCanning;
 import net.milchmann77.milifi.util.GeigerNetwork;
+import net.milchmann77.milifi.util.GoldTools;
 import net.milchmann77.milifi.util.GeigerTracker;
 import net.milchmann77.milifi.util.GrassAfterRain;
 import net.milchmann77.milifi.util.PotionStackHandler;
@@ -50,8 +51,35 @@ public class CommonProxy {
 		WalletNetwork.register();
 		// Der Geldautomat: Konten, Kontoauszug, Meldungen - siehe atm/AtmNetwork.
 		net.milchmann77.milifi.atm.AtmNetwork.register();
+		// IC2s Tausch-O-Mat mit Geld: Fenster und Knoepfe (compat/ic2/TradeOMatNetwork) - nur mit IC2 und den
+		// Muenzen von Thermal Foundation.
+		if (Loader.isModLoaded("ic2") && MilifiItems.hasWallet()) {
+			net.milchmann77.milifi.compat.ic2.TradeOMatNetwork.register();
+		}
 		// Wo der Geigerzaehler in Bloecken Strahlendes findet - der Server sagt es dem Spieler.
 		GeigerNetwork.register();
+		// Elektrische Loks von Immersive Railroading: Strom, Quelle, Akku an die Clients (compat/ir/ElectricNetwork);
+		// das Fahrdraht-Netz, das die Unterwerke speisen, haelt compat/ir/CatenaryEvents aktuell.
+		if (Loader.isModLoaded("immersiverailroading")) {
+			net.milchmann77.milifi.compat.ir.ElectricNetwork.register();
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ir.CatenaryEvents());
+			// Entgleisungen: Wracks an die Clients, Explosion schont andere Wagen (compat/ir/DerailTrains).
+			net.milchmann77.milifi.compat.ir.DerailNetwork.register();
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ir.DerailTrains.Events());
+			// Fuehrerstand: Kilometerstand, Strom und Akkus an Spieler mit offenem Lok-Fenster (compat/ir/TrainCab).
+			net.milchmann77.milifi.compat.ir.TrainCabNetwork.register();
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ir.TrainCab());
+		}
+		// Waystones: jeden Waystone in geladenen Chunks fuer den Waystone-Kompass merken
+		// (compat/waystones/WaystoneEvents).
+		if (Loader.isModLoaded("waystones")) {
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.waystones.WaystoneEvents());
+		}
+		// SleepingOverhaul: Zeitraffer beim Schlafen ueber Zusatztakte der Oberwelt statt ueber Tickrate
+		// Changer (compat/SleepTimeLapse).
+		if (Loader.isModLoaded("sleepingoverhaul")) {
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.SleepTimeLapse());
+		}
 		// Beim Beitritt: kann die Gegenseite Items ueber 32767 senden und lesen?
 		net.milchmann77.milifi.util.ItemIdCheck.register();
 		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.util.ItemIdCheck.class);
@@ -64,6 +92,14 @@ public class CommonProxy {
 					net.milchmann77.milifi.compat.gc.GasLiquefierHooks::action);
 		}
 		MinecraftForge.EVENT_BUS.register(MilifiEntities.class);
+		// Schnee faellt wie Sand, ein Schneeblock gibt 16 Schneebaelle, und das Rezept aus 4
+		// Schneebaellen gibt es nicht mehr (util/SnowGravity) - schon hier, wegen der Rezepte.
+		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.util.SnowGravity.class);
+		// Immersive Vehicles: Werkbank-Rezepte der Packs fuer Items mit milifis Rezept passen nie mehr
+		// (compat/iv/IvRecipes.onRecipes) - ebenfalls vor den Rezepten.
+		if (Loader.isModLoaded("mts")) {
+			MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.compat.iv.IvRecipes.class);
+		}
 		MilifiItems.init();
 		MilifiBlocks.init();
 		MinecraftForge.EVENT_BUS.register(MilifiItems.class);
@@ -108,13 +144,30 @@ public class CommonProxy {
 		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.element.ElementToxicity.class);
 		// Rezeptwahl: wem welches Craftingfeld gehoert und seine gemerkte Wahl (crafting/RecipeChoice).
 		MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.crafting.RecipeChoice.Events());
+		// TekTopia: kein Buch mit nur einem Link fuer neue Spieler (compat/TektopiaBook).
+		if (Loader.isModLoaded("tektopia")) {
+			MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.compat.TektopiaBook.class);
+		}
 		// Die Fenster von milifi (bisher die Geldboerse) und wer eine fremde Geldboerse aufhebt.
 		NetworkRegistry.INSTANCE.registerGuiHandler(Milchmann77Constants.MODID, new MilifiGuis());
 		if (MilifiItems.hasWallet()) {
 			MinecraftForge.EVENT_BUS.register(new WalletEvents());
 		}
+		// IC2s Tausch-O-Mat: wer ihn aufstellt, dem gehoert er (compat/ic2/TradeOMat).
+		if (Loader.isModLoaded("ic2") && MilifiItems.hasWallet()) {
+			MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.compat.ic2.TradeOMat.class);
+		}
 		// Geldautomat: beim Einloggen eingegangene Ueberweisungen melden und einbuchen.
 		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.atm.AtmEvents.class);
+		// Eigene Dimensionen kosten (compat/cubic/CubeBilling): EMC-Stand an die Clients, Zeilen im Log,
+		// Hinweis beim Einloggen. Die Abrechnung selbst haengt am Generator von Cubic Chunks.
+		if (Loader.isModLoaded("cubicchunks")) {
+			MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.compat.cubic.CubeBilling.class);
+			// RFTools Dimensions: Spawn-Plattform mit Materieempfaenger auch in Wuerfelwelten (compat/cubic/RftoolsSpawn).
+			if (Loader.isModLoaded("rftoolsdim")) {
+				MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.compat.cubic.RftoolsSpawn.class);
+			}
+		}
 		// Karten im Rahmen aktualisieren sich selbst, wenn sich in ihrem Gebiet etwas aendert (map/FramedMaps).
 		MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.map.FramedMaps());
 		// Geigerzaehler: strahlende Gegenstaende in Kisten, Maschinen und Reaktoren - siehe GeigerTracker.
@@ -163,6 +216,10 @@ public class CommonProxy {
 		// TreeCapitator - aus demselben Grund erst jetzt.
 		AxesAndShears.register();
 
+		// Gold zwischen Eisen und Diamant: Haltbarkeit und Werte am Koerper gemittelt, Abbaustufe wie
+		// Eisen - ebenfalls erst jetzt, wenn alle Mods ihre Gold-, Eisen- und Diamant-Items angelegt haben.
+		GoldTools.register();
+
 		// Zwei gleiche verzauberte Buecher im Arcane Ensorcellator: feste Rezepte je
 		// Verzauberung und Stufe, damit JEI sie zeigt - JEI liest Thermals Liste erst danach.
 		if (Loader.isModLoaded("thermalexpansion")) {
@@ -187,16 +244,42 @@ public class CommonProxy {
 			ThermalSoakedPaper.register();
 		}
 
+		// Mineralien im Zentrifugalseparator in ihre Elemente zerlegen - erst nach ElementSetup, wenn die
+		// Elemente im OreDict stehen. Nur mit Thermal Expansion (compat/te/CentrifugeMinerals).
+		if (Loader.isModLoaded("thermalexpansion")) {
+			try {
+				net.milchmann77.milifi.compat.te.CentrifugeMinerals.register();
+			} catch (RuntimeException | LinkageError e) {
+				org.apache.logging.log4j.LogManager.getLogger("milifi").warn(
+						"Zentrifuge: Die Mineralien liessen sich nicht anlegen.", e);
+			}
+		}
+
 		// Brennstaebe: Kernbrennstoff in der Werkbank, Canning Machine, Thermal Centrifuge -
 		// erst nach ElementSetup, wenn die Elemente im OreDict stehen. Nur mit IC2.
 		if (Loader.isModLoaded("ic2")) {
 			net.milchmann77.milifi.compat.ic2.NuclearRecipes.register(org.apache.logging.log4j.LogManager.getLogger("milifi"));
 		}
 
+		// Kein Schneeblock aus weniger Schneebaellen, als er beim Abbauen gibt - auch nicht in
+		// Maschinen anderer Mods (compat/SnowBlockValue).
+		net.milchmann77.milifi.compat.SnowBlockValue.apply();
+
 		// Rohes Desh im Alloy Smelter von EnderIO: Dilithium, Einsteinium und 1000 mB
 		// Wasserstoff, der Behaelter bleibt - erst nach ElementSetup (Einsteinium im OreDict).
 		if (Loader.isModLoaded("enderio") && Loader.isModLoaded("galacticraftplanets")) {
 			net.milchmann77.milifi.compat.eio.DeshAlloy.register();
+		}
+
+		// Sauerstofftanks (Galacticraft, ExtraPlanets, GalaxySpace: "oxygen_tank" im Namen) als
+		// Fluessigkeitsbehaelter mit Sauerstoff - erst jetzt, wenn alle Items und Fluessigkeiten da sind.
+		net.milchmann77.milifi.compat.gc.OxygenTanks.init(net.minecraftforge.fml.common.registry.ForgeRegistries.ITEMS);
+		MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.gc.OxygenTanks());
+
+		// Rezepte der Fahrzeuge von Immersive Vehicles: Zutaten, die es im Spiel nicht gibt, fallen weg - erst
+		// jetzt, wenn alle Items und das OreDict stehen, auch milifis Elemente (compat/iv/IvRecipes).
+		if (Loader.isModLoaded("mts")) {
+			net.milchmann77.milifi.compat.iv.IvRecipes.checkMaterials();
 		}
 	}
 }

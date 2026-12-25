@@ -1,0 +1,538 @@
+# ironbackpacks (IronBackpacks-1.12.2-3.0.8-12.jar)
+
+# en: The Basics
+achievement.ironbackpacks.basicBackpackCrafted=Det grunnleggende
+
+# en: Craft a basic backpack
+achievement.ironbackpacks.basicBackpackCrafted.desc=Lag en enkel ryggsekk
+
+# en: Tier-y Eyed
+achievement.ironbackpacks.diamondBackpackCrafted=Nytt nivå
+
+# en: Craft a diamond backpack (either specialization)
+achievement.ironbackpacks.diamondBackpackCrafted.desc=Lag en diamantryggsekk (hvilken som helst spesialisering)
+
+# en: Gilded Age
+achievement.ironbackpacks.goldBackpackCrafted=Gullalderen
+
+# en: Craft a gold backpack (either specialization)
+achievement.ironbackpacks.goldBackpackCrafted.desc=Lag en gullryggsekk (hvilken som helst spesialisering)
+
+# en: Ironing Things Out
+achievement.ironbackpacks.ironBackpackCrafted=Jern i ryggen
+
+# en: Craft an iron backpack (either specialization)
+achievement.ironbackpacks.ironBackpackCrafted.desc=Lag en jernryggsekk (hvilken som helst spesialisering)
+
+# en: Moves items from your hotbar to the backpack.
+button.ironbackpacks.barToPack.tooltip=Flytter gjenstander fra verktøylinjen til ryggsekken.
+
+# en: Resets the advanced filter (clears items and button filters).
+button.ironbackpacks.clear.advancedFilter.tooltip=Nullstiller det avanserte filteret (gjenstander og knappefiltre).
+
+# en: Clears the basic filter items.
+button.ironbackpacks.clear.basicFilter.tooltip=Tømmer det enkle filteret.
+
+# en: Clears the crafting items.
+button.ironbackpacks.clear.condenser.small.tooltip=Tømmer fremstillingsgjenstandene.
+
+# en: Clears the crafting items.
+button.ironbackpacks.clear.condenser.tiny.tooltip=Tømmer fremstillingsgjenstandene.
+
+# en: Clears the crafting items.
+button.ironbackpacks.clear.condenser.tooltip=Tømmer fremstillingsgjenstandene.
+
+# en: Clears the fuzzy filter items.
+button.ironbackpacks.clear.fuzzyFilter.tooltip=Tømmer det uklare filteret.
+
+# en: Clears the restocking items.
+button.ironbackpacks.clear.hopper.tooltip=Tømmer påfyllingsgjenstandene.
+
+# en: Clears the mining filter items.
+button.ironbackpacks.clear.miningFilter.tooltip=Tømmer gravefilteret.
+
+# en: Clears the mod specific filter items.
+button.ironbackpacks.clear.modSpecificFilter.tooltip=Tømmer modfilteret.
+
+# en: Clears the Ore Dictionary filter items.
+button.ironbackpacks.clear.oreDictFilter.tooltip=Tømmer malmordbokfilteret.
+
+# en: Clears the void filter items.
+button.ironbackpacks.clear.voidFilter.tooltip=Tømmer tomromsfilteret.
+
+# en: Exact Matching
+button.ironbackpacks.exact.tooltip=Nøyaktig treff
+
+# en: Fuzzy Matching
+button.ironbackpacks.fuzzy.tooltip=Omtrentlig treff
+
+# en: Information about the backpack goes here.
+button.ironbackpacks.info.tooltip=Her står informasjon om ryggsekken.
+
+# en: Moves items from your inventory to the backpack
+button.ironbackpacks.invToPack.tooltip=Flytter gjenstander fra inventaret til ryggsekken
+
+# en: Shift to the left.
+button.ironbackpacks.left.tooltip=Flytt mot venstre.
+
+# en: Mod Specific Matching
+button.ironbackpacks.modSpecific.tooltip=Treff på mod
+
+# en: Ore Dictionary Matching
+button.ironbackpacks.oreDict.tooltip=Treff i malmordboken
+
+# en: Moves items from the backpack to your inventory.
+button.ironbackpacks.packToInv.tooltip=Flytter gjenstander fra ryggsekken til inventaret.
+
+# en: Renames the backpack. You can also just press 'Enter'.
+button.ironbackpacks.rename.tooltip=Gir ryggsekken nytt navn. Du kan også bare trykke «Enter».
+
+# en: Shift to the right.
+button.ironbackpacks.right.tooltip=Flytt mot høyre.
+
+# en: Void Matching (Deletes items)
+button.ironbackpacks.void.tooltip=Tomromstreff (sletter gjenstander)
+
+# en: Deleted the equipped backpack for
+chat.ironbackpacks.command.deletedEquippedPack=Slettet ryggsekken på ryggen til
+
+# en: Deleted your equipped backpack.
+chat.ironbackpacks.command.deletedYourEquippedPack=Slettet ryggsekken på ryggen din.
+
+# en: Removed (put in offhand) the equipped backpack for
+chat.ironbackpacks.command.removedEquippedPack=Tok av ryggsekken (til andre hånd) for
+
+# en: Removed (put in offhand) your equipped backpack.
+chat.ironbackpacks.command.removedYourEquippedPack=Tok av ryggsekken din (til andre hånd).
+
+# en: Open Backpack
+container.ironbackpacks.backpack=Åpne ryggsekken
+
+# en: Empty Upgrade Slot
+gui.ironbackpacks.emptyUpgradeSlot=Tom oppgraderingsplass
+
+# en: No Valid Upgrades Found!
+gui.ironbackpacks.noValidUpgradesFound=Fant ingen gyldige oppgraderinger!
+
+# en: Open this backpack normally once!
+gui.ironbackpacks.uuidError=Åpne denne ryggsekken på vanlig måte én gang!
+
+# en: Basic Backpack
+item.ironbackpacks.backpack.basicBackpack.name=Enkel ryggsekk
+
+# en: Diamond Backpack (Storage Emphasis)
+item.ironbackpacks.backpack.diamondBackpackStorageEmphasis.name=Diamantryggsekk (mest lager)
+
+# en: Diamond Backpack (Upgrade Emphasis)
+item.ironbackpacks.backpack.diamondBackpackUpgradeEmphasis.name=Diamantryggsekk (mest oppgraderinger)
+
+# en: Gold Backpack (Storage Emphasis)
+item.ironbackpacks.backpack.goldBackpackStorageEmphasis.name=Gullryggsekk (mest lager)
+
+# en: Gold Backpack (Upgrade Emphasis)
+item.ironbackpacks.backpack.goldBackpackUpgradeEmphasis.name=Gullryggsekk (mest oppgraderinger)
+
+# en: Iron Backpack (Storage Emphasis)
+item.ironbackpacks.backpack.ironBackpackStorageEmphasis.name=Jernryggsekk (mest lager)
+
+# en: Iron Backpack (Upgrade Emphasis)
+item.ironbackpacks.backpack.ironBackpackUpgradeEmphasis.name=Jernryggsekk (mest oppgraderinger)
+
+# en: Basic Backpack
+item.ironbackpacks.backpack.ironbackpacks.basic.name=Enkel ryggsekk
+
+# en: Diamond Backpack
+item.ironbackpacks.backpack.ironbackpacks.diamond.name=Diamantryggsekk
+
+# en: Gold Backpack
+item.ironbackpacks.backpack.ironbackpacks.gold.name=Gullryggsekk
+
+# en: Iron Backpack
+item.ironbackpacks.backpack.ironbackpacks.iron.name=Jernryggsekk
+
+# en: Torn Backpack
+item.ironbackpacks.backpack.name=Revnet ryggsekk
+
+# en: Upgrade Core
+item.ironbackpacks.crafting.upgradeCore.name=Oppgraderingskjerne
+
+# en: Additional Upgrade Points Upgrade
+item.ironbackpacks.upgrade.additionalUpgradePoints.name=Oppgradering: flere oppgraderingspoeng
+
+# en: Button Upgrade
+item.ironbackpacks.upgrade.button.name=Oppgradering: knapper
+
+# en: Compression Upgrade
+item.ironbackpacks.upgrade.crafting.name=Oppgradering: komprimering
+
+# en: Small Compression Upgrade
+item.ironbackpacks.upgrade.craftingSmall.name=Oppgradering: liten komprimering
+
+# en: Decompression Upgrade
+item.ironbackpacks.upgrade.craftingTiny.name=Oppgradering: dekomprimering
+
+# en: Damage Bar Upgrade
+item.ironbackpacks.upgrade.damageBar.name=Oppgradering: skademåler
+
+# en: Depth Upgrade
+item.ironbackpacks.upgrade.depth.name=Oppgradering: dybde
+
+# en: Eternity Upgrade
+item.ironbackpacks.upgrade.eternity.name=Oppgradering: evighet
+
+# en: Advanced Filter Upgrade
+item.ironbackpacks.upgrade.filterAdvanced.name=Oppgradering: avansert filter
+
+# en: Basic Filter Upgrade
+item.ironbackpacks.upgrade.filterBasic.name=Oppgradering: enkelt filter
+
+# en: Fuzzy Filter Upgrade
+item.ironbackpacks.upgrade.filterFuzzy.name=Oppgradering: uklart filter
+
+# en: Mining Filter Upgrade
+item.ironbackpacks.upgrade.filterMining.name=Oppgradering: gravefilter
+
+# en: Mod Specific Filter Upgrade
+item.ironbackpacks.upgrade.filterModSpecific.name=Oppgradering: modfilter
+
+# en: Ore Dictionary Filter Upgrade
+item.ironbackpacks.upgrade.filterOreDict.name=Oppgradering: malmordbokfilter
+
+# en: Void Filter Upgrade
+item.ironbackpacks.upgrade.filterVoid.name=Oppgradering: tomromsfilter
+
+# en: Blank Upgrade
+item.ironbackpacks.upgrade.name=Tom oppgradering
+
+# en: Nesting Upgrade
+item.ironbackpacks.upgrade.nesting.name=Oppgradering: nøsting
+
+# en: Advanced Nesting Upgrade
+item.ironbackpacks.upgrade.nestingAdvanced.name=Oppgradering: avansert nøsting
+
+# en: Quick Deposit Upgrade
+item.ironbackpacks.upgrade.quickDeposit.name=Oppgradering: hurtiginnlegging
+
+# en: Precise Quick Deposit Upgrade
+item.ironbackpacks.upgrade.quickDepositPrecise.name=Oppgradering: nøyaktig hurtiginnlegging
+
+# en: Renaming Upgrade
+item.ironbackpacks.upgrade.renaming.name=Oppgradering: navnebytte
+
+# en: Restocking Upgrade
+item.ironbackpacks.upgrade.restocking.name=Oppgradering: påfylling
+
+# en: Iron Backpacks
+itemGroup.ironbackpacks=Iron Backpacks
+
+# en: §2Location
+jei.description.removeUpgrade.slot1=§2Posisjon
+
+# en: §2Dependent
+jei.description.removeUpgrade.slot2=§2Avhengig
+
+# en: Shaped Crafting
+jei.description.shapedCrafting=Formet oppskrift
+
+# en: Shapeless Crafting
+jei.description.shapelessCrafting=Formløs oppskrift
+
+# en: Add Upgrades
+jei.ironbackpacks.addUpgradeRecipe.name=Legg til oppgraderinger
+
+# en: Increase Backpack Tier
+jei.ironbackpacks.increaseTier.name=Øk ryggsekkens nivå
+
+# en: Increase Backpack Tier
+jei.ironbackpacks.increaseTierRecipe.name=Øk ryggsekkens nivå
+
+# en: Remove Upgrades
+jei.ironbackpacks.removeUpgradeRecipe.name=Fjern oppgraderinger
+
+# en: Equip/Unequip Backpack (Disabled)
+key.ironbackpacks.equip=Ta på/av ryggsekk (slått av)
+
+# en: Open Backpack
+key.ironbackpacks.open=Åpne ryggsekken
+
+# en: Equipped Backpack
+misc.ironbackpacks.default.equipped.backpack.name=Ryggsekk på ryggen
+
+# en: Storage Emphasis
+tooltip.ironbackpacks.backpack.emphasis.storage=Mest lager
+
+# en: Upgrade Emphasis
+tooltip.ironbackpacks.backpack.emphasis.upgrade=Mest oppgraderinger
+
+# en: Tier: %d
+tooltip.ironbackpacks.backpack.tier=Nivå: %d
+
+# en: Basic Backpack
+tooltip.ironbackpacks.backpack.tier.basicBackpack.name=Enkel ryggsekk
+
+# en: Diamond Backpack
+tooltip.ironbackpacks.backpack.tier.diamondBackpack.name=Diamantryggsekk
+
+# en: Gold Backpack
+tooltip.ironbackpacks.backpack.tier.goldBackpack.name=Gullryggsekk
+
+# en: Iron Backpack
+tooltip.ironbackpacks.backpack.tier.ironBackpack.name=Jernryggsekk
+
+# en: Installed upgrades:
+tooltip.ironbackpacks.backpack.upgrade.list=Installerte oppgraderinger:
+
+# en: (The %dth upgrade must include the renaming upgrade)
+tooltip.ironbackpacks.backpack.upgrade.rename=(Oppgradering nr. %d må ha med navnebytte)
+
+# en: %d/%d upgrade points used.
+tooltip.ironbackpacks.backpack.upgrade.used=%d/%d oppgraderingspoeng brukt.
+
+# en: %d/%d additional upgrade points added.
+tooltip.ironbackpacks.backpack.upgrade.used.additionalPoints=%d/%d ekstra oppgraderingspoeng lagt til.
+
+# en: %d/%d configurable upgrades used.
+tooltip.ironbackpacks.backpack.upgrade.used.alt=%d/%d justerbare oppgraderinger brukt.
+
+# en: Hold shift for more information
+tooltip.ironbackpacks.shift=Hold Shift for mer informasjon
+
+# en: %d upgrade points
+tooltip.ironbackpacks.upgrade.addUpgrades.amount.mult=%d oppgraderingspoeng
+
+# en: upgrade point
+tooltip.ironbackpacks.upgrade.addUpgrades.amount.single=oppgraderingspoeng
+
+# en: Adds another %s to the backpack.
+tooltip.ironbackpacks.upgrade.addUpgrades.desc=Gir ryggsekken et ekstra %s.
+
+# en: Allows you to place any backpack, regardless of tier, inside the backpack.
+tooltip.ironbackpacks.upgrade.advNesting.desc=Lar deg legge enhver ryggsekk, uansett nivå, i ryggsekken.
+
+# en: Adds a configurable filter of items that the backpack will automatically collect.
+tooltip.ironbackpacks.upgrade.basicFilter.desc=Gir et filter med gjenstander som ryggsekken samler automatisk.
+
+# en: Costs %d upgrade point(s)
+tooltip.ironbackpacks.upgrade.cost=Koster %d oppgraderingspoeng
+
+# en: Minimum tier: %s.
+tooltip.ironbackpacks.upgrade.minimumTier=Laveste nivå: %s.
+
+# en: Minimum tier: %d
+tooltip.ironbackpacks.upgrade.minimum_tier=Laveste nivå: %d
+
+# en: Allows you to rename the backpack.
+tooltip.ironbackpacks.upgrade.naming.desc=Lar deg gi ryggsekken et nytt navn.
+
+# en: Recipe Disabled!
+tooltip.ironbackpacks.upgrade.recipeDisabled=Oppskriften er slått av!
+
+# en: UUID: %s
+tooltip.ironbackpacks.uuid=UUID: %s
+
+# en: Damage Bar Upgrade
+upgrade.ironbackpacks.damage_bar.name=Oppgradering: skademåler
+
+# en: Keeps backpacks that have been dropped from de-spawning.
+upgrade.ironbackpacks.everlasting.desc=Hindrer at ryggsekker som ligger på bakken, forsvinner.
+
+# en: Everlasting Upgrade
+upgrade.ironbackpacks.everlasting.name=Oppgradering: evigvarende
+
+# en: Adds an additional upgrade point.
+upgrade.ironbackpacks.extra_upgrade.desc=Gir et ekstra oppgraderingspoeng.
+
+# en: Extra Upgrade Point
+upgrade.ironbackpacks.extra_upgrade.name=Ekstra oppgraderingspoeng
+
+# en: Locks everybody but the owner out of the pack.
+upgrade.ironbackpacks.lock.desc=Låser alle andre enn eieren ute av ryggsekken.
+
+# en: Latch Upgrade
+upgrade.ironbackpacks.lock.name=Oppgradering: lås
+
+# en: example, if you specify an iron sword, any iron sword, regardless of durability, will go straight into the backpack. \n
+For=Eksempel: Velger du et jernsverd, går alle jernsverd rett i ryggsekken, uansett holdbarhet. \n
+
+# en: Sorts and condenses the items in the backpack by localized, alphabetical name (right click to change).
+button.ironbackpacks.sort.tooltip.alphabetical=Sorterer og samler gjenstandene i ryggsekken alfabetisk etter navn (høyreklikk for å endre).
+
+# en: Sorts and condenses the items in the backpack by item ID (right click to change).
+button.ironbackpacks.sort.tooltip.id=Sorterer og samler gjenstandene i ryggsekken etter gjenstands-ID (høyreklikk for å endre).
+
+# en: To add an upgrade, simply craft it with the desired backpack in a crafting grid.
+jei.description.addUpgrade=For å legge til en oppgradering setter du den bare sammen med ryggsekken på en arbeidsbenk.
+
+# en: The backpack must be a high enough tier, have enough upgrade points available, and meet any §2special cases§r to accept the upgrade.
+jei.description.addUpgrade.additional=Ryggsekken må ha høyt nok nivå, nok ledige oppgraderingspoeng og oppfylle eventuelle §2spesielle krav§r for å ta imot oppgraderingen.
+
+# en: If the upgrade is configurable, you must have enough space for another configurable upgrade. Also, the upgrade must not conflict with any already applied.
+jei.description.addUpgrade.specialConditions=Hvis oppgraderingen kan justeres, må du ha plass til enda en justerbar oppgradering. Den må heller ikke komme i konflikt med dem du har fra før.
+
+# en: The highest tier of backpack, able to apply any upgrade (assuming you have the upgrade points for it).\n \n \n \n \n \n
+jei.description.backpack.diamond=Ryggsekken på høyeste nivå, som kan ta alle oppgraderinger (hvis du har nok oppgraderingspoeng).\n \n \n \n \n \n
+
+# en: The penultimate tier of backpack, with even more storage space and upgrade points.\n \n \n \n \n \n
+jei.description.backpack.gold=Ryggsekken på nest høyeste nivå, med enda mer plass og flere oppgraderingspoeng.\n \n \n \n \n \n
+
+# en: To increase the tier of a backpack, simply follow the desired §2crafting recipe§r. You may have to choose between different types of backpacks when upgrading. Choose wisely!
+jei.description.increaseTier=For å øke nivået på ryggsekken følger du bare §2oppskriften§r. Du må kanskje velge mellom ulike typer ryggsekker når du oppgraderer. Velg med omhu!
+
+# en: Note that when upgrading to a new tier you automatically keep all items, upgrades, configurations, etc. present in the previous backpack!
+jei.description.increaseTier.tooltip=Når du går opp et nivå, beholder du automatisk alle gjenstander, oppgraderinger, innstillinger osv. fra den forrige ryggsekken!
+
+# en: To remove an upgrade, place the desired backpack in the correct slot of the crafting grid.
+jei.description.removeUpgrade=For å fjerne en oppgradering legger du ryggsekken i riktig rute på arbeidsbenken.
+
+# en: The upgrade will be returned to you when you pick up the backpack; it will be placed back in the crafting grid.
+jei.description.removeUpgrade.additional=Du får oppgraderingen tilbake når du tar opp ryggsekken; den legges tilbake på arbeidsbenken.
+
+# en: \nThe item(s) in the filter slot(s) must exactly match the item being picked up. \n \n
+jei.description.upgrade.filter.basic=\nGjenstandene i filterplassene må være nøyaktig like dem du plukker opp. \n \n
+
+# en: \nThe item(s) in the filter slot(s) can have different damage values and can still be picked up. \n \n
+jei.description.upgrade.filter.fuzzy=\nGjenstandene i filterplassene kan ha andre skadeverdier og likevel plukkes opp. \n \n
+
+# en: \nThe item(s) in the filter slot(s) will be DELETED when they are picked up. This upgrade matches by fuzzy detection, so damage values are ignored. \n \n
+jei.description.upgrade.filter.void=\nGjenstandene i filterplassene blir SLETTET når de plukkes opp. Oppgraderingen bruker uklar gjenkjenning, så skadeverdier ignoreres. \n \n
+
+# en: This upgrade will add a bar in the configurable inventory where you can type in a new name for the backpack and then rename it (much like in an anvil).
+jei.description.upgrade.renaming=Legger til et felt i det justerbare inventaret der du kan skrive inn et nytt navn på ryggsekken (omtrent som i en ambolt).
+
+# en: To increase the tier of a backpack, simply follow the desired §2crafting recipe§r. You may have to choose between different types of backpacks when upgrading. Choose wisely!
+jei.ironbackpacks.increaseTier.desc=For å øke nivået på ryggsekken følger du bare §2oppskriften§r. Du må kanskje velge mellom ulike typer ryggsekker når du oppgraderer. Velg med omhu!
+
+# en: Note that when upgrading to a new tier you automatically keep all items, upgrades, configurations, etc. present in the previous backpack!
+jei.ironbackpacks.increaseTier.desc2=Når du går opp et nivå, beholder du automatisk alle gjenstander, oppgraderinger, innstillinger osv. fra den forrige ryggsekken!
+
+# en: Similar to the basic filter, except the filter has 18 slots and each slots has configurable options.
+tooltip.ironbackpacks.upgrade.advFilter.desc=Ligner på det enkle filteret, men har 18 plasser, og hver plass har egne innstillinger.
+
+# en: Adds a damage bar to visually represent how full the backpack is at a glance.
+tooltip.ironbackpacks.upgrade.bar.desc=Legger til en skadelinje som med et blikk viser hvor full ryggsekken er.
+
+# en: Adds buttons to quickly move items to and from your backpack, as well as a button to sort your backpack quickly.
+tooltip.ironbackpacks.upgrade.button.desc=Legger til knapper som raskt flytter gjenstander til og fra ryggsekken, og en knapp som sorterer den.
+
+# en: Allows you to specify a set of items to be crafted in a 3x3 grid upon entering your backpack (ex: redstone -> redstone block).
+tooltip.ironbackpacks.upgrade.condenser.desc=Lar deg velge gjenstander som settes sammen i 3x3 når de kommer i ryggsekken (f.eks. redstone -> redstone-blokk).
+
+# en: Allows you to specify a set of items to be crafted in a 2x2 grid upon entering your backpack (ex: sand -> sandstone).
+tooltip.ironbackpacks.upgrade.condenser.small.desc=Lar deg velge gjenstander som settes sammen i 2x2 når de kommer i ryggsekken (f.eks. sand -> sandstein).
+
+# en: Allows you to specify a set of items to be crafted by itself upon entering your backpack (ex: redstone block -> redstone).
+tooltip.ironbackpacks.upgrade.condenser.tiny.desc=Lar deg velge gjenstander som deles opp når de kommer i ryggsekken (f.eks. redstone-blokk -> redstone).
+
+# en: Allows any nested backpacks to have full functionality (i.e. filter/restocking/compression upgrades). Only works in backpacks nested once (no infinite nesting).
+tooltip.ironbackpacks.upgrade.depth.desc=Lar nøstede ryggsekker virke fullt ut (altså filtre, påfylling og komprimering). Virker bare i ett nivå av nøsting (ikke i det uendelige).
+
+# en: Similar to the basic filter, except the backpack will ignore damage values on the items.
+tooltip.ironbackpacks.upgrade.fuzzyFilter.desc=Ligner på det enkle filteret, men ryggsekken ignorerer skadeverdiene på gjenstandene.
+
+# en: Allows you to specify an item to keep stocked in your inventory/hotbar which is supplied from your backpack.
+tooltip.ironbackpacks.upgrade.hopperFilter.desc=Lar deg velge en gjenstand som ryggsekken hele tiden fyller på i inventaret eller på verktøylinjen.
+
+# en: Automatically picks up any ores, gems, or dusts and has a basic filter for other items (ex: cobble).
+tooltip.ironbackpacks.upgrade.miningFilter.desc=Plukker automatisk opp all malm, alle edelsteiner og alt støv, og har et enkelt filter for andre ting (f.eks. brostein).
+
+# en: Similar to the basic filter, except the backpack will pick up any item that is from the same mod as the item(s) in the filter slots.
+tooltip.ironbackpacks.upgrade.modSpecificFilter.desc=Ligner på det enkle filteret, men ryggsekken plukker opp alle gjenstander fra samme mod som dem i filterplassene.
+
+# en: Allows you to place any backpack of a previous tier inside the backpack.
+tooltip.ironbackpacks.upgrade.nesting.desc=Lar deg legge alle ryggsekker på lavere nivå i ryggsekken.
+
+# en: When you shift right click on an inventory with this upgrade the backpack will attempt to empty it's contents into the inventory.
+tooltip.ironbackpacks.upgrade.quickDeposit.desc=Når du Shift-høyreklikker på en beholder med denne oppgraderingen, prøver ryggsekken å tømme innholdet i den.
+
+# en: Similar to the quick deposit, except the backpack will only attempt to empty it's contents into the inventory if they already exist in that inventory.
+tooltip.ironbackpacks.upgrade.quickDepositPrecise.desc=Ligner på hurtiginnlegging, men ryggsekken legger bare inn gjenstander som allerede finnes i beholderen.
+
+# en: Allows you to keep the backpack when you die. The upgrade disappears after death though (you will have to reapply it if you want it again).
+tooltip.ironbackpacks.upgrade.soulbound.desc=Lar deg beholde ryggsekken når du dør. Oppgraderingen forsvinner når du dør (du må sette på en ny hvis du vil ha den igjen).
+
+# en: Automatically deletes any items you pick up that are specified in the filter. It does so by fuzzy detection (ignores damage values).
+tooltip.ironbackpacks.upgrade.voidFilter.desc=Sletter automatisk alt du plukker opp som står i filteret. Bruker uklar gjenkjenning (ignorerer skadeverdier).
+
+# en: Adds a damage bar to visually represent how full the backpack is at a glance.
+upgrade.ironbackpacks.damage_bar.desc=Legger til en skadelinje som med et blikk viser hvor full ryggsekken er.
+
+# en: The most basic of all the backpacks, it can store a limited number of items and has a small amount of upgrade points. When upgrading this backpack you must make the important decision of deciding to prioritize either upgrade points or raw storage.
+jei.description.backpack.basic=Den enkleste av alle ryggsekkene. Den rommer et begrenset antall gjenstander og har få oppgraderingspoeng. Når du oppgraderer denne ryggsekken, må du ta det viktige valget om du vil satse på oppgraderingspoeng eller på ren lagringsplass.
+
+# en: To access the backpack's inventory, simply right click the item. Some upgrades, including the inbuilt ability of renaming backpacks, can be configured. The way to open up this configurable inventory is to simply shift right click the backpack.\nEvery backpack can also be equipped by use of a 'equip backpack' hotkey (default 'v'), and will render a backpack on the player. To open this backpack, use the 'open backpack' hotkey (default 'c'), this also works with the configurable inventory.\nWhen altering a backpack (either by adding or removing an upgrade or by increasing it's tier), note that all the data of the backpack will be saved (i.e. items in the backpack, other upgrades, etc).\n\n\nFinally, a nifty feature is that when you have the inventory for any backpack open, by simply right clicking on a different backpack in your inventory you can directly open that backpack's inventory!
+jei.description.backpack.generic=Høyreklikk på gjenstanden for å åpne innholdet i ryggsekken. Noen oppgraderinger kan stilles inn, og du kan også gi ryggsekken et nytt navn. Shift-høyreklikk på ryggsekken for å åpne innstillingene.\nAlle ryggsekker kan også tas på med hurtigtasten for å ta på ryggsekk (standard 'v'), og da vises en ryggsekk på spilleren. Du åpner den med hurtigtasten for å åpne ryggsekken (standard 'c'), det virker også med innstillingene.\nNår du endrer en ryggsekk (legger til eller fjerner en oppgradering eller øker nivået), beholdes alt i den (altså gjenstandene i ryggsekken, andre oppgraderinger osv.).\n\n\nTil slutt en smart funksjon: Når du har innholdet i en ryggsekk åpent, kan du høyreklikke på en annen ryggsekk i inventaret for å åpne den direkte!
+
+# en: The main tier of backpack, more upgrades (but not all) are now available to be applied. More space is now available to store more items as well.\n \n \n \n \n
+jei.description.backpack.iron=Hovednivået blant ryggsekkene. Nå kan du bruke flere oppgraderinger (men ikke alle). Det er også plass til flere gjenstander.\n \n \n \n \n
+
+# en: As you have chosen this backpack to specialize in storage it will have a lot of inventory space, at the cost of less upgrade points. This emphasis is best for storing items (as opposed to manipulating them).\n \n
+jei.description.backpack.storage=Siden du har valgt at denne ryggsekken skal satse på lager, har den mye plass, men færre oppgraderingspoeng. Dette passer best til å lagre gjenstander (i motsetning til å bearbeide dem).\n \n
+
+# en: As you have chosen this backpack to specialize in upgrades it will have a lot of upgrade points, at the cost of less raw inventory space. This emphasis is best for manipulating items (as opposed to storing them).\n \n
+jei.description.backpack.upgrade=Siden du har valgt at denne ryggsekken skal satse på oppgraderinger, har den mange oppgraderingspoeng, men mindre lagringsplass. Dette passer best til å bearbeide gjenstander (i motsetning til å lagre dem).\n \n
+
+# en: The slot the backpack is in corresponds to the upgrade removed. For example, if it is in the first slot it will remove the first upgrade, the second slot the second upgrade, etc.
+jei.description.removeUpgrade.locationDependent=Plassen ryggsekken ligger i, bestemmer hvilken oppgradering som fjernes. Ligger den i første plass, fjernes den første oppgraderingen, i andre plass den andre oppgraderingen osv.
+
+# en: This upgrade adds additional upgrade points to the backpack so you can put more upgrades on. It can only be applied as many times as the tooltip on the backpack indicates.
+jei.description.upgrade.additionalUpgradePoints=Denne oppgraderingen gir ryggsekken flere oppgraderingspoeng, så du kan sette på flere oppgraderinger. Den kan bare brukes så mange ganger som verktøytipset til ryggsekken viser.
+
+# en: This upgrade adds 4 buttons to the default inventory and a variable number of buttons to the configurable which respectively perform these actions:\n \n \n \nMoves everything from the backpack to your inventory. \n \nMoves everything from your inventory (the slots above your hot-bar) to the backpack. \n \nMoves everything from your hot-bar to the backpack. \n \nSorts the backpack (condenses each stack of items and rearranges the backpack according to each item's ID). \n \nAdds buttons to each category in the configurable inventory which quickly clears the items in the category of the respective button.
+jei.description.upgrade.button=Denne oppgraderingen gir 4 knapper i det vanlige vinduet og et varierende antall knapper i innstillingene. De gjør dette:\n \n \n \nFlytter alt fra ryggsekken til inventaret ditt. \n \nFlytter alt fra inventaret (plassene over verktøylinjen) til ryggsekken. \n \nFlytter alt fra verktøylinjen til ryggsekken. \n \nSorterer ryggsekken (slår sammen stabler og ordner innholdet etter ID-en til hver gjenstand). \n \nGir hver kategori i innstillingene en knapp som raskt tømmer gjenstandene i den kategorien.
+
+# en: This upgrade is one that adds to the configurable inventory (accessed by shift-right clicking), and it adds a variable number of slots for items to be placed in. The items in this inventory are ghost items; they are not consumed and they cannot be used for anything else. Simply right click with an item over the slot to add it to the desired slot. Whenever you pick up an item this item (and any on the same row of slots, i.e. the same upgrade) will then be checked and the unique upgrade's effects will occur for items like the ones specified.
+jei.description.upgrade.configurable=Denne oppgraderingen kan stilles inn i innstillingene (åpnes med Shift-høyreklikk) og gir et varierende antall plasser der du kan legge gjenstander. Gjenstandene her er skyggegjenstander; de brukes ikke opp og kan ikke brukes til noe annet. Høyreklikk med en gjenstand over plassen for å legge den inn. Hver gang du plukker opp en gjenstand, sammenlignes den med denne (og de andre på samme rad, altså samme oppgradering), og oppgraderingen virker på gjenstander som ligner dem du har valgt.
+
+# en: This upgrade has other upgrades that cannot be simultaneously applied alongside it, so keep that in mind when trying to apply it. For example, you cannot have both a Nesting Upgrade and an Advanced Nesting Upgrade on the same backpack.
+jei.description.upgrade.conflicting=Det finnes andre oppgraderinger som ikke kan brukes samtidig med denne, så husk det når du prøver å sette den på. Du kan for eksempel ikke ha både en nøstingsoppgradering og en avansert nøstingsoppgradering på samme ryggsekk.
+
+# en: This upgrade adds the effect that each item in its slots will try to crafted into a new resulting item (which will be placed in the backpack). This upgrade specifically simulates the item(s) specified being placed 3x3 in a crafting grid, so completely full, and looking for the result. For example, if you have redstone in the crafting slot, and 64 redstone in your backpack, when you pick up an item you will now have 7 blocks of redstone and 1 (leftover) redstone and in your backpack. This upgrade will sort your backpack after it condenses an item. Since this upgrade occurs only when an item goes into the backpack it needs a filter upgrade to work. It also works fine with the restocking upgrade.
+jei.description.upgrade.crafting=Med denne oppgraderingen prøver ryggsekken å fremstille en ny gjenstand av hver gjenstand i plassene (resultatet legges i ryggsekken). Oppgraderingen later som om gjenstanden fyller hele fremstillingsrutenettet på 3x3, og ser etter et resultat. Har du for eksempel redstone i fremstillingsplassen og 64 redstone i ryggsekken, har du etter at du plukker opp en gjenstand, 7 redstone-blokker og 1 redstone til overs i ryggsekken. Ryggsekken sorteres etterpå. Siden dette bare skjer når en gjenstand havner i ryggsekken, trengs det en filteroppgradering for at det skal virke. Det går også fint sammen med påfyllingsoppgraderingen.
+
+# en: This upgrade adds the effect that each item in its slots will try to crafted into a new resulting item (which will be placed in the backpack). This upgrade specifically simulates the item(s) specified being placed 2x2 in a crafting grid and looking for the result. For example, if you have sand in the crafting slot, and 64 sand in your backpack, when you pick up an item you will now have 16 blocks of sandstone in your backpack. This upgrade will sort your backpack after it condenses an item. Since this upgrade occurs only when an item goes into the backpack it needs a filter upgrade to work. It also works fine with the restocking upgrade.
+jei.description.upgrade.craftingSmall=Med denne oppgraderingen prøver ryggsekken å fremstille en ny gjenstand av hver gjenstand i plassene (resultatet legges i ryggsekken). Oppgraderingen later som om gjenstanden ligger i et fremstillingsrutenett på 2x2, og ser etter et resultat. Har du for eksempel sand i fremstillingsplassen og 64 sand i ryggsekken, har du etter at du plukker opp en gjenstand, 16 blokker sandstein i ryggsekken. Ryggsekken sorteres etterpå. Siden dette bare skjer når en gjenstand havner i ryggsekken, trengs det en filteroppgradering for at det skal virke. Det går også fint sammen med påfyllingsoppgraderingen.
+
+# en: This upgrade adds the effect that each item in its slots will try to crafted into a new resulting item (which will be placed in the backpack). This upgrade specifically simulates the item(s) specified being placed 1x1 in a crafting grid, so simply crafting it by itself, and looking for the result. For example, if you have an oak log in the crafting slot, and 16 oak logs in your backpack, when you pick up an item you will now have 64 oak planks in your backpack. This upgrade will sort your backpack after it condenses an item. Since this upgrade occurs only when an item goes into the backpack it needs a filter upgrade to work. It also works fine with the restocking upgrade.
+jei.description.upgrade.craftingTiny=Med denne oppgraderingen prøver ryggsekken å fremstille en ny gjenstand av hver gjenstand i plassene (resultatet legges i ryggsekken). Oppgraderingen later som om gjenstanden ligger alene i fremstillingsrutenettet (1x1), og ser etter et resultat. Har du for eksempel en eikestokk i fremstillingsplassen og 16 eikestokker i ryggsekken, har du etter at du plukker opp en gjenstand, 64 eikeplanker i ryggsekken. Ryggsekken sorteres etterpå. Siden dette bare skjer når en gjenstand havner i ryggsekken, trengs det en filteroppgradering for at det skal virke. Det går også fint sammen med påfyllingsoppgraderingen.
+
+# en: This upgrades adds a damage bar to the backpack which reflects how full it is (in regards to it's total capacity), meaning that you can simply glance down at the backpack to get a quick visual representation of how much space you have left. The level of fullness is representative of the total storage, not just the total slots used (so if it is "full" of items that have a stack size of 1 (with a maximum stack size of 64), the damage bar will not be fooled into thinking that the backpack is really full).
+jei.description.upgrade.damageBar=Denne oppgraderingen gir ryggsekken en skademåler som viser hvor full den er (av hele kapasiteten), så du med et raskt blikk ser hvor mye plass du har igjen. Måleren viser hele lagringsplassen, ikke bare antall plasser i bruk (så om den er "full" av gjenstander med stabelstørrelse 1 (der den største er 64), lar ikke måleren seg lure til å tro at ryggsekken virkelig er full).
+
+# en: This upgrade allows other backpacks's configurable upgrades to still function when they are nested inside a backpack with this upgrade. For example, say you had an Iron Backpack (with a mining filter upgrade) inside of a Gold Backpack (with a nesting upgrade obviously), and you had the gold backpack equipped. Then, when you picked up an ore it would go directly into your Iron Backpack (even though it is already nested inside your Gold Backpack). This only works with one level of nesting (i.e. you couldn't put another backpack inside the Iron Backpack and have that one pick items up). It also works with nested backpacks that have the quick deposit or restocking upgrades.
+jei.description.upgrade.depth=Med denne oppgraderingen virker de justerbare oppgraderingene til andre ryggsekker også når de ligger inne i denne. Si at du har en jernryggsekk (med gravefilter) inne i en gullryggsekk (med nøstingsoppgradering, selvsagt) og har gullryggsekken på ryggen. Når du plukker opp en malm, går den rett i jernryggsekken (selv om den ligger inne i gullryggsekken). Dette virker bare i ett nivå (du kan altså ikke legge enda en ryggsekk i jernryggsekken og la den plukke opp gjenstander). Det virker også med ryggsekker som har oppgraderingene hurtiginnlegging eller påfylling.
+
+# en: This upgrade allows you to keep the backpack and all of it's contents when you die. However, the upgrade will disappear after it is used, you will have to make and apply a new one if you want to keep the effect for the next time you die.
+jei.description.upgrade.eternity=Med denne oppgraderingen beholder du ryggsekken og alt innholdet når du dør. Men oppgraderingen forsvinner når den er brukt, så du må lage og sette på en ny hvis du vil ha virkningen neste gang du dør.
+
+# en: \nThe item(s) in the filter slot(s) are configurable between exact, fuzzy, ore dictionary, mod specific, and void detection. \nSimply click the button underneath the desired slot to rotate through the options. This upgrade has 18 slots instead of 9 to filter from, you can get to them by either pressing the buttons on either side, or hovering your mouse over any slot and using the scroll wheel. \n \n
+jei.description.upgrade.filter.advanced=\nGjenstandene i filterplassene kan stilles inn på nøyaktig treff, omtrentlig treff, malmordbok, mod eller tomrom. \nKlikk på knappen under plassen for å bla gjennom valgene. Denne oppgraderingen har 18 filterplasser i stedet for 9. Du kommer til dem med knappene på hver side eller ved å holde musen over en plass og bruke musehjulet. \n \n
+
+# en: This is a filter upgrade, meaning that you can put items in the filter slot of the configurable inventory, and when that item is picked up it will be placed directly in your backpack (instead of just going into your main inventory). There are special conditions for each filter.
+jei.description.upgrade.filter.generic=Dette er en filteroppgradering: Du kan legge gjenstander i filterplassen i innstillingene, og når en slik gjenstand plukkes opp, legges den rett i ryggsekken (i stedet for bare i inventaret). Hvert filter har sine egne vilkår.
+
+# en: \nThis upgrade automatically picks up and ores, gems, or dust, and places it directly in the backpack. There are 9 slots as well that act lke the basic filter, so you can specify items like cobblestone and gravel to be picked up while on a long mining expedition. \n \n
+jei.description.upgrade.filter.mining=\nDenne oppgraderingen plukker automatisk opp all malm, alle edelsteiner og alt støv og legger det rett i ryggsekken. Det er også 9 plasser som virker som det enkle filteret, så du kan velge at for eksempel brostein og grus skal plukkes opp på en lang gruvetur. \n \n
+
+# en: \nThe item(s) in the filter slot(s) can match simply by being in the same mod. For example, if you place a yellow flower from Botania in the slot, any item from Botania that you pick up will go straight into the backpack. \n \n
+jei.description.upgrade.filter.modSpecific=\nGjenstandene i filterplassene gir treff bare ved å være fra samme mod. Legger du for eksempel en gul blomst fra Botania i plassen, går alle Botania-gjenstander du plukker opp, rett i ryggsekken. \n \n
+
+# en: \nThe item(s) in the filter slot(s) can match by the ore dictionary and can still be picked up. For example, you can place an oak log in the slot, and any log you pick up, regardless of type of wood, will go straight into the backpack. \n \n
+jei.description.upgrade.filter.oreDict=\nGjenstandene i filterplassene kan gi treff gjennom malmordboken. Du kan for eksempel legge en eikestokk i plassen, så går alle stokker du plukker opp, uansett tresort, rett i ryggsekken. \n \n
+
+# en: This upgrade allows you to place backpacks of any previous tier inside this backpack. Recall that you can right click any backpack while you have the inventory of any other backpack open to directly open the one you clicked on.
+jei.description.upgrade.nesting=Med denne oppgraderingen kan du legge ryggsekker av alle lavere nivåer i denne ryggsekken. Husk at du kan høyreklikke på en hvilken som helst ryggsekk mens du har en annen åpen, for å åpne den du klikket på, direkte.
+
+# en: This upgrade allows you to place backpacks of any tier inside this backpack. \nRecall that you can right click any backpack while you have the inventory of any other backpack open to directly open the one you clicked on.
+jei.description.upgrade.nestingAdvanced=Med denne oppgraderingen kan du legge ryggsekker av alle nivåer i denne ryggsekken. \nHusk at du kan høyreklikke på en hvilken som helst ryggsekk mens du har en annen åpen, for å åpne den du klikket på, direkte.
+
+# en: This upgrade allows the player to shift right click on any inventory to deposit the contents of the backpack directly into said inventory. For example, you can come home with a backpack brimming with items after a mining trip, and instead of manually clicking the items into your (sorting) chest you can just shift right click the backpack's items into the chest. \n \n \n \n \n \n
+jei.description.upgrade.quickDeposit=Med denne oppgraderingen kan spilleren Shift-høyreklikke på et hvilket som helst inventar for å legge innholdet i ryggsekken rett inn i det. Du kan for eksempel komme hjem med en breddfull ryggsekk etter en gruvetur og bare Shift-høyreklikke gjenstandene fra ryggsekken inn i kisten, i stedet for å klikke dem inn i (sorterings)kisten for hånd. \n \n \n \n \n \n
+
+# en: This upgrade allows the player to shift right click on any inventory to deposit the contents of the backpack directly into said inventory, but the items will only be transferred if they already exist in the targeted inventory. For example, if you have an ores chest and you use this upgrade, only the ores already in the chest will be deposited from the backpack for a convenient but basic sorting mechanism. \n \n \n \n
+jei.description.upgrade.quickDepositPrecise=Med denne oppgraderingen kan spilleren Shift-høyreklikke på et hvilket som helst inventar for å legge innholdet i ryggsekken rett inn i det, men bare gjenstander som allerede finnes der, overføres. Har du for eksempel en malmkiste, legges bare malmene som allerede ligger i kisten, inn fra ryggsekken, en grei og enkel form for sortering. \n \n \n \n
+
+# en: This upgrade will allow whatever is placed in its slots to refill the player's inventory from the backpack's supply. For example, if you put a piece of steak in the slot, whenever you eat a piece of steak the stack in your inventory will be refilled from the backpack (assuming it has steak). \n \n
+jei.description.upgrade.restocking=Med denne oppgraderingen fylles det du legger i plassene, på i spillerens inventar fra ryggsekken. Legger du for eksempel en biff i plassen, fylles stabelen i inventaret på fra ryggsekken hver gang du spiser en biff (så lenge det er biff i den). \n \n
+
+# en: Similar to the basic filter, except the backpack will pick up any item that is registered in the ore dictionary as the same as the item(s) in the filter slot.
+tooltip.ironbackpacks.upgrade.oreDictFilter.desc=Ligner det enkle filteret, men ryggsekken plukker opp alle gjenstander som er registrert i malmordboken som det samme som gjenstandene i filterplassen.

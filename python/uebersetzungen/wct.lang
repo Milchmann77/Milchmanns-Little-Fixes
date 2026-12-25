@@ -104,3 +104,18 @@ tooltip.to_switch.desc=, um den Modus zu wechseln
 
 # en: Using
 tooltip.using.desc=Nutzt
+
+# en: You must first right-click with the Magnet Card in hand before using the keybind!
+chatmessages.magnet_init.desc=Klicke zuerst mit der Magnetkarte in der Hand rechts, bevor du die Taste benutzt!
+
+# en: A magnet that can automatically insert items into the connected ME network. Crouch+right-click to change modes (modes can also be switched via keybind). Right-click to open filter GUI (this can also be keybound).
+jei.magnet_card.desc=Ein Magnet, der Gegenstände von selbst in das verbundene ME-Netzwerk legt. Mit Schleichen + Rechtsklick wechselst du den Modus (das geht auch mit einer Taste). Rechtsklick öffnet den Filter (auch dafür gibt es eine Taste).
+
+# en: A wireless version of the AE2 Crafting Terminal. To function, it needs to be linked to a ME network via a Security Terminal. A keybind can be set in Options->Controls to open the GUI.
+jei.wct.desc=Eine drahtlose Ausführung der Fertigungskonsole aus AE2. Damit sie arbeitet, muss sie über eine Sicherheitskonsole mit einem ME-Netzwerk verbunden sein. Unter Optionen->Steuerung lässt sich eine Taste zum Öffnen festlegen.
+
+# en: A magnet that automagically inserts items into the AE network.
+tooltip.magnet.desc=Ein Magnet, der Gegenstände von selbst in das AE-Netzwerk legt.
+
+# en: Shift-clicking the output slot of the\ncrafting grid will send items to
+tooltip.shiftcraft.desc_pre=Shift-Klick auf den Ausgabeplatz des\nFertigungsfelds legt Gegenstände in

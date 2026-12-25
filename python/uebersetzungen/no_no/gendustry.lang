@@ -1,0 +1,700 @@
+# gendustry (gendustry-1.6.5.8-mc1.12.2.jar)
+
+# en: Empty
+bdlib.label.empty=Tom
+
+# en: Liquid DNA
+fluid.gendustry.liquiddna=Flytende DNA
+
+# en: Mutagen
+fluid.gendustry.mutagen=Mutagen
+
+# en: Protein
+fluid.gendustry.protein=Protein
+
+# en: False
+gendustry.allele.false=Usant
+
+# en: True
+gendustry.allele.true=Sant
+
+# en: Black
+gendustry.bees.species.black=Svart
+
+# en: Blue
+gendustry.bees.species.blue=Blå
+
+# en: Brown
+gendustry.bees.species.brown=Brun
+
+# en: Cyan
+gendustry.bees.species.cyan=Turkis
+
+# en: Derpious
+gendustry.bees.species.derpious=Tåpelig
+
+# en: Gray
+gendustry.bees.species.gray=Grå
+
+# en: Green
+gendustry.bees.species.green=Grønn
+
+# en: Light Blue
+gendustry.bees.species.lightblue=Lyseblå
+
+# en: Lime
+gendustry.bees.species.lime=Limegrønn
+
+# en: Magenta
+gendustry.bees.species.magenta=Lyselilla
+
+# en: Orange
+gendustry.bees.species.orange=Oransje
+
+# en: Pink
+gendustry.bees.species.pink=Rosa
+
+# en: Purple
+gendustry.bees.species.purple=Lilla
+
+# en: Red
+gendustry.bees.species.red=Rød
+
+# en: Light Gray
+gendustry.bees.species.silver=Lysegrå
+
+# en: White
+gendustry.bees.species.white=Hvit
+
+# en: Yellow
+gendustry.bees.species.yellow=Gul
+
+# en: Carbonization
+gendustry.chromosome.CARBONIZATION=Forkulling
+
+# en: Cave dwelling
+gendustry.chromosome.CAVE_DWELLING=Huleboer
+
+# en: Cocoon
+gendustry.chromosome.COCOON=Kokong
+
+# en: Combustibility
+gendustry.chromosome.COMBUSTIBILITY=Brennbarhet
+
+# en: Effect
+gendustry.chromosome.EFFECT=Virkning
+
+# en: Fertility
+gendustry.chromosome.FERTILITY=Fruktbarhet
+
+# en: Fireproof
+gendustry.chromosome.FIREPROOF=Brannsikker
+
+# en: Fire resist
+gendustry.chromosome.FIRE_RESIST=Flammemotstand
+
+# en: Flowering
+gendustry.chromosome.FLOWERING=Blomstring
+
+# en: Flowers
+gendustry.chromosome.FLOWER_PROVIDER=Blomster
+
+# en: Fruits
+gendustry.chromosome.FRUITS=Frukt
+
+# en: Girth
+gendustry.chromosome.GIRTH=Omkrets
+
+# en: Growth
+gendustry.chromosome.GROWTH=Vekst
+
+# en: Height
+gendustry.chromosome.HEIGHT=Høyde
+
+# en: Humidity
+gendustry.chromosome.HUMIDITY=Luftfuktighet
+
+# en: Humidity tolerance
+gendustry.chromosome.HUMIDITY_TOLERANCE=Fuktighetstoleranse
+
+# en: Lifespan
+gendustry.chromosome.LIFESPAN=Levetid
+
+# en: Maturation
+gendustry.chromosome.MATURATION=Modning
+
+# en: Metabolism
+gendustry.chromosome.METABOLISM=Stoffskifte
+
+# en: Never Sleeps
+gendustry.chromosome.NEVER_SLEEPS=Sover aldri
+
+# en: Nocturnal
+gendustry.chromosome.NOCTURNAL=Nattaktiv
+
+# en: pH tolerance
+gendustry.chromosome.PH_TOLERANCE=pH-toleranse
+
+# en: Plant
+gendustry.chromosome.PLANT=Plante
+
+# en: Primary
+gendustry.chromosome.PRIMARY=Primær
+
+# en: Sappiness
+gendustry.chromosome.SAPPINESS=Sevjeinnhold
+
+# en: Secondary
+gendustry.chromosome.SECONDARY=Sekundær
+
+# en: Size
+gendustry.chromosome.SIZE=Størrelse
+
+# en: Species
+gendustry.chromosome.SPECIES=Arter
+
+# en: Speed
+gendustry.chromosome.SPEED=Fart
+
+# en: Stem
+gendustry.chromosome.STEM=Stilk
+
+# en: Temperature tolerance
+gendustry.chromosome.TEMPERATURE_TOLERANCE=Temperaturtoleranse
+
+# en: Territory
+gendustry.chromosome.TERRITORY=Territorium
+
+# en: Tolerant flyer
+gendustry.chromosome.TOLERANT_FLYER=Tolerant flyger
+
+# en: Tolerates Rain
+gendustry.chromosome.TOLERATES_RAIN=Tåler regn
+
+# en: Yield
+gendustry.chromosome.YIELD=Avkastning
+
+# en: Any Error
+gendustry.cover.error.any=Alle feil
+
+# en: (Click cover with empty hand to change)
+gendustry.cover.error.hint=(Klikk på dekselet med tom hånd for å endre)
+
+# en: Will emit redstone signal if %s is detected
+gendustry.cover.error.message=Gir redstone-signal hvis %s oppdages
+
+# en: No Error
+gendustry.cover.error.none=Ingen feil
+
+# en: Cover: %s
+gendustry.cover.label=Deksel: %s
+
+# en: Disabled
+gendustry.errorstate.disabled.description=Slått av
+
+# en: The machine is disabled by it's configuration
+gendustry.errorstate.disabled.help=Maskinen er slått av i oppsettet sitt
+
+# en: No error
+gendustry.errorstate.ok=Ingen feil
+
+# en: Allele not found: %s
+gendustry.givesample.error.allele=Fant ikke allelet: %s
+
+# en: Chromosome not found: %s
+gendustry.givesample.error.chromosome=Fant ikke kromosomet: %s
+
+# en: Invalid allele for requested chromosome
+gendustry.givesample.error.invalid=Ugyldig allel for dette kromosomet
+
+# en: Species root not found: %s
+gendustry.givesample.error.root=Fant ikke artsroten: %s
+
+# en: Given sample (Species=%s, Chromosome=%s, Allele=%s) to %s
+gendustry.givesample.success=Ga prøven (art=%s, kromosom=%s, allel=%s) til %s
+
+# en: /givesample <species> <chromosome> <allele>
+gendustry.givesample.usage=/givesample <species> <chromosome> <allele>
+
+# en: Given genetic template %s to %s
+gendustry.givetemplate.success=Ga den genetiske malen %s til %s
+
+# en: /givetemplate <uid>
+gendustry.givetemplate.usage=/givetemplate <uid>
+
+# en: Black Colored Comb
+gendustry.honeycomb.black.name=Svartfarget bikake
+
+# en: Blue Colored Comb
+gendustry.honeycomb.blue.name=Blåfarget bikake
+
+# en: Brown Colored Comb
+gendustry.honeycomb.brown.name=Brunfarget bikake
+
+# en: Cyan Colored Comb
+gendustry.honeycomb.cyan.name=Turkisfarget bikake
+
+# en: Gray Colored Comb
+gendustry.honeycomb.gray.name=Gråfarget bikake
+
+# en: Green Colored Comb
+gendustry.honeycomb.green.name=Grønnfarget bikake
+
+# en: Light Blue Colored Comb
+gendustry.honeycomb.lightblue.name=Lyseblåfarget bikake
+
+# en: Lime Colored Comb
+gendustry.honeycomb.lime.name=Limegrønnfarget bikake
+
+# en: Magenta Colored Comb
+gendustry.honeycomb.magenta.name=Lyselillafarget bikake
+
+# en: Orange Colored Comb
+gendustry.honeycomb.orange.name=Oransjefarget bikake
+
+# en: Pink Colored Comb
+gendustry.honeycomb.pink.name=Rosafarget bikake
+
+# en: Purple Colored Comb
+gendustry.honeycomb.purple.name=Lillafarget bikake
+
+# en: Red Colored Comb
+gendustry.honeycomb.red.name=Rødfarget bikake
+
+# en: Light Gray Colored Comb
+gendustry.honeycomb.silver.name=Lysegråfarget bikake
+
+# en: White Colored Comb
+gendustry.honeycomb.white.name=Hvitfarget bikake
+
+# en: Yellow Colored Comb
+gendustry.honeycomb.yellow.name=Gulfarget bikake
+
+# en: Black Colored Honey Drop
+gendustry.honeydrop.black.name=Svartfarget honningdråpe
+
+# en: Blue Colored Honey Drop
+gendustry.honeydrop.blue.name=Blåfarget honningdråpe
+
+# en: Brown Colored Honey Drop
+gendustry.honeydrop.brown.name=Brunfarget honningdråpe
+
+# en: Cyan Colored Honey Drop
+gendustry.honeydrop.cyan.name=Turkisfarget honningdråpe
+
+# en: Gray Colored Honey Drop
+gendustry.honeydrop.gray.name=Gråfarget honningdråpe
+
+# en: Green Colored Honey Drop
+gendustry.honeydrop.green.name=Grønnfarget honningdråpe
+
+# en: Light Blue Colored Honey Drop
+gendustry.honeydrop.lightblue.name=Lyseblåfarget honningdråpe
+
+# en: Lime Colored Honey Drop
+gendustry.honeydrop.lime.name=Limegrønnfarget honningdråpe
+
+# en: Magenta Colored Honey Drop
+gendustry.honeydrop.magenta.name=Lyselillafarget honningdråpe
+
+# en: Orange Colored Honey Drop
+gendustry.honeydrop.orange.name=Oransjefarget honningdråpe
+
+# en: Pink Colored Honey Drop
+gendustry.honeydrop.pink.name=Rosafarget honningdråpe
+
+# en: Purple Colored Honey Drop
+gendustry.honeydrop.purple.name=Lillafarget honningdråpe
+
+# en: Red Colored Honey Drop
+gendustry.honeydrop.red.name=Rødfarget honningdråpe
+
+# en: Light Gray Colored Honey Drop
+gendustry.honeydrop.silver.name=Lysegråfarget honningdråpe
+
+# en: White Colored Honey Drop
+gendustry.honeydrop.white.name=Hvitfarget honningdråpe
+
+# en: Yellow Colored Honey Drop
+gendustry.honeydrop.yellow.name=Gulfarget honningdråpe
+
+# en: Breeding
+gendustry.label.breeding=Avl
+
+# en: Charges: %s
+gendustry.label.charges=Ladninger: %s
+
+# en: Consume chance: %s%%
+gendustry.label.consume=Sjanse for å brukes opp: %s%%
+
+# en: Control: %s
+gendustry.label.control=Styring: %s
+
+# en: Energy Required: %s %s/t
+gendustry.label.energy=Nødvendig energi: %s %s/t
+
+# en: Place in furance to erase genetic content
+gendustry.label.erase=Legg den i en smelteovn for å slette arvestoffet
+
+# en: Flowering Chance: %s
+gendustry.label.flowering=Blomstringssjanse: %s
+
+# en: Humidity: %s
+gendustry.label.humidity=Luftfuktighet: %s
+
+# en: %s Items
+gendustry.label.items=%s gjenstander
+
+# en: Lifespan Modifier: %s
+gendustry.label.lifespan=Levetidsfaktor: %s
+
+# en: Maximum Installed:
+gendustry.label.maxinstall=Maks. installert:
+
+# en: * Automation
+gendustry.label.mod.automated=* Automatisering
+
+# en: * Biome Override: %s
+gendustry.label.mod.biome=* Overstyrt biom: %s
+
+# en: * Energy Consumption
+gendustry.label.mod.energy=* Energiforbruk
+
+# en: * Flowering and Pollination
+gendustry.label.mod.flowering=* Blomstring og bestøvning
+
+# en: * Genetic Decay
+gendustry.label.mod.geneticDecay=* Genetisk svekkelse
+
+# en: * Humidity
+gendustry.label.mod.humidity=* Luftfuktighet
+
+# en: * Lifespan
+gendustry.label.mod.lifespan=* Levetid
+
+# en: * Mutation Chance
+gendustry.label.mod.mutation=* Mutasjonssjanse
+
+# en: * Production
+gendustry.label.mod.production=* Produksjon
+
+# en: * Rain Protection
+gendustry.label.mod.sealed=* Regnbeskyttelse
+
+# en: * Internal Lighting
+gendustry.label.mod.selflighted=* Innvendig belysning
+
+# en: * Pollen Collection
+gendustry.label.mod.sieve=* Innsamling av pollen
+
+# en: * Open Sky Simulation
+gendustry.label.mod.sky=* Etterligner åpen himmel
+
+# en: * Temperature
+gendustry.label.mod.temperature=* Temperatur
+
+# en: * Territory
+gendustry.label.mod.territory=* Territorium
+
+# en: Death chance (ignoble): %s%%
+gendustry.label.mutatron.death=Sjanse for død (uedel): %s%%
+
+# en: Degrade chance (pristine): %s%%
+gendustry.label.mutatron.degrade=Sjanse for svekkelse (uberørt): %s%%
+
+# en: Production Modifier: %s
+gendustry.label.production=Produksjonsfaktor: %s
+
+# en: Click to see recipes
+gendustry.label.recipes=Klikk for å se oppskrifter
+
+# en: Bee
+gendustry.label.sample.rootBees=Bie
+
+# en: Butterfly
+gendustry.label.sample.rootButterflies=Sommerfugl
+
+# en: Flower
+gendustry.label.sample.rootFlowers=Blomst
+
+# en: Tree
+gendustry.label.sample.rootTrees=Tre
+
+# en: Select:
+gendustry.label.select=Velg:
+
+# en: <Press SHIFT for more info>
+gendustry.label.shift=<Trykk SHIFT for mer info>
+
+# en: Status: %s
+gendustry.label.status=Status: %s
+
+# en: Temperature: %s
+gendustry.label.temperature=Temperatur: %s
+
+# en: Gene Samples can be added
+gendustry.label.template.blank=Genprøver kan legges til
+
+# en: %s/%s Chromosomes
+gendustry.label.template.chromosomes=%s/%s kromosomer
+
+# en: Missing
+gendustry.label.template.missing=Mangler
+
+# en: Can be applied to a Bee
+gendustry.label.template.rootBees=Kan brukes på en bie
+
+# en: Can be applied to a Butterfly
+gendustry.label.template.rootButterflies=Kan brukes på en sommerfugl
+
+# en: Can be applied to a Flower
+gendustry.label.template.rootFlowers=Kan brukes på en blomst
+
+# en: Can be applied to a Sapling
+gendustry.label.template.rootTrees=Kan brukes på en spire
+
+# en: Territory: %s
+gendustry.label.territory=Territorium: %s
+
+# en: Working
+gendustry.label.working=Arbeider
+
+# en: Requires biome: %s
+gendustry.req.biome=Krever biomet: %s
+
+# en: Requires block: %s
+gendustry.req.block=Krever blokken: %s
+
+# en: Requires humidity: %s
+gendustry.req.humidity=Krever luftfuktighet: %s
+
+# en: Special Requirements
+gendustry.req.message=Spesielle krav
+
+# en: Requires temperature: %s
+gendustry.req.temperature=Krever temperatur: %s
+
+# en: Always ON
+gendustry.rsmode.always=Alltid PÅ
+
+# en: Disabled
+gendustry.rsmode.never=Slått av
+
+# en: Disable on redstone
+gendustry.rsmode.rs_off=Slå av med redstone
+
+# en: Enable on redstone
+gendustry.rsmode.rs_on=Slå på med redstone
+
+# en: Power Empty
+gendustry.trigger.power0=Tom for strøm
+
+# en: Power Full
+gendustry.trigger.power100=Full av strøm
+
+# en: Power >= 25%
+gendustry.trigger.power25=Strøm >= 25%
+
+# en: Power >= 50%
+gendustry.trigger.power50=Strøm >= 50%
+
+# en: Power >= 75%
+gendustry.trigger.power75=Strøm >= 75%
+
+# en: Machine Working
+gendustry.trigger.working=Maskinen arbeider
+
+# en: Automation Upgrade
+gendustry.upgrades.auto.name=Automatiseringsoppgradering
+
+# en: Cooler Upgrade
+gendustry.upgrades.cooler.name=Kjøleroppgradering
+
+# en: Desert Emulation Upgrade
+gendustry.upgrades.desert.name=Ørkenoppgradering
+
+# en: Dryer Upgrade
+gendustry.upgrades.dryer.name=Tørkeroppgradering
+
+# en: Flowering Upgrade
+gendustry.upgrades.flowering.name=Blomstringsoppgradering
+
+# en: Heater Upgrade
+gendustry.upgrades.heater.name=Varmeroppgradering
+
+# en: Hell Emulation Upgrade
+gendustry.upgrades.hell.name=Helvetesoppgradering
+
+# en: Humidifier Upgrade
+gendustry.upgrades.humidifier.name=Fukteroppgradering
+
+# en: Jungle Emulation Upgrade
+gendustry.upgrades.jungle.name=Jungeloppgradering
+
+# en: Lifespan Upgrade
+gendustry.upgrades.life.name=Levetidsoppgradering
+
+# en: Light Upgrade
+gendustry.upgrades.light.name=Lysoppgradering
+
+# en: Ocean Emulation Upgrade
+gendustry.upgrades.ocean.name=Havoppgradering
+
+# en: Plains Emulation Upgrade
+gendustry.upgrades.plains.name=Sletteoppgradering
+
+# en: Production Upgrade
+gendustry.upgrades.prod.name=Produksjonsoppgradering
+
+# en: Pollen Scrubber Upgrade
+gendustry.upgrades.scrubber.name=Pollenskrubberoppgradering
+
+# en: Seal Upgrade
+gendustry.upgrades.sealing.name=Tetningsoppgradering
+
+# en: Sieve Upgrade
+gendustry.upgrades.sieve.name=Siloppgradering
+
+# en: Open Sky Upgrade
+gendustry.upgrades.sky.name=Åpen himmel-oppgradering
+
+# en: Genetic Stabilizer Upgrade
+gendustry.upgrades.stabilizer.name=Oppgradering for genetisk stabilitet
+
+# en: Territory Upgrade
+gendustry.upgrades.territory.name=Territorieoppgradering
+
+# en: Winter Emulation Upgrade
+gendustry.upgrades.winter.name=Vinteroppgradering
+
+# en: Bee Receptacle
+item.gendustry.bee_receptacle.name=Biholder
+
+# en: Climate Control Module
+item.gendustry.climate_module.name=Klimakontrollmodul
+
+# en: Item Eject Cover
+item.gendustry.eject_cover.name=Deksel for gjenstander ut
+
+# en: Environmental Processor
+item.gendustry.env_processor.name=Miljøprosessor
+
+# en: Error Sensor Cover
+item.gendustry.error_sensor_cover.name=Deksel med feilsensor
+
+# en: %s Sample - %s
+item.gendustry.gene_sample.name=%s-prøve - %s
+
+# en: Blank Gene Sample
+item.gendustry.gene_sample_blank.name=Tom genprøve
+
+# en: Genetic Template
+item.gendustry.gene_template.name=Genetisk mal
+
+# en: Genetics Processor
+item.gendustry.genetics_processor.name=Genetikkprosessor
+
+# en: Industrial Grafter
+item.gendustry.grafter.name=Industriell podekniv
+
+# en: Hive Spawning Debugger
+item.gendustry.hive_spawn_debugger.name=Feilsøker for bikuber
+
+# en: Item Import Cover
+item.gendustry.import_cover.name=Deksel for gjenstander inn
+
+# en: Genetics Labware
+item.gendustry.labware.name=Laboratorieutstyr for genetikk
+
+# en: Liquid DNA Bucket
+item.gendustry.liquiddna.bucket.name=Bøtte med flytende DNA
+
+# en: Liquid DNA Can
+item.gendustry.liquiddna.can.name=Boks med flytende DNA
+
+# en: Mutagen Bucket
+item.gendustry.mutagen.bucket.name=Bøtte med mutagen
+
+# en: Mutagen Can
+item.gendustry.mutagen.can.name=Boks med mutagen
+
+# en: Mutagen Tank
+item.gendustry.mutagen_tank.name=Mutagentank
+
+# en: Pollen Collection Kit
+item.gendustry.pollen_kit.name=Pollensamlersett
+
+# en: Power Module
+item.gendustry.power_module.name=Strømmodul
+
+# en: Protein Bucket
+item.gendustry.protein.bucket.name=Bøtte med protein
+
+# en: Protein Can
+item.gendustry.protein.can.name=Boks med protein
+
+# en: Scooporator MX200 Turbo
+item.gendustry.scoop.name=Øsomator MX200 Turbo
+
+# en: Upgrade Frame
+item.gendustry.upgrade_frame.name=Oppgraderingsramme
+
+# en: Genetic Waste
+item.gendustry.waste.name=Genetisk avfall
+
+# en: Gendustry
+itemGroup.bdew.gendustry=Gendustry
+
+# en: Custom Beehives
+itemGroup.bdew.hives=Egne bikuber
+
+# en: Genetic Samples
+itemGroup.bdew.samples=Genprøver
+
+# en: Genetic Templates
+itemGroup.bdew.templates=Genetiske maler
+
+# en: DNA Extractor
+tile.gendustry.extractor.name=DNA-ekstraktor
+
+# en: Genetic Imprinter
+tile.gendustry.imprinter.name=Genpreger
+
+# en: Industrial Apiary
+tile.gendustry.industrial_apiary.name=Industriell bigård
+
+# en: Liquid DNA
+tile.gendustry.liquiddna.name=Flytende DNA
+
+# en: Protein Liquifier
+tile.gendustry.liquifier.name=Proteinflytendegjører
+
+# en: Mutagen
+tile.gendustry.mutagen.name=Mutagen
+
+# en: Mutagen Producer
+tile.gendustry.mutagen_producer.name=Mutagenprodusent
+
+# en: Mutatron
+tile.gendustry.mutatron.name=Mutatron
+
+# en: Advanced mutatron
+tile.gendustry.mutatron_advanced.name=Avansert mutatron
+
+# en: Protein
+tile.gendustry.protein.name=Protein
+
+# en: Genetic Replicator
+tile.gendustry.replicator.name=Genkopierer
+
+# en: Genetic Sampler
+tile.gendustry.sampler.name=Genprøvetaker
+
+# en: Genetic Transposer
+tile.gendustry.transposer.name=Genoverfører
+
+# en: A curious specimen, seems to be mostly interested in spreading flowers and derping around.
+gendustry.bees.species.derpious.description=Et underlig eksemplar som mest ser ut til å være opptatt av å spre blomster og surre rundt.
+
+# en: Genetic Samples can be added to a Template. Combine them in any crafting table. Multiple samples can be added at once.
+gendustry.label.template.crafting=Genprøver kan legges til en mal. Sett dem sammen på en arbeidsbenk. Flere prøver kan legges til samtidig.

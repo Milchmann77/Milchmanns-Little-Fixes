@@ -1,0 +1,607 @@
+# rftools (rftools-1.12-7.73.jar)
+
+# en: Place down a modular storage block
+advancements.rftools.alltheitems.description=Plasser en modulær lagerblokk
+
+# en: Storing the stuff!
+advancements.rftools.alltheitems.title=Lagre tingene!
+
+# en: Bob The Builder!
+advancements.rftools.builder.description=Byggmester Bob!
+
+# en: Builder
+advancements.rftools.builder.title=Bygger
+
+# en: Place a modular screen
+advancements.rftools.clearvision.description=Plasser en modulær skjerm
+
+# en: Your Vision Clears!
+advancements.rftools.clearvision.title=Synet ditt klarner!
+
+# en: Teleport to a new location @todo
+advancements.rftools.firstteleport.description=Teleporter til et nytt sted @todo
+
+# en: The World Moved! @todo
+advancements.rftools.firstteleport.title=Verden flyttet seg! @todo
+
+# en: Starting RFTools!
+advancements.rftools.general.description=Du begynner med RFTools!
+
+# en: RFTools
+advancements.rftools.general.title=RFTools
+
+# en: Make an elevator and go up (or down?)
+advancements.rftools.goingup.description=Lag en heis og kjør opp (eller ned?)
+
+# en: Going Up!
+advancements.rftools.goingup.title=Oppover!
+
+# en: Build an Endergenic Generator
+advancements.rftools.hardpower.description=Bygg en endergenerator
+
+# en: Advanced Power!
+advancements.rftools.hardpower.title=Avansert strøm!
+
+# en: Activate a shield
+advancements.rftools.shieldsafety.description=Slå på et skjold
+
+# en: Feeling safe now?
+advancements.rftools.shieldsafety.title=Føler du deg trygg nå?
+
+# en: Mine dimensional shards
+advancements.rftools.specialores.description=Utvinn dimensjonsskår
+
+# en: Exotic Miner!
+advancements.rftools.specialores.title=Eksotisk gruvearbeider!
+
+# en: Put down a powercell
+advancements.rftools.storepower.description=Plasser en strømcelle
+
+# en: Store all the Power!
+advancements.rftools.storepower.title=Lagre all strømmen!
+
+# en: Advanced Charged Porter
+item.advanced_charged_porter.name=Avansert ladet teleporter
+
+# en: Blindness Environmental Module
+item.blindness_module.name=Miljømodul: blindhet
+
+# en: Button Screen Module
+item.button_module.name=Skjermmodul: knapp
+
+# en: Charged Porter
+item.charged_porter.name=Ladet teleporter
+
+# en: Clock Screen Module
+item.clock_module.name=Skjermmodul: klokke
+
+# en: Computer Screen Module
+item.computer_module.name=Skjermmodul: datamaskin
+
+# en: Counter Screen Module
+item.counter_module.name=Skjermmodul: teller
+
+# en: Counter Plus Screen Module
+item.counterplus_module.name=Skjermmodul: teller pluss
+
+# en: Developers Delight
+item.developers_delight.name=Utviklerens glede
+
+# en: Dimensional Shard
+item.dimensional_shard.name=Dimensjonsskår
+
+# en: Dump Screen Module
+item.dump_module.name=Skjermmodul: tømming
+
+# en: Elevator Button Screen Module
+item.elevator_button_module.name=Skjermmodul: heisknapp
+
+# en: Energy Screen Module
+item.energy_module.name=Skjermmodul: energi
+
+# en: Energy Plus Screen Module
+item.energyplus_module.name=Skjermmodul: energi pluss
+
+# en: Feather Falling Environmental Module
+item.featherfalling_module.name=Miljømodul: fjærfall
+
+# en: Feather Falling Plus Environmental Module
+item.featherfallingplus_module.name=Miljømodul: fjærfall pluss
+
+# en: Filter Module
+item.filter_module.name=Filtermodul
+
+# en: Flight Environmental Module
+item.flight_module.name=Miljømodul: flyging
+
+# en: Fluid Screen Module
+item.fluid_module.name=Skjermmodul: væske
+
+# en: Fluid Plus Screen Module
+item.fluidplus_module.name=Skjermmodul: væske pluss
+
+# en: Generic Type Module
+item.generic_module.name=Generell typemodul
+
+# en: Glowing Environmental Module
+item.glowing_module.name=Miljømodul: glød
+
+# en: Haste Environmental Module
+item.haste_module.name=Miljømodul: hast
+
+# en: Haste Plus Environmental Module
+item.hasteplus_module.name=Miljømodul: hast pluss
+
+# en: Infused Diamond
+item.infused_diamond.name=Ladet diamant
+
+# en: Infused Enderpearl
+item.infused_enderpearl.name=Ladet enderperle
+
+# en: Inventory Screen Module
+item.inventory_module.name=Skjermmodul: inventar
+
+# en: Inventory Plus Screen Module
+item.inventoryplus_module.name=Skjermmodul: inventar pluss
+
+# en: Luck Environmental Module
+item.luck_module.name=Miljømodul: hell
+
+# en: Machine Information Screen Module
+item.machineinformation_module.name=Skjermmodul: maskininformasjon
+
+# en: Modifier
+item.modifier_module.name=Modifikator
+
+# en: RF Network Monitor
+item.network_monitor.name=RF-nettverksovervåker
+
+# en: Night Vision Environmental Module
+item.nightvision_module.name=Miljømodul: nattsyn
+
+# en: No Teleport Environmental Module
+item.noteleport_module.name=Miljømodul: ingen teleportering
+
+# en: Ore Dictionary Type Module
+item.oredict_module.name=Typemodul for malmordboken
+
+# en: Orphaning Card
+item.orphaning_card.name=Kobleløsekort
+
+# en: Peaceful Environmental Module
+item.peaceful_module.name=Miljømodul: fredelig
+
+# en: Poison Environmental Module
+item.poison_module.name=Miljømodul: gift
+
+# en: Powercell Card
+item.powercell_card.name=Strømcellekort
+
+# en: Redstone Screen Module
+item.redstone_module.name=Skjermmodul: redstone
+
+# en: Regeneration Environmental Module
+item.regeneration_module.name=Miljømodul: regenerasjon
+
+# en: Regeneration Plus Environmental Module
+item.regenerationplus_module.name=Miljømodul: regenerasjon pluss
+
+# en: RFTools Manual
+item.rftools_manual.name=Håndbok for RFTools
+
+# en: RFTools Shape Manual
+item.rftools_shape_manual.name=RFTools-håndbok om former
+
+# en: Saturation Environmental Module
+item.saturation_module.name=Miljømodul: metning
+
+# en: Saturation Plus Environmental Module
+item.saturationplus_module.name=Miljømodul: metning pluss
+
+# en: Security Card
+item.security_card.name=Sikkerhetskort
+
+# en: Shape Card
+item.shape_card.name=Formkort
+
+# en: Shape Card (Void)
+item.shape_card1.name=Formkort (tomrom)
+
+# en: Shape Card (Placing Liquids)
+item.shape_card10.name=Formkort (plasserer væsker)
+
+# en: Shape Card (Quarry)
+item.shape_card2.name=Formkort (steinbrudd)
+
+# en: Shape Card (Silk Quarry)
+item.shape_card3.name=Formkort (steinbrudd med silkeberøring)
+
+# en: Shape Card (Fortune Quarry)
+item.shape_card4.name=Formkort (steinbrudd med formue)
+
+# en: Shape Card (Clearing Quarry)
+item.shape_card5.name=Formkort (ryddende steinbrudd)
+
+# en: Shape Card (Clearing Silk Quarry)
+item.shape_card6.name=Formkort (ryddende steinbrudd med silkeberøring)
+
+# en: Shape Card (Clearing Fortune Quarry)
+item.shape_card7.name=Formkort (ryddende steinbrudd med formue)
+
+# en: Shape Card (Pump)
+item.shape_card8.name=Formkort (pumpe)
+
+# en: Shape Card (Clearing Pump)
+item.shape_card9.name=Formkort (ryddende pumpe)
+
+# en: Shard Wand
+item.shard_wand.name=Skårstav
+
+# en: Slowness Environmental Module
+item.slowness_module.name=Miljømodul: treghet
+
+# en: Smart Wrench
+item.smartwrench.name=Smart skiftenøkkel
+
+# en: Space Chamber Card
+item.space_chamber_card.name=Romkammerkort
+
+# en: Speed Environmental Module
+item.speed_module.name=Miljømodul: fart
+
+# en: Speed Plus Environmental Module
+item.speedplus_module.name=Miljømodul: fart pluss
+
+# en: Storage Control Screen Module
+item.storage_control_module.name=Skjermmodul: lagerstyring
+
+# en: Tier 1 Storage Module
+item.storage_module0.name=Lagermodul nivå 1
+
+# en: Tier 2 Storage Module
+item.storage_module1.name=Lagermodul nivå 2
+
+# en: Tier 3 Storage Module
+item.storage_module2.name=Lagermodul nivå 3
+
+# en: Remote Storage Module
+item.storage_module6.name=Fjernlagermodul
+
+# en: Storage Tablet
+item.storage_module_tablet.name=Lagernettbrett
+
+# en: Syringe
+item.syringe.name=Sprøyte
+
+# en: Teleporter Probe
+item.teleport_probe.name=Teleportsonde
+
+# en: Text Screen Module
+item.text_module.name=Skjermmodul: tekst
+
+# en: Water Breathing Environmental Module
+item.waterbreathing_module.name=Miljømodul: vannpusting
+
+# en: Weakness Environmental Module
+item.weakness_module.name=Miljømodul: svakhet
+
+# en: RFTools
+itemGroup.RfTools=RFTools
+
+# en: RFTools
+key.categories.rftools=RFTools
+
+# en: Dump NBT for Selected Block
+key.debugDumpNBTBlock=Skriv ut NBT for valgt blokk
+
+# en: Dump NBT for Held Item
+key.debugDumpNBTItem=Skriv ut NBT for gjenstanden i hånden
+
+# en: Next Destination for Porter
+key.porterNextDestination=Neste mål for teleporteren
+
+# en: Previous Destination for Porter
+key.porterPrevDestination=Forrige mål for teleporteren
+
+# en: @fThis logic block can do\n@fcalculations on analog redstone
+message.rftools.analog=@fDenne logikkblokken kan regne\n@fmed analoge redstone-signaler
+
+# en: @aContents: %s stacks\n@fThis block manages your security cards
+message.rftools.security_manager=@aInnhold: %s stabler\n@fDenne blokken styrer sikkerhetskortene dine
+
+# en: <Press Shift>
+message.rftools.shiftmessage=<Trykk Shift>
+
+# en: @fThis logic block can do various logical\n@foperations on three inputs.
+message.rftools.threelogic=@fDenne logikkblokken kan utføre ulike\n@flogiske operasjoner på tre innganger.
+
+# en: @fThis logic block is just a simple\n@flag free redstone wire
+message.rftools.wire=@fDenne logikkblokken er bare en enkel\n@fredstone-ledning som ikke lager lagg
+
+# en: Analog
+tile.rftools.analog_block.name=Analog
+
+# en: Block Protector
+tile.rftools.block_protector.name=Blokkbeskytter
+
+# en: Booster
+tile.rftools.booster.name=Forsterker
+
+# en: Builder
+tile.rftools.builder.name=Bygger
+
+# en: Camo Shield Block
+tile.rftools.camo_shield_block.name=Kamuflert skjoldblokk
+
+# en: Coal Generator
+tile.rftools.coalgenerator.name=Kullgenerator
+
+# en: Composer
+tile.rftools.composer.name=Formgiver
+
+# en: Counter
+tile.rftools.counter_block.name=Teller
+
+# en: Crafter Tier 1
+tile.rftools.crafter1.name=Fremstiller nivå 1
+
+# en: Crafter Tier 2
+tile.rftools.crafter2.name=Fremstiller nivå 2
+
+# en: Crafter Tier 3
+tile.rftools.crafter3.name=Fremstiller nivå 3
+
+# en: Creative Screen
+tile.rftools.creative_screen.name=Kreativ skjerm
+
+# en: Destination Analyzer
+tile.rftools.destination_analyzer.name=Målanalysator
+
+# en: Dialing Device
+tile.rftools.dialing_device.name=Oppringingsenhet
+
+# en: Digit
+tile.rftools.digit_block.name=Siffer
+
+# en: Dimensional Shard Ore
+tile.rftools.dimensional_shard_ore.name=Dimensjonsskårmalm
+
+# en: Elevator
+tile.rftools.elevator.name=Heis
+
+# en: Ender Monitor
+tile.rftools.ender_monitor.name=Enderovervåker
+
+# en: Endergenic Generator
+tile.rftools.endergenic.name=Endergenerator
+
+# en: Environmental Controller
+tile.rftools.environmental_controller.name=Miljøkontroller
+
+# en: Inventory Checker
+tile.rftools.invchecker_block.name=Inventarsjekker
+
+# en: Invisible Shield Block
+tile.rftools.invisible_shield_block.name=Usynlig skjoldblokk
+
+# en: Item Filter
+tile.rftools.item_filter.name=Gjenstandsfilter
+
+# en: Level Emitter
+tile.rftools.level_emitter.name=Nivåsender
+
+# en: Liquid Monitor
+tile.rftools.liquid_monitor.name=Væskeovervåker
+
+# en: Locator
+tile.rftools.locator.name=Lokalisator
+
+# en: Logic Gate
+tile.rftools.logic_block.name=Logisk port
+
+# en: Machine Base
+tile.rftools.machine_base.name=Maskinsokkel
+
+# en: Machine Frame
+tile.rftools.machine_frame.name=Maskinramme
+
+# en: Machine Infuser
+tile.rftools.machine_infuser.name=Maskinlader
+
+# en: Matter Beamer
+tile.rftools.matter_beamer.name=Materiestråler
+
+# en: Matter Booster
+tile.rftools.matter_booster.name=Materieforsterker
+
+# en: Matter Receiver
+tile.rftools.matter_receiver.name=Materiemottaker
+
+# en: Matter Transmitter
+tile.rftools.matter_transmitter.name=Materiesender
+
+# en: Modular Storage
+tile.rftools.modular_storage.name=Modulært lager
+
+# en: Camo Shield Block
+tile.rftools.notick_camo_shield_block.name=Kamuflert skjoldblokk
+
+# en: Invisible Shield Block
+tile.rftools.notick_invisible_shield_block.name=Usynlig skjoldblokk
+
+# en: Solid Shield Block
+tile.rftools.notick_solid_shield_block.name=Massiv skjoldblokk
+
+# en: Pearl Injector
+tile.rftools.pearl_injector.name=Perleinjektor
+
+# en: Powercell
+tile.rftools.powercell.name=Strømcelle
+
+# en: Advanced Powercell
+tile.rftools.powercell_advanced.name=Avansert strømcelle
+
+# en: Creative Powercell
+tile.rftools.powercell_creative.name=Kreativ strømcelle
+
+# en: Simple Powercell
+tile.rftools.powercell_simple.name=Enkel strømcelle
+
+# en: Projector
+tile.rftools.projector.name=Projektor
+
+# en: Redstone Receiver
+tile.rftools.redstone_receiver_block.name=Redstone-mottaker
+
+# en: Redstone Transmitter
+tile.rftools.redstone_transmitter_block.name=Redstone-sender
+
+# en: Power Relay
+tile.rftools.relay.name=Strømrelé
+
+# en: Remote Scanner
+tile.rftools.remote_scanner.name=Fjernskanner
+
+# en: Remote Storage
+tile.rftools.remote_storage.name=Fjernlager
+
+# en: RF Monitor
+tile.rftools.rf_monitor.name=RF-overvåker
+
+# en: Scanner
+tile.rftools.scanner.name=Skanner
+
+# en: Screen
+tile.rftools.screen.name=Skjerm
+
+# en: Screen Controller
+tile.rftools.screen_controller.name=Skjermkontroller
+
+# en: Screen
+tile.rftools.screen_hitblock.name=Skjerm
+
+# en: Security Manager
+tile.rftools.security_manager.name=Sikkerhetsbehandler
+
+# en: Sensor
+tile.rftools.sensor_block.name=Sensor
+
+# en: Sequencer
+tile.rftools.sequencer_block.name=Sekvensator
+
+# en: Shield Projector Tier 1
+tile.rftools.shield_block1.name=Skjoldprojektor nivå 1
+
+# en: Shield Projector Tier 2
+tile.rftools.shield_block2.name=Skjoldprojektor nivå 2
+
+# en: Shield Projector Tier 3
+tile.rftools.shield_block3.name=Skjoldprojektor nivå 3
+
+# en: Shield Projector Tier 4
+tile.rftools.shield_block4.name=Skjoldprojektor nivå 4
+
+# en: Shield Template
+tile.rftools.shield_template_block.name=Skjoldmal
+
+# en: Simple Dialer
+tile.rftools.simple_dialer.name=Enkel oppringer
+
+# en: Solid Shield Block
+tile.rftools.solid_shield_block.name=Massiv skjoldblokk
+
+# en: Space Chamber Corner Block
+tile.rftools.space_chamber.name=Hjørneblokk til romkammer
+
+# en: Space Chamber Controller Block
+tile.rftools.space_chamber_controller.name=Kontrollblokk til romkammer
+
+# en: Spawner
+tile.rftools.spawner.name=Spawner
+
+# en: Storage Scanner
+tile.rftools.storage_scanner.name=Lagerskanner
+
+# en: Storage Terminal
+tile.rftools.storage_terminal.name=Lagerterminal
+
+# en: Support Block
+tile.rftools.support_block.name=Støtteblokk
+
+# en: Timer
+tile.rftools.timer_block.name=Tidsur
+
+# en: Wire
+tile.rftools.wire_block.name=Ledning
+
+# en: @fThis blocks gives entities directly on top of this\n@fblock a temporary effect\n@eInfusing bonus: reduced power consumption
+message.rftools.booster=@fDenne blokken gir skapninger rett oppå\n@fblokken en midlertidig virkning\n@eLadebonus: lavere strømforbruk
+
+# en: @fThis machine produces RF (%s RF/t)\n@ffrom coal or charcoal\n@eInfusing bonus: more power generation\n@eand lasts longer on a single fuel
+message.rftools.coalgenerator=@fDenne maskinen lager RF (%s RF/t)\n@fav kull eller trekull\n@eLadebonus: mer strøm\n@eog lengre brenntid
+
+# en: @fThis block can construct more complex\n@fshape cards for the Builder or Shield\n@fby creating combinations of other shape\n@fcards
+message.rftools.composer=@fDenne blokken kan bygge mer kompliserte\n@fformkort til byggeren eller skjoldet\n@fved å kombinere andre\n@fformkort
+
+# en: @aCounter: %s\n@aCurrent: %s\n@fThis logic block counts redstone pulses and emits\n@fa signal once a certain number has been reached.
+message.rftools.counter=@aTeller: %s\n@aNå: %s\n@fDenne logikkblokken teller redstone-pulser og sender\n@fet signal når et bestemt tall er nådd.
+
+# en: @fThis logic block is just a simple\n@fdigit that shows the redstone input value
+message.rftools.digit=@fDenne logikkblokken er bare et enkelt\n@fsiffer som viser styrken på redstone-signalet
+
+# en: @fWith this machine you can improve most other machines\n@fin RFTools in various ways. This needs dimensional\n@fshards.\n@eInfusing bonus: reduced power consumption.
+message.rftools.infuser=@fMed denne maskinen kan du forbedre de fleste andre\n@fmaskiner i RFTools på ulike måter. Den trenger\n@fdimensjonsskår.\n@eLadebonus: lavere strømforbruk.
+
+# en: @fThis logic block gives a redstone signal\n@fif the amount of items in an inventory slot.\n@fexceeds a certain value
+message.rftools.invchecker=@fDenne logikkblokken gir et redstone-signal\n@fnår antall gjenstander i en inventarplass\n@fgår over en bestemt verdi
+
+# en: @fPlace this block on top of a Scanner\n@fto extend its functionality with the ability\n@fto locate entities and machines using power
+message.rftools.locator=@fSett denne blokken oppå en skanner,\n@fså den også kan finne\n@fskapninger og maskiner ved hjelp av strøm
+
+# en: @aContents: %s stacks\n@fThis will inject an ender pearl in an adjacent\n@fendergenic generator when a redstone signal is\n@freceived.
+message.rftools.pearl_injector=@aInnhold: %s stabler\n@fLegger en enderperle i en endergenerator\n@fved siden av når den får et\n@fredstone-signal.
+
+# en: @fThis block can project the contents\n@fof a shape card like a hologram
+message.rftools.projector=@fDenne blokken kan vise innholdet\n@fav et formkort som et hologram
+
+# en: @fThis logic block gives a redstone signal\n@fdepending on various circumstances in\n@ffront of it. Like block placement, crop\n@fgrowth level, number of entities, ...
+message.rftools.sensor=@fDenne logikkblokken gir et redstone-signal\n@fut fra det som skjer foran\n@fden: plasserte blokker, hvor langt\n@favlinger er kommet, antall skapninger ...
+
+# en: @aDelay: %s\n@aMode: %s\n@aBits: %s\n@fThis logic block emits a series of redstone\n@fsignals in a pattern that you can set in the GUI.
+message.rftools.sequencer=@aForsinkelse: %s\n@aModus: %s\n@aBits: %s\n@fDenne logikkblokken sender en rekke redstone-\n@fsignaler i et mønster du velger i vinduet.
+
+# en: @aDelay: %s\n@fThis logic block emits a redstone pulse\n@fafter a certain amount of time unless it\n@freceives a redstone pulse itself before that.
+message.rftools.timer=@aForsinkelse: %s\n@fDenne logikkblokken sender en redstone-puls\n@fetter en viss tid, med mindre den\n@fselv får en redstone-puls før det.
+
+# en: @fThis block can quarry areas, pump liquids,\n@fmove/copy/swap structures, collect items\n@fand XP, move entities, build structures, ...\n@eInfusing bonus: reduced power consumption\n@eand increased speed.
+message.rftools.builder=@fDenne blokken kan grave ut områder, pumpe væsker,\n@fflytte/kopiere/bytte byggverk, samle gjenstander\n@fog XP, flytte skapninger, bygge strukturer ...\n@eLadebonus: lavere strømforbruk\n@eog høyere fart.
+
+# en: @fThis machine needs to be placed at a certain\n@flevel pointing towards where a moving platform\n@fwill be. Only the lowest elevator needs power\n@eInfusing bonus: reduced power consumption
+message.rftools.elevator=@fDenne maskinen må plasseres på en bestemt\n@fhøyde og peke mot stedet der den bevegelige plattformen\n@fskal være. Bare den nederste heisen trenger strøm\n@eLadebonus: lavere strømforbruk
+
+# en: @fGenerate power out of ender pearls. You need at\n@fleast two generators for this to work and the setup\n@fis relatively complicated. Timing is crucial.\n@eInfusing bonus: increased power generation and\n@ereduced powerloss for holding pearls.
+message.rftools.endergenic=@fLag strøm av enderperler. Du trenger\n@fminst to generatorer for at det skal virke, og oppsettet\n@fer forholdsvis komplisert. Riktig timing er avgjørende.\n@eLadebonus: mer strøm og\n@emindre strømtap når perler holdes.
+
+# en: @aArea: radius %s (between %s and %s)\n@fControl the environment around you with various\n@fmodules. There are modules for things like regeneration,\n@fspeed...\n@eInfusing bonus: reduced power consumption.
+message.rftools.environmental_controller=@aOmråde: radius %s (mellom %s og %s)\n@fStyr omgivelsene rundt deg med ulike\n@fmoduler. Det finnes moduler for blant annet regenerasjon\n@fog fart ...\n@eLadebonus: lavere strømforbruk.
+
+# en: @aContents: %s stacks\n@fWith this block you can direct items from any side\n@fto any other side. This allows you to make item\n@ffilters for quarries, tree farms, mob farms, ...
+message.rftools.itemfilter=@aInnhold: %s stabler\n@fMed denne blokken kan du lede gjenstander fra hvilken som helst side\n@ftil hvilken som helst annen side. Slik kan du lage\n@ffiltre for steinbrudd, tregårder, skapningsfarmer ...
+
+# en: @fThis device monitors the amount of liquid in an adjacent\n@fmachine (select it with the GUI). It can also send\n@fout a redstone signal if the liquid goes above or below\n@fsome value.
+message.rftools.liquid_monitor=@fDenne enheten overvåker væskemengden i en maskin\n@fved siden av (velg den i vinduet). Den kan også gi\n@fet redstone-signal hvis væsken går over eller under\n@fen viss verdi.
+
+# en: @fThis device can (based on a redstone signal) limit\n@fthe amount of RF that can go through this. Using this\n@fyou can throttle down (or even disable) a number of\n@fmachines in case power is low.
+message.rftools.relay=@fDenne enheten kan (ut fra et redstone-signal) begrense\n@fhvor mye RF som slipper gjennom. Med den\n@fkan du strupe (eller til og med slå av) en rekke\n@fmaskiner når det er lite strøm.
+
+# en: @2Scan id: %s\n@fThis block can scan an area and link\n@fto shape cards for the Builder or Shield.\n@fThe resulting shape card can also be used\n@fin the Composer\n@6This version can scan scan through a\n@6dialed matter transmitter which should be\n@6located above it
+message.rftools.remote_scanner=@2Skanne-ID: %s\n@fDenne blokken kan skanne et område og kobles\n@ftil formkort for byggeren eller skjoldet.\n@fFormkortet du får, kan også brukes\n@fi formgiveren\n@6Denne utgaven kan skanne gjennom en\n@6tilkoblet materiesender som må\n@6stå over den
+
+# en: @fThis device monitors the amount of RF in an adjacent\n@fmachine (select it with the GUI). It can also send\n@fout a redstone signal if the power goes above or below\n@fsome value.
+message.rftools.rf_monitor=@fDenne enheten overvåker RF-mengden i en maskin\n@fved siden av (velg den i vinduet). Den kan også gi\n@fet redstone-signal hvis strømmen går over eller under\n@fen viss verdi.
+
+# en: @2Scan id: %s\n@fThis block can scan an area and link\n@fto shape cards for the Builder or Shield.\n@fThe resulting shape card can also be used\n@fin the Composer
+message.rftools.scanner=@2Skanne-ID: %s\n@fDenne blokken kan skanne et område og kobles\n@ftil formkort for byggeren eller skjoldet.\n@fFormkortet du får, kan også brukes\n@fi formgiveren
+
+# en: @fThis block can spawn creatures. It needs a syringe\n@fof the appropriate type, RF power and also it\n@fneeds beams of energized matter.\n@eInfusing bonus: reduced power usage.
+message.rftools.spawner=@fDenne blokken kan fremkalle skapninger. Den trenger en sprøyte\n@fav riktig type, RF-strøm og i tillegg\n@fstråler av energiladet materie.\n@eLadebonus: lavere strømforbruk.

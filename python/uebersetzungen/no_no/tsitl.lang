@@ -1,0 +1,175 @@
+# tsitl (tsitl-26w49.jar)
+
+# en: Cubic Chunks world: yes, buildable from Y=%s to Y=%s
+commands.tsitl.info.cubic=Cubic Chunks-verden: ja, kan bygges fra Y=%s til Y=%s
+
+# en: Dimension %s (%s), world type %s
+commands.tsitl.info.dimension=Dimensjon %s (%s), verdenstype %s
+
+# en: World generation from Y=%s to Y=%s
+commands.tsitl.info.generation=Verdensgenerering fra Y=%s til Y=%s
+
+# en: --- The Sky Is The Limit %s ---
+commands.tsitl.info.header=--- The Sky Is The Limit %s ---
+
+# en: Compat modules active: %s of %s (/tsitl modules)
+commands.tsitl.info.modules=Aktive kompatibilitetsmoduler: %s av %s (/tsitl modules)
+
+# en: BlockPos.toLong() covers the whole world height (Y=%s to Y=%s).
+commands.tsitl.info.packing_ok=BlockPos.toLong() dekker hele verdenshøyden (Y=%s til Y=%s).
+
+# en: Position %s %s %s, cube %s %s %s
+commands.tsitl.info.position=Posisjon %s %s %s, kube %s %s %s
+
+# en: Cubic Chunks %s | CubicWorldGen %s | MixinBooter %s
+commands.tsitl.info.versions=Cubic Chunks %s | CubicWorldGen %s | MixinBooter %s
+
+# en: Y %s to %s: %s mobs, %s hostile (%s)
+commands.tsitl.mobs.band=Y %s til %s: %s skapninger, %s fiendtlige (%s)
+
+# en: Loaded mobs in dimension %s: %s (height bands of %s blocks)
+commands.tsitl.mobs.header=Lastede skapninger i dimensjon %s: %s (høydebånd på %s blokker)
+
+# en: No mobs loaded.
+commands.tsitl.mobs.none=Ingen skapninger er lastet.
+
+# en: Compat modules: %s (switches in config/%s)
+commands.tsitl.modules.header=Kompatibilitetsmoduler: %s (brytere i config/%s)
+
+# en: [inactive, mod missing] %s for %s: %s
+commands.tsitl.modules.missing=[inaktiv, mod mangler] %s for %s: %s
+
+# en: [off] %s for %s: %s
+commands.tsitl.modules.off=[av] %s for %s: %s
+
+# en: [on] %s for %s: %s
+commands.tsitl.modules.on=[på] %s for %s: %s
+
+# en: ... and %s more height bands
+commands.tsitl.more=... og %s høydebånd til
+
+# en: Y %s to %s: %s ores (%s)
+commands.tsitl.ores.band=Y %s til %s: %s malmer (%s)
+
+# en: Ores from %s %s %s to %s %s %s
+commands.tsitl.ores.header=Malmer fra %s %s %s til %s %s %s
+
+# en: No ores found.
+commands.tsitl.ores.none=Fant ingen malmer.
+
+# en: The area is completely outside the world height.
+commands.tsitl.ores.outside=Området ligger helt utenfor verdenshøyden.
+
+# en: %s blocks checked, %s ore blocks found, %s unloaded cubes skipped
+commands.tsitl.ores.summary=%s blokker sjekket, %s malmblokker funnet, %s ulastede kuber hoppet over
+
+# en: Area too large: %s blocks, the limit is %s (config/tsitl.cfg).
+commands.tsitl.ores.too_big=Området er for stort: %s blokker, grensen er %s (config/tsitl.cfg).
+
+# en: /tsitl <info | ores [radius] [yRadius] [bandHeight] | mobs [bandHeight] | modules>
+commands.tsitl.usage=/tsitl <info | ores [radius] [yRadius] [bandHeight] | mobs [bandHeight] | modules>
+
+# en: 1 block = 1 m, sea level at Y=0, needs world height -11104 to 8912
+preset.terrarium.earth.earth_1to1.desc=1 blokk = 1 m, havnivå på Y=0, trenger verdenshøyde -11104 til 8912
+
+# en: Earth 1:1 (TSITL)
+preset.terrarium.earth.earth_1to1.name=Jorden 1:1 (TSITL)
+
+# en: Karlsruhe 1:1
+terraplusplus.preset.karlsruhe=Karlsruhe 1:1
+
+# en: AsmodeusCore
+tsitl.config.asmodeuscore=AsmodeusCore
+
+# en: Diagnostics (/tsitl)
+tsitl.config.diagnostics=Diagnose (/tsitl)
+
+# en: Max blocks per scan
+tsitl.config.diagnostics.maxScanBlocks=Maks. blokker per søk
+
+# en: Max radius for /tsitl ores
+tsitl.config.diagnostics.maxScanRadius=Maks. radius for /tsitl ores
+
+# en: Max Y radius for /tsitl ores
+tsitl.config.diagnostics.maxScanYRadius=Maks. Y-radius for /tsitl ores
+
+# en: Galacticraft
+tsitl.config.galacticraft=Galacticraft
+
+# en: Height from which oxygen is needed (Galacticraft: 450, applies in Cubic Chunks worlds)
+tsitl.config.galacticraft.oxygenHeight=Høyden der du begynner å trenge oksygen (Galacticraft: 450, gjelder i Cubic Chunks-verdener)
+
+# en: Height where rockets leave the overworld (Galacticraft: 1200, applies in Cubic Chunks worlds)
+tsitl.config.galacticraft.rocketExitHeight=Høyden der raketter forlater Oververdenen (Galacticraft: 1200, gjelder i Cubic Chunks-verdener)
+
+# en: QuarryPlus
+tsitl.config.quarryplus=QuarryPlus
+
+# en: Quarry dig depth below the machine (0 = world bottom)
+tsitl.config.quarryplus.digDepth=Hvor dypt steinbruddet graver under maskinen (0 = bunnen av verdenen)
+
+# en: Mining well dig depth (0 = world bottom)
+tsitl.config.quarryplus.miningWellDepth=Hvor dypt gruvebrønnen graver (0 = bunnen av verdenen)
+
+# en: Terra++
+tsitl.config.terraplusplus=Terra++
+
+# en: Northernmost latitude for random land
+tsitl.config.terraplusplus.maxLatitude=Nordligste breddegrad for tilfeldig land
+
+# en: Easternmost longitude for random land
+tsitl.config.terraplusplus.maxLongitude=Østligste lengdegrad for tilfeldig land
+
+# en: Southernmost latitude for random land
+tsitl.config.terraplusplus.minLatitude=Sørligste breddegrad for tilfeldig land
+
+# en: Westernmost longitude for random land
+tsitl.config.terraplusplus.minLongitude=Vestligste lengdegrad for tilfeldig land
+
+# en: Longest search for land in seconds
+tsitl.config.terraplusplus.searchSeconds=Lengste leting etter land i sekunder
+
+# en: Spawn of new worlds
+tsitl.config.terraplusplus.spawn=Startsted i nye verdener
+
+# en: The Sky Is The Limit
+tsitl.config.title=The Sky Is The Limit
+
+# en: Tough As Nails
+tsitl.config.toughasnails=Tough As Nails
+
+# en: Blocks per temperature step downwards (0 = as upwards)
+tsitl.config.toughasnails.blocksPerStepDown=Blokker per temperaturtrinn nedover (0 = som oppover)
+
+# en: Blocks per temperature step upwards (0 = as Tough As Nails)
+tsitl.config.toughasnails.blocksPerStepUp=Blokker per temperaturtrinn oppover (0 = som Tough As Nails)
+
+# en: At most this many steps in either direction (0 = unlimited)
+tsitl.config.toughasnails.maxSteps=Høyst så mange trinn i hver retning (0 = ubegrenset)
+
+# en: Height without altitude modifier (colder above, warmer below)
+tsitl.config.toughasnails.neutralY=Høyde uten høydepåvirkning (kaldere over, varmere under)
+
+# en: Spawn: Platform at 0/0
+tsitl.gui.terraplusplus.spawn.null_island=Startsted: plattform på 0/0
+
+# en: Spawn: Random land
+tsitl.gui.terraplusplus.spawn.random_land=Startsted: tilfeldig land
+
+# en: Not a Cubic Chunks world (vanilla height 0 to 255). Create a new world with Cubic Chunks, e.g. with the CustomCubic world type.
+commands.tsitl.info.not_cubic=Ikke en Cubic Chunks-verden (vanlig høyde 0 til 255). Lag en ny verden med Cubic Chunks, f.eks. med verdenstypen CustomCubic.
+
+# en: Warning: BlockPos.toLong() only handles Y=%s to Y=%s. Mods that store or send positions that way may break outside of it.
+commands.tsitl.info.packing_warn=Advarsel: BlockPos.toLong() klarer bare Y=%s til Y=%s. Mods som lagrer eller sender posisjoner slik, kan svikte utenfor det.
+
+# en: No modules included yet. The first one will come from the first crash report.
+commands.tsitl.modules.none=Ingen moduler ennå. Den første kommer med den første krasjrapporten.
+
+# en: Height where the dark sky begins (AsmodeusCore: 0, applies in the overworld of Cubic Chunks worlds)
+tsitl.config.asmodeuscore.darkSkyHeight=Høyden der den mørke himmelen begynner (AsmodeusCore: 0, gjelder i Oververdenen i Cubic Chunks-verdener)
+
+# en: Like Terra++ without TSITL: you start on the 96x96 platform at 0/0, in the middle of the Atlantic.
+tsitl.gui.terraplusplus.spawn.null_island.tooltip=Som Terra++ uten TSITL: Du starter på plattformen på 96x96 ved 0/0, midt i Atlanterhavet.
+
+# en: You start somewhere on Earth on dry land. The 96x96 platform at 0/0 is not generated.
+tsitl.gui.terraplusplus.spawn.random_land.tooltip=Du starter et sted på Jorden på tørt land. Plattformen på 96x96 ved 0/0 genereres ikke.

@@ -56,6 +56,8 @@ public final class OreGuard {
 
     /** Dimensionen der Uebernahme; leer = aus */
     private static volatile Set<Integer> dimensions = Collections.emptySet();
+    /** Mystcraft-Zeitalter und RFTools-Dimensionen wie die Oberwelt (element/OreAges) - solange die Welt laeuft */
+    private static volatile Set<Integer> ages = Collections.emptySet();
     /** Herkuenfte, die immer Erze setzen duerfen, ausser CoFH World */
     private static volatile Set<Class<?>> allowed = Collections.emptySet();
     /** Wie viele Threads gerade Erze abfangen - 0: nichts zu tun, der schnelle Weg */
@@ -115,13 +117,23 @@ public final class OreGuard {
         allowed = Collections.unmodifiableSet(new HashSet<Class<?>>(allowedSources));
     }
 
+    /** Die Dimensionen der Uebernahme aus der Config (ohne die Zeitalter). */
     public static Set<Integer> dimensions() {
         return dimensions;
     }
 
+    /** Die Mystcraft-Zeitalter und RFTools-Dimensionen, die gerade wie die Oberwelt gelten (element/OreAges). */
+    public static void setAges(Set<Integer> dims) {
+        ages = Collections.unmodifiableSet(new HashSet<Integer>(dims));
+    }
+
+    public static Set<Integer> ages() {
+        return ages;
+    }
+
     public static boolean takeover(int dimension) {
         Set<Integer> dims = dimensions;
-        return !dims.isEmpty() && dims.contains(dimension);
+        return !dims.isEmpty() && dims.contains(dimension) || ages.contains(dimension);
     }
 
     public static boolean takeover(World world) {

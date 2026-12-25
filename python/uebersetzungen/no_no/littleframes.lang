@@ -1,0 +1,121 @@
+# littleframes (LittleFrames_NO_WATERMEDIA_by_Blake_v1.1.4_mc1.12.2.jar)
+
+# en: The maximum render distance (in blocks)
+config.littleframes.maxRenderDistance.comment=Største tegneavstand (i blokker)
+
+# en: If true, only players in creative mode can edit frames
+config.littleframes.onlyCreative.comment=Hvis sann, kan bare spillere i kreativ modus redigere rammer
+
+# en: True if only operators (opped players) are allowed to edit a frame
+config.littleframes.onlyOps.comment=Sann hvis bare operatører kan redigere en ramme
+
+# en: The maximum size (in blocks) for a frame
+config.littleframes.sizeLimitation.commment=Største størrelse på en ramme (i blokker)
+
+# en: A list of URLs that can be used for frames
+config.littleframes.whitelist.comment=En liste over URL-er som kan brukes i rammer
+
+# en: Forbidden
+download.exception.forbidden=Forbudt
+
+# en: Failed to parse GIF
+download.exception.gif=Kunne ikke lese GIF-filen
+
+# en: Could not download image
+download.exception.invalid=Kunne ikke laste ned bildet
+
+# en: Not found
+download.exception.notfound=Fant det ikke
+
+# en: allways start again
+gui.creative_frame.allwaysstartagain=begynn alltid på nytt
+
+# en: both sides
+gui.creative_frame.bothSides=begge sider
+
+# en: brightness:
+gui.creative_frame.brightness=lysstyrke:
+
+# en: Customlinks setup in littleframes-client.json
+gui.creative_frame.customlinksinfo=Egne lenker settes opp i littleframes-client.json
+
+# en: distance:
+gui.creative_frame.distance=avstand:
+
+# en: flip (x-axis)
+gui.creative_frame.flipx=speilvend (x-akse)
+
+# en: flip (y-axis)
+gui.creative_frame.flipy=speilvend (y-akse)
+
+# en: loop
+gui.creative_frame.loop=gjenta
+
+# en: center (x)
+gui.creative_frame.posX.center=midten (x)
+
+# en: left (x)
+gui.creative_frame.posX.left=venstre (x)
+
+# en: right (x)
+gui.creative_frame.posX.right=høyre (x)
+
+# en: bottom (y)
+gui.creative_frame.posY.bottom=nederst (y)
+
+# en: center (y)
+gui.creative_frame.posY.center=midten (y)
+
+# en: top (y)
+gui.creative_frame.posY.top=øverst (y)
+
+# en: range (max)
+gui.creative_frame.range_max=rekkevidde (maks.)
+
+# en: range (min)
+gui.creative_frame.range_min=rekkevidde (min.)
+
+# en: reload
+gui.creative_frame.reload=last på nytt
+
+# en: Hold shift to reload all
+gui.creative_frame.reloadtooltip=Hold Shift for å laste alle på nytt
+
+# en: save
+gui.creative_frame.save=lagre
+
+# en: transparency:
+gui.creative_frame.transparency=gjennomsiktighet:
+
+# en: visible frame
+gui.creative_frame.visibleFrame=synlig ramme
+
+# en: volume:
+gui.creative_frame.volume=volum:
+
+# en: crop
+gui.little_frame.fitmode.CROP=beskjær
+
+# en: stretch
+gui.little_frame.fitmode.STRETCH=strekk
+
+# en: Remote Controller
+item.remote_control.name=Fjernkontroll
+
+# en: URL not whitelisted, cannot save
+label.littleframes.not_whitelisted.name=URL-en står ikke på hvitelisten, kan ikke lagre
+
+# en: Warning: URL Whitelist not enabled
+label.littleframes.whitelist_warning.name=Advarsel: hvitelisten for URL-er er ikke på
+
+# en: Little Frame NoClip
+structure.little_frame_noclip.name=Liten ramme uten kollisjon
+
+# en: Creative Frame
+tile.creative_frame.name=Kreativ ramme
+
+# en: If true, players in adventure mode will not be able to edit frames
+config.littleframes.disableAdventure.comment=Når dette er på, kan spillere i eventyrmodus ikke redigere rammer
+
+# en: If true, only URLs listed in the whitelist can be used for a frame
+config.littleframes.whitelistEnabled.comment=Når dette er på, kan bare URL-er på hvitelisten brukes i en ramme

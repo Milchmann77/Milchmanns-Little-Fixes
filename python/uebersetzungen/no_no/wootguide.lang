@@ -1,0 +1,298 @@
+# wootguide (woot-1.12.2-1.4.11.jar)
+
+# en: Nico Di Angelo
+guide.woot.author=Nico Di Angelo
+
+# en: Stygian Anvil
+guide.woot.category.anvil=Stygisk ambolt
+
+# en: Blood Magic
+guide.woot.category.bloodmagic=Blood Magic
+
+# en: Changelog
+guide.woot.category.changelog=Endringslogg
+
+# en: EvilCraft
+guide.woot.category.evilcraft=EvilCraft
+
+# en: Factory
+guide.woot.category.factory=Fabrikk
+
+# en: Foreword
+guide.woot.category.foreword=Forord
+
+# en: Mob Spawning Ingredients
+guide.woot.category.ingredients=Ingredienser for skapninger
+
+# en: Factory Upgrades
+guide.woot.category.upgrades=Fabrikkoppgraderinger
+
+# en: Woot Guide
+guide.woot.display=Woot-guide
+
+# en: Programmed Controller
+guide.woot.entry.anvil.controller=Programmert kontroller
+
+# en: Cores
+guide.woot.entry.anvil.cores=Kjerner
+
+# en: Dies
+guide.woot.entry.anvil.dies=Former
+
+# en: Dusts
+guide.woot.entry.anvil.dusts=Støv
+
+# en: Introduction
+guide.woot.entry.anvil.intro=Innledning
+
+# en: Stygian Iron Plate
+guide.woot.entry.anvil.plate=Stygisk jernplate
+
+# en: Shards
+guide.woot.entry.anvil.shards=Skår
+
+# en: Using The Anvil
+guide.woot.entry.anvil.usage=Bruk av ambolten
+
+# en: Ritual Of The Mechanical Altar
+guide.woot.entry.bloodmagic.altar=Det mekaniske alterets ritual
+
+# en: Ritual Of The Cloned Soul
+guide.woot.entry.bloodmagic.crystal=Den klonede sjelens ritual
+
+# en: Introduction
+guide.woot.entry.bloodmagic.intro=Innledning
+
+# en: Ritual Of The Sanguine Urn
+guide.woot.entry.bloodmagic.tank=Blodurnens ritual
+
+# en: Introduction
+guide.woot.entry.evilcraft.intro=Innledning
+
+# en: Blood Tank Upgrades
+guide.woot.entry.evilcraft.tank=Blodtankoppgraderinger
+
+# en: Capturing Mobs
+guide.woot.entry.factory.capturing=Å fange skapninger
+
+# en: The Exporter
+guide.woot.entry.factory.exporter=Eksportenheten
+
+# en: How To Build
+guide.woot.entry.factory.guide=Slik bygger du
+
+# en: Headhunter Enchant
+guide.woot.entry.factory.headhunter=Hodejegerfortryllelsen
+
+# en: The Importer
+guide.woot.entry.factory.importer=Importenheten
+
+# en: The Intern
+guide.woot.entry.factory.intern=Praktikanten
+
+# en: Power Cells
+guide.woot.entry.factory.power=Strømceller
+
+# en: Mob Controller
+guide.woot.entry.factory.programming=Skapningskontroller
+
+# en: Remote I/O Distance
+guide.woot.entry.factory.remote_io_distance=Avstand for fjern-I/O
+
+# en: Remote I/O Structure
+guide.woot.entry.factory.remote_io_structure=Bygg for fjern-I/O
+
+# en: A Building Of Two Parts
+guide.woot.entry.factory.structure=Et bygg i to deler
+
+# en: Stygian Anvil
+guide.woot.entry.factory.stygiananvil=Stygisk ambolt
+
+# en: Stygian Iron
+guide.woot.entry.factory.stygianiron=Stygisk jern
+
+# en: Tiers
+guide.woot.entry.factory.tiers=Nivåer
+
+# en: Credits
+guide.woot.entry.foreword.credits=Bidragsytere
+
+# en: Introduction
+guide.woot.entry.foreword.intro=Innledning
+
+# en: Factory Or Farm?
+guide.woot.entry.foreword.naming=Fabrikk eller farm?
+
+# en: What Does It Do?
+guide.woot.entry.foreword.purpose=Hva gjør den?
+
+# en: SpongeForge Compatibility
+guide.woot.entry.foreword.sponge=Kompatibilitet med SpongeForge
+
+# en: Introduction
+guide.woot.entry.ingredients.intro=Innledning
+
+# en: Recipes
+guide.woot.entry.ingredients.recipes=Oppskrifter
+
+# en: Decapitation
+guide.woot.entry.upgrades.decapitation=Halshugging
+
+# en: Efficiency
+guide.woot.entry.upgrades.efficiency=Effektivitet
+
+# en: Introduction
+guide.woot.entry.upgrades.intro=Innledning
+
+# en: Looting
+guide.woot.entry.upgrades.looting=Plyndring
+
+# en: Mass
+guide.woot.entry.upgrades.mass=Masse
+
+# en: Upgrades And Mobs
+guide.woot.entry.upgrades.mobs=Oppgraderinger og skapninger
+
+# en: Rate
+guide.woot.entry.upgrades.rate=Fart
+
+# en: Tiers And Totems
+guide.woot.entry.upgrades.totems=Nivåer og totemer
+
+# en: XP
+guide.woot.entry.upgrades.xp=XP
+
+# en: Stygian Anvil Recipe
+guide.woot.page.anvil=Oppskrift på stygisk ambolt
+
+# en: Mob Ingredients
+guide.woot.page.ingredient=Skapningsingredienser
+
+# en: Woot Guide
+guide.woot.title=Woot-guide
+
+# en: Woot
+guide.woot.welcome=Woot
+
+# en: The factory can support upgrades to assist with Evil Craft.\n\nTo produce blood for this mod you create a mob farm, therefore Woot provides an alternative method.
+guide.woot.entry.evilcraft.intro.info=Fabrikken har oppgraderinger til hjelp for EvilCraft.\n\nVanligvis bygger du en skapningsfarm for å lage blod til den modden. Woot gir deg en annen måte.
+
+# en: Below you can see the connections to the power cell, item and liquid inputs and item outputs.
+guide.woot.entry.factory.remote_io_connect=Under ser du koblingene til strømcellen, inntakene for gjenstander og væske og uttakene for gjenstander.
+
+# en: Stygian Iron is the basic ore used in this mob. It does not, by default, generate in the world, but can be created using Iron Ore blocks.
+guide.woot.entry.factory.stygianiron.info=Stygisk jern er grunnmalmen i denne modden. Den finnes som standard ikke i verdenen, men kan lages av jernmalmblokker.
+
+# en: Tier I factory supports\n\tUp to 2 Tier I upgrades\n\nTier I factory needs\n\t2 Tier I Capstones\n\t14 Factory Bone Casing\n\t10 Factory Flesh Casing
+guide.woot.entry.factory.tiers.tieri=En fabrikk på nivå I støtter\n\topptil 2 oppgraderinger på nivå I\n\nEn fabrikk på nivå I trenger\n\t2 toppsteiner på nivå I\n\t14 fabrikkabinett av bein\n\t10 fabrikkabinett av kjøtt
+
+# en: This guide is only possible due to Guide-API.\n\nSo thankyou to TeamAmeriFrance and of course the extra work that TehNut did on the BloodMagic guide.
+guide.woot.entry.foreword.credits.info=Denne guiden er bare mulig takket være Guide-API.\n\nTakk til TeamAmeriFrance og selvsagt for det ekstra arbeidet TehNut gjorde med Blood Magic-guiden.
+
+# en: Is it a factory? Is it a farm? I can never decide, so expect both words to be used throughout this guide.
+guide.woot.entry.foreword.naming.info=Er det en fabrikk? Er det en farm? Jeg klarer aldri å bestemme meg, så begge ordene brukes i denne guiden.
+
+# en: This upgrade increases the chances of a mob head dropping. Higher tiers of this upgrade increase that drop chance.
+guide.woot.entry.upgrades.decapitation.info=Oppgraderingen øker sjansen for at skapninger mister hodet. Høyere nivåer øker sjansen enda mer.
+
+# en: This upgrade decreases the power cost to run the factory. Higher tiers of this upgrade increase that power saving.
+guide.woot.entry.upgrades.efficiency.info=Oppgraderingen senker strømforbruket til fabrikken. Høyere nivåer sparer enda mer strøm.
+
+# en: This upgrade applies different levels of looting to the mob kills. This can cause mobs to drop more loot when killed.
+guide.woot.entry.upgrades.looting.info=Oppgraderingen gir drapene ulike nivåer av plyndring, så skapninger kan gi mer bytte.
+
+# en: This upgrade spawns more mobs at a time. Higher tiers of this upgrade increases the number of mobs.
+guide.woot.entry.upgrades.mass.info=Oppgraderingen lager flere skapninger om gangen. Høyere nivåer gir flere skapninger.
+
+# en: This upgrade decreases the time between mob spawns. Higher tiers of this upgrade decrease the time further.
+guide.woot.entry.upgrades.rate.info=Oppgraderingen gjør tiden mellom skapningene kortere. Høyere nivåer gjør den enda kortere.
+
+# en: By default the factory does not generate XP when a mob is killed. This upgrade causes XP shards to be generated with higher tiers generating extra XP.
+guide.woot.entry.upgrades.xp.info=Som standard gir fabrikken ikke XP når en skapning blir drept. Med denne oppgraderingen lages det XP-skår, og høyere nivåer gir mer XP.
+
+# en: Most items created from the anvil require a die to be placed on the anvil. These dies are reusable and are created in the anvil.\n\nTo create the dies, right-click the required ingredient on the anvil, then drop a Stygian Iron Plate on the anvil. Right-click with the Ya Hammer and a corresponding die will be generated.
+guide.woot.entry.anvil.dies.info=De fleste gjenstandene fra ambolten krever at det ligger en form på ambolten. Formene kan brukes om igjen og lages på ambolten.\n\nFor å lage en form høyreklikker du på ambolten med den nødvendige ingrediensen og slipper så en stygisk jernplate på ambolten. Høyreklikk med Ya-hammeren, så lages den tilhørende formen.
+
+# en: The anvil serves two purposes. The first is to create some of the items used for crafting, such as the cores. The second is to reduce the cost of creating some items.\n\nThe anvil must be placed on top of a magma block.
+guide.woot.entry.anvil.intro.info=Ambolten har to formål. Det første er å lage noen av gjenstandene som brukes til fremstilling, som kjernene. Det andre er å gjøre noen gjenstander billigere å lage.\n\nAmbolten må stå oppå en magmablokk.
+
+# en: To create an item using the anvil, right-click with a die which will then be placed on the anvil.\n\nThen drop one of each ingredient on top of the anvil and then right-click with the Ya Hammer.\n\nThe anvil is the only place where the Mob Controller can be created.
+guide.woot.entry.anvil.usage.info=For å lage en gjenstand på ambolten høyreklikker du med en form, som da legges på ambolten.\n\nSlipp så én av hver ingrediens oppå ambolten, og høyreklikk med Ya-hammeren.\n\nAmbolten er det eneste stedet der skapningskontrolleren kan lages.
+
+# en: Using the Altar Upgrades and this ritual will generate Life Essence directly into an altar. The different tiers change the sacrifice amount per mob. This ritual uses the standard altar mechanics for determining the amount of Life Essence (eg. altar rune setup)\n\nThe ritual will look for the Factory Heart in a 10 block radius, both horizontally and vertically.\n\nThe ritual will look for an altar in a 5 block radius and 10 blocks vertically.
+guide.woot.entry.bloodmagic.altar.info=Med alteroppgraderingene og dette ritualet lages livsessens rett i et alter. De ulike nivåene endrer offermengden per skapning. Ritualet bruker de vanlige reglene for alteret til å finne mengden livsessens (f.eks. oppsettet av alterruner)\n\nRitualet leter etter fabrikkhjertet innenfor en radius på 10 blokker, både vannrett og loddrett.\n\nRitualet leter etter et alter innenfor en radius på 5 blokker og 10 blokker loddrett.
+
+# en: Using the Crystal Upgrades and this ritual will accelerate the growth of crystal in a 7x7 area and 5 high.\n\nThe ritual will search for the Factory Heart in a 21x21x21 area. As theses are cloned mobs, there is no uniqueness boost unlike the Blood Magic crystal growth ritual.
+guide.woot.entry.bloodmagic.crystal.info=Med krystalloppgraderingene og dette ritualet vokser krystaller raskere i et område på 7x7 og 5 blokker høyt.\n\nRitualet leter etter fabrikkhjertet i et område på 21x21x21. Siden dette er klonede skapninger, er det ingen bonus for ulike skapninger, slik det er i krystallvekstritualet til Blood Magic.
+
+# en: The factory can support upgrades to assist with Blood Magic. Primarily these are for generating Life Essence. They are available at the same time as the traditional Well Of Suffering ritual.
+guide.woot.entry.bloodmagic.intro.info=Fabrikken støtter oppgraderinger til hjelp for Blood Magic. De er først og fremst til å lage livsessens. De er tilgjengelige på samme tid som det vanlige ritualet Lidelsens brønn.
+
+# en: Using the Tank Upgrades and this ritual will generate Life Essence into export tanks. The different tiers change the number of sacrifice runes used when killing the mobs.\n\nThe ritual will look for the Factory Heart in a 10 block radius, both horizontally and vertically.
+guide.woot.entry.bloodmagic.tank.info=Med tankoppgraderingene og dette ritualet lages livsessens i eksporttankene. De ulike nivåene endrer antall offerruner som brukes når skapningene drepes.\n\nRitualet leter etter fabrikkhjertet innenfor en radius på 10 blokker, både vannrett og loddrett.
+
+# en: Using the Blood Tank upgrades you can generate EvilCraft blood in directory attached export tanks. The higher the level of upgrade, then the more mB per mob HP that is generated.
+guide.woot.entry.evilcraft.tank.info=Med blodtankoppgraderingene kan du lage EvilCraft-blod rett i tilkoblede eksporttanker. Jo høyere nivå oppgraderingen har, desto flere mB lages per HP hos skapningen.
+
+# en: Mobs are captured via the Ender Shard and you need a full Ender Shard to generate a Mob Controller for that mob.\n\nTo initialise the Ender Shard with a mob, you need to quietly approach your chosen mob and hit it with the Ender Shard. The tooltip for that shard will then tell you the mob you have captured.\n\nNow you have to fill the shard up, by killing that type of mob while the Ender Shard is in your toolbar. The tooltip will tell you how many you need to kill and the shard will glow when you have enough.
+guide.woot.entry.factory.capturing.info=Skapninger fanges med enderskåret, og du trenger et fullt enderskår for å lage en skapningskontroller for skapningen.\n\nFor å knytte enderskåret til en skapning må du nærme deg skapningen stille og slå den med enderskåret. Verktøytipset for skåret viser da hvilken skapning du har fanget.\n\nNå må du fylle skåret ved å drepe skapninger av denne typen mens enderskåret er på verktøylinjen. Verktøytipset viser hvor mange du må drepe, og skåret gløder når du har nok.
+
+# en: The Exporter is responsible for generating and items of fluids from the factory. It will place items in any inventories adjacent to it and fluids in any tanks adjacent to it.
+guide.woot.entry.factory.exporter.info=Eksportenheten sørger for at gjenstander og væsker kommer ut av fabrikken. Den legger gjenstander i alle inventarer ved siden av og væsker i alle tanker ved siden av.
+
+# en: To build the factory you should create a Factory Layout Block. This will allow you to see in the world, where the blocks need to go, as these can be large structures.\n\nPlace the Factory Layout Block on the ground and it will display the factory layout. You can right-click to cycle through different factory tiers.\n\nIn creative mode, clicking with redstone will instantly create the factory.\n\nIf you are upgrading a factory, then you can place the Factory Layout Block one block away underneath the Factory Heart and it will line up correctly with your current structure.\n\nOnce the factory structure is in place, you can validate it by using the Ya Hammer. Sneak right click in the air with the hammer to change modes.\n\nAlternatively you can use The Intern to build the factory for you.
+guide.woot.entry.factory.guide.info=For å bygge fabrikken bør du lage en fabrikkplan. Da ser du i verdenen hvor blokkene skal stå, for dette kan bli store byggverk.\n\nPlasser fabrikkplanen på bakken, så viser den hvordan fabrikken skal bygges. Høyreklikk for å bla gjennom de ulike nivåene.\n\nI kreativ modus lages fabrikken med en gang hvis du klikker med redstone.\n\nOppgraderer du en fabrikk, kan du plassere fabrikkplanen én blokk under fabrikkhjertet, så passer den nøyaktig med det du har bygget.\n\nNår fabrikken er på plass, kan du kontrollere den med Ya-hammeren. Snik og høyreklikk i luften med hammeren for å bytte modus.\n\nDu kan også la praktikanten bygge fabrikken for deg.
+
+# en: To build the factory you need mob heads. To assist you in this, there is a Headhunter enchantment. This increases the change of a skull drop when you manually kill a mob.\n\nThis only works on Zombies, Skeletons and Creepers. It has no effect on Wither Skeletons.
+guide.woot.entry.factory.headhunter.info=Til fabrikken trenger du skapningshoder. Fortryllelsen Hodejeger hjelper deg med det. Den øker sjansen for at det faller et hode når du dreper en skapning for hånd.\n\nDen virker bare på zombier, skjeletter og creepere. Den har ingen virkning på witherskjeletter.
+
+# en: The Importer is responsible for consuming the ingredients required to spawn certain mobs. It will take items from any inventories adjacent to it and fluids from any tanks adjacent to it.
+guide.woot.entry.factory.importer.info=Importenheten sørger for ingrediensene som trengs for å fremkalle visse skapninger. Den tar gjenstander fra alle inventarer ved siden av og væsker fra alle tanker ved siden av.
+
+# en: The Intern is a tool that will place all the factory blocks for you, taking them from your inventory in the process.\n\nPlace the Factory Heart in the world then hold right-click with The Intern tool and the blocks will be placed for that particular tier.\n\nThe tier that The Intern will build can be changed by shift-clicking in the air with the tool.\n\nThis can also be used to upgrade existing factories.\n\nNote that the remote I/O structure will not be placed by The Intern.
+guide.woot.entry.factory.intern.info=Praktikanten er et verktøy som plasserer alle fabrikkblokkene for deg og tar dem fra inventaret ditt.\n\nPlasser fabrikkhjertet i verdenen og hold høyreklikk inne med praktikanten, så plasseres blokkene for det valgte nivået.\n\nNivået praktikanten bygger, endres ved å Shift-klikke i luften med verktøyet.\n\nDet kan også brukes til å oppgradere fabrikker du har fra før.\n\nMerk at praktikanten ikke plasserer bygget for fjern-I/O.
+
+# en: The power cells power the factory and are where you connect any power cables. Any factory tier can use any tier of power cell. Different power cells have different storage capacity and transfer rates. Cells preserve their contents when broken.\n\nPower cables will only connect when the factory is fully formed.
+guide.woot.entry.factory.power.info=Strømcellene driver fabrikken, og det er der du kobler til strømkabler. Alle fabrikknivåer kan bruke alle nivåer av strømceller. Ulike strømceller har ulik lagringsplass og overføringsfart. Cellene beholder innholdet når de brytes.\n\nStrømkabler kobles bare til når fabrikken er helt ferdig bygget.
+
+# en: To create a Mob Controller to put on the factory, you will need a glowing Ender Shard.\n\nUse this in the Stygian Anvil to produce the programmed controller.\n\nMob Controllers retains their programming when broken, so you can swap between them on the same factory.
+guide.woot.entry.factory.programming.info=For å lage en skapningskontroller til fabrikken trenger du et glødende enderskår.\n\nBruk det i den stygiske ambolten for å lage den programmerte kontrolleren.\n\nSkapningskontrollere beholder programmeringen når de brytes, så du kan bytte mellom dem på samme fabrikk.
+
+# en: The factory structure consists of two structures. The first is the main factory structure where the Heart, Upgrades and Mob Controller live. The second is a remote structure which provides power, import and export of items and fluids. The remote structure must be located at most 10 blocks directly below the Heart. The remote structure consists of a column of three blocks with the Exporter on the bottom, the Importer in the middle and a Power Cell on the top.\n\nThe factory can be turned on and off via a redstone signal to the heart.
+guide.woot.entry.factory.structure.info=Fabrikken består av to bygg. Det første er selve fabrikkbygget med hjertet, oppgraderingene og skapningskontrolleren. Det andre er et fjernbygg som sørger for strøm og for import og eksport av gjenstander og væsker. Fjernbygget må stå rett under hjertet, høyst 10 blokker ned. Det består av en søyle på tre blokker med eksportenheten nederst, importenheten i midten og en strømcelle øverst.\n\nFabrikken kan slås av og på med et redstone-signal til hjertet.
+
+# en: The anvil serves two purposes. The first is to create some of the items used for crafting, such as the cores. The second is to reduce the cost of creating some items.\n\nThe anvil must be placed on top of a magma block.\n\nTo create an item using the anvil, right-click with a die which will then be placed on the anvil. Then drop one of each ingredient on top off the anvil and then right-click with the Ya Hammer.\n\nThe dies are created on the anvil in the same way, except that the item to generate the die is placed on the anvil first.
+guide.woot.entry.factory.stygiananvil.info=Ambolten har to formål. Det første er å lage noen av gjenstandene som brukes til fremstilling, som kjernene. Det andre er å gjøre noen gjenstander billigere å lage.\n\nAmbolten må stå oppå en magmablokk.\n\nFor å lage en gjenstand på ambolten høyreklikker du med en form, som da legges på ambolten. Slipp så én av hver ingrediens oppå ambolten, og høyreklikk med Ya-hammeren.\n\nFormene lages på ambolten på samme måte, bare at gjenstanden som gir formen, legges på ambolten først.
+
+# en: There are four tiers of factory available. Depending on the mob you want to spawn, each has a minimum factory tier that is needed. Higher tiers can also support a larger number of upgrades and higher tiers of upgrades.\n\nAll tiers of factory support all the power cells.
+guide.woot.entry.factory.tiers.info=Fabrikken finnes i fire nivåer. Hver skapning du vil fremkalle, krever et minste fabrikknivå. Høyere nivåer støtter også flere oppgraderinger og høyere nivåer av oppgraderinger.\n\nAlle fabrikknivåer støtter alle strømcellene.
+
+# en: Tier II factory supports\n\tUp to 4 Tier II upgrades\n\nTier II factory needs\n\t2 Tier I Capstones\n\t4 Tier II Capstones\n\t14 Factory Bone Casing\n\t10 Factory Flesh Casing\n\t35 Factory Blaze Casing
+guide.woot.entry.factory.tiers.tierii=En fabrikk på nivå II støtter\n\topptil 4 oppgraderinger på nivå II\n\nEn fabrikk på nivå II trenger\n\t2 toppsteiner på nivå I\n\t4 toppsteiner på nivå II\n\t14 fabrikkabinett av bein\n\t10 fabrikkabinett av kjøtt\n\t35 fabrikkabinett av flammeskrømt
+
+# en: Tier III factory supports\n\tUp To 4 Tier III upgrades\n\nTier III factory needs\n\t2 Tier I Capstones\n\t4 Tier II Capstones\n\t5 Tier III Capstones\n\t14 Factory Bone Casing\n\t10 Factory Flesh Casing\n\t35 Factory Blaze Casing\n\t60 Factory Ender Casing
+guide.woot.entry.factory.tiers.tieriii=En fabrikk på nivå III støtter\n\topptil 4 oppgraderinger på nivå III\n\nEn fabrikk på nivå III trenger\n\t2 toppsteiner på nivå I\n\t4 toppsteiner på nivå II\n\t5 toppsteiner på nivå III\n\t14 fabrikkabinett av bein\n\t10 fabrikkabinett av kjøtt\n\t35 fabrikkabinett av flammeskrømt\n\t60 fabrikkabinett av ender
+
+# en: Tier IV factory supports\n\tUp to 4 Tier III upgrades\n\nTier IV factory needs\n\t2 Tier I Capstones\n\t4 Tier II Capstones\n\t5 Tier III Capstones\n\t7 Tier IV Capstones\n\t14 Factory Bone Casing\n\t10 Factory Flesh Casing\n\t35 Factory Blaze Casing\n\t60 Factory Ender Casing\n\t95 Factory Nether Casing
+guide.woot.entry.factory.tiers.tieriv=En fabrikk på nivå IV støtter\n\topptil 4 oppgraderinger på nivå III\n\nEn fabrikk på nivå IV trenger\n\t2 toppsteiner på nivå I\n\t4 toppsteiner på nivå II\n\t5 toppsteiner på nivå III\n\t7 toppsteiner på nivå IV\n\t14 fabrikkabinett av bein\n\t10 fabrikkabinett av kjøtt\n\t35 fabrikkabinett av flammeskrømt\n\t60 fabrikkabinett av ender\n\t95 fabrikkabinett av nether
+
+# en: Woot is a big, magic multiblock.\n\nYou build the structure, feed it lots of power and it then generates loot.\n\nIf the idea of that horrifies you, then dont use Woot. Build a nice, safe, interesting, creative mob farm instead.
+guide.woot.entry.foreword.intro.info=Woot er en stor, magisk flerblokksmaskin.\n\nDu bygger den, gir den masse strøm, og så lager den bytte.\n\nSynes du det høres forferdelig ut, så ikke bruk Woot. Bygg heller en fin, trygg, spennende og kreativ skapningsfarm.
+
+# en: Woot is one of many solutions to the age old Minecraft problem of wanting lots of mob drops. The traditional way of doing this is to spawn mobs in the world, kill them somehow and then pick up all the drops. If you are not careful, this can cause performance problems.\n\nSo Woot does it in a different way. It learns the loot that mobs drop when they die. Then you create the Woot farm/factory building and program it with the mob that you want to generate the loot for. Provide it enough power and it starts putting the appropriate drops into attached inventories. No entities are generated in the world, so hopefully there is less performace impact. (E&OE)\n\nIt also has a second purpose. I dont like building mob farms, so this is my solution to my problem.
+guide.woot.entry.foreword.purpose.info=Woot er en av mange løsninger på det eldgamle Minecraft-problemet at man vil ha masse bytte fra skapninger. Den vanlige måten er å fremkalle skapninger i verdenen, drepe dem på en eller annen måte og plukke opp alt de slipper. Er du ikke forsiktig, kan det gi dårlig ytelse.\n\nDerfor gjør Woot det på en annen måte. Den lærer hvilket bytte skapninger slipper når de dør. Så bygger du Woot-farmen/-fabrikken og programmerer den med skapningen du vil ha bytte fra. Får den nok strøm, begynner den å legge det rette byttet i tilkoblede inventarer. Det lages ingen skapninger i verdenen, så forhåpentligvis påvirkes ytelsen mindre. (Med forbehold om feil)\n\nDen har også et annet formål. Jeg liker ikke å bygge skapningsfarmer, så dette er min løsning på problemet mitt.
+
+# en: There are compatibility issues between Woot and SpongeForge. The following issues have been created on the SpongeForge tracker.\n\nCannot capture bosses with the EnderShard - Bug 1912\n\nLooting upgrades produce no output - Bug 1345
+guide.woot.entry.foreword.sponge.info=Det er kompatibilitetsproblemer mellom Woot og SpongeForge. Disse sakene er opprettet i feilsporeren til SpongeForge.\n\nKan ikke fange bosser med enderskåret - feil 1912\n\nPlyndringsoppgraderinger gir ikke noe utbytte - feil 1345
+
+# en: Some mobs require you to provide the factory with extra ingredients for each mob that you want to process. Those ingredients can be items or fluid or both. You feed the factory by using the Importer.\n\nThe following pages list the mobs that require extra ingredients and what those ingredients are.
+guide.woot.entry.ingredients.intro.info=Noen skapninger krever at du gir fabrikken ekstra ingredienser for hver skapning du vil behandle. Ingrediensene kan være gjenstander, væske eller begge deler. Du mater fabrikken gjennom importenheten.\n\nDe neste sidene viser hvilke skapninger som krever ekstra ingredienser, og hva de er.
+
+# en: The upgrades allow you to change the way that the factory works, maybe spawning more mobs or generating XP on each mob death etc. Each upgrade has three different tiers. The higher the upgrade tier the more powerful it is. Of course they also cost more to craft and run.
+guide.woot.entry.upgrades.intro.info=Med oppgraderingene kan du endre hvordan fabrikken virker, for eksempel lage flere skapninger eller XP for hver skapning som dør. Hver oppgradering har tre nivåer. Jo høyere nivå, desto kraftigere er den. De koster selvsagt også mer å lage og bruke.
+
+# en: The impact of an upgrade will depends on the mob that the factor is spawning. For example the Tier II Mass upgrade may spawn four extra zombies, but only one extra Wither Boss.
+guide.woot.entry.upgrades.mobs.info=Virkningen av en oppgradering avhenger av skapningen fabrikken lager. En masseoppgradering på nivå II kan for eksempel gi fire ekstra zombier, men bare én ekstra wither.
+
+# en: Each upgrade tier needs the previous tier to be present to work. eg. to use a Tier III upgrade, you need both the Tier I and Tier II of that particular upgrade.\n\nThe upgrades are placed onto the factory upgrade bases. The Tier I goes on first, then the Tier II and the Tier III on top. This creates an upgrade totem for that particular upgrade.\n\nRemember that each factory tier only supports a certain number of upgrades and tier of upgrade.
+guide.woot.entry.upgrades.totems.info=Hvert oppgraderingsnivå krever at det forrige nivået finnes for å virke. For å bruke en oppgradering på nivå III trenger du altså både nivå I og nivå II av den samme oppgraderingen.\n\nOppgraderingene plasseres på oppgraderingssoklene til fabrikken. Nivå I legges først, så nivå II og nivå III øverst. Slik får du et oppgraderingstotem for denne oppgraderingen.\n\nHusk at hvert fabrikknivå bare støtter et visst antall oppgraderinger og et visst oppgraderingsnivå.

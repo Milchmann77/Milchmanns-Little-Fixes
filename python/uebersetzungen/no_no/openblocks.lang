@@ -1,0 +1,919 @@
+# openblocks (OpenBlocks-1.12.2-1.8.1.jar)
+
+# en: Zoinks!
+achievement.openblocks.droppedBrick=Jøss!
+
+# en: Sorry, it just happened...
+achievement.openblocks.droppedBrick.desc=Unnskyld, det bare skjedde …
+
+# en: Stack Overflow
+achievement.openblocks.stackOverflow=Stabeloverflyt
+
+# en: It's full of stars!
+achievement.openblocks.stackOverflow.desc=Den er full av stjerner!
+
+# en: Unstable
+enchantment.openblocks.explosive=Ustabil
+
+# en: Flim Flam
+enchantment.openblocks.flimflam=Tull og tøys
+
+# en: Last Stand
+enchantment.openblocks.laststand=Siste skanse
+
+# en: Audiophile
+entity.Villager.audiophile=Lydelsker
+
+# en: Floating Block
+entity.openblocks.block.name=Svevende blokk
+
+# en: Cartographer
+entity.openblocks.cartographer.name=Kartograf
+
+# en: Luggage
+entity.openblocks.luggage.name=Bagasje
+
+# en: Mini Me
+entity.openblocks.mini_me.name=Mini-meg
+
+# en: Liquid XP
+fluid.openblocks.xp_juice=Flytende XP
+
+# en: Assistant's base
+item.openblocks.assistant_base.name=Assistentens sokkel
+
+# en: Beam
+item.openblocks.beam.name=Bjelke
+
+# en: Cartographer
+item.openblocks.cartographer.name=Kartograf
+
+# en: Crane Backpack
+item.openblocks.crane_backpack.name=Kranryggsekk
+
+# en: Crane Control
+item.openblocks.crane_control.name=Kranstyring
+
+# en: Crane Engine
+item.openblocks.crane_engine.name=Kranmotor
+
+# en: Crane Magnet
+item.openblocks.crane_magnet.name=Kranmagnet
+
+# en: Magic Crayon
+item.openblocks.crayon.name=Magisk fargestift
+
+# en: Cursor
+item.openblocks.cursor.name=Markør
+
+# en: /dev/null
+item.openblocks.dev_null.name=/dev/null
+
+# en: Empty Map
+item.openblocks.empty_map.name=Tomt kart
+
+# en: Epic Eraser
+item.openblocks.epic_eraser.name=Episk viskelær
+
+# en: Badass Glasses
+item.openblocks.glasses.admin.name=Råtøffe briller
+
+# en: Crayon Glasses
+item.openblocks.glasses.crayon.name=Fargestiftbriller
+
+# en: Pencil Glasses
+item.openblocks.glasses.pencil.name=Blyantbriller
+
+# en: Amazing Technicolor Glasses
+item.openblocks.glasses.technicolor.name=Fantastiske fargefilmbriller
+
+# en: Glider Wing
+item.openblocks.glider_wing.name=Glidervinge
+
+# en: Glyph
+item.openblocks.glyph.name=Skrifttegn
+
+# en: '%c' Glyph
+item.openblocks.glyph.with_char=Skrifttegn «%c»
+
+# en: Golden eye
+item.openblocks.golden_eye.name=Gulløye
+
+# en: Hang Glider
+item.openblocks.hang_glider.name=Hangglider
+
+# en: Height Map
+item.openblocks.height_map.name=Høydekart
+
+# en: World Domination with OpenBlocks
+item.openblocks.info_book.name=Verdensherredømme med OpenBlocks
+
+# en: Line
+item.openblocks.line.name=Linje
+
+# en: Luggage
+item.openblocks.luggage.name=Bagasje
+
+# en: Map Controller Module
+item.openblocks.map_controller.name=Kontrollmodul for kart
+
+# en: Map Memory Module
+item.openblocks.map_memory.name=Minnemodul for kart
+
+# en: §5Miracle Magnet§r
+item.openblocks.miracle_magnet.name=§5Mirakelmagnet§r
+
+# en: Paint Brush
+item.openblocks.paintbrush.name=Malerpensel
+
+# en: Pedometer
+item.openblocks.pedometer.name=Skritteller
+
+# en: Magic Pencil
+item.openblocks.pencil.name=Magisk blyant
+
+# en: Pointer
+item.openblocks.pointer.name=Peker
+
+# en: Sketching Pencil
+item.openblocks.sketching_pencil.name=Skisseblyant
+
+# en: Sleeping Bag
+item.openblocks.sleeping_bag.name=Sovepose
+
+# en: Slimalyzer
+item.openblocks.slimalyzer.name=Slimalysator
+
+# en: Sonic Glasses
+item.openblocks.sonic_glasses.name=Ultralydbriller
+
+# en: Sponge
+item.openblocks.sponge_on_a_stick.name=Svamp
+
+# en: Squeegee
+item.openblocks.squeegee.name=Vindusnal
+
+# en: Stencil
+item.openblocks.stencil.name=Sjablong
+
+# en: Tasty Clay
+item.openblocks.tasty_clay.name=Smakfull leire
+
+# en: Tuned Crystal
+item.openblocks.tuned_crystal.name=Stemt krystall
+
+# en: Unprepared Stencil
+item.openblocks.unprepared_stencil.name=Uferdig sjablong
+
+# en: Wallpaper
+item.openblocks.wallpaper.name=Tapet
+
+# en: Big Metal Bar
+item.openblocks.wrench.name=Stor metallstang
+
+# en: XP Bucket
+item.openblocks.xp_bucket.name=XP-bøtte
+
+# en: OpenBlocks
+itemGroup.tabOpenBlocks=OpenBlocks
+
+# en: What's new in OpenBlocks %s
+openblocks.changelog.title=Nytt i OpenBlocks %s
+
+# en: Something weird happens around you
+openblocks.flim_flammed=Noe rart skjer rundt deg
+
+# en: Auto Anvil
+openblocks.gui.autoanvil=Automatisk ambolt
+
+# en: Auto drink
+openblocks.gui.autodrink=Drikk automatisk
+
+# en: Auto eject
+openblocks.gui.autoeject=Kast ut automatisk
+
+# en: Auto Enchantment Table
+openblocks.gui.autoenchantmenttable=Automatisk trolldomsbord
+
+# en: Auto extract
+openblocks.gui.autoextract=Hent ut automatisk
+
+# en: Available power: %d
+openblocks.gui.available_power=Tilgjengelig kraft: %d
+
+# en: Big Button
+openblocks.gui.bigbutton=Stor knapp
+
+# en: The Infamous 'B' Key
+openblocks.gui.bkey.title=Den beryktede B-tasten
+
+# en: Block Placer
+openblocks.gui.blockplacer=Blokkplasserer
+
+# en: Blocks
+openblocks.gui.blocks=Blokker
+
+# en: Bugfixes
+openblocks.gui.bugfixes=Feilrettinger
+
+# en: Changelogs
+openblocks.gui.changelogs=Endringslogger
+
+# en: Easy Config Editing
+openblocks.gui.config.title=Enkel redigering av konfigurasjonen
+
+# en: Credits
+openblocks.gui.credits.title=Bidragsytere
+
+# en: Digital Fuse
+openblocks.gui.digitalfuse=Digital lunte
+
+# en: Donation Station
+openblocks.gui.donationstation=Donasjonsstasjon
+
+# en: Drawing Table
+openblocks.gui.drawingtable=Tegnebord
+
+# en: Glyphs
+openblocks.gui.drawingtable.glyphs=Skrifttegn
+
+# en: Print
+openblocks.gui.drawingtable.print=Trykk
+
+# en: Stencils
+openblocks.gui.drawingtable.stencils=Sjablonger
+
+# en: Features
+openblocks.gui.features=Funksjoner
+
+# en: Scientists have yet to discover the properties of this enchantment.
+openblocks.gui.flimflam.content=Forskerne har ennå ikke funnet ut hva denne fortryllelsen gjør.
+
+# en: Flim Flam Enchantment
+openblocks.gui.flimflam.title=Fortryllelsen Tull og tøys
+
+# en: Item Outputs
+openblocks.gui.item_outputs=Uttak for gjenstander
+
+# en: Item Dropper
+openblocks.gui.itemdropper=Gjenstandsslipper
+
+# en: Items
+openblocks.gui.items=Gjenstander
+
+# en: Last Stand Enchantment
+openblocks.gui.laststand.title=Fortryllelsen Siste skanse
+
+# en: Limit
+openblocks.gui.limit=Grense
+
+# en: Luggage
+openblocks.gui.luggage=Bagasje
+
+# en: Miscellanea
+openblocks.gui.misc=Diverse
+
+# en: Paint Mixer
+openblocks.gui.paintmixer=Malingsblander
+
+# en: Inventory backup
+openblocks.gui.restore_inv.title=Sikkerhetskopi av inventaret
+
+# en: Save folder
+openblocks.gui.save_folder=Lagringsmappe
+
+# en: Sprinkler
+openblocks.gui.sprinkler=Vannspreder
+
+# en: Tweaks
+openblocks.gui.tweaks=Finjusteringer
+
+# en: Unstable Enchantment
+openblocks.gui.unstable.title=Fortryllelsen Ustabil
+
+# en: Vacuum Hopper
+openblocks.gui.vacuumhopper=Vakuumtrakt
+
+# en: Welcome!
+openblocks.gui.welcome.title=Velkommen!
+
+# en: XP Outputs
+openblocks.gui.xp_outputs=XP-uttak
+
+# en: XP Bottler
+openblocks.gui.xpbottler=XP-tapper
+
+# en: OpenBlocks
+openblocks.keybind.category=OpenBlocks
+
+# en: Be silly
+openblocks.keybind.drop_brick=Vær tullete
+
+# en: Vario on/off
+openblocks.keybind.vario_switch=Variometer av/på
+
+# en: Vario volume down
+openblocks.keybind.vario_vol_down=Lavere lyd på variometeret
+
+# en: Vario volume up
+openblocks.keybind.vario_vol_up=Høyere lyd på variometeret
+
+# en: Dimensions: (%d,%d,%d):(%d,%d,%d)
+openblocks.misc.box=Mål: (%d,%d,%d):(%d,%d,%d)
+
+# en: Can't restore inventory
+openblocks.misc.cant_restore_inventory=Inventaret kan ikke gjenopprettes
+
+# en: Can't restore inventory for player %s
+openblocks.misc.cant_restore_player=Inventaret til %s kan ikke gjenopprettes
+
+# en: Can't store player %s inventory
+openblocks.misc.cant_store=Inventaret til %s kan ikke lagres
+
+# en: Changing size to (%d,%d,%d):(%d,%d,%d)
+openblocks.misc.change_box_size=Endrer størrelsen til (%d,%d,%d):(%d,%d,%d)
+
+# en: Changing to %s mode
+openblocks.misc.change_mode=Bytter til modusen %s
+
+# en: Changing size to %sx%sx%s
+openblocks.misc.change_size=Endrer størrelsen til %sx%sx%s
+
+# en: Color: %06X
+openblocks.misc.color=Farge: %06X
+
+# en: Flim-flamming failed!
+openblocks.misc.command.flim_flam_failed=Tull og tøys mislyktes!
+
+# en: Player %s had been successfully flim-flammed with %s
+openblocks.misc.command.flim_flam_source=%s har fått tull og tøys: %s
+
+# en: Someone doesn't like you. Someone with power
+openblocks.misc.command.flim_flam_target=Noen liker deg ikke. Noen med makt
+
+# en: Invalid command arguments
+openblocks.misc.command.invalid=Ugyldige argumenter til kommandoen
+
+# en: Luck changed for player %s, current: %d
+openblocks.misc.command.luck_added=Lykken til %s er endret, nå: %d
+
+# en: Player %s luck: %d
+openblocks.misc.command.luck_current=Lykken til %s: %d
+
+# en: Invalid flim-flam name
+openblocks.misc.command.no_flim_flam=Ugyldig navn på tull og tøys
+
+# en: Depth: %d
+openblocks.misc.depth=Dybde: %d
+
+# en: Speed
+openblocks.misc.dropper.speed=Fart
+
+# en: Scale by redstone signal strength
+openblocks.misc.dropper.use_redstone=Følg styrken på redstone-signalet
+
+# en: No item in slot
+openblocks.misc.empty_slot=Ingen gjenstand i feltet
+
+# en: Get witched!
+openblocks.misc.get_witched=Bli forhekset!
+
+# en: %s (day: %.1f)
+openblocks.misc.grave_msg=%s (dag: %.1f)
+
+# en: Height: %d
+openblocks.misc.height=Høyde: %d
+
+# en: §a§oHold ALT to see history§r
+openblocks.misc.hidden_lore=§a§oHold ALT for å se historikken§r
+
+# en: Invalid index
+openblocks.misc.invalid_index=Ugyldig indeks
+
+# en: Can't restore sub inventory %s
+openblocks.misc.invalid_sub_inventory=Underlageret %s kan ikke gjenopprettes
+
+# en: Inverted
+openblocks.misc.inverted=Invertert
+
+# en: Locked
+openblocks.misc.locked=Låst
+
+# en: Locked on nearest %s
+openblocks.misc.locked_on_nearest_structure=Låst på nærmeste %s
+
+# en: Locked on %s
+openblocks.misc.locked_on_structure=Låst på %s
+
+# en: Placement mode: %s
+openblocks.misc.mode=Plasseringsmodus: %s
+
+# en: Block
+openblocks.misc.mode.block=Blokk
+
+# en: Half-height panel
+openblocks.misc.mode.half_panel=Panel i halv høyde
+
+# en: Inverted Block
+openblocks.misc.mode.inverted_block=Invertert blokk
+
+# en: Inverted Half-height panel
+openblocks.misc.mode.inverted_half_panel=Invertert panel i halv høyde
+
+# en: Inverted Panel
+openblocks.misc.mode.inverted_panel=Invertert panel
+
+# en: Inverted Stairs
+openblocks.misc.mode.inverted_stairs=Invertert trapp
+
+# en: Panel
+openblocks.misc.mode.panel=Panel
+
+# en: Stairs
+openblocks.misc.mode.stairs=Trapper
+
+# en: Can't find any nearby structures
+openblocks.misc.no_nearby_structures=Finner ingen bygninger i nærheten
+
+# en: You can't fall asleep here. Ceiling disturbs you too much...
+openblocks.misc.oh_no_ceiling=Du får ikke sove her. Taket forstyrrer deg for mye …
+
+# en: You want to sleep on THAT!?
+openblocks.misc.oh_no_ground=Vil du sove på DEN DER!?
+
+# en: Page %d of %d
+openblocks.misc.page=Side %d av %d
+
+# en: Average speed: %s
+openblocks.misc.pedometer.avg_speed=Gjennomsnittsfart: %s
+
+# en: Distance from last check: %s
+openblocks.misc.pedometer.last_check_distance=Avstand fra forrige sjekk: %s
+
+# en: Last check speed: %s
+openblocks.misc.pedometer.last_check_speed=Fart ved forrige sjekk: %s
+
+# en: Time from last check: %d ticks
+openblocks.misc.pedometer.last_check_time=Tid siden forrige sjekk: %d tikk
+
+# en: Speed: %s
+openblocks.misc.pedometer.speed=Fart: %s
+
+# en: Start point: %s
+openblocks.misc.pedometer.start_point=Startpunkt: %s
+
+# en: Straight line distance: %s
+openblocks.misc.pedometer.straght_line_distance=Avstand i luftlinje: %s
+
+# en: Straight line speed: %s
+openblocks.misc.pedometer.straigh_line_speed=Fart i luftlinje: %s
+
+# en: Total distance: %s
+openblocks.misc.pedometer.total_distance=Samlet avstand: %s
+
+# en: Total time: %d ticks
+openblocks.misc.pedometer.total_time=Samlet tid: %d tikk
+
+# en: Tracking reset
+openblocks.misc.pedometer.tracking_reset=Sporingen er nullstilt
+
+# en: Tracking started
+openblocks.misc.pedometer.tracking_started=Sporingen er startet
+
+# en: Pointed cannon at %s, %s, %s
+openblocks.misc.pointed_cannon=Kanonen sikter mot %s, %s, %s
+
+# en: Can't connect
+openblocks.misc.radio.cant_connect=Kan ikke koble til
+
+# en: Invalid stream
+openblocks.misc.radio.invalid_stream=Ugyldig strøm
+
+# en: Invalid URL
+openblocks.misc.radio.invalid_url=Ugyldig URL
+
+# en: Malformed data in stream
+openblocks.misc.radio.malformed_data=Feil i dataene i strømmen
+
+# en: Sounds are muted!
+openblocks.misc.radio.muted=Lyden er slått av!
+
+# en: Stream not ready, try again later
+openblocks.misc.radio.not_ready=Strømmen er ikke klar, prøv igjen senere
+
+# en: Too many radios already playing
+openblocks.misc.radio.too_many=For mange radioer spiller allerede
+
+# en: Unknown error
+openblocks.misc.radio.unknown_error=Ukjent feil
+
+# en: Unknown stream type
+openblocks.misc.radio.unknown_stream_type=Ukjent strømtype
+
+# en: URL not found
+openblocks.misc.radio.url_not_found=Fant ikke URL-en
+
+# en: Restored inventory for player %s
+openblocks.misc.restored_inventory=Gjenopprettet inventaret til %s
+
+# en: Selected cannon for targeting
+openblocks.misc.selected_cannon=Valgte kanonen som skal sikte
+
+# en: Shape: %s
+openblocks.misc.shape=Form: %s
+
+# en: Axes
+openblocks.misc.shape.axes=Akser
+
+# en: Cuboid
+openblocks.misc.shape.cuboid=Kvader
+
+# en: Cylinder
+openblocks.misc.shape.cylinder=Sylinder
+
+# en: Dome
+openblocks.misc.shape.dome=Kuppel
+
+# en: Full Cuboid
+openblocks.misc.shape.full_cuboid=Full kvader
+
+# en: Hexagon
+openblocks.misc.shape.hexagon=Sekskant
+
+# en: Octagon
+openblocks.misc.shape.octagon=Åttekant
+
+# en: Pentagon
+openblocks.misc.shape.pentagon=Femkant
+
+# en: Planes
+openblocks.misc.shape.planes=Plan
+
+# en: Sphere
+openblocks.misc.shape.sphere=Kule
+
+# en: Triangle
+openblocks.misc.shape.triangle=Trekant
+
+# en: Bottom side
+openblocks.misc.side.down=Bunnside
+
+# en: East side
+openblocks.misc.side.east=Østside
+
+# en: North side
+openblocks.misc.side.north=Nordside
+
+# en: South side
+openblocks.misc.side.south=Sørside
+
+# en: Top side
+openblocks.misc.side.up=Overside
+
+# en: West side
+openblocks.misc.side.west=Vestside
+
+# en: Item inactive due to failed initialization
+openblocks.misc.sleeping_bag_broken=Gjenstanden er inaktiv fordi oppstarten mislyktes
+
+# en: Stored player inventory to %s
+openblocks.misc.stored_inventory=Lagret inventaret til spilleren i %s
+
+# en: Not locked on any structure!
+openblocks.misc.structure_not_locked=Ikke låst på noen bygning!
+
+# en: Debug: found structure %s at (%d,%d,%d)
+openblocks.misc.structure_pos=Feilsøking: fant bygningen %s ved (%d,%d,%d)
+
+# en: Total block count: %d
+openblocks.misc.total_blocks=Antall blokker: %d
+
+# en: Total ticks: %d (%.2fs)
+openblocks.misc.total_ticks=Tikk til sammen: %d (%.2fs)
+
+# en: Type: %s
+openblocks.misc.type=Type: %s
+
+# en: URL: %s
+openblocks.misc.url=URL: %s
+
+# en: Uses: %.2f
+openblocks.misc.uses=Kan brukes: %.2f
+
+# en: Width: %d
+openblocks.misc.width=Bredde: %d
+
+# en: Magnet
+openblocks.turtle.magnet=Magnet
+
+# en: Bricks dropped
+stat.openblocks.bricksDropped=Murstein sluppet
+
+# en: Auto Anvil
+tile.openblocks.auto_anvil.name=Automatisk ambolt
+
+# en: Auto Enchantment Table
+tile.openblocks.auto_enchantment_table.name=Automatisk trolldomsbord
+
+# en: Bear Trap
+tile.openblocks.beartrap.name=Bjørnefelle
+
+# en: Stone Big Button
+tile.openblocks.big_button.name=Stor steinknapp
+
+# en: Wooden Big Button
+tile.openblocks.big_button_wood.name=Stor treknapp
+
+# en: Block Breaker
+tile.openblocks.block_breaker.name=Blokkbryter
+
+# en: Block Placer
+tile.openblocks.block_placer.name=Blokkplasserer
+
+# en: Enhanced Building Guide
+tile.openblocks.builder_guide.name=Forbedret byggeveileder
+
+# en: Item Cannon
+tile.openblocks.cannon.name=Gjenstandskanon
+
+# en: Canvas
+tile.openblocks.canvas.name=Lerret
+
+# en: Canvas
+tile.openblocks.canvas_glass.name=Lerret
+
+# en: Glass Canvas
+tile.openblocks.canvasglass.name=Glasslerret
+
+# en: Digital Fuse
+tile.openblocks.digitalfuse.name=Digital lunte
+
+# en: Donation Station
+tile.openblocks.donation_station.name=Donasjonsstasjon
+
+# en: Drawing Table
+tile.openblocks.drawing_table.name=Tegnebord
+
+# en: Elevator
+tile.openblocks.elevator.name=Heis
+
+# en: Rotating Elevator
+tile.openblocks.elevator_rotating.name=Dreibar heis
+
+# en: Fan
+tile.openblocks.fan.name=Vifte
+
+# en: Flag
+tile.openblocks.flag.name=Flagg
+
+# en: Golden Egg
+tile.openblocks.golden_egg.name=Gullegg
+
+# en: Grave
+tile.openblocks.grave.name=Grav
+
+# en: Building Guide
+tile.openblocks.guide.name=Byggeveileder
+
+# en: Healer
+tile.openblocks.heal.name=Helbreder
+
+# en: Item Dropper
+tile.openblocks.item_dropper.name=Gjenstandsslipper
+
+# en: Jaded Ladder
+tile.openblocks.ladder.name=Jadestige
+
+# en: Paint Can
+tile.openblocks.paint_can.name=Malingsspann
+
+# en: Paint Mixer
+tile.openblocks.paint_mixer.name=Malingsblander
+
+# en: The path doesn't do anything. It just looks nice!
+tile.openblocks.path.description=Stien gjør ingenting. Den er bare fin!
+
+# en: Path
+tile.openblocks.path.name=Sti
+
+# en: I'll let you write this one boq!
+tile.openblocks.projector.description=Denne lar jeg deg skrive, boq!
+
+# en: Height Map Projector
+tile.openblocks.projector.name=Høydekartprojektor
+
+# en: Height Map Projector
+tile.openblocks.projector.working.name=Høydekartprojektor
+
+# en: Radio
+tile.openblocks.radio.name=Radio
+
+# en: Rope Ladder
+tile.openblocks.rope_ladder.name=Taustige
+
+# en: Scaffolding
+tile.openblocks.scaffolding.name=Stillas
+
+# en: Inverted Sky Block
+tile.openblocks.sky.inverted.name=Invertert himmelblokk
+
+# en: Sky Block
+tile.openblocks.sky.normal.name=Himmelblokk
+
+# en: Sponge
+tile.openblocks.sponge.name=Svamp
+
+# en: Sprinkler
+tile.openblocks.sprinkler.name=Vannspreder
+
+# en: %s Tank
+tile.openblocks.tank.filled.name=Tank med %s
+
+# en: Tank
+tile.openblocks.tank.name=Tank
+
+# en: Target
+tile.openblocks.target.name=Skyteskive
+
+# en: %s Trophy
+tile.openblocks.trophy.entity.name=Trofé: %s
+
+# en: Trophy
+tile.openblocks.trophy.name=Trofé
+
+# en: Vacuum Hopper
+tile.openblocks.vacuum_hopper.name=Vakuumtrakt
+
+# en: Village Highlighter
+tile.openblocks.village_highlighter.name=Landsbymarkør
+
+# en: XP Bottler
+tile.openblocks.xp_bottler.name=XP-tapper
+
+# en: XP Drain
+tile.openblocks.xp_drain.name=XP-sluk
+
+# en: XP Shower
+tile.openblocks.xp_shower.name=XP-dusj
+
+# en: The sleeping bag lets you sleep out in the wilderness without having to reset your spawn location. To sleep, simply wear it on your back.
+item.openblocks.sleeping_bag.description=Med soveposen kan du sove ute i villmarken uten å endre stedet der du gjenoppstår. Ta den bare på ryggen for å sove.
+
+# en: Walk around with the slimalyzer in your hand and it'll light up whenever you're in a slime spawning chunk.
+item.openblocks.slimalyzer.description=Gå rundt med slimalysatoren i hånden, så lyser den når du er i en verdensbit der slimer kan dukke opp.
+
+# en: Introducing the fantabulous new Sonic Glasses!\nThis new and exciting technology from OpenMods Inc allow you see what you hear!
+item.openblocks.sonic_glasses.description=Vi presenterer de fantastiske nye ultralydbrillene!\nDenne nye og spennende teknologien fra OpenMods Inc lar deg se det du hører!
+
+# en: The sponge on a stick is a tool for cleaning up liquids. Works just like the sponge, but is more mobile at the expense of wearing out.
+item.openblocks.sponge_on_a_stick.description=Svampen på pinne er et verktøy til å tørke opp væsker. Virker akkurat som svampen, men er mer bevegelig og blir til gjengjeld slitt.
+
+# en: OpenBlocks is a new open source mod that introduces a variety of ideas into Minecraft, including hang gliders, elevators, tanks, graves, paints, cranes, liquid XP, cartographers, trophies and more!
+openblocks.gui.welcome.content=OpenBlocks er en ny mod med åpen kildekode som bringer mange ideer inn i Minecraft: hanggliding, heiser, tanker, graver, maling, kraner, flytende XP, kartografer, trofeer og mer!
+
+# en: Place a bear trap and click on it to open it up. When a mob walks over the trap they'll be unable to move!
+tile.openblocks.beartrap.description=Sett ned en bjørnefelle og klikk på den for å spenne den. Når en skapning går over fellen, kan den ikke røre seg!
+
+# en: When given a redstone pulse the block breaker will break the block it's facing.
+tile.openblocks.block_breaker.description=Når blokkbryteren får en redstone-puls, bryter den blokken den vender mot.
+
+# en: When given a redstone pulse the block placer will place an item in the direction it's facing.
+tile.openblocks.block_placer.description=Når blokkplassereren får en redstone-puls, plasserer den en gjenstand i retningen den vender.
+
+# en: When given a redstone signal, the item cannon will shoot items that it finds in an adjacent inventory. Use the 'pointer' item to aim the cannon.
+tile.openblocks.cannon.description=Når gjenstandskanonen får et redstone-signal, skyter den ut gjenstander fra en beholder ved siden av. Bruk pekeren for å sikte med kanonen.
+
+# en: The canvas is a perfectly white block that's perfect for painting. See the Paint Mixer for information about making paints.
+tile.openblocks.canvas.description=Lerretet er en helt hvit blokk som er perfekt å male på. Se malingsblanderen for hvordan du lager maling.
+
+# en: The fan will blow players, mobs or entities in the direction it's facing.
+tile.openblocks.fan.description=Viften blåser spillere, skapninger og ting i retningen den vender.
+
+# en: The healing block is a creative-mode only block that gives off a slight healing effect over time.
+tile.openblocks.heal.description=Helbrederen er en blokk bare for kreativ modus som helbreder litt over tid.
+
+# en: When you place a rope ladder it'll roll out all the way to the ground. For every created ladder block it will use one item from stack.
+tile.openblocks.rope_ladder.description=Når du setter opp en taustige, ruller den seg ut helt ned til bakken. For hver stigeblokk brukes én gjenstand fra stabelen.
+
+# en: Bring the outside inside with the new Sky block! Just apply a redstone signal. We also offer an inverted version.
+tile.openblocks.sky.normal.description=Ta utsiden inn med den nye himmelblokken! Gi den bare et redstone-signal. Vi har også en invertert utgave.
+
+# en: The vacuum hopper will suck up items and XP orbs around it. You can use the tabs on the right of the interface to select which sides to output to.
+tile.openblocks.vacuum_hopper.description=Vakuumtrakten suger opp gjenstander og XP-kuler rundt seg. Med fanene til høyre i vinduet velger du hvilke sider den skal gi fra seg til.
+
+# en: The XP bottler will take XP juice and bottle it up into glass bottles to create bottles o' enchanting.
+tile.openblocks.xp_bottler.description=XP-tapperen tar XP-juice og fyller den på glassflasker, så du får fortryllelsesflasker.
+
+# en: Attach an XP shower to a tank of XP juice and it'll pour out XP orbs. These orbs can be collected by an XP Drain or an MFR Sewer.
+tile.openblocks.xp_shower.description=Fest en XP-dusj til en tank med XP-juice, så renner det ut XP-kuler. Kulene kan samles med et XP-sluk eller et MFR-kloakkrist.
+
+# en: In Minecraft world "magnet" is ancient word for "how do this works?".\n\nThis particular piece of very equipment allows you to pick and carry mobs, players, items and blocks. Can be controlled with magnet control.
+item.openblocks.crane_backpack.description=I Minecraft-verdenen er "magnet" et eldgammelt ord for "hvordan virke dette?".\n\nMed akkurat dette utstyret kan du plukke opp og bære skapninger, spillere, gjenstander og blokker. Kan styres med kranstyringen.
+
+# en: This hi-tech wireless remote is used for controlling magnet backpacks.\n\nRight click to raise, Sneak + right click to lower, left click to pick/release.\nBlinking light signals something is under magnet.
+item.openblocks.crane_control.description=Denne høyteknologiske trådløse fjernkontrollen styrer kranryggsekker.\n\nHøyreklikk for å heve, snik + høyreklikk for å senke, venstreklikk for å plukke opp/slippe.\nEt blinkende lys betyr at det er noe under magneten.
+
+# en: The cursor will let you click on blocks remotely.\nSimply shift-click onto a block to link the cursor, then use the cursor wherever you like to click on the target block. Be warned, by default the cursor uses up your XP relative to how far you are from the block you're clicking.
+item.openblocks.cursor.description=Med markøren kan du klikke på blokker på avstand.\nShift-klikk på en blokk for å knytte markøren til den, og bruk den så hvor du vil for å klikke på blokken. Men vær advart: Som standard bruker markøren opp XP etter hvor langt du er fra blokken du klikker på.
+
+# en: Click using /dev/null to open the inventory. There's a single inventory slot - put an item in there - dirt, for example. As you gather dirt from the ground this slot will fill up. Once it's full, any more dirt you pick up will be automatically discarded. You can shift-click with the item in your hand as though you were placing the block!
+item.openblocks.dev_null.description=Klikk med /dev/null for å åpne inventaret. Det har bare én plass - legg en gjenstand der, for eksempel jord. Når du samler jord fra bakken, fylles plassen opp. Når den er full, kastes all jord du plukker opp, automatisk. Du kan Shift-klikke med gjenstanden i hånden som om du plasserte blokken!
+
+# en: Every item has its own history...\n\nDon't you hate it?\nWith this item you can scrub all traces of epic lore your loot has collected over the years and then sell it on black market without worrying about evidence.
+item.openblocks.epic_eraser.description=Hver gjenstand har sin egen historie ...\n\nEr ikke det irriterende?\nMed denne kan du skrubbe bort alle spor av den episke historien byttet ditt har samlet gjennom årene, og selge det på svartebørsen uten å bekymre deg for bevis.
+
+# en: The hang glider is self explanatory. Hold it in your hand and click to place it on your back. Now jump!\nTo increase your speed you can press shift while gliding, but watch out, you'll lose altitude faster!\n\nYour hang glider now also includes an acoustic variometer indicating vertical air movement. Press V to activate it and stay up forever (or until the sun goes down)!
+item.openblocks.hang_glider.description=Hanggliden sier seg selv. Hold den i hånden og klikk for å ta den på ryggen. Hopp nå!\nTrykk Shift mens du glir for å få mer fart, men pass på, da mister du høyde raskere!\n\nHangglideren har nå også et akustisk variometer som viser loddrett luftbevegelse. Trykk V for å slå det på og hold deg oppe for alltid (eller til solen går ned)!
+
+# en: Luggage is your new friend. He'll follow you around anywhere you go collecting any items he finds on the floor. Nom nom nom!\nTo dismantle him just shift-click on him and he'll turn into an item that you can carry around.\nIf he ever gets struck by lightning he'll be able to carry even more items!
+item.openblocks.luggage.description=Bagasjen er den nye vennen din. Den følger deg overalt og samler alle gjenstander den finner på bakken. Nam nam nam!\nShift-klikk på den for å gjøre den om til en gjenstand du kan bære med deg.\nBlir den truffet av lynet, kan den bære enda flere gjenstander!
+
+# en: Paint brushes let you paint blocks in whatever color you like!\n\nDab your paint brush in a Paint Can made in the Paint Mixer then click on a block to paint it.\n\nCanvas blocks are perfect for painting, but you can also paint quite a few vanilla blocks and even some blocks from other mods. You can also place stencils on blocks and then paint over the stencil!
+item.openblocks.paintbrush.description=Med malerpensler kan du male blokker i hvilken farge du vil!\n\nDypp penselen i et malingsspann laget i malingsblanderen, og klikk så på en blokk for å male den.\n\nLerretsblokker er perfekte å male på, men du kan også male ganske mange vanlige blokker og til og med noen blokker fra andre modder. Du kan også legge sjablonger på blokker og male over dem!
+
+# en: The squeegee removes paint from any painted blocks. Just click on the side of the block you want to remove the paint from, or alternative shift-click the block to remove paint from all sides!
+item.openblocks.squeegee.description=Vindusnalen fjerner maling fra alle malte blokker. Klikk på siden av blokken du vil fjerne malingen fra, eller Shift-klikk på blokken for å fjerne malingen fra alle sider!
+
+# en: Stencils can be placed onto blocks and then painted over using paint brushes!\n\nYou can paint a block using multiple stencils and you can click on them with an empty hand to rotate them.\n\nPlace an Unprepared Stencil in a Drawing table to create different patterns.
+item.openblocks.unprepared_stencil.description=Sjablonger kan legges på blokker og males over med malerpensler!\n\nDu kan male en blokk med flere sjablonger, og du kan klikke på dem med tom hånd for å dreie dem.\n\nLegg en uferdig sjablong på et tegnebord for å lage ulike mønstre.
+
+# en: This is extremely sophisticated tool used to perform transformations of objects with octahedral symmetry.\n\n\nOr just big, dumb piece of metal you can use to rotate cubes and stuff.\n\nSo yeah, it's yet another wrench. I'm just trying to be original here, ok?
+item.openblocks.wrench.description=Dette er et ekstremt avansert verktøy som brukes til å utføre transformasjoner av objekter med oktaedrisk symmetri.\n\n\nEller bare en stor, dum metallbit som du kan dreie terninger og slikt med.\n\nSå ja, det er enda en skiftenøkkel. Jeg prøver bare å være original, ok?
+
+# en: The 'B' key is a very special key in OpenBlocks.\n\nEnabling the 'weAreSeriousPeople' config option in the 'tomfoolery' category of both the client and server config files will give you your very own digestive system.\n\nTry eating some of that tasty clay and press 'B' to digest!
+openblocks.gui.bkey.content='B'-tasten er en helt spesiell tast i OpenBlocks.\n\nSlår du på oppsettsvalget 'weAreSeriousPeople' i kategorien 'tomfoolery' i oppsettsfilene til både klienten og tjeneren, får du ditt helt eget fordøyelsessystem.\n\nPrøv å spise litt av den smakfulle leiren og trykk 'B' for å fordøye!
+
+# en: OpenMods allow for both client and server config options to be changed from chat commands. Some don't even require restart!\n\nServer config settings can be changed using '§L/om_config_s§R' (op needed) and client config settings can be changed using '§L/om_config_c§R'\n\nFor example:\n\n§L/om_config_s set OpenBlocks dropblock elevatorDrainsXP false§R\n§L/om_config_s save§R\n\nFor a full list of commands type: §L/help om_config_s§R or §L/help om_config_c§R
+openblocks.gui.config.content=I OpenMods kan oppsettet for både klienten og tjeneren endres med chatkommandoer. Noen av valgene krever ikke engang omstart!\n\nTjeneroppsettet endres med '§L/om_config_s§R' (krever op), og klientoppsettet med '§L/om_config_c§R'\n\nFor eksempel:\n\n§L/om_config_s set OpenBlocks dropblock elevatorDrainsXP false§R\n§L/om_config_s save§R\n\nSkriv dette for en full liste over kommandoer: §L/help om_config_s§R eller §L/help om_config_c§R
+
+# en: §LBoq, Mikee and NeverCast§R - Leading developers of OpenBlocks (are we allowed to credit ourselves?)\n\n§LSinZ and Yoshi2§R - members of the OpenMods team from the start.\n\n§LVexatos and crafteverywhere§R - Regularly translating the mods.\n\nEveryone else who has contributed to the code over the past two years.\n\n§LDirewolf20 and the rest of ForgeCraft§R - for putting up with the bugs and crashes before we release.\n\nEveryone who's done spotlights, lets plays and generally supported the mod since we started!
+openblocks.gui.credits.content=§LBoq, Mikee og NeverCast§R - hovedutviklerne av OpenBlocks (har vi lov til å kreditere oss selv?)\n\n§LSinZ og Yoshi2§R - medlemmer av OpenMods-laget fra starten.\n\n§LVexatos og crafteverywhere§R - oversetter moddene jevnlig.\n\nAlle andre som har bidratt til koden de siste to årene.\n\n§LDirewolf20 og resten av ForgeCraft§R - for at de holder ut med feilene og krasjene før vi gir ut noe.\n\nAlle som har laget presentasjoner og let's plays og støttet modden siden vi begynte!
+
+# en: The last stand enchantment uses your XP bar as a final protection against dying.\n\nWhen you reach 0.5 hearts, the game will take XP from you whenever you're damaged instead of killing you. The higher number of enchantments you have the cheaper the XP cost will be.
+openblocks.gui.laststand.content=Fortryllelsen Siste skanse bruker XP-linjen din som en siste beskyttelse mot å dø.\n\nNår du er nede på 0.5 hjerter, tar spillet XP fra deg hver gang du blir skadet, i stedet for å drepe deg. Jo flere slike fortryllelser du har, desto mindre XP koster det.
+
+# en: Everyone can make mistake. But with §L/ob_inventory§R command you can fix some of them. This command can be used to restore inventory. Backup is created when:\n - player dies\n - grave is spawned \n - player issued command §L/ob_inventory store§R\n\nTo restore inventory you need backup name. Go to folder below or to saves folder on server and look for files named §Linventory-*.dat§R. Then restore inventory with §L/ob_inventory restore <player> <id>§R - where id is either full filename or just middle part, without §Linventory-§R and §L.dat§R. You can also use tab completion. Backups are normal NBT files and can be opened with any editor.
+openblocks.gui.restore_inv.content=Alle kan gjøre feil. Men med kommandoen §L/ob_inventory§R kan du rette opp noen av dem. Kommandoen kan gjenopprette inventaret. Det lages en sikkerhetskopi når:\n - en spiller dør\n - en grav dukker opp \n - en spiller bruker kommandoen §L/ob_inventory store§R\n\nFor å gjenopprette inventaret trenger du navnet på sikkerhetskopien. Gå til mappen under eller til lagringsmappen på tjeneren og se etter filer som heter §Linventory-*.dat§R. Gjenopprett så inventaret med §L/ob_inventory restore <player> <id>§R - der id enten er hele filnavnet eller bare midtdelen, uten §Linventory-§R og §L.dat§R. Du kan også fullføre med Tab. Sikkerhetskopiene er vanlige NBT-filer og kan åpnes i alle redigeringsprogrammer.
+
+# en: We've had unconfirmed reports that this enchantment causes any gunpowder you're carrying to become unstable when you're attacked or when you jump off something.\n\nUse at your own risk!
+openblocks.gui.unstable.content=Vi har fått ubekreftede meldinger om at denne fortryllelsen gjør alt krutt du bærer på, ustabilt når du blir angrepet eller hopper ned fra noe.\n\nBruk på egen risiko!
+
+# en: The auto anvil works just like the vanilla anvil, except it runs from XP juice and can be fully automated.\n\nUse the tabs on the right of the GUI to select which sides of the anvil items or liquid can be inserted or extracted. Right click and drag the anvil in the tab to spin it around and select other sides!
+tile.openblocks.auto_anvil.description=Den automatiske ambolten virker akkurat som den vanlige ambolten, men drives av flytende XP og kan automatiseres helt.\n\nBruk fanene til høyre i vinduet for å velge på hvilke sider av ambolten gjenstander eller væske kan legges inn eller tas ut. Høyreklikk og dra ambolten i fanen for å dreie den og velge andre sider!
+
+# en: The auto enchantment table works in a similar way to the vanilla enchantment table except it runs off XP juice. Use the tabs on the right side of the interface to select where items or xp can be pulled from. Just like with the vanilla table bookshelves are required for higher levels.
+tile.openblocks.auto_enchantment_table.description=Det automatiske trolldomsbordet virker omtrent som det vanlige trolldomsbordet, men drives av flytende XP. Bruk fanene til høyre i vinduet for å velge hvor gjenstander eller XP skal hentes fra. Akkurat som med det vanlige bordet trengs det bokhyller for høyere nivåer.
+
+# en: The big button is a large button that can be placed on walls. If you shift-click on the button with an empty hand it will bring up an inventory. You can put items in there to increase the length of time the button is pressed - one item increases the button press by one tick.
+tile.openblocks.big_button.description=Den store knappen kan settes på vegger. Shift-klikker du på knappen med tom hånd, åpnes et inventar. Der kan du legge gjenstander for å gjøre trykket lengre - én gjenstand forlenger knappetrykket med ett tikk.
+
+# en: This enhanced version of building guide not only displays ghost blocks to make building easier, but also allows you to place actual blocks. Just click central block with any block stack!\nWhen in creative mode you can place an obsidian block above, then hit the building guide with any block you like to automatically create the shape.
+tile.openblocks.builder_guide.description=Denne forbedrede utgaven av byggeveilederen viser ikke bare skyggeblokker som gjør det lettere å bygge, men lar deg også plassere ekte blokker. Bare klikk på midtblokken med en hvilken som helst stabel blokker!\nI kreativ modus kan du sette en obsidianblokk over og så slå på byggeveilederen med en blokk du liker, for å lage formen automatisk.
+
+# en: Love a block or item and want to show the mod developer some appreciation? Drop it into the donation station and if we know the authors donation page we'll give you a link.
+tile.openblocks.donation_station.description=Er du glad i en blokk eller gjenstand og vil vise modutvikleren litt takknemlighet? Legg den i donasjonsstasjonen, og kjenner vi donasjonssiden til utvikleren, får du en lenke.
+
+# en: The drawing table is for creating stencils which can be used while painting. Insert an Unprepared Stencil into the drawing table then use the arrows to select which stencil you want!
+tile.openblocks.drawing_table.description=På tegnebordet lager du sjablonger som kan brukes når du maler. Legg en uferdig sjablong på tegnebordet, og bruk pilene for å velge sjablongen du vil ha!
+
+# en: Place one elevator directly three or more blocks above another with no blocks inbetween and you'll be able to either 'jump' to move up, or 'crouch' to move down. Elevators can be dyed by clicking on them with dye, however, you can only teleport between elevators of the same color.
+tile.openblocks.elevator.description=Sett en heis rett over en annen med minst tre blokker mellomrom og ingen blokker imellom, så kan du enten 'hoppe' for å reise opp eller 'snike' for å reise ned. Heiser kan farges ved å klikke på dem med fargestoff, men du kan bare teleportere mellom heiser i samme farge.
+
+# en: Flags can be used for decoration or for marking the way back out of a cave you've ventured in to. The flag will point in the direction that you placed it, or you can put it on walls. If you shift-click with a flag in your hand it will change color.
+tile.openblocks.flag.description=Flagg kan brukes til pynt eller til å merke veien ut av en hule du har våget deg inn i. Flagget peker i retningen du satte det i, eller du kan sette det på en vegg. Shift-klikker du med et flagg i hånden, bytter det farge.
+
+# en: The building guide, once powered with redstone, will give you an outline of ghost blocks in different shapes and sizes that'll help you plan out rooms.\nUse touch-buttons on block to change outline dimensions and shapes.\nColor of markers can be changed by using dye on central block.
+tile.openblocks.guide.description=Når byggeveilederen får redstone-signal, viser den omrisset av skyggeblokker i ulike former og størrelser, så du lettere kan planlegge rom.\nBruk trykknappene på blokken for å endre mål og form.\nFargen på markørene endres ved å bruke fargestoff på midtblokken.
+
+# en: The item dropper is similar to the vanilla dropper, except it drops items without any random bias. User can also control speed of dropped item from GUI and with redstone power.
+tile.openblocks.item_dropper.description=Gjenstandsslipperen ligner den vanlige dropperen, men slipper gjenstander uten tilfeldig spredning. Du kan også styre farten til gjenstanden i vinduet og med redstone-signal.
+
+# en: The jaded ladder solves that annoying problem of jumping out of a trapdoor at the top of a ladder. The jaded ladder acts as both a trap door and a ladder at the same time.
+tile.openblocks.ladder.description=Jadestigen løser det irriterende problemet med å hoppe ut av en falldør på toppen av en stige. Jadestigen virker som falldør og stige på én gang.
+
+# en: The paint mixer can mix any colour of paint you want! Drop either an existing paint bucket or a bucket of milk into the top slot, then cyan, magenta, yellow and black dyes into the other four slots and click mix!
+tile.openblocks.paint_mixer.description=Malingsblanderen kan blande maling i hvilken farge du vil! Legg et malingsspann eller en bøtte melk i den øverste plassen, så turkist, lyselilla, gult og svart fargestoff i de andre fire plassene, og klikk på bland!
+
+# en: The radio allows you to stream internet radio! First, you need some tuned crystals which you can find in dungeon chests or from a special villager. Place the crystal in the radio and supply it with a redstone signal to turn it on.  The redstone strength controls the volume.\n\nYou can configure which radio stations are available in the servers config file.
+tile.openblocks.radio.description=Med radioen kan du høre på nettradio! Først trenger du stemte krystaller, som du finner i kister i fangehull eller får av en spesiell landsbyboer. Legg krystallen i radioen og gi den et redstone-signal for å slå den på.  Signalstyrken bestemmer volumet.\n\nI oppsettsfilen til tjeneren kan du bestemme hvilke radiostasjoner som er tilgjengelige.
+
+# en: Have you ever wanted to pillar up somewhere without leaving an ugly tower behind? Well, now you can! Simply build with scaffolding blocks and they will automatically despawn when you are done.
+tile.openblocks.scaffolding.description=Har du noen gang villet bygge deg opp et sted uten å etterlate et stygt tårn? Nå kan du det! Bare bygg med stillasblokker, så forsvinner de automatisk når du er ferdig.
+
+# en: The sponge is a replacement for the vanilla sponge. Perfect for removing small pockets of lava or water. Be careful when using it on large areas of liquid though as it'll start to get quite messy.
+tile.openblocks.sponge.description=Svampen erstatter den vanlige svampen. Perfekt til å fjerne små lommer med lava eller vann. Men vær forsiktig med den på store væskeflater, for det blir fort ganske rotete.
+
+# en: The sprinkler will help fertilize crops up to 4 blocks away. Simply place it above an OpenBlocks tank filled with water! You can also add bonemeal for an even faster rate of growth.\nIt also acts as a water source block!
+tile.openblocks.sprinkler.description=Vannsprederen hjelper avlinger opptil 4 blokker unna med å vokse. Bare sett den over en OpenBlocks-tank fylt med vann! Du kan også legge i beinmel, så vokser de enda raskere.\nDen virker også som vannkilde!
+
+# en: Tanks can hold liquids. If you place tanks next to each other and they'll distribute their liquid between the tanks. You can place liquid into the tanks using buckets. If the tank contains XP Juice you can click on them with an empty hand to give yourself some of the XP. When broken tanks will retain their liquid.
+tile.openblocks.tank.description=Tanker rommer væsker. Setter du tanker ved siden av hverandre, fordeler de væsken mellom seg. Du fyller væske i tankene med bøtter. Inneholder tanken flytende XP, kan du klikke på den med tom hånd for å få noe av XP-en. Når tanker brytes, beholder de væsken.
+
+# en: The target will give out a redstone signal of a strength relative to the accuracy of the player's aim. Give the target a redstone signal to make it pop up!
+tile.openblocks.target.description=Skyteskiven gir et redstone-signal med en styrke som avhenger av hvor presist spilleren sikter. Gi skiven et redstone-signal for å få den til å sprette opp!
+
+# en: Drop the village highlighter down in a village and give it a redstone signal. It will outline the perimeter of the village and draw a box in the iron golem spawning area. Useful if you want to make sure villages don't merge into each other or you're making an iron farm!
+tile.openblocks.village_highlighter.description=Sett landsbymarkøren i en landsby og gi den et redstone-signal. Den viser omkretsen av landsbyen og tegner en boks der jernkjemper kan dukke opp. Nyttig hvis du vil sikre at landsbyer ikke smelter sammen, eller hvis du lager en jernfarm!
+
+# en: Place the XP drain above an OpenBlocks tank and stand on it. Your XP will drain into the tank, which can then be used for blocks such as the auto enchantment table or the auto anvil.
+tile.openblocks.xp_drain.description=Sett XP-sluket over en OpenBlocks-tank og still deg på det. XP-en din renner ned i tanken og kan brukes i blokker som det automatiske trolldomsbordet eller den automatiske ambolten.

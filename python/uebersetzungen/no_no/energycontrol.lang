@@ -1,0 +1,1063 @@
+# energycontrol (EnergyControl-1.12.2-0.3.1.jar)
+
+# en: Alarm Pause in ticks
+ec.config.alarmPause=Alarmpause i tikk
+
+# en: Allowed Alarms
+ec.config.allowedAlarms=Tillatte alarmer
+
+# en: Disable Range Check
+ec.config.disableRangeCheck=Slå av rekkeviddesjekk
+
+# en: Howler Alarm Range
+ec.config.howlerAlarmRange=Rekkevidde for sirene
+
+# en: Info Panel Refresh Period
+ec.config.infoPanelRefreshPeriod=Oppdatering av infopanel
+
+# en: Max Alarm Range
+ec.config.maxAlarmRange=Største alarmrekkevidde
+
+# en: Range Trigger Refresh Period
+ec.config.rangeTriggerRefreshPeriod=Oppdatering av rekkeviddeutløser
+
+# en: Show Ore Info
+ec.config.showOreInfo=Vis malminfo
+
+# en: Thermal Monitor Refresh Period
+ec.config.thermalMonitorRefreshPeriod=Oppdatering av varmeovervåker
+
+# en: Energy Control Configuration
+ec.config.title=Oppsett for Energy Control
+
+# en: Use Custom Sounds
+ec.config.useCustomSounds=Bruk egne lyder
+
+# en: Web Socket Enabled
+ec.config.wsEnabled=WebSocket på
+
+# en: Web Socket Host
+ec.config.wsHost=WebSocket-vert
+
+# en: Web Socket Port
+ec.config.wsPort=WebSocket-port
+
+# en: Web Socket Refresh Rate in ticks
+ec.config.wsRefreshRate=WebSocket-oppdatering i tikk
+
+# en: Web Socket Server ID
+ec.config.wsServerID=WebSocket-tjener-ID
+
+# en: Web Socket Token
+ec.config.wsToken=WebSocket-token
+
+# en: Energy Control
+ec.creativetab=Energy Control
+
+# en:   Next tier IC2 MFSU block.
+ec.jei.blockAFSU=  Neste nivå av MFSU-blokken i IC2.
+
+# en:   Restone variable distance audible howling alarm.
+ec.jei.blockHowlerAlarm=  Sirene med hørbar rekkevidde som styres med redstone.
+
+# en:   Redstone variable distance audible howling alarm with pulsating light.
+ec.jei.blockIndustrialAlarm=  Sirene med blinkende lys og hørbar rekkevidde som styres med redstone.
+
+# en:   When connected to a industrial information panel a seamless monitor will form.
+ec.jei.blockInfoPanelExtender=  Koblet til et industrielt informasjonspanel blir det til én stor skjerm.
+
+# en:   Redstone powered orange lamp.
+ec.jei.blockLightOrange=  Oransje lampe som drives med redstone.
+
+# en:   Redstone powered white lamp.
+ec.jei.blockLightWhite=  Hvit lampe som drives med redstone.
+
+# en:   Portable storage for 54 sensor cards.
+ec.jei.itemCardHolder=  Bærbart lager for 54 sensorkort.
+
+# en:   Portable variant of information panel.
+ec.jei.itemPortablePanel=  Bærbar utgave av informasjonspanelet.
+
+# en:   Used for to get info from Applied Energistics 2 network. 
+ec.jei.kitAppEng=  Henter info fra nettverk i Applied Energistics 2. 
+
+# en:   Used to get info from Reactor and Turbine from Extreme Reactors mod.
+ec.jei.kitBigReactors=  Henter info fra reaktoren og turbinen i Extreme Reactors.
+
+# en:   Used to get info from Average and Energy Counters.
+ec.jei.kitCounter=  Henter info fra gjennomsnitts- og energitellere.
+
+# en:   Used for energy storages and reactors from Draconic Evolution mod.
+ec.jei.kitDraconic=  Brukes for energilagre og reaktorer fra Draconic Evolution.
+
+# en:   Used to get info from all devices from Galacticraft mod. 
+ec.jei.kitGalacticraft=  Henter info fra alle enheter i Galacticraft. 
+
+# en:   Used to change the font and background color in information panel.
+ec.jei.upgradeColor=  Endrer skriftfargen og bakgrunnsfargen i informasjonspanelet.
+
+# en:   Used to increase working range in information, advanced and portable panels.
+ec.jei.upgradeRange=  Øker rekkevidden til informasjonspaneler, avanserte og bærbare paneler.
+
+# en:   Used to enable touch screen functionality in information panel.
+ec.jei.upgradeTouch=  Gjør informasjonspanelet til en berøringsskjerm.
+
+# en: AFB
+ic2.afb=AFB
+
+# en: Redstone Behavior:
+info.redstoneMode=Redstone-styring:
+
+# en: Nothing
+info.redstoneMode0=Ingenting
+
+# en: Emit if full
+info.redstoneMode1=Signal når full
+
+# en: Emit if partially filled
+info.redstoneMode2=Signal når delvis fylt
+
+# en: Emit if partially filled or empty
+info.redstoneMode3=Signal når delvis fylt eller tom
+
+# en: Emit if empty
+info.redstoneMode4=Signal når tom
+
+# en: Do not output energy
+info.redstoneMode5=Ikke gi ut energi
+
+# en: Do not output energy unless full
+info.redstoneMode6=Ikke gi ut energi før den er full
+
+# en: Advanced Circuit
+item.advanced_circuit.name=Avansert krets
+
+# en: AFSU Upgrade Kit
+item.afsu_upgrade_kit.name=AFSU-oppgraderingssett
+
+# en: Basic Circuit
+item.basic_circuit.name=Enkel krets
+
+# en: Applied Energistics Sensor Card
+item.card_app_eng.name=Applied Energistics-sensorkort
+
+# en: AE Inventory Sensor Card
+item.card_app_eng_inv.name=AE-inventarsensorkort
+
+# en: Extreme Reactors Sensor Card
+item.card_big_reactors.name=Extreme Reactors-sensorkort
+
+# en: Counter Sensor Card
+item.card_counter.name=Tellersensorkort
+
+# en: Draconic Sensor Card
+item.card_draconic_evolution.name=Drakonisk sensorkort
+
+# en: EnderIO Sensor Card
+item.card_ender_io.name=EnderIO-sensorkort
+
+# en: Energy Sensor Card
+item.card_energy.name=Energisensorkort
+
+# en: Energy Array Card
+item.card_energy_array.name=Energisamlekort
+
+# en: Galacticraft Sensor Card
+item.card_galacticraft.name=Galacticraft-sensorkort
+
+# en: Generator Array Card
+item.card_generator_array.name=Generatorsamlekort
+
+# en: GregTech Sensor Card
+item.card_gregtech.name=GregTech-sensorkort
+
+# en: HBM Sensor Card
+item.card_hbm.name=HBM-sensorkort
+
+# en: Card Holder
+item.card_holder.name=Kortholder
+
+# en: IC2 Sensor Card
+item.card_ic2.name=IC2-sensorkort
+
+# en: Remote Inventory Card
+item.card_inventory.name=Fjerninventarkort
+
+# en: Liquid Sensor Card
+item.card_liquid.name=Væskesensorkort
+
+# en: Advanced Liquid Sensor Card
+item.card_liquid_advanced.name=Avansert væskesensorkort
+
+# en: Liquid Array Card
+item.card_liquid_array.name=Væskesamlekort
+
+# en: Mekanism Sensor Card
+item.card_mekanism.name=Mekanism-sensorkort
+
+# en: NuclearCraft Sensor Card
+item.card_nuclearcraft.name=NuclearCraft-sensorkort
+
+# en: PneumaticCraft Sensor Card
+item.card_pneumaticcraft.name=PneumaticCraft-sensorkort
+
+# en: Remote Redstone Card
+item.card_redstone.name=Fjernstyrt redstone-kort
+
+# en: Text Card
+item.card_text.name=Tekstkort
+
+# en: Thermal Expansion Sensor Card
+item.card_thermal_expansion.name=Thermal Expansion-sensorkort
+
+# en: Time Card
+item.card_time.name=Tidskort
+
+# en: Remote Toggle Card
+item.card_toggle.name=Fjernstyringskort (av/på)
+
+# en: Remote Vanilla Card
+item.card_vanilla.name=Fjernkort for vanlige blokker
+
+# en: Applied Energistics Sensor Kit
+item.kit_app_eng.name=Applied Energistics-sensorsett
+
+# en: Extreme Reactors Sensor Kit
+item.kit_big_reactors.name=Extreme Reactors-sensorsett
+
+# en: Counter Sensor Kit
+item.kit_counter.name=Tellersensorsett
+
+# en: Draconic Sensor Kit
+item.kit_draconic_evolution.name=Drakonisk sensorsett
+
+# en: EnderIO Sensor Kit
+item.kit_ender_io.name=EnderIO-sensorsett
+
+# en: Energy Sensor Kit
+item.kit_energy.name=Energisensorsett
+
+# en: Galacticraft Sensor Kit
+item.kit_galacticraft.name=Galacticraft-sensorsett
+
+# en: GregTech Sensor Kit
+item.kit_gregtech.name=GregTech-sensorsett
+
+# en: HBM Sensor Kit
+item.kit_hbm.name=HBM-sensorsett
+
+# en: IC2 Sensor Kit
+item.kit_ic2.name=IC2-sensorsett
+
+# en: Remote Inventory Kit
+item.kit_inventory.name=Fjerninventarsett
+
+# en: Liquid Sensor Kit
+item.kit_liquid.name=Væskesensorsett
+
+# en: Advanced Liquid Sensor Kit
+item.kit_liquid_advanced.name=Avansert væskesensorsett
+
+# en: Mekanism Sensor Kit
+item.kit_mekanism.name=Mekanism-sensorsett
+
+# en: NuclearCraft Sensor Kit
+item.kit_nuclearcraft.name=NuclearCraft-sensorsett
+
+# en: PneumaticCraft Sensor Kit
+item.kit_pneumaticcraft.name=PneumaticCraft-sensorsett
+
+# en: Remote Redstone Kit
+item.kit_redstone.name=Fjernstyrt redstone-sett
+
+# en: Thermal Expansion Sensor Kit
+item.kit_thermal_expansion.name=Thermal Expansion-sensorsett
+
+# en: Remote Toggle Kit
+item.kit_toggle.name=Fjernstyringssett (av/på)
+
+# en: Remote Vanilla Kit
+item.kit_vanilla.name=Fjernsett for vanlige blokker
+
+# en: Machine Casing
+item.machine_casing.name=Maskinkabinett
+
+# en: Portable Panel
+item.portable_panel.name=Bærbart panel
+
+# en: Radio Transmitter
+item.radio_transmitter.name=Radiosender
+
+# en: Strong String
+item.strong_string.name=Sterk tråd
+
+# en: Digital Thermometer
+item.thermometer_digital.name=Digitalt termometer
+
+# en: Color Upgrade
+item.upgrade_color.name=Fargeoppgradering
+
+# en: Range Upgrade
+item.upgrade_range.name=Rekkeviddeoppgradering
+
+# en: Touch Screen Upgrade
+item.upgrade_touch.name=Berøringsskjermoppgradering
+
+# en: Web Upgrade
+item.upgrade_web.name=Nettoppgradering
+
+# en: Burn Time: %s
+msg.burnTime=Brenntid: %s
+
+# en: Burn Time
+msg.burnTimeText=Brenntid
+
+# en: Cooking: %sx - %s
+msg.cooking=Koker: %sx - %s
+
+# en: Cooking
+msg.cookingText=Koker
+
+# en: Period: %ssec
+msg.ec.AverageCounterPeriod=Periode: %s sek
+
+# en: Cards quantity: %d
+msg.ec.EnergyCardQuantity=Antall kort: %d
+
+# en: Sound
+msg.ec.HowlerAlarmSound=Lyd
+
+# en: Sound range: %s
+msg.ec.HowlerAlarmSoundRange=Lydrekkevidde: %s
+
+# en: Amount: %s
+msg.ec.InfoPanelAmount=Mengde: %s
+
+# en: Amount: %s mB
+msg.ec.InfoPanelAmountmB=Mengde: %s mB
+
+# en: Atmospheric Valve: %s
+msg.ec.InfoPanelAtmosphericValve=Atmosfæreventil: %s
+
+# en: Augmentation: %s
+msg.ec.InfoPanelAugmentation=Utvidelse: %s
+
+# en: Blades: %s
+msg.ec.InfoPanelBlades=Blader: %s
+
+# en: Block Powered: %s
+msg.ec.InfoPanelBlockPowered=Blokk med signal: %s
+
+# en: Boil Rate: %s mB/t
+msg.ec.InfoPanelBoilRate=Kokehastighet: %s mB/t
+
+# en: Buffer: %s
+msg.ec.InfoPanelBuffer=Buffer: %s
+
+# en: Buffer: %s HU
+msg.ec.InfoPanelBufferHU=Buffer: %s HU
+
+# en: Burn Time: %s
+msg.ec.InfoPanelBurnTime=Brenntid: %s
+
+# en: Burnup Rate: %s mb/t
+msg.ec.InfoPanelBurnupRatemb=Forbrenning: %s mB/t
+
+# en: %d of %d Bytes Used
+msg.ec.InfoPanelBytesUsed=%d av %d byte brukt
+
+# en: Can Provide Power: %s
+msg.ec.InfoPanelCanProvidePower=Kan gi strøm: %s
+
+# en: Capacity: %s
+msg.ec.InfoPanelCapacity=Kapasitet: %s
+
+# en: Carbon Dioxide: %s
+msg.ec.InfoPanelCarbonDioxide=Karbondioksid: %s
+
+# en: Casing Heat: %s
+msg.ec.InfoPanelCasingHeat=Kabinettvarme: %s
+
+# en: Cells: %s
+msg.ec.InfoPanelCells=Celler: %s
+
+# en: Coils: %s
+msg.ec.InfoPanelCoils=Spoler: %s
+
+# en: Collecting: %s/s
+msg.ec.InfoPanelCollecting=Samler: %s/s
+
+# en: Conductors: %s
+msg.ec.InfoPanelConductors=Ledere: %s
+
+# en: Connections: %s
+msg.ec.InfoPanelConnections=Forbindelser: %s
+
+# en: Consumption: %s
+msg.ec.InfoPanelConsumption=Forbruk: %s
+
+# en: Conversion Rate: %s
+msg.ec.InfoPanelConversionRate=Omformingsrate: %s
+
+# en: Converted Fuel: %s
+msg.ec.InfoPanelConvertedFuel=Omdannet brensel: %s
+
+# en: Cooling Rate: %s H/t
+msg.ec.InfoPanelCoolingRate=Kjølefart: %s H/t
+
+# en: Core Heat: %s
+msg.ec.InfoPanelCoreHeat=Kjernevarme: %s
+
+# en: Depleted: %s
+msg.ec.InfoPanelDepleted=Utbrent: %s
+
+# en: Diameter: %s
+msg.ec.InfoPanelDiameter=Diameter: %s
+
+# en: Difference: %s
+msg.ec.InfoPanelDifference=Forskjell: %s
+
+# en: Efficiency: %s
+msg.ec.InfoPanelEfficiency=Effektivitet: %s
+
+# en: Energy: %s
+msg.ec.InfoPanelEnergy=Energi: %s
+
+# en: Energy: %s FE
+msg.ec.InfoPanelEnergyFE=Energi: %s FE
+
+# en: #%d Energy: %s
+msg.ec.InfoPanelEnergyN=Nr. %d energi: %s
+
+# en: Environmental Boost: %s%%
+msg.ec.InfoPanelEnvironmentalBoost=Miljøbonus: %s%%
+
+# en: False
+msg.ec.InfoPanelFalse=Usant
+
+# en: Field Strength: %s
+msg.ec.InfoPanelFieldStrength=Feltstyrke: %s
+
+# en: Fill: %s%%
+msg.ec.InfoPanelFill=Fylt: %s%%
+
+# en: Flow Rate: %s mB/t
+msg.ec.InfoPanelFlowRate=Strømning: %s mB/t
+
+# en: Flux Fast: %s
+msg.ec.InfoPanelFluxFast=Fluks rask: %s
+
+# en: Slow Fast: %s
+msg.ec.InfoPanelFluxSlow=Langsom rask: %s
+
+# en: Fragmented Carbon: %s
+msg.ec.InfoPanelFragmentedCarbon=Fragmentert karbon: %s
+
+# en: Free: %s
+msg.ec.InfoPanelFree=Ledig: %s
+
+# en: #%d Free: %s
+msg.ec.InfoPanelFreeN=Nr. %d ledig: %s
+
+# en: Frequency: %s
+msg.ec.InfoPanelFrequency=Frekvens: %s
+
+# en: Fuel: %s
+msg.ec.InfoPanelFuel=Drivstoff: %s
+
+# en: Fuel Rods: %s
+msg.ec.InfoPanelFuelRods=Brenselstaver: %s
+
+# en: Gas: %s
+msg.ec.InfoPanelGas=Gass: %s
+
+# en: Heat: %s
+msg.ec.InfoPanelHeat=Varme: %s
+
+# en: Heat Change: %s H/t
+msg.ec.InfoPanelHeatChange=Varmeendring: %s H/t
+
+# en: Heat: %s%%
+msg.ec.InfoPanelHeatPercentage=Varme: %s%%
+
+# en: Height: %s
+msg.ec.InfoPanelHeight=Høyde: %s
+
+# en: Hull Heat: %s
+msg.ec.InfoPanelHullHeat=Skrogvarme: %s
+
+# en: Hydrogen: %s
+msg.ec.InfoPanelHydrogen=Hydrogen: %s
+
+# en: Indirect Power: %s
+msg.ec.InfoPanelIndirectPower=Indirekte strøm: %s
+
+# en: Injection Rate: %s
+msg.ec.InfoPanelInjectionRate=Innsprøyting: %s
+
+# en: Input: %s
+msg.ec.InfoPanelInput=Inn: %s
+
+# en: Invalid Card
+msg.ec.InfoPanelInvalidCard=Ugyldig kort
+
+# en: Leakage: %s
+msg.ec.InfoPanelLeakage=Lekkasje: %s
+
+# en: #%d Capacity: %s
+msg.ec.InfoPanelLiquidCapacityN=Nr. %d kapasitet: %s
+
+# en: #%d Free: %s
+msg.ec.InfoPanelLiquidFreeN=Nr. %d ledig: %s
+
+# en: #%d Amount: %s
+msg.ec.InfoPanelLiquidN=Nr. %d mengde: %s
+
+# en: #%d Name: %s
+msg.ec.InfoPanelLiquidNameN=Nr. %d navn: %s
+
+# en: #%d Fill: %s%%
+msg.ec.InfoPanelLiquidPercentageN=Nr. %d fylt: %s%%
+
+# en: Max Flow Rate: %s mB/t
+msg.ec.InfoPanelMaxFlowRate=Maks. strømning: %s mB/t
+
+# en: Max Heat: %s
+msg.ec.InfoPanelMaxHeat=Maks. varme: %s
+
+# en: Max Input: %s
+msg.ec.InfoPanelMaxInput=Maks. inn: %s
+
+# en: Max Output: %s
+msg.ec.InfoPanelMaxOutput=Maks. ut: %s
+
+# en: Max Speed: %s RPM
+msg.ec.InfoPanelMaxSpeed=Maks. fart: %s RPM
+
+# en: Max Storage: %s
+msg.ec.InfoPanelMaxStorage=Maks. lager: %s
+
+# en: #%d MaxStorage: %s
+msg.ec.InfoPanelMaxStorageN=Nr. %d maks. lager: %s
+
+# en: Melting: %s
+msg.ec.InfoPanelMelting=Smelter: %s
+
+# en: Methane: %s
+msg.ec.InfoPanelMethane=Metan: %s
+
+# en: Motors: %s
+msg.ec.InfoPanelMotors=Motorer: %s
+
+# en: Multiplier: %s
+msg.ec.InfoPanelMultiplier=Faktor: %s
+
+# en: Name: %s
+msg.ec.InfoPanelName=Navn: %s
+
+# en: Target Not Found
+msg.ec.InfoPanelNoTarget=Fant ikke målet
+
+# en: #%d Not Found
+msg.ec.InfoPanelNotFoundN=Fant ikke nr. %d
+
+# en: Obstructed Blocks: %s
+msg.ec.InfoPanelObstructedBlocks=Hindrende blokker: %s
+
+# en: Off
+msg.ec.InfoPanelOff=Av
+
+# en: Oil Tank: %s
+msg.ec.InfoPanelOilTank=Oljetank: %s
+
+# en: On
+msg.ec.InfoPanelOn=På
+
+# en: Operating Level: %s
+msg.ec.InfoPanelOperatingLevel=Driftsnivå: %s
+
+# en: Out Of Range
+msg.ec.InfoPanelOutOfRange=Utenfor rekkevidde
+
+# en: #%d Out Of Range
+msg.ec.InfoPanelOutOfRangeN=Nr. %d er utenfor rekkevidde
+
+# en: Output: %s
+msg.ec.InfoPanelOutput=Ut: %s
+
+# en: #%d Output: %s
+msg.ec.InfoPanelOutputN=Nr. %d ut: %s
+
+# en: Oxygen: %s
+msg.ec.InfoPanelOxygen=Oksygen: %s
+
+# en: Oxygen Detected: %s
+msg.ec.InfoPanelOxygenDetected=Oksygen oppdaget: %s
+
+# en: Oxygen Use: %s
+msg.ec.InfoPanelOxygenUse=Oksygenforbruk: %s
+
+# en: Passive Cooling: %s
+msg.ec.InfoPanelPassiveCooling=Passiv kjøling: %s
+
+# en: Pellets: %s
+msg.ec.InfoPanelPellets=Pellets: %s
+
+# en: Fill: %s%%
+msg.ec.InfoPanelPercentage=Fylt: %s%%
+
+# en: #%d Fill: %s%%
+msg.ec.InfoPanelPercentageN=Nr. %d fylt: %s%%
+
+# en: Period: %s sec
+msg.ec.InfoPanelPeriod=Periode: %s sek
+
+# en: Plasma: %s
+msg.ec.InfoPanelPlasma=Plasma: %s
+
+# en: Power: %s
+msg.ec.InfoPanelPower=Strøm: %s
+
+# en: Power Multiplier: x%s
+msg.ec.InfoPanelPowerMultiplierRF=Strømfaktor: x%s
+
+# en: Power Usage: %s RF/t
+msg.ec.InfoPanelPowerUsage=Strømforbruk: %s RF/t
+
+# en: Pressure: %s
+msg.ec.InfoPanelPressure=Trykk: %s
+
+# en: ProcessPower: %s RF/t
+msg.ec.InfoPanelProcessPowerRF=Behandlingsstrøm: %s RF/t
+
+# en: Process Time: %s t
+msg.ec.InfoPanelProcessTime=Behandlingstid: %s t
+
+# en: Progress: %s
+msg.ec.InfoPanelProgress=Fremdrift: %s
+
+# en: Radiation: %s
+msg.ec.InfoPanelRadiation=Stråling: %s
+
+# en: Rate Limit: %s mB/t
+msg.ec.InfoPanelRateLimit=Fartsgrense: %s mB/t
+
+# en: Redstone Mode: %s
+msg.ec.InfoPanelRedstoneMode=Redstone-modus: %s
+
+# en: Redstone Power: %s
+msg.ec.InfoPanelRedstonePower=Redstone-signal: %s
+
+# en: Rotor Efficiency: %s
+msg.ec.InfoPanelRotorEfficiency=Rotoreffektivitet: %s
+
+# en: RotorHealth: %s
+msg.ec.InfoPanelRotorHealth=Rotorhelse: %s
+
+# en: Rotor Mass: %s
+msg.ec.InfoPanelRotorMass=Rotormasse: %s
+
+# en: Rotor Speed: %s RPM
+msg.ec.InfoPanelRotorSpeed=Rotorfart: %s RPM
+
+# en: Saturation: %s
+msg.ec.InfoPanelSaturation=Metning: %s
+
+# en: Send Strong Power: %s
+msg.ec.InfoPanelSendStrongPower=Gir sterkt signal: %s
+
+# en: Send Week Power: %s
+msg.ec.InfoPanelSendWeekPower=Gir svakt signal: %s
+
+# en: Sided Inventory: %s
+msg.ec.InfoPanelSidedInventory=Inventar per side: %s
+
+# en: Signal High: %s
+msg.ec.InfoPanelSignalHigh=Signal høyt: %s
+
+# en: Signal Low: %s
+msg.ec.InfoPanelSignalLow=Signal lavt: %s
+
+# en: Size: %s
+msg.ec.InfoPanelSize=Størrelse: %s
+
+# en: Slot 1: %s
+msg.ec.InfoPanelSlot1=Plass 1: %s
+
+# en: Slot 2: %s
+msg.ec.InfoPanelSlot2=Plass 2: %s
+
+# en: Slot 3: %s
+msg.ec.InfoPanelSlot3=Plass 3: %s
+
+# en: Slot 4: %s
+msg.ec.InfoPanelSlot4=Plass 4: %s
+
+# en: Slot 5: %s
+msg.ec.InfoPanelSlot5=Plass 5: %s
+
+# en: Slot 6: %s
+msg.ec.InfoPanelSlot6=Plass 6: %s
+
+# en: Slots Used: %s
+msg.ec.InfoPanelSlotsUsed=Brukte plasser: %s
+
+# en: Speed: %s
+msg.ec.InfoPanelSpeed=Fart: %s
+
+# en: Speed Multiplier: x%s
+msg.ec.InfoPanelSpeedMultiplierRF=Fartsfaktor: x%s
+
+# en: Status: %s
+msg.ec.InfoPanelStatus=Status: %s
+
+# en: Steam: %s
+msg.ec.InfoPanelSteam=Damp: %s
+
+# en: Storage: %s
+msg.ec.InfoPanelStorage=Lager: %s
+
+# en: Storage Cells: %s
+msg.ec.InfoPanelStorageCells=Lagerceller: %s
+
+# en: #%d Storage: %s
+msg.ec.InfoPanelStorageN=Nr. %d lager: %s
+
+# en: Sun Visible: %s%%
+msg.ec.InfoPanelSunVisible=Sol synlig: %s%%
+
+# en: Tank: %s
+msg.ec.InfoPanelTank=Tank: %s
+
+# en: Target: %s
+msg.ec.InfoPanelTarget=Mål: %s
+
+# en: Temp: %s
+msg.ec.InfoPanelTemp=Temp.: %s
+
+# en: Temperature: %s
+msg.ec.InfoPanelTemperature=Temperatur: %s
+
+# en: Thermal Control: %s
+msg.ec.InfoPanelThermalControl=Varmekontroll: %s
+
+# en: Tier: %s
+msg.ec.InfoPanelTier=Nivå: %s
+
+# en: Time: %s
+msg.ec.InfoPanelTime=Tid: %s
+
+# en: Remaining: %s
+msg.ec.InfoPanelTimeRemaining=Gjenstår: %s
+
+# en: Total Items %d
+msg.ec.InfoPanelTotalItems=Gjenstander i alt: %d
+
+# en: Total Nodes: %s
+msg.ec.InfoPanelTotalNodes=Noder i alt: %s
+
+# en: True
+msg.ec.InfoPanelTrue=Sant
+
+# en: %d of %d Types
+msg.ec.InfoPanelTypes=%d av %d typer
+
+# en: Using: %s
+msg.ec.InfoPanelUsing=Bruker: %s
+
+# en: Waste: %s mB
+msg.ec.InfoPanelWastemb=Avfall: %s mB
+
+# en: Water: %s
+msg.ec.InfoPanelWater=Vann: %s
+
+# en: WaterFlow: %s
+msg.ec.InfoPanelWaterFlow=Vannstrøm: %s
+
+# en: Wind Strength: %s
+msg.ec.InfoPanelWindStrength=Vindstyrke: %s
+
+# en: Cards quantity: %d
+msg.ec.LiquidCardQuantity=Antall kort: %d
+
+# en: Panel Refresh Rate
+msg.ec.PanelRefreshRate=Oppdatering av panel
+
+# en: Reset
+msg.ec.Reset=Nullstill
+
+# en: Screen Color
+msg.ec.ScreenColor=Skjermfarge
+
+# en: Text Color
+msg.ec.TextColor=Tekstfarge
+
+# en: Save setting
+msg.ec.ThermalMonitorSave=Lagre innstilling
+
+# en: Signal at %s heat
+msg.ec.ThermalMonitorSignalAt=Signal ved %s varme
+
+# en: Hull heat: %s
+msg.ec.Thermo=Skrogvarme: %s
+
+# en: Hull heat: %s (Water evaporate: %s / melting: %s)
+msg.ec.ThermoDigital=Skrogvarme: %s (vann fordamper: %s / smelter: %s)
+
+# en: %s tick(s)
+msg.ec.Ticks=%s tikk
+
+# en: cards: %s
+msg.ec.cards=kort: %s
+
+# en: 24h Mode
+msg.ec.cb24h=24-timersmodus
+
+# en: Additional Info
+msg.ec.cbInfoPanelAdditionalInfo=Tilleggsinfo
+
+# en: Buffer
+msg.ec.cbInfoPanelBuffer=Buffer
+
+# en: Capacity
+msg.ec.cbInfoPanelCapacity=Kapasitet
+
+# en: Each Card Info
+msg.ec.cbInfoPanelEachCard=Info per kort
+
+# en: Energy
+msg.ec.cbInfoPanelEnergy=Energi
+
+# en: Free
+msg.ec.cbInfoPanelFree=Ledig
+
+# en: Fuel
+msg.ec.cbInfoPanelFuel=Drivstoff
+
+# en: Heat Level
+msg.ec.cbInfoPanelHeat=Varmenivå
+
+# en: Height
+msg.ec.cbInfoPanelHeight=Høyde
+
+# en: Items
+msg.ec.cbInfoPanelItems=Gjenstander
+
+# en: Amount
+msg.ec.cbInfoPanelLiquidAmount=Mengde
+
+# en: Capacity
+msg.ec.cbInfoPanelLiquidCapacity=Kapasitet
+
+# en: Free
+msg.ec.cbInfoPanelLiquidFree=Ledig
+
+# en: Liquid name
+msg.ec.cbInfoPanelLiquidName=Navn på væsken
+
+# en: Fill percentage
+msg.ec.cbInfoPanelLiquidPercentage=Fyllingsgrad
+
+# en: Max Heat
+msg.ec.cbInfoPanelMaxHeat=Maks. varme
+
+# en: Max Storage
+msg.ec.cbInfoPanelMaxStorage=Maks. lager
+
+# en: Melting Temp
+msg.ec.cbInfoPanelMelting=Smeltepunkt
+
+# en: Multiplier
+msg.ec.cbInfoPanelMultiplier=Faktor
+
+# en: On/Off Status
+msg.ec.cbInfoPanelOnOff=Av/på-status
+
+# en: Other
+msg.ec.cbInfoPanelOther=Annet
+
+# en: Output
+msg.ec.cbInfoPanelOutput=Ut
+
+# en: Fill Percentage
+msg.ec.cbInfoPanelPercentage=Fyllingsgrad
+
+# en: Rate
+msg.ec.cbInfoPanelRate=Rate
+
+# en: Show Bar
+msg.ec.cbInfoPanelShowBar=Vis stolpe
+
+# en: Status
+msg.ec.cbInfoPanelStatus=Status
+
+# en: Storage
+msg.ec.cbInfoPanelStorage=Lager
+
+# en: Tanks
+msg.ec.cbInfoPanelTank=Tanker
+
+# en: Time to cycle end
+msg.ec.cbInfoPanelTimeRemaining=Tid til syklusens slutt
+
+# en: Summary
+msg.ec.cbInfoPanelTotal=Sammendrag
+
+# en: Using
+msg.ec.cbInfoPanelUsing=Bruker
+
+# en: Touch Card
+msg.ec.touch_card=Berøringskort
+
+# en: Fuel: %sx - %s
+msg.fuel=Brensel: %sx - %s
+
+# en: Fuel
+msg.fuelText=Drivstoff
+
+# en: Casing Heat Level: %s
+msg.nc.CasingHeatLevel=Varmenivå i kabinettet: %s
+
+# en: Casing Temperature: %s
+msg.nc.CasingTemp=Temperatur i kabinettet: %s
+
+# en: Mean Efficiency: %s%%
+msg.nc.MeanEfficiency=Gjennomsnittlig effektivitet: %s%%
+
+# en: Net Cluster Heating: %s
+msg.nc.NetClusterHeating=Netto oppvarming av klyngen: %s
+
+# en: Number of Clusters: %s
+msg.nc.NumberOfClusters=Antall klynger: %s
+
+# en: Production Rate: %s
+msg.nc.ProductionRate=Produksjon: %s
+
+# en: Raw Heating: %s
+msg.nc.RawHeating=Rå oppvarming: %s
+
+# en: Sparsity Efficiency Mult: %s%%
+msg.nc.SparsityEfficiencyMult=Spredningsfaktor: %s%%
+
+# en: Total Cluster Cooling: %s
+msg.nc.TotalClusterCooling=Kjøling av klyngen i alt: %s
+
+# en: Output: %sx - %s
+msg.output=Ut: %sx - %s
+
+# en: Output
+msg.outputText=Ut
+
+# en: AFSU
+tile.afsu.name=AFSU
+
+# en: Average Counter
+tile.average_counter.name=Gjennomsnittsteller
+
+# en: White Lamp
+tile.eclight0.name=Hvit lampe
+
+# en: White Lamp
+tile.eclight1.name=Hvit lampe
+
+# en: Orange Lamp
+tile.eclight2.name=Oransje lampe
+
+# en: Orange Lamp
+tile.eclight3.name=Oransje lampe
+
+# en: Energy Counter
+tile.energy_counter.name=Energiteller
+
+# en: Holographic Information Panel
+tile.holo_panel.name=Holografisk informasjonspanel
+
+# en: Holographic Panel Extender
+tile.holo_panel_extender.name=Utvidelse for holografisk panel
+
+# en: Howler Alarm
+tile.howler_alarm.name=Sirene
+
+# en: Industrial Alarm
+tile.industrial_alarm.name=Industrialarm
+
+# en: Industrial Information Panel
+tile.info_panel.name=Industrielt informasjonspanel
+
+# en: Advanced Information Panel
+tile.info_panel_advanced.name=Avansert informasjonspanel
+
+# en: Advanced Panel Extender
+tile.info_panel_advanced_extender.name=Utvidelse for avansert panel
+
+# en: Information Panel Extender
+tile.info_panel_extender.name=Utvidelse for informasjonspanel
+
+# en: Kit Assembler
+tile.kit_assembler.name=Settmontør
+
+# en: Range Trigger
+tile.range_trigger.name=Rekkeviddeutløser
+
+# en: Remote Thermal Monitor
+tile.remote_thermo.name=Fjernvarmeovervåker
+
+# en: Seed Analyzer
+tile.seed_analyzer.name=Frøanalysator
+
+# en: Seed Library
+tile.seed_library.name=Frøbibliotek
+
+# en: Thermal Monitor
+tile.thermal_monitor.name=Varmeovervåker
+
+# en: Timer
+tile.timer.name=Tidsur
+
+# en:   EU average counter by period. Should be connected with cables. 5 input sides, one output. Output tier can be increased using IC2 Transformer Upgrade.
+ec.jei.blockAverageCounter=  Gjennomsnittsteller for EU over tid. Kobles til med kabler. 5 inntakssider, ett uttak. Uttaksnivået kan økes med transformatoroppgraderinger fra IC2.
+
+# en:   EU counter by period. Should be connected with cables. 5 input sides, one output. Output tier can be increased using IC2 Transformer Upgrade.
+ec.jei.blockEnergyCounter=  EU-teller over tid. Kobles til med kabler. 5 inntakssider, ett uttak. Uttaksnivået kan økes med transformatoroppgraderinger fra IC2.
+
+# en:   Works in the same way as Information Panel. Put Advanced Circuits to increase panel height.
+ec.jei.blockHoloPanel=  Virker på samme måte som informasjonspanelet. Legg inn avanserte kretser for å gjøre panelet høyere.
+
+# en:   Single entity information panel that will display information of source when a sensor card is present.
+ec.jei.blockInfoPanel=  Enkelt informasjonspanel som viser informasjon om en kilde når det har et sensorkort.
+
+# en:   Multiple entity information panel with custom color background and text color and screen angle. Information will display from a source when sensor card is present.
+ec.jei.blockInfoPanelAdvanced=  Informasjonspanel av flere blokker med egen bakgrunnsfarge, tekstfarge og skjermvinkel. Viser informasjon om en kilde når det har et sensorkort.
+
+# en:   When connected to a advanced industrial information panel a seamless monitor will form.
+ec.jei.blockInfoPanelAdvancedExtender=  Danner en sammenhengende skjerm når den kobles til et avansert industrielt informasjonspanel.
+
+# en:   Creates kits from cards and components for crafting. To charge put in energy slot bucket with lava or any Forge Energy item.
+ec.jei.blockKitAssembler=  Lager sett av kort og deler. Lades ved å legge en lavabøtte eller en Forge Energy-gjenstand i energiplassen.
+
+# en:   Place on a reactor chamber/core to monitor temperature. Once set temperature is reached the device will emit a redstone signal.
+ec.jei.blockThermalMonitor=  Settes på et reaktorkammer eller en reaktorkjerne for å overvåke temperaturen. Når den innstilte temperaturen er nådd, sendes et redstone-signal.
+
+# en:   To get specific card click with kit on corresponding block. For example, to get Energy Sensor Card click with Energy Sensor Kit on any Energy Storage.
+ec.jei.cards=  Klikk med settet på den tilsvarende blokken for å få et bestemt kort. Klikk for eksempel med energisensorsettet på et energilager for å få et energisensorkort.
+
+# en:   Used to get info from energy storages. Should work with blocks from many different mods.
+ec.jei.kitEnergy=  Henter informasjon fra energilagre. Virker med blokker fra mange ulike mods.
+
+# en:   Used to get info from generators. Should work with blocks from many different mods.
+ec.jei.kitGenerator=  Henter informasjon fra generatorer. Virker med blokker fra mange ulike mods.
+
+# en:   Used to get info from first block tank. Should work with blocks from many different mods.
+ec.jei.kitLiquid=  Henter informasjon fra den første tanken i en blokk. Virker med blokker fra mange ulike mods.
+
+# en:   Used to get info from all block tanks. Should work with blocks from many different mods.
+ec.jei.kitLiquidAdv=  Henter informasjon fra alle tankene i en blokk. Virker med blokker fra mange ulike mods.
+
+# en:   Used to get info from IC2 reactors. Works with small and 5x5 reactors.
+ec.jei.kitReactor=  Henter informasjon fra IC2-reaktorer. Virker med små reaktorer og 5x5-reaktorer.
+
+# en:   Used to remotely switch levers. Put card in information panel, add touch screen upgrade. Click on panel's screen with Alt key pressed.
+ec.jei.kitToggle=  Skifter spaker på avstand. Sett kortet i informasjonspanelet, legg til en berøringsskjermoppgradering, og klikk på skjermen med Alt inne.
+
+# en:   Much like the thermal monitor when it yields a source temperature greater than the desired temperature it will emit a redstone signal. This block requires power, beware! Its not so passive if you hook it up to the reactor you're monitoring!
+ec.jei.blockRemoteThermo=  Omtrent som varmeovervåkeren: Når kilden blir varmere enn ønsket temperatur, sender den et redstone-signal. Blokken trenger strøm, så pass på! Den er ikke så passiv hvis du kobler den til reaktoren du overvåker!

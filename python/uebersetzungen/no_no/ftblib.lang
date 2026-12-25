@@ -1,0 +1,646 @@
+# ftblib (FTBLib-5.4.7.2.jar)
+
+# en: Action Bar
+action_bar=Handlingslinje
+
+# en: All Permissions
+all_permissions=Alle rettigheter
+
+# en: Can't use that right now!
+cant_use_now=Kan ikke bruke den akkurat nå!
+
+# en: Can't use that right now! Cooldown: %s
+cant_use_now_cooldown=Kan ikke bruke den akkurat nå! Ventetid: %s
+
+# en: Command
+click_action.cmd=Kommando
+
+# en: Open File
+click_action.file=Åpne fil
+
+# en: Open Gui
+click_action.gui=Åpne vindu
+
+# en: Show Command
+click_action.show_cmd=Vis kommando
+
+# en: Open URL
+click_action.url=Åpne URL
+
+# en: [Click Here]
+click_here=[Klikk her]
+
+# en: Commands
+commands=Kommandoer
+
+# en: /add_fake_player <uuid> <name>
+commands.add_fake_player.usage=/add_fake_player <uuid> <name>
+
+# en: /client_config
+commands.client_config.usage=/client_config
+
+# en: /my_settings <config id> [value]
+commands.my_settings.usage=/my_settings <config id> [value]
+
+# en: /team create <id> [color]
+commands.team.create.usage=/team create <id> [color]
+
+# en: /team create_server_team <id>
+commands.team.create_server_team.usage=/team create_server_team <id>
+
+# en: /team delete <team>
+commands.team.delete.usage=/team delete <team>
+
+# en: /team get <player>
+commands.team.get.usage=/team get <player>
+
+# en: ID: %s
+commands.team.info.id=ID: %s
+
+# en: Members: %s
+commands.team.info.members=Medlemmer: %s
+
+# en: Owner: %s
+commands.team.info.owner=Eier: %s
+
+# en: UID: %s
+commands.team.info.uid=UID: %s
+
+# en: /team info <team>
+commands.team.info.usage=/team info <team>
+
+# en: /team join <team>
+commands.team.join.usage=/team join <team>
+
+# en: /team kick <player>
+commands.team.kick.usage=/team kick <player>
+
+# en: /team leave
+commands.team.leave.usage=/team leave
+
+# en: List of all teams (%d):
+commands.team.list.teams=Liste over alle lag (%d):
+
+# en: /team list
+commands.team.list.usage=/team list
+
+# en: /team msg <message...>
+commands.team.msg.usage=/team msg <message...>
+
+# en: /team request_invite <team>
+commands.team.request_invite.usage=/team request_invite <team>
+
+# en: /team settings <config id> [value]
+commands.team.settings.usage=/team settings <config id> [value]
+
+# en: Status can't be set!
+commands.team.status.cant_set=Statusen kan ikke settes!
+
+# en: Status for %s set to %s
+commands.team.status.set=Statusen for %s er satt til %s
+
+# en: /team status <player> [set_status]
+commands.team.status.usage=/team status <player> [set_status]
+
+# en: /team transfer_ownership <player>
+commands.team.transfer_ownership.usage=/team transfer_ownership <player>
+
+# en: /team
+commands.team.usage=/team
+
+# en: Cooldown
+cooldown=Ventetid
+
+# en: Do you want to delete '%s'?
+delete_item=Vil du slette '%s'?
+
+# en: This method is deprecated, please use %s
+deprecated=Denne metoden er foreldet, bruk %s
+
+# en: Error: %s
+error=Feil: %s
+
+# en: Example:
+example=Eksempel:
+
+# en: East
+facing.east=Øst
+
+# en: North
+facing.north=Nord
+
+# en: South
+facing.south=Sør
+
+# en: West
+facing.west=Vest
+
+# en: This feature is disabled!
+feature_disabled=Denne funksjonen er slått av!
+
+# en: This feature is disabled on server!
+feature_disabled_server=Denne funksjonen er slått av på tjeneren!
+
+# en: FTB Library
+ftblib=FTB Library
+
+# en: Debugging
+ftblib.debugging=Feilsøking
+
+# en: Dev-only Sidebar Buttons
+ftblib.debugging.dev_sidebar_buttons=Sidefeltsknapper bare for utviklere
+
+# en: GUI Widget Bounds
+ftblib.debugging.gui_widget_bounds=Rammer rundt skjermelementer
+
+# en: Log Config Editing
+ftblib.debugging.log_config_editing=Loggfør endringer i oppsettet
+
+# en: Log Events
+ftblib.debugging.log_events=Loggfør hendelser
+
+# en: Log Network IO
+ftblib.debugging.log_network=Loggfør nettverkstrafikk
+
+# en: Log Teleporting
+ftblib.debugging.log_teleport=Loggfør teleportering
+
+# en: Print More Errors
+ftblib.debugging.print_more_errors=Skriv ut flere feil
+
+# en: Print More Info
+ftblib.debugging.print_more_info=Skriv ut mer informasjon
+
+# en: Special Commands
+ftblib.debugging.special_commands=Spesialkommandoer
+
+# en: Clientless Mode
+ftblib.general.clientless_mode=Modus uten klient
+
+# en: Merge Offline Mode Players
+ftblib.general.merge_offline_mode_players=Slå sammen spillere fra frakoblet modus
+
+# en: Replace /reload Command
+ftblib.general.replace_reload_command=Erstatt kommandoen /reload
+
+# en: Fake player %s added!
+ftblib.lang.add_fake_player.added=Den falske spilleren %s er lagt til!
+
+# en: Invalid UUID!
+ftblib.lang.add_fake_player.invalid_uuid=Ugyldig UUID!
+
+# en: Player already exists!
+ftblib.lang.add_fake_player.player_exists=Spilleren finnes allerede!
+
+# en: Can't find config value '%s'!
+ftblib.lang.config_command.invalid_key=Finner ikke oppsettsverdien '%s'!
+
+# en: '%s' set to %s
+ftblib.lang.config_command.set='%s' er satt til %s
+
+# en: You can press %s to reload client
+ftblib.lang.reload_client=Du kan trykke %s for å laste klienten på nytt
+
+# en: These IDs failed to reload:
+ftblib.lang.reload_failed=Disse ID-ene kunne ikke lastes på nytt:
+
+# en: Server reloaded in %s
+ftblib.lang.reload_server=Tjeneren ble lastet på nytt på %s
+
+# en: Reload Server
+ftblib.lang.reload_server_button=Last tjeneren på nytt
+
+# en: Cancel invite
+ftblib.lang.team.cancel_invite=Trekk tilbake invitasjonen
+
+# en: [Team %s] %s
+ftblib.lang.team.chat_message=[Lag %s] %s
+
+# en: Team '%s' created
+ftblib.lang.team.created=Laget '%s' er opprettet
+
+# en: Team '%s' deleted
+ftblib.lang.team.deleted=Laget '%s' er slettet
+
+# en: %s already is invited!
+ftblib.lang.team.error.already_invited=%s er allerede invitert!
+
+# en: Can't join this team!
+ftblib.lang.team.error.failed_to_join=Kan ikke bli med i dette laget!
+
+# en: You must leave your Team to do that!
+ftblib.lang.team.error.must_leave=Du må forlate laget ditt for å gjøre det!
+
+# en: You must transfer ownership!
+ftblib.lang.team.error.must_transfer_ownership=Du må overføre eierskapet!
+
+# en: You must be in a Team to do that!
+ftblib.lang.team.error.no_team=Du må være med i et lag for å gjøre det!
+
+# en: Team '%s' not found!
+ftblib.lang.team.error.not_found=Fant ikke laget '%s'!
+
+# en: %s is not a member of this Team!
+ftblib.lang.team.error.not_member=%s er ikke medlem av dette laget!
+
+# en: You are not the owner of this Team!
+ftblib.lang.team.error.not_owner=Du er ikke eier av dette laget!
+
+# en: Click to join '%s'
+ftblib.lang.team.gui.join_team=Klikk for å bli med i '%s'
+
+# en: Right-click to cancel invite
+ftblib.lang.team.gui.members.cancel_invite=Høyreklikk for å trekke tilbake invitasjonen
+
+# en: Right-click to deny request
+ftblib.lang.team.gui.members.deny_request=Høyreklikk for å avslå forespørselen
+
+# en: Click to invite to your team
+ftblib.lang.team.gui.members.invite=Klikk for å invitere til laget ditt
+
+# en: Right-click to kick member
+ftblib.lang.team.gui.members.kick=Høyreklikk for å kaste ut medlemmet
+
+# en: This player is requesting invite
+ftblib.lang.team.gui.members.requesting_invite=Denne spilleren ber om invitasjon
+
+# en: Click to request invite to '%s'
+ftblib.lang.team.gui.request_invite=Klikk for å be om invitasjon til '%s'
+
+# en: ID already registered!
+ftblib.lang.team.id_already_exists=ID-en er allerede registrert!
+
+# en: ID can only contain lowercase a-z, _ and |!
+ftblib.lang.team.id_invalid=ID-en kan bare inneholde små bokstaver a-z, _ og |!
+
+# en: Invited %s to '%s'
+ftblib.lang.team.invited=Inviterte %s til '%s'
+
+# en: You have been invited to '%s' by %s. Click here to join!
+ftblib.lang.team.invited_you=Du er invitert til '%s' av %s. Klikk her for å bli med!
+
+# en: %s joined your team!
+ftblib.lang.team.member_joined=%s ble med i laget ditt!
+
+# en: %s left your team!
+ftblib.lang.team.member_left=%s forlot laget ditt!
+
+# en: No Team
+ftblib.lang.team.no_team=Ikke noe lag
+
+# en: Hide this Message
+ftblib.lang.team.notification.hide=Skjul denne meldingen
+
+# en: Can't change owner's permissions!
+ftblib.lang.team.permission.owner=Kan ikke endre eierens rettigheter!
+
+# en: Permission '%s' for %s set to %s
+ftblib.lang.team.permission.set=Rettigheten '%s' for %s er satt til %s
+
+# en: New owner now is %s
+ftblib.lang.team.transferred_ownership=Ny eier er nå %s
+
+# en: Ally
+ftblib.lang.team_status.ally=Alliert
+
+# en: Enemy
+ftblib.lang.team_status.enemy=Fiende
+
+# en: Invited
+ftblib.lang.team_status.invited=Invitert
+
+# en: Member
+ftblib.lang.team_status.member=Medlem
+
+# en: Moderator
+ftblib.lang.team_status.mod=Moderator
+
+# en: None
+ftblib.lang.team_status.none=Ingen
+
+# en: Owner
+ftblib.lang.team_status.owner=Eier
+
+# en: Requesting Invite
+ftblib.lang.team_status.requesting_invite=Ber om invitasjon
+
+# en: Select Fluid
+ftblib.select_fluid.gui=Velg væske
+
+# en: None
+ftblib.select_fluid.none=Ingen
+
+# en: Edit Capabilities
+ftblib.select_item.caps=Rediger capabilities
+
+# en: Set Size
+ftblib.select_item.count=Angi størrelse
+
+# en: Set Display Name
+ftblib.select_item.display_name=Angi visningsnavn
+
+# en: List Mode: %s
+ftblib.select_item.list_mode=Listemodus: %s
+
+# en: All Items
+ftblib.select_item.list_mode.all=Alle gjenstander
+
+# en: Inventory
+ftblib.select_item.list_mode.inv=Inventar
+
+# en: Set Metadata
+ftblib.select_item.meta=Angi metadata
+
+# en: Edit NBT
+ftblib.select_item.nbt=Rediger NBT
+
+# en: Select Team
+ftblib.select_team.gui=Velg lag
+
+# en: Teams
+ftblib.teams=Lag
+
+# en: Autocreate on Multiplayer
+ftblib.teams.autocreate_mp=Lag dem automatisk i flerspiller
+
+# en: Autocreate on Singleplayer
+ftblib.teams.autocreate_sp=Lag dem automatisk i enspiller
+
+# en: Debug Helper
+ftblib_client.general.debug_helper=Feilsøkingshjelp
+
+# en: Display Item NBT
+ftblib_client.general.item_nbt=Vis NBT for gjenstander
+
+# en: Display Item OreDictionary names
+ftblib_client.general.item_ore_names=Vis navn fra malmordboken
+
+# en: Ore Dictionary Names:
+ftblib_client.general.item_ore_names.item_tooltip=Navn i malmordboken:
+
+# en: Replace vanilla status messages
+ftblib_client.general.replace_vanilla_status_messages=Erstatt de vanlige statusmeldingene
+
+# en: Accept
+gui.accept=Godta
+
+# en: Added
+gui.added=Lagt til
+
+# en: Blacklist
+gui.blacklist=Svarteliste
+
+# en: Close
+gui.close=Lukk
+
+# en: Collapse All
+gui.collapse_all=Skjul alle
+
+# en: Color
+gui.color=Farge
+
+# en: Copy
+gui.copy=Kopier
+
+# en: Cut
+gui.cut=Klipp ut
+
+# en: Download
+gui.download=Last ned
+
+# en: Downloaded
+gui.downloaded=Lastet ned
+
+# en: Downloading...
+gui.downloading=Laster ned …
+
+# en: Expand All
+gui.expand_all=Vis alle
+
+# en: Inactive
+gui.inactive=Inaktiv
+
+# en: Info
+gui.info=Info
+
+# en: Loaded
+gui.loaded=Lastet
+
+# en: Move
+gui.move=Flytt
+
+# en: Offline
+gui.offline=Frakoblet
+
+# en: Online
+gui.online=I drift
+
+# en: Other
+gui.other=Annet
+
+# en: Paste
+gui.paste=Lim inn
+
+# en: Removed
+gui.removed=Fjernet
+
+# en: Rename
+gui.rename=Gi nytt navn
+
+# en: Search...
+gui.search_box=Søk …
+
+# en: Server Forced: %s
+gui.server_forced=Tvunget av tjeneren: %s
+
+# en: Settings
+gui.settings=Innstillinger
+
+# en: Update
+gui.update=Oppdater
+
+# en: Updated
+gui.updated=Oppdatert
+
+# en: Whitelist
+gui.whitelist=Hviteliste
+
+# en: IO Mode
+io_mode=I/O-modus
+
+# en: Input Only
+io_mode.in=Bare inn
+
+# en: IO
+io_mode.io=I/O
+
+# en: Disabled
+io_mode.none=Slått av
+
+# en: Output Only
+io_mode.out=Bare ut
+
+# en: FTB Mods
+key.categories.ftbmods=FTB-mods
+
+# en: Like this mod? Click to support my projects!
+lat_support=Liker du denne modden? Klikk for å støtte prosjektene mine!
+
+# en: My Permissions
+my_permissions=Mine rettigheter
+
+# en: Nothing changed!
+nothing_changed=Ingenting er endret!
+
+# en: Owner: %s
+owner=Eier: %s
+
+# en: My Server Settings
+player_config=Mine tjenerinnstillinger
+
+# en: Hide Team Notification on Login
+player_config.ftblib.hide_team_notification=Skjul lagvarselet ved innlogging
+
+# en: Player must be online!
+player_must_be_online=Spilleren må være pålogget!
+
+# en: Privacy
+privacy=Personvern
+
+# en: Private
+privacy.private=Privat
+
+# en: Public
+privacy.public=Offentlig
+
+# en: Team
+privacy.team=Lag
+
+# en: Redstone Mode
+redstone_mode=Redstone-modus
+
+# en: Active High
+redstone_mode.active_high=Aktiv ved høyt signal
+
+# en: Active Low
+redstone_mode.active_low=Aktiv ved lavt signal
+
+# en: Disabled
+redstone_mode.disabled=Slått av
+
+# en: Pulse
+redstone_mode.pulse=Puls
+
+# en: Back
+relative_facing.back=Bak
+
+# en: Bottom
+relative_facing.bottom=Bunn
+
+# en: Front
+relative_facing.front=Foran
+
+# en: Left
+relative_facing.left=Venstre
+
+# en: Right
+relative_facing.right=Høyre
+
+# en: Top
+relative_facing.top=Topp
+
+# en: Server overrides to '%s'
+server_forced=Tjeneren overstyrer til '%s'
+
+# en: Sidebar Buttons
+sidebar_button=Knapper i sidefeltet
+
+# en: Admin Panel
+sidebar_button.ftblib.admin_panel=Administratorpanel
+
+# en: My Team
+sidebar_button.ftblib.my_team=Mitt lag
+
+# en: Opens a GUI where you can manage your team
+sidebar_button.ftblib.my_team.tooltip=Åpner et vindu der du styrer laget ditt
+
+# en: Notifications
+sidebar_button.ftblib.notifications=Varsler
+
+# en: Client Settings
+sidebar_button.ftblib.settings=Klientinnstillinger
+
+# en: Edit client-side-only settings
+sidebar_button.ftblib.settings.tooltip=Rediger innstillinger som bare gjelder klienten
+
+# en: Please, stand still for %d seconds.
+stand_still=Stå stille i %d sekunder.
+
+# en: You moved! Teleport cancelled.
+stand_still_failed=Du flyttet deg! Teleporteringen er avbrutt.
+
+# en: Allies
+team_action.ftblib.allies=Allierte
+
+# en: Join another Team
+team_action.ftblib.change_team=Bli med i et annet lag
+
+# en: Create a New Team
+team_action.ftblib.create_team=Lag et nytt lag
+
+# en: Enemies
+team_action.ftblib.enemies=Fiender
+
+# en: Leave Team
+team_action.ftblib.leave=Forlat laget
+
+# en: Warning! You may lose quest progress and other things if you do!
+team_action.ftblib.leave.confirmation=Advarsel! Du kan miste fremgang i oppdrag og annet hvis du gjør det!
+
+# en: Members
+team_action.ftblib.members=Medlemmer
+
+# en: Moderators
+team_action.ftblib.moderators=Moderatorer
+
+# en: Select Team to Join
+team_action.ftblib.select_team=Velg et lag å bli med i
+
+# en: Transfer Ownership
+team_action.ftblib.transfer_ownership=Overfør eierskapet
+
+# en: Display
+team_config.ftblib.display=Visning
+
+# en: Color
+team_config.ftblib.display.color=Farge
+
+# en: Description
+team_config.ftblib.display.desc=Beskrivelse
+
+# en: Displays under Title
+team_config.ftblib.display.desc.tooltip=Vises under tittelen
+
+# en: Fake Player Status
+team_config.ftblib.display.fake_player_status=Status for falske spillere
+
+# en: Title
+team_config.ftblib.display.title=Tittel
+
+# en: Displays when you enter a claimed chunk
+team_config.ftblib.display.title.tooltip=Vises når du går inn i en eid verdensbit
+
+# en: Free to Join
+team_config.ftblib.free_to_join=Fri å bli med i
+
+# en: Anyone can join without invitation
+team_config.ftblib.free_to_join.tooltip=Hvem som helst kan bli med uten invitasjon
+
+# en: Teleporting...
+teleporting=Teleporterer …
+
+# en: Work In Progress!
+wip=Under arbeid!
+
+# en: You haven't joined or created a team yet! %s to open TeamsGUI or %s to hide this message.
+ftblib.lang.team.notification=Du har ikke blitt med i eller laget et lag ennå! %s for å åpne lagvinduet, eller %s for å skjule denne meldingen.

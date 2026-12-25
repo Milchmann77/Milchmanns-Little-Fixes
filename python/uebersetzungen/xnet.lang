@@ -20,3 +20,18 @@ tile.xnet.redstone_proxy_upd.name=Redstone-Proxy (Aktualisierung)
 
 # en: Wireless Router
 tile.xnet.wireless_router.name=Drahtloser Router
+
+# en: @fPlace one or two antenna's on\n@ftop of an antenna base.\n@6One: range %s (%s rf/t/channel)\n@6Two: range %s (%s rf/t/channel)
+message.xnet.antenna=@fSetze eine oder zwei Antennen\n@fauf einen Antennensockel.\n@6Eine: Reichweite %s (%s RF/t/Kanal)\n@6Zwei: Reichweite %s (%s RF/t/Kanal)
+
+# en: @fAn antenna base has to be placed\n@fon top of a wireless router
+message.xnet.antenna_base=@fEin Antennensockel gehört auf\n@feinen drahtlosen Router
+
+# en: @fAn antenna dish has to be placed\n@fon top of an antenna base and\n@fallows very extreme wireless range\n@6(%s rf/t/channel)
+message.xnet.antenna_dish=@fEine Antennenschüssel gehört auf\n@feinen Antennensockel und bietet\n@feine extrem große Funkreichweite\n@6(%s RF/t/Kanal)
+
+# en: @fWith this block you can connect\n@fmultiple channels (controllers)
+message.xnet.router=@fMit diesem Block verbindest du\n@fmehrere Kanäle (Controller)
+
+# en: @fWith this block you can connect\n@fmultiple channels remotely\n@fConnect this to a normal router\n@fusing a router cable\n@6This needs an antenna!
+message.xnet.wireless_router=@fMit diesem Block verbindest du\n@fmehrere Kanäle aus der Ferne\n@fSchließe ihn mit einem Router-\n@fKabel an einen normalen Router an\n@6Er braucht eine Antenne!

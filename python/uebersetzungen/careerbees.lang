@@ -812,3 +812,120 @@ tile.careerbees:alveary_frame.name=Rähmchenhalter (Bienenstock)
 
 # en: Flower Pedastal
 tile.careerbees:flower_pedastal.name=Blumensockel
+
+# en: Made by the "Honey-Smelter Bees" special effect from iron ingots.
+beemod.text.made.by.the.honeysmelter.bees.special=Entsteht durch die besondere Wirkung der „Honigschmelzer-Bienen“ aus Eisenbarren.
+
+# en: Must have been a nearby explosion in the last 10 seconds
+beemod.text.must.have.been.a.nearby.explosion=In den letzten 10 Sekunden muss es in der Nähe eine Explosion gegeben haben
+
+# en: On Day %s at %s, in the "%s" dimension, an incident occured in which a subject (identified as "%s") was caught trespassing in restricted area. Subject was duly cautioned, and then stung to death.
+beemod.text.on.day.s.at.s.in.the.s.dimension=An Tag %s kam es bei %s in der Dimension „%s“ zu einem Vorfall, bei dem eine Person (identifiziert als „%s“) unbefugt in einem Sperrgebiet angetroffen wurde. Die Person wurde ordnungsgemäß verwarnt und dann totgestochen.
+
+# en: Instantly kills active queens in nearby hives. Place in a bee gun for full regicide experience.
+careerbees.allele.effect.assassin.desc=Tötet Königinnen in Bienenstöcken der Umgebung sofort. Leg sie in ein Bienen-Luftgewehr, um den vollen Königsmord zu erleben.
+
+# en: Grabs items from adjacent inventories and sells them on the Testificate market for emeralds. May take a small commission on each sale.
+careerbees.allele.effect.buisness.desc=Holt Gegenstände aus angrenzenden Inventaren und verkauft sie auf dem Dorfbewohnermarkt für Smaragde. Behält bei jedem Verkauf vielleicht eine kleine Provision.
+
+# en: Everyone is different. No two people are not on fire.
+careerbees.allele.effect.burning.desc=Jeder ist anders. Keine zwei Menschen brennen nicht.
+
+# en: Humanely slaughters any grown animals in its territory. Will keep one pair of each animal alive to breed.
+careerbees.allele.effect.butcher.desc=Schlachtet ausgewachsene Tiere in ihrem Gebiet auf humane Weise. Lässt von jedem Tier ein Paar zur Zucht am Leben.
+
+# en: Winds up any Clockwork Engines in their territory, giving free power.
+careerbees.allele.effect.clockwinding.desc=Zieht alle Uhrwerkmotoren in ihrem Gebiet auf und liefert so kostenlose Energie.
+
+# en: The only thing that can stop a bad creeper about to explode is a *good* creeper about to explode!
+careerbees.allele.effect.creeper.desc=Gegen einen bösen Creeper, der gleich explodiert, hilft nur ein *guter* Creeper, der gleich explodiert!
+
+# en: Grinds up any metal ores placed on flower pedastals, to give 2x-3x dust.
+careerbees.allele.effect.crusher.desc=Zermahlt Metallerze auf Blumensockeln zur 2- bis 3-fachen Menge Staub.
+
+# en: Cures any negative potion effects on entities within its territory, and provides slight healing.
+careerbees.allele.effect.curative.desc=Heilt alle negativen Trankeffekte von Wesen in ihrem Gebiet und heilt sie auch selbst ein wenig.
+
+# en: Restores the effect chromosomes of any purebred career bee if it has lost them. Place the bee you wish to retrain on a nearby flower pedastal.
+careerbees.allele.effect.effect.restore.desc=Stellt die Effekt-Chromosomen einer reinrassigen Berufsbiene wieder her, wenn sie sie verloren hat. Lege die Biene, die du umschulen willst, auf einen Blumensockel in der Nähe.
+
+# en: Zaps nearby entities causing a small amount of lightning damage. Can have strange effects on certain mobs and animals.
+careerbees.allele.effect.electrifying.desc=Versetzt Wesen in der Nähe einen kleinen Stromschlag. Kann auf bestimmte Kreaturen und Tiere seltsam wirken.
+
+# en: Advances scientific progress and only occasionally causes a random explosion. These explosions only break non-'tile entity' blocks.
+careerbees.allele.effect.exploding.desc=Treibt den wissenschaftlichen Fortschritt voran und verursacht nur gelegentlich eine zufällige Explosion. Diese zerstört nur Blöcke ohne Inhalt oder Funktion.
+
+# en: Gives a special honey glazing to any food item, placed on a nearby flower pedastal. When eaten, honey-glazed food gives absorbtion hearts.
+careerbees.allele.effect.glazing.desc=Überzieht jedes Essen auf einem Blumensockel in der Nähe mit einer besonderen Honigglasur. Honigglasiertes Essen gibt beim Verzehr Absorptionsherzen.
+
+# en: Heals any entity within its territory and gives a regen effect
+careerbees.allele.effect.healing.desc=Heilt jedes Wesen in ihrem Gebiet und lässt es regenerieren
+
+# en: Plays the best jazz that random number generators can generate. Gather a large band for best effect.
+careerbees.allele.effect.jazz.desc=Spielt den besten Jazz, den Zufallsgeneratoren hervorbringen können. Am schönsten klingt eine große Band.
+
+# en: Grabs emeralds from adjacent inventories and buys random objects on the Testificate market.
+careerbees.allele.effect.junk_sale.desc=Holt Smaragde aus angrenzenden Inventaren und kauft damit zufällige Dinge auf dem Dorfbewohnermarkt.
+
+# en: Bites small pieces of bark off of nearby trees. The trees are not permanently harmed by this, and the pieces of bark can be crafted into full logs.
+careerbees.allele.effect.lumber.desc=Beißt kleine Rindenstücke von Bäumen in der Nähe ab. Den Bäumen schadet das nicht dauerhaft, und aus den Rindenstücken lassen sich ganze Stämme herstellen.
+
+# en: Creates works of art and hangs them up nearby.
+careerbees.allele.effect.painting.desc=Erschafft Kunstwerke und hängt sie in der Nähe auf.
+
+# en: Enchants items placed on nearby flower pedastals. Their skills can be boosted with bookshelves.
+careerbees.allele.effect.priest.desc=Verzaubert Gegenstände auf Blumensockeln in der Nähe. Bücherregale steigern ihr Können.
+
+# en: Induces a RF charge in blocks placed next to their housing.
+careerbees.allele.effect.rf.desc=Lädt Blöcke direkt neben ihrer Behausung mit RF auf.
+
+# en: Attacks nearby mobs and picks up items when they die (at a very high luck rating)
+careerbees.allele.effect.steal.mob.desc=Greift Kreaturen in der Nähe an und sammelt ihre Beute ein, wenn sie sterben (mit sehr viel Glück)
+
+# en: One of %2$s's thief bees stole your "%1$s"
+careerbees.allele.effect.steal.player.message.player=Eine von %2$s' diebischen Bienen hat dein „%1$s“ gestohlen
+
+# en: Extracts drops from nearby mobs without hurting or killing them
+careerbees.allele.effect.taxation.desc=Holt sich die Beute von Kreaturen in der Nähe, ohne sie zu verletzen oder zu töten
+
+# en: Nothing is true. Everything is Permitted. Hay cancels fall damage.
+careerbees.description.careerbees.assassin=Nichts ist wahr. Alles ist erlaubt. Heu verhindert Sturzschaden.
+
+# en: Collecting the things that the everyday folks leave behind
+careerbees.description.careerbees.collectors=Sammelt die Dinge, die das einfache Volk zurücklässt
+
+# en: Not only will this kill you, it will hurt the whole time you're dying.
+careerbees.description.careerbees.electrician=Das bringt dich nicht nur um, es tut auch die ganze Zeit weh, während du stirbst.
+
+# en: "I'm a Lumber Bee and I'm okay"
+careerbees.description.careerbees.lumber=„Ich bin Holzfällerbiene und fühl mich stark“
+
+# en: I promise to lay down your life for our country.
+careerbees.description.careerbees.politician=Ich verspreche, dein Leben für unser Land zu opfern.
+
+# en: Some chewing gum, and it'll be right as rain.
+careerbees.description.careerbees.repair=Ein bisschen Kaugummi, und es ist wie neu.
+
+# en: "Why do we all have to wear these ridiculous ties?"
+careerbees.description.careerbees.science=„Warum müssen wir alle diese lächerlichen Krawatten tragen?“
+
+# en: "If on your journey, you should encounter God... God will be cut."
+careerbees.description.careerbees.sharpening=„Solltest du auf deiner Reise Gott begegnen ... wird Gott geschnitten werden.“
+
+# en: We love Soaryn and I'm sure he loves us! <3 :D
+careerbees.description.careerbees.soaring=Wir lieben Soaryn, und er liebt uns bestimmt auch! <3 :D
+
+# en: They try to build pretty things. They're not very good at it.
+careerbees.description.careerbees.species.dire=Sie versuchen, hübsche Dinge zu bauen. Besonders gut können sie es nicht.
+
+# en: These Fresh face'd young bees have the 'Retraining' effect, which will restore a bee's natural effect trait if they lose it. Just place a bee within a plant item frame nearby to a hive of graduate bees.
+careerbees.description.careerbees.species.graduate=Diese jungen Bienen frisch von der Uni haben den Effekt „Umschulung“: Er gibt einer Biene ihren natürlichen Effekt zurück, wenn sie ihn verloren hat. Lege die Biene einfach in einen Pflanzenrahmen in der Nähe eines Bienenstocks mit Absolventenbienen.
+
+# en: Unpaid Student Internship: Drone will watch this hive and alert when the queen is gone
+careerbees.message.placed.student.bee=Unbezahltes Studentenpraktikum: Die Drohne behält diesen Bienenstock im Auge und meldet, wenn die Königin fort ist
+
+# en: Yente will watch this hive and find husbands for the young princesses
+careerbees.message.placed.yente.bee=Yente behält diesen Bienenstock im Auge und sucht Männer für die jungen Prinzessinnen
+
+# en: Unpaid Student Internship: Shift-right click a hive to make this student drone to watch and alert when the queen is dead
+careerbees.message.student.bee=Unbezahltes Studentenpraktikum: Mit Umschalt + Rechtsklick auf einen Bienenstock behält diese Studentendrohne ihn im Auge und meldet, wenn die Königin tot ist

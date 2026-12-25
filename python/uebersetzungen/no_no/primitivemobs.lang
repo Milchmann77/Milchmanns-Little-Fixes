@@ -1,0 +1,460 @@
+# primitivemobs (primitivemobs-1.2.3a.jar)
+
+# en: Mimic Mob Trap Loot
+JER.catagory.primitivemobs.mimic_trap=Bytte fra mimic-felle
+
+# en: Mimic Treasure Loot
+JER.catagory.primitivemobs.mimic_treasure=Bytte fra mimic-skatt
+
+# en: Follow Me
+achievement.primitivemobs.blazingjugger=Følg meg
+
+# en: Slay a Blazing Juggernaut by leading it into water
+achievement.primitivemobs.blazingjugger.desc=Drep en flammende kjempe ved å lokke den ut i vann
+
+# en: Chameleon Cosplay
+achievement.primitivemobs.camouflagearmor=Utkledd som kameleon
+
+# en: Craft Camouflage armor
+achievement.primitivemobs.camouflagearmor.desc=Lag kamuflasjerustning
+
+# en: Essence of Colors
+achievement.primitivemobs.camouflagedye=Fargenes essens
+
+# en: Obtain Camouflage Dye
+achievement.primitivemobs.camouflagedye.desc=Skaff kamuflasjefarge
+
+# en: Colorful Friend
+achievement.primitivemobs.chameleonfriend=Fargerik venn
+
+# en: Tame a Chameleon
+achievement.primitivemobs.chameleonfriend.desc=Tem en kameleon
+
+# en: Evil Sparkle
+achievement.primitivemobs.haunteddiamond=Ondt glitter
+
+# en: Slay a Diamond Haunted Tool
+achievement.primitivemobs.haunteddiamond.desc=Drep et hjemsøkt diamantverktøy
+
+# en: My Precious
+achievement.primitivemobs.hauntedprecious=Min dyrebare
+
+# en: Slay a Precious Pickaxe Haunted Tool
+achievement.primitivemobs.hauntedprecious.desc=Drep et hjemsøkt verktøy med dyrebar hakke
+
+# en: Forever Alone
+achievement.primitivemobs.lostminerhelp=Alltid alene
+
+# en: Save a Lost Miner
+achievement.primitivemobs.lostminerhelp.desc=Redd en bortkommen gruvearbeider
+
+# en: Not So Fake Chest
+achievement.primitivemobs.mimicdungeon=Ikke så falsk kiste
+
+# en: Find a Chest Mimic that turns into a Dungeon Chest
+achievement.primitivemobs.mimicdungeon.desc=Finn en kistemimic som blir til en fangehullskiste
+
+# en: Jack in a Box
+achievement.primitivemobs.mimicfake=Troll i eske
+
+# en: Find a Chest Mimic that attacks you
+achievement.primitivemobs.mimicfake.desc=Finn en kistemimic som angriper deg
+
+# en: Uninvited Guest
+achievement.primitivemobs.redcreepsurvive=Ubuden gjest
+
+# en: Slay a Festive Creeper
+achievement.primitivemobs.redcreepsurvive.desc=Drep en festcreeper
+
+# en: Color of Exploration
+achievement.primitivemobs.specialcolor1=Utforskningens farge
+
+# en: Hint: Spores
+achievement.primitivemobs.specialcolor1.desc=Hint: Sporer
+
+# en: Color of Discovery
+achievement.primitivemobs.specialcolor2=Oppdagelsens farge
+
+# en: Hint: Near the end
+achievement.primitivemobs.specialcolor2.desc=Hint: Nær slutten
+
+# en: Color of Victory
+achievement.primitivemobs.specialcolor3=Seierens farge
+
+# en: Hint: Inside the beam
+achievement.primitivemobs.specialcolor3.desc=Hint: Inni strålen
+
+# en: Eight Legged Soldier
+achievement.primitivemobs.spiderattack=Åttebeint soldat
+
+# en: Let your Baby Spider atack a mob
+achievement.primitivemobs.spiderattack.desc=La babyedderkoppen din angripe en skapning
+
+# en: Time Flies By
+achievement.primitivemobs.spidergrown=Tiden flyr
+
+# en: Make your Baby Spider grow to adulthood
+achievement.primitivemobs.spidergrown.desc=Få babyedderkoppen din til å bli voksen
+
+# en: Mommy?
+achievement.primitivemobs.spiderowner=Mamma?
+
+# en: Get your own Baby Spider
+achievement.primitivemobs.spiderowner.desc=Skaff deg din egen babyedderkopp
+
+# en: Child Protection
+achievement.primitivemobs.spiderstealer=Barnevern
+
+# en: Capture a Baby Spider from a Mother Spider
+achievement.primitivemobs.spiderstealer.desc=Fang en babyedderkopp fra en moderedderkopp
+
+# en: Slimy Companion
+achievement.primitivemobs.treasureslimefriend=Slimete følgesvenn
+
+# en: Get your own pet Treasure Slime
+achievement.primitivemobs.treasureslimefriend.desc=Skaff deg ditt eget skatteslim
+
+# en: Colors Combined
+achievement.primitivemobs.treasureslimewhite=Fargene samlet
+
+# en: Make your pet Treasure Slime competely white
+achievement.primitivemobs.treasureslimewhite.desc=Gjør skatteslimet ditt helt hvitt
+
+# en: %1$s is now following.
+death.tamed.following =%1$s følger deg nå.
+
+# en: %1$s is now sitting.
+death.tamed.sitting =%1$s sitter nå.
+
+# en: %1$s is now wandering.
+death.tamed.wandering =%1$s går nå omkring.
+
+# en: Explosive Slash
+enchantment.primitivemobs.explosiveSlash=Eksplosivt hugg
+
+# en: Sticky Feet
+enchantment.primitivemobs.stickyFeet=Klebrige føtter
+
+# en: Traveling Merchant
+entity.Villager.primitivemobs.fake_traveling_merchant=Omreisende kjøpmann
+
+# en: Gem Miner
+entity.Villager.primitivemobs.gem_miner=Edelsteingraver
+
+# en: Ore Miner
+entity.Villager.primitivemobs.ore_miner=Malmgraver
+
+# en: Sheepman Alchemist
+entity.Villager.primitivemobs.sheepman_alchemist=Sauemann (alkymist)
+
+# en: Sheepman Scavenger
+entity.Villager.primitivemobs.sheepman_scavenger=Sauemann (samler)
+
+# en: Sheepman Thief
+entity.Villager.primitivemobs.sheepman_thief=Sauemann (tyv)
+
+# en: Stone Miner
+entity.Villager.primitivemobs.stone_miner=Steinhugger
+
+# en: Traveling Merchant
+entity.Villager.primitivemobs.traveling_merchant=Omreisende kjøpmann
+
+# en: Dungeon Bewitched Tome
+entity.primitivemobs.BewitchedTomeSpecial.name=Forhekset fangehullsbok
+
+# en: Blaze Cow
+entity.primitivemobs.BlazeCow.name=Flammeskrømtku
+
+# en: Ender Chicken
+entity.primitivemobs.EnderChicken.name=Enderhøne
+
+# en: Skull Minion
+entity.primitivemobs.Minion.name=Hodeskalletjener
+
+# en: Ore Golem
+entity.primitivemobs.OreGolem.name=Malmgolem
+
+# en: Sheeper
+entity.primitivemobs.Sheeper.name=Sauecreeper
+
+# en: Sheepman Smith
+entity.primitivemobs.SheepmanSmith.name=Sauemann (smed)
+
+# en: Spider+
+entity.primitivemobs.Spider+.name=Edderkopp+
+
+# en: Summoner
+entity.primitivemobs.Summoner.name=Fremkaller
+
+# en: Wizard
+entity.primitivemobs.Wizard.name=Trollmann
+
+# en: Baby Spider
+entity.primitivemobs.baby_spider.name=Babyedderkopp
+
+# en: Bewitched Tome
+entity.primitivemobs.bewitched_tome.name=Forhekset bok
+
+# en: Blazing Juggernaut
+entity.primitivemobs.blazing_juggernaut.name=Flammende kjempe
+
+# en: Brain Slime
+entity.primitivemobs.brain_slime.name=Hjerneslim
+
+# en: Chameleon
+entity.primitivemobs.chameleon.name=Kameleon
+
+# en: Dodo
+entity.primitivemobs.dodo.name=Dronte
+
+# en: Festive Creeper
+entity.primitivemobs.festive_creeper.name=Festcreeper
+
+# en: Filch Lizard
+entity.primitivemobs.filch_lizard.name=Tyvøgle
+
+# en: Flame Spewer
+entity.primitivemobs.flame_spewer.name=Flammespruter
+
+# en: Goblin
+entity.primitivemobs.goblin.name=Goblin
+
+# en: Grove Sprite
+entity.primitivemobs.grovesprite.name=Skogsånd
+
+# en: Harpy
+entity.primitivemobs.harpy.name=Harpy
+
+# en: Haunted Tool
+entity.primitivemobs.haunted_tool.name=Hjemsøkt verktøy
+
+# en: Lily Lurker
+entity.primitivemobs.lily_lurker.name=Liljelurer
+
+# en: Lost Miner
+entity.primitivemobs.lost_miner.name=Bortkommen gruvearbeider
+
+# en: Mimic
+entity.primitivemobs.mimic.name=Mimic
+
+# en: Mother Spider
+entity.primitivemobs.mother_spider.name=Moderedderkopp
+
+# en: Rocket Creeper
+entity.primitivemobs.rocket_creeper.name=Rakettcreeper
+
+# en: Sheepman
+entity.primitivemobs.sheepman.name=Sauemann
+
+# en: Skeleton Warrior
+entity.primitivemobs.skeleton_warrior.name=Skjelettkriger
+
+# en: Support Creeper
+entity.primitivemobs.support_creeper.name=Støttecreeper
+
+# en: Traveling Merchant
+entity.primitivemobs.traveling_merchant.name=Omreisende kjøpmann
+
+# en: Treasure Slime
+entity.primitivemobs.treasure_slime.name=Skatteslim
+
+# en: Trollager
+entity.primitivemobs.trollager.name=Trollager
+
+# en: Void Eye
+entity.primitivemobs.void_eye.name=Tomromsøye
+
+# en: Blue Skull MinionSpawner
+item.primitivemobs.BlueSkullMinionSpawner.name=Spawner for blå hodeskalletjener
+
+# en: Creeper Cave Spawner
+item.primitivemobs.CreeperCaveStructureSpawner.name=Spawner for creeperhule
+
+# en: Evil Wizard Tower Spawner
+item.primitivemobs.EvilWizardTowerStructureSpawner.name=Spawner for ond trollmanns tårn
+
+# en: Gem Cave Spawner
+item.primitivemobs.GemCaveStructureSpawner.name=Spawner for edelsteinhule
+
+# en: Good Wizard Tower Spawner
+item.primitivemobs.GoodWizardTowerStructureSpawner.name=Spawner for god trollmanns tårn
+
+# en: Green Skull Minion Spawner
+item.primitivemobs.GreenSkullMinionSpawner.name=Spawner for grønn hodeskalletjener
+
+# en: Magenta Skull Minion Spawner
+item.primitivemobs.MagentaSkullMinionSpawner.name=Spawner for lyselilla hodeskalletjener
+
+# en: Mystery Egg
+item.primitivemobs.MysteryEgg.name=Mystisk egg
+
+# en: Neutral Wizard Tower Spawner
+item.primitivemobs.NeutralWizardTowerStructureSpawner.name=Spawner for nøytral trollmanns tårn
+
+# en: Pet Treasure Slime Spawner
+item.primitivemobs.PetTreasureSlimeSpawner.name=Spawner for tamt skatteslim
+
+# en: Pink Slime Ball
+item.primitivemobs.PinkSlimeBall.name=Rosa slimball
+
+# en: Precious Axe
+item.primitivemobs.PreciousAxe.name=Dyrebar øks
+
+# en: Precious Pickaxe
+item.primitivemobs.PreciousPickaxe.name=Dyrebar hakke
+
+# en: Precious Pickaxe Haunted Tool Spawner
+item.primitivemobs.PreciousPickaxeSpawner.name=Spawner for hjemsøkt dyrebar hakke
+
+# en: Red Skull Minion Spawner
+item.primitivemobs.RedSkullMinionSpawner.name=Spawner for rød hodeskalletjener
+
+# en: Skull Minion Orb
+item.primitivemobs.SkullMinionOrb.name=Hodeskalletjenerens kule
+
+# en: Small Rock
+item.primitivemobs.SmallRock.name=Liten stein
+
+# en: Spider Cave Spawner
+item.primitivemobs.SpiderCaveStructureSpawner.name=Spawner for edderkopphule
+
+# en: Spider Egg
+item.primitivemobs.SpiderEgg.name=Edderkoppegg
+
+# en: Spider Egg Shell
+item.primitivemobs.SpiderEggShell.name=Skall av edderkoppegg
+
+# en: Ball of Tar
+item.primitivemobs.TarBall.name=Tjærekule
+
+# en: Web Ball
+item.primitivemobs.WebBall.name=Spindelvevsball
+
+# en: Wither Skull Minion Spawner
+item.primitivemobs.WitherSkullMinionSpawner.name=Spawner for wither-hodeskalletjener
+
+# en: Wizard Tome
+item.primitivemobs.WizardTome.name=Trollmannsbok
+
+# en: Yellow Skull Minion Spawner
+item.primitivemobs.YellowSkullMinionSpawner.name=Spawner for gul hodeskalletjener
+
+# en: Camouflage Boots
+item.primitivemobs:camouflage_boots.name=Kamuflasjestøvler
+
+# en: Camouflage Chestplate
+item.primitivemobs:camouflage_chestplate.name=Kamuflasjebrystplate
+
+# en: Camouflage Dye
+item.primitivemobs:camouflage_dye.name=Kamuflasjefarge
+
+# en: Camouflage Helmet
+item.primitivemobs:camouflage_helmet.name=Kamuflasjehjelm
+
+# en: Camouflage Leggings
+item.primitivemobs:camouflage_leggings.name=Kamuflasjebenplater
+
+# en: Cooked Dodo
+item.primitivemobs:cooked_dodo.name=Stekt dronte
+
+# en: Raw Dodo
+item.primitivemobs:dodo.name=Rå dronte
+
+# en: Dodo Egg
+item.primitivemobs:dodo_egg.name=Dronteegg
+
+# en: Goblin Mace
+item.primitivemobs:goblin_mace.name=Goblinklubbe
+
+# en: Mimic Orb
+item.primitivemobs:mimic_orb.name=Mimic-kule
+
+# en: Mystery Egg
+item.primitivemobs:mysteryegg1.name=Mystisk egg
+
+# en: Mystery Egg
+item.primitivemobs:mysteryegg2.name=Mystisk egg
+
+# en: Mystery Egg
+item.primitivemobs:mysteryegg3.name=Mystisk egg
+
+# en: Spider Egg
+item.primitivemobs:spider_egg.name=Edderkoppegg
+
+# en: Spider Egg Shell
+item.primitivemobs:spider_eggshell.name=Skall av edderkoppegg
+
+# en: Wonder Sap
+item.primitivemobs:wonder_sap.name=Undersevje
+
+# en: PrimitiveMobs
+key.primitivemobs.category=PrimitiveMobs
+
+# en: Toggle Camouflage
+key.primitivemobs.desc=Kamuflasje av/på
+
+# en: Bewitched Tome Spawner
+tile.primitivemobs.BookcaseSpawner.name=Spawner for forhekset bok
+
+# en: Bat Mimic Chest
+tile.primitivemobs.Chest.BatMimic.name=Kistemimic (flaggermus)
+
+# en: Creepy Chest
+tile.primitivemobs.Chest.Creeper.name=Skummel kiste
+
+# en: Ender Mimic Chest
+tile.primitivemobs.Chest.EnderMimic.name=Kistemimic (ender)
+
+# en: Evil Mimic Chest
+tile.primitivemobs.Chest.EvilMimic.name=Kistemimic (ond)
+
+# en: Explosion Mimic Chest
+tile.primitivemobs.Chest.ExplosionMimic.name=Kistemimic (eksplosjon)
+
+# en: Gem Chest
+tile.primitivemobs.Chest.Gem.name=Edelsteinkiste
+
+# en: Haunted Tool Mimic Chest
+tile.primitivemobs.Chest.HauntedToolMimic.name=Kistemimic (hjemsøkt verktøy)
+
+# en: Chest
+tile.primitivemobs.Chest.RandomMimic.name=Kiste
+
+# en: Skeleton Warrior Mimic Chest
+tile.primitivemobs.Chest.SkeletonWarriorMimic.name=Kistemimic (skjelettkriger)
+
+# en: Webbed Chest
+tile.primitivemobs.Chest.Spider.name=Kiste med spindelvev
+
+# en: Zombie Mimic Chest
+tile.primitivemobs.Chest.ZombieMimic.name=Kistemimic (zombie)
+
+# en: Webbed Stone
+tile.primitivemobs.Decorative.WebbedStone.name=Stein med spindelvev
+
+# en: Cinder Leaves
+tile.primitivemobs.Leaf.Cinder.name=Askeløv
+
+# en: Cinder Log
+tile.primitivemobs.Log.Cinder.name=Askestokk
+
+# en: Cinder Planks
+tile.primitivemobs.Planks.Cinder.name=Askeplanker
+
+# en: Cinder Sapling
+tile.primitivemobs.Sapling.Cinder.name=Askespire
+
+# en: Grove Sprite Sapling
+tile.primitivemobs.Sapling.GroveSprite.name=Skogsåndens spire
+
+# en: Cinder Slab
+tile.primitivemobs.Slab.Cinder.name=Askehelle
+
+# en: Spider Egg
+tile.primitivemobs.SpiderEgg.name=Edderkoppegg
+
+# en: Cinder Stairs
+tile.primitivemobs.Stairs.Cinder.name=Asketrapp
+
+# en: Tar
+tile.primitivemobs.Tar.name=Tjære

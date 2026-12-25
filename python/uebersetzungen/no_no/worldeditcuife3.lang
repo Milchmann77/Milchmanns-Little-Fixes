@@ -1,0 +1,181 @@
+# worldeditcuife3 (WorldEdit-CUI-FE3-1.12.2-3.0.9.jar)
+
+# en: Complete
+worldeditcuife3.Chunk.renderer.mode.complete=Fullstendig
+
+# en: Off
+worldeditcuife3.Chunk.renderer.mode.off=Av
+
+# en: Surround
+worldeditcuife3.Chunk.renderer.mode.surround=Omkring
+
+# en: Chunk delimiter
+worldeditcuife3.Chunk.renderer.name=Avgrensning av verdensbit
+
+# en: Far
+worldeditcuife3.distance.renderer.far=Langt unna
+
+# en: Complex
+worldeditcuife3.distance.renderer.mode.complex=Kompleks
+
+# en: Off
+worldeditcuife3.distance.renderer.mode.off=Av
+
+# en: Simple
+worldeditcuife3.distance.renderer.mode.simple=Enkel
+
+# en: Distance measurer
+worldeditcuife3.distance.renderer.name=Avstandsmåler
+
+# en: §nChunk delimiter
+worldeditcuife3.gui.options.chunk=§nAvgrensning av verdensbit
+
+# en: Chunks
+worldeditcuife3.gui.options.chunk.chunk=Verdensbiter
+
+# en: Grid
+worldeditcuife3.gui.options.chunk.grid=Rutenett
+
+# en: Height indicator
+worldeditcuife3.gui.options.chunk.height=Høydeindikator
+
+# en: §nWorldEdit selections
+worldeditcuife3.gui.options.cui=§nWorldEdit-utvalg
+
+# en: §nConvex selection
+worldeditcuife3.gui.options.cui.convex=§nKonvekst utvalg
+
+# en: Line
+worldeditcuife3.gui.options.cui.convex.line=Linje
+
+# en: Main
+worldeditcuife3.gui.options.cui.convex.main=Hoveddel
+
+# en: Secondary
+worldeditcuife3.gui.options.cui.convex.secondary=Sekundær
+
+# en: §nCuboïd selection
+worldeditcuife3.gui.options.cui.cuboid=§nKvaderutvalg
+
+# en: Border
+worldeditcuife3.gui.options.cui.cuboid.edge=Kant
+
+# en: First point
+worldeditcuife3.gui.options.cui.cuboid.first=Første punkt
+
+# en: Grid
+worldeditcuife3.gui.options.cui.cuboid.grid=Rutenett
+
+# en: Second point
+worldeditcuife3.gui.options.cui.cuboid.second=Andre punkt
+
+# en: §nCylinder selection
+worldeditcuife3.gui.options.cui.cylinder=§nSylinderutvalg
+
+# en: Bottom
+worldeditcuife3.gui.options.cui.cylinder.bottom=Bunn
+
+# en: Center
+worldeditcuife3.gui.options.cui.cylinder.center=Midten
+
+# en: Middle
+worldeditcuife3.gui.options.cui.cylinder.middle=Midten
+
+# en: Top
+worldeditcuife3.gui.options.cui.cylinder.top=Topp
+
+# en: §nEllipsoid selection
+worldeditcuife3.gui.options.cui.ellipsoid=§nEllipsoideutvalg
+
+# en: Center
+worldeditcuife3.gui.options.cui.ellipsoid.center=Midten
+
+# en: Main
+worldeditcuife3.gui.options.cui.ellipsoid.main=Hoveddel
+
+# en: Radius X
+worldeditcuife3.gui.options.cui.ellipsoid.radx=Radius X
+
+# en: Radius Y
+worldeditcuife3.gui.options.cui.ellipsoid.rady=Radius Y
+
+# en: Radius z
+worldeditcuife3.gui.options.cui.ellipsoid.radz=Radius z
+
+# en: Activate or deactivate
+worldeditcuife3.gui.options.cui.enable=Slå av eller på
+
+# en: Activate or deactivate selections
+worldeditcuife3.gui.options.cui.enable.tooltip=Slå utvalg av eller på
+
+# en: §nPolygon selection
+worldeditcuife3.gui.options.cui.polygon=§nPolygonutvalg
+
+# en: grid
+worldeditcuife3.gui.options.cui.polygon.grid=rutenett
+
+# en: Polygon
+worldeditcuife3.gui.options.cui.polygon.main=Polygon
+
+# en: A client-side user interface for the WorldEdit
+worldeditcuife3.gui.options.description=Et grensesnitt for WorldEdit på klientsiden
+
+# en: §nDistance measurer
+worldeditcuife3.gui.options.distance=§nAvstandsmåler
+
+# en: Distance
+worldeditcuife3.gui.options.distance.distance=Avstand
+
+# en: Activate or deactivate
+worldeditcuife3.gui.options.distance.enable=Slå av eller på
+
+# en: Activate or deactivate the distance measurer
+worldeditcuife3.gui.options.distance.enable.tooltip=Slå avstandsmåleren av eller på
+
+# en: §nGeneral :
+worldeditcuife3.gui.options.general=§nGenerelt :
+
+# en: Chunk renderer
+worldeditcuife3.gui.options.general.chunk.enable=Visning av verdensbiter
+
+# en: Enable or disable the chunk renderer
+worldeditcuife3.gui.options.general.chunk.enable.tooltip=Slå visningen av verdensbiter av eller på
+
+# en: WorldEdit renderer
+worldeditcuife3.gui.options.general.cui.enable=Visning av WorldEdit
+
+# en: Enable or disable WorldEdit renderer
+worldeditcuife3.gui.options.general.cui.enable.tooltip=Slå visningen av WorldEdit av eller på
+
+# en: Distance renderer
+worldeditcuife3.gui.options.general.distance.enable=Visning av avstand
+
+# en: Enable or disable the distance renderer
+worldeditcuife3.gui.options.general.distance.enable.tooltip=Slå visningen av avstand av eller på
+
+# en: WorldEdit §2CUI§f 3
+worldeditcuife3.gui.options.general.wecui.enable=WorldEdit §2CUI§f 3
+
+# en: Enable or disable WorldEdit §2CUI§f 3
+worldeditcuife3.gui.options.general.wecui.enable.tooltip=Slå WorldEdit §2CUI§f 3 av eller på
+
+# en: §fWorldEdit §2CUI§f 3 Forge Edition
+worldeditcuife3.gui.options.title=§fWorldEdit §2CUI§f 3 Forge-utgave
+
+# en: Toggle chunk visibility
+worldeditcuife3.key.chunk.toggle.visibility=Vis/skjul verdensbiter
+
+# en: Clear WorldEdit selection
+worldeditcuife3.key.cui.clear.selection=Fjern WorldEdit-utvalget
+
+# en: Options
+worldeditcuife3.key.cui.options=Valg
+
+# en: Toggle CUI visibility
+worldeditcuife3.key.cui.toggle.visibility=Vis/skjul CUI
+
+# en: Toggle chunk measurer
+worldeditcuife3.key.distance.toggle.visibility=Slå måling av verdensbiter av/på
+
+# en: WorldEdit §2CUI§f 3
+worldeditcuife3.key.main_category=WorldEdit §2CUI§f 3

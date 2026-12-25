@@ -1,0 +1,367 @@
+# quarryplus (AdditionalEnchantedMiner-1.12.2-12.5.7.jar)
+
+# en: UNKNOWN Direction
+FD.UNKNOWN=UKJENT retning
+
+# en: DOWN
+FD.down=NED
+
+# en: EAST
+FD.east=ØST
+
+# en: NORTH
+FD.north=NORD
+
+# en: SOUTH
+FD.south=SØR
+
+# en: UP
+FD.up=OPP
+
+# en: WEST
+FD.west=VEST
+
+# en: Working mode was changed to %s
+chat.changemode=Arbeidsmodusen er endret til %s
+
+# en: Now, working in %s
+chat.currentmode=Arbeider nå i %s
+
+# en: Frame Mode
+chat.fillermode=Rammemodus
+
+# en: This markar's Area is:
+chat.markerarea=Området til denne markøren er:
+
+# en: ---- This PlusMachine has these Enchantments
+chat.plusenchant=---- Denne PlusMachine har disse fortryllelsene
+
+# en: ---- This PlusMachine has NO Enchantments
+chat.plusenchantno=---- Denne PlusMachine har INGEN fortryllelser
+
+# en: Now, PumpPlus search radius of %s chunks
+chat.pump_rtoggle.num=PumpPlus søker nå i en radius på %s verdensbiter
+
+# en: Now, PumpPlus search quarry area chunks
+chat.pump_rtoggle.quarry=PumpPlus søker nå i verdensbitene til steinbruddet
+
+# en: ---- This PumpPlus contains these liquids
+chat.pumpcontain=---- Denne PumpPlus inneholder disse væskene
+
+# en: ---- This PumpPlus contains NO liquids
+chat.pumpcontainno=---- Denne PumpPlus inneholder INGEN væsker
+
+# en: ---- Direction and liquid mapping is here
+chat.pumpmapping=---- Her er retninger og væsker
+
+# en: Quarry Restarted
+chat.quarry.restart=Steinbruddet er startet på nytt
+
+# en: Quarry Mode
+chat.quarrymode=Steinbruddsmodus
+
+# en: Quarry digs to %s.
+chat.ylevel=Steinbruddet graver ned til %s.
+
+# en: Machine Buffer
+container.yog.basic=Maskinbuffer
+
+# en: Apply
+gui.apply=Bruk
+
+# en: BuildAdvFrame
+gui.buildAdvFrame=BuildAdvFrame
+
+# en: FortuneBlockList
+gui.fortuneList=FortuneBlockList
+
+# en: Energy(MJ)
+gui.infmjsrc.energy=Energi (MJ)
+
+# en: Interval(tick)
+gui.infmjsrc.itv=Intervall (tikk)
+
+# en: 20 tick = 1 second
+gui.infmjsrc.tickinfo=20 tikk = 1 sekund
+
+# en: ResetWork
+gui.quarryReset=ResetWork
+
+# en: RemoveLava
+gui.removeLava=RemoveLava
+
+# en: RemoveLiquid
+gui.removeLiquid=RemoveLiquid
+
+# en: RemoveWater
+gui.removeWater=RemoveWater
+
+# en: Reset
+gui.reset=Nullstill
+
+# en: SilktouchBlockList
+gui.silktouchList=SilktouchBlockList
+
+# en: DimensionalMirror
+item.dimensionmirror.name=Dimensjonsspeil
+
+# en: ElectricArmorPlus
+item.electric_armor.name=Elektrisk rustning Plus
+
+# en: Quarry Exp Collect Module
+item.exppump_module.name=Erfaringssamlermodul til steinbrudd
+
+# en: Quarry Creative Energy Module
+item.fuel_module_creative.name=Kreativ energimodul til steinbrudd
+
+# en: Quarry Fuel Module
+item.fuel_module_normal.name=Drivstoffmodul til steinbrudd
+
+# en: LiquidSelector
+item.liquidselector.name=Væskevelger
+
+# en: ListEditor
+item.listeditor.name=Listeredigerer
+
+# en: MagicMirror
+item.magicmirror.name=Magisk speil
+
+# en: OverworldMirror
+item.overworldmirror.name=Oververdensspeil
+
+# en: Quarry Pump Module
+item.pump_module.name=Pumpemodul til steinbrudd
+
+# en: QuarryPlus Debug Item
+item.quarrydebug.name=QuarryPlus-feilsøkingsgjenstand
+
+# en: Quarry Replacing Module
+item.replacer_module.name=Utskiftingsmodul til steinbrudd
+
+# en: StatusChecker
+item.statuschecker.name=Statussjekker
+
+# en: Quarry Torch Module
+item.torch_module.name=Fakkelmodul til steinbrudd
+
+# en: Quarry Y Setter
+item.y_setter.name=Y-innstilling til steinbrudd
+
+# en: QuarryPlus
+itemGroup.QuarryPlus=QuarryPlus
+
+# en: Mode Switch Key
+key.hover=Tast for modusbytte
+
+# en: QuarryPlus
+key.yoglib=QuarryPlus
+
+# en: QuarryPlus Machine Usage
+nei.handler.qpusage=Bruk av QuarryPlus-maskiner
+
+# en: ChangeDirection
+pp.change=Bytt retning
+
+# en: CopySettingFrom
+pp.copy=Kopier innstilling fra
+
+# en: Please select direction to copy setting from
+pp.copy.select=Velg retningen innstillingen skal kopieres fra
+
+# en: sorted PumpPlus's extractable fluids list :Direction:
+pp.list.setting=sortert liste over væsker PumpPlus kan gi fra seg :Retning:
+
+# en: Please select direction to change setting
+pp.set.select=Velg retningen du vil endre innstillingen for
+
+# en: PlusMachine's enable block list of %s
+qp.list.setting=PlusMachine-blokkliste for %s
+
+# en: Client
+quarryplus.client.tooltip=Klient
+
+# en: Machines
+quarryplus.machines.tooltip=Maskiner
+
+# en: Enchantments
+quarryplus.status.enchantment=Fortryllelser
+
+# en: %s mB of fluids
+quarryplus.status.fluid=%s mB væske
+
+# en: FluidStorage is empty.
+quarryplus.status.fluid_empty=Væskelageret er tomt.
+
+# en: %s items in total
+quarryplus.status.item=%s gjenstander i alt
+
+# en: ItemStorage is empty.
+quarryplus.status.item_empty=Gjenstandslageret er tomt.
+
+# en: Requires
+quarryplus.status.require=Krever
+
+# en: This block is a standalone pump.%1$sPlace this above fluid block.
+quarryplus.tooltip.advpump=Denne blokken er en frittstående pumpe.%1$sPlasser den over en væskeblokk.
+
+# en: This block is an attachment for %1$s.%2$sPlace this next to %1$s.
+quarryplus.tooltip.blockpump=Denne blokken er et tillegg til %1$s.%2$sPlasser den ved siden av %1$s.
+
+# en: InfinityMJSource
+tile.InfMJSrc.name=Uendelig MJ-kilde
+
+# en: Breaker Plus
+tile.breakerplus.name=Bryter Plus
+
+# en: Chunk Destroyer
+tile.chunkdestroyer.name=Verdensbitødelegger
+
+# en: EnchantMover
+tile.enchantmover.name=Fortryllelsesflytter
+
+# en: Book EnchantMover
+tile.enchantmoverfrombook.name=Fortryllelsesflytter for bøker
+
+# en: Experience Pump for Quarry
+tile.exppump.name=Erfaringspumpe til steinbrudd
+
+# en: Filler
+tile.filler.name=Fyller
+
+# en: Laser Plus
+tile.laserplus.name=Laser Plus
+
+# en: Marker Plus
+tile.markerplus.name=Markør Plus
+
+# en: MiningWell Plus
+tile.miningwellplus.name=Gruvebrønn Plus
+
+# en: Placer Plus
+tile.placerplus.name=Plasserer Plus
+
+# en: MiningWellPlusPipe
+tile.plainpipe.name=Rør til gruvebrønn Plus
+
+# en: Pump Plus
+tile.pumpplus.name=Pumpe Plus
+
+# en: Quarry Plus
+tile.quarry.name=Steinbrudd Plus
+
+# en: QuarryPlus Frame
+tile.quarryframe.name=QuarryPlus-ramme
+
+# en: Dummy Block
+tile.quarryplus.dummyblock.name=Attrappblokk
+
+# en: Old Quarry Plus
+tile.quarryplus.name=Gammelt steinbrudd Plus
+
+# en: Quarry Replacer
+tile.quarryreplacer.name=Blokkerstatter til steinbrudd
+
+# en: Refinery Plus
+tile.refineryplus.name=Raffineri Plus
+
+# en: Solid Fuel Quarry
+tile.solidquarry.name=Fastbrenselsteinbrudd
+
+# en: Spawner Controller
+tile.spawnercontroller.name=Spawnerkontroller
+
+# en: Advanced Pump
+tile.standalonepump.name=Avansert pumpe
+
+# en: Workbench Plus
+tile.workbenchplus.name=Arbeidsbenk Plus
+
+# en: Are you sure to add this block?
+tof.addblocksure=Vil du legge til denne blokken?
+
+# en: Are you sure to add this fluid?
+tof.addfluidsure=Vil du legge til denne væsken?
+
+# en: Add
+tof.addnewore=Legg til
+
+# en: This block is already added!!
+tof.alreadyerror=Denne blokken er allerede lagt til!!
+
+# en: BlockID
+tof.blockid=Blokk-ID
+
+# en: Go to BOTTOM
+tof.bottom=Gå til BUNNEN
+
+# en: Are you sure to delete this block?
+tof.deleteblocksure=Vil du slette denne blokken?
+
+# en: Are you sure to delete this fluid?
+tof.deletefluidsure=Vil du slette denne væsken?
+
+# en: Go to DOWN
+tof.down=Gå NEDOVER
+
+# en: Error
+tof.error=Feil
+
+# en: Exclude
+tof.exclude=Utelat
+
+# en: FluidName(Interval)
+tof.fluidid=Væskenavn (intervall)
+
+# en: FromList
+tof.fromlist=Fra listen
+
+# en: Include
+tof.include=Ta med
+
+# en: ManualInput
+tof.manualinput=Skriv inn selv
+
+# en: Meta
+tof.meta=Meta
+
+# en: SelectBlock
+tof.selectblock=Velg blokk
+
+# en: SelectFluid
+tof.selectfluid=Velg væske
+
+# en: Block was successfully added.
+tof.success=Blokken er lagt til.
+
+# en: Tips: Meta is 0 in most cases
+tof.tipsmeta=Tips: Meta er som regel 0
+
+# en: Go to TOP
+tof.top=Gå til TOPPEN
+
+# en: Go to UP
+tof.up=Gå OPPOVER
+
+# en: The PlusMachine's work is done.
+trigger.plus_done=PlusMachine er ferdig med arbeidet.
+
+# en: The PlusMachine is working.
+trigger.plus_working=PlusMachine arbeider.
+
+# en: Hover Mode disabled.
+yog.armor.hover.off=Svevemodus er slått av.
+
+# en: Hover Mode enabled.
+yog.armor.hover.on=Svevemodus er slått på.
+
+# en: -    %s: %smB
+yog.pump.liquid=-    %s: %smB
+
+# en: Please select entity to be spawned by spawner
+yog.spanwer.setting=Velg entiteten spawneren skal lage
+
+# en: This block is an attachment for %1$s and %2$s.%3$sPlace this next to machines.
+quarryplus.tooltip.exppump=Denne blokken er et tillegg til %1$s og %2$s.%3$sPlasser den ved siden av maskiner.
+
+# en: This block is an attachment for %1$s and %2$s.%3$sPlace this next to machines.
+quarryplus.tooltip.replacer=Denne blokken er et tillegg til %1$s og %2$s.%3$sPlasser den ved siden av maskiner.

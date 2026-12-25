@@ -17,5 +17,9 @@ public class Milchmann77TileEntities {
         GameRegistry.registerTileEntity(net.milchmann77.milifi.chest.TileEntityShieldedChest.Tungsten.class,
                 new ResourceLocation("milifi", "tungsten_chest"));
         GameRegistry.registerTileEntity(net.milchmann77.milifi.atm.TileEntityAtm.class, new ResourceLocation("milifi", "cash_machine"));
+        if (net.milchmann77.milifi.init.MilifiBlocks.hasSubstation()) {
+            GameRegistry.registerTileEntity(net.milchmann77.milifi.tileentity.TileEntitySubstation.class,
+                    new ResourceLocation("milifi", "substation"));
+        }
     }
 }

@@ -23,6 +23,20 @@ public final class EndRings {
     /** 8 * sqrt(2^32): Ring k (ab 1) reicht von UNIT * sqrt(k) bis UNIT * sqrt(k + 1/2), dahinter ist Leere. */
     public static final double UNIT = 8.0D * 65536.0D;
 
+    /**
+     * So weit nach oben und unten muss die Welt im Ende reichen, damit der dickste Ring (k = 1) ganz hineinpasst: Sein
+     * Querschnitt hat fast 58.916 Bloecke Radius um Y=0. Auf Wuerfel gerundet, wie Cubic Chunks die Hoehe speichert.
+     */
+    public static final int WORLD_HEIGHT = (((int) Math.floor(ringTube(1) - 0.5D) + 1 + 15) >> 4) << 4;
+
+    /** Woraus die Ringe bestehen (Config). */
+    public enum Fill {
+        /** ein durchgehender Torus aus Endstein */
+        SOLID,
+        /** schwebende Endinseln, die den Torus in allen Hoehen fuellen */
+        ISLANDS
+    }
+
     /** Ein Wuerfel liegt ganz ausserhalb eines Koerpers. */
     public static final int OUTSIDE = 0;
     /** Ein Wuerfel liegt ganz innerhalb. */

@@ -39,6 +39,8 @@ import net.milchmann77.milifi.item.ItemPlasticSpade;
 import net.milchmann77.milifi.item.ItemPlasticSword;
 import net.milchmann77.milifi.item.ItemSnowShovel;
 import net.milchmann77.milifi.item.ItemStoneArmor;
+import net.milchmann77.milifi.item.ItemTrackGauge;
+import net.milchmann77.milifi.item.ItemWaystoneCompass;
 import net.milchmann77.milifi.item.ItemWallet;
 import net.milchmann77.milifi.item.ItemWaterWand;
 import net.milchmann77.milifi.item.ItemWoodArmor;
@@ -114,6 +116,10 @@ public class MilifiItems {
 	public static final Item wallet = new ItemWallet();
 	public static final Item waterWand = new ItemWaterWand();
 	public static final Item geigerCounter = new ItemGeigerCounter();
+	/** Das Gleisbogenmessgeraet fuer Immersive Railroading, siehe item/ItemTrackGauge. */
+	public static final Item trackGauge = new ItemTrackGauge();
+	/** Der Waystone-Kompass: zeigt immer zum naechsten Waystone, siehe item/ItemWaystoneCompass. */
+	public static final Item waystoneCompass = new ItemWaystoneCompass();
 
     /** Die Erzfilter gibt es nur mit Thermal Dynamics - nur dessen Filter fragen sie, siehe ItemOreFilter. */
     public static boolean hasOreFilter() {
@@ -130,6 +136,16 @@ public class MilifiItems {
     public static boolean hasGeigerCounter() {
     	return Loader.isModLoaded("ic2") && Loader.isModLoaded("immersiveengineering")
     			&& Loader.isModLoaded("mekanism") && Loader.isModLoaded("computercraft");
+    }
+    
+    /** Das Gleisbogenmessgeraet gibt es nur mit Immersive Railroading - es misst dessen Gleise. */
+    public static boolean hasTrackGauge() {
+    	return Loader.isModLoaded("immersiverailroading");
+    }
+    
+    /** Den Waystone-Kompass gibt es nur mit Waystones - er zeigt zu deren Steinen. */
+    public static boolean hasWaystoneCompass() {
+    	return Loader.isModLoaded("waystones");
     }
     
     /** Die Geldboerse gibt es nur mit Thermal Foundation - von dort kommen 19 der 20 Muenzen, siehe ItemWallet. */
@@ -180,6 +196,12 @@ public class MilifiItems {
     	}
     	if (hasGeigerCounter()) {
     		registry.register(geigerCounter);
+    	}
+    	if (hasTrackGauge()) {
+    		registry.register(trackGauge);
+    	}
+    	if (hasWaystoneCompass()) {
+    		registry.register(waystoneCompass);
     	}
     	// Alle Kryptowaehrungen aus assets/milifi/coins.txt, siehe MilifiCoins.
     	for (ItemCrypto coin : MilifiCoins.all()) {
@@ -270,6 +292,8 @@ public class MilifiItems {
     	setName(wallet, "wallet");
     	setName(waterWand, "water_wand");
     	setName(geigerCounter, "geiger_counter");
+    	setName(trackGauge, "track_gauge");
+    	setName(waystoneCompass, "waystone_compass");
     }
     
 }

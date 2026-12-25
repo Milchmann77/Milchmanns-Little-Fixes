@@ -1,0 +1,844 @@
+# quark (Quark-r1.6-179.jar)
+
+# en: The category %s doesn't exist
+commands.quarkconfig.invalid_category=Kategorien %s finnes ikke
+
+# en: The property %s.%s doesn't exist
+commands.quarkconfig.invalid_property=Egenskapen %s.%s finnes ikke
+
+# en: /quark-config <category> <key> <value> [player] [save?]
+commands.quarkconfig.usage=/quark-config <category> <key> <value> [spiller] [lagre?]
+
+# en: Archaeologist
+entity.quark:archaeologist.name=Arkeolog
+
+# en: Boat Chest
+entity.quark:chest_passenger.name=Båtkiste
+
+# en: Crab
+entity.quark:crab.name=Krabbe
+
+# en: Flat Item Frame
+entity.quark:flat_item_frame.name=Flat gjenstandsramme
+
+# en: Foxhound
+entity.quark:foxhound.name=Revehund
+
+# en: Frog
+entity.quark:frog.name=Frosk
+
+# en: Pickarang
+entity.quark:pickarang.name=Hakkerang
+
+# en: Stoneling
+entity.quark:stoneling.name=Steinling
+
+# en: Totem of Holding
+entity.quark:totem_of_holding.name=Oppbevaringstotem
+
+# en: Black Tiny Potato Charge
+item.banner.quark_tiny_potato.black=Svart liten potet
+
+# en: Blue Tiny Potato Charge
+item.banner.quark_tiny_potato.blue=Blå liten potet
+
+# en: Brown Tiny Potato Charge
+item.banner.quark_tiny_potato.brown=Brun liten potet
+
+# en: Cyan Tiny Potato Charge
+item.banner.quark_tiny_potato.cyan=Turkis liten potet
+
+# en: Gray Tiny Potato Charge
+item.banner.quark_tiny_potato.gray=Grå liten potet
+
+# en: Green Tiny Potato Charge
+item.banner.quark_tiny_potato.green=Grønn liten potet
+
+# en: Light Blue Tiny Potato Charge
+item.banner.quark_tiny_potato.lightBlue=Lyseblå liten potet
+
+# en: Lime Tiny Potato Charge
+item.banner.quark_tiny_potato.lime=Limegrønn liten potet
+
+# en: Magenta Tiny Potato Charge
+item.banner.quark_tiny_potato.magenta=Lyselilla liten potet
+
+# en: Orange Tiny Potato Charge
+item.banner.quark_tiny_potato.orange=Oransje liten potet
+
+# en: Pink Tiny Potato Charge
+item.banner.quark_tiny_potato.pink=Rosa liten potet
+
+# en: Purple Tiny Potato Charge
+item.banner.quark_tiny_potato.purple=Lilla liten potet
+
+# en: Red Tiny Potato Charge
+item.banner.quark_tiny_potato.red=Rød liten potet
+
+# en: Light Gray Tiny Potato Charge
+item.banner.quark_tiny_potato.silver=Lysegrå liten potet
+
+# en: White Tiny Potato Charge
+item.banner.quark_tiny_potato.white=Hvit liten potet
+
+# en: Yellow Tiny Potato Charge
+item.banner.quark_tiny_potato.yellow=Gul liten potet
+
+# en: Archaeologist Hat
+item.quark:archaeologist_hat.name=Arkeologhatt
+
+# en: Backpack
+item.quark:backpack.name=Ryggsekk
+
+# en: Blue Parrot Egg
+item.quark:blue_parrot_egg.name=Blått papegøyeegg
+
+# en: Iron Chain
+item.quark:chain.name=Jernkjetting
+
+# en: Cooked Crab Leg
+item.quark:cooked_crab_leg.name=Stekt krabbebein
+
+# en: Cooked Frog Leg
+item.quark:cooked_frog_leg.name=Stekt froskelår
+
+# en: Crab Leg
+item.quark:crab_leg.name=Krabbebein
+
+# en: Crab Shell Fragment
+item.quark:crab_shell.name=Krabbeskallbit
+
+# en: Cyan Parrot Egg
+item.quark:cyan_parrot_egg.name=Turkist papegøyeegg
+
+# en: Heart of Diamond
+item.quark:diamond_heart.name=Diamanthjerte
+
+# en: Black Dye
+item.quark:dye_black.name=Svart fargestoff
+
+# en: Blue Dye
+item.quark:dye_blue.name=Blått fargestoff
+
+# en: White Dye
+item.quark:dye_white.name=Hvitt fargestoff
+
+# en: Frog Leg
+item.quark:frog_leg.name=Froskelår
+
+# en: Frog "Leg"
+item.quark:frog_maybe_leg.name=Froske-«lår»
+
+# en: Golden Frog Leg
+item.quark:golden_frog_leg.name=Gyllent froskelår
+
+# en: Gray Parrot Egg
+item.quark:gray_parrot_egg.name=Grått papegøyeegg
+
+# en: Green Parrot Egg
+item.quark:green_parrot_egg.name=Grønt papegøyeegg
+
+# en: Horse Whistle
+item.quark:horse_whistle.name=Hestefløyte
+
+# en: Pickarang
+item.quark:pickarang.name=Hakkerang
+
+# en: Red Parrot Egg
+item.quark:red_parrot_egg.name=Rødt papegøyeegg
+
+# en: Cave Root
+item.quark:root.name=Hulerot
+
+# en: Black Sprout
+item.quark:root_black_flower.name=Svart spire
+
+# en: Blue Sprout
+item.quark:root_blue_flower.name=Blå spire
+
+# en: White Sprout
+item.quark:root_white_flower.name=Hvit spire
+
+# en: Soul Compass
+item.quark:soul_compass.name=Sjelekompass
+
+# en: Lingering Potion of Stability
+lingering_potion.effect.resilience=Vedvarende stabilitetsbrygg
+
+# en: Potion of Stability
+potion.effect.resilience=Stabilitetsbrygg
+
+# en: Donate
+quark.config.donate=Doner
+
+# en: Oddities
+quark.config.module.oddities=Kuriositeter
+
+# en: Reddit
+quark.config.reddit=Reddit
+
+# en: Dab
+quark.emote.dab=Dab
+
+# en: Dance
+quark.emote.dance=Dans
+
+# en: Exorcist
+quark.emote.exorcist=Eksorsist
+
+# en: Facepalm
+quark.emote.facepalm=Facepalm
+
+# en: Headbang
+quark.emote.headbang=Headbang
+
+# en: Jet
+quark.emote.jet=Jetfly
+
+# en: T-Pose
+quark.emote.tpose=T-positur
+
+# en: Zombie
+quark.emote.zombie=Zombie
+
+# en: Darkening
+quark.potion.black.name=Mørkning
+
+# en: Blueberry
+quark.potion.blue.name=Blåbær
+
+# en: Resilience
+quark.potion.resilience.name=Motstandskraft
+
+# en: Whitening
+quark.potion.white.name=Bleking
+
+# en: Boat is decorated
+quark.subtitles.boat_add_item=Båt pyntes
+
+# en: Pickarang clanks
+quark.subtitles.clank_pickarang=Hakkerang klirrer
+
+# en: Something goes wrong
+quark.subtitles.cursed=Noe går galt
+
+# en: Motivation
+quark.subtitles.do_it=Motivasjon
+
+# en: Stoneling is fed
+quark.subtitles.feed_stoneling=Steinling får mat
+
+# en: Frog croaks
+quark.subtitles.frog_die=Frosk dør
+
+# en: Frog squeaks
+quark.subtitles.frog_hurt=Frosk piper
+
+# en: Frog ribbits
+quark.subtitles.frog_idle=Frosk kvekker
+
+# en: Frog hops
+quark.subtitles.frog_jump=Frosk hopper
+
+# en: Stoneling takes item
+quark.subtitles.give_stoneling=Steinling tar gjenstand
+
+# en: Monsters arise
+quark.subtitles.growl=Monstre våkner
+
+# en: High-pitched screeching
+quark.subtitles.horse_whistle=Skingrende hyl
+
+# en: Wednesday is, my dudes
+quark.subtitles.hump_day=Det er onsdag, folkens
+
+# en: Stoneling cries
+quark.subtitles.hurt_stoneling=Steinling gråter
+
+# en: Stoneling breaks
+quark.subtitles.kill_stoneling=Steinling knuses
+
+# en: Stoneling runs away
+quark.subtitles.meep=Steinling stikker av
+
+# en: Michael is here
+quark.subtitles.michael_here=Michael er her
+
+# en: Pickarang is taken
+quark.subtitles.pickup_pickarang=Hakkerang plukkes opp
+
+# en: Pipe absorbs
+quark.subtitles.pipe_pickup=Rør suger opp
+
+# en: Pipe succ
+quark.subtitles.pipe_pickup_lenny=Rør slurper
+
+# en: Pipe ejects
+quark.subtitles.pipe_shoot=Rør spytter ut
+
+# en: Pipe nuts
+quark.subtitles.pipe_shoot_lenny=Rør fyrer av
+
+# en: Stoneling "purrs"
+quark.subtitles.purr=Steinling «maler»
+
+# en: Soul escapes
+quark.subtitles.soulpowder_scream=Sjel slipper unna
+
+# en: Sponge dries
+quark.subtitles.sponge_hiss=Svamp tørker
+
+# en: Stoneling gives item
+quark.subtitles.take_stoneling=Steinling gir gjenstand
+
+# en: Pickarang is flung
+quark.subtitles.throw_pickarang=Hakkerang kastes
+
+# en: The day has passed.
+quarkmisc.dayHasPassed=Dagen er over.
+
+# en: Out of stock, check back later
+quarkmisc.item_out_of_stock=Utsolgt, kom tilbake senere
+
+# en: Candle Influence: +%d%%
+quarkmisc.matrixInfluence=Lysinnflytelse: +%d%%
+
+# en: Left Click to Select
+quarkmisc.matrixLeftClick=Venstreklikk for å velge
+
+# en: Click to Upgrade
+quarkmisc.matrixMerge=Klikk for å oppgradere
+
+# en: Min: %d
+quarkmisc.matrixMin=Min: %d
+
+# en: Right Click to Rotate
+quarkmisc.matrixRightClick=Høyreklikk for å rotere
+
+# en: Upgrade: %d/%d
+quarkmisc.matrixUpgrade=Oppgradering: %d/%d
+
+# en: Napping Players: %s
+quarkmisc.nappingListHeader=Spillere som tar en blund: %s
+
+# en: The night has passed.
+quarkmisc.nightHasPassed=Natten er over.
+
+# en: %s is out of stock, come back later
+quarkmisc.out_of_stock=%s er utsolgt, kom tilbake senere
+
+# en: Saved Panorama Screenshot as %s
+quarkmisc.panoramaSaved=Lagret panorama-skjermbilde som %s
+
+# en: Has Pending Enchantments
+quarkmisc.pendingEnchants=Har ventende fortryllelser
+
+# en: %s is now napping.
+quarkmisc.personNapping=%s tar seg en blund.
+
+# en: %s has stopped napping.
+quarkmisc.personNotNapping=%s har sluttet å blunde.
+
+# en: %s has stopped sleeping.
+quarkmisc.personNotSleeping=%s har sluttet å sove.
+
+# en: Right-click to Add
+quarkmisc.rightClickAdd=Høyreklikk for å legge til
+
+# en: Thank you for your support, %s!
+quarkmisc.supportMessage=Takk for støtten, %s!
+
+# en: Hold Shift to Open
+quarkmisc.trashButtonShift=Hold Shift for å åpne
+
+# en: Six letter word just to get me along
+quarkmisc.you_came_to_the_wrong_neighborhood.0=Six letter word just to get me along
+
+# en: They call me Vazki
+quarkmisc.you_came_to_the_wrong_neighborhood.10=They call me Vazki
+
+# en: They call me Voskii
+quarkmisc.you_came_to_the_wrong_neighborhood.11=They call me Voskii
+
+# en: They call me Vazkki
+quarkmisc.you_came_to_the_wrong_neighborhood.12=They call me Vazkki
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.13=That's not my name
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.14=That's not my name
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.15=That's not my name
+
+# en: That's not my name
+quarkmisc.you_came_to_the_wrong_neighborhood.16=That's not my name
+
+# en: I keep fixin', and keepin' it together
+quarkmisc.you_came_to_the_wrong_neighborhood.2=I keep fixin', and keepin' it together
+
+# en: People around gotta find something to play now
+quarkmisc.you_came_to_the_wrong_neighborhood.3=People around gotta find something to play now
+
+# en: Holding back, every mod's the same
+quarkmisc.you_came_to_the_wrong_neighborhood.4=Holding back, every mod's the same
+
+# en: Don't wanna be a loser
+quarkmisc.you_came_to_the_wrong_neighborhood.5=Don't wanna be a loser
+
+# en: 'ame, 'ame, 'ame
+quarkmisc.you_came_to_the_wrong_neighborhood.8='ame, 'ame, 'ame
+
+# en: They call me Vaskii
+quarkmisc.you_came_to_the_wrong_neighborhood.9=They call me Vaskii
+
+# en: Splash Potion of Stability
+splash_potion.effect.resilience=Kastbart stabilitetsbrygg
+
+# en: Green Slime Block
+tile.green_slime_block.name=Grønn slimblokk
+
+# en: Oak Button
+tile.oak_button.name=Eikeknapp
+
+# en: Oak Pressure Plate
+tile.oak_pressure_plate.name=Eiketrykkplate
+
+# en: Acacia Button
+tile.quark:acacia_button.name=Akasieknapp
+
+# en: Acacia Pressure Plate
+tile.quark:acacia_pressure_plate.name=Akasietrykkplate
+
+# en: Andesite Speleothem
+tile.quark:andesite_speleothem.name=Andesittdrypstein
+
+# en: Basalt Speleothem
+tile.quark:basalt_speleothem.name=Basaltdrypstein
+
+# en: Birch Button
+tile.quark:birch_button.name=Bjørkeknapp
+
+# en: Birch Pressure Plate
+tile.quark:birch_pressure_plate.name=Bjørketrykkplate
+
+# en: Blaze Rod (Block)
+tile.quark:blaze_rod.name=Flammestav (blokk)
+
+# en: Chute
+tile.quark:chute.name=Sjakt
+
+# en: Cobbedstone
+tile.quark:cobbed_stone.name=Vevstein
+
+# en: Cobbedstone Slab
+tile.quark:cobbed_stone_slab.name=Vevsteinhelle
+
+# en: Cobbedstone Stairs
+tile.quark:cobbed_stone_stairs.name=Vevsteintrapp
+
+# en: Cobbedstone Wall
+tile.quark:cobbed_stone_wall.name=Vevsteinvegg
+
+# en: Moss Stone Slab
+tile.quark:cobblestone_mossy_slab.name=Mosegrodd steinhelle
+
+# en: Moss Stone Stairs
+tile.quark:cobblestone_mossy_stairs.name=Mosegrodd steintrapp
+
+# en: Black Cave Crystal
+tile.quark:crystal_black.name=Svart hulekrystall
+
+# en: Black Cave Crystal Sheet
+tile.quark:crystal_black_pane.name=Svart hulekrystallrute
+
+# en: Blue Cave Crystal Sheet
+tile.quark:crystal_blue_pane.name=Blå hulekrystallrute
+
+# en: Green Cave Crystal Sheet
+tile.quark:crystal_green_pane.name=Grønn hulekrystallrute
+
+# en: Indigo Cave Crystal Sheet
+tile.quark:crystal_indigo_pane.name=Indigo hulekrystallrute
+
+# en: Orange Cave Crystal Sheet
+tile.quark:crystal_orange_pane.name=Oransje hulekrystallrute
+
+# en: Red Cave Crystal Sheet
+tile.quark:crystal_red_pane.name=Rød hulekrystallrute
+
+# en: Violet Cave Crystal Sheet
+tile.quark:crystal_violet_pane.name=Fiolett hulekrystallrute
+
+# en: White Cave Crystal Sheet
+tile.quark:crystal_white_pane.name=Hvit hulekrystallrute
+
+# en: Yellow Cave Crystal Sheet
+tile.quark:crystal_yellow_pane.name=Gul hulekrystallrute
+
+# en: Dark Oak Button
+tile.quark:dark_oak_button.name=Mørkeikeknapp
+
+# en: Dark Oak Pressure Plate
+tile.quark:dark_oak_pressure_plate.name=Mørkeiketrykkplate
+
+# en: Diorite Speleothem
+tile.quark:diorite_speleothem.name=Diorittdrypstein
+
+# en: Elder Prismarine
+tile.quark:elder_prismarine.name=Gammel prismarin
+
+# en: Elder Prismarine Bricks
+tile.quark:elder_prismarine_bricks.name=Gammel prismarinmur
+
+# en: Elder Prismarine Brick Slab
+tile.quark:elder_prismarine_bricks_slab.name=Gammel prismarinmurhelle
+
+# en: Elder Prismarine Brick Stairs
+tile.quark:elder_prismarine_bricks_stairs.name=Gammel prismarinmurtrapp
+
+# en: Elder Prismarine Brick Wall
+tile.quark:elder_prismarine_bricks_wall.name=Gammel prismarinmurvegg
+
+# en: Dark Elder Prismarine
+tile.quark:elder_prismarine_dark.name=Mørk gammel prismarin
+
+# en: Dark Elder Prismarine Slab
+tile.quark:elder_prismarine_dark_slab.name=Mørk gammel prismarinhelle
+
+# en: Dark Elder Prismarine Stairs
+tile.quark:elder_prismarine_dark_stairs.name=Mørk gammel prismarintrapp
+
+# en: Dark Elder Prismarine Wall
+tile.quark:elder_prismarine_dark_wall.name=Mørk gammel prismarinvegg
+
+# en: Elder Prismarine Slab
+tile.quark:elder_prismarine_slab.name=Gammel prismarinhelle
+
+# en: Elder Prismarine Stairs
+tile.quark:elder_prismarine_stairs.name=Gammel prismarintrapp
+
+# en: Elder Prismarine Wall
+tile.quark:elder_prismarine_wall.name=Gammel prismarinvegg
+
+# en: Elder Sea Lantern
+tile.quark:elder_sea_lantern.name=Gammel sjølanterne
+
+# en: Brimstone Bricks
+tile.quark:fire_stone_brick.name=Svovelsteinmur
+
+# en: Brimstone Bricks Slab
+tile.quark:fire_stone_brick_slab.name=Svovelsteinmurhelle
+
+# en: Brimstone Bricks Stairs
+tile.quark:fire_stone_brick_stairs.name=Svovelsteinmurtrapp
+
+# en: Brimstone Bricks Wall
+tile.quark:fire_stone_brick_wall.name=Svovelsteinmurvegg
+
+# en: Frame
+tile.quark:frame.name=Ramme
+
+# en: Frame Slab
+tile.quark:frame_slab.name=Rammehelle
+
+# en: Framed Glass
+tile.quark:framed_glass.name=Innrammet glass
+
+# en: Framed Glass Pane
+tile.quark:framed_glass_pane.name=Innrammet glassrute
+
+# en: Glowshroom
+tile.quark:glowshroom_block.name=Glødesopp
+
+# en: Gold Button
+tile.quark:gold_button.name=Gullknapp
+
+# en: Granite Speleothem
+tile.quark:granite_speleothem.name=Granittdrypstein
+
+# en: Iron Grate
+tile.quark:grate.name=Jerngitter
+
+# en: Gravisand
+tile.quark:gravisand.name=Gravisand
+
+# en: Permafrost Bricks
+tile.quark:icy_stone_brick.name=Permafrostmur
+
+# en: Permafrost Bricks Slab
+tile.quark:icy_stone_brick_slab.name=Permafrostmurhelle
+
+# en: Permafrost Bricks Stairs
+tile.quark:icy_stone_brick_stairs.name=Permafrostmurtrapp
+
+# en: Permafrost Bricks Wall
+tile.quark:icy_stone_brick_wall.name=Permafrostmurvegg
+
+# en: Iron Button
+tile.quark:iron_button.name=Jernknapp
+
+# en: Jasper Speleothem
+tile.quark:jasper_speleothem.name=Jaspisdrypstein
+
+# en: Jasper Wall
+tile.quark:jasper_wall.name=Jaspisvegg
+
+# en: Jungle Button
+tile.quark:jungle_button.name=Jungeltreknapp
+
+# en: Jungle Pressure Plate
+tile.quark:jungle_pressure_plate.name=Jungeltretrykkplate
+
+# en: Limestone Speleothem
+tile.quark:limestone_speleothem.name=Kalksteinsdrypstein
+
+# en: Marble Speleothem
+tile.quark:marble_speleothem.name=Marmordrypstein
+
+# en: Monster Box
+tile.quark:monster_box.name=Monsterboks
+
+# en: Netherrack Speleothem
+tile.quark:netherrack_speleothem.name=Netherrack-drypstein
+
+# en: Paper Lamp
+tile.quark:paper_lantern.name=Papirlampe
+
+# en: Decorated Paper Lamp
+tile.quark:paper_lantern_sakura.name=Dekorert papirlampe
+
+# en: Big Paper Wall
+tile.quark:paper_wall_big.name=Stor papirvegg
+
+# en: Decorated Paper Wall
+tile.quark:paper_wall_sakura.name=Dekorert papirvegg
+
+# en: Item Pipe
+tile.quark:pipe.name=Gjenstandsrør
+
+# en: Redstone Inductor
+tile.quark:redstone_inductor.name=Redstone-induktor
+
+# en: Redstone Randomizer
+tile.quark:redstone_randomizer.name=Redstone-tilfeldiggjører
+
+# en: Cave Roots
+tile.quark:roots.name=Hulerøtter
+
+# en: Cave Roots
+tile.quark:roots_black_flower.name=Hulerøtter
+
+# en: Cave Roots
+tile.quark:roots_blue_flower.name=Hulerøtter
+
+# en: Cave Roots
+tile.quark:roots_white_flower.name=Hulerøtter
+
+# en: Rope Coil
+tile.quark:rope.name=Taukveil
+
+# en: Blossoming Leaf Carpet
+tile.quark:sakura_leaf_carpet.name=Blomstrende løvteppe
+
+# en: Blossoming Leaves
+tile.quark:sakura_leaves.name=Blomstrende løv
+
+# en: Blossoming Sapling
+tile.quark:sakura_sapling.name=Blomstrende spire
+
+# en: Slate Speleothem
+tile.quark:slate_speleothem.name=Skiferdrypstein
+
+# en: Slate Wall
+tile.quark:slate_wall.name=Skifervegg
+
+# en: Blue Slime Block
+tile.quark:slime_blue.name=Blå slimblokk
+
+# en: Cyan Slime Block
+tile.quark:slime_cyan.name=Turkis slimblokk
+
+# en: Magenta Slime Block
+tile.quark:slime_magenta.name=Lyselilla slimblokk
+
+# en: Red Slime Block
+tile.quark:slime_red.name=Rød slimblokk
+
+# en: Yellow Slime Block
+tile.quark:slime_yellow.name=Gul slimblokk
+
+# en: Spruce Button
+tile.quark:spruce_button.name=Granknapp
+
+# en: Spruce Pressure Plate
+tile.quark:spruce_pressure_plate.name=Grantrykkplate
+
+# en: Chiseled Andesite Bricks
+tile.quark:stone_andesite_carved.name=Meislet andesittmur
+
+# en: Andesite Pavement
+tile.quark:stone_andesite_pavement.name=Andesittbelegning
+
+# en: Basalt
+tile.quark:stone_basalt.name=Basalt
+
+# en: Chiseled Basalt Bricks
+tile.quark:stone_basalt_carved.name=Meislet basaltmur
+
+# en: Basalt Pavement
+tile.quark:stone_basalt_pavement.name=Basaltbelegning
+
+# en: Chiseled Diorite Bricks
+tile.quark:stone_diorite_carved.name=Meislet diorittmur
+
+# en: Diorite Pavement
+tile.quark:stone_diorite_pavement.name=Diorittbelegning
+
+# en: Chiseled Granite Bricks
+tile.quark:stone_granite_carved.name=Meislet granittmur
+
+# en: Granite Pavement
+tile.quark:stone_granite_pavement.name=Granittbelegning
+
+# en: Jasper
+tile.quark:stone_jasper.name=Jaspis
+
+# en: Jasper Bricks
+tile.quark:stone_jasper_bricks.name=Jaspismur
+
+# en: Jasper Brick Slab
+tile.quark:stone_jasper_bricks_slab.name=Jaspismurhelle
+
+# en: Jasper Brick Stairs
+tile.quark:stone_jasper_bricks_stairs.name=Jaspismurtrapp
+
+# en: Jasper Brick Wall
+tile.quark:stone_jasper_bricks_wall.name=Jaspismurvegg
+
+# en: Chiseled Jasper Bricks
+tile.quark:stone_jasper_carved.name=Meislet jaspismur
+
+# en: Jasper Pavement
+tile.quark:stone_jasper_pavement.name=Jaspisbelegning
+
+# en: Jasper Slab
+tile.quark:stone_jasper_slab.name=Jaspishelle
+
+# en: Polished Jasper
+tile.quark:stone_jasper_smooth.name=Polert jaspis
+
+# en: Jasper Stairs
+tile.quark:stone_jasper_stairs.name=Jaspistrapp
+
+# en: Chiseled Limestone Bricks
+tile.quark:stone_limestone_carved.name=Meislet kalksteinsmur
+
+# en: Limestone Pavement
+tile.quark:stone_limestone_pavement.name=Kalksteinsbelegning
+
+# en: Chiseled Marble Bricks
+tile.quark:stone_marble_carved.name=Meislet marmormur
+
+# en: Marble Pavement
+tile.quark:stone_marble_pavement.name=Marmorbelegning
+
+# en: Slate
+tile.quark:stone_slate.name=Skifer
+
+# en: Slate Bricks
+tile.quark:stone_slate_bricks.name=Skifermur
+
+# en: Slate Brick Slab
+tile.quark:stone_slate_bricks_slab.name=Skifermurhelle
+
+# en: Slate Brick Stairs
+tile.quark:stone_slate_bricks_stairs.name=Skifermurtrapp
+
+# en: Slate Brick Wall
+tile.quark:stone_slate_bricks_wall.name=Skifermurvegg
+
+# en: Chiseled Slate Bricks
+tile.quark:stone_slate_carved.name=Meislet skifermur
+
+# en: Slate Pavement
+tile.quark:stone_slate_pavement.name=Skiferbelegning
+
+# en: Slate Slab
+tile.quark:stone_slate_slab.name=Skiferhelle
+
+# en: Polished Slate
+tile.quark:stone_slate_smooth.name=Polert skifer
+
+# en: Slate Stairs
+tile.quark:stone_slate_stairs.name=Skifertrapp
+
+# en: Stone Speleothem
+tile.quark:stone_speleothem.name=Steindrypstein
+
+# en: Mossy Stone Brick Slab
+tile.quark:stonebrick_mossy_slab.name=Mosegrodd steinmurhelle
+
+# en: Mossy Stone Brick Stairs
+tile.quark:stonebrick_mossy_stairs.name=Mosegrodd steinmurtrapp
+
+# en: Mossy Stone Brick Wall
+tile.quark:stonebrick_mossy_wall.name=Mosegrodd steinmurvegg
+
+# en: Sugar Block
+tile.quark:sugar_block.name=Sukkerblokk
+
+# en: Swamp Oak Leaf Carpet
+tile.quark:swamp_leaf_carpet.name=Sumpeikeløvteppe
+
+# en: Swamp Oak Leaves
+tile.quark:swamp_leaves.name=Sumpeikeløv
+
+# en: Swamp Oak Sapling
+tile.quark:swamp_sapling.name=Sumpeikespire
+
+# en: Angry Potato
+tile.quark:tiny_potato.angry.name=Sint potet
+
+# en: Tiny Potato
+tile.quark:tiny_potato.name=Liten potet
+
+# en: Turf Block
+tile.quark:turf.name=Torvblokk
+
+# en: Turf Slab
+tile.quark:turf_slab.name=Torvhelle
+
+# en: Turf Stairs
+tile.quark:turf_stairs.name=Torvtrapp
+
+# en: Arrow of Stability
+tipped_arrow.effect.resilience=Stabilitetspil
+
+# en: Don't talk to me or my son ever again.
+quarkmisc.me_or_my_son=Snakk aldri til meg eller sønnen min igjen.
+
+# en: Quark is possible thanks to the support of %s and others!
+quarkmisc.patronPlug=Quark er mulig takket være støtten fra %s og andre!
+
+# en: Quark is possible thanks to the support of all my patrons!
+quarkmisc.patronPlugNone=Quark er mulig takket være støtten fra alle mine støttespillere!
+
+# en: Listen to me, oh no, I don't break anything at all
+quarkmisc.you_came_to_the_wrong_neighborhood.6=Hør på meg, å nei, jeg ødelegger ingenting
+
+# en: But with nothing to consider they forget my name
+quarkmisc.you_came_to_the_wrong_neighborhood.7=Men uten noe å tenke på glemmer de navnet mitt
+
+# en: for Client, or you will find incompatibilities and/or crashes. If you're 
+quark.config.firstloadinfo8=for klienten, ellers får du inkompatibilitet og/eller krasj. Hvis du er 
+
+# en: You can import it by pasting (press Ctrl+V) to the text field. 
+quark.config.importinfo3=Du kan importere det ved å lime inn (trykk Ctrl+V) i tekstfeltet. 
+
+# en: You can import it by pasting (press Cmd+V) to the text field. 
+quark.config.importinfo3m=Du kan importere det ved å lime inn (trykk Cmd+V) i tekstfeltet. 
+
+# en: It's a intricacy and I'm coding on my mod and I,
+quarkmisc.you_came_to_the_wrong_neighborhood.1=Det er en finurlighet, og jeg koder på modden min, og jeg,

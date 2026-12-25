@@ -1,0 +1,448 @@
+# computronics (Computronics-1.12.2-1.6.6.jar)
+
+# en: MH370
+achievement.computronics.droppedIGTape=MH370
+
+# en: It vanished!?
+achievement.computronics.droppedIGTape.desc=Det forsvant!?
+
+# en: First part of your spaceship
+achievement.computronics.gotIGTape=Første del av romskipet ditt
+
+# en: Not that you can build one
+achievement.computronics.gotIGTape.desc=Ikke at du kan bygge et
+
+# en: Electrical Revolution
+achievement.computronics.gotLoco=Elektrisk revolusjon
+
+# en: And so it begins.
+achievement.computronics.gotLoco.desc=Og så er det i gang.
+
+# en: Digital Revolution
+achievement.computronics.gotRelay=Digital revolusjon
+
+# en: Over the Rainbow
+achievement.computronics.gotStarTape=Over regnbuen
+
+# en: To your left.
+achievement.computronics.gotStarTape.desc=Til venstre for deg.
+
+# en: Music for everyone
+achievement.computronics.gotTape=Musikk til alle
+
+# en: Certainly better than Duct Tape
+achievement.computronics.gotTape.desc=I alle fall bedre enn gaffateip
+
+# en: This Cipher Block is locked! You may not access it.
+chat.computronics.cipher.locked=Denne krypteringsblokken er låst! Du har ikke tilgang.
+
+# en: §6Color§f: %s
+chat.computronics.colorful_upgrade.color=§6Farge§f: %s
+
+# en: RedNet mode set to Normal
+chat.computronics.lamp.binary.off=RedNet-modusen er satt til normal
+
+# en: RedNet mode set to Binary
+chat.computronics.lamp.binary.on=RedNet-modusen er satt til binær
+
+# en: Relay is currently not bound to any locomotive!
+chat.computronics.relay.notBound=Reléet er ikke bundet til noe lokomotiv akkurat nå!
+
+# en: Relay successfully unbound from locomotive!
+chat.computronics.relay.unbound=Reléet er løst fra lokomotivet!
+
+# en: Relay successfully bound to locomotive!
+chat.computronics.sensor.bound=Reléet er bundet til lokomotivet!
+
+# en: There is no relay at the specified coordinates!
+chat.computronics.sensor.noRelay=Det finnes ikke noe relé på de angitte koordinatene!
+
+# en: Could not detect relay at the specified coordinates!
+chat.computronics.sensor.noRelayDetected=Fant ikke noe relé på de angitte koordinatene!
+
+# en: Relay and locomotive are too far away from each other!
+chat.computronics.sensor.tooFarAway=Reléet og lokomotivet er for langt fra hverandre!
+
+# en: Relay and locomotive are in different dimensions!
+chat.computronics.sensor.wrongDim=Reléet og lokomotivet er i forskjellige dimensjoner!
+
+# en: Sensor can only be attached to electric locomotives!
+chat.computronics.sensor.wrongLoco=Sensoren kan bare festes på elektriske lokomotiver!
+
+# en: Scummy
+computronics.bees.species.scummy=Skummel
+
+# en: Sea
+computronics.flowers.sea=Hav
+
+# en: %1$s figured out why some people have apiphobia
+death.attack.computronics.sting.1=%1$s forsto hvorfor noen har bieskrekk
+
+# en: <%1$s> §oNo! Not the bees! NOT THE BEEEES! AAAAAHHHHHH!
+death.attack.computronics.sting.2=<%1$s> §oNei! Ikke biene! IKKE BIEEENE! AAAAAHHHHHH!
+
+# en: %1$s couldn't handle the swarm's stinging puns
+death.attack.computronics.sting.3=%1$s tålte ikke de stikkende ordspillene fra svermen
+
+# en: %1$s forgot their epipen
+death.attack.computronics.sting.4=%1$s glemte EpiPen
+
+# en: %1$s was the victim of an assassination plot. With bees.
+death.attack.computronics.sting.5=%1$s ble offer for et attentat. Med bier.
+
+# en: %1$s was beetrayed
+death.attack.computronics.sting.self=%1$s ble bi-dratt
+
+# en: Intergalactical CDVR
+entity.computronics.itemTape.name=Intergalaktisk CDVR
+
+# en: Swarm
+entity.computronics.swarm.name=Sverm
+
+# en: Caustic Comb
+item.computronics.acid_comb.name=Etsende kake
+
+# en: Caustic Drop
+item.computronics.acid_drop.name=Etsende dråpe
+
+# en: Beep Card
+item.computronics.card_beep.name=Pipekort
+
+# en: Self-Destructing Card
+item.computronics.card_boom.name=Selvdestruksjonskort
+
+# en: Any proper villain needs such a thing.
+item.computronics.card_boom.tip=Enhver skikkelig skurk trenger noe slikt.
+
+# en: Particle Effects Card
+item.computronics.card_fx.name=Partikkeleffektkort
+
+# en: Noise Card
+item.computronics.card_noise.name=Støykort
+
+# en: Sound Card
+item.computronics.card_sound.name=Lydkort
+
+# en: Spoofing Card
+item.computronics.card_spoof.name=Forfalskningskort
+
+# en: Works just like a Network Card, but allows specifying the sending address
+item.computronics.card_spoof.tip=Virker som et nettverkskort, men lar deg velge avsenderadressen
+
+# en: Drone Docking Station
+item.computronics.dockingStation.name=Droneholder
+
+# en: Drone Docking Upgrade
+item.computronics.drone_upgrade_docking.name=Droneholderoppgradering
+
+# en: Magical Memory (Creative)
+item.computronics.magical_memory.name=Magisk minne (kreativt)
+
+# en: Basically memory, just more.
+item.computronics.magical_memory.tip=Egentlig bare minne, bare mer.
+
+# en: Self-Destructing Module
+item.computronics.module_boom.name=Selvdestruksjonsmodul
+
+# en: Colorful Module
+item.computronics.module_colorful.name=Fargerik modul
+
+# en: Tape Reader Module
+item.computronics.module_tape_reader.name=Båndlesermodul
+
+# en: Tape Track
+item.computronics.part_tape_track.name=Lydspor
+
+# en: Portable Tape Drive
+item.computronics.portable_tape_drive.name=Bærbar båndstasjon
+
+# en: Server Self-Destructor
+item.computronics.rack_board_boom.name=Selvdestruksjon for tjenere
+
+# en: Commonly known as an SSD.
+item.computronics.rack_board_boom.tip=Bedre kjent som SSD.
+
+# en: Rack Capacitor
+item.computronics.rack_board_capacitor.name=Rackkondensator
+
+# en: Capacitates racks... Or something like that.
+item.computronics.rack_board_capacitor.tip=Kondenserer rack … eller noe i den duren.
+
+# en: Light Board
+item.computronics.rack_board_light.name=Lystavle
+
+# en: Quite bulky for something that just controls four lights...
+item.computronics.rack_board_light.tip=Ganske klumpete for noe som bare styrer fire lys …
+
+# en: Switch Board
+item.computronics.rack_board_switch.name=Brytertavle
+
+# en: It is a board with switches. What did you expect?
+item.computronics.rack_board_switch.tip=Det er en tavle med brytere. Hva ventet du?
+
+# en: Chromium Dioxide Tape Reel
+item.computronics.reelChromoxide.name=Båndspole med kromdioksid
+
+# en: Digital Relay Sensor
+item.computronics.relaySensor.name=Digital relésensor
+
+# en: Make your bots more... talkative!
+item.computronics.robot_upgrade_Speech.tip=Gjør robotene dine mer … pratsomme!
+
+# en: Camera Upgrade
+item.computronics.robot_upgrade_camera.name=Kameraoppgradering
+
+# en: Chat Upgrade
+item.computronics.robot_upgrade_chatbox.name=Chatoppgradering
+
+# en: Colorful Upgrade
+item.computronics.robot_upgrade_colorful.name=Fargerik oppgradering
+
+# en: Make your bots more colorful!
+item.computronics.robot_upgrade_colorful.tip=Gjør robotene dine mer fargerike!
+
+# en: Radar Upgrade
+item.computronics.robot_upgrade_radar.name=Radaroppgradering
+
+# en: Speech Upgrade
+item.computronics.robot_upgrade_speech.name=Taleoppgradering
+
+# en: Intergalactical CDVR
+item.computronics.tape.ig.name=Intergalaktisk CDVR
+
+# en: Cassette Tape
+item.computronics.tape.name=Kassett
+
+# en: Computronics
+itemGroup.tabComputronics=Computronics
+
+# en: Tape Drive state
+option.computronics.enableDriveState=Båndstasjonens tilstand
+
+# en: Lamp Color
+option.computronics.enableLampColor=Lampefarge
+
+# en: Component address
+option.computronics.enableOCAddress=Komponentadresse
+
+# en: Relay bound
+option.computronics.enableRelayBound=Bundet relé
+
+# en: Inserted tape
+option.computronics.enableTape=Innsatt bånd
+
+# en: Tape name
+option.computronics.enableTapeName=Båndnavn
+
+# en: Audio Cable
+tile.computronics.audiocable.name=Lydkabel
+
+# en: Camera
+tile.computronics.camera.name=Kamera
+
+# en: Creative Chat Box
+tile.computronics.chatBox.creative.name=Kreativ chatboks
+
+# en: Chat Box
+tile.computronics.chatBox.name=Chatboks
+
+# en: Cipher Block
+tile.computronics.cipher.name=Krypteringsblokk
+
+# en: Advanced Cipher Block
+tile.computronics.cipher_advanced.name=Avansert krypteringsblokk
+
+# en: Colorful Lamp
+tile.computronics.colorfulLamp.name=Fargerik lampe
+
+# en: Cart Detector - Digital
+tile.computronics.detector.name=Vogndetektor – digital
+
+# en: Digital Signal Controller Box
+tile.computronics.digital_controller_box.name=Digital signalkontrollboks
+
+# en: Digital Signal Receiver Box
+tile.computronics.digital_receiver_box.name=Digital signalmottakerboks
+
+# en: Iron Note Block
+tile.computronics.ironNoteBlock.name=Noteblokk av jern
+
+# en: Digital Locomotive Relay
+tile.computronics.locomotiveRelay.name=Digitalt lokomotivrelé
+
+# en: Radar
+tile.computronics.radar.name=Radar
+
+# en: Sorter
+tile.computronics.sorter.name=Sorterer
+
+# en: Sound Board
+tile.computronics.sound_board.name=Lydkort
+
+# en: Speaker
+tile.computronics.speaker.name=Høyttaler
+
+# en: Speech Box
+tile.computronics.speechBox.name=Taleboks
+
+# en: Tape Drive
+tile.computronics.tapeDrive.name=Båndstasjon
+
+# en: Ticket Machine
+tile.computronics.ticketMachine.name=Billettautomat
+
+# en: NSA in a box!
+tooltip.computronics.chatBox.creative=NSA i en boks!
+
+# en: §7For the Starchasers!
+tooltip.computronics.cipher.advanced=§7For Starchasers!
+
+# en: Start Computer
+tooltip.computronics.gate.action.computer_start=Slå på datamaskinen
+
+# en: Stop Computer
+tooltip.computronics.gate.action.computer_stop=Slå av datamaskinen
+
+# en: Blue: %s
+tooltip.computronics.gate.action.lamp_color.blue=Blå: %s
+
+# en: Green: %s
+tooltip.computronics.gate.action.lamp_color.green=Grønn: %s
+
+# en: Red: %s
+tooltip.computronics.gate.action.lamp_color.red=Rød: %s
+
+# en: Reset Lamp Color
+tooltip.computronics.gate.action.lamp_color_reset=Nullstill lampefargen
+
+# en: Set Lamp Color
+tooltip.computronics.gate.action.lamp_color_set=Sett lampefargen
+
+# en: Forward Tape Drive
+tooltip.computronics.gate.action.tape_drive_forward=Spol båndstasjonen fremover
+
+# en: Rewind Tape Drive
+tooltip.computronics.gate.action.tape_drive_rewind=Spol båndstasjonen tilbake
+
+# en: Start Tape Drive
+tooltip.computronics.gate.action.tape_drive_start=Start båndstasjonen
+
+# en: Stop Tape Drive
+tooltip.computronics.gate.action.tape_drive_stop=Stopp båndstasjonen
+
+# en: Computer Running
+tooltip.computronics.gate.trigger.computer_running=Datamaskinen er på
+
+# en: Computer Stopped
+tooltip.computronics.gate.trigger.computer_stopped=Datamaskinen er av
+
+# en: Tape Drive Forwarding
+tooltip.computronics.gate.trigger.tape_drive_forwarding=Båndstasjonen spoler fremover
+
+# en: Tape Drive Playing
+tooltip.computronics.gate.trigger.tape_drive_playing=Båndstasjonen spiller
+
+# en: Tape Drive Rewinding
+tooltip.computronics.gate.trigger.tape_drive_rewinding=Båndstasjonen spoler tilbake
+
+# en: Tape Drive Stopped
+tooltip.computronics.gate.trigger.tape_drive_stopped=Båndstasjonen er stoppet
+
+# en: Computronics: Blocks
+tooltip.computronics.manual.oc.tab.blocks=Computronics: blokker
+
+# en: Computronics: Items
+tooltip.computronics.manual.oc.tab.items=Computronics: gjenstander
+
+# en: Pink Flamingo
+tooltip.computronics.manual.tis3d.port.flamingo=Rosa flamingo
+
+# en: Computronics: Items
+tooltip.computronics.manual.tis3d.tab.items=Computronics: gjenstander
+
+# en: Bound to [%1$s,%2$s,%3$s]
+tooltip.computronics.sensor.bound=Bundet til [%1$s,%2$s,%3$s]
+
+# en: Right click on Locomotive Relay\nwhile sneaking to bind to it
+tooltip.computronics.sensor.desc1=Høyreklikk på lokomotivreléet\nmens du sniker for å binde til det
+
+# en: Left click on Electric Locomotive\nwhile sneaking to attach it
+tooltip.computronics.sensor.desc2=Venstreklikk på et elektrisk lokomotiv\nmens du sniker for å feste den
+
+# en: Balanced!
+tooltip.computronics.tape.balanced=Balansert!
+
+# en: The standard CDVR for\nGregTech Intergalactical's ships
+tooltip.computronics.tape.ig=Standard-CDVR-en til\nskipene fra GregTech Intergalactical
+
+# en: Tape "%s" inserted
+tooltip.computronics.tape.labeltapeinserted=Båndet "%s" er satt inn
+
+# en: Length: %s minutes
+tooltip.computronics.tape.length=Lengde: %s minutter
+
+# en: No Tape
+tooltip.computronics.tape.none=Ikke noe bånd
+
+# en: No tape inserted
+tooltip.computronics.tape.notapeinserted=Ikke satt inn noe bånd
+
+# en: State: %s
+tooltip.computronics.tape.state=Tilstand: %s
+
+# en: Forwarding
+tooltip.computronics.tape.state.forwarding=Spoler fremover
+
+# en: Playing
+tooltip.computronics.tape.state.playing=Spiller
+
+# en: Rewinding
+tooltip.computronics.tape.state.rewinding=Spoler tilbake
+
+# en: Stopped
+tooltip.computronics.tape.state.stopped=Stoppet
+
+# en: Tape inserted
+tooltip.computronics.tape.tapeinserted=Båndet er satt inn
+
+# en: Unnamed Tape
+tooltip.computronics.tape.unnamed=Bånd uten navn
+
+# en: Print Ticket
+tooltip.computronics.ticket.print=Skriv ut billett
+
+# en: §cManual printing disabled
+tooltip.computronics.ticket.printLocked=§cManuell utskrift er slått av
+
+# en: §aBus ID§f: %s
+tooltip.computronics.waila.base.bus=§aBuss-ID§f: %s
+
+# en: Blue: %s
+tooltip.computronics.waila.lamp.blue=Blå: %s
+
+# en: Green: %s
+tooltip.computronics.waila.lamp.green=Grønn: %s
+
+# en: Red: %s
+tooltip.computronics.waila.lamp.red=Rød: %s
+
+# en: Bound
+tooltip.computronics.waila.relay.bound=Bundet
+
+# en: Not Bound
+tooltip.computronics.waila.relay.notbound=Ikke bundet
+
+# en: Kerosene, propylene glycol, artificial sweeteners, sulfuric acid, rum, acetone, red dye #2, scumm, axle grease, battery acid and/or pepperoni|Strange people in a bar
+computronics.bees.species.scummy.description=Parafin, propylenglykol, kunstige søtstoffer, svovelsyre, rom, aceton, rødt fargestoff nr. 2, scumm, akselfett, batterisyre og/eller pepperoni|Rare folk i en bar
+
+# en: This device is locked to\n {owner}.\n Only the owner or an Op\n can do maintenance work.
+tooltip.computronics.ticket.locked=Denne enheten er låst til\n {owner}.\n Bare eieren eller en operatør\n kan gjøre vedlikehold.
+
+# en: Shift-right click\n this device with an\n empty hand to do\n maintenance work.
+tooltip.computronics.ticket.notmaintenance=Shift-høyreklikk\n på enheten med\n tom hånd for å gjøre\n vedlikehold.
+
+# en: You are not the\n owner of this device.\n It belongs to\n {owner}.
+tooltip.computronics.ticket.notowner=Du er ikke\n eieren av denne enheten.\n Den tilhører\n {owner}.
+
+# en: Click to lock device.\n Once locked, only you\n or an Op can\n do maintenance work.
+tooltip.computronics.ticket.unlocked=Klikk for å låse enheten.\n Når den er låst, kan bare du\n eller en operatør\n gjøre vedlikehold.

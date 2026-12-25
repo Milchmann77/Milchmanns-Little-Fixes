@@ -512,3 +512,246 @@ tooltip.darkutils.filter.type.water=Wasserwesen
 
 # en: There is already a monolith in this chunk.
 tooltip.darkutils.monolith.invalid=In diesem Chunk steht schon ein Monolith.
+
+# en: Lore Tag out of sync. Is the connection stable?
+chat.darkutils.loretag.error.sync=Das Beschreibungsschild ist nicht abgeglichen. Ist die Verbindung stabil?
+
+# en: Each tag can only add one new line, and has a 48 character limit.
+gui.darkutils.loretag.desc.2=Jedes Schild fügt nur eine neue Zeile hinzu, mit höchstens 48 Zeichen.
+
+# en: When finished, hit the done button. A preview will be on the tag's tooltip.
+gui.darkutils.loretag.desc.3=Wenn du fertig bist, drücke „Fertig“. Eine Vorschau steht dann im Tooltip des Schilds.
+
+# en: Combine with another item at the anvil to transfer!
+gui.darkutils.loretag.desc.4=Zum Übertragen im Amboss mit einem anderen Gegenstand verbinden!
+
+# en: Time is entered as ticks. There are 20 ticks in a second.
+gui.darkutils.timer.desc.1=Die Zeit wird in Ticks eingegeben. Eine Sekunde hat 20 Ticks.
+
+# en: 10 seconds is 200 ticks. 30 seconds is 600 ticks. A minute is 1200.
+gui.darkutils.timer.desc.2=10 Sekunden sind 200 Ticks, 30 Sekunden sind 600 Ticks, eine Minute sind 1200.
+
+# en: Press the Done button or Enter key to save the settings. 
+gui.darkutils.timer.desc.3=Drücke „Fertig“ oder die Eingabetaste, um die Einstellungen zu speichern. 
+
+# en: Increases the agression range of the player. Normally only the mob being hit will agro to you, but this will make all mobs of a similar type agro.
+jei.item.darkutils.charm.agression=Vergrößert die Aggressionsreichweite des Spielers. Normalerweise wird nur die getroffene Kreatur wütend auf dich, hiermit alle Kreaturen ähnlicher Art.
+
+# en: Allows the player to eat food at insanely fast speeds. If you're not careful you may eat more than you intend to!
+jei.item.darkutils.charm.gluttony=Damit isst der Spieler wahnsinnig schnell. Pass auf, sonst isst du mehr, als du wolltest!
+
+# en: While in the inventory, certain items will be destroyed when picked up. The list of items destroyed can be configured by right clicking with the item in hand.
+jei.item.darkutils.charm.null=Solange er im Inventar liegt, werden bestimmte Gegenstände beim Aufheben zerstört. Welche das sind, stellst du mit einem Rechtsklick mit dem Talisman in der Hand ein.
+
+# en: Allows for instantaneous travel through portals while in the inventory.
+jei.item.darkutils.charm.portal=Solange er im Inventar liegt, reist du ohne Wartezeit durch Portale.
+
+# en: Allows for the lore of an item to be set. Right clicking will open a GUI to allow setting a lore field. Use an anvil to apply the tag. Can be dyed using dyes. 
+jei.item.darkutils.lore.tag=Damit bekommt ein Gegenstand eine eigene Beschreibung. Ein Rechtsklick öffnet ein Fenster zum Eingeben des Textes, im Amboss wird das Schild angebracht. Lässt sich mit Farbstoffen färben. 
+
+# en: A suspicious potion that probably has unique properties. Who knows what will happen if you (or something else) were to drink it...
+jei.item.darkutils.mystery.potion=Ein verdächtiger Trank, der wahrscheinlich ganz besondere Eigenschaften hat. Wer weiß, was passiert, wenn du (oder etwas anderes) ihn trinkst ...
+
+# en: A ring with the power to increase a player's enchantment level while in the offhand slot, or a bauble ring slot. This effect stacks with existing enchantments, however they are not required. For example, if you have a sword with Fire Aspect II, the ring will raise it to Fire Aspect III.
+jei.item.darkutils.ring=Ein Ring, der die Stufe einer Verzauberung erhöht, solange er in der Zweithand oder in einem Baubles-Ringplatz steckt. Er addiert sich zu vorhandenen Verzauberungen, braucht sie aber nicht. Hast du zum Beispiel ein Schwert mit Verbrennung II, macht der Ring daraus Verbrennung III.
+
+# en: A shiny pearl harvested by right clicking on a Shulker. Mostly used for decoration.
+jei.item.darkutils.shulker.pearl=Eine glänzende Perle, die man mit einem Rechtsklick auf einen Shulker erntet. Meist für Dekoration benutzt.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.glacial=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.glass=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.jungle=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.magic=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.nether=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.prismarine=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.royal=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.sandstone=Eine dekorative Truhe. Verhält sich wie eine normale Truhe, auch bei der Größe.
+
+# en: Teleports nearby items into the container it is attached to. Sneak + Right click on the hopper should display the reach of the hopper, unless disabled.
+jei.tile.darkutils.ender.hopper=Teleportiert Gegenstände aus der Nähe in den Behälter, an dem er hängt. Schleichen + Rechtsklick auf den Trichter zeigt seine Reichweite, sofern das nicht abgeschaltet ist.
+
+# en: Instantly teleports nearby items to the attached container. This is an upgrade for the Ender Hopper. Unlike it's predecessor, this version will not create particles. 
+jei.tile.darkutils.ender.pearl.hopper=Teleportiert Gegenstände aus der Nähe sofort in den angeschlossenen Behälter. Das ist die bessere Ausführung des Endertrichters. Anders als sein Vorgänger erzeugt er keine Partikel. 
+
+# en: Prevents enderman within a certain distance from teleporting away. Any teleportation attempt will warp them to the tether. Also prevents other forms of ender teleportation.
+jei.tile.darkutils.ender.tether=Hindert Endermen in einem bestimmten Umkreis daran, sich wegzuteleportieren. Jeder Versuch bringt sie zur Fessel. Verhindert auch andere Arten der Enderteleportation.
+
+# en: A significantly weaker version of normal TNT. It is not strong enough to break blocks, making it perfect for harmless pranks.
+jei.tile.darkutils.fake.tnt=Eine deutlich schwächere Ausführung von normalem TNT. Es kann keine Blöcke zerstören und ist damit ideal für harmlose Streiche.
+
+# en: Allows a certain type of mob to move through it. For example, the baby filter only allows baby mobs to move through it.
+jei.tile.darkutils.filter=Lässt eine bestimmte Art von Kreaturen hindurch. Der Babyfilter zum Beispiel lässt nur Jungtiere durch.
+
+# en: This block will only allow animals to pass through it.
+jei.tile.darkutils.filter.animal=Dieser Block lässt nur Tiere hindurch.
+
+# en: This block will only allow arthropods to pass through it.
+jei.tile.darkutils.filter.arthropod=Dieser Block lässt nur Gliederfüßer hindurch.
+
+# en: This block will only allow child mobs to pass through it.
+jei.tile.darkutils.filter.baby=Dieser Block lässt nur junge Kreaturen hindurch.
+
+# en: This block will only allow boss mobs to pass through it.
+jei.tile.darkutils.filter.boss=Dieser Block lässt nur Bosse hindurch.
+
+# en: This block will only allow fire immune mobs to pass through it.
+jei.tile.darkutils.filter.fireres=Dieser Block lässt nur feuerfeste Kreaturen hindurch.
+
+# en: Prevents a certain type of mob from moving through it. For example, the baby filter allows anything but baby mobs to move through it.
+jei.tile.darkutils.filter.inverted=Hält eine bestimmte Art von Kreaturen auf. Der Babyfilter zum Beispiel lässt alles außer Jungtieren durch.
+
+# en: This block will allow everything but animals to pass through it.
+jei.tile.darkutils.filter.inverted.animal=Dieser Block lässt alles außer Tieren hindurch.
+
+# en: This block will allow everything but arthropods to pass through it.
+jei.tile.darkutils.filter.inverted.arthropod=Dieser Block lässt alles außer Gliederfüßern hindurch.
+
+# en: This block will allow everything but child mobs to pass through it.
+jei.tile.darkutils.filter.inverted.baby=Dieser Block lässt alles außer jungen Kreaturen hindurch.
+
+# en: This block will allow everything but bosses to pass through it.
+jei.tile.darkutils.filter.inverted.boss=Dieser Block lässt alles außer Bossen hindurch.
+
+# en: This block will allow everything but fire immune mobs to pass through it.
+jei.tile.darkutils.filter.inverted.fireres=Dieser Block lässt alles außer feuerfesten Kreaturen hindurch.
+
+# en: This block will allow everything but hostile mobs to pass through it.
+jei.tile.darkutils.filter.inverted.monster=Dieser Block lässt alles außer feindlichen Kreaturen hindurch.
+
+# en: This block will allow everything but pets to pass through it.
+jei.tile.darkutils.filter.inverted.pet=Dieser Block lässt alles außer Haustieren hindurch.
+
+# en: This block will allow everything but players to pass through it.
+jei.tile.darkutils.filter.inverted.player=Dieser Block lässt alles außer Spielern hindurch.
+
+# en: This block will allow everything but slimes to pass through it.
+jei.tile.darkutils.filter.inverted.slime=Dieser Block lässt alles außer Schleimen hindurch.
+
+# en: This block will allow everything but undead mobs to pass through it.
+jei.tile.darkutils.filter.inverted.undead=Dieser Block lässt alles außer untoten Kreaturen hindurch.
+
+# en: This block will allow everything but aquatic mobs to pass through it.
+jei.tile.darkutils.filter.inverted.water=Dieser Block lässt alles außer Wasserkreaturen hindurch.
+
+# en: This block will only allow hostile mobs to pass through it.
+jei.tile.darkutils.filter.monster=Dieser Block lässt nur feindliche Kreaturen hindurch.
+
+# en: This block will only allow pets to pass through it.
+jei.tile.darkutils.filter.pet=Dieser Block lässt nur Haustiere hindurch.
+
+# en: This block will only allow players to pass through it.
+jei.tile.darkutils.filter.player=Dieser Block lässt nur Spieler hindurch.
+
+# en: This block will only allow slimes to pass through it.
+jei.tile.darkutils.filter.slime=Dieser Block lässt nur Schleime hindurch.
+
+# en: This block will only allow undead mobs to pass through it.
+jei.tile.darkutils.filter.undead=Dieser Block lässt nur untote Kreaturen hindurch.
+
+# en: This block will only allow aquatic mobs to pass through it.
+jei.tile.darkutils.filter.water=Dieser Block lässt nur Wasserkreaturen hindurch.
+
+# en: Allows items to move through it but prevents other entities.
+jei.tile.darkutils.grate=Lässt Gegenstände hindurch, hält aber alle Wesen auf.
+
+# en: Will absorb all experience orbs in the same chunk. This experience can be retrieved by right clicking on the monolith. You may only have one monolith of any type in the same chunk! Right clicking the monolith will tell you how much EXP is stored. Right clicking with a glass bottle will consume 15 exp and create a bottle o' enchanting. Sneak right clicking with no item will give you 15 exp directly.
+jei.tile.darkutils.monolith.exp=Nimmt alle Erfahrungskugeln im selben Chunk auf. Mit einem Rechtsklick auf den Monolithen bekommst du sie zurück. In einem Chunk darf nur ein Monolith stehen, egal welcher Art! Ein Rechtsklick zeigt, wie viel Erfahrung gespeichert ist. Ein Rechtsklick mit einer Glasflasche verbraucht 15 Erfahrungspunkte und ergibt ein Erfahrungsfläschchen. Schleichen + Rechtsklick mit leerer Hand gibt dir direkt 15 Erfahrungspunkte.
+
+# en: Increases the amount of natural mob spawns in the chunk it is placed in. Additional mobs will have more health and attack damage.
+jei.tile.darkutils.monolith.spawning=Lässt im selben Chunk mehr Kreaturen von selbst spawnen. Die zusätzlichen Kreaturen haben mehr Leben und machen mehr Schaden.
+
+# en: A decorative block crafted with pearls. Gives off a bright light. 
+jei.tile.darkutils.pearl.block=Ein Dekoblock aus Perlen. Leuchtet hell. 
+
+# en: A dyed variation of the vanilla slime block. Unfortunately these do not work with pistons. #BlameMojang
+jei.tile.darkutils.slime.dyed=Ein gefärbter Schleimblock. Leider funktioniert er nicht mit Kolben. #BlameMojang
+
+# en: Similar to stone, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky=Wie Stein, aber klickst du ihn mit einem anderen Block an, übernimmt er dessen Aussehen. Der Block in der Hand wird nicht verbraucht.
+
+# en: Similar to bedrock, however if you are in creative mode you can change it to look like any other block by right clicking with another block in hand.
+jei.tile.darkutils.sneaky.bedrock=Wie Grundgestein, aber im Kreativmodus kannst du ihm mit einem Rechtsklick mit einem anderen Block in der Hand dessen Aussehen geben.
+
+# en: Similar to a stone button, however you can click on it with another block and it will steal the model of that block. The held block is not consumed.
+jei.tile.darkutils.sneaky.button=Wie ein Steinknopf, aber klickst du ihn mit einem anderen Block an, übernimmt er dessen Aussehen. Der Block in der Hand wird nicht verbraucht.
+
+# en: Does not have a collision box, allowing entities to move through it. You can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.ghost=Hat keine Kollision, man kann also hindurchgehen. Klickst du ihn mit einem anderen Block an, übernimmt er dessen Aussehen. Der Block in der Hand wird nicht verbraucht.
+
+# en: Similar to a normal lever, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.lever=Wie ein normaler Hebel, aber klickst du ihn mit einem anderen Block an, übernimmt er dessen Aussehen. Der Block in der Hand wird nicht verbraucht.
+
+# en: Similar to Obsidian, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.obsidian=Wie Obsidian, aber klickst du ihn mit einem anderen Block an, übernimmt er dessen Aussehen. Der Block in der Hand wird nicht verbraucht.
+
+# en: Similar to a Wooden Pressure Plate, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.plate=Wie eine Holzdruckplatte, aber klickst du sie mit einem anderen Block an, übernimmt sie dessen Aussehen. Der Block in der Hand wird nicht verbraucht.
+
+# en: Similar to a normal torch, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.torch=Wie eine normale Fackel, aber klickst du sie mit einem anderen Block an, übernimmt sie dessen Aussehen. Der Block in der Hand wird nicht verbraucht.
+
+# en: A basic redstone timer. Causes a short redstone pulse every few ticks. The time can be adjusted through a GUI.
+jei.tile.darkutils.timer=Ein einfacher Redstone-Taktgeber. Gibt alle paar Ticks einen kurzen Redstone-Impuls. Die Zeit lässt sich in einem Fenster einstellen.
+
+# en: When a mob touches this plate it will be locked onto it. The anchored entity will face the direction of the plate. Sneaking mobs and boss mobs are not affected.
+jei.tile.darkutils.trap.anchor=Berührt eine Kreatur diese Platte, wird sie darauf festgehalten und schaut in die Richtung der Platte. Schleichende Kreaturen und Bosse sind nicht betroffen.
+
+# en: Slowly pushes mobs in the direction it points. Sneaking mobs are not affected.
+jei.tile.darkutils.trap.move=Schiebt Kreaturen langsam in die Richtung, in die sie zeigt. Schleichende Kreaturen sind nicht betroffen.
+
+# en: Fastly pushes mobs in the direction it points. Sneaking mobs are not affected.
+jei.tile.darkutils.trap.move.fast=Schiebt Kreaturen schnell in die Richtung, in die sie zeigt. Schleichende Kreaturen sind nicht betroffen.
+
+# en: Pushes mobs extremely fast in the direction it points. Sneaking mobs are not affected.
+jei.tile.darkutils.trap.move.hyper=Schiebt Kreaturen extrem schnell in die Richtung, in die sie zeigt. Schleichende Kreaturen sind nicht betroffen.
+
+# en: These traps will apply an effect to a mob when they stand on it. For example the Slowness trap will give a Slowness effect.
+jei.tile.darkutils.trap.tile=Diese Fallen belegen Kreaturen, die darauf stehen, mit einem Effekt. Die Langsamkeitsfalle zum Beispiel macht sie langsam.
+
+# en: This tile will set mobs on fire when they step on it.
+jei.tile.darkutils.trap.tile.fire=Diese Platte setzt Kreaturen in Brand, die darauf treten.
+
+# en: This tile will damage mobs when they step on it.
+jei.tile.darkutils.trap.tile.harming=Diese Platte verletzt Kreaturen, die darauf treten.
+
+# en: This tile will permanently lower the max health of a mob when they step on it. Max health will not drop below 1 heart. Players and boss mobs will recieve damage instead of losing max health.
+jei.tile.darkutils.trap.tile.maim=Diese Platte senkt dauerhaft das maximale Leben von Kreaturen, die darauf treten, aber nie unter 1 Herz. Spieler und Bosse nehmen stattdessen Schaden.
+
+# en: This tile will do player damage to mobs when they step on it. Mobs killed with this trap will drop EXP and player only mob drops.
+jei.tile.darkutils.trap.tile.player=Diese Platte fügt Kreaturen, die darauf treten, Schaden wie von einem Spieler zu. Damit getötete Kreaturen geben Erfahrung und auch die Beute, die es sonst nur durch Spieler gibt.
+
+# en: This tile will poison mobs when they step on it.
+jei.tile.darkutils.trap.tile.poison=Diese Platte vergiftet Kreaturen, die darauf treten.
+
+# en: This tile will give mobs slowness when they step on it.
+jei.tile.darkutils.trap.tile.slowness=Diese Platte macht Kreaturen langsam, die darauf treten.
+
+# en: This tile will give mobs the weakness debuff when they step on it.
+jei.tile.darkutils.trap.tile.weakness=Diese Platte schwächt Kreaturen, die darauf treten.
+
+# en: This tile will give mobs withering when they step on it.
+jei.tile.darkutils.trap.tile.wither=Diese Platte lässt Kreaturen verdorren, die darauf treten.
+
+# en: Emits a short redstone pulse every time it is updated through a block update.
+jei.tile.darkutils.update.detector=Gibt bei jedem Block-Update einen kurzen Redstone-Impuls ab.
+
+# en: A compact block of Wither Dust. Will not be blown up by withers! Also decorative!
+jei.tile.darkutils.wither.block=Ein kompakter Block aus Wither-Staub. Withers können ihn nicht sprengen! Und hübsch ist er auch!
+
+# en: This represents a crafting ingredient that has been disabled or removed!
+tooltip.darkutils.disabled=Das steht für eine Zutat, die abgeschaltet oder entfernt wurde!

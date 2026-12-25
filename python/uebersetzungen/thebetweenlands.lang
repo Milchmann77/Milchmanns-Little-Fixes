@@ -7241,3 +7241,798 @@ tooltip.thebetweenlands.barnacle_stage_3.name=Seepockengruppe (wird reif)
 
 # en: Barnacle Cluster (Ready to Harvest)
 tooltip.thebetweenlands.barnacle_stage_4.name=Seepockengruppe (erntereif)
+
+# en: Fly into lightning while using a Volarkite or riding a Draeton
+advancements.thebetweenlands.adventurer.thunderstruck.description=Flieg mit einem Volarkite oder in einem Draeton in einen Blitz
+
+# en: Obtain a Crab Pot and lure a crab into it
+advancements.thebetweenlands.craftsman.its_a_trap.description=Besorge dir einen Krabbenkorb und locke eine Krabbe hinein
+
+# en: Bait your rod from a Silt Glass Jar full of worms
+advancements.thebetweenlands.craftsman.jar_o_worms.description=Hol dir den Köder für deine Angel aus einem Schlickglasgefäß voller Würmer
+
+# en: Use a Crab Pot Filter to convert an item
+advancements.thebetweenlands.craftsman.natures_purifier.description=Verwandle einen Gegenstand mit einem Krabbenkorb-Filter
+
+# en: Sit back and relax on a Fishing Tackle Box
+advancements.thebetweenlands.craftsman.net_fish_and_chill.description=Lehn dich zurück und entspann dich auf einem Angelkasten
+
+# en: Dig up a worm while making holes for crops
+advancements.thebetweenlands.farmer.fertile_soil.description=Grab einen Wurm aus, während du Löcher für Feldfrüchte machst
+
+# en: Put Silk Grubs in a Moth House to produce Silk
+advancements.thebetweenlands.farmer.moving_day.description=Setz Seidenlarven in ein Mottenhaus, um Seide zu bekommen
+
+# en: Use lanterns to boost a Moth House's production speed
+advancements.thebetweenlands.farmer.multicore_threading.description=Lass ein Mottenhaus mit Laternen schneller arbeiten
+
+# en: Knock back three Swamp Hags in a row with a Syrmorite Shield
+advancements.thebetweenlands.fighter.crowd_control.description=Stoße mit einem Syrmoritschild drei Sumpfhexen hintereinander zurück
+
+# en: Upgrade a weapon or armor piece with a Middle Gem
+advancements.thebetweenlands.fighter.fashionable_warrior.description=Verbessere eine Waffe oder ein Rüstungsteil mit einem mittleren Edelstein
+
+# en: Slay a Swamp Hag, a Wight, a Tar Beast, a Sludge, and a Peat Mummy
+advancements.thebetweenlands.fighter.fearless_fighter.description=Töte eine Sumpfhexe, einen Wicht, eine Teerbestie, einen Schlick und eine Torfmumie
+
+# en: Seal the Pit of Decay and defeat the Sludge Menace
+advancements.thebetweenlands.fighter.not_a_boss.description=Versiegle die Grube des Verfalls und besiege die Schlickbedrohung
+
+# en: Use the vision aspect to make an Item Frame invisible 
+advancements.thebetweenlands.herbalist.you_cant_see_me.description=Mach mit dem Aspekt des Sehens einen Rahmen unsichtbar 
+
+# en: Get saved by the Blessed effect from a Simulacrum
+advancements.thebetweenlands.survivalist.hashtag_blessed.description=Lass dich durch den Effekt Gesegnet eines Simulacrums retten
+
+# en: You can't make an Olmlette without breaking some eggs
+advancements.thebetweenlands.survivalist.sacrifices_were_made.description=Ein Olmlette lässt sich nicht machen, ohne ein paar Eier zu zerschlagen
+
+# en: Can't create an amate map outside of The Betweenlands
+chat.amate_map.invalid=Außerhalb der Betweenlands kann keine Amate-Karte entstehen
+
+# en: The gecko seems very calm and looks at you with loving eyes
+chat.aspect.discovery.armaniis=Der Gecko wirkt ganz ruhig und sieht dich verliebt an
+
+# en: You can see the gecko's muscles twitching uncontrollably
+chat.aspect.discovery.azuwynn=Du siehst, wie die Muskeln des Geckos unkontrolliert zucken
+
+# en: You don't have a book to write down your discoveries
+chat.aspect.discovery.book.none=Du hast kein Buch, um deine Entdeckungen aufzuschreiben
+
+# en: The gecko is chewing furiously on its tail and looks around as if possessed
+chat.aspect.discovery.byariis=Der Gecko kaut wütend auf seinem Schwanz herum und sieht sich um wie besessen
+
+# en: The gecko is drooling, sweating and peeing around its cage
+chat.aspect.discovery.byrginaz=Der Gecko sabbert, schwitzt und pinkelt in seinem Käfig herum
+
+# en: You can hear the gecko's belly rumbling and it seems to burp a lot
+chat.aspect.discovery.celawynn=Du hörst den Bauch des Geckos grummeln, und er rülpst anscheinend viel
+
+# en: The gecko is walking around like a drunkard and looks around in a schizophrenic manner
+chat.aspect.discovery.dayuniis=Der Gecko torkelt wie ein Betrunkener umher und blickt wirr um sich
+
+# en: You've already discovered all aspects on this item
+chat.aspect.discovery.end=Du hast schon alle Aspekte dieses Gegenstands entdeckt
+
+# en: The gecko's scales seem to become rock hard, it can barely move
+chat.aspect.discovery.fergalaz=Die Schuppen des Geckos werden steinhart, er kann sich kaum noch bewegen
+
+# en: The gecko's scales have a red glow and it breathes a hot breath
+chat.aspect.discovery.firnalaz=Die Schuppen des Geckos glühen rot, und sein Atem ist heiß
+
+# en: You can't conduct this experiment without a gecko
+chat.aspect.discovery.gecko.none=Ohne Gecko kannst du diesen Versuch nicht machen
+
+# en: The gecko is still recovering from the last experiment
+chat.aspect.discovery.gecko.recovering=Der Gecko erholt sich noch vom letzten Versuch
+
+# en: The gecko has an empty look in its eyes and doesn't seem to respond to anything
+chat.aspect.discovery.geoliirgaz=Der Blick des Geckos ist leer, und er reagiert auf nichts
+
+# en: This seems to be the last undiscovered aspect on this item
+chat.aspect.discovery.last=Das ist wohl der letzte unentdeckte Aspekt dieses Gegenstands
+
+# en: This item still seems to have some more undiscovered aspects
+chat.aspect.discovery.more=Dieser Gegenstand hat anscheinend noch mehr unentdeckte Aspekte
+
+# en: This item doesn't seem to have any aspects
+chat.aspect.discovery.none=Dieser Gegenstand hat anscheinend keine Aspekte
+
+# en: The gecko's scales seem to be glowing slightly
+chat.aspect.discovery.ordaniis=Die Schuppen des Geckos leuchten schwach
+
+# en: The gecko's eyes flare up and for a moment it looked like it had self awareness...
+chat.aspect.discovery.wodren=Die Augen des Geckos flammen auf, und einen Moment lang wirkte er, als wäre er sich seiner selbst bewusst ...
+
+# en: You've never seen a healthier gecko, it's bursting with energy
+chat.aspect.discovery.yeowynn=Einen gesünderen Gecko hast du nie gesehen, er strotzt vor Kraft
+
+# en: The gecko's scales became puffy and its head looks... different
+chat.aspect.discovery.yihinren=Die Schuppen des Geckos sind aufgequollen, und sein Kopf sieht ... anders aus
+
+# en: The gecko seems light, and its breath sounds like a hollow wind
+chat.aspect.discovery.yunugaz=Der Gecko wirkt leicht, und sein Atem klingt wie ein hohler Wind
+
+# en: Your Spawn has been set to this Moss Bed
+chat.bed_spawn_set=Dein Spawnpunkt liegt jetzt bei diesem Moosbett
+
+# en: The scent of you has tainted this nest forever - Chiromaws will no longer abide here
+chat.chiromaw_matriarch_nest.tainted=Dein Geruch hat dieses Nest für immer verdorben – hier werden keine Chiromaws mehr wohnen
+
+# en: You feel a chill in the air... the haunting season has begun!
+chat.event.spook=Du spürst ein Frösteln in der Luft ... die Spukzeit hat begonnen!
+
+# en: You hear the sound of sleigh bells in the distance...
+chat.event.winter=In der Ferne hörst du Schlittenglocken ...
+
+# en: This %s fertilizer does not seem to work here
+chat.fertilizer=Der Dünger %s scheint hier nicht zu wirken
+
+# en: It's too damp to set something on fire with %s
+chat.flintandsteel=Hier ist es zu feucht, um mit %s etwas anzuzünden
+
+# en: It's great to have something different for a change
+chat.foodSickness.fine.10=Schön, zur Abwechslung mal etwas anderes zu essen
+
+# en: At last, I was getting sick of that other stuff
+chat.foodSickness.fine.11=Endlich, das andere Zeug konnte ich schon nicht mehr sehen
+
+# en: It's not quite golden apples, but it'll do
+chat.foodSickness.fine.13=Goldene Äpfel sind es nicht gerade, aber es reicht
+
+# en: Well at least it doesn't taste like mud
+chat.foodSickness.fine.5=Na, wenigstens schmeckt es nicht nach Schlamm
+
+# en: I'm getting a bit sick of eating this
+chat.foodSickness.half.0=Langsam habe ich dieses Essen satt
+
+# en: Isn't there anything else to eat around here?
+chat.foodSickness.half.1=Gibt es hier denn gar nichts anderes zu essen?
+
+# en: I don't feel too good, is there anything else to eat?
+chat.foodSickness.half.13=Mir geht es nicht so gut, gibt es noch etwas anderes zu essen?
+
+# en: This food is bland, I need some more variety
+chat.foodSickness.half.14=Dieses Essen ist fade, ich brauche mehr Abwechslung
+
+# en: Eating the same thing all the time can't be good for me
+chat.foodSickness.half.15=Immer dasselbe zu essen, kann nicht gut für mich sein
+
+# en: I don't think I can eat much more of this
+chat.foodSickness.half.3=Viel mehr davon kann ich wohl nicht essen
+
+# en: I should probably try finding something different to eat
+chat.foodSickness.half.6=Ich sollte mir wohl etwas anderes zu essen suchen
+
+# en: I'm feeling a bit off, maybe I should find another food source
+chat.foodSickness.half.8=Mir ist etwas flau, vielleicht sollte ich mir anderes Essen suchen
+
+# en: I need a more varied diet, I can't eat more of that
+chat.foodSickness.sick.10=Ich brauche abwechslungsreichere Kost, davon kann ich nichts mehr essen
+
+# en: I think I'll need a rest before I eat more of that
+chat.foodSickness.sick.11=Ich glaube, ich brauche eine Pause, bevor ich mehr davon esse
+
+# en: No thanks, I'll have something else for a change
+chat.foodSickness.sick.12=Nein danke, ich nehme zur Abwechslung etwas anderes
+
+# en: It smells even worse than it looks, I'll find something else to eat
+chat.foodSickness.sick.13=Es riecht noch schlimmer, als es aussieht, ich suche mir etwas anderes
+
+# en: I can't bring myself to eat any more of that, there must surely be some other food around here
+chat.foodSickness.sick.15=Ich bringe nichts mehr davon herunter, hier muss es doch noch anderes Essen geben
+
+# en: I'm sick of eating this, I need to find something else
+chat.foodSickness.sick.4=Ich habe dieses Essen satt, ich muss etwas anderes finden
+
+# en: I'm not putting that anywhere near my mouth
+chat.foodSickness.sick.5=Das kommt mir nicht einmal in die Nähe meines Mundes
+
+# en: I think I'll be ill if I eat any more of that, I need something different
+chat.foodSickness.sick.6=Wenn ich noch mehr davon esse, wird mir schlecht, ich brauche etwas anderes
+
+# en: I don't think I can face any more of that, I'll have to find something else
+chat.foodSickness.sick.7=Davon kann ich wohl nichts mehr sehen, ich muss etwas anderes finden
+
+# en: No way am I eating any more of that
+chat.foodSickness.sick.8=Davon esse ich auf gar keinen Fall noch mehr
+
+# en: That stuff can't be good for me, I need something different
+chat.foodSickness.sick.9=Das Zeug kann nicht gut für mich sein, ich brauche etwas anderes
+
+# en: There is not enough fog on this floor to fill the vial
+chat.not_enough_fog_for_vial=Auf diesem Boden ist nicht genug Nebel, um das Fläschchen zu füllen
+
+# en: Dead minions or pets need to be revived in an animator
+chat.ring_of_gathering.animator=Tote Diener oder Haustiere müssen in einem Beleber wiederbelebt werden
+
+# en: Not enough XP to use the Ring of Gathering
+chat.ring_of_gathering.not_enough_xp=Nicht genug Erfahrung, um den Ring des Sammelns zu benutzen
+
+# en: The ring does not have enough power left to recruit this entity
+chat.ring_of_recruitment.not_enough_power=Der Ring hat nicht mehr genug Kraft, um dieses Wesen anzuwerben
+
+# en: You're too far away from the last anchor point
+chat.rope.too_far=Du bist zu weit vom letzten Befestigungspunkt entfernt
+
+# en: The Swamp Talisman is now linked to this portal
+chat.talisman.linked=Der Sumpftalisman ist jetzt mit diesem Portal verbunden
+
+# en: This portal is too far away to be linked
+chat.talisman.too_far=Dieses Portal ist zu weit weg, um es zu verbinden
+
+# en: You must be in a Betweenlands world to toggle events
+command.blevent.failure.wrongdimension=Ereignisse kannst du nur in einer Betweenlands-Welt umschalten
+
+# en: Puller slot:\n§7 - Dragonfly\n§7 - Firefly\n§7 - Tamed Chiromaw
+gui.bl.draeton.main.puller=Platz für Zugtiere:\n§7 - Libelle\n§7 - Glühwürmchen\n§7 - Gezähmter Chiromaw
+
+# en: Utility upgrade slot:\n§7 - Lurker Skin Pouch\n§7 - Draeton Crafting Upgrade\n§7 - Draeton Furnace Upgrade
+gui.bl.draeton.main.upgrade_utility=Platz für nützliche Upgrades:\n§7 - Lauererhautbeutel\n§7 - Draeton-Werkbank-Upgrade\n§7 - Draeton-Ofen-Upgrade
+
+# en: Online picture gallery\nis currently disabled.\nThis feature can be\nenabled in the config\nunder 'General' and\n'Online picture gallery'.\nThen restart the game\nto download the\npictures.
+gui.gallery.not_found=Die Online-Bildergalerie\nist zurzeit abgeschaltet.\nDu kannst sie in der\nKonfiguration unter\n„Allgemein“ bei\n„Online-Bildergalerie“\neinschalten. Starte danach\ndas Spiel neu, um die\nBilder herunterzuladen.
+
+# en: Want to see your own fan art featured?\nSubmit it to {twitter} on Twitter\nor on our {discord} server using\nthe #BetweenlandsGallery hashtag!
+gui.gallery.submission=Willst du hier deine eigene Fan-Art sehen?\nSchick sie an {twitter} auf Twitter\noder auf unseren {discord}-Server\nmit dem Hashtag #BetweenlandsGallery!
+
+# en: Clicking a boat with a Tar Drip will make it tarred. A tarred boat will stay in place and is easier to direct and control.
+jei.thebetweenlands.tarred_weedwood_boat=Klicke ein Boot mit einem Teertropfen an, um es zu teeren. Ein geteertes Boot bleibt an Ort und Stelle und lässt sich leichter lenken.
+
+# en: 200:<scale:1>Beware that, when fighting monsters, you yourself do not become a monster... <nl>for when you gaze long into the abyss. The abyss gazes also into you.</scale>
+location.wight_tower_teleporter.name=200:<scale:1>Wer mit Ungeheuern kämpft, mag zusehen, dass er nicht dabei zum Ungeheuer wird ... <nl>Und wenn du lange in einen Abgrund blickst, blickt der Abgrund auch in dich hinein.</scale>
+
+# en: The aspect that influences the desire of a being or a thought.<nl> Tier II aspect.
+manual.armaniis.description=Der Aspekt, der das Verlangen eines Wesens oder eines Gedankens beeinflusst.<nl> Aspekt der Stufe II.
+
+# en: The aspect that has effect on the muscles.<nl> Tier I aspect.
+manual.azuwynn.description=Der Aspekt, der auf die Muskeln wirkt.<nl> Aspekt der Stufe I.
+
+# en: The aspect that changes the nature of anything to its opposite.<nl> Tier I special aspect.
+manual.byariis.description=Der Aspekt, der das Wesen aller Dinge in sein Gegenteil verkehrt.<nl> Besonderer Aspekt der Stufe I.
+
+# en: The aspect that correlates to the element of water.<nl> Tier II aspect.
+manual.byrginaz.description=Der Aspekt, der mit dem Element Wasser zusammenhängt.<nl> Aspekt der Stufe II.
+
+# en: The aspect that influences the digestive organs and immune system.<nl> Tier I aspect.
+manual.celawynn.description=Der Aspekt, der auf Verdauungsorgane und Abwehrkräfte wirkt.<nl> Aspekt der Stufe I.
+
+# en: The aspect that has effect on the mind and the border between reality and imagination.<nl> Tier II aspect.
+manual.dayuniis.description=Der Aspekt, der auf den Geist und die Grenze zwischen Wirklichkeit und Einbildung wirkt.<nl> Aspekt der Stufe II.
+
+# en: The aspect that correlates to the element of earth.<nl> Tier II aspect.
+manual.fergalaz.description=Der Aspekt, der mit dem Element Erde zusammenhängt.<nl> Aspekt der Stufe II.
+
+# en: The aspect that correlates to the element of fire.<nl> Tier II aspect.
+manual.firnalaz.description=Der Aspekt, der mit dem Element Feuer zusammenhängt.<nl> Aspekt der Stufe II.
+
+# en: The aspect that has effect on the perception of light.<nl> Tier II aspect.
+manual.freiwynn.description=Der Aspekt, der auf die Wahrnehmung von Licht wirkt.<nl> Aspekt der Stufe II.
+
+# en: The aspect that correlates to the formless element of void or ether.<nl> Tier III aspect.
+manual.geoliirgaz.description=Der Aspekt, der mit dem formlosen Element der Leere oder des Äthers zusammenhängt.<nl> Aspekt der Stufe III.
+
+# en: <scale:0.75>The Basilisk Draught petrifies the motor cortex of the brain, causing one to be frozen in place. <nl>A combination of Azuwynn, Fergalaz, Dayuniis, Yihinren, Yunugaz, and Byariis aspects is required to make this draught. <nl>The more Azuwynn is used, the stronger are the draught’s effects. The more Yihinren is used, the longer the draught lasts. <nl>Leaving out Byariis will reveal the true nature of the draught, turning it into the Spiderbreed Draught, which allows one to climb on obstacles.</scale>
+manual.item.thebetweenlands.bl.elixir.basilisk.description=<scale:0.75>Der Basiliskentrank versteinert die motorische Hirnrinde, sodass man wie angewurzelt stehen bleibt. <nl>Für diesen Trank braucht man die Aspekte Azuwynn, Fergalaz, Dayuniis, Yihinren, Yunugaz und Byariis. <nl>Mehr Azuwynn verstärkt die Wirkung, mehr Yihinren verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Tranks: Er wird zum Spinnenbrut-Trank, mit dem man an Hindernissen klettern kann.</scale>
+
+# en: <scale:0.75>The Blindman’s Brew severely limits the functions of the eye, causing one to only be able to see a small distance in front of them and be unable to sprint. <nl>A combination of Freiwynn, Dayuniis, Ordaniis, Geoliirgaz, and Byariis aspects is required to make this brew. <nl>The more Freiwynn is used, the stronger are the brew's effects. The more Dayuniis is used, the longer the brew lasts. <nl>Leaving out Byariis will reveal the true nature of the brew, turning it into the Brew of the Cat’s Eye, which allows one to see better in the dark.</scale>
+manual.item.thebetweenlands.bl.elixir.blindman.description=<scale:0.75>Das Gebräu des Blinden schränkt die Funktion des Auges stark ein, sodass man nur noch ein kurzes Stück weit sieht und nicht sprinten kann. <nl>Für dieses Gebräu braucht man die Aspekte Freiwynn, Dayuniis, Ordaniis, Geoliirgaz und Byariis. <nl>Mehr Freiwynn verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Gebräus: Es wird zum Gebräu des Katzenauges, mit dem man im Dunkeln besser sieht.</scale>
+
+# en: <scale:0.8>The Brew of the Cat's Eye makes the eyes extremely sensitive to light, allowing one to see very well in the dark. <nl>A combination of Freiwynn, Dayuniis, Ordaniis, and Geoliirgaz aspects is required to make this brew. <nl>The more Freiwynn is used, the stronger are the brew's effects. The more Dayuniis is used, the longer the brew lasts. <nl>Adding Byariis will corrupt the nature of the brew, turning it into the Blindman's Brew, which causes one to be blinded.</scale>
+manual.item.thebetweenlands.bl.elixir.catsEyes.description=<scale:0.8>Das Gebräu des Katzenauges macht die Augen äußerst lichtempfindlich, sodass man im Dunkeln sehr gut sieht. <nl>Für dieses Gebräu braucht man die Aspekte Freiwynn, Dayuniis, Ordaniis und Geoliirgaz. <nl>Mehr Freiwynn verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Gebräus: Es wird zum Gebräu des Blinden, das einen blind macht.</scale>
+
+# en: <scale:0.75>The Elixir of Decay increases vulnerability to the decaying aura of the Betweenlands, causing one to experience a quicker decline in physical and psychological health. <nl>A combination of Yeowynn, Ordaniis, Dayuniis, and Byariis aspects is required to make this elixir. <nl>The more Dayuniis is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Leaving out Byariis will reveal the true nature of the elixir, turning it into the Elixir of Ripening, which reverses one's responses to the decaying aura.</scale>
+manual.item.thebetweenlands.bl.elixir.decay.description=<scale:0.75>Das Elixier des Verfalls macht anfälliger für die Verfallsaura der Betweenlands, sodass körperliche und seelische Gesundheit schneller schwinden. <nl>Für dieses Elixier braucht man die Aspekte Yeowynn, Ordaniis, Dayuniis und Byariis. <nl>Mehr Dayuniis verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Elixiers: Es wird zum Elixier der Reife, das die Wirkung der Verfallsaura umkehrt.</scale>
+
+# en: <scale:0.85>The Elixir of Draining eats away at the body, draining one's health over time. <nl>A combination of Yeowynn, Ordaniis, and Byariis aspects is required to make this elixir. <nl>The more Yeowynn is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Leaving out Byariis will reveal the true nature of the elixir, turning it into the Elixir of Healing, which restores one's health over time.</scale>
+manual.item.thebetweenlands.bl.elixir.draining.description=<scale:0.85>Das Elixier des Auszehrens zehrt am Körper und entzieht ihm nach und nach die Gesundheit. <nl>Für dieses Elixier braucht man die Aspekte Yeowynn, Ordaniis und Byariis. <nl>Mehr Yeowynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Elixiers: Es wird zum Elixier der Heilung, das die Gesundheit nach und nach wiederherstellt.</scale>
+
+# en: <scale:0.75>The Drunkard’s Brew is highly intoxicating, causing one to experience a heavy bout of nausea. <nl>A combination of Freiwynn, Dayuniis, Ordaniis, Firnalaz, and Byariis aspects is required to make this brew. <nl>The more Freiwynn is used, the stronger are the brew’s effects. The more Dayuniis is used, the longer the brew lasts. <nl>Leaving out Byariis will reveal the true nature of the brew, turning it into the Hunter’s Sense Brew, which allows one to detect the scent trails of creatures.</scale>
+manual.item.thebetweenlands.bl.elixir.drunkard.description=<scale:0.75>Das Gebräu des Trunkenbolds ist äußerst berauschend und verursacht heftige Übelkeit. <nl>Für dieses Gebräu braucht man die Aspekte Freiwynn, Dayuniis, Ordaniis, Firnalaz und Byariis. <nl>Mehr Freiwynn verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Gebräus: Es wird zum Gebräu des Jägersinns, mit dem man die Duftspuren von Lebewesen wahrnimmt.</scale>
+
+# en: <scale:0.8>The Elixir of Feasting gives the stomach something tough to feed on, satisfying one's hunger over time. <nl>A combination of Yeowynn, Ordaniis, and Celawynn aspects is required to make this elixir. <nl>The more Celawynn is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Adding Byariis will corrupt the nature of the elixir, turning it into the Elixir of Starvation, which causes one to go hungry more quickly.</scale>
+manual.item.thebetweenlands.bl.elixir.feasting.description=<scale:0.8>Das Elixier des Schlemmens gibt dem Magen etwas Ordentliches zu tun und stillt so nach und nach den Hunger. <nl>Für dieses Elixier braucht man die Aspekte Yeowynn, Ordaniis und Celawynn. <nl>Mehr Celawynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Elixiers: Es wird zum Elixier des Hungers, das einen schneller hungrig macht.</scale>
+
+# en: <scale:0.75>The Draught of the Fogged Mind clouds the mind with worrisome thoughts, causing one to see the illusion of a thick fog surrounding them. <nl>A combination of Dayuniis, Freiwynn, Geoliirgaz, Ordaniis, Yunugaz, and Byariis aspects is required to make this draught. <nl>The more Geoliirgaz is used, the stronger are the draught's effects. The more Dayuniis is used, the longer the draught lasts. <nl>Leaving out Byariis will reveal the true nature of the draught, turning it into the Draught of the Unclouded, which causes any fog to be cleared from one's vision.</scale>
+manual.item.thebetweenlands.bl.elixir.foggedMind.description=<scale:0.75>Der Trank des vernebelten Geistes trübt den Geist mit sorgenvollen Gedanken, sodass man sich von dichtem Nebel umgeben glaubt. <nl>Für diesen Trank braucht man die Aspekte Dayuniis, Freiwynn, Geoliirgaz, Ordaniis, Yunugaz und Byariis. <nl>Mehr Geoliirgaz verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Tranks: Er wird zum Trank der Klarsicht, der jeden Nebel aus der Sicht vertreibt.</scale>
+
+# en: <scale:0.85>The Elixir of Healing accelerates natural regeneration, healing one's wounds over time. <nl>A combination of Yeowynn and Ordaniis aspects is required to make this elixir. <nl>The more Yeowynn is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Adding Byariis will corrupt the nature of the elixir, turning it into the Elixir of Draining, which drains one's health over time.</scale>
+manual.item.thebetweenlands.bl.elixir.healing.description=<scale:0.85>Das Elixier der Heilung beschleunigt die natürliche Heilung und schließt nach und nach die Wunden. <nl>Für dieses Elixier braucht man die Aspekte Yeowynn und Ordaniis. <nl>Mehr Yeowynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Elixiers: Es wird zum Elixier des Auszehrens, das nach und nach an der Gesundheit zehrt.</scale>
+
+# en: <scale:0.75>The Heavyweight Draught gives a strange sense of heaviness, causing one to find swimming more difficult and causing them to sink in Mud despite whatever they may be wearing to protect them from it. <nl>A combination of Azuwynn, Byrginaz, Yunugaz, Yihinren, Geoliirgaz, and Byariis aspects is required to make this draught. <nl>The more Yunugaz is used, the stronger are the draught’s effects. The more Yihinren is used, the longer the draught lasts. <nl>Leaving out Byariis will reveal the true nature of the draught, turning it into the Lightweight Draught, which allows one to walk over water.</scale>
+manual.item.thebetweenlands.bl.elixir.heavyweight.description=<scale:0.75>Der Schwergewichtstrank verleiht ein seltsames Gefühl von Schwere: Schwimmen fällt schwerer, und im Schlamm versinkt man, egal was man zum Schutz davor trägt. <nl>Für diesen Trank braucht man die Aspekte Azuwynn, Byrginaz, Yunugaz, Yihinren, Geoliirgaz und Byariis. <nl>Mehr Yunugaz verstärkt die Wirkung, mehr Yihinren verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Tranks: Er wird zum Leichtgewichtstrank, mit dem man über Wasser gehen kann.</scale>
+
+# en: <scale:0.8>The Hunter’s Sense Brew enhances the senses, allowing one to see and smell the scent trails of creatures in order to track them down. <nl>A combination of Freiwynn, Dayuniis, Ordaniis, and Firnalaz aspects is required to make this brew. <nl>The more Freiwynn is used, the stronger are the brew’s effects. The more Dayuniis is used, the longer the brew lasts. <nl>Adding Byariis will corrupt the nature of the brew, turning it into the Drunkard’s Brew, which causes one to experience heavy nausea.</scale>
+manual.item.thebetweenlands.bl.elixir.huntersSense.description=<scale:0.8>Das Gebräu des Jägersinns schärft die Sinne, sodass man die Duftspuren von Lebewesen sieht und riecht und sie aufspüren kann. <nl>Für dieses Gebräu braucht man die Aspekte Freiwynn, Dayuniis, Ordaniis und Firnalaz. <nl>Mehr Freiwynn verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Gebräus: Es wird zum Gebräu des Trunkenbolds, das heftige Übelkeit verursacht.</scale>
+
+# en: <scale:0.75>The Lightweight Draught causes a strange sensation of weightlessness, allowing one to walk slowly over water as if it were solid ground. <nl>A combination of Azuwynn, Byrginaz, Yunugaz, Yihinren, and Geoliirgaz aspects is required to make this draught. <nl>The more Yunugaz is used, the stronger are the draught’s effects. The more Yihinren is used, the longer the draught lasts. <nl>Adding Byariis will corrupt the nature of the draught, turning it into the Heavyweight Draught, which hinders one's swimming ability and causes them to sink in Mud no matter what they are wearing to counteract it.</scale>
+manual.item.thebetweenlands.bl.elixir.lightweight.description=<scale:0.75>Der Leichtgewichtstrank verursacht ein seltsames Gefühl von Schwerelosigkeit, sodass man langsam über Wasser gehen kann wie über festen Boden. <nl>Für diesen Trank braucht man die Aspekte Azuwynn, Byrginaz, Yunugaz, Yihinren und Geoliirgaz. <nl>Mehr Yunugaz verstärkt die Wirkung, mehr Yihinren verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Tranks: Er wird zum Schwergewichtstrank, der das Schwimmen erschwert und einen trotz jeder Schutzkleidung im Schlamm versinken lässt.</scale>
+
+# en: <scale:0.85>The Lumbering Elixir makes the muscles lethargic, reducing one's movement speed. <nl>A combination of Azuwynn, Ordaniis, Yunugaz, and Byariis aspects is required to make this elixir. <nl>The more Yunugaz is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Leaving out Byariis will reveal the true nature of the elixir, turning it into the Nimblefeet Elixir, which speeds one's movement.</scale>
+manual.item.thebetweenlands.bl.elixir.lumbering.description=<scale:0.85>Das Schwerfällige Elixier macht die Muskeln träge und verringert das Tempo. <nl>Für dieses Elixier braucht man die Aspekte Azuwynn, Ordaniis, Yunugaz und Byariis. <nl>Mehr Yunugaz verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Elixiers: Es wird zum Elixier der flinken Füße, das einen schneller macht.</scale>
+
+# en: <scale:0.8>The Masking Brew masks natural odors like a perfume, making it harder for one to be detected by predators. <nl>A combination of Dayuniis, Armaniis, and Byariis aspects is required to make this brew. <nl>The more Armaniis is used, the stronger are the brew’s effects. The more Dayuniis is used, the longer the brew lasts. <nl>Leaving out Byariis will reveal the true nature of the brew, turning it into the Stenching Brew, which makes it easier for one to be detected by predators.</scale>
+manual.item.thebetweenlands.bl.elixir.masking.description=<scale:0.8>Das Tarngebräu überdeckt Körpergerüche wie ein Parfüm, sodass einen Raubtiere schlechter wittern. <nl>Für dieses Gebräu braucht man die Aspekte Dayuniis, Armaniis und Byariis. <nl>Mehr Armaniis verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Gebräus: Es wird zum Stinkenden Gebräu, mit dem einen Raubtiere leichter wittern.</scale>
+
+# en: <scale:0.85>The Nimblefeet Elixir enhances muscle swiftness and nimbleness, increasing one's movement speed. <nl>A combination of Azuwynn, Ordaniis, and Yunugaz aspects is required to make this elixir. <nl>The more Yunugaz is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Adding Byariis will corrupt the nature of the elixir, turning it into the Lumbering Elixir, which slows one's movement.</scale>
+manual.item.thebetweenlands.bl.elixir.nimblefeet.description=<scale:0.85>Das Elixier der flinken Füße macht die Muskeln schnell und flink und erhöht das Tempo. <nl>Für dieses Elixier braucht man die Aspekte Azuwynn, Ordaniis und Yunugaz. <nl>Mehr Yunugaz verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Elixiers: Es wird zum Schwerfälligen Elixier, das einen langsamer macht.</scale>
+
+# en: <scale:0.8>The Poisonsting Elixir contains the wrath of the sinister plants found in the Betweenlands, poisoning one instantly. <nl>A combination of Azuwynn, Yeowynn, Celawynn, and Byariis aspects is required to make this elixir. <nl>The more Yeowynn is used, the stronger are the elixir’s effects. The more Celawynn is used, the longer the elixir lasts. <nl>Leaving out Byariis will reveal the true nature of the elixir, turning it into the Toughskin Elixir, which protects one from harmful plants.</scale>
+manual.item.thebetweenlands.bl.elixir.poisonsting.description=<scale:0.8>Das Giftstachel-Elixier enthält den Zorn der finsteren Pflanzen der Betweenlands und vergiftet sofort. <nl>Für dieses Elixier braucht man die Aspekte Azuwynn, Yeowynn, Celawynn und Byariis. <nl>Mehr Yeowynn verstärkt die Wirkung, mehr Celawynn verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Elixiers: Es wird zum Elixier der zähen Haut, das vor schädlichen Pflanzen schützt.</scale>
+
+# en: <scale:0.75>The Elixir of Ripening reverses the effects of the decaying aura of the Betweenlands, restoring one's physical and psychological health over time. <nl>A combination of Yeowynn, Ordaniis, and Dayuniis aspects is required to make this elixir. <nl>The more Dayuniis is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Adding Byariis will corrupt the nature of the elixir, turning it into the Elixir of Decay, which accelerates one's vulnerability to the decaying aura’s effects.</scale>
+manual.item.thebetweenlands.bl.elixir.ripening.description=<scale:0.75>Das Elixier der Reife kehrt die Wirkung der Verfallsaura der Betweenlands um und stellt körperliche und seelische Gesundheit nach und nach wieder her. <nl>Für dieses Elixier braucht man die Aspekte Yeowynn, Ordaniis und Dayuniis. <nl>Mehr Dayuniis verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Elixiers: Es wird zum Elixier des Verfalls, das einen anfälliger für die Verfallsaura macht.</scale>
+
+# en: <scale:0.75>The Draught of Sagittarius contains the power of Sagittarius, allowing one to see exactly what path their arrow will take when fired from a bow. <nl>A combination of Freiwynn, Dayuniis, Byariis, Ordaniis, and Armaniis aspects is required to make this draught. <nl>The more Freiwynn is used, the stronger are the draught's effects. The more Dayuniis is used, the longer the draught lasts. <nl>Leaving out Byariis will reveal the true nature of the draught, turning it into the Weakbow Draught, which reduces one's bow shooting range.</scale>
+manual.item.thebetweenlands.bl.elixir.sagittarius.description=<scale:0.75>Der Trank des Schützen enthält die Kraft des Schützen, sodass man genau sieht, wohin ein mit dem Bogen abgeschossener Pfeil fliegt. <nl>Für diesen Trank braucht man die Aspekte Freiwynn, Dayuniis, Byariis, Ordaniis und Armaniis. <nl>Mehr Freiwynn verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Tranks: Er wird zum Schwachbogen-Trank, der die Schussweite mit dem Bogen verringert.</scale>
+
+# en: <scale:0.75>The Slugarm Brew makes the arms feel numb, decreasing one's arm swinging speed and thus causing them to mine slower and strike foes less easily. <nl>A combination of Azuwynn, Dayuniis, Yunugaz, Ordaniis, and Byariis aspects is required to make this brew. <nl>The more Azuwynn is used, the stronger are the brew’s effects. The more Ordaniis is used, the longer the brew lasts. <nl>Leaving out Byariis will reveal the true nature of the brew, turning it into the Swiftarm Brew, which increases one's arm swinging speed.</scale>
+manual.item.thebetweenlands.bl.elixir.slugarm.description=<scale:0.75>Das Gebräu des lahmen Arms macht die Arme taub, sodass sie langsamer schwingen: Man baut langsamer ab und trifft Gegner schlechter. <nl>Für dieses Gebräu braucht man die Aspekte Azuwynn, Dayuniis, Yunugaz, Ordaniis und Byariis. <nl>Mehr Azuwynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Gebräus: Es wird zum Gebräu des flinken Arms, das die Arme schneller schwingen lässt.</scale>
+
+# en: <scale:0.75>The Spiderbreed Draught changes the workings of the skin and muscle, allowing one to climb up and down any obstacle as if they were an insect. <nl>A combination of Azuwynn, Fergalaz, Dayuniis, Yihinren, and Yunugaz aspects is required to make this draught. <nl>The more Azuwynn is used, the stronger are the draught’s effects. The more Yihinren is used, the longer the draught lasts. <nl>Adding Byariis will corrupt the nature of the draught, turning it into the Basilisk Draught, which causes one to experience paralysis.</scale>
+manual.item.thebetweenlands.bl.elixir.spiderbreed.description=<scale:0.75>Der Spinnenbrut-Trank verändert Haut und Muskeln, sodass man jedes Hindernis hinauf- und hinunterklettert wie ein Insekt. <nl>Für diesen Trank braucht man die Aspekte Azuwynn, Fergalaz, Dayuniis, Yihinren und Yunugaz. <nl>Mehr Azuwynn verstärkt die Wirkung, mehr Yihinren verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Tranks: Er wird zum Basiliskentrank, der einen lähmt.</scale>
+
+# en: <scale:0.8>The Elixir of Starvation makes the stomach digest food faster and less efficiently, causing one to go hungry more quickly. <nl>A combination of Yeowynn, Ordaniis, Celawynn, and Byariis aspects is required to make this elixir. <nl>The more Celawynn is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Leaving out Byariis will reveal the true nature of the elixir, turning it into the Elixir of Feasting, which fills one's stomach.</scale>
+manual.item.thebetweenlands.bl.elixir.starvation.description=<scale:0.8>Das Elixier des Hungers lässt den Magen Nahrung schneller und schlechter verdauen, sodass man schneller Hunger bekommt. <nl>Für dieses Elixier braucht man die Aspekte Yeowynn, Ordaniis, Celawynn und Byariis. <nl>Mehr Celawynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Elixiers: Es wird zum Elixier des Schlemmens, das den Magen füllt.</scale>
+
+# en: <scale:0.8>The Stenching Brew has a very potent odor that is desired by monsters, making it easier for one to be detected by predators. <nl>A combination of Dayuniis and Armaniis aspects is required to make this brew. <nl>The more Armaniis is used, the stronger are the brew’s effects. The more Dayuniis is used, the longer the brew lasts. <nl>Adding Byariis will corrupt the nature of the brew, turning it into the Masking Brew, which makes it harder for one to be detected by predators.</scale>
+manual.item.thebetweenlands.bl.elixir.stenching.description=<scale:0.8>Das Stinkende Gebräu verströmt einen sehr starken Geruch, den Monster lieben, sodass einen Raubtiere leichter wittern. <nl>Für dieses Gebräu braucht man die Aspekte Dayuniis und Armaniis. <nl>Mehr Armaniis verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Gebräus: Es wird zum Tarngebräu, mit dem einen Raubtiere schlechter wittern.</scale>
+
+# en: <scale:0.8>The Elixir of Strength increases raw physical strength, causing one to deal more damage when they attack. <nl>A combination of Azuwynn and Ordaniis aspects is required to make this elixir. <nl>The more Azuwynn is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Adding Byariis will corrupt the nature of the elixir, turning it into the Elixir of Weakness, which reduces one's damage output.</scale>
+manual.item.thebetweenlands.bl.elixir.strength.description=<scale:0.8>Das Elixier der Stärke erhöht die reine Körperkraft, sodass man beim Angriff mehr Schaden macht. <nl>Für dieses Elixier braucht man die Aspekte Azuwynn und Ordaniis. <nl>Mehr Azuwynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Elixiers: Es wird zum Elixier der Schwäche, mit dem man weniger Schaden macht.</scale>
+
+# en: <scale:0.75>The Swiftarm Brew enables arm muscles to work to their fullest, increasing one's arm swinging speed and thus allowing them to mine faster, pull back bows more rapidly, and strike foes more easily. <nl>A combination of Azuwynn, Dayuniis, Yunugaz, and Ordaniis aspects is required to make this brew. <nl>The more Azuwynn is used, the stronger are the brew’s effects. The more Ordaniis is used, the longer the brew lasts. <nl>Adding Byariis will corrupt the nature of the brew, turning it into the Slugarm Brew, which decreases one's arm swinging speed.</scale>
+manual.item.thebetweenlands.bl.elixir.swiftarm.description=<scale:0.75>Das Gebräu des flinken Arms lässt die Armmuskeln mit voller Kraft arbeiten: Die Arme schwingen schneller, man baut schneller ab, spannt Bögen rascher und trifft Gegner leichter. <nl>Für dieses Gebräu braucht man die Aspekte Azuwynn, Dayuniis, Yunugaz und Ordaniis. <nl>Mehr Azuwynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Gebräus: Es wird zum Gebräu des lahmen Arms, das die Arme langsamer schwingen lässt.</scale>
+
+# en: <scale:0.8>The Toughskin Elixir increases skin toughness, protecting one from harmful plants found throughout the Betweenlands. <nl>A combination of Azuwynn, Yeowynn, and Celawynn aspects is required to make this elixir. <nl>The more Yeowynn is used, the stronger are the elixir’s effects. The more Celawynn is used, the longer the elixir lasts. <nl>Adding Byariis will corrupt the nature of the elixir, turning it into the Poisonsting Elixir, which poisons one instantly.</scale>
+manual.item.thebetweenlands.bl.elixir.toughskin.description=<scale:0.8>Das Elixier der zähen Haut macht die Haut zäher und schützt vor den schädlichen Pflanzen überall in den Betweenlands. <nl>Für dieses Elixier braucht man die Aspekte Azuwynn, Yeowynn und Celawynn. <nl>Mehr Yeowynn verstärkt die Wirkung, mehr Celawynn verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Elixiers: Es wird zum Giftstachel-Elixier, das einen sofort vergiftet.</scale>
+
+# en: <scale:0.75>The Draught of the Unclouded clears a foggy mind, allowing one to see through dense fog as if it evaporated in front of their eyes. <nl>A combination of Dayuniis, Freiwynn, Geoliirgaz, Ordaniis, and Yunugaz aspects is required to make this draught. <nl>The more Geoliirgaz is used, the stronger are the draught's effects. The more Dayuniis is used, the longer the draught lasts. <nl>Adding Byariis will corrupt the nature of the draught, turning it into the Draught of the Fogged Mind, which causes one to hallucinate a very dense fog around them.</scale>
+manual.item.thebetweenlands.bl.elixir.unclouded.description=<scale:0.75>Der Trank der Klarsicht klärt den vernebelten Geist, sodass man durch dichten Nebel sieht, als würde er sich vor den Augen auflösen. <nl>Für diesen Trank braucht man die Aspekte Dayuniis, Freiwynn, Geoliirgaz, Ordaniis und Yunugaz. <nl>Mehr Geoliirgaz verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Tranks: Er wird zum Trank des vernebelten Geistes, der einem sehr dichten Nebel vorgaukelt.</scale>
+
+# en: <scale:0.8>The Weakbow Draught reduces archery skill, greatly limiting one's bow shooting range. <nl>A combination of Freiwynn, Dayuniis, Ordaniis, and Armaniis aspects is required to make this draught. <nl>The more Freiwynn is used, the stronger are the draught's effects. The more Dayuniis is used, the longer the draught lasts. <nl>Adding Byariis will corrupt the nature of the draught, turning it into the Draught of Sagittarius, which allows one to see the path of an arrow fired from a bow.</scale>
+manual.item.thebetweenlands.bl.elixir.weakbow.description=<scale:0.8>Der Schwachbogen-Trank verringert das Geschick im Bogenschießen und damit die Schussweite erheblich. <nl>Für diesen Trank braucht man die Aspekte Freiwynn, Dayuniis, Ordaniis und Armaniis. <nl>Mehr Freiwynn verstärkt die Wirkung, mehr Dayuniis verlängert sie. <nl>Kommt Byariis hinzu, verdirbt das Wesen des Tranks: Er wird zum Trank des Schützen, mit dem man die Flugbahn eines Pfeils sieht.</scale>
+
+# en: <scale:0.8>The Elixir of Weakness weakens the muscles, reducing one's damage output when they attack. <nl>A combination of Azuwynn, Ordaniis, and Byariis aspects is required to make this elixir. <nl>The more Azuwynn is used, the stronger are the elixir’s effects. The more Ordaniis is used, the longer the elixir lasts. <nl>Leaving out Byariis will reveal the true nature of the elixir, turning it into the Elixir of Strength, which increases one's damage output.</scale>
+manual.item.thebetweenlands.bl.elixir.weakness.description=<scale:0.8>Das Elixier der Schwäche schwächt die Muskeln, sodass man beim Angriff weniger Schaden macht. <nl>Für dieses Elixier braucht man die Aspekte Azuwynn, Ordaniis und Byariis. <nl>Mehr Azuwynn verstärkt die Wirkung, mehr Ordaniis verlängert sie. <nl>Lässt man Byariis weg, zeigt sich das wahre Wesen des Elixiers: Es wird zum Elixier der Stärke, mit dem man mehr Schaden macht.</scale>
+
+# en: Large patches of Algae can be found quite commonly in any biome on the surface of the water.
+manual.item.thebetweenlands.ground_algae.description=Große Flecken von Algen findet man in jedem Biom häufig an der Wasseroberfläche.
+
+# en: Angler Teeth are dropped by Anglers, which can be found lurking in the murky waters of The Betweenlands.
+manual.item.thebetweenlands.ground_angler_tooth.description=Anglerzähne sind Beute von Anglern, die in den trüben Gewässern der Betweenlands lauern.
+
+# en: Aqua Middle Gems are one of three Middle Gem types that can be found stuck in Mud.
+manual.item.thebetweenlands.ground_aqua_middle_gem.description=Mittlere Wasser-Edelsteine sind eine von drei Arten mittlerer Edelsteine, die im Schlamm stecken.
+
+# en: Arrow Arum is a leafy plant that grows in the wet Marsh biomes of The Betweenlands.
+manual.item.thebetweenlands.ground_arrow_arum.description=Pfeilaron ist eine blattreiche Pflanze, die im feuchten Biom Marsh der Betweenlands wächst.
+
+# en: Black Hat Mushrooms can be found scattered about everywhere in Swamplands biomes.
+manual.item.thebetweenlands.ground_blackhat_mushroom.description=Schwarzhutpilze findet man überall verstreut im Biom Swamplands.
+
+# en: Bladderworts are tall underwater plants that grow in Deep Waters biomes and more rarely in Coarse Islands biomes.
+manual.item.thebetweenlands.ground_bladderwort_flower.description=Wasserschläuche sind hohe Unterwasserpflanzen, die im Biom Deep Waters und seltener in Coarse Islands wachsen.
+
+# en: The stalk of the Bladderwort plant that grows in Deep Waters and Coarse Islands biomes.
+manual.item.thebetweenlands.ground_bladderwort_stalk.description=Der Stiel des Wasserschlauchs, der in den Biomen Deep Waters und Coarse Islands wächst.
+
+# en: Crimson Snail Shells are dropped by Blood Snails, which are found in Swamplands and Patchy Islands biomes.
+manual.item.thebetweenlands.ground_blood_snail_shell.description=Purpurne Schneckenhäuser sind Beute von Blutschnecken, die in den Biomen Swamplands und Patchy Islands leben.
+
+# en: Blue Eyed Grass is a plant with tiny blue flowers that can be found in the Patchy Islands biome.
+manual.item.thebetweenlands.ground_blue_eyed_grass.description=Blauaugengras ist eine Pflanze mit winzigen blauen Blüten aus dem Biom Patchy Islands.
+
+# en: Blue Iris is one of the two iris plants found growing in the Coarse Islands biome.
+manual.item.thebetweenlands.ground_blue_iris.description=Die Blaue Iris ist eine der beiden Irisarten, die im Biom Coarse Islands wachsen.
+
+# en: Found in the Patchy Islands biome, Bog Bean grows on Mud in shallow water.
+manual.item.thebetweenlands.ground_bog_bean.description=Fieberklee wächst im Biom Patchy Islands in flachem Wasser auf Schlamm.
+
+# en: Boneset is a flower that grows in the Patchy Islands biome.
+manual.item.thebetweenlands.ground_boneset.description=Wasserdost ist eine Blume, die im Biom Patchy Islands wächst.
+
+# en: Bottlebrush Grass is a small plant that grows in Marsh biomes.
+manual.item.thebetweenlands.ground_bottle_brush_grass.description=Flaschenbürstengras ist eine kleine Pflanze, die im Biom Marsh wächst.
+
+# en: Broomsedges are tall plants that can be found in Marsh biomes.
+manual.item.thebetweenlands.ground_broom_sedge.description=Besenried ist eine hohe Pflanze aus dem Biom Marsh.
+
+# en: <scale:0.8>Bulb-Capped Mushrooms are luminous bright blue mushrooms that can be found growing around Giant Bulb-Capped Mushrooms in Patchy Islands biomes, and in Underground Oases. They have been known to cause minor trips.</scale>
+manual.item.thebetweenlands.ground_bulb_capped_mushroom.description=<scale:0.8>Knollenkappenpilze sind leuchtend hellblaue Pilze, die in Patchy Islands rund um riesige Knollenkappenpilze und in unterirdischen Oasen wachsen. Sie sollen schon leichte Rauschzustände ausgelöst haben.</scale>
+
+# en: Button Bushes are small plants that grow in Marsh biomes.
+manual.item.thebetweenlands.ground_button_bush.description=Knopfbüsche sind kleine Pflanzen, die im Biom Marsh wachsen.
+
+# en: Cardinal Flowers are tall bright red plants that grow in the Patchy Islands biome.
+manual.item.thebetweenlands.ground_cardinal_flower.description=Kardinalsblumen sind hohe, leuchtend rote Pflanzen, die im Biom Patchy Islands wachsen.
+
+# en: Cattails are very common plants that grow in Swamplands, Patchy Islands, and Coarse Islands biomes.
+manual.item.thebetweenlands.ground_cattail.description=Rohrkolben sind sehr häufige Pflanzen, die in den Biomen Swamplands, Patchy Islands und Coarse Islands wachsen.
+
+# en: Cave Grass grows deep underground in the Pitstone layer, away from the light.
+manual.item.thebetweenlands.ground_cave_grass.description=Höhlengras wächst tief unter der Erde in der Grubensteinschicht, fern vom Licht.
+
+# en: Cave Moss can be found growing down underground in caves.
+manual.item.thebetweenlands.ground_cave_moss.description=Höhlenmoos wächst unter der Erde in Höhlen von der Decke herab.
+
+# en: Copper Iris is one of the two iris plants found growing in the Coarse Islands biome.
+manual.item.thebetweenlands.ground_copper_iris.description=Die Kupferiris ist eine der beiden Irisarten, die im Biom Coarse Islands wachsen.
+
+# en: Crimson Middle Gems are one of three Middle Gem types that can be found stuck in Mud.
+manual.item.thebetweenlands.ground_crimson_middle_gem.description=Mittlere purpurne Edelsteine sind eine von drei Arten mittlerer Edelsteine, die im Schlamm stecken.
+
+# en: Cryptweed is a mysterious hanging plant that grows in the Sludgeon vaults. It contains strange properties.
+manual.item.thebetweenlands.ground_cryptweed.description=Gruftkraut ist eine geheimnisvolle Hängepflanze, die in den Gewölben von Sludgeon wächst. Es hat seltsame Eigenschaften.
+
+# en: Deep Water Coral is a blue luminous aquatic plant that grows in Mud in Deep Waters biomes.
+manual.item.thebetweenlands.ground_deep_water_coral.description=Die Tiefwasserkoralle ist eine blau leuchtende Wasserpflanze, die im Biom Deep Waters im Schlamm wächst.
+
+# en: Swamp Reeds grow in the water in Patchy Islands and Coarse Islands biomes, and on land in Swamplands biomes.
+manual.item.thebetweenlands.ground_dried_swamp_reed.description=Sumpfschilf wächst in Patchy Islands und Coarse Islands im Wasser und in Swamplands an Land.
+
+# en: Edge Leaves are small plants that grow on edges in the Sludgeon vaults. They contain strange properties.
+manual.item.thebetweenlands.ground_edge_leaf.description=Randblätter sind kleine Pflanzen, die in den Gewölben von Sludgeon an Rändern wachsen. Sie haben seltsame Eigenschaften.
+
+# en: Edge Moss is a plant that grows on edges in the Sludgeon vaults. It contains strange properties.
+manual.item.thebetweenlands.ground_edge_moss.description=Randmoos ist eine Pflanze, die in den Gewölben von Sludgeon an Rändern wächst. Es hat seltsame Eigenschaften.
+
+# en: Edge Shrooms are fungi that grow on edges in the Sludgeon vaults. They contain strange properties.
+manual.item.thebetweenlands.ground_edge_shroom.description=Randpilze wachsen in den Gewölben von Sludgeon an Rändern. Sie haben seltsame Eigenschaften.
+
+# en: Flathead Mushrooms grow very commonly in the Swamplands biome.
+manual.item.thebetweenlands.ground_flathead_mushroom.description=Flachkopfpilze wachsen sehr häufig im Biom Swamplands.
+
+# en: Leaves are dropped by the small leafy Swamp Plants that grow in Swamplands biomes, as well as from the Fallen Leaves that gather under trees there.
+manual.item.thebetweenlands.ground_generic_leaf.description=Blätter bekommt man von den kleinen blattreichen Sumpfpflanzen im Biom Swamplands und von dem gefallenen Laub, das sich dort unter den Bäumen sammelt.
+
+# en: Golden Clubs are strange orange flowers that grow in water in the Patchy Islands biome.
+manual.item.thebetweenlands.ground_golden_club.description=Goldkolben sind seltsame orange Blumen, die im Biom Patchy Islands im Wasser wachsen.
+
+# en: Green Middle Gems are one of three Middle Gem types that can be found stuck in Mud.
+manual.item.thebetweenlands.ground_green_middle_gem.description=Mittlere grüne Edelsteine sind eine von drei Arten mittlerer Edelsteine, die im Schlamm stecken.
+
+# en: Hangers are vine-like plants that grow off of Giant Weedwood and Hearthgrove Trees, Giant Roots, and down from caves.
+manual.item.thebetweenlands.ground_hanger.description=Hängepflanzen ähneln Ranken; sie wachsen an riesigen Krautholz- und Herdhainbäumen, an Riesenwurzeln und von Höhlendecken herab.
+
+# en: Lichen is a plant can be found growing on Cragrock Spires in the Deep Waters biome, and also sometimes underground or on stone based structures.
+manual.item.thebetweenlands.ground_lichen.description=Flechten wachsen im Biom Deep Waters auf Klippenfelsnadeln, manchmal auch unter der Erde oder auf Bauwerken aus Stein.
+
+# en: The Marsh Hibiscus is a pretty looking flower that grows in the Marsh biome.
+manual.item.thebetweenlands.ground_marsh_hibiscus.description=Der Sumpfhibiskus ist eine hübsche Blume, die im Biom Marsh wächst.
+
+# en: Marsh Mallows are small pink and white flowers that can be found in Marsh biomes. Quite contrary to their name, they don't taste particularly nice.
+manual.item.thebetweenlands.ground_marsh_mallow.description=Der Echte Eibisch ist eine kleine rosa-weiße Blume aus dem Biom Marsh. Anders als sein englischer Name „Marsh Mallow“ vermuten lässt, schmeckt er nicht besonders gut.
+
+# en: Marsh Marigolds are yellow flowers that grow in water in the Patchy Islands biome.
+manual.item.thebetweenlands.ground_marsh_marigold.description=Sumpfdotterblumen sind gelbe Blumen, die im Biom Patchy Islands im Wasser wachsen.
+
+# en: Milkweed is a bright pink flower that grows in the Patchy Islands biome.
+manual.item.thebetweenlands.ground_milkweed.description=Die Seidenpflanze ist eine leuchtend rosa Blume, die im Biom Patchy Islands wächst.
+
+# en: Mire Coral is an orange luminous aquatic plant that grows in Mud in Deep Waters, Patchy Islands, and Coarse Islands biomes.
+manual.item.thebetweenlands.ground_mire_coral.description=Die Moorkoralle ist eine orange leuchtende Wasserpflanze, die in Deep Waters, Patchy Islands und Coarse Islands im Schlamm wächst.
+
+# en: Ochre Snail Shells are dropped by Mire Snails, which are found in Swamplands and Patchy Islands biomes.
+manual.item.thebetweenlands.ground_mire_snail_shell.description=Ockerfarbene Schneckenhäuser sind Beute von Moorschnecken, die in den Biomen Swamplands und Patchy Islands leben.
+
+# en: Moss is a plant that grows and spreads around almost anywhere.
+manual.item.thebetweenlands.ground_moss.description=Moos ist eine Pflanze, die fast überall wächst und sich ausbreitet.
+
+# en: Nettles can be found in Coarse Islands, Marsh and Swamplands biomes. They will sting you if you touch them, so be careful.
+manual.item.thebetweenlands.ground_nettle.description=Brennnesseln findet man in den Biomen Coarse Islands, Marsh und Swamplands. Wenn du sie berührst, stechen sie, also sei vorsichtig.
+
+# en: Pale Grass is a transparent, ghostly grass found in the Sludgeon vaults. It contains strange properties.
+manual.item.thebetweenlands.ground_pale_grass.description=Fahlgras ist ein durchsichtiges, geisterhaftes Gras aus den Gewölben von Sludgeon. Es hat seltsame Eigenschaften.
+
+# en: Phragmites are tall plants that grow everywhere in Marsh biomes.
+manual.item.thebetweenlands.ground_phragmites.description=Schilfrohr ist eine hohe Pflanze, die überall im Biom Marsh wächst.
+
+# en: Pickerel Weed is a flower that can be found in Marsh biomes.
+manual.item.thebetweenlands.ground_pickerel_weed.description=Hechtkraut ist eine Blume aus dem Biom Marsh.
+
+# en: Pitchers are large plants that grow in Swamplands biomes.
+manual.item.thebetweenlands.ground_pitcher_plant.description=Kannenpflanzen sind große Pflanzen, die im Biom Swamplands wachsen.
+
+# en: Poison Ivy is a poisonous hanging plant that grows commonly on small Weedwood and Nibbletwig Trees.
+manual.item.thebetweenlands.ground_poison_ivy.description=Giftefeu ist eine giftige Hängepflanze, die häufig an kleinen Krautholz- und Knabberzweigbäumen wächst.
+
+# en: <scale:0.8>Roots grow in Coarse Islands and Sludge Plains biomes, in both regular and Giant forms. They can also be derived from Pyrads, nature spirits found around Giant Weedwood Trees.</scale>
+manual.item.thebetweenlands.ground_roots.description=<scale:0.8>Wurzeln wachsen in den Biomen Coarse Islands und Sludge Plains, normal und als Riesenwurzeln. Man bekommt sie auch von Pyrads, Naturgeistern, die rund um riesige Krautholzbäume leben.</scale>
+
+# en: Rotbulbs are disgusting growths found in the Sludgeon vaults. They contain strange properties.
+manual.item.thebetweenlands.ground_rotbulb.description=Faulknollen sind ekelhafte Gewächse aus den Gewölben von Sludgeon. Sie haben seltsame Eigenschaften.
+
+# en: Shoots are small young plants found growing in the Patchy Islands biome.
+manual.item.thebetweenlands.ground_shoots.description=Triebe sind kleine junge Pflanzen, die im Biom Patchy Islands wachsen.
+
+# en: Sludgecreep is a slime-feeding plant found in the Sludge Plains biome, including in the Sludgeon vaults.
+manual.item.thebetweenlands.ground_sludgecreep.description=Schlickkriecher ist eine Pflanze, die sich von Schleim ernährt. Sie wächst im Biom Sludge Plains und auch in den Gewölben von Sludgeon.
+
+# en: Soft Rush is a small plant that grows in the Marsh biome.
+manual.item.thebetweenlands.ground_soft_rush.description=Flatterbinse ist eine kleine Pflanze, die im Biom Marsh wächst.
+
+# en: String Roots hang from the ceiling of the Sludgeon vaults. They contain strange properties.
+manual.item.thebetweenlands.ground_string_roots.description=Fadenwurzeln hängen von der Decke der Gewölbe von Sludgeon. Sie haben seltsame Eigenschaften.
+
+# en: Sundews are large plants that grow in Marsh biomes.
+manual.item.thebetweenlands.ground_sundew.description=Sonnentau ist eine große Pflanze, die im Biom Marsh wächst.
+
+# en: Swamp Tallgrass is a common plant found in Swamplands, Patchy Islands, Coarse Islands, and Marsh biomes, and in Underground Oases.
+manual.item.thebetweenlands.ground_swamp_grass_tall.description=Hohes Sumpfgras ist eine häufige Pflanze in Swamplands, Patchy Islands, Coarse Islands und Marsh sowie in unterirdischen Oasen.
+
+# en: Swamp Kelp is an aquatic plant that grows commonly in Deep Waters and Coarse Islands biomes.
+manual.item.thebetweenlands.ground_swamp_kelp.description=Sumpftang ist eine Wasserpflanze, die häufig in den Biomen Deep Waters und Coarse Islands wächst.
+
+# en: Thorns are dangerous hanging plants that grow deep down underground in caves.
+manual.item.thebetweenlands.ground_thorns.description=Dornen sind gefährliche Hängepflanzen, die tief unter der Erde in Höhlen wachsen.
+
+# en: Venus Fly Traps are small plants that grow in Swamplands biomes.
+manual.item.thebetweenlands.ground_venus_fly_trap.description=Venusfliegenfallen sind kleine Pflanzen, die im Biom Swamplands wachsen.
+
+# en: Volarpads are very large plants that grow commonly in Coarse Islands biomes and sometimes in Swamplands biomes.
+manual.item.thebetweenlands.ground_volarpad.description=Volarblätter sind sehr große Pflanzen, die häufig in Coarse Islands und manchmal in Swamplands wachsen.
+
+# en: Water Weeds can be found growing in Mud at the bottom of the water in Deep Waters biomes.
+manual.item.thebetweenlands.ground_water_weeds.description=Wasserkraut wächst im Biom Deep Waters am Grund im Schlamm.
+
+# en: <scale:0.9>Weedwood Bark grows around the soft wood inside Weedwood Trees. It can also be derived from the Hollow Logs found scattered about Swamplands, Marsh, and Sludge Plains biomes.</scale>
+manual.item.thebetweenlands.ground_weedwood_bark.description=<scale:0.9>Krautholzrinde umgibt das weiche Holz im Inneren der Krautholzbäume. Man bekommt sie auch von den hohlen Stämmen, die in Swamplands, Marsh und Sludge Plains herumliegen.</scale>
+
+# en: Sap Spit is a tacky secretion produced by Spirit Trees. It seems to have regenerative properties.
+manual.item.thebetweenlands.sap_spit.description=Saftspucke ist eine klebrige Absonderung der Geisterbäume. Sie scheint heilende Eigenschaften zu haben.
+
+# en: The aspect that activates other aspects or enhances power in any form.<nl> Tier I aspect.
+manual.ordaniis.description=Der Aspekt, der andere Aspekte weckt oder Kraft in jeder Form verstärkt.<nl> Aspekt der Stufe I.
+
+# en: The aspect that correlates to the natural orderless state of the universe.<nl> Tier III aspect.
+manual.uduriis.description=Der Aspekt, der mit dem natürlichen, ungeordneten Zustand des Universums zusammenhängt.<nl> Aspekt der Stufe III.
+
+# en: The aspect that affects the spiritual state and life force of a being.<nl> Tier III aspect.
+manual.wodren.description=Der Aspekt, der auf den geistigen Zustand und die Lebenskraft eines Wesens wirkt.<nl> Aspekt der Stufe III.
+
+# en: The aspect that influences physical health and recovery.<nl> Tier I aspect.
+manual.yeowynn.description=Der Aspekt, der körperliche Gesundheit und Genesung beeinflusst.<nl> Aspekt der Stufe I.
+
+# en: The aspect that affects both physical and psychological form.<nl> Tier III aspect.
+manual.yihinren.description=Der Aspekt, der auf körperliche und seelische Gestalt wirkt.<nl> Aspekt der Stufe III.
+
+# en: The aspect that correlates to the element of wind.<nl> Tier II aspect.
+manual.yunugaz.description=Der Aspekt, der mit dem Element Wind zusammenhängt.<nl> Aspekt der Stufe II.
+
+# en: Toggles Amphibious Armour Ability Upgrade\nSneak + Right Click to Scroll\nRight Click to Toggle
+tooltip.bl.amphibious_ability.toggle=Schaltet das Fähigkeits-Upgrade der Amphibienrüstung um\nSchleichen + Rechtsklick zum Durchblättern\nRechtsklick zum Umschalten
+
+# en: Activates Amphibious Armour Ability Upgrade\nSneak + Right Click to Scroll\nRight Click to Activate
+tooltip.bl.amphibious_ability.trigger=Löst das Fähigkeits-Upgrade der Amphibienrüstung aus\nSchleichen + Rechtsklick zum Durchblättern\nRechtsklick zum Auslösen
+
+# en: \nWhen equipped:\n §9- Chance to weaken the enemy when attacking\n §9- Chance to gain defense when attacked
+tooltip.bl.amulet.aqua=\nAngelegt:\n §9- Chance, den Gegner beim Angriff zu schwächen\n §9- Chance auf mehr Schutz, wenn du angegriffen wirst
+
+# en: \nWhen equipped:\n §9- Chance to gain strength when attacking\n §9- Chance to hurt the enemy when attacked
+tooltip.bl.amulet.crimson=\nAngelegt:\n §9- Chance auf Stärke beim Angriff\n §9- Chance, den Gegner zu verletzen, wenn du angegriffen wirst
+
+# en: \nWhen equipped:\n §9- Chance to heal when attacking\n §9- Chance to absorb damage when attacked
+tooltip.bl.amulet.green=\nAngelegt:\n §9- Chance auf Heilung beim Angriff\n §9- Chance, Schaden zu absorbieren, wenn du angegriffen wirst
+
+# en: Equip using the radial \nmenu [press '%s'] \nor by pressing '%s'
+tooltip.bl.amulet.usage=Anlegen über das Radialmenü \n[„%s“ drücken] \noder mit „%s“
+
+# en: Reduces Magic Damage.\nUp to half magic damage reduction\nwith a full set equipped.
+tooltip.bl.ancient_armor.usage=Verringert Magieschaden.\nBis auf die Hälfte,\nwenn das ganze Set angelegt ist.
+
+# en: This plant can only flourish in\naspect infused mist.
+tooltip.bl.aspectrus_seeds.mist=Diese Pflanze gedeiht nur in\naspektdurchtränktem Nebel.
+
+# en: Can be used as a rubber\ntree tap by right-clicking\non a rubber tree
+tooltip.bl.bl_bucket=Zapft Gummibäume an:\nRechtsklick auf\neinen Gummibaum
+
+# en: Requires sufficient XP to use.\nLinked to Menhir\nX: %s\nY: %s\nZ: %s
+tooltip.bl.bone_wayfinder_linked=Braucht zum Benutzen genug Erfahrung.\nVerbunden mit einem Menhir\nX: %s\nY: %s\nZ: %s
+
+# en: Press '%s' to connect or disconnect\nto/from a nearby caving rope.\n§6The caving rope will despawn after\n§6%s minutes if not connected to\n§6a player.
+tooltip.bl.caving_rope=Drücke „%s“, um dich mit einem Höhlenseil\nin der Nähe zu verbinden oder davon zu lösen.\n§6Das Höhlenseil verschwindet nach\n§6%s Minuten, wenn kein Spieler\n§6damit verbunden ist.
+
+# en: Infuses Aspectrus crops with\nthe aspect and enables the crops\nto grow in a small area.
+tooltip.bl.censer.effect.aspect=Tränkt Aspectrus-Pflanzen mit dem Aspekt\nund lässt sie in kleinem Umkreis\nwachsen.
+
+# en: Incinerates any living creature\nin a small area and turns them\ninto cremains.
+tooltip.bl.censer.effect.cremains=Verbrennt alle Lebewesen\nin kleinem Umkreis zu\nAsche.
+
+# en: Increases crop growth and\nallows sludge dungeon plants\nto grow in a small area.
+tooltip.bl.censer.effect.dungeon_fog=Lässt Feldfrüchte schneller wachsen und\nPflanzen aus den Schlickverliesen\nin kleinem Umkreis gedeihen.
+
+# en: Continuously applies a weak version\nof the elixir in a large area.\nPotency affects range.
+tooltip.bl.censer.effect.elixir=Verbreitet in großem Umkreis ständig\neine schwache Wirkung des Elixiers.\nDie Stärke bestimmt die Reichweite.
+
+# en: Removes the stench of rot in a large area.
+tooltip.bl.censer.effect.fumigant=Entfernt in großem Umkreis den Fäulnisgestank.
+
+# en: Causes decay to be accelerated\nin a small area.
+tooltip.bl.censer.effect.stagnant_water=Beschleunigt den Verfall\nin kleinem Umkreis.
+
+# en: Spreads steam in a large area\nthat carries the effect of the item it\nis imbued with.\nCan be imbued with a Bark Amulet.
+tooltip.bl.censer.effect.swamp_water=Verbreitet in großem Umkreis Dampf\nmit der Wirkung des Gegenstands,\nmit dem er getränkt ist.\nGeht mit einem Rindenamulett.
+
+# en: Right-click to fire 360 degree volley of barbs.\nHas 3 second cooldown.
+tooltip.bl.chirobarb_erupter.usage=Rechtsklick verschießt Stacheln in alle Richtungen.\nHat 3 Sekunden Abklingzeit.
+
+# en: Used with a Crab Pot.\nCrab Pots placed above,\ncontaining Silt or Bubbler Crabs,\nprovide extra functions.
+tooltip.bl.crab_pot_filter_item=Gehört zu einem Krabbenkorb.\nSteht darüber ein Krabbenkorb mit\nSchlick- oder Blasenkrabben,\nhat er weitere Funktionen.
+
+# en: Add Anadia Remains to tempt Crabs.\nCan be placed on top of a\nCrab Pot Filter for more uses.
+tooltip.bl.crab_pot_item=Lege Anadia-Überreste hinein, um Krabben zu locken.\nAuf einem Krabbenkorb-Filter\nkann er noch mehr.
+
+# en: Petrifies the motor cortex of the\nbrain, causing one to be frozen in place.
+tooltip.bl.elixir.basilisk.effect=Versteinert die motorische Hirnrinde,\nsodass man wie angewurzelt stehen bleibt.
+
+# en: Severely limits the function of\nthe eye, causing one to only\nbe able to see a small distance in\nfront of them and be unable to sprint.
+tooltip.bl.elixir.blindman.effect=Schränkt die Funktion des Auges\nstark ein, sodass man nur noch\nein kurzes Stück weit\nsieht und nicht sprinten kann.
+
+# en: Makes the eyes extremely sensitive to\nlight, allowing one to see very well in\nthe dark.
+tooltip.bl.elixir.catsEyes.effect=Macht die Augen äußerst lichtempfindlich,\nsodass man im Dunkeln sehr gut\nsieht.
+
+# en: Increases vulnerability to the decaying\naura of the Betweenlands, causing one to\nexperience a quicker decline in physical\nand psychological health.
+tooltip.bl.elixir.decay.effect=Macht anfälliger für die Verfallsaura\nder Betweenlands, sodass\nkörperliche und seelische Gesundheit\nschneller schwinden.
+
+# en: Causes one to experience a heavy\nbout of nausea.
+tooltip.bl.elixir.drunkard.effect=Verursacht heftige\nÜbelkeit.
+
+# en: Gives the stomach something tough\nto feed on, satisfying one's hunger over time.
+tooltip.bl.elixir.feasting.effect=Gibt dem Magen etwas Ordentliches\nzu tun und stillt so nach und nach den Hunger.
+
+# en: Clouds the mind with worrisome\nthoughts, causing one to see the illusion\nof a thick fog surrounding them.
+tooltip.bl.elixir.foggedMind.effect=Trübt den Geist mit sorgenvollen Gedanken,\nsodass man sich von dichtem Nebel\numgeben glaubt.
+
+# en: Accelerates natural regeneration, healing one's\nwounds over time.
+tooltip.bl.elixir.healing.effect=Beschleunigt die natürliche Heilung und\nschließt nach und nach die Wunden.
+
+# en: Gives a strange sense of\nheaviness, causing one to find\nswimming more difficult and causing\nthem to sink in Mud despite whatever\nthey may be wearing to protect them from it.
+tooltip.bl.elixir.heavyweight.effect=Verleiht ein seltsames Gefühl\nvon Schwere: Schwimmen fällt\nschwerer, und im Schlamm\nversinkt man, egal was man\nzum Schutz davor trägt.
+
+# en: Enhances the senses, allowing one to\nsee and smell the scent trails of creatures in\norder to track them down.
+tooltip.bl.elixir.huntersSense.effect=Schärft die Sinne, sodass man die\nDuftspuren von Lebewesen sieht und riecht\nund sie aufspüren kann.
+
+# en: Causes a strange sensation of\nweightlessness, allowing one to walk slowly\nover water as if it were solid ground.
+tooltip.bl.elixir.lightweight.effect=Verursacht ein seltsames Gefühl von\nSchwerelosigkeit, sodass man langsam\nüber Wasser gehen kann wie über festen Boden.
+
+# en: Makes the muscles lethargic, reducing\none's movement speed.
+tooltip.bl.elixir.lumbering.effect=Macht die Muskeln träge und\nverringert das Tempo.
+
+# en: Masks natural odors like a perfume, making\nit harder for one to be detected by predators.
+tooltip.bl.elixir.masking.effect=Überdeckt Körpergerüche wie ein Parfüm,\nsodass einen Raubtiere schlechter wittern.
+
+# en: Enhances muscle swiftness and nimbleness,\nincreasing one's movement speed.
+tooltip.bl.elixir.nimblefeet.effect=Macht die Muskeln schnell und flink\nund erhöht das Tempo.
+
+# en: Contains the wrath of the sinister\nplants found in the Betweenlands, poisoning\none instantly.
+tooltip.bl.elixir.poisonsting.effect=Enthält den Zorn der finsteren Pflanzen\nder Betweenlands und vergiftet\nsofort.
+
+# en: Reverses the effects of the decaying aura\nof the Betweenlands, restoring one's physical\nand psychological health over time.
+tooltip.bl.elixir.ripening.effect=Kehrt die Wirkung der Verfallsaura\nder Betweenlands um und stellt körperliche\nund seelische Gesundheit nach und nach wieder her.
+
+# en: Contains the power of Sagittarius, allowing\none to see exactly what path their arrow will\ntake when fired from a bow.
+tooltip.bl.elixir.sagittarius.effect=Enthält die Kraft des Schützen, sodass\nman genau sieht, wohin ein mit dem Bogen\nabgeschossener Pfeil fliegt.
+
+# en: Makes the arms feel numb, decreasing\none's arm swinging speed and thus causing\nthem to mine slower and strike foes less easily.
+tooltip.bl.elixir.slugarm.effect=Macht die Arme taub, sodass sie langsamer\nschwingen: Man baut langsamer ab und\ntrifft Gegner schlechter.
+
+# en: Changes the workings of the skin and\nmuscle, allowing one to climb up and down\nany obstacle as if they were an insect.
+tooltip.bl.elixir.spiderbreed.effect=Verändert Haut und Muskeln, sodass\nman jedes Hindernis hinauf- und\nhinunterklettert wie ein Insekt.
+
+# en: Makes the stomach digest food faster\nand less efficiently, causing one to\ngo hungry more quickly.
+tooltip.bl.elixir.starvation.effect=Lässt den Magen Nahrung schneller\nund schlechter verdauen, sodass\nman schneller Hunger bekommt.
+
+# en: Causes the emission of a very potent\nodor that is desired by monsters, making\nit easier for one to be detected by predators.
+tooltip.bl.elixir.stenching.effect=Verströmt einen sehr starken Geruch,\nden Monster lieben, sodass einen\nRaubtiere leichter wittern.
+
+# en: Increases raw physical strength, causing\none to deal more damage when they attack.
+tooltip.bl.elixir.strength.effect=Erhöht die reine Körperkraft, sodass\nman beim Angriff mehr Schaden macht.
+
+# en: Enables arm muscles to work to their\nfullest, increasing one's arm swinging speed\nand thus allowing them to mine faster, pull\nback bows more rapidly, and strike foes\nmore easily.
+tooltip.bl.elixir.swiftarm.effect=Lässt die Armmuskeln mit voller Kraft\narbeiten: Die Arme schwingen schneller,\nman baut schneller ab, spannt\nBögen rascher und trifft\nGegner leichter.
+
+# en: Increases skin toughness, protecting one\nfrom harmful plants found throughout the\nBetweenlands.
+tooltip.bl.elixir.toughskin.effect=Macht die Haut zäher und schützt vor\nden schädlichen Pflanzen\nder Betweenlands.
+
+# en: Clears a foggy mind, allowing one to\nsee through dense fog as if it evaporated\nin front of their eyes.
+tooltip.bl.elixir.unclouded.effect=Klärt den vernebelten Geist, sodass man\ndurch dichten Nebel sieht, als würde er\nsich vor den Augen auflösen.
+
+# en: Reduces archery skill, greatly\nlimiting one's bow shooting range.
+tooltip.bl.elixir.weakbow.effect=Verringert das Geschick im Bogenschießen\nund damit die Schussweite erheblich.
+
+# en: Weakens the muscles, reducing one's\ndamage output when they attack.
+tooltip.bl.elixir.weakness.effect=Schwächt die Muskeln, sodass man beim\nAngriff weniger Schaden macht.
+
+# en: Secondary items modify attributes. Use the tooltips when crafting to see.
+tooltip.bl.fish_bait_jei=Weitere Gegenstände ändern die Eigenschaften. Beim Herstellen siehst du sie im Tooltip.
+
+# en: Uses a bone axe to chop caught fish and crabs.
+tooltip.bl.fish_trimming_table=Zerlegt gefangene Fische und Krabben mit einer Knochenaxt.
+
+# en: \nWhen on tool:\n §9- Chance to weaken the enemy when attacking\nWhen on armor:\n §9- Chance to gain defense when attacked
+tooltip.bl.gem.aqua=\nAuf Werkzeug:\n §9- Chance, den Gegner beim Angriff zu schwächen\nAuf Rüstung:\n §9- Chance auf mehr Schutz, wenn du angegriffen wirst
+
+# en: \nWhen on tool:\n §9- Chance to gain strength when attacking\nWhen on armor:\n §9- Chance to hurt the enemy when attacked
+tooltip.bl.gem.crimson=\nAuf Werkzeug:\n §9- Chance auf Stärke beim Angriff\nAuf Rüstung:\n §9- Chance, den Gegner zu verletzen, wenn du angegriffen wirst
+
+# en: \nWhen on tool:\n §9- Chance to heal when attacking\nWhen on armor:\n §9- Chance to absorb damage when attacked
+tooltip.bl.gem.green=\nAuf Werkzeug:\n §9- Chance auf Heilung beim Angriff\nAuf Rüstung:\n §9- Chance, Schaden zu absorbieren, wenn du angegriffen wirst
+
+# en: Reach: %3$s segments, ca. %1$s blocks\nLength: %4$s segments, ca. %2$s blocks
+tooltip.bl.grappling_hook=Reichweite: %3$s Glieder, etwa %1$s Blöcke\nLänge: %4$s Glieder, etwa %2$s Blöcke
+
+# en: Use '%1$s + %2$s' and '%1$s + %3$s'\nto retract or extend the rope.\nSwing with regular movement keys.
+tooltip.bl.grappling_hook.more_info=„%1$s + %2$s“ und „%1$s + %3$s“\nziehen das Seil ein oder lassen es aus.\nSchwingen mit den normalen Bewegungstasten.
+
+# en: Craft with two Angler Teeth and a\nShambler Tongue to upgrade.
+tooltip.bl.grappling_hook.upgrade=Mit zwei Anglerzähnen und einer\nSchlurferzunge verbinden, um ihn zu verbessern.
+
+# en: This dense log is excellent as fuel.\nCan be tarred
+tooltip.bl.hearthgrove_log=Dieser dichte Stamm ist ein hervorragender Brennstoff.\nLässt sich teeren
+
+# en: They glide through the water like wings through air.
+tooltip.bl.item_misc.anadia_fins=Sie gleiten durch das Wasser wie Flügel durch die Luft.
+
+# en: Equip using the radial \nmenu [press '%s'], \nSneak [press '%s'] to activate
+tooltip.bl.ring.dispersion=Anlegen über das Radialmenü \n[„%s“ drücken], \nauslösen mit Schleichen [„%s“]
+
+# en: Grants the ability to move through walls at the cost of XP
+tooltip.bl.ring.dispersion.bonus=Lässt dich gegen Erfahrung durch Wände gehen
+
+# en: Equip using the radial \nmenu [press '%s'], \ndouble tap '%s' to activate
+tooltip.bl.ring.flight=Anlegen über das Radialmenü \n[„%s“ drücken], \nauslösen mit zweimal „%s“
+
+# en: Grants the gift of levitation at the cost of XP
+tooltip.bl.ring.flight.bonus=Lässt dich gegen Erfahrung schweben
+
+# en: Equip using the radial \nmenu [press '%s'], \nRight-click to summon lost minions or pets\nor press '%s' when in primary slot,\nand '%s' when in secondary slot
+tooltip.bl.ring.gathering=Anlegen über das Radialmenü \n[„%s“ drücken], \nRechtsklick ruft verlorene Diener oder Haustiere herbei,\noder „%s“ im ersten Platz\nund „%s“ im zweiten Platz
+
+# en: Grants the ability to summon Betweenlands\nminions or pets lost while wearing this ring\nat the cost of XP.\nDead minions or pets need to be\nrevived by animating the ring in\nan Animator.
+tooltip.bl.ring.gathering.bonus=Ruft gegen Erfahrung Diener oder Haustiere\nder Betweenlands herbei, die du\nverloren hast, während du den Ring trugst.\nTote Diener oder Haustiere werden\nwiederbelebt, indem man den Ring\nin einem Beleber belebt.
+
+# en: Grants a bonus to attack damage\nand movement speed at the cost of XP
+tooltip.bl.ring.power.bonus=Erhöht gegen Erfahrung Angriffsschaden\nund Tempo
+
+# en: Equip using the radial \nmenu [press '%s'], hold '%s' \non mobs to take control over them.\nGenerate a shield by pressing '%s' when in primary slot, and '%s' when\nin secondary slot, to absorb recruited mobs' health.
+tooltip.bl.ring.recruitment=Anlegen über das Radialmenü \n[„%s“ drücken], „%s“ auf Kreaturen \nhalten, um sie unter deine Kontrolle zu bringen.\n„%s“ im ersten Platz und „%s“ im zweiten Platz\nerzeugt einen Schild, der das Leben angeworbener Kreaturen aufnimmt.
+
+# en: Grants the power to recruit and control entities at the cost of XP
+tooltip.bl.ring.recruitment.bonus=Lässt dich gegen Erfahrung Wesen anwerben und lenken
+
+# en: Equip using the radial \nmenu [press '%s'], \nscream by pressing '%s' when in primary slot,\nand '%s' when in secondary slot
+tooltip.bl.ring.summoning=Anlegen über das Radialmenü \n[„%s“ drücken], \nschreien mit „%s“ im ersten Platz\nund „%s“ im zweiten Platz
+
+# en: Grants the ability to summon allies from the depths at the cost of XP
+tooltip.bl.ring.summoning.bonus=Lässt dich gegen Erfahrung Verbündete aus der Tiefe herbeirufen
+
+# en: Right click to extract the rubber from the bucket
+tooltip.bl.rubber_bucket=Rechtsklick holt den Gummi aus dem Eimer
+
+# en: Right-click on the ground\nto create a shockwave
+tooltip.bl.shockwave_sword.usage=Rechtsklick auf den Boden\nerzeugt eine Druckwelle
+
+# en: Storage for Tiny Sludge Worms.\nUsing a Weedwood Fishing Rod on the jar\nadds a worm to the rod.
+tooltip.bl.silt_glass_jar_item=Hier leben Winzige Schlickwürmer.\nBenutze eine Krautholz-Angel mit dem Gefäß,\num einen Wurm an die Angel zu hängen.
+
+# en: Linked to portal\nX: %s\nY: %s\nZ: %s
+tooltip.bl.swamp_talisman_linked=Verbunden mit einem Portal\nX: %s\nY: %s\nZ: %s
+
+# en: Can be used as a rubber\ntree tap by right-clicking\non a rubber tree
+tooltip.bl.syrmorite_bucket=Zapft Gummibäume an:\nRechtsklick auf\neinen Gummibaum
+
+# en: Hold '%1$s' + '%2$s' to charge\nup and then let go of '%1$s' to charge\nat enemies
+tooltip.bl.syrmorite_shield=Halte „%1$s“ + „%2$s“, um dich\naufzuladen, und lass „%1$s“ los, um\nauf Gegner loszustürmen
+
+# en: \n%s is broken\nand needs to be repaired in\nan Animator.
+tooltip.bl.tool.broken=\n%s ist kaputt\nund muss in einem Beleber\nrepariert werden.
+
+# en: \n%s is broken\nand needs a new line and float.\n
+tooltip.bl.tool.broken_rod=\n%s ist kaputt\nund braucht eine neue Schnur und einen Schwimmer.\n
+
+# en: Hold '%1$s' + '%2$s' to charge\nup and then let go of '%1$s' to charge\nat enemies. Reflects projectiles
+tooltip.bl.valonite_shield=Halte „%1$s“ + „%2$s“, um dich\naufzuladen, und lass „%1$s“ los, um\nauf Gegner loszustürmen. Wirft Geschosse zurück
+
+# en: Can be used as a rubber\ntree tap by right-clicking\non a rubber tree
+tooltip.bl.weedwood_bucket=Zapft Gummibäume an:\nRechtsklick auf\neinen Gummibaum

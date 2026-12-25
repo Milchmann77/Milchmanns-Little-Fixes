@@ -24,11 +24,15 @@ import static net.milchmann77.milifi.Milchmann77Constants.*;
 
 // after:* - milifi laedt nach allen anderen Mods. So haben die ihre Elemente
 // schon ins OreDict eingetragen, wenn milifi nachsieht, welche fehlen (ElementSetup).
-@Mod(modid = MODID, version = VERSION, acceptedMinecraftVersions = ACCEPTED_MINECRAFT_VERSIONS, dependencies = "after:*")
+// guiFactory - das eigene Einstellungsmenue mit Kategorien und Suche (client/config).
+@Mod(modid = MODID, version = VERSION, acceptedMinecraftVersions = ACCEPTED_MINECRAFT_VERSIONS, dependencies = "after:*",
+		guiFactory = "net.milchmann77.milifi.client.config.MilifiGuiFactory")
 public class Milifi
 {	
 	// Eimer fuer Gase und Fluessigkeiten der Elemente - der Forge-Eimer muss frueh eingeschaltet sein.
+	// Standardwerte der Config merken, bevor Forge die Datei in die Felder liest (Einstellungsmenue).
 	static {
+		net.milchmann77.milifi.config.ConfigDefaults.capture();
 		FluidRegistry.enableUniversalBucket();
 		erzlisteBeimErstenStart();
 	}
@@ -63,6 +67,22 @@ public class Milifi
 			log.info("Erze: erster Start von milifi - {} mit der mitgelieferten Erzliste angelegt.", liste.getName());
 		} catch (java.io.IOException | RuntimeException e) {
 			log.warn("Erze: die mitgelieferte Erzliste liess sich nicht anlegen.", e);
+		}
+	}
+
+	/**
+	 * FarPlaneTwo sammelt seine Generatoren schon in seinem preInit, also vor dem von milifi (after:*). Darum meldet
+	 * milifi sich schon hier an, beim Erzeugen der Mods: die Fernsicht auf Planet und Ringe des Endes
+	 * (compat/cubic/EndFarRegistration, mit Cubic Chunks) und den Schutz davor, dass die Fernsicht Wuerfel erzeugt
+	 * (compat/FarPlaneNoGeneration). Wie bei CC steht die Abfrage hier, damit die Klassen ohne die Mods gar nicht erst
+	 * geladen werden.
+	 */
+	public Milifi() {
+		if (net.minecraftforge.fml.common.Loader.isModLoaded("fp2")) {
+			net.milchmann77.milifi.compat.FarPlaneNoGeneration.register();
+			if (net.minecraftforge.fml.common.Loader.isModLoaded("cubicchunks")) {
+				net.milchmann77.milifi.compat.cubic.EndFarRegistration.register();
+			}
 		}
 	}
 
@@ -122,6 +142,20 @@ public class Milifi
           net.milchmann77.milifi.compat.cc.CCIntegration.register();
       }
 
+      // Immersive Railroading und BetterPortals: Zuege fahren in einem Stueck durch Portale
+      // (compat/ir, core/ImmersiveRailroadingTransformer). Wie bei CC steht die Abfrage hier,
+      // damit die IR-Klassen ohne die beiden Mods gar nicht erst geladen werden.
+      if (net.minecraftforge.fml.common.Loader.isModLoaded("immersiverailroading")
+              && net.minecraftforge.fml.common.Loader.isModLoaded("betterportals")) {
+          net.milchmann77.milifi.compat.ir.PortalTrains.register();
+      }
+
+      // BetterPortals: Spielerwechsel beim Verarbeiten von Paketen loesen kein EntityJoinWorldEvent
+      // mehr aus (compat/BetterPortalsSwap, core/BetterPortalsTransactionTransformer).
+      if (net.minecraftforge.fml.common.Loader.isModLoaded("betterportals")) {
+          MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.compat.BetterPortalsSwap.class);
+      }
+
       Blocks.COMMAND_BLOCK.setHardness(Milchmann77ConfigHandler.hardnessCommandBlocks).setCreativeTab(CreativeTabs.REDSTONE);
       Blocks.REPEATING_COMMAND_BLOCK.setHardness(Milchmann77ConfigHandler.hardnessCommandBlocks).setCreativeTab(CreativeTabs.REDSTONE);
       Blocks.CHAIN_COMMAND_BLOCK.setHardness(Milchmann77ConfigHandler.hardnessCommandBlocks).setCreativeTab(CreativeTabs.REDSTONE);
@@ -143,6 +177,13 @@ public class Milifi
     	net.milchmann77.milifi.element.OreTakeover.loadComplete();
     }
 
+    // Ladebalken beim Erzeugen und Laden einer Welt (client/WorldLoadBar): milifi kommt als letzte Mod an die Reihe,
+    // danach laedt Minecraft die Welten.
+    @EventHandler
+    public void serverAboutToStart(net.minecraftforge.fml.common.event.FMLServerAboutToStartEvent event) {
+    	net.milchmann77.milifi.util.WorldLoadProgress.begin(event.getServer());
+    }
+
     // Erst beim Serverstart, weil ToughAsNails seine drink_stats.json vorher
     // noch gar nicht geschrieben haben muss.
     @EventHandler
@@ -153,4 +194,12 @@ public class Milifi
     	net.milchmann77.milifi.needs.WipeRegistry.reload();
     	event.registerServerCommand(new net.milchmann77.milifi.needs.CommandHarndrang());
     }
-}
+
+    // V10verlap: Grenzen aus den Hoehen von Cubic Chunks, Void-Schaden darunter (compat/V10verlapSync).
+    // Erst jetzt, weil V10verlap seine Config beim Serverstart laedt und die Welten dann ihre Hoehe kennen.
+    @EventHandler
+    public void serverStarted(net.minecraftforge.fml.common.event.FMLServerStartedEvent event) {
+    	net.milchmann77.milifi.compat.V10verlapSync.started();
+    	net.milchmann77.milifi.util.WorldLoadProgress.end();
+    }
+}

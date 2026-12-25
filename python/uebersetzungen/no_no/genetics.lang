@@ -1,0 +1,952 @@
+# genetics (binnie-mods-1.12.2-2.5.1.203.jar)
+
+# en: %.2fx (Max: %.2fx)
+bee.modifier.format.max=%.2fx (maks.: %.2fx)
+
+# en: %.2fx (Min: %.2fx)
+bee.modifier.format.min=%.2fx (min.: %.2fx)
+
+# en: Advanced Genetic Machine
+extrabees.block.advGeneticMachine.name=Avansert genetisk maskin
+
+# en: Apiarist Machine
+extrabees.block.apiaristMachine.name=Birøktermaskin
+
+# en: Genetic Machine
+extrabees.block.geneticMachine.name=Genetisk maskin
+
+# en: Average
+extrabees.genetics.allele.average=Gjennomsnittlig
+
+# en: Both 1
+extrabees.genetics.allele.both1=Begge 1
+
+# en: Both 2
+extrabees.genetics.allele.both2=Begge 2
+
+# en: Both 3
+extrabees.genetics.allele.both3=Begge 3
+
+# en: Both 4
+extrabees.genetics.allele.both4=Begge 4
+
+# en: Both 5
+extrabees.genetics.allele.both5=Begge 5
+
+# en: Cave Dwelling
+extrabees.genetics.allele.caveDwelling=Huleboer
+
+# en: Default
+extrabees.genetics.allele.default=Standard
+
+# en: Down 1
+extrabees.genetics.allele.down1=Ned 1
+
+# en: Down 2
+extrabees.genetics.allele.down2=Ned 2
+
+# en: Down 3
+extrabees.genetics.allele.down3=Ned 3
+
+# en: Down 4
+extrabees.genetics.allele.down4=Ned 4
+
+# en: Down 5
+extrabees.genetics.allele.down5=Ned 5
+
+# en: %s Effect
+extrabees.genetics.allele.effect=Virkning: %s
+
+# en: Elongated
+extrabees.genetics.allele.elongated=Forlenget
+
+# en: Fast
+extrabees.genetics.allele.fast=Rask
+
+# en: Faster
+extrabees.genetics.allele.faster=Raskere
+
+# en: Fastest
+extrabees.genetics.allele.fastest=Raskest
+
+# en: %s Fertility
+extrabees.genetics.allele.fertility=Fruktbarhet: %s
+
+# en: %s Pollination
+extrabees.genetics.allele.flower=Bestøvning: %s
+
+# en: %s Flowering
+extrabees.genetics.allele.flowering=Blomstring: %s
+
+# en: High
+extrabees.genetics.allele.high=Høy
+
+# en: Humid.
+extrabees.genetics.allele.humidity=Fukt.
+
+# en: Large
+extrabees.genetics.allele.large=Stor
+
+# en: Larger
+extrabees.genetics.allele.larger=Større
+
+# en: Largest
+extrabees.genetics.allele.largest=Størst
+
+# en: %s Lifespan
+extrabees.genetics.allele.lifespan=Levetid: %s
+
+# en: Long
+extrabees.genetics.allele.long=Lang
+
+# en: Longer
+extrabees.genetics.allele.longer=Lengre
+
+# en: Longest
+extrabees.genetics.allele.longest=Lengst
+
+# en: Low
+extrabees.genetics.allele.low=Lav
+
+# en: Maximum
+extrabees.genetics.allele.maximum=Maks.
+
+# en: Nocturnal
+extrabees.genetics.allele.nocturnal=Nattaktiv
+
+# en: Effect Cancellation
+extrabees.genetics.allele.noeffect=Opphever virkning
+
+# en: Non-pollination
+extrabees.genetics.allele.noflower=Ingen bestøvning
+
+# en: None
+extrabees.genetics.allele.none=Ingen
+
+# en: Normal
+extrabees.genetics.allele.norm=Normal
+
+# en: Normal
+extrabees.genetics.allele.normal=Normal
+
+# en: %s Production
+extrabees.genetics.allele.production=Produksjon: %s
+
+# en: Short
+extrabees.genetics.allele.short=Kort
+
+# en: Shortened
+extrabees.genetics.allele.shortened=Forkortet
+
+# en: Shorter
+extrabees.genetics.allele.shorter=Kortere
+
+# en: Shortest
+extrabees.genetics.allele.shortest=Kortest
+
+# en: Slow
+extrabees.genetics.allele.slow=Langsom
+
+# en: Slower
+extrabees.genetics.allele.slower=Langsommere
+
+# en: Slowest
+extrabees.genetics.allele.slowest=Langsomst
+
+# en: %s Species
+extrabees.genetics.allele.species=Art: %s
+
+# en: Temp.
+extrabees.genetics.allele.temperature=Temp.
+
+# en: %s Territory
+extrabees.genetics.allele.territory=Territorium: %s
+
+# en: %s %s Tol.
+extrabees.genetics.allele.tolerance=%s %s tol.
+
+# en: Rainfall
+extrabees.genetics.allele.tolerantFlyer=Nedbørsmengde
+
+# en: Up 1
+extrabees.genetics.allele.up1=Opp 1
+
+# en: Up 2
+extrabees.genetics.allele.up2=Opp 2
+
+# en: Up 3
+extrabees.genetics.allele.up3=Opp 3
+
+# en: Up 4
+extrabees.genetics.allele.up4=Opp 4
+
+# en: Up 5
+extrabees.genetics.allele.up5=Opp 5
+
+# en: Corrupted
+extrabees.genetics.corrupted=Ødelagt
+
+# en: Average
+extrabees.genetics.quality.average=Gjennomsnittlig
+
+# en: Awful
+extrabees.genetics.quality.awful=Elendig
+
+# en: Excellent
+extrabees.genetics.quality.excellent=Utmerket
+
+# en: Good
+extrabees.genetics.quality.good=God
+
+# en: Poor
+extrabees.genetics.quality.poor=Dårlig
+
+# en: %s Quality
+extrabees.genetics.quality.tooltip=Kvalitet: %s
+
+# en: Corrupted Serum
+extrabees.item.serum.corrupted=Ødelagt serum
+
+# en: Empty Serum
+extrabees.item.serum.empty=Tomt serum
+
+# en: %s Serum
+extrabees.item.serum.name=Serum (%s)
+
+# en: 1 Charge
+extrabees.item.serum.tooltip.charge1=1 ladning
+
+# en: %d Charges
+extrabees.item.serum.tooltip.manycharge=%d ladninger
+
+# en: Empty
+extrabees.item.serum.tooltip.nocharge=Tom
+
+# en: Corrupted Template
+extrabees.item.template.corrupted=Ødelagt mal
+
+# en: Blank Template
+extrabees.item.template.empty=Tom mal
+
+# en: %s Template
+extrabees.item.template.name=Mal (%s)
+
+# en: Liquid DNA
+extrabees.liquid.dna=Flytende DNA
+
+# en: Energy used per tick by the acclimatiser
+genetics.config.acclimatiser.energy=Energi per tikk i akklimatisatoren
+
+# en: Energy used per process by the analyzer
+genetics.config.analyser.energy=Energi per prosess i analysatoren
+
+# en: Time per process for the analyzer
+genetics.config.analyser.time=Tid per prosess i analysatoren
+
+# en: Energy used per process by the genepool
+genetics.config.genepool.energy=Energi per prosess i genbassenget
+
+# en: Time per process for the genepool
+genetics.config.genepool.time=Tid per prosess i genbassenget
+
+# en: Energy used by the incubator per tick
+genetics.config.incubator.energy=Energi per tikk i inkubatoren
+
+# en: Energy used per gene by the inoculator
+genetics.config.inoculator.energy=Energi per gen i inokulatoren
+
+# en: Time per gene for the inoculator
+genetics.config.inoculator.time=Tid per gen i inokulatoren
+
+# en: Energy used per process by the isolator
+genetics.config.isolator.energy=Energi per prosess i isolatoren
+
+# en: Time per process for the isolator
+genetics.config.isolator.time=Tid per prosess i isolatoren
+
+# en: Energy used per process by the polymeriser
+genetics.config.polymeriser.energy=Energi per prosess i polymerisatoren
+
+# en: Time per process by the polymeriser
+genetics.config.polymeriser.time=Tid per prosess i polymerisatoren
+
+# en: Energy multiplier for sequencer
+genetics.config.sequencer.energy=Energifaktor for sekvensatoren
+
+# en: Time multiplier for sequencer
+genetics.config.sequencer.time=Tidsfaktor for sekvensatoren
+
+# en: Base energy for the splicer
+genetics.config.splicer.energy=Grunnenergi for genspleiseren
+
+# en: Base time for the splicer
+genetics.config.splicer.time=Grunntid for genspleiseren
+
+# en: Cannot Acclimatise this individual with these items
+genetics.errors.acclimatiser.can.not.acclimatise.desc=Kan ikke akklimatisere dette individet med disse gjenstandene
+
+# en: No Acclimatising Items
+genetics.errors.acclimatiser.no.item.desc=Ingen gjenstander til akklimatisering
+
+# en: Already Analyzed
+genetics.errors.analyser.already.analysed.desc=Allerede analysert
+
+# en: Item has already been analyzed
+genetics.errors.analyser.already.analysed.name=Gjenstanden er allerede analysert
+
+# en: Not enough DNA dye to analyze
+genetics.errors.analyser.insufficient.dye.desc=For lite DNA-farge til å analysere
+
+# en: Insufficient Dye
+genetics.errors.analyser.insufficient.dye.name=For lite farge
+
+# en: No item to analyze
+genetics.errors.analyser.no.item.desc=Ingen gjenstand å analysere
+
+# en: Individual already possesses this allele
+genetics.errors.defunct.serum.desc=Individet har allerede dette allelet
+
+# en: Defunct Serum
+genetics.errors.defunct.serum.name=Virkningsløst serum
+
+# en: Serum is empty
+genetics.errors.empty.serum.desc=Serumet er tomt
+
+# en: Empty Serum
+genetics.errors.empty.serum.name=Tomt serum
+
+# en: Insufficient Enzyme
+genetics.errors.genepool.insufficient.enzyme.desc=For lite enzym
+
+# en: Insufficient Ethanol
+genetics.errors.genepool.insufficient.ethanol.desc=For lite etanol
+
+# en: Not enough incubation liquid
+genetics.errors.incubator.insufficient.liquid.desc=For lite inkubasjonsvæske
+
+# en: Not enough Vector
+genetics.errors.inoculator.insufficient.vector=For lite vektor
+
+# en: Mismatch of Serum Type and Target
+genetics.errors.invalid.serum.mismatch.desc=Serumtypen passer ikke til målet
+
+# en: Invalid Serum
+genetics.errors.invalid.serum.name=Ugyldig serum
+
+# en: Serum does not hold any genes
+genetics.errors.invalid.serum.no.genes.desc=Serumet inneholder ingen gener
+
+# en: Insufficient Ethanol
+genetics.errors.isolator.insufficient.ethanol.desc=For lite etanol
+
+# en: No empty sequencer vials
+genetics.errors.isolator.no.empty.sequencer.desc=Ingen tomme sekvensatorrør
+
+# en: No room for DNA sequences
+genetics.errors.isolator.no.room.desc=Ingen plass til DNA-sekvenser
+
+# en: No enzyme
+genetics.errors.no.enzyme.desc=Ikke noe enzym
+
+# en: No Individual
+genetics.errors.no.individual.desc=Ikke noe individ
+
+# en: Replace this block to claim this machine
+genetics.errors.no.owner.desc=Sett ut blokken på nytt for å ta maskinen i eie
+
+# en: No Owner
+genetics.errors.no.owner.name=Ingen eier
+
+# en: No Serum
+genetics.errors.no.serum.desc=Ikke noe serum
+
+# en: Insufficient Bacteria
+genetics.errors.polymeriser.insufficient.bacteria.desc=For lite bakterier
+
+# en: Insufficient DNA
+genetics.errors.polymeriser.insufficient.dna.desc=For lite DNA
+
+# en: Item filled
+genetics.errors.polymeriser.item.filled.desc=Gjenstanden er full
+
+# en: No item to replicate
+genetics.errors.polymeriser.item.no.desc=Ingen gjenstand å kopiere
+
+# en: Insufficient Dye
+genetics.errors.sequencer.insufficient.dye.desc=For lite farge
+
+# en: No DNA sequence
+genetics.errors.sequencer.no.dna.desc=Ingen DNA-sekvens
+
+# en: No space for empty sequences
+genetics.errors.sequencer.no.space.desc=Ingen plass til tomme sekvenser
+
+# en: Bacteria
+genetics.fluid.geneticliquid.bacteria=Bakterier
+
+# en: Polymerising Bacteria
+genetics.fluid.geneticliquid.bacteriapoly=Polymeriserende bakterier
+
+# en: Bacteria Vector
+genetics.fluid.geneticliquid.bacteriavector=Bakterievektor
+
+# en: Growth Medium
+genetics.fluid.geneticliquid.growthmedium=Vekstmedium
+
+# en: Raw DNA
+genetics.fluid.geneticliquid.rawdna=Rått DNA
+
+# en: Primary Petal Colour
+genetics.gui.analyst.appearance.primary=Kronbladenes hovedfarge
+
+# en: Secondary Petal Colour
+genetics.gui.analyst.appearance.secondary=Kronbladenes bifarge
+
+# en: Stem Colour
+genetics.gui.analyst.appearance.stem=Stilkfarge
+
+# en: Appearance
+genetics.gui.analyst.appearance.title=Utseende
+
+# en: Behaviour
+genetics.gui.analyst.behaviour=Atferd
+
+# en: Effect: %s
+genetics.gui.analyst.behaviour.effect=Virkning: %s
+
+# en: Every %s
+genetics.gui.analyst.behaviour.everyTime=Hver(t) %s
+
+# en: Metabolism: %s
+genetics.gui.analyst.behaviour.metabolism=Stoffskifte: %s
+
+# en: Pollinates nearby
+genetics.gui.analyst.behaviour.pollinatesNearby=Bestøver i nærheten
+
+# en: Territory: %dx%dx%d
+genetics.gui.analyst.behaviour.territory=Territorium: %dx%dx%d
+
+# en: Within %d blocks
+genetics.gui.analyst.behaviour.withinBlocks=Innen %d blokker
+
+# en: Biology
+genetics.gui.analyst.biology=Biologi
+
+# en: Active all day and night
+genetics.gui.analyst.biology.allDay=Aktiv hele døgnet
+
+# en: Average Lifespan
+genetics.gui.analyst.biology.averageLifespan=Gjennomsnittlig levetid
+
+# en: %d blocks per second
+genetics.gui.analyst.biology.blocksPerSec=%d blokker i sekundet
+
+# en: Caterpillar Gestation
+genetics.gui.analyst.biology.caterpillarGestation=Kålormens utviklingstid
+
+# en: Active during the day
+genetics.gui.analyst.biology.day=Aktiv om dagen
+
+# en: 1 drone per hive
+genetics.gui.analyst.biology.fertility.drone=1 drone per kube
+
+# en: %d drones per hive
+genetics.gui.analyst.biology.fertility.drones=%d droner per kube
+
+# en: 1 Sapling per 1 leaf
+genetics.gui.analyst.biology.fertility.leaf=1 spire per løvblokk
+
+# en: 1 Sapling per %d leaves
+genetics.gui.analyst.biology.fertility.leaves=1 spire per %d løvblokker
+
+# en: Lays 1 caterpillar before dying
+genetics.gui.analyst.biology.fertility.moth=Legger 1 kålorm før den dør
+
+# en: Lays %d caterpillars before dying
+genetics.gui.analyst.biology.fertility.moths=Legger %d kålormer før den dør
+
+# en: Flammable
+genetics.gui.analyst.biology.flammable=Brennbar
+
+# en: Flight Speed
+genetics.gui.analyst.biology.flightSpeed=Flygefart
+
+# en: %s MC days
+genetics.gui.analyst.biology.mcDays=%s MC-dager
+
+# en: Butterflies spawn every %s
+genetics.gui.analyst.biology.mothSpawn=Sommerfugler dukker opp hver(t) %s
+
+# en: Butterflies spawn every %s per leaf
+genetics.gui.analyst.biology.mothSpawn.perLeaf=Sommerfugler dukker opp hver(t) %s per løvblokk
+
+# en: Active at night
+genetics.gui.analyst.biology.night=Aktiv om natten
+
+# en: Nonflammable
+genetics.gui.analyst.biology.nonflammable=Ikke brennbar
+
+# en: Cannot work during rain
+genetics.gui.analyst.biology.notRain=Kan ikke arbeide i regn
+
+# en: Cannot work underground
+genetics.gui.analyst.biology.notUnderground=Kan ikke arbeide under jorden
+
+# en: %d per lifetime
+genetics.gui.analyst.biology.perLifetime=%d per levetid
+
+# en: Plant Types
+genetics.gui.analyst.biology.plantTypes=Plantetyper
+
+# en: Pollination
+genetics.gui.analyst.biology.pollination=Bestøvning
+
+# en: Can work during rain
+genetics.gui.analyst.biology.rain=Kan arbeide i regn
+
+# en: Sappiness: %s
+genetics.gui.analyst.biology.sappiness=Sevjeinnhold: %s
+
+# en: Seed Dispersal
+genetics.gui.analyst.biology.seedDispersal=Frøspredning
+
+# en: Can work underground
+genetics.gui.analyst.biology.underground=Kan arbeide under jorden
+
+# en: Biomes
+genetics.gui.analyst.climate.biomes=Biomer
+
+# en: Humidity Tolerance
+genetics.gui.analyst.climate.hum=Fuktighetstoleranse
+
+# en: Temp. Tolerance
+genetics.gui.analyst.climate.temp=Temp.toleranse
+
+# en: Climate
+genetics.gui.analyst.climate.title=Klima
+
+# en: Genetic Complexity
+genetics.gui.analyst.description.complexity=Genetisk kompleksitet
+
+# en: Discovered by
+genetics.gui.analyst.description.discovered=Oppdaget av
+
+# en: Description
+genetics.gui.analyst.description.title=Beskrivelse
+
+# en: Natural Fruit
+genetics.gui.analyst.fruit.natural=Naturlig frukt
+
+# en: This tree has no \n fruits or nuts
+genetics.gui.analyst.fruit.noFruits=Dette treet har ingen \n frukter eller nøtter
+
+# en: Possible Fruits
+genetics.gui.analyst.fruit.possible=Mulige frukter
+
+# en: Refined Products
+genetics.gui.analyst.fruit.refined=Foredlede produkter
+
+# en: Specialty Fruit
+genetics.gui.analyst.fruit.specialty=Spesialfrukt
+
+# en: Fruit
+genetics.gui.analyst.fruit.title=Frukt
+
+# en: Yield
+genetics.gui.analyst.fruit.yield=Avkastning
+
+# en: Active
+genetics.gui.analyst.genome.active=Aktiv
+
+# en: Inactive
+genetics.gui.analyst.genome.inactive=Inaktiv
+
+# en: %s Genome
+genetics.gui.analyst.genome.title=Genomet til %s
+
+# en: Girth
+genetics.gui.analyst.growth.girth=Omkrets
+
+# en: Height
+genetics.gui.analyst.growth.height=Høyde
+
+# en: Saplings mature in
+genetics.gui.analyst.growth.mature=Spirer modnes på
+
+# en: Growth
+genetics.gui.analyst.growth.title=Vekst
+
+# en: Karyogram
+genetics.gui.analyst.karyogram.title=Karyogram
+
+# en: Dungeon Chests
+genetics.gui.analyst.mutations.bee.dungeon=Fangehullskister
+
+# en: Found in any Hive
+genetics.gui.analyst.mutations.bee.hive=Finnes i alle slags kuber
+
+# en: Natural Habitat
+genetics.gui.analyst.mutations.bee.natural=Naturlig leveområde
+
+# en: Bought from Villagers
+genetics.gui.analyst.mutations.bee.villager=Kjøpes av landsbyboere
+
+# en: Chance
+genetics.gui.analyst.mutations.chance=Sjanse
+
+# en: currently
+genetics.gui.analyst.mutations.currently=nå
+
+# en: Further Mutations
+genetics.gui.analyst.mutations.further=Videre mutasjoner
+
+# en: Resultant Mutations
+genetics.gui.analyst.mutations.resultant=Resulterende mutasjoner
+
+# en: Mutations
+genetics.gui.analyst.mutations.title=Mutasjoner
+
+# en: UNKNOWN
+genetics.gui.analyst.mutations.unknown=UKJENT
+
+# en: Unknown Mutation
+genetics.gui.analyst.mutations.unknown.tooltip=Ukjent mutasjon
+
+# en: Centrifuges to give
+genetics.gui.analyst.products.centrifuges=I sentrifugen gir den
+
+# en: Every
+genetics.gui.analyst.products.every=Hver(t)
+
+# en: Natural Products
+genetics.gui.analyst.products.natural=Naturlige produkter
+
+# en: Rate
+genetics.gui.analyst.products.rate=Rate
+
+# en: Refined Products
+genetics.gui.analyst.products.refined=Foredlede produkter
+
+# en: Specialty Products
+genetics.gui.analyst.products.specialty=Spesialprodukter
+
+# en: Squeezes to give
+genetics.gui.analyst.products.squeezes=I pressen gir den
+
+# en: Produce
+genetics.gui.analyst.products.title=Produkter
+
+# en: Registry
+genetics.gui.analyst.registry.title=Register
+
+# en: Other Soils
+genetics.gui.analyst.soil.other=Andre jordtyper
+
+# en: Recommended Soil
+genetics.gui.analyst.soil.recommended=Anbefalt jord
+
+# en: Soil
+genetics.gui.analyst.soil.title=Jord
+
+# en: Moisture Tolerance
+genetics.gui.analyst.soil.tolerance.moisture=Fuktighetstoleranse
+
+# en: pH Tolerance
+genetics.gui.analyst.soil.tolerance.ph=pH-toleranse
+
+# en: Specimen
+genetics.gui.analyst.specimen.title=Eksemplar
+
+# en: Analyst
+genetics.gui.analyst.title=Analytiker
+
+# en: Fireproof
+genetics.gui.analyst.wood.fireproof=Brannsikker
+
+# en: Flammable
+genetics.gui.analyst.wood.flammable=Brennbar
+
+# en: Logs
+genetics.gui.analyst.wood.logs=Stokker
+
+# en: This tree has no \n fruits or nuts
+genetics.gui.analyst.wood.noFruits=Dette treet har ingen \n frukter eller nøtter
+
+# en: Refined Products
+genetics.gui.analyst.wood.refined=Foredlede produkter
+
+# en: Wood
+genetics.gui.analyst.wood.title=Tre
+
+# en: Every %s hours
+genetics.gui.database.control.extrabees.time.hours=Hver %s. time
+
+# en: Every %s min.
+genetics.gui.database.control.extrabees.time.min=Hvert %s. min.
+
+# en: Every %s sec.
+genetics.gui.database.control.extrabees.time.sec=Hvert %s. sek.
+
+# en: Products
+genetics.gui.database.products.extrabees.products=Produkter
+
+# en: Specialties
+genetics.gui.database.products.extrabees.specialties=Spesialiteter
+
+# en: Overview
+genetics.gui.database.tab.branches.overview=Oversikt
+
+# en: Species
+genetics.gui.database.tab.branches.species=Art
+
+# en: Breeder
+genetics.gui.database.tab.breeder=Avler
+
+# en: Classification
+genetics.gui.database.tab.species.classification=Klassifisering
+
+# en: Climate
+genetics.gui.database.tab.species.climate=Klima
+
+# en: Further Mutations
+genetics.gui.database.tab.species.further=Videre mutasjoner
+
+# en: Genome
+genetics.gui.database.tab.species.genome=Genom
+
+# en: All Day
+genetics.gui.database.tab.species.genome.extrabees.allDay=Hele døgnet
+
+# en: Behavior:
+genetics.gui.database.tab.species.genome.extrabees.behavior=Atferd:
+
+# en: %d children
+genetics.gui.database.tab.species.genome.extrabees.children=%d avkom
+
+# en: Daytime
+genetics.gui.database.tab.species.genome.extrabees.daytime=Dagtid
+
+# en: Effect:
+genetics.gui.database.tab.species.genome.extrabees.effect=Virkning:
+
+# en: Fertility:
+genetics.gui.database.tab.species.genome.extrabees.fertility=Fruktbarhet:
+
+# en: Flower:
+genetics.gui.database.tab.species.genome.extrabees.flower=Blomst:
+
+# en: Flowering:
+genetics.gui.database.tab.species.genome.extrabees.flowering=Blomstring:
+
+# en: Lifespan:
+genetics.gui.database.tab.species.genome.extrabees.lifespan=Levetid:
+
+# en: Nighttime
+genetics.gui.database.tab.species.genome.extrabees.nighttime=Natt
+
+# en: Not Needed
+genetics.gui.database.tab.species.genome.extrabees.notNeeded=Trengs ikke
+
+# en: Rain:
+genetics.gui.database.tab.species.genome.extrabees.rain=Regn:
+
+# en: Required
+genetics.gui.database.tab.species.genome.extrabees.required=Nødvendig
+
+# en: Speed:
+genetics.gui.database.tab.species.genome.extrabees.speed=Fart:
+
+# en: Sunlight:
+genetics.gui.database.tab.species.genome.extrabees.sunlight=Sollys:
+
+# en: Territory:
+genetics.gui.database.tab.species.genome.extrabees.territory=Territorium:
+
+# en: Genome
+genetics.gui.database.tab.species.genome.extrabees.title=Genom
+
+# en: Tolerated
+genetics.gui.database.tab.species.genome.extrabees.tolerated=Tåles
+
+# en: Overview
+genetics.gui.database.tab.species.overview=Oversikt
+
+# en: Products
+genetics.gui.database.tab.species.products=Produkter
+
+# en: Resultant Mutations
+genetics.gui.database.tab.species.resultant=Resulterende mutasjoner
+
+# en: Master Registry
+genetics.gui.registry.master.title=Hovedregister
+
+# en: Registry
+genetics.gui.registry.title=Register
+
+# en: Master Gene Database
+genetics.item.database.master.name=Hovedgendatabase
+
+# en: Gene Database
+genetics.item.database.name=Gendatabase
+
+# en: Charge
+genetics.item.gene.charge=Ladning
+
+# en: Charges
+genetics.item.gene.charges=Ladninger
+
+# en: Empty
+genetics.item.gene.empty=Tom
+
+# en: more genes. Hold shift to display.
+genetics.item.gene.more.genes=gener til. Hold Shift for å vise dem.
+
+# en: Serum
+genetics.item.gene.serum=Serum
+
+# en: Serum Array
+genetics.item.gene.serum.array=Serumsett
+
+# en: Corrupted Serum Array
+genetics.item.gene.serum.array.corrupted=Ødelagt serumsett
+
+# en: Corrupted Serum
+genetics.item.gene.serum.corrupted=Ødelagt serum
+
+# en: Very Faint
+genetics.item.sequence.0=Svært svak
+
+# en: Faint
+genetics.item.sequence.1=Svak
+
+# en: Weak
+genetics.item.sequence.2=Nokså svak
+
+# en: Average
+genetics.item.sequence.3=Gjennomsnittlig
+
+# en: Strong
+genetics.item.sequence.4=Sterk
+
+# en: Very Strong
+genetics.item.sequence.5=Svært sterk
+
+# en: Corrupted Sequence
+genetics.item.sequence.corrupted.name=Ødelagt sekvens
+
+# en: DNA Sequence
+genetics.item.sequence.name=DNA-sekvens
+
+# en: Partially Sequenced (%s)
+genetics.item.sequence.partially=Delvis sekvensert (%s)
+
+# en: Fully Sequenced
+genetics.item.sequence.sequenced=Ferdig sekvensert
+
+# en: Unknown
+genetics.item.sequence.unknown=Ukjent
+
+# en: Unsequenced
+genetics.item.sequence.unsequenced=Ikke sekvensert
+
+# en: Splicer
+genetics.machine.adv_machine.splicer=Genspleiser
+
+# en: spliceable Individual
+genetics.machine.adv_machine.splicer.tooltips.slots.individual=individ som kan spleises
+
+# en: Serum Vials & Arrays
+genetics.machine.adv_machine.splicer.tooltips.slots.serum=Serumrør og serumsett
+
+# en: Inoculator
+genetics.machine.inoculator=Inokulator
+
+# en: Inoculating with 1 gene
+genetics.machine.inoculator.tooltips.logic.gene=Inokulerer med 1 gen
+
+# en: Inoculating with %s genes
+genetics.machine.inoculator.tooltips.logic.genes=Inokulerer med %s gener
+
+# en: Isolator
+genetics.machine.isolator=Isolator
+
+# en: Acclimatiser
+genetics.machine.lab_machine.acclimatiser=Akklimatisator
+
+# en: Acclimatising Items
+genetics.machine.lab_machine.acclimatiser.tooltips.slots.acclimatising=Gjenstander til akklimatisering
+
+# en: Analyzer
+genetics.machine.lab_machine.analyser=Analysator
+
+# en: Unanalyzed Item
+genetics.machine.lab_machine.analyser.tooltips.slots.unanalysed=Ikke analysert gjenstand
+
+# en: Genepool
+genetics.machine.lab_machine.genepool=Genbasseng
+
+# en: Incubator
+genetics.machine.lab_machine.incubator=Inkubator
+
+# en: Lab Stand
+genetics.machine.lab_machine.lab_machine=Laboratoriestativ
+
+# en: Polymeriser
+genetics.machine.polymeriser=Polymerisator
+
+# en: Replicating 1 genes
+genetics.machine.polymeriser.tooltips.logic.gene=Kopierer 1 gen
+
+# en: Replicating %s geness
+genetics.machine.polymeriser.tooltips.logic.genes=Kopierer %s gener
+
+# en: Unfilled Serum
+genetics.machine.polymeriser.tooltips.slots.unfilled=Ikke fylt serum
+
+# en: Sequencer
+genetics.machine.sequencer=Sekvensator
+
+# en: Genes will be sequenced by %s
+genetics.machine.sequencer.texts.sequenced.by=Genene sekvenseres av %s
+
+# en: Userless. Will not save sequences
+genetics.machine.sequencer.texts.userless=Uten bruker. Lagrer ikke sekvenser
+
+# en: Unsequenced DNA
+genetics.machine.sequencer.tooltips.slots.unsequenced.dna=Ikke sekvensert DNA
+
+# en: Genetics
+genetics.tab.genetics=Genetikk
+
+# en: The Splicer is an incredibly powerful machine that is used to insert genes into individuals. This process is fast, but requires monumental amounts of power.
+genetics.machine.adv_machine.splicer.info=Genspleiseren er en utrolig kraftig maskin som setter gener inn i individer. Det går raskt, men krever enorme mengder strøm.
+
+# en: The Inoculator uses serums to add genes to breedable individuals. This process is very slow and requires a Bacteria Vector, but is always successful.
+genetics.machine.inoculator.info=Inokulatoren bruker serum til å legge gener til individer som kan avles. Det går svært langsomt og krever en bakterievektor, men lykkes alltid.
+
+# en: The Acclimatizer uses acclimatizing items to adjust the temperature and humidity tolerance of individuals.
+genetics.machine.lab_machine.acclimatiser.info=Akklimatisatoren bruker spesielle gjenstander til å justere hvor godt individer tåler temperatur og fuktighet.
+
+# en: The Analyzer takes breedable individuals and DNA sequencers and analyzes them to determine the genes present. This requires DNA Dye, created from purple dye and glowstone
+genetics.machine.lab_machine.analyser.info=Analysatoren undersøker avlsindivider og DNA-sekvenser for å finne genene i dem. Den trenger DNA-farge, som lages av lilla fargestoff og glødestein
+
+# en: The Genepool uses enzymes and ethanol to break down living things into DNA. During this process, all genetic information is lost and the source of the DNA is destroyed.
+genetics.machine.lab_machine.genepool.info=Genbassenget bryter ned levende ting til DNA med enzymer og etanol. All genetisk informasjon går tapt, og kilden til DNA-et ødelegges.
+
+# en: The Incubator combines liquids and items and allows them to sit at an ideal temperature to encourage bacterial growth.
+genetics.machine.lab_machine.incubator.info=Inkubatoren blander væsker og gjenstander og holder dem på en ideell temperatur, så bakterier vokser.
+
+# en: The Polymeriser fills empty serums with Raw DNA and replicating bacteria. This process can be accelerated using gold nuggets.
+genetics.machine.polymeriser.info=Polymerisatoren fyller tomme serum med rått DNA og bakterier som formerer seg. Gullklumper gjør at det går raskere.
+
+# en: The Sequencer takes unsequenced serums and determines which allele is present in them. This process is slow and requires the use of fluorescent dye.
+genetics.machine.sequencer.info=Sekvensatoren tar ikke sekvenserte serum og finner ut hvilken allel de inneholder. Det går langsomt og krever fluorescerende farge.
+
+# en: Add a bee, tree, flower or butterfly to the top left slot. DNA Dye is required if it has not been analysed yet. This dye can also convert vanilla items to breedable individuals.
+genetics.gui.analyst.desc=Legg en bie, et tre, en blomst eller en sommerfugl i plassen øverst til venstre. Du trenger DNA-farge hvis den ikke er analysert ennå. Fargen kan også gjøre vanlige gjenstander om til individer det kan avles på.
+
+# en: The Isolator takes a random allele from a bee, tree or other individual and copies it into an empty sequence vial. This requires the use of ethanol as a solvent and an enzyme to cut up the DNA. The unsequenced serums can then be amplified in a Polymeriser and sequenced in a Sequencer.
+genetics.machine.isolator.info=Isolatoren tar et tilfeldig allel fra en bie, et tre eller et annet individ og kopierer det til et tomt sekvensrør. Det krever etanol som løsemiddel og et enzym som klipper opp DNA-et. De usekvenserte serumene kan så mangfoldiggjøres i en polymerisator og sekvenseres i en sekvensator.
+
+# en: The Lab Stand is a block on which an Apiarist Database, Arborist Database, Botanist Database or Gene Database can be placed by right clicking on the placed stand with the database, attaching it and allowing the database to be accessed by right clicking on the stand.
+genetics.machine.lab_machine.lab_machine.info=Laboratoriestativet er en blokk der du kan plassere birøkterens, treekspertens eller botanikerens database eller en gendatabase ved å høyreklikke på stativet med databasen. Da festes den, og databasen kan brukes ved å høyreklikke på stativet.

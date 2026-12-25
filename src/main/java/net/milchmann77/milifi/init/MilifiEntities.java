@@ -1,5 +1,6 @@
 package net.milchmann77.milifi.init;
 
+import net.milchmann77.milifi.entity.EntityFallingSnow;
 import net.milchmann77.milifi.entity.EntityPoop;
 import net.milchmann77.milifi.entity.EntitySeat;
 import net.minecraft.item.Item;
@@ -33,6 +34,15 @@ public class MilifiEntities {
                 .id(new ResourceLocation("milifi", "seat"), 1)
                 .name("milifi.seat")
                 .tracker(64, 20, false)
+                .build());
+
+        // Fallender Schnee (util/SnowGravity). Verfolgt wie Minecrafts fallender
+        // Block: weit sichtbar, mit Geschwindigkeit, damit er beim Client nicht ruckelt.
+        event.getRegistry().register(EntityEntryBuilder.<EntityFallingSnow>create()
+                .entity(EntityFallingSnow.class)
+                .id(new ResourceLocation("milifi", "falling_snow"), 2)
+                .name("milifi.falling_snow")
+                .tracker(160, 20, true)
                 .build());
     }
 

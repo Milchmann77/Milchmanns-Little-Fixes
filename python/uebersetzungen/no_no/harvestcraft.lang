@@ -1,0 +1,4339 @@
+# harvestcraft (Pam's HarvestCraft 1.12.2zg.jar)
+
+# en: Cutting Board
+harvestcraft.harvestcraft.tile.cuttingboard.name=Skjærefjøl
+
+# en: Churn
+harvestcraft.tile.churn.name=Smørkjerne
+
+# en: Dehydrator
+harvestcraft.tile.dehydrator.name=Tørkeapparat
+
+# en: Ground Trap
+harvestcraft.tile.groundtrap.name=Bakkefelle
+
+# en: Oven
+harvestcraft.tile.oven.name=Ovn
+
+# en: Agave Crop
+harvestcraft.tile.pamagavecrop.name=Agaveplante
+
+# en: Amaranth Crop
+harvestcraft.tile.pamamaranthcrop.name=Amarantplante
+
+# en: Arrowroot Crop
+harvestcraft.tile.pamarrowrootcrop.name=Arrowrotplante
+
+# en: Artichoke Crop
+harvestcraft.tile.pamartichokecrop.name=Artisjokkplante
+
+# en: Asparagus Crop
+harvestcraft.tile.pamasparaguscrop.name=Aspargesplante
+
+# en: Bamboo Crop
+harvestcraft.tile.pambambooshootcrop.name=Bambusplante
+
+# en: Barley Crop
+harvestcraft.tile.pambarleycrop.name=Byggplante
+
+# en: Bean Crop
+harvestcraft.tile.pambeancrop.name=Bønneplante
+
+# en: Beet Crop
+harvestcraft.tile.pambeetcrop.name=Rødbeteplante
+
+# en: Bell Pepper Crop
+harvestcraft.tile.pambellpeppercrop.name=Paprikaplante
+
+# en: Blackberry Crop
+harvestcraft.tile.pamblackberrycrop.name=Bjørnebærplante
+
+# en: Blueberry Crop
+harvestcraft.tile.pamblueberrycrop.name=Blåbærplante
+
+# en: Broccoli Crop
+harvestcraft.tile.pambroccolicrop.name=Brokkoliplante
+
+# en: Brussel Sprout Crop
+harvestcraft.tile.pambrusselsproutcrop.name=Rosenkålplante
+
+# en: Cabbage Crop
+harvestcraft.tile.pamcabbagecrop.name=Kålplante
+
+# en: Cactus Fruit Crop
+harvestcraft.tile.pamcactusfruitcrop.name=Kaktusfruktplante
+
+# en: Candleberry Crop
+harvestcraft.tile.pamcandleberrycrop.name=Lysbærplante
+
+# en: Cantaloupe Crop
+harvestcraft.tile.pamcantaloupecrop.name=Kantalupmelonplante
+
+# en: Cassava Crop
+harvestcraft.tile.pamcassavacrop.name=Kassavaplante
+
+# en: Cauliflower Crop
+harvestcraft.tile.pamcauliflowercrop.name=Blomkålplante
+
+# en: Celery Crop
+harvestcraft.tile.pamcelerycrop.name=Selleriplante
+
+# en: Chickpea Crop
+harvestcraft.tile.pamchickpeacrop.name=Kikertplante
+
+# en: Chili Pepper Crop
+harvestcraft.tile.pamchilipeppercrop.name=Chilipepperplante
+
+# en: Coffee Bean Crop
+harvestcraft.tile.pamcoffeebeancrop.name=Kaffeplante
+
+# en: Compressed Salt Block
+harvestcraft.tile.pamcompressedsaltBlock.name=Komprimert saltblokk
+
+# en: Corn Crop
+harvestcraft.tile.pamcorncrop.name=Maisplante
+
+# en: Cotton Crop
+harvestcraft.tile.pamcottoncrop.name=Bomullplante
+
+# en: Cranberry Crop
+harvestcraft.tile.pamcranberrycrop.name=Tranebærplante
+
+# en: Cucumber Crop
+harvestcraft.tile.pamcucumbercrop.name=Agurkplante
+
+# en: Curry Leaf Crop
+harvestcraft.tile.pamcurryleafcrop.name=Karriplante
+
+# en: Eggplant Crop
+harvestcraft.tile.pameggplantcrop.name=Aubergineplante
+
+# en: Elderberry Crop
+harvestcraft.tile.pamelderberrycrop.name=Hyllebærplante
+
+# en: Garlic Crop
+harvestcraft.tile.pamgarliccrop.name=Hvitløkplante
+
+# en: Ginger Crop
+harvestcraft.tile.pamgingercrop.name=Ingefærplante
+
+# en: Gooseberry Crop
+harvestcraft.tile.pamgooseberry.name=Stikkelsbærplante
+
+# en: Grape Crop
+harvestcraft.tile.pamgrapecrop.name=Drueplante
+
+# en: Green Grape Crop
+harvestcraft.tile.pamgreengrapecrop.name=Plante med grønne druer
+
+# en: Huckleberry Crop
+harvestcraft.tile.pamhuckleberrycrop.name=Huckleberryplante
+
+# en: Jicama Crop
+harvestcraft.tile.pamjicamacrop.name=Jicamaplante
+
+# en: Juniperberry Crop
+harvestcraft.tile.pamjuniperberrycrop.name=Einebærplante
+
+# en: Jute Crop
+harvestcraft.tile.pamjutecrop.name=Juteplante
+
+# en: Kale Crop
+harvestcraft.tile.pamkalecrop.name=Grønnkålplante
+
+# en: Kenaf Crop
+harvestcraft.tile.pamkenafcrop.name=Kenafplante
+
+# en: Kiwi Crop
+harvestcraft.tile.pamkiwicrop.name=Kiwiplante
+
+# en: Kohlrabi Crop
+harvestcraft.tile.pamkohlrabicrop.name=Kålrabiplante
+
+# en: Leek Crop
+harvestcraft.tile.pamleekcrop.name=Purreplante
+
+# en: Lentil Crop
+harvestcraft.tile.pamlentilcrop.name=Linseplante
+
+# en: Lettuce Crop
+harvestcraft.tile.pamlettucecrop.name=Hodesalatplante
+
+# en: Millet Crop
+harvestcraft.tile.pammilletcrop.name=Hirseplante
+
+# en: Mulberry Crop
+harvestcraft.tile.pammulberrycrop.name=Morbærplante
+
+# en: Mustard Seeds Crop
+harvestcraft.tile.pammustardseedscrop.name=Sennepsplante
+
+# en: Oats Crop
+harvestcraft.tile.pamoatscrop.name=Havreplante
+
+# en: Okra Crop
+harvestcraft.tile.pamokracrop.name=Okraplante
+
+# en: Onion Crop
+harvestcraft.tile.pamonioncrop.name=Løkplante
+
+# en: Parsnip Crop
+harvestcraft.tile.pamparsnipcrop.name=Pastinakkplante
+
+# en: Peanut Crop
+harvestcraft.tile.pampeanutcrop.name=Peanøttplante
+
+# en: Peas Crop
+harvestcraft.tile.pampeascrop.name=Erteplante
+
+# en: Pickle Crop
+harvestcraft.tile.pampicklecrop.name=Sylteagurkplante
+
+# en: Pineapple Crop
+harvestcraft.tile.pampineapplecrop.name=Ananasplante
+
+# en: Quinoa Crop
+harvestcraft.tile.pamquinoacrop.name=Quinoaplante
+
+# en: Radish Crop
+harvestcraft.tile.pamradishcrop.name=Reddikplante
+
+# en: Raspberry Crop
+harvestcraft.tile.pamraspberrycrop.name=Bringebærplante
+
+# en: Rhubarb Crop
+harvestcraft.tile.pamrhubarbcrop.name=Rabarbraplante
+
+# en: Rice Crop
+harvestcraft.tile.pamricecrop.name=Risplante
+
+# en: Rutabaga Crop
+harvestcraft.tile.pamrutabagacrop.name=Kålrotplante
+
+# en: Rye Crop
+harvestcraft.tile.pamryecrop.name=Rugplante
+
+# en: Scallion Crop
+harvestcraft.tile.pamscallioncrop.name=Vårløkplante
+
+# en: Seaweed Crop
+harvestcraft.tile.pamseaweedcrop.name=Tangplante
+
+# en: Sesame Seeds Crop
+harvestcraft.tile.pamsesameseedscrop.name=Sesamplante
+
+# en: Sisal Crop
+harvestcraft.tile.pamsisalcrop.name=Sisalplante
+
+# en: Soybean Crop
+harvestcraft.tile.pamsoybeancrop.name=Soyabønneplante
+
+# en: Spice Leaf Crop
+harvestcraft.tile.pamspiceleafcrop.name=Krydderplante
+
+# en: Spinach Crop
+harvestcraft.tile.pamspinachcrop.name=Spinatplante
+
+# en: Strawberry Crop
+harvestcraft.tile.pamstrawberrycrop.name=Jordbærplante
+
+# en: Sweet Potato Crop
+harvestcraft.tile.pamsweetpotatocrop.name=Søtpotetplante
+
+# en: Taro Crop
+harvestcraft.tile.pamtarocrop.name=Taroplante
+
+# en: Tea Leaf Crop
+harvestcraft.tile.pamtealeafcrop.name=Teplante
+
+# en: Tomato Crop
+harvestcraft.tile.pamtomatocrop.name=Tomatplante
+
+# en: Turnip Crop
+harvestcraft.tile.pamturnipcrop.name=Nepeplante
+
+# en: Water Chestnut Crop
+harvestcraft.tile.pamwaterchestnutcrop.name=Vannkastanjeplante
+
+# en: White Mushroom Crop
+harvestcraft.tile.pamwhitemushroomcrop.name=Sjampinjongkultur
+
+# en: Winter Squash Crop
+harvestcraft.tile.pamwintersquashcrop.name=Vintergresskarplante
+
+# en: Zucchini Crop
+harvestcraft.tile.pamzucchinicrop.name=Squashplante
+
+# en: Pot
+harvestcraft.tile.pot.name=Kjele
+
+# en: Quern
+harvestcraft.tile.quern.name=Håndkvern
+
+# en: Salt Ore
+harvestcraft.tile.salt.name=Saltmalm
+
+# en: Water Trap
+harvestcraft.tile.watertrap.name=Vannfelle
+
+# en: Agave
+item.agaveitem.name=Agave
+
+# en: Agave Seed
+item.agaveseeditem.name=Agavefrø
+
+# en: Akutuq
+item.akutuqitem.name=Akutuq
+
+# en: Almond Butter
+item.almondbutteritem.name=Mandelsmør
+
+# en: Almond
+item.almonditem.name=Mandel
+
+# en: Amaranth
+item.amaranthitem.name=Amarant
+
+# en: Amaranth Seed
+item.amaranthseeditem.name=Amarantfrø
+
+# en: Anchovy Pepperoni Pizza
+item.anchovypepperonipizzaitem.name=Pizza med ansjos og pepperoni
+
+# en: Raw Anchovy
+item.anchovyrawitem.name=Rå ansjos
+
+# en: Apple Cider
+item.applecideritem.name=Eplesider
+
+# en: Apple Fritter
+item.applefritteritem.name=Eplebeignet
+
+# en: Apple Jelly
+item.applejellyitem.name=Eplegelé
+
+# en: Apple Jelly Sandwich
+item.applejellysandwichitem.name=Sandwich med eplegelé
+
+# en: Apple Juice
+item.applejuiceitem.name=Eplejuice
+
+# en: Apple Pie
+item.applepieitem.name=Eplepai
+
+# en: Apple Sauce
+item.applesauceitem.name=Eplemos
+
+# en: Apple Smoothie
+item.applesmoothieitem.name=Eplesmoothie
+
+# en: Apple Snow
+item.applesnowitem.name=Eplesnø
+
+# en: Apple Yogurt
+item.appleyogurtitem.name=Epleyoghurt
+
+# en: Apricot Glazed Pork
+item.apricotglazedporkitem.name=Aprikosglasert svinekjøtt
+
+# en: Apricot
+item.apricotitem.name=Aprikos
+
+# en: Apricot Jelly
+item.apricotjellyitem.name=Aprikosgelé
+
+# en: Apricot Jelly Sandwich
+item.apricotjellysandwichitem.name=Sandwich med aprikosgelé
+
+# en: Apricot Juice
+item.apricotjuiceitem.name=Aprikosjuice
+
+# en: Apricot Smoothie
+item.apricotsmoothieitem.name=Aprikossmoothie
+
+# en: Apricot Yogurt
+item.apricotyogurtitem.name=Aprikosyoghurt
+
+# en: Arrowroot
+item.arrowrootitem.name=Arrowrot
+
+# en: Arrowroot Seed
+item.arrowrootseeditem.name=Arrowrotfrø
+
+# en: Artichoke
+item.artichokeitem.name=Artisjokk
+
+# en: Artichoke Seed
+item.artichokeseeditem.name=Artisjokkfrø
+
+# en: Asparagus
+item.asparagusitem.name=Asparges
+
+# en: Asparagus Quiche
+item.asparagusquicheitem.name=Aspargesquiche
+
+# en: Asparagus Seed
+item.asparagusseeditem.name=Aspargesfrø
+
+# en: Asparagus Soup
+item.asparagussoupitem.name=Aspargessuppe
+
+# en: Avocado Burrito
+item.avocadoburritoitem.name=Avokadoburrito
+
+# en: Avocado
+item.avocadoitem.name=Avokado
+
+# en: Baba Ganoush
+item.babaganoushitem.name=Baba ganoush
+
+# en: Bacon and Eggs
+item.baconandeggsitem.name=Egg og bacon
+
+# en: Bacon Cheeseburger
+item.baconcheeseburgeritem.name=Cheeseburger med bacon
+
+# en: Bacon Mushroom Burger
+item.baconmushroomburgeritem.name=Burger med bacon og sopp
+
+# en: Bacon Pancakes
+item.baconpancakesitem.name=Pannekaker med bacon
+
+# en: Bacon Wrapped Chili
+item.baconwrappedchiliitem.name=Baconsurret chili
+
+# en: Bacon Wrapped Dates
+item.baconwrappeddatesitem.name=Baconsurrede dadler
+
+# en: Baked Alaska
+item.bakedalaskaitem.name=Omelett en surprise
+
+# en: Baked Beans
+item.bakedbeansitem.name=Bakte bønner
+
+# en: Baked Beets
+item.bakedbeetsitem.name=Bakte rødbeter
+
+# en: Baked Cactus
+item.bakedcactusitem.name=Bakt kaktus
+
+# en: Baked Ham
+item.bakedhamitem.name=Bakt skinke
+
+# en: Baked Sweet Potato
+item.bakedsweetpotatoitem.name=Bakt søtpotet
+
+# en: Baked Turnips
+item.bakedturnipsitem.name=Bakte neper
+
+# en: Bakeware
+item.bakewareitem.name=Bakeform
+
+# en: Baklava
+item.baklavaitem.name=Baklava
+
+# en: Bamboo Shoot
+item.bambooshootitem.name=Bambusskudd
+
+# en: Bamboo Shoot Seed
+item.bambooshootseeditem.name=Bambusskuddfrø
+
+# en: Bamboo Steamed Rice
+item.bamboosteamedriceitem.name=Ris dampet i bambus
+
+# en: Banana
+item.bananaitem.name=Banan
+
+# en: Banana Milkshake
+item.bananamilkshakeitem.name=Bananmilkshake
+
+# en: Banana Nut Bread
+item.banananutbreaditem.name=Bananbrød med nøtter
+
+# en: Banana Smoothie
+item.bananasmoothieitem.name=Banansmoothie
+
+# en: Banana Split
+item.bananasplititem.name=Banana split
+
+# en: Banana Yogurt
+item.bananayogurtitem.name=Bananyoghurt
+
+# en: Bangers and Mash
+item.bangersandmashitem.name=Pølser og potetmos
+
+# en: Barley
+item.barleyitem.name=Bygg
+
+# en: Barley Seed
+item.barleyseeditem.name=Byggfrø
+
+# en: Raw Bass
+item.bassrawitem.name=Rå havabbor
+
+# en: Battenberg
+item.battenbergitem.name=Battenbergkake
+
+# en: Battered Sausage
+item.batteredsausageitem.name=Frityrstekt pølse
+
+# en: Batter
+item.batteritem.name=Røre
+
+# en: BBQ Chicken Biscuit
+item.bbqchickenbiscuititem.name=Scone med BBQ-kylling
+
+# en: BBQ Chicken Pizza
+item.bbqchickenpizzaitem.name=Pizza med BBQ-kylling
+
+# en: BBQ Jackfruit
+item.bbqjackfruititem.name=BBQ-jackfrukt
+
+# en: BBQ Platter
+item.bbqplatteritem.name=BBQ-fat
+
+# en: BBQ Potato Chips
+item.bbqpotatochipsitem.name=Potetgull med BBQ-smak
+
+# en: BBQ Pulled Pork
+item.bbqpulledporkitem.name=Pulled pork med BBQ-saus
+
+# en: BBQ Sauce
+item.bbqsauceitem.name=BBQ-saus
+
+# en: Bean Burrito
+item.beanburritoitem.name=Bønneburrito
+
+# en: Beans
+item.beanitem.name=Bønner
+
+# en: Beans and Rice
+item.beansandriceitem.name=Bønner og ris
+
+# en: Bean Seed
+item.beanseeditem.name=Bønnefrø
+
+# en: Beans on Toast
+item.beansontoastitem.name=Bønner på toast
+
+# en: Beef Jerky
+item.beefjerkyitem.name=Tørket biff
+
+# en: Beef Wellington
+item.beefwellingtonitem.name=Biff Wellington
+
+# en: Pressed Wax
+item.beeswaxitem.name=Presset voks
+
+# en: Beet Burger
+item.beetburgeritem.name=Rødbeteburger
+
+# en: Beet
+item.beetitem.name=Rødbete
+
+# en: Beet Salad
+item.beetsaladitem.name=Rødbetesalat
+
+# en: Beet Seed
+item.beetseeditem.name=Rødbetefrø
+
+# en: Beet Soup
+item.beetsoupitem.name=Rødbetesuppe
+
+# en: Bellpepper
+item.bellpepperitem.name=Paprika
+
+# en: Bellpepper Seed
+item.bellpepperseeditem.name=Paprikafrø
+
+# en: Bento Box
+item.bentoboxitem.name=Bentoboks
+
+# en: Berry Meringue Nest
+item.berrymeringuenestitem.name=Marengsrede med bær
+
+# en: Berry Vinaigrette Salad
+item.berryvinaigrettesaladitem.name=Salat med bærvinaigrette
+
+# en: Bibimbap
+item.bibimbapitem.name=Bibimbap
+
+# en: Biscuit
+item.biscuititem.name=Scone
+
+# en: Biscuits and Gravy
+item.biscuitsandgravyitem.name=Scones med saus
+
+# en: Blackberry Cobbler
+item.blackberrycobbleritem.name=Bjørnebærcobbler
+
+# en: Blackberry
+item.blackberryitem.name=Bjørnebær
+
+# en: Blackberry Jelly
+item.blackberryjellyitem.name=Bjørnebærgelé
+
+# en: Blackberry Jelly Sandwich
+item.blackberryjellysandwichitem.name=Sandwich med bjørnebærgelé
+
+# en: Blackberry Juice
+item.blackberryjuiceitem.name=Bjørnebærjuice
+
+# en: Blackberry Seed
+item.blackberryseeditem.name=Bjørnebærfrø
+
+# en: Blackberry Smoothie
+item.blackberrysmoothieitem.name=Bjørnebærsmoothie
+
+# en: Blackberry Yogurt
+item.blackberryyogurtitem.name=Bjørnebæryoghurt
+
+# en: Black Paella
+item.blackpaellaitem.name=Svart paella
+
+# en: Black Pepper
+item.blackpepperitem.name=Sort pepper
+
+# en: Blazing Soup
+item.blazingsoupitem.name=Brennhet suppe
+
+# en: BLT
+item.bltitem.name=BLT
+
+# en: Blueberry
+item.blueberryitem.name=Blåbær
+
+# en: Blueberry Jelly
+item.blueberryjellyitem.name=Blåbærgelé
+
+# en: Blueberry Jelly Sandwich
+item.blueberryjellysandwichitem.name=Sandwich med blåbærgelé
+
+# en: Blueberry Juice
+item.blueberryjuiceitem.name=Blåbærjuice
+
+# en: Blueberry Muffin
+item.blueberrymuffinitem.name=Blåbærmuffins
+
+# en: Blueberry Pancakes
+item.blueberrypancakesitem.name=Blåbærpannekaker
+
+# en: Blueberry Pie
+item.blueberrypieitem.name=Blåbærpai
+
+# en: Blueberry Seed
+item.blueberryseeditem.name=Blåbærfrø
+
+# en: Blueberry Smoothie
+item.blueberrysmoothieitem.name=Blåbærsmoothie
+
+# en: Blueberry Yogurt
+item.blueberryyogurtitem.name=Blåbæryoghurt
+
+# en: Boiled Egg
+item.boiledeggitem.name=Kokt egg
+
+# en: Bologna
+item.bolognaitem.name=Bolognapølse
+
+# en: Bologna Sandwich
+item.bolognasandwichitem.name=Sandwich med bolognapølse
+
+# en: Braised Onions
+item.braisedonionsitem.name=Braisert løk
+
+# en: Bratwurst
+item.bratwurstitem.name=Bratwurst
+
+# en: Breaded Porkchop
+item.breadedporkchopitem.name=Panert svinekotelett
+
+# en: Breadfruit
+item.breadfruititem.name=Brødfrukt
+
+# en: Breakfast Burrito
+item.breakfastburritoitem.name=Frokostburrito
+
+# en: Brioche Bun
+item.briochebunitem.name=Briochebolle
+
+# en: Broccoli
+item.broccoliitem.name=Brokkoli
+
+# en: Broccoli Mac
+item.broccolimacitem.name=Makaroni med brokkoli
+
+# en: Broccoli n Dip
+item.broccolindipitem.name=Brokkoli med dip
+
+# en: Broccoli Seed
+item.broccoliseeditem.name=Brokkolifrø
+
+# en: Brownie
+item.brownieitem.name=Brownie
+
+# en: Brussel Sprout
+item.brusselsproutitem.name=Rosenkål
+
+# en: Brussel Sprout Seed
+item.brusselsproutseeditem.name=Rosenkålfrø
+
+# en: Bubble Tea
+item.bubbleteaitem.name=Boblete
+
+# en: Bubbly Water
+item.bubblywateritem.name=Mineralvann
+
+# en: Bulgogi
+item.bulgogiitem.name=Bulgogi
+
+# en: Butter Cookie
+item.buttercookieitem.name=Smørkjeks
+
+# en: Buttered Potato
+item.butteredpotatoitem.name=Smørpotet
+
+# en: Butter
+item.butteritem.name=Smør
+
+# en: Butter Tart
+item.buttertartitem.name=Smørterte
+
+# en: Cabbage
+item.cabbageitem.name=Kål
+
+# en: Cabbage Seed
+item.cabbageseeditem.name=Kålfrø
+
+# en: Cactus Fruit
+item.cactusfruititem.name=Kaktusfrukt
+
+# en: Cactus Fruit Juice
+item.cactusfruitjuiceitem.name=Kaktusfruktjuice
+
+# en: Cactus Fruit Seed
+item.cactusfruitseeditem.name=Kaktusfruktfrø
+
+# en: Cactus Soup
+item.cactussoupitem.name=Kaktussuppe
+
+# en: Cooked Calamari
+item.calamaricookeditem.name=Stekt blekksprut
+
+# en: Raw Calamari
+item.calamarirawitem.name=Rå blekksprut
+
+# en: California Roll
+item.californiarollitem.name=California-rull
+
+# en: Candied Ginger
+item.candiedgingeritem.name=Kandisert ingefær
+
+# en: Candied Lemon
+item.candiedlemonitem.name=Kandisert sitron
+
+# en: Candied Pecans
+item.candiedpecansitem.name=Kandiserte pekannøtter
+
+# en: Candied Sweet Potatoes
+item.candiedsweetpotatoesitem.name=Kandiserte søtpoteter
+
+# en: Candied Walnuts
+item.candiedwalnutsitem.name=Kandiserte valnøtter
+
+# en: Candleberry
+item.candleberryitem.name=Lysbær
+
+# en: Candleberry Seed
+item.candleberryseeditem.name=Lysbærfrø
+
+# en: Cantaloupe
+item.cantaloupeitem.name=Kantalupmelon
+
+# en: Cantaloupe Seed
+item.cantaloupeseeditem.name=Kantalupmelonfrø
+
+# en: Cantonese Greens
+item.cantonesegreensitem.name=Kantonesiske grønnsaker
+
+# en: Cantonese Noodles
+item.cantonesenoodlesitem.name=Kantonesiske nudler
+
+# en: Caramel Apple
+item.caramelappleitem.name=Karamelleple
+
+# en: Caramel Cupcake
+item.caramelcupcakeitem.name=Karamellcupcake
+
+# en: Caramel Ice Cream
+item.caramelicecreamitem.name=Karamellis
+
+# en: Caramel
+item.caramelitem.name=Karamell
+
+# en: Raw Carp
+item.carprawitem.name=Rå karpe
+
+# en: Carrot Cake
+item.carrotcakeitem.name=Gulrotkake
+
+# en: Carrot Cupcake
+item.carrotcupcakeitem.name=Gulrotcupcake
+
+# en: Carrot Juice
+item.carrotjuiceitem.name=Gulrotjuice
+
+# en: Carrot Soup
+item.carrotsoupitem.name=Gulrotsuppe
+
+# en: Cashew Butter
+item.cashewbutteritem.name=Cashewsmør
+
+# en: Cashew Chicken
+item.cashewchickenitem.name=Kylling med cashewnøtter
+
+# en: Cashew
+item.cashewitem.name=Cashewnøtt
+
+# en: Cassava
+item.cassavaitem.name=Kassava
+
+# en: Cassava Seed
+item.cassavaseeditem.name=Kassavafrø
+
+# en: Cassoulet
+item.cassouletitem.name=Cassoulet
+
+# en: Raw Catfish
+item.catfishrawitem.name=Rå malle
+
+# en: Cauliflower
+item.caulifloweritem.name=Blomkål
+
+# en: Cauliflower Seed
+item.cauliflowerseeditem.name=Blomkålfrø
+
+# en: Caesar Salad
+item.ceasarsaladitem.name=Cæsarsalat
+
+# en: Celery and Peanut Butter
+item.celeryandpeanutbutteritem.name=Selleri med peanøttsmør
+
+# en: Celery
+item.celeryitem.name=Selleri
+
+# en: Celery Seed
+item.celeryseeditem.name=Sellerifrø
+
+# en: Celery Soup
+item.celerysoupitem.name=Sellerisuppe
+
+# en: Ceviche
+item.cevicheitem.name=Ceviche
+
+# en: Chai Tea
+item.chaiteaitem.name=Chai-te
+
+# en: Chaos Cookie
+item.chaoscookieitem.name=Kaoskjeks
+
+# en: Raw Charr
+item.charrrawitem.name=Rå røye
+
+# en: Char Siu
+item.charsiuitem.name=Char siu
+
+# en: Cheddar and Sour Cream Potato Chips
+item.cheddarandsourcreampotatochipsitem.name=Potetgull med cheddar og rømme
+
+# en: Cheeseburger
+item.cheeseburgeritem.name=Cheeseburger
+
+# en: Cheesecake
+item.cheesecakeitem.name=Ostekake
+
+# en: Cheese Danish
+item.cheesedanishitem.name=Wienerbrød med ost
+
+# en: Cheese
+item.cheeseitem.name=Ost
+
+# en: Cheese on Toast
+item.cheeseontoastitem.name=Ost på toast
+
+# en: Cheesesteak
+item.cheesesteakitem.name=Cheesesteak
+
+# en: Cheesy Shrimp Quinoa
+item.cheesyshrimpquinoaitem.name=Quinoa med reker og ost
+
+# en: Cheeze Puffs
+item.cheezepuffsitem.name=Ostepop
+
+# en: Cherry Cheesecake
+item.cherrycheesecakeitem.name=Kirsebærostekake
+
+# en: Cherry Coconut Chocolate Bar
+item.cherrycoconutchocolatebaritem.name=Sjokoladeplate med kirsebær og kokos
+
+# en: Cherry Ice Cream
+item.cherryicecreamitem.name=Kirsebæris
+
+# en: Cherry
+item.cherryitem.name=Kirsebær
+
+# en: Cherry Jelly
+item.cherryjellyitem.name=Kirsebærgelé
+
+# en: Cherry Jelly Sandwich
+item.cherryjellysandwichitem.name=Sandwich med kirsebærgelé
+
+# en: Cherry Juice
+item.cherryjuiceitem.name=Kirsebærjuice
+
+# en: Cherry Pie
+item.cherrypieitem.name=Kirsebærpai
+
+# en: Cherry Slushie
+item.cherryslushieitem.name=Kirsebærslush
+
+# en: Cherry Smoothie
+item.cherrysmoothieitem.name=Kirsebærsmoothie
+
+# en: Cherry Soda
+item.cherrysodaitem.name=Kirsebærbrus
+
+# en: Cherry Yogurt
+item.cherryyogurtitem.name=Kirsebæryoghurt
+
+# en: Chestnut Butter
+item.chestnutbutteritem.name=Kastanjesmør
+
+# en: Chestnut
+item.chestnutitem.name=Kastanje
+
+# en: Chicken and Waffles
+item.chickenandwafflesitem.name=Kylling og vafler
+
+# en: Chicken Biscuit
+item.chickenbiscuititem.name=Kyllingscone
+
+# en: Chicken Celery Casserole
+item.chickencelerycasseroleitem.name=Kyllinggryte med selleri
+
+# en: Chicken Chow Mein
+item.chickenchowmeinitem.name=Chow mein med kylling
+
+# en: Chicken Cordon Bleu
+item.chickencordonbleuitem.name=Kylling cordon bleu
+
+# en: Chicken Curry
+item.chickencurryitem.name=Kyllingkarri
+
+# en: Chicken Dinner
+item.chickendinneritem.name=Kyllingmiddag
+
+# en: Chicken Gumbo
+item.chickengumboitem.name=Kyllinggumbo
+
+# en: Chicken Katsu
+item.chickenkatsuitem.name=Kyllingkatsu
+
+# en: Chicken Noodle Soup
+item.chickennoodlesoupitem.name=Kyllingsuppe med nudler
+
+# en: Chicken Paella
+item.chickenpaellaitem.name=Kyllingpaella
+
+# en: Chicken Parmesan
+item.chickenparmasanitem.name=Kyllingparmesan
+
+# en: Chicken Pot Pie
+item.chickenpotpieitem.name=Kyllingpai
+
+# en: Chicken Sandwich
+item.chickensandwichitem.name=Kyllingsandwich
+
+# en: Chickpeas
+item.chickpeaitem.name=Kikerter
+
+# en: Chickpea Seed
+item.chickpeaseeditem.name=Kikertfrø
+
+# en: Chiko Roll
+item.chikorollitem.name=Chiko-rull
+
+# en: Chili Chocolate
+item.chilichocolateitem.name=Chilisjokolade
+
+# en: Chili Cupcake
+item.chilicupcakeitem.name=Chilicupcake
+
+# en: Chili Dog
+item.chilidogitem.name=Chilipølse
+
+# en: Chili Donut
+item.chilidonutitem.name=Chilismultring
+
+# en: Chili
+item.chiliitem.name=Chili
+
+# en: Chili Pepper
+item.chilipepperitem.name=Chilipepper
+
+# en: Chili Pepper Seed
+item.chilipepperseeditem.name=Chilipepperfrø
+
+# en: Chili Poppers
+item.chilipoppersitem.name=Chilipoppers
+
+# en: Chimichanga
+item.chimichangaitem.name=Chimichanga
+
+# en: Chips and Dip
+item.chipsanddipitem.name=Potetgull og dip
+
+# en: Chips and Salsa
+item.chipsandsalsaitem.name=Maischips og salsa
+
+# en: Chocolate Bacon
+item.chocolatebaconitem.name=Sjokoladebacon
+
+# en: Chocolate Bar
+item.chocolatebaritem.name=Sjokoladeplate
+
+# en: Chocolate Caramel Fudge
+item.chocolatecaramelfudgeitem.name=Sjokoladefudge med karamell
+
+# en: Chocolate Cherry
+item.chocolatecherryitem.name=Sjokoladekirsebær
+
+# en: Chocolate Coconut Bar
+item.chocolatecoconutbaritem.name=Sjokoladeplate med kokos
+
+# en: Chocolate Cupcake
+item.chocolatecupcakeitem.name=Sjokoladecupcake
+
+# en: Chocolate Donut
+item.chocolatedonutitem.name=Sjokoladesmultring
+
+# en: Chocolate Ice Cream
+item.chocolateicecreamitem.name=Sjokoladeis
+
+# en: Chocolate Milk
+item.chocolatemilkitem.name=Sjokolademelk
+
+# en: Chocolate Milkshake
+item.chocolatemilkshakeitem.name=Sjokolademilkshake
+
+# en: Chocolate Orange
+item.chocolateorangeitem.name=Sjokoladeappelsin
+
+# en: Chocolate Pudding
+item.chocolatepuddingitem.name=Sjokoladepudding
+
+# en: Chocolate Roll
+item.chocolaterollitem.name=Sjokoladerull
+
+# en: Chocolate Spinkles Cake
+item.chocolatesprinklecakeitem.name=Sjokoladekake med strøssel
+
+# en: Chocolate Strawberry
+item.chocolatestrawberryitem.name=Sjokoladejordbær
+
+# en: Chocolate Yogurt
+item.chocolateyogurtitem.name=Sjokoladeyoghurt
+
+# en: Choco Voxels Cereal
+item.chocovoxelsitem.name=Choco Voxels frokostblanding
+
+# en: Chorizo
+item.chorizoitem.name=Chorizo
+
+# en: Chorus Fruit Soup
+item.chorusfruitsoupitem.name=Refrengfruktsuppe
+
+# en: Cinnamon Apple Oatmeal
+item.cinnamonappleoatmealitem.name=Havregrøt med eple og kanel
+
+# en: Cinnamon Bread
+item.cinnamonbreaditem.name=Kanelbrød
+
+# en: Cinnamon
+item.cinnamonitem.name=Kanel
+
+# en: Cinnamon Roll
+item.cinnamonrollitem.name=Kanelbolle
+
+# en: Cinnamon Sugar Donut
+item.cinnamonsugardonutitem.name=Smultring med kanelsukker
+
+# en: Cinnamon Toast
+item.cinnamontoastitem.name=Kaneltoast
+
+# en: Citrus Salad
+item.citrussaladitem.name=Sitrussalat
+
+# en: Clam Chowder
+item.clamchowderitem.name=Muslingsuppe
+
+# en: Cooked Clam
+item.clamcookeditem.name=Kokt musling
+
+# en: Raw Clam
+item.clamrawitem.name=Rå musling
+
+# en: Cobblestone Cobbler
+item.cobblestonecobbleritem.name=Brosteinscobbler
+
+# en: Cocoa Powder
+item.cocoapowderitem.name=Kakaopulver
+
+# en: Coconut Cream
+item.coconutcreamitem.name=Kokoskrem
+
+# en: Coconut
+item.coconutitem.name=Kokosnøtt
+
+# en: Coconut Milk
+item.coconutmilkitem.name=Kokosmelk
+
+# en: Coconut Shrimp
+item.coconutshrimpitem.name=Kokosreker
+
+# en: Coconut Smoothie
+item.coconutsmoothieitem.name=Kokossmoothie
+
+# en: Coconut Yogurt
+item.coconutyogurtitem.name=Kokosyoghurt
+
+# en: Coffee Beans
+item.coffeebeanitem.name=Kaffebønner
+
+# en: Coffee con Leche
+item.coffeeconlecheitem.name=Café con leche
+
+# en: Coffee Cupcake
+item.coffeecupcakeitem.name=Kaffecupcake
+
+# en: Cup of Coffee
+item.coffeeitem.name=Kopp kaffe
+
+# en: Coffee Seed
+item.coffeeseeditem.name=Kaffefrø
+
+# en: Cola Soda
+item.colasodaitem.name=Colabrus
+
+# en: Coleslaw Burger
+item.coleslawburgeritem.name=Burger med coleslaw
+
+# en: Coleslaw
+item.coleslawitem.name=Coleslaw
+
+# en: Cooked Grub
+item.cookedgrubitem.name=Stekt larve
+
+# en: Cooked Tofabbit
+item.cookedtofabbititem.name=Stekt tofukanin
+
+# en: Cooked Tofacon
+item.cookedtofaconitem.name=Stekt tofubacon
+
+# en: Cooked Tofeak
+item.cookedtofeakitem.name=Stekt tofubiff
+
+# en: Cooked Tofeeg
+item.cookedtofeegitem.name=Stekt tofuegg
+
+# en: Cooked Tofenison
+item.cookedtofenisonitem.name=Stekt tofuvilt
+
+# en: Cooked Toficken
+item.cookedtofickenitem.name=Stekt tofukylling
+
+# en: Cooked Tofish
+item.cookedtofishitem.name=Stekt tofufisk
+
+# en: Cooked Tofuduck
+item.cookedtofuduckitem.name=Stekt tofuand
+
+# en: Cooked Tofurkey
+item.cookedtofurkeyitem.name=Stekt tofukalkun
+
+# en: Cooked Tofutton
+item.cookedtofuttonitem.name=Stekt tofufår
+
+# en: Cookies and Milk
+item.cookiesandmilkitem.name=Kjeks og melk
+
+# en: Cornbread
+item.cornbreaditem.name=Maisbrød
+
+# en: Corn Chips
+item.cornchipsitem.name=Maischips
+
+# en: Corn Dog
+item.corndogitem.name=Corn dog
+
+# en: Corned Beef Breakfast
+item.cornedbeefbreakfastitem.name=Frokost med sprengt oksekjøtt
+
+# en: Corned Beef Hash
+item.cornedbeefhashitem.name=Pytt i panne med sprengt oksekjøtt
+
+# en: Corned Beef
+item.cornedbeefitem.name=Sprengt oksekjøtt
+
+# en: Cornflakes
+item.cornflakesitem.name=Cornflakes
+
+# en: Cornish Pasty
+item.cornishpastyitem.name=Cornish pasty
+
+# en: Corn
+item.cornitem.name=Mais
+
+# en: Cornmeal
+item.cornmealitem.name=Maismel
+
+# en: Corn on the Cob
+item.cornonthecobitem.name=Maiskolbe
+
+# en: Corn Seed
+item.cornseeditem.name=Maisfrø
+
+# en: Cottage Pie
+item.cottagepieitem.name=Cottage pie
+
+# en: Cotton Candy
+item.cottoncandyitem.name=Sukkerspinn
+
+# en: Cotton
+item.cottonitem.name=Bomull
+
+# en: Cotton Seed
+item.cottonseeditem.name=Bomullsfrø
+
+# en: Cooked Crab
+item.crabcookeditem.name=Kokt krabbe
+
+# en: Crab Kimbap
+item.crabkimbapitem.name=Kimbap med krabbe
+
+# en: Raw Crab
+item.crabrawitem.name=Rå krabbe
+
+# en: Cracker
+item.crackeritem.name=Saltkjeks
+
+# en: Crackers and Cheese
+item.crackersandcheeseitem.name=Saltkjeks og ost
+
+# en: Crackers
+item.crackersitem.name=Saltkjeks
+
+# en: Cracklins
+item.cracklinsitem.name=Fleskesvor
+
+# en: Cranberry Bar
+item.cranberrybaritem.name=Tranebærbar
+
+# en: Cranberry
+item.cranberryitem.name=Tranebær
+
+# en: Cranberry Jelly
+item.cranberryjellyitem.name=Tranebærgelé
+
+# en: Cranberry Jelly Sandwich
+item.cranberryjellysandwichitem.name=Sandwich med tranebærgelé
+
+# en: Cranberry Juice
+item.cranberryjuiceitem.name=Tranebærjuice
+
+# en: Cranberry Sauce
+item.cranberrysauceitem.name=Tranebærsaus
+
+# en: Cranberry Seed
+item.cranberryseeditem.name=Tranebærfrø
+
+# en: Cranberry Smoothie
+item.cranberrysmoothieitem.name=Tranebærsmoothie
+
+# en: Cranberry Yogurt
+item.cranberryyogurtitem.name=Tranebæryoghurt
+
+# en: Crawfish Etoufee
+item.crawfishetoufeeitem.name=Kreps-étouffée
+
+# en: Cooked Crayfish
+item.crayfishcookeditem.name=Kokt kreps
+
+# en: Raw Crayfish
+item.crayfishrawitem.name=Rå kreps
+
+# en: Crayfish Salad
+item.crayfishsaladitem.name=Krepsesalat
+
+# en: Cream Cookie
+item.creamcookieitem.name=Kremkjeks
+
+# en: Creamed Broccoli Soup
+item.creamedbroccolisoupitem.name=Kremet brokkolisuppe
+
+# en: Creamed Corn
+item.creamedcornitem.name=Kremet mais
+
+# en: Cream of Avocado Soup
+item.creamofavocadosoupitem.name=Kremet avokadosuppe
+
+# en: Creeper Cookie
+item.creepercookieitem.name=Creeperkjeks
+
+# en: Creeper Wings
+item.creeperwingsitem.name=Creepervinger
+
+# en: Crispy Rice Puff Bar
+item.crispyricepuffbarsitem.name=Bar av puffet ris
+
+# en: Crispy Rice Puff Cereal
+item.crispyricepuffcerealitem.name=Frokostblanding av puffet ris
+
+# en: Croissant
+item.croissantitem.name=Croissant
+
+# en: Crop Bag
+item.cropbagitem.name=Avlingspose
+
+# en: Cucumber
+item.cucumberitem.name=Agurk
+
+# en: Cucumber Salad
+item.cucumbersaladitem.name=Agurksalat
+
+# en: Cucumber Sandwich
+item.cucumbersandwichitem.name=Agurksandwich
+
+# en: Cucumber Seed
+item.cucumberseeditem.name=Agurkfrø
+
+# en: Cucumber Soup
+item.cucumbersoupitem.name=Agurksuppe
+
+# en: Curry Rice
+item.curryitem.name=Karriris
+
+# en: Curry Leaf
+item.curryleafitem.name=Karriblad
+
+# en: Curry Leaf Seed
+item.curryleafseeditem.name=Karribladfrø
+
+# en: Curry Powder
+item.currypowderitem.name=Karripulver
+
+# en: Custard
+item.custarditem.name=Vaniljekrem
+
+# en: Cutting Board
+item.cuttingboarditem.name=Skjærefjøl
+
+# en: Damper
+item.damperitem.name=Damperbrød
+
+# en: Dandelion Salad
+item.dandelionsaladitem.name=Løvetannsalat
+
+# en: Dandelion Tea
+item.dandelionteaitem.name=Løvetannte
+
+# en: Dango
+item.dangoitem.name=Dango
+
+# en: Date
+item.dateitem.name=Daddel
+
+# en: Date Nut Bread
+item.datenutbreaditem.name=Daddelbrød med nøtter
+
+# en: Delighted Meal
+item.delightedmealitem.name=Festmåltid
+
+# en: Deluxe Cheeseburger
+item.deluxecheeseburgeritem.name=Deluxe cheeseburger
+
+# en: Deluxe Chicken Curry
+item.deluxechickencurryitem.name=Deluxe kyllingkarri
+
+# en: Deluxe Nachos
+item.deluxenachoesitem.name=Deluxe nachos
+
+# en: Large meal
+item.desc.largemeal=Stort måltid
+
+# en: Light meal
+item.desc.lightmeal=Lett måltid
+
+# en: Speed (0:03)
+item.desc.potionspeed=Fart (0:03)
+
+# en: Snack
+item.desc.snack=Matbit
+
+# en: Deviled Egg
+item.deviledeggitem.name=Fylt egg
+
+# en: Dhal
+item.dhalitem.name=Dal
+
+# en: Dim Sum
+item.dimsumitem.name=Dim sum
+
+# en: Donut
+item.donutitem.name=Smultring
+
+# en: Dough
+item.doughitem.name=Deig
+
+# en: Dragonfruit
+item.dragonfruititem.name=Dragefrukt
+
+# en: Dried Soup
+item.driedsoupitem.name=Tørket suppe
+
+# en: Cooked Duck
+item.duckcookeditem.name=Stekt and
+
+# en: Raw Duck
+item.duckrawitem.name=Rå and
+
+# en: Durian
+item.durianitem.name=Durian
+
+# en: Durian Milkshake
+item.durianmilkshakeitem.name=Durianmilkshake
+
+# en: Durian Muffin
+item.durianmuffinitem.name=Durianmuffins
+
+# en: Tea, Earl Grey, Hot
+item.earlgreyteaitem.name=Te, Earl Grey, varm
+
+# en: Edible Root
+item.ediblerootitem.name=Spiselig rot
+
+# en: Raw Eel
+item.eelrawitem.name=Rå ål
+
+# en: Egg Nog
+item.eggnogitem.name=Eggedosis
+
+# en: Eggplant
+item.eggplantitem.name=Aubergine
+
+# en: Eggplant Parm
+item.eggplantparmitem.name=Aubergine parmigiana
+
+# en: Eggplant Seed
+item.eggplantseeditem.name=Auberginefrø
+
+# en: Egg Roll
+item.eggrollitem.name=Vårrull
+
+# en: Egg Salad
+item.eggsaladitem.name=Eggesalat
+
+# en: Eggs Benedict
+item.eggsbenedictitem.name=Egg Benedict
+
+# en: Egg Tart
+item.eggtartitem.name=Eggeterte
+
+# en: Elderberry
+item.elderberryitem.name=Hyllebær
+
+# en: Elderberry Seed
+item.elderberryseeditem.name=Hyllebærfrø
+
+# en: Enchilada
+item.enchiladaitem.name=Enchilada
+
+# en: Energy Drink
+item.energydrinkitem.name=Energidrikk
+
+# en: Epic Bacon
+item.epicbaconitem.name=Episk bacon
+
+# en: Epic BLT
+item.epicbltitem.name=Episk BLT
+
+# en: Escargot
+item.escargotitem.name=Escargot
+
+# en: Espresso
+item.espressoitem.name=Espresso
+
+# en: Eton Mess
+item.etonmessitem.name=Eton mess
+
+# en: Extreme Chili
+item.extremechiliitem.name=Ekstrem chili
+
+# en: Fairy Bread
+item.fairybreaditem.name=Feebrød
+
+# en: Festival Bread
+item.festivalbreaditem.name=Festbrød
+
+# en: Fiesta Corn Salad
+item.fiestacornsaladitem.name=Fiesta-maissalat
+
+# en: Fig Bar
+item.figbaritem.name=Fikenbar
+
+# en: Fig
+item.figitem.name=Fiken
+
+# en: Fig Jelly
+item.figjellyitem.name=Fikengelé
+
+# en: Fig Jelly Sandwich
+item.figjellysandwichitem.name=Sandwich med fikengelé
+
+# en: Fig Juice
+item.figjuiceitem.name=Fikenjuice
+
+# en: Fig Smoothie
+item.figsmoothieitem.name=Fikensmoothie
+
+# en: Fig Yogurt
+item.figyogurtitem.name=Fikenyoghurt
+
+# en: Firm Tofu
+item.firmtofuitem.name=Fast tofu
+
+# en: Fish and Chips
+item.fishandchipsitem.name=Fish and chips
+
+# en: Fish Dinner
+item.fishdinneritem.name=Fiskemiddag
+
+# en: Fish Lettuce Wrap
+item.fishlettucewrapitem.name=Fisk i salatblad
+
+# en: Fish Sandwich
+item.fishsandwichitem.name=Fiskesandwich
+
+# en: Fish Sticks
+item.fishsticksitem.name=Fiskepinner
+
+# en: Fish Taco
+item.fishtacoitem.name=Fisketaco
+
+# en: Fish Trap Bait
+item.fishtrapbaititem.name=Agn til fiskefelle
+
+# en: Five Spice
+item.fivespiceitem.name=Femkrydder
+
+# en: Flax
+item.flaxitem.name=Lin
+
+# en: Flax Seed
+item.flaxseeditem.name=Linfrø
+
+# en: Flour
+item.flouritem.name=Mel
+
+# en: Footlong
+item.footlongitem.name=Langsandwich
+
+# en: Fortune Cookie
+item.fortunecookieitem.name=Lykkekake
+
+# en: French Toast
+item.frenchtoastitem.name=Arme riddere
+
+# en: Fresh Milk
+item.freshmilkitem.name=Fersk melk
+
+# en: Fresh Water
+item.freshwateritem.name=Ferskvann
+
+# en: Fried Bologna Sandwich
+item.friedbolognasandwichitem.name=Sandwich med stekt bolognapølse
+
+# en: Fried Chicken
+item.friedchickenitem.name=Fritert kylling
+
+# en: Fried Egg
+item.friedeggitem.name=Speilegg
+
+# en: Fried Feast
+item.friedfeastitem.name=Fritert festmåltid
+
+# en: Fried Green Tomatoes
+item.friedgreentomatoesitem.name=Stekte grønne tomater
+
+# en: Fried Onions
+item.friedonionsitem.name=Stekt løk
+
+# en: Fried Pecan Okra
+item.friedpecanokraitem.name=Stekt okra med pekannøtter
+
+# en: Fried Rice
+item.friedriceitem.name=Stekt ris
+
+# en: Fries
+item.friesitem.name=Pommes frites
+
+# en: Cooked Frog Legs
+item.frogcookeditem.name=Stekte froskelår
+
+# en: Frog Leg Stirfry
+item.froglegstirfryitem.name=Wok med froskelår
+
+# en: Raw Frog
+item.frograwitem.name=Rå frosk
+
+# en: Frosted Donut
+item.frosteddonutitem.name=Glasert smultring
+
+# en: Fruit Bait
+item.fruitbaititem.name=Fruktagn
+
+# en: Fruit Cake
+item.fruitcakeitem.name=Fruktkake
+
+# en: Fruit Cream Festival Bread
+item.fruitcreamfestivalbreaditem.name=Festbrød med fruktkrem
+
+# en: Fruit Crumble
+item.fruitcrumbleitem.name=Fruktsmuldrepai
+
+# en: Fruit Punch
+item.fruitpunchitem.name=Fruktpunsj
+
+# en: Fruit Salad
+item.fruitsaladitem.name=Fruktsalat
+
+# en: Futo Maki
+item.futomakiitem.name=Futomaki
+
+# en: Garam Masala
+item.garammasalaitem.name=Garam masala
+
+# en: Garden Soup
+item.gardensoupitem.name=Hagesuppe
+
+# en: Garlic Bread
+item.garlicbreaditem.name=Hvitløksbrød
+
+# en: Garlic Chicken
+item.garlicchickenitem.name=Hvitløkskylling
+
+# en: Garlic Coin
+item.garliccoinitem.name=Hvitløksmynt
+
+# en: Garlic
+item.garlicitem.name=Hvitløk
+
+# en: Garlic Mashed Potatoes
+item.garlicmashedpotatoesitem.name=Potetmos med hvitløk
+
+# en: Garlic Seed
+item.garlicseeditem.name=Hvitløksfrø
+
+# en: Garlic Steak
+item.garlicsteakitem.name=Hvitløksbiff
+
+# en: General Tso's Chicken
+item.generaltsochickenitem.name=General Tsos kylling
+
+# en: Gherkin
+item.gherkinitem.name=Liten sylteagurk
+
+# en: Giga Pickle
+item.gigapickleitem.name=Gigasylteagurk
+
+# en: Giga Pickle Seed
+item.gigapickleseeditem.name=Gigasylteagurkfrø
+
+# en: Ginger Bread
+item.gingerbreaditem.name=Pepperkake
+
+# en: Ginger Chicken
+item.gingerchickenitem.name=Ingefærkylling
+
+# en: Gingered Rhubarb Tart
+item.gingeredrhubarbtartitem.name=Rabarbraterte med ingefær
+
+# en: Ginger
+item.gingeritem.name=Ingefær
+
+# en: Ginger Seed
+item.gingerseeditem.name=Ingefærfrø
+
+# en: Ginger Snaps
+item.gingersnapsitem.name=Ingefærkjeks
+
+# en: Ginger Ale
+item.gingersodaitem.name=Ginger ale
+
+# en: Glazed Carrots
+item.glazedcarrotsitem.name=Glaserte gulrøtter
+
+# en: Glistening Salad
+item.glisteningsaladitem.name=Glitrende salat
+
+# en: Gooseberry
+item.gooseberryitem.name=Stikkelsbær
+
+# en: Gooseberry Jelly
+item.gooseberryjellyitem.name=Stikkelsbærgelé
+
+# en: Gooseberry Jelly Sandwich
+item.gooseberryjellysandwichitem.name=Sandwich med stikkelsbærgelé
+
+# en: Gooseberry Milkshake
+item.gooseberrymilkshakeitem.name=Stikkelsbærmilkshake
+
+# en: Gooseberry Pie
+item.gooseberrypieitem.name=Stikkelsbærpai
+
+# en: Gooseberry Smoothie
+item.gooseberrysmoothieitem.name=Stikkelsbærsmoothie
+
+# en: Gooseberry Yogurt
+item.gooseberryyogurtitem.name=Stikkelsbæryoghurt
+
+# en: Gourmet Beef Burger
+item.gourmetbeefburgeritem.name=Gourmetburger av storfe
+
+# en: Gourmet Beef Patty
+item.gourmetbeefpattyitem.name=Gourmetburgerbiff av storfe
+
+# en: Gourmet Mutton Burger
+item.gourmetmuttonburgeritem.name=Gourmetburger av får
+
+# en: Gourmet Mutton Patty
+item.gourmetmuttonpattyitem.name=Gourmetburgerbiff av får
+
+# en: Gourmet Pork Burger
+item.gourmetporkburgeritem.name=Gourmetburger av svin
+
+# en: Gourmet Pork Patty
+item.gourmetporkpattyitem.name=Gourmetburgerbiff av svin
+
+# en: Gourmet Venison Burger
+item.gourmetvenisonburgeritem.name=Gourmetburger av hjort
+
+# en: Gourmet Venison Patty
+item.gourmetvenisonpattyitem.name=Gourmetburgerbiff av hjort
+
+# en: Grain Bait
+item.grainbaititem.name=Kornagn
+
+# en: Grapefruit
+item.grapefruititem.name=Grapefrukt
+
+# en: Grapefruit Jelly
+item.grapefruitjellyitem.name=Grapefruktgelé
+
+# en: Grapefruit Jelly Sandwich
+item.grapefruitjellysandwichitem.name=Sandwich med grapefruktgelé
+
+# en: Grapefruit Juice
+item.grapefruitjuiceitem.name=Grapefruktjuice
+
+# en: Grapefruit Smoothie
+item.grapefruitsmoothieitem.name=Grapefruktsmoothie
+
+# en: Grapefruit Soda
+item.grapefruitsodaitem.name=Grapefruktbrus
+
+# en: Grapefruit Yogurt
+item.grapefruityogurtitem.name=Grapefruktyoghurt
+
+# en: Grape
+item.grapeitem.name=Drue
+
+# en: Grape Jelly
+item.grapejellyitem.name=Druegelé
+
+# en: Grape Juice
+item.grapejuiceitem.name=Druejuice
+
+# en: Grape Salad
+item.grapesaladitem.name=Druesalat
+
+# en: Grape Seed
+item.grapeseeditem.name=Druefrø
+
+# en: Grape Smoothie
+item.grapesmoothieitem.name=Druesmoothie
+
+# en: Grape Soda
+item.grapesodaitem.name=Druebrus
+
+# en: Grape Yogurt
+item.grapeyogurtitem.name=Drueyoghurt
+
+# en: Gravlax
+item.gravlaxitem.name=Gravlaks
+
+# en: Gravy
+item.gravyitem.name=Brun saus
+
+# en: Green Bean Casserole
+item.greenbeancasseroleitem.name=Grønnbønnegryte
+
+# en: Green Eggs and Ham
+item.greeneggsandhamitem.name=Grønne egg og skinke
+
+# en: Green Grape
+item.greengrapeitem.name=Grønn drue
+
+# en: Green Grape Seed
+item.greengrapeseeditem.name=Frø av grønn drue
+
+# en: Green Heart Fish
+item.greenheartfishitem.name=Grønnhjertefisk
+
+# en: Green Tea
+item.greenteaitem.name=Grønn te
+
+# en: Grilled Asparagus
+item.grilledasparagusitem.name=Grillet asparges
+
+# en: Grilled Cheese
+item.grilledcheeseitem.name=Grillet ostesmørbrød
+
+# en: Grilled Cheese Vegemite Toast
+item.grilledcheesevegemitetoastitem.name=Grillet ostetoast med Vegemite
+
+# en: Grilled Eggplant
+item.grilledeggplantitem.name=Grillet aubergine
+
+# en: Grilled Mushroom
+item.grilledmushroomitem.name=Grillet sopp
+
+# en: Grilled Skewer
+item.grilledskewersitem.name=Grillspyd
+
+# en: Grits
+item.gritsitem.name=Maisgrøt
+
+# en: Groiled Cheese Sandwich
+item.groiledcheesesandwichitem.name=Grillet ostesandwich
+
+# en: Ground Beef
+item.groundbeefitem.name=Kjøttdeig av storfe
+
+# en: Ground Chicken
+item.groundchickenitem.name=Kyllingkjøttdeig
+
+# en: Ground Cinnamon
+item.groundcinnamonitem.name=Malt kanel
+
+# en: Ground Duck
+item.groundduckitem.name=Andekjøttdeig
+
+# en: Ground Fish
+item.groundfishitem.name=Fiskefarse
+
+# en: Ground Mutton
+item.groundmuttonitem.name=Fårekjøttdeig
+
+# en: Ground Nutmeg
+item.groundnutmegitem.name=Malt muskatnøtt
+
+# en: Ground Pork
+item.groundporkitem.name=Svinekjøttdeig
+
+# en: Ground Rabbit
+item.groundrabbititem.name=Kaninkjøttdeig
+
+# en: Ground Turkey
+item.groundturkeyitem.name=Kalkunkjøttdeig
+
+# en: Ground Venison
+item.groundvenisonitem.name=Viltkjøttdeig
+
+# en: Raw Grouper
+item.grouperrawitem.name=Rå grouper
+
+# en: Bee Grub
+item.grubitem.name=Bielarve
+
+# en: Guacamole
+item.guacamoleitem.name=Guacamole
+
+# en: Guava
+item.guavaitem.name=Guava
+
+# en: Guiso
+item.guisoitem.name=Guiso
+
+# en: Gumbo
+item.gumboitem.name=Gumbo
+
+# en: Gummy Bears
+item.gummybearsitem.name=Gelébamser
+
+# en: Gyudon
+item.gyudonitem.name=Gyudon
+
+# en: Haggis
+item.haggisitem.name=Haggis
+
+# en: Ham and Cheese Sandwich
+item.hamandcheesesandwichitem.name=Sandwich med skinke og ost
+
+# en: Ham and Pineapple Pizza
+item.hamandpineapplepizzaitem.name=Pizza med skinke og ananas
+
+# en: Hamburger
+item.hamburgeritem.name=Hamburger
+
+# en: Ham & Sweet Pickle Sandwich
+item.hamsweetpicklesandwichitem.name=Sandwich med skinke og søt pickles
+
+# en: Hardened Leather Boots
+item.hardenedleatherbootsitem.name=Herdede lærstøvler
+
+# en: Hardened Leather Chest
+item.hardenedleatherchestitem.name=Herdet lærtrøye
+
+# en: Hardened Leather Helm
+item.hardenedleatherhelmitem.name=Herdet lærhette
+
+# en: Hardened Leather
+item.hardenedleatheritem.name=Herdet lær
+
+# en: Hardened Leather Leggings
+item.hardenedleatherleggingsitem.name=Herdede lærbukser
+
+# en: Pumpkin
+item.harvestpumpkinitem.name=Gresskar
+
+# en: Hash
+item.hashitem.name=Pytt i panne
+
+# en: Hazelnut
+item.hazelnutitem.name=Hasselnøtt
+
+# en: Hearty Breakfast
+item.heartybreakfastitem.name=Solid frokost
+
+# en: Heavy Cream
+item.heavycreamitem.name=Kremfløte
+
+# en: Herb Butter Parsnips
+item.herbbutterparsnipsitem.name=Pastinakk med urtesmør
+
+# en: Raw Herring
+item.herringrawitem.name=Rå sild
+
+# en: Hoisin Sauce
+item.hoisinsauceitem.name=Hoisinsaus
+
+# en: Holiday Cake
+item.holidaycakeitem.name=Julekake
+
+# en: Homestyle Lunch
+item.homestylelunchitem.name=Hjemmelaget lunsj
+
+# en: Honey Bread
+item.honeybreaditem.name=Honningbrød
+
+# en: Honeybun
+item.honeybunitem.name=Honningbolle
+
+# en: Honeycomb Chocolate Bar
+item.honeycombchocolatebaritem.name=Sjokoladeplate med bikake
+
+# en: Honeycomb
+item.honeycombitem.name=Bikake
+
+# en: Honey Glazed Carrots
+item.honeyglazedcarrotsitem.name=Honningglaserte gulrøtter
+
+# en: Honey Glazed Ham
+item.honeyglazedhamitem.name=Honningglasert skinke
+
+# en: Honey
+item.honeyitem.name=Honning
+
+# en: Honey Lemon Lamb
+item.honeylemonlambitem.name=Lam med honning og sitron
+
+# en: Honey Sandwich
+item.honeysandwichitem.name=Honningsandwich
+
+# en: Honey Soy Ribs
+item.honeysoyribsitem.name=Ribbe med honning og soya
+
+# en: Hot and Sour Soup
+item.hotandsoursoupitem.name=Sur og sterk suppe
+
+# en: Hot Chocolate
+item.hotchocolateitem.name=Varm sjokolade
+
+# en: Hot Cocoa
+item.hotcocoaitem.name=Varm kakao
+
+# en: Hot Dish Casserole
+item.hotdishcasseroleitem.name=Ovnsgryte
+
+# en: Hotdog
+item.hotdogitem.name=Pølse i brød
+
+# en: Hot Sauce
+item.hotsauceitem.name=Sterk saus
+
+# en: Hot Wings
+item.hotwingsitem.name=Sterke kyllingvinger
+
+# en: Huckleberry
+item.huckleberryitem.name=Huckleberry
+
+# en: Huckleberry Seed
+item.huckleberryseeditem.name=Huckleberryfrø
+
+# en: Hummus
+item.hummusitem.name=Hummus
+
+# en: Hushpuppies
+item.hushpuppiesitem.name=Hushpuppies
+
+# en: Ice Cream
+item.icecreamitem.name=Is
+
+# en: Imagawayaki
+item.imagawayakiitem.name=Imagawayaki
+
+# en: Imitation Crab Sticks
+item.imitationcrabsticksitem.name=Surimipinner
+
+# en: Iron Brew
+item.ironbrewitem.name=Iron Brew
+
+# en: Jackfruit
+item.jackfruititem.name=Jackfrukt
+
+# en: Jaffa
+item.jaffaitem.name=Jaffakake
+
+# en: Jambalaya
+item.jambalayaitem.name=Jambalaya
+
+# en: Jam Roll
+item.jamrollitem.name=Rullekake med syltetøy
+
+# en: Jellied Eel
+item.jelliedeelitem.name=Ål i gelé
+
+# en: Jellybeans
+item.jellybeansitem.name=Gelébønner
+
+# en: Jelly Donut
+item.jellydonutitem.name=Smultring med syltetøy
+
+# en: Raw Jellyfish
+item.jellyfishrawitem.name=Rå manet
+
+# en: Jicama
+item.jicamaitem.name=Jicama
+
+# en: Jicama Seed
+item.jicamaseeditem.name=Jicamafrø
+
+# en: Juicer
+item.juiceritem.name=Juicepresse
+
+# en: Juniperberry
+item.juniperberryitem.name=Einebær
+
+# en: Juniperberry Seed
+item.juniperberryseeditem.name=Einebærfrø
+
+# en: Jute
+item.juteitem.name=Jute
+
+# en: Jute Seed
+item.juteseeditem.name=Jutefrø
+
+# en: Kale Chips
+item.kalechipsitem.name=Grønnkålchips
+
+# en: Kale
+item.kaleitem.name=Grønnkål
+
+# en: Kale Seed
+item.kaleseeditem.name=Grønnkålfrø
+
+# en: Kenaf
+item.kenafitem.name=Kenaf
+
+# en: Kenaf Seed
+item.kenafseeditem.name=Kenaffrø
+
+# en: Ketchup
+item.ketchupitem.name=Ketsjup
+
+# en: Keylime Pie
+item.keylimepieitem.name=Limepai
+
+# en: Kimchi
+item.kimchiitem.name=Kimchi
+
+# en: Kiwi
+item.kiwiitem.name=Kiwi
+
+# en: Kiwi Jelly
+item.kiwijellyitem.name=Kiwigelé
+
+# en: Kiwi Jelly Sandwich
+item.kiwijellysandwichitem.name=Sandwich med kiwigelé
+
+# en: Kiwi Juice
+item.kiwijuiceitem.name=Kiwijuice
+
+# en: Kiwi Seed
+item.kiwiseeditem.name=Kiwifrø
+
+# en: Kiwi Smoothie
+item.kiwismoothieitem.name=Kiwismoothie
+
+# en: Kiwi Yogurt
+item.kiwiyogurtitem.name=Kiwiyoghurt
+
+# en: Kohlrabi
+item.kohlrabiitem.name=Kålrabi
+
+# en: Kohlrabi Seed
+item.kohlrabiseeditem.name=Kålrabifrø
+
+# en: Kohl und Pinkel
+item.kohlundpinkelitem.name=Kohl und Pinkel
+
+# en: Korean Dinner
+item.koreandinneritem.name=Koreansk middag
+
+# en: Kung Pao Chicken
+item.kungpaochickenitem.name=Kung pao-kylling
+
+# en: Lamb Barley Soup
+item.lambbarleysoupitem.name=Lammesuppe med bygg
+
+# en: Lamb Kebab
+item.lambkebabitem.name=Lammekebab
+
+# en: Lamb with Mint Sauce
+item.lambwithmintsauceitem.name=Lam med myntesaus
+
+# en: Lamington
+item.lamingtonitem.name=Lamington
+
+# en: Lasagna
+item.lasagnaitem.name=Lasagne
+
+# en: Lavender Shortbread
+item.lavendershortbreaditem.name=Lavendel-shortbread
+
+# en: Leafy Chicken Sandwich
+item.leafychickensandwichitem.name=Kyllingsandwich med salat
+
+# en: Leafy Fish Sandwich
+item.leafyfishsandwichitem.name=Fiskesandwich med salat
+
+# en: Leek Bacon Soup
+item.leekbaconsoupitem.name=Purre- og baconsuppe
+
+# en: Leek
+item.leekitem.name=Purre
+
+# en: Leek Seed
+item.leekseeditem.name=Purrefrø
+
+# en: Lemonade
+item.lemonaideitem.name=Limonade
+
+# en: Lemon Bar
+item.lemonbaritem.name=Sitronrute
+
+# en: Lemon Chicken
+item.lemonchickenitem.name=Sitronkylling
+
+# en: Lemon Cupcake
+item.lemoncupcakeitem.name=Sitroncupcake
+
+# en: Lemon Drizzle Cake
+item.lemondrizzlecakeitem.name=Sitronkake med glasur
+
+# en: Lemon
+item.lemonitem.name=Sitron
+
+# en: Lemon Jelly
+item.lemonjellyitem.name=Sitrongelé
+
+# en: Lemon Jelly Sandwich
+item.lemonjellysandwichitem.name=Sandwich med sitrongelé
+
+# en: Lemon-Lime Soda
+item.lemonlimesodaitem.name=Sitron- og limebrus
+
+# en: Lemon Meringue
+item.lemonmeringueitem.name=Sitronmarengs
+
+# en: Lemon Smoothie
+item.lemonsmoothieitem.name=Sitronsmoothie
+
+# en: Lemon Yogurt
+item.lemonyogurtitem.name=Sitronyoghurt
+
+# en: Lentils
+item.lentilitem.name=Linser
+
+# en: Lentil Seed
+item.lentilseeditem.name=Linsefrø
+
+# en: Lettuce
+item.lettuceitem.name=Hodesalat
+
+# en: Lettuce Seed
+item.lettuceseeditem.name=Salatfrø
+
+# en: Lime
+item.limeitem.name=Lime
+
+# en: Lime Jelly
+item.limejellyitem.name=Limegelé
+
+# en: Lime Jelly Sandwich
+item.limejellysandwichitem.name=Sandwich med limegelé
+
+# en: Lime Juice
+item.limejuiceitem.name=Limejuice
+
+# en: Lime Smoothie
+item.limesmoothieitem.name=Limesmoothie
+
+# en: Lime Yogurt
+item.limeyogurtitem.name=Limeyoghurt
+
+# en: Liver and Onions
+item.liverandonionsitem.name=Lever og løk
+
+# en: Loaded Baked Potato
+item.loadedbakedpotatoitem.name=Fylt bakt potet
+
+# en: Lychee
+item.lycheeitem.name=Litchi
+
+# en: Lychee Tea
+item.lycheeteaitem.name=Litchite
+
+# en: Mango Chutney
+item.mangochutneyitem.name=Mangochutney
+
+# en: Mango
+item.mangoitem.name=Mango
+
+# en: Mango Jelly
+item.mangojellyitem.name=Mangogelé
+
+# en: Mango Jelly Sandwich
+item.mangojellysandwichitem.name=Sandwich med mangogelé
+
+# en: Mango Juice
+item.mangojuiceitem.name=Mangojuice
+
+# en: Mango Smoothie
+item.mangosmoothieitem.name=Mangosmoothie
+
+# en: Mango Yogurt
+item.mangoyogurtitem.name=Mangoyoghurt
+
+# en: Manjū
+item.manjuuitem.name=Manjū
+
+# en: Maple Candied Bacon
+item.maplecandiedbaconitem.name=Lønnesirupsglasert bacon
+
+# en: Maple Oatmeal
+item.mapleoatmealitem.name=Havregrøt med lønnesirup
+
+# en: Maple Sausage
+item.maplesausageitem.name=Pølse med lønnesirup
+
+# en: Maple Syrup
+item.maplesyrupitem.name=Lønnesirup
+
+# en: Maple Syrup Pancakes
+item.maplesyruppancakesitem.name=Pannekaker med lønnesirup
+
+# en: Maple Syrup Waffles
+item.maplesyrupwafflesitem.name=Vafler med lønnesirup
+
+# en: Marinated Cucumbers
+item.marinatedcucumbersitem.name=Marinerte agurker
+
+# en: Marshmellow Chicks
+item.marshmellowchicksitem.name=Marshmallowkyllinger
+
+# en: Marshmallows
+item.marshmellowsitem.name=Marshmallows
+
+# en: Marzipan
+item.marzipanitem.name=Marsipan
+
+# en: Mashed Potatoes and Chicken Biscuit
+item.mashedpotatoeschickenbiscuititem.name=Potetmos og kyllingscone
+
+# en: Mashed Potatoes
+item.mashedpotatoesitem.name=Potetmos
+
+# en: Mashed Sweet Potatoes
+item.mashedsweetpotatoesitem.name=Søtpotetmos
+
+# en: Mayo
+item.mayoitem.name=Majones
+
+# en: McPam
+item.mcpamitem.name=McPam
+
+# en: Meat Feast Pizza
+item.meatfeastpizzaitem.name=Kjøttpizza
+
+# en: Meatloaf
+item.meatloafitem.name=Kjøttpudding
+
+# en: Meatloaf Sandwich
+item.meatloafsandwichitem.name=Sandwich med kjøttpudding
+
+# en: Meat Pie
+item.meatpieitem.name=Kjøttpai
+
+# en: Meaty Stew
+item.meatystewitem.name=Kjøttgryte
+
+# en: Meaty Stirfry
+item.meatystirfryitem.name=Wok med kjøtt
+
+# en: Mee Sua
+item.meesuaitem.name=Mee Sua
+
+# en: Melon Juice
+item.melonjuiceitem.name=Melonjuice
+
+# en: Melon Smoothie
+item.melonsmoothieitem.name=Melonsmoothie
+
+# en: Melon Yogurt
+item.melonyogurtitem.name=Melonyoghurt
+
+# en: Meringue Bombe
+item.meringuebombeitem.name=Marengsbombe
+
+# en: Meringue Brownie
+item.meringuebrownieitem.name=Marengsbrownie
+
+# en: Meringue Cookie
+item.meringuecookieitem.name=Marengskjeks
+
+# en: Meringue
+item.meringueitem.name=Marengs
+
+# en: Meringue Roulade
+item.meringuerouladeitem.name=Marengsrull
+
+# en: Merveilleux
+item.merveilleuxitem.name=Merveilleux
+
+# en: Mettbrötchen
+item.mettbrotchenitem.name=Mettbrötchen
+
+# en: Millet
+item.milletitem.name=Hirse
+
+# en: Millet Seed
+item.milletseeditem.name=Hirsefrø
+
+# en: Mince Pie
+item.mincepieitem.name=Mince pie
+
+# en: Apple
+item.minecraft:apple.name=Eple
+
+# en: Baked Potato
+item.minecraft:baked_potato.name=Bakt potet
+
+# en: Raw Beef
+item.minecraft:beef.name=Rå biff
+
+# en: Beetroot
+item.minecraft:beetroot.name=Rødbete
+
+# en: Beetroot Soup
+item.minecraft:beetroot_soup.name=Rødbetesuppe
+
+# en: Bread
+item.minecraft:bread.name=Brød
+
+# en: Carrot
+item.minecraft:carrot.name=Gulrot
+
+# en: Raw Chicken
+item.minecraft:chicken.name=Rå kylling
+
+# en: Clownfish
+item.minecraft:clownfish.name=Klovnefisk
+
+# en: Raw Fish
+item.minecraft:cod.name=Rå fisk
+
+# en: Steak
+item.minecraft:cooked_beef.name=Stekt biff
+
+# en: Cooked Chicken
+item.minecraft:cooked_chicken.name=Stekt kylling
+
+# en: Cooked Fish
+item.minecraft:cooked_cod.name=Stekt fisk
+
+# en: Cooked Mutton
+item.minecraft:cooked_mutton.name=Stekt fårekjøtt
+
+# en: Cooked Porkchop
+item.minecraft:cooked_porkchop.name=Stekt svinekotelett
+
+# en: Cooked Rabbit
+item.minecraft:cooked_rabbit.name=Stekt kanin
+
+# en: Cooked Salmon
+item.minecraft:cooked_salmon.name=Stekt laks
+
+# en: Cookie
+item.minecraft:cookie.name=Kjeks
+
+# en: Melon Slice
+item.minecraft:melon.name=Melon
+
+# en: Mushroom Stew
+item.minecraft:mushroom_stew.name=Soppstuing
+
+# en: Raw Mutton
+item.minecraft:mutton.name=Rått fårekjøtt
+
+# en: Raw Porkchop
+item.minecraft:porkchop.name=Rå svinekotelett
+
+# en: Potato
+item.minecraft:potato.name=Potet
+
+# en: Pufferfish
+item.minecraft:pufferfish.name=Kulefisk
+
+# en: Pumpkin Pie
+item.minecraft:pumpkin_pie.name=Gresskarpai
+
+# en: Raw Rabbit
+item.minecraft:rabbit.name=Rå kanin
+
+# en: Rabbit Stew
+item.minecraft:rabbit_stew.name=Kaninlapskaus
+
+# en: Raw Salmon
+item.minecraft:salmon.name=Rå laks
+
+# en: Wheat
+item.minecraft:wheat.name=Hvete
+
+# en: Miner's Stew
+item.minerstewitem.name=Gruvearbeidergryte
+
+# en: Mint Chocolate Chip Ice Cream
+item.mintchocolatechipicecreamitem.name=Mynteis med sjokoladebiter
+
+# en: Mint Cupcake
+item.mintcupcakeitem.name=Myntecupcake
+
+# en: Miso Paste
+item.misopasteitem.name=Misopasta
+
+# en: Miso Soup
+item.misosoupitem.name=Misosuppe
+
+# en: Mixed Salad
+item.mixedsaladitem.name=Blandet salat
+
+# en: Mixing Bowl
+item.mixingbowlitem.name=Bakebolle
+
+# en: Mob Soup
+item.mobsoupitem.name=Monstersuppe
+
+# en: Mocha Ice Cream
+item.mochaicecreamitem.name=Mokkais
+
+# en: Mochi Cake
+item.mochicakeitem.name=Mochikake
+
+# en: Mochi Dessert
+item.mochidessertitem.name=Mochidessert
+
+# en: Mochi
+item.mochiitem.name=Mochi
+
+# en: Monster Fried Dumplings
+item.monsterfrieddumplingsitem.name=Friterte monsterdumplinger
+
+# en: Monte Cristo Sandwich
+item.montecristosandwichitem.name=Monte Cristo-sandwich
+
+# en: Mortar and Pestle
+item.mortarandpestleitem.name=Morter
+
+# en: Mozzerella Sticks
+item.mozzerellasticksitem.name=Mozzarellapinner
+
+# en: Raw Mudfish
+item.mudfishrawitem.name=Rå slamfisk
+
+# en: Mulberry
+item.mulberryitem.name=Morbær
+
+# en: Mulberry Seed
+item.mulberryseeditem.name=Morbærfrø
+
+# en: Muesli
+item.museliitem.name=Müsli
+
+# en: Mushroom Ketchup
+item.mushroomketchupitem.name=Soppketsjup
+
+# en: Mushroom Ketchup Omelet
+item.mushroomketchupomeletitem.name=Omelett med soppketsjup
+
+# en: Mushroom Lasagna
+item.mushroomlasagnaitem.name=Sopplasagne
+
+# en: Mushroom Risotto
+item.mushroomrisottoitem.name=Sopprisotto
+
+# en: Mushroom Steak
+item.mushroomsteakitem.name=Soppbiff
+
+# en: Cooked Mussel
+item.musselcookeditem.name=Kokt blåskjell
+
+# en: Raw Mussel
+item.musselrawitem.name=Rått blåskjell
+
+# en: Mustard
+item.mustarditem.name=Sennep
+
+# en: Mustard Seed
+item.mustardseeditem.name=Sennepsfrø
+
+# en: Mustard Seeds
+item.mustardseedsitem.name=Sennepsfrø
+
+# en: Musubi
+item.musubiitem.name=Musubi
+
+# en: Cooked Mutton
+item.muttoncookeditem.name=Stekt fårekjøtt
+
+# en: Raw Mutton
+item.muttonrawitem.name=Rått fårekjøtt
+
+# en: Naan
+item.naanitem.name=Naan
+
+# en: Nachos
+item.nachoesitem.name=Nachos
+
+# en: Neapolitan Ice Cream
+item.neapolitanicecreamitem.name=Napolitansk is
+
+# en: Nether Star on Toast
+item.netherstartoastitem.name=Netherstjerne på toast
+
+# en: Nether Wings
+item.netherwingsitem.name=Nethervinger
+
+# en: Noodles
+item.noodlesitem.name=Nudler
+
+# en: Nopales Salad
+item.nopalessaladitem.name=Nopalessalat
+
+# en: Nutella
+item.nutellaitem.name=Nutella
+
+# en: Nutmeg
+item.nutmegitem.name=Muskatnøtt
+
+# en: Oats
+item.oatsitem.name=Havre
+
+# en: Oats Seed
+item.oatsseeditem.name=Havrefrø
+
+# en: Cooked Octopus
+item.octopuscookeditem.name=Kokt krake
+
+# en: Raw Octopus
+item.octopusrawitem.name=Rå krake
+
+# en: Okra Chips
+item.okrachipsitem.name=Okrachips
+
+# en: Okra Creole
+item.okracreoleitem.name=Kreolsk okra
+
+# en: Okra
+item.okraitem.name=Okra
+
+# en: Okra Seed
+item.okraseeditem.name=Okrafrø
+
+# en: Old World Veggie Soup
+item.oldworldveggiesoupitem.name=Gammeldags grønnsakssuppe
+
+# en: Olive
+item.oliveitem.name=Oliven
+
+# en: Cooking Oil
+item.oliveoilitem.name=Matolje
+
+# en: Omelet
+item.omeletitem.name=Omelett
+
+# en: Omurice
+item.omuriceitem.name=Omurice
+
+# en: Onigiri
+item.onigiriitem.name=Onigiri
+
+# en: Onion Hamburger
+item.onionhamburgeritem.name=Hamburger med løk
+
+# en: Onion
+item.onionitem.name=Løk
+
+# en: Onion Seed
+item.onionseeditem.name=Løkfrø
+
+# en: Onion Soup
+item.onionsoupitem.name=Løksuppe
+
+# en: Orange Chicken
+item.orangechickenitem.name=Appelsinkylling
+
+# en: Orange Duck
+item.orangeduckitem.name=And med appelsin
+
+# en: Orange
+item.orangeitem.name=Appelsin
+
+# en: Orange Jelly
+item.orangejellyitem.name=Appelsingelé
+
+# en: Orange Jelly Sandwich
+item.orangejellysandwichitem.name=Sandwich med appelsingelé
+
+# en: Orange Juice
+item.orangejuiceitem.name=Appelsinjuice
+
+# en: Orange Smoothie
+item.orangesmoothieitem.name=Appelsinsmoothie
+
+# en: Orange Soda
+item.orangesodaitem.name=Appelsinbrus
+
+# en: Orange Yogurt
+item.orangeyogurtitem.name=Appelsinyoghurt
+
+# en: Oven Roasted Cauliflower
+item.ovenroastedcaulifloweritem.name=Ovnsbakt blomkål
+
+# en: Cooked Oyster
+item.oystercookeditem.name=Kokt østers
+
+# en: Raw Oyster
+item.oysterrawitem.name=Rå østers
+
+# en: Oyster Sauce
+item.oystersauceitem.name=Østerssaus
+
+# en: Pad Thai
+item.padthaiitem.name=Pad thai
+
+# en: Pam Bits Box
+item.pambitsboxitem.name=Pam Bits-eske
+
+# en: Pancakes
+item.pancakesitem.name=Pannekaker
+
+# en: Paneer
+item.paneeritem.name=Paneer
+
+# en: Paneer Tikka Masala
+item.paneertikkamasalaitem.name=Paneer tikka masala
+
+# en: Papaya
+item.papayaitem.name=Papaya
+
+# en: Papaya Jelly
+item.papayajellyitem.name=Papayagelé
+
+# en: Papaya Jelly Sandwich
+item.papayajellysandwichitem.name=Sandwich med papayagelé
+
+# en: Papaya Juice
+item.papayajuiceitem.name=Papayajuice
+
+# en: Papaya Smoothie
+item.papayasmoothieitem.name=Papayasmoothie
+
+# en: Papaya Yogurt
+item.papayayogurtitem.name=Papayayoghurt
+
+# en: Paradise Burger
+item.paradiseburgeritem.name=Paradisburger
+
+# en: Parsnip
+item.parsnipitem.name=Pastinakk
+
+# en: Parsnip Seed
+item.parsnipseeditem.name=Pastinakkfrø
+
+# en: Passion Fruit
+item.passionfruititem.name=Pasjonsfrukt
+
+# en: Pasta Gardenia 
+item.pastagardeniaitem.name=Pasta gardenia 
+
+# en: Pasta
+item.pastaitem.name=Pasta
+
+# en: Patreon Pie
+item.patreonpieitem.name=Patreon-pai
+
+# en: Pavlova
+item.pavlovaitem.name=Pavlova
+
+# en: Pawpaw
+item.pawpawitem.name=Pawpaw
+
+# en: PB&J
+item.pbandjitem.name=Peanøttsmør og syltetøy
+
+# en: Pea and Ham Soup
+item.peaandhamsoupitem.name=Ertesuppe med skinke
+
+# en: Peach Cobbler
+item.peachcobbleritem.name=Ferskencobbler
+
+# en: Peaches and Cream Oatmeal
+item.peachesandcreamoatmealitem.name=Havregrøt med fersken og krem
+
+# en: Peach
+item.peachitem.name=Fersken
+
+# en: Peach Jelly
+item.peachjellyitem.name=Ferskengelé
+
+# en: Peach Jelly Sandwich
+item.peachjellysandwichitem.name=Sandwich med ferskengelé
+
+# en: Peach Juice
+item.peachjuiceitem.name=Ferskenjuice
+
+# en: Peach Smoothie
+item.peachsmoothieitem.name=Ferskensmoothie
+
+# en: Peach Yogurt
+item.peachyogurtitem.name=Ferskenyoghurt
+
+# en: Peanut Butter and Banana Sandwich
+item.peanutbutterbananasandwichitem.name=Sandwich med peanøttsmør og banan
+
+# en: Peanut Butter Cookies
+item.peanutbuttercookiesitem.name=Peanøttsmørkjeks
+
+# en: Peanut Butter Cupcake
+item.peanutbuttercupcakeitem.name=Peanøttsmørcupcake
+
+# en: Peanut Butter Cup
+item.peanutbuttercupitem.name=Peanøttsmørkopp
+
+# en: Peanut Butter
+item.peanutbutteritem.name=Peanøttsmør
+
+# en: Peanut
+item.peanutitem.name=Peanøtt
+
+# en: Peanut Seed
+item.peanutseeditem.name=Peanøttfrø
+
+# en: Peanut Soup
+item.peanutsoupitem.name=Peanøttsuppe
+
+# en: Pear
+item.pearitem.name=Pære
+
+# en: Pear Jelly
+item.pearjellyitem.name=Pæregelé
+
+# en: Pear Jelly Sandwich
+item.pearjellysandwichitem.name=Sandwich med pæregelé
+
+# en: Pear Juice
+item.pearjuiceitem.name=Pærejuice
+
+# en: Pear Smoothie
+item.pearsmoothieitem.name=Pæresmoothie
+
+# en: Pear Yogurt
+item.pearyogurtitem.name=Pæreyoghurt
+
+# en: Peas and Celery
+item.peasandceleryitem.name=Erter og selleri
+
+# en: Peas
+item.peasitem.name=Erter
+
+# en: Peas Seed
+item.peasseeditem.name=Ertefrø
+
+# en: Pecan
+item.pecanitem.name=Pekannøtt
+
+# en: Pecan Pie
+item.pecanpieitem.name=Pekannøttpai
+
+# en: Peking Duck
+item.pekingduckitem.name=Pekingand
+
+# en: Pemmican
+item.pemmicanitem.name=Pemmikan
+
+# en: Peppercorn
+item.peppercornitem.name=Pepperkorn
+
+# en: Pepper Jelly and Crackers
+item.pepperjellyandcrackersitem.name=Peppergelé og saltkjeks
+
+# en: Pepper Jelly
+item.pepperjellyitem.name=Peppergelé
+
+# en: Peppermint
+item.peppermintitem.name=Peppermynte
+
+# en: Pepperoni
+item.pepperoniitem.name=Pepperoni
+
+# en: Raw Perch
+item.perchrawitem.name=Rå abbor
+
+# en: Persimmon
+item.persimmonitem.name=Persimon
+
+# en: Persimmon Jelly
+item.persimmonjellyitem.name=Persimongelé
+
+# en: Persimmon Jelly Sandwich
+item.persimmonjellysandwichitem.name=Sandwich med persimongelé
+
+# en: Persimmon Juice
+item.persimmonjuiceitem.name=Persimonjuice
+
+# en: Persimmon Smoothie
+item.persimmonsmoothieitem.name=Persimonsmoothie
+
+# en: Persimmon Yogurt
+item.persimmonyogurtitem.name=Persimonyoghurt
+
+# en: Pho
+item.phoitem.name=Pho
+
+# en: Pickled Beets
+item.pickledbeetsitem.name=Syltede rødbeter
+
+# en: Pickled Onions
+item.pickledonionsitem.name=Syltet løk
+
+# en: Pickles
+item.picklesitem.name=Pickles
+
+# en: Pinacolada
+item.pinacoladaitem.name=Piña colada
+
+# en: Pineapple Ham
+item.pineapplehamitem.name=Ananasskinke
+
+# en: Pineapple
+item.pineappleitem.name=Ananas
+
+# en: Pineapple Seed
+item.pineappleseeditem.name=Ananasfrø
+
+# en: Pineapple Upsidedown Cake
+item.pineappleupsidedowncakeitem.name=Opp-ned-kake med ananas
+
+# en: Pineapple Yogurt
+item.pineappleyogurtitem.name=Ananasyoghurt
+
+# en: Pinkel
+item.pinkelitem.name=Pinkel
+
+# en: Pistachio Baked Salmon
+item.pistachiobakedsalmonitem.name=Laks bakt med pistasj
+
+# en: Pistachio Butter
+item.pistachiobutteritem.name=Pistasjsmør
+
+# en: Pistachio Ice Cream
+item.pistachioicecreamitem.name=Pistasjis
+
+# en: Pistachio
+item.pistachioitem.name=Pistasj
+
+# en: Pitepalt
+item.pitepaltitem.name=Pitepalt
+
+# en: Pizza
+item.pizzaitem.name=Pizza
+
+# en: Pizza Slice
+item.pizzasliceitem.name=Pizzastykke
+
+# en: Pizza Soup
+item.pizzasoupitem.name=Pizzasuppe
+
+# en: Plain Yogurt
+item.plainyogurtitem.name=Naturell yoghurt
+
+# en: Ploughman's Lunch
+item.ploughmanslunchitem.name=Ploughman's lunch
+
+# en: Plum
+item.plumitem.name=Plomme
+
+# en: Plum Jelly
+item.plumjellyitem.name=Plommegelé
+
+# en: Plum Jelly Sandwich
+item.plumjellysandwichitem.name=Sandwich med plommegelé
+
+# en: Plum Juice
+item.plumjuiceitem.name=Plommejuice
+
+# en: Plum Smoothie
+item.plumsmoothieitem.name=Plommesmoothie
+
+# en: Plum Yogurt
+item.plumyogurtitem.name=Plommeyoghurt
+
+# en: Poached Pear
+item.poachedpearitem.name=Posjert pære
+
+# en: Pomegranate
+item.pomegranateitem.name=Granateple
+
+# en: Pomegranate Jelly
+item.pomegranatejellyitem.name=Granateplegelé
+
+# en: Pomegranate Jelly Sandwich
+item.pomegranatejellysandwichitem.name=Sandwich med granateplegelé
+
+# en: Pomegranate Juice
+item.pomegranatejuiceitem.name=Granateplejuice
+
+# en: Pomegranate Smoothie
+item.pomegranatesmoothieitem.name=Granateplesmoothie
+
+# en: Pomegranate Yogurt
+item.pomegranateyogurtitem.name=Granatepleyoghurt
+
+# en: Popcorn
+item.popcornitem.name=Popkorn
+
+# en: Pork Lettuce Wrap
+item.porklettucewrapitem.name=Svinekjøtt i salatblad
+
+# en: Pork Lo Mein
+item.porklomeinitem.name=Lo mein med svinekjøtt
+
+# en: Pork Rinds
+item.porkrindsitem.name=Fleskesvor
+
+# en: Pork Sausage
+item.porksausageitem.name=Svinepølse
+
+# en: Potato and Cheese Pierogi
+item.potatoandcheesepirogiitem.name=Pierogi med potet og ost
+
+# en: Potato and Leek Soup
+item.potatoandleeksoupitem.name=Potet- og purresuppe
+
+# en: Potato Cakes
+item.potatocakesitem.name=Potetkaker
+
+# en: Potato Chips
+item.potatochipsitem.name=Potetgull
+
+# en: Potatoes O'Brien
+item.potatoesobrienitem.name=Stekte poteter O'Brien
+
+# en: Potato Salad
+item.potatosaladitem.name=Potetsalat
+
+# en: Potato Skins
+item.potatoskinsitem.name=Potetskall
+
+# en: Potato Soup
+item.potatosoupitem.name=Potetsuppe
+
+# en: Pot
+item.potitem.name=Kjele
+
+# en: Pot Roast
+item.potroastitem.name=Grytestek
+
+# en: Pot Stickers
+item.potstickersitem.name=Stekte dumplinger
+
+# en: Poutine
+item.poutineitem.name=Poutine
+
+# en: Powdered Donut
+item.powdereddonutitem.name=Smultring med melis
+
+# en: Pralines
+item.pralinesitem.name=Praliner
+
+# en: Pumpkin Bread
+item.pumpkinbreaditem.name=Gresskarbrød
+
+# en: Pumpkin Cheesecake
+item.pumpkincheesecakeitem.name=Gresskarostekake
+
+# en: Pumpkin Muffin
+item.pumpkinmuffinitem.name=Gresskarmuffins
+
+# en: Pumpkin Oat Scones
+item.pumpkinoatsconesitem.name=Gresskarscones med havre
+
+# en: Pumpkin Soup
+item.pumpkinsoupitem.name=Gresskarsuppe
+
+# en: Pumpkin Spice Latte
+item.pumpkinspicelatteitem.name=Pumpkin spice latte
+
+# en: Pumpkin Yogurt
+item.pumpkinyogurtitem.name=Gresskaryoghurt
+
+# en: Queen Bee
+item.queenbeeitem.name=Bidronning
+
+# en: Quesadilla
+item.quesadillaitem.name=Quesadilla
+
+# en: Quinoa
+item.quinoaitem.name=Quinoa
+
+# en: Quinoa Seed
+item.quinoaseeditem.name=Quinoafrø
+
+# en: Cooked Rabbit
+item.rabbitcookeditem.name=Stekt kanin
+
+# en: Raw Rabbit
+item.rabbitrawitem.name=Rå kanin
+
+# en: Radish
+item.radishitem.name=Reddik
+
+# en: Radish Seed
+item.radishseeditem.name=Reddikfrø
+
+# en: Rainbow Curry
+item.rainbowcurryitem.name=Regnbuekarri
+
+# en: Raisin Cookies
+item.raisincookiesitem.name=Rosinkjeks
+
+# en: Raisins
+item.raisinsitem.name=Rosiner
+
+# en: Rambutan
+item.rambutanitem.name=Rambutan
+
+# en: Ramen
+item.ramenitem.name=Ramen
+
+# en: Random Taco
+item.randomtacoitem.name=Tilfeldig taco
+
+# en: Raspberry Iced Tea
+item.raspberryicedteaitem.name=Iste med bringebær
+
+# en: Raspberry
+item.raspberryitem.name=Bringebær
+
+# en: Raspberry Jelly
+item.raspberryjellyitem.name=Bringebærgelé
+
+# en: Raspberry Jelly Sandwich
+item.raspberryjellysandwichitem.name=Sandwich med bringebærgelé
+
+# en: Raspberry Juice
+item.raspberryjuiceitem.name=Bringebærjuice
+
+# en: Raspberry Milk Shake
+item.raspberrymilkshakeitem.name=Bringebærmilkshake
+
+# en: Raspberry Pie
+item.raspberrypieitem.name=Bringebærpai
+
+# en: Raspberry Seed
+item.raspberryseeditem.name=Bringebærfrø
+
+# en: Raspberry Smoothie
+item.raspberrysmoothieitem.name=Bringebærsmoothie
+
+# en: Raspberry Trifle
+item.raspberrytrifleitem.name=Bringebærtrifle
+
+# en: Raspberry Yogurt
+item.raspberryyogurtitem.name=Bringebæryoghurt
+
+# en: Raw Tofabbit
+item.rawtofabbititem.name=Rå tofukanin
+
+# en: Raw Tofacon
+item.rawtofaconitem.name=Rå tofubacon
+
+# en: Raw Tofeak
+item.rawtofeakitem.name=Rå tofubiff
+
+# en: Raw Tofeeg
+item.rawtofeegitem.name=Rått tofuegg
+
+# en: Raw Tofenison
+item.rawtofenisonitem.name=Rått tofuvilt
+
+# en: Raw Toficken
+item.rawtofickenitem.name=Rå tofukylling
+
+# en: Raw Tofish
+item.rawtofishitem.name=Rå tofufisk
+
+# en: Raw Tofuduck
+item.rawtofuduckitem.name=Rå tofuand
+
+# en: Raw Tofurkey
+item.rawtofurkeyitem.name=Rå tofukalkun
+
+# en: Raw Tofutton
+item.rawtofuttonitem.name=Rått tofufår
+
+# en: Red Velvet Cake
+item.redvelvetcakeitem.name=Red velvet-kake
+
+# en: Red Velvet Cupcake
+item.redvelvetcupcakeitem.name=Red velvet-cupcake
+
+# en: Refried Beans
+item.refriedbeansitem.name=Bønnemos
+
+# en: Rhubarb
+item.rhubarbitem.name=Rabarbra
+
+# en: Rhubarb Seed
+item.rhubarbseeditem.name=Rabarbrafrø
+
+# en: Rice Cake
+item.ricecakeitem.name=Riskake
+
+# en: Rice
+item.riceitem.name=Ris
+
+# en: Rice Pudding
+item.ricepuddingitem.name=Risgrøt
+
+# en: Rice Seed
+item.riceseeditem.name=Risfrø
+
+# en: Rice Soup
+item.ricesoupitem.name=Rissuppe
+
+# en: River Mud Cake
+item.rivermudcakeitem.name=Elvegjørmekake
+
+# en: Roast Chicken
+item.roastchickenitem.name=Ovnsstekt kylling
+
+# en: Roasted Chestnut
+item.roastedchestnutitem.name=Ristet kastanje
+
+# en: Roasted Pumpkin Seeds
+item.roastedpumpkinseedsitem.name=Ristede gresskarkjerner
+
+# en: Roasted Root Veggie Medley
+item.roastedrootveggiemedleyitem.name=Ovnsbakte rotgrønnsaker
+
+# en: Roast Potatoes
+item.roastpotatoesitem.name=Ovnsstekte poteter
+
+# en: Root Beer Float
+item.rootbeerfloatitem.name=Root beer float
+
+# en: Root Beer
+item.rootbeersodaitem.name=Root beer
+
+# en: Rose Petal Tea
+item.rosepetalteaitem.name=Te av rosenblader
+
+# en: Roux
+item.rouxitem.name=Jevning
+
+# en: Royal Jelly
+item.royaljellyitem.name=Dronninggelé
+
+# en: Rutabaga
+item.rutabagaitem.name=Kålrot
+
+# en: Rutabaga Seed
+item.rutabagaseeditem.name=Kålrotfrø
+
+# en: Rye
+item.ryeitem.name=Rug
+
+# en: Rye Seed
+item.ryeseeditem.name=Rugfrø
+
+# en: Salad Dressing
+item.saladdressingitem.name=Salatdressing
+
+# en: Salisbury Steak
+item.salisburysteakitem.name=Salisburybiff
+
+# en: Salmon Onigiri
+item.salmononigiriitem.name=Onigiri med laks
+
+# en: Salmon Patties
+item.salmonpattiesitem.name=Laksekaker
+
+# en: Salsa
+item.salsaitem.name=Salsa
+
+# en: Salted Caramel
+item.saltedcaramelitem.name=Saltkaramell
+
+# en: Salted Sunflower Seeds
+item.saltedsunflowerseedsitem.name=Saltede solsikkekjerner
+
+# en: Salt
+item.saltitem.name=Salt
+
+# en: Sapling Bag
+item.saplingbagitem.name=Spirepose
+
+# en: Raw Sardine
+item.sardinerawitem.name=Rå sardin
+
+# en: Sardines in Hot Sauce
+item.sardinesinhotsauceitem.name=Sardiner i sterk saus
+
+# en: Sauced Lamb Kebab
+item.saucedlambkebabitem.name=Lammekebab med saus
+
+# en: Saucepan
+item.saucepanitem.name=Kasserolle
+
+# en: Sauerbraten
+item.sauerbratenitem.name=Sauerbraten
+
+# en: Sausage Bean Melt
+item.sausagebeanmeltitem.name=Pølse og bønner med smeltet ost
+
+# en: Sausage in Bread
+item.sausageinbreaditem.name=Pølse i brødskive
+
+# en: Sausage
+item.sausageitem.name=Pølse
+
+# en: Sausage Roll
+item.sausagerollitem.name=Pølsehorn
+
+# en: Scallion Baked Potato
+item.scallionbakedpotatoitem.name=Bakt potet med vårløk
+
+# en: Scallion
+item.scallionitem.name=Vårløk
+
+# en: Scallion Seed
+item.scallionseeditem.name=Vårløkfrø
+
+# en: Cooked Scallop
+item.scallopcookeditem.name=Kokt kamskjell
+
+# en: Raw Scallop
+item.scalloprawitem.name=Rått kamskjell
+
+# en: Schnitzel
+item.schnitzelitem.name=Schnitzel
+
+# en: Scrambled Egg
+item.scrambledeggitem.name=Eggerøre
+
+# en: Seaweed
+item.seaweeditem.name=Tang
+
+# en: Seaweed Seed
+item.seaweedseeditem.name=Tangfrø
+
+# en: Seed Bag
+item.seedbagitem.name=Frøpose
+
+# en: Seed Energy Gel
+item.seedenergygelitem.name=Energigel av frø
+
+# en: Seed Soup
+item.seedsoupitem.name=Frøsuppe
+
+# en: Sesame Ball
+item.sesameballitem.name=Sesamball
+
+# en: Sesame Oil
+item.sesameoilitem.name=Sesamolje
+
+# en: Sesame Seeds
+item.sesameseedsitem.name=Sesamfrø
+
+# en: Sesame Seeds Seed
+item.sesameseedsseeditem.name=Sesamfrø til såing
+
+# en: Sesame Snaps
+item.sesamesnapsitem.name=Sesamknekk
+
+# en: Shepherd's Pie
+item.shepardspieitem.name=Shepherd's pie
+
+# en: Shrimp Cocktail
+item.shrimpcocktailitem.name=Rekecocktail
+
+# en: Cooked Shrimp
+item.shrimpcookeditem.name=Kokte reker
+
+# en: Shrimp Pork Okra Hushpuppies
+item.shrimpokrahushpuppiesitem.name=Hushpuppies med reker, svin og okra
+
+# en: Raw Shrimp
+item.shrimprawitem.name=Rå reker
+
+# en: Shrimp Tempura
+item.shrimptemperaitem.name=Reketempura
+
+# en: Silken Tofu
+item.silkentofuitem.name=Silketofu
+
+# en: Sisal
+item.sisalitem.name=Sisal
+
+# en: Sisal Seed
+item.sisalseeditem.name=Sisalfrø
+
+# en: Skillet
+item.skilletitem.name=Stekepanne
+
+# en: Slaw Dog
+item.slawdogitem.name=Pølse med coleslaw
+
+# en: Slime Gummies
+item.slimegummiesitem.name=Slimgodteri
+
+# en: Slime Pie
+item.slimepieitem.name=Slimpai
+
+# en: Smores
+item.smoresitem.name=S'mores
+
+# en: Cooked Snail
+item.snailcookeditem.name=Kokt snegle
+
+# en: Raw Snail
+item.snailrawitem.name=Rå snegle
+
+# en: Raw Snapper
+item.snapperrawitem.name=Rå snapper
+
+# en: Snickers Bar
+item.snickersbaritem.name=Snickers-sjokolade
+
+# en: Soft Pretzel and Mustard
+item.softpretzelandmustarditem.name=Myk kringle og sennep
+
+# en: Soft Pretzel
+item.softpretzelitem.name=Myk kringle
+
+# en: Sour Cream and Onion Potato Chips
+item.sourcreamandonionpotatochipsitem.name=Potetgull med rømme og løk
+
+# en: Soursop
+item.soursopitem.name=Guanabana
+
+# en: Southern Style Breakfast
+item.southernstylebreakfastitem.name=Frokost fra sørstatene
+
+# en: Soybean
+item.soybeanitem.name=Soyabønne
+
+# en: Soybean Seed
+item.soybeanseeditem.name=Soyabønnefrø
+
+# en: Soy Milk
+item.soymilkitem.name=Soyamelk
+
+# en: Soy Sauce
+item.soysauceitem.name=Soyasaus
+
+# en: Spaghetti and Meatballs
+item.spagettiandmeatballsitem.name=Spagetti med kjøttboller
+
+# en: Spaghetti
+item.spagettiitem.name=Spagetti
+
+# en: Spaghetti Dinner
+item.spaghettidinneritem.name=Spagettimiddag
+
+# en: Spice Bun
+item.spicebunitem.name=Krydderbolle
+
+# en: Spice Leaf
+item.spiceleafitem.name=Krydderblad
+
+# en: Spice Leaf Seed
+item.spiceleafseeditem.name=Krydderbladfrø
+
+# en: Spicy Greens
+item.spicygreensitem.name=Krydrede grønnsaker
+
+# en: Spicy Mustard Pork
+item.spicymustardporkitem.name=Svinekjøtt med sterk sennep
+
+# en: Spider Eye Pie
+item.spidereyepieitem.name=Edderkoppøyepai
+
+# en: Spider Eye Soup
+item.spidereyesoupitem.name=Edderkoppøyesuppe
+
+# en: Spinach
+item.spinachitem.name=Spinat
+
+# en: Spinach Pie
+item.spinachpieitem.name=Spinatpai
+
+# en: Spinach Seed
+item.spinachseeditem.name=Spinatfrø
+
+# en: Split Pea Soup
+item.splitpeasoupitem.name=Gul ertesuppe
+
+# en: Springfield Cashew Chicken
+item.springfieldcashewchickenitem.name=Springfield-kylling med cashew
+
+# en: Spring Rolls
+item.springrollitem.name=Vårruller
+
+# en: Spring Salad
+item.springsaladitem.name=Vårsalat
+
+# en: Sprinkles Cupcake
+item.sprinklescupcakeitem.name=Cupcake med strøssel
+
+# en: Spumoni Ice Cream
+item.spumoniicecreamitem.name=Spumoni-is
+
+# en: Squid Ink Spaghetti
+item.squidinkspaghettiitem.name=Spagetti med blekksprutblekk
+
+# en: Starfruit
+item.starfruititem.name=Stjernefrukt
+
+# en: Starfruit Jelly
+item.starfruitjellyitem.name=Stjernefruktgelé
+
+# en: Starfruit Jelly Sandwich
+item.starfruitjellysandwichitem.name=Sandwich med stjernefruktgelé
+
+# en: Starfruit Juice
+item.starfruitjuiceitem.name=Stjernefruktjuice
+
+# en: Starfruit Smoothie
+item.starfruitsmoothieitem.name=Stjernefruktsmoothie
+
+# en: Starfruit Yogurt
+item.starfruityogurtitem.name=Stjernefruktyoghurt
+
+# en: Steak and Chips
+item.steakandchipsitem.name=Biff og pommes frites
+
+# en: Steak Fajita
+item.steakfajitaitem.name=Biff-fajita
+
+# en: Steak Tartare
+item.steaktartareitem.name=Biff tartar
+
+# en: Steamed Peas
+item.steamedpeasitem.name=Dampede erter
+
+# en: Steamed Spinach
+item.steamedspinachitem.name=Dampet spinat
+
+# en: Stock
+item.stockitem.name=Kraft
+
+# en: Strawberry Cupcake
+item.strawberrycupcakeitem.name=Jordbærcupcake
+
+# en: Strawberry Ice Cream
+item.strawberryicecreamitem.name=Jordbæris
+
+# en: Strawberry
+item.strawberryitem.name=Jordbær
+
+# en: Strawberry Jelly
+item.strawberryjellyitem.name=Jordbærgelé
+
+# en: Strawberry Jelly Sandwich
+item.strawberryjellysandwichitem.name=Sandwich med jordbærgelé
+
+# en: Strawberry Juice
+item.strawberryjuiceitem.name=Jordbærjuice
+
+# en: Strawberry Milkshake
+item.strawberrymilkshakeitem.name=Jordbærmilkshake
+
+# en: Strawberry Pie
+item.strawberrypieitem.name=Jordbærpai
+
+# en: Strawberry Rhubarb Pie
+item.strawberryrhubarbpieitem.name=Jordbær- og rabarbrapai
+
+# en: Strawberry Salad
+item.strawberrysaladitem.name=Jordbærsalat
+
+# en: Strawberry Seed
+item.strawberryseeditem.name=Jordbærfrø
+
+# en: Strawberry Smoothie
+item.strawberrysmoothieitem.name=Jordbærsmoothie
+
+# en: Strawberry Soda
+item.strawberrysodaitem.name=Jordbærbrus
+
+# en: Strawberry Soufflé
+item.strawberrysouffleitem.name=Jordbærsufflé
+
+# en: Strawberry Yogurt
+item.strawberryyogurtitem.name=Jordbæryoghurt
+
+# en: Stuffed Chili Peppers
+item.stuffedchilipeppersitem.name=Fylte chilipepper
+
+# en: Stuffed Duck
+item.stuffedduckitem.name=Fylt and
+
+# en: Stuffed Eggplant
+item.stuffedeggplantitem.name=Fylt aubergine
+
+# en: Stuffed Mushroom
+item.stuffedmushroomitem.name=Fylt sopp
+
+# en: Stuffed Pepper
+item.stuffedpepperitem.name=Fylt paprika
+
+# en: Stuffing
+item.stuffingitem.name=Fyll
+
+# en: Suadero
+item.suaderoitem.name=Suadero
+
+# en: Succotash
+item.succotashitem.name=Succotash
+
+# en: Sugar Cookie
+item.sugarcookieitem.name=Sukkerkjeks
+
+# en: Summer Radish Salad
+item.summerradishsaladitem.name=Sommersalat med reddik
+
+# en: Summer Squash with Radish
+item.summersquashwithradishitem.name=Sommersquash med reddik
+
+# en: Sunday High Tea
+item.sundayhighteaitem.name=Søndagste
+
+# en: Sunday Roast
+item.sundayroastitem.name=Søndagsstek
+
+# en: Sunflower Broccoli Salad
+item.sunflowerbroccolisaladitem.name=Brokkolisalat med solsikkekjerner
+
+# en: Sunflower Seed
+item.sunflowerseeditem.name=Solsikkefrø
+
+# en: Sunflower Seeds
+item.sunflowerseedsitem.name=Solsikkekjerner
+
+# en: Sunflower Wheat Rolls
+item.sunflowerwheatrollsitem.name=Solsikkerundstykker
+
+# en: Supreme Pizza
+item.supremepizzaitem.name=Supreme-pizza
+
+# en: Surf and Turf
+item.surfandturfitem.name=Surf and turf
+
+# en: Sushi
+item.sushiitem.name=Sushi
+
+# en: Swedish Meatballs
+item.swedishmeatballsitem.name=Svenske kjøttboller
+
+# en: Sweet and Sour Chicken
+item.sweetandsourchickenitem.name=Sursøt kylling
+
+# en: Sweet and Sour Meatballs
+item.sweetandsourmeatballsitem.name=Sursøte kjøttboller
+
+# en: Sweet and Sour Sauce
+item.sweetandsoursauceitem.name=Sursøt saus
+
+# en: Sweet Pickle
+item.sweetpickleitem.name=Søt pickles
+
+# en: Sweet Potato
+item.sweetpotatoitem.name=Søtpotet
+
+# en: Sweet Potato Pie
+item.sweetpotatopieitem.name=Søtpotetpai
+
+# en: Sweet Potato Seed
+item.sweetpotatoseeditem.name=Søtpotetfrø
+
+# en: Sweet Potato Souffle
+item.sweetpotatosouffleitem.name=Søtpotetsufflé
+
+# en: Sweet Tea
+item.sweetteaitem.name=Søt te
+
+# en: Szechuan Eggplant
+item.szechuaneggplantitem.name=Szechuan-aubergine
+
+# en: Taco
+item.tacoitem.name=Taco
+
+# en: Taffy
+item.taffyitem.name=Seigkaramell
+
+# en: Taiyaki
+item.taiyakiitem.name=Taiyaki
+
+# en: Takoyaki
+item.takoyakiitem.name=Takoyaki
+
+# en: Tamarind
+item.tamarinditem.name=Tamarind
+
+# en: Taro
+item.taroitem.name=Taro
+
+# en: Taro Seed
+item.taroseeditem.name=Tarofrø
+
+# en: Tater Tots
+item.tatertotsitem.name=Potetkroketter
+
+# en: Cup of Tea
+item.teaitem.name=Kopp te
+
+# en: Tea Leaf
+item.tealeafitem.name=Teblad
+
+# en: Tea Seed
+item.teaseeditem.name=Tefrø
+
+# en: Teriyaki Chicken
+item.teriyakichickenitem.name=Teriyakikylling
+
+# en: Thankful Dinner
+item.thankfuldinneritem.name=Takkemiddag
+
+# en: Theatre Box
+item.theatreboxitem.name=Teatereske
+
+# en: Three Bean Salad
+item.threebeansaladitem.name=Salat med tre bønner
+
+# en: Raw Tilapia
+item.tilapiarawitem.name=Rå tilapia
+
+# en: Timpano
+item.timpanoitem.name=Timpano
+
+# en: Tim Tam
+item.timtamitem.name=Tim Tam
+
+# en: Tiropita
+item.tiropitaitem.name=Tiropita
+
+# en: Toad in the Hole
+item.toadintheholeitem.name=Toad in the hole
+
+# en: Toasted Coconut
+item.toastedcoconutitem.name=Ristet kokos
+
+# en: Toasted Sesame Seeds
+item.toastedsesameseedsitem.name=Ristede sesamfrø
+
+# en: Toasted Western
+item.toastedwesternitem.name=Ristet westernsandwich
+
+# en: Toast
+item.toastitem.name=Toast
+
+# en: Toast Sandwich
+item.toastsandwichitem.name=Toastsandwich
+
+# en: Tomatillo
+item.tomatilloitem.name=Tomatillo
+
+# en: Tomatillo Seed
+item.tomatilloseeditem.name=Tomatillofrø
+
+# en: Tomato Herb Chicken
+item.tomatoherbchickenitem.name=Kylling med tomat og urter
+
+# en: Tomato
+item.tomatoitem.name=Tomat
+
+# en: Tomato Seed
+item.tomatoseeditem.name=Tomatfrø
+
+# en: Tomato Soup
+item.tomatosoupitem.name=Tomatsuppe
+
+# en: Tortilla Chips
+item.tortillachipsitem.name=Tortillachips
+
+# en: Tortilla
+item.tortillaitem.name=Tortilla
+
+# en: Trail Mix
+item.trailmixitem.name=Studentermat
+
+# en: Raw Trout
+item.troutrawitem.name=Rå ørret
+
+# en: Tunafish Sandwich
+item.tunafishsandwichitem.name=Tunfisksandwich
+
+# en: Tuna Onigiri
+item.tunaonigiriitem.name=Onigiri med tunfisk
+
+# en: Tuna Potato
+item.tunapotatoitem.name=Potet med tunfisk
+
+# en: Raw Tuna
+item.tunarawitem.name=Rå tunfisk
+
+# en: Tuna Salad
+item.tunasaladitem.name=Tunfisksalat
+
+# en: Cooked Turkey
+item.turkeycookeditem.name=Stekt kalkun
+
+# en: Raw Turkey
+item.turkeyrawitem.name=Rå kalkun
+
+# en: Turkish Delight
+item.turkishdelightitem.name=Rahat lokum
+
+# en: Turnip
+item.turnipitem.name=Nepe
+
+# en: Turnip Seed
+item.turnipseeditem.name=Nepefrø
+
+# en: Turnip Soup
+item.turnipsoupitem.name=Nepesuppe
+
+# en: Cooked Turtle
+item.turtlecookeditem.name=Kokt skilpadde
+
+# en: Raw Turtle
+item.turtlerawitem.name=Rå skilpadde
+
+# en: Vanilla Bean
+item.vanillabeanitem.name=Vaniljestang
+
+# en: Vanilla Conchas Bread
+item.vanillaconchasbreaditem.name=Conchas med vanilje
+
+# en: Vanilla Cupcake
+item.vanillacupcakeitem.name=Vaniljecupcake
+
+# en: Vanilla Ice Cream
+item.vanillaicecreamitem.name=Vaniljeis
+
+# en: Vanilla
+item.vanillaitem.name=Vanilje
+
+# en: Vanilla Yogurt
+item.vanillayogurtitem.name=Vaniljeyoghurt
+
+# en: Vegemite
+item.vegemiteitem.name=Vegemite
+
+# en: Vegemite on Toast
+item.vegemiteontoastitem.name=Vegemite på toast
+
+# en: Vegetable Soup
+item.vegetablesoupitem.name=Grønnsakssuppe
+
+# en: Vegetarian Lettuce Wrap
+item.vegetarianlettucewrapitem.name=Vegetarisk salatrull
+
+# en: Veggie Bait
+item.veggiebaititem.name=Grønnsaksagn
+
+# en: Veggie Stirfry
+item.veggiestirfryitem.name=Wok med grønnsaker
+
+# en: Veggie Strips
+item.veggiestripsitem.name=Grønnsaksstrimler
+
+# en: Cooked Venison
+item.venisoncookeditem.name=Stekt hjortekjøtt
+
+# en: Raw Venison
+item.venisonrawitem.name=Rått hjortekjøtt
+
+# en: Vindaloo
+item.vindalooitem.name=Vindaloo
+
+# en: Vinegar
+item.vinegaritem.name=Eddik
+
+# en: Waffles
+item.wafflesitem.name=Vafler
+
+# en: Raw Walleye
+item.walleyerawitem.name=Rå gjørs
+
+# en: Walnut
+item.walnutitem.name=Valnøtt
+
+# en: Walnut Raisin Bread
+item.walnutraisinbreaditem.name=Valnøttbrød med rosiner
+
+# en: Water Chestnut
+item.waterchestnutitem.name=Vannkastanje
+
+# en: Water Chestnut Seed
+item.waterchestnutseeditem.name=Vannkastanjefrø
+
+# en: Watermelon Jelly
+item.watermelonjellyitem.name=Vannmelongelé
+
+# en: Watermelon Jelly Sandwich
+item.watermelonjellysandwichitem.name=Sandwich med vannmelongelé
+
+# en: Waxcomb
+item.waxcombitem.name=Vokskake
+
+# en: Wax
+item.waxitem.name=Voks
+
+# en: Weekend Picnic
+item.weekendpicnicitem.name=Helgepiknik
+
+# en: White Mushroom
+item.whitemushroomitem.name=Sjampinjong
+
+# en: White Mushroom Spore
+item.whitemushroomseeditem.name=Sjampinjongspore
+
+# en: Winter Squash
+item.wintersquashitem.name=Vintergresskar
+
+# en: Winter Squash Seed
+item.wintersquashseeditem.name=Vintergresskarfrø
+
+# en: Wonton Soup
+item.wontonsoupitem.name=Wontonsuppe
+
+# en: Woven Cotton
+item.wovencottonitem.name=Vevd bomull
+
+# en: Yorkshire Pudding
+item.yorkshirepuddingitem.name=Yorkshirepudding
+
+# en: Zeppole
+item.zeppoleitem.name=Zeppole
+
+# en: Zesty Zucchini
+item.zestyzucchiniitem.name=Krydret squash
+
+# en: Zombie Jerky
+item.zombiejerkyitem.name=Tørket zombiekjøtt
+
+# en: Zucchini Bake
+item.zucchinibakeitem.name=Ovnsbakt squash
+
+# en: Zucchini Bread
+item.zucchinibreaditem.name=Squashbrød
+
+# en: Zucchini Fries
+item.zucchinifriesitem.name=Squashfrites
+
+# en: Zucchini
+item.zucchiniitem.name=Squash
+
+# en: Zucchini Seed
+item.zucchiniseeditem.name=Squashfrø
+
+# en: HarvestCraft
+itemGroup.harvestcraft=HarvestCraft
+
+# en: Almond Sapling
+tile.almond_sapling.name=Mandelspire
+
+# en: Apiary
+tile.apiary.name=Bigård
+
+# en: Apple Sapling
+tile.apple_sapling.name=Eplespire
+
+# en: Apricot Sapling
+tile.apricot_sapling.name=Aprikosspire
+
+# en: Arid Garden
+tile.aridgarden.name=Tørr hage
+
+# en: Avocado Sapling
+tile.avocado_sapling.name=Avokadospire
+
+# en: Banana Sapling
+tile.banana_sapling.name=Bananspire
+
+# en: Beehive
+tile.beehive.name=Bikube
+
+# en: Breadfruit Sapling
+tile.breadfruit_sapling.name=Brødfruktspire
+
+# en: White Candle
+tile.candleDeco1.name=Hvitt stearinlys
+
+# en: Cyan Candle
+tile.candleDeco10.name=Turkis stearinlys
+
+# en: Purple Candle
+tile.candleDeco11.name=Lilla stearinlys
+
+# en: Blue Candle
+tile.candleDeco12.name=Blått stearinlys
+
+# en: Brown Candle
+tile.candleDeco13.name=Brunt stearinlys
+
+# en: Green Candle
+tile.candleDeco14.name=Grønt stearinlys
+
+# en: Red Candle
+tile.candleDeco15.name=Rødt stearinlys
+
+# en: Black Candle
+tile.candleDeco16.name=Svart stearinlys
+
+# en: Orange Candle
+tile.candleDeco2.name=Oransje stearinlys
+
+# en: Magenta Candle
+tile.candleDeco3.name=Lyselilla stearinlys
+
+# en: Light Blue Candle
+tile.candleDeco4.name=Lyseblått stearinlys
+
+# en: Yellow Candle
+tile.candleDeco5.name=Gult stearinlys
+
+# en: Lime Candle
+tile.candleDeco6.name=Limegrønt stearinlys
+
+# en: Pink Candle
+tile.candleDeco7.name=Rosa stearinlys
+
+# en: Dark Grey Candle
+tile.candleDeco8.name=Mørkegrått stearinlys
+
+# en: Light Grey Candle
+tile.candleDeco9.name=Lysegrått stearinlys
+
+# en: Carrot Cake
+tile.carrotcake.name=Gulrotkake
+
+# en: Cashew Sapling
+tile.cashew_sapling.name=Cashewspire
+
+# en: Cheese Cake
+tile.cheesecake.name=Ostekake
+
+# en: Cherry Sapling
+tile.cherry_sapling.name=Kirsebærspire
+
+# en: Cherry Cheese Cake
+tile.cherrycheesecake.name=Kirsebærostekake
+
+# en: Chestnut Sapling
+tile.chestnut_sapling.name=Kastanjespire
+
+# en: Chocolate Sprinkles Cake
+tile.chocolatesprinklecake.name=Sjokoladekake med strøssel
+
+# en: Cinnamon Sapling
+tile.cinnamon_sapling.name=Kanelspire
+
+# en: Coconut Sapling
+tile.coconut_sapling.name=Kokosspire
+
+# en: Crate
+tile.crate.name=Kasse
+
+# en: Date Sapling
+tile.date_sapling.name=Daddelspire
+
+# en: Dragonfruit Sapling
+tile.dragonfruit_sapling.name=Dragefruktspire
+
+# en: Durian Sapling
+tile.durian_sapling.name=Durianspire
+
+# en: Fig Sapling
+tile.fig_sapling.name=Fikenspire
+
+# en: Frost Garden
+tile.frostgarden.name=Frosthage
+
+# en: Gooseberry Sapling
+tile.gooseberry_sapling.name=Stikkelsbærspire
+
+# en: Grapefruit Sapling
+tile.grapefruit_sapling.name=Grapefruktspire
+
+# en: Grinder
+tile.grinder.name=Kvern
+
+# en: Ground Trap
+tile.groundtrap.name=Bakkefelle
+
+# en: Guava Sapling
+tile.guava_sapling.name=Guavaspire
+
+# en: Hazelnut Sapling
+tile.hazelnut_sapling.name=Hasselspire
+
+# en: Holiday Cake
+tile.holidaycake.name=Julekake
+
+# en: Honey Block
+tile.honey.name=Honningblokk
+
+# en: Honeycomb Block
+tile.honeycomb.name=Bikakeblokk
+
+# en: Jackfruit Sapling
+tile.jackfruit_sapling.name=Jackfruktspire
+
+# en: Lamington
+tile.lamingtoncake.name=Lamington
+
+# en: Lemon Sapling
+tile.lemon_sapling.name=Sitronspire
+
+# en: Lime Sapling
+tile.lime_sapling.name=Limespire
+
+# en: Lychee Sapling
+tile.lychee_sapling.name=Litchispire
+
+# en: Mango Sapling
+tile.mango_sapling.name=Mangospire
+
+# en: Maple Sapling
+tile.maple_sapling.name=Lønnespire
+
+# en: Market
+tile.market.name=Marked
+
+# en: Nutmeg Sapling
+tile.nutmeg_sapling.name=Muskatspire
+
+# en: Olive Sapling
+tile.olive_sapling.name=Olivenspire
+
+# en: Orange Sapling
+tile.orange_sapling.name=Appelsinspire
+
+# en: Almond
+tile.pamalmond.name=Mandel
+
+# en: Apple
+tile.pamapple.name=Eple
+
+# en: Apricot
+tile.pamapricot.name=Aprikos
+
+# en: Avocado
+tile.pamavocado.name=Avokado
+
+# en: Banana
+tile.pambanana.name=Banan
+
+# en: Breadfruit
+tile.pambreadfruit.name=Brødfrukt
+
+# en: Cashew
+tile.pamcashew.name=Cashewnøtt
+
+# en: Cherry
+tile.pamcherry.name=Kirsebær
+
+# en: Chestnut
+tile.pamchestnut.name=Kastanje
+
+# en: Cinnamon Wood
+tile.pamcinnamon.name=Kaneltre
+
+# en: Coconut
+tile.pamcoconut.name=Kokosnøtt
+
+# en: Date
+tile.pamdate.name=Daddel
+
+# en: Dragonfruit
+tile.pamdragonfruit.name=Dragefrukt
+
+# en: Durian
+tile.pamdurian.name=Durian
+
+# en: Fig
+tile.pamfig.name=Fiken
+
+# en: Gooseberry
+tile.pamgooseberry.name=Stikkelsbær
+
+# en: Grapefruit
+tile.pamgrapefruit.name=Grapefrukt
+
+# en: Guava
+tile.pamguava.name=Guava
+
+# en: Hazelnut
+tile.pamhazelnut.name=Hasselnøtt
+
+# en: Jackfruit
+tile.pamjackfruit.name=Jackfrukt
+
+# en: Lemon
+tile.pamlemon.name=Sitron
+
+# en: Lime
+tile.pamlime.name=Lime
+
+# en: Lychee
+tile.pamlychee.name=Litchi
+
+# en: Mango
+tile.pammango.name=Mango
+
+# en: Maple Wood
+tile.pammaple.name=Lønnetre
+
+# en: Nutmeg
+tile.pamnutmeg.name=Muskatnøtt
+
+# en: Olive
+tile.pamolive.name=Oliven
+
+# en: Orange
+tile.pamorange.name=Appelsin
+
+# en: Papaya
+tile.pampapaya.name=Papaya
+
+# en: Paperbark Wood
+tile.pampaperbark.name=Papirbarktre
+
+# en: Passionfruit
+tile.pampassionfruit.name=Pasjonsfrukt
+
+# en: Pawpaw
+tile.pampawpaw.name=Pawpaw
+
+# en: Peach
+tile.pampeach.name=Fersken
+
+# en: Pear
+tile.pampear.name=Pære
+
+# en: Pecan
+tile.pampecan.name=Pekannøtt
+
+# en: Peppercorn
+tile.pampeppercorn.name=Pepperkorn
+
+# en: Persimmon
+tile.pampersimmon.name=Persimon
+
+# en: Pistachio
+tile.pampistachio.name=Pistasj
+
+# en: Plum
+tile.pamplum.name=Plomme
+
+# en: Pomegranate
+tile.pampomegranate.name=Granateple
+
+# en: Rambutan
+tile.pamrambutan.name=Rambutan
+
+# en: Soursop
+tile.pamsoursop.name=Guanabana
+
+# en: Spider Web
+tile.pamspiderweb.name=Spindelvev
+
+# en: Starfruit
+tile.pamstarfruit.name=Stjernefrukt
+
+# en: Tamarind
+tile.pamtamarind.name=Tamarind
+
+# en: Vanilla Bean
+tile.pamvanillabean.name=Vaniljestang
+
+# en: Walnut
+tile.pamwalnut.name=Valnøtt
+
+# en: Papaya Sapling
+tile.papaya_sapling.name=Papayaspire
+
+# en: Paperbark Sapling
+tile.paperbark_sapling.name=Papirbarkspire
+
+# en: Passion Fruit Sapling
+tile.passionfruit_sapling.name=Pasjonsfruktspire
+
+# en: Pavlova
+tile.pavlovacake.name=Pavlova
+
+# en: Pawpaw Sapling
+tile.pawpaw_sapling.name=Pawpawspire
+
+# en: Peach Sapling
+tile.peach_sapling.name=Ferskenspire
+
+# en: Pear Sapling
+tile.pear_sapling.name=Pærespire
+
+# en: Pecan Sapling
+tile.pecan_sapling.name=Pekanspire
+
+# en: Peppercorn Sapling
+tile.peppercorn_sapling.name=Pepperspire
+
+# en: Persimmon Sapling
+tile.persimmon_sapling.name=Persimonspire
+
+# en: Pineapple Upside Down Cake
+tile.pineappleupsidedowncake.name=Opp-ned-kake med ananas
+
+# en: Pistachio Sapling
+tile.pistachio_sapling.name=Pistasjspire
+
+# en: Plum Sapling
+tile.plum_sapling.name=Plommespire
+
+# en: Pomegranate Sapling
+tile.pomegranate_sapling.name=Granateplespire
+
+# en: Pressed Wax Block
+tile.pressedwax.name=Presset voksblokk
+
+# en: Presser
+tile.presser.name=Presse
+
+# en: Pumpkin Cheese Cake
+tile.pumpkincheesecake.name=Gresskarostekake
+
+# en: Rambutan Sapling
+tile.rambutan_sapling.name=Rambutanspire
+
+# en: Red Velvet Cake
+tile.redvelvetcake.name=Red velvet-kake
+
+# en: Shaded Garden
+tile.shadedgarden.name=Skyggehage
+
+# en: Shipping Bin
+tile.shippingbin.name=Salgskasse
+
+# en: Soggy Garden
+tile.soggygarden.name=Våt hage
+
+# en: Soursop Sapling
+tile.soursop_sapling.name=Guanabanaspire
+
+# en: Spider Web Sapling
+tile.spiderweb_sapling.name=Spindelvevspire
+
+# en: Starfruit Sapling
+tile.starfruit_sapling.name=Stjernefruktspire
+
+# en: Tamarind Sapling
+tile.tamarind_sapling.name=Tamarindspire
+
+# en: Tropical Garden
+tile.tropicalgarden.name=Tropisk hage
+
+# en: Vanilla Sapling
+tile.vanillabean_sapling.name=Vaniljespire
+
+# en: Walnut Sapling
+tile.walnut_sapling.name=Valnøttspire
+
+# en: Water Filter
+tile.waterfilter.name=Vannfilter
+
+# en: Water Trap
+tile.watertrap.name=Vannfelle
+
+# en: Waxcomb Block
+tile.waxcomb.name=Vokskakeblokk
+
+# en: Well
+tile.well.name=Brønn
+
+# en: Windy Garden
+tile.windygarden.name=Vindfull hage

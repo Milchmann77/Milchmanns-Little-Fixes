@@ -1,0 +1,520 @@
+# woot (woot-1.12.2-1.4.11.jar)
+
+# en: Unprogrammed Ender Shard
+chat.woot.anvil.emptyshard=Uprogrammert enderskår
+
+# en: No matching recipe
+chat.woot.anvil.invalid=Ingen oppskrift passer
+
+# en: Anvil must be sitting on a Magma Block
+chat.woot.anvil.nomagma=Ambolten må stå på en magmablokk
+
+# en: Cannot capture mob
+chat.woot.endershard.failure=Kan ikke fange skapningen
+
+# en: Captured mob
+chat.woot.endershard.success=Fanget skapningen
+
+# en: Found Exporter at %d,%d,%d
+chat.woot.validate.exporter=Fant eksportenheten på %d,%d,%d
+
+# en: Found Importer at %d,%d,%d
+chat.woot.validate.importer=Fant importenheten på %d,%d,%d
+
+# en: Expected %s at %d,%d,%d found %s
+chat.woot.validate.incorrect=Ventet %s på %d,%d,%d, fant %s
+
+# en: Validating connected inputs
+chat.woot.validate.inputs=Kontrollerer tilkoblede inntak
+
+# en: Controller contains a blacklisted or unknown mob
+chat.woot.validate.invalidmob=Kontrolleren inneholder en svartelistet eller ukjent skapning
+
+# en: Controller needs higher tier of factory
+chat.woot.validate.invalidtier=Kontrolleren trenger en fabrikk på høyere nivå
+
+# en: Expected %s at %d,%d,%d found nothing
+chat.woot.validate.missing=Ventet %s på %d,%d,%d, fant ingenting
+
+# en: Expected controller at %d,%d,%d
+chat.woot.validate.nocontroller=Ventet kontrolleren på %d,%d,%d
+
+# en: No Exporter
+chat.woot.validate.noexporter=Ingen eksportenhet
+
+# en: No Importer
+chat.woot.validate.noimporter=Ingen importenhet
+
+# en: No Power Cell
+chat.woot.validate.nopower=Ingen strømcelle
+
+# en: Found valid %s factory
+chat.woot.validate.ok=Fant en gyldig %s-fabrikk
+
+# en: Validating connected outputs
+chat.woot.validate.outputs=Kontrollerer tilkoblede uttak
+
+# en: Found Power Cell at %d,%d,%d
+chat.woot.validate.power=Fant strømcellen på %d,%d,%d
+
+# en: Validating factory for %s
+chat.woot.validate.validating=Kontrollerer fabrikken for %s
+
+# en: Use /woot dev debug {[!]event|show|list}.
+commands.woot.dev.debug.usage=Bruk /woot dev debug {[!]event|show|list}.
+
+# en: Use /woot dev power <bool>.
+commands.woot.dev.power.usage=Bruk /woot dev power <bool>.
+
+# en: Use /woot dump learning
+commands.woot.dump.learning.usage=Bruk /woot dump learning
+
+# en: Not implemented
+commands.woot.dump.loot.usage=Ikke laget ennå
+
+# en: Use /woot dump mobs
+commands.woot.dump.mobs.usage=Bruk /woot dump mobs
+
+# en: Use /woot dump policy {int|ext} <mob|item>
+commands.woot.dump.policy.usage=Bruk /woot dump policy {int|ext} <mob|item>
+
+# en: Use /woot dump structure
+commands.woot.dump.structure.usage=Bruk /woot dump structure
+
+# en: Use /woot dump tartarus
+commands.woot.dump.tartarus.usage=Bruk /woot dump tartarus
+
+# en: Use /woot flush {all|<mobname>}
+commands.woot.flush.usage=Bruk /woot flush {all|<mobname>}
+
+# en: Entity not on EntityList
+commands.woot.give.unknownentity=Entiteten står ikke i EntityList
+
+# en: Use /woot give <player> <mobname> <mob display name>
+commands.woot.give.usage=Bruk /woot give <player> <mobname> <mob display name>
+
+# en: Invalid mob name
+commands.woot.invalidmob=Ugyldig navn på skapningen
+
+# en: Headhunter
+enchant.woot.headhunter=Hodejeger
+
+# en: Mobs may drop their head when killed.
+enchantment.woot.headhunter.desc=Skapninger kan miste hodet når de blir drept.
+
+# en: Hit mob with shard to capture
+info.woot.endershard.0=Slå en skapning med skåret for å fange den
+
+# en: Kill mobs to fully program
+info.woot.endershard.1=Drep skapninger for å programmere det helt
+
+# en: Shard must be in your hotbar
+info.woot.endershard.2=Skåret må ligge i verktøylinjen
+
+# en: Can be cleared in a crafting table
+info.woot.endershard.3=Kan tømmes på en arbeidsbenk
+
+# en: [Unprogrammed]
+info.woot.endershard.a.0=[Uprogrammert]
+
+# en: [Fully Programmed]
+info.woot.endershard.a.1=[Ferdig programmert]
+
+# en: %s [Kills %d/%d]
+info.woot.endershard.b.0=%s [Drept %d/%d]
+
+# en: %s [Fully programmed]
+info.woot.endershard.b.1=%s [Ferdig programmert]
+
+# en: Install Guide-API for access to the manual
+info.woot.fakemanual.0=Installer Guide-API for å få tilgang til håndboken
+
+# en: Item is called Woot Guide
+info.woot.fakemanual.1=Gjenstanden heter Woot-guide
+
+# en: Right-click to change tiers
+info.woot.guide.rclick=Høyreklikk for å bytte nivå
+
+# en: Sneak Right-click to change levels
+info.woot.guide.srclick=Snik og høyreklikk for å bytte høyde
+
+# en: Validate exports
+info.woot.hammer.mode.validate_export=Kontroller eksport
+
+# en: Checks that tanks and inventories and valid export blocks
+info.woot.hammer.mode.validate_export.desc=Sjekker at tanker og beholdere er gyldige eksportblokker
+
+# en: Validate imports
+info.woot.hammer.mode.validate_import=Kontroller import
+
+# en: Checks that tanks and inventories and valid import blocks
+info.woot.hammer.mode.validate_import.desc=Sjekker at tanker og beholdere er gyldige importblokker
+
+# en: Validate Tier I
+info.woot.hammer.mode.validate_t1=Kontroller nivå I
+
+# en: Checks that the structure and controller are valid for Tier I
+info.woot.hammer.mode.validate_t1.desc=Sjekker at bygget og kontrolleren er gyldige for nivå I
+
+# en: Validate Tier II
+info.woot.hammer.mode.validate_t2=Kontroller nivå II
+
+# en: Checks that the structure and controller are valid for Tier II
+info.woot.hammer.mode.validate_t2.desc=Sjekker at bygget og kontrolleren er gyldige for nivå II
+
+# en: Validate Tier III
+info.woot.hammer.mode.validate_t3=Kontroller nivå III
+
+# en: Checks that the structure and controller are valid for Tier III
+info.woot.hammer.mode.validate_t3.desc=Sjekker at bygget og kontrolleren er gyldige for nivå III
+
+# en: Validate Tier IV
+info.woot.hammer.mode.validate_t4=Kontroller nivå IV
+
+# en: Checks that the structure and controller are valid for Tier IV
+info.woot.hammer.mode.validate_t4.desc=Sjekker at bygget og kontrolleren er gyldige for nivå IV
+
+# en: Power %dRF @ %dRF/tick for %d ticks
+info.woot.heart.cost=Strøm %dRF @ %dRF/tikk i %d tikk
+
+# en: Ingredients Per Mob: %d * %s
+info.woot.heart.ingredients=Ingredienser per skapning: %d * %s
+
+# en: Progress: %d%% (%s)
+info.woot.heart.progress=Fremdrift: %d%% (%s)
+
+# en: Spawning %s * %d
+info.woot.heart.recipe=Lager %s * %d
+
+# en: Factory not formed
+info.woot.heart.unformed=Fabrikken er ikke satt sammen
+
+# en: Use on the Factory Heart
+info.woot.intern.0=Bruk den på fabrikkhjertet
+
+# en: I/O blocks and controller must be placed manually
+info.woot.intern.1=I/O-blokker og kontroller må plasseres for hånd
+
+# en: Red guide block
+info.woot.structure.block_1=Rød veiledningsblokk
+
+# en: Gray guide block
+info.woot.structure.block_2=Grå veiledningsblokk
+
+# en: Orange guide block
+info.woot.structure.block_3=Oransje veiledningsblokk
+
+# en: Green guide block
+info.woot.structure.block_4=Grønn veiledningsblokk
+
+# en: White guide block
+info.woot.structure.block_5=Hvit veiledningsblokk
+
+# en: Purple guide block
+info.woot.structure.block_upgrade=Lilla veiledningsblokk
+
+# en: Light Gray guide block
+info.woot.structure.tier_i_cap=Lysegrå veiledningsblokk
+
+# en: Yellow guide block
+info.woot.structure.tier_ii_cap=Gul veiledningsblokk
+
+# en: Cyan guide block
+info.woot.structure.tier_iii_cap=Turkis veiledningsblokk
+
+# en: Lime guide block
+info.woot.structure.tier_iv_cap=Limegrønn veiledningsblokk
+
+# en: Tier %s
+info.woot.tier=Nivå %s
+
+# en: Use to gain experience
+info.woot.xpshard.0=Bruk den for å få erfaring
+
+# en: Use while sneaking to use the full stack
+info.woot.xpshard.1=Bruk den mens du sniker for å bruke hele stabelen
+
+# en: The Intern
+item.woot.builder.name=Praktikanten
+
+# en: Core Die
+item.woot.die.core.name=Kjerneform
+
+# en: Mesh Die
+item.woot.die.mesh.name=Nettingform
+
+# en: Plate Die
+item.woot.die.plate.name=Plateform
+
+# en: Shard Die
+item.woot.die.shard.name=Skårform
+
+# en: Ender Shard
+item.woot.endershard.name=Enderskår
+
+# en: Factory Base
+item.woot.factorybase.name=Fabrikksokkel
+
+# en: Cap Core
+item.woot.factorycore.cap.name=Hettekjerne
+
+# en: Controller Core
+item.woot.factorycore.controller.name=Kontrollerkjerne
+
+# en: Heart Core
+item.woot.factorycore.heart.name=Hjertekjerne
+
+# en: Power Core
+item.woot.factorycore.power.name=Strømkjerne
+
+# en: Tier I Upgrade Core
+item.woot.factorycore.t1_upgrade.name=Oppgraderingskjerne nivå I
+
+# en: Tier II Upgrade Core
+item.woot.factorycore.t2_upgrade.name=Oppgraderingskjerne nivå II
+
+# en: Tier III Upgrade Core
+item.woot.factorycore.t3_upgrade.name=Oppgraderingskjerne nivå III
+
+# en: Readme
+item.woot.fakemanual.name=Les meg
+
+# en: Prism
+item.woot.prism.name=Prisme
+
+# en: Diamond Shard
+item.woot.shard.diamond.name=Diamantskår
+
+# en: Emerald Shard
+item.woot.shard.emerald.name=Smaragdskår
+
+# en: Nether Star Shard
+item.woot.shard.netherstar.name=Netherstjerneskår
+
+# en: Quartz Shard
+item.woot.shard.quartz.name=Kvartsskår
+
+# en: Tier II Shard
+item.woot.shard.tier_ii.name=Skår nivå II
+
+# en: Tier III Shard
+item.woot.shard.tier_iii.name=Skår nivå III
+
+# en: Tier IV Shard
+item.woot.shard.tier_iv.name=Skår nivå IV
+
+# en: Soul Dust
+item.woot.soulsanddust.name=Sjelestøv
+
+# en: Stygian Iron Dust
+item.woot.stygianirondust.name=Stygisk jernstøv
+
+# en: Stygian Iron Ingot
+item.woot.stygianironingot.name=Stygisk jernbarre
+
+# en: Stygian Iron Plate
+item.woot.stygianironplate.name=Stygisk jernplate
+
+# en: XP Shard (16XP)
+item.woot.xpshard.name=XP-skår (16 XP)
+
+# en: Ya Hammer
+item.woot.yahhammer.name=Ya-hammer
+
+# en: Woot
+itemGroup.woot=Woot
+
+# en: Ritual of the Cloned Soul
+ritual.woot.ritualClonedSoul=Den klonede sjelens ritual
+
+# en: Ritual of the Mechanical Altar
+ritual.woot.ritualLifeEssenceAltar=Det mekaniske alterets ritual
+
+# en: Ritual of the Sanguine Urn
+ritual.woot.ritualLifeEssenceTank=Blodurnens ritual
+
+# en: Stygian Iron Anvil
+tile.woot.anvil.name=Stygisk jernambolt
+
+# en: Basic Power Cell
+tile.woot.cell.tier_i.name=Enkel strømcelle
+
+# en: Advanced Power Cell
+tile.woot.cell.tier_ii.name=Avansert strømcelle
+
+# en: Premium Power Cell
+tile.woot.cell.tier_iii.name=Førsteklasses strømcelle
+
+# en: Factory Controller
+tile.woot.controller.name=Fabrikkontroller
+
+# en: Factory Exporter
+tile.woot.exporter.name=Fabrikkens eksportenhet
+
+# en: Factory Heart
+tile.woot.factory.name=Fabrikkhjerte
+
+# en: Factory Importer
+tile.woot.importer.name=Fabrikkens importenhet
+
+# en: Factory Layout
+tile.woot.layout.name=Fabrikkplan
+
+# en: Soul Stone
+tile.woot.soulstone.name=Sjelestein
+
+# en: Factory Flesh Casing
+tile.woot.structure.block_1.name=Fabrikkabinett av kjøtt
+
+# en: Factory Bone Casing
+tile.woot.structure.block_2.name=Fabrikkabinett av bein
+
+# en: Factory Blaze Casing
+tile.woot.structure.block_3.name=Fabrikkabinett av flammeskrømt
+
+# en: Factory Ender Casing
+tile.woot.structure.block_4.name=Fabrikkabinett av ender
+
+# en: Factory Nether Casing
+tile.woot.structure.block_5.name=Fabrikkabinett av nether
+
+# en: Factory Upgrade Base
+tile.woot.structure.block_upgrade.name=Oppgraderingssokkel til fabrikk
+
+# en: Factory Tier I Cap
+tile.woot.structure.tier_i_cap.name=Fabrikkhette nivå I
+
+# en: Factory Tier II Cap
+tile.woot.structure.tier_ii_cap.name=Fabrikkhette nivå II
+
+# en: Factory Tier III Cap
+tile.woot.structure.tier_iii_cap.name=Fabrikkhette nivå III
+
+# en: Factory Tier IV Cap
+tile.woot.structure.tier_iv_cap.name=Fabrikkhette nivå IV
+
+# en: Stygian Iron Block
+tile.woot.stygianiron.name=Stygisk jernblokk
+
+# en: Stygian Iron Ore
+tile.woot.stygianironore.name=Stygisk jernmalm
+
+# en: Decapitate I Upgrade
+tile.woot.upgrade.decapitate_i.name=Oppgradering: Halshugging I
+
+# en: Decapitate II Upgrade
+tile.woot.upgrade.decapitate_ii.name=Oppgradering: Halshugging II
+
+# en: Decapitate III Upgrade
+tile.woot.upgrade.decapitate_iii.name=Oppgradering: Halshugging III
+
+# en: Looting I Upgrade
+tile.woot.upgrade.looting_i.name=Oppgradering: Plyndring I
+
+# en: Looting II Upgrade
+tile.woot.upgrade.looting_ii.name=Oppgradering: Plyndring II
+
+# en: Looting III Upgrade
+tile.woot.upgrade.looting_iii.name=Oppgradering: Plyndring III
+
+# en: Mass I Upgrade
+tile.woot.upgrade.mass_i.name=Oppgradering: Masse I
+
+# en: Mass II Upgrade
+tile.woot.upgrade.mass_ii.name=Oppgradering: Masse II
+
+# en: Mass III Upgrade
+tile.woot.upgrade.mass_iii.name=Oppgradering: Masse III
+
+# en: Rate I Upgrade
+tile.woot.upgrade.rate_i.name=Oppgradering: Fart I
+
+# en: Rate II Upgrade
+tile.woot.upgrade.rate_ii.name=Oppgradering: Fart II
+
+# en: Rate III Upgrade
+tile.woot.upgrade.rate_iii.name=Oppgradering: Fart III
+
+# en: XP I Upgrade
+tile.woot.upgrade.xp_i.name=Oppgradering: XP I
+
+# en: XP II Upgrade
+tile.woot.upgrade.xp_ii.name=Oppgradering: XP II
+
+# en: XP III Upgrade
+tile.woot.upgrade.xp_iii.name=Oppgradering: XP III
+
+# en: Blood Magic Crystal I Upgrade
+tile.woot.upgradeb.bm_crystal_i.name=Oppgradering: Blood Magic-krystall I
+
+# en: Blood Magic Crystal II Upgrade
+tile.woot.upgradeb.bm_crystal_ii.name=Oppgradering: Blood Magic-krystall II
+
+# en: Blood Magic Crystal III Upgrade
+tile.woot.upgradeb.bm_crystal_iii.name=Oppgradering: Blood Magic-krystall III
+
+# en: Blood Magic Life Essence Altar I Upgrade
+tile.woot.upgradeb.bm_le_altar_i.name=Oppgradering: Blood Magic-livsessensalter I
+
+# en: Blood Magic Life Essence Altar II Upgrade
+tile.woot.upgradeb.bm_le_altar_ii.name=Oppgradering: Blood Magic-livsessensalter II
+
+# en: Blood Magic Life Essence Altar III Upgrade
+tile.woot.upgradeb.bm_le_altar_iii.name=Oppgradering: Blood Magic-livsessensalter III
+
+# en: Blood Magic Life Essence Tank I Upgrade
+tile.woot.upgradeb.bm_le_tank_i.name=Oppgradering: Blood Magic-livsessenstank I
+
+# en: Blood Magic Life Essence Tank II Upgrade
+tile.woot.upgradeb.bm_le_tank_ii.name=Oppgradering: Blood Magic-livsessenstank II
+
+# en: Blood Magic Life Essence Tank III Upgrade
+tile.woot.upgradeb.bm_le_tank_iii.name=Oppgradering: Blood Magic-livsessenstank III
+
+# en: EvilCraft Blood Tank I Upgrade
+tile.woot.upgradeb.ec_blood_i.name=Oppgradering: EvilCraft-blodtank I
+
+# en: EvilCraft Blood Tank II Upgrade
+tile.woot.upgradeb.ec_blood_ii.name=Oppgradering: EvilCraft-blodtank II
+
+# en: EvilCraft Blood Tank III Upgrade
+tile.woot.upgradeb.ec_blood_iii.name=Oppgradering: EvilCraft-blodtank III
+
+# en: Efficiency I Upgrade
+tile.woot.upgradeb.efficiency_i.name=Oppgradering: Effektivitet I
+
+# en: Efficiency II Upgrade
+tile.woot.upgradeb.efficiency_ii.name=Oppgradering: Effektivitet II
+
+# en: Efficiency III Upgrade
+tile.woot.upgradeb.efficiency_iii.name=Oppgradering: Effektivitet III
+
+# en: Blood Magic Crystal %d: %dRF/tick %d%% mob health
+ui.woot.bm_crystal.desc=Blood Magic-krystall %d: %dRF/tikk %d%% av skapningens helse
+
+# en: Blood Magic Altar %d: %dRF/tick, %d%% sacrifice
+ui.woot.bm_le_altar.desc=Blood Magic-alter %d: %dRF/tikk, %d%% offer
+
+# en: Blood Magic Tank %d: %dRF/tick, %d sacrifice runes
+ui.woot.bm_le_tank.desc=Blood Magic-tank %d: %dRF/tikk, %d offerruner
+
+# en: Decapitate %d: %dRF/tick, %d%% chance
+ui.woot.decapitate.desc=Halshugging %d: %dRF/tikk, %d%% sjanse
+
+# en: EvilCraft Blood %d: %dRF/tick, %d mBperHP
+ui.woot.ec_blood.desc=EvilCraft-blod %d: %dRF/tikk, %d mB per HP
+
+# en: Efficiency %d: %dRF/tick, %d power decrease
+ui.woot.efficiency.desc=Effektivitet %d: %dRF/tikk, %d mindre strøm
+
+# en: Looting %d: %dRF/tick
+ui.woot.looting.desc=Plyndring %d: %dRF/tikk
+
+# en: Mass %d: %dRF/tick, %d mobs
+ui.woot.mass.desc=Masse %d: %dRF/tikk, %d skapninger
+
+# en: Rate %d: %dRF/tick, %d%% time decrease
+ui.woot.rate.desc=Fart %d: %dRF/tikk, %d%% kortere tid
+
+# en: XP %d: %dRF/tick, %d%% generation
+ui.woot.xp.desc=XP %d: %dRF/tikk, %d%% utbytte

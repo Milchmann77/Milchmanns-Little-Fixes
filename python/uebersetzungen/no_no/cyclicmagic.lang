@@ -1,0 +1,3946 @@
+# cyclicmagic (Cyclic-1.12.2-1.20.14.jar)
+
+# en: Enchanted books must be stack size 1 to store
+block_library.stacksize=Fortryllede bøker må ha stabelstørrelse 1 for å lagres
+
+# en: Toggle
+builder.toggle.name=Slå av/på
+
+# en: Circle - Horizontal
+buildertype.circle.name=Sirkel - vannrett
+
+# en: Cup
+buildertype.cup.name=Kopp
+
+# en: Diagonal
+buildertype.diagonal.name=Skrå
+
+# en: Dome
+buildertype.dome.name=Kuppel
+
+# en: Wall
+buildertype.facing.name=Vegg
+
+# en: Pyramid
+buildertype.pyramid.name=Pyramide
+
+# en: Solid Square
+buildertype.solid.name=Fylt firkant
+
+# en: Sphere
+buildertype.sphere.name=Kule
+
+# en: Square
+buildertype.square.name=Firkant
+
+# en: Tunnel (Circle - Vertical)
+buildertype.tunnel.name=Tunnel (sirkel - loddrett)
+
+# en: Normal
+button.build.first=Normal
+
+# en: Use blocks left to right as normal
+button.build.first.tooltip=Bruk blokker fra venstre til høyre som vanlig
+
+# en: Match
+button.build.match=Treff
+
+# en: Match the targeted block
+button.build.match.tooltip=Bruk samme blokk som den du sikter på
+
+# en: Random
+button.build.random=Tilfeldig
+
+# en: Use a random block each time
+button.build.random.tooltip=Bruk en tilfeldig blokk hver gang
+
+# en: Pattern
+button.build.rotate=Mønster
+
+# en: Use blocks one by one in a pattern
+button.build.rotate.tooltip=Bruk blokkene én etter én i et mønster
+
+# en: Change Shape
+button.builder.tooltip=Bytt form
+
+# en: Close
+button.close=Lukk
+
+# en: Spray Orbs
+button.exp_pylon.collect0=Sprut ut kuler
+
+# en: Collect Orbs
+button.exp_pylon.collect1=Samle kuler
+
+# en: None
+button.exp_pylon.collect2=Ingen
+
+# en: Bottle
+button.exp_pylon.collect3=Flaske
+
+# en: Drain experience from the player
+button.exp_pylon.deposit.tooltip=Tapp erfaring fra spilleren
+
+# en: All
+button.exp_pylon.depositall=Alle
+
+# en: Drain all experience from the player
+button.exp_pylon.depositall.tooltip=Tapp all erfaring fra spilleren
+
+# en: Add experience to the player from the pylon
+button.exp_pylon.drain.tooltip=Gi spilleren erfaring fra pylonen
+
+# en: Fixed
+button.extending.name0=Fast
+
+# en: Extending
+button.extending.name1=Utvider
+
+# en: Fixed or Extending
+button.extending.tooltip=Fast eller utvider
+
+# en: Show or hide particles
+button.fan.particles.tooltip=Vis eller skjul partikler
+
+# en: Particles
+button.fan.particles0=Partikler
+
+# en: No Particles
+button.fan.particles1=Ingen partikler
+
+# en: Toggle direction
+button.fan.pushpull.tooltip=Bytt retning
+
+# en: Push
+button.fan.pushpull0=Skyv
+
+# en: Pull
+button.fan.pushpull1=Trekk
+
+# en: Control the range
+button.fan.range.tooltip=Styr rekkevidden
+
+# en: Enable or disable sound
+button.fan.sound.tooltip=Slå lyd av eller på
+
+# en: Control the speed
+button.fan.speed.tooltip=Styr farten
+
+# en: Normal item matching (metadata and NBT)
+button.filter.ignoredamage0.tooltip=Vanlig sammenligning av gjenstander (metadata og NBT)
+
+# en: Ignore metadata/NBT and match only on item
+button.filter.ignoredamage1.tooltip=Se bort fra metadata/NBT og sammenlign bare gjenstanden
+
+# en: Ore Dictionary matching
+button.filter.ignoredamage2.tooltip=Sammenligning med malmordboken
+
+# en: Single
+button.harvester.mode0=Enkel
+
+# en: Area
+button.harvester.mode1=Område
+
+# en: Preview
+button.harvester.preview=Forhåndsvisning
+
+# en: Decrease height
+button.height.down=Mindre høyde
+
+# en: Increase height
+button.height.up=Større høyde
+
+# en: Swap armor with left column
+button.inventory.armorswap=Bytt rustning med venstre kolonne
+
+# en: Swap row with hotbar
+button.inventory.hotbarswap=Bytt rad med verktøylinjen
+
+# en: Ignore List
+button.itemfilter.tooltip.type0=Ignorerliste
+
+# en: Allowed List
+button.itemfilter.tooltip.type1=Tillatliste
+
+# en: Toggle the ignore list type
+button.listtype=Bytt type ignorerliste
+
+# en: List type (Allowed or Ignored)
+button.listtype.up=Listetype (tillatt eller ignorert)
+
+# en: Mining Height
+button.miner.height=Gravehøyde
+
+# en: Ignore List
+button.miner.whitelist.0=Ignorerliste
+
+# en: Allowed List
+button.miner.whitelist.1=Tillatliste
+
+# en: Top
+button.offsetblock.name0=Topp
+
+# en: Center
+button.offsetblock.name1=Midten
+
+# en: Bottom
+button.offsetblock.name2=Bunnen
+
+# en: X Offset
+button.offsetx.tooltip=X-forskyvning
+
+# en: Y Offset
+button.offsety.tooltip=Y-forskyvning
+
+# en: Z Offset
+button.offsetz.tooltip=Z-forskyvning
+
+# en: Stationary
+button.pulsing.name0=Står stille
+
+# en: Rotating
+button.pulsing.name1=Roterer
+
+# en: Movement
+button.pulsing.tooltip=Bevegelse
+
+# en: Reset
+button.reset.name=Nullstill
+
+# en: Reset position to first slot
+button.reset.tooltip=Sett posisjonen tilbake til første plass
+
+# en: Number of times to rotate the block (for stairs and such)
+button.rotations.down=Hvor mange ganger blokken roteres (for trapper og lignende)
+
+# en: Number of times to rotate the block (for stairs and such)
+button.rotations.up=Hvor mange ganger blokken roteres (for trapper og lignende)
+
+# en: Energy
+button.screen.energy=Energi
+
+# en: Fluid
+button.screen.fluid=Væske
+
+# en: Items
+button.screen.item=Gjenstander
+
+# en: What is being measured
+button.screen.type=Hva som måles
+
+# en: Decrease size
+button.size.down=Mindre størrelse
+
+# en: Change Size
+button.size.tooltip=Endre størrelse
+
+# en: Increase size
+button.size.up=Større størrelse
+
+# en: Crafting
+button.terraria.crafting=Fremstilling
+
+# en: Deposit
+button.terraria.deposit=Sett inn
+
+# en: Loot All
+button.terraria.lootall=Ta alt
+
+# en: Quick Stack
+button.terraria.quickstack=Hurtigstabling
+
+# en: Restock
+button.terraria.restock=Fyll opp
+
+# en: Accepts and deletes Fluids
+button.trash.fluid.tooltip=Tar imot og sletter væsker
+
+# en: Accepts and deletes Items
+button.trash.items.tooltip=Tar imot og sletter gjenstander
+
+# en: Exp Cost: 
+button.waypoint.cost=Erfaringskostnad: 
+
+# en: Only in dimension 
+button.waypoint.dimension=Bare i dimensjon 
+
+# en: Distance: 
+button.waypoint.distance=Avstand: 
+
+# en: Restored cable connection 
+cable.block.toggled.false=Kabelforbindelsen er gjenopprettet 
+
+# en: Blocked cable connection 
+cable.block.toggled.true=Kabelforbindelsen er sperret 
+
+# en: Pickup disabled by config
+chest_sack.error.blacklist=Å plukke opp er slått av i konfigurasjonen
+
+# en: No tile entity found
+chest_sack.error.null=Fant ingen blokkenhet
+
+# en: Error detected when attempting pickup - action cancelled (see logs for details)
+chest_sack.error.pickup=Feil da blokken skulle plukkes opp – handlingen er avbrutt (se loggen for detaljer)
+
+# en: Error detected when attempting to place - action cancelled (see logs for details)
+chest_sack.error.place=Feil da blokken skulle plasseres – handlingen er avbrutt (se loggen for detaljer)
+
+# en: Action failed; chunk not loaded
+chunk.unloaded=Mislyktes; verdensbiten er ikke lastet
+
+# en: Black
+colour.black.name=Svart
+
+# en: Blue
+colour.blue.name=Blå
+
+# en: Brown
+colour.brown.name=Brun
+
+# en: Cyan
+colour.cyan.name=Turkis
+
+# en: Gray
+colour.gray.name=Grå
+
+# en: Green
+colour.green.name=Grønn
+
+# en: Light Blue
+colour.lightBlue.name=Lyseblå
+
+# en: Lime
+colour.lime.name=Limegrønn
+
+# en: Magenta
+colour.magenta.name=Lyselilla
+
+# en: Orange
+colour.orange.name=Oransje
+
+# en: Pink
+colour.pink.name=Rosa
+
+# en: Purple
+colour.purple.name=Lilla
+
+# en: Red
+colour.red.name=Rød
+
+# en: Light Gray
+colour.silver.name=Lysegrå
+
+# en: White
+colour.white.name=Hvit
+
+# en: Yellow
+colour.yellow.name=Gul
+
+# en: Your home bed was missing or obstructed
+command.gethome.bed=Sengen hjemme manglet eller var blokkert
+
+# en: No home outside the overworld
+command.gethome.overworld=Ikke noe hjem utenfor oververdenen
+
+# en: Your home bed is at
+command.gethome.yours=Sengen hjemme er ved
+
+# en: Can only teleport to your home in the overworld
+command.home.overworld=Kan bare teleportere hjem til deg i oververdenen
+
+# en: NBT data is empty
+command.nbtprint.null=NBT-dataene er tomme
+
+# en: Ore Dictionary: 
+command.nbtprint.oredict=Malmordbok: 
+
+# en: Recipe Empty
+command.recipes.empty=Oppskriften er tom
+
+# en: Recipe Found
+command.recipes.found=Oppskrift funnet
+
+# en: Recipe Not Found
+command.recipes.notfound=Oppskrift ikke funnet
+
+# en: No items found within search radius
+command.searchitem.none=Fant ingen gjenstander i søkeradiusen
+
+# en: None Found with radius
+command.searchspawner.none=Fant ingen med radius
+
+# en: No matching trades found in nearby villagers
+command.searchtrade.none=Fant ingen slike bytter hos landsbyboere i nærheten
+
+# en: From Center: 
+command.villageinfo.center=Fra midten: 
+
+# en: Doors: 
+command.villageinfo.doors=Dører: 
+
+# en: No Nearby Village
+command.villageinfo.none=Ingen landsby i nærheten
+
+# en: Population: 
+command.villageinfo.popul=Innbyggere: 
+
+# en: Rep: 
+command.villageinfo.reputation=Omdømme: 
+
+# en: Wrong Dimension
+command.worldhome.dim=Feil dimensjon
+
+# en: Fluid: 
+cyclic.fluid.amount=Væske: 
+
+# en: Empty
+cyclic.fluid.empty=Tom
+
+# en: incoming from 
+cyclic.fluid.flowing=kommer fra 
+
+# en: Empty
+cyclic.item.empty=Tom
+
+# en: incoming from 
+cyclic.item.flowing=kommer fra 
+
+# en: Restone: Off
+cyclic.redstone.off=Redstone: Av
+
+# en: Restone: On
+cyclic.redstone.on=Redstone: På
+
+# en: Spikes
+cyclicmagic.fake_player.spikes=Pigger
+
+# en: Horse Jump: 
+debug.horsejump=Hestehopp: 
+
+# en: Horse Speed: 
+debug.horsespeed=Hestefart: 
+
+# en: Within Spawn Chunk
+debug.spawn.chunks=I startverdensbiten
+
+# en: From Spawn: 
+debug.spawn.distance=Fra startpunktet: 
+
+# en: Dimension not found
+dimension.notfound=Fant ikke dimensjonen
+
+# en: Count
+dropper.count=Antall
+
+# en: Delay
+dropper.delay=Forsinkelse
+
+# en: Offset
+dropper.offset=Forskyvning
+
+# en: Smelts whatever you harvest with this tool.  Rarity is $0
+enchantment.autosmelt.guide=Smelter alt du høster med dette verktøyet.  Sjeldenheten er $0
+
+# en: Beheading
+enchantment.beheading=Halshugging
+
+# en: Smelts whatever you harvest with this tool.
+enchantment.cyclicmagic.enchantment.autosmelt.desc=Smelter alt du høster med dette verktøyet.
+
+# en: Harvests the whole vein of connected matching blocks, not including diagonals
+enchantment.cyclicmagic.enchantment.excavation.desc=Høster hele åren av sammenhengende like blokker, ikke på skrå
+
+# en: Increases experience drops from killing and mining
+enchantment.cyclicmagic.enchantment.expboost.desc=Mer erfaring fra drap og graving
+
+# en: Makes you magnetic for item stacks and experience on the ground
+enchantment.cyclicmagic.enchantment.magnet.desc=Gjør deg magnetisk for gjenstander og erfaring på bakken
+
+# en: Fires extra arrows from your bow
+enchantment.cyclicmagic.enchantment.multishot.desc=Skyter ekstra piler fra buen din
+
+# en: This triples the speed that your bow draws up to full power.
+enchantment.cyclicmagic.enchantment.quickdraw.desc=Tredobler farten buen din spennes med.
+
+# en: Increases your building and mining reach
+enchantment.cyclicmagic.enchantment.reach.desc=Lengre rekkevidde når du bygger og graver
+
+# en: Inflicts the poison status effect on the target
+enchantment.cyclicmagic.enchantment.venom.desc=Forgifter målet
+
+# en: Walk on water when this is on your boots.  Sneak to sink. 
+enchantment.cyclicmagic.enchantment.waterwalking.desc=Gå på vannet når dette er på støvlene dine.  Snik for å synke. 
+
+# en: Excavation
+enchantment.excavation=Utgraving
+
+# en: Experience Boost
+enchantment.expboost=Erfaringsløft
+
+# en: Multi-Jump
+enchantment.launch=Flerhopp
+
+# en: Life Leech
+enchantment.lifeleech=Livssuging
+
+# en: Magnet
+enchantment.magnet=Magnet
+
+# en: Multi-Shot
+enchantment.multishot=Flerskudd
+
+# en: Quickdraw
+enchantment.quickdraw=Hurtigtrekk
+
+# en: This triples the speed that your bow draws up to full power.
+enchantment.quickdraw.guide=Tredobler farten buen din spennes med.
+
+# en: Block Reach
+enchantment.reach=Blokkrekkevidde
+
+# en: Increases your building and mining reach to $0.  Rarity is $1
+enchantment.reach.guide=Øker bygge- og graverekkevidden til $0.  Sjeldenheten er $1
+
+# en: Venom
+enchantment.venom=Gift
+
+# en: Waterwalking
+enchantment.waterwalking=Vannvandring
+
+# en: Walk on liquid as if it is solid
+enchantment.waterwalking.guide=Gå på væske som om den var fast
+
+# en: Empty; use an enchanted book to store
+enchantment_stack.empty=Tom; bruk en fortryllet bok for å lagre
+
+# en: Fuel Bar Side
+energy.button.side=Drivstofflinje på siden
+
+# en: Fuel Bar Above
+energy.button.top=Drivstofflinje over
+
+# en: Druid
+entity.Villager.druid=Druide
+
+# en: Sage
+entity.Villager.sage=Vismann
+
+# en: Dropper Minecart
+entity.cyclicmagic.golddropperminecart.name=Gruvevogn med dropper
+
+# en: Gold Furnace Minecart
+entity.cyclicmagic.goldfurnaceminecart.name=Gruvevogn av gull med smelteovn
+
+# en: Gold Minecart
+entity.cyclicmagic.goldminecart.name=Gruvevogn av gull
+
+# en: Gold Minecart
+entity.cyclicmagic.stoneminecart.name=Gruvevogn av gull
+
+# en: Turret Minecart
+entity.cyclicmagic.turretminecart.name=Gruvevogn med kanontårn
+
+# en: Target Dummy
+entity.cyclicmagic_robot.name=Treningsdukke
+
+# en:  key to open in tool-belt mode
+extended.toolbelt= for å åpne i verktøybeltemodus
+
+# en: Fire
+fire_starter.fire0=Ild
+
+# en: Dark Fire
+fire_starter.fire1=Mørk ild
+
+# en: Frost Fire
+fire_starter.fire2=Frostild
+
+# en: Fire Type
+fire_starter.firetype.button=Ildtype
+
+# en: Range
+fire_starter.offset.tooltip=Rekkevidde
+
+# en: Vertical Offset
+fire_starter.yoffset.tooltip=Loddrett forskyvning
+
+# en: Amber
+fluid.amber=Rav
+
+# en: Biomass
+fluid.biomass=Biomasse
+
+# en: Crystallized Obsidian
+fluid.crystal=Krystallisert obsidian
+
+# en: Poison
+fluid.poison=Gift
+
+# en: Not enough experience
+gui.chatexp=Ikke nok erfaring
+
+# en: Back
+gui.enderbook.back=Tilbake
+
+# en: To previous location, saves for 
+gui.enderbook.back.tooltip=Til forrige sted, lagres i 
+
+# en: Go
+gui.enderbook.go=Gå
+
+# en: New
+gui.enderbook.new=Ny
+
+# en: Ender Book Waypoints
+gui.enderbook.title=Enderbok: Veipunkter
+
+# en: Cancel 
+gui.signs.cancel=Avbryt 
+
+# en: Save
+gui.signs.save=Lagre
+
+# en: Signpost Customization
+gui.signs.title=Tilpass skilt
+
+# en: Blocks
+guide.category.block=Blokker
+
+# en: Machines
+guide.category.blockmachine=Maskiner
+
+# en: Plate Blocks
+guide.category.blockplate=Plateblokker
+
+# en: Enchantments
+guide.category.enchant=Fortryllelser
+
+# en: Gear
+guide.category.gear=Utstyr
+
+# en: Items
+guide.category.item=Gjenstander
+
+# en: Passive Items
+guide.category.itembaubles=Passive gjenstander
+
+# en: Projectiles
+guide.category.itemthrow=Prosjektiler
+
+# en: Potions
+guide.category.potion=Eliksirer
+
+# en: Transport
+guide.category.transport=Transport
+
+# en: World Generation
+guide.category.world=Verdensgenerering
+
+# en: Cyclic Guide
+guide.title=Cyclic-veiledning
+
+# en: Cyclic
+guide.welcome=Cyclic
+
+# en: Imbued: 
+imbue.prefix=Ladet med: 
+
+# en: Imbue Recipes:
+imbue.recipes=Ladeoppskrifter:
+
+# en: Grenade
+imbue.type.explosion=Granat
+
+# en: Flame
+imbue.type.fire=Flamme
+
+# en: Glowing
+imbue.type.glowing=Glødende
+
+# en: Invisibility
+imbue.type.invisibility=Usynlighet
+
+# en: Poison
+imbue.type.poison=Gift
+
+# en: Slowness
+imbue.type.slowness=Treghet
+
+# en: Levitate
+impue.type.levitate=Svev
+
+# en: Trades Unlocked: 
+item.apple_emerald.merchant=Bytter låst opp: 
+
+# en: Emerald Apple
+item.apple_emerald.name=Smaragdeple
+
+# en: Unlock blocked villager trades (with red X); or cures zombie villagers
+item.apple_emerald.tooltip=Låser opp sperrede bytter (med rødt kryss) eller kurerer zombielandsbyboere
+
+# en: Tames any un-tameable horse.
+item.apple_lapis.guide=Temmer hester som ellers ikke lar seg temme.
+
+# en: Lapis Apple
+item.apple_lapis.name=Lasureple
+
+# en: Tame undead horses
+item.apple_lapis.tooltip=Tem vandøde hester
+
+# en: Ender Book
+item.book_ender.name=Enderbok
+
+# en: Saved Waypoints: 
+item.book_ender.tooltip=Lagrede veipunkter: 
+
+# en: Boomerang
+item.boomerang.name=Bumerang
+
+# en: Stuns enemies and picks up items
+item.boomerang.tooltip=Lammer fiender og plukker opp gjenstander
+
+# en: Right-Click to toggle: 
+item.cantoggle.tooltip.info=Høyreklikk for å bytte: 
+
+# en: Off
+item.cantoggle.tooltip.off=Av
+
+# en: On
+item.cantoggle.tooltip.on=På
+
+# en: Carbon Paper
+item.carbon_paper.name=Karbonpapir
+
+# en: Note: 
+item.carbon_paper.note=Note: 
+
+# en: Use to copy a sign or noteblock
+item.carbon_paper.tooltip=Kopierer et skilt eller en noteblokk
+
+# en: GPS Marker
+item.card_location.name=GPS-markør
+
+# en: Saves the location of a block
+item.card_location.tooltip=Lagrer stedet for en blokk
+
+# en: Air Charm
+item.charm_air.name=Luftamulett
+
+# en: Walk on air; Sneak to descend.
+item.charm_air.tooltip=Gå på luften; snik for å gå ned.
+
+# en: Antidote Charm
+item.charm_antidote.name=Motgiftamulett
+
+# en: Auto cure poison and wither
+item.charm_antidote.tooltip=Kurerer gift og visning automatisk
+
+# en: Sailor Charm
+item.charm_boat.name=Sjømannsamulett
+
+# en: Increases boat speed while carrying
+item.charm_boat.tooltip=Raskere båt når du bærer den
+
+# en: Fire Charm
+item.charm_fire.name=Ildamulett
+
+# en: Fire protection while carrying
+item.charm_fire.tooltip=Beskytter mot ild når du bærer den
+
+# en: Speed Charm
+item.charm_speed.name=Fartsamulett
+
+# en: Speeds up you and your mount
+item.charm_speed.tooltip=Gjør deg og ridedyret ditt raskere
+
+# en: Void Charm
+item.charm_void.name=Tomromsamulett
+
+# en: Saves you from falling into the void
+item.charm_void.tooltip=Redder deg fra å falle i tomrommet
+
+# en: Water Charm
+item.charm_water.name=Vannamulett
+
+# en: Drowning protection while carrying
+item.charm_water.tooltip=Beskytter mot drukning når du bærer den
+
+# en: Wing Charm
+item.charm_wing.name=Vingeamulett
+
+# en: Gives slowfall after 6 blocks
+item.charm_wing.tooltip=Gir sakte fall etter 6 blokker
+
+# en: Sack of Holding
+item.chest_sack.name=Rommelig sekk
+
+# en: Item Stacks: 
+item.chest_sack.tooltip=Stabler: 
+
+# en: Only works on inventories
+item.chest_sack_empty.inventory=Virker bare på lagre
+
+# en: Empty Sack of Holding
+item.chest_sack_empty.name=Tom rommelig sekk
+
+# en: Transport a container with its contents
+item.chest_sack_empty.tooltip=Flytt en beholder med alt innholdet
+
+# en: Corrupted Chorus Fruit
+item.corrupted_chorus.name=Fordervet refrengfrukt
+
+# en: Lets you phase through walls for a few seconds
+item.corrupted_chorus.tooltip=Lar deg gå gjennom vegger i noen sekunder
+
+# en: Inventory Crafting Table
+item.crafting_food.name=Arbeidsbenk i inventaret
+
+# en: Eat to Upgrade your inventory
+item.crafting_food.tooltip=Spis for å oppgradere inventaret ditt
+
+# en: Crystal Axe
+item.crystal_axe.guide=Krystalløks
+
+# en: Crystal Hoe
+item.crystal_hoe.guide=Krystallgrev
+
+# en: Crystal Pickaxe
+item.crystal_pickaxe.guide=Krystallhakke
+
+# en: Crystal Shovel
+item.crystal_spade.guide=Krystallspade
+
+# en: Crystal Shovel
+item.crystal_spade.name=Krystallspade
+
+# en: Crystal Sword
+item.crystal_sword.guide=Krystallsverd
+
+# en: Crystallized Amber
+item.crystallized_amber.name=Krystallisert rav
+
+# en: Crafting material
+item.crystallized_amber.tooltip=Materiale til fremstilling
+
+# en: Crystal made from an obsidian alloy.  Crafting material
+item.crystallized_obsidian.guide=Krystall av en obsidianlegering.  Materiale til fremstilling
+
+# en: Crystallized Obsidian
+item.crystallized_obsidian.name=Krystallisert obsidian
+
+# en: Crafting material
+item.crystallized_obsidian.tooltip=Materiale til fremstilling
+
+# en: Use the mouse wheel while sneaking to rotate
+item.cyclic_wand.shifting=Snik og bruk musehjulet for å rotere
+
+# en: Max Range: 
+item.cyclic_wand.tooltiprange=Maks. rekkevidde: 
+
+# en: Advanced long range building tool
+item.cyclic_wand_build.guide=Avansert byggeverktøy med lang rekkevidde
+
+# en: Ranged Building Scepter
+item.cyclic_wand_build.name=Byggesepter med lang rekkevidde
+
+# en: Dropper Minecart
+item.dropper_minecart.name=Gruvevogn med dropper
+
+# en: Drops an item when it hits an activator rail
+item.dropper_minecart.tooltip=Slipper en gjenstand når den treffer en aktiveringsskinne
+
+# en: Mining Dynamite
+item.dynamite_mining.name=Gruvedynamitt
+
+# en: Drops 100% of blocks broken as items.  Does not hurt anything living.
+item.dynamite_mining.tooltip=Slipper 100% av blokkene som gjenstander.  Skader ikke noe levende.
+
+# en: Combat Dynamite
+item.dynamite_safe.name=Kampdynamitt
+
+# en: Does not break blocks or hurt players
+item.dynamite_safe.tooltip=Ødelegger ikke blokker og skader ikke spillere
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_axe.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Axe
+item.emerald_axe.name=Smaragdøks
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_boots.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Boots
+item.emerald_boots.name=Smaragdstøvler
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_chestplate.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Chestplate
+item.emerald_chestplate.name=Smaragdbrystplate
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_helmet.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Helmet
+item.emerald_helmet.name=Smaragdhjelm
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_hoe.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Hoe
+item.emerald_hoe.name=Smaragdgrev
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_leggings.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Leggings
+item.emerald_leggings.name=Smaragdbenplater
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_pickaxe.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Pickaxe
+item.emerald_pickaxe.name=Smaragdhakke
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_spade.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Shovel
+item.emerald_spade.name=Smaragdspade
+
+# en: Similar to Diamond but with better enchantability
+item.emerald_sword.guide=Ligner på diamant, men lar seg fortrylle bedre
+
+# en: Emerald Sword
+item.emerald_sword.name=Smaragdsverd
+
+# en: Emerald Gear
+item.emeraldgear.title=Smaragdtannhjul
+
+# en: Duskflame Hex
+item.ender_blaze.name=Skumringsflammens forbannelse
+
+# en: Charge and launch dark fireballs
+item.ender_blaze.tooltip=Lad opp og skyt ut mørke ildkuler
+
+# en: Spawner Seeker
+item.ender_dungeon.name=Spawnersøker
+
+# en: No spawners in range
+item.ender_dungeon.notfound=Ingen spawnere innen rekkevidde
+
+# en: Searches out the nearest spawner
+item.ender_dungeon.tooltip=Leter opp den nærmeste spawneren
+
+# en: Solid Ender Eye
+item.ender_eye_orb.name=Fast enderøye
+
+# en: Reuseable ender eye for finding strongholds
+item.ender_eye_orb.tooltip=Enderøye til gjenbruk for å finne festninger
+
+# en: A projectile that catches a (vanilla) fish wherever it lands.
+item.ender_fishing.guide=Et prosjektil som fanger en (vanlig) fisk der det lander.
+
+# en: Alluring Fishhook
+item.ender_fishing.name=Lokkende fiskekrok
+
+# en: Longrange Speed Fishing
+item.ender_fishing.tooltip=Rask fiske på lang avstand
+
+# en: Charge and launch ball lightning that summons lightning wherever it lands.
+item.ender_lightning.guide=Lad opp og skyt ut kulelyn som kaller ned lyn der det lander.
+
+# en: Engraved Thunder
+item.ender_lightning.name=Gravert torden
+
+# en: Charge and launch lightning orbs
+item.ender_lightning.tooltip=Lad opp og skyt ut lynkuler
+
+# en: Ender Orb Translocator
+item.ender_pearl_mounted.name=Enderkule-teleportør
+
+# en: Reuseable ender pearl that carries you
+item.ender_pearl_mounted.tooltip=Enderperle til gjenbruk som bærer deg
+
+# en: A re-useable ender pearl.  Consumes durability and launches an ender pearl.
+item.ender_pearl_reuse.guide=En enderperle til gjenbruk.  Bruker holdbarhet og kaster en enderperle.
+
+# en: Ender Orb
+item.ender_pearl_reuse.name=Enderkule
+
+# en: Reuseable ender pearl
+item.ender_pearl_reuse.tooltip=Enderperle til gjenbruk
+
+# en: Frost Bringer
+item.ender_snow.name=Frostbringer
+
+# en: Rapid-fire snow and ice
+item.ender_snow.tooltip=Snø og is i rask rekkefølge
+
+# en: Dynamite I
+item.ender_tnt_1.name=Dynamitt I
+
+# en: 1/3 power of creeper
+item.ender_tnt_1.tooltip=1/3 av kraften til en creeper
+
+# en: 2/3 power of creeper
+item.ender_tnt_2.guide=2/3 av kraften til en creeper
+
+# en: Dynamite II
+item.ender_tnt_2.name=Dynamitt II
+
+# en: 2/3 power of creeper
+item.ender_tnt_2.tooltip=2/3 av kraften til en creeper
+
+# en: Same power as creeper
+item.ender_tnt_3.guide=Samme kraft som en creeper
+
+# en: Dynamite III
+item.ender_tnt_3.name=Dynamitt III
+
+# en: Same power as creeper
+item.ender_tnt_3.tooltip=Samme kraft som en creeper
+
+# en: 1/3 power of charged creeper; Same strength as TNT
+item.ender_tnt_4.guide=1/3 av kraften til en ladet creeper; like sterk som TNT
+
+# en: Dynamite IV
+item.ender_tnt_4.name=Dynamitt IV
+
+# en: 1/3 power of charged creeper; Same strength as TNT
+item.ender_tnt_4.tooltip=1/3 av kraften til en ladet creeper; like sterk som TNT
+
+# en: 2/3 power of charged creeper
+item.ender_tnt_5.guide=2/3 av kraften til en ladet creeper
+
+# en: Dynamite V
+item.ender_tnt_5.name=Dynamitt V
+
+# en: 2/3 power of charged creeper
+item.ender_tnt_5.tooltip=2/3 av kraften til en ladet creeper
+
+# en: Same power as charged creeper; Same strength as Ender Crystal
+item.ender_tnt_6.guide=Samme kraft som en ladet creeper; like sterk som en End-krystall
+
+# en: Dynamite VI
+item.ender_tnt_6.name=Dynamitt VI
+
+# en: Same power as charged creeper; Same strength as Ender Crystal
+item.ender_tnt_6.tooltip=Samme kraft som en ladet creeper; like sterk som en End-krystall
+
+# en: Throwing Torch
+item.ender_torch.name=Kastefakkel
+
+# en: Throwable Torch
+item.ender_torch.tooltip=Fakkel til å kaste
+
+# en: Vaporize nearby liquid, three modes of water, lava, generic liquid
+item.ender_water.guide=Fordamper væske i nærheten, tre moduser: vann, lava, vanlig væske
+
+# en: Antimatter Evaporator
+item.ender_water.name=Antimateriefordamper
+
+# en: Vaporize nearby liquid
+item.ender_water.tooltip=Fordamper væske i nærheten
+
+# en: Enhanced Shears
+item.ender_wool.name=Forbedret saks
+
+# en: Launches magic shears
+item.ender_wool.tooltip=Kaster ut magiske sakser
+
+# en: Evoker Fang
+item.evoker_fang.name=Åndemanerhoggtann
+
+# en: Summons the secret magic of the Evoker Illager
+item.evoker_fang.tooltip=Kaller på den hemmelige magien til åndemaneren
+
+# en: Does not burn players or destroy blocks.
+item.fire_dark.guide=Brenner ikke spillere og ødelegger ikke blokker.
+
+# en: Used for Duskflame Hex
+item.fire_dark_anim.guide=Brukes til Skumringsflammens forbannelse
+
+# en: Duskflame Essence
+item.fire_dark_anim.name=Skumringsflammeessens
+
+# en: Used for Duskflame Hex
+item.fire_dark_anim.tooltip=Brukes til Skumringsflammens forbannelse
+
+# en: Extinguish all nearby fire.
+item.fire_killer.guide=Slukker all ild i nærheten.
+
+# en: Fire Slayer
+item.fire_killer.name=Ildslukker
+
+# en: Extinguish nearby fire
+item.fire_killer.tooltip=Slukk ild i nærheten
+
+# en: Apple of Lofty Stature
+item.food_step.name=Høyvekstens eple
+
+# en: Climbing Gloves
+item.glove_climb.name=Klatrehansker
+
+# en: Climb any vertical surface
+item.glove_climb.tooltip=Klatre på alle loddrette flater
+
+# en: Glowing Chorus Fruit
+item.glowing_chorus.name=Glødende refrengfrukt
+
+# en: Vision Helmet
+item.glowing_helmet.name=Synshjelm
+
+# en: Grants night vision
+item.glowing_helmet.tooltip=Gir nattsyn
+
+# en: Gold Furnace Minecart
+item.gold_furnace_minecart.name=Gruvevogn av gull med smelteovn
+
+# en: Does not lose momentum while fueled
+item.gold_furnace_minecart.tooltip=Mister ikke fart så lenge den har drivstoff
+
+# en: This is just a faster version of the regular minecart.
+item.gold_minecart.guide=Dette er bare en raskere utgave av den vanlige gruvevognen.
+
+# en: Gold Minecart
+item.gold_minecart.name=Gruvevogn av gull
+
+# en: Higher max speed, and less drag when carrying
+item.gold_minecart.tooltip=Høyere toppfart og mindre motstand med last
+
+# en: Cyclic Guide Book
+item.guide.name=Cyclic-håndbok
+
+# en: A permanent health upgrade.  Craftable or found in chests.
+item.heart_food.guide=En varig oppgradering av helsen.  Kan lages eller finnes i kister.
+
+# en: Heart Container
+item.heart_food.name=Hjertebeholder
+
+# en: +1 Heart
+item.heart_food.tooltip=+1 hjerte
+
+# en: A permanent health downgrade. 
+item.heart_toxic.guide=En varig nedgradering av helsen. 
+
+# en: Empty Heart Container
+item.heart_toxic.name=Tom hjertebeholder
+
+# en: -1 Heart
+item.heart_toxic.tooltip=-1 hjerte
+
+# en: Horse Upgrade: Health
+item.horse_upgrade_health.effect=Hesteoppgradering: helse
+
+# en: A permanent health upgrade
+item.horse_upgrade_health.guide=En varig oppgradering av helsen
+
+# en: Diamond Carrot
+item.horse_upgrade_health.name=Diamantgulrot
+
+# en: Increase jump height of your horse
+item.horse_upgrade_jump.effect=Får hesten din til å hoppe høyere
+
+# en: A permanent stackable jump increase for your horse.
+item.horse_upgrade_jump.guide=Får hesten din til å hoppe høyere for alltid. Kan gis flere ganger.
+
+# en: Ender Carrot
+item.horse_upgrade_jump.name=Endergulrot
+
+# en: Increase horse speed slightly
+item.horse_upgrade_speed.effect=Gjør hesten litt raskere
+
+# en: Redstone Carrot
+item.horse_upgrade_speed.name=Redstone-gulrot
+
+# en: Turns your horse into a Zombie Horse
+item.horse_upgrade_type.effect=Gjør hesten din til en zombiehest
+
+# en: Infected Carrot
+item.horse_upgrade_type.name=Infisert gulrot
+
+# en: Change horse variant color
+item.horse_upgrade_variant.effect=Endrer fargen på hesten
+
+# en: Lapis Carrot
+item.horse_upgrade_variant.name=Lasurgulrot
+
+# en: Inventory Upgrade
+item.inventory_food.name=Inventaroppgradering
+
+# en: Eat to Upgrade your inventory
+item.inventory_food.tooltip=Spis for å oppgradere inventaret ditt
+
+# en: Fire a randomly coloured beam
+item.laser_cannon.guide=Skyter en stråle i tilfeldig farge
+
+# en: Rainbow Cannon
+item.laser_cannon.name=Regnbuekanon
+
+# en: Fire a randomly coloured beam
+item.laser_cannon.tooltip=Skyter en stråle i tilfeldig farge
+
+# en: Saved 
+item.location.saved=Lagret 
+
+# en: Monster Ball
+item.magic_net.name=Monsterkule
+
+# en: Throw at a living entity to capture
+item.magic_net.tooltip=Kast på en levende skapning for å fange den
+
+# en: 3x3 mining that treats dirt and stone type blocks equally.
+item.mattock.guide=Graver 3x3 og behandler jord og stein likt.
+
+# en: Mattock
+item.mattock.name=Flåhakke
+
+# en: 3x3 mining; equal parts shovel and pickaxe
+item.mattock.tooltip=Graver 3x3; like mye spade som hakke
+
+# en: Stone mining level with improved stats
+item.netherbrick_axe.guide=Utvinner på steinnivå med bedre egenskaper
+
+# en: Nether Axe
+item.netherbrick_axe.name=Netherøks
+
+# en: Stone mining level with improved stats
+item.netherbrick_hoe.guide=Utvinner på steinnivå med bedre egenskaper
+
+# en: Nether Hoe
+item.netherbrick_hoe.name=Nethergrev
+
+# en: Stone mining level with improved stats
+item.netherbrick_pickaxe.guide=Utvinner på steinnivå med bedre egenskaper
+
+# en: Nether Pickaxe
+item.netherbrick_pickaxe.name=Netherhakke
+
+# en: Stone mining level with improved stats
+item.netherbrick_spade.guide=Utvinner på steinnivå med bedre egenskaper
+
+# en: Nether Shovel
+item.netherbrick_spade.name=Netherspade
+
+# en: Invalid position, Lever not found
+item.password_remote.invalid=Ugyldig sted, fant ingen spak
+
+# en: Remote Lever
+item.password_remote.name=Fjernspak
+
+# en: Off
+item.password_remote.powered.false=Av
+
+# en: On
+item.password_remote.powered.true=På
+
+# en: Position Saved
+item.password_remote.saved=Stedet er lagret
+
+# en: Created using plant matter in the Hydrator
+item.peat_biomass.guide=Lages av planter i vanneren
+
+# en: Biomass
+item.peat_biomass.name=Biomasse
+
+# en: Used to create Peat Bog
+item.peat_biomass.tooltip=Brukes til å lage torvmyr
+
+# en: Peat
+item.peat_fuel.name=Torv
+
+# en: Create energy in a Peat-fired Generator
+item.peat_fuel.tooltip=Lag energi i en torvfyrt generator
+
+# en: Enriched Peat
+item.peat_fuel_enriched.name=Anriket torv
+
+# en: Create energy in a Peat-fired Generator
+item.peat_fuel_enriched.tooltip=Lag energi i en torvfyrt generator
+
+# en: Blinded
+item.potion.blindness.guide=Blendet
+
+# en: Continually bounce and gain momentum
+item.potion.bounce.guide=Sprett videre og få mer fart
+
+# en: Randomly drop items whenever you move
+item.potion.butter.guide=Mister ting tilfeldig når du beveger deg
+
+# en: No damage from ender pearl throws
+item.potion.ender.guide=Ingen skade av kastede enderperler
+
+# en: Frost walk over water with magic cold
+item.potion.frostwalker.guide=Gå over vann med magisk frost
+
+# en: Haste for improved mining speed
+item.potion.haste.guide=Hast, så du graver raskere
+
+# en: Temporary boost to max health
+item.potion.healthboost.guide=Midlertidig økning av maks. helse
+
+# en: Levitate out of control
+item.potion.levitation.guide=Svever ute av kontroll
+
+# en: Pull items and exp towards you
+item.potion.magnet.guide=Trekker gjenstander og XP mot deg
+
+# en: Resistance for standard combat defense
+item.potion.resistance.guide=Motstand som vern i kamp
+
+# en: Food is satisfied completely
+item.potion.saturation.guide=Maten er fullstendig tilfredsstillende
+
+# en: Reduces fall speed just like a parachute
+item.potion.slowfall.guide=Faller saktere, akkurat som med en fallskjerm
+
+# en: Place snow wherever you walk
+item.potion.snow.guide=Legger snø der du går
+
+# en: Increase swim speed well beyond normal
+item.potion.swim.guide=Svøm mye raskere enn vanlig
+
+# en: Walk on water
+item.potion.waterwalk.guide=Gå på vannet
+
+# en: Withered
+item.potion.wither.guide=Visnet
+
+# en: Stronger than diamond, comes pre-enchanted with Feather Falling and Depth Strider. 
+item.purple_boots.guide=Sterkere enn diamant, ferdig fortryllet med Fjærfall og Vannløper. 
+
+# en: Crystallized Obsidian Boots
+item.purple_boots.name=Støvler av krystallisert obsidian
+
+# en: Stronger than diamond, comes pre-enchanted with Protection.  
+item.purple_chestplate.guide=Sterkere enn diamant, ferdig fortryllet med Beskyttelse.  
+
+# en: Crystallized Obsidian Chestplate
+item.purple_chestplate.name=Brystplate av krystallisert obsidian
+
+# en: Stronger than diamond, comes pre-enchanted with Aqua Affinity and Respiration.  
+item.purple_helmet.guide=Sterkere enn diamant, ferdig fortryllet med Vannarbeider og Respirasjon.  
+
+# en: Crystallized Obsidian Helmet
+item.purple_helmet.name=Hjelm av krystallisert obsidian
+
+# en: Stronger than diamond, comes pre-enchanted with Mending. 
+item.purple_leggings.guide=Sterkere enn diamant, ferdig fortryllet med Reparasjon. 
+
+# en: Crystallized Obsidian Leggings
+item.purple_leggings.name=Benplater av krystallisert obsidian
+
+# en: Target Dummy Spawner
+item.robot_spawner.name=Spawner for treningsdukke
+
+# en: This portable item opens with the same inventory from your Ender Chest.
+item.sack_ender.guide=Denne bærbare gjenstanden åpner det samme lageret som enderkisten din.
+
+# en: Ender Sack
+item.sack_ender.name=Endersekk
+
+# en: Portable Ender Chest
+item.sack_ender.tooltip=Bærbar enderkiste
+
+# en: Worse than stone but better than wood
+item.sandstone_axe.guide=Dårligere enn stein, men bedre enn tre
+
+# en: Sandstone Axe
+item.sandstone_axe.name=Sandsteinsøks
+
+# en: Worse than stone but better than wood
+item.sandstone_hoe.guide=Dårligere enn stein, men bedre enn tre
+
+# en: Sandstone Hoe
+item.sandstone_hoe.name=Sandsteinsgrev
+
+# en: Worse than stone but better than wood
+item.sandstone_pickaxe.guide=Dårligere enn stein, men bedre enn tre
+
+# en: Sandstone Pickaxe
+item.sandstone_pickaxe.name=Sandsteinshakke
+
+# en: Worse than stone but better than wood
+item.sandstone_spade.guide=Dårligere enn stein, men bedre enn tre
+
+# en: Sandstone Shovel
+item.sandstone_spade.name=Sandsteinsspade
+
+# en: Sandstone Sword
+item.sandstone_sword.name=Sandsteinssverd
+
+# en: The sandstone tools are slightly below stone quality but better than wood.
+item.sandstonegear.guide=Sandsteinsverktøy er litt dårligere enn stein, men bedre enn tre.
+
+# en: Sandstone Gear
+item.sandstonegear.title=Sandsteinstannhjul
+
+# en: Obsidian Shears
+item.shears_obsidian.name=Obsidiansaks
+
+# en: Reinforced durability
+item.shears_obsidian.tooltip=Mer holdbar
+
+# en: Press Shift for more info
+item.shift=Trykk Shift for mer informasjon
+
+# en: Rainbow Crayon
+item.sign_editor.name=Regnbuefargestift
+
+# en: Edit sign text, colour, and font
+item.sign_editor.tooltip=Rediger tekst, farge og skrift på skilt
+
+# en: Sleeping Mat
+item.sleeping_mat.name=Sovematte
+
+# en: A portable bed
+item.sleeping_mat.tooltip=En bærbar seng
+
+# en: Right-Click to toggle: 
+item.sleeping_mat.tooltip.info=Høyreklikk for å bytte: 
+
+# en: Spawnpoint Off
+item.sleeping_mat.tooltip.off=Startpunkt av
+
+# en: Sets Spawnpoint
+item.sleeping_mat.tooltip.on=Setter startpunkt
+
+# en: Trying to sleep...
+item.sleeping_mat.trying=Prøver å sove …
+
+# en: Slingshot
+item.slingshot_weapon.name=Sprettert
+
+# en: Fires pebbles
+item.slingshot_weapon.tooltip=Skyter småstein
+
+# en: Soulstone
+item.soulstone.name=Sjelestein
+
+# en: Saves you from death while carrying.  Single use only.
+item.soulstone.tooltip=Redder deg fra døden når du bærer den.  Kan bare brukes én gang.
+
+# en:  has revived using a Soulstone
+item.soulstone.used= er vekket til live igjen av en sjelestein
+
+# en: Magic Bean
+item.sprout_seed.name=Magisk bønne
+
+# en: Grow to harvest random junk and treasure
+item.sprout_seed.tooltip=Dyrk den og høst tilfeldig skrot og skatter
+
+# en: Stone Minecart
+item.stone_minecart.name=Gruvevogn av stein
+
+# en: Carry one block, unload with activator rail
+item.stone_minecart.tooltip=Bærer én blokk, losses med aktiveringsskinne
+
+# en: Tiny stone for a slingshot
+item.stone_pebble.guide=Bitteliten stein til en sprettert
+
+# en: Pebble
+item.stone_pebble.name=Småstein
+
+# en: Tiny stone for a slingshot
+item.stone_pebble.tooltip=Bitteliten stein til en sprettert
+
+# en: Dump
+item.storage_bag.deposit=Tøm
+
+# en: Hit deposit is disabled
+item.storage_bag.disabled=Slag for å legge inn er slått av
+
+# en: Merge
+item.storage_bag.merge=Slå sammen
+
+# en: Storage Bag
+item.storage_bag.name=Lagerpose
+
+# en: Nothing
+item.storage_bag.nothing=Ingenting
+
+# en: Gather everything picked up
+item.storage_bag.pickup.everything=Samle alt som plukkes opp
+
+# en: Gather items matching contents
+item.storage_bag.pickup.filter=Samle gjenstander som passer til innholdet
+
+# en: Bag will gather nothing
+item.storage_bag.pickup.nothing=Posen samler ingenting
+
+# en: Items moved: 
+item.storage_bag.success=Flyttede gjenstander: 
+
+# en: Item Stacks: 
+item.storage_bag.tooltip=Stabler: 
+
+# en: Hit Deposit Mode: 
+item.storage_bag.tooltip2=Modus for slag for å legge inn: 
+
+# en: Sword of Evasion
+item.sword_ender.name=Unnvikelsens sverd
+
+# en: Blocking shoots an ender pearl
+item.sword_ender.tooltip=Blokkering skyter en enderperle
+
+# en: Sword of Decay
+item.sword_slowness.name=Forfallets sverd
+
+# en: Blocking shoots a slowness splash potion
+item.sword_slowness.tooltip=Blokkering skyter en kasteeliksir med treghet
+
+# en: Sword of Atrophy
+item.sword_weakness.name=Svekkelsens sverd
+
+# en: Blocking shoots a weakness splash potion
+item.sword_weakness.tooltip=Blokkering skyter en kasteeliksir med svakhet
+
+# en: Automatic Torch
+item.tool_auto_torch.name=Automatisk fakkel
+
+# en: Torches the darkness while in your inventory
+item.tool_auto_torch.tooltip=Lyser opp mørket så lenge den ligger i inventaret
+
+# en: Rod of Elevation
+item.tool_elevate.name=Hevingens stav
+
+# en: Teleport yourself or the target entity up to the nearest surface above
+item.tool_elevate.tooltip=Teleporter deg selv eller målet opp til nærmeste flate over
+
+# en: Garden Scythe
+item.tool_harvest_crops.name=Hageljå
+
+# en: Harvest and replant large areas
+item.tool_harvest_crops.tooltip=Høst og plant store områder på nytt
+
+# en: Harvests all nearby leaves.
+item.tool_harvest_leaves.guide=Høster alt løv i nærheten.
+
+# en: Tree Scythe
+item.tool_harvest_leaves.name=Treljå
+
+# en: Mass leaf removal
+item.tool_harvest_leaves.tooltip=Fjern løv i massevis
+
+# en: Slice down large areas of tall grass and flowers.
+item.tool_harvest_weeds.guide=Kutt ned store områder med høyt gress og blomster.
+
+# en: Brush Scythe
+item.tool_harvest_weeds.name=Krattljå
+
+# en: Chop areas of weeds and flowers
+item.tool_harvest_weeds.tooltip=Kutt ned ugress og blomster i store områder
+
+# en: Player Launcher
+item.tool_launcher.name=Spillerkaster
+
+# en: Hold and use to launch yourself in the selected direction
+item.tool_launcher.tooltip=Hold og bruk for å kaste deg i den valgte retningen
+
+# en: Mount any entity that is not normally mountable.
+item.tool_mount.guide=Ri på skapninger som vanligvis ikke kan ris.
+
+# en: Stirrups
+item.tool_mount.name=Stigbøyler
+
+# en: Mount any entity (without the control of the saddle)
+item.tool_mount.tooltip=Ri på hvilken som helst skapning (uten styringen en sal gir)
+
+# en: Pickup a living entity and mount it on your head.
+item.tool_mount_inverse.guide=Plukk opp en levende skapning og sett den på hodet.
+
+# en: Inverted Stirrups
+item.tool_mount_inverse.name=Omvendte stigbøyler
+
+# en: Pickup a living entity and mount it on your head.
+item.tool_mount_inverse.tooltip=Plukk opp en levende skapning og sett den på hodet.
+
+# en: Prospector
+item.tool_prospector.name=Malmleter
+
+# en: Detects ores in a straight line
+item.tool_prospector.tooltip=Finner malm i en rett linje
+
+# en: Piston Scepter
+item.tool_push.name=Stempelsepter
+
+# en: Block Randomizer
+item.tool_randomize.name=Blokkblander
+
+# en: Randomize selected blocks.  Left click to resize.
+item.tool_randomize.tooltip=Bland de valgte blokkene tilfeldig.  Venstreklikk for å endre størrelse.
+
+# en: Wooden Wrench
+item.tool_rotate.name=Treskiftenøkkel
+
+# en: Rotates simple blocks/machines if they are able
+item.tool_rotate.tooltip=Roterer enkle blokker/maskiner hvis de kan roteres
+
+# en: Nothing can spawn here
+item.tool_spawn_inspect.empty=Ingenting kan dukke opp her
+
+# en: Spawn Detector
+item.tool_spawn_inspect.name=Fremkallingsdetektor
+
+# en: Detects mob spawns (including modded, slimes, and Wither skeletons)
+item.tool_spawn_inspect.tooltip=Oppdager hvor skapninger dukker opp (også fra mods, slim og Wither-skjeletter)
+
+# en: Click on the top side of a block
+item.tool_spawn_inspect.up=Klikk på oversiden av en blokk
+
+# en: Cavefinder
+item.tool_spelunker.name=Hulefinner
+
+# en: Search for underground caves
+item.tool_spelunker.tooltip=Let etter huler under jorden
+
+# en: Exchange the blocks selected with ones in your inventory.
+item.tool_swap.guide=Bytt de valgte blokkene med blokker fra inventaret ditt.
+
+# en: Standard Exchange Scepter
+item.tool_swap.name=Vanlig byttesepter
+
+# en: Gentle Exchange Scepter
+item.tool_swap_match.name=Skånsomt byttesepter
+
+# en: Replaces blocks that match the target. Left click to change size
+item.tool_swap_match.tooltip=Bytter ut blokker som er like målet. Venstreklikk for å endre størrelse
+
+# en: Shoots out a flying torch that gets placed when it lands.
+item.tool_torch_launcher.guide=Skyter ut en flygende fakkel som festes der den lander.
+
+# en: Torch launcher
+item.tool_torch_launcher.name=Fakkelkaster
+
+# en: Spawns in a torch wherever it lands
+item.tool_torch_launcher.tooltip=Setter en fakkel der den lander
+
+# en: Merchant Almanac
+item.tool_trade.name=Handelsmannens almanakk
+
+# en: Opens an improved trading interface with the closest villager
+item.tool_trade.tooltip=Åpner et bedre handelsvindu med nærmeste landsbyboer
+
+# en: Ender Wing Prime
+item.tool_warp_home.name=Stor endervinge
+
+# en: Teleport to your personal spawn point
+item.tool_warp_home.tooltip=Teleporter til ditt eget startpunkt
+
+# en: Warps you to world spawn at the cost of durability.
+item.tool_warp_spawn.guide=Tar deg til verdens startpunkt mot litt holdbarhet.
+
+# en: Ender Wing
+item.tool_warp_spawn.name=Endervinge
+
+# en: Teleport to world-spawn
+item.tool_warp_spawn.tooltip=Teleporter til verdens startpunkt
+
+# en: Turret Minecart
+item.turret_minecart.name=Gruvevogn med kanontårn
+
+# en: Shoots skeleton-arrows when it hits an activator rail
+item.turret_minecart.tooltip=Skyter skjelettpiler når den treffer en aktiveringsskinne
+
+# en: Confuse nearby hostiles so they attack each other
+item.wand_hypno.guide=Forvirrer fiender i nærheten så de angriper hverandre
+
+# en: Chaos Reaper
+item.wand_hypno.name=Kaosmannen
+
+# en: Confuse nearby hostiles so they attack each other
+item.wand_hypno.tooltip=Forvirrer fiender i nærheten så de angriper hverandre
+
+# en: Spawns homing missiles at nearby hostile targets
+item.wand_missile.guide=Lager målsøkende missiler mot fiender i nærheten
+
+# en: Spirit Seeker
+item.wand_missile.name=Åndesøker
+
+# en: Spawns homing missiles at nearby hostile targets
+item.wand_missile.tooltip=Lager målsøkende missiler mot fiender i nærheten
+
+# en: Turns nearby water blocks into ice.  Costs durability to use.
+item.water_freezer.guide=Gjør vannblokker i nærheten til is.  Bruker holdbarhet.
+
+# en: Water Froster
+item.water_freezer.name=Vannfryser
+
+# en: Freeze nearby water into ice
+item.water_freezer.tooltip=Frys vann i nærheten til is
+
+# en: Water Spreader
+item.water_spreader.name=Vannspreder
+
+# en: Replace nearby flowing water with source water
+item.water_spreader.tooltip=Gjør rennende vann i nærheten til vannkilder
+
+# en: Cyclic
+itemGroup.cyclicmagic=Cyclic
+
+# en: Cyclic Keybindings
+key.categories.inventorycontrol=Cyclic-taster
+
+# en: Row Shift Down
+key.columnbardown=Flytt rad ned
+
+# en: Row Shift Up
+key.columnbarup=Flytt rad opp
+
+# en: Item Shift Down
+key.columnshiftdown=Flytt gjenstand ned
+
+# en: Item Shift Up
+key.columnshiftup=Flytt gjenstand opp
+
+# en: Inventory Crafting (if unlocked)
+key.keyExtraCraftin=Arbeidsbenk i inventaret (hvis låst opp)
+
+# en: Extended Inventory (if unlocked)
+key.keyExtraInvo=Utvidet inventar (hvis låst opp)
+
+# en: Extended Inventory Tool Belt (if unlocked)
+key.keyWheel=Verktøybelte i utvidet inventar (hvis låst opp)
+
+# en: Lingering Potion of Bouncing
+lingering_potion.effect.bounce=Vedvarende sprettbrygg
+
+# en: Lingering Potion of Butterfingers
+lingering_potion.effect.butter=Vedvarende fomlefingerbrygg
+
+# en: Lingering Potion of Butterfingers II
+lingering_potion.effect.butter2=Vedvarende fomlefingerbrygg II
+
+# en: Lingering Potion of Ender
+lingering_potion.effect.ender=Vedvarende enderbrygg
+
+# en: Lingering Potion of Frostwalking
+lingering_potion.effect.frostwalker=Vedvarende frostvandringsbrygg
+
+# en: Lingering Potion of Haste
+lingering_potion.effect.haste2=Vedvarende hastbrygg
+
+# en: Lingering Potion of Health Boost
+lingering_potion.effect.healthboost=Vedvarende helseøkningsbrygg
+
+# en: Lingering Potion of Magnetism
+lingering_potion.effect.magnet=Vedvarende magnetismebrygg
+
+# en: Lingering Potion of Resistance
+lingering_potion.effect.resistance2=Vedvarende motstandsbrygg
+
+# en: Lingering Potion of Saturation
+lingering_potion.effect.saturation=Vedvarende metningsbrygg
+
+# en: Lingering Potion of Slowfall
+lingering_potion.effect.slowfall=Vedvarende saktefallbrygg
+
+# en: Lingering Potion of Snow
+lingering_potion.effect.snow=Vedvarende snøbrygg
+
+# en: Lingering Potion of Swim Speed
+lingering_potion.effect.swim=Vedvarende svømmefartsbrygg
+
+# en: Lingering Potion of Swim Speed II
+lingering_potion.effect.swim2=Vedvarende svømmefartsbrygg II
+
+# en: Lingering Potion of Waterwalking
+lingering_potion.effect.waterwalk=Vedvarende vannvandringsbrygg
+
+# en: Lingering Potion of Wither
+lingering_potion.effect.wither=Vedvarende visnebrygg
+
+# en: Inventory Crafting still locked
+locked.crafting=Arbeidsbenk i inventaret er fortsatt låst
+
+# en: Extended Inventory still locked
+locked.extended=Utvidet inventar er fortsatt låst
+
+# en: Fuel: 
+minecart.fuel=Drivstoff: 
+
+# en: Bouncy
+potion.bounce=Sprettende
+
+# en: Butterfingers
+potion.butter=Fomlefinger
+
+# en: Butterfingers!  Dropped something when you moved.
+potion.butter.oops=Fomlefinger!  Du mistet noe da du beveget deg.
+
+# en: Potion of Bouncing
+potion.effect.bounce=Sprettbrygg
+
+# en: Potion of Butterfingers
+potion.effect.butter=Fomlefingerbrygg
+
+# en: Potion of Butterfingers II
+potion.effect.butter2=Fomlefingerbrygg II
+
+# en: Potion of Ender
+potion.effect.ender=Enderbrygg
+
+# en: Potion of Frostwalking
+potion.effect.frostwalker=Frostvandringsbrygg
+
+# en: Potion of Haste
+potion.effect.haste2=Hastbrygg
+
+# en: Potion of Health Boost
+potion.effect.healthboost=Helseøkningsbrygg
+
+# en: Potion of Magnetism
+potion.effect.magnet=Magnetismebrygg
+
+# en: Potion of Resistance
+potion.effect.resistance2=Motstandsbrygg
+
+# en: Potion of Saturation
+potion.effect.saturation=Metningsbrygg
+
+# en: Potion of Slowfall
+potion.effect.slowfall=Saktefallbrygg
+
+# en: Potion of Snow
+potion.effect.snow=Snøbrygg
+
+# en: Potion of Swim Speed
+potion.effect.swim=Svømmefartsbrygg
+
+# en: Potion of Swim Speed II
+potion.effect.swim2=Svømmefartsbrygg II
+
+# en: Potion of Waterwalking
+potion.effect.waterwalk=Vannvandringsbrygg
+
+# en: Potion of Wither
+potion.effect.wither=Visnebrygg
+
+# en: Ender Aura
+potion.ender=Enderaura
+
+# en: Frost Walker
+potion.frostwalker=Frostvandrer
+
+# en: Magnet
+potion.magnet=Magnet
+
+# en: Saturation
+potion.saturation=Metning
+
+# en: Slowfall
+potion.slowfall=Sakte fall
+
+# en: Snow
+potion.snow=Snø
+
+# en: Swim Speed
+potion.swimspeed=Svømmefart
+
+# en: Waterwalking
+potion.waterwalk=Vannvandring
+
+# en: Transfer Rate
+pump.rate=Overføringstakt
+
+# en: Alpha Transparency
+screen.alpha=Alfagjennomsiktighet
+
+# en: Blue
+screen.blue=Blå
+
+# en: Font
+screen.font=Skrift
+
+# en: Font Size
+screen.fontsize=Skriftstørrelse
+
+# en: Green
+screen.green=Grønn
+
+# en: Text Alignment
+screen.justification=Tekstjustering
+
+# en: Block Offset
+screen.offset=Blokkforskyvning
+
+# en: Padding
+screen.padding=Polstring
+
+# en: Red
+screen.red=Rød
+
+# en: Style
+screen.style=Stil
+
+# en: Normal
+screen.style0=Normal
+
+# en: Max
+screen.style2=Maks.
+
+# en: Horizontal Padding
+screen.x=Vannrett luft
+
+# en: Vertical Padding
+screen.y=Loddrett luft
+
+# en: Flying: 
+screentext.flying.seconds=Flyr: 
+
+# en: NoClip: 
+screentext.noclip.seconds=NoClip: 
+
+# en: Height
+slider.height.tooltip=Høyde
+
+# en: Size
+slider.size.tooltip=Størrelse
+
+# en: No pebbles left
+slingshot.ammoempty=Ingen småstein igjen
+
+# en: Build by matching the targeted block exactly out of your inventory
+spell.builder.info=Bygg med nøyaktig samme blokk som du sikter på, fra inventaret
+
+# en: Turn into a ghost (spectator) for a few seconds
+spell.ghost.info=Bli et spøkelse (tilskuer) i noen sekunder
+
+# en: Ghost Mode
+spell.ghost.name=Spøkelsesmodus
+
+# en: Open Wand container inventory (Used for Reach spell)
+spell.inventory.info=Åpne lageret i tryllestaven (brukes til rekkeviddetrolldommen)
+
+# en: Inventory
+spell.inventory.name=Inventar
+
+# en: Super jump based on facing direction
+spell.launch.info=Superhopp i retningen du ser
+
+# en: Launch
+spell.launch.name=Oppskyting
+
+# en: Cannot toggle current spell
+spell.locked.current=Kan ikke bytte denne trolldommen
+
+# en: Inventory spell cannot be disabled
+spell.locked.inventory=Inventartrolldommen kan ikke slås av
+
+# en: Cost: 
+spell.meta.cost=Kostnad: 
+
+# en: Disabled
+spell.meta.disabled=Av
+
+# en: Enabled
+spell.meta.enabled=På
+
+# en: Build circles
+spell.placecircle.info=Bygg sirkler
+
+# en: Circle
+spell.placecircle.name=Sirkel
+
+# en: Build a floor
+spell.placefloor.info=Bygg et gulv
+
+# en: Floor
+spell.placefloor.name=Gulv
+
+# en: Build in a line
+spell.placeline.info=Bygg i en linje
+
+# en: Line
+spell.placeline.name=Linje
+
+# en: Build stairs
+spell.placestair.info=Bygg trapper
+
+# en: Stair
+spell.placestair.name=Trapp
+
+# en: Pull the targeted block (based on side hit)
+spell.pull.info=Trekk blokken du sikter på (etter siden du treffer)
+
+# en: Pull Block
+spell.pull.name=Trekk blokk
+
+# en: Push the target away
+spell.push.info=Skyv målet bort
+
+# en: Push Block
+spell.push.name=Skyv blokk
+
+# en: Build at long range
+spell.reach.info=Bygg på lang avstand
+
+# en: Build
+spell.reach.name=Bygg
+
+# en: Build at range, always down
+spell.reachdown.info=Bygg på avstand, alltid nedover
+
+# en: Build Down
+spell.reachdown.name=Bygg nedover
+
+# en: Build Left
+spell.reachleft.name=Bygg til venstre
+
+# en: Place Block
+spell.reachplace.name=Plasser blokk
+
+# en: Build Right
+spell.reachright.name=Bygg til høyre
+
+# en: Build at range, always up
+spell.reachup.info=Bygg på avstand, alltid oppover
+
+# en: Build Up
+spell.reachup.name=Bygg oppover
+
+# en: Replace the targeted block with one to the right in the hotbar
+spell.replacer.info=Bytt blokken du sikter på med den til høyre i verktøylinjen
+
+# en: Replacement
+spell.replacer.name=Utskifting
+
+# en: Rotate the targeted block
+spell.rotate.info=Roter blokken du sikter på
+
+# en: Rotation
+spell.rotate.name=Rotasjon
+
+# en: Move animals using a respawn egg
+spell.spawnegg.info=Flytt dyr med et gjenfødelsesegg
+
+# en: Respawn Egg
+spell.spawnegg.name=Gjenfødelsesegg
+
+# en: Splash Potion of Bouncing
+splash_potion.effect.bounce=Kastbart sprettbrygg
+
+# en: Splash Potion of Butterfingers
+splash_potion.effect.butter=Kastbart fomlefingerbrygg
+
+# en: Splash Potion of Butterfingers II
+splash_potion.effect.butter2=Kastbart fomlefingerbrygg II
+
+# en: Splash Potion of Ender
+splash_potion.effect.ender=Kastbart enderbrygg
+
+# en: Splash Potion of Frostwalking
+splash_potion.effect.frostwalker=Kastbart frostvandringsbrygg
+
+# en: Splash Potion of Haste
+splash_potion.effect.haste2=Kastbart hastbrygg
+
+# en: Splash Potion of Health Boost
+splash_potion.effect.healthboost=Kastbart helseøkningsbrygg
+
+# en: Splash Potion of Magnetism
+splash_potion.effect.magnet=Kastbart magnetismebrygg
+
+# en: Splash Potion of Resistance
+splash_potion.effect.resistance2=Kastbart motstandsbrygg
+
+# en: Splash Potion of Saturation
+splash_potion.effect.saturation=Kastbart metningsbrygg
+
+# en: Splash Potion of Slowfall
+splash_potion.effect.slowfall=Kastbart saktefallbrygg
+
+# en: Splash Potion of Snow
+splash_potion.effect.snow=Kastbart snøbrygg
+
+# en: Splash Potion of Swim Speed
+splash_potion.effect.swim=Kastbart svømmefartsbrygg
+
+# en: Splash Potion of Swim Speed II
+splash_potion.effect.swim2=Kastbart svømmefartsbrygg II
+
+# en: Splash Potion of Waterwalking
+splash_potion.effect.waterwalk=Kastbart vannvandringsbrygg
+
+# en: Splash Potion of Wither
+splash_potion.effect.wither=Kastbart visnebrygg
+
+# en: Cannot cross dimensions
+teleport.dimension=Kan ikke krysse dimensjoner
+
+# en: Amber
+tile.amber.name=Rav
+
+# en: Apple Sprout
+tile.apple.name=Eplespire
+
+# en: Plant below a leaf to grow
+tile.apple.tooltip=Plant under løv for at den skal vokse
+
+# en: End Aquamarine Ore
+tile.aquamarine_end_ore.name=End-akvamarinmalm
+
+# en: Nether Aquamarine Ore
+tile.aquamarine_nether_ore.name=Netherakvamarinmalm
+
+# en: Auto Crafter
+tile.auto_crafter.name=Automatisk fremstiller
+
+# en: Automated 3x3 crafting
+tile.auto_crafter.tooltip=Automatisk 3x3-fremstilling
+
+# en: Packager
+tile.auto_packager.name=Pakkemaskin
+
+# en: Bulk packaging with custom recipes
+tile.auto_packager.tooltip=Pakker i bulk med egne oppskrifter
+
+# en: Battery
+tile.battery.name=Batteri
+
+# en: Stores energy (FE)
+tile.battery.tooltip=Lagrer energi (FE)
+
+# en: Creative mode infinite energy source (for cheating and testing)
+tile.battery_infinite.guide=Uendelig energikilde for kreativ modus (til juks og testing)
+
+# en: Infinite Battery
+tile.battery_infinite.name=Uendelig batteri
+
+# en: Creative energy source
+tile.battery_infinite.tooltip=Kreativ energikilde
+
+# en: End Bauxite Ore
+tile.bauxite_end_ore.name=End-bauxittmalm
+
+# en: Nether Bauxite Ore
+tile.bauxite_nether_ore.name=Netherbauxittmalm
+
+# en: All
+tile.beacon_potion.all=Alle
+
+# en: Ambient
+tile.beacon_potion.ambient=Omgivelser
+
+# en: Creature
+tile.beacon_potion.creature=Skapning
+
+# en: Entity type filter
+tile.beacon_potion.entity.tooltip=Filter for skapningstype
+
+# en: Use potions to generate beacon effects
+tile.beacon_potion.guide=Bruk eliksirer til å lage vardevirkninger
+
+# en: Monster
+tile.beacon_potion.monster=Monster
+
+# en: Pharos Beacon
+tile.beacon_potion.name=Pharosvarde
+
+# en: Non-Players
+tile.beacon_potion.nonplayer=Ikke-spillere
+
+# en: Players
+tile.beacon_potion.players=Spillere
+
+# en: Use potions to generate beacon effects
+tile.beacon_potion.tooltip=Bruk eliksirer til å lage vardevirkninger
+
+# en: Aqua
+tile.beacon_potion.water=Akva
+
+# en: Displays a beacon beam when powered with redstone
+tile.beacon_redstone.guide=Viser en vardestråle med redstone-signal
+
+# en: Empty Beacon
+tile.beacon_redstone.name=Tom varde
+
+# en: Displays a beacon beam when powered with redstone
+tile.beacon_redstone.tooltip=Viser en vardestråle med redstone-signal
+
+# en: Biomass
+tile.biomass.name=Biomasse
+
+# en: Powered Diamond Anvil
+tile.block_anvil.name=Elektrisk diamantambolt
+
+# en: Repair anything using Energy
+tile.block_anvil.tooltip=Reparer alt med energi
+
+# en: Magma Anvil
+tile.block_anvil_magma.name=Magmaambolt
+
+# en: Repair anything using Lava
+tile.block_anvil_magma.tooltip=Reparer alt med lava
+
+# en: Unchant Pylon
+tile.block_disenchanter.name=Avfortryllelsespylon
+
+# en: Remove enchantments for a price
+tile.block_disenchanter.tooltip=Fjern fortryllelser mot betaling
+
+# en: Add enchantments using experience fluid and energy
+tile.block_enchanter.tooltip=Legg til fortryllelser med erfaringsvæske og energi
+
+# en: Requires a fishing rod
+tile.block_fishing.invalidequip=Krever en fiskestang
+
+# en: Requires water on at least four sides.
+tile.block_fishing.invalidpos=Krever vann på minst fire sider.
+
+# en: Water
+tile.block_fishing.invalidpos.gui1=Vann
+
+# en: not 
+tile.block_fishing.invalidpos.gui2=ikke 
+
+# en: found
+tile.block_fishing.invalidpos.gui3=funnet
+
+# en: Automatic Fishing Net
+tile.block_fishing.name=Automatisk fiskegarn
+
+# en: Fishing...
+tile.block_fishing.progress=Fisker …
+
+# en: Place in water and give it a fishing rod
+tile.block_fishing.tooltip=Plasser i vann og gi den en fiskestang
+
+# en: Forester
+tile.block_forester.name=Skogbruker
+
+# en: Plants saplings and harvests logs
+tile.block_forester.tooltip=Planter spirer og høster stokker
+
+# en: Fragile Scaffolding
+tile.block_fragile.name=Skjørt stillas
+
+# en: Decays over time; Place in mid-air.
+tile.block_fragile.tooltip=Forfaller med tiden; plasser i løse luften.
+
+# en: Responsive Scaffolding
+tile.block_fragile_auto.name=Responsivt stillas
+
+# en: Replaceable Scaffolding
+tile.block_fragile_weak.name=Utskiftbart stillas
+
+# en: Use a block on this to replace it; Place in mid-air.
+tile.block_fragile_weak.tooltip=Bruk en blokk på denne for å bytte den ut; plasser i løse luften.
+
+# en: Hydrator
+tile.block_hydrator.name=Vanner
+
+# en: Infuses concrete and other blocks with water
+tile.block_hydrator.tooltip=Tilfører betong og andre blokker vann
+
+# en: Ender Bookshelf
+tile.block_library.name=Enderbokhylle
+
+# en: Four drawers of deep enchantment storage
+tile.block_library.tooltip=Fire skuffer med dyp lagring av fortryllelser
+
+# en: Ender Library
+tile.block_library_ctrl.name=Enderbibliotek
+
+# en: Surround this with Ender Bookshelves to deposit
+tile.block_library_ctrl.tooltip=Omgi dette med enderbokhyller for å legge inn
+
+# en: A simple block breaker.  Breaks anything it faces.
+tile.block_miner.guide=En enkel blokkbryter.  Bryter alt den er vendt mot.
+
+# en: Block Miner
+tile.block_miner.name=Blokkgraver
+
+# en: Simple Block breaker
+tile.block_miner.tooltip=Enkel blokkbryter
+
+# en: Ignored List
+tile.block_miner_smart. =Ignorert liste
+
+# en: Controlled Miner
+tile.block_miner_smart.name=Styrt graver
+
+# en: Block Breaker with controls and tool slot
+tile.block_miner_smart.tooltip=Blokkbryter med styring og verktøyplass
+
+# en: Block Miner Advanced
+tile.block_miner_tunnel.name=Avansert blokkgraver
+
+# en: 3x3 automated Block Breaker
+tile.block_miner_tunnel.tooltip=Automatisk blokkbryter for 3x3
+
+# en: Like a slightly advanced computerized sign
+tile.block_screen.guide=Som et litt avansert datastyrt skilt
+
+# en: Text Projector
+tile.block_screen.name=Tekstprojektor
+
+# en: Projects text with control of font size, padding, and colour
+tile.block_screen.tooltip=Projiserer tekst med styring av skriftstørrelse, luft og farge
+
+# en: Shearing Block
+tile.block_shears.name=Klippeblokk
+
+# en: Shear entities on collision
+tile.block_shears.tooltip=Klipper skapninger som støter borti den
+
+# en: Reduces sounds produced nearby.  Place more blocks to reduce sound more.
+tile.block_soundproofing.guide=Demper lyder i nærheten.  Plasser flere blokker for å dempe mer.
+
+# en: Soundproofing
+tile.block_soundproofing.name=Lydisolering
+
+# en: Each block reduces sound within a radius of
+tile.block_soundproofing.tooltip=Hver blokk demper lyd i en radius på
+
+# en: Fluid Storage Tank
+tile.block_storeempty.name=Væskelagertank
+
+# en: Stores up to 64 buckets of any liquid
+tile.block_storeempty.tooltip=Lagrer opptil 64 bøtter av en væske
+
+# en: Change action type
+tile.block_user.action=Bytt handlingstype
+
+# en: Use
+tile.block_user.action0=Bruk
+
+# en: Attack
+tile.block_user.action1=Angrep
+
+# en: Input
+tile.block_user.input=Inn
+
+# en: Automated User
+tile.block_user.name=Automatisk bruker
+
+# en: Output
+tile.block_user.output=Ut
+
+# en: Tick Delay
+tile.block_user.speed.tooltip=Tikkforsinkelse
+
+# en: Autonomous right-click activation using any item
+tile.block_user.tooltip=Høyreklikker av seg selv med hvilken som helst gjenstand
+
+# en: Vertical Offset
+tile.block_user.yoffset=Loddrett forskyvning
+
+# en: Filter: 
+tile.block_vacuum.filter=Filter: 
+
+# en: Item Collector
+tile.block_vacuum.name=Gjenstandssamler
+
+# en: A Vacuum Chest with a control list.
+tile.block_vacuum.tooltip=En vakuumkiste med kontrolliste.
+
+# en: A crafting table that also keeps its inventory saved.
+tile.block_workbench.guide=En arbeidsbenk som også beholder innholdet.
+
+# en: Workbench
+tile.block_workbench.name=Arbeidsbenk
+
+# en: A Crafting table that keeps its inventory
+tile.block_workbench.tooltip=En arbeidsbenk som beholder innholdet
+
+# en: End Boron Ore
+tile.boron_end_ore.name=End-bormalm
+
+# en: Nether Boron Ore
+tile.boron_nether_ore.name=Netherbormalm
+
+# en: Structure Builder
+tile.builder_block.name=Bygningsbygger
+
+# en: Automate building simple shapes
+tile.builder_block.tooltip=Bygg enkle former automatisk
+
+# en: Flip Regions (purple is source, white is target)
+tile.builder_pattern.flip=Bytt områdene (lilla er kilden, hvitt er målet)
+
+# en: Toggle flip on axis
+tile.builder_pattern.flipaxis=Slå speiling om aksen av/på
+
+# en: Height Down
+tile.builder_pattern.heightdown=Lavere
+
+# en: Height Up
+tile.builder_pattern.heightup=Høyere
+
+# en: Pattern Replicator
+tile.builder_pattern.name=Mønsterkopierer
+
+# en: None
+tile.builder_pattern.name.preview0=Ingen
+
+# en: Outline
+tile.builder_pattern.name.preview1=Omriss
+
+# en: Phantom Blocks
+tile.builder_pattern.name.preview2=Fantomblokker
+
+# en: Solid Blocks
+tile.builder_pattern.name.preview3=Massive blokker
+
+# en: Rotation
+tile.builder_pattern.rotation=Rotasjon
+
+# en: Radius Down
+tile.builder_pattern.sizerdown=Mindre radius
+
+# en: Radius Up
+tile.builder_pattern.sizerup=Større radius
+
+# en: Source
+tile.builder_pattern.source_gps_label=Kilde
+
+# en: Target
+tile.builder_pattern.target_gps_label=Mål
+
+# en: Toggle rendering bounding boxes
+tile.builder_pattern.togglerender=Slå visning av rammer av/på
+
+# en: Copy and paste the selected area using supplied materials
+tile.builder_pattern.tooltip=Kopier og lim inn det valgte området med materialene du gir
+
+# en: Bundled Cable
+tile.bundled_pipe.name=Samlekabel
+
+# en: Transfer items, fluids, and energy
+tile.bundled_pipe.tooltip=Overfører gjenstander, væsker og energi
+
+# en: A pressure plate sized button
+tile.button_large.guide=En knapp på størrelse med en trykkplate
+
+# en: Large Button
+tile.button_large.name=Stor knapp
+
+# en: A pressure plate sized button
+tile.button_large.tooltip=En knapp på størrelse med en trykkplate
+
+# en: Wireless transmission of items
+tile.cable_wireless.guide=Trådløs overføring av gjenstander
+
+# en: Item Transfer Node
+tile.cable_wireless.name=Overføringsnode for gjenstander
+
+# en: Wireless transmission of items
+tile.cable_wireless.tooltip=Trådløs overføring av gjenstander
+
+# en: Wireless transmission of energy
+tile.cable_wireless_energy.guide=Trådløs overføring av energi
+
+# en: Energy Transfer Node
+tile.cable_wireless_energy.name=Overføringsnode for energi
+
+# en: Wireless transmission of energy
+tile.cable_wireless_energy.tooltip=Trådløs overføring av energi
+
+# en: Wireless transmission of fluid
+tile.cable_wireless_fluid.guide=Trådløs overføring av væske
+
+# en: Fluid Transfer Node
+tile.cable_wireless_fluid.name=Overføringsnode for væske
+
+# en: Wireless transmission of fluid
+tile.cable_wireless_fluid.tooltip=Trådløs overføring av væske
+
+# en: Delay (ticks)
+tile.clock.delay=Forsinkelse (tikk)
+
+# en: Duration (ticks)
+tile.clock.duration=Varighet (tikk)
+
+# en: Down
+tile.clock.facing.down=Ned
+
+# en: East
+tile.clock.facing.east=Øst
+
+# en: North
+tile.clock.facing.north=Nord
+
+# en: South
+tile.clock.facing.south=Sør
+
+# en: Up
+tile.clock.facing.up=Opp
+
+# en: West
+tile.clock.facing.west=Vest
+
+# en: Redstone Clock
+tile.clock.name=Redstone-klokke
+
+# en: Power
+tile.clock.power=Kraft
+
+# en: Clock with time and power controls
+tile.clock.tooltip=Klokke med styring av tid og styrke
+
+# en: End Cobalt Ore
+tile.cobalt_end_ore.name=End-koboltmalm
+
+# en: Nether Cobalt Ore
+tile.cobalt_nether_ore.name=Netherkoboltmalm
+
+# en: End Copper Ore
+tile.copper_end_ore.name=End-kobbermalm
+
+# en: Nether Copper Ore
+tile.copper_nether_ore.name=Netherkobbermalm
+
+# en: Creative Item Duplicator
+tile.creative_items.name=Kreativ gjenstandsdobler
+
+# en: Duplicates items given
+tile.creative_items.tooltip=Dobler gjenstandene den får
+
+# en: Crystallized Obsidian
+tile.crystal.name=Krystallisert obsidian
+
+# en: Dehydrator
+tile.dehydrator.name=Tørkeapparat
+
+# en: Process dehydration recipes
+tile.dehydrator.tooltip=Behandler tørkeoppskrifter
+
+# en: Dice
+tile.dice.name=Terning
+
+# en: Randomize on placement and click
+tile.dice.tooltip=Tilfeldig når den plasseres og klikkes på
+
+# en: End Dilithium Ore
+tile.dilithium_end_ore.name=End-dilithiummalm
+
+# en: Nether Dilithium Ore
+tile.dilithium_nether_ore.name=Netherdilithiummalm
+
+# en: Plays single sound on click
+tile.doorbell_simple.guide=Spiller én lyd når du klikker
+
+# en: Doorbell
+tile.doorbell_simple.name=Dørklokke
+
+# en: Makes sound
+tile.doorbell_simple.tooltip=Lager lyd
+
+# en: Control location and speed of drops
+tile.dropper_exact.guide=Styrer hvor og hvor fort ting slippes
+
+# en: Precise Dropper
+tile.dropper_exact.name=Presisjonsdropper
+
+# en: Drop with no randomness and more control
+tile.dropper_exact.tooltip=Slipper uten tilfeldighet og med mer kontroll
+
+# en: Coal ore that spawns in the End.
+tile.end_coal_ore.guide=Kullmalm som finnes i End.
+
+# en: End Coal Ore
+tile.end_coal_ore.name=End-kullmalm
+
+# en: Diamond ore that spawns in the End.
+tile.end_diamond_ore.guide=Diamantmalm som finnes i End.
+
+# en: End Diamond Ore
+tile.end_diamond_ore.name=End-diamantmalm
+
+# en: Emerald ore that spawns in the End.
+tile.end_emerald_ore.guide=Smaragdmalm som finnes i End.
+
+# en: End Emerald Ore
+tile.end_emerald_ore.name=End-smaragdmalm
+
+# en: Gold ore that spawns in the End, drops nuggets.
+tile.end_gold_ore.guide=Gullmalm som finnes i End, slipper klumper.
+
+# en: End Gold Ore
+tile.end_gold_ore.name=End-gullmalm
+
+# en: Iron ore that spawns in the End, drops nuggets when harvested.
+tile.end_iron_ore.guide=Jernmalm som finnes i End, slipper klumper når den høstes.
+
+# en: End Iron Ore
+tile.end_iron_ore.name=End-jernmalm
+
+# en: Lapis ore that spawns in the End.
+tile.end_lapis_ore.guide=Lasurmalm som finnes i End.
+
+# en: End Lapis Ore
+tile.end_lapis_ore.name=End-lasurmalm
+
+# en: Redstone ore that spawns in the End.
+tile.end_redstone_ore.guide=Redstone-malm som finnes i End.
+
+# en: End Redstone Ore
+tile.end_redstone_ore.name=Enderedstone-malm
+
+# en: Energy Cable
+tile.energy_pipe.name=Energikabel
+
+# en: Connect to an Extraction Cable to transfer power
+tile.energy_pipe.tooltip=Koble til en uttakskabel for å overføre strøm
+
+# en: Energy Extraction Cable
+tile.energy_pump.name=Uttakskabel for energi
+
+# en: Extract power into cables or machines
+tile.energy_pump.tooltip=Tar strøm ut til kabler eller maskiner
+
+# en: Which Entity types are counted
+tile.entity_detector.entitytype=Hvilke skapningstyper som telles
+
+# en: Equal
+tile.entity_detector.equal=Lik
+
+# en: Exp
+tile.entity_detector.exp=XP
+
+# en: Greater
+tile.entity_detector.greater=Større
+
+# en: Output redstone based on this comparison to the limit
+tile.entity_detector.greaterthan=Gir redstone etter denne sammenligningen med grensen
+
+# en: Items
+tile.entity_detector.item=Gjenstander
+
+# en: Less
+tile.entity_detector.less=Mindre
+
+# en: (-) Count before trigger
+tile.entity_detector.limitdown=(-) Antall før utløsning
+
+# en: (+) Count before trigger
+tile.entity_detector.limitup=(+) Antall før utløsning
+
+# en: Living
+tile.entity_detector.living=Levende
+
+# en: Entity Detector
+tile.entity_detector.name=Skapningsdetektor
+
+# en: Players
+tile.entity_detector.player=Spillere
+
+# en: Range X
+tile.entity_detector.rangex=Rekkevidde X
+
+# en: Range Y
+tile.entity_detector.rangey=Rekkevidde Y
+
+# en: Range Z
+tile.entity_detector.rangez=Rekkevidde Z
+
+# en: Detect entity types and output redstone, configure limit and >,<,=
+tile.entity_detector.tooltip=Oppdager skapningstyper og gir redstone, still inn grense og >,<,=
+
+# en: It's getting full
+tile.exp_pylon.full=Den begynner å bli full
+
+# en: Experience Pylon
+tile.exp_pylon.name=Erfaringspylon
+
+# en: Not enough experience
+tile.exp_pylon.notenough=Ikke nok erfaring
+
+# en: Collect nearby XP orbs, then release or bottle them later
+tile.exp_pylon.tooltip=Samler XP-kuler i nærheten, slipp dem eller fyll dem på flaske senere
+
+# en: Fan
+tile.fan.name=Vifte
+
+# en: Pushes entities away up to 16 blocks with redstone power
+tile.fan.tooltip=Skyver skapninger opptil 16 blokker bort med redstone-strøm
+
+# en: Does not destroy blocks or harm players.  Spawned by Duskflame Hex
+tile.fire_dark.guide=Ødelegger ikke blokker og skader ikke spillere.  Lages av Skumringsflammens forbannelse
+
+# en: Dark Fire
+tile.fire_dark.name=Mørk ild
+
+# en: Does not harm players or destroy blocks
+tile.fire_dark.tooltip=Skader ikke spillere og ødelegger ikke blokker
+
+# en: Low intermittent damage; slowness and weakness
+tile.fire_frost.guide=Litt skade av og til; treghet og svakhet
+
+# en: Frost Fire
+tile.fire_frost.name=Frostild
+
+# en: Low intermittent damage; slowness and weakness
+tile.fire_frost.tooltip=Litt skade av og til; treghet og svakhet
+
+# en: Fire Starter
+tile.fire_starter.name=Ildstarter
+
+# en: Use flint to start a fire on signal
+tile.fire_starter.tooltip=Tenner ild med flint når den får signal
+
+# en: Drain fluid that is nearby and below, filling it with blocks
+tile.fluid_drain.guide=Tapper væske i nærheten og under og fyller med blokker
+
+# en: Fluid Collector
+tile.fluid_drain.name=Væskesamler
+
+# en: Drain fluid that is nearby and below, filling it with blocks
+tile.fluid_drain.tooltip=Tapper væske i nærheten og under og fyller med blokker
+
+# en: Use an Extraction cable to transfer liquids
+tile.fluid_pipe.tooltip=Bruk en uttakskabel for å overføre væsker
+
+# en: Fluid Placer
+tile.fluid_placer.name=Væskeplasserer
+
+# en: Place fluid in the world
+tile.fluid_placer.tooltip=Plasserer væske i verden
+
+# en: Fluid Extraction Cable
+tile.fluid_pump.name=Uttakskabel for væske
+
+# en: Extract liquid into cables or machines
+tile.fluid_pump.tooltip=Tar væske ut til kabler eller maskiner
+
+# en: End Galena Ore
+tile.galena_end_ore.name=End-blyglansmalm
+
+# en: Nether Galena Ore
+tile.galena_nether_ore.name=Netherblyglansmalm
+
+# en: Tempered with void properties to resist light.  Explosion resistant including wither
+tile.glass_strong.guide=Herdet med tomrommets egenskaper mot lys.  Tåler eksplosjoner, også Wither
+
+# en: Tempered Glass
+tile.glass_strong.name=Herdet glass
+
+# en: Immune to light and explosions
+tile.glass_strong.tooltip=Tåler lys og eksplosjoner
+
+# en: Harvester
+tile.harvester_block.name=Høster
+
+# en: Automated gentle harvesting
+tile.harvester_block.tooltip=Automatisk skånsom høsting
+
+# en: Heat  
+tile.heat.level=Varme  
+
+# en: Recipe Locked; minimum stack size 1
+tile.hydrator.locked.tooltip=Oppskriften er låst; minste stabelstørrelse 1
+
+# en: Recipe Unlocked
+tile.hydrator.unlocked.tooltip=Oppskriften er låst opp
+
+# en: Imbue Station
+tile.imbuer.name=Ladestasjon for buer
+
+# en: Imbue your bow with secret powers
+tile.imbuer.tooltip=Lad buen din med hemmelige krefter
+
+# en: End Iridium Ore
+tile.iridium_end_ore.name=End-iridiummalm
+
+# en: Nether Iridium Ore
+tile.iridium_nether_ore.name=Netheriridiummalm
+
+# en: Item Cable
+tile.item_pipe.name=Gjenstandskabel
+
+# en: Use an Extraction cable to transfer items
+tile.item_pipe.tooltip=Bruk en uttakskabel for å overføre gjenstander
+
+# en: Output everything here, ignoring this filter
+tile.item_pipe_sort.everything=Send alt ut her uten å se på filteret
+
+# en: Output here only if it matches this filter
+tile.item_pipe_sort.filter=Send ut her bare hvis det passer filteret
+
+# en: Item Sorter
+tile.item_pipe_sort.name=Gjenstandssorterer
+
+# en: Output nothing here, ignoring this filter
+tile.item_pipe_sort.nothing=Ikke send noe ut her uansett filter
+
+# en: Sorting machine for use with cables and hoppers
+tile.item_pipe_sort.tooltip=Sorteringsmaskin til bruk med kabler og trakter
+
+# en: Pump items out of anything into any inventory or the Item Cable
+tile.item_pump.guide=Pumper gjenstander ut av hva som helst til lagre eller gjenstandskabelen
+
+# en: Item Extraction Cable
+tile.item_pump.name=Uttakskabel for gjenstander
+
+# en: Extracts items into Item Cables
+tile.item_pump.tooltip=Tar gjenstander ut til gjenstandskabler
+
+# en: Use GPS Markers to target lasers and heavily customize their appearance.  
+tile.laser.guide=Sikt lasere med GPS-markører og tilpass utseendet deres.  
+
+# en: Laser Cell
+tile.laser.name=Lasercelle
+
+# en: Render harmless lasers
+tile.laser.tooltip=Viser ufarlige lasere
+
+# en: End Lead Ore
+tile.lead_end_ore.name=End-blymalm
+
+# en: Nether Lead Ore
+tile.lead_nether_ore.name=Netherblymalm
+
+# en: End Lithium Ore
+tile.lithium_end_ore.name=End-litiummalm
+
+# en: Nether Lithium Ore
+tile.lithium_nether_ore.name=Netherlitiummalm
+
+# en: End Magnesium Ore
+tile.magnesium_end_ore.name=End-magnesiumsmalm
+
+# en: Nether Magnesium Ore
+tile.magnesium_nether_ore.name=Nethermagnesiumsmalm
+
+# en: This repells hostile entities away from it every few ticks.
+tile.magnet_anti_block.guide=Støter bort fiendtlige skapninger med noen tikks mellomrom.
+
+# en: Interdiction Pulsar
+tile.magnet_anti_block.name=Avvisningspulsar
+
+# en: Repels mobs every $t$ ticks with range $r$
+tile.magnet_anti_block.tooltip=Støter bort skapninger hvert $t$. tikk med rekkevidde $r$
+
+# en: Pulls in any item stacks or experience orbs in the world.
+tile.magnet_block.guide=Trekker til seg gjenstander og XP-kuler i verden.
+
+# en: Item Magnet
+tile.magnet_block.name=Gjenstandsmagnet
+
+# en: Melt items into liquid, with JEI support and Crafttweaker zenscript support.
+tile.melter.guide=Smelter gjenstander til væske, støtter JEI og CraftTweaker (ZenScript).
+
+# en: Melter
+tile.melter.name=Smelter
+
+# en: Place over lava to melt items
+tile.melter.tooltip=Plasser over lava for å smelte gjenstander
+
+# en: End Mithril Ore
+tile.mithril_end_ore.name=End-mithrilmalm
+
+# en: Nether Mithril Ore
+tile.mithril_nether_ore.name=Nethermithrilmalm
+
+# en: Moon Phase Sensor
+tile.moon_sensor.name=Månefasesensor
+
+# en: Emits signal based on current moons phase
+tile.moon_sensor.tooltip=Gir signal etter månefasen
+
+# en: Coal ore that spawns in the nether.
+tile.nether_coal_ore.guide=Kullmalm som finnes i Nether.
+
+# en: Nether Coal Ore
+tile.nether_coal_ore.name=Netherkullmalm
+
+# en: Diamond ore that spawns in the Nether.
+tile.nether_diamond_ore.guide=Diamantmalm som finnes i Nether.
+
+# en: Nether Diamond Ore
+tile.nether_diamond_ore.name=Netherdiamantmalm
+
+# en: Emerald ore that spawns in the Nether.
+tile.nether_emerald_ore.guide=Smaragdmalm som finnes i Nether.
+
+# en: Nether Emerald Ore
+tile.nether_emerald_ore.name=Nethersmaragdmalm
+
+# en: Gold ore that spawns in the Nether, drops nuggets.
+tile.nether_gold_ore.guide=Gullmalm som finnes i Nether, slipper klumper.
+
+# en: Nether Gold Ore
+tile.nether_gold_ore.name=Nethergullmalm
+
+# en: Iron ore that spawns in the Nether, drops nuggets when harvested.
+tile.nether_iron_ore.guide=Jernmalm som finnes i Nether, slipper klumper når den høstes.
+
+# en: Nether Iron Ore
+tile.nether_iron_ore.name=Netherjernmalm
+
+# en: Lapis ore that spawns in the Nether.
+tile.nether_lapis_ore.guide=Lasurmalm som finnes i Nether.
+
+# en: Nether Lapis Ore
+tile.nether_lapis_ore.name=Netherlasurmalm
+
+# en: Redstone ore that spawns in the Nether.
+tile.nether_redstone_ore.guide=Redstone-malm som finnes i Nether.
+
+# en: Nether Redstone Ore
+tile.nether_redstone_ore.name=Netherredstone-malm
+
+# en: End Nickel Ore
+tile.nickel_end_ore.name=End-nikkelmalm
+
+# en: Nether Nickel Ore
+tile.nickel_nether_ore.name=Nethernikkelmalm
+
+# en: End Nitre Ore
+tile.nitre_end_ore.name=End-salpetermalm
+
+# en: Nether Nitre Ore
+tile.nitre_nether_ore.name=Nethersalpetermalm
+
+# en: End Osmium Ore
+tile.osmium_end_ore.name=End-osmiummalm
+
+# en: Nether Osmium Ore
+tile.osmium_nether_ore.name=Netherosmiummalm
+
+# en: Pulse
+tile.password_block.activetype.pulse=Puls
+
+# en: Cycle
+tile.password_block.activetype.toggle=Bla
+
+# en: Switch between On/Off and Pulse mode
+tile.password_block.activetype.tooltip=Bytt mellom av/på og puls
+
+# en: Password Trigger
+tile.password_block.name=Passordutløser
+
+# en: Password based wireless redstone
+tile.password_block.tooltip=Trådløs redstone med passord
+
+# en: Password Block triggered; chat message cancelled: 
+tile.password_block.triggered=Passordblokken er utløst; meldingen ble ikke sendt: 
+
+# en: Password Blocks triggered; chat message cancelled: 
+tile.password_block.triggeredmany=Passordblokkene er utløst; meldingen ble ikke sendt: 
+
+# en: Claim ownership
+tile.password_block.userclaim.claim=Gjør krav på
+
+# en: Is Owned By: 
+tile.password_block.userclaim.isclaimed=Eies av: 
+
+# en: Claimed by you
+tile.password_block.userclaim.ismine=Du har gjort krav på denne
+
+# en: Only the owner of the block can change the password
+tile.password_block.userclaim.tooltip=Bare eieren av blokken kan endre passordet
+
+# en: Revoke claim
+tile.password_block.userclaim.unclaim=Opphev kravet
+
+# en: Anyone
+tile.password_block.usersallowed.all=Alle
+
+# en: Me
+tile.password_block.usersallowed.me=Meg
+
+# en: Who can active this block with the password
+tile.password_block.usersallowed.tooltip=Hvem som kan utløse blokken med passordet
+
+# en: Saturated Peat Deposit
+tile.peat_baked.name=Mettet torvforekomst
+
+# en: Peat ready to be harvested
+tile.peat_baked.tooltip=Torv klar til å høstes
+
+# en: Places and harvests a Peat Bog.  Requires energy and water.
+tile.peat_farm.guide=Plasserer og høster torvmyr.  Krever energi og vann.
+
+# en: Peat Farmer
+tile.peat_farm.name=Torvbonde
+
+# en: Places and harvests a Peat Bog
+tile.peat_farm.tooltip=Plasserer og høster torvmyr
+
+# en: Peat-fired Generator
+tile.peat_generator.name=Torvfyrt generator
+
+# en: Create 128 energy per tick using Peat Fuel
+tile.peat_generator.tooltip=Lager 128 energi per tikk av torvbrensel
+
+# en: Dry Peat Bog
+tile.peat_unbaked.name=Tørr torvmyr
+
+# en: Slowly turns into a Peat Deposit when sitting in water
+tile.peat_unbaked.tooltip=Blir langsomt til en torvforekomst når den står i vann
+
+# en: Place single blocks in the world.
+tile.placer_block.guide=Plasserer enkeltblokker i verden.
+
+# en: Block Placer
+tile.placer_block.name=Blokkplasserer
+
+# en: Places blocks in front on a timer or redstone
+tile.placer_block.tooltip=Plasserer blokker foran seg på tid eller med redstone
+
+# en: Jump Strength: 
+tile.plate_launch.tooltip=Hoppestyrke: 
+
+# en: Extreme Slime Plate
+tile.plate_launch_extra.name=Ekstrem slimplate
+
+# en: Hardened Slime Plate
+tile.plate_launch_large.name=Herdet slimplate
+
+# en: Slime Plate
+tile.plate_launch_med.name=Slimplate
+
+# en: Soft Slime Plate
+tile.plate_launch_small.name=Myk slimplate
+
+# en: Conveyor Belt
+tile.plate_push.name=Transportbånd
+
+# en: Pushes all entities.  Speed: 
+tile.plate_push.tooltip=Skyver alle skapninger.  Fart: 
+
+# en: Conveyor Belt Corner
+tile.plate_push_corner.name=Transportbånd, hjørne
+
+# en: Fast Conveyor Belt
+tile.plate_push_fast.name=Raskt transportbånd
+
+# en: Fast Conveyor Belt Ramp
+tile.plate_push_fast_angle.name=Raskt transportbånd, rampe
+
+# en: Fast Conveyor Belt Corner
+tile.plate_push_fast_corner.name=Raskt transportbånd, hjørne
+
+# en: Conveyor Belt Ramp
+tile.plate_push_med_angle.name=Transportbånd, rampe
+
+# en: Slow Conveyor Belt
+tile.plate_push_slow.name=Langsomt transportbånd
+
+# en: Slow Conveyor Belt Ramp
+tile.plate_push_slow_angle.name=Langsomt transportbånd, rampe
+
+# en: Slow Conveyor Belt Corner
+tile.plate_push_slow_corner.name=Langsomt transportbånd, hjørne
+
+# en: Slowest Conveyor Belt
+tile.plate_push_slowest.name=Langsomste transportbånd
+
+# en: Slowest Conveyor Belt Ramp
+tile.plate_push_slowest_angle.name=Langsomste transportbånd, rampe
+
+# en: Slowest Conveyor Belt Corner
+tile.plate_push_slowest_corner.name=Langsomste transportbånd, hjørne
+
+# en: Plate data copied into block
+tile.plate_vector.copied=Dataene fra platen er kopiert til blokken
+
+# en: Pitch
+tile.plate_vector.gui.angle=Helning
+
+# en: Strength
+tile.plate_vector.gui.power=Styrke
+
+# en: Silent
+tile.plate_vector.gui.sound0=Stille
+
+# en: Sound
+tile.plate_vector.gui.sound1=Lyd
+
+# en: Aerial Faith Plate
+tile.plate_vector.name=Luftig tillitsplate
+
+# en: Pitch: 
+tile.plate_vector.tooltip.angle=Helning: 
+
+# en: Power: 
+tile.plate_vector.tooltip.power=Kraft: 
+
+# en: Yaw: 
+tile.plate_vector.tooltip.yaw=Dreining: 
+
+# en: End Platinum Ore
+tile.platinum_end_ore.name=End-platinamalm
+
+# en: Nether Platinum Ore
+tile.platinum_nether_ore.name=Netherplatinamalm
+
+# en: Poison
+tile.poison.name=Gift
+
+# en: Preview Hidden
+tile.preview.button.off=Forhåndsvisning skjult
+
+# en: Preview Rendered
+tile.preview.button.on=Forhåndsvisning vist
+
+# en: End Black Quartz Ore
+tile.quartz_black_end_ore.name=Svart End-kvartsmalm
+
+# en: Nether Black Quartz Ore
+tile.quartz_black_nether_ore.name=Svart netherkvartsmalm
+
+# en: End Charged Certus Quartz Ore
+tile.quartz_certus_charged_end_ore.name=Ladet End-certuskvartsmalm
+
+# en: Nether Charged Certus Quartz Ore
+tile.quartz_certus_charged_nether_ore.name=Ladet nethercertuskvartsmalm
+
+# en: End Certus Quartz Ore
+tile.quartz_certus_end_ore.name=End-certuskvartsmalm
+
+# en: Nether Certus Quartz Ore
+tile.quartz_certus_nether_ore.name=Nethercertuskvartsmalm
+
+# en: Always On
+tile.redstone.button0=Alltid på
+
+# en: Requires Redstone
+tile.redstone.button1=Krever redstone
+
+# en: End Ruby Ore
+tile.ruby_end_ore.name=Enderubinmalm
+
+# en: Nether Ruby Ore
+tile.ruby_nether_ore.name=Netherrubinmalm
+
+# en: End Sapphire Ore
+tile.sapphire_end_ore.name=End-safirmalm
+
+# en: Nether Sapphire Ore
+tile.sapphire_nether_ore.name=Nethersafirmalm
+
+# en: Sensor Display
+tile.screen_target.name=Sensorskjerm
+
+# en: Display properties of a distant block
+tile.screen_target.tooltip=Viser egenskapene til en blokk langt unna
+
+# en: End Silver Ore
+tile.silver_end_ore.name=End-sølvmalm
+
+# en: Nether Silver Ore
+tile.silver_nether_ore.name=Nethersølvmalm
+
+# en: Cool fluid into solid items, with JEI support and Crafttweaker zenscript support.
+tile.solidifier.guide=Kjøler væske til faste gjenstander, støtter JEI og CraftTweaker (ZenScript).
+
+# en: Solidifier
+tile.solidifier.name=Størkner
+
+# en: Convert fluid into items
+tile.solidifier.tooltip=Gjør væske om til gjenstander
+
+# en: SFX Block
+tile.sound_player.name=Lydeffektblokk
+
+# en: Can play almost any sound
+tile.sound_player.tooltip=Kan spille nesten alle lyder
+
+# en: Diamond Spikes
+tile.spikes_diamond.name=Diamantpigger
+
+# en: Powered by redstone; kills give experience and player-only drops
+tile.spikes_diamond.tooltip=Drives av redstone; drap gir erfaring og ting bare spillere får
+
+# en: Iron Spikes
+tile.spikes_iron.name=Jernpigger
+
+# en: Powered by redstone; damage on contact
+tile.spikes_iron.tooltip=Drives av redstone; skader ved berøring
+
+# en: Put water below to enable
+tile.sprinkler.empty=Ha vann under for å slå på
+
+# en: Sprinkler
+tile.sprinkler.name=Vannspreder
+
+# en: Particle splashes turned off
+tile.sprinkler.particles.false=Partikkelsprut er slått av
+
+# en: Particle splashes turned on
+tile.sprinkler.particles.true=Partikkelsprut er slått på
+
+# en: Place over water and near crops
+tile.sprinkler.tooltip=Plasser over vann og nær avlinger
+
+# en: Magic Bean Sprout
+tile.sprout.name=Magisk bønnespire
+
+# en: Bullseye Target
+tile.target.name=Skyteskive
+
+# en: Emits redstone based on where the arrow lands
+tile.target.tooltip=Gir redstone etter hvor pilen treffer
+
+# en: End Thorium Ore
+tile.thorium_end_ore.name=End-thoriummalm
+
+# en: Nether Thorium Ore
+tile.thorium_nether_ore.name=Netherthoriummalm
+
+# en: End Tin Ore
+tile.tin_end_ore.name=End-tinnmalm
+
+# en: Nether Tin Ore
+tile.tin_nether_ore.name=Nethertinnmalm
+
+# en: End Titanium Ore
+tile.titanium_end_ore.name=End-titanmalm
+
+# en: Nether Titanium Ore
+tile.titanium_nether_ore.name=Nethertitanmalm
+
+# en: Quick Trade
+tile.tool_trade.button.tooltip=Hurtighandel
+
+# en: Trash Void
+tile.trash.name=Søppeltomrom
+
+# en: Dispose of any fluid or item
+tile.trash.tooltip=Kast hvilken som helst væske eller gjenstand
+
+# en: Warning! DELETES all items
+tile.trash.warning=Advarsel! SLETTER alle gjenstander
+
+# en: End Tritanium Ore
+tile.tritanium_end_ore.name=End-tritaniummalm
+
+# en: Nether Tritanium Ore
+tile.tritanium_nether_ore.name=Nethertritaniummalm
+
+# en: End Tungsten Ore
+tile.tungsten_end_ore.name=End-wolframmalm
+
+# en: Nether Tungsten Ore
+tile.tungsten_nether_ore.name=Netherwolframmalm
+
+# en: The config file has blocked this from being uncrafted
+tile.uncrafting.blacklist=Konfigurasjonsfilen har sperret denne for demontering
+
+# en: Empty
+tile.uncrafting.empty=Tom
+
+# en: Enchantment mismatch
+tile.uncrafting.enchantmatch=Fortryllelsene passer ikke sammen
+
+# en: No recipe found
+tile.uncrafting.norecipe=Fant ingen oppskrift
+
+# en: Not enough items to satisfy recipe
+tile.uncrafting.notenoughitems=Ikke nok gjenstander til oppskriften
+
+# en: Recipe found
+tile.uncrafting.success=Fant oppskrift
+
+# en: Unknown Recipe Type
+tile.uncrafting.unknown=Ukjent oppskriftstype
+
+# en: Uncrafting Grinder
+tile.uncrafting_block.name=Demonteringskvern
+
+# en: Reverses most recipes
+tile.uncrafting_block.tooltip=Reverserer de fleste oppskrifter
+
+# en: End Uranium Ore
+tile.uranium_end_ore.name=End-uranmalm
+
+# en: Nether Uranium Ore
+tile.uranium_nether_ore.name=Netheruranmalm
+
+# en: Delete enchantments off anything
+tile.void_anvil.guide=Slett fortryllelser fra hva som helst
+
+# en: Void Anvil
+tile.void_anvil.name=Tomromsambolt
+
+# en: Delete enchantments off anything
+tile.void_anvil.tooltip=Slett fortryllelser fra hva som helst
+
+# en: Water Candle
+tile.water_candle.name=Vannlys
+
+# en: Increase nearby spawns when lit
+tile.water_candle.tooltip=Flere skapninger dukker opp i nærheten når det er tent
+
+# en: Wireless Receiver
+tile.wireless_receiver.name=Trådløs mottaker
+
+# en: Receive wireless redstone signals from a Transmitter
+tile.wireless_receiver.tooltip=Mottar trådløse redstone-signaler fra en sender
+
+# en: No target saved
+tile.wireless_transmitter.empty=Ikke noe mål lagret
+
+# en: Wireless Transmitter
+tile.wireless_transmitter.name=Trådløs sender
+
+# en: Saved coordinates: 
+tile.wireless_transmitter.saved=Lagrede koordinater: 
+
+# en: Experience
+tile.xpjuice.name=Erfaring
+
+# en: End Yellorite Ore
+tile.yellorite_end_ore.name=End-yellorittmalm
+
+# en: Nether Yellorite Ore
+tile.yellorite_nether_ore.name=Netheryellorittmalm
+
+# en: End Zinc Ore
+tile.zinc_end_ore.name=End-sinkmalm
+
+# en: Nether Zinc Ore
+tile.zinc_nether_ore.name=Nethersinkmalm
+
+# en: Arrow of Bouncing
+tipped_arrow.effect.bounce=Sprettpil
+
+# en: Arrow of Butterfingers
+tipped_arrow.effect.butter=Fomlefingerpil
+
+# en: Arrow of Butterfingers II
+tipped_arrow.effect.butter2=Fomlefingerpil II
+
+# en: Arrow of Ender
+tipped_arrow.effect.ender=Enderpil
+
+# en: Arrow of Frostwalking
+tipped_arrow.effect.frostwalker=Frostvandringspil
+
+# en: Arrow of Haste
+tipped_arrow.effect.haste2=Hastpil
+
+# en: Arrow of Health Boost
+tipped_arrow.effect.healthboost=Helseøkningspil
+
+# en: Arrow of Magnetism
+tipped_arrow.effect.magnet=Magnetismepil
+
+# en: Arrow of Resistance
+tipped_arrow.effect.resistance2=Motstandspil
+
+# en: Arrow of Saturation
+tipped_arrow.effect.saturation=Metningspil
+
+# en: Arrow of Slowfall
+tipped_arrow.effect.slowfall=Saktefallpil
+
+# en: Arrow of Snow
+tipped_arrow.effect.snow=Snøpil
+
+# en: Arrow of Swim Speed
+tipped_arrow.effect.swim=Svømmefartspil
+
+# en: Arrow of Swim Speed II
+tipped_arrow.effect.swim2=Svømmefartspil II
+
+# en: Arrow of Waterwalking
+tipped_arrow.effect.waterwalk=Vannvandringspil
+
+# en: Arrow of Wither
+tipped_arrow.effect.wither=Visnepil
+
+# en: Direction: Forward
+tool.action.forward=Retning: Framover
+
+# en: Off
+tool.action.off=Av
+
+# en: On
+tool.action.on=På
+
+# en: Pull
+tool.action.pull=Trekk
+
+# en: Push
+tool.action.push=Skyv
+
+# en: Direction: Reverse
+tool.action.reverse=Retning: Bakover
+
+# en: Rotate
+tool.action.rotate=Roter
+
+# en: Single
+tool.action.single=Enkel
+
+# en: Found: 
+tool_prospector.found=Funnet: 
+
+# en: Nothing of interest up to 
+tool_prospector.none=Ikke noe av interesse opp til 
+
+# en: Hollow at distance 
+tool_spelunker.cave=Hult på avstand 
+
+# en: Lava found at distance 
+tool_spelunker.lava=Lava funnet på avstand 
+
+# en: Solid up to distance 
+tool_spelunker.none=Massivt opp til avstand 
+
+# en: Water found at distance 
+tool_spelunker.water=Vann funnet på avstand 
+
+# en: Deposit and swap items here
+toolcircle.swap=Legg inn og bytt gjenstander her
+
+# en: Burn Time: 
+tooltip.burntime=Brenntid: 
+
+# en: Unlocked Inventory Crafting
+unlocks.crafting=Låste opp arbeidsbenk i inventaret
+
+# en: Unlocked Extended Inventory
+unlocks.extended=Låste opp utvidet inventar
+
+# en: Step Height Disabled
+unlocks.stepheight.false=Høyere steg slått av
+
+# en: Step Height Enabled
+unlocks.stepheight.true=Høyere steg slått på
+
+# en: Mode: Double Shot
+wand.action.double=Modus: Dobbeltskudd
+
+# en: Mode: Single Shot
+wand.action.single=Modus: Enkeltskudd
+
+# en: Mode: Triple Shot
+wand.action.triple=Modus: Trippelskudd
+
+# en: Scepter Inventory is Empty
+wand.inventory.empty=Lageret i septeret er tomt
+
+# en: Mode: Generic Liquid
+wand.liquid.generic=Modus: Vanlig væske
+
+# en: Mode: Lava
+wand.liquid.lava=Modus: Lava
+
+# en: Mode: Water
+wand.liquid.water=Modus: Vann
+
+# en: No Targets Found
+wand.result.notargets=Fant ingen mål
+
+# en: Cannot cross dimensions
+wireless.dimension=Kan ikke krysse dimensjoner
+
+# en: Bind a location to a GPS Marker
+wireless.empty=Lagre et sted i en GPS-markør
+
+# en: Detect target block
+wireless.target=Finn målblokk
+
+# en: End Ore
+world.endore.title=End-malm
+
+# en: Nether Ore
+world.netherore.title=Nethermalm
+
+# en: Toggle between collecting or dispensing Exp Orbs; Player can always crouch to deposit regardless
+button.exp_pylon.collect.tooltip=Bytter mellom å samle inn og gi ut erfaringskuler. Spilleren kan uansett snike for å sette inn
+
+# en: Area will attempt to harvest the whole area at once at the cost of fuel
+button.harvester.mode.tooltip=Prøver å høste hele området på én gang, mot ekstra drivstoff
+
+# en: Gives you the power of multi jump (double jump) when enchanted on boots.  One extra jump per level, after that cooldown kicks in, sneak to jump normally.
+enchantment.cyclicmagic.enchantment.launch.desc=Lar deg hoppe flere ganger (dobbelthopp) når støvlene er fortryllet. Ett ekstra hopp per nivå, deretter må du vente litt. Snik for å hoppe vanlig.
+
+# en: Leeches life points from your target on attack, and even more on kill.
+enchantment.cyclicmagic.enchantment.lifeleech.desc=Suger livspoeng fra målet når du angriper, og enda mer når du dreper.
+
+# en: Increases experience drops for killing and mining by factor of $0 per level.  Rarity is $1
+enchantment.expboost.guide=Øker erfaringen du får for drap og gruvedrift med faktor $0 per nivå. Sjeldenhet: $1
+
+# en: Gives you the power of multi jump (double jump) when enchanted on boots.  One extra jump per level, after that a cooldown of $0 ticks; sneak to jump normally.  Rarity is $1
+enchantment.launch.guide=Lar deg hoppe flere ganger (dobbelthopp) når støvlene er fortryllet. Ett ekstra hopp per nivå, deretter en ventetid på $0 tikk. Snik for å hoppe vanlig. Sjeldenhet: $1
+
+# en: Leeches life points from your target on attack, and even more on kill.  Rarity is $0
+enchantment.lifeleech.guide=Suger livspoeng fra målet når du angriper, og enda mer når du dreper. Sjeldenhet: $0
+
+# en: Makes you magnetic for item stacks and experience on the ground with radius of $0.  Rarity is $1
+enchantment.magnet.guide=Gjør deg magnetisk for gjenstander og erfaring på bakken i en radius på $0. Sjeldenhet: $1
+
+# en: Inflicts the poison status effect on the target for $0 ticks per enchantment level.  Rarity is $1
+enchantment.venom.guide=Forgifter målet i $0 tikk per fortryllelsesnivå. Sjeldenhet: $1
+
+# en: Resets all expired trades on a villager - trades that have a red X on them.  Or cures a zombie villager.
+item.apple_emerald.guide=Fornyer alle utløpte byttehandler hos en landsbyboer, altså dem med et rødt kryss. Kurerer også en zombielandsbyboer.
+
+# en: Stuns enemies and picks up items.  Bounces off blocks or returns after a fixed distance.  Attempts to activate any block it hits or passes through such as Levers and Buttons.  
+item.boomerang.guide=Lammer fiender og plukker opp gjenstander. Spretter av blokker eller kommer tilbake etter en viss avstand. Prøver å utløse blokker den treffer eller passerer, for eksempel spaker og knapper.  
+
+# en: Use this to copy data from a sign or noteblock.  Then you can paste it any time later.   Craft it again to erase the data.
+item.carbon_paper.guide=Kopierer data fra et skilt eller en noteblokk. Du kan lime dem inn når som helst senere. Legg den på arbeidsbenken igjen for å slette dataene.
+
+# en: Use on a block to save a location and use in a wireless machine.  Use on bedrock to clear item data. 
+item.card_location.guide=Bruk den på en blokk for å lagre en posisjon, og bruk den i en trådløs maskin. Bruk den på grunnfjell for å slette dataene. 
+
+# en: Use this to walk on air.  Right click in your inventory to turn it off.  Compatible with baubles API.  
+item.charm_air.guide=Lar deg gå på luft. Høyreklikk i inventaret for å slå den av. Virker med Baubles.  
+
+# en: This will cure poison or wither effects that you get hit with at the cost of durability.  Right click in your inventory to turn it off.  Compatible with baubles API.  
+item.charm_antidote.guide=Fjerner gift og wither du blir rammet av, mot litt holdbarhet. Høyreklikk i inventaret for å slå den av. Virker med Baubles.  
+
+# en: Increases your rowing speed in a boat.  Right click in your inventory to turn it off.  Compatible with baubles API.  
+item.charm_boat.guide=Får deg til å ro raskere i båt. Høyreklikk i inventaret for å slå den av. Virker med Baubles.  
+
+# en: Gives fire protection if you are in lava or fire at the cost of durability.  Right click in your inventory to turn it off.  Compatible with baubles API.   
+item.charm_fire.guide=Beskytter mot brann når du står i lava eller ild, mot litt holdbarhet. Høyreklikk i inventaret for å slå den av. Virker med Baubles.   
+
+# en: Gives you a passive speed boost, can be stacked with speed potions.  Right click in your inventory to turn it off.  Compatible with baubles API.   
+item.charm_speed.guide=Gjør deg raskere hele tiden og kan kombineres med fartseliksirer. Høyreklikk i inventaret for å slå den av. Virker med Baubles.   
+
+# en: This gives you water breathing effect if it finds you running out of air.  Right click in your inventory to turn it off.  Compatible with baubles API.   
+item.charm_water.guide=Lar deg puste under vann når du er i ferd med å gå tom for luft. Høyreklikk i inventaret for å slå den av. Virker med Baubles.   
+
+# en: This was created when a chest sack is used on a tile entity, containing all of its data for transport.
+item.chest_sack.guide=Ble laget da en kistesekk ble brukt på en blokkentitet. Inneholder alle dataene, klare til flytting.
+
+# en: A simple chest transporter.  Works on any tile entity to pick it up and gently place down with all contents/data intact.
+item.chest_sack_empty.guide=En enkel kistetransportør. Plukker opp alle slags blokkentiteter og setter dem forsiktig ned igjen med alt innhold i behold.
+
+# en: Unlock a permanent 3x3 crafting table inside your inventory.  Once unlocked, you can open it with a keybinding or with a button in your inventory.
+item.crafting_food.guide=Låser opp en fast 3x3-arbeidsbenk i inventaret ditt. Når den er låst opp, kan du åpne den med en tast eller med en knapp i inventaret.
+
+# en: Amber Alloy made from an alloy of raw materials, elemental magic, and liquid gemstones.  Crafting material
+item.crystallized_amber.guide=Ravlegering av råmaterialer, elementmagi og flytende edelsteiner. Fremstillingsmateriale
+
+# en: Its inventory is the same as a Dropper.  Use an activator rail to make it drop one of its items.
+item.dropper_minecart.guide=Har samme inventar som en dropper. Bruk en aktiveringsskinne for å få den til å slippe en av gjenstandene.
+
+# en: This creates a powerful explosion that does not hurt players or mobs.  It does break blocks, but unlike regular explosions no blocks are lost, so it acts like mining.
+item.dynamite_mining.guide=Lager en kraftig eksplosjon som ikke skader spillere eller skapninger. Den ødelegger blokker, men i motsetning til vanlige eksplosjoner går ingen tapt, så den virker som gruvedrift.
+
+# en: This creates a powerful explosion that does not destroy blocks or hurt creatures.
+item.dynamite_safe.guide=Lager en kraftig eksplosjon som verken ødelegger blokker eller skader skapninger.
+
+# en: Charge and launch dark fireballs.  Dark Fire does not destroy blocks or hurt players at all.
+item.ender_blaze.guide=Lad opp og skyt mørke ildkuler. Mørk ild ødelegger ikke blokker og skader ikke spillere i det hele tatt.
+
+# en: Reuseable ender eye for finding strongholds.  The spawned flying eyes will never drop an item.
+item.ender_eye_orb.guide=Enderøye til gjenbruk for å finne festninger. De flyvende øynene slipper aldri en gjenstand.
+
+# en: Better than your regular snowball.  When it lands, it keeps stacking snow layers up.
+item.ender_snow.guide=Bedre enn en vanlig snøball. Der den lander, legger den på stadig flere lag med snø.
+
+# en: Throw these to make explosions.  There are six different levels of power.  These are standard normal explosions with no special properties.
+item.ender_tnt_1.guide=Kast disse for å lage eksplosjoner. Det finnes seks ulike styrker. Dette er helt vanlige eksplosjoner uten spesielle egenskaper.
+
+# en: A throwable torch.  This places a torch in the world wherever it lands.
+item.ender_torch.guide=En fakkel du kan kaste. Den plasserer en fakkel der den lander.
+
+# en: Throw a bunch of these at a herd of sheeep to shear them all at a distance.  Gives a slight bonus to wool drops compared to regular shears.
+item.ender_wool.guide=Kast en haug av disse mot en saueflokk for å klippe alle på avstand. Gir litt mer ull enn en vanlig saks.
+
+# en: Summons a beam of Evoker Fangs in whatever direction youre facing.  Must be used on an entity or a block.
+item.evoker_fang.guide=Tilkaller en stråle av åndemanerhoggtenner i retningen du ser. Må brukes på en skapning eller en blokk.
+
+# en: Eating increases your step height to a full block like a horse (eat again to undo)
+item.food_step.guide=Når du spiser den, kan du gå rett opp en hel blokk, som en hest (spis én til for å oppheve det)
+
+# en: Eating increases your step height to a full block like a horse (eat again to undo)
+item.food_step.tooltip=Når du spiser den, kan du gå rett opp en hel blokk, som en hest (spis én til for å oppheve det)
+
+# en: A balanced way to get the power of flight.  Gives you a few (stackable) minutes of creative flight each time its eaten.  Use milk to remove.  
+item.glowing_chorus.guide=En balansert måte å få evnen til å fly på. Gir noen minutter med kreativ flyging (kan legges sammen) hver gang du spiser den. Drikk melk for å fjerne virkningen.  
+
+# en: Gives you a few (stackable) minutes of creative flight each time its eaten.
+item.glowing_chorus.tooltip=Gir noen minutter med kreativ flyging (kan legges sammen) hver gang du spiser den.
+
+# en: Enables glowing night vision while worn, you can also turn it on and off by right-clicking (works in most inventory screens)
+item.glowing_helmet.guide=Gir glødende nattsyn når du har dem på. Du kan også slå dem av og på med høyreklikk (virker i de fleste inventarvinduer)
+
+# en: Increase the speed of your horse by feeding it a few of these.
+item.horse_upgrade_speed.guide=Gi hesten din noen av disse for å gjøre den raskere.
+
+# en: Use on a horse to replace it with a new Zombie Horse.  It will remember its tamed owner but drop its items.  
+item.horse_upgrade_type.guide=Bruk den på en hest for å bytte den ut med en ny zombiehest. Den husker eieren sin, men slipper gjenstandene den bærer.  
+
+# en: Feed this to your horse and it will change color.  Stays within the rules for vanilla Minecraft horse spawning.
+item.horse_upgrade_variant.guide=Gi den til hesten din, så skifter den farge. Fargene er de samme som hos vanlige hester i Minecraft.
+
+# en: Capture any living creature (non-player) in this magical ball by throwing it at your target.  Release it by throwing it again.
+item.magic_net.guide=Kast denne magiske kulen på en levende skapning (ikke spillere) for å fange den. Kast den igjen for å slippe skapningen fri.
+
+# en: Remote redstone lever that you bind to a lever in the world by sneaking.  Works across any distance including dimensions if the chunk is loaded.  
+item.password_remote.guide=Fjernstyrt redstone-spak som du binder til en spak i verdenen ved å snike. Virker over alle avstander, også mellom dimensjoner, hvis verdensbiten er lastet.  
+
+# en: Bind this to a lever in the world (shift click) to activate it remotely
+item.password_remote.tooltip=Bind den til en spak i verdenen (Shift-klikk) for å utløse den på avstand
+
+# en: Burn to create energy in the Peat-fired Generator.  This drops from Peat Deposit when harvested.  It burns for 200 ticks.
+item.peat_fuel.guide=Brenn den for å lage energi i den torvfyrte generatoren. Fås når du høster en torvforekomst. Brenner i 200 tikk.
+
+# en: Burn to create energy in the Peat-fired Generator.  This drops from Peat Deposit when harvested.  It burns for 200 ticks.
+item.peat_fuel_enriched.guide=Brenn den for å lage energi i den torvfyrte generatoren. Fås når du høster en torvforekomst. Brenner i 200 tikk.
+
+# en: [EXPERIMENTAL FEATURE] Spawn a Target Dummy Spawner that measures damage done by a player
+item.robot_spawner.tooltip=[EKSPERIMENTELL FUNKSJON] Lager en spawner for treningsdukke som måler skaden en spiller gjør
+
+# en: Ten times the durability of regular shears.  Can also harvest whole melons and pumpkins.  
+item.shears_obsidian.guide=Ti ganger så holdbar som en vanlig saks. Kan også høste hele meloner og gresskar.  
+
+# en: Edit sign text, color, and font.  Save data in the sign is fully vanilla compatible, same NBT tags as command blocks when they set colour. 
+item.sign_editor.guide=Rediger tekst, farge og skrift på skilt. Dataene i skiltet er helt vanlige Minecraft-data, med de samme NBT-taggene som kommandoblokker bruker for farger. 
+
+# en: Use this to make yourself start sleeping right where you stand.  Potion results can be toggled in config.
+item.sleeping_mat.guide=Bruk den for å legge deg til å sove akkurat der du står. Eliksirvirkningene kan slås av i oppsettet.
+
+# en: Charge like a bow.  Shoot with pebbles in your inventory.  Ammo is any item with ore dict matching 'rock'.
+item.slingshot_weapon.guide=Spennes som en bue. Skyt med småstein fra inventaret. Alle gjenstander med navnet 'rock' i malmordboken kan brukes som ammunisjon.
+
+# en: Grow a magical plant that gives a random junk or treasure when harvested.
+item.sprout_seed.guide=Dyrk en magisk plante som gir tilfeldig skrot eller en skatt når du høster den.
+
+# en: A simple bag that can hold anything, a portable chest.  Optionally can auto deposit by hitting containers.  Change the items colour in the GUI.  
+item.storage_bag.guide=En enkel sekk som rommer hva som helst, en bærbar kiste. Kan også tømmes automatisk når du slår på beholdere. Du kan endre fargen i vinduet.  
+
+# en: Unbreakable sword with a special right-click ability to launch an ender pearl
+item.sword_ender.guide=Uknuselig sverd som skyter en enderperle når du høyreklikker
+
+# en: Unbreakable sword with a special right-click ability to launch a slowness potion
+item.sword_slowness.guide=Uknuselig sverd som skyter en treghetseliksir når du høyreklikker
+
+# en: Unbreakable sword with a special right-click ability to launch a weakness potion
+item.sword_weakness.guide=Uknuselig sverd som skyter en svakhetseliksir når du høyreklikker
+
+# en: Whenever this detects darkness at your feet, it places a torch there and drains some durability.  Right click in your inventory to turn it off.  
+item.tool_auto_torch.guide=Når det er mørkt ved føttene dine, setter den ned en fakkel der og bruker litt holdbarhet. Høyreklikk i inventaret for å slå den av.  
+
+# en: Teleporter that works only vertically, and only if it can find an empty space with a surface above.  Works on yourself, or target another entity.
+item.tool_elevate.guide=Teleporterer bare rett opp eller ned, og bare hvis det finnes et tomt rom med gulv der. Virker på deg selv eller på en annen entitet.
+
+# en: This will harvest & replant an area around where you use it; similar to the Harvester machine except it works all at once.
+item.tool_harvest_crops.guide=Høster området rundt der du bruker den, og planter på nytt. Ligner på høstemaskinen, men gjør alt på én gang.
+
+# en: Tells you exactly which mobs can spawn on the targeted block.  Natural spawns only, ignores mob spawner blocks.  Useful for making slime, witch, and wither skeleton farms.
+item.tool_spawn_inspect.guide=Viser nøyaktig hvilke skapninger som kan dukke opp på blokken du peker på. Gjelder bare naturlige skapninger, ikke spawnerblokker. Nyttig når du bygger farmer for slimer, hekser og witherskjeletter.
+
+# en: Replaces blocks and air with your inventory contents. Left click to change size
+item.tool_swap.tooltip=Bytter ut blokker og luft med innholdet i inventaret ditt. Venstreklikk for å endre størrelsen
+
+# en: Exchange the blocks selected with ones in your inventory.  Only replaces blocks that match with the targeted center block.
+item.tool_swap_match.guide=Bytter ut de valgte blokkene med blokker fra inventaret. Erstatter bare blokker som er like den midterste.
+
+# en: Use near a villager for an advanced trading menu.  Has convenience buttons that perform one trade with each click.  Fully respects all villager trading rules, mechanics, locks, and unlocks.
+item.tool_trade.guide=Bruk den nær en landsbyboer for å få en avansert handelsmeny. Har praktiske knapper som gjør ett bytte per klikk. Følger alle vanlige regler for handel med landsbyboere.
+
+# en: Warps you back home at cost of durability.  Your home is your respawn point, the same one set by your bed.  Will not work if no home spawn is set.
+item.tool_warp_home.guide=Teleporterer deg hjem mot litt holdbarhet. Hjemmet er gjenoppstandelsespunktet ditt, det samme som sengen setter. Virker ikke hvis du ikke har noe slikt punkt.
+
+# en: Turns nearby flowing water into source water.  Fills lakes and rivers out very quickly.
+item.water_spreader.guide=Gjør rennende vann i nærheten om til kildevann. Fyller opp innsjøer og elver svært raskt.
+
+# en: Set the recipe, and this will autocraft as many as it can.  Has slots for input materials and output.
+tile.auto_crafter.guide=Velg oppskriften, så lages så mange som mulig automatisk. Har plasser for materialer inn og varer ut.
+
+# en: Package items in bulk such as iron and gold into blocks.  Supports custom recipes added using CraftTweaker.  
+tile.auto_packager.guide=Pakker gjenstander som jern og gull til blokker i store mengder. Støtter egne oppskrifter fra CraftTweaker.  
+
+# en: Stores one million energy units (FE).  Has a slot to charge up items.
+tile.battery.guide=Lagrer én million energienheter (FE). Har en plass der gjenstander kan lades.
+
+# en: When repairs are complete the item moves to the opposite slot.  Can be automated with cables & hoppers. 
+tile.block_anvil.guide=Når reparasjonen er ferdig, flyttes gjenstanden til plassen på den andre siden. Kan automatiseres med kabler og trakter. 
+
+# en: Add lava into the internal tank.  When repairs are complete the item moves to the opposite slot.  Can be automated with cables & hoppers. 
+tile.block_anvil_magma.guide=Fyll lava i den interne tanken. Når reparasjonen er ferdig, flyttes gjenstanden til plassen på den andre siden. Kan automatiseres med kabler og trakter. 
+
+# en: Feed in experience as a fluid, and then add any enchantable item. Can be automated with pipes & hoppers.
+tile.block_enchanter.guide=Fyll på flytende erfaring og legg inn en gjenstand som kan fortrylles. Kan automatiseres med rør og trakter.
+
+# en: Plants saplings on any grass-like block nearby.  Harvests logs from the bottom up.  Uses coal or power.
+tile.block_forester.guide=Planter spirer på alle gresslignende blokker i nærheten. Høster stammene nedenfra og opp. Bruker kull eller strøm.
+
+# en: Breaks itself all in a line when you break the adjacent one; Place in mid-air.
+tile.block_fragile_auto.tooltip=Bryter seg selv på rekke og rad når du bryter naboblokken. Kan settes rett ut i luften.
+
+# en: Climb this like a ladder, and sneak to build on the opposite side.  Replaceable scaffolding is just that, you can replace it with a block.
+tile.block_fragile_weak.guide=Klatre i den som i en stige, og snik for å bygge på motsatt side. Det er utskiftbart stillas: Du kan bytte det ut med en blokk.
+
+# en: A configurable block miner.  Give it a tool and set up its height and range.  
+tile.block_miner_smart.guide=En justerbar blokkgraver. Gi den et verktøy og still inn høyde og rekkevidde.  
+
+# en: Collects items in front of it.  Only fires once per second.  Can be redstone controlled.  Option to render the active selected area.
+tile.block_vacuum.guide=Samler gjenstander foran seg, bare én gang i sekundet. Kan styres med redstone. Området den dekker, kan vises.
+
+# en: Pick a shape and a size, and this will auto build a structure.  Shapes available include are Facing (wall), Square, Circle, Solid, Stairway, Sphere, and others.
+tile.builder_block.guide=Velg form og størrelse, så bygges strukturen automatisk. Du kan velge blant annet flate (vegg), firkant, sirkel, massiv, trapp og kule.
+
+# en: Dehydrate certain items.  Add more recipes using CraftTweaker.  Lava is optional but will increase processing speed.
+tile.dehydrator.guide=Tørker enkelte gjenstander. Legg til flere oppskrifter med CraftTweaker. Lava er valgfritt, men gjør at det går raskere.
+
+# en: Randomize on placement.  Interact with it in the world to roll again.  Outputs redstone signal using a Comparator
+tile.dice.guide=Får en tilfeldig verdi når den settes ned. Klikk på den for å trille på nytt. Gir redstone-signal gjennom en sammenligner
+
+# en: Transfer energy out of machines.  Can be used with cables and machines.  Compatible with all Forge Energy systems such as RF.  
+tile.energy_pump.guide=Henter energi ut av maskiner. Kan brukes sammen med kabler og maskiner. Passer til alle Forge Energy-systemer, som RF.  
+
+# en: Sends out a redstone signal based on the nearby entities found.  You can control entity type, range, and numbers to detect.
+tile.entity_detector.guide=Sender et redstone-signal ut fra hvilke entiteter som er i nærheten. Du bestemmer entitetstype, rekkevidde og antall.
+
+# en: Collect nearby XP orbs, then release or bottle them later.  You can also deposit experience directly.
+tile.exp_pylon.guide=Samler erfaringskuler i nærheten, så du kan slippe dem ut eller tappe dem på flaske senere. Du kan også sette inn erfaring direkte.
+
+# en: Used to move entities in the world.  Use its interface to control direction and range.
+tile.fan.guide=Brukes til å flytte entiteter i verdenen. Still inn retning og rekkevidde i vinduet.
+
+# en: Use flint to start a fire on redsotne signal.  Can face any direction.  Chance to consume flint.  
+tile.fire_starter.guide=Tenner opp med flintstein når den får et redstone-signal. Kan peke i alle retninger. Flintsteinen kan bli brukt opp.  
+
+# en: Fill this with a bucket or fluid cables.  Places fluid in the world on redstone power.  
+tile.fluid_placer.guide=Fyll den med en bøtte eller væskekabler. Plasserer væske i verdenen når den får redstone-signal.  
+
+# en: Drains straight out in one direction between any compatible blocks.  Connect this to another tank or Fluid Cable.
+tile.fluid_pump.guide=Tapper rett ut i én retning mellom blokker som passer. Koble den til en annen tank eller en væskekabel.
+
+# en: Imbue your bow with secret powers.  Place in an ingredient and a bow, and then apply a redstone signal.  Sneak right-click while it is empty to list valid recipes.  
+tile.imbuer.guide=Gi buen din hemmelige krefter. Legg inn en ingrediens og en bue, og gi den et redstone-signal. Snik og høyreklikk mens den er tom for å se gyldige oppskrifter.  
+
+# en: Connect to item cables or hoppers to sort anything in any direction.  Each colour has one direction inspired by the Buildcraft diamond cables.
+tile.item_pipe_sort.guide=Koble den til gjenstandskabler eller trakter for å sortere hva som helst i alle retninger. Hver farge har sin egen retning, inspirert av diamantrørene i BuildCraft.
+
+# en: Pulls items and exp every $t$ ticks.  On by default; can be turned off by giving it redstone power.
+tile.magnet_block.tooltip=Trekker til seg gjenstander og erfaring hvert $t$ tikk. Er på som standard, men kan slås av med redstone-strøm.
+
+# en: Emits signal based on current moons phase.  Power ranges along 1,3,5,7,9,11,13,15 and back down again.  Stays powered during the day, and changes every night as the moon shifts phases.  
+tile.moon_sensor.guide=Sender et signal ut fra månefasen. Styrken går 1, 3, 5, 7, 9, 11, 13, 15 og ned igjen. Signalet varer hele dagen og endres hver natt når månen skifter fase.  
+
+# en: After the Peat Bog soaks in water, it turns into a Peat Deposit and can be harvested to get Peat Fuel
+tile.peat_baked.guide=Når torvmyren har trukket til seg vann, blir den til en torvforekomst som kan høstes for å få torvbrensel
+
+# en: Burn peat to create Energy.  Create Peat Fuel using Biomass, Peat Bog, and Carbon Catalyst.
+tile.peat_generator.guide=Brenn torv for å lage energi. Lag torvbrensel av biomasse, torvmyr og karbonkatalysator.
+
+# en: Let sit in water to turn into Solid Peat.  Then harvest the Peat Deposit to obtain Peat Fuel
+tile.peat_unbaked.guide=La den stå i vann til den blir til fast torv. Høst så torvforekomsten for å få torvbrensel
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_extra.guide=Skyter entiteter opp i luften. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler.
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_large.guide=Skyter entiteter opp i luften. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler.
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_med.guide=Skyter entiteter opp i luften. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler.
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_small.guide=Skyter entiteter opp i luften. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler.
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench.
+tile.plate_push.guide=Et enkelt transportbånd som skyver entiteter. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler. Dreies med skiftenøkkel.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails.
+tile.plate_push_corner.guide=Hjørnebånd kommer av seg selv når du setter ned et bånd og det finnes andre transportbånd i nærheten å koble til, omtrent som med skinner.
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench.
+tile.plate_push_fast.guide=Et enkelt transportbånd som skyver entiteter. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler. Dreies med skiftenøkkel.
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_fast_angle.guide=Skråbånd kommer av seg selv når du setter ned et bånd og det finnes transportbånd på skrå ovenfor, omtrent som med skinner.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails.
+tile.plate_push_fast_corner.guide=Hjørnebånd kommer av seg selv når du setter ned et bånd og det finnes andre transportbånd i nærheten å koble til, omtrent som med skinner.
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_med_angle.guide=Skråbånd kommer av seg selv når du setter ned et bånd og det finnes transportbånd på skrå ovenfor, omtrent som med skinner.
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench.
+tile.plate_push_slow.guide=Et enkelt transportbånd som skyver entiteter. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler. Dreies med skiftenøkkel.
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_slow_angle.guide=Skråbånd kommer av seg selv når du setter ned et bånd og det finnes transportbånd på skrå ovenfor, omtrent som med skinner.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails. 
+tile.plate_push_slow_corner.guide=Hjørnebånd kommer av seg selv når du setter ned et bånd og det finnes andre transportbånd i nærheten å koble til, omtrent som med skinner. 
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench. 
+tile.plate_push_slowest.guide=Et enkelt transportbånd som skyver entiteter. Virker både på levende skapninger og på ting som gjenstander og erfaringskuler. Dreies med skiftenøkkel. 
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_slowest_angle.guide=Skråbånd kommer av seg selv når du setter ned et bånd og det finnes transportbånd på skrå ovenfor, omtrent som med skinner.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails.
+tile.plate_push_slowest_corner.guide=Hjørnebånd kommer av seg selv når du setter ned et bånd og det finnes andre transportbånd i nærheten å koble til, omtrent som med skinner.
+
+# en: Yaw is the horizontal aim, Pitch is the vertical aim, and Strength affects the distance
+tile.plate_vector.tooltip.button=Giring er vannrett sikte, stigning er loddrett sikte, og styrken bestemmer avstanden
+
+# en: Target a block with a GPS marker, and you can display its fluid, energy, or item content
+tile.screen_target.guide=Merk en blokk med en GPS-markør, så kan du vise innholdet av væske, energi eller gjenstander
+
+# en: Can play almost any non-record sound on redstone signal.  Be careful playing music tracks over and over, they can will overlap.
+tile.sound_player.guide=Kan spille nesten alle lyder utenom musikkdisker når den får redstone-signal. Vær forsiktig med å spille musikk om og om igjen, sporene kan overlappe.
+
+# en: These spikes damage any entity touching it, as long as they are turned on with redstone.  Damage per tick is in the config file.
+tile.spikes_iron.guide=Piggene skader alle entiteter som berører dem, så lenge de er slått på med redstone. Skaden per tikk står i oppsettsfilen.
+
+# en: When this is harvested it randomly drops a block from a custom loot table (listed in config file)
+tile.sprout.guide=Når den høstes, slipper den en tilfeldig blokk fra en egen byttetabell (står i oppsettsfilen)
+
+# en: Emits redstone based on where the arrow lands.  Only works on the side, not top or bottom.
+tile.target.guide=Gir redstone-signal ut fra hvor pilen treffer. Virker bare på siden, ikke oppå eller under.
+
+# en: Dispose of any fluid or item by pumping items into this with hoppers or cables. 
+tile.trash.guide=Kvitt deg med hvilken som helst væske eller gjenstand ved å pumpe den inn her med trakter eller kabler. 
+
+# en: This will lookup and reverse any vanilla 2x2 or 3x3 recipe.  May not work with specialized modded recipes / machine recipes.
+tile.uncrafting_block.guide=Finner og omgjør alle vanlige 2x2- eller 3x3-oppskrifter. Virker kanskje ikke med spesielle oppskrifter fra mods eller maskiner.
+
+# en: Receive wireless redstone signals from a Transmitter.  Place this in the world first, then hit the transmitter on it.
+tile.wireless_receiver.guide=Tar imot trådløse redstone-signaler fra en sender. Sett denne ned først, og slå på den med senderen etterpå.
+
+# en: Transmit wireless redstone to a Receiver; hit this on a receiver to pick up coordinates.  Only sends to one receiver.
+tile.wireless_transmitter.guide=Sender trådløst redstone-signal til en mottaker. Slå på en mottaker med den for å hente koordinatene. Sender bare til én mottaker.
+
+# en: Transmit wireless redstone to a Receiver; hit this on a receiver to pick up coordinates
+tile.wireless_transmitter.tooltip=Sender trådløst redstone-signal til en mottaker. Slå på en mottaker med den for å hente koordinatene
+
+# en: These ores spawn all over the end, the details can be changed in config.  Iron and gold ores drop nuggets.
+world.endore.guide=Disse malmene finnes over hele Enden, detaljene kan endres i oppsettet. Jern- og gullmalm gir klumper.
+
+# en: These ores spawn all over the nether, the details can be changed in config.  Iron and gold ores drop nuggets.
+world.netherore.guide=Disse malmene finnes over hele Nether, detaljene kan endres i oppsettet. Jern- og gullmalm gir klumper.
+
+# en: This gives a chance for getting a mob head or a player head.  Creatures from other mods can be added in the config file, and need a players skin as a head.
+enchantment.beheading.guide=Gir sjanse for å få et skapningshode eller spillerhode. Skapninger fra andre modder kan legges til i oppsettsfilen og trenger et spillerskall som hode.
+
+# en: This gives a chance for getting a mob head or a player head.  Creatures from other mods can be added in the config file, and need a players skin as a head.
+enchantment.cyclicmagic.enchantment.beheading.desc=Gir sjanse for å få et skapningshode eller spillerhode. Skapninger fra andre modder kan legges til i oppsettsfilen og trenger et spillerskall som hode.
+
+# en: A magical book that stores your current location as a waypoint.  Teleport to the waypoint at a later at the cost of experience, based on distance (configurable).  Cannot cross dimensions, but it can store locations in any dimension.
+item.book_ender.guide=En magisk bok som lagrer stedet du er på, som et veipunkt. Teleporter til veipunktet senere mot erfaring, avhengig av avstanden (kan stilles inn). Den virker ikke på tvers av dimensjoner, men kan lagre steder i alle dimensjoner.
+
+# en: Works in your inventory or in a Baubles slot.  This charm saves you from the void; it detects if you have fallen down below $0 and teleports you way up into the sky instead. 
+item.charm_void.guide=Virker i inventaret eller i en smykkeplass. Amuletten redder deg fra tomrommet: Den oppdager om du har falt under $0, og teleporterer deg i stedet høyt opp i himmelen. 
+
+# en: Protects you from falling long distances.  If this is on when you fall more than six blocks, it gives you a short burst of the Slowfall potion effect, which is just like a parachute.  Right click in your inventory to turn it off.   
+item.charm_wing.guide=Beskytter deg mot lange fall. Er den på når du faller mer enn seks blokker, får du en kort stund eliksirvirkningen Sakte fall, som virker akkurat som en fallskjerm. Høyreklikk i inventaret for å slå den av.   
+
+# en: Eat this to phase through walls for a few seconds.  It teleports you back to the starting point if you would end up in a wall.  Otherwise you stay at the end with a few negative effects.
+item.corrupted_chorus.guide=Spis denne for å gå gjennom vegger i noen sekunder. Den teleporterer deg tilbake til utgangspunktet hvis du ville endt opp i en vegg. Ellers blir du der du er, med noen få negative virkninger.
+
+# en: All the emerald gear has the same attack and defense power as diamond, but slightly lower durability.  It has the same enchantability as gold (which is higher than diamond), so you are more likely to get higher quality enchantments when compared to diamond.
+item.emeraldgear.guide=Alt smaragdutstyr har samme angrep og forsvar som diamant, men litt lavere holdbarhet. Det er like lett å fortrylle som gull (lettere enn diamant), så du har større sjanse for å få bedre fortryllelser enn med diamant.
+
+# en: This flies towards the nearest mob spawner (which is usually in a dungeon or mineshaft), similar to how the Ender Eye flies to the stronghold portal.  It flies quite slowly at first, then gradually speeds up, and when it gets close enough it then starts moving more vertically.  However this does have a maximum range, so nothing will happen if you are too far away.  Maximum range is in config, in number of blocks in any direction.
+item.ender_dungeon.guide=Denne flyr mot den nærmeste spawneren (som vanligvis er i et fangehull eller en gruvesjakt), omtrent som enderøyet flyr til portalen i festningen. Først flyr den ganske sakte, så får den mer og mer fart, og når den er nær nok, beveger den seg mer loddrett. Men den har en største rekkevidde, så ingenting skjer hvis du er for langt unna. Den største rekkevidden står i oppsettet, i antall blokker i alle retninger.
+
+# en: A re-useable ender pearl, with a twist.  When this launches an ender pearl, you also get mounted on the ender pearl and fly with it, so you can see where you will land.
+item.ender_pearl_mounted.guide=En enderperle som kan brukes om igjen, med en vri. Når den skyter ut en enderperle, sitter du på enderperlen og flyr med den, så du kan se hvor du lander.
+
+# en: Lets you climb any surface like it was a ladder.  Right click in your inventory to turn it off.  To climb down, sneak and walk into the wall.  To hold still in mid-air, walk forward into the wall and then also sneak while walking forward; this will cause you to come to a full stop.  Compatible with baubles.  
+item.glove_climb.guide=Lar deg klatre på alle flater som om de var stiger. Høyreklikk i inventaret for å slå dem av. For å klatre ned sniker du og går mot veggen. For å henge stille i luften går du mot veggen og sniker samtidig, så stopper du helt. Kan bæres som smykke.  
+
+# en: The plain Furnace Minecarts in the game are unusable; they lose speed quite fast, especially on corners, so the fuel cannot even overpowere the drag/friction.  This Gold furnace minecart has much less drag while it has fuel, so it wont stop after two corners.
+item.gold_furnace_minecart.guide=De vanlige gruvevognene med smelteovn i spillet er ubrukelige: De mister fart ganske raskt, særlig i svinger, så brenselet klarer ikke engang å overvinne friksjonen. Denne gruvevognen av gull har mye mindre friksjon så lenge den har brensel, så den stopper ikke etter to svinger.
+
+# en: Eating this will unlock two new keybindings, and a second inventory screen.  Open the inventory either as a normal screen for storage, or as an array of Tool buttons to swap any item out with any slot in one click.  
+item.inventory_food.guide=Spiser du denne, låser du opp to nye hurtigtaster og et vindu nummer to for inventaret. Åpne inventaret enten som et vanlig lagervindu eller som et sett verktøyknapper som bytter en gjenstand med en hvilken som helst plass med ett klikk.  
+
+# en: Spawn a Target Dummy Spawner that measures damage done by a player.  Can be given armor that will affect damage taken, and drop on death.  Has no movement or attacks.  Can be killed, or removed instantly by using the spawner on it again.  
+item.robot_spawner.guide=Setter ut en treningsdukke som måler skaden en spiller gjør. Den kan få rustning som påvirker skaden den tar, og som slippes når den dør. Den beveger seg ikke og angriper ikke. Den kan drepes, eller fjernes med en gang ved å bruke spawneren på den igjen.  
+
+# en: A single use item that saves you from death, similar to totem of undying without the effects.  Does not have to be held or in your hotbar, just your inventory.  When it triggers, you come back with 3 hearts, a few positive potion effects, and 10 minutes of Bad Luck and Weakness II.
+item.soulstone.guide=En engangsgjenstand som redder deg fra døden, omtrent som udødelighetstotemet uten virkningene. Den trenger ikke å være i hånden eller på verktøylinjen, bare i inventaret. Når den utløses, kommer du tilbake med 3 hjerter, noen få positive virkninger og 10 minutter med uhell og svakhet II.
+
+# en: Think of this as a single-slot chest.  The Stone Minecart can carry any block.  Just use another block or an empty hand to swap blocks in an out (also works with Automated User).  Powered activator rail will pop the block out as well.
+item.stone_minecart.guide=Tenk på den som en kiste med én eneste plass. Gruvevognen av stein kan frakte en hvilken som helst blokk. Bruk en annen blokk eller tom hånd for å bytte blokker inn og ut (virker også med den automatiske brukeren). En aktiveringsskinne med strøm får også blokken til å sprette ut.
+
+# en: Aim and then charge this up like a bow and then release it to get launched into the air.  It has two modes, forward and reverse, that you can toggle with attack (left-click).  Forward means you need to aim up into the air, and you fly the exact direction and angle that you look.  Reverse means you have to aim down at the ground and you get launched backwards.  Using this gives you the "bouncy" potion effect, which makes anything you land on bounce you up like a slime block.
+item.tool_launcher.guide=Sikt, og lad den opp som en bue. Slipp den for å bli kastet opp i luften. Den har to moduser, forover og bakover, som du bytter med angrep (venstreklikk). Forover betyr at du må sikte opp i luften, og da flyr du nøyaktig i den retningen og vinkelen du ser. Bakover betyr at du må sikte ned mot bakken, og da kastes du bakover. Du får også virkningen "spretten", som gjør at alt du lander på, får deg til å sprette opp som på en slimblokk.
+
+# en: Searches out for ores behind the block you click on.  Works in any direction, and lists out exactly what it finds.  If you hit the top of a block it searches down, if you hit the side it searches behind.  Always in a straight line.  
+item.tool_prospector.guide=Leter etter malmer bak blokken du klikker på. Virker i alle retninger og viser nøyaktig hva den finner. Slår du på toppen av en blokk, leter den nedover, slår du på siden, leter den bakover. Alltid i en rett linje.  
+
+# en: This tool has three modes: Push, Pull, Rotate.  Change mode using attack (Left-Click).  Push and pull work similar to a piston, moving the block as long as there is an air block where it is moving; and it also moves tile entities with their data (full chests/furnaces/etc).  Rotate mode will try to spin the block around on its axis, such as log positioning, or halfslabs and stairs moving to alternate orientations.
+item.tool_push.guide=Verktøyet har tre moduser: skyv, trekk og roter. Bytt modus med angrep (venstreklikk). Skyv og trekk virker omtrent som et stempel og flytter blokken så lenge det er luft der den skal. De flytter også blokkentiteter med dataene deres (fulle kister, smelteovner osv.). Roter prøver å dreie blokken rundt aksen, for eksempel retningen på stokker eller heller og trapper til andre stillinger.
+
+# en: This will mixup the blocks in the nearby area, to help you vary the texture of your wall or pathway.  Use the attack (Left-Click) to change size.  It affects a flat area along the face of whatever you hit.  Tile entities are ignored (chests and so on).
+item.tool_randomize.guide=Dette blander blokkene i nærheten, så du kan variere teksturen på veggen eller stien din. Bruk angrep (venstreklikk) for å endre størrelsen. Det påvirker et flatt område langs siden du slår på. Blokkentiteter ignoreres (kister og så videre).
+
+# en: Attempts to rotate the targeted block while respecting the same material type.  So it will turn a log to a different angle, but will not turn oak planks into spruce planks.  This can be used to get vanilla only blocks that are otherwise un-obainable blocks, like smooth stone double slabs with the flat side, extra smooth sandstone, and a log with bark on all six sides.
+item.tool_rotate.guide=Prøver å rotere blokken du sikter på, uten å endre materialet. En stokk får altså en annen vinkel, men eikeplanker blir ikke til granplanker. Med dette kan du få vanlige blokker som ellers ikke er å få tak i, som doble heller av glatt stein med den flate siden, ekstra glatt sandstein og en stokk med bark på alle seks sider.
+
+# en: Searches out for empty space behind the block you click on.  Works in any direction.  If you hit the top of a block it searches down, if you hit the side it searches behind.  Always in a straight line.  Great for finding caves while branch mining.
+item.tool_spelunker.guide=Leter etter tomrom bak blokken du klikker på. Virker i alle retninger. Slår du på toppen av en blokk, leter den nedover, slår du på siden, leter den bakover. Alltid i en rett linje. Fin til å finne huler når du graver gruvesjakter.
+
+# en: This has no inventory.  When it hits a powered activator rail, it shoots out a slowness-tipped arrow in both directions.  These arrows cannot be picked up by survival players.  If it stops moving on a powered activator rail, it will fire repeatedly.
+item.turret_minecart.guide=Den har ikke noe inventar. Når den treffer en aktiveringsskinne med strøm, skyter den en pil med treghet i begge retninger. Pilene kan ikke plukkes opp av spillere i overlevelsesmodus. Stopper den på en aktiveringsskinne med strøm, skyter den om og om igjen.
+
+# en: A seedling of an apple that grows below any block registered in the leaf ore dictionary.  Can grow with bonemeal, and requires a certain light level to grow.  Small chance of dropping a golden apple.
+tile.apple.guide=En epleplante som vokser under alle blokker som er registrert som løv i malmordboken. Kan gjødsles med beinmel og trenger et visst lysnivå for å vokse. Liten sjanse for å slippe et gulleple.
+
+# en: This will strip off enchantments one by one, with a cost.  Feed in your enchantments in the top and books into the middle.  It will consume one of each ingredient for each enchantment removed, and put each one on a book.  There is no way to pick which enchantment is removed, so if it removes the wrong one you just have to keep removing, and then re-add the ones you want back on the normal way (anvil).  Can be automated with cables/hoppers and controlled with redstone.
+tile.block_disenchanter.guide=Denne tar av fortryllelser én etter én, mot betaling. Legg de fortryllede gjenstandene inn på toppen og bøker i midten. Den bruker én av hver ingrediens for hver fortryllelse som fjernes, og legger hver av dem på en bok. Du kan ikke velge hvilken fortryllelse som fjernes, så tar den feil, må du bare fortsette å fjerne og så legge dem du vil ha tilbake, på igjen på vanlig måte (ambolt). Kan automatiseres med kabler/trakter og styres med redstone.
+
+# en: Place down surrounded by water.  Fishes faster more sides are covered in water, minimum 4 of 6.  Then give it a fishing rod and it fishes for you.  It uses whatever is in the fishing loot table, so it works with regular fish, treasure, junk, and modded items that were added.  The frequency indicates how often it will attempt to fish.  You can increase this number by surrounding it with more still or flowing water, so you can use cables and hoppers to automate fishing even further, but the frequency will be slightly lower.
+tile.block_fishing.guide=Plasseres omgitt av vann. Den fisker raskere jo flere sider som er dekket av vann, minst 4 av 6. Gi den så en fiskestang, så fisker den for deg. Den bruker det som finnes i fiskelisten, så den virker med vanlig fisk, skatter, skrot og gjenstander fra modder. Frekvensen viser hvor ofte den prøver å fiske. Du kan øke den ved å omgi den med mer stille eller rennende vann. Du kan også automatisere fiskingen enda mer med kabler og trakter, men da blir frekvensen litt lavere.
+
+# en: Climb this like a ladder, and sneak to build on the opposite side.  Fragile Scaffolding breaks over time all by itself.  Useful for when you are pillaring up, or scaffolding around a building, but you want it to just be temporary.  Now you dont have to go back and take down some dirt pillar later on.
+tile.block_fragile.guide=Klatre på det som på en stige, og snik for å bygge på motsatt side. Skjørt stillas går i stykker av seg selv med tiden. Nyttig når du bygger deg oppover eller setter stillas rundt en bygning, men bare trenger det midlertidig. Nå slipper du å gå tilbake og rive en jordsøyle etterpå.
+
+# en: Climb this like a ladder, and sneak to build on the opposite side.  Responsive scaffolding is really easy to break all at once.  After using this to build your roof or to pillar up, breaking one block will also break everything connected to it.
+tile.block_fragile_auto.guide=Klatre på det som på en stige, og snik for å bygge på motsatt side. Responsivt stillas er veldig lett å rive alt på en gang. Når du har brukt det til å bygge taket eller komme deg opp, bryter du én blokk, så ryker også alt som henger sammen med den.
+
+# en: Fill this with water so it can infuse blocks with water.  Designed to help automate concrete, and there are a few other recipes as well.  Input blocks above, and withdraw on other sides.
+tile.block_hydrator.guide=Fyll den med vann, så kan den tilføre blokker vann. Laget for å automatisere betong, men det finnes også noen andre oppskrifter. Legg blokkene inn ovenfra, og ta dem ut på de andre sidene.
+
+# en: Use enchanted books on any corner.  Each corner stores many copies of that same enchantment.  Use a book on it to withdraw.  Hold a Redstone Torch in your hand and hit it to toggle display modes.  
+tile.block_library.guide=Bruk fortryllede bøker på hvilket som helst hjørne. Hvert hjørne lagrer mange kopier av den samme fortryllelsen. Bruk en bok på det for å ta ut. Hold en redstone-fakkel i hånden og slå på blokken for å bytte visningsmodus.  
+
+# en: The controller block for Ender Bookshelves.  Surround it with Ender Bookshelves so it can connect and it will distribute enchantments.  Can be automated by piping in enchanted books and pulling out empty books.  
+tile.block_library_ctrl.guide=Kontrollblokken for enderbokhyller. Omgi den med enderbokhyller, så kobles de til, og den fordeler fortryllelsene. Kan automatiseres ved å føre fortryllede bøker inn og tomme bøker ut med rør.  
+
+# en: This is a block with shears attached to all sides.  It will shear anyone that collides with it.  Put it in a sheep pen with hoppers around it to automate your wool collection.
+tile.block_shears.guide=En blokk med sakser på alle sider. Den klipper alle som kommer borti den. Sett den i en sauebinge med trakter rundt for å samle ull automatisk.
+
+# en: This is not a tank.  It is a fake tank that instead stores the full bucket along with the liquid.  Meant for the low tech player to transport large numbers of buckets.
+tile.block_storeempty.guide=Dette er ikke en tank. Det er en falsk tank som i stedet lagrer hele bøtten sammen med væsken. Ment for spillere med lite teknologi som skal frakte store mengder bøtter.
+
+# en: Automatically use (right-click) any item.  Will try to use on entities and on the block in front of it or down one.  Defaults to 1x1 area but range can be increased.
+tile.block_user.guide=Bruker (høyreklikker) automatisk en hvilken som helst gjenstand. Prøver å bruke den på skapninger og på blokken foran seg eller én ned. Standard er et område på 1x1, men rekkevidden kan økes.
+
+# en: This advanced building machine can copy almost anything.  Select two nearby regions of the world of equal size and shape, give it materials, and it will copy the build from one area to the other.
+tile.builder_pattern.guide=Denne avanserte byggemaskinen kan kopiere nesten alt. Velg to områder i nærheten med samme størrelse og form, gi den materialer, så kopierer den bygget fra det ene området til det andre.
+
+# en: Just like the other three cables, you need something to start the flow such as a hopper or a pump.  Then this will cary your items, fluids, and power around the connected network until they find a home.  Disable output on any face of a cable by hitting with a redstone torch.  
+tile.bundled_pipe.guide=Akkurat som de tre andre kablene trenger denne noe som setter i gang strømmen, som en trakt eller en pumpe. Så frakter den gjenstandene, væskene og strømmen din rundt i det tilkoblede nettverket til de finner et hjem. Slå av uttaket på en side av kabelen ved å slå på den med en redstone-fakkel.  
+
+# en: This redstone clock lets you control the number of ticks that is on and off.  Ticks that its turned on are called the Duration; ticks off are called the Delay.  Power is the redstone signal strength, so 15 for full power and 1 for lowest.
+tile.clock.guide=Med redstone-klokken styrer du hvor mange tikk den er på og av. Tikkene den er på, kalles varighet, tikkene den er av, kalles forsinkelse. Styrken er redstone-signalet, altså 15 for full styrke og 1 for den laveste.
+
+# en: Each cable segment holds a small amount, and it gets pushed through from previous cable segments, and goes out any direction it can find.  Disable output on any face of a cable by hitting with a redstone torch.  You need an Extraction cable to start the flow.  Compatible with all Forge Energy systems such as RF.  
+tile.energy_pipe.guide=Hvert kabelstykke rommer litt, som skyves videre fra forrige kabelstykke og går ut i alle retninger det finner. Slå av uttaket på en side av kabelen ved å slå på den med en redstone-fakkel. Du trenger en uttakskabel for å sette i gang strømmen. Virker med alle Forge Energy-systemer, som RF.  
+
+# en: Each cable segment holds a small amount, and it gets pushed through from previous cable segments, and goes out any direction it can find.  Disable output on any face of a cable by hitting with a redstone torch.  You need an Extraction cable to start the flow.
+tile.fluid_pipe.guide=Hvert kabelstykke rommer litt, som skyves videre fra forrige kabelstykke og går ut i alle retninger det finner. Slå av uttaket på en side av kabelen ved å slå på den med en redstone-fakkel. Du trenger en uttakskabel for å sette i gang strømmen.
+
+# en: Point this at your field of crops and it will gently harvest everything, replanting seeds as it goes.  The harvested crops just land where they are, so you can use other means to collect them (magnet, fan).  Redstone controlled, and the harvested area can be changed.
+tile.harvester_block.guide=Rett den mot åkeren din, så høster den forsiktig alt og planter nye frø underveis. Avlingene blir liggende der de faller, så du kan samle dem på andre måter (magnet, vifte). Styres med redstone, og området kan endres.
+
+# en: Each cable segment holds a small amount, and it gets pushed through from previous cable segments, and goes out any direction it can find.  Disable output on any face of a cable by hitting with a redstone torch.  You need an Extraction cable to start the flow
+tile.item_pipe.guide=Hvert kabelstykke rommer litt, som skyves videre fra forrige kabelstykke og går ut i alle retninger det finner. Slå av uttaket på en side av kabelen ved å slå på den med en redstone-fakkel. Du trenger en uttakskabel for å sette i gang strømmen
+
+# en: Use this to trigger a redstone signal or pulse from far away.  It triggers when the password you set is seen in chat, at which point the chat display is cancelled.  You can also claim ownership to prevent the password working for other players.
+tile.password_block.guide=Bruk denne til å utløse et redstone-signal eller en puls på lang avstand. Den utløses når passordet du har valgt, dukker opp i chatten, og da vises ikke meldingen. Du kan også gjøre den til din egen, så passordet ikke virker for andre spillere.
+
+# en: This is a combination of a jump pad and a conveyor, you can configure its strength and angle in the GUI.  Once configured, it saves data into the item, and you can tap it on any other plate to copy the configration into it.
+tile.plate_vector.guide=En kombinasjon av hoppeplate og transportbånd der du stiller inn styrke og vinkel i vinduet. Når den er stilt inn, lagres dataene i gjenstanden, og du kan trykke den mot en annen plate for å kopiere oppsettet over.
+
+# en: These spikes damage any entity touching it, as long as they are turned on with redstone.  Diamond spikes kill as if damaged by a player, so this includes so called player-only drops such as spider eyes, as well as EXP landing on the ground.  Damage per tick is in the config file.
+tile.spikes_diamond.guide=Piggene skader alle skapninger som berører dem, så lenge de er slått på med redstone. Diamantpigger dreper som om en spiller gjorde det, så du får også ting som bare spillere får, som edderkoppøyne, og EXP som faller på bakken. Skaden per tikk står i oppsettsfilen.
+
+# en: This only runs while water is directly below.  It will water nearby crops, increasing their growing speed.  Multiple sprinklers in the same area do stack.  Sneak right-click with an empty hand to disable particles from rendering.  
+tile.sprinkler.guide=Virker bare når det er vann rett under. Den vanner avlinger i nærheten så de vokser raskere. Flere vannspredere i samme område legges sammen. Snik og høyreklikk med tom hånd for å slå av partiklene.  
+
+# en: Light with flint and steel.  Greatly increases natural mobs spawns nearby.  Follows normal spawning rules of mobs and biome.  Has a chance of being extinguished on every spawn.  Many propertes in config file.
+tile.water_candle.guide=Tennes med tennstål. Gjør at det naturlig dukker opp mange flere skapninger i nærheten. Følger de vanlige reglene for skapninger og biom. Kan slukne hver gang en skapning dukker opp. Mange egenskaper i oppsettsfilen.

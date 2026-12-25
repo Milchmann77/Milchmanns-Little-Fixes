@@ -2,3 +2,51 @@
 
 # en: Your launcher does not support macOS microphone permissions
 message.voicechat.macos_unsupported_launcher=Dein Launcher unterstützt die Mikrofon-Berechtigung von macOS nicht
+
+# en: The maximum number of audio packets that should be held back if a packet arrives out of order or is dropped.\nThis prevents audio packets that are only slightly out of order from being discarded.\nSet this to 0 to disable.
+cloth_config.voicechat.config.audio_packet_threshold.description=So viele Audiopakete werden höchstens zurückgehalten, wenn ein Paket in falscher Reihenfolge ankommt oder verloren geht.\nSo werden Pakete, die nur leicht aus der Reihe sind, nicht verworfen.\n0 schaltet das ab.
+
+# en: How listening to other players should work when using freecam mods.\nCAMERA: You will hear the voice chat around your camera. Whether you will still be able to hear the voice chat when the camera is far away from your character depends on the voice chat broadcast range of the server.\nPLAYER: You will hear the voice chat around your character no matter where your camera is.
+cloth_config.voicechat.config.freecam_mode.description=Wie du mit Freecam-Mods andere Spieler hörst.\nCAMERA: Du hörst den Sprachchat rund um deine Kamera. Ob du ihn noch hörst, wenn die Kamera weit von deiner Figur entfernt ist, hängt von der Sendereichweite des Servers ab.\nPLAYER: Du hörst den Sprachchat rund um deine Figur, egal wo die Kamera ist.
+
+# en: The scale of the player icons in the group chat HUD.
+cloth_config.voicechat.config.group_hud_icon_scale.description=Die Größe der Spielersymbole in der Gruppenoberfläche.
+
+# en: The orientation of the player icons in the group chat HUD.
+cloth_config.voicechat.config.group_player_icon_orientation.description=Die Ausrichtung der Spielersymbole in der Gruppenoberfläche.
+
+# en: The X position of the player icons in the group chat HUD.\nNegative values mean anchoring to the right instead.
+cloth_config.voicechat.config.group_player_icon_pos_x.description=Die X-Position der Spielersymbole in der Gruppenoberfläche.\nNegative Werte zählen vom rechten Rand.
+
+# en: The Y position of the player icons in the group chat HUD.\nNegative values mean anchoring to the bottom instead.
+cloth_config.voicechat.config.group_player_icon_pos_y.description=Die Y-Position der Spielersymbole in der Gruppenoberfläche.\nNegative Werte zählen vom unteren Rand.
+
+# en: The X position of the icons in the voice chat HUD.\nNegative values mean anchoring to the right instead.
+cloth_config.voicechat.config.hud_icon_pos_x.description=Die X-Position der Symbole des Sprachchats.\nNegative Werte zählen vom rechten Rand.
+
+# en: The Y position of the icons in the voice chat HUD.\nNegative values mean anchoring to the bottom instead.
+cloth_config.voicechat.config.hud_icon_pos_y.description=Die Y-Position der Symbole des Sprachchats.\nNegative Werte zählen vom unteren Rand.
+
+# en: The scale of the icons in the voice chat HUD, such as microphone or connection status.
+cloth_config.voicechat.config.hud_icon_scale.description=Die Größe der Symbole des Sprachchats, etwa für Mikrofon oder Verbindung.
+
+# en: If enabled, you will be automatically muted when joining a world.
+cloth_config.voicechat.config.mute_on_join.description=Damit bist du beim Betreten einer Welt automatisch stummgeschaltet.
+
+# en: If the volume adjustment interface should also display offline players.
+cloth_config.voicechat.config.offline_player_volume_adjustment.description=Ob in der Lautstärke-Übersicht auch Spieler stehen, die offline sind.
+
+# en: The size of the audio output buffer (in packets).\nHigher values mean a higher latency but less crackling.\nIncrease this value if you have an unstable internet connection.
+cloth_config.voicechat.config.output_buffer_size.description=Die Größe des Puffers für die Tonausgabe (in Paketen).\nHöhere Werte bedeuten mehr Verzögerung, aber weniger Knistern.\nErhöhe den Wert, wenn deine Internetverbindung instabil ist.
+
+# en: The location where recordings should be saved.\nLeave blank to use the default location.
+cloth_config.voicechat.config.recording_destination.description=Der Ort, an dem Aufnahmen gespeichert werden.\nLeer lassen für den Standardort.
+
+# en: If the voice chat should work in singleplayer or in worlds shared over LAN.
+cloth_config.voicechat.config.run_local_server.description=Ob der Sprachchat im Einzelspieler oder in Welten läuft, die im LAN geöffnet sind.
+
+# en: If your own player icon should be displayed in the group chat HUD when you are in a group.
+cloth_config.voicechat.config.show_own_group_icon.description=Ob dein eigenes Spielersymbol in der Gruppenoberfläche erscheint, wenn du in einer Gruppe bist.
+
+# en: The time it takes for the microphone to deactivate when using voice activation.\nA value of 1 means 20 milliseconds, 2=40 ms, 3=60 ms, and so on.
+cloth_config.voicechat.config.voice_deactivation_delay.description=Wie lange es dauert, bis das Mikrofon bei Sprachaktivierung wieder ausgeht.\n1 steht für 20 Millisekunden, 2=40 ms, 3=60 ms und so weiter.

@@ -3200,3 +3200,738 @@ world.endore.title=End-Erze
 
 # en: Nether Ore
 world.netherore.title=Nether-Erze
+
+# en: Toggle between collecting or dispensing Exp Orbs; Player can always crouch to deposit regardless
+button.exp_pylon.collect.tooltip=Wechselt zwischen Einsammeln und Ausgeben von Erfahrungskugeln; einlagern kannst du mit Schleichen immer
+
+# en: Area will attempt to harvest the whole area at once at the cost of fuel
+button.harvester.mode.tooltip=Versucht, den ganzen Bereich auf einmal abzuernten, kostet aber mehr Brennstoff
+
+# en: Number of times to rotate the block (for stairs and such)
+button.rotations.down=Wie oft der Block gedreht wird (für Treppen und Ähnliches)
+
+# en: Number of times to rotate the block (for stairs and such)
+button.rotations.up=Wie oft der Block gedreht wird (für Treppen und Ähnliches)
+
+# en: Error detected when attempting pickup - action cancelled (see logs for details)
+chest_sack.error.pickup=Beim Aufnehmen ist ein Fehler aufgetreten – Vorgang abgebrochen (Näheres im Log)
+
+# en: Error detected when attempting to place - action cancelled (see logs for details)
+chest_sack.error.place=Beim Absetzen ist ein Fehler aufgetreten – Vorgang abgebrochen (Näheres im Log)
+
+# en: Can only teleport to your home in the overworld
+command.home.overworld=Nach Hause teleportieren geht nur in der Oberwelt
+
+# en: Smelts whatever you harvest with this tool.  Rarity is $0
+enchantment.autosmelt.guide=Schmilzt alles, was du mit diesem Werkzeug abbaust.  Seltenheit: $0
+
+# en: This gives a chance for getting a mob head or a player head.  Creatures from other mods can be added in the config file, and need a players skin as a head.
+enchantment.beheading.guide=Gibt dir eine Chance auf Mobköpfe und Spielerköpfe.  Kreaturen anderer Mods lassen sich in der Konfigurationsdatei ergänzen und brauchen als Kopf einen Spieler-Skin.
+
+# en: This gives a chance for getting a mob head or a player head.  Creatures from other mods can be added in the config file, and need a players skin as a head.
+enchantment.cyclicmagic.enchantment.beheading.desc=Gibt dir eine Chance auf Mobköpfe und Spielerköpfe.  Kreaturen anderer Mods lassen sich in der Konfigurationsdatei ergänzen und brauchen als Kopf einen Spieler-Skin.
+
+# en: Harvests the whole vein of connected matching blocks, not including diagonals
+enchantment.cyclicmagic.enchantment.excavation.desc=Baut die ganze Ader zusammenhängender gleicher Blöcke ab, Diagonalen ausgenommen
+
+# en: Gives you the power of multi jump (double jump) when enchanted on boots.  One extra jump per level, after that cooldown kicks in, sneak to jump normally.
+enchantment.cyclicmagic.enchantment.launch.desc=Auf Stiefeln verleiht dir diese Verzauberung Mehrfachsprünge (Doppelsprung).  Ein zusätzlicher Sprung je Stufe, danach folgt eine Abklingzeit; schleiche, um normal zu springen.
+
+# en: Leeches life points from your target on attack, and even more on kill.
+enchantment.cyclicmagic.enchantment.lifeleech.desc=Entzieht deinem Ziel beim Angriff Lebenspunkte, beim Töten noch mehr.
+
+# en: Makes you magnetic for item stacks and experience on the ground
+enchantment.cyclicmagic.enchantment.magnet.desc=Zieht Gegenstände und Erfahrung vom Boden zu dir
+
+# en: This triples the speed that your bow draws up to full power.
+enchantment.cyclicmagic.enchantment.quickdraw.desc=Damit spannst du deinen Bogen dreimal so schnell bis zur vollen Kraft.
+
+# en: Walk on water when this is on your boots.  Sneak to sink. 
+enchantment.cyclicmagic.enchantment.waterwalking.desc=Mit dieser Verzauberung auf den Stiefeln gehst du auf dem Wasser.  Schleiche, um unterzugehen. 
+
+# en: Increases experience drops for killing and mining by factor of $0 per level.  Rarity is $1
+enchantment.expboost.guide=Erhöht die Erfahrung für Töten und Abbauen je Stufe um den Faktor $0.  Seltenheit: $1
+
+# en: Gives you the power of multi jump (double jump) when enchanted on boots.  One extra jump per level, after that a cooldown of $0 ticks; sneak to jump normally.  Rarity is $1
+enchantment.launch.guide=Auf Stiefeln verleiht dir diese Verzauberung Mehrfachsprünge (Doppelsprung).  Ein zusätzlicher Sprung je Stufe, danach $0 Ticks Abklingzeit; schleiche, um normal zu springen.  Seltenheit: $1
+
+# en: Leeches life points from your target on attack, and even more on kill.  Rarity is $0
+enchantment.lifeleech.guide=Entzieht deinem Ziel beim Angriff Lebenspunkte, beim Töten noch mehr.  Seltenheit: $0
+
+# en: Makes you magnetic for item stacks and experience on the ground with radius of $0.  Rarity is $1
+enchantment.magnet.guide=Zieht Gegenstände und Erfahrung im Umkreis von $0 vom Boden zu dir.  Seltenheit: $1
+
+# en: This triples the speed that your bow draws up to full power.
+enchantment.quickdraw.guide=Damit spannst du deinen Bogen dreimal so schnell bis zur vollen Kraft.
+
+# en: Increases your building and mining reach to $0.  Rarity is $1
+enchantment.reach.guide=Erhöht deine Reichweite beim Bauen und Abbauen auf $0.  Seltenheit: $1
+
+# en: Inflicts the poison status effect on the target for $0 ticks per enchantment level.  Rarity is $1
+enchantment.venom.guide=Vergiftet das Ziel je Verzauberungsstufe $0 Ticks lang.  Seltenheit: $1
+
+# en: Resets all expired trades on a villager - trades that have a red X on them.  Or cures a zombie villager.
+item.apple_emerald.guide=Setzt alle abgelaufenen Angebote eines Dorfbewohners zurück, also die mit rotem X.  Oder heilt einen Zombiedorfbewohner.
+
+# en: Unlock blocked villager trades (with red X); or cures zombie villagers
+item.apple_emerald.tooltip=Schaltet gesperrte Angebote von Dorfbewohnern (mit rotem X) frei oder heilt Zombiedorfbewohner
+
+# en: A magical book that stores your current location as a waypoint.  Teleport to the waypoint at a later at the cost of experience, based on distance (configurable).  Cannot cross dimensions, but it can store locations in any dimension.
+item.book_ender.guide=Ein magisches Buch, das deinen Standort als Wegpunkt speichert.  Später teleportierst du dich gegen Erfahrung dorthin, je nach Entfernung (einstellbar).  Zwischen Dimensionen geht das nicht, speichern kann es aber Orte in jeder Dimension.
+
+# en: Stuns enemies and picks up items.  Bounces off blocks or returns after a fixed distance.  Attempts to activate any block it hits or passes through such as Levers and Buttons.  
+item.boomerang.guide=Betäubt Gegner und sammelt Gegenstände ein.  Prallt von Blöcken ab oder kehrt nach einer festen Strecke zurück.  Versucht, jeden Block zu betätigen, den er trifft oder durchfliegt, etwa Hebel und Knöpfe.  
+
+# en: Use this to copy data from a sign or noteblock.  Then you can paste it any time later.   Craft it again to erase the data.
+item.carbon_paper.guide=Damit kopierst du die Daten eines Schilds oder Notenblocks und fügst sie später beliebig wieder ein.   Erneut auf die Werkbank gelegt, werden die Daten gelöscht.
+
+# en: Use on a block to save a location and use in a wireless machine.  Use on bedrock to clear item data. 
+item.card_location.guide=Auf einen Block angewendet, speichert sie dessen Position für kabellose Geräte.  Auf Grundgestein angewendet, wird sie gelöscht. 
+
+# en: Use this to walk on air.  Right click in your inventory to turn it off.  Compatible with baubles API.  
+item.charm_air.guide=Damit gehst du auf der Luft.  Ein Rechtsklick im Inventar schaltet ihn aus.  Funktioniert mit Baubles.  
+
+# en: This will cure poison or wither effects that you get hit with at the cost of durability.  Right click in your inventory to turn it off.  Compatible with baubles API.  
+item.charm_antidote.guide=Heilt Gift und Ausdörrung, die dich treffen, und verliert dabei Haltbarkeit.  Ein Rechtsklick im Inventar schaltet ihn aus.  Funktioniert mit Baubles.  
+
+# en: Increases your rowing speed in a boat.  Right click in your inventory to turn it off.  Compatible with baubles API.  
+item.charm_boat.guide=Damit ruderst du im Boot schneller.  Ein Rechtsklick im Inventar schaltet ihn aus.  Funktioniert mit Baubles.  
+
+# en: Gives fire protection if you are in lava or fire at the cost of durability.  Right click in your inventory to turn it off.  Compatible with baubles API.   
+item.charm_fire.guide=Schützt dich in Lava und Feuer und verliert dabei Haltbarkeit.  Ein Rechtsklick im Inventar schaltet ihn aus.  Funktioniert mit Baubles.   
+
+# en: Gives you a passive speed boost, can be stacked with speed potions.  Right click in your inventory to turn it off.  Compatible with baubles API.   
+item.charm_speed.guide=Macht dich dauerhaft schneller, auch zusätzlich zu Tränken der Schnelligkeit.  Ein Rechtsklick im Inventar schaltet ihn aus.  Funktioniert mit Baubles.   
+
+# en: Works in your inventory or in a Baubles slot.  This charm saves you from the void; it detects if you have fallen down below $0 and teleports you way up into the sky instead. 
+item.charm_void.guide=Wirkt im Inventar oder in einem Baubles-Platz.  Dieser Talisman rettet dich vor der Leere: Fällst du unter $0, teleportiert er dich stattdessen hoch in den Himmel. 
+
+# en: This gives you water breathing effect if it finds you running out of air.  Right click in your inventory to turn it off.  Compatible with baubles API.   
+item.charm_water.guide=Lässt dich unter Wasser atmen, sobald dir die Luft ausgeht.  Ein Rechtsklick im Inventar schaltet ihn aus.  Funktioniert mit Baubles.   
+
+# en: Protects you from falling long distances.  If this is on when you fall more than six blocks, it gives you a short burst of the Slowfall potion effect, which is just like a parachute.  Right click in your inventory to turn it off.   
+item.charm_wing.guide=Schützt dich vor tiefen Stürzen.  Fällst du mehr als sechs Blöcke, bekommst du kurz den Trankeffekt Sanfter Fall, der wie ein Fallschirm wirkt.  Ein Rechtsklick im Inventar schaltet ihn aus.   
+
+# en: This was created when a chest sack is used on a tile entity, containing all of its data for transport.
+item.chest_sack.guide=Entsteht, wenn ein Sack des Haltens auf einen Block mit Inhalt angewendet wird; er enthält alle Daten für den Transport.
+
+# en: A simple chest transporter.  Works on any tile entity to pick it up and gently place down with all contents/data intact.
+item.chest_sack_empty.guide=Ein einfacher Truhentransporter.  Nimmt jeden Block mit Inhalt auf und setzt ihn samt allem Inhalt vorsichtig wieder ab.
+
+# en: Eat this to phase through walls for a few seconds.  It teleports you back to the starting point if you would end up in a wall.  Otherwise you stay at the end with a few negative effects.
+item.corrupted_chorus.guide=Iss sie, um ein paar Sekunden lang durch Wände zu gehen.  Würdest du am Ende in einer Wand stecken, bringt sie dich an den Ausgangspunkt zurück.  Sonst bleibst du, wo du bist, mit ein paar schlechten Effekten.
+
+# en: Lets you phase through walls for a few seconds
+item.corrupted_chorus.tooltip=Lässt dich ein paar Sekunden lang durch Wände gehen
+
+# en: Unlock a permanent 3x3 crafting table inside your inventory.  Once unlocked, you can open it with a keybinding or with a button in your inventory.
+item.crafting_food.guide=Schaltet dauerhaft eine 3x3-Werkbank in deinem Inventar frei.  Danach öffnest du sie mit einer Taste oder einem Knopf im Inventar.
+
+# en: Amber Alloy made from an alloy of raw materials, elemental magic, and liquid gemstones.  Crafting material
+item.crystallized_amber.guide=Bernsteinlegierung aus Rohstoffen, Elementarmagie und flüssigen Edelsteinen.  Material zum Herstellen
+
+# en: Its inventory is the same as a Dropper.  Use an activator rail to make it drop one of its items.
+item.dropper_minecart.guide=Hat dasselbe Inventar wie ein Spender.  Auf einer Aktivierungsschiene lässt sie einen ihrer Gegenstände fallen.
+
+# en: Drops an item when it hits an activator rail
+item.dropper_minecart.tooltip=Lässt auf einer Aktivierungsschiene einen Gegenstand fallen
+
+# en: This creates a powerful explosion that does not hurt players or mobs.  It does break blocks, but unlike regular explosions no blocks are lost, so it acts like mining.
+item.dynamite_mining.guide=Erzeugt eine mächtige Explosion, die weder Spieler noch Kreaturen verletzt.  Sie zerstört Blöcke, doch anders als bei normalen Explosionen geht keiner verloren, es ist also wie Abbauen.
+
+# en: Drops 100% of blocks broken as items.  Does not hurt anything living.
+item.dynamite_mining.tooltip=Alle zerstörten Blöcke bleiben zu 100% als Gegenstände erhalten.  Verletzt nichts Lebendiges.
+
+# en: This creates a powerful explosion that does not destroy blocks or hurt creatures.
+item.dynamite_safe.guide=Erzeugt eine mächtige Explosion, die weder Blöcke zerstört noch Lebewesen verletzt.
+
+# en: All the emerald gear has the same attack and defense power as diamond, but slightly lower durability.  It has the same enchantability as gold (which is higher than diamond), so you are more likely to get higher quality enchantments when compared to diamond.
+item.emeraldgear.guide=Die gesamte Smaragdausrüstung hat dieselben Angriffs- und Schutzwerte wie Diamant, aber etwas weniger Haltbarkeit.  Verzaubern lässt sie sich so gut wie Gold (also besser als Diamant), du bekommst damit eher hochwertige Verzauberungen.
+
+# en: Charge and launch dark fireballs.  Dark Fire does not destroy blocks or hurt players at all.
+item.ender_blaze.guide=Dunkle Feuerkugeln aufladen und abfeuern.  Dunkles Feuer zerstört keine Blöcke und verletzt keine Spieler.
+
+# en: This flies towards the nearest mob spawner (which is usually in a dungeon or mineshaft), similar to how the Ender Eye flies to the stronghold portal.  It flies quite slowly at first, then gradually speeds up, and when it gets close enough it then starts moving more vertically.  However this does have a maximum range, so nothing will happen if you are too far away.  Maximum range is in config, in number of blocks in any direction.
+item.ender_dungeon.guide=Fliegt zum nächsten Monsterspawner (meist in einem Verlies oder einer Mine), so ähnlich wie ein Enderauge zum Festungsportal.  Anfangs fliegt es recht langsam, dann immer schneller, und nahe am Ziel bewegt es sich eher senkrecht.  Die Reichweite ist begrenzt; bist du zu weit weg, passiert nichts.  Sie steht in der Konfiguration, als Zahl von Blöcken in jede Richtung.
+
+# en: Reuseable ender eye for finding strongholds.  The spawned flying eyes will never drop an item.
+item.ender_eye_orb.guide=Wiederverwendbares Enderauge zum Finden von Festungen.  Die fliegenden Augen lassen nie einen Gegenstand fallen.
+
+# en: A projectile that catches a (vanilla) fish wherever it lands.
+item.ender_fishing.guide=Ein Geschoss, das dort, wo es landet, einen (normalen) Fisch fängt.
+
+# en: Charge and launch ball lightning that summons lightning wherever it lands.
+item.ender_lightning.guide=Kugelblitze aufladen und abfeuern; wo sie landen, schlägt ein Blitz ein.
+
+# en: A re-useable ender pearl, with a twist.  When this launches an ender pearl, you also get mounted on the ender pearl and fly with it, so you can see where you will land.
+item.ender_pearl_mounted.guide=Eine wiederverwendbare Enderperle mit einer Besonderheit: Du sitzt auf der Perle und fliegst mit, siehst also, wo du landen wirst.
+
+# en: A re-useable ender pearl.  Consumes durability and launches an ender pearl.
+item.ender_pearl_reuse.guide=Eine wiederverwendbare Enderperle.  Verbraucht Haltbarkeit und wirft eine Enderperle.
+
+# en: Better than your regular snowball.  When it lands, it keeps stacking snow layers up.
+item.ender_snow.guide=Besser als ein normaler Schneeball.  Wo er landet, wachsen die Schneeschichten immer höher.
+
+# en: Throw these to make explosions.  There are six different levels of power.  These are standard normal explosions with no special properties.
+item.ender_tnt_1.guide=Damit wirfst du Explosionen.  Es gibt sechs Stärken.  Es sind ganz normale Explosionen ohne besondere Eigenschaften.
+
+# en: Same power as charged creeper; Same strength as Ender Crystal
+item.ender_tnt_6.guide=So stark wie ein geladener Creeper oder ein Enderkristall
+
+# en: Same power as charged creeper; Same strength as Ender Crystal
+item.ender_tnt_6.tooltip=So stark wie ein geladener Creeper oder ein Enderkristall
+
+# en: A throwable torch.  This places a torch in the world wherever it lands.
+item.ender_torch.guide=Eine werfbare Fackel.  Wo sie landet, steht danach eine Fackel.
+
+# en: Vaporize nearby liquid, three modes of water, lava, generic liquid
+item.ender_water.guide=Verdampft Flüssigkeiten in der Nähe, mit drei Modi: Wasser, Lava und sonstige Flüssigkeiten
+
+# en: Throw a bunch of these at a herd of sheeep to shear them all at a distance.  Gives a slight bonus to wool drops compared to regular shears.
+item.ender_wool.guide=Wirf ein paar davon auf eine Schafherde, um alle aus der Ferne zu scheren.  Gibt etwas mehr Wolle als eine normale Schere.
+
+# en: Summons a beam of Evoker Fangs in whatever direction youre facing.  Must be used on an entity or a block.
+item.evoker_fang.guide=Beschwört in Blickrichtung eine Reihe von Magierfangzähnen herauf.  Muss auf ein Wesen oder einen Block angewendet werden.
+
+# en: Eating increases your step height to a full block like a horse (eat again to undo)
+item.food_step.guide=Nach dem Essen steigst du wie ein Pferd einen ganzen Block hoch (noch einmal essen macht es rückgängig)
+
+# en: Eating increases your step height to a full block like a horse (eat again to undo)
+item.food_step.tooltip=Nach dem Essen steigst du wie ein Pferd einen ganzen Block hoch (noch einmal essen macht es rückgängig)
+
+# en: Lets you climb any surface like it was a ladder.  Right click in your inventory to turn it off.  To climb down, sneak and walk into the wall.  To hold still in mid-air, walk forward into the wall and then also sneak while walking forward; this will cause you to come to a full stop.  Compatible with baubles.  
+item.glove_climb.guide=Damit kletterst du an jeder Oberfläche wie an einer Leiter.  Ein Rechtsklick im Inventar schaltet sie aus.  Zum Hinunterklettern schleiche und gehe gegen die Wand.  Um stehen zu bleiben, gehe gegen die Wand und schleiche dann zusätzlich.  Funktioniert mit Baubles.  
+
+# en: A balanced way to get the power of flight.  Gives you a few (stackable) minutes of creative flight each time its eaten.  Use milk to remove.  
+item.glowing_chorus.guide=Ein ausgewogener Weg zum Fliegen.  Jedes Mal, wenn du sie isst, bekommst du ein paar Minuten Kreativflug (addiert sich).  Milch hebt die Wirkung auf.  
+
+# en: Gives you a few (stackable) minutes of creative flight each time its eaten.
+item.glowing_chorus.tooltip=Gibt dir bei jedem Essen ein paar Minuten Kreativflug (addiert sich).
+
+# en: Enables glowing night vision while worn, you can also turn it on and off by right-clicking (works in most inventory screens)
+item.glowing_helmet.guide=Verleiht beim Tragen leuchtende Nachtsicht, die du auch mit einem Rechtsklick ein- und ausschaltest (geht in den meisten Inventarfenstern)
+
+# en: The plain Furnace Minecarts in the game are unusable; they lose speed quite fast, especially on corners, so the fuel cannot even overpowere the drag/friction.  This Gold furnace minecart has much less drag while it has fuel, so it wont stop after two corners.
+item.gold_furnace_minecart.guide=Die normale Antriebslore ist nicht zu gebrauchen: Sie wird vor allem in Kurven schnell langsamer, und der Brennstoff kommt gegen die Reibung nicht an.  Diese goldene Antriebslore wird mit Brennstoff viel weniger gebremst und bleibt nicht schon nach zwei Kurven stehen.
+
+# en: This is just a faster version of the regular minecart.
+item.gold_minecart.guide=Einfach eine schnellere normale Lore.
+
+# en: A permanent health upgrade.  Craftable or found in chests.
+item.heart_food.guide=Erhöht die Gesundheit dauerhaft.  Lässt sich herstellen oder in Truhen finden.
+
+# en: Increase the speed of your horse by feeding it a few of these.
+item.horse_upgrade_speed.guide=Füttere dein Pferd mit einigen davon, um es schneller zu machen.
+
+# en: Use on a horse to replace it with a new Zombie Horse.  It will remember its tamed owner but drop its items.  
+item.horse_upgrade_type.guide=Macht aus einem Pferd ein Zombiepferd.  Es kennt seinen Besitzer weiterhin, lässt aber seine Gegenstände fallen.  
+
+# en: Feed this to your horse and it will change color.  Stays within the rules for vanilla Minecraft horse spawning.
+item.horse_upgrade_variant.guide=Füttere dein Pferd damit, und es wechselt die Farbe.  Es gibt nur Farben, die auch bei normalen Minecraft-Pferden vorkommen.
+
+# en: Eating this will unlock two new keybindings, and a second inventory screen.  Open the inventory either as a normal screen for storage, or as an array of Tool buttons to swap any item out with any slot in one click.  
+item.inventory_food.guide=Schaltet zwei neue Tasten und ein zweites Inventar frei.  Du öffnest es entweder als normales Lager oder als Feld aus Werkzeugknöpfen, mit denen du jeden Gegenstand mit einem Klick in einen beliebigen Platz tauschst.  
+
+# en: Capture any living creature (non-player) in this magical ball by throwing it at your target.  Release it by throwing it again.
+item.magic_net.guide=Wirf diese magische Kugel auf ein beliebiges Lebewesen (außer Spielern), um es einzufangen.  Wirf sie noch einmal, um es freizulassen.
+
+# en: 3x3 mining that treats dirt and stone type blocks equally.
+item.mattock.guide=Baut 3x3 Blöcke ab, Erde genauso gut wie Stein.
+
+# en: Remote redstone lever that you bind to a lever in the world by sneaking.  Works across any distance including dimensions if the chunk is loaded.  
+item.password_remote.guide=Fernbedienung für Hebel: Schleiche, um sie an einen Hebel in der Welt zu binden.  Wirkt über jede Entfernung und auch zwischen Dimensionen, solange der Chunk geladen ist.  
+
+# en: Bind this to a lever in the world (shift click) to activate it remotely
+item.password_remote.tooltip=Binde sie an einen Hebel in der Welt (Umschalt + Klick), um ihn aus der Ferne zu betätigen
+
+# en: Burn to create energy in the Peat-fired Generator.  This drops from Peat Deposit when harvested.  It burns for 200 ticks.
+item.peat_fuel.guide=Verbrennt im Torfgenerator zu Energie.  Fällt beim Abbauen eines Torfvorkommens an.  Brennt 200 Ticks.
+
+# en: Burn to create energy in the Peat-fired Generator.  This drops from Peat Deposit when harvested.  It burns for 200 ticks.
+item.peat_fuel_enriched.guide=Verbrennt im Torfgenerator zu Energie.  Fällt beim Abbauen eines Torfvorkommens an.  Brennt 200 Ticks.
+
+# en: Stronger than diamond, comes pre-enchanted with Feather Falling and Depth Strider. 
+item.purple_boots.guide=Stärker als Diamant und schon mit Federfall und Wasserläufer verzaubert. 
+
+# en: Stronger than diamond, comes pre-enchanted with Aqua Affinity and Respiration.  
+item.purple_helmet.guide=Stärker als Diamant und schon mit Wasseraffinität und Atmung verzaubert.  
+
+# en: Spawn a Target Dummy Spawner that measures damage done by a player.  Can be given armor that will affect damage taken, and drop on death.  Has no movement or attacks.  Can be killed, or removed instantly by using the spawner on it again.  
+item.robot_spawner.guide=Erschafft einen Übungspuppen-Spawner, der den Schaden von Spielern misst.  Die Puppe kann Rüstung tragen, die den Schaden beeinflusst und beim Tod fallen gelassen wird.  Sie bewegt sich nicht und greift nicht an.  Man kann sie töten oder mit dem Spawner sofort wieder entfernen.  
+
+# en: [EXPERIMENTAL FEATURE] Spawn a Target Dummy Spawner that measures damage done by a player
+item.robot_spawner.tooltip=[EXPERIMENTELL] Erschafft einen Übungspuppen-Spawner, der den Schaden von Spielern misst
+
+# en: This portable item opens with the same inventory from your Ender Chest.
+item.sack_ender.guide=Zum Mitnehmen: Öffnet dasselbe Inventar wie deine Endertruhe.
+
+# en: The sandstone tools are slightly below stone quality but better than wood.
+item.sandstonegear.guide=Sandsteinwerkzeuge sind etwas schlechter als Stein, aber besser als Holz.
+
+# en: Ten times the durability of regular shears.  Can also harvest whole melons and pumpkins.  
+item.shears_obsidian.guide=Hält zehnmal so lange wie eine normale Schere.  Erntet auch ganze Melonen und Kürbisse.  
+
+# en: Edit sign text, color, and font.  Save data in the sign is fully vanilla compatible, same NBT tags as command blocks when they set colour. 
+item.sign_editor.guide=Ändert Text, Farbe und Schrift von Schildern.  Gespeichert wird genau wie im normalen Spiel, mit denselben NBT-Daten wie bei Befehlsblöcken. 
+
+# en: Use this to make yourself start sleeping right where you stand.  Potion results can be toggled in config.
+item.sleeping_mat.guide=Damit legst du dich genau dort schlafen, wo du stehst.  Die Trankeffekte lassen sich in der Konfiguration abschalten.
+
+# en: Charge like a bow.  Shoot with pebbles in your inventory.  Ammo is any item with ore dict matching 'rock'.
+item.slingshot_weapon.guide=Wie einen Bogen spannen.  Verschießt Kiesel aus deinem Inventar.  Als Munition geht alles, was im OreDict „rock“ heißt.
+
+# en: A single use item that saves you from death, similar to totem of undying without the effects.  Does not have to be held or in your hotbar, just your inventory.  When it triggers, you come back with 3 hearts, a few positive potion effects, and 10 minutes of Bad Luck and Weakness II.
+item.soulstone.guide=Rettet dich einmal vor dem Tod, ähnlich wie das Totem der Unsterblichkeit, nur ohne dessen Effekte.  Muss weder in der Hand noch in der Schnellleiste sein, das Inventar genügt.  Löst er aus, kehrst du mit 3 Herzen, ein paar guten Trankeffekten und 10 Minuten Pech und Schwäche II zurück.
+
+# en: Saves you from death while carrying.  Single use only.
+item.soulstone.tooltip=Rettet dich vor dem Tod, solange du ihn bei dir hast.  Nur einmal benutzbar.
+
+# en: Grow a magical plant that gives a random junk or treasure when harvested.
+item.sprout_seed.guide=Daraus wächst eine magische Pflanze, die beim Ernten zufällig Müll oder einen Schatz gibt.
+
+# en: Think of this as a single-slot chest.  The Stone Minecart can carry any block.  Just use another block or an empty hand to swap blocks in an out (also works with Automated User).  Powered activator rail will pop the block out as well.
+item.stone_minecart.guide=Sozusagen eine Truhe mit einem einzigen Platz.  Die Steinlore kann jeden Block tragen.  Mit einem anderen Block oder leerer Hand tauschst du Blöcke aus (auch mit dem Automatischen Benutzer).  Auch eine aktive Aktivierungsschiene holt den Block heraus.
+
+# en: A simple bag that can hold anything, a portable chest.  Optionally can auto deposit by hitting containers.  Change the items colour in the GUI.  
+item.storage_bag.guide=Ein einfacher Beutel, der alles fasst, also eine tragbare Truhe.  Auf Wunsch lagert er von selbst ein, wenn du damit gegen Behälter schlägst.  Die Farbe änderst du im Fenster.  
+
+# en: Unbreakable sword with a special right-click ability to launch an ender pearl
+item.sword_ender.guide=Unzerstörbares Schwert, das mit einem Rechtsklick eine Enderperle wirft
+
+# en: Unbreakable sword with a special right-click ability to launch a slowness potion
+item.sword_slowness.guide=Unzerstörbares Schwert, das mit einem Rechtsklick einen Trank der Langsamkeit wirft
+
+# en: Unbreakable sword with a special right-click ability to launch a weakness potion
+item.sword_weakness.guide=Unzerstörbares Schwert, das mit einem Rechtsklick einen Trank der Schwäche wirft
+
+# en: Whenever this detects darkness at your feet, it places a torch there and drains some durability.  Right click in your inventory to turn it off.  
+item.tool_auto_torch.guide=Ist es zu deinen Füßen dunkel, setzt sie dort eine Fackel und verliert etwas Haltbarkeit.  Ein Rechtsklick im Inventar schaltet sie aus.  
+
+# en: Teleporter that works only vertically, and only if it can find an empty space with a surface above.  Works on yourself, or target another entity.
+item.tool_elevate.guide=Teleportiert nur senkrecht nach oben, und nur, wenn dort freier Platz auf festem Boden ist.  Wirkt auf dich selbst oder auf ein anvisiertes Wesen.
+
+# en: Teleport yourself or the target entity up to the nearest surface above
+item.tool_elevate.tooltip=Teleportiert dich oder das anvisierte Wesen auf die nächste Fläche darüber
+
+# en: This will harvest & replant an area around where you use it; similar to the Harvester machine except it works all at once.
+item.tool_harvest_crops.guide=Erntet alles rund um die Stelle und pflanzt es neu, ähnlich wie der Ernter, nur alles auf einmal.
+
+# en: Slice down large areas of tall grass and flowers.
+item.tool_harvest_weeds.guide=Mäht große Flächen hohes Gras und Blumen ab.
+
+# en: Aim and then charge this up like a bow and then release it to get launched into the air.  It has two modes, forward and reverse, that you can toggle with attack (left-click).  Forward means you need to aim up into the air, and you fly the exact direction and angle that you look.  Reverse means you have to aim down at the ground and you get launched backwards.  Using this gives you the "bouncy" potion effect, which makes anything you land on bounce you up like a slime block.
+item.tool_launcher.guide=Ziele, spanne sie wie einen Bogen und lass los, um in die Luft geschleudert zu werden.  Sie hat zwei Modi, vorwärts und rückwärts, zwischen denen du mit Angreifen (Linksklick) wechselst.  Vorwärts heißt: nach oben zielen, und du fliegst genau dorthin, wohin du schaust.  Rückwärts heißt: auf den Boden zielen, und du wirst nach hinten geschleudert.  Dabei bekommst du den Effekt „Hüpfend“, mit dem du überall abprallst wie auf einem Schleimblock.
+
+# en: Hold and use to launch yourself in the selected direction
+item.tool_launcher.tooltip=Halten, um dich in die gewählte Richtung zu schleudern
+
+# en: Mount any entity (without the control of the saddle)
+item.tool_mount.tooltip=Setzt dich auf jedes Wesen (steuern wie mit einem Sattel kannst du es nicht)
+
+# en: Pickup a living entity and mount it on your head.
+item.tool_mount_inverse.guide=Nimmt ein Lebewesen auf und setzt es dir auf den Kopf.
+
+# en: Pickup a living entity and mount it on your head.
+item.tool_mount_inverse.tooltip=Nimmt ein Lebewesen auf und setzt es dir auf den Kopf.
+
+# en: Searches out for ores behind the block you click on.  Works in any direction, and lists out exactly what it finds.  If you hit the top of a block it searches down, if you hit the side it searches behind.  Always in a straight line.  
+item.tool_prospector.guide=Sucht hinter dem angeklickten Block nach Erzen.  Geht in jede Richtung und zählt genau auf, was er findet.  Klickst du auf die Oberseite eines Blocks, sucht er nach unten, bei einer Seite dahinter.  Immer in gerader Linie.  
+
+# en: This tool has three modes: Push, Pull, Rotate.  Change mode using attack (Left-Click).  Push and pull work similar to a piston, moving the block as long as there is an air block where it is moving; and it also moves tile entities with their data (full chests/furnaces/etc).  Rotate mode will try to spin the block around on its axis, such as log positioning, or halfslabs and stairs moving to alternate orientations.
+item.tool_push.guide=Dieses Werkzeug hat drei Modi: Schieben, Ziehen und Drehen.  Mit Angreifen (Linksklick) wechselst du den Modus.  Schieben und Ziehen bewegen den Block wie ein Kolben, solange am Ziel Luft ist, auch Blöcke mit Inhalt (volle Truhen, Öfen und so weiter).  Drehen versucht, den Block um seine Achse zu drehen, etwa Stämme, Stufen und Treppen.
+
+# en: This will mixup the blocks in the nearby area, to help you vary the texture of your wall or pathway.  Use the attack (Left-Click) to change size.  It affects a flat area along the face of whatever you hit.  Tile entities are ignored (chests and so on).
+item.tool_randomize.guide=Mischt die Blöcke in der Nähe durch, damit deine Wand oder dein Weg abwechslungsreicher aussieht.  Mit Angreifen (Linksklick) änderst du die Größe.  Betroffen ist eine flache Fläche entlang der getroffenen Seite.  Blöcke mit Inhalt bleiben, wie sie sind (Truhen und so weiter).
+
+# en: Attempts to rotate the targeted block while respecting the same material type.  So it will turn a log to a different angle, but will not turn oak planks into spruce planks.  This can be used to get vanilla only blocks that are otherwise un-obainable blocks, like smooth stone double slabs with the flat side, extra smooth sandstone, and a log with bark on all six sides.
+item.tool_rotate.guide=Versucht, den anvisierten Block zu drehen, ohne das Material zu ändern.  Ein Stamm liegt danach anders, aus Eichenbrettern werden aber keine Fichtenbretter.  So bekommst du auch normale Blöcke, die es sonst nicht gibt: glatte doppelte Steinstufen, besonders glatten Sandstein und Stämme mit Rinde auf allen sechs Seiten.
+
+# en: Tells you exactly which mobs can spawn on the targeted block.  Natural spawns only, ignores mob spawner blocks.  Useful for making slime, witch, and wither skeleton farms.
+item.tool_spawn_inspect.guide=Sagt dir genau, welche Kreaturen auf dem anvisierten Block spawnen können.  Nur von selbst, Monsterspawner zählen nicht.  Praktisch für Schleim-, Hexen- und Witherskelettfarmen.
+
+# en: Detects mob spawns (including modded, slimes, and Wither skeletons)
+item.tool_spawn_inspect.tooltip=Zeigt, welche Kreaturen spawnen können (auch aus Mods, Schleime und Witherskelette)
+
+# en: Searches out for empty space behind the block you click on.  Works in any direction.  If you hit the top of a block it searches down, if you hit the side it searches behind.  Always in a straight line.  Great for finding caves while branch mining.
+item.tool_spelunker.guide=Sucht hinter dem angeklickten Block nach Hohlräumen.  Geht in jede Richtung.  Klickst du auf die Oberseite eines Blocks, sucht er nach unten, bei einer Seite dahinter.  Immer in gerader Linie.  Damit findest du beim Graben von Stollen Höhlen.
+
+# en: Exchange the blocks selected with ones in your inventory.
+item.tool_swap.guide=Tauscht die ausgewählten Blöcke gegen solche aus deinem Inventar.
+
+# en: Replaces blocks and air with your inventory contents. Left click to change size
+item.tool_swap.tooltip=Ersetzt Blöcke und Luft durch Blöcke aus deinem Inventar. Linksklick ändert die Größe
+
+# en: Exchange the blocks selected with ones in your inventory.  Only replaces blocks that match with the targeted center block.
+item.tool_swap_match.guide=Tauscht die ausgewählten Blöcke gegen solche aus deinem Inventar.  Ersetzt nur Blöcke, die dem anvisierten Block in der Mitte gleichen.
+
+# en: Replaces blocks that match the target. Left click to change size
+item.tool_swap_match.tooltip=Ersetzt Blöcke, die dem anvisierten gleichen. Linksklick ändert die Größe
+
+# en: Shoots out a flying torch that gets placed when it lands.
+item.tool_torch_launcher.guide=Verschießt eine fliegende Fackel, die dort steht, wo sie landet.
+
+# en: Use near a villager for an advanced trading menu.  Has convenience buttons that perform one trade with each click.  Fully respects all villager trading rules, mechanics, locks, and unlocks.
+item.tool_trade.guide=In der Nähe eines Dorfbewohners öffnet er ein besseres Handelsfenster, in dem ein Knopfdruck gleich einen Handel abschließt.  Alle Regeln, Sperren und Freischaltungen des Handels gelten dabei weiter.
+
+# en: Opens an improved trading interface with the closest villager
+item.tool_trade.tooltip=Öffnet ein besseres Handelsfenster mit dem nächsten Dorfbewohner
+
+# en: Warps you back home at cost of durability.  Your home is your respawn point, the same one set by your bed.  Will not work if no home spawn is set.
+item.tool_warp_home.guide=Bringt dich gegen Haltbarkeit nach Hause, also an den Spawnpunkt, den dein Bett festlegt.  Ohne einen solchen Punkt geht es nicht.
+
+# en: Warps you to world spawn at the cost of durability.
+item.tool_warp_spawn.guide=Bringt dich gegen Haltbarkeit zum Spawnpunkt der Welt.
+
+# en: This has no inventory.  When it hits a powered activator rail, it shoots out a slowness-tipped arrow in both directions.  These arrows cannot be picked up by survival players.  If it stops moving on a powered activator rail, it will fire repeatedly.
+item.turret_minecart.guide=Hat kein Inventar.  Auf einer aktiven Aktivierungsschiene schießt sie in beide Richtungen einen Pfeil der Langsamkeit.  Diese Pfeile kann man im Überlebensmodus nicht aufheben.  Bleibt sie auf einer aktiven Aktivierungsschiene stehen, schießt sie immer weiter.
+
+# en: Shoots skeleton-arrows when it hits an activator rail
+item.turret_minecart.tooltip=Verschießt auf einer Aktivierungsschiene Skelettpfeile
+
+# en: Turns nearby water blocks into ice.  Costs durability to use.
+item.water_freezer.guide=Macht aus Wasserblöcken in der Nähe Eis.  Verbraucht Haltbarkeit.
+
+# en: Turns nearby flowing water into source water.  Fills lakes and rivers out very quickly.
+item.water_spreader.guide=Macht aus fließendem Wasser in der Nähe Quellwasser.  Füllt Seen und Flüsse sehr schnell auf.
+
+# en: Build by matching the targeted block exactly out of your inventory
+spell.builder.info=Baue mit Blöcken aus deinem Inventar, die dem anvisierten genau gleichen
+
+# en: Turn into a ghost (spectator) for a few seconds
+spell.ghost.info=Mach dich ein paar Sekunden lang zum Geist (Zuschauer)
+
+# en: Replace the targeted block with one to the right in the hotbar
+spell.replacer.info=Ersetze den anvisierten Block durch den rechts daneben in der Schnellleiste
+
+# en: A seedling of an apple that grows below any block registered in the leaf ore dictionary.  Can grow with bonemeal, and requires a certain light level to grow.  Small chance of dropping a golden apple.
+tile.apple.guide=Ein Apfelspross, der unter jedem Block wächst, der im OreDict als Laub gilt.  Wächst auch mit Knochenmehl und braucht eine bestimmte Lichtstärke.  Mit kleiner Chance fällt ein goldener Apfel ab.
+
+# en: Set the recipe, and this will autocraft as many as it can.  Has slots for input materials and output.
+tile.auto_crafter.guide=Stell das Rezept ein, und sie fertigt davon so viele wie möglich.  Hat Plätze für Zutaten und für das Ergebnis.
+
+# en: Package items in bulk such as iron and gold into blocks.  Supports custom recipes added using CraftTweaker.  
+tile.auto_packager.guide=Verpackt Gegenstände wie Eisen und Gold massenhaft zu Blöcken.  Mit CraftTweaker lassen sich eigene Rezepte ergänzen.  
+
+# en: Stores one million energy units (FE).  Has a slot to charge up items.
+tile.battery.guide=Speichert eine Million Energieeinheiten (FE).  Hat einen Platz zum Aufladen von Gegenständen.
+
+# en: Creative mode infinite energy source (for cheating and testing)
+tile.battery_infinite.guide=Unendliche Energiequelle für den Kreativmodus (zum Schummeln und Testen)
+
+# en: When repairs are complete the item moves to the opposite slot.  Can be automated with cables & hoppers. 
+tile.block_anvil.guide=Ist die Reparatur fertig, wandert der Gegenstand in den Platz gegenüber.  Lässt sich mit Kabeln und Trichtern automatisieren. 
+
+# en: Add lava into the internal tank.  When repairs are complete the item moves to the opposite slot.  Can be automated with cables & hoppers. 
+tile.block_anvil_magma.guide=Fülle Lava in den eingebauten Tank.  Ist die Reparatur fertig, wandert der Gegenstand in den Platz gegenüber.  Lässt sich mit Kabeln und Trichtern automatisieren. 
+
+# en: This will strip off enchantments one by one, with a cost.  Feed in your enchantments in the top and books into the middle.  It will consume one of each ingredient for each enchantment removed, and put each one on a book.  There is no way to pick which enchantment is removed, so if it removes the wrong one you just have to keep removing, and then re-add the ones you want back on the normal way (anvil).  Can be automated with cables/hoppers and controlled with redstone.
+tile.block_disenchanter.guide=Nimmt Verzauberungen eine nach der anderen ab, kostet aber etwas.  Lege oben die verzauberten Gegenstände und in der Mitte Bücher ein.  Je Verzauberung verbraucht er eine Zutat von jeder Sorte und schreibt die Verzauberung in ein Buch.  Welche es ist, kannst du nicht aussuchen; nimmt er die falsche ab, mach einfach weiter und bring die gewünschten danach auf dem üblichen Weg (Amboss) wieder an.  Lässt sich mit Kabeln und Trichtern automatisieren und mit Redstone steuern.
+
+# en: Feed in experience as a fluid, and then add any enchantable item. Can be automated with pipes & hoppers.
+tile.block_enchanter.guide=Fülle Erfahrung als Flüssigkeit ein und lege einen verzauberbaren Gegenstand dazu. Lässt sich mit Rohren und Trichtern automatisieren.
+
+# en: Place down surrounded by water.  Fishes faster more sides are covered in water, minimum 4 of 6.  Then give it a fishing rod and it fishes for you.  It uses whatever is in the fishing loot table, so it works with regular fish, treasure, junk, and modded items that were added.  The frequency indicates how often it will attempt to fish.  You can increase this number by surrounding it with more still or flowing water, so you can use cables and hoppers to automate fishing even further, but the frequency will be slightly lower.
+tile.block_fishing.guide=Stelle es rundum von Wasser umgeben auf.  Je mehr Seiten im Wasser sind, desto schneller fischt es, mindestens 4 von 6 müssen es sein.  Gib ihm dann eine Angel, und es angelt für dich.  Es holt alles heraus, was es sonst beim Angeln gibt: Fische, Schätze, Müll und Gegenstände aus Mods.  Die Häufigkeit gibt an, wie oft es einen Versuch macht.  Mehr stehendes oder fließendes Wasser ringsum erhöht sie; mit Kabeln und Trichtern lässt sich das Angeln weiter automatisieren, dann ist die Häufigkeit etwas geringer.
+
+# en: Place in water and give it a fishing rod
+tile.block_fishing.tooltip=Ins Wasser stellen und mit einer Angel versehen
+
+# en: Plants saplings on any grass-like block nearby.  Harvests logs from the bottom up.  Uses coal or power.
+tile.block_forester.guide=Pflanzt Setzlinge auf jeden grasähnlichen Block in der Nähe.  Fällt Stämme von unten nach oben.  Läuft mit Kohle oder Energie.
+
+# en: Climb this like a ladder, and sneak to build on the opposite side.  Fragile Scaffolding breaks over time all by itself.  Useful for when you are pillaring up, or scaffolding around a building, but you want it to just be temporary.  Now you dont have to go back and take down some dirt pillar later on.
+tile.block_fragile.guide=Du kletterst daran wie an einer Leiter und baust mit Schleichen an der Rückseite weiter.  Zerbrechliches Gerüst zerfällt mit der Zeit von selbst.  Praktisch, wenn du dich hochbaust oder ein Gebäude einrüstest und das Ganze nur vorübergehend sein soll.  Dann musst du später keine Erdsäulen mehr abtragen.
+
+# en: Climb this like a ladder, and sneak to build on the opposite side.  Responsive scaffolding is really easy to break all at once.  After using this to build your roof or to pillar up, breaking one block will also break everything connected to it.
+tile.block_fragile_auto.guide=Du kletterst daran wie an einer Leiter und baust mit Schleichen an der Rückseite weiter.  Reagierendes Gerüst lässt sich ganz leicht auf einmal abbauen: Ist das Dach fertig oder bist du oben, genügt ein einziger Block, und alles, was damit verbunden ist, verschwindet auch.
+
+# en: Breaks itself all in a line when you break the adjacent one; Place in mid-air.
+tile.block_fragile_auto.tooltip=Baust du einen Block ab, verschwinden alle in der Reihe daneben von selbst; lässt sich in die Luft setzen.
+
+# en: Climb this like a ladder, and sneak to build on the opposite side.  Replaceable scaffolding is just that, you can replace it with a block.
+tile.block_fragile_weak.guide=Du kletterst daran wie an einer Leiter und baust mit Schleichen an der Rückseite weiter.  Ersetzbares Gerüst ist genau das: Du kannst es durch einen Block ersetzen.
+
+# en: Use a block on this to replace it; Place in mid-air.
+tile.block_fragile_weak.tooltip=Setze einen Block darauf, um es zu ersetzen; lässt sich in die Luft setzen.
+
+# en: Fill this with water so it can infuse blocks with water.  Designed to help automate concrete, and there are a few other recipes as well.  Input blocks above, and withdraw on other sides.
+tile.block_hydrator.guide=Mit Wasser gefüllt, tränkt er Blöcke damit.  Gedacht, um Beton automatisch herzustellen, es gibt aber noch ein paar andere Rezepte.  Lege die Blöcke oben ein und hole sie an den anderen Seiten heraus.
+
+# en: Use enchanted books on any corner.  Each corner stores many copies of that same enchantment.  Use a book on it to withdraw.  Hold a Redstone Torch in your hand and hit it to toggle display modes.  
+tile.block_library.guide=Benutze verzauberte Bücher auf einer der Ecken.  Jede Ecke speichert viele Exemplare derselben Verzauberung.  Mit einem Buch holst du sie wieder heraus.  Schlage mit einer Redstone-Fackel in der Hand darauf, um die Anzeige umzuschalten.  
+
+# en: The controller block for Ender Bookshelves.  Surround it with Ender Bookshelves so it can connect and it will distribute enchantments.  Can be automated by piping in enchanted books and pulling out empty books.  
+tile.block_library_ctrl.guide=Der Steuerblock für Ender-Bücherregale.  Umgib ihn mit Ender-Bücherregalen, dann verbindet er sich mit ihnen und verteilt Verzauberungen.  Automatisieren lässt er sich, indem du verzauberte Bücher hineinleitest und leere herausholst.  
+
+# en: A configurable block miner.  Give it a tool and set up its height and range.  
+tile.block_miner_smart.guide=Ein einstellbarer Blockabbauer.  Gib ihm ein Werkzeug und stelle Höhe und Reichweite ein.  
+
+# en: Projects text with control of font size, padding, and colour
+tile.block_screen.tooltip=Zeigt Text an, mit einstellbarer Schriftgröße, Rand und Farbe
+
+# en: This is a block with shears attached to all sides.  It will shear anyone that collides with it.  Put it in a sheep pen with hoppers around it to automate your wool collection.
+tile.block_shears.guide=Ein Block mit Scheren an allen Seiten.  Er schert jeden, der dagegenläuft.  Stell ihn mit Trichtern ringsum in ein Schafgehege, und die Wolle sammelt sich von selbst.
+
+# en: Reduces sounds produced nearby.  Place more blocks to reduce sound more.
+tile.block_soundproofing.guide=Dämpft Geräusche in der Nähe.  Mehr Blöcke dämpfen stärker.
+
+# en: This is not a tank.  It is a fake tank that instead stores the full bucket along with the liquid.  Meant for the low tech player to transport large numbers of buckets.
+tile.block_storeempty.guide=Das ist kein Tank, sondern ein Scheintank, der den ganzen Eimer samt Flüssigkeit speichert.  Gedacht für den einfachen Anfang, um viele Eimer zu befördern.
+
+# en: Automatically use (right-click) any item.  Will try to use on entities and on the block in front of it or down one.  Defaults to 1x1 area but range can be increased.
+tile.block_user.guide=Benutzt von selbst jeden Gegenstand (Rechtsklick).  Versucht es an Wesen und an dem Block vor oder schräg unter sich.  Der Bereich ist zunächst 1x1, lässt sich aber vergrößern.
+
+# en: Collects items in front of it.  Only fires once per second.  Can be redstone controlled.  Option to render the active selected area.
+tile.block_vacuum.guide=Sammelt Gegenstände vor sich ein, einmal pro Sekunde.  Lässt sich mit Redstone steuern.  Der gewählte Bereich lässt sich anzeigen.
+
+# en: A crafting table that also keeps its inventory saved.
+tile.block_workbench.guide=Eine Werkbank, die ihren Inhalt behält.
+
+# en: Pick a shape and a size, and this will auto build a structure.  Shapes available include are Facing (wall), Square, Circle, Solid, Stairway, Sphere, and others.
+tile.builder_block.guide=Wähle Form und Größe, und er baut die Struktur von selbst.  Zur Auswahl stehen Wand, Quadrat, Kreis, gefüllt, Treppe, Kugel und andere.
+
+# en: This advanced building machine can copy almost anything.  Select two nearby regions of the world of equal size and shape, give it materials, and it will copy the build from one area to the other.
+tile.builder_pattern.guide=Diese hochentwickelte Baumaschine kopiert fast alles.  Wähle in der Nähe zwei gleich große Bereiche aus, gib ihr Baumaterial, und sie baut den einen im anderen nach.
+
+# en: Copy and paste the selected area using supplied materials
+tile.builder_pattern.tooltip=Kopiert den ausgewählten Bereich mit dem gelieferten Baumaterial
+
+# en: Just like the other three cables, you need something to start the flow such as a hopper or a pump.  Then this will cary your items, fluids, and power around the connected network until they find a home.  Disable output on any face of a cable by hitting with a redstone torch.  
+tile.bundled_pipe.guide=Wie bei den anderen drei Kabeln brauchst du etwas, das den Fluss in Gang setzt, etwa einen Trichter oder eine Pumpe.  Dann trägt es Gegenstände, Flüssigkeiten und Energie durch das ganze Netz, bis sie ein Ziel finden.  Schlage mit einer Redstone-Fackel auf eine Seite des Kabels, um dort die Ausgabe abzuschalten.  
+
+# en: This redstone clock lets you control the number of ticks that is on and off.  Ticks that its turned on are called the Duration; ticks off are called the Delay.  Power is the redstone signal strength, so 15 for full power and 1 for lowest.
+tile.clock.guide=Bei diesem Redstone-Taktgeber stellst du ein, wie viele Ticks er an und aus ist.  Die Ticks, in denen er an ist, heißen Dauer, die anderen Verzögerung.  Die Stärke ist die Signalstärke, 15 für volle und 1 für die geringste Kraft.
+
+# en: Dehydrate certain items.  Add more recipes using CraftTweaker.  Lava is optional but will increase processing speed.
+tile.dehydrator.guide=Entzieht bestimmten Gegenständen das Wasser.  Mit CraftTweaker kommen weitere Rezepte dazu.  Lava ist nicht nötig, macht ihn aber schneller.
+
+# en: Randomize on placement.  Interact with it in the world to roll again.  Outputs redstone signal using a Comparator
+tile.dice.guide=Zeigt nach dem Setzen eine zufällige Zahl.  Benutze ihn, um neu zu würfeln.  Ein Komparator macht daraus ein Redstone-Signal
+
+# en: Gold ore that spawns in the End, drops nuggets.
+tile.end_gold_ore.guide=Golderz, das im Ende vorkommt und Klumpen gibt.
+
+# en: Iron ore that spawns in the End, drops nuggets when harvested.
+tile.end_iron_ore.guide=Eisenerz, das im Ende vorkommt und beim Abbauen Klumpen gibt.
+
+# en: Each cable segment holds a small amount, and it gets pushed through from previous cable segments, and goes out any direction it can find.  Disable output on any face of a cable by hitting with a redstone torch.  You need an Extraction cable to start the flow.  Compatible with all Forge Energy systems such as RF.  
+tile.energy_pipe.guide=Jedes Kabelstück fasst eine kleine Menge, die vom vorigen Stück weitergeschoben wird und in jede mögliche Richtung hinausgeht.  Schlage mit einer Redstone-Fackel auf eine Seite des Kabels, um dort die Ausgabe abzuschalten.  Um den Fluss in Gang zu setzen, brauchst du ein Entnahmekabel.  Funktioniert mit allen Energiesystemen auf Basis von Forge Energy wie RF.  
+
+# en: Transfer energy out of machines.  Can be used with cables and machines.  Compatible with all Forge Energy systems such as RF.  
+tile.energy_pump.guide=Holt Energie aus Maschinen.  Funktioniert mit Kabeln und Maschinen.  Passt zu allen Energiesystemen auf Basis von Forge Energy wie RF.  
+
+# en: Output redstone based on this comparison to the limit
+tile.entity_detector.greaterthan=Gibt ein Redstone-Signal aus, je nachdem, wie der Vergleich mit der Grenze ausfällt
+
+# en: Sends out a redstone signal based on the nearby entities found.  You can control entity type, range, and numbers to detect.
+tile.entity_detector.guide=Gibt ein Redstone-Signal aus, je nachdem, welche Wesen in der Nähe sind.  Art, Reichweite und Anzahl lassen sich einstellen.
+
+# en: Detect entity types and output redstone, configure limit and >,<,=
+tile.entity_detector.tooltip=Erkennt Arten von Wesen und gibt ein Redstone-Signal aus; Grenze und >,<,= sind einstellbar
+
+# en: Collect nearby XP orbs, then release or bottle them later.  You can also deposit experience directly.
+tile.exp_pylon.guide=Sammelt Erfahrungskugeln aus der Nähe; später gibst du sie wieder frei oder füllst sie in Flaschen.  Du kannst auch direkt Erfahrung einlagern.
+
+# en: Collect nearby XP orbs, then release or bottle them later
+tile.exp_pylon.tooltip=Sammelt Erfahrungskugeln aus der Nähe; später gibst du sie frei oder füllst sie in Flaschen
+
+# en: Used to move entities in the world.  Use its interface to control direction and range.
+tile.fan.guide=Bewegt Wesen in der Welt.  Richtung und Reichweite stellst du in seinem Fenster ein.
+
+# en: Pushes entities away up to 16 blocks with redstone power
+tile.fan.tooltip=Bläst mit einem Redstone-Signal Wesen bis zu 16 Blöcke weit weg
+
+# en: Does not destroy blocks or harm players.  Spawned by Duskflame Hex
+tile.fire_dark.guide=Zerstört keine Blöcke und verletzt keine Spieler.  Entsteht durch den Dämmerflammen-Fluch
+
+# en: Use flint to start a fire on redsotne signal.  Can face any direction.  Chance to consume flint.  
+tile.fire_starter.guide=Entzündet auf ein Redstone-Signal mit Feuerstein ein Feuer.  Kann in jede Richtung zeigen.  Verbraucht den Feuerstein manchmal.  
+
+# en: Drain fluid that is nearby and below, filling it with blocks
+tile.fluid_drain.guide=Saugt Flüssigkeit in der Nähe und darunter ab und füllt die Stelle mit Blöcken
+
+# en: Drain fluid that is nearby and below, filling it with blocks
+tile.fluid_drain.tooltip=Saugt Flüssigkeit in der Nähe und darunter ab und füllt die Stelle mit Blöcken
+
+# en: Each cable segment holds a small amount, and it gets pushed through from previous cable segments, and goes out any direction it can find.  Disable output on any face of a cable by hitting with a redstone torch.  You need an Extraction cable to start the flow.
+tile.fluid_pipe.guide=Jedes Kabelstück fasst eine kleine Menge, die vom vorigen Stück weitergeschoben wird und in jede mögliche Richtung hinausgeht.  Schlage mit einer Redstone-Fackel auf eine Seite des Kabels, um dort die Ausgabe abzuschalten.  Um den Fluss in Gang zu setzen, brauchst du ein Entnahmekabel.
+
+# en: Fill this with a bucket or fluid cables.  Places fluid in the world on redstone power.  
+tile.fluid_placer.guide=Fülle ihn mit einem Eimer oder über Flüssigkeitsleitungen.  Setzt auf ein Redstone-Signal Flüssigkeit in die Welt.  
+
+# en: Drains straight out in one direction between any compatible blocks.  Connect this to another tank or Fluid Cable.
+tile.fluid_pump.guide=Leitet Flüssigkeit in gerader Linie zwischen passenden Blöcken weiter.  Schließe ihn an einen anderen Tank oder eine Flüssigkeitsleitung an.
+
+# en: Tempered with void properties to resist light.  Explosion resistant including wither
+tile.glass_strong.guide=Mit Eigenschaften der Leere gehärtet, um Licht abzuhalten.  Hält Explosionen stand, auch denen des Withers
+
+# en: Point this at your field of crops and it will gently harvest everything, replanting seeds as it goes.  The harvested crops just land where they are, so you can use other means to collect them (magnet, fan).  Redstone controlled, and the harvested area can be changed.
+tile.harvester_block.guide=Richte ihn auf dein Feld, und er erntet alles behutsam ab und sät gleich neu.  Die Ernte bleibt liegen, du sammelst sie also anders ein (Magnet, Ventilator).  Lässt sich mit Redstone steuern, und der Erntebereich ist einstellbar.
+
+# en: Imbue your bow with secret powers.  Place in an ingredient and a bow, and then apply a redstone signal.  Sneak right-click while it is empty to list valid recipes.  
+tile.imbuer.guide=Verleiht deinem Bogen geheime Kräfte.  Lege eine Zutat und einen Bogen ein und gib ein Redstone-Signal.  Schleichen + Rechtsklick zeigt bei leerer Station die gültigen Rezepte.  
+
+# en: Each cable segment holds a small amount, and it gets pushed through from previous cable segments, and goes out any direction it can find.  Disable output on any face of a cable by hitting with a redstone torch.  You need an Extraction cable to start the flow
+tile.item_pipe.guide=Jedes Kabelstück fasst eine kleine Menge, die vom vorigen Stück weitergeschoben wird und in jede mögliche Richtung hinausgeht.  Schlage mit einer Redstone-Fackel auf eine Seite des Kabels, um dort die Ausgabe abzuschalten.  Um den Fluss in Gang zu setzen, brauchst du ein Entnahmekabel
+
+# en: Connect to item cables or hoppers to sort anything in any direction.  Each colour has one direction inspired by the Buildcraft diamond cables.
+tile.item_pipe_sort.guide=Schließe ihn an Gegenstandskabel oder Trichter an, um alles in beliebige Richtungen zu sortieren.  Jede Farbe steht für eine Richtung, nach dem Vorbild der Diamantrohre von BuildCraft.
+
+# en: Pump items out of anything into any inventory or the Item Cable
+tile.item_pump.guide=Pumpt Gegenstände aus allem heraus und in jedes Inventar oder Gegenstandskabel hinein
+
+# en: Use GPS Markers to target lasers and heavily customize their appearance.  
+tile.laser.guide=Mit GPS-Markierungen richtest du Laser aus, deren Aussehen sich vielfältig einstellen lässt.  
+
+# en: This repells hostile entities away from it every few ticks.
+tile.magnet_anti_block.guide=Stößt alle paar Ticks feindliche Wesen von sich weg.
+
+# en: Pulls in any item stacks or experience orbs in the world.
+tile.magnet_block.guide=Zieht alle Gegenstände und Erfahrungskugeln in der Welt an.
+
+# en: Pulls items and exp every $t$ ticks.  On by default; can be turned off by giving it redstone power.
+tile.magnet_block.tooltip=Zieht alle $t$ Ticks Gegenstände und Erfahrung an.  Von Haus aus an; ein Redstone-Signal schaltet ihn aus.
+
+# en: Melt items into liquid, with JEI support and Crafttweaker zenscript support.
+tile.melter.guide=Schmilzt Gegenstände zu Flüssigkeit. Unterstützt JEI und ZenScript von CraftTweaker.
+
+# en: Emits signal based on current moons phase.  Power ranges along 1,3,5,7,9,11,13,15 and back down again.  Stays powered during the day, and changes every night as the moon shifts phases.  
+tile.moon_sensor.guide=Gibt je nach Mondphase ein Signal ab.  Die Stärke läuft 1,3,5,7,9,11,13,15 hinauf und wieder herunter.  Bleibt auch tagsüber an und ändert sich jede Nacht mit der Mondphase.  
+
+# en: Gold ore that spawns in the Nether, drops nuggets.
+tile.nether_gold_ore.guide=Golderz, das im Nether vorkommt und Klumpen gibt.
+
+# en: Iron ore that spawns in the Nether, drops nuggets when harvested.
+tile.nether_iron_ore.guide=Eisenerz, das im Nether vorkommt und beim Abbauen Klumpen gibt.
+
+# en: Use this to trigger a redstone signal or pulse from far away.  It triggers when the password you set is seen in chat, at which point the chat display is cancelled.  You can also claim ownership to prevent the password working for other players.
+tile.password_block.guide=Löst aus der Ferne ein Redstone-Signal oder einen Impuls aus.  Dafür muss das eingestellte Passwort im Chat stehen; angezeigt wird diese Nachricht dann nicht.  Nimmst du ihn in Besitz, wirkt das Passwort nicht bei anderen Spielern.
+
+# en: Only the owner of the block can change the password
+tile.password_block.userclaim.tooltip=Nur der Besitzer des Blocks kann das Passwort ändern
+
+# en: After the Peat Bog soaks in water, it turns into a Peat Deposit and can be harvested to get Peat Fuel
+tile.peat_baked.guide=Hat sich das Torfmoor mit Wasser vollgesogen, wird es zu einem Torfvorkommen, das beim Abbauen Torf gibt
+
+# en: Places and harvests a Peat Bog.  Requires energy and water.
+tile.peat_farm.guide=Legt Torfmoor an und erntet es.  Braucht Energie und Wasser.
+
+# en: Burn peat to create Energy.  Create Peat Fuel using Biomass, Peat Bog, and Carbon Catalyst.
+tile.peat_generator.guide=Verbrennt Torf zu Energie.  Torf entsteht aus Biomasse, Torfmoor und Kohlenstoffkatalysator.
+
+# en: Let sit in water to turn into Solid Peat.  Then harvest the Peat Deposit to obtain Peat Fuel
+tile.peat_unbaked.guide=Im Wasser liegen lassen, bis fester Torf daraus wird.  Dann das Torfvorkommen abbauen, um Torf zu erhalten
+
+# en: Slowly turns into a Peat Deposit when sitting in water
+tile.peat_unbaked.tooltip=Wird im Wasser langsam zu einem Torfvorkommen
+
+# en: Places blocks in front on a timer or redstone
+tile.placer_block.tooltip=Setzt nach einem Takt oder auf ein Redstone-Signal Blöcke vor sich
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_extra.guide=Schleudert Wesen in die Luft.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_large.guide=Schleudert Wesen in die Luft.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_med.guide=Schleudert Wesen in die Luft.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.
+
+# en: Launch entites up into the air.  Works on both living and non-living entities such as item stacks and experience orbs.
+tile.plate_launch_small.guide=Schleudert Wesen in die Luft.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench.
+tile.plate_push.guide=Ein einfaches Förderband, das Wesen weiterschiebt.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.  Mit einem Schraubenschlüssel drehen.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails.
+tile.plate_push_corner.guide=Ecken entstehen beim Setzen von selbst, wenn sich Förderbänder in der Nähe verbinden lassen, ähnlich wie bei Schienen.
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench.
+tile.plate_push_fast.guide=Ein einfaches Förderband, das Wesen weiterschiebt.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.  Mit einem Schraubenschlüssel drehen.
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_fast_angle.guide=Rampen entstehen beim Setzen von selbst, wenn sich höher liegende Förderbänder schräg verbinden lassen, ähnlich wie bei Schienen.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails.
+tile.plate_push_fast_corner.guide=Ecken entstehen beim Setzen von selbst, wenn sich Förderbänder in der Nähe verbinden lassen, ähnlich wie bei Schienen.
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_med_angle.guide=Rampen entstehen beim Setzen von selbst, wenn sich höher liegende Förderbänder schräg verbinden lassen, ähnlich wie bei Schienen.
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench.
+tile.plate_push_slow.guide=Ein einfaches Förderband, das Wesen weiterschiebt.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.  Mit einem Schraubenschlüssel drehen.
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_slow_angle.guide=Rampen entstehen beim Setzen von selbst, wenn sich höher liegende Förderbänder schräg verbinden lassen, ähnlich wie bei Schienen.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails. 
+tile.plate_push_slow_corner.guide=Ecken entstehen beim Setzen von selbst, wenn sich Förderbänder in der Nähe verbinden lassen, ähnlich wie bei Schienen. 
+
+# en: A simple conveyor belt that pushes entities around.  Works on both living and non-living entities such as item stacks and experience orbs.  Rotate with Wrench. 
+tile.plate_push_slowest.guide=Ein einfaches Förderband, das Wesen weiterschiebt.  Wirkt auf Lebewesen und auf alles andere, etwa Gegenstände und Erfahrungskugeln.  Mit einem Schraubenschlüssel drehen. 
+
+# en: Angled Belts appear on placement when it detects that conveyor belts above can be connected diagonally, similar to rails.
+tile.plate_push_slowest_angle.guide=Rampen entstehen beim Setzen von selbst, wenn sich höher liegende Förderbänder schräg verbinden lassen, ähnlich wie bei Schienen.
+
+# en: Corner Belts appear on placement when it detects that nearby conveyor belts can be connected, similar to rails.
+tile.plate_push_slowest_corner.guide=Ecken entstehen beim Setzen von selbst, wenn sich Förderbänder in der Nähe verbinden lassen, ähnlich wie bei Schienen.
+
+# en: This is a combination of a jump pad and a conveyor, you can configure its strength and angle in the GUI.  Once configured, it saves data into the item, and you can tap it on any other plate to copy the configration into it.
+tile.plate_vector.guide=Sprungplatte und Förderband in einem; Stärke und Winkel stellst du im Fenster ein.  Danach speichert der Gegenstand die Einstellungen, und mit einem Antippen kopierst du sie auf jede andere Platte.
+
+# en: Yaw is the horizontal aim, Pitch is the vertical aim, and Strength affects the distance
+tile.plate_vector.tooltip.button=Gierwinkel ist die waagerechte Richtung, Neigung die senkrechte, und die Stärke bestimmt die Weite
+
+# en: Target a block with a GPS marker, and you can display its fluid, energy, or item content
+tile.screen_target.guide=Richte eine GPS-Markierung auf einen Block, und du siehst seine Flüssigkeit, Energie oder Gegenstände
+
+# en: Cool fluid into solid items, with JEI support and Crafttweaker zenscript support.
+tile.solidifier.guide=Kühlt Flüssigkeit zu festen Gegenständen ab. Unterstützt JEI und ZenScript von CraftTweaker.
+
+# en: Can play almost any non-record sound on redstone signal.  Be careful playing music tracks over and over, they can will overlap.
+tile.sound_player.guide=Spielt auf ein Redstone-Signal fast jedes Geräusch ab, außer Schallplatten.  Vorsicht bei Musikstücken: Mehrfach gestartet, überlagern sie sich.
+
+# en: These spikes damage any entity touching it, as long as they are turned on with redstone.  Diamond spikes kill as if damaged by a player, so this includes so called player-only drops such as spider eyes, as well as EXP landing on the ground.  Damage per tick is in the config file.
+tile.spikes_diamond.guide=Diese Stacheln verletzen jedes Wesen, das sie berührt, solange sie ein Redstone-Signal haben.  Diamantstacheln töten, als wäre es ein Spieler gewesen; es gibt also auch Beute, die sonst nur Spieler bekommen, etwa Spinnenaugen, und Erfahrung am Boden.  Der Schaden je Tick steht in der Konfigurationsdatei.
+
+# en: Powered by redstone; kills give experience and player-only drops
+tile.spikes_diamond.tooltip=Mit Redstone betrieben; Tötungen geben Erfahrung und Beute wie bei einem Spieler
+
+# en: These spikes damage any entity touching it, as long as they are turned on with redstone.  Damage per tick is in the config file.
+tile.spikes_iron.guide=Diese Stacheln verletzen jedes Wesen, das sie berührt, solange sie ein Redstone-Signal haben.  Der Schaden je Tick steht in der Konfigurationsdatei.
+
+# en: This only runs while water is directly below.  It will water nearby crops, increasing their growing speed.  Multiple sprinklers in the same area do stack.  Sneak right-click with an empty hand to disable particles from rendering.  
+tile.sprinkler.guide=Läuft nur, solange direkt darunter Wasser ist.  Gießt Feldfrüchte in der Nähe und lässt sie schneller wachsen.  Mehrere Rasensprenger im selben Bereich verstärken sich.  Schleichen + Rechtsklick mit leerer Hand schaltet die Partikel ab.  
+
+# en: When this is harvested it randomly drops a block from a custom loot table (listed in config file)
+tile.sprout.guide=Beim Ernten fällt zufällig ein Block aus einer eigenen Beuteliste (steht in der Konfigurationsdatei)
+
+# en: Emits redstone based on where the arrow lands.  Only works on the side, not top or bottom.
+tile.target.guide=Gibt ein Redstone-Signal aus, je nachdem, wo der Pfeil trifft.  Wirkt nur an den Seiten, nicht oben oder unten.
+
+# en: Dispose of any fluid or item by pumping items into this with hoppers or cables. 
+tile.trash.guide=Vernichtet jede Flüssigkeit und jeden Gegenstand, die Trichter oder Kabel hineinleiten. 
+
+# en: The config file has blocked this from being uncrafted
+tile.uncrafting.blacklist=Laut Konfigurationsdatei darf das nicht zerlegt werden
+
+# en: This will lookup and reverse any vanilla 2x2 or 3x3 recipe.  May not work with specialized modded recipes / machine recipes.
+tile.uncrafting_block.guide=Kehrt jedes normale 2x2- oder 3x3-Rezept um.  Bei besonderen Rezepten von Mods oder Maschinen klappt es vielleicht nicht.
+
+# en: Light with flint and steel.  Greatly increases natural mobs spawns nearby.  Follows normal spawning rules of mobs and biome.  Has a chance of being extinguished on every spawn.  Many propertes in config file.
+tile.water_candle.guide=Mit einem Feuerzeug anzünden.  Lässt in der Nähe viel mehr Kreaturen von selbst spawnen.  Dabei gelten die normalen Regeln für Kreaturen und Biome.  Kann bei jedem Spawnen ausgehen.  Vieles ist in der Konfigurationsdatei einstellbar.
+
+# en: Receive wireless redstone signals from a Transmitter.  Place this in the world first, then hit the transmitter on it.
+tile.wireless_receiver.guide=Empfängt kabellose Redstone-Signale eines Senders.  Setze zuerst ihn in die Welt und tippe ihn dann mit dem Sender an.
+
+# en: Transmit wireless redstone to a Receiver; hit this on a receiver to pick up coordinates.  Only sends to one receiver.
+tile.wireless_transmitter.guide=Sendet kabellos Redstone an einen Empfänger; tippe damit einen Empfänger an, um dessen Position zu übernehmen.  Sendet nur an einen Empfänger.
+
+# en: Transmit wireless redstone to a Receiver; hit this on a receiver to pick up coordinates
+tile.wireless_transmitter.tooltip=Sendet kabellos Redstone an einen Empfänger; tippe damit einen Empfänger an, um dessen Position zu übernehmen
+
+# en: These ores spawn all over the end, the details can be changed in config.  Iron and gold ores drop nuggets.
+world.endore.guide=Diese Erze gibt es überall im Ende, Näheres lässt sich in der Konfiguration ändern.  Eisen- und Golderze geben Klumpen.
+
+# en: These ores spawn all over the nether, the details can be changed in config.  Iron and gold ores drop nuggets.
+world.netherore.guide=Diese Erze gibt es überall im Nether, Näheres lässt sich in der Konfiguration ändern.  Eisen- und Golderze geben Klumpen.

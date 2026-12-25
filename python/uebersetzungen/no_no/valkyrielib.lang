@@ -1,0 +1,211 @@
+# valkyrielib (valkyrielib-1.12.2-2.0.20.1.jar)
+
+# en: About
+gui.valkyrielib.about=Om
+
+# en: Back
+gui.valkyrielib.back=Tilbake
+
+# en: Blue
+gui.valkyrielib.blue=Blå
+
+# en: Click Here
+gui.valkyrielib.clickhere=Klikk her
+
+# en: Default Duration
+gui.valkyrielib.defaultduration=Standard varighet
+
+# en: Disabled
+gui.valkyrielib.disabled=Slått av
+
+# en: Enabled
+gui.valkyrielib.enabled=Slått på
+
+# en: Energy Buffer
+gui.valkyrielib.energybuffer=Energibuffer
+
+# en: Energy Cost
+gui.valkyrielib.energycost=Energipris
+
+# en: Energy Generation
+gui.valkyrielib.energygen=Energiproduksjon
+
+# en: Energy Use
+gui.valkyrielib.energyuse=Energiforbruk
+
+# en: Green
+gui.valkyrielib.green=Grønn
+
+# en: Home
+gui.valkyrielib.home=Hjem
+
+# en: How to use
+gui.valkyrielib.howtouse=Slik bruker du den
+
+# en: Info
+gui.valkyrielib.info=Info
+
+# en: Max Height
+gui.valkyrielib.maxheight=Maks. høyde
+
+# en: Minimum Duration
+gui.valkyrielib.minduration=Minste varighet
+
+# en: Min Height
+gui.valkyrielib.minheight=Min. høyde
+
+# en: Next
+gui.valkyrielib.next=Neste
+
+# en: Node Frequency
+gui.valkyrielib.nodefreq=Hyppighet av forekomster
+
+# en: Node Size
+gui.valkyrielib.nodesize=Størrelse på forekomster
+
+# en: Page
+gui.valkyrielib.page=Side
+
+# en: Previous
+gui.valkyrielib.prev=Forrige
+
+# en: Red
+gui.valkyrielib.red=Rød
+
+# en: Scroll Down
+gui.valkyrielib.scrolldown=Rull ned
+
+# en: Scroll Up
+gui.valkyrielib.scrollup=Rull opp
+
+# en: Specifications
+gui.valkyrielib.specs=Spesifikasjoner
+
+# en: Ticks
+gui.valkyrielib.ticks=Tikk
+
+# en: Upgrades
+gui.valkyrielib.upgrades=Oppgraderinger
+
+# en: World Gen
+gui.valkyrielib.worldgen=Verdensgenerering
+
+# en: Find ValkyrieofNights other mods on CurseForge
+guide.valkyrielib.button.curseforge=Finn de andre modsene til ValkyrieofNight på CurseForge
+
+# en: Join ValkyrieofNights Discord
+guide.valkyrielib.button.discord=Bli med i Discord-gruppen til ValkyrieofNight
+
+# en: Report a bug on github
+guide.valkyrielib.button.github=Meld fra om en feil på GitHub
+
+# en: Support ValkyrieofNight on Patreon!!!
+guide.valkyrielib.button.patreon=Støtt ValkyrieofNight på Patreon!!!
+
+# en: Follow ValkyrieofNight on Twitch
+guide.valkyrielib.button.twitch=Følg ValkyrieofNight på Twitch
+
+# en: Follow ValkyrieofNight on Twitter
+guide.valkyrielib.button.twitter=Følg ValkyrieofNight på Twitter
+
+# en: Check out ValkyrieofNights Website
+guide.valkyrielib.button.website=Se nettstedet til ValkyrieofNight
+
+# en: Follow ValkyrieofNight on Youtube
+guide.valkyrielib.button.youtube=Følg ValkyrieofNight på YouTube
+
+# en: Common Requirements
+guide.valkyrielib.title.commonreq=Felles krav
+
+# en: Description
+guide.valkyrielib.title.description=Beskrivelse
+
+# en: Modifiers
+guide.valkyrielib.title.modifiers=Modifikatorer
+
+# en: Assembled
+info.valkyrielib.assembled=Satt sammen
+
+# en: Duration
+info.valkyrielib.duration=Varighet
+
+# en: For Info
+info.valkyrielib.forinfo=For info
+
+# en: Owner
+info.valkyrielib.owner=Eier
+
+# en: SHIFT
+info.valkyrielib.shift=SHIFT
+
+# en: Search "@ValkyrieLib Digital Guide" in JEI for the in game guide
+info.valkyrielib.useguide=Søk etter «@ValkyrieLib Digital Guide» i JEI for håndboken i spillet
+
+# en: Assembled: %s
+infoarg.valkyrielib.assembled=Satt sammen: %s
+
+# en: Duration: %s
+infoarg.valkyrielib.duration=Varighet: %s
+
+# en: Owner: %s
+infoarg.valkyrielib.owner=Eier: %s
+
+# en: Digital Guide
+item.valkyrielib.guide.name=Digital håndbok
+
+# en: Modifier Component
+item.valkyrielib.modifier_component.name=Modifikatorkomponent
+
+# en: Magnitude Modifier
+item.valkyrielib.modifier_magnitude.name=Styrkemodifikator
+
+# en: Range Modifier
+item.valkyrielib.modifier_range.name=Rekkeviddemodifikator
+
+# en: Speed Modifier
+item.valkyrielib.modifier_speed.name=Fartsmodifikator
+
+# en: ValkyrieLib
+itemgroup.valkyrielib.tab=ValkyrieLib
+
+# en: Only players can break
+tooltip.valkyrielib.playerbreakonly=Bare spillere kan bryte den
+
+# en: Hold Shift
+tooltip.valkyrielib.shiftmoreinfo=Hold Shift
+
+# en: Wither Proof
+tooltip.valkyrielib.witherproof=Tåler Wither
+
+# en: Characters
+valkyrielib.chars=Personer
+
+# en: Default
+valkyrielib.default=Standard
+
+# en: Enable generation of documentation files for information about configs?
+valkyrielib.documentation.enabled=Lage dokumentasjonsfiler med informasjon om oppsett?
+
+# en: Documentation Version
+valkyrielib.documentation.version=Dokumentasjonsversjon
+
+# en: Is Feature Enabled?
+valkyrielib.feature.enabled=Er funksjonen på?
+
+# en: Is Module Enabled?
+valkyrielib.module.enabled=Er modulen på?
+
+# en: Range
+valkyrielib.range=Rekkevidde
+
+# en: Requirements
+valkyrielib.requirements=Krav
+
+# en: Strings
+valkyrielib.strings=Tekster
+
+# en: Editing this field will only result in the regeneration of the documentation text files.
+valkyrielib.documentation.version.noedit=Endrer du dette feltet, blir bare tekstfilene med dokumentasjon laget på nytt.
+
+# en: The documentation is only regenerated when a new version of the mod is out
+valkyrielib.documentation.version.regen=Dokumentasjonen lages bare på nytt når det kommer en ny versjon av modden

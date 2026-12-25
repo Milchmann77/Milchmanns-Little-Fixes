@@ -4,6 +4,8 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+import javax.annotation.Nullable;
+
 import net.milchmann77.milifi.Milchmann77ConfigHandler;
 import net.milchmann77.milifi.crafting.RecipeChoice;
 import net.milchmann77.milifi.crafting.RecipeChoiceNetwork;
@@ -16,7 +18,6 @@ import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.inventory.InventoryCrafting;
 import net.minecraft.inventory.Slot;
-import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.crafting.IRecipe;
 import net.minecraft.util.ResourceLocation;
@@ -25,9 +26,11 @@ import net.minecraftforge.client.event.GuiScreenEvent;
 import net.minecraftforge.fml.client.config.GuiUtils;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.ModContainer;
+import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
+import org.lwjgl.input.Mouse;
 
 /**
  * Der Knopf der Rezeptwahl (crafting/RecipeChoice) unter dem Ergebnisfeld - in
@@ -40,6 +43,26 @@ import net.minecraftforge.fml.relauncher.SideOnly;
  * Shift-Klick zurueck. Der Tooltip listet alle mit ihrer Mod. Welche Rezepte
  * passen, rechnet der Client selbst aus - nur wenn sich die Zutaten aendern;
  * welches gerade dran ist, sieht er am Ergebnis, das der Server schickt.
+ *
+ * Andere Mods haengen dort auch Knoepfe hin: Quarks Ablege-Knopf (Store to
+ * Chests) sitzt im Inventar 30 Pixel unter dem Ergebnisfeld, 16 x 16 gross,
+ * die Truhe darauf kleiner gezeichnet - sein unsichtbarer oberer Rand reichte
+ * in diesen Knopf hinein. Quarks Knopf kommt in der Liste zuerst, sein Klick
+ * bricht die Kette ab (abgebrochenes ActionPerformedEvent), und dieser Knopf
+ * kam nie dran - statt umzublaettern, legte Quark das Inventar in Truhen in der
+ * Naehe ab, wenn welche da waren. Darum:
+ * - Er setzt sich dorthin, wo er keinen anderen Knopf ueberdeckt (place).
+ * - Und was auf ihm geklickt wird, gehoert ihm, auch wenn ein Knopf darunter
+ *   zuerst an der Reihe ist (onAction) - er wird zuletzt gezeichnet, liegt
+ *   also oben.
+ *
+ * Tinkers' Werkbaenke (Mantles GuiMultiModule) bestehen aus mehreren Fenstern:
+ * dem eigentlichen und Teilen daneben (Reiter oben, eine Truhe links). Jeder
+ * Teil meldet sich mit einem eigenen InitGuiEvent - die zaehlen hier nicht,
+ * nur das offene Fenster (onInit). Und ausserhalb des Zeichnens umfasst das
+ * Fenster auch diese Teile; seine Felder liegen relativ zum eigentlichen
+ * Fenster, das es nur beim Zeichnen einstellt. Darum setzt sich der Knopf
+ * beim Zeichnen an seinen Platz (ChoiceButton.drawButton).
  */
 @SideOnly(Side.CLIENT)
 public class RecipeChoiceButton {
@@ -49,11 +72,15 @@ public class RecipeChoiceButton {
     static final int HEIGHT = 11;
     /** Abstand unter dem Ergebnisfeld - der grosse Rahmen der Werkbank reicht 5 Pixel ueber das Feld. */
     static final int GAP = 7;
+    /** Der kleinere Abstand, wenn dort ein anderer Knopf liegt: gleich unter einem gewoehnlichen Rahmen (1 Pixel). */
+    static final int NEAR = 2;
 
     private GuiContainer gui;
     private Slot result;
     private InventoryCrafting matrix;
     private ChoiceButton button;
+    /** Die Knoepfe des Fensters (GuiScreen.buttonList) - auch die, die andere Mods hineinlegen. */
+    private List<GuiButton> buttons = Collections.emptyList();
 
     private List<IRecipe> recipes = Collections.emptyList();
     private List<ItemStack> outputs = Collections.emptyList();
@@ -63,8 +90,12 @@ public class RecipeChoiceButton {
 
     @SubscribeEvent
     public void onInit(GuiScreenEvent.InitGuiEvent.Post event) {
+        if (event.getGui() != Minecraft.getMinecraft().currentScreen) {
+            return;   // ein Teil eines Fensters (Tinkers' Reiter, die Truhe daneben), nicht das Fenster selbst
+        }
         this.gui = null;
         this.button = null;
+        this.buttons = Collections.emptyList();
         if (!Milchmann77ConfigHandler.craftingRecipeChoice || !(event.getGui() instanceof GuiContainer)) {
             return;
         }
@@ -82,8 +113,10 @@ public class RecipeChoiceButton {
         this.fingerprint = Long.MIN_VALUE;
         this.shown = ItemStack.EMPTY;
         this.index = -1;
-        this.button = new ChoiceButton();
-        event.getButtonList().add(this.button);
+        this.button = new ChoiceButton(this);
+        this.buttons = event.getButtonList();
+        // Hinten anhaengen, nicht vorne einfuegen: manche Fenster greifen ueber die Stelle in der Liste auf ihre Knoepfe zu.
+        this.buttons.add(this.button);
     }
 
     @SubscribeEvent
@@ -115,9 +148,19 @@ public class RecipeChoiceButton {
                 mc.fontRenderer);
     }
 
-    @SubscribeEvent
+    /**
+     * Klick auf den Knopf. Liegt ein anderer Knopf mit unter der Maus und kommt in
+     * der Liste vorher dran (Quarks Ablege-Knopf), kommt dessen Ereignis zuerst -
+     * dann wird es hier abgebrochen und umgeblaettert: Der Klick lag auf diesem
+     * Knopf, und den sieht man oben. Abgebrochen erreicht das Ereignis Quark nicht
+     * mehr, und Minecraft fragt danach keinen weiteren Knopf.
+     */
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
     public void onAction(GuiScreenEvent.ActionPerformedEvent.Pre event) {
-        if (this.button == null || event.getButton() != this.button || event.getGui() != this.gui) {
+        if (this.button == null || event.getGui() != this.gui) {
+            return;
+        }
+        if (event.getButton() != this.button && !clickedHere()) {
             return;
         }
         event.setCanceled(true);
@@ -125,10 +168,10 @@ public class RecipeChoiceButton {
         RecipeChoiceNetwork.sendCycle(this.gui.inventorySlots.windowId, GuiScreen.isShiftKeyDown() ? -1 : 1);
     }
 
-    /** Zutaten oder Ergebnis geaendert? Dann Rezepte, Nummer, Beschriftung und Platz neu. */
+    /** Zutaten oder Ergebnis geaendert? Dann Rezepte, Nummer und Beschriftung neu - den Platz sucht er beim Zeichnen. */
     private void refresh() {
         Minecraft mc = Minecraft.getMinecraft();
-        long now = fingerprint(this.matrix);
+        long now = RecipeChoice.fingerprint(this.matrix);
         if (now != this.fingerprint) {
             this.fingerprint = now;
             this.recipes = mc.world == null ? Collections.<IRecipe>emptyList() : RecipeChoice.allMatching(this.matrix, mc.world);
@@ -151,16 +194,70 @@ public class RecipeChoiceButton {
         FontRenderer font = mc.fontRenderer;
         this.button.displayString = (this.index < 0 ? "?" : String.valueOf(this.index + 1)) + "/" + this.recipes.size();
         this.button.width = Math.max(18, font.getStringWidth(this.button.displayString) + 8);
+    }
+
+    /**
+     * Wohin der Knopf kommt - nach seiner Breite, den Feldern und den anderen
+     * Knoepfen im Fenster. Beim Zeichnen gerufen: Dann hat das Fenster seine Lage
+     * so eingestellt, wie es seine Felder zeichnet.
+     */
+    void place(ChoiceButton drawn) {
+        if (drawn != this.button || this.gui == null) {
+            return;
+        }
+        int width = this.button.width;
         int left = this.gui.getGuiLeft();
         int top = this.gui.getGuiTop();
         // innerhalb des Fensters bleiben: ein Klick daneben liesse sonst ein gehaltenes Item fallen
-        int x = Math.max(0, Math.min(this.result.xPos + 8 - this.button.width / 2, this.gui.getXSize() - this.button.width));
-        int y = this.result.yPos + 16 + GAP;
-        if (coversSlot(x, y, this.button.width)) {
-            y = Math.max(0, this.result.yPos - GAP - HEIGHT);   // unten liegt ein anderes Feld: dann darueber
+        int x = Math.max(0, Math.min(this.result.xPos + 8 - width / 2, this.gui.getXSize() - width));
+        int below = this.result.yPos + 16 + GAP;
+        int above = this.result.yPos - GAP - HEIGHT;
+        // Die erste Stelle, die weder ein Feld noch einen anderen Knopf verdeckt: unter dem
+        // Feld, dicht darunter, darueber, dicht darueber. Im Inventar mit Quark ist es "dicht
+        // darunter" - mit vollem Abstand reichte Quarks Ablege-Knopf hinein.
+        int[] tries = {below, this.result.yPos + 16 + NEAR, above, this.result.yPos - NEAR - HEIGHT};
+        int y = -1;
+        for (int t : tries) {
+            if (t >= 0 && t + HEIGHT <= this.gui.getYSize() && !coversSlot(x, t, width)
+                    && !coversButton(left + x, top + t, width)) {
+                y = t;
+                break;
+            }
+        }
+        if (y < 0) {
+            // ueberall etwas im Weg: wie bisher - unten, ausser dort liegt ein Feld
+            y = coversSlot(x, below, width) ? Math.max(0, above) : below;
         }
         this.button.x = left + x;
         this.button.y = top + y;
+    }
+
+    /** Laege der Knopf (auf dem Bildschirm gerechnet) auf einem anderen sichtbaren Knopf? */
+    private boolean coversButton(int x, int y, int width) {
+        for (GuiButton other : this.buttons) {
+            if (other == null || other == this.button || !other.visible) {
+                continue;
+            }
+            if (other.x < x + width && other.x + other.width > x && other.y < y + HEIGHT && other.y + other.height > y) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * Gilt der Mausklick, den Minecraft gerade verteilt, diesem Knopf? Dieselbe Rechnung
+     * wie in GuiScreen.handleMouseInput - und nur fuer das Druecken der linken Taste, mit
+     * der Minecraft Knoepfe ausloest.
+     */
+    private boolean clickedHere() {
+        if (!this.button.visible || !Mouse.getEventButtonState() || Mouse.getEventButton() != 0) {
+            return false;
+        }
+        Minecraft mc = Minecraft.getMinecraft();
+        int mouseX = Mouse.getEventX() * this.gui.width / mc.displayWidth;
+        int mouseY = this.gui.height - Mouse.getEventY() * this.gui.height / mc.displayHeight - 1;
+        return this.button.mousePressed(mc, mouseX, mouseY);
     }
 
     /** Laege der Knopf (im Fenster gerechnet) auf einem Feld? */
@@ -171,21 +268,6 @@ public class RecipeChoiceButton {
             }
         }
         return false;
-    }
-
-    /** Was im Feld liegt, als Zahl - ohne die Menge: weniger Zutaten aendern nichts an den Rezepten. */
-    private static long fingerprint(InventoryCrafting inv) {
-        long hash = 17;
-        for (int i = 0; i < inv.getSizeInventory(); i++) {
-            ItemStack stack = inv.getStackInSlot(i);
-            hash = hash * 31 + i;
-            if (!stack.isEmpty()) {
-                hash = hash * 31 + Item.getIdFromItem(stack.getItem());
-                hash = hash * 31 + stack.getMetadata();
-                hash = hash * 31 + (stack.getTagCompound() == null ? 0 : stack.getTagCompound().hashCode());
-            }
-        }
-        return hash;
     }
 
     private static String modName(IRecipe recipe) {
@@ -200,8 +282,12 @@ public class RecipeChoiceButton {
     /** Ein kleiner Knopf im Stil der Felder: grau, beim Darueberfahren heller. */
     static final class ChoiceButton extends GuiButton {
 
-        ChoiceButton() {
+        @Nullable
+        private final RecipeChoiceButton owner;
+
+        ChoiceButton(@Nullable RecipeChoiceButton owner) {
             super(BUTTON_ID, 0, 0, 18, HEIGHT, "");
+            this.owner = owner;
             this.visible = false;
         }
 
@@ -209,6 +295,9 @@ public class RecipeChoiceButton {
         public void drawButton(Minecraft mc, int mouseX, int mouseY, float partialTicks) {
             if (!this.visible) {
                 return;
+            }
+            if (this.owner != null) {
+                this.owner.place(this);
             }
             this.hovered = mouseX >= this.x && mouseY >= this.y && mouseX < this.x + this.width && mouseY < this.y + this.height;
             drawRect(this.x, this.y, this.x + this.width, this.y + this.height, this.hovered ? 0xFFFFFFFF : 0xFF373737);

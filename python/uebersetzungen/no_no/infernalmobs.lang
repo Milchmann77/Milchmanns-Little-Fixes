@@ -1,0 +1,532 @@
+# infernalmobs (InfernalMobs-1.12.2.jar)
+
+# en: Creeper
+translation.infernalmobs:entity.Creeper=Creeper
+
+# en: Enderman
+translation.infernalmobs:entity.Enderman=Endermann
+
+# en: Skeleton
+translation.infernalmobs:entity.Skeleton=Skjelett
+
+# en: Spider
+translation.infernalmobs:entity.Spider=Edderkopp
+
+# en: Zombie
+translation.infernalmobs:entity.Zombie=Zombie
+
+# en: Infernal
+translation.infernalmobs:infernalClass=Infernalsk
+
+# en: 1UP
+translation.infernalmobs:mod.1UP=1UP
+
+# en: Alchemist
+translation.infernalmobs:mod.Alchemist=Alkymist
+
+# en: Berserk
+translation.infernalmobs:mod.Berserk=Berserk
+
+# en: Blastoff
+translation.infernalmobs:mod.Blastoff=Utskyting
+
+# en: Bulwark
+translation.infernalmobs:mod.Bulwark=Bolverk
+
+# en: Choke
+translation.infernalmobs:mod.Choke=Kvelning
+
+# en: Cloaking
+translation.infernalmobs:mod.Cloaking=Tilsløring
+
+# en: Darkness
+translation.infernalmobs:mod.Darkness=Mørke
+
+# en: Ender
+translation.infernalmobs:mod.Ender=Ender
+
+# en: Exhaust
+translation.infernalmobs:mod.Exhaust=Utmattelse
+
+# en: Fiery
+translation.infernalmobs:mod.Fiery=Flammende
+
+# en: Ghastly
+translation.infernalmobs:mod.Ghastly=Geistaktig
+
+# en: Gravity
+translation.infernalmobs:mod.Gravity=Tyngdekraft
+
+# en: Lifesteal
+translation.infernalmobs:mod.LifeSteal=Livstapping
+
+# en: Ninja
+translation.infernalmobs:mod.Ninja=Ninja
+
+# en: Poisonous
+translation.infernalmobs:mod.Poisonous=Giftig
+
+# en: Quicksand
+translation.infernalmobs:mod.Quicksand=Kvikksand
+
+# en: Regen
+translation.infernalmobs:mod.Regen=Regenerasjon
+
+# en: Rust
+translation.infernalmobs:mod.Rust=Rust
+
+# en: Sapper
+translation.infernalmobs:mod.Sapper=Uttapper
+
+# en: Sprint
+translation.infernalmobs:mod.Sprint=Sprint
+
+# en: Sticky
+translation.infernalmobs:mod.Sticky=Klebrig
+
+# en: Storm
+translation.infernalmobs:mod.Storm=Storm
+
+# en: Vengeance
+translation.infernalmobs:mod.Vengeance=Hevn
+
+# en: Weakness
+translation.infernalmobs:mod.Weakness=Svakhet
+
+# en: Webber
+translation.infernalmobs:mod.Webber=Vever
+
+# en: Wither
+translation.infernalmobs:mod.Wither=Wither
+
+# en:  Dark Lord 
+translation.infernalmobs:prefix.Dark Lord= Mørkets herre 
+
+# en:  Darth 
+translation.infernalmobs:prefix.Darth= Darth 
+
+# en:  Quicksand 
+translation.infernalmobs:prefix.Quicksand= Kvikksand 
+
+# en:  Ronin 
+translation.infernalmobs:prefix.Ronin= Ronin 
+
+# en:  Sith Lord 
+translation.infernalmobs:prefix.Sith Lord= Sith-herre 
+
+# en:  apathetic 
+translation.infernalmobs:prefix.apathetic= apatisk 
+
+# en:  armoured 
+translation.infernalmobs:prefix.armoured= pansret 
+
+# en:  bloodsucking 
+translation.infernalmobs:prefix.bloodsucking= blodsugende 
+
+# en:  bombing 
+translation.infernalmobs:prefix.bombing= bombende 
+
+# en:  brewing 
+translation.infernalmobs:prefix.brewing= bryggende 
+
+# en:  burning 
+translation.infernalmobs:prefix.burning= brennende 
+
+# en:  byebye 
+translation.infernalmobs:prefix.byebye= ha-det-bra 
+
+# en:  charging 
+translation.infernalmobs:prefix.charging= stormende 
+
+# en:  dark 
+translation.infernalmobs:prefix.dark= mørk 
+
+# en:  decaying 
+translation.infernalmobs:prefix.decaying= råtnende 
+
+# en:  deceiving 
+translation.infernalmobs:prefix.deceiving= bedragersk 
+
+# en:  defensive 
+translation.infernalmobs:prefix.defensive= forsvarende 
+
+# en:  despoiling 
+translation.infernalmobs:prefix.despoiling= plyndrende 
+
+# en:  draining 
+translation.infernalmobs:prefix.draining= tappende 
+
+# en:  eclipsed 
+translation.infernalmobs:prefix.eclipsed= formørket 
+
+# en:  electrified 
+translation.infernalmobs:prefix.electrified= elektrisk 
+
+# en:  enderborn 
+translation.infernalmobs:prefix.enderborn= enderfødt 
+
+# en:  ensnaring 
+translation.infernalmobs:prefix.ensnaring= fangende 
+
+# en:  exhausting 
+translation.infernalmobs:prefix.exhausting= utmattende 
+
+# en:  fireballsy 
+translation.infernalmobs:prefix.fireballsy= ildkulete 
+
+# en:  healing 
+translation.infernalmobs:prefix.healing= helbredende 
+
+# en:  hungering 
+translation.infernalmobs:prefix.hungering= sulten 
+
+# en:  hunting 
+translation.infernalmobs:prefix.hunting= jagende 
+
+# en:  innerly peaceful 
+translation.infernalmobs:prefix.innerlypeaceful= innvendig fredelig 
+
+# en:  nigh unkillable 
+translation.infernalmobs:prefix.nighunkillable= nesten udrepelig 
+
+# en:  poisonous 
+translation.infernalmobs:prefix.poisonous= giftig 
+
+# en:  quick fingered 
+translation.infernalmobs:prefix.quickfingered= fingernem 
+
+# en:  raging 
+translation.infernalmobs:prefix.raging= rasende 
+
+# en:  reckless 
+translation.infernalmobs:prefix.reckless= hensynsløs 
+
+# en:  recurring 
+translation.infernalmobs:prefix.recurring= tilbakevendende 
+
+# en:  regenerating 
+translation.infernalmobs:prefix.regenerating= regenererende 
+
+# en:  repulsing 
+translation.infernalmobs:prefix.repulsing= frastøtende 
+
+# en:  rusting 
+translation.infernalmobs:prefix.rusting= rustende 
+
+# en:  shadowkin 
+translation.infernalmobs:prefix.shadowkin= skyggeslektet 
+
+# en:  singed 
+translation.infernalmobs:prefix.singed= svidd 
+
+# en:  slowing 
+translation.infernalmobs:prefix.slowing= sinkende 
+
+# en:  smashing 
+translation.infernalmobs:prefix.smashing= knusende 
+
+# en:  snagging 
+translation.infernalmobs:prefix.snagging= nappende 
+
+# en:  spiky 
+translation.infernalmobs:prefix.spiky= piggete 
+
+# en:  sprinting 
+translation.infernalmobs:prefix.sprinting= løpende 
+
+# en:  sproing 
+translation.infernalmobs:prefix.sproing= boing 
+
+# en:  stalking 
+translation.infernalmobs:prefix.stalking= forfølgende 
+
+# en:  starving 
+translation.infernalmobs:prefix.starving= utsultet 
+
+# en:  stinging 
+translation.infernalmobs:prefix.stinging= stikkende 
+
+# en:  striking 
+translation.infernalmobs:prefix.striking= slående 
+
+# en:  swift 
+translation.infernalmobs:prefix.swift= rask 
+
+# en:  thieving 
+translation.infernalmobs:prefix.thieving= tyvaktig 
+
+# en:  thorned 
+translation.infernalmobs:prefix.thorned= tornekledd 
+
+# en:  thorny 
+translation.infernalmobs:prefix.thorny= tornete 
+
+# en:  thumping 
+translation.infernalmobs:prefix.thumping= dunkende 
+
+# en:  thundering 
+translation.infernalmobs:prefix.thundering= tordnende 
+
+# en:  toasting 
+translation.infernalmobs:prefix.toasting= ristende 
+
+# en:  totally zen 
+translation.infernalmobs:prefix.totallyzen= helt zen 
+
+# en:  transfusing 
+translation.infernalmobs:prefix.transfusing= overførende 
+
+# en:  tricky 
+translation.infernalmobs:prefix.tricky= lur 
+
+# en:  trolling 
+translation.infernalmobs:prefix.trolling= trollende 
+
+# en:  turtling 
+translation.infernalmobs:prefix.turtling= skilpaddeaktig 
+
+# en:  twinlived 
+translation.infernalmobs:prefix.twinlived= med to liv 
+
+# en:  undying 
+translation.infernalmobs:prefix.undying= udødelig 
+
+# en:  unseen 
+translation.infernalmobs:prefix.unseen= usett 
+
+# en:  vampiric 
+translation.infernalmobs:prefix.vampiric= vampyraktig 
+
+# en:  webbing 
+translation.infernalmobs:prefix.webbing= spinnende 
+
+# en:  witchkin 
+translation.infernalmobs:prefix.witchkin= hekseslektet 
+
+# en:  withering 
+translation.infernalmobs:prefix.withering= visnende 
+
+# en: Rare
+translation.infernalmobs:rareClass=Sjelden
+
+# en:  Doomskull
+translation.infernalmobs:suffix.Doomskull= Dommedagsskalle
+
+# en:  OMFGFIREBALLS
+translation.infernalmobs:suffix.OMFGFIREBALLS= OMGILDKULER
+
+# en:  of Apathy
+translation.infernalmobs:suffix.ofApathy= av apati
+
+# en:  of Balls of Fire
+translation.infernalmobs:suffix.ofBallsofFire= av ildkuler
+
+# en:  of Bolting
+translation.infernalmobs:suffix.ofBolting= av stikk
+
+# en:  of Breathlessness
+translation.infernalmobs:suffix.ofBreathlessness= av åndenød
+
+# en:  of Conflagration
+translation.infernalmobs:suffix.ofConflagration= av storbrann
+
+# en:  of Crispyness
+translation.infernalmobs:suffix.ofCrispyness= av sprøhet
+
+# en:  of Dark Skulls
+translation.infernalmobs:suffix.ofDarkSkulls= av mørke hodeskaller
+
+# en:  of Darkness
+translation.infernalmobs:suffix.ofDarkness= av mørke
+
+# en:  of Decay
+translation.infernalmobs:suffix.ofDecay= av forfall
+
+# en:  of Deprivation
+translation.infernalmobs:suffix.ofDeprivation= av savn
+
+# en:  of Equilibrium
+translation.infernalmobs:suffix.ofEquilibrium= av likevekt
+
+# en:  of Fatigue
+translation.infernalmobs:suffix.ofFatigue= av utmattelse
+
+# en:  of First Aid
+translation.infernalmobs:suffix.ofFirstAid= av førstehjelp
+
+# en:  of Hunger
+translation.infernalmobs:suffix.ofHunger= av sult
+
+# en:  of Inner Peace
+translation.infernalmobs:suffix.ofInnerPeace= av indre fred
+
+# en:  of Lightning
+translation.infernalmobs:suffix.ofLightning= av lyn
+
+# en:  of Mission Control
+translation.infernalmobs:suffix.ofMissionControl= av oppskytingskontroll
+
+# en:  of Petty Theft
+translation.infernalmobs:suffix.ofPettyTheft= av nasking
+
+# en:  of Recklessness
+translation.infernalmobs:suffix.ofRecklessness= av hensynsløshet
+
+# en:  of Recurrence
+translation.infernalmobs:suffix.ofRecurrence= av gjentakelse
+
+# en:  of Repulsion
+translation.infernalmobs:suffix.ofRepulsion= av frastøting
+
+# en:  of Retribution
+translation.infernalmobs:suffix.ofRetribution= av gjengjeldelse
+
+# en:  of Smashing
+translation.infernalmobs:suffix.ofSmashing= av knusing
+
+# en:  of Snagging
+translation.infernalmobs:suffix.ofSnagging= av napping
+
+# en:  of Stalking
+translation.infernalmobs:suffix.ofStalking= av forfølgelse
+
+# en:  of Striking
+translation.infernalmobs:suffix.ofStriking= av slag
+
+# en:  of Striking Back
+translation.infernalmobs:suffix.ofStrikingBack= av tilbakeslag
+
+# en:  of Transfusion
+translation.infernalmobs:suffix.ofTransfusion= av overføring
+
+# en:  of Traps
+translation.infernalmobs:suffix.ofTraps= av feller
+
+# en:  of Turtling
+translation.infernalmobs:suffix.ofTurtling= av skilpadder
+
+# en:  of Venom
+translation.infernalmobs:suffix.ofVenom= av gift
+
+# en:  of WEEEEE
+translation.infernalmobs:suffix.ofWEE= av JIPPIIII
+
+# en:  of WTF Imba
+translation.infernalmobs:suffix.ofWTFIMBA= av WTF-ubalanse
+
+# en:  of You-Cant-Run
+translation.infernalmobs:suffix.ofYouCantRun= av Du-kan-ikke-løpe
+
+# en:  of being in your Face
+translation.infernalmobs:suffix.ofbeinginyourFace= midt i ansiktet ditt
+
+# en:  of effing Armor
+translation.infernalmobs:suffix.ofeffingArmor= av jævla rustning
+
+# en:  of twin Lives
+translation.infernalmobs:suffix.oftwinLives= av to liv
+
+# en:  the Anaerobic
+translation.infernalmobs:suffix.theAnaerobic= den anaerobe
+
+# en:  the Bloodsucker
+translation.infernalmobs:suffix.theBloodsucker= blodsugeren
+
+# en:  the Bomber
+translation.infernalmobs:suffix.theBomber= bomberen
+
+# en:  the Brewmaster
+translation.infernalmobs:suffix.theBrewmaster= bryggemesteren
+
+# en:  the Cancerous
+translation.infernalmobs:suffix.theCancerous= den kreftsyke
+
+# en:  the Deceiver
+translation.infernalmobs:suffix.theDeceiver= bedrageren
+
+# en:  the Defender
+translation.infernalmobs:suffix.theDefender= forsvareren
+
+# en:  the Drainer
+translation.infernalmobs:suffix.theDrainer= tapperen
+
+# en:  the Eclipse
+translation.infernalmobs:suffix.theEclipse= formørkelsen
+
+# en:  the EnderBorn
+translation.infernalmobs:suffix.theEnderborn= den enderfødte
+
+# en:  the Equipment Haunter
+translation.infernalmobs:suffix.theEquipmentHaunter= utstyrsspøkelset
+
+# en:  the Flipper
+translation.infernalmobs:suffix.theFlipper= flipperen
+
+# en:  the Mutated
+translation.infernalmobs:suffix.theMutated= den muterte
+
+# en:  the NASA
+translation.infernalmobs:suffix.theNASA= NASA
+
+# en:  the Pale Rider
+translation.infernalmobs:suffix.thePaleRider= den bleke rytteren
+
+# en:  the Phoenix
+translation.infernalmobs:suffix.thePhoenix= føniksen
+
+# en:  the Predator
+translation.infernalmobs:suffix.thePredator= rovdyret
+
+# en:  the Quick Fingered
+translation.infernalmobs:suffix.theQuickFingered= den fingernemme
+
+# en:  the Raging
+translation.infernalmobs:suffix.theRaging= den rasende
+
+# en:  the Raiden
+translation.infernalmobs:suffix.theRaiden= Raiden
+
+# en:  the Shadow
+translation.infernalmobs:suffix.theShadow= skyggen
+
+# en:  the Singed
+translation.infernalmobs:suffix.theSinged= den svidde
+
+# en:  the slowing B****
+translation.infernalmobs:suffix.theSlowingB= den sinkende j****
+
+# en:  the Spider
+translation.infernalmobs:suffix.theSpider= edderkoppen
+
+# en:  the Swift One
+translation.infernalmobs:suffix.theSwiftOne= den raske
+
+# en:  the Thorned
+translation.infernalmobs:suffix.theThorned= den tornekledde
+
+# en:  the Trickster
+translation.infernalmobs:suffix.theTrickster= luringen
+
+# en:  the Undying
+translation.infernalmobs:suffix.theUndying= den udødelige
+
+# en:  the Unseen
+translation.infernalmobs:suffix.theUnseen= den usette
+
+# en:  the Vampire
+translation.infernalmobs:suffix.theVampire= vampyren
+
+# en:  the Witchkin
+translation.infernalmobs:suffix.theWitchkin= den hekseslektede
+
+# en:  the Zen Master
+translation.infernalmobs:suffix.theZenMaster= zenmesteren
+
+# en:  the Deadly Chalice
+translation.infernalmobs:suffix.thedeadlyChalice= det dødelige begeret
+
+# en:  .. YOINK
+translation.infernalmobs:suffix.yoink= .. NAPP
+
+# en: Ultra
+translation.infernalmobs:ultraClass=Ultra

@@ -62,3 +62,12 @@ tile.energy_producer_rf.name=RF-Energieerzeuger
 
 # en: Tesla Energy Producer
 tile.energy_producer_tesla.name=Tesla-Energieerzeuger
+
+# en: §ACompatible to ~99%% of mods that claim to require "RF"§r
+energyconverters.fe_hint=§AVerträgt sich mit ~99%% der Mods, die angeblich „RF“ brauchen§r
+
+# en: §AUse a Wooden Kinesis Pipe to extract power from this block.§r
+energyconverters.mj_hint=§AEntnimm die Energie dieses Blocks mit einem hölzernen Kinesisrohr.§r
+
+# en: §CThere is a ~99%% chance that you don't need this! Use the Forge Energy converters (FE) instead.§r
+energyconverters.rf_warning=§CDas brauchst du mit ~99%% Wahrscheinlichkeit nicht! Nimm lieber die Wandler für Forge Energy (FE).§r

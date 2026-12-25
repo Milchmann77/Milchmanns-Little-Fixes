@@ -767,3 +767,72 @@ tip.filler.invert.on=Umkehren
 
 # en: Change the limit with a wrench or gates
 tip.shift.PipePowerDiamond=Grenze mit Schraubenschlüssel oder Gattern ändern
+
+# en: Scan an area with an architect table and record it in a blueprint/template
+advancements.buildcraftbuilders.architect.description=Scanne mit einem Architekturtisch einen Bereich und halte ihn als Bauplan/Schablone fest
+
+# en: Set a filler on a loop for long term automation
+advancements.buildcraftbuilders.building_for_the_future.description=Stelle einen Füller auf Wiederholung, damit er dauerhaft von selbst arbeitet
+
+# en: Have two or more 64 x 64 sized quarries running at once at full speed
+advancements.buildcraftbuilders.destroying_the_world.description=Lass mindestens zwei Steinbrüche von 64 x 64 Blöcken gleichzeitig mit voller Geschwindigkeit laufen
+
+# en: Utilize the builder with a pathmarker to create a path
+advancements.buildcraftbuilders.paving_the_way.description=Lege mit dem Konstrukteur und einer Wegmarkierung einen Weg an
+
+# en: Cool a combustion engine with something else then water (if available)
+advancements.buildcraftenergy.ice_cool.description=Kühle einen Verbrennungsmotor mit etwas anderem als Wasser (falls vorhanden)
+
+# en: Activate a Stirling/Combustion engine with a redstone signal
+advancements.buildcraftenergy.poweringUp.description=Starte einen Stirling-/Verbrennungsmotor mit einem Redstone-Signal
+
+# en: Produce a tank full of every single type of oil and fuel
+advancements.buildcraftenergy.refine_and_redefine.description=Stelle von jeder einzelnen Öl- und Treibstoffsorte einen vollen Tank her
+
+# en: Make an engine overheat and wackit it with a wrench
+advancements.buildcraftenergy.to_much_power.description=Lass einen Motor überhitzen und hau mit einem Schraubenschlüssel darauf
+
+# en: Use a pump to drain fluids from the world
+advancements.buildcraftfactory.draining_the_world.description=Pumpe mit einer Pumpe Flüssigkeiten aus der Welt
+
+# en: Create a complete oil refining setup with a Distiller and a Heat Exchanger
+advancements.buildcraftfactory.heating_and_distilling.description=Baue mit Destillierapparat und Wärmetauscher eine vollständige Ölraffinerie
+
+# en: Attach one of each unique pluggable to a pipe
+advancements.buildcrafttransport.all_plugged_up.description=Bringe an einem Rohr jedes mögliche Aufsteckteil einmal an
+
+# en: Setup a sorting setup using the power of colouring
+advancements.buildcrafttransport.categorizing_with_colors.description=Baue eine Sortieranlage, die mit Farben arbeitet
+
+# en: Use 16 of each color of pipe wire to make your piping system more robust
+advancements.buildcrafttransport.colorful_electrician.description=Verwende von jeder Farbe 16 Rohrkabel, um dein Rohrnetz robuster zu machen
+
+# en: Smelt a cactus and craft is dye to produce pipe sealant
+advancements.buildcrafttransport.sealing_fluids.description=Schmilz einen Kaktus und stelle aus dem Farbstoff Dichtung her
+
+# en: %s milli buckets in a %s milli bucket tank
+buildcraft.fluid.static.cap.milli.long=%s Millieimer in einem Tank für %s Millieimer
+
+# en: THIS BURNS AND THIS HELP ISN'T DONE YET.
+buildcraft.help.stone_engine.flame=DAS HIER BRENNT, UND DIESE HILFE IST NOCH NICHT FERTIG.
+
+# en: This tank can accept any kind of fluid\ncoolant, or ice blocks.
+buildcraft.help.tank.coolant=In diesen Tank passt jede flüssige\nKühlflüssigkeit, oder Eisblöcke.
+
+# en: Clicking this with an empty bucket will\nempty this tank into the bucket, or\nusing a full bucket will fill this tank\nfrom the bucket.
+buildcraft.help.tank.generic=Ein Klick mit einem leeren Eimer füllt\nden Eimer aus diesem Tank, ein Klick\nmit einem vollen Eimer füllt den Tank\naus dem Eimer.
+
+# en: This tank will output residue if the\nfuel hasn't been processed\n(for example oil).
+buildcraft.help.tank.residue=Aus diesem Tank kommen Rückstände,\nwenn der Treibstoff nicht verarbeitet\nwurde (zum Beispiel Öl).
+
+# en: Version check failed! Check the log file for details.
+command.buildcraft.version.fail=Versionsprüfung fehlgeschlagen! Einzelheiten stehen in der Log-Datei.
+
+# en: Require Exact Match\n§7(Enchantments, names and stored data must precisely match)
+gui.list.nbt=Genaue Übereinstimmung\n§7(Verzauberungen, Namen und gespeicherte Daten müssen genau übereinstimmen)
+
+# en: Robots aren't coming to 1.12.2, so this table is useless :(
+tile.programmingTableBlock.tip=Roboter kommen nicht für 1.12.2, dieser Tisch ist also nutzlos :(
+
+# en: Robots aren't coming to 1.12.2, so this is useless :(
+tile.zonePlannerBlock.tip=Roboter kommen nicht für 1.12.2, das hier ist also nutzlos :(

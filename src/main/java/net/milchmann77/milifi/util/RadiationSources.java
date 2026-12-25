@@ -233,7 +233,7 @@ public final class RadiationSources {
     }
 
     /** carried(entity), fuer CARRIED_CACHE_TICKS gemerkt. */
-    static Emission carriedNow(Entity entity) {
+    public static Emission carriedNow(Entity entity) {
         long now = entity.world.getTotalWorldTime();
         Object[] known = CARRIED.get(entity);
         if (known != null) {

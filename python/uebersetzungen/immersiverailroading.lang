@@ -185,3 +185,18 @@ track.immersiverailroading:smoothing.near=Nah
 
 # en: Neither
 track.immersiverailroading:smoothing.neither=Keins
+
+# en: This stock's livery has been set to %s using %s
+chat.immersiverailroading:brush.next=Dieses Fahrzeug trägt jetzt die Lackierung %s, aufgetragen mit %s
+
+# en: You haven't locked any switches with this key!
+chat.immersiverailroading:switch_state.cant_reset=Mit diesem Schlüssel hast du keine Weiche verschlossen!
+
+# en: %s failed to see the headlight of the oncoming train
+death.attack.immersiverailroading:hitByTrainInDarkness=%s hat das Licht des entgegenkommenden Zuges nicht gesehen
+
+# en: Right-Click a switch to cycle between: [ locked straight, locked turn, unlocked ]. Redstone is ignored when locked!
+gui.immersiverailroading:item.switch_key=Ein Rechtsklick auf eine Weiche wechselt zwischen: [ gerade verschlossen, abzweigend verschlossen, offen ]. Verschlossen reagiert sie nicht auf Redstone!
+
+# en: Right-Click in air to open the selection gui. Right-Click on a track to change it's track type to the one defined in the gui
+gui.immersiverailroading:item.track_exchanger=Ein Rechtsklick in die Luft öffnet die Auswahl. Ein Rechtsklick auf ein Gleis gibt ihm den dort gewählten Gleistyp

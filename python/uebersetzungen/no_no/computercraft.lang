@@ -1,0 +1,472 @@
+# computercraft (cc-tweaked-1.12.2-1.89.2.jar)
+
+# en: Peripheral "%s" connected to network
+chat.computercraft.wired_modem.peripheral_connected=Tilleggsenheten "%s" er koblet til nettverket
+
+# en: Peripheral "%s" disconnected from network
+chat.computercraft.wired_modem.peripheral_disconnected=Tilleggsenheten "%s" er koblet fra nettverket
+
+# en: Multiple computers matching '%s' (instances %s)
+commands.computercraft.argument.many_matching=Flere datamaskiner passer til '%s' (forekomster %s)
+
+# en: No computers matching '%s'
+commands.computercraft.argument.no_matching=Ingen datamaskiner passer til '%s'
+
+# en: '%s' is not a number
+commands.computercraft.argument.not_number='%s' er ikke et tall
+
+# en: View more info about this computer
+commands.computercraft.dump.action=Vis mer informasjon om denne datamaskinen
+
+# en: Display the status of computers.
+commands.computercraft.dump.synopsis=Viser statusen til datamaskiner.
+
+# en: [id]
+commands.computercraft.dump.usage=[id]
+
+# en: %d additional rows…
+commands.computercraft.generic.additional_rows=%d rader til …
+
+# en: Unhandled exception (%s)
+commands.computercraft.generic.exception=Ubehandlet unntak (%s)
+
+# en: <no pos>
+commands.computercraft.generic.no_position=<ingen pos.>
+
+# en: %s has no sub-commands
+commands.computercraft.help.no_children=%s har ingen underkommandoer
+
+# en: No such command '%s'
+commands.computercraft.help.no_command=Kommandoen '%s' finnes ikke
+
+# en: Provide help for a specific command
+commands.computercraft.help.synopsis=Gir hjelp til en bestemt kommando
+
+# en: [command]
+commands.computercraft.help.usage=[command]
+
+# en: Send a computer_command event to a command computer
+commands.computercraft.queue.synopsis=Sender en computer_command-hendelse til en kommandodatamaskin
+
+# en: <id> [args...]
+commands.computercraft.queue.usage=<id> [args...]
+
+# en: Reload the ComputerCraft config file
+commands.computercraft.reload.desc=Laster ComputerCraft-oppsettet på nytt
+
+# en: Reloaded config
+commands.computercraft.reload.done=Oppsettet er lastet på nytt
+
+# en: Reload the ComputerCraft config file
+commands.computercraft.reload.synopsis=Laster ComputerCraft-oppsettet på nytt
+
+# en: Shutdown %s/%s computers
+commands.computercraft.shutdown.done=Slo av %s/%s datamaskiner
+
+# en: Shutdown computers remotely.
+commands.computercraft.shutdown.synopsis=Slår av datamaskiner på avstand.
+
+# en: [ids...]
+commands.computercraft.shutdown.usage=[ids...]
+
+# en: Various commands for controlling computers.
+commands.computercraft.synopsis=Ulike kommandoer for å styre datamaskiner.
+
+# en: Teleport to this computer
+commands.computercraft.tp.action=Teleporter til denne datamaskinen
+
+# en: Cannot open terminal for non-player
+commands.computercraft.tp.not_entity=Bare spillere kan åpne terminalen
+
+# en: Cannot locate computer in the world
+commands.computercraft.tp.not_there=Finner ikke datamaskinen i verdenen
+
+# en: Teleport to a specific computer.
+commands.computercraft.tp.synopsis=Teleporterer til en bestemt datamaskin.
+
+# en: <id>
+commands.computercraft.tp.usage=<id>
+
+# en: Computer
+commands.computercraft.track.dump.computer=Datamaskin
+
+# en: Dump the latest results of computer tracking.
+commands.computercraft.track.dump.desc=Skriver ut de siste resultatene av målingen.
+
+# en: Unknown field '%s'
+commands.computercraft.track.dump.no_field=Ukjent felt '%s'
+
+# en: No timings available
+commands.computercraft.track.dump.no_timings=Ingen målinger tilgjengelig
+
+# en: Dump the latest track results
+commands.computercraft.track.dump.synopsis=Skriver ut de siste måleresultatene
+
+# en: [kind]
+commands.computercraft.track.dump.usage=[kind]
+
+# en: Run %s to stop tracking and view the results
+commands.computercraft.track.start.stop=Kjør %s for å stoppe målingen og se resultatene
+
+# en: Start tracking all computers
+commands.computercraft.track.start.synopsis=Begynner å måle alle datamaskiner
+
+# en: Click to stop tracking
+commands.computercraft.track.stop.action=Klikk for å stoppe målingen
+
+# en: Stop tracking all computers' events and execution times
+commands.computercraft.track.stop.desc=Slutter å måle hendelser og kjøretid for alle datamaskiner
+
+# en: Not currently tracking computers
+commands.computercraft.track.stop.not_enabled=Måler ikke datamaskiner akkurat nå
+
+# en: Stop tracking all computers
+commands.computercraft.track.stop.synopsis=Slutter å måle alle datamaskiner
+
+# en: Track execution times for computers.
+commands.computercraft.track.synopsis=Måler kjøretiden til datamaskiner.
+
+# en: Turned on %s/%s computers
+commands.computercraft.turn_on.done=Slo på %s/%s datamaskiner
+
+# en: Turn computers on remotely.
+commands.computercraft.turn_on.synopsis=Slår på datamaskiner på avstand.
+
+# en: [ids...]
+commands.computercraft.turn_on.usage=[ids...]
+
+# en: View this computer
+commands.computercraft.view.action=Vis denne datamaskinen
+
+# en: Cannot open terminal for non-player
+commands.computercraft.view.not_player=Bare spillere kan åpne terminalen
+
+# en: View the terminal of a computer.
+commands.computercraft.view.synopsis=Viser terminalen til en datamaskin.
+
+# en: <id>
+commands.computercraft.view.usage=<id>
+
+# en: Computer ID: %s
+gui.computercraft.tooltip.computer_id=Datamaskin-ID: %s
+
+# en: Copy to clipboard
+gui.computercraft.tooltip.copy=Kopier til utklippstavlen
+
+# en: Disk ID: %s
+gui.computercraft.tooltip.disk_id=Disk-ID: %s
+
+# en: Command computers require creative
+gui.computercraft:config.command_require_creative=Kommandodatamaskiner krever kreativ modus
+
+# en: Computer space limit (bytes)
+gui.computercraft:config.computer_space_limit=Lagringsgrense for datamaskiner (byte)
+
+# en: Enable debug library
+gui.computercraft:config.debug_enabled=Slå på debug-biblioteket
+
+# en: Default Computer settings
+gui.computercraft:config.default_computer_settings=Standardinnstillinger for datamaskiner
+
+# en: Disable Lua 5.1 features
+gui.computercraft:config.disable_lua51_features=Slå av Lua 5.1-funksjoner
+
+# en: Execution
+gui.computercraft:config.execution=Kjøring
+
+# en: Computer threads
+gui.computercraft:config.execution.computer_threads=Datamaskintråder
+
+# en: Server tick computer time limit
+gui.computercraft:config.execution.max_main_computer_time=Tidsgrense per datamaskin i hvert tjenertikk
+
+# en: Server tick global time limit
+gui.computercraft:config.execution.max_main_global_time=Samlet tidsgrense i hvert tjenertikk
+
+# en: Floppy Disk space limit (bytes)
+gui.computercraft:config.floppy_space_limit=Lagringsgrense for disketter (byte)
+
+# en: HTTP
+gui.computercraft:config.http=HTTP
+
+# en: Allowed domains
+gui.computercraft:config.http.allowed_domains=Tillatte domener
+
+# en: Blocked domains
+gui.computercraft:config.http.blocked_domains=Blokkerte domener
+
+# en: Enable the HTTP API
+gui.computercraft:config.http.enabled=Slå på HTTP-API-et
+
+# en: Maximum response size
+gui.computercraft:config.http.max_download=Største svarstørrelse
+
+# en: Maximum concurrent requests
+gui.computercraft:config.http.max_requests=Største antall samtidige forespørsler
+
+# en: Maximum request size
+gui.computercraft:config.http.max_upload=Største forespørselsstørrelse
+
+# en: Maximum websocket message size
+gui.computercraft:config.http.max_websocket_message=Største meldingsstørrelse for websocket
+
+# en: Maximum concurrent websockets
+gui.computercraft:config.http.max_websockets=Største antall samtidige websocketer
+
+# en: Timeout
+gui.computercraft:config.http.timeout=Tidsavbrudd
+
+# en: Enable websockets
+gui.computercraft:config.http.websocket_enabled=Slå på websocketer
+
+# en: Log computer errors
+gui.computercraft:config.log_computer_errors=Loggfør datamaskinfeil
+
+# en: Maximum files open per computer
+gui.computercraft:config.maximum_open_files=Største antall åpne filer per datamaskin
+
+# en: Peripherals
+gui.computercraft:config.peripheral=Tilleggsenheter
+
+# en: Enable command block peripheral
+gui.computercraft:config.peripheral.command_block_enabled=Slå på tilleggsenheten kommandoblokk
+
+# en: Maximum notes that a computer can play at once
+gui.computercraft:config.peripheral.max_notes_per_tick=Største antall toner en datamaskin kan spille samtidig
+
+# en: Modem range (high-altitude)
+gui.computercraft:config.peripheral.modem_high_altitude_range=Modemrekkevidde (stor høyde)
+
+# en: Modem range (high-altitude, bad weather)
+gui.computercraft:config.peripheral.modem_high_altitude_range_during_storm=Modemrekkevidde (stor høyde, dårlig vær)
+
+# en: Modem range (default)
+gui.computercraft:config.peripheral.modem_range=Modemrekkevidde (standard)
+
+# en: Modem range (bad weather)
+gui.computercraft:config.peripheral.modem_range_during_storm=Modemrekkevidde (dårlig vær)
+
+# en: Monitor bandwidth
+gui.computercraft:config.peripheral.monitor_bandwidth=Båndbredde for skjermer
+
+# en: Monitor renderer
+gui.computercraft:config.peripheral.monitor_renderer=Tegnemetode for skjermer
+
+# en: Best
+gui.computercraft:config.peripheral.monitor_renderer.best=Best
+
+# en: Display Lists
+gui.computercraft:config.peripheral.monitor_renderer.display_list=Display lists
+
+# en: Texture Buffers
+gui.computercraft:config.peripheral.monitor_renderer.tbo=Teksturbuffere
+
+# en: Vertex Buffers
+gui.computercraft:config.peripheral.monitor_renderer.vbo=Vertekstbuffere
+
+# en: Turtles
+gui.computercraft:config.turtle=Skilpadder
+
+# en: Advanced Turtle fuel limit
+gui.computercraft:config.turtle.advanced_fuel_limit=Drivstoffgrense for avansert skilpadde
+
+# en: Turtles can push entities
+gui.computercraft:config.turtle.can_push=Skilpadder kan skyve entiteter
+
+# en: Disabled turtle actions
+gui.computercraft:config.turtle.disabled_actions=Forbudte skilpaddehandlinger
+
+# en: Enable fuel
+gui.computercraft:config.turtle.need_fuel=Bruk drivstoff
+
+# en: Turtle fuel limit
+gui.computercraft:config.turtle.normal_fuel_limit=Drivstoffgrense for skilpadde
+
+# en: Turtles obey block protection
+gui.computercraft:config.turtle.obey_block_protection=Skilpadder følger blokkbeskyttelsen
+
+# en: Advanced Pocket Computer
+item.computercraft:advanced_pocket_computer.name=Avansert lommedatamaskin
+
+# en: Advanced %s Pocket Computer
+item.computercraft:advanced_pocket_computer.upgraded.name=Avansert lommedatamaskin (%s)
+
+# en: Printed Book
+item.computercraft:book.name=Trykt bok
+
+# en: Floppy Disk
+item.computercraft:disk.name=Diskett
+
+# en: Printed Page
+item.computercraft:page.name=Trykt side
+
+# en: Printed Pages
+item.computercraft:pages.name=Trykte sider
+
+# en: Pocket Computer
+item.computercraft:pocket_computer.name=Lommedatamaskin
+
+# en: %s Pocket Computer
+item.computercraft:pocket_computer.upgraded.name=Lommedatamaskin (%s)
+
+# en: Floppy Disk
+item.computercraft:treasure_disk.name=Diskett
+
+# en: CC: Tweaked
+itemGroup.computercraft=CC: Tweaked
+
+# en: Advanced Computer
+tile.computercraft:advanced_computer.name=Avansert datamaskin
+
+# en: Ender Modem
+tile.computercraft:advanced_modem.name=Endermodem
+
+# en: Advanced Monitor
+tile.computercraft:advanced_monitor.name=Avansert skjerm
+
+# en: Advanced Turtle
+tile.computercraft:advanced_turtle.name=Avansert skilpadde
+
+# en: Advanced %s Turtle
+tile.computercraft:advanced_turtle.upgraded.name=Avansert skilpadde (%s)
+
+# en: Advanced %s %s Turtle
+tile.computercraft:advanced_turtle.upgraded_twice.name=Avansert skilpadde (%s, %s)
+
+# en: Networking Cable
+tile.computercraft:cable.name=Nettverkskabel
+
+# en: Command Computer
+tile.computercraft:command_computer.name=Kommandodatamaskin
+
+# en: Computer
+tile.computercraft:computer.name=Datamaskin
+
+# en: Disk Drive
+tile.computercraft:drive.name=Diskstasjon
+
+# en: Monitor
+tile.computercraft:monitor.name=Skjerm
+
+# en: Printer
+tile.computercraft:printer.name=Skriver
+
+# en: Speaker
+tile.computercraft:speaker.name=Høyttaler
+
+# en: Turtle
+tile.computercraft:turtle.name=Skilpadde
+
+# en: %s Turtle
+tile.computercraft:turtle.upgraded.name=Skilpadde (%s)
+
+# en: %s %s Turtle
+tile.computercraft:turtle.upgraded_twice.name=Skilpadde (%s, %s)
+
+# en: Wired Modem
+tile.computercraft:wired_modem.name=Kablet modem
+
+# en: Wireless Modem
+tile.computercraft:wireless_modem.name=Trådløst modem
+
+# en: Average time
+tracking_field.computercraft.average.name=Snittid
+
+# en: Coroutines created
+tracking_field.computercraft.coroutines_created.name=Korutiner opprettet
+
+# en: Coroutines disposed
+tracking_field.computercraft.coroutines_dead.name=Korutiner avsluttet
+
+# en: Filesystem operations
+tracking_field.computercraft.fs.name=Filsystemoperasjoner
+
+# en: HTTP requests
+tracking_field.computercraft.http.name=HTTP-forespørsler
+
+# en: HTTT download
+tracking_field.computercraft.http_download.name=HTTP-nedlasting
+
+# en: HTTP upload
+tracking_field.computercraft.http_upload.name=HTTP-opplasting
+
+# en: Max time
+tracking_field.computercraft.max.name=Maks. tid
+
+# en: Peripheral calls
+tracking_field.computercraft.peripheral.name=Kall til tilleggsenheter
+
+# en: Server task count
+tracking_field.computercraft.server_count.name=Antall tjeneroppgaver
+
+# en: Server task time
+tracking_field.computercraft.server_time.name=Tid til tjeneroppgaver
+
+# en: Tasks
+tracking_field.computercraft.tasks.name=Oppgaver
+
+# en: Total time
+tracking_field.computercraft.total.name=Samlet tid
+
+# en: Turtle operations
+tracking_field.computercraft.turtle.name=Skilpaddeoperasjoner
+
+# en: Websocket incoming
+tracking_field.computercraft.websocket_incoming.name=Websocket inn
+
+# en: Websocket outgoing
+tracking_field.computercraft.websocket_outgoing.name=Websocket ut
+
+# en: Ender
+upgrade.computercraft:advanced_modem.adjective=ender
+
+# en: Noisy
+upgrade.computercraft:speaker.adjective=støyende
+
+# en: Wireless
+upgrade.computercraft:wireless_modem.adjective=trådløs
+
+# en: Crafty
+upgrade.minecraft:crafting_table.adjective=fremstillende
+
+# en: Felling
+upgrade.minecraft:diamond_axe.adjective=hoggende
+
+# en: Farming
+upgrade.minecraft:diamond_hoe.adjective=dyrkende
+
+# en: Mining
+upgrade.minecraft:diamond_pickaxe.adjective=gruvearbeidende
+
+# en: Digging
+upgrade.minecraft:diamond_shovel.adjective=gravende
+
+# en: Melee
+upgrade.minecraft:diamond_sword.adjective=kjempende
+
+# en: The /computercraft command provides various debugging and administrator tools for controlling and  interacting with computers.
+commands.computercraft.desc=Kommandoen /computercraft gir ulike verktøy for feilsøking og administrasjon av datamaskiner.
+
+# en: Shutdown the listed computers or all if none are specified. You can specify the computer's instance id (e.g. 123), computer id (e.g #123) or label (e.g. "@My Computer").
+commands.computercraft.shutdown.desc=Slår av datamaskinene på listen, eller alle hvis ingen er oppgitt. Du kan oppgi datamaskinens forekomst-ID (f.eks. 123), datamaskin-ID (f.eks. #123) eller etikett (f.eks. "@My Computer").
+
+# en: Teleport to the location of a computer. You can either specify the computer's instance id (e.g. 123) or computer id (e.g #123).
+commands.computercraft.tp.desc=Teleporterer til stedet der en datamaskin står. Du kan oppgi datamaskinens forekomst-ID (f.eks. 123) eller datamaskin-ID (f.eks. #123).
+
+# en: Start tracking all computers' execution times and event counts. This will discard the results of previous runs.
+commands.computercraft.track.start.desc=Begynner å måle kjøretid og antall hendelser for alle datamaskiner. Resultatene fra tidligere målinger forkastes.
+
+# en: Turn on the listed computers. You can specify the computer's instance id (e.g. 123), computer id (e.g #123) or label (e.g. "@My Computer").
+commands.computercraft.turn_on.desc=Slår på datamaskinene på listen. Du kan oppgi datamaskinens forekomst-ID (f.eks. 123), datamaskin-ID (f.eks. #123) eller etikett (f.eks. "@My Computer").
+
+# en: Display the status of all computers or specific information about one computer. You can specify the computer's instance id (e.g. 123), computer id (e.g #123) or label (e.g. "@My Computer").
+commands.computercraft.dump.desc=Viser status for alle datamaskiner eller bestemt informasjon om én datamaskin. Du kan oppgi instans-ID (f.eks. 123), datamaskin-ID (f.eks. #123) eller etikett (f.eks. "@My Computer").
+
+# en: Send a computer_command event to a command computer, passing through the additional arguments. This is mostly designed for map makers, acting as a more computer-friendly version of /trigger. Any player can run the command, which would most likely be done through a text component's click event.
+commands.computercraft.queue.desc=Sender en computer_command-hendelse til en kommandodatamaskin med de ekstra argumentene. Dette er mest ment for dem som lager kart, som en mer datamaskinvennlig utgave av /trigger. Alle spillere kan kjøre kommandoen, som oftest gjennom klikkhendelsen til en tekstkomponent.
+
+# en: Track how long computers execute for, as well as how many events they handle. This presents information in a similar way to /forge track and can be useful for diagnosing lag.
+commands.computercraft.track.desc=Følger med på hvor lenge datamaskiner kjører, og hvor mange hendelser de behandler. Informasjonen vises omtrent som i /forge track og kan være nyttig for å finne årsaken til lagg.
+
+# en: Open the terminal of a computer, allowing remote control of a computer. This does not provide access to turtle's inventories. You can either specify the computer's instance id (e.g. 123) or computer id (e.g #123).
+commands.computercraft.view.desc=Åpner terminalen til en datamaskin, så du kan fjernstyre den. Dette gir ikke tilgang til inventaret til skilpadder. Du kan oppgi enten instans-ID (f.eks. 123) eller datamaskin-ID (f.eks. #123).

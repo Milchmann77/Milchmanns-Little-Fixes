@@ -50,3 +50,39 @@ item.betterbuilderswands.wandunbreakable.name=Unzerbrechlicher Stab
 
 # en: Diamond Wand
 item.betterbuilderswands.wandunrestricted.name=Diamantstab
+
+# en: AI can detect Non-players. Please don't do that again.
+bbw.chat.error.bot=Die KI erkennt Nicht-Spieler. Bitte mach das nicht noch einmal.
+
+# en: I can't remember what this wand last built.
+bbw.chat.error.noundo=Ich weiß nicht mehr, was dieser Stab zuletzt gebaut hat.
+
+# en: You need to run this with a wand from Better Builders Wands in your hand.
+bbw.chat.error.nowand=Dafür musst du einen Stab von Better Builders Wands in der Hand halten.
+
+# en: Fluid: Ignore - Builds through fluid (both source blocks and flowing blocks).
+bbw.chat.fluidmode.ignore=Flüssigkeit: ignorieren - Baut durch Flüssigkeiten hindurch (Quellblöcke und fließende Blöcke).
+
+# en: Fluid: Stop - Stopped by fluid. Does not build through fluid of any kind.
+bbw.chat.fluidmode.stopat=Flüssigkeit: anhalten - Hält an Flüssigkeiten an. Baut durch keine Flüssigkeit hindurch.
+
+# en: Mode: East-West - Extend east and west from the initial block. No building on east/west face
+bbw.chat.mode.eastwest=Modus: Ost-West - Vom ersten Block nach Osten und Westen erweitern. Nicht an der Ost-/Westseite
+
+# en: Mode: Horizontal - Extend left and right from the original block. No building on top/bottom face.
+bbw.chat.mode.horizontal=Modus: Waagerecht - Vom ersten Block nach links und rechts erweitern. Nicht an der Ober-/Unterseite.
+
+# en: Mode: No Lock - Extend left, right, up and down from the original block.
+bbw.chat.mode.nolock=Modus: Keine Sperre - Vom ersten Block nach links, rechts, oben und unten erweitern.
+
+# en: Mode: Mode: North-South - Extend north and south from initial block. No building on north/south face
+bbw.chat.mode.northsouth=Modus: Nord-Süd - Vom ersten Block nach Norden und Süden erweitern. Nicht an der Nord-/Südseite
+
+# en:  Mode: Vertical - Extend up and down from the original block. No building on top/bottom face
+bbw.chat.mode.vertical= Modus: Senkrecht - Vom ersten Block nach oben und unten erweitern. Nicht an der Ober-/Unterseite
+
+# en: Mode: East-West (+ Vertical) - Extend east, west, up and down from the original block. No building on east/west face
+bbw.chat.mode.verticaleastwest=Modus: Ost-West (+ senkrecht) - Vom ersten Block nach Osten, Westen, oben und unten erweitern. Nicht an der Ost-/Westseite
+
+# en: Mode: North-South (+ Vertical) - Extend north, south, up and down from initial block. No building on north/south face
+bbw.chat.mode.verticalnorthsouth=Modus: Nord-Süd (+ senkrecht) - Vom ersten Block nach Norden, Süden, oben und unten erweitern. Nicht an der Nord-/Südseite

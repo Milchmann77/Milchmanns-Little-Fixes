@@ -203,3 +203,48 @@ tile.grating.name=Gitterrost
 
 # en: Advanced Compressor
 tile.machine4.11.name=Fortgeschrittener Kompressor
+
+# en: Craft an advanced wafer. (You still can't eat it!)
+advancement.galacticraft.advanced_wafer.description=Stelle einen Fortgeschrittenen Wafer her. (Essen kannst du ihn immer noch nicht!)
+
+# en: Craft a basic wafer. (It's silicon so please don't eat it!)
+advancement.galacticraft.basic_wafer.description=Stelle einen Basis-Wafer her. (Er ist aus Silizium, also bitte nicht essen!)
+
+# en: Kill the boss hiding in the dungeon, and steal it's key
+advancement.galacticraft.dungeon_key_moon.description=Besiege den Boss, der sich im Verlies versteckt, und nimm ihm den Schlüssel ab
+
+# en: This Magnetic Crafting Table can craft more of this!
+gui.crafting_memory.desc.0=Diese Magnetische Werkbank kann mehr davon herstellen!
+
+# en: Very bright light in the facing direction. Place high up for best effect! Rotate using Standard Wrench.
+jei.arc_lamp.info=Sehr helles Licht in Blickrichtung. Für die beste Wirkung weit oben anbringen! Mit dem Standard-Schraubenschlüssel drehen.
+
+# en: For automation with AE2, set up your recipes with ingots from 2 different mods. See https:goo.gl/BwY15G for full info.
+jei.electric_compressor.appeng.info=Zum Automatisieren mit AE2 lege deine Rezepte mit Barren aus 2 verschiedenen Mods an. Alles Weitere unter https:goo.gl/BwY15G.
+
+# en: Electric version of the Ingot Compressor, twice as fast! Even faster with Tier 2 power. A Hopper can fill or empty this machine.
+jei.electric_compressor.info=Elektrische Ausführung des Kompressors, doppelt so schnell! Mit Strom der Stufe 2 noch schneller. Ein Trichter kann diese Maschine füllen oder leeren.
+
+# en: Pipe for transporting any liquid or gas. To pump fluid out of a tank, click with a Standard Wrench to convert to 'pull mode'. \nPipe in pull mode cannot fill a tank or machine - so make your pipe runs at least 2 blocks long!
+jei.fluid_pipe.info=Leitung für jede Flüssigkeit und jedes Gas. Um Flüssigkeit aus einem Tank zu pumpen, klicke mit einem Standard-Schraubenschlüssel darauf und schalte so auf Abpumpen um. \nEine Leitung, die abpumpt, kann keinen Tank und keine Maschine füllen – verlege also mindestens 2 Blöcke lange Leitungen!
+
+# en: Place next to a Rocket Launch Pad. Refuels any rocket positioned on the pad. Essential for any journey into space - including your journey home again!
+jei.fuel_loader.info=Neben eine Raketenstartrampe setzen. Betankt jede Rakete auf der Rampe. Für jede Reise ins All unverzichtbar – auch für die Heimreise!
+
+# en: A Crafting Table which holds its items. Can accept items from a Hopper to auto-craft the last recipe successfully crafted.
+jei.magnetic_crafting.info=Eine Werkbank, auf der die Gegenstände liegen bleiben. Ein Trichter kann sie beliefern; sie stellt dann von selbst das letzte gelungene Rezept her.
+
+# en: Collects breathable oxygen mixture from the Overworld or - in space - from nearby green leaves or growing crops. \nPipe the oxygen to Oxygen Compressor for oxygen tanks, or Oxygen Bubble Distributor or Oxygen Sealer.
+jei.oxygen_collector.info=Sammelt atembares Sauerstoffgemisch in der Oberwelt oder – im All – aus grünem Laub und wachsenden Pflanzen in der Nähe. \nLeite den Sauerstoff für Sauerstofftanks in den Sauerstoffkompressor oder in Sauerstoffverteiler oder Sauerstoffversiegeler.
+
+# en: Creates a bubble environment in space where players (and other creatures) can breath. Supply this with breathable oxygen mixture from Oxygen Collector or Oxygen Storage Module.
+jei.oxygen_distributor.info=Erzeugt im All eine Blase, in der Spieler (und andere Wesen) atmen können. Versorge ihn aus dem Sauerstoffsammler oder dem Sauerstoff-Speichermodul mit atembarem Sauerstoffgemisch.
+
+# en: Fills 1 room in your space base with a breathable atmosphere. Supply this with breathable oxygen mixture from Oxygen Collector or Oxygen Storage Module. All walls of the room must be solid. \nFind leaks using Sensor Glasses! \nMaximum room size for 1 Oxygen Sealer is 10x10x8 blocks. Use multiple Oxygen Sealers for larger rooms!
+jei.oxygen_sealer.info=Füllt 1 Raum deiner Raumbasis mit atembarer Luft. Versorge ihn aus dem Sauerstoffsammler oder dem Sauerstoff-Speichermodul mit atembarem Sauerstoffgemisch. Alle Wände des Raums müssen fest sein. \nLecks findest du mit der Sensorbrille! \nEin Sauerstoffversiegeler reicht für höchstens 10x10x8 Blöcke. Nimm für größere Räume mehrere!
+
+# en: Most Galacticraft machines can be rotated by right-clicking with the Standard Wrench. \nMost electrical machines can change their power and other input and output sides using this and Shift-clicking.
+jei.wrench.info=Die meisten Maschinen von Galacticraft lassen sich mit Rechtsklick mit dem Standard-Schraubenschlüssel drehen. \nBei den meisten elektrischen Maschinen änderst du mit ihm und Shift-Klick die Seiten für Strom und andere Ein- und Ausgänge.
+
+# en: A faster version of the Electric Compressor.  Rapidly processes ingots into their compressed equivalents.
+tile.compressor_advanced.description=Eine schnellere Ausführung des Elektrischen Kompressors.  Verarbeitet Barren zügig zu ihren gepressten Gegenstücken.

@@ -80,3 +80,12 @@ wanionlib.redstone.control.state.on=An
 
 # en: Success!
 wanionlib.success=Erfolg!
+
+# en: You cannot use this field while %1$s is using it.
+wanionlib.field.occupied=Du kannst dieses Feld nicht benutzen, solange %1$s es benutzt.
+
+# en: it will run only if it is not receiving a Redstone Signal
+wanionlib.redstone.control.state.off.desc=läuft nur, wenn kein Redstone-Signal anliegt
+
+# en: it will run only if a Redstone Signal is Applied
+wanionlib.redstone.control.state.on.desc=läuft nur, wenn ein Redstone-Signal anliegt

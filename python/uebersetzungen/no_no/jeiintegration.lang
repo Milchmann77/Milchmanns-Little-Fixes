@@ -1,0 +1,103 @@
+# jeiintegration (jeiintegration_1.12.2-1.6.0.jar)
+
+# en: Default
+config.jeiintegration.default=Standard
+
+# en: Handler Settings
+config.jeiintegration.handlers=Innstillinger for oppskrifter
+
+# en: Enable or disable some of the recipe handlers this mod adds.
+config.jeiintegration.handlers.comment=Slå av eller på noen av oppskriftene denne modden legger til.
+
+# en: Miscellaneous Settings
+config.jeiintegration.miscellaneous=Diverse innstillinger
+
+# en: JEI Integration Configuration
+config.jeiintegration.title=Oppsett for JEI Integration
+
+# en: Tooltip Settings
+config.jeiintegration.tooltips=Innstillinger for verktøytips
+
+# en: Burn Time Tooltip
+config.jeiintegration.tooltips.burnTimeTooltipMode=Verktøytips: brenntid
+
+# en: Configure the state of the burn time tooltip.
+config.jeiintegration.tooltips.burnTimeTooltipMode.comment=Bestemmer når brenntiden vises i verktøytipset.
+
+# en: No tooltip defined. How ironic.
+config.jeiintegration.tooltips.comment=Ikke noe verktøytips er definert. Så ironisk.
+
+# en: Enables or disables showing you items' durability.
+config.jeiintegration.tooltips.durabilityToolTipMode.comment=Slår visningen av holdbarhet på gjenstander av eller på.
+
+# en: Durability Tooltip
+config.jeiintegration.tooltips.durabilityTooltipMode=Verktøytips: holdbarhet
+
+# en: Fluid Registry Info Tooltip
+config.jeiintegration.tooltips.fluidRegInfoTooltipMode=Verktøytips: væskeregister
+
+# en: Configure the state of the fluid registry information tooltip.
+config.jeiintegration.tooltips.fluidRegInfoTooltipMode.comment=Bestemmer når væskeregisteret vises i verktøytipset.
+
+# en: Max Stack Size Tooltip
+config.jeiintegration.tooltips.maxStackSizeTooltipMode=Verktøytips: største stabel
+
+# en: Configure the state of the max stack size tooltip.
+config.jeiintegration.tooltips.maxStackSizeTooltipMode.comment=Bestemmer når største stabel vises i verktøytipset.
+
+# en: Metadata Tooltip
+config.jeiintegration.tooltips.metadataTooltipMode=Verktøytips: metadata
+
+# en: Configure the state of the metadata tooltip
+config.jeiintegration.tooltips.metadataTooltipMode.comment=Bestemmer når metadata vises i verktøytipset
+
+# en: Ore Dictionary Entries Tooltip
+config.jeiintegration.tooltips.oreDictEntriesTooltipMode=Verktøytips: malmordboken
+
+# en: Configure the state of the ore dictionary entries tooltip.
+config.jeiintegration.tooltips.oreDictEntriesTooltipMode.comment=Bestemmer når navnene i malmordboken vises i verktøytipset.
+
+# en: Registry Name Tooltip
+config.jeiintegration.tooltips.registryNameTooltipMode=Verktøytips: registernavn
+
+# en: Configure the state of the registry name tooltip.
+config.jeiintegration.tooltips.registryNameTooltipMode.comment=Bestemmer når registernavnet vises i verktøytipset.
+
+# en: Unlocalized Name Tooltip
+config.jeiintegration.tooltips.unlocalizedNameTooltipMode=Verktøytips: internt navn
+
+# en: Configure the state of the unlocalized name tooltip.
+config.jeiintegration.tooltips.unlocalizedNameTooltipMode.comment=Bestemmer når det interne navnet vises i verktøytipset.
+
+# en: Valid
+config.jeiintegration.valid=Gyldig
+
+# en: Burn Time:
+tooltip.jeiintegration.burnTime=Brenntid:
+
+# en: ticks
+tooltip.jeiintegration.burnTime.suffix=tikk
+
+# en: Durability:
+tooltip.jeiintegration.durability=Holdbarhet:
+
+# en: Max Stack Size:
+tooltip.jeiintegration.maxStackSize=Største stabel:
+
+# en: Metadata:
+tooltip.jeiintegration.metadata=Metadata:
+
+# en: NBT:
+tooltip.jeiintegration.nbtTagData=NBT:
+
+# en: Ore Dictionary Entries:
+tooltip.jeiintegration.oreDict=Navn i malmordboken:
+
+# en: ID:
+tooltip.jeiintegration.registryName=ID:
+
+# en: Unloc. Name:
+tooltip.jeiintegration.unlocalizedName=Internt navn:
+
+# en: It's Miscellaneous... How do you expect me to know what's in here?
+config.jeiintegration.miscellaneous.comment=Det er diverse ... Hvordan skal jeg kunne vite hva som er her?

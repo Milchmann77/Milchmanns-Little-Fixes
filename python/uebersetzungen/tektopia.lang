@@ -2015,3 +2015,15 @@ villager.malename.98=Lavant
 
 # en: Leyten
 villager.malename.99=Leyten
+
+# en: for exclusive access to the upcoming expansion beta test as well as other What If custom mods!
+advertisement.patreonA2=und teste die kommende Erweiterung und andere eigene Mods von What If exklusiv schon als Beta!
+
+# en: A nearby village within %s blocks is at %s  (%s away)
+commands.nearby.set=Ein Dorf im Umkreis von %s Blöcken liegt bei %s  (%s entfernt)
+
+# en: An astonishingly fashionable hat made from straw and awesome.
+item.rancher_hat.text2=Ein erstaunlich modischer Hut aus Stroh und Großartigkeit.
+
+# en: {pages:["[\"\",{\"text\":\"Welcome to TekTopia!\",\"color\":\"red\"},{\"text\":\"\\n\\nTekTopia is a villager overhaul mod with over 20 complex villager professions and 18 different structure types to add to your custom built village!\\n \",\"color\":\"reset\"}]","[\"\",{\"text\":\"To get started playing TekTopia please visit our wiki to learn the key concepts of running a village.\\n\\n\"},{\"text\":\"  \",\"bold\":true,\"color\":\"red\"},{\"text\":\"Getting Started!\",\"bold\":true,\"underlined\":true,\"color\":\"red\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://sites.google.com/view/tektopia/home/getting-started\"}},{\"text\":\"\\n\\n(Trust me, its easier to read than in this tiny book)\",\"color\":\"reset\"}]"],title:"TekTopia Guide",author:Tango,display:{Lore:["Welcome to TekTopia!"]}}
+starter_book.nbt={pages:["[\"\",{\"text\":\"Willkommen bei TekTopia!\",\"color\":\"red\"},{\"text\":\"\\n\\nTekTopia gestaltet Dorfbewohner ganz neu: über 20 vielseitige Berufe und 18 verschiedene Bauwerke für dein selbst gebautes Dorf!\\n \",\"color\":\"reset\"}]","[\"\",{\"text\":\"In unserem Wiki lernst du für den Anfang, worauf es beim Führen eines Dorfs ankommt.\\n\\n\"},{\"text\":\"  \",\"bold\":true,\"color\":\"red\"},{\"text\":\"Erste Schritte!\",\"bold\":true,\"underlined\":true,\"color\":\"red\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://sites.google.com/view/tektopia/home/getting-started\"}},{\"text\":\"\\n\\n(Glaub mir, das liest sich leichter als in diesem winzigen Buch)\",\"color\":\"reset\"}]"],title:"TekTopia-Handbuch",author:Tango,display:{Lore:["Willkommen bei TekTopia!"]}}

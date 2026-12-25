@@ -1,0 +1,307 @@
+# reforged (Reforged-0.7.9-1.12+.jar)
+
+# en: %1$s got shredded by bullets.
+death.attack.blunderbuss=%1$s ble gjennomhullet av kuler.
+
+# en: %1$s got shredded by bullets while fighting %2$s.
+death.attack.blunderbuss.player=%1$s ble gjennomhullet av kuler i kamp mot %2$s.
+
+# en: %1$s's head was splittered by a Boomerang.
+death.attack.boomerang=%1$s fikk hodet kløyvd av en bumerang.
+
+# en: %1$s's head was splittered by a Boomerang while fighting %2$s.
+death.attack.boomerang.player=%1$s fikk hodet kløyvd av en bumerang i kamp mot %2$s.
+
+# en: %1$s did not pay attention where he steps.
+death.attack.caltrop=%1$s så seg ikke for.
+
+# en: %1$s didn't pay attention where he steps while fighting %2$s.
+death.attack.caltrop.player=%1$s så seg ikke for i kamp mot %2$s.
+
+# en: %1$s got sliced by a bolt.
+death.attack.crossbow=%1$s ble gjennomboret av en bolt.
+
+# en: %1$s got sliced by a bolt while fighting %2$s.
+death.attack.crossbow.player=%1$s ble gjennomboret av en bolt i kamp mot %2$s.
+
+# en: %1$s served as a target.
+death.attack.dart=%1$s var skyteskive.
+
+# en: %1$s served as a target while fighting %2$s.
+death.attack.dart.player=%1$s var skyteskive i kamp mot %2$s.
+
+# en: %1$s got impaled.
+death.attack.javelin=%1$s ble spiddet.
+
+# en: %1$s got impaled while fighting %2$s.
+death.attack.javelin.player=%1$s ble spiddet i kamp mot %2$s.
+
+# en: %1$s got headshooted.
+death.attack.musket=%1$s fikk et hodeskudd.
+
+# en: %1$s got headshooted while fighting %2$s.
+death.attack.musket.player=%1$s fikk et hodeskudd i kamp mot %2$s.
+
+# en: Goalseeker
+enchantment.goalseeker=Målsøker
+
+# en: Training Dummy
+entity.Dummy.name=Treningsdukke
+
+# en: Arrow Bundle
+item.arrow_bundle.name=Pilbunt
+
+# en: Blowgun
+item.blowgun.name=Blåserør
+
+# en: Blunderbuss
+item.blunderbuss.name=Muskedunder
+
+# en: Blunderbuss Barrel
+item.blunderbuss_barrel.name=Muskedunderløp
+
+# en: Blunderbuss Shot
+item.blunderbuss_bullet.name=Muskedunderhagl
+
+# en: The %1$s broke in your hands.
+item.boomerang.langBreak=%1$s gikk i stykker i hendene dine.
+
+# en: Crossbow
+item.crossbow.name=Armbrøst
+
+# en: Crossbow Bolt
+item.crossbow_bolt.name=Armbrøstbolt
+
+# en: Dart of Hunger
+item.dart_hunger.name=Sulteblåsepil
+
+# en: Normal Dart
+item.dart_normal.name=Vanlig blåsepil
+
+# en: Poisonous Dart
+item.dart_poison.name=Giftig blåsepil
+
+# en: Very Poisionous Dart
+item.dart_poison_strong.name=Svært giftig blåsepil
+
+# en: Dart of Slowness
+item.dart_slowness.name=Treghetsblåsepil
+
+# en: Dart of the Wither
+item.dart_wither.name=Witherblåsepil
+
+# en: Diamond Battleaxe
+item.diamond_battleaxe.name=Diamantstridsøks
+
+# en: Diamond Boomerang
+item.diamond_boomerang.name=Diamantbumerang
+
+# en: Diamond Dirk
+item.diamond_dirk.name=Diamantdolk
+
+# en: Diamond Katana
+item.diamond_katana.name=Diamantkatana
+
+# en: Diamond Knife
+item.diamond_knife.name=Diamantkniv
+
+# en: Diamond Mace
+item.diamond_mace.name=Diamantstridsklubbe
+
+# en: Musket with Diamond Bayonet
+item.diamond_musket.name=Muskett med diamantbajonett
+
+# en: Diamond Pike
+item.diamond_pike.name=Diamantpike
+
+# en: Diamond Saber
+item.diamond_saber.name=Diamantsabel
+
+# en: Training Dummy
+item.dummy.name=Treningsdukke
+
+# en: Dynamite
+item.dynamite.name=Dynamitt
+
+# en: Firerod
+item.firerod.name=Ildstav
+
+# en: Golden Battleaxe
+item.golden_battleaxe.name=Gullstridsøks
+
+# en: Golden Boomerang
+item.golden_boomerang.name=Gullbumerang
+
+# en: Golden Dirk
+item.golden_dirk.name=Gulldolk
+
+# en: Golden Katana
+item.golden_katana.name=Gullkatana
+
+# en: Golden Knife
+item.golden_knife.name=Gullkniv
+
+# en: Golden Mace
+item.golden_mace.name=Gullstridsklubbe
+
+# en: Musket with Golden Bayonet
+item.golden_musket.name=Muskett med gullbajonett
+
+# en: Golden Pike
+item.golden_pike.name=Gullpike
+
+# en: Golden Saber
+item.golden_saber.name=Gullsabel
+
+# en: Gun Stock
+item.gun_stock.name=Geværkolbe
+
+# en: Iron Battleaxe
+item.iron_battleaxe.name=Jernstridsøks
+
+# en: Iron Boomerang
+item.iron_boomerang.name=Jernbumerang
+
+# en: Iron Dirk
+item.iron_dirk.name=Jerndolk
+
+# en: Iron Katana
+item.iron_katana.name=Jernkatana
+
+# en: Iron Knife
+item.iron_knife.name=Jernkniv
+
+# en: Iron Mace
+item.iron_mace.name=Jernstridsklubbe
+
+# en: Musket with Iron Bayonet
+item.iron_musket.name=Muskett med jernbajonett
+
+# en: Iron Pike
+item.iron_pike.name=Jernpike
+
+# en: Iron Saber
+item.iron_saber.name=Jernsabel
+
+# en: Javelin
+item.javelin.name=Kastespyd
+
+# en: Kris
+item.keris.name=Kris
+
+# en: Loadstate
+item.musket.loadstate=Ladetilstand
+
+# en: Empty
+item.musket.loadstate.empty=Tom
+
+# en: Loaded
+item.musket.loadstate.loaded=Ladd
+
+# en: Loading
+item.musket.loadstate.loading=Lader
+
+# en: Musket
+item.musket.name=Muskett
+
+# en: Musket Barrel
+item.musket_barrel.name=Muskettløp
+
+# en: Musket Ball
+item.musket_bullet.name=Muskettkule
+
+# en: Nest Of Bees
+item.nest_of_bees.name=Bienes rede
+
+# en: Arrows
+item.nestofbees.arrows=Piler
+
+# en: Stone Battleaxe
+item.stone_battleaxe.name=Steinstridsøks
+
+# en: Stone Boomerang
+item.stone_boomerang.name=Steinbumerang
+
+# en: Stone Dirk
+item.stone_dirk.name=Steindolk
+
+# en: Stone Katana
+item.stone_katana.name=Steinkatana
+
+# en: Stone Knife
+item.stone_knife.name=Steinkniv
+
+# en: Stone Mace
+item.stone_mace.name=Steinstridsklubbe
+
+# en: Musket with Stone Bayonet
+item.stone_musket.name=Muskett med steinbajonett
+
+# en: Stone Pike
+item.stone_pike.name=Steinpike
+
+# en: Stone Saber
+item.stone_saber.name=Steinsabel
+
+# en: Ignore me!
+item.tab_icon.name=Ikke bry deg om meg!
+
+# en: Ignore me!
+item.tab_icon_integration.name=Ikke bry deg om meg!
+
+# en: Wooden Battleaxe
+item.wooden_battleaxe.name=Trestridsøks
+
+# en: Wooden Boomerang
+item.wooden_boomerang.name=Trebumerang
+
+# en: Wooden Dirk
+item.wooden_dirk.name=Tredolk
+
+# en: Wooden Katana
+item.wooden_katana.name=Trekatana
+
+# en: Wooden Knife
+item.wooden_knife.name=Trekniv
+
+# en: Wooden Mace
+item.wooden_mace.name=Trestridsklubbe
+
+# en: Musket with Wooden Bayonet
+item.wooden_musket.name=Muskett med trebajonett
+
+# en: Wooden Pike
+item.wooden_pike.name=Trepike
+
+# en: Wooden Saber
+item.wooden_saber.name=Tresabel
+
+# en: Reforged
+itemGroup.reforged=Reforged
+
+# en: Boomerang breaks
+reforged.subtitle.boomerang_break=Bumerang knekker
+
+# en: Boomerang hits
+reforged.subtitle.boomerang_hit=Bumerang treffer
+
+# en: Throw Boomerang
+reforged.subtitle.boomerang_throw=Bumerang kastes
+
+# en: Crossbow reloads
+reforged.subtitle.crossbow_reload=Armbrøst lades
+
+# en: Crossbow shoots
+reforged.subtitle.crossbow_shoot=Armbrøst skyter
+
+# en: Gun shoots
+reforged.subtitle.musket_shoot=Gevær skyter
+
+# en: Gun reloads
+reforged.subtitle.shotgun_reload=Gevær lades
+
+# en: Gun shoots
+reforged.subtitle.shotgun_shoot=Gevær skyter
+
+# en: Caltrop
+tile.caltrop.name=Fotangel

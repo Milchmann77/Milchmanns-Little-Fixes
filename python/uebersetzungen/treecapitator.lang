@@ -188,3 +188,165 @@ bspkrs.tc.configgui.userConfigOverridesIMC=Lokale Einstellung schlägt IMC-Stand
 
 # en: Treecapitating
 enchantment.treecapitating=Baumfäller
+
+# en: [Global] This setting controls whether or not Treecapitator will automatically detect axe-type items. This is done by checking the effectiveness of the tool against logs. Set to true to enable this feature, false to disable.
+bspkrs.tc.configgui.allowAutoAxeDetection.tooltip=[Global] Legt fest, ob TreeCapitator Äxte von selbst erkennt. Dazu prüft es, wie gut das Werkzeug gegen Stämme wirkt. true schaltet das ein, false aus.
+
+# en: [Global] This setting controls whether or not Treecapitator will automatically detect new trees when they are chopped. This is done by first checking Block.isLog() for the block broken, finding the highest connected block of the same type above the block broken, and checking Block.isLeaves() for the blocks around the top log. If enough leaf blocks are found the structure is considered a tree and is added to the TreeRegistry. Trees will also be added to your local config file to allow for tweaking of settings if desired. Set to true to enable this feature, false to disable.
+bspkrs.tc.configgui.allowAutoTreeDetection.tooltip=[Global] Legt fest, ob TreeCapitator neue Bäume beim Fällen von selbst erkennt. Dazu prüft es erst Block.isLog() beim abgebauten Block, sucht den höchsten verbundenen Block derselben Art darüber und prüft Block.isLeaves() bei den Blöcken rund um den obersten Stamm. Gibt es genug Laub, gilt das Ganze als Baum und kommt in die TreeRegistry. Bäume landen auch in deiner lokalen Konfigurationsdatei, damit du ihre Einstellungen anpassen kannst. true schaltet das ein, false aus.
+
+# en: [Global] Set to true if you want Treecapitator to log info about what it's doing, false to disable. If you are having an issue with the mod, set this option to true and post the resulting log to the Treecapitator Minecraftforum.net thread along with a detailed description of the issue.
+bspkrs.tc.configgui.allowDebugLogging.tooltip=[Global] Bei true schreibt TreeCapitator ins Log, was es gerade tut, false schaltet das aus. Hast du ein Problem mit dem Mod, setze dies auf true und stelle das Log zusammen mit einer genauen Beschreibung in den TreeCapitator-Thread auf Minecraftforum.net.
+
+# en: [Global] Enable to cause item damage based on number of blocks destroyed.
+bspkrs.tc.configgui.allowItemDamage.tooltip=[Global] Damit nutzt sich das Werkzeug je nach Zahl der zerstörten Blöcke ab.
+
+# en: [Global] Enable to allow chopping down the entire tree even if your item does not have enough damage remaining to cover the number of blocks.
+bspkrs.tc.configgui.allowMoreBlocksThanDamage.tooltip=[Global] Damit lässt sich der ganze Baum fällen, auch wenn die restliche Haltbarkeit des Werkzeugs für so viele Blöcke nicht mehr reicht.
+
+# en: [Global] When true, Treecapitator will scan the Forge Ore Dictionary for blocks with an ore name matching one of the strings in oreDictionaryLogStrings and generate a generic tree definition for them on the fly. When false oreDictionaryLogStrings and oreDictionaryLeafStrings will be ignored.
+bspkrs.tc.configgui.allowOreDictionaryLookup.tooltip=[Global] Bei true durchsucht TreeCapitator das Forge-OreDict nach Blöcken, deren Name zu einem Eintrag in oreDictionaryLogStrings passt, und legt für sie gleich eine allgemeine Baumdefinition an. Bei false werden oreDictionaryLogStrings und oreDictionaryLeafStrings ignoriert.
+
+# en: [Global, PerTree] Set to false to disable Treecapitator Smart Tree Detection. Smart Tree Detection counts the number of leaf blocks that are adjacent to the top-most connected log block at the x, z location of a log you've broken. If there are at least minLeavesToID leaf blocks within maxLeafIDDist blocks then Treecapitator considers it a tree and allows chopping. WARNING: Disabling Smart Tree Detection will remove the only safeguard against accidentally destroying a log structure.  Make sure you know what you're doing!
+bspkrs.tc.configgui.allowSmartTreeDetection.tooltip=[Global, PerTree] false schaltet die schlaue Baumerkennung von TreeCapitator ab. Sie zählt die Laubblöcke am obersten verbundenen Stamm auf der x- und z-Position des Stamms, den du abgebaut hast. Liegen im Umkreis von maxLeafIDDist Blöcken mindestens minLeavesToID Laubblöcke, gilt das Ganze für TreeCapitator als Baum und darf gefällt werden. WARNUNG: Ohne schlaue Baumerkennung gibt es keinen Schutz mehr davor, versehentlich ein Holzhaus zu zerstören.  Du solltest wissen, was du tust!
+
+# en: [Global] Add unique item names to this list if you want to have them registered as axes. Use ',' to split item name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.axeIDList.tooltip=[Global] Trage hier eindeutige Item-Namen ein, die als Äxte gelten sollen. Mit ',' trennst du Name und Metadaten, mit ';' die Einträge. Eine Liste der Werte steht in der Datei UniqueNames.txt im Config-Ordner.
+
+# en: [Global] Add unique block names to this list if you want to keep them from being registered as logs. This list will override the local user configuration, inter-mod communication (IMC) configuration, and the Ore Dictionary scanning feature. Use ',' to split block name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.blockIDBlacklist.tooltip=[Global] Trage hier eindeutige Block-Namen ein, die nicht als Stämme gelten sollen. Diese Liste geht über die lokale Einstellung, die Kommunikation zwischen Mods (IMC) und die Suche im OreDict. Mit ',' trennst du Name und Metadaten, mit ';' die Einträge. Eine Liste der Werte steht in der Datei UniqueNames.txt im Config-Ordner.
+
+# en: [Global, PerTree] When using an item that can chop trees, the break speed will by multiplied by this value THIS OPTION IS IGNORED WHEN treeHeightDecidesBreakSpeed=true.
+bspkrs.tc.configgui.breakSpeedModifier.tooltip=[Global, PerTree] Mit einem Werkzeug, das Bäume fällen kann, wird die Abbaugeschwindigkeit mit diesem Wert malgenommen. DIESE EINSTELLUNG GILT NICHT, WENN treeHeightDecidesBreakSpeed=true ist.
+
+# en: Settings that affect the block break speed when Treecapitating a tree.
+bspkrs.tc.configgui.ctgy.general_settings.break_speed_settings.tooltip=Einstellungen, die beim Fällen eines Baums die Abbaugeschwindigkeit ändern.
+
+# en: Settings to tune how item damage works and whether an item is required.
+bspkrs.tc.configgui.ctgy.general_settings.item_settings.tooltip=Einstellungen, wie sich Werkzeuge abnutzen und ob ein Werkzeug nötig ist.
+
+# en: Various flags and settings such as debug logging, debug output, block/item blacklists, Ore Dictionary Scan settings, and how to handle sneak chopping.
+bspkrs.tc.configgui.ctgy.general_settings.miscellaneous_settings.tooltip=Verschiedene Schalter und Einstellungen, etwa Debug-Log, Debug-Ausgabe, Sperrlisten für Blöcke/Items, Suche im OreDict und Fällen beim Schleichen.
+
+# en: Settings that tune the Treecapitation algorithm such as Smart Tree Detection, how to identify trees (versus a log house), how far to break blocks, whether to destroy leaves, whether to shear leaves/vines, and whether to check for the leaf decay bit before destroying leaves.
+bspkrs.tc.configgui.ctgy.general_settings.tree_chop_behavior_settings.tooltip=Einstellungen für das Fällen selbst: schlaue Baumerkennung, woran ein Baum zu erkennen ist (im Gegensatz zu einem Holzhaus), wie weit Blöcke abgebaut werden, ob Laub zerstört wird, ob Laub/Ranken geschert werden und ob vor dem Zerstören des Laubs geprüft wird, ob es zerfällt.
+
+# en: This special category is the home of the vanilla tree block and item configurations. You can change the values in this category to suit your preferences. WARNING: This config category must not be removed! If this category is renamed or removed Treecapitator will assume your config file is new and reload the default user mod config settings!
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs.1_vanilla_trees_and_items.tooltip=Dieser besondere Bereich enthält die Einstellungen für die Bäume und Items von Vanilla. Du kannst die Werte hier nach Belieben ändern. WARNUNG: Dieser Bereich darf nicht entfernt werden! Wird er umbenannt oder entfernt, hält TreeCapitator deine Konfigurationsdatei für neu und lädt die Standardeinstellungen der Mods wieder!
+
+# en: This category is where all your settings live that are related to 3rd party mods. NOTE: Using item or block number IDs WILL NOT WORK. Refer to the UniqueNames.txt file in the config folder for a list of values. Keep in mind that you can also include settings marked with [PerTree] on a per-tree basis to override the global default values.
+bspkrs.tc.configgui.ctgy.tree_and_mod_configs.tooltip=Hier stehen alle Einstellungen zu fremden Mods. HINWEIS: Nummern als Item- oder Block-IDs FUNKTIONIEREN NICHT. Eine Liste der Werte steht in der Datei UniqueNames.txt im Config-Ordner. Einstellungen mit [PerTree] kannst du auch für einzelne Bäume angeben, sie gehen dann über die globalen Standardwerte.
+
+# en: [Global] When useIncreasingItemDamage=true the damage applied per block broken will increase by this amount every increaseDamageEveryXBlocks blocks broken in a tree.
+bspkrs.tc.configgui.damageIncreaseAmount.tooltip=[Global] Bei useIncreasingItemDamage=true steigt die Abnutzung pro abgebautem Block nach jeweils increaseDamageEveryXBlocks Blöcken eines Baums um diesen Wert.
+
+# en: [Global] Axes and shears will take damage this many times for each log broken. Remaining damage is rounded and applied to tools when a tree is finished.
+bspkrs.tc.configgui.damageMultiplier.tooltip=[Global] So oft nutzen sich Äxte und Scheren pro abgebautem Stamm ab. Der Rest wird gerundet und angerechnet, wenn der Baum gefällt ist.
+
+# en: [Global] Enabling this will make leaves be destroyed when trees are chopped.
+bspkrs.tc.configgui.destroyLeaves.tooltip=[Global] Damit wird beim Fällen von Bäumen auch das Laub zerstört.
+
+# en: [Global] Flag to disable drops from Treecapitation in Creative mode.
+bspkrs.tc.configgui.disableCreativeDrops.tooltip=[Global] Schaltet Drops vom Baumfällen im Kreativmodus ab.
+
+# en: [Global] Toggle for whether or not to use the Treecapitating enchantment as opposed to only requiring an item to be in the axeIDList to chop a tree.
+bspkrs.tc.configgui.enableEnchantmentMode.tooltip=[Global] Legt fest, ob zum Fällen eines Baums die Verzauberung Baumfäller nötig ist. Sonst genügt es, dass das Werkzeug in axeIDList steht.
+
+# en: [Global] Set to true to enable Treecapitator, false to disable.
+bspkrs.tc.configgui.enabled.tooltip=[Global] true schaltet TreeCapitator ein, false aus.
+
+# en: [Global] The internal ID for the Treecapitating enchantment. Change this if the default ID is conflicting with another mod.
+bspkrs.tc.configgui.enchantmentID.tooltip=[Global] Die interne ID der Verzauberung Baumfäller. Ändere sie, wenn sie mit einem anderen Mod zusammenstößt.
+
+# en: [Global] When useIncreasingItemDamage=true the damage applied per block broken will increase each time this many blocks are broken in a tree.
+bspkrs.tc.configgui.increaseDamageEveryXBlocks.tooltip=[Global] Bei useIncreasingItemDamage=true steigt die Abnutzung pro abgebautem Block immer dann, wenn so viele Blöcke eines Baums abgebaut sind.
+
+# en: [Global] Add unique item names to this list if you want to keep them from being registered as axes. This list will override the local user configuration and inter-mod communication (IMC) configuration. Use ',' to split item name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.itemIDBlacklist.tooltip=[Global] Trage hier eindeutige Item-Namen ein, die nicht als Äxte gelten sollen. Diese Liste geht über die lokale Einstellung und die Kommunikation zwischen Mods (IMC). Mit ',' trennst du Name und Metadaten, mit ';' die Einträge. Eine Liste der Werte steht in der Datei UniqueNames.txt im Config-Ordner.
+
+# en: [Global] Set to true to have items drop in place, false to have them drop at the player's position.
+bspkrs.tc.configgui.itemsDropInPlace.tooltip=[Global] Bei true fallen Items an Ort und Stelle, bei false beim Spieler.
+
+# en: [Global] Add unique block names to this list if you want to have them registered as leaves. Use ',' to split block name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.leaves.tooltip=[Global] Trage hier eindeutige Block-Namen ein, die als Laub gelten sollen. Mit ',' trennst du Name und Metadaten, mit ';' die Einträge. Eine Liste der Werte steht in der Datei UniqueNames.txt im Config-Ordner.
+
+# en: [Global] Add unique block names to this list if you want to have them registered as logs. Use ',' to split block name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.logs.tooltip=[Global] Trage hier eindeutige Block-Namen ein, die als Stämme gelten sollen. Mit ',' trennst du Name und Metadaten, mit ';' die Einträge. Eine Liste der Werte steht in der Datei UniqueNames.txt im Config-Ordner.
+
+# en: [Global, PerTree] The maximum horizontal distance that the leaf breaking effect will travel from the tree (use -1 for no limit).
+bspkrs.tc.configgui.maxHorLeafBreakDist.tooltip=[Global, PerTree] So weit reicht das Zerstören des Laubs höchstens waagrecht vom Baum weg (-1 = unbegrenzt).
+
+# en: [Global, PerTree] The maximum horizontal distance that the log breaking effect will travel (use -1 for no limit).
+bspkrs.tc.configgui.maxHorLogBreakDist.tooltip=[Global, PerTree] So weit reicht das Abbauen der Stämme höchstens waagrecht (-1 = unbegrenzt).
+
+# en: [Global, PerTree] If a tree's top log is not close enough to leaf blocks, the tree will not be chopped. Increasing this value will search further.  I would try to keep it at or below 3.
+bspkrs.tc.configgui.maxLeafIDDist.tooltip=[Global, PerTree] Ist der oberste Stamm eines Baums nicht nah genug an Laubblöcken, wird der Baum nicht gefällt. Ein höherer Wert sucht weiter.  Mehr als 3 würde ich nicht nehmen.
+
+# en: [Gloabl] The maximum number of blocks allowed in a tree to be chopped. If a tree has more blocks than this chopping will be canceled. Set to -1 for no limit.
+bspkrs.tc.configgui.maxNumberOfBlocksInTree.tooltip=[Global] So viele Blöcke darf ein Baum höchstens haben, um gefällt zu werden. Hat er mehr, wird das Fällen abgebrochen. -1 = unbegrenzt.
+
+# en: [Global, PerTree] The maximum vertical distance that the log breaking effect will travel (use -1 for no limit).
+bspkrs.tc.configgui.maxVerLogBreakDist.tooltip=[Global, PerTree] So weit reicht das Abbauen der Stämme höchstens senkrecht (-1 = unbegrenzt).
+
+# en: [Global, PerTree] The minimum number of leaves within maxLeafIDDist of the top log block required to identify a tree.
+bspkrs.tc.configgui.minLeavesToID.tooltip=[Global, PerTree] So viele Laubblöcke müssen im Umkreis von maxLeafIDDist um den obersten Stamm liegen, damit ein Baum erkannt wird.
+
+# en: The mod ID value for the mod being configured.
+bspkrs.tc.configgui.modID.tooltip=Die Mod-ID des Mods, der hier eingestellt wird.
+
+# en: The mod ID value for Multi-Mine. Set to blank to disable the Multi-Mine code.
+bspkrs.tc.configgui.multiMineID.tooltip=Die Mod-ID von Multi-Mine. Leer lassen, um den Code für Multi-Mine abzuschalten.
+
+# en: [Global] Whether you need an item from the axeIDList to chop down a tree. Disabling will let you chop trees with any item.
+bspkrs.tc.configgui.needItem.tooltip=[Global] Legt fest, ob zum Fällen eines Baums ein Werkzeug aus axeIDList nötig ist. Ist das aus, fällst du Bäume mit jedem Item.
+
+# en: [Global, PerTree] Setting this to false will allow the chopping to move downward as well as upward (and blocks below the one you break will be chopped).
+bspkrs.tc.configgui.onlyDestroyUpwards.tooltip=[Global, PerTree] Bei false geht das Fällen nach oben und nach unten (Blöcke unter dem abgebauten Block werden also mitgefällt).
+
+# en: [Global] The list of leaf type values to check for in the Forge Ore Dictionary. Entries are comma (,) separated.
+bspkrs.tc.configgui.oreDictionaryLeafStrings.tooltip=[Global] Die Liste der Laub-Namen, nach denen im Forge-OreDict gesucht wird. Einträge werden mit Komma (,) getrennt.
+
+# en: [Global] The list of log type values to check for in the Forge Ore Dictionary. Entries are comma (,) separated.
+bspkrs.tc.configgui.oreDictionaryLogStrings.tooltip=[Global] Die Liste der Stamm-Namen, nach denen im Forge-OreDict gesucht wird. Einträge werden mit Komma (,) getrennt.
+
+# en: This setting controls whether or not the mod config section it appears in will override an IMC message sent by that mod.
+bspkrs.tc.configgui.overrideIMC.tooltip=Legt fest, ob der Mod-Bereich, in dem diese Einstellung steht, über eine IMC-Nachricht dieses Mods geht.
+
+# en: [Global] Whether or not to check the axe ID list for an item when determining if a given item can be imbued with the Treecapitating enchantment. NOTE: when set to false, any ItemTool type item (pickaxes, shovels, etc) with a high enough enchantability level can get the enchantment, not just axes.
+bspkrs.tc.configgui.requireItemInAxeListForEnchant.tooltip=[Global] Legt fest, ob ein Item in der Axtliste stehen muss, um die Verzauberung Baumfäller bekommen zu können. HINWEIS: Bei false kann jedes Item vom Typ ItemTool (Spitzhacken, Schaufeln und so weiter) mit genügend hoher Verzauberbarkeit die Verzauberung bekommen, nicht nur Äxte.
+
+# en: [Global, PerTree] When true Treecapitator will only instantly decay leaves that have actually been marked for decay. Set to false if you want leaves to be destroyed regardless of their decay status (hint: or for "leaf" blocks that are not really leaves).
+bspkrs.tc.configgui.requireLeafDecayCheck.tooltip=[Global, PerTree] Bei true lässt TreeCapitator nur Laub sofort zerfallen, das wirklich zum Zerfallen vorgemerkt ist. Bei false wird Laub unabhängig davon zerstört (Tipp: auch gut für „Laub“-Blöcke, die gar kein Laub sind).
+
+# en: This setting controls whether or not IMC config messages sent by other mods will be saved to the local config file when they are processed by Treecapitator. The message will only be saved if your local config for a given mod is not set to override the IMC message.
+bspkrs.tc.configgui.saveIMCConfigsToFile.tooltip=Legt fest, ob IMC-Nachrichten anderer Mods in der lokalen Konfigurationsdatei gespeichert werden, wenn TreeCapitator sie verarbeitet. Gespeichert wird nur, wenn deine lokale Einstellung für den Mod nicht über die IMC-Nachricht geht.
+
+# en: [Global] Enabling this will cause destroyed leaves to be sheared when a shearing item is in the hotbar (ignored if destroyLeaves is false).
+bspkrs.tc.configgui.shearLeaves.tooltip=[Global] Damit wird zerstörtes Laub geschert, wenn ein Item zum Scheren in der Schnellleiste liegt (gilt nicht, wenn destroyLeaves false ist).
+
+# en: [Global] Enabling this will shear /some/ of the vines on a tree when a shearing item is in the hotbar (ignored if destroyLeaves is false).
+bspkrs.tc.configgui.shearVines.tooltip=[Global] Damit werden /einige/ Ranken an einem Baum geschert, wenn ein Item zum Scheren in der Schnellleiste liegt (gilt nicht, wenn destroyLeaves false ist).
+
+# en: [Global] Add unique item names to this list if you want to have them registered as shears. Use ',' to split item name from metadata and ';' to split entries. Refer to the UniqueNames.txt file in the config folder for a list of values.
+bspkrs.tc.configgui.shearsIDList.tooltip=[Global] Trage hier eindeutige Item-Namen ein, die als Scheren gelten sollen. Mit ',' trennst du Name und Metadaten, mit ';' die Einträge. Eine Liste der Werte steht in der Datei UniqueNames.txt im Config-Ordner.
+
+# en: [Global] Set sneakAction = "disable" to disable tree chopping while sneaking, set sneakAction = "enable" to only enable tree chopping while sneaking, set sneakAction = "none" to have tree chopping enabled regardless of sneaking.
+bspkrs.tc.configgui.sneakAction.tooltip=[Global] Mit sneakAction = "disable" wird beim Schleichen nicht gefällt, mit sneakAction = "enable" wird nur beim Schleichen gefällt, mit sneakAction = "none" spielt das Schleichen keine Rolle.
+
+# en: [Global] Set to true to enable the stacking of dropped items, false to disable.
+bspkrs.tc.configgui.stackDrops.tooltip=[Global] true stapelt fallen gelassene Items, false nicht.
+
+# en: [Global] When true, the log break speed is equal to original break speed / (tree height * <treeHeightModifier>) When false, the original break speed is multiplied by the breakSpeedModifier value.
+bspkrs.tc.configgui.treeHeightDecidesBreakSpeed.tooltip=[Global] Bei true gilt für Stämme: ursprüngliche Abbaugeschwindigkeit / (Baumhöhe * <treeHeightModifier>). Bei false wird die ursprüngliche Abbaugeschwindigkeit mit breakSpeedModifier malgenommen.
+
+# en: [Global, PerTree] Set to false to use the older "top log" algorithm for finding the top log of a tree. The old algorithm searches only the vertical column of blocks above the log you are chopping, the newer algorithm is able to branch out to find the true top log of a tree.
+bspkrs.tc.configgui.useAdvancedTopLogLogic.tooltip=[Global, PerTree] false benutzt das ältere Verfahren, um den obersten Stamm eines Baums zu finden. Das alte sucht nur in der senkrechten Säule über dem Stamm, den du fällst, das neue folgt auch den Ästen, um den wirklich obersten Stamm zu finden.
+
+# en: [Global] Set to true to have the per-block item damage amount increase after every increaseDamageEveryXBlocks blocks are broken.
+bspkrs.tc.configgui.useIncreasingItemDamage.tooltip=[Global] Bei true steigt die Abnutzung pro Block, nachdem jeweils increaseDamageEveryXBlocks Blöcke abgebaut sind.
+
+# en: [Global] Set to true if you want only the log/leaf blocks listed with each log in a tree to break when that log type is chopped.  When set to false it will break any log/leaf type blocks connected to the tree, not just the types for that tree.
+bspkrs.tc.configgui.useStrictBlockPairing.tooltip=[Global] Bei true werden nur die Stamm-/Laubblöcke mit abgebaut, die beim jeweiligen Stamm eines Baums aufgeführt sind.  Bei false werden alle Stamm-/Laubblöcke abgebaut, die mit dem Baum verbunden sind, nicht nur die Arten dieses Baums.
+
+# en: This setting controls the default behavior when a mod is both configured manually (in the config file) and by the mod itself via IMC (inter-mod communication).
+bspkrs.tc.configgui.userConfigOverridesIMC.tooltip=Legt fest, was normalerweise gilt, wenn ein Mod sowohl von Hand (in der Konfigurationsdatei) als auch vom Mod selbst über IMC (Kommunikation zwischen Mods) eingestellt ist.

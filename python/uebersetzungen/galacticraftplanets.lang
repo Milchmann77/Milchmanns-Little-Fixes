@@ -131,3 +131,9 @@ tile.solar_array_module.name=Solarfeld-Modul
 
 # en: Solar Ore
 tile.venus.venus_ore_solar.name=Solarerz
+
+# en: Connect Solar Array Modules to this block to provide power. Most effective on space stations.
+tile.solar_array_controller.description=Schließe Solarfeld-Module an diesen Block an, um Strom zu gewinnen. Am besten auf Raumstationen.
+
+# en: Connect several of these blocks to a Solar Array Controller to provide power. Most effective on space stations.
+tile.solar_array_module.description=Schließe mehrere dieser Blöcke an eine Solarfeld-Steuerung an, um Strom zu gewinnen. Am besten auf Raumstationen.

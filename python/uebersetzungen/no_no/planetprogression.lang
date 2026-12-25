@@ -1,0 +1,169 @@
+# planetprogression (PlanetProgression-1.12.2-0.4.8.jar)
+
+# en: Satellite Builder
+container.satellite.builder.name=Satellittbygger
+
+# en: Satellite Controller
+container.satellite.controller.name=Satellittkontroller
+
+# en: Satellite Rocket Launch Module
+container.satellite_rocket_launcher.name=Oppskytingsmodul for satellittraketter
+
+# en: Telescope
+container.telescope.name=Teleskop
+
+# en: Satellite Rocket
+entity.planetprogression.EntitySatelliteRocket.name=Satellittrakett
+
+# en: Missing Communication Dish at Keycard Location
+gui.satellite.missing.dish.name=Parabolantennen mangler på stedet nøkkelkortet peker til
+
+# en: Missing Linked Communication Dish Keycard
+gui.satellite.missing.keycard.name=Mangler et tilkoblet nøkkelkort til parabolantenne
+
+# en: Player
+gui.satellite.player.name=Spiller
+
+# en: Player is not online!
+gui.satellite.player.online.name=Spilleren er ikke pålogget!
+
+# en: Researching
+gui.satellite.research.name=Forsker
+
+# en: Research Process
+gui.satellite.research.progress.name=Forskning
+
+# en: Satellite ID
+gui.satellite.satellite.id.name=Satellitt-ID
+
+# en: Disable Auto Launch System
+gui.satellite_launcher.auto_disable.name=Slå av automatisk oppskyting
+
+# en: Enable Auto Launch System
+gui.satellite_launcher.auto_enable.name=Slå på automatisk oppskyting
+
+# en: Delay Type
+gui.satellite_launcher.delay_type.name=Type forsinkelse
+
+# en: Satellite Rocket Launch Module & 
+gui.satellite_pad_extras.1.desc=Oppskytingsmodul for satellittraketter og 
+
+# en: Cargo Loader can be used for auto launching rockets
+gui.satellite_pad_extras.2.desc=Godsinnlasteren kan skyte opp raketter automatisk
+
+# en: Use Satellite Rocket Launch Pad to launch
+gui.satellite_pad_use.desc=Bruk utskytningsrampen for satellittraketter
+
+# en: Building Satellite
+gui.status.building.name=Bygger satellitt
+
+# en: Missing Items/Fluids
+gui.status.missing.inputs.name=Mangler gjenstander/væsker
+
+# en: Missing Power
+gui.status.missing.power.name=Mangler strøm
+
+# en: Player is not online!
+gui.telescope.no_player.name=Spilleren er ikke pålogget!
+
+# en: Already Researched Paper Detected!
+gui.telescope.status.already_researched.name=Dette er allerede forsket på!
+
+# en: Missing Research Paper!
+gui.telescope.status.missing.paper.name=Mangler forskningsrapport!
+
+# en: Missing Power!
+gui.telescope.status.missing.power.name=Mangler strøm!
+
+# en: Researching!
+gui.telescope.status.normal.name=Forsker!
+
+# en: Communication Dish Keycard
+item.dish_keycard.name=Nøkkelkort til parabolantenne
+
+# en: Satellite Rocket
+item.item_satellite_rocket.rocket.name=Satellittrakett
+
+# en: Research Paper
+item.research_paper.name=Forskningsrapport
+
+# en: Basic Satellite
+item.satellite_basic.name=Enkel satellitt
+
+# en: Basic Satellite Module
+item.satellite_module_basic.name=Enkel satellittmodul
+
+# en: Planet Progression
+itemGroup.PlanetProgressionTab=Planet Progression
+
+# en: Unable to find a dish at this location!
+keycard.nodishfound.name=Finner ingen parabolantenne på dette stedet!
+
+# en: Communication Dish coords have been set!
+keycard.setcoords.name=Koordinatene til parabolantennen er lagret!
+
+# en: Right Click on Communication Dish from Galacticraft to Link
+keycard.use.desc=Høyreklikk på parabolantennen fra Galacticraft for å koble til
+
+# en: You have discovered Earth!
+research.discovered.earth.name=Du har oppdaget Jorden!
+
+# en: You have discovered 
+research.discovered.name=Du har oppdaget 
+
+# en: Obtain Research Papers to start discovering!
+research.howto.name=Skaff forskningsrapporter for å begynne å oppdage!
+
+# en: Obtainable from Dungeon Loot
+research.paper.loot.desc=Finnes i fangehullskister
+
+# en: Obtainable from Satellite Controller
+research.paper.satellite.controller.desc=Fås fra satellittkontrolleren
+
+# en: Use in the Telescope to discover
+research.paper.use.desc=Bruk den i teleskopet for å oppdage
+
+# en: Obtainable from a World Gen Structure
+research.paper.woldgen.desc=Finnes i en bygning i verdenen
+
+# en: Used to Build Satellites
+satellite.builder.use.desc=Brukes til å bygge satellitter
+
+# en: to use them for research
+satellite.controller.use.2.desc=for å bruke dem til forskning
+
+# en: Used to Control Satellites &
+satellite.controller.use.desc=Brukes til å styre satellitter og
+
+# en: Requires a Linked Communication Dish Keycard
+satellite.controller.use.keycard.desc=Krever et tilkoblet nøkkelkort til parabolantenne
+
+# en: Place in Cargo of Satellite Rocket
+satellite.use.desc=Legg den i lasten på satellittraketten
+
+# en: Use within an Anvil to get a custom name
+satellite.use.desc.rename=Bruk den i en ambolt for å gi den et eget navn
+
+# en: Used to discover space objects from Research Papers
+telescope.use.desc=Oppdager himmellegemer ut fra forskningsrapporter
+
+# en: Research Completed! You have discovered 
+telescope.use.unlocked.name=Forskningen er ferdig! Du har oppdaget 
+
+# en: Used to launch Satellite Rocket. To be placed in a 5x5 square
+tile.advanced_launch_pad.satelliteLandingPad.desc=Skyter opp satellittraketter. Plasser dem i en firkant på 5x5
+
+# en: Satellite Rocket Launch Pad
+tile.advanced_launch_pad.satelliteLandingPad.name=Utskytningsrampe for satellittraketter
+
+# en: Satellite Builder
+tile.satellite_builder.name=Satellittbygger
+
+# en: Satellite Controller
+tile.satellite_controller.name=Satellittkontroller
+
+# en: Satellite Rocket Launch Module
+tile.satellite_launcher.name=Oppskytingsmodul for satellittraketter
+
+# en: Telescope
+tile.telescope.name=Teleskop

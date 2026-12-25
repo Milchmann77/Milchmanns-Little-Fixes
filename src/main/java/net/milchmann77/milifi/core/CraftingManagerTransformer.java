@@ -22,12 +22,20 @@ import net.minecraft.launchwrapper.IClassTransformer;
  * ist - Minecraft sucht weiter das erste passende Rezept, milifi tauscht es nur
  * gegen das gewaehlte, wenn das Feld einem Spieler mit einer Wahl gehoert.
  *
+ * Universal Tweaks' Crafting-Cache ersetzt diese Methode per Mixin (@Overwrite)
+ * - erst nach diesem Transformer, der Haken oben ist dann weg. Die neue Methode
+ * fragt UTCraftingCache.findMatchingRecipe (gleiche Signatur), und dort steht
+ * derselbe Haken: RecipeChoice.adjustAny, denn der Cache liefert nicht immer
+ * das erste passende Rezept. Die Reste beim Herausnehmen (getRemainingItems)
+ * fragen bei Universal Tweaks auch dort.
+ *
  * Fehlt die Methode (andere Version), bleibt die Klasse unveraendert.
  */
 public class CraftingManagerTransformer implements IClassTransformer {
 
     private static final Logger LOG = LogManager.getLogger("milifi");
-    private static final String TARGET = "net.minecraft.item.crafting.CraftingManager";
+    static final String VANILLA = "net.minecraft.item.crafting.CraftingManager";
+    static final String UT_CACHE = "mod.acgaming.universaltweaks.tweaks.performance.craftingcache.UTCraftingCache";
     private static final String DESC =
             "(Lnet/minecraft/inventory/InventoryCrafting;Lnet/minecraft/world/World;)Lnet/minecraft/item/crafting/IRecipe;";
     private static final String HOOK = "net/milchmann77/milifi/crafting/RecipeChoice";
@@ -36,7 +44,11 @@ public class CraftingManagerTransformer implements IClassTransformer {
 
     @Override
     public byte[] transform(String name, String transformedName, byte[] basicClass) {
-        if (basicClass == null || !TARGET.equals(transformedName)) {
+        if (basicClass == null) {
+            return basicClass;
+        }
+        boolean vanilla = VANILLA.equals(transformedName);
+        if (!vanilla && !UT_CACHE.equals(transformedName)) {
             return basicClass;
         }
         try {
@@ -45,7 +57,7 @@ public class CraftingManagerTransformer implements IClassTransformer {
             int hooks = 0;
             for (MethodNode method : node.methods) {
                 if (!DESC.equals(method.desc) || (method.access & Opcodes.ACC_STATIC) == 0
-                        || !("findMatchingRecipe".equals(method.name) || "func_192413_b".equals(method.name))) {
+                        || !("findMatchingRecipe".equals(method.name) || vanilla && "func_192413_b".equals(method.name))) {
                     continue;
                 }
                 for (AbstractInsnNode insn = method.instructions.getFirst(); insn != null; insn = insn.getNext()) {
@@ -53,7 +65,8 @@ public class CraftingManagerTransformer implements IClassTransformer {
                         InsnList hook = new InsnList();
                         hook.add(new VarInsnNode(Opcodes.ALOAD, 0));
                         hook.add(new VarInsnNode(Opcodes.ALOAD, 1));
-                        hook.add(new MethodInsnNode(Opcodes.INVOKESTATIC, HOOK, "adjust", HOOK_DESC, false));
+                        hook.add(new MethodInsnNode(Opcodes.INVOKESTATIC, HOOK, vanilla ? "adjust" : "adjustAny", HOOK_DESC,
+                                false));
                         method.instructions.insertBefore(insn, hook);
                         hooks++;
                     }

@@ -5,3 +5,9 @@ tcinventoryscan:scanning=Scannt
 
 # en: Inventory Scanning available
 tcinventoryscan:thaumometerTooltip=Inventarscan verfügbar
+
+# en: This server does not have Thaumcraft Inventory Scanning installed. It will be disabled.
+tcinventoryscan:serverNotInstalled=Auf diesem Server ist Thaumcraft Inventory Scanning nicht installiert. Es wird abgeschaltet.
+
+# en: Hover items with the Thaumometer\non the cursor to scan.
+tcinventoryscan:thaumometerTooltipMore=Fahre mit dem Thaumometer am Mauszeiger\nüber Gegenstände, um sie zu scannen.

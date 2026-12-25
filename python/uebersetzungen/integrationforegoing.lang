@@ -47,3 +47,21 @@ text.integrationforegoing.plant.rustic_herbs_replant= - Alle Kräuter aus Rustic
 
 # en:  - Wildberry Bush from Rustic
 text.integrationforegoing.plant.rustic_wildberry_bush= - Wildbeerenstrauch aus Rustic
+
+# en: Seems like you've installed Integration Foregoing...@L@@L@Integration Foregoing is the official addon for Industrial Foregoing, making use of its API and added some missing mod integrations.@L@@L@Added contents includes: Additional straw drinking handler for fluids from other mods, Bioreactor entries, Plant Gatherer handlers, Tinkers' Construct tool materials and more!
+text.integrationforegoing.book.addon_introduction=Du hast also Integration Foregoing installiert ...@L@@L@Integration Foregoing ist die offizielle Erweiterung von Industrial Foregoing. Sie nutzt dessen API und ergänzt fehlende Anbindungen an andere Mods.@L@@L@Dazu gehören: weitere Flüssigkeiten aus anderen Mods für den Strohhalm, neue Zutaten für den Bioreaktor, neue Pflanzen für den Pflanzensammler, Werkzeugmaterialien für Tinkers' Construct und mehr!
+
+# en:  - Industrial Hemp from Immersive Engineering §o(Harvest top block only)
+text.integrationforegoing.plant.hemp_no_replant= - Industrieller Hanf aus Immersive Engineering §o(nur den oberen Block ernten)
+
+# en:  - Industrial Hemp from Immersive Engineering §o(Harvest both blocks)
+text.integrationforegoing.plant.hemp_replant= - Industrieller Hanf aus Immersive Engineering §o(beide Blöcke ernten)
+
+# en:  - Any crops from Natura §o(No need for replanting)
+text.integrationforegoing.plant.natura_crops_no_replant= - Alle Feldfrüchte aus Natura §o(neu pflanzen nicht nötig)
+
+# en:  - Lotus from Random Things §o(No need for replanting)
+text.integrationforegoing.plant.randomthings_lotus_no_replant= - Lotus aus Random Things §o(neu pflanzen nicht nötig)
+
+# en:  - Any herbs from Rustic §o(No need for replanting)
+text.integrationforegoing.plant.rustic_herbs_no_replant= - Alle Kräuter aus Rustic §o(neu pflanzen nicht nötig)

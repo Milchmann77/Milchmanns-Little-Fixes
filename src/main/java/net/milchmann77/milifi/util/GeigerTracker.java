@@ -58,30 +58,30 @@ public final class GeigerTracker {
     public static final int MAX_SOURCES = 64;
 
     /**
-     * Was gefunden wurde: wo (Bloecke als BlockPos.toLong, Entities als ihre
+     * Was gefunden wurde: wo (Bloecke als ihre Position, Entities als ihre
      * Nummer), je die hoechste Stufe (Element.Radiation) und die Ordnungszahlen
-     * der staerksten Elemente darin.
+     * der staerksten Elemente darin. Bis 26w51 standen die Bloecke als
+     * BlockPos.toLong darin - mit nur 12 Bit fuer y zeigte der Zaehler in einer
+     * Cubic-Chunks-Welt ueber Y 2047 (Ende bei 59.000) in die falsche Hoehe.
      */
     static final class Found {
-        final long[] positions;
+        /** Die Bloecke (leer, wenn es Entities sind). */
+        final BlockPos[] blocks;
+        /** Die Nummern der Entities (leer, wenn es Bloecke sind). */
+        final int[] ids;
         final byte[] levels;
         final byte[][] elements;
 
-        Found(long[] positions, byte[] levels, byte[][] elements) {
-            this.positions = positions;
+        Found(BlockPos[] blocks, int[] ids, byte[] levels, byte[][] elements) {
+            this.blocks = blocks;
+            this.ids = ids;
             this.levels = levels;
             this.elements = elements;
         }
-
-        /** Die Nummern der Entities - bei ihnen steht die Nummer in positions. */
-        int[] ids() {
-            int[] ids = new int[positions.length];
-            for (int i = 0; i < ids.length; i++) {
-                ids[i] = (int) positions[i];
-            }
-            return ids;
-        }
     }
+
+    private static final BlockPos[] NO_BLOCKS = new BlockPos[0];
+    private static final int[] NO_IDS = new int[0];
 
     @SubscribeEvent
     public void onPlayerTick(TickEvent.PlayerTickEvent event) {
@@ -96,8 +96,8 @@ public final class GeigerTracker {
             double eye = player.posY + player.getEyeHeight();
             Found blocks = scan(player.world, player.posX, eye, player.posZ, range);
             Found entities = scanEntities(player.world, player, player.posX, eye, player.posZ, range);
-            GeigerNetwork.send((EntityPlayerMP) player, player.dimension, blocks.positions, blocks.levels,
-                    blocks.elements, entities.ids(), entities.levels, entities.elements);
+            GeigerNetwork.send((EntityPlayerMP) player, player.dimension, blocks.blocks, blocks.levels,
+                    blocks.elements, entities.ids, entities.levels, entities.elements);
         } catch (RuntimeException | LinkageError e) {
             TickGuard.fail("Geigerzaehler (Server)", e);
         }
@@ -142,19 +142,19 @@ public final class GeigerTracker {
         }
         List<Integer> order = nearest(found.size(), i -> distance2(found.get(i).getPos(), x, y, z));
         int count = Math.min(found.size(), MAX_SOURCES);
-        long[] positions = new long[count];
+        BlockPos[] positions = new BlockPos[count];
         byte[] strongest = new byte[count];
         byte[][] elements = new byte[count][];
         for (int i = 0; i < count; i++) {
             TileEntity te = found.get(order.get(i));
-            positions[i] = te.getPos().toLong();
+            positions[i] = te.getPos().toImmutable();
             strongest[i] = (byte) levels.get(order.get(i)).ordinal();
             // Nur fuer die, die der Client bekommt, noch einmal hinein - jetzt mit den Elementen.
             Map<Element, Dose> inside = new EnumMap<Element, Dose>(Element.class);
             RadiationSources.contents(te, inside);
             elements[i] = RadioactiveElements.strongest(inside);
         }
-        return new Found(positions, strongest, elements);
+        return new Found(positions, NO_IDS, strongest, elements);
     }
 
     // ------------------------------------------------------------------
@@ -188,7 +188,7 @@ public final class GeigerTracker {
         }
         List<Integer> order = nearest(found.size(), i -> distance2(found.get(i), x, y, z));
         int count = Math.min(found.size(), MAX_SOURCES);
-        long[] ids = new long[count];
+        int[] ids = new int[count];
         byte[] strongest = new byte[count];
         byte[][] elements = new byte[count][];
         for (int i = 0; i < count; i++) {
@@ -199,7 +199,7 @@ public final class GeigerTracker {
             RadiationSources.carried(entity, carried);
             elements[i] = RadioactiveElements.strongest(carried);
         }
-        return new Found(ids, strongest, elements);
+        return new Found(NO_BLOCKS, ids, strongest, elements);
     }
 
     // ------------------------------------------------------------------

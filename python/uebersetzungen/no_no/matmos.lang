@@ -1,0 +1,151 @@
+# matmos (matmos-1.12.2-36.0.1.jar)
+
+# en: Only %s (%d)
+mat.biome.biome=Bare %s (%d)
+
+# en: Disabled (use current biome)
+mat.biome.disabled=Slått av (bruk biomet her)
+
+# en: Override biome detection: %s
+mat.biome.override=Overstyr biomgjenkjenning: %s
+
+# en: Unnamed biome (%d)
+mat.biome.unamed=Biom uten navn (%d)
+
+# en: Undefined biome (%d)
+mat.biome.undef=Udefinert biom (%d)
+
+# en: No info.txt available.
+mat.expansion.noinfo=Ingen info.txt tilgjengelig.
+
+# en: OFF
+mat.false=AV
+
+# en: Create the minecraft/ folder first.
+mat.folders.mc=Opprett mappen minecraft/ først.
+
+# en: Create the sounds/ folder first.
+mat.folders.sounds=Opprett mappen sounds/ først.
+
+# en: File generated in %s
+mat.generator.done=Filen er laget i %s
+
+# en: Changes will be applied next time Resource Packs are reloaded.
+mat.generator.plswait=Endringene gjelder neste gang ressurspakkene lastes på nytt.
+
+# en: §6Dev mode: Viewing §e§o%s (%s)
+mat.mode.dev=§6Utviklermodus: viser §e§o%s (%s)
+
+# en: Advanced options...
+mat.options.advanced=Avanserte valg …
+
+# en: High-altitude ambiences
+mat.options.ambience.high=Lydbilder i stor høyde
+
+# en: Low-altitude ambiences
+mat.options.ambience.low=Lydbilder i lav høyde
+
+# en: Close
+mat.options.close=Lukk
+
+# en: Deltas?
+mat.options.deltas=Endringer?
+
+# en: §6Dev/Editor mode
+mat.options.devmode=§6Utvikler-/redigeringsmodus
+
+# en: Discard
+mat.options.discard=Forkast
+
+# en: Done
+mat.options.done=Ferdig
+
+# en: Overrides...
+mat.options.editor=Overstyringer …
+
+# en: §7Editor unavailable
+mat.options.editor.disabled=§7Redigereren er ikke tilgjengelig
+
+# en: Next
+mat.options.next=Neste
+
+# en: Open userconfig folder
+mat.options.openuserconfig=Åpne mappen userconfig
+
+# en: §6Use in OSD
+mat.options.osd=§6Bruk i skjermvisningen
+
+# en: Nothing to see here.
+mat.options.overridesection.nothing=Ingenting å se her.
+
+# en: Other conditions
+mat.options.overridesection.other=Andre betingelser
+
+# en: Conditions referring to player position
+mat.options.overridesection.pos=Betingelser som gjelder spillerens posisjon
+
+# en: Previous
+mat.options.prev=Forrige
+
+# en: Reload file
+mat.options.reload=Last filen på nytt
+
+# en: Make sounds.json
+mat.options.sounds=Lag sounds.json
+
+# en: Start Enabled: OFF
+mat.options.start.false=På fra start: AV
+
+# en: Start Enabled: ON
+mat.options.start.true=På fra start: PÅ
+
+# en: Global Volume Control: %d
+mat.options.volume=Hovedvolum: %d
+
+# en: Minecraft base Ambient/Environment volume: %d
+mat.options.volume.ambient=Grunnvolum for omgivelser i Minecraft: %d
+
+# en: §7%dms
+mat.resources.lag=§7%dms
+
+# en: You don't have any MAtmos Resource Pack installed!
+mat.resources.none.1=Du har ikke installert noen MAtmos-ressurspakke!
+
+# en: Put the Resource Pack in the resourcepacks/ folder.
+mat.resources.none.2=Legg ressurspakken i mappen resourcepacks/.
+
+# en: Your MAtmos Resource Pack isn't enabled yet!
+mat.resources.off.1=MAtmos-ressurspakken din er ikke slått på ennå!
+
+# en: Activate it in the Minecraft Options menu for it to run.
+mat.resources.off.2=Slå den på i menyen Alternativer i Minecraft.
+
+# en: MAtmos Advanced options
+mat.title.advanced=Avanserte valg for MAtmos
+
+# en: Condition overrides
+mat.title.conditionoverrides=Overstyring av betingelser
+
+# en: §eDev mode is enabled. This may cause Minecraft to run slower.
+mat.title.devmode=§eUtviklermodus er på. Det kan få Minecraft til å gå tregere.
+
+# en: §6Dev mode: On-screen Display
+mat.title.devmode.display=§6Utviklermodus: skjermvisning
+
+# en: MAtmos Expansions
+mat.title.expansions=MAtmos-utvidelser
+
+# en: Tip: Sounds broken? Restart MAtmos, or reload resource packs! (F3+T)
+mat.title.reloadhint=Tips: Er lydene ødelagt? Start MAtmos på nytt, eller last ressurspakkene på nytt! (F3+T)
+
+# en: ON
+mat.true=PÅ
+
+# en: Expansions inside ZIP files are not supported in this version.
+mat.zip.unsupported=Utvidelser i ZIP-filer støttes ikke i denne versjonen.
+
+# en: Please unzip the resource packs to be able to view them.
+mat.zip.unzip=Pakk ut ressurspakkene for å kunne se dem.
+
+# en: If you're using a mod that changes the base world height\n(e.g. TFC), you can make soundpacks compatible this way:\n\n1. Enable §6Dev/Editor mode§r\n2. Click the §6+§r next to the relevant soundpack\n3. Click §oOverrides...§r on the bottom of the screen\n4. Change the values referring to Y position to be higher
+mat.options.hint.overrides=Bruker du en mod som endrer grunnhøyden i verdenen\n(f.eks. TFC), kan du gjøre lydpakker kompatible slik:\n\n1. Slå på §6utvikler-/redigeringsmodus§r\n2. Klikk på §6+§r ved siden av lydpakken\n3. Klikk på §oOverstyringer …§r nederst på skjermen\n4. Endre verdiene for Y-posisjon så de blir høyere

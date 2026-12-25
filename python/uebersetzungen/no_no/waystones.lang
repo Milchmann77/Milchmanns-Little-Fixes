@@ -1,0 +1,106 @@
+# waystones (Waystones_1.12.2-4.1.0.jar)
+
+# en: Bound to: %s
+gui.waystones:confirmReturn.boundTo=Bundet til: %s
+
+# en: No waystone active.
+gui.waystones:confirmReturn.noWaystoneActive=Ingen veistein aktiv.
+
+# en: Current Location:
+gui.waystones:current_location=Nåværende posisjon:
+
+# en: Enter waystone name:
+gui.waystones:editWaystone.enterName=Skriv inn navnet på veisteinen:
+
+# en: is Global
+gui.waystones:editWaystone.isGlobal=er global
+
+# en: Next
+gui.waystones:warpStone.nextPage=Neste
+
+# en: Previous
+gui.waystones:warpStone.previousPage=Forrige
+
+# en: Select your destination:
+gui.waystones:warpStone.selectDestination=Velg reisemål:
+
+# en: Bound Scroll
+item.waystones:bound_scroll.name=Bundet skriftrull
+
+# en: Return Scroll
+item.waystones:return_scroll.name=Returskriftrull
+
+# en: Warp Scroll
+item.waystones:warp_scroll.name=Teleportskriftrull
+
+# en: Warp Scroll (Bound)
+item.waystones:warp_scroll_bound.name=Teleportskriftrull (bundet)
+
+# en: Warp Stone
+item.waystones:warp_stone.name=Teleportstein
+
+# en: Waystones
+itemGroup.waystones=Waystones
+
+# en: Waystones Activated
+stat.waystones:waystonesActivated=Veisteiner aktivert
+
+# en: Waystone
+tile.waystones:waystone.name=Veistein
+
+# en: Bound to: %s
+tooltip.waystones:boundTo=Bundet til: %s
+
+# en: Cooldown: %d seconds
+tooltip.waystones:cooldownLeft=Nedkjøling: %d sekunder
+
+# en: Level Requirement: %d
+tooltip.waystones:levelRequirement=Nivåkrav: %d
+
+# en: None
+tooltip.waystones:none=Ingen
+
+# en: Open Waystone Menu
+tooltip.waystones:openWaystoneMenu=Åpne veisteinmenyen
+
+# en: Return to Waystone
+tooltip.waystones:returnToWaystone=Tilbake til veisteinen
+
+# en: Interdim. Teleport (Global Waystones)
+waystones.general.globalinterdimension=Teleport mellom dimensjoner (globale veisteiner)
+
+# en: Custom Names
+waystones.worldgen.customnames=Egne navn
+
+# en: Activated Waystone: %s
+waystones:activatedWaystone=Veistein aktivert: %s
+
+# en: The name %s is already in use.
+waystones:nameOccupied=Navnet %s er allerede i bruk.
+
+# en: You cannot warp between worlds.
+waystones:noDimensionWarp=Du kan ikke teleportere mellom verdener.
+
+# en: You have not activated any waystones yet.
+waystones:returnImpossible=Du har ikke aktivert noen veisteiner ennå.
+
+# en: Scroll bound: %s
+waystones:scrollBound=Skriftrull bundet: %s
+
+# en: This scroll is not bound to a waystone.
+waystones:scrollNotBound=Denne skriftrullen er ikke bundet til en veistein.
+
+# en: The Warp Stone is not fully charged yet.
+waystones:stoneNotCharged=Teleportsteinen er ikke fulladet ennå.
+
+# en: The bound waystone has been moved or destroyed.
+waystones:waystoneBroken=Den bundne veisteinen er flyttet eller ødelagt.
+
+# en: Do you really want to warp back to this waystone?
+gui.waystones:confirmReturn=Vil du virkelig reise tilbake til denne veisteinen?
+
+# en: You have to be in creative mode to edit a global waystone.
+waystones:creativeRequired=Du må være i kreativ modus for å redigere en global veistein.
+
+# en: Waystones can only be renamed by whoever placed them.
+waystones:notTheOwner=Bare den som satte ned veisteinen, kan gi den nytt navn.

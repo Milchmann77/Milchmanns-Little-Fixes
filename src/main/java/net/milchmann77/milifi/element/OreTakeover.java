@@ -41,15 +41,16 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
  *   - Minecrafts eigene Erze (Kohle, Eisen ... Quarz) gibt es dort nicht mehr.
  *   - Die Weltgeneratoren der Mods und der Chunk-Generator setzen dort keine
  *     Erze mehr (util/OreGuard, in Cubic-Chunks-Welten zusammen mit TSITL).
+ * Mystcraft-Zeitalter und RFTools-Dimensionen kommen beim Laden dazu, wie die Oberwelt (OreAges).
  * Die Vanilla-Erze kommen aus 00_minecraft.json in milifis Datei (OreBalance),
  * alle anderen brauchen eine Menge in der Liste. Ohne CoFH World bleibt alles,
  * wie es ist.
  */
 public final class OreTakeover {
 
-    private static final String COFH_HANDLER = "cofh.cofhworld.init.WorldHandler";
-    private static final String DISTRIBUTION = "cofh.cofhworld.world.distribution.Distribution";
-    private static final String RESTRICTION = "cofh.cofhworld.world.IConfigurableFeatureGenerator$GenRestriction";
+    static final String COFH_HANDLER = "cofh.cofhworld.init.WorldHandler";
+    static final String DISTRIBUTION = "cofh.cofhworld.world.distribution.Distribution";
+    static final String RESTRICTION = "cofh.cofhworld.world.IConfigurableFeatureGenerator$GenRestriction";
     private static final String WEIGHTED_BLOCK = "cofh.cofhworld.util.random.WeightedBlock";
     /** So beginnen milifis eigene Eintraege (milifi_erz_, milifi_vanilla_, milifi_<element>). */
     static final String OWN_PREFIX = "milifi_";
@@ -63,6 +64,7 @@ public final class OreTakeover {
     private static Logger log;
     private static boolean listening;
     private static boolean callback;
+    private static boolean agesListening;
 
     private OreTakeover() {
     }
@@ -150,6 +152,12 @@ public final class OreTakeover {
             MinecraftForge.ORE_GEN_BUS.register(new VanillaFilter());
             listening = true;
         }
+        // Mystcraft-Zeitalter und RFTools-Dimensionen wie die Oberwelt - nur, wenn die Oberwelt zur Uebernahme gehoert
+        if (dims.contains(OreBalance.OVERWORLD) && !agesListening) {
+            OreAges.setup(logger);
+            MinecraftForge.EVENT_BUS.register(OreAges.class);
+            agesListening = true;
+        }
         log.info("Erze: in Dimension {} entstehen Erze nur noch aus {} (Erzuebernahme).", join(dims), OreBalance.FILE_NAME);
     }
 
@@ -217,6 +225,8 @@ public final class OreTakeover {
         } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
             log.error("Erze: Die Eintraege von CoFH World liessen sich nicht anpassen - deren Erze entstehen weiter.", e);
         }
+        // nach jedem (Neu-)Laden von CoFH World: die Zeitalter und RFTools-Dimensionen wieder eintragen
+        OreAges.reapply();
     }
 
     // ------------------------------------------------------------------ setzt ein Eintrag Erze?
@@ -306,14 +316,14 @@ public final class OreTakeover {
 
     // ------------------------------------------------------------------ Hilfen
 
-    private static Field field(Class<?> owner, String name) throws NoSuchFieldException {
+    static Field field(Class<?> owner, String name) throws NoSuchFieldException {
         Field field = owner.getDeclaredField(name);
         field.setAccessible(true);
         return field;
     }
 
     @SuppressWarnings({"rawtypes", "unchecked"})
-    private static Object enumValue(Class<?> type, String name) {
+    static Object enumValue(Class<?> type, String name) {
         return Enum.valueOf((Class) type, name);
     }
 

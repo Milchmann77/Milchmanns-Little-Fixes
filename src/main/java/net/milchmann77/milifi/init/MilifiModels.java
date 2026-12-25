@@ -77,6 +77,12 @@ public class MilifiModels {
     	if (MilifiItems.hasGeigerCounter()) {
     		register(MilifiItems.geigerCounter);
     	}
+    	if (MilifiItems.hasTrackGauge()) {
+    		register(MilifiItems.trackGauge);
+    	}
+    	if (MilifiItems.hasWaystoneCompass()) {
+    		register(MilifiItems.waystoneCompass);
+    	}
     	
     	for (ItemCrypto coin : MilifiCoins.all()) {
     		register(coin);
@@ -132,6 +138,9 @@ public class MilifiModels {
     	register(Item.getItemFromBlock(MilifiBlocks.snowMelter)); 
     	register(Item.getItemFromBlock(MilifiBlocks.ionAccelerator));
     	register(Item.getItemFromBlock(MilifiBlocks.atm));
+    	if (MilifiBlocks.hasSubstation()) {
+    		register(Item.getItemFromBlock(MilifiBlocks.substation));
+    	}
 
     	// Blei- und Wolframtruhe: als Gegenstand gezeichnet wie der Block (Item-Modell erbt von item/chest).
     	net.milchmann77.milifi.client.ShieldedChestItemRenderer chests = new net.milchmann77.milifi.client.ShieldedChestItemRenderer();

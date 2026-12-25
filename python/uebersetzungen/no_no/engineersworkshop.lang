@@ -1,0 +1,115 @@
+# engineersworkshop (EngineersWorkshopReborn-1.12.2-1.0.9.40.jar)
+
+# en: Convert a crafting table into an auto crafting table
+engineersworkshop:upgrade.auto_crafter.description=Gjør en arbeidsbenk om til en automatisk arbeidsbenk
+
+# en: Auto Crafter Upgrade
+engineersworkshop:upgrade.auto_crafter.name=Oppgradering: automatisk fremstilling
+
+# en: Enables auto transfer to and from the table
+engineersworkshop:upgrade.auto_transfer.description=Lar gjenstander gå automatisk til og fra bordet
+
+# en: Auto Transfer Upgrade
+engineersworkshop:upgrade.auto_transfer.name=Oppgradering: automatisk overføring
+
+# en: Allow your crusher to chop up logs into planks
+engineersworkshop:upgrade.axe.description=Lar knuseren hugge tømmer til planker
+
+# en: Axe Upgrade
+engineersworkshop:upgrade.axe.name=Oppgradering: øks
+
+# en: Crafting component
+engineersworkshop:upgrade.blank.description=Fremstillingskomponent
+
+# en: Blank Upgrade
+engineersworkshop:upgrade.blank.name=Tom oppgradering
+
+# en: Let idle components charge up for later
+engineersworkshop:upgrade.charged.description=Lar ledige komponenter lade seg opp til senere
+
+# en: Charger Upgrade
+engineersworkshop:upgrade.charged.name=Oppgradering: lader
+
+# en: Improves the fuel efficiency of solid fuel types
+engineersworkshop:upgrade.efficiency.description=Utnytter fast brensel bedre
+
+# en: Efficiency Upgrade
+engineersworkshop:upgrade.efficiency.name=Oppgradering: effektivitet
+
+# en: EU Acceptor Upgrade
+engineersworkshop:upgrade.eu.name=Oppgradering: EU-mottak
+
+# en: Enables transfer filters
+engineersworkshop:upgrade.filter.description=Gjør det mulig å filtrere overføringen
+
+# en: Filter Upgrade
+engineersworkshop:upgrade.filter.name=Oppgradering: filter
+
+# en: Decreases the time between fuel consummations
+engineersworkshop:upgrade.fuel_delay.description=Kortere tid mellom hvert forbruk av brensel
+
+# en: Fuel Burner Upgrade
+engineersworkshop:upgrade.fuel_delay.name=Oppgradering: brenner
+
+# en: Allows lava to be used as fuel
+engineersworkshop:upgrade.lava.description=Gjør det mulig å bruke lava som brensel
+
+# en: Lava Power Upgrade
+engineersworkshop:upgrade.lava.name=Oppgradering: lavastrøm
+
+# en: Increases the max fuel capacities
+engineersworkshop:upgrade.max_power.description=Øker plassen til brensel
+
+# en: Power Capacity Upgrade
+engineersworkshop:upgrade.max_power.name=Oppgradering: strømkapasitet
+
+# en: Adds an input queue
+engineersworkshop:upgrade.queue.description=Legger til en inntakskø
+
+# en: Queuing Upgrade
+engineersworkshop:upgrade.queue.name=Oppgradering: kø
+
+# en: Allows RF to be used as fuel
+engineersworkshop:upgrade.rf.description=Gjør det mulig å bruke RF som drivstoff
+
+# en: RF Acceptor Upgrade
+engineersworkshop:upgrade.rf.name=Oppgradering: RF-mottak
+
+# en: Allows sunlight to be used as fuel
+engineersworkshop:upgrade.solar.description=Gjør det mulig å bruke sollys som drivstoff
+
+# en: Solar Power Upgrade
+engineersworkshop:upgrade.solar.name=Oppgradering: solstrøm
+
+# en: Increase the production speed
+engineersworkshop:upgrade.speed.description=Øker produksjonsfarten
+
+# en: Speed Upgrade
+engineersworkshop:upgrade.speed.name=Oppgradering: fart
+
+# en: Stacks up to %s
+engineersworkshop:upgrade.stackable=Kan stables opptil %s
+
+# en: Adds extra storage
+engineersworkshop:upgrade.storage.description=Gir ekstra lagerplass
+
+# en: Storage Upgrade
+engineersworkshop:upgrade.storage.name=Oppgradering: lager
+
+# en: Increases the automatic transfer capacities
+engineersworkshop:upgrade.transfer.description=Øker kapasiteten på den automatiske overføringen
+
+# en: Transfer Capacity Upgrade
+engineersworkshop:upgrade.transfer.name=Oppgradering: overføringskapasitet
+
+# en: Doesn't stack very well
+engineersworkshop:upgrade.unstackable=Lar seg ikke stable så godt
+
+# en: Engineer's Workshop
+itemGroup.engineersworkshop=Engineer's Workshop
+
+# en: Workshop Table
+tile.engineersworkshop:blockTable.name=Verkstedbord
+
+# en: §CH§Ea§Ap§Bp§9y§D §CB§Ei§Ar§Bt§9h§Dd§Ca§Ey§A §BD§9a§Dr§Ck§Eo§As§Bt§9o§D!
+engineersworkshop:hbdark=§CG§Er§Aa§Bt§9u§Dl§Ce§Er§Ae§Br§9,§D §CD§Ea§Ar§Bk§9o§Ds§Ct§Eo§A!§B!§9!§D!

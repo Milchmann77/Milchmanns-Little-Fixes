@@ -854,3 +854,228 @@ tile.milk.name=Milch
 
 # en: Sewage
 tile.sewage.name=Abwasser
+
+# en: When provided with power it will collect {Sewage} from the animals in top.
+text.industrialforegoing.book.animal_byproduct_recolector=Sammelt mit Energie das {Abwasser} der Tiere, die darauf stehen.
+
+# en: When provided with power and {breeding} food, it will feed baby animals to make them {grow} faster.
+text.industrialforegoing.book.animal_growth_increaser=Füttert mit Energie und {Zuchtfutter} Jungtiere, damit sie schneller {wachsen}.
+
+# en: When provided with power it will move {baby} animals from the back to the front.@L@@L@If {Adult Filter} is installed it will move adult animals instead of baby animals.
+text.industrialforegoing.book.animal_independence_selector=Bringt mit Energie {Jungtiere} von der Rückseite zur Vorderseite.@L@@L@Mit einem eingebauten {Erwachsenenfilter} bringt er statt der Jungtiere die ausgewachsenen Tiere weg.
+
+# en: When provided with power it will try to interact animals with {buckets} and {shears} to milk cows and shear sheeps.@L@@L@It will also get {ink sacks} from squids.
+text.industrialforegoing.book.animal_resource_harvester=Versucht mit Energie, Tiere mit {Eimern} und {Scheren} zu bearbeiten, also Kühe zu melken und Schafe zu scheren.@L@@L@Von Tintenfischen bekommt er außerdem {Tintenbeutel}.
+
+# en: When provided with power and {food} for the animals it will feed them and put them in the mood. It needs the breeding item for the animal.\@L@\@L@There can only be {35} animals at the same time in the working area.
+text.industrialforegoing.book.animal_stock_increaser=Füttert mit Energie und {Futter} die Tiere und bringt sie in Stimmung. Er braucht das Zuchtfutter des Tieres.@L@@L@Im Arbeitsbereich dürfen höchstens {35} Tiere gleichzeitig sein.
+
+# en: Produces power when provided with Biofuel. A {bucket} of biofuel will produce 160RF/t, a total {640,000}RF. About {28} generators can be run from 1 {Bioreactor}.
+text.industrialforegoing.book.biofuel_generator=Erzeugt Energie aus Biokraftstoff. Ein {Eimer} Biokraftstoff liefert 160RF/t, insgesamt {640,000}RF. Ein {Bioreaktor} versorgt etwa {28} Generatoren.
+
+# en: When provided with {power} and {bio materials} will produce {biofuel}.@L@@L@Each item will increase the efficiency of all the items by {10}mb, at maximum efficiency, the reactor will produce {1440}mb consuming {9} different items.
+text.industrialforegoing.book.bioreactor=Erzeugt aus {Energie} und {Biomaterial} {Biokraftstoff}.@L@@L@Jeder weitere Gegenstand steigert die Ausbeute aller Gegenstände um {10}mb. Mit voller Ausbeute erzeugt der Reaktor {1440}mb aus {9} verschiedenen Gegenständen.
+
+# en: It can hold 12 {Black Hole Units} and {Black Hole Tanks} and access their contents.
+text.industrialforegoing.book.black_hole_controller_reworked=Nimmt 12 {Schwarze-Loch-Einheiten} und {Schwarze-Loch-Tanks} auf und macht ihren Inhalt zugänglich.
+
+# en: It can can hold up to {2,147,483,647}mb of one fluid.
+text.industrialforegoing.book.black_hole_tank=Fasst bis zu {2,147,483,647}mb einer einzigen Flüssigkeit.
+
+# en: It can can hold up to {2,147,483,647} of one item.
+text.industrialforegoing.book.black_hole_unit=Fasst bis zu {2,147,483,647} Stück eines einzigen Gegenstands.
+
+# en: When provided with power, it will {break} any block in front of it and move it to its inventory.
+text.industrialforegoing.book.block_destroyer={Baut} mit Energie jeden Block vor sich ab und legt ihn in sein Inventar.
+
+# en: When provided with power, it will {place} in front of it the blocks in its inventory.
+text.industrialforegoing.book.block_placer={Setzt} mit Energie die Blöcke aus seinem Inventar vor sich.
+
+# en: The blinking upgrade is placed in the center part of the conveyor and it will {teleport} entities in a short range in front of the conveyor. @L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it. The teleport {distance} can be configured in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_blinking=Das Blink-Upgrade kommt in die Mitte des Förderbands und {teleportiert} Wesen ein kurzes Stück vor das Förderband. @L@@L@Es hat einen {Filter} mit Erlaubt- oder Verbotsliste; Kreaturen filterst du mit einem {Kreaturen-Gefängniswerkzeug}, in dem ein Wesen steckt. Die {Entfernung} lässt sich im Fenster einstellen.
+
+# en: The bouncing upgrade is placed in the center part of the conveyor and it will {launch} entites in the air in the direction the conveyor is facing.@L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it. The {velocity} values (horizontal and vertical) can be changed in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_bouncing=Das Sprung-Upgrade kommt in die Mitte des Förderbands und {schleudert} Wesen in Laufrichtung des Förderbands in die Luft.@L@@L@Es hat einen {Filter} mit Erlaubt- oder Verbotsliste; Kreaturen filterst du mit einem {Kreaturen-Gefängniswerkzeug}, in dem ein Wesen steckt. Das {Tempo} (waagerecht und senkrecht) lässt sich im Fenster ändern.
+
+# en: The detection upgrade is placed in the center part of the conveyor and will emmit a {redstone} signal when triggered by an entity.@L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it. The {redstone control} can be inverted in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_detection=Das Erkennungs-Upgrade kommt in die Mitte des Förderbands und gibt ein {Redstone}-Signal, sobald ein Wesen es auslöst.@L@@L@Es hat einen {Filter} mit Erlaubt- oder Verbotsliste; Kreaturen filterst du mit einem {Kreaturen-Gefängniswerkzeug}, in dem ein Wesen steckt. Die {Redstone-Steuerung} lässt sich im Fenster umkehren.
+
+# en: The dropping upgrade is placed in the center part of the conveyor and it will {drop} entities directly below it or insert items in inventories below it.@L@@L@It has a {filter} with whitelist or blacklist and you can filter mobs by using a {Mob Imprisonment Tool} with an entity in it.
+text.industrialforegoing.book.conveyor_upgrade_dropping=Das Abwurf-Upgrade kommt in die Mitte des Förderbands und lässt Wesen direkt nach unten {fallen} oder legt Gegenstände in Inventare darunter.@L@@L@Es hat einen {Filter} mit Erlaubt- oder Verbotsliste; Kreaturen filterst du mit einem {Kreaturen-Gefängniswerkzeug}, in dem ein Wesen steckt.
+
+# en: The extraction upgrade will try to {extract} items from the inventories that are touching the upgrade and place them inside of the conveyor. @L@@L@It has a {filter} with whitelist or blacklist and it can be upgraded with {glowstone dust} to speed up the extaction. (It will stop extracting if it extracted too many items that aren't picked up)
+text.industrialforegoing.book.conveyor_upgrade_extraction=Das Entnahme-Upgrade {holt} Gegenstände aus Inventaren, die es berührt, und legt sie auf das Förderband. @L@@L@Es hat einen {Filter} mit Erlaubt- oder Verbotsliste und wird mit {Glowstonestaub} schneller. (Hat es zu viele Gegenstände geholt, die niemand aufhebt, hält es an)
+
+# en: The insertion upgrade will try to {insert} items that are touching the upgrade into the inventory touching the upgrade side. @L@@L@It has a {filter} with whitelist or blacklist for the insertion. The {range} can be increased in the GUI so it will pick up all the items in the conveyor instead of the items just touching the upgrade.
+text.industrialforegoing.book.conveyor_upgrade_insertion=Das Einfüge-Upgrade {legt} Gegenstände, die es berührt, in das Inventar an seiner Seite. @L@@L@Es hat einen {Filter} mit Erlaubt- oder Verbotsliste dafür. Die {Reichweite} lässt sich im Fenster vergrößern, dann nimmt es alle Gegenstände auf dem Förderband statt nur die, die es berühren.
+
+# en: The splitting upgrade will {distribute} entities evenly, or with the configured ratio, to the side the upgrade is placed.@L@@L@The more {ratio} it has the more entities will go that way. The ratio can be configured in the GUI.
+text.industrialforegoing.book.conveyor_upgrade_splitting=Das Verteiler-Upgrade {verteilt} Wesen gleichmäßig oder im eingestellten Verhältnis auf die Seite, an der es sitzt.@L@@L@Je höher das {Verhältnis}, desto mehr Wesen nehmen diesen Weg. Es lässt sich im Fenster einstellen.
+
+# en: Conveyors will {push} any entites to the direction they are facing. They come on different colors and verticality.@L@@L@They can be upgraded by right-clicking them with {glowstone dust} and the will move entities faster. Right-clicking them with {plastic} will prevent the items from being picked up.@PAGE@It also has a different {upgrades} that can be attached to the sides or the center of the conveyor. They will be placed on the {further} side of the conveyor. Upgrades can be removed by sneak + right clicking on it.
+text.industrialforegoing.book.conveyors=Förderbänder {schieben} alle Wesen in ihre Laufrichtung. Es gibt sie in verschiedenen Farben und Steigungen.@L@@L@Ein Rechtsklick mit {Glowstonestaub} macht sie schneller. Ein Rechtsklick mit {Plastik} verhindert, dass die Gegenstände aufgehoben werden.@PAGE@Außerdem gibt es verschiedene {Upgrades} für die Seiten oder die Mitte des Förderbands. Sie kommen an die {hintere} Seite des Förderbands. Mit Schleichen + Rechtsklick nimmst du sie wieder ab.
+
+# en: When provided with power and fertilizer it will bonemeal crops and saplings.@L@@L@Accepted fertilizers: {bonemeal}, {Industrial Foregoing's} and {Forestry} fertilizer.
+text.industrialforegoing.book.crop_enrich_material_injector=Behandelt mit Energie und Dünger Feldfrüchte und Setzlinge wie mit Knochenmehl.@L@@L@Als Dünger gehen {Knochenmehl} und die Dünger von {Industrial Foregoing} und {Forestry}.
+
+# en: When provided with power it will {harvest} fully grown crops and chop down trees, this includes pumpkins, melons and nether wart. Each operation will produce a bit of {sludge} that can be used in the {Sludge Refiner} to obtain some material. (Having the tank full will {not} slow the machine)
+text.industrialforegoing.book.crop_recolector={Erntet} mit Energie ausgewachsene Feldfrüchte und fällt Bäume, auch Kürbisse, Melonen und Netherwarzen. Dabei entsteht jedes Mal etwas {Schlamm}, aus dem die {Schlammraffinerie} einige Rohstoffe gewinnt. (Ein voller Tank bremst die Maschine {nicht})
+
+# en: Plants seeds and saplings to be gathered in the {Plant Gatherer}. You can {lock} the slots by clicking in the lock and it will {filter} the inputs.@L@@L@The {colored} background represents the colored parts in the {top} of the block.
+text.industrialforegoing.book.crop_sower=Sät Samen und pflanzt Setzlinge, die der {Pflanzensammler} dann erntet. Mit einem Klick auf das Schloss {sperrst} du die Plätze, sodass sie den Eingang {filtern}.@L@@L@Der {farbige} Hintergrund steht für die farbigen Teile auf der {Oberseite} des Blocks.
+
+# en: It will produce {dye} more efficiently that normal crafting.@L@@L@Giving it {red} dye, {green} dye and {blue} dye will fill the color buffers. When given a {Laser Lens} will focus that color and produce the specified dye.
+text.industrialforegoing.book.dye_mixer=Stellt {Farbstoffe} ergiebiger her als die Werkbank.@L@@L@{Roter}, {grüner} und {blauer} Farbstoff füllen die Farbspeicher. Mit einer {Laserlinse} mischt er genau deren Farbe.
+
+# en: When provided with power it will act like an {anvil} but instead of player experience levels it will use {Essence} to achieve it.
+text.industrialforegoing.book.enchantment_aplicator=Arbeitet mit Energie wie ein {Amboss}, braucht aber {Essenz} statt der Erfahrung des Spielers.
+
+# en: When provided with power, a {book} and a {enchanted} item it will remove {1} enchantment from the item and apply it to the book.@L@@L@The enchanted item won't be damaged in the process.
+text.industrialforegoing.book.enchantment_extractor=Nimmt mit Energie, einem {Buch} und einem {verzauberten} Gegenstand {1} Verzauberung vom Gegenstand und schreibt sie ins Buch.@L@@L@Der verzauberte Gegenstand nimmt dabei keinen Schaden.
+
+# en: When provided with power, an {enchanteable} item and {Essence} it will enchant the item just like an {enchanting table} does.@L@@L@It will use {3} buckets of Essence to do a {30} level enchant.
+text.industrialforegoing.book.enchantment_invoker=Verzaubert mit Energie, einem {verzauberbaren} Gegenstand und {Essenz} den Gegenstand, genau wie ein {Zaubertisch}.@L@@L@Für eine Verzauberung mit Stufe {30} braucht er {3} Eimer Essenz.
+
+# en: When provided with power and {any} item it will {sort} enchanted items from non enchanted items.@L@@L@Enchanted items will go to the {top} row and the non enchanted ones will go to the {bottom} row.
+text.industrialforegoing.book.enchantment_refiner={Sortiert} mit Energie aus {beliebigen} Gegenständen die verzauberten heraus.@L@@L@Verzauberte Gegenstände kommen in die {obere} Reihe, die anderen in die {untere}.
+
+# en: The {Energy Field Addon} is an item that will go into the addon slots of any working machine. It will give {power} to the machines from its internal buffer.@L@@L@The {Energy Field Provider} will charge the internal buffer of the addons that are {linked} to it and are in its {range}.
+text.industrialforegoing.book.energy_field_provider=Die {Energiefeld-Erweiterung} kommt in den Erweiterungsplatz einer beliebigen Maschine und versorgt sie aus ihrem eigenen Speicher mit {Energie}.@L@@L@Der {Energiefeld-Erzeuger} lädt den Speicher aller Erweiterungen, die mit ihm {verbunden} und in seiner {Reichweite} sind.
+
+# en: The {fluid crafter} will craft anything that needs {one} fluid type instead of using the {buckets} in the recipe. To make it work you need to put the items in the grid and {lock it}. After that you can supply the items in the grid and the fluid in the tank.@L@@L@If the recipe has multiple of one item you can use {Item Splitter} to use it easier.
+text.industrialforegoing.book.fluid_crafter=Die {Flüssigkeitswerkbank} stellt alles her, was {eine} Flüssigkeit braucht, und nimmt sie direkt statt der {Eimer} im Rezept. Lege dafür die Gegenstände ins Feld und {sperre es}. Danach lieferst du die Gegenstände ins Feld und die Flüssigkeit in den Tank.@L@@L@Braucht das Rezept einen Gegenstand mehrfach, hilft dir der {Gegenstandsverteiler}.
+
+# en: When placed above a fluid, the Fluid Pump will take that fluid as a {filter} and begin to drain all fluids of the same type in the working area, it will search all the fluids {below} the fluids in the working area and drain them too. @L@@L@All the drained fluids will be replaced with {cobblestone}.
+text.industrialforegoing.book.fluid_pump=Steht die Flüssigkeitspumpe über einer Flüssigkeit, nimmt sie diese als {Filter} und saugt alle Flüssigkeiten derselben Art im Arbeitsbereich ab, auch die {unterhalb} davon. @L@@L@Alle abgesaugten Flüssigkeiten ersetzt sie durch {Bruchstein}.
+
+# en: This machine will transform similar fluids from different mods. You can check {JEI} for possible recipes. You simply need to click on the buttons to select the fluid.
+text.industrialforegoing.book.fluiddictionary_converter=Diese Maschine wandelt gleichartige Flüssigkeiten verschiedener Mods ineinander um. Welche möglich sind, zeigt {JEI}. Klicke einfach auf die Knöpfe, um die Flüssigkeit zu wählen.
+
+# en: It will add {fortune/looting} to the machines that accept the addon. It needs to be enchanted with {Fortune} and it will use the enchantment level for the machine actions.
+text.industrialforegoing.book.fortune_addon=Gibt Maschinen, die diese Erweiterung annehmen, {Glück/Plünderung}. Sie muss mit {Glück} verzaubert sein; die Maschine arbeitet dann mit dieser Stufe.
+
+# en: The froster allows you to create cold substances by spinning the supplied {water} at very fast speeds and reducing the temperature using {power}.
+text.industrialforegoing.book.froster=Hier stellst du Kaltes her: Das eingefüllte {Wasser} wird sehr schnell gedreht und mit {Energie} abgekühlt.
+
+# en: When provided with power it will increase the {grow speed} of the crops in the working area.
+text.industrialforegoing.book.hydrator=Lässt mit Energie die Feldfrüchte im Arbeitsbereich {schneller wachsen}.
+
+# en: A powerful drill that has lost all of it's power. By recharging it will allow you to destroy worlds at a bigger rates. The more power it has, the bigger areas it can mine. In order to preserve that energy it can use {Biofuel} at a more efficient rate. Shift+Right Clicking it will allow you to change the mining area. @L@@L@{It holds secrets that can be easily achieved by Patreons and some rare mobs in the world.}
+text.industrialforegoing.book.infinity_drill=Ein mächtiger Bohrer, der seine ganze Kraft verloren hat. Lädst du ihn wieder auf, kannst du Welten noch schneller zerlegen. Je mehr Energie er hat, desto größere Bereiche baut er ab. Um Energie zu sparen, nutzt er {Biokraftstoff} besonders ergiebig. Mit Umschalt + Rechtsklick änderst du den Abbaubereich. @L@@L@{Er birgt Geheimnisse, die Patreon-Unterstützer und einige seltene Kreaturen der Welt leicht lüften.}
+
+# en: It will {split} the defined stack size on each slot of the allowed sides of the {output}.
+text.industrialforegoing.book.item_splitter={Teilt} die eingestellte Stapelgröße auf alle Plätze an den erlaubten Seiten des {Ausgangs} auf.
+
+# en: When fully charged with {Laser Drills} it will produce ores based on depth and biome.@L@@L@You can increase the chance of producing an ore by adding {Laser Lens} to it.@L@@L@You can decrease the chance of an ore by using an {Laser Lens (Inverted)}, that will increase the chance of the other ores a bit.@L@@L@{Check JEI for chances}.
+text.industrialforegoing.book.laser_base=Erzeugt, von {Laserbohrern} voll aufgeladen, Erze je nach Tiefe und Biom.@L@@L@Eine {Laserlinse} erhöht die Chance auf ein bestimmtes Erz.@L@@L@Eine {Laserlinse (umgekehrt)} senkt die Chance auf ein Erz und erhöht dafür die der anderen ein wenig.@L@@L@{Die Chancen stehen in JEI}.
+
+# en: When placed {1} block away of a {Laser Base} it will charge it with power.@L@@L@If it is wrongly placed it will have a name tag on top telling you so.
+text.industrialforegoing.book.laser_drill=Lädt eine {Laserbasis} mit Energie, wenn er {1} Block von ihr entfernt steht.@L@@L@Steht er falsch, sagt dir das ein Schild über ihm.
+
+# en: When provided with {power}, {water} and {latex} will produce tiny dry rubber.@L@@L@It will consume {75}mb of latex and {1000}mb of water to produce {1} tiny dry rubber.
+text.industrialforegoing.book.latex_processing_unit=Macht mit {Energie} aus {Wasser} und {Latex} winzigen trockenen Kautschuk.@L@@L@{75}mb Latex und {1000}mb Wasser ergeben {1} winzigen trockenen Kautschuk.
+
+# en: When provided with large amounts of power, it will produce {lava}.
+text.industrialforegoing.book.lava_fabricator=Erzeugt mit großen Mengen Energie {Lava}.
+
+# en: When provided with power it will start generating {cobblestone}. It has {4} operations that the machine can do. It can {smelt} items, {2x2} craft them, it can {grind} them and it can {3x3} craft them.@L@@L@For example, the first slot has cobble and the first operation is 'Smelt', then the cobble will turn into stone, the second operation is 2x2 craft, then the stone will turn into stone bricks, etc.
+text.industrialforegoing.book.material_stonework_factory=Stellt mit Energie {Bruchstein} her. Die Maschine beherrscht {4} Arbeitsgänge: Sie kann Gegenstände {schmelzen}, im {2x2}-Feld verarbeiten, {mahlen} und im {3x3}-Feld verarbeiten.@L@@L@Ein Beispiel: Auf dem ersten Platz liegt Bruchstein, und der erste Arbeitsgang ist Schmelzen, also wird daraus Stein. Der zweite Arbeitsgang ist das 2x2-Feld, also werden aus dem Stein Steinziegel, und so weiter.
+
+# en: When the Meat Feeder is in your {inventory} and has some {Liquid Meat} in it, will automatically {feed} you.@L@@L@It acts like a normal fluid container.
+text.industrialforegoing.book.meat_feeder=Ist der Fleischfütterer in deinem {Inventar} und enthält etwas {Flüssiges Fleisch}, {füttert} er dich von selbst.@L@@L@Er verhält sich wie ein normaler Flüssigkeitsbehälter.
+
+# en: It will emit a {Redstone Signal} to the back depending on the amount of entities in front of it.
+text.industrialforegoing.book.mob_detector=Gibt nach hinten ein {Redstone-Signal} aus, je nachdem, wie viele Wesen vor ihm stehen.
+
+# en: When provided with power, {Essence} and any entity in a {Mob Imprisonment Tool} it will spawn them around it.@L@@L@It will {count} the entities nearby and stop spawning if there are too many.
+text.industrialforegoing.book.mob_duplicator=Lässt mit Energie, {Essenz} und einem Wesen in einem {Kreaturen-Gefängniswerkzeug} dieses Wesen ringsum spawnen.@L@@L@Er {zählt} die Wesen in der Nähe und hört auf, wenn es zu viele sind.
+
+# en: When right clicked an entity with the item in the hand it will {hold} the entity inside it.
+text.industrialforegoing.book.mob_imprisonment_tool=Ein Rechtsklick mit dem Werkzeug in der Hand auf ein Wesen {sperrt} es darin ein.
+
+# en: When provided with power it will {kill} any entity in front of it as if a player would.@L@@L@It will {collect} the dropped items and it will transform the experience orbs into {Essence}". When having the {Adult Filter Addon} it will kill only adult mobs.
+text.industrialforegoing.book.mob_relocator={Tötet} mit Energie jedes Wesen vor sich, als wäre es ein Spieler.@L@@L@Er {sammelt} die Beute ein und macht aus den Erfahrungskugeln {Essenz}. Mit einem {Erwachsenenfilter} tötet er nur ausgewachsene Kreaturen.
+
+# en: When provided with power it will {grind} any entity in front of it and produce {Liquid Meat} from it.@L@@L@It will {not} drop items or experience in the process.@L@@L@It will also produce some {pink} slime in the process.
+text.industrialforegoing.book.mob_slaughter_factory={Zermahlt} mit Energie jedes Wesen vor sich zu {Flüssigem Fleisch}.@L@@L@Beute oder Erfahrung gibt es dabei {nicht}.@L@@L@Außerdem entsteht etwas {rosa} Schleim.
+
+# en: When provided with {raw ore meat} it will be processed into {fermented ore meat} and growing it's size. It needs a {hot source}(hot fluids, fire, magma blocks) on the bottom and a {cold fluid}(cold fluids, ice, ...) in any other side.
+text.industrialforegoing.book.ore_fermenter=Macht aus {rohem Erzfleisch} {fermentiertes Erzfleisch} und vermehrt es dabei. Unten braucht sie eine {Wärmequelle}(heiße Flüssigkeiten, Feuer, Magmablöcke) und an einer anderen Seite etwas {Kaltes}(kalte Flüssigkeiten, Eis, ...).
+
+# en: It will break down {Silk Touched} ores into its drops.@L@@L@Providing it with {Essence} break them with fortune.
+text.industrialforegoing.book.ore_processor=Zerlegt mit {Behutsamkeit} abgebaute Erze in das, was sie sonst fallen lassen.@L@@L@Mit {Essenz} wirkt dabei Glück.
+
+# en: When provided with {fermented ore meat} and a little bit of {sand}, it will filter the ore from the meat and transform it into {dust}.
+text.industrialforegoing.book.ore_sieve=Siebt mit etwas {Sand} aus {fermentiertem Erzfleisch} das Erz heraus und macht es zu {Staub}.
+
+# en: When provided with {liquid meat} and an {ore} it will wash the ore bits with meat into {raw ore meat} for further processing.
+text.industrialforegoing.book.ore_washer=Wäscht ein {Erz} mit {flüssigem Fleisch} und macht daraus {rohes Erzfleisch} zur Weiterverarbeitung.
+
+# en: It will transform items with the same {oredicted} entry into the filtered item.
+text.industrialforegoing.book.oredictionary_converter=Wandelt Gegenstände mit demselben {OreDict}-Eintrag in den Gegenstand im Filter um.
+
+# en: When provided with any {solid fuel} will produce power. The {RF}/tick is decided from its burn time, the more {burn time} the fuel has the more {RF}/tick it will produce.@L@@L@NOTE: All fuels burn the same time.
+text.industrialforegoing.book.petrified_fuel_generator=Erzeugt Energie aus jedem {festen Brennstoff}. Wie viel {RF}/Tick er liefert, hängt von der Brenndauer ab: Je länger ein Brennstoff {brennt}, desto mehr {RF}/Tick.@L@@L@HINWEIS: Alle Brennstoffe brennen gleich lang.
+
+# en: Can be obtained by killing a {Pink Slime} that will spawned when placing some {Pink Slime Fluid} in the world.
+text.industrialforegoing.book.pink_slime=Bekommst du von einem {Rosa Schleim}. Er spawnt, wenn du {rosa Schleimflüssigkeit} in die Welt setzt.
+
+# en: Works the same as the Petrified Fuel Generator but it only accepts {wood} stuf.
+text.industrialforegoing.book.pitiful_fuel_generator=Funktioniert wie der Versteinerter-Brennstoff-Generator, nimmt aber nur {Holzsachen} an.
+
+# en: When provided with power, it will {right click} crops and fruits to harvest them and store them in its inventory or drop them in the ground if they can't be stored. @L@@L@{*It works with Pam's Fruits and Plants by default.}
+text.industrialforegoing.book.plant_interactor=Macht mit Energie einen {Rechtsklick} auf Feldfrüchte und Früchte, um sie zu ernten, und legt sie in sein Inventar oder, wenn dort kein Platz ist, auf den Boden. @L@@L@{*Funktioniert von Haus aus mit den Früchten und Pflanzen von Pam's.}
+
+# en: When provided with power it will act like an advanced version of the {brewing stand}.@L@@L@First of all it will {fill} glass bottles with water then it will start {brewing} all the ingredients in the top row in {order}, from left to right.@L@@L@Follow the {arrow} to check the current operation.
+text.industrialforegoing.book.potion_enervator=Arbeitet mit Energie wie ein verbesserter {Braustand}.@L@@L@Zuerst {füllt} er Glasflaschen mit Wasser, dann {braut} er alle Zutaten der oberen Reihe der {Reihe} nach von links nach rechts.@L@@L@Der {Pfeil} zeigt, wo er gerade ist.
+
+# en: "Produces power when provided with Protein. A {bucket} of protein will produce 320RF/t, a total {1,280,000}RF.
+text.industrialforegoing.book.protein_generator=Erzeugt Energie aus Protein. Ein {Eimer} Protein liefert 320RF/t, insgesamt {1,280,000}RF.
+
+# en: When provided with {power} and {some animals drops} will produce {protein}.@L@@L@Each item will increase the efficiency of all the items by {10}mb, at maximum efficiency, the reactor will produce {1440}mb consuming {9} different items.
+text.industrialforegoing.book.protein_reactor=Erzeugt mit {Energie} aus {bestimmter Tierbeute} {Protein}.@L@@L@Jeder weitere Gegenstand steigert die Ausbeute aller Gegenstände um {10}mb. Mit voller Ausbeute erzeugt der Reaktor {1440}mb aus {9} verschiedenen Gegenständen.
+
+# en: It will increase the working {range} of some machines. Not all of the machines will accept them.
+text.industrialforegoing.book.range_addon=Vergrößert die {Reichweite} mancher Maschinen. Nicht alle Maschinen nehmen sie an.
+
+# en: It acts like a normal {furnace} but it can burn {3} items at a time and will produce a bit of {Essence} each time a item is smelted.
+text.industrialforegoing.book.resourceful_furnace=Arbeitet wie ein normaler {Ofen}, schmilzt aber {3} Gegenstände auf einmal und erzeugt bei jedem etwas {Essenz}.
+
+# en: When provided with power and {2} buckets of Sewage, it will solidify it into {Fertilizer}.
+text.industrialforegoing.book.sewage_composter_solidifier=Macht mit Energie aus {2} Eimern Abwasser {Dünger}.
+
+# en: When provided with power and {1} bucket of Sludge (Produced in the Plant Gatherer), it will produce {earth like} materials.@L@@L@{If JEI is installed look the uses of the Sludge Refiner to check the chance of the produced materials}.
+text.industrialforegoing.book.sludge_refiner=Gewinnt mit Energie aus {1} Eimer Schlamm (aus dem Pflanzensammler) {erdähnliche} Rohstoffe.@L@@L@{Mit JEI siehst du unter den Verwendungen der Schlammraffinerie, wie wahrscheinlich welche Rohstoffe sind}.
+
+# en: When provided with power, {1} bucket of water and a {mushroom} of any kind it will grow them internally.
+text.industrialforegoing.book.spores_recreator=Züchtet mit Energie, {1} Eimer Wasser und einem beliebigen {Pilz} in seinem Inneren weitere Pilze.
+
+# en: It allows you to {drink} in world fluids or in tanks. It can cause different {effects} depending on the fluid.@L@@L@@L@@L@@L@(I'm not responsible of the bad effects that the straw can cause)
+text.industrialforegoing.book.straw=Damit {trinkst} du Flüssigkeiten aus der Welt oder aus Tanks. Je nach Flüssigkeit hat das verschiedene {Wirkungen}.@L@@L@@L@@L@@L@(Für die schlechten Wirkungen des Strohhalms übernehme ich keine Verantwortung)
+
+# en: Transfer addons come in all the shapes and forms but only can transfer {items} and {fluids}, and they can pull and they can push.@L@@L@To change the direction of the action simply {right click} it to cycle between the directions or {shift right click} a side of a block to select that direction. You can enchant the addon with {Efficiency} to increase its transfer amount.
+text.industrialforegoing.book.transfer_addon=Transfer-Erweiterungen gibt es in allen Formen, aber sie befördern nur {Gegenstände} oder {Flüssigkeiten}, und sie können ziehen oder schieben.@L@@L@Die Richtung änderst du mit einem {Rechtsklick}, der sie durchschaltet, oder mit {Umschalt + Rechtsklick} auf die Seite eines Blocks. Verzauberst du die Erweiterung mit {Effizienz}, befördert sie mehr.
+
+# en: When placed in front of any {log} it will produce {Liquid Latex}.@L@@L@It will slowly {consume} the log, each Tree Fluid Extractor contributes to the consuming of the log.
+text.industrialforegoing.book.tree_fluid_extractor=Erzeugt vor einem {Baumstamm} {flüssigen Latex}.@L@@L@Der Stamm wird dabei langsam {verbraucht}, und jeder Baumsaft-Extraktor trägt dazu bei.
+
+# en: Industrial Foregoing doesn't have speed upgrades but you can used {Energy Upgrades} and {Speed Upgrades} from Tesla Core Lib to speed up machines. They need the previous tier to be installed to be able to add the next one.
+text.industrialforegoing.book.upgrades=Industrial Foregoing hat keine eigenen Tempo-Upgrades, aber die {Energie-Upgrades} und {Tempo-Upgrades} der Tesla Core Lib machen die Maschinen schneller. Für jede Stufe muss die vorige schon eingebaut sein.
+
+# en: When provided with power and a {Mob Imprisonent Tool} with a {Villager} in it, will give you access to automatically trade with the villager.
+text.industrialforegoing.book.villager_trade_exchanger=Handelt mit Energie und einem {Kreaturen-Gefängniswerkzeug}, in dem ein {Dorfbewohner} steckt, von selbst mit diesem Dorfbewohner.
+
+# en: When having {2} of more sides with water sources blocks it will start collecting water.@L@@L@The more sides with source blocks the more water it will produce.
+text.industrialforegoing.book.water_condensator=Sammelt Wasser, wenn an {2} oder mehr Seiten Wasserquellblöcke liegen.@L@@L@Je mehr Seiten mit Quellblöcken, desto mehr Wasser.
+
+# en: When placed over a pool of {3x3} pool of water it will automatically {fish}.
+text.industrialforegoing.book.water_resources_collector={Angelt} von selbst, wenn er über einem {3x3} Blöcke großen Wasserbecken steht.
+
+# en: Welcome to Industrial Foregoing's Manual!@L@@L@To get started you need to place a Tree Fluid Extractor in front of a log to collect Latex and pump into Latex Processing Unit with some water to get Tiny Rubber. @L@@L@{NOTE: Machines don't auto eject, neither they pull! Machines accept RF, FE, Tesla and Mek power.}
+text.industrialforegoing.book.welcome_manual=Willkommen im Handbuch von Industrial Foregoing!@L@@L@Für den Anfang stellst du einen Baumsaft-Extraktor vor einen Baumstamm, um Latex zu sammeln, und pumpst ihn mit etwas Wasser in eine Latex-Verarbeitungseinheit, um winzigen Kautschuk zu bekommen. @L@@L@{HINWEIS: Maschinen geben nichts von selbst aus und holen auch nichts! Sie nehmen RF, FE, Tesla und Mekanism-Energie an.}
+
+# en: When provided with power, {3} Wither Skulls and {4} soulsand, it will completely build the wither spawning structure in the working area.
+text.industrialforegoing.book.wither_builder=Baut mit Energie, {3} Witherskelettschädeln und {4} Seelensand im Arbeitsbereich das vollständige Gebilde, das den Wither heraufbeschwört.
+
+# en: It seems that you can't place this, maybe a machine can do it.
+text.industrialforegoing.tooltip.no_wither_skull=Das kannst du anscheinend nicht setzen, vielleicht schafft es eine Maschine.

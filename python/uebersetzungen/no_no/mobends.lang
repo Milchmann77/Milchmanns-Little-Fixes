@@ -1,0 +1,70 @@
+# mobends (MoBends_1.12.2-1.2.1-19.12.21.jar)
+
+# en: Item attack classifications
+mobends.config.item_attack_classifications=Inndeling av gjenstander for angrep
+
+# en: A list of "item=classification" mappings.
+mobends.config.item_attack_classifications.tooltip=En liste med tilordninger på formen "gjenstand=inndeling".
+
+# en: Item use classifications
+mobends.config.item_use_classifications=Inndeling av gjenstander for bruk
+
+# en: A list of "item=classification" mappings.
+mobends.config.item_use_classifications.tooltip=En liste med tilordninger på formen "gjenstand=inndeling".
+
+# en: Keep armor as vanilla
+mobends.config.keep_armor_as_vanilla=Behold vanlig rustning
+
+# en: Keep entity as vanilla
+mobends.config.keep_entity_as_vanilla=Behold vanlig entitet
+
+# en: Perform Spin Attack
+mobends.config.perform_spin_attack=Utfør virvelangrep
+
+# en: If true, the spin attack (whirl slash) will be occur.
+mobends.config.perform_spin_attack.tooltip=Når dette er på, utføres virvelangrepet.
+
+# en: Show Arrow Trails
+mobends.config.show_arrow_trails=Vis pilspor
+
+# en: If true, arrow trails will be shown
+mobends.config.show_arrow_trails.tooltip=Når dette er på, vises pilspor
+
+# en: Show Sword Trails
+mobends.config.show_sword_trails=Vis sverdspor
+
+# en: If true, sword trails will be shown
+mobends.config.show_sword_trails.tooltip=Når dette er på, vises sverdspor
+
+# en: Applied Packs
+mobends.gui.appliedpacks=Pakker i bruk
+
+# en: Back
+mobends.gui.back=Tilbake
+
+# en: Animation editor not found
+mobends.gui.editornotfound=Fant ikke animasjonsredigereren
+
+# en: Get Editor
+mobends.gui.geteditor=Hent redigereren
+
+# en: Search...
+mobends.gui.search=Søk …
+
+# en: customize
+mobends.gui.section.customize=tilpass
+
+# en: packs
+mobends.gui.section.packs=pakker
+
+# en: settings
+mobends.gui.section.settings=innstillinger
+
+# en: Settings
+mobends.gui.settings=Innstillinger
+
+# en: Unused Packs
+mobends.gui.unusedpacks=Ubrukte pakker
+
+# en: Player
+mobends.player=Spiller

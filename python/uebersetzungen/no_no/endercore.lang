@@ -1,0 +1,61 @@
+# endercore (EnderCore-1.12.2-0.5.76.jar)
+
+# en: Auto-Smelt
+enchantment.autosmelt=Autosmelting
+
+# en: XP Boost
+enchantment.xpboost=XP-løft
+
+# en: Happy New Year!
+endercore.celebrate=Godt nytt år!
+
+# en: as requested by mod(s): %s
+endercore.chat.invis.reason.1=som ønsket av mod(er): %s
+
+# en: as configured
+endercore.chat.invis.reason.2=som innstilt
+
+# en: EnderCore is currently in %1$sinvisible mode%2$s %3$s.
+endercore.chat.invis.warn.1=EnderCore er for tiden i %1$susynlig modus%2$s %3$s.
+
+# en: This means that %1$sno gameplay changes will be active%2$s.
+endercore.chat.invis.warn.2=Det betyr at %1$singen endringer i spillet er aktive%2$s.
+
+# en: You can override this in the config.
+endercore.chat.invis.warn.3=Du kan overstyre dette i konfigurasjonen.
+
+# en: This warning will only show once unless configured otherwise.
+endercore.chat.invis.warn.4=Denne advarselen vises bare én gang, med mindre noe annet er innstilt.
+
+# en: Reloading configs for %s failed
+endercore.command.config.result.fail=Konfigurasjonen for %s kunne ikke lastes på nytt
+
+# en: Modid %s is not valid
+endercore.command.config.result.invalid=Mod-ID-en %s er ikke gyldig
+
+# en: Reloading configs for %s was successful
+endercore.command.config.result.success=Konfigurasjonen for %s er lastet på nytt
+
+# en: Ender Core
+endercore.config.title=Ender Core
+
+# en: Automatically smelts whatever is mined
+endercore.enchantment.autosmelt.tooltip=Smelter automatisk alt du graver ut
+
+# en: Extra XP from mobs and blocks
+endercore.enchantment.xpboost.tooltip=Ekstra XP fra skapninger og blokker
+
+# en: This is the actual file used for resources in-game. 
+endercore.resourcepack.readme=Dette er selve filen som brukes til ressurser i spillet. 
+
+# en: Do not edit this, it will be created/deleted by the mod.
+endercore.resourcepack.readme2=Ikke endre den, den lages og slettes av moden.
+
+# en: Durability:
+endercore.tooltip.durability=Holdbarhet:
+
+# en: Ore Dictionary Names:
+endercore.tooltip.oreDictNames=Navn i malmordboken:
+
+# en: <Hold Shift>
+endercore.tooltip.showDetails=<Hold Shift>

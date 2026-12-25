@@ -1,0 +1,133 @@
+# platforms (platforms-1.12.0-1.4.6.jar)
+
+# en: §7§lBack:§r Left Arrow / Scroll Up
+gui.platform_select.back.txt=§7§lTilbake:§r venstre piltast / rull opp
+
+# en: §7§lInitial Option:§r Space
+gui.platform_select.first.txt=§7§lFørste valg:§r mellomrom
+
+# en: §7§lNext:§r Right Arrow / Scroll Down
+gui.platform_select.next.txt=§7§lNeste:§r høyre piltast / rull ned
+
+# en: §7§lSelect:§r Enter / Right Click
+gui.platform_select.save.txt=§7§lVelg:§r Enter / høyreklikk
+
+# en: Storage In, Buffer & Craft Out
+gui.platformer.basic.txt=Lager inn, buffer og fremstilling ut
+
+# en: Platform Selector; cycles between the available platform type.
+gui.platformer.button.select.info=Plattformvelger; blar mellom plattformtypene.
+
+# en: Deconstruction In/Out
+gui.platformer.decon.txt=Demontering inn/ut
+
+# en: Buffer & Craft Out
+gui.platformer.output.txt=Buffer og fremstilling ut
+
+# en: Platform Preview; rendering of the final product.
+gui.platformer.preview.info=Forhåndsvisning; viser det ferdige produktet.
+
+# en: Craft Output; if materials needed are available click here to craft.
+gui.platformer.slot.craft.info=Fremstilling; klikk her når du har materialene som trengs.
+
+# en: Material Choice; defines look and material used.
+gui.platformer.slot.material.info=Materialvalg; bestemmer utseende og materiale.
+
+# en: Storage; used to store materials needed for crafting.
+gui.platformer.slot.storage.info=Lager; her ligger materialene til fremstillingen.
+
+# en: Storage In/Out
+gui.platformer.storage.txt=Lager inn/ut
+
+# en: §6Rail:§7§o
+info.platforms.addon.txt=§6Skinne:§7§o
+
+# en: §6Base:§7§o
+info.platforms.base.txt=§6Sokkel:§7§o
+
+# en: displays placement guide
+info.platforms.wrench.tooltip.txt=viser plasseringshjelp
+
+# en: PlatFormer
+inv.platformer=PlatFormer
+
+# en: PlatFormer Deconstruct
+inv.platformer.deconstruct=PlatFormer: demontering
+
+# en: PlatFormer Output
+inv.platformer.output=PlatFormer: uttak
+
+# en: Platformer Storage
+inv.platformer.storage=PlatFormer: lager
+
+# en: Monkey Wrench
+item.platforms.wrench.name=Skiftenøkkel
+
+# en: Platforms
+itemGroup.platforms=Plattformer
+
+# en: Metal Platform
+tile.platforms.platform.metal.flat.name=Metallplattform
+
+# en: Metal Floor
+tile.platforms.platform.metal.floor.name=Metallgulv
+
+# en: Metal Frame
+tile.platforms.platform.metal.frame.name=Metallramme
+
+# en: Metal Handrail
+tile.platforms.platform.metal.rail.name=Metallrekkverk
+
+# en: Metal Ramp
+tile.platforms.platform.metal.ramp.name=Metallrampe
+
+# en: Metal Rise
+tile.platforms.platform.metal.rise.name=Metalltrapp
+
+# en: PlatFormer
+tile.platforms.platform.platformer.name=PlatFormer
+
+# en: Stone Platform
+tile.platforms.platform.stone.flat.name=Steinplattform
+
+# en: Stone Floor
+tile.platforms.platform.stone.floor.name=Steingulv
+
+# en: Stone Frame
+tile.platforms.platform.stone.frame.name=Steinramme
+
+# en: Stone Handrail
+tile.platforms.platform.stone.rail.name=Steinrekkverk
+
+# en: Stone Ramp
+tile.platforms.platform.stone.ramp.name=Steinrampe
+
+# en: Stone Rise
+tile.platforms.platform.stone.rise.name=Steintrapp
+
+# en: Wooden Platform
+tile.platforms.platform.wood.flat.name=Treplattform
+
+# en: Wooden Floor
+tile.platforms.platform.wood.floor.name=Tregulv
+
+# en: Wooden Frame
+tile.platforms.platform.wood.frame.name=Treramme
+
+# en: Wooden Handrail
+tile.platforms.platform.wood.rail.name=Trerekkverk
+
+# en: Wooden Ramp
+tile.platforms.platform.wood.ramp.name=Trerampe
+
+# en: Wooden Rise
+tile.platforms.platform.wood.rise.name=Tretrapp
+
+# en: Output Buffer; used as temporary storage for automation. This must be empty before more can be crafted.
+gui.platformer.slot.buffer.info=Uttaksbuffer; midlertidig lager for automatisering. Må være tom før flere kan lages.
+
+# en: Deconstruction; platforms can be broken down here. Stack size must be equal or greater to the amount received when crafting.
+gui.platformer.slot.decon.info=Demontering; her kan plattformer tas fra hverandre. Stabelen må være minst like stor som det du får når du lager dem.
+
+# en: Platform placement guide shown<br>when holding the wrench in offhand<br>and holding a platform in main hand
+info.platforms.wrench.tooltip.msg=Plasseringshjelp for plattformer vises,<br>når du holder skiftenøkkelen i andre hånd<br>og en plattform i hovedhånden

@@ -95,3 +95,12 @@ waystones:stoneNotCharged=Der Teleportstein ist noch nicht ganz aufgeladen.
 
 # en: The bound waystone has been moved or destroyed.
 waystones:waystoneBroken=Der gebundene Wegstein wurde versetzt oder zerstört.
+
+# en: Do you really want to warp back to this waystone?
+gui.waystones:confirmReturn=Möchtest du dich wirklich zu diesem Wegstein zurückteleportieren?
+
+# en: You have to be in creative mode to edit a global waystone.
+waystones:creativeRequired=Einen globalen Wegstein kannst du nur im Kreativmodus bearbeiten.
+
+# en: Waystones can only be renamed by whoever placed them.
+waystones:notTheOwner=Wegsteine kann nur umbenennen, wer sie gesetzt hat.

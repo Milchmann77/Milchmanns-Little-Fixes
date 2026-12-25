@@ -668,3 +668,111 @@ tile.magicbees.hiveblock.resonant.name=Mitschwingender Bienenstock
 
 # en: Unusual Hive
 tile.magicbees.hiveblock.unusual.name=Ungewöhnlicher Bienenstock
+
+# en: May cause nausea as players travel through time distortions
+magicbees.allele.effectslowspeed.desc=Kann Übelkeit verursachen, da Spieler durch Zeitverzerrungen reisen
+
+# en: Starves Aura Nodes, changing their nature in an unusual way
+magicbees.allele.nodeconversionhungry.desc=Hungert Aurenknoten aus und verändert ihr Wesen auf ungewöhnliche Weise
+
+# en: &5Ignoble&0 bees, while exactly as useful as their &2Pristine&0 kin, have but only one flaw - after 100 generations or so, they begin to become diseased, weak, and may die off on you, right before you get that coveted mutation that'll drive your fellow Apiarists mad with envy. It seems that there is a solution to this after all, though! With enough mana, time, and the help of the very special
+magicbees.botania.lexicon.hibeescus.0=&5Unedle&0 Bienen sind genauso nützlich wie ihre &2edlen&0 Verwandten, haben aber einen einzigen Makel – nach etwa 100 Generationen werden sie krank und schwach und sterben dir womöglich weg, kurz bevor du die ersehnte Mutation bekommst, die deine Imkerkollegen vor Neid erblassen lässt. Doch dafür gibt es offenbar eine Lösung! Mit genug Mana, Zeit und der Hilfe des ganz besonderen
+
+# en: &1Hibeescus&0 at your side, you can expunge the multitude of genetic weeknesses in the &5Ignoble&0 wild bees. Patience is a must, since the &1Hibeescus&0 performs its magic very slowly, up to 2 full days!<br>It is also recommended that you use its power sparingly, as it is incredibly mana-hungry. Applying a redstone signal to its roots will prevent it from absorbing new Princesses or Queens, but not
+magicbees.botania.lexicon.hibeescus.1=&1Hibieskus&0 an deiner Seite tilgst du die zahlreichen genetischen Schwächen der &5unedlen&0 wilden Bienen. Geduld ist nötig, denn der &1Hibieskus&0 wirkt seine Magie sehr langsam, bis zu 2 ganze Tage lang!<br>Setze seine Kraft außerdem sparsam ein, denn er ist unglaublich manahungrig. Ein Redstone-Signal an seinen Wurzeln hält ihn davon ab, neue Prinzessinnen oder Königinnen aufzunehmen, eine
+
+# en: halt the genetic cleansing operation once it has begun.
+magicbees.botania.lexicon.hibeescus.2=einmal begonnene genetische Reinigung bricht es aber nicht ab.
+
+# en: Finding new bees for your stock can be a bit of a pain. Thankfully, we can tap into the memories of flowers to reproduce bees with up to 74% accuracy! Maybe.<br>The &1Hiveacynth&0 absorbs mana from a nearby mana pool, and once it has collected enough, it begins converting it into life essence and produces a bee! It seems the species is somewhat random, though only 'mundane' bees
+magicbees.botania.lexicon.hiveacynth.0=Neue Bienen für deinen Bestand zu finden, kann mühsam sein. Zum Glück können wir die Erinnerungen der Blumen anzapfen, um Bienen bis zu 74% genau nachzubilden! Vielleicht.<br>Die &1Mnemohyazinthe&0 nimmt Mana aus einem nahen Manabecken auf, und sobald sie genug gesammelt hat, macht sie daraus Lebensessenz und bringt eine Biene hervor! Die Art scheint eher zufällig zu sein, allerdings entstehen nur „gewöhnliche“ Bienen,
+
+# en: will ever be produced, and roughly in proportion to how they are found in the wild.<br>Occasionally, the flower will give itself airs, and produce a vaunted heiress rather than a vulgar drone. A redstone signal will prevent the &1Hiveacynth&0 from converting mana into life essence.
+magicbees.botania.lexicon.hiveacynth.1=und zwar ungefähr so häufig, wie sie in der Natur vorkommen.<br>Gelegentlich hält sich die Blume für etwas Besseres und bringt statt einer gemeinen Drohne eine gerühmte Erbin hervor. Ein Redstone-Signal hält die &1Mnemohyazinthe&0 davon ab, Mana in Lebensessenz umzuwandeln.
+
+# en: Manasteel's unusual properties lends itself well to Naturalist's tools. The &1Manasteel Scoop&0 can be used to effectively harvest hives, and the &1Manasteel Grafter&0 is a durable subsitute for the generic bronze grafters. Of course, both tools have the ability to regenerate with mana. For best results, combine the tool with Living Wood.
+magicbees.botania.lexicon.manasteelTools.0=Die ungewöhnlichen Eigenschaften von Manastahl eignen sich gut für die Werkzeuge von Naturkundlern. Mit dem &1Manastahlkescher&0 erntet man Bienenstöcke, und die &1Manastahlgartenschere&0 ist ein haltbarer Ersatz für die gewöhnliche Bronzegartenschere. Natürlich können sich beide Werkzeuge mit Mana erneuern. Am besten verbindest du das Werkzeug mit Lebeholz.
+
+# en: Can be used in the Swarmer, 9 times as effective as Royal Jelly.
+magicbees.jei.description.aromatic_lump=Kann im Schwärmer benutzt werden und wirkt 9-mal so stark wie Gelée royale.
+
+# en: Curious hives spawn in Forest, Plains or Hill type biomes. Don't forget to look in trees!
+magicbees.jei.description.hive.curious=Kuriose Bienenstöcke gibt es in Wäldern, Ebenen und Hügeln. Schau auch in den Bäumen nach!
+
+# en: Deep hives can be hard to find, but if you look where their name suggests, and do so in Hill, Mountain or Magical biomes, you might just get lucky near some redstone...
+magicbees.jei.description.hive.deep=Tiefe Bienenstöcke sind schwer zu finden, aber wenn du dort suchst, wo ihr Name es nahelegt, und zwar in Hügeln, Bergen oder magischen Biomen, hast du neben etwas Redstone vielleicht Glück ...
+
+# en: As their name suggests, these bees only live in extremely hot environments, and can be found protecting valuable ores in the nether. They do seem to like their privacy though, so you are unlikely to find them on the surface...
+magicbees.jei.description.hive.infernal=Wie ihr Name schon sagt, leben diese Bienen nur in extrem heißer Umgebung, wo sie im Nether wertvolle Erze bewachen. Ihre Ruhe scheint ihnen aber wichtig zu sein, an der Oberfläche wirst du sie also kaum finden ...
+
+# en: These bees can only be found in extremely cold, almost inhabitable environments, and The End seems to check these boxes. This species likes to hang around near obsidian pikes and seem to hate windows, as they only wish to live being surrounded by 6 end blocks...
+magicbees.jei.description.hive.oblivion=Diese Bienen gibt es nur in extrem kalter, fast unbewohnbarer Umgebung, und auf das Ende scheint das zuzutreffen. Sie halten sich gern in der Nähe der Obsidiansäulen auf und hassen offenbar Fenster, denn sie wollen nur leben, wo sie von 6 Endblöcken umgeben sind ...
+
+# en: These bees can be found on the ground, in very hot or sandy biomes, but we've had reports of these bees showing up in biomes with a magical feeling aswell...
+magicbees.jei.description.hive.resonant=Diese Bienen leben am Boden in sehr heißen oder sandigen Biomen, es gibt aber auch Berichte über sie aus Biomen mit magischer Ausstrahlung ...
+
+# en: You can find Unusual hives almost anywhere on the ground. They can be found in Plains, Mountain, Hills or River type biomes.
+magicbees.jei.description.hive.unusual=Ungewöhnliche Bienenstöcke gibt es fast überall am Boden: in Ebenen, Bergen, Hügeln und an Flüssen.
+
+# en: They recall their time in Alfheim, and yearn for a world infused with mana, and seek to make it so.|Apinomicon
+magicbees.speciesBOTAlfheim.description=Sie erinnern sich an ihre Zeit in Alfheim, sehnen sich nach einer von Mana durchdrungenen Welt und wollen sie dazu machen.|Apinomicon
+
+# en: The mere presence of these bees encourages buds to flower faster.|Apinomicon
+magicbees.speciesBOTBlossom.description=Allein die Anwesenheit dieser Bienen lässt Knospen schneller aufblühen.|Apinomicon
+
+# en: Infused with mystical life, they propogate mystical flowers.|Apinomicon
+magicbees.speciesBOTBotanic.description=Erfüllt von mystischem Leben, verbreiten sie mystische Blumen.|Apinomicon
+
+# en: These bees spend an inordinate time inactive and asleep; there is no way to know what they dream of.|Apinomicon
+magicbees.speciesBOTDreaming.description=Diese Bienen verbringen übermäßig viel Zeit reglos im Schlaf; wovon sie träumen, kann niemand wissen.|Apinomicon
+
+# en: They love flowers so much, they pratically bring the blossoms back to the hive.|Apinomicon
+magicbees.speciesBOTFloral.description=Sie lieben Blumen so sehr, dass sie die Blüten praktisch mit in den Bienenstock nehmen.|Apinomicon
+
+# en: "If you square these bees, they won't be rooted anymore."|MysteriousAges, bad at math jokes
+magicbees.speciesBOTRooted.description=„Quadriert man diese Bienen, sind sie keine Wurzel mehr.“|MysteriousAges, schlecht in Mathewitzen
+
+# en: Slow and sluggish, they work slowly compared to most other species.|Apinomicon
+magicbees.speciesBOTSomnolent.description=Langsam und träge – sie arbeiten langsamer als die meisten anderen Arten.|Apinomicon
+
+# en: They tend to attract bats to their hives through means unknown.|Apinomicon
+magicbees.speciesBatty.description=Auf unbekannte Weise ziehen sie Fledermäuse zu ihren Bienenstöcken.|Apinomicon
+
+# en: "Who is afraid of the Big Bad Chris?"|Pahimar, last words
+magicbees.speciesBigbad.description=„Wer hat Angst vorm bösen Chris?“|Pahimar, letzte Worte
+
+# en: Their combs may be fetid and foul-smelling, but their intelligence is well-developed.|Apinomicon
+magicbees.speciesBrainy.description=Ihre Waben mögen faulig sein und übel riechen, doch ihre Klugheit ist hoch entwickelt.|Apinomicon
+
+# en: "I love these bees so much, I had them preserved for later."|Marquis Muskrat
+magicbees.speciesBronze.description=„Ich liebe diese Bienen so sehr, dass ich sie für später haltbar machen ließ.“|Marquis Muskrat
+
+# en: They have an iron-strong connection with stone and dirt.|Apinomicon
+magicbees.speciesEarthy.description=Sie haben eine eisenfeste Verbindung zu Stein und Erde.|Apinomicon
+
+# en: The best of both precious metals, but somehow greater than both.|Apinomicon
+magicbees.speciesElectrum.description=Das Beste beider Edelmetalle, und doch irgendwie mehr als beide zusammen.|Apinomicon
+
+# en: "The coefficient of thermal expansion is quite low. Also, it's a pun!"|Marquis Muskrat
+magicbees.speciesInvar.description=„Der Wärmeausdehnungskoeffizient ist recht niedrig. Außerdem ist es ein Wortspiel!“|Marquis Muskrat
+
+# en: "If I had a Nickel every time I've heard that... I'd have a hive!"|Marquis Muskrat
+magicbees.speciesNickel.description=„Hätte ich jedes Mal einen Nickel bekommen, wenn ich das höre ... hätte ich einen Bienenstock!“|Marquis Muskrat
+
+# en: The social structure of their hives seems to vary day by day, making it more flexible and resillient than others, but significantly more unpredictable.|Apinomicon
+magicbees.speciesTCEntropy.description=Die Ordnung in ihren Bienenstöcken scheint sich von Tag zu Tag zu ändern. Das macht sie anpassungsfähiger und widerstandsfähiger als andere, aber deutlich unberechenbarer.|Apinomicon
+
+# en: "I thought they would help clean up, but it only makes things worse!"|Kreicus, Apprentice Thaumaturge
+magicbees.speciesTCTaint.description=„Ich dachte, sie helfen beim Aufräumen, aber es wird nur schlimmer!“|Kreicus, Thaumaturgenlehrling
+
+# en: §kNeque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit|?????
+magicbees.speciesTCVoid.description=§kNeque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit|?????
+
+# en: "They're really excited. Like, CRAZY excited. You'd have to measure it in terms of electric current, that's how excited they are."|Marquis Muskrat
+magicbees.speciesTEAmped.description=„Die sind richtig aufgedreht. So WAHNSINNIG aufgedreht, dass man es in Ampere messen müsste.“|Marquis Muskrat
+
+# en: They have an affinity for music, especially of the variety with electric guitars and screamed vocals.|Apinomiconl
+magicbees.speciesTEGrounded.description=Sie haben etwas für Musik übrig, vor allem für die mit E-Gitarren und geschrienem Gesang.|Apinomicon
+
+# en: Their hives attract static charge through an unknown mechanism. Use caution when collecting item.magicbees.beecomb..|Apinomicon
+magicbees.speciesTEShocking.description=Ihre Bienenstöcke ziehen auf unbekannte Weise statische Ladung an. Vorsicht beim Einsammeln von item.magicbees.beecomb..|Apinomicon

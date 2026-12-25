@@ -1,0 +1,124 @@
+# voicechat (voicechat-forge-1.12.2-2.5.29.jar)
+
+# en: Freecam mode
+cloth_config.voicechat.config.freecam_mode=Frikameramodus
+
+# en: Camera
+cloth_config.voicechat.config.freecam_mode.camera=Kamera
+
+# en: Player
+cloth_config.voicechat.config.freecam_mode.player=Spiller
+
+# en: Horizontal
+cloth_config.voicechat.config.group_player_icon_orientation.horizontal=Vannrett
+
+# en: Vertical
+cloth_config.voicechat.config.group_player_icon_orientation.vertical=Loddrett
+
+# en: Press to enable microphone testing.
+message.voicechat.mic_test.disabled=Trykk for å slå på mikrofontesten.
+
+# en: Press to disable microphone testing.
+message.voicechat.mic_test.enabled=Trykk for å slå av mikrofontesten.
+
+# en: Please choose the method to activate your microphone.
+message.voicechat.onboarding.activation=Velg hvordan mikrofonen skal slås på.
+
+# en: Push to Talk
+message.voicechat.onboarding.activation.ptt.name=Trykk for å snakke
+
+# en: Select Activation Method
+message.voicechat.onboarding.activation.title=Velg aktivering
+
+# en: %s automatically activates your microphone when a certain volume threshold is reached.
+message.voicechat.onboarding.activation.voice=%s slår automatisk på mikrofonen når lyden når en viss styrke.
+
+# en: Voice Activation
+message.voicechat.onboarding.activation.voice.name=Stemmeaktivering
+
+# en: Back
+message.voicechat.onboarding.back=Tilbake
+
+# en: Cancel
+message.voicechat.onboarding.cancel=Avbryt
+
+# en: Confirm
+message.voicechat.onboarding.confirm=Bekreft
+
+# en: Finish Setup
+message.voicechat.onboarding.final=Fullfør oppsettet
+
+# en: Hold %s while speaking to use the voice chat.
+message.voicechat.onboarding.final.description.ptt=Hold %s mens du snakker for å bruke talechatten.
+
+# en: You will be muted after exiting this screen. Press %s to unmute.
+message.voicechat.onboarding.final.description.voice=Du blir dempet når du lukker dette vinduet. Trykk %s for å slå på lyden igjen.
+
+# en: Finish Setup
+message.voicechat.onboarding.final.finish_setup=Fullfør oppsettet
+
+# en: I Know What I Am Doing - Skip
+message.voicechat.onboarding.introduction.skip=Jeg vet hva jeg gjør - hopp over
+
+# en: Set Up %s
+message.voicechat.onboarding.introduction.title=Sett opp %s
+
+# en: Select Microphone
+message.voicechat.onboarding.microphone=Velg mikrofon
+
+# en: Next
+message.voicechat.onboarding.next=Neste
+
+# en: Press to assign
+message.voicechat.onboarding.ptt.button_description=Trykk for å velge
+
+# en: Please choose the key that should be used to activate your microphone.
+message.voicechat.onboarding.ptt.description=Velg tasten som skal slå på mikrofonen.
+
+# en: Choose Push to Talk Keybind
+message.voicechat.onboarding.ptt.title=Velg tast for å snakke
+
+# en: Onboarding status has been reset
+message.voicechat.onboarding.reset=Introduksjonen er nullstilt
+
+# en: Skip Setup
+message.voicechat.onboarding.skip.title=Hopp over oppsettet
+
+# en: Select Speaker
+message.voicechat.onboarding.speaker=Velg høyttaler
+
+# en: Adjust Microphone Activation Threshold
+message.voicechat.onboarding.voice.title=Juster terskelen for stemmeaktivering
+
+# en: Got a response in %s ms after %s attempts
+message.voicechat.ping_received_attempt=Fikk svar på %s ms etter %s forsøk
+
+# en: Press to assign a key.
+message.voicechat.press_to_reassign_key=Trykk for å velge en tast.
+
+# en: Press %s to set up
+message.voicechat.set_up=Trykk %s for å sette opp
+
+# en: Voice chat not connected
+message.voicechat.voice_chat_not_connected=Talechatten er ikke tilkoblet
+
+# en: When selecting %s, you need to press and hold a button to speak.
+message.voicechat.onboarding.activation.ptt=Velger du %s, må du holde inne en tast for å snakke.
+
+# en: You can always change all the settings in the voice chat menu.\nKeybinds, however, can be changed just like any other keybind in the game.
+message.voicechat.onboarding.final.description.configuration=Du kan alltid endre alle innstillingene i talechatmenyen.\nHurtigtaster endrer du som alle andre taster i spillet.
+
+# en: You have successfully configured your voice chat!\n\nOpen the voice chat menu with %s.
+message.voicechat.onboarding.final.description.success=Talechatten er satt opp!\n\nÅpne talechatmenyen med %s.
+
+# en: This setup guide will help you configure your voice chat.\n\nYou can skip it if you know what you are doing.
+message.voicechat.onboarding.introduction.description=Denne veiviseren hjelper deg med å sette opp talechatten.\n\nDu kan hoppe over den hvis du vet hva du gjør.
+
+# en: Are you sure you want to skip this setup guide?\n\nIf you skip it, you will have to adjust all the settings manually!
+message.voicechat.onboarding.skip.description=Vil du virkelig hoppe over denne veiviseren?\n\nHopper du over den, må du stille inn alt selv!
+
+# en: Enable microphone testing and make sure the volume is below the slider when you are silent and above it when you are speaking.
+message.voicechat.onboarding.voice.description=Slå på mikrofontesten, og pass på at lydstyrken er under glidebryteren når du er stille, og over den når du snakker.
+
+# en: How listening to other players should work when using freecam mods.\nCAMERA: You will hear the voice chat around your camera. Whether you will still be able to hear the voice chat when the camera is far away from your character depends on the voice chat broadcast range of the server.\nPLAYER: You will hear the voice chat around your character no matter where your camera is.
+cloth_config.voicechat.config.freecam_mode.description=Hvordan du hører andre spillere når du bruker frikameramodder.\nCAMERA: Du hører talechatten rundt kameraet. Om du fortsatt hører talechatten når kameraet er langt unna figuren din, avhenger av tjenerens rekkevidde for talechat.\nPLAYER: Du hører talechatten rundt figuren din uansett hvor kameraet er.

@@ -1,5 +1,8 @@
 package net.milchmann77.milifi.core;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.objectweb.asm.ClassReader;
@@ -35,6 +38,13 @@ import net.minecraft.launchwrapper.IClassTransformer;
  * getMouseOver. Wie die anderen Transformer: ganz oder gar nicht - stimmt die
  * Zahl der Stellen nicht, bleibt die Klasse, wie sie ist (Warnung im Log).
  * Es kommen keine Spruenge dazu, Frames bleiben gueltig.
+ *
+ * Astral Sorcery (AstralCore) aendert beide Methoden vor milifi: Im Kreativmodus
+ * gilt statt 6.0 die Reichweite fuer Bloecke, und die 3-Block-Grenze ist aus
+ * (Wesen so weit wie Bloecke); der Server nimmt mit Sicht statt 36.0 fast
+ * beliebig weit an (2147483647.0). Dann fehlt die 6.0 bzw. die 36.0 - die
+ * uebrigen Zahlen bekommen den Aufruf trotzdem (zwei 3.0 ohne 6.0, eine 9.0
+ * ohne 36.0). Bis 26w51 brach milifi hier ganz ab.
  */
 public class ReachTransformer implements IClassTransformer {
 
@@ -54,11 +64,22 @@ public class ReachTransformer implements IClassTransformer {
         }
         boolean client = RENDERER.equals(transformedName);
         try {
-            byte[] patched = patch(basicClass, client);
+            Result result = new Result();
+            byte[] patched = patch(basicClass, client, result);
+            if (result.already) {
+                return basicClass;
+            }
             if (patched != null) {
                 LOG.info(client
                         ? "Reichweite: Wesen lassen sich so weit anvisieren, wie die Reichweite-Verzauberung reicht."
                         : "Reichweite: Der Server nimmt Schlaege und Klicks auf Wesen so weit an, wie die Reichweite-Verzauberung reicht.");
+                if (result.partial) {
+                    LOG.info(client
+                            ? "Reichweite: In getMouseOver fehlt die 6.0 schon (Astral Sorcery: Wesen so weit wie "
+                                    + "Bloecke) - nur die beiden 3.0 bekommen den Aufruf."
+                            : "Reichweite: In processUseEntity fehlt die 36.0 schon (Astral Sorcery: mit Sicht fast "
+                                    + "unbegrenzt) - nur die 9.0 (ohne Sicht) bekommt den Aufruf.");
+                }
                 return patched;
             }
             LOG.warn("Reichweite: " + transformedName + " sieht anders aus als erwartet - Wesen bleiben bei der "
@@ -69,16 +90,29 @@ public class ReachTransformer implements IClassTransformer {
         return basicClass;
     }
 
+    /**
+     * Was patch gefunden hat: partial = eine der Zahlen fehlte schon (Astral Sorcery), die anderen sind dran;
+     * already = die Methode ruft milifis Haken schon auf (zweiter Durchlauf) - dann bleibt alles, wie es ist.
+     */
+    static final class Result {
+        boolean partial;
+        boolean already;
+    }
+
     static byte[] patch(byte[] basicClass, boolean client) {
+        return patch(basicClass, client, new Result());
+    }
+
+    static byte[] patch(byte[] basicClass, boolean client, Result result) {
         ClassNode node = new ClassNode();
         new ClassReader(basicClass).accept(node, 0);
         boolean ok = false;
         for (MethodNode m : node.methods) {
             if (client && ("func_78473_a".equals(m.name) || "getMouseOver".equals(m.name)) && "(F)V".equals(m.desc)) {
-                ok = patchMouseOver(m);
+                ok = patchMouseOver(m, result);
             } else if (!client && ("func_147340_a".equals(m.name) || "processUseEntity".equals(m.name))
                     && "(Lnet/minecraft/network/play/client/CPacketUseEntity;)V".equals(m.desc)) {
-                ok = patchUseEntity(m);
+                ok = patchUseEntity(m, result);
             }
         }
         if (!ok) {
@@ -89,50 +123,78 @@ public class ReachTransformer implements IClassTransformer {
         return writer.toByteArray();
     }
 
-    /** Hinter jede 3.0 und 6.0: ReachClient.entityReach(zahl). Erwartet: zwei 3.0, eine 6.0. */
-    static boolean patchMouseOver(MethodNode m) {
-        int threes = 0;
-        int sixes = 0;
-        for (AbstractInsnNode insn : m.instructions.toArray()) {
-            if (!(insn instanceof LdcInsnNode) || !(((LdcInsnNode) insn).cst instanceof Double)) {
-                continue;
-            }
-            double value = (Double) ((LdcInsnNode) insn).cst;
-            if (value != 3.0D && value != 6.0D) {
-                continue;
-            }
-            if (value == 3.0D) {
-                threes++;
-            } else {
-                sixes++;
-            }
-            m.instructions.insert(insn, new MethodInsnNode(Opcodes.INVOKESTATIC, CLIENT_HOOK, "entityReach", "(D)D", false));
+    /**
+     * Hinter jede 3.0 und 6.0: ReachClient.entityReach(zahl). Erwartet: zwei 3.0 und eine 6.0 - oder nur die zwei
+     * 3.0, wenn Astral Sorcery die 6.0 schon ersetzt hat. Sonst nichts (die Methode bleibt dann unberuehrt, patch
+     * schreibt die Klasse nicht).
+     */
+    static boolean patchMouseOver(MethodNode m, Result result) {
+        if (calls(m, CLIENT_HOOK)) {
+            result.already = true;
+            return false;
         }
-        return threes == 2 && sixes == 1;
+        List<AbstractInsnNode> threes = constants(m, 3.0D);
+        List<AbstractInsnNode> sixes = constants(m, 6.0D);
+        if (threes.size() != 2 || sixes.size() > 1) {
+            return false;
+        }
+        List<AbstractInsnNode> all = new ArrayList<AbstractInsnNode>(threes);
+        all.addAll(sixes);
+        for (AbstractInsnNode insn : all) {
+            m.instructions.insert(insn,
+                    new MethodInsnNode(Opcodes.INVOKESTATIC, CLIENT_HOOK, "entityReach", "(D)D", false));
+        }
+        result.partial = sixes.isEmpty();
+        return true;
     }
 
-    /** Hinter 36.0 und 9.0: this, CyclicReach.useEntityRangeSq(zahl, this). */
-    static boolean patchUseEntity(MethodNode m) {
-        int found = 0;
-        for (AbstractInsnNode insn : m.instructions.toArray()) {
-            if (!(insn instanceof LdcInsnNode) || !(((LdcInsnNode) insn).cst instanceof Double)) {
-                continue;
-            }
-            double value = (Double) ((LdcInsnNode) insn).cst;
-            if (value != 36.0D && value != 9.0D) {
-                continue;
-            }
+    /**
+     * Hinter 36.0 und 9.0: this, CyclicReach.useEntityRangeSq(zahl, this). Erwartet: je eine - oder nur die 9.0, wenn
+     * Astral Sorcery die 36.0 schon ersetzt hat.
+     */
+    static boolean patchUseEntity(MethodNode m, Result result) {
+        if (calls(m, SERVER_HOOK)) {
+            result.already = true;
+            return false;
+        }
+        List<AbstractInsnNode> sight = constants(m, 36.0D);
+        List<AbstractInsnNode> blind = constants(m, 9.0D);
+        if (blind.size() != 1 || sight.size() > 1) {
+            return false;
+        }
+        List<AbstractInsnNode> all = new ArrayList<AbstractInsnNode>(sight);
+        all.addAll(blind);
+        for (AbstractInsnNode insn : all) {
             InsnList call = new InsnList();
             call.add(new VarInsnNode(Opcodes.ALOAD, 0));
             call.add(new MethodInsnNode(Opcodes.INVOKESTATIC, SERVER_HOOK, "useEntityRangeSq",
                     "(DL" + HANDLER + ";)D", false));
             m.instructions.insert(insn, call);
-            found++;
-        }
-        if (found != 2) {
-            return false;
         }
         m.maxStack += 1;
+        result.partial = sight.isEmpty();
         return true;
+    }
+
+    /** Ruft die Methode schon etwas von owner auf? */
+    static boolean calls(MethodNode m, String owner) {
+        for (AbstractInsnNode insn : m.instructions.toArray()) {
+            if (insn instanceof MethodInsnNode && owner.equals(((MethodInsnNode) insn).owner)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** Alle ldc mit genau dieser Kommazahl (double). */
+    static List<AbstractInsnNode> constants(MethodNode m, double value) {
+        List<AbstractInsnNode> found = new ArrayList<AbstractInsnNode>();
+        for (AbstractInsnNode insn : m.instructions.toArray()) {
+            if (insn instanceof LdcInsnNode && ((LdcInsnNode) insn).cst instanceof Double
+                    && (Double) ((LdcInsnNode) insn).cst == value) {
+                found.add(insn);
+            }
+        }
+        return found;
     }
 }

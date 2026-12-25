@@ -1,0 +1,997 @@
+# simplyjetpacks (SimplyJetpacks2-1.12.2-2.2.20.0.jar)
+
+# en: Enable EnderIO Integration
+advancement.simplyjetpacks.eio.desc=Slå på samspill med EnderIO
+
+# en: EnderIO Jetpacks
+advancement.simplyjetpacks.eio.title=EnderIO-jetpacker
+
+# en: Enable Immersive Engineering Integration
+advancement.simplyjetpacks.ie.desc=Slå på samspill med Immersive Engineering
+
+# en: Immersive Engineering Jetpacks
+advancement.simplyjetpacks.ie.title=Immersive Engineering-jetpacker
+
+# en: Obtain a Conductive Iron Jetpack
+advancement.simplyjetpacks.jetpack_eio1.desc=Skaff en jetpack av ledende jern
+
+# en: Obtain an Electrical Steel Jetpack
+advancement.simplyjetpacks.jetpack_eio2.desc=Skaff en jetpack av elektrostål
+
+# en: Obtain an Energetic Jetpack
+advancement.simplyjetpacks.jetpack_eio3.desc=Skaff en energisk jetpack
+
+# en: Obtain a Vibrant Jetpack
+advancement.simplyjetpacks.jetpack_eio4.desc=Skaff en vibrerende jetpack
+
+# en: Obtain a Dark Soularium JetPlate
+advancement.simplyjetpacks.jetpack_eio5.desc=Skaff en JetPlate av mørkt soularium
+
+# en: Obtain a Low Voltage Jetpack
+advancement.simplyjetpacks.jetpack_ie1.desc=Skaff en lavspent jetpack
+
+# en: Obtain a Medium Voltage Jetpack
+advancement.simplyjetpacks.jetpack_ie2.desc=Skaff en mellomspent jetpack
+
+# en: Obtain a High Voltage Jetpack
+advancement.simplyjetpacks.jetpack_ie3.desc=Skaff en høyspent jetpack
+
+# en: Obtain a Basic Jetpack
+advancement.simplyjetpacks.jetpack_mek1.desc=Skaff en enkel jetpack
+
+# en: Obtain an Advanced Jetpack
+advancement.simplyjetpacks.jetpack_mek2.desc=Skaff en avansert jetpack
+
+# en: Obtain an Elite Jetpack
+advancement.simplyjetpacks.jetpack_mek3.desc=Skaff en elitejetpack
+
+# en: Obtain an Ultimate Jetpack
+advancement.simplyjetpacks.jetpack_mek4.desc=Skaff en ultimat jetpack
+
+# en: Obtain a Leadstone Jetpack
+advancement.simplyjetpacks.jetpack_te1.desc=Skaff en jetpack av blystein
+
+# en: Obtain a Hardened Jetpack
+advancement.simplyjetpacks.jetpack_te2.desc=Skaff en herdet jetpack
+
+# en: Obtain a Reinforced Jetpack
+advancement.simplyjetpacks.jetpack_te3.desc=Skaff en forsterket jetpack
+
+# en: Obtain a Resonant JetPlate
+advancement.simplyjetpacks.jetpack_te4.desc=Skaff en resonant JetPlate
+
+# en: Obtain a Flux-Infused JetPlate
+advancement.simplyjetpacks.jetpack_te5.desc=Skaff en fluxladd JetPlate
+
+# en: Obtain an Enderium Flux-Infused JetPlate
+advancement.simplyjetpacks.jetpack_te5_enderium.desc=Skaff en fluxladd JetPlate av enderium
+
+# en: Obtain an Iron Jetpack
+advancement.simplyjetpacks.jetpack_vanilla1.desc=Skaff en jetpack av jern
+
+# en: Obtain a Gold Jetpack
+advancement.simplyjetpacks.jetpack_vanilla2.desc=Skaff en jetpack av gull
+
+# en: Obtain a Diamond Jetpack
+advancement.simplyjetpacks.jetpack_vanilla3.desc=Skaff en jetpack av diamant
+
+# en: Enable Mekanism Integration
+advancement.simplyjetpacks.mek.desc=Slå på samspill med Mekanism
+
+# en: Mekanism Jetpacks
+advancement.simplyjetpacks.mek.title=Mekanism-jetpacker
+
+# en: Install Simply Jetpacks 2
+advancement.simplyjetpacks.root.desc=Installer Simply Jetpacks 2
+
+# en: Simply Jetpacks 2
+advancement.simplyjetpacks.root.title=Simply Jetpacks 2
+
+# en: Enable Thermal Expansion Integration
+advancement.simplyjetpacks.te.desc=Slå på samspill med Thermal Expansion
+
+# en: Thermal Expansion Jetpacks
+advancement.simplyjetpacks.te.title=Thermal Expansion-jetpacker
+
+# en: Enable Vanilla Integration
+advancement.simplyjetpacks.vanilla.desc=Slå på samspill med vanlig Minecraft
+
+# en: Vanilla Jetpacks
+advancement.simplyjetpacks.vanilla.title=Vanlige jetpacker
+
+# en: disabled
+chat.simplyjetpacks.disabled=av
+
+# en: enabled
+chat.simplyjetpacks.enabled=på
+
+# en: Fluxpack Engine %s
+chat.simplyjetpacks.fluxpack.engine_mode=Fluxpakkens motor er %s
+
+# en: Charger Mode %s
+chat.simplyjetpacks.jetpack.charger_mode=Lademodus er %s
+
+# en: Emergency Hover Mode %s
+chat.simplyjetpacks.jetpack.emergency_hover_mode=Nødsveving er %s
+
+# en: WARNING: User about to die, Emergency Hover Activated!
+chat.simplyjetpacks.jetpack.emergency_hover_mode.msg=ADVARSEL: Brukeren er i livsfare, nødsveving er aktivert!
+
+# en: Jetpack Engine %s
+chat.simplyjetpacks.jetpack.engine_mode=Jetpackens motor er %s
+
+# en: Hover Mode %s
+chat.simplyjetpacks.jetpack.hover_mode=Svevemodus er %s
+
+# en: not available
+chat.simplyjetpacks.not_available=ikke tilgjengelig
+
+# en: Aesthetics Settings
+config.simplyjetpacks.aesthetics=Utseende
+
+# en: Enable Armor 3D Models
+config.simplyjetpacks.aesthetics.enableArmor3DModels=Slå på 3D-modeller for rustning
+
+# en: Adjust Aesthetics Settings.
+config.simplyjetpacks.aesthetics.tooltip=Endre innstillinger for utseende.
+
+# en: Controls Settings
+config.simplyjetpacks.controls=Styring
+
+# en: Custom Controls
+config.simplyjetpacks.controls.customControls=Egne taster
+
+# en: Custom Descend key
+config.simplyjetpacks.controls.descendKey=Egen tast for å synke
+
+# en: The name of the Descend key when Custom Controls are enabled.
+config.simplyjetpacks.controls.descendKey.tooltip=Navnet på synketasten når egne taster er på.
+
+# en: Allow double-tap sprinting while flying
+config.simplyjetpacks.controls.doubleTapSprintInAir=Tillat dobbelttrykk for å løpe i luften
+
+# en: Custom Fly key
+config.simplyjetpacks.controls.flyKey=Egen flygetast
+
+# en: The name of the Fly key when Custom Controls are enabled.
+config.simplyjetpacks.controls.flyKey.tooltip=Navnet på flygetasten når egne taster er på.
+
+# en: Invert Hover Mode Sneaking Behavior
+config.simplyjetpacks.controls.invertHoverSneakingBehavior=Snu snikingen i svevemodus
+
+# en: Invert Hover Mode sneaking behavior.
+config.simplyjetpacks.controls.invertHoverSneakingBehavior.tooltip=Snur hvordan sniking virker i svevemodus.
+
+# en: Adjust Controls Settings.
+config.simplyjetpacks.controls.tooltip=Endre innstillinger for styring.
+
+# en: Crafting Settings
+config.simplyjetpacks.crafting=Fremstillingsinnstillinger
+
+# en: Adjust Crafting Settings.
+config.simplyjetpacks.crafting.tooltip=Endre innstillinger for fremstilling.
+
+# en: GUI Settings
+config.simplyjetpacks.gui=Grensesnittinnstillinger
+
+# en: HUD Offset - X
+config.simplyjetpacks.gui.HUDOffsetX=HUD-forskyvning - X
+
+# en: HUD Offset - Y
+config.simplyjetpacks.gui.HUDOffsetY=HUD-forskyvning - Y
+
+# en: HUD Scale
+config.simplyjetpacks.gui.HUDScale=HUD-størrelse
+
+# en: How large the HUD will be rendered.
+config.simplyjetpacks.gui.HUDScale.tooltip=Hvor stor HUD-en tegnes.
+
+# en: HUD Text Color
+config.simplyjetpacks.gui.HUDTextColor=Tekstfarge på HUD-en
+
+# en: Enable Energy HUD
+config.simplyjetpacks.gui.enableEnergyHUD=Slå på energi-HUD
+
+# en: Enable State HUD
+config.simplyjetpacks.gui.enableStateHUD=Slå på status-HUD
+
+# en: Enable State Messages
+config.simplyjetpacks.gui.enableStateMessages=Slå på statusmeldinger
+
+# en: Hold Shift for Details
+config.simplyjetpacks.gui.holdShiftForDetails=Hold Shift for detaljer
+
+# en: HUD Position
+config.simplyjetpacks.gui.hudPosition=Plassering av HUD-en
+
+# en: Change the position of the HUD.
+config.simplyjetpacks.gui.hudPosition.tooltip=Endre plasseringen av HUD-en.
+
+# en: Minimal Energy HUD
+config.simplyjetpacks.gui.minimalEnergyHUD=Minimal energi-HUD
+
+# en: Exact Energy HUD
+config.simplyjetpacks.gui.showExactEnergyInHUD=Nøyaktig energi-HUD
+
+# en: Show HUD While Chatting
+config.simplyjetpacks.gui.showHUDWhileChatting=Vis HUD-en i nettpratet
+
+# en: Adjust GUI Settings
+config.simplyjetpacks.gui.tooltip=Endre innstillinger for skjermen
+
+# en: Integration Settings
+config.simplyjetpacks.integration=Samspill
+
+# en: EnderIO Integration
+config.simplyjetpacks.integration.enableIntegrationEIO=Samspill med EnderIO
+
+# en: When enabled, Simply Jetpacks will register its EnderIO Jetpacks and Fluxpacks.
+config.simplyjetpacks.integration.enableIntegrationEIO.tooltip=Når dette er på, legger Simply Jetpacks til EnderIO-jetpacker og -fluxpakker.
+
+# en: Immersive Engineering Integration
+config.simplyjetpacks.integration.enableIntegrationIE=Samspill med Immersive Engineering
+
+# en: When enabled, Simply Jetpacks will register its Immersive Engineering Jetpacks.
+config.simplyjetpacks.integration.enableIntegrationIE.tooltip=Når dette er på, legger Simply Jetpacks til Immersive Engineering-jetpacker.
+
+# en: Mekanism Integration
+config.simplyjetpacks.integration.enableIntegrationMek=Samspill med Mekanism
+
+# en: When enabled, Simply Jetpacks will register its Mekanism Jetpacks.
+config.simplyjetpacks.integration.enableIntegrationMek.tooltip=Når dette er på, legger Simply Jetpacks til Mekanism-jetpacker.
+
+# en: Redstone Arsenal Integration
+config.simplyjetpacks.integration.enableIntegrationRA=Samspill med Redstone Arsenal
+
+# en: When enabled, Simply Jetpacks will register its Redstone Arsenal Tier5 Jetpack recipes.
+config.simplyjetpacks.integration.enableIntegrationRA.tooltip=Når dette er på, legger Simply Jetpacks til jetpackoppskrifter på nivå 5 fra Redstone Arsenal.
+
+# en: Redstone Repository Integration
+config.simplyjetpacks.integration.enableIntegrationRR=Samspill med Redstone Repository
+
+# en: When enabled, Simply Jetpacks will register its Redstone Repository Tier5 JetPlate recipes.
+config.simplyjetpacks.integration.enableIntegrationRR.tooltip=Når dette er på, legger Simply Jetpacks til JetPlate-oppskrifter på nivå 5 fra Redstone Repository.
+
+# en: Thermal Dynamics Integration
+config.simplyjetpacks.integration.enableIntegrationTD=Samspill med Thermal Dynamics
+
+# en: When enabled, Simply Jetpacks will register Thermal Dynamics items for thruster recipes.
+config.simplyjetpacks.integration.enableIntegrationTD.tooltip=Når dette er på, bruker oppskriftene for skyvemotorer gjenstander fra Thermal Dynamics.
+
+# en: Thermal Expansion Integration
+config.simplyjetpacks.integration.enableIntegrationTE=Samspill med Thermal Expansion
+
+# en: When enabled, Simply Jetpacks will register its Thermal Expansion Jetpacks and Fluxpacks.
+config.simplyjetpacks.integration.enableIntegrationTE.tooltip=Når dette er på, legger Simply Jetpacks til Thermal Expansion-jetpacker og -fluxpakker.
+
+# en: Vanilla Integration
+config.simplyjetpacks.integration.enableIntegrationVanilla=Samspill med vanlig Minecraft
+
+# en: When enabled, Simply Jetpacks will register its Vanilla Jetpacks.
+config.simplyjetpacks.integration.enableIntegrationVanilla.tooltip=Når dette er på, legger Simply Jetpacks til de vanlige jetpackene.
+
+# en: Redstone Repository Enderium Energy Efficiency Bonus
+config.simplyjetpacks.integration.gelidEnderiumEnergyUsageBonus=Redstone Repository: energibonus for enderium
+
+# en: Item Settings
+config.simplyjetpacks.items=Gjenstandsinnstillinger
+
+# en: Add Redstone Arsenal items if not installed
+config.simplyjetpacks.items.addRAItemsIfNotInstalled=Legg til gjenstander fra Redstone Arsenal hvis den mangler
+
+# en: Enable Fuel Efficiency Enchantment
+config.simplyjetpacks.items.enableFuelEfficiencyEnchantment=Slå på fortryllelsen drivstoffeffektivitet
+
+# en: Enable the Fuel Efficiency enchantment.
+config.simplyjetpacks.items.enableFuelEfficiencyEnchantment.tooltip=Slår på fortryllelsen drivstoffeffektivitet.
+
+# en: Adjust Item Settings.
+config.simplyjetpacks.items.tooltip=Endre innstillinger for gjenstander.
+
+# en: Misc
+config.simplyjetpacks.misc=Diverse
+
+# en: Join Advancements
+config.simplyjetpacks.misc.joinAdvancements=Fremskritt ved innlogging
+
+# en: Adjust various variables
+config.simplyjetpacks.misc.tooltip=Endre ulike verdier
+
+# en: Sound Settings
+config.simplyjetpacks.sounds=Lydinnstillinger
+
+# en: Jetpack Sounds
+config.simplyjetpacks.sounds.jetpackSounds=Jetpacklyder
+
+# en: When enabled, jetpacks will make sounds when used.
+config.simplyjetpacks.sounds.jetpackSounds.tooltip=Når dette er på, lager jetpacker lyd når de brukes.
+
+# en: Adjust Sound Settings.
+config.simplyjetpacks.sounds.tooltip=Endre lydinnstillinger.
+
+# en: Simply Jetpacks Configuration
+config.simplyjetpacks.title=Oppsett for Simply Jetpacks
+
+# en: Tuning Settings
+config.simplyjetpacks.tuning=Finjustering
+
+# en: Vertical Acceleration
+config.simplyjetpacks.tuning.accelVertical=Loddrett akselerasjon
+
+# en: Armor Energy Per Hit
+config.simplyjetpacks.tuning.armorEnergyPerHit=Rustningsenergi per treff
+
+# en: Armor Reduction
+config.simplyjetpacks.tuning.armorReduction=Skadereduksjon
+
+# en: Charger Mode
+config.simplyjetpacks.tuning.chargerMode=Lademodus
+
+# en: When enabled, this Jetpack will be able to activate Charger Mode.
+config.simplyjetpacks.tuning.chargerMode.tooltip=Når dette er på, kan denne jetpacken slå på lademodus.
+
+# en: Emergency Hover Mode
+config.simplyjetpacks.tuning.emergencyHoverMode=Nødsveving
+
+# en: Enchantability
+config.simplyjetpacks.tuning.enchantability=Fortryllbarhet
+
+# en: Energy Capacity
+config.simplyjetpacks.tuning.energyCapacity=Energikapasitet
+
+# en: The maximum amount of energy that this pack can hold.
+config.simplyjetpacks.tuning.energyCapacity.tooltip=Hvor mye energi denne pakken rommer.
+
+# en: Energy Per Tick In
+config.simplyjetpacks.tuning.energyPerTickIn=Energi inn per tikk
+
+# en: Energy Per Tick Out
+config.simplyjetpacks.tuning.energyPerTickOut=Energi ut per tikk
+
+# en: Energy Usage
+config.simplyjetpacks.tuning.energyUsage=Energiforbruk
+
+# en: Sideways Speed
+config.simplyjetpacks.tuning.speedSideways=Fart sidelengs
+
+# en: Vertical Speed
+config.simplyjetpacks.tuning.speedVertical=Loddrett hastighet
+
+# en: The maximum vertical speed of this Jetpack when flying.
+config.simplyjetpacks.tuning.speedVertical.tooltip=Den høyeste loddrette farten til denne jetpacken under flyging.
+
+# en: Vertical Speed (Hover Mode)
+config.simplyjetpacks.tuning.speedVerticalHover=Loddrett fart (svevemodus)
+
+# en: The maximum vertical speed of this Jetpack when flying in Hover Mode.
+config.simplyjetpacks.tuning.speedVerticalHover.tooltip=Den høyeste loddrette farten til denne jetpacken i svevemodus.
+
+# en: Vertical Speed (Hover Mode / Slow Descent)
+config.simplyjetpacks.tuning.speedVerticalHoverSlow=Loddrett fart (svevemodus / langsom nedstigning)
+
+# en: Sprint Energy Usage Multiplier
+config.simplyjetpacks.tuning.sprintEnergyModifier=Energifaktor ved løping
+
+# en: Sprint Speed Multiplier
+config.simplyjetpacks.tuning.sprintSpeedModifier=Fartsfaktor ved løping
+
+# en: Tune Jetpack and Fluxpack values.
+config.simplyjetpacks.tuning.tooltip=Finjuster verdiene for jetpacker og fluxpakker.
+
+# en: %1$s spontaneously detonated
+death.attack.jetpack_explode.player=%1$s sprengtes helt av seg selv
+
+# en: %1$s attempted to fly a potato
+death.attack.jetpack_potato.player=%1$s prøvde å fly en potet
+
+# en: %1$s ran out of energy and hit the ground to hard
+death.fall.jetpack_no_energy.player=%1$s gikk tom for energi og traff bakken for hardt
+
+# en: %1$s did not enable hover and hit the ground to hard
+death.fall.jetpack_no_hover.player=%1$s slo ikke på sveving og traff bakken for hardt
+
+# en: Fuel Efficiency
+enchantment.simplyjetpacks.fuel_efficiency=Drivstoffeffektivitet
+
+# en: Toggle Charger
+gui.simplyjetpacks.button.toggleCharger=Lading av/på
+
+# en: Toggle Emergency Hover Mode
+gui.simplyjetpacks.button.toggleEHover=Nødsveving av/på
+
+# en: Toggle Engine
+gui.simplyjetpacks.button.toggleEngine=Motor av/på
+
+# en: Toggle Hover Mode
+gui.simplyjetpacks.button.toggleHover=Svevemodus av/på
+
+# en: Depleted
+gui.simplyjetpacks.hud.energy.depleted=Tom
+
+# en: Fluxpack Energy
+gui.simplyjetpacks.hud.fluxpack.energy=Fluxpakkens energi
+
+# en: Jetpack Energy
+gui.simplyjetpacks.hud.jetpack.energy=Jetpackens energi
+
+# en: Charger
+gui.simplyjetpacks.hud.state.charger=Lader
+
+# en: Emergency Hover
+gui.simplyjetpacks.hud.state.eHover=Nødsveving
+
+# en: Engine
+gui.simplyjetpacks.hud.state.engine=Motor
+
+# en: Hover
+gui.simplyjetpacks.hud.state.hover=Sveving
+
+# en: Silicon Armor Plating
+item.simplyjetpacks.armorplating_eio1.name=Rustningsplate av silisium
+
+# en: Conductive Iron Armor Plating
+item.simplyjetpacks.armorplating_eio2.name=Rustningsplate av ledende jern
+
+# en: Electrical Steel Armor Plating
+item.simplyjetpacks.armorplating_eio3.name=Rustningsplate av elektrostål
+
+# en: Dark Steel Armor Plating
+item.simplyjetpacks.armorplating_eio4.name=Rustningsplate av mørkstål
+
+# en: Tough Fabric Padding
+item.simplyjetpacks.armorplating_ie1.name=Polstring av solid stoff
+
+# en: Iron Armor Plating
+item.simplyjetpacks.armorplating_ie2.name=Rustningsplate av jern
+
+# en: Steel Armor Plating
+item.simplyjetpacks.armorplating_ie3.name=Rustningsplate av stål
+
+# en: Basic Armor Plating
+item.simplyjetpacks.armorplating_mek1.name=Enkel rustningsplate
+
+# en: Advanced Armor Plating
+item.simplyjetpacks.armorplating_mek2.name=Avansert rustningsplate
+
+# en: Elite Armor Plating
+item.simplyjetpacks.armorplating_mek3.name=Eliterustningsplate
+
+# en: Ultimate Armor Plating
+item.simplyjetpacks.armorplating_mek4.name=Ultimat rustningsplate
+
+# en: Iron Armor Plating
+item.simplyjetpacks.armorplating_te1.name=Rustningsplate av jern
+
+# en: Bronze Armor Plating
+item.simplyjetpacks.armorplating_te2.name=Rustningsplate av bronse
+
+# en: Invar Armor Plating
+item.simplyjetpacks.armorplating_te3.name=Rustningsplate av invar
+
+# en: Enderium Armor Plating
+item.simplyjetpacks.armorplating_te4.name=Rustningsplate av enderium
+
+# en: Fluxed Armor Plating
+item.simplyjetpacks.flux_armorplating.name=Fluxladd rustningsplate
+
+# en: Flux-Infused Chestplate Assembly
+item.simplyjetpacks.flux_plate.name=Fluxladd brystplateenhet
+
+# en: Creative Fluxpack
+item.simplyjetpacks.fluxpack_creative.name=Kreativ fluxpakke
+
+# en: Basic Capacitor Pack
+item.simplyjetpacks.fluxpack_eio1.name=Enkel kondensatorpakke
+
+# en: Basic Capacitor Pack (Armored)
+item.simplyjetpacks.fluxpack_eio1_armored.name=Enkel kondensatorpakke (pansret)
+
+# en: Double-Layer Capacitor Pack
+item.simplyjetpacks.fluxpack_eio2.name=Dobbeltlags kondensatorpakke
+
+# en: Double-Layer Capacitor Pack (Armored)
+item.simplyjetpacks.fluxpack_eio2_armored.name=Dobbeltlags kondensatorpakke (pansret)
+
+# en: Octadic Capacitor Pack
+item.simplyjetpacks.fluxpack_eio3.name=Oktadisk kondensatorpakke
+
+# en: Octadic Capacitor Pack (Armored)
+item.simplyjetpacks.fluxpack_eio3_armored.name=Oktadisk kondensatorpakke (pansret)
+
+# en: Leadstone Fluxpack
+item.simplyjetpacks.fluxpack_te1.name=Fluxpakke av blystein
+
+# en: Leadstone Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te1_armored.name=Fluxpakke av blystein (pansret)
+
+# en: Hardened Fluxpack
+item.simplyjetpacks.fluxpack_te2.name=Herdet fluxpakke
+
+# en: Hardened Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te2_armored.name=Herdet fluxpakke (pansret)
+
+# en: Reinforced Fluxpack
+item.simplyjetpacks.fluxpack_te3.name=Forsterket fluxpakke
+
+# en: Reinforced Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te3_armored.name=Forsterket fluxpakke (pansret)
+
+# en: Resonant Fluxpack
+item.simplyjetpacks.fluxpack_te4.name=Resonant fluxpakke
+
+# en: Resonant Fluxpack (Armored)
+item.simplyjetpacks.fluxpack_te4_armored.name=Resonant fluxpakke (pansret)
+
+# en: Dark Soularium Ingot
+item.simplyjetpacks.ingot_dark_soularium.name=Barre av mørkt soularium
+
+# en: Creative Jetpack
+item.simplyjetpacks.jetpack_creative.name=Kreativ jetpack
+
+# en: Conductive Iron Jetpack
+item.simplyjetpacks.jetpack_eio1.name=Jetpack av ledende jern
+
+# en: Conductive Iron Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio1_armored.name=Jetpack av ledende jern (pansret)
+
+# en: Electrical Steel Jetpack
+item.simplyjetpacks.jetpack_eio2.name=Jetpack av elektrostål
+
+# en: Electrical Steel Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio2_armored.name=Jetpack av elektrostål (pansret)
+
+# en: Energetic Jetpack
+item.simplyjetpacks.jetpack_eio3.name=Energisk jetpack
+
+# en: Energetic Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio3_armored.name=Energisk jetpack (pansret)
+
+# en: Vibrant Jetpack
+item.simplyjetpacks.jetpack_eio4.name=Vibrerende jetpack
+
+# en: Vibrant Jetpack (Armored)
+item.simplyjetpacks.jetpack_eio4_armored.name=Vibrerende jetpack (pansret)
+
+# en: Dark Soularium JetPlate
+item.simplyjetpacks.jetpack_eio5.name=JetPlate av mørkt soularium
+
+# en: Low Voltage Jetpack
+item.simplyjetpacks.jetpack_ie1.name=Lavspent jetpack
+
+# en: Low Voltage Jetpack (Armored)
+item.simplyjetpacks.jetpack_ie1_armored.name=Lavspent jetpack (pansret)
+
+# en: Medium Voltage Jetpack
+item.simplyjetpacks.jetpack_ie2.name=Mellomspent jetpack
+
+# en: Medium Voltage Jetpack (Armored)
+item.simplyjetpacks.jetpack_ie2_armored.name=Mellomspent jetpack (pansret)
+
+# en: High Voltage Jetpack
+item.simplyjetpacks.jetpack_ie3.name=Høyspent jetpack
+
+# en: High Voltage Jetpack (Armored)
+item.simplyjetpacks.jetpack_ie3_armored.name=Høyspent jetpack (pansret)
+
+# en: Basic Jetpack
+item.simplyjetpacks.jetpack_mek1.name=Enkel jetpack
+
+# en: Basic Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek1_armored.name=Enkel jetpack (pansret)
+
+# en: Advanced Jetpack
+item.simplyjetpacks.jetpack_mek2.name=Avansert jetpack
+
+# en: Advanced Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek2_armored.name=Avansert jetpack (pansret)
+
+# en: Elite Jetpack
+item.simplyjetpacks.jetpack_mek3.name=Elitejetpack
+
+# en: Elite Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek3_armored.name=Elitejetpack (pansret)
+
+# en: Ultimate Jetpack
+item.simplyjetpacks.jetpack_mek4.name=Ultimat jetpack
+
+# en: Ultimate Jetpack (Armored)
+item.simplyjetpacks.jetpack_mek4_armored.name=Ultimat jetpack (pansret)
+
+# en: Potato Jetpack
+item.simplyjetpacks.jetpack_potato.name=Potetjetpack
+
+# en: Leadstone Jetpack
+item.simplyjetpacks.jetpack_te1.name=Jetpack av blystein
+
+# en: Leadstone Jetpack (Armored)
+item.simplyjetpacks.jetpack_te1_armored.name=Jetpack av blystein (pansret)
+
+# en: Hardened Jetpack
+item.simplyjetpacks.jetpack_te2.name=Herdet jetpack
+
+# en: Hardened Jetpack (Armored)
+item.simplyjetpacks.jetpack_te2_armored.name=Herdet jetpack (pansret)
+
+# en: Reinforced Jetpack
+item.simplyjetpacks.jetpack_te3.name=Forsterket jetpack
+
+# en: Reinforced Jetpack (Armored)
+item.simplyjetpacks.jetpack_te3_armored.name=Forsterket jetpack (pansret)
+
+# en: Resonant Jetpack
+item.simplyjetpacks.jetpack_te4.name=Resonant jetpack
+
+# en: Resonant Jetpack (Armored)
+item.simplyjetpacks.jetpack_te4_armored.name=Resonant jetpack (pansret)
+
+# en: Flux-Infused JetPlate
+item.simplyjetpacks.jetpack_te5.name=Fluxladd JetPlate
+
+# en: Enderium Flux-Infused JetPlate
+item.simplyjetpacks.jetpack_te5_enderium.name=Fluxladd JetPlate av enderium
+
+# en: Iron Jetpack
+item.simplyjetpacks.jetpack_vanilla1.name=Jetpack av jern
+
+# en: Iron Jetpack (Armored)
+item.simplyjetpacks.jetpack_vanilla1_armored.name=Jetpack av jern (pansret)
+
+# en: Gold Jetpack
+item.simplyjetpacks.jetpack_vanilla2.name=Jetpack av gull
+
+# en: Gold Jetpack (Armored)
+item.simplyjetpacks.jetpack_vanilla2_armored.name=Jetpack av gull (pansret)
+
+# en: Diamond Jetpack
+item.simplyjetpacks.jetpack_vanilla3.name=Jetpack av diamant
+
+# en: Diamond Jetpack (Armored)
+item.simplyjetpacks.jetpack_vanilla3_armored.name=Jetpack av diamant (pansret)
+
+# en: Leather Strap
+item.simplyjetpacks.leather_strap.name=Lærreim
+
+# en: Mysterious Potato
+item.simplyjetpacks.mysterious_potato.name=Mystisk potet
+
+# en: Particle Customizer (Default)
+item.simplyjetpacks.particle_default.name=Partikkeltilpasser (standard)
+
+# en: Particle Customizer (None)
+item.simplyjetpacks.particle_none.name=Partikkeltilpasser (ingen)
+
+# en: Particle Customizer (Rainbow)
+item.simplyjetpacks.particle_rainbow.name=Partikkeltilpasser (regnbue)
+
+# en: Particle Customizer (Smoke)
+item.simplyjetpacks.particle_smoke.name=Partikkeltilpasser (røyk)
+
+# en: Pilot Goggles
+item.simplyjetpacks.pilot_goggles.name=Pilotbriller
+
+# en: Reinforced Glider Wing
+item.simplyjetpacks.reinforced_glider_wing.name=Forsterket hanggliderving
+
+# en: Conductive Iron Thruster
+item.simplyjetpacks.thruster_eio1.name=Skyvemotor av ledende jern
+
+# en: Electrical Steel Thruster
+item.simplyjetpacks.thruster_eio2.name=Skyvemotor av elektrostål
+
+# en: Energetic Thruster
+item.simplyjetpacks.thruster_eio3.name=Energisk skyvemotor
+
+# en: Vibrant Thruster
+item.simplyjetpacks.thruster_eio4.name=Vibrerende skyvemotor
+
+# en: Dark Soularium Thruster
+item.simplyjetpacks.thruster_eio5.name=Skyvemotor av mørkt soularium
+
+# en: Low Voltage Thruster
+item.simplyjetpacks.thruster_ie1.name=Lavspent skyvemotor
+
+# en: Medium Voltage Thruster
+item.simplyjetpacks.thruster_ie2.name=Mellomspent skyvemotor
+
+# en: High Voltage Thruster
+item.simplyjetpacks.thruster_ie3.name=Høyspent skyvemotor
+
+# en: Basic Thruster
+item.simplyjetpacks.thruster_mek1.name=Enkel skyvemotor
+
+# en: Advanced Thruster
+item.simplyjetpacks.thruster_mek2.name=Avansert skyvemotor
+
+# en: Elite Thruster
+item.simplyjetpacks.thruster_mek3.name=Eliteskyvemotor
+
+# en: Ultimate Thruster
+item.simplyjetpacks.thruster_mek4.name=Ultimat skyvemotor
+
+# en: Leadstone Thruster
+item.simplyjetpacks.thruster_te1.name=Skyvemotor av blystein
+
+# en: Hardened Thruster
+item.simplyjetpacks.thruster_te2.name=Herdet skyvemotor
+
+# en: Reinforced Thruster
+item.simplyjetpacks.thruster_te3.name=Forsterket skyvemotor
+
+# en: Resonant Thruster
+item.simplyjetpacks.thruster_te4.name=Resonant skyvemotor
+
+# en: Fluxed Thruster
+item.simplyjetpacks.thruster_te5.name=Fluxladd skyvemotor
+
+# en: Iron Thruster
+item.simplyjetpacks.thruster_vanilla1.name=Skyvemotor av jern
+
+# en: Gold Thruster
+item.simplyjetpacks.thruster_vanilla2.name=Skyvemotor av gull
+
+# en: Diamond Thruster
+item.simplyjetpacks.thruster_vanilla3.name=Skyvemotor av diamant
+
+# en: Cryotheum Coolant Unit
+item.simplyjetpacks.unit_cryotheum.name=Kjøleenhet med cryotheum
+
+# en: Cryotheum Coolant Unit (Empty)
+item.simplyjetpacks.unit_cryotheum_empty.name=Kjøleenhet med cryotheum (tom)
+
+# en: Flight Control Unit
+item.simplyjetpacks.unit_flight_control.name=Flygekontrollenhet
+
+# en: Flight Control Unit (Empty)
+item.simplyjetpacks.unit_flight_control_empty.name=Flygekontrollenhet (tom)
+
+# en: Glowstone Elevation Unit
+item.simplyjetpacks.unit_glowstone.name=Løfteenhet med glødestein
+
+# en: Glowstone Elevation Unit (Empty)
+item.simplyjetpacks.unit_glowstone_empty.name=Løfteenhet med glødestein (tom)
+
+# en: Simply Jetpacks 2
+itemGroup.simplyjetpacks.main=Simply Jetpacks 2
+
+# en: Simply Jetpacks 2
+keybind.simplyjetpacks.category=Simply Jetpacks 2
+
+# en: Toggle Jetpack Charger
+keybind.simplyjetpacks.charger=Jetpacklading av/på
+
+# en: Toggle Emergency Hover Mode
+keybind.simplyjetpacks.emergency_hover=Nødsveving av/på
+
+# en: Toggle Jetpack/Fluxpack Engine
+keybind.simplyjetpacks.engine=Motor i jetpack/fluxpakke av/på
+
+# en: Toggle Jetpack/Fluxpack GUI
+keybind.simplyjetpacks.gui=Visning for jetpack/fluxpakke av/på
+
+# en: Toggle Hover Mode
+keybind.simplyjetpacks.hover=Svevemodus av/på
+
+# en: *Jetpack Noises*
+subtitle.simplyjetpacks.jetpack=*jetpacklyder*
+
+# en: *Jetpack Other Noises*
+subtitle.simplyjetpacks.jetpack_other=*andre jetpacklyder*
+
+# en: *Rocket Noises*
+subtitle.simplyjetpacks.rocket=*rakettlyder*
+
+# en: Charger Rate
+tooltip.simplyjetpacks.chargerRate=Ladefart
+
+# en: Charger Mode
+tooltip.simplyjetpacks.charger_mode=Lademodus
+
+# en: Disabled
+tooltip.simplyjetpacks.disabled=Slått av
+
+# en: Emergency Hover Mode
+tooltip.simplyjetpacks.emergency_hover_mode=Nødsveving
+
+# en: Enabled
+tooltip.simplyjetpacks.enabled=På
+
+# en: Supercooled! Energy Usage Rate %s%%
+tooltip.simplyjetpacks.enderium_energy_bonus=Superkjølt! Energiforbruk: %s%%
+
+# en: Makes a Flux-Infused JetPlate look like an Enderium Flux armor piece.
+tooltip.simplyjetpacks.enderium_upgrade.description.1=Får en fluxladd JetPlate til å se ut som en rustningsdel av enderiumflux.
+
+# en: an Enderium Flux armor piece.
+tooltip.simplyjetpacks.enderium_upgrade.description.2=en rustningsdel av enderiumflux.
+
+# en: Infinite Energy
+tooltip.simplyjetpacks.energy.infinite=Uendelig energi
+
+# en: None
+tooltip.simplyjetpacks.energy.none=Ingen
+
+# en: %s RF/t
+tooltip.simplyjetpacks.energyPerTick=%s RF/t
+
+# en: Receive
+tooltip.simplyjetpacks.energyReceive=Motta
+
+# en: Send
+tooltip.simplyjetpacks.energySend=Send
+
+# en: Energy Usage
+tooltip.simplyjetpacks.energyUsage=Energiforbruk
+
+# en: %s/%s RF
+tooltip.simplyjetpacks.energyWithMax=%s/%s RF
+
+# en: Charges armor and held items when active.
+tooltip.simplyjetpacks.fluxpack.description.1=Lader rustning og gjenstander i hånden når den er på.
+
+# en: Must be worn as a chestplate.
+tooltip.simplyjetpacks.fluxpack.description.2=Må bæres som brystplate.
+
+# en: Hold %s for Details
+tooltip.simplyjetpacks.holdShift=Hold %s for detaljer
+
+# en: Shift
+tooltip.simplyjetpacks.holdShift.shift=Shift
+
+# en: Hover Mode
+tooltip.simplyjetpacks.hover_mode=Svevemodus
+
+# en: Allows flight when active.
+tooltip.simplyjetpacks.jetpack.description.1=Lar deg fly når den er på.
+
+# en: Must be worn as a chestplate.
+tooltip.simplyjetpacks.jetpack.description.2=Må bæres som brystplate.
+
+# en: Clever! But not survivable.
+tooltip.simplyjetpacks.jetpack_potato.warning=Lurt! Men ikke mulig i overlevelse.
+
+# en: Allows flight and can charge items when active.
+tooltip.simplyjetpacks.jetplate.description.1=Lar deg fly og kan lade gjenstander når den er på.
+
+# en: Must be worn as a chestplate.
+tooltip.simplyjetpacks.jetplate.description.2=Må bæres som brystplate.
+
+# en: Can do the thing...
+tooltip.simplyjetpacks.mysterious_potato.description=Kan gjøre greia …
+
+# en: No
+tooltip.simplyjetpacks.no=Nei
+
+# en: Off
+tooltip.simplyjetpacks.off=Av
+
+# en: On
+tooltip.simplyjetpacks.on=På
+
+# en: Used to customize a Jetpack's particles.
+tooltip.simplyjetpacks.particle_customizers.description.1=Endrer partiklene til en jetpack.
+
+# en: Craft with a Jetpack to apply.
+tooltip.simplyjetpacks.particle_customizers.description.2=Sett den sammen med en jetpack for å bruke den.
+
+# en: Particles
+tooltip.simplyjetpacks.particles=Partikler
+
+# en: Default
+tooltip.simplyjetpacks.particles.0=Standard
+
+# en: None
+tooltip.simplyjetpacks.particles.1=Ingen
+
+# en: Smoke
+tooltip.simplyjetpacks.particles.2=Røyk
+
+# en: Rainbow
+tooltip.simplyjetpacks.particles.3=Regnbue
+
+# en: Only the best goggles for the best pilot!
+tooltip.simplyjetpacks.pilot_goggles.description.1=Bare de beste brillene til den beste piloten!
+
+# en: Redstone Arsenal is not installed.
+tooltip.simplyjetpacks.ra_replacement.description.1=Redstone Arsenal er ikke installert.
+
+# en: So instead, have this blatant rip-off
+tooltip.simplyjetpacks.ra_replacement.description.2=Så her får du i stedet en frekk kopi
+
+# en: of one if its items.
+tooltip.simplyjetpacks.ra_replacement.description.3=av en av gjenstandene derfra.
+
+# en: State
+tooltip.simplyjetpacks.state=Status
+
+# en: Tier %d
+tooltip.simplyjetpacks.tier=Nivå %d
+
+# en: Yes
+tooltip.simplyjetpacks.yes=Ja
+
+# en: When enabled, worn Jetpacks and Fluxpacks will have a 3D armor model. Otherwise, flat textures will be used.
+config.simplyjetpacks.aesthetics.enableArmor3DModels.tooltip=Når dette er på, vises jetpacker og fluxpakker på ryggen som 3D-modeller. Ellers brukes flate teksturer.
+
+# en: When enabled, the key codes specified here will be used for the fly and descend keys. Otherwise, the vanilla jump and sneak keys will be used.
+config.simplyjetpacks.controls.customControls.tooltip=Når dette er på, brukes tastekodene her til å fly og gå ned. Ellers brukes de vanlige tastene for å hoppe og snike.
+
+# en: The HUD display will be shifted horizontally by this value. This value may be negative.
+config.simplyjetpacks.gui.HUDOffsetX.tooltip=HUD-visningen flyttes vannrett med denne verdien. Den kan være negativ.
+
+# en: The HUD display will be shifted vertically by this value. This value may be negative.
+config.simplyjetpacks.gui.HUDOffsetY.tooltip=HUD-visningen flyttes loddrett med denne verdien. Den kan være negativ.
+
+# en: Change the text color in the HUD. (Note: Color is in Integer form)
+config.simplyjetpacks.gui.HUDTextColor.tooltip=Endre tekstfargen i HUD-en. (Merk: Fargen oppgis som heltall)
+
+# en: When enabled, a HUD that displays the energy level of the currently worn Jetpack or Fluxpack will show.
+config.simplyjetpacks.gui.enableEnergyHUD.tooltip=Når dette er på, vises energinivået til jetpacken eller fluxpakken du har på deg, i en HUD.
+
+# en: When enabled, the HUD that displays the states (engine/hover/charger) of the currently worn Jetpack or Fluxpack will show.
+config.simplyjetpacks.gui.enableStateHUD.tooltip=Når dette er på, vises statusen (motor/sveving/lader) til jetpacken eller fluxpakken du har på deg, i en HUD.
+
+# en: When enabled, switching Jetpacks or Fluxpacks on or off, or changing their modes will display a status message above the inventory bar.
+config.simplyjetpacks.gui.enableStateMessages.tooltip=Når dette er på, vises en melding over inventarlinjen når du slår jetpacker eller fluxpakker av eller på eller bytter modus.
+
+# en: When enabled, item details are only shown in the tooltip when holding Shift.
+config.simplyjetpacks.gui.holdShiftForDetails.tooltip=Når dette er på, vises detaljer i verktøytipset bare når du holder Shift.
+
+# en: When enabled, only the energy amounts themselves will be rendered on the energy HUD.
+config.simplyjetpacks.gui.minimalEnergyHUD.tooltip=Når dette er på, vises bare selve energimengdene i energi-HUD-en.
+
+# en: When enabled, the energy HUD will display the exact amount of RF rather than just a percentage.
+config.simplyjetpacks.gui.showExactEnergyInHUD.tooltip=Når dette er på, viser energi-HUD-en den nøyaktige mengden RF i stedet for bare en prosent.
+
+# en: When enabled, the HUD will display even when the chat window is opened.
+config.simplyjetpacks.gui.showHUDWhileChatting.tooltip=Når dette er på, vises HUD-en også når chatvinduet er åpent.
+
+# en: When set to a value between 0-100, changes the energy efficiency bonus of the Enderium Armored Jetplate (Example: 80 uses energy at 80% rate).
+config.simplyjetpacks.integration.gelidEnderiumEnergyUsageBonus.tooltip=En verdi mellom 0 og 100 endrer energibonusen til den pansrede jetplaten av enderium (eksempel: 80 bruker 80% av energien).
+
+# en: Turn Integration with other mods on or off. (Note: Integrations for different mods are not explicitly balanced around each other!)
+config.simplyjetpacks.integration.tooltip=Slå støtte for andre mods av eller på. (Merk: Støtten for ulike mods er ikke spesielt balansert mot hverandre!)
+
+# en: When enabled, Simply Jetpacks will register some crafting components from Redstone Arsenal to make the Flux-Infused JetPlate craftable if Redstone Arsenal is not installed.
+config.simplyjetpacks.items.addRAItemsIfNotInstalled.tooltip=Når dette er på, registrerer Simply Jetpacks noen deler fra Redstone Arsenal, så den fluxladde jetplaten kan lages også uten Redstone Arsenal.
+
+# en: When enabled, you will get several advancements when joining a world for the first time.
+config.simplyjetpacks.misc.joinAdvancements.tooltip=Når dette er på, får du flere fremskritt når du går inn i en verden for første gang.
+
+# en: The vertical acceleration of this Jetpack when flying, every tick, this amount of vertical speed will be added until maximum speed is reached.
+config.simplyjetpacks.tuning.accelVertical.tooltip=Hvor raskt jetpacken stiger. I hvert tikk økes den loddrette farten med denne verdien til toppfarten er nådd.
+
+# en: How much energy is lost from this Jetpack/Fluxpack when the user is hit, if armored.
+config.simplyjetpacks.tuning.armorEnergyPerHit.tooltip=Hvor mye energi jetpacken/fluxpakken mister når brukeren blir truffet, hvis den er pansret.
+
+# en: How well this Jetpack/Fluxpack can protect the user from damage, if armored. The higher the value, the stronger the armor will be.
+config.simplyjetpacks.tuning.armorReduction.tooltip=Hvor godt jetpacken/fluxpakken beskytter mot skade, hvis den er pansret. Jo høyere verdi, desto sterkere rustning.
+
+# en: When enabled, this Jetpack will be able to activate Hover Mode automatically when the wearer is about to die from a fall.
+config.simplyjetpacks.tuning.emergencyHoverMode.tooltip=Når dette er på, kan jetpacken slå på svevemodus automatisk når bæreren er i ferd med å dø av et fall.
+
+# en: The enchantability of this Jetpack/Fluxpack. If set to 0, no enchantments can be applied.
+config.simplyjetpacks.tuning.enchantability.tooltip=Hvor lett jetpacken/fluxpakken er å fortrylle. Med 0 kan den ikke fortrylles.
+
+# en: The amount of energy that can be inserted into this Jetpack/Fluxpack per tick from external sources.
+config.simplyjetpacks.tuning.energyPerTickIn.tooltip=Hvor mye energi jetpacken/fluxpakken kan ta imot per tikk utenfra.
+
+# en: The amount of energy that can be extracted from this Jetpack/Fluxpack per tick by external sources. Also determines how quickly Jetpacks/Fluxpacks can charge other items.
+config.simplyjetpacks.tuning.energyPerTickOut.tooltip=Hvor mye energi som kan tas ut av jetpacken/fluxpakken per tikk. Bestemmer også hvor raskt den kan lade andre gjenstander.
+
+# en: The amount of energy that this Jetpack/Fluxpack uses every tick, when being used.
+config.simplyjetpacks.tuning.energyUsage.tooltip=Hvor mye energi jetpacken/fluxpakken bruker per tikk når den er i bruk.
+
+# en: The speed of this Jetpack when flying sideways. This is mostly noticeable in Hover Mode.
+config.simplyjetpacks.tuning.speedSideways.tooltip=Hvor raskt jetpacken flyr sidelengs. Merkes mest i svevemodus.
+
+# en: The maximum vertical speed of this Jetpack when slowly descending in Hover Mode.
+config.simplyjetpacks.tuning.speedVerticalHoverSlow.tooltip=Største loddrette fart når jetpacken synker langsomt i svevemodus.
+
+# en: How much more energy this Jetpack will use when sprinting. Setting this to 1.0 will make sprinting have no effect on energy usage.
+config.simplyjetpacks.tuning.sprintEnergyModifier.tooltip=Hvor mye mer energi jetpacken bruker når du løper. Med 1.0 har det ingen virkning på forbruket å løpe.
+
+# en: How much faster this Jetpack will fly forward when sprinting. Setting this to 1.0 will make sprinting have no effect apart from the added speed from vanilla.
+config.simplyjetpacks.tuning.sprintSpeedModifier.tooltip=Hvor mye raskere jetpacken flyr fremover når du løper. Med 1.0 har det ingen virkning ut over den vanlige farten.
+
+# en: When enabled, sprinting by double-tapping the forward key will work while flying with a Jetpack. Can be used as an easier way to activate a Jetpack's boost while airborne (the sprint key also works).
+config.simplyjetpacks.controls.doubleTapSprintInAir.tooltip=Når dette er på, kan du spurte ved å dobbelttrykke på fremovertasten mens du flyr med en jetpack. Det kan være en enklere måte å bruke turboen til en jetpack på i luften (spurtetasten virker også).

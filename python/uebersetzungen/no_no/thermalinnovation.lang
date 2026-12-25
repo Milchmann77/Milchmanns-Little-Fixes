@@ -1,0 +1,232 @@
+# thermalinnovation (ThermalInnovation-1.12.2-0.3.6.1-universal.jar)
+
+# en: Mines blocks using Redstone Flux.
+info.thermalinnovation.drill.a.0=Graver ut blokker med Redstone Flux.
+
+# en: §ePress (%s) to adjust the drilling area.§r
+info.thermalinnovation.drill.b.0=§eTrykk (%s) for å justere boreområdet.§r
+
+# en: Single Block
+info.thermalinnovation.drill.c.0=Én blokk
+
+# en: Tunnel: 1x2
+info.thermalinnovation.drill.c.1=Tunnel: 1x2
+
+# en: Area: 3x3
+info.thermalinnovation.drill.c.2=Område: 3x3
+
+# en: Area: 3x3x3
+info.thermalinnovation.drill.c.3=Område: 3x3x3
+
+# en: Area: 5x5
+info.thermalinnovation.drill.c.4=Område: 5x5
+
+# en: Stores and injects potions. Can infuse the wielder.
+info.thermalinnovation.injector.a.0=Lagrer og sprøyter inn eliksirer. Kan gi bæreren effekter.
+
+# en: Use on an Entity to inject the contained potion.
+info.thermalinnovation.injector.a.1=Bruk den på en skapning for å sprøyte inn eliksiren.
+
+# en: Use while sneaking to inject yourself.
+info.thermalinnovation.injector.a.2=Bruk den mens du sniker for å sette sprøyten på deg selv.
+
+# en: §bPress (%s) to enable auto-infuse.§r
+info.thermalinnovation.injector.b.0=§bTrykk (%s) for å slå på automatisk innsprøyting.§r
+
+# en: §ePress (%s) to disable auto-infuse.§r
+info.thermalinnovation.injector.b.1=§eTrykk (%s) for å slå av automatisk innsprøyting.§r
+
+# en: Auto-Infuse Disabled
+info.thermalinnovation.injector.c.0=Automatisk innsprøyting er av
+
+# en: Auto-Infuse Enabled
+info.thermalinnovation.injector.c.1=Automatisk innsprøyting er på
+
+# en: Effects:
+info.thermalinnovation.injector.d=Effekter:
+
+# en: Attracts items to the wielder.
+info.thermalinnovation.magnet.a.0=Trekker gjenstander til bæreren.
+
+# en: Use to attract items at the target location.
+info.thermalinnovation.magnet.a.1=Bruk den for å trekke til deg gjenstander ved målet.
+
+# en: Use while sneaking to configure.
+info.thermalinnovation.magnet.a.2=Bruk den mens du sniker for å stille den inn.
+
+# en: §bPress (%s) to enable attraction.§r
+info.thermalinnovation.magnet.b.0=§bTrykk (%s) for å slå på tiltrekning.§r
+
+# en: §ePress (%s) to disable attraction.§r
+info.thermalinnovation.magnet.b.1=§eTrykk (%s) for å slå av tiltrekning.§r
+
+# en: Attraction Disabled
+info.thermalinnovation.magnet.c.0=Tiltrekning er av
+
+# en: Attraction Enabled
+info.thermalinnovation.magnet.c.1=Tiltrekning er på
+
+# en: Imbues arrows with potions.
+info.thermalinnovation.quiver.a.0=Tilsetter piler eliksir.
+
+# en: Use to add arrows from your inventory to the quiver.
+info.thermalinnovation.quiver.a.1=Bruk den for å legge piler fra inventaret i koggeret.
+
+# en: Use while sneaking to remove arrows from the quiver.
+info.thermalinnovation.quiver.a.2=Bruk den mens du sniker for å ta piler ut av koggeret.
+
+# en: §bPress (%s) to enable arrow imbuing.§r
+info.thermalinnovation.quiver.b.0=§bTrykk (%s) for å slå på eliksirpiler.§r
+
+# en: §ePress (%s) to disable arrow imbuing.§r
+info.thermalinnovation.quiver.b.1=§eTrykk (%s) for å slå av eliksirpiler.§r
+
+# en: Imbuing Disabled
+info.thermalinnovation.quiver.c.0=Eliksirpiler er av
+
+# en: Imbuing Enabled
+info.thermalinnovation.quiver.c.1=Eliksirpiler er på
+
+# en: Effects:
+info.thermalinnovation.quiver.d=Effekter:
+
+# en: Cuts blocks using Redstone Flux.
+info.thermalinnovation.saw.a.0=Skjærer blokker med Redstone Flux.
+
+# en: §ePress (%s) to adjust the cutting area.§r
+info.thermalinnovation.saw.b.0=§eTrykk (%s) for å justere skjæreområdet.§r
+
+# en: Single Block
+info.thermalinnovation.saw.c.0=Én blokk
+
+# en: Tunnel: 1x3
+info.thermalinnovation.saw.c.1=Tunnel: 1x3
+
+# en: Area: 3x3
+info.thermalinnovation.saw.c.2=Område: 3x3
+
+# en: Area: 3x3x3
+info.thermalinnovation.saw.c.3=Område: 3x3x3
+
+# en: Area: 5x5
+info.thermalinnovation.saw.c.4=Område: 5x5
+
+# en: Fluxbore (Creative)
+item.thermalinnovation.drill.creative.name=Fluxbor (kreativ)
+
+# en: Fluxbore (Basic)
+item.thermalinnovation.drill.standard0.name=Fluxbor (enkel)
+
+# en: Fluxbore (Hardened)
+item.thermalinnovation.drill.standard1.name=Fluxbor (herdet)
+
+# en: Fluxbore (Reinforced)
+item.thermalinnovation.drill.standard2.name=Fluxbor (forsterket)
+
+# en: Fluxbore (Signalum)
+item.thermalinnovation.drill.standard3.name=Fluxbor (signalum)
+
+# en: Fluxbore (Resonant)
+item.thermalinnovation.drill.standard4.name=Fluxbor (resonant)
+
+# en: Hypoinfuser (Creative)
+item.thermalinnovation.injector.creative.name=Sprøytepistol (kreativ)
+
+# en: Hypoinfuser (Basic)
+item.thermalinnovation.injector.standard0.name=Sprøytepistol (enkel)
+
+# en: Hypoinfuser (Hardened)
+item.thermalinnovation.injector.standard1.name=Sprøytepistol (herdet)
+
+# en: Hypoinfuser (Reinforced)
+item.thermalinnovation.injector.standard2.name=Sprøytepistol (forsterket)
+
+# en: Hypoinfuser (Signalum)
+item.thermalinnovation.injector.standard3.name=Sprøytepistol (signalum)
+
+# en: Hypoinfuser (Resonant)
+item.thermalinnovation.injector.standard4.name=Sprøytepistol (resonant)
+
+# en: Excavation Beam (Creative)
+item.thermalinnovation.laser.creative.name=Gravestråle (kreativ)
+
+# en: Excavation Beam (Basic)
+item.thermalinnovation.laser.standard0.name=Gravestråle (enkel)
+
+# en: Excavation Beam (Hardened)
+item.thermalinnovation.laser.standard1.name=Gravestråle (herdet)
+
+# en: Excavation Beam (Reinforced)
+item.thermalinnovation.laser.standard2.name=Gravestråle (forsterket)
+
+# en: Excavation Beam (Signalum)
+item.thermalinnovation.laser.standard3.name=Gravestråle (signalum)
+
+# en: Excavation Beam (Resonant)
+item.thermalinnovation.laser.standard4.name=Gravestråle (resonant)
+
+# en: Fluxomagnet (Creative)
+item.thermalinnovation.magnet.creative.name=Fluxmagnet (kreativ)
+
+# en: Fluxomagnet
+item.thermalinnovation.magnet.name=Fluxmagnet
+
+# en: Fluxomagnet (Basic)
+item.thermalinnovation.magnet.standard0.name=Fluxmagnet (enkel)
+
+# en: Fluxomagnet (Hardened)
+item.thermalinnovation.magnet.standard1.name=Fluxmagnet (herdet)
+
+# en: Fluxomagnet (Reinforced)
+item.thermalinnovation.magnet.standard2.name=Fluxmagnet (forsterket)
+
+# en: Fluxomagnet (Signalum)
+item.thermalinnovation.magnet.standard3.name=Fluxmagnet (signalum)
+
+# en: Fluxomagnet (Resonant)
+item.thermalinnovation.magnet.standard4.name=Fluxmagnet (resonant)
+
+# en: Alchemical Quiver (Creative)
+item.thermalinnovation.quiver.creative.name=Alkymikogger (kreativ)
+
+# en: Alchemical Quiver (Basic)
+item.thermalinnovation.quiver.standard0.name=Alkymikogger (enkel)
+
+# en: Alchemical Quiver (Hardened)
+item.thermalinnovation.quiver.standard1.name=Alkymikogger (herdet)
+
+# en: Alchemical Quiver (Reinforced)
+item.thermalinnovation.quiver.standard2.name=Alkymikogger (forsterket)
+
+# en: Alchemical Quiver (Signalum)
+item.thermalinnovation.quiver.standard3.name=Alkymikogger (signalum)
+
+# en: Alchemical Quiver (Resonant)
+item.thermalinnovation.quiver.standard4.name=Alkymikogger (resonant)
+
+# en: Fluxsaw (Creative)
+item.thermalinnovation.saw.creative.name=Fluxsag (kreativ)
+
+# en: Fluxsaw (Basic)
+item.thermalinnovation.saw.standard0.name=Fluxsag (enkel)
+
+# en: Fluxsaw (Hardened)
+item.thermalinnovation.saw.standard1.name=Fluxsag (herdet)
+
+# en: Fluxsaw (Reinforced)
+item.thermalinnovation.saw.standard2.name=Fluxsag (forsterket)
+
+# en: Fluxsaw (Signalum)
+item.thermalinnovation.saw.standard3.name=Fluxsag (signalum)
+
+# en: Fluxsaw (Resonant)
+item.thermalinnovation.saw.standard4.name=Fluxsag (resonant)
+
+# en: Thermal Innovation
+itemGroup.thermalinnovation.creativeTab=Thermal Innovation
+
+# en: Configure which items this Fluxomagnet can attract.
+tab.thermalinnovation.magnet.filter.0=Velg hvilke gjenstander denne fluxmagneten kan trekke til seg.
+
+# en: Clever, huh?
+tab.thermalinnovation.magnet.filter.1=Smart, hva?

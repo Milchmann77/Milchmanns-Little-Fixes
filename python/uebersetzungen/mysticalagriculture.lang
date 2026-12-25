@@ -2531,3 +2531,21 @@ tooltip.ma.water_breathing=Unterwasseratmung
 
 # en: Wither Resistance
 tooltip.ma.wither_resistance=Wither-Resistenz
+
+# en: Increases your sickle's reaping radius to 7x7x7.
+desc.ma.charm_reaping_aoe=Vergrößert den Erntebereich deiner Sichel auf 7x7x7.
+
+# en: Increases your scythe's scything and attack radius to 5x5.
+desc.ma.charm_scything_aoe=Vergrößert den Mäh- und Angriffsbereich deiner Sense auf 5x5.
+
+# en: Increases your shears' animal shearing radius to 5x5 and block shearing radius to 3x3x3.
+desc.ma.charm_shearing_aoe=Vergrößert den Bereich deiner Schere auf 5x5 bei Tieren und 3x3x3 bei Blöcken.
+
+# en: To make a Glowstone Lamp, simply right-click on a §8Mystical Machine Frame §0with a block of Glowstone. \n\nYou can take out the Glowstone at any time by shift right-clicking the block with an empty hand.
+desc.tile.ma.glowstone_lamp=Für eine Glowstonelampe klickst du einfach mit einem Glowstone-Block rechts auf einen §8Mystischen Maschinenrahmen§0. \n\nMit Shift + Rechtsklick mit leerer Hand nimmst du den Glowstone jederzeit wieder heraus.
+
+# en: An un-collectable torch that can only be placed by a Supremium Pickaxe with a Miner's Vision charm.
+desc.tile.ma.miners_torch=Eine Fackel, die man nicht aufheben kann. Nur eine Supremium-Spitzhacke mit dem Talisman Bergmannsblick kann sie setzen.
+
+# en: Converts seeds into their respective crop output. It runs on the power of theoretical energy, which means you don't need to give it any power.
+desc.tile.ma.seed_reprocessor=Macht aus Samen ihren jeweiligen Ertrag. Läuft mit theoretischer Energie, du musst sie also nicht mit Strom versorgen.

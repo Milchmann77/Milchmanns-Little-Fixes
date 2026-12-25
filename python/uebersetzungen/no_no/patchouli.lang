@@ -1,0 +1,229 @@
+# patchouli (Patchouli-1.0-23.6.jar)
+
+# en: Guide Book
+item.patchouli:guide_book.name=Guidebok
+
+# en: Patchouli
+item.patchouli:intro_book.name=Patchouli
+
+# en: Documentation for everyone
+item.patchouli:intro_book.subtitle=Dokumentasjon for alle
+
+# en: Not as fun landing text but still here.
+item.patchouli:test_book_1.landing=Ikke så morsom velkomsttekst, men den er her likevel.
+
+# en: Test Book 1
+item.patchouli:test_book_1.name=Prøvebok 1
+
+# en: Landing text! It even supports $(2)colors$() and $(4)the $(bold)like$()!
+item.patchouli:test_book_2.landing=Velkomsttekst! Den støtter til og med $(2)farger$() og $(4)slikt $(bold)noe$()!
+
+# en: Test Book 2
+item.patchouli:test_book_2.name=Prøvebok 2
+
+# en: This book changes colors when you unlock entries!
+item.patchouli:test_completion.landing=Denne boken skifter farge når du låser opp oppføringer!
+
+# en: Test Advancement-Driven Book
+item.patchouli:test_completion.name=Prøvebok styrt av fremskritt
+
+# en: Add Bookmark
+patchouli.gui.lexicon.add_bookmark=Legg til bokmerke
+
+# en: Added by %s
+patchouli.gui.lexicon.added_by=Lagt til av %s
+
+# en: Advancements
+patchouli.gui.lexicon.button.advancements=Fremskritt
+
+# en: Back
+patchouli.gui.lexicon.button.back=Tilbake
+
+# en: Shift-Click to return to Home
+patchouli.gui.lexicon.button.back.info=Shift-klikk for å gå til forsiden
+
+# en: Configuration
+patchouli.gui.lexicon.button.config=Konfigurasjon
+
+# en: Editor
+patchouli.gui.lexicon.button.editor=Redigering
+
+# en: (Shift-Click to Reload)
+patchouli.gui.lexicon.button.editor.info=(Shift-klikk for å laste på nytt)
+
+# en: History
+patchouli.gui.lexicon.button.history=Historikk
+
+# en: Next
+patchouli.gui.lexicon.button.next_page=Neste
+
+# en: Previous
+patchouli.gui.lexicon.button.prev_page=Forrige
+
+# en: Resize UI
+patchouli.gui.lexicon.button.resize=Endre størrelse
+
+# en: Default
+patchouli.gui.lexicon.button.resize.size0=Standard
+
+# en: Small
+patchouli.gui.lexicon.button.resize.size1=Liten
+
+# en: Medium
+patchouli.gui.lexicon.button.resize.size2=Middels
+
+# en: Medium-Large
+patchouli.gui.lexicon.button.resize.size3=Middels stor
+
+# en: Large
+patchouli.gui.lexicon.button.resize.size4=Stor
+
+# en: Huge
+patchouli.gui.lexicon.button.resize.size5=Enorm
+
+# en: How large is your monitor even?
+patchouli.gui.lexicon.button.resize.size6=Hvor stor er egentlig skjermen din?
+
+# en: Visualize
+patchouli.gui.lexicon.button.visualize=Vis
+
+# en: (Click again to clear)
+patchouli.gui.lexicon.button.visualize.info=(Klikk igjen for å tømme)
+
+# en: Categories
+patchouli.gui.lexicon.categories=Kategorier
+
+# en: Chapters
+patchouli.gui.lexicon.chapters=Kapitler
+
+# en: Complete!
+patchouli.gui.lexicon.complete=Ferdig!
+
+# en: Writer's
+patchouli.gui.lexicon.dev_edition=Forfatterens
+
+# en: %s Edition
+patchouli.gui.lexicon.edition_str=%s utgave
+
+# en: Book Editor
+patchouli.gui.lexicon.editor=Bokredigerer
+
+# en: Mock Header
+patchouli.gui.lexicon.editor.mock_header=Prøveoverskrift
+
+# en: (External Link)
+patchouli.gui.lexicon.external_link=(ekstern lenke)
+
+# en: Reading History
+patchouli.gui.lexicon.history=Lesehistorikk
+
+# en: Incomplete
+patchouli.gui.lexicon.incomplete=Ikke ferdig
+
+# en: Entry Index
+patchouli.gui.lexicon.index=Register
+
+# en: Keybind: %s
+patchouli.gui.lexicon.keybind=Tast: %s
+
+# en: No such keybind: %s
+patchouli.gui.lexicon.keybind_missing=Tasten finnes ikke: %s
+
+# en: (Placeholder landing text, define your own in your book json file!)
+patchouli.gui.lexicon.landing_info=(Plassholder for velkomsttekst, skriv din egen i json-filen til boken!)
+
+# en: Loading error!
+patchouli.gui.lexicon.loading_error=Feil ved lasting!
+
+# en: (Hover for info)
+patchouli.gui.lexicon.loading_error_hover=(hold musepekeren over for info)
+
+# en: Check your log for more
+patchouli.gui.lexicon.loading_error_log=Se i loggen for mer
+
+# en: (Locked)
+patchouli.gui.lexicon.locked=(låst)
+
+# en: Mark Complete
+patchouli.gui.lexicon.mark_complete=Merk som ferdig
+
+# en: Mark Incomplete
+patchouli.gui.lexicon.mark_incomplete=Merk som ikke ferdig
+
+# en: Visualized Structure
+patchouli.gui.lexicon.multiblock_bookmark=Vist struktur
+
+# en: (Clear blocks marked in red)
+patchouli.gui.lexicon.needs_air=(Fjern blokkene som er merket med rødt)
+
+# en: No Results
+patchouli.gui.lexicon.no_results=Ingen treff
+
+# en: Right-Click a Block to anchor the Structure
+patchouli.gui.lexicon.not_anchored=Høyreklikk på en blokk for å feste strukturen
+
+# en: Objective
+patchouli.gui.lexicon.objective=Mål
+
+# en: Unlock Progress:
+patchouli.gui.lexicon.progress_meter=Låst opp:
+
+# en: %d/%d Unlocked
+patchouli.gui.lexicon.progress_tooltip=%d/%d låst opp
+
+# en: Complete Advancements to unlock more!
+patchouli.gui.lexicon.progress_tooltip.info=Fullfør fremskritt for å låse opp mer!
+
+# en: Plus %d Secrets
+patchouli.gui.lexicon.progress_tooltip.secret=Pluss %d hemmeligheter
+
+# en: Plus 1 Secret
+patchouli.gui.lexicon.progress_tooltip.secret1=Pluss 1 hemmelighet
+
+# en: Related Chapters
+patchouli.gui.lexicon.relations=Beslektede kapitler
+
+# en: Books Reloaded. Took %d ms.
+patchouli.gui.lexicon.reloaded=Bøkene er lastet på nytt. Det tok %d ms.
+
+# en: (Shift-Click to Remove)
+patchouli.gui.lexicon.remove_bookmark=(Shift-klikk for å fjerne)
+
+# en: Shapeless
+patchouli.gui.lexicon.shapeless=Formløs
+
+# en: Shift-Click for Recipe
+patchouli.gui.lexicon.shift_for_recipe=Shift-klikk for oppskrift
+
+# en: Sneak to view
+patchouli.gui.lexicon.sneak=Snik for å se
+
+# en: Complete!
+patchouli.gui.lexicon.structure_complete=Ferdig!
+
+# en: New Chapters
+patchouli.gui.lexicon.toast=Nye kapitler
+
+# en: New Chapters Unlocked
+patchouli.gui.lexicon.toast.info=Nye kapitler er låst opp
+
+# en: View entry
+patchouli.gui.lexicon.view=Vis oppføring
+
+# en: Page Turns
+patchouli.subtitle.book_flip=Side blas om
+
+# en: Book Opens
+patchouli.subtitle.book_open=Bok åpnes
+
+# en: With $(item)Patchouli$(), you can make easy to read, advancement unlockable $(thing)books$() for mods and modpacks!
+item.patchouli:intro_book.landing=Med $(item)Patchouli$() kan du lage lettleste $(thing)bøker$() til mods og modpakker, som låses opp med fremskritt!
+
+# en: This is an editor for Patchouli book entries. It's meant to be used for development or translation. There's no use for it if you're a player.$(br2)Please reference the $(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)Patchouli wiki$() for usable control codes.
+patchouli.gui.lexicon.editor.info=Dette er en redigerer for oppføringer i Patchouli-bøker. Den er ment for utvikling eller oversettelse. Er du spiller, har du ikke bruk for den.$(br2)Se $(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)Patchouli-wikien$() for kontrollkoder du kan bruke.
+
+# en: This section stores the previous few chapters you've visited.$(br2)Chapters are automatically added and removed as you browse through the book. Should you wish to keep them referenced for longer, you may bookmark them. $(br2)$(o)Tip: Try shift-clicking a chapter button!$()
+patchouli.gui.lexicon.history.info=Her lagres de siste kapitlene du har besøkt.$(br2)Kapitler legges til og fjernes automatisk mens du blar i boken. Vil du ha dem for hånden lenger, kan du sette bokmerke. $(br2)$(o)Tips: Prøv å Shift-klikke på en kapittelknapp!$()
+
+# en: An index of every chapter available in this book.$(br2)You may search through the index, or any other category, by simply typing in your query. A search bar will then appear to assist you.
+patchouli.gui.lexicon.index.info=Et register over alle kapitlene i denne boken.$(br2)Du kan søke i registeret eller i en hvilken som helst annen kategori ved bare å skrive inn det du leter etter. Da dukker det opp et søkefelt som hjelper deg.

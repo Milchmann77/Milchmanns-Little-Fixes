@@ -4875,3 +4875,513 @@ tipped_arrow.effect.enderio.floating=Pfeil des Aufstiegs
 
 # en: Arrow of Decay
 tipped_arrow.effect.enderio.withering=Pfeil des Verfalls
+
+# en: Combine some plant matter and animal products into dye
+enderio.advancement.sagmill.5_green.desc=Mische Pflanzenreste und tierische Erzeugnisse zu Farbstoff
+
+# en: Combine some coal dust and animal products into dye
+enderio.advancement.sagmill.7_black.desc=Mische Kohlenstaub und tierische Erzeugnisse zu Farbstoff
+
+# en: %1$s panel(s) producing %2$s µI/t now and %3$s µI/t peak
+enderio.block_solar_panel.probe.production=%1$s Panel(s) erzeugen jetzt %2$s µI/t, höchstens %3$s µI/t
+
+# en: Dumping failed, cannot put liquids into the output tank while the Vat is working
+enderio.chat.vat.dump.active=Ablassen fehlgeschlagen: Solange der Bottich arbeitet, passt keine Flüssigkeit in den Ausgangstank
+
+# en: The config command allows you to manipulate the Ender IO configuration on a dedicated server. This is not intended as a primary way of configuring Ender IO. For that, you should start a singleplayer game and use the configuration GUI, then upload the config files to the server.
+enderio.command.config.help.0=Mit dem Befehl „config“ lässt sich die Konfiguration von Ender IO auf einem dedizierten Server ändern. Als Hauptweg zum Einstellen von Ender IO ist er nicht gedacht. Starte dafür lieber ein Einzelspielerspiel, benutze das Einstellungsmenü und lade die Konfigurationsdateien dann auf den Server hoch.
+
+# en: This command acts on the raw config values as they are stored in the config file. That means you can enter invalid values, just like you can with the file. An just as with those, invalid values will silently be ignored here, too.
+enderio.command.config.help.1=Dieser Befehl arbeitet mit den rohen Werten, wie sie in der Konfigurationsdatei stehen. Du kannst also genau wie in der Datei auch ungültige Werte eingeben, und wie dort werden ungültige Werte auch hier stillschweigend ignoriert.
+
+# en: When you set a config value, it will first be held in memory. You need to manually save it with the save command to have it written into the config file.
+enderio.command.config.help.2=Ein gesetzter Wert wird zunächst nur im Speicher gehalten. Damit er in der Konfigurationsdatei landet, musst du ihn mit dem Befehl „save“ von Hand speichern.
+
+# en: The configuration contains 3 kinds of values: Ones that are synced to clients when they connect, ones that are client-only, and ones that must be set to the same value on both manually. Only the first kind can be safely changed with this command-but clients must reconnect for the sync to happen.
+enderio.command.config.help.3=Die Konfiguration enthält 3 Arten von Werten: solche, die beim Verbinden an die Clients übertragen werden, solche, die nur für den Client gelten, und solche, die auf beiden Seiten von Hand gleich eingestellt werden müssen. Nur die erste Art lässt sich mit diesem Befehl gefahrlos ändern – die Clients müssen sich dafür aber neu verbinden.
+
+# en: We recommand that you always run a "config get" on a config value before changing it. This will display the comment which also contains information on possible values. Also, the "list" command can be used to search for sections. Just ender a partial name.
+enderio.command.config.help.4=Wir empfehlen, einen Wert vor dem Ändern immer erst mit „config get“ anzusehen. Dabei wird auch der Kommentar mit den möglichen Werten angezeigt. Mit dem Befehl „list“ kannst du außerdem nach Abschnitten suchen. Gib einfach einen Teil des Namens ein.
+
+# en: Setting this value on the server probably has no effect
+enderio.command.config.warn.clientvalue=Diesen Wert auf dem Server zu setzen, hat wahrscheinlich keine Wirkung
+
+# en: This value must ALSO be set on the clients, it is NOT synced"
+enderio.command.config.warn.notsynced=Dieser Wert muss AUCH auf den Clients gesetzt werden, er wird NICHT übertragen
+
+# en: You need to save the config for this change to persist
+enderio.command.config.warn.save=Damit diese Änderung bestehen bleibt, musst du die Konfiguration speichern
+
+# en: Allows editing upgrades of a single item in the field.
+enderio.darksteel.upgrade.anvil.0.tooltip.detailed.line1=Erlaubt es, unterwegs die Upgrades eines einzelnen Gegenstands zu ändern.
+
+# en: Activate with a hotkey or by shift-right-clicking any upgradeable item that doesn't do anything else when doing that.
+enderio.darksteel.upgrade.anvil.0.tooltip.detailed.line2=Mit einer Taste aktivieren oder mit Umschalt-Rechtsklick auf jeden aufrüstbaren Gegenstand, der dabei sonst nichts tut.
+
+# en: Allows editing upgrades of all equipped items in the field.
+enderio.darksteel.upgrade.anvil.1.tooltip.detailed.line1=Erlaubt es, unterwegs die Upgrades aller angelegten Gegenstände zu ändern.
+
+# en: Activate with a hotkey or by shift-right-clicking any upgradeable item that doesn't do anything else when doing that.
+enderio.darksteel.upgrade.anvil.1.tooltip.detailed.line2=Mit einer Taste aktivieren oder mit Umschalt-Rechtsklick auf jeden aufrüstbaren Gegenstand, der dabei sonst nichts tut.
+
+# en: Provides full anvil functionality and allows editing upgrades of any item in the field.
+enderio.darksteel.upgrade.anvil.2.tooltip.detailed.line1=Bietet alle Funktionen eines Ambosses und erlaubt es, unterwegs die Upgrades jedes Gegenstands zu ändern.
+
+# en: Activate with a hotkey or by shift-right-clicking any upgradeable item that doesn't do anything else when doing that.
+enderio.darksteel.upgrade.anvil.2.tooltip.detailed.line2=Mit einer Taste aktivieren oder mit Umschalt-Rechtsklick auf jeden aufrüstbaren Gegenstand, der dabei sonst nichts tut.
+
+# en: Set the hotkey to open it in the game options
+enderio.darksteel.upgrade.inv.0.tooltip.detailed.line3=Die Taste zum Öffnen legst du in den Spieloptionen fest
+
+# en: Set the hotkey to open it in the game options
+enderio.darksteel.upgrade.inv.1.tooltip.detailed.line2=Die Taste zum Öffnen legst du in den Spieloptionen fest
+
+# en: Set the hotkey to open it in the game options
+enderio.darksteel.upgrade.inv.2.tooltip.detailed.line2=Die Taste zum Öffnen legst du in den Spieloptionen fest
+
+# en: Allows you to walk up blocks as if they were stairs.
+enderio.darksteel.upgrade.step_assist.tooltip.detailed.line1=Lässt dich Blöcke hinauflaufen, als wären sie Treppen.
+
+# en: Adds explosive power to the pickaxe, damaging surrounding blocks while mining.
+enderio.darksteel.upgrade.tnt.0.tooltip.detailed.line1=Gibt der Spitzhacke Sprengkraft, die beim Abbauen auch umliegende Blöcke beschädigt.
+
+# en: Adds more explosive power to the pickaxe, damaging surrounding blocks while mining.
+enderio.darksteel.upgrade.tnt.1.tooltip.detailed.line1=Gibt der Spitzhacke mehr Sprengkraft, die beim Abbauen auch umliegende Blöcke beschädigt.
+
+# en: Adds even more explosive power to the pickaxe, damaging surrounding blocks while mining.
+enderio.darksteel.upgrade.tnt.2.tooltip.detailed.line1=Gibt der Spitzhacke noch mehr Sprengkraft, die beim Abbauen auch umliegende Blöcke beschädigt.
+
+# en: Adds ridiculous explosive power to the pickaxe, damaging surrounding blocks while mining.
+enderio.darksteel.upgrade.tnt.3.tooltip.detailed.line1=Gibt der Spitzhacke lächerlich viel Sprengkraft, die beim Abbauen auch umliegende Blöcke beschädigt.
+
+# en: Adds ludicrous explosive power to the pickaxe, damaging surrounding blocks while mining.
+enderio.darksteel.upgrade.tnt.4.tooltip.detailed.line1=Gibt der Spitzhacke wahnwitzig viel Sprengkraft, die beim Abbauen auch umliegende Blöcke beschädigt.
+
+# en: Hold shift and R-Click to teleport or activate a travel anchor or Ender IO
+enderio.darksteel.upgrade.travel.tooltip.detailed.line1=Umschalt halten und rechtsklicken, um dich zu teleportieren oder einen Reiseanker oder Ender IO zu benutzen
+
+# en: (Open the GUI with shift-right-click, using any Dark Anvil or with the Anvil upgrades)
+enderio.darksteel.upgrades.tooltip.apply.line2=(Die Oberfläche öffnest du mit Umschalt-Rechtsklick, mit einem Dunklen Amboss oder mit den Amboss-Upgrades)
+
+# en: Optional: If no snapshot is set, the inventory content will be used as filter
+enderio.gui.existing.item_filter.snapshot2=Optional: Ist keine Momentaufnahme gesetzt, dient der Inhalt des Inventars als Filter
+
+# en: Stops the impulse hopper from sorting items into the output slots if there are items in there already.
+enderio.gui.impulse_hopper.locked.tooltip=Hindert den Impulstrichter daran, Gegenstände in Ausgabeplätze zu sortieren, in denen schon etwas liegt.
+
+# en: Left clicking a stored recipe will try to put
+enderio.gui.inventorypanel.tooltip.addrecipe.line3=Linksklick auf ein gespeichertes Rezept versucht,
+
+# en: Items from the same mod are sorted by name
+enderio.gui.inventorypanel.tooltip.sort.mod_down.line2=Gegenstände desselben Mods werden nach Namen sortiert
+
+# en: Items from the same mod are sorted by name
+enderio.gui.inventorypanel.tooltip.sort.mod_up.line2=Gegenstände desselben Mods werden nach Namen sortiert
+
+# en: Text entered into JEI field will not be remembered.
+enderio.gui.inventorypanel.tooltip.sync.jei.line2=Text im JEI-Feld wird nicht gemerkt.
+
+# en: Selected items will only be sent to this or other sticky outputs
+enderio.gui.item_filter.sticky_enabled2=Ausgewählte Gegenstände gehen nur an diese und andere klebrige Ausgaben
+
+# en: No conduit network attached. The Power Monitor needs to be attached to a conduit network to read data from.
+enderio.gui.power_monitor.no_network_error=Kein Leitungsnetz angeschlossen. Der Energiemonitor muss an einem Leitungsnetz hängen, um Daten daraus zu lesen.
+
+# en: Remaining {0,number,percent}|{1,choice,0#|0<{1}m }{2,number}s|{3,number,#,###} µI
+enderio.gui.stirling_generator.remaining=Verbleibend {0,number,percent}|{1,choice,0#|0<{1}m }{2,number}s|{3,number,#,###} µI
+
+# en: Void slot accepts all items that are not fluid containers
+enderio.gui.tank.void.mode.if_not_container.desc=Der Vernichtungsplatz nimmt alle Gegenstände an, die keine Flüssigkeitsbehälter sind
+
+# en: You have more than 21862 levels, that's too much XP
+enderio.gui.too_many_levels=Du hast mehr als 21862 Level, das ist zu viel Erfahrung
+
+# en: When on, this block can be seen when holding a Staff of Traveling or standing on a Travel Anchor
+enderio.gui.travel_accessable.visible.line2=Wenn an, ist dieser Block zu sehen, während du einen Stab des Reisens hältst oder auf einem Reiseanker stehst
+
+# en: To activate, right click the XP Vacuum with a bucket of Liquid XP.
+enderio.gui.vacuum.prime=Zum Aktivieren den Erfahrungssauger mit einem Eimer flüssiger Erfahrung rechtsklicken.
+
+# en: Allows multiple fluids to be transported on the same line.
+enderio.item_liquid_conduit_ender.tooltip.detailed.line2=Erlaubt es, mehrere Flüssigkeiten in derselben Leitung zu befördern.
+
+# en: Better capacitor gives higher output at higher fuel cost.
+enderio.jei.combustion_generator.range.line2=Ein besserer Kondensator liefert mehr Leistung bei höheren Brennstoffkosten.
+
+# en: Better model gives more output at same fuel cost.
+enderio.jei.combustion_generator.range.line3=Ein besseres Modell liefert mehr Leistung bei gleichen Brennstoffkosten.
+
+# en: Some ancient capacitors that can be found in the world can give even better results than shown here.
+enderio.jei.combustion_generator.range.line4=Manche uralten Kondensatoren, die man in der Welt findet, sind sogar noch besser als hier gezeigt.
+
+# en: Increases the chances of any random outputs, but will not bring them above 100%%
+enderio.jei.grinding_ball.bonus.line1=Erhöht die Chancen aller zufälligen Ausgaben, aber nie über 100%%
+
+# en: Affects the power used per operation, speeding up or slowing down the machine
+enderio.jei.grinding_ball.power.line1=Beeinflusst die Energie je Vorgang und macht die Maschine dadurch schneller oder langsamer
+
+# en: Actual power generated depends on the weather and the angle of sun
+enderio.jei.solar_panel.range.line1=Die tatsächlich erzeugte Energie hängt vom Wetter und vom Stand der Sonne ab
+
+# en: You can decipher ancient runes that translate roughly as "%s". Odd...
+enderio.loot.capacitor.entry.1=Du entzifferst uralte Runen, die ungefähr „%s“ bedeuten. Seltsam ...
+
+# en: By the power of Enderskull, I have the %s!
+enderio.loot.capacitor.entry.2=Bei der Macht von Enderskull, ich habe den %s!
+
+# en: If you had to describe this, "%s" would be a good name.
+enderio.loot.capacitor.entry.3=Müsstest du das hier beschreiben, wäre „%s“ ein guter Name.
+
+# en: If you had to describe this, "%s" would be a bad name.
+enderio.loot.capacitor.entry.4=Müsstest du das hier beschreiben, wäre „%s“ ein schlechter Name.
+
+# en: This "%s" is the property of Randalf the Tinkerer. Unauthorized removal is unauthorized!
+enderio.loot.capacitor.entry.5=Dieser „%s“ ist Eigentum von Randalf dem Bastler. Unbefugtes Entfernen ist unbefugt!
+
+# en: This "%s" is the property of Randalf the Ex-Tinkerer. Unauthorized removal is welcome!
+enderio.loot.capacitor.entry.6=Dieser „%s“ ist Eigentum von Randalf dem Ex-Bastler. Unbefugtes Entfernen ist willkommen!
+
+# en: Your "%s" can now be upgraded free of charge to "Capacitor 1". Press ok or abort to do so.
+enderio.loot.capacitor.entry.7=Dein „%s“ kann jetzt kostenlos auf „Kondensator 1“ aufgerüstet werden. Drücke dafür OK oder Abbrechen.
+
+# en: Put this "%s" into different machines to find out what it does. Or ask aunt Google.
+enderio.loot.capacitor.entry.8=Steck diesen „%s“ in verschiedene Maschinen, um herauszufinden, was er kann. Oder frag Tante Google.
+
+# en: Help! I'm trapped in a video game factory!
+enderio.loot.capacitor.title.23=Hilfe! Ich stecke in einer Videospielfabrik fest!
+
+# en: §4§lThis value is determined by the server!\u000a§e%s
+enderio.network.autosync.connected=§4§lDieser Wert wird vom Server bestimmt!\u000a§e%s
+
+# en: %s\u000a§oThis value must be kept in sync with the server!
+enderio.network.autosync.offline=%s\u000a§oDieser Wert muss mit dem Server übereinstimmen!
+
+# en: ERROR: The Ender IO config value "%s.%s" has different values on the server you are connecting to than in your local installation. As this value influences how the game is started up, it is now too late to use the server-side value. Continuing is not possible. To fix this, manually synchronize the server and client configuration files for Ender IO, or set this value to "%s" manually.
+enderio.network.bad_config=FEHLER: Der Ender-IO-Konfigurationswert „%s.%s“ ist auf dem Server, mit dem du dich verbindest, anders als bei dir. Da er schon beim Start des Spiels wirkt, ist es zu spät, um den Wert des Servers zu übernehmen. Weiter geht es so nicht. Gleiche die Konfigurationsdateien von Ender IO auf Server und Client von Hand ab oder setze diesen Wert von Hand auf „%s“.
+
+# en: %s\u000a§oThis value will be determined by the server.
+enderio.network.manusync=%s\u000a§oDieser Wert wird vom Server bestimmt.
+
+# en: Pickup failed. This entity is §cdead§r as a Norwegian parrot!
+enderio.soulvial.dead.denied=Einfangen fehlgeschlagen. Dieses Wesen ist so §ctot§r wie ein norwegischer Papagei!
+
+# en: Permission §cdenied§r - only owners may pick up owned animals
+enderio.soulvial.owned.denied=Zugriff §cverweigert§r – nur Besitzer dürfen Tiere mit Besitzer aufnehmen
+
+# en: §cNo!$r How would you feel if you had to play this game from inside a bottle?
+enderio.soulvial.player.denied=§cNein!$r Wie würdest du dich fühlen, wenn du dieses Spiel aus einer Flasche heraus spielen müsstest?
+
+# en: Attractor Obelisk at %s: Don't know how to attract %s
+enderio.status.attractor_obelisk.unknown_mob=Anziehungsobelisk bei %s: Weiß nicht, wie man %s anlockt
+
+# en: Collects your items on death but gets used up. Must be in your inventory to work
+item.block_death_pouch.tooltip.detailed=Sammelt beim Tod deine Gegenstände ein, wird dabei aber verbraucht. Muss dafür in deinem Inventar sein
+
+# en: So this is what happens when you leave jello in the freezer too long...
+item.item_alloy_endergy_ingot_crystalline_pink_slime.tooltip.detailed.line1=Das passiert also, wenn man Wackelpudding zu lange im Gefrierfach lässt ...
+
+# en: Transparent: Hides the conduits when painted with a non-solid block
+item.item_conduit_facade.transparent.hardened.tooltip.detailed.line1=Durchsichtig: Versteckt die Leitungen, wenn mit einem nicht massiven Block bemalt
+
+# en: Transparent: Hides the conduits when painted with a non-solid block
+item.item_conduit_facade.transparent.tooltip.detailed.line1=Durchsichtig: Versteckt die Leitungen, wenn mit einem nicht massiven Block bemalt
+
+# en: In probe mode R-Click on a conduit to display details about its network|In copy/paste mode Shift-R-Click to copy a conduit bundle's connection settings|R-Click to paste them|Use Shift-Mouse Wheel or 'Y' to change mode
+item.item_conduit_probe.tooltip.detailed=Im Prüfmodus: Rechtsklick auf eine Leitung zeigt Einzelheiten zu ihrem Netz|Im Kopiermodus: Umschalt-Rechtsklick kopiert die Verbindungseinstellungen eines Leitungsbündels|Rechtsklick fügt sie ein|Modus wechseln mit Umschalt-Mausrad oder „Y“
+
+# en: Harvests full trees when powered (sneak to prevent this)
+item.item_dark_steel_axe.tooltip.multiHarvest=Fällt mit Energie ganze Bäume (Schleichen verhindert das)
+
+# en: Harvests full crowns when powered (sneak to prevent this)
+item.item_dark_steel_crook.tooltip.multiHarvest=Erntet mit Energie ganze Baumkronen (Schleichen verhindert das)
+
+# en: When powered: Endermen can't teleport once hit, extra Damage and Speed
+item.item_dark_steel_sword.tooltip.detailed.line2=Mit Energie: Getroffene Endermen können sich nicht teleportieren, zusätzlicher Schaden und mehr Tempo
+
+# en: Not actually healthy. Contains 253g of sugar, 53g of fat, and 394g of ender dust.
+item.item_ender_food.enderios.tooltip.detailed.line1=Nicht wirklich gesund. Enthält 253 g Zucker, 53 g Fett und 394 g Enderstaub.
+
+# en: Side effects of ender dust include: nausea, dizziness, confusion, and random teleporting.
+item.item_ender_food.enderios.tooltip.detailed.line2=Nebenwirkungen von Enderstaub sind unter anderem Übelkeit, Schwindel, Verwirrung und zufälliges Teleportieren.
+
+# en: Charges all items in your inventory. Right-click to enable/disable.
+item.item_inventory_charger.tooltip.detailed.line1=Lädt alle Gegenstände in deinem Inventar. Rechtsklick zum Ein- und Ausschalten.
+
+# en: Charges all items in your inventory. Right-click to enable/disable.
+item.item_inventory_charger_basic.tooltip.detailed.line1=Lädt alle Gegenstände in deinem Inventar. Rechtsklick zum Ein- und Ausschalten.
+
+# en: Charges neighboring items in your inventory. Right-click to enable/disable.
+item.item_inventory_charger_simple.tooltip.detailed.line1=Lädt benachbarte Gegenstände in deinem Inventar. Rechtsklick zum Ein- und Ausschalten.
+
+# en: Charges all items in your inventory. Right-click to enable/disable.
+item.item_inventory_charger_vibrant.tooltip.detailed.line1=Lädt alle Gegenstände in deinem Inventar. Rechtsklick zum Ein- und Ausschalten.
+
+# en: Allows you to access an Inventory Panel from anywhere in the same dimension when Chunkloaded.
+item.item_inventory_remote_advanced.tooltip.detailed.line1=Damit greifst du von überall in derselben Dimension auf ein Inventarpanel zu, solange dessen Chunk geladen ist.
+
+# en: Crouch-Right-Click a panel to bind the remote to it.
+item.item_inventory_remote_advanced.tooltip.detailed.line2=Schleichen + Rechtsklick auf ein Panel bindet die Fernbedienung daran.
+
+# en: Uses {FLUIDNAME} to open a connection and RF to keep it open.
+item.item_inventory_remote_advanced.tooltip.detailed.line3=Braucht {FLUIDNAME}, um eine Verbindung aufzubauen, und RF, um sie zu halten.
+
+# en: Allows you to access an Inventory Panel from up to 5 chunks away.
+item.item_inventory_remote_basic.tooltip.detailed.line1=Damit greifst du aus bis zu 5 Chunks Entfernung auf ein Inventarpanel zu.
+
+# en: Crouch-Right-Click a panel to bind the remote to it.
+item.item_inventory_remote_basic.tooltip.detailed.line2=Schleichen + Rechtsklick auf ein Panel bindet die Fernbedienung daran.
+
+# en: Uses {FLUIDNAME} to open a connection and RF to keep it open.
+item.item_inventory_remote_basic.tooltip.detailed.line3=Braucht {FLUIDNAME}, um eine Verbindung aufzubauen, und RF, um sie zu halten.
+
+# en: Allows you to access an Inventory Panel from anywhere when Chunkloaded.
+item.item_inventory_remote_ender.tooltip.detailed.line1=Damit greifst du von überall auf ein Inventarpanel zu, solange dessen Chunk geladen ist.
+
+# en: Crouch-Right-Click a panel to bind the remote to it.
+item.item_inventory_remote_ender.tooltip.detailed.line2=Schleichen + Rechtsklick auf ein Panel bindet die Fernbedienung daran.
+
+# en: Uses {FLUIDNAME} to open a connection and RF to keep it open.
+item.item_inventory_remote_ender.tooltip.detailed.line3=Braucht {FLUIDNAME}, um eine Verbindung aufzubauen, und RF, um sie zu halten.
+
+# en: addition to the features of the advanced item filter
+item.item_limited_item_filter.tooltip.detailed.line2=Ergänzung zu den Funktionen des Erweiterten Filters
+
+# en: §7Warning: May contain traces of diamond. Please chew carefully before swallowing. Not gluten free. 
+item.item_material.enhanced_machine_dye.tooltip.detailed.line2=§7Achtung: Kann Spuren von Diamant enthalten. Vor dem Schlucken gründlich kauen. Nicht glutenfrei. 
+
+# en: Randalf got some on him once, and was stuck to his staff of travelling for 6 months...
+item.item_material.infinity_goop.tooltip.detailed.line2=Randalf hat sich einmal damit bekleckert und klebte 6 Monate lang an seinem Stab des Reisens ...
+
+# en: Industrially produced dye with organic and inorganic components. Not biodegradable.
+item.item_material.machine_dye.tooltip.detailed.line1=Industriell hergestellter Farbstoff mit organischen und anorganischen Bestandteilen. Nicht biologisch abbaubar.
+
+# en: §7Not edible. Avoid contact with eyes. In case of contact with eyes, rinse immediately with plenty of water and seek medical advice.
+item.item_material.machine_dye.tooltip.detailed.line2=§7Nicht essbar. Augenkontakt vermeiden. Bei Kontakt mit den Augen sofort mit viel Wasser ausspülen und ärztlichen Rat einholen.
+
+# en: Industrially processed fossil plant matter with a "natural" washed-out color.
+item.item_material.organic_black_dye.tooltip.detailed.line1=Industriell verarbeitete fossile Pflanzenreste mit „natürlich“ ausgewaschener Farbe.
+
+# en: §7Not edible. Avoid contact with eyes. In case of contact with eyes, rinse immediately with plenty of water and seek medical advice.
+item.item_material.organic_black_dye.tooltip.detailed.line2=§7Nicht essbar. Augenkontakt vermeiden. Bei Kontakt mit den Augen sofort mit viel Wasser ausspülen und ärztlichen Rat einholen.
+
+# en: Industrially processed plant matter with a "natural" washed-out color.
+item.item_material.organic_brown_dye.tooltip.detailed.line1=Industriell verarbeitete Pflanzenreste mit „natürlich“ ausgewaschener Farbe.
+
+# en: §7Not edible. Avoid contact with eyes. In case of contact with eyes, rinse immediately with plenty of water and seek medical advice.
+item.item_material.organic_brown_dye.tooltip.detailed.line2=§7Nicht essbar. Augenkontakt vermeiden. Bei Kontakt mit den Augen sofort mit viel Wasser ausspülen und ärztlichen Rat einholen.
+
+# en: Industrially processed plant matter with a "natural" washed-out color.
+item.item_material.organic_green_dye.tooltip.detailed.line1=Industriell verarbeitete Pflanzenreste mit „natürlich“ ausgewaschener Farbe.
+
+# en: §7Not edible. Avoid contact with eyes. In case of contact with eyes, rinse immediately with plenty of water and seek medical advice.
+item.item_material.organic_green_dye.tooltip.detailed.line2=§7Nicht essbar. Augenkontakt vermeiden. Bei Kontakt mit den Augen sofort mit viel Wasser ausspülen und ärztlichen Rat einholen.
+
+# en: High quality enclose toolkit for building your own machines. Made in Germany! High Uality, my friend!
+item.item_material.simple_machine_chassi.tooltip.detailed.line1=Hochwertiger Gehäuse-Bausatz für eigene Maschinen. Made in Germany! Hohe Ualität, mein Freund!
+
+# en: §7Not stainless. Keep away from moisture. Made in town of Gemany, China.
+item.item_material.simple_machine_chassi.tooltip.detailed.line2=§7Nicht rostfrei. Vor Feuchtigkeit schützen. Hergestellt in der Stadt Gemany, China.
+
+# en: A complex framework combining the strength of steel with the elasticity of a soul
+item.item_material.soul_machine_chassi.tooltip.detailed.line1=Ein komplexes Gerüst, das die Festigkeit von Stahl mit der Elastizität einer Seele verbindet
+
+# en: §7If your machine begins making screaming sounds, please call GHAST BUSTERS on 1800 GHASTS
+item.item_material.soul_machine_chassi.tooltip.detailed.line2=§7Wenn deine Maschine zu schreien beginnt, ruf bitte die GHAST BUSTERS unter 1800 GHASTS an
+
+# en: Industrially produced dye with organic and inorganic components. Not biodegradable. May contain traces of ectoplasm.
+item.item_material.soul_machine_dye.tooltip.detailed.line1=Industriell hergestellter Farbstoff mit organischen und anorganischen Bestandteilen. Nicht biologisch abbaubar. Kann Spuren von Ektoplasma enthalten.
+
+# en: §7Not edible. Avoid contact with eyes. In case of contact with eyes, rinse immediately with holy water and seek religous advice.
+item.item_material.soul_machine_dye.tooltip.detailed.line2=§7Nicht essbar. Augenkontakt vermeiden. Bei Kontakt mit den Augen sofort mit Weihwasser ausspülen und geistlichen Rat einholen.
+
+# en: An advanced frame for machinery, but it seems to be missing something...
+item.item_material.unsouled_machine_chassi.tooltip.detailed.line1=Ein fortschrittlicher Rahmen für Maschinen, aber irgendetwas scheint zu fehlen ...
+
+# en: Filters items based on the mod they come from
+item.item_mod_item_filter.tooltip.detailed.line1=Filtert Gegenstände nach dem Mod, aus dem sie stammen
+
+# en: R-Click on a mob to capture its soul
+item.item_soul_vial.tooltip.detailed.line1=Rechtsklick auf eine Kreatur, um ihre Seele einzufangen
+
+# en: §oIt's mine, all mine!§r\nTeleports mined things directly into your inventory.
+modifier.enderpickup.desc=§oMeins, alles meins!§r\nTeleportiert Abgebautes direkt in dein Inventar.
+
+# en: §oOut of my way!§r\nChance to teleport enemies away.
+modifier.enderport.desc=§oAus dem Weg!§r\nChance, Gegner wegzuteleportieren.
+
+# en: Can be used to emit redstone based on stored power levels.
+tile.block_advanced_power_monitor.tooltip.detailed.line3=Kann je nach gespeicherter Energie ein Redstone-Signal ausgeben.
+
+# en: Upgrade with capacitors to increase speed and energy storage
+tile.block_alloy_smelter.tooltip.detailed.line3=Mit Kondensatoren aufrüsten, um Tempo und Energiespeicher zu erhöhen
+
+# en: Specify the mobs to effect by placing their souls within the device
+tile.block_attractor_obelisk.tooltip.detailed.line2=Welche Kreaturen betroffen sind, bestimmst du, indem du ihre Seelen in das Gerät legst
+
+# en: Prevents mobs from spawning within its area of effect
+tile.block_aversion_obelisk.tooltip.detailed.line1=Verhindert, dass in seinem Wirkungsbereich Kreaturen spawnen
+
+# en: Shift-R-Click on a face with an empty hand
+tile.block_cap_bank.tooltip.detailed.line3=Umschalt-Rechtsklick mit leerer Hand auf eine Seite
+
+# en: Admin: Put in a soul vial and optionally an item that will serve as payment for spawning mobs.
+tile.block_creative_spawner.tooltip.detailed.line1=Admin: Lege einen Seelenflakon ein und wahlweise einen Gegenstand, mit dem das Spawnen bezahlt wird.
+
+# en: User: Put in the payment to have mobs spawned (unless the spawner is free).
+tile.block_creative_spawner.tooltip.detailed.line2=Spieler: Lege die Bezahlung ein, damit Kreaturen spawnen (außer der Spawner ist kostenlos).
+
+# en: Uses XP to combine items and a §6book and quill§r to create enchanted books
+tile.block_enchanter.tooltip.detailed.line1=Verbindet mit Erfahrung Gegenstände und ein §6Buch mit Feder§r zu verzauberten Büchern
+
+# en: Upgrade with capacitors to increase speed and energy storage
+tile.block_enhanced_alloy_smelter.tooltip.detailed.line3=Mit Kondensatoren aufrüsten, um Tempo und Energiespeicher zu erhöhen
+
+# en: Upgrade with capacitors to increase speed and energy storage
+tile.block_enhanced_sag_mill.tooltip.detailed.line3=Mit Kondensatoren aufrüsten, um Tempo und Energiespeicher zu erhöhen
+
+# en: Scales with the size of the item's energy storage
+tile.block_enhanced_wired_charger.tooltip.detailed.line2=Richtet sich nach der Größe des Energiespeichers im Gegenstand
+
+# en: Charges items in nearby players inventories. Has twice the range of the Wireless Charging Antenna.
+tile.block_enhanced_wireless_charger.tooltip.detailed.line1=Lädt Gegenstände in den Inventaren von Spielern in der Nähe. Reicht doppelt so weit wie die Kabellose Ladeantenne.
+
+# en: Requires power and appropriate tools (hoe, axe, shears, treetap)
+tile.block_farm_station.tooltip.detailed.line2=Braucht Energie und passendes Werkzeug (Hacke, Axt, Schere, Baumzapfer)
+
+# en: Upgrade with capacitors to increase range, upgrade also increases power use
+tile.block_farm_station.tooltip.detailed.line4=Mit Kondensatoren aufrüsten, um die Reichweite zu erhöhen – das erhöht auch den Energieverbrauch
+
+# en: Grinding down glowstone into ultra-fine particles allows the dust to hang in the air forever.
+tile.block_holier_fog.tooltip.detailed.line1=Mahlt man Glowstone zu ultrafeinen Teilchen, schwebt der Staub für immer in der Luft.
+
+# en: One hand-full of nano-particles can cover a wide area.
+tile.block_holier_fog.tooltip.detailed.line2=Eine Handvoll Nanoteilchen kann eine große Fläche bedecken.
+
+# en: Has a chance of hurting the §lUndead§r§6. Will be washed out by fluids and rain.
+tile.block_holier_fog.tooltip.detailed.line3=Kann §lUntote§r§6 verletzen. Wird von Flüssigkeiten und Regen weggewaschen.
+
+# en: Takes inputed items and only outputs them if there is a full set of required items in the input.
+tile.block_impulse_hopper.tooltip.detailed.line1=Nimmt Gegenstände an und gibt sie erst aus, wenn im Eingang ein vollständiger Satz der benötigten Gegenstände liegt.
+
+# en: When Grains of Infinity are ground to a very fine dust, the dust starts to develop properties of the infinite bedrock it was made from.
+tile.block_infinity_fog.tooltip.detailed.line1=Mahlt man Körner der Unendlichkeit zu sehr feinem Staub, nimmt dieser Eigenschaften des unendlichen Grundgesteins an, aus dem er besteht.
+
+# en: Released into the air it forms a volatile dust cloud. Touching it is unhealthy at the least. And when the dust settles, it may leave some nasty things behind.
+tile.block_infinity_fog.tooltip.detailed.line2=In die Luft entlassen, bildet er eine flüchtige Staubwolke. Sie zu berühren ist mindestens ungesund. Und wenn sich der Staub legt, lässt er vielleicht etwas Unangenehmes zurück.
+
+# en: §6Has a chance of spawning §lEndermen§r§6 and other monsters.
+tile.block_infinity_fog.tooltip.detailed.line3=§6Kann §lEndermen§r§6 und andere Monster spawnen lassen.
+
+# en: Attacks nearby creatures when supplied with a sword and Nutrient Distillation
+tile.block_killer_joe.tooltip.detailed.line1=Greift Kreaturen in der Nähe an, wenn er ein Schwert und Nährstoffdestillat bekommt
+
+# en: Can be cooled by placing cold liquids or ice around it.
+tile.block_lava_generator.tooltip.detailed.line3=Lässt sich kühlen, indem man kalte Flüssigkeiten oder Eis ringsum setzt.
+
+# en: We're looking for a better name. Send suggestions in Discord. Winner gets their name into this tooltip.
+tile.block_niard.tooltip.detailed.line2=Wir suchen einen besseren Namen. Schickt Vorschläge im Discord. Der Name des Gewinners kommt in diesen Tooltip.
+
+# en: - Right-Click with a wrench to enable auto-output
+tile.block_omni_reservoir.tooltip.detailed.line1=- Rechtsklick mit einem Schraubenschlüssel schaltet die automatische Ausgabe ein
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.darksteel.silent.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.darksteel.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.gold.silent.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.gold.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.iron.silent.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.iron.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.soularium.silent.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.soularium.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.stone.silent.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.stone.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.tuned.silent.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.tuned.tooltip.detailed.line2=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.wood.silent.tooltip.detailed.line1=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be painted in painting machine, invisible when painted with Quite Clear Glass
+tile.block_painted_pressure_plate.wood.tooltip.detailed.line1=Lässt sich in der Malmaschine bemalen, unsichtbar, wenn mit Ziemlich klarem Glas bemalt
+
+# en: Can be used to emit redstone based on stored power levels-
+tile.block_power_monitor.tooltip.detailed.line3=Kann je nach gespeicherter Energie ein Redstone-Signal ausgeben-
+
+# en: Upgrade with capacitors to increase speed and energy storage
+tile.block_powered_spawner.tooltip.detailed.line2=Mit Kondensatoren aufrüsten, um Tempo und Energiespeicher zu erhöhen
+
+# en: Relocates mobs that spawn within its area of effect towards it
+tile.block_relocator_obelisk.tooltip.detailed.line1=Zieht Kreaturen, die in seinem Wirkungsbereich spawnen, zu sich
+
+# en: - Add two buckets of water for an infinite water source
+tile.block_reservoir.tooltip.detailed.line2=- Zwei Eimer Wasser ergeben eine unendliche Wasserquelle
+
+# en: - Right-Click with a wrench to enable auto-output
+tile.block_reservoir.tooltip.detailed.line4=- Rechtsklick mit einem Schraubenschlüssel schaltet die automatische Ausgabe ein
+
+# en: Upgrade with capacitors to increase speed and energy storage
+tile.block_sag_mill.tooltip.detailed.line3=Mit Kondensatoren aufrüsten, um Tempo und Energiespeicher zu erhöhen
+
+# en: Slices heads and splices in all sorts of useful things
+tile.block_slice_and_splice.tooltip.detailed.line1=Trennt Köpfe ab und fügt sie in allerlei nützliche Dinge ein
+
+# en: Must have a clear line of sight to the sky
+tile.block_solar_panel.tooltip.detailed.line2=Braucht freie Sicht zum Himmel
+
+# en: Used to convert the type of a broken spawner
+tile.block_soul_binder.tooltip.detailed.line1=Ändert die Art eines Zerstörten Monsterspawners
+
+# en: Can be upgraded to increase output and efficiency with capacitors
+tile.block_stirling_generator.tooltip.detailed.line2=Lässt sich mit Kondensatoren aufrüsten: mehr Leistung und Effizienz
+
+# en: Can be used to empty and fill fluid containers
+tile.block_tank.tooltip.detailed.line2=Zum Leeren und Füllen von Flüssigkeitsbehältern geeignet
+
+# en: Uses power to teleport entities to a specific position and dimension.
+tile.block_tele_pad.tooltip.detailed.line1=Teleportiert mit Energie Wesen an einen bestimmten Ort und in eine bestimmte Dimension.
+
+# en: Transports items, fluids and power wirelessly across any distance and between dimensions
+tile.block_transceiver.tooltip.detailed.line1=Befördert Gegenstände, Flüssigkeiten und Energie kabellos über jede Entfernung und zwischen Dimensionen
+
+# en: Stand on one Anchor, look at another and jump to travel
+tile.block_travel_anchor.tooltip.detailed.line2=Stell dich auf einen Anker, schau zu einem anderen und spring, um zu reisen
+
+# en: Can also be used with the Staff of Travel
+tile.block_travel_anchor.tooltip.detailed.line4=Funktioniert auch mit dem Stab des Reisens
+
+# en: Requires a lot of power and a catalyst fluid
+tile.block_weather_obelisk.tooltip.detailed.line2=Braucht viel Energie und eine Katalysatorflüssigkeit
+
+# en: Scales with the size of the item's energy storage
+tile.block_wired_charger.tooltip.detailed.line2=Richtet sich nach der Größe des Energiespeichers im Gegenstand
+
+# en: Charges items in nearby players inventories. Has a small range, but can be painted and hidden.
+tile.block_wireless_charger.tooltip.detailed.line1=Lädt Gegenstände in den Inventaren von Spielern in der Nähe. Reicht nicht weit, lässt sich aber bemalen und verstecken.
+
+# en: Doubles the range of the Enhanced Wireless Charging Antenna in one direction.
+tile.block_wireless_charger_extension.tooltip.detailed.line1=Verdoppelt die Reichweite der Verbesserten kabellosen Ladeantenne in einer Richtung.
+
+# en: Pulls nearby XP orbs and pushes them into adjacent tanks/conduits.
+tile.block_xp_vacuum.tooltip.detailed.line1=Saugt Erfahrungskugeln aus der Nähe an und drückt sie in angrenzende Tanks und Leitungen.

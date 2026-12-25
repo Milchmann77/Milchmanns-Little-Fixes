@@ -1,0 +1,379 @@
+# projectex (ProjectEX-1.2.0.40.jar)
+
+# en: Balance / Spread
+gui.arcane_tablet.balance=Balanse / fordeling
+
+# en: Clear
+gui.arcane_tablet.clear=Tøm
+
+# en: Rotate
+gui.arcane_tablet.rotate=Roter
+
+# en: Can't use this item in Stone Table!
+gui.stone_table.cant_use=Kan ikke bruke denne gjenstanden i steinbordet!
+
+# en: Arcane Transmutation Tablet
+item.projectex.arcane_tablet.name=Arkan forvandlingstavle
+
+# en: Colossal Star Drei
+item.projectex.colossal_star_drei.name=Kolossalstjerne Drei
+
+# en: Colossal Star Ein
+item.projectex.colossal_star_ein.name=Kolossalstjerne Ein
+
+# en: Colossal Star Omega
+item.projectex.colossal_star_omega.name=Kolossalstjerne Omega
+
+# en: Colossal Star Sphere
+item.projectex.colossal_star_sphere.name=Kolossalstjerne Sphere
+
+# en: Colossal Star Vier
+item.projectex.colossal_star_vier.name=Kolossalstjerne Vier
+
+# en: Colossal Star Zwei
+item.projectex.colossal_star_zwei.name=Kolossalstjerne Zwei
+
+# en: The Final Star
+item.projectex.final_star.name=Den siste stjernen
+
+# en: The Final Star Shard
+item.projectex.final_star_shard.name=Skår av den siste stjernen
+
+# en: Knowledge Sharing Book
+item.projectex.knowledge_sharing_book.name=Kunnskapsdelingsbok
+
+# en: Magnum Star Drei
+item.projectex.magnum_star_drei.name=Magnumstjerne Drei
+
+# en: Magnum Star Ein
+item.projectex.magnum_star_ein.name=Magnumstjerne Ein
+
+# en: Magnum Star Omega
+item.projectex.magnum_star_omega.name=Magnumstjerne Omega
+
+# en: Magnum Star Sphere
+item.projectex.magnum_star_sphere.name=Magnumstjerne Sphere
+
+# en: Magnum Star Vier
+item.projectex.magnum_star_vier.name=Magnumstjerne Vier
+
+# en: Magnum Star Zwei
+item.projectex.magnum_star_zwei.name=Magnumstjerne Zwei
+
+# en: Blue Matter
+item.projectex.matter.blue.name=Blå materie
+
+# en: Clay Matter
+item.projectex.matter.clay.name=Leirefarget materie
+
+# en: Cyan Matter
+item.projectex.matter.cyan.name=Turkis materie
+
+# en: Fading Matter
+item.projectex.matter.fading.name=Falmende materie
+
+# en: Gray Matter
+item.projectex.matter.gray.name=Grå materie
+
+# en: Green Matter
+item.projectex.matter.green.name=Grønn materie
+
+# en: Lime Matter
+item.projectex.matter.lime.name=Limegrønn materie
+
+# en: Magenta Matter
+item.projectex.matter.magenta.name=Lyselilla materie
+
+# en: Orange Matter
+item.projectex.matter.orange.name=Oransje materie
+
+# en: Pink Matter
+item.projectex.matter.pink.name=Rosa materie
+
+# en: Purple Matter
+item.projectex.matter.purple.name=Lilla materie
+
+# en: Violet Matter
+item.projectex.matter.violet.name=Fiolett materie
+
+# en: White Matter
+item.projectex.matter.white.name=Hvit materie
+
+# en: Yellow Matter
+item.projectex.matter.yellow.name=Gul materie
+
+# en: Project EX
+itemGroup.projectex=Project EX
+
+# en: Project EX Common
+projectex=Project EX: felles
+
+# en: Blacklist Power Flower from Watch
+projectex.general.blacklist_power_flower_from_watch=Hold kraftblomsten unna klokken
+
+# en: EMC Link Max Item Output
+projectex.general.emc_link_max_out=Maks. gjenstander ut av EMC-koblingen
+
+# en: EMC Screen Position
+projectex.general.emc_screen_position=Plassering av EMC på skjermen
+
+# en: Enable Stone Table Whitelist
+projectex.general.enable_stone_table_whitelist=Slå på hviteliste for steinbordet
+
+# en: Final Star Can Copy Any Item
+projectex.general.final_star_copy_any_item=Den siste stjernen kan kopiere alt
+
+# en: Final Star Can Copy NBT
+projectex.general.final_star_copy_nbt=Den siste stjernen kan kopiere NBT
+
+# en: Override EMC Formatter
+projectex.general.override_emc_formatter=Overstyr EMC-formatet
+
+# en: Search Type
+projectex.general.search_type=Søketype
+
+# en: Auto-selected
+projectex.general.search_type.autoselected=Valgt automatisk
+
+# en: Auto-selected (JEI Sync)
+projectex.general.search_type.autoselected_jei_sync=Valgt automatisk (synkronisert med JEI)
+
+# en: Normal
+projectex.general.search_type.normal=Normal
+
+# en: Normal (JEI Sync)
+projectex.general.search_type.normal_jei_sync=Normal (JEI-synk)
+
+# en: Stone Table Whitelist
+projectex.general.stone_table_whitelist=Hviteliste for steinbordet
+
+# en: Items
+projectex.items=Gjenstander
+
+# en: Collectors
+projectex.items.collectors=Samlere
+
+# en: Power Flowers
+projectex.items.power_flowers=Kraftblomster
+
+# en: Relays
+projectex.items.relays=Reléer
+
+# en: Stars
+projectex.items.stars=Stjerner
+
+# en: Tome Recipe
+projectex.items.tome=Oppskrift for folianten
+
+# en: Collector Output
+projectex.tiers.collector_output=Samlerytelse
+
+# en: Relay Bonus
+projectex.tiers.relay_bonus=Relébonus
+
+# en: Relay Transfer
+projectex.tiers.relay_transfer=Reléoverføring
+
+# en: Project EX Client
+projectex_client=Project EX: klient
+
+# en: Alchemy Table
+tile.projectex.alchemy_table.name=Alkymibord
+
+# en: Basic Collector [MK1]
+tile.projectex.collector.basic.name=Enkel samler [MK1]
+
+# en: Blue Matter Collector [MK8]
+tile.projectex.collector.blue.name=Samler av blå materie [MK8]
+
+# en: Compressed, Crafting Material
+tile.projectex.collector.compressed=Komprimert, materiale til fremstilling
+
+# en: Cyan Matter Collector [MK9]
+tile.projectex.collector.cyan.name=Samler av turkis materie [MK9]
+
+# en: Dark Matter Collector [MK2]
+tile.projectex.collector.dark.name=Samler av mørk materie [MK2]
+
+# en: Produced EMC: %s/s
+tile.projectex.collector.emc_produced=Produsert EMC: %s/s
+
+# en: Fading Matter Collector [MK15]
+tile.projectex.collector.fading.name=Samler av falmende materie [MK15]
+
+# en: The Final Collector
+tile.projectex.collector.final.name=Den siste samleren
+
+# en: Green Matter Collector [MK10]
+tile.projectex.collector.green.name=Samler av grønn materie [MK10]
+
+# en: Lime Matter Collector [MK11]
+tile.projectex.collector.lime.name=Samler av limegrønn materie [MK11]
+
+# en: Magenta Matter Collector [MK4]
+tile.projectex.collector.magenta.name=Samler av lyselilla materie [MK4]
+
+# en: Orange Matter Collector [MK13]
+tile.projectex.collector.orange.name=Samler av oransje materie [MK13]
+
+# en: Pink Matter Collector [MK5]
+tile.projectex.collector.pink.name=Samler av rosa materie [MK5]
+
+# en: Purple Matter Collector [MK6]
+tile.projectex.collector.purple.name=Samler av lilla materie [MK6]
+
+# en: Red Matter Collector [MK3]
+tile.projectex.collector.red.name=Samler av rød materie [MK3]
+
+# en: Server TPS friendly. Generates EMC only once a second.
+tile.projectex.collector.tooltip=Skånsom mot tjenerens TPS. Lager EMC bare én gang i sekundet.
+
+# en: Violet Matter Collector [MK7]
+tile.projectex.collector.violet.name=Samler av fiolett materie [MK7]
+
+# en: White Matter Collector [MK14]
+tile.projectex.collector.white.name=Samler av hvit materie [MK14]
+
+# en: Yellow Matter Collector [MK12]
+tile.projectex.collector.yellow.name=Samler av gul materie [MK12]
+
+# en: Compressed Refined EMC Link
+tile.projectex.compressed_refined_link.name=Komprimert raffinert EMC-kobling
+
+# en: Same as Refined EMC Link, but has 54 output slots.
+tile.projectex.compressed_refined_link.tooltip=Som den raffinerte EMC-koblingen, men med 54 uttaksplasser.
+
+# en: Basic Energy EMC Link
+tile.projectex.energy_link.name=Enkel EMC-energikobling
+
+# en: Personal EMC Link
+tile.projectex.personal_link.name=Personlig EMC-kobling
+
+# en: Basic Power Flower Bonsai Pot [MK1]
+tile.projectex.power_flower.basic.name=Enkel kraftblomst i bonsaipotte [MK1]
+
+# en: Blue Matter Power Flower Bonsai Pot [MK8]
+tile.projectex.power_flower.blue.name=Kraftblomst i bonsaipotte av blå materie [MK8]
+
+# en: Cyan Matter Power Flower Bonsai Pot [MK9]
+tile.projectex.power_flower.cyan.name=Kraftblomst i bonsaipotte av turkis materie [MK9]
+
+# en: Dark Matter Power Flower Bonsai Pot [MK2]
+tile.projectex.power_flower.dark.name=Kraftblomst i bonsaipotte av mørk materie [MK2]
+
+# en: Fading Matter Power Flower Bonsai Pot [MK15]
+tile.projectex.power_flower.fading.name=Kraftblomst i bonsaipotte av falmende materie [MK15]
+
+# en: The Final Power Flower Bonsai Pot
+tile.projectex.power_flower.final.name=Den siste kraftblomsten i bonsaipotte
+
+# en: Green Matter Power Flower Bonsai Pot [MK10]
+tile.projectex.power_flower.green.name=Kraftblomst i bonsaipotte av grønn materie [MK10]
+
+# en: Lime Matter Power Flower Bonsai Pot [MK11]
+tile.projectex.power_flower.lime.name=Kraftblomst i bonsaipotte av limegrønn materie [MK11]
+
+# en: Magenta Matter Power Flower Bonsai Pot [MK4]
+tile.projectex.power_flower.magenta.name=Kraftblomst i bonsaipotte av lyselilla materie [MK4]
+
+# en: Orange Matter Power Flower Bonsai Pot [MK13]
+tile.projectex.power_flower.orange.name=Kraftblomst i bonsaipotte av oransje materie [MK13]
+
+# en: Pink Matter Power Flower Bonsai Pot [MK5]
+tile.projectex.power_flower.pink.name=Kraftblomst i bonsaipotte av rosa materie [MK5]
+
+# en: Purple Matter Power Flower Bonsai Pot [MK6]
+tile.projectex.power_flower.purple.name=Kraftblomst i bonsaipotte av lilla materie [MK6]
+
+# en: Red Matter Power Flower Bonsai Pot [MK3]
+tile.projectex.power_flower.red.name=Kraftblomst i bonsaipotte av rød materie [MK3]
+
+# en: Violet Matter Power Flower Bonsai Pot [MK7]
+tile.projectex.power_flower.violet.name=Kraftblomst i bonsaipotte av fiolett materie [MK7]
+
+# en: White Matter Power Flower Bonsai Pot [MK14]
+tile.projectex.power_flower.white.name=Kraftblomst i bonsaipotte av hvit materie [MK14]
+
+# en: Yellow Matter Power Flower Bonsai Pot [MK12]
+tile.projectex.power_flower.yellow.name=Kraftblomst i bonsaipotte av gul materie [MK12]
+
+# en: Refined EMC Link
+tile.projectex.refined_link.name=Raffinert EMC-kobling
+
+# en: Basic Relay [MK1]
+tile.projectex.relay.basic.name=Enkelt relé [MK1]
+
+# en: Blue Matter Relay [MK8]
+tile.projectex.relay.blue.name=Relé av blå materie [MK8]
+
+# en: Cyan Matter Relay [MK9]
+tile.projectex.relay.cyan.name=Relé av turkis materie [MK9]
+
+# en: Dark Matter Relay [MK2]
+tile.projectex.relay.dark.name=Relé av mørk materie [MK2]
+
+# en: Fading Matter Relay [MK15]
+tile.projectex.relay.fading.name=Relé av falmende materie [MK15]
+
+# en: The Final Relay
+tile.projectex.relay.final.name=Det siste releet
+
+# en: Green Matter Relay [MK10]
+tile.projectex.relay.green.name=Relé av grønn materie [MK10]
+
+# en: Lime Matter Relay [MK11]
+tile.projectex.relay.lime.name=Relé av limegrønn materie [MK11]
+
+# en: Magenta Matter Relay [MK4]
+tile.projectex.relay.magenta.name=Relé av lyselilla materie [MK4]
+
+# en: Max EMC Transfer: %s/s
+tile.projectex.relay.max_transfer=Maks. EMC-overføring: %s/s
+
+# en: Orange Matter Relay [MK13]
+tile.projectex.relay.orange.name=Relé av oransje materie [MK13]
+
+# en: Pink Matter Relay [MK5]
+tile.projectex.relay.pink.name=Relé av rosa materie [MK5]
+
+# en: Purple Matter Relay [MK6]
+tile.projectex.relay.purple.name=Relé av lilla materie [MK6]
+
+# en: Red Matter Relay [MK3]
+tile.projectex.relay.red.name=Relé av rød materie [MK3]
+
+# en: Relay Bonus: %s/s
+tile.projectex.relay.relay_bonus=Relébonus: %s/s
+
+# en: Server TPS friendly. Transfers EMC only once a second.
+tile.projectex.relay.tooltip=Skånsom mot tjenerens TPS. Overfører EMC bare én gang i sekundet.
+
+# en: Violet Matter Relay [MK7]
+tile.projectex.relay.violet.name=Relé av fiolett materie [MK7]
+
+# en: White Matter Relay [MK14]
+tile.projectex.relay.white.name=Relé av hvit materie [MK14]
+
+# en: Yellow Matter Relay [MK12]
+tile.projectex.relay.yellow.name=Relé av gul materie [MK12]
+
+# en: Learn
+tile.projectex.stone_table.learn=Lær
+
+# en: Stone Transmutation Table
+tile.projectex.stone_table.name=Forvandlingsbord av stein
+
+# en: Unlearn
+tile.projectex.stone_table.unlearn=Glem
+
+# en: Place a chest next to Pedestal and drop item on top of it to clone it infinitely.
+item.projectex.final_star.tooltip=Sett en kiste ved siden av pidestallen og slipp en gjenstand oppå den for å kopiere den i det uendelige.
+
+# en: You can use this block to add EMC to your Transmutation Table using Collectors.
+tile.projectex.energy_link.tooltip=Med denne blokken kan du legge EMC til forvandlingsbordet ditt ved hjelp av samlere.
+
+# en: Same as Basic Energy EMC Link, but also allows to import and export items.
+tile.projectex.personal_link.tooltip=Som den enkle EMC-koblingen for energi, men kan også ta imot og gi fra seg gjenstander.
+
+# en: Same as Personal EMC Link, but has 1 input slot and 9 output slots. Designed to be used with Refined Storage-like systems. It also learns items from input slots.
+tile.projectex.refined_link.tooltip=Som den personlige EMC-koblingen, men har 1 inntaksplass og 9 uttaksplasser. Laget for lagersystemer som Refined Storage. Lærer også gjenstander fra inntaksplassene.

@@ -212,3 +212,9 @@ openmodslib.structure.temple=Tempel
 
 # en: Village
 openmodslib.structure.village=Dorf
+
+# en: Config property changed. New value will be applied after restart
+openmodslib.command.offline_change=Einstellung geändert. Der neue Wert gilt nach einem Neustart
+
+# en: §c§lNote:§r to change configuration in runtime, use §l/om_config_s§r or §l/om_config_m§r commands
+openmodslib.config.update_warning=§c§lHinweis:§r Im laufenden Spiel änderst du Einstellungen mit den Befehlen §l/om_config_s§r oder §l/om_config_m§r

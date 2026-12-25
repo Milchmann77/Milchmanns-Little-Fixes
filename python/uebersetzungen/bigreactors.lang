@@ -527,3 +527,129 @@ tile.fluid.cyanite.still.name=Flüssiges Cyanit
 
 # en: Fluid Yellorium
 tile.fluid.yellorium.still.name=Flüssiges Yellorium
+
+# en: Max number of cluster of anglesite ore per chunks
+config.bigreactors.worldgen.anglesiteOreMaxClustersPerChunk=Wie viele Anglesiterz-Vorkommen es höchstens je Chunk gibt
+
+# en: Max number of cluster of benitoite ore per chunks
+config.bigreactors.worldgen.benitoiteOreMaxClustersPerChunk=Wie viele Benitoiterz-Vorkommen es höchstens je Chunk gibt
+
+# en: Max number of cluster of yellorite ore per chunks
+config.bigreactors.worldgen.yelloriteOreMaxClustersPerChunk=Wie viele Yelloriterz-Vorkommen es höchstens je Chunk gibt
+
+# en: The machine start at %1$d, %2$d, %3$d and end at %4$d, %5$d, %6$d
+item.bigreactors:wrench.machine.coords=Die Maschine beginnt bei %1$d, %2$d, %3$d und endet bei %4$d, %5$d, %6$d
+
+# en: Block is not connected to a reactor. This could be due to lag, or a bug. If the problem persists, try breaking and re-placing the block
+multiblock.validation.block_not_connected=Der Block ist mit keinem Reaktor verbunden. Das kann an Verzögerungen oder einem Fehler liegen. Bleibt es dabei, baue den Block ab und setze ihn neu
+
+# en: %1$d, %2$d, %3$d - Only reactor casings can be used here
+multiblock.validation.reactor.invalid_base_for_fuel_assembly=%1$d, %2$d, %3$d - Hier geht nur Reaktorgehäuse
+
+# en: %1$d, %2$d, %3$d - %4$s is not valid for the reactor's exterior
+multiblock.validation.reactor.invalid_block_for_exterior=%1$d, %2$d, %3$d - %4$s passt nicht in die Außenseite des Reaktors
+
+# en: %1$d, %2$d, %3$d - %4$s is not valid for the reactor's interior
+multiblock.validation.reactor.invalid_block_for_interior=%1$d, %2$d, %3$d - %4$s passt nicht ins Innere des Reaktors
+
+# en: %1$d, %2$d, %3$d - Only fuel rods can be used here
+multiblock.validation.reactor.invalid_block_in_fuel_assembly=%1$d, %2$d, %3$d - Hier gehen nur Brennstäbe
+
+# en: %1$d, %2$d, %3$d - Control rods may only be placed at the end of a sequence of fuel rods
+multiblock.validation.reactor.invalid_control_rods_column=%1$d, %2$d, %3$d - Steuerstäbe gehören ans Ende einer Reihe von Brennstäben
+
+# en: %1$d, %2$d, %3$d - Control rods may only be placed at the end of a sequence of fuel rods
+multiblock.validation.reactor.invalid_control_rods_position=%1$d, %2$d, %3$d - Steuerstäbe gehören ans Ende einer Reihe von Brennstäben
+
+# en: Control rods may only be placed on one side of the reactor
+multiblock.validation.reactor.invalid_control_side=Steuerstäbe dürfen nur auf einer Seite des Reaktors sitzen
+
+# en: %1$d, %2$d, %3$d - The fluid %4$s is not valid for the reactor's interior
+multiblock.validation.reactor.invalid_fluid_for_interior=%1$d, %2$d, %3$d - Die Flüssigkeit %4$s passt nicht ins Innere des Reaktors
+
+# en: %1$d, %2$d, %3$d - Only casing may be used as part of a reactor's frame
+multiblock.validation.reactor.invalid_frame_block=%1$d, %2$d, %3$d - Der Rahmen eines Reaktors darf nur aus Gehäuse bestehen
+
+# en: All fuel rods must belong to a fuel assembly behind a control rod
+multiblock.validation.reactor.invalid_fuel_rods=Alle Brennstäbe müssen zu einem Brennelement hinter einem Steuerstab gehören
+
+# en: Fuel rod at %1$d, %2$d, %3$d must be part of a vertical column that reaches the entire height of the reactor, with a control rod on top
+multiblock.validation.reactor.invalid_fuelrod_column=Der Brennstab bei %1$d, %2$d, %3$d muss zu einer senkrechten Säule gehören, die durch die ganze Höhe des Reaktors reicht und oben einen Steuerstab hat
+
+# en: %1$d, %2$d, %3$d - fuel rods may only be placed in the reactor interior
+multiblock.validation.reactor.invalid_fuelrod_position=%1$d, %2$d, %3$d - Brennstäbe gehören ins Innere des Reaktors
+
+# en: %1$d, %2$d, %3$d - Reactor glass may only be used on the exterior faces, not as part of a reactor's frame or interior
+multiblock.validation.reactor.invalid_glass_position=%1$d, %2$d, %3$d - Reaktorglas gehört nur in die Außenflächen, nicht in den Rahmen oder ins Innere
+
+# en: %1$d, %2$d, %3$d - This reactor part may not be placed in the reactor's interior
+multiblock.validation.reactor.invalid_part_for_interior=%1$d, %2$d, %3$d - Dieses Reaktorteil gehört nicht ins Innere des Reaktors
+
+# en: Redstone Flux and Testa power taps cannot be used in the same reactor
+multiblock.validation.reactor.mixed_power_systems=Energieabgriffe für Redstone Flux und Tesla gehen nicht zusammen in einem Reaktor
+
+# en: All blocks in the reactor must be of the same tier
+multiblock.validation.reactor.mixed_tiers=Alle Blöcke des Reaktors müssen dieselbe Stufe haben
+
+# en: %1$d, %2$d, %3$d - Null block found, not valid for the reactor's interior
+multiblock.validation.reactor.null_block_found=%1$d, %2$d, %3$d - Leerer Block gefunden, der nicht ins Innere des Reaktors passt
+
+# en: %1$d, %2$d, %3$d - Redstone ports may only be placed on a reactor's external side faces, not the bottom
+multiblock.validation.reactor.redstoneport_invalid_on_bottom=%1$d, %2$d, %3$d - Redstone-Anschlüsse gehören nur in die äußeren Seitenflächen des Reaktors, nicht in den Boden
+
+# en: %1$d, %2$d, %3$d - Redstone ports may only be placed on a reactor's external side faces, not as part of the frame
+multiblock.validation.reactor.redstoneport_invalid_on_frame=%1$d, %2$d, %3$d - Redstone-Anschlüsse gehören nur in die äußeren Seitenflächen des Reaktors, nicht in den Rahmen
+
+# en: %1$d, %2$d, %3$d - Redstone ports may not be placed in a reactor's interior
+multiblock.validation.reactor.redstoneport_invalid_on_interior=%1$d, %2$d, %3$d - Redstone-Anschlüsse gehören nicht ins Innere des Reaktors
+
+# en: %1$d, %2$d, %3$d - Redstone ports may only be placed on a reactor's external side faces, not the top
+multiblock.validation.reactor.redstoneport_invalid_on_top=%1$d, %2$d, %3$d - Redstone-Anschlüsse gehören nur in die äußeren Seitenflächen des Reaktors, nicht in die Decke
+
+# en: %1$s - Rotor blades must be placed closer to the rotor bearing than all other parts inside a turbine
+multiblock.validation.turbine.blades_too_far=%1$s - Rotorblätter müssen näher am Rotorlager sitzen als alle anderen Teile im Inneren der Turbine
+
+# en: %1$s - This block must contain a rotor. The rotor must begin at the bearing and run the entire length of the turbine
+multiblock.validation.turbine.block_must_be_rotor=%1$s - Dieser Block muss einen Rotor enthalten. Der Rotor muss am Lager beginnen und durch die ganze Länge der Turbine laufen
+
+# en: Found %1$d rotor blades that are not attached to the rotor. All rotor blades must extend continuously from the rotor's shaft
+multiblock.validation.turbine.found_loose_rotor_blades=%1$d Rotorblätter sind nicht am Rotor befestigt. Alle Rotorblätter müssen ohne Lücke von der Rotorwelle ausgehen
+
+# en: Found %1$d rotor blocks that are not attached to the main rotor. All rotor blocks must be in a column extending the entire length of the turbine, starting from the bearing
+multiblock.validation.turbine.found_loose_rotor_blocks=%1$d Rotorblöcke sind nicht am Hauptrotor befestigt. Alle Rotorblöcke müssen eine Säule bilden, die am Lager beginnt und durch die ganze Länge der Turbine reicht
+
+# en: %1$d, %2$d, %3$d - Glass cannot be used as part of a turbine's frame
+multiblock.validation.turbine.glass_invalid_on_frame=%1$d, %2$d, %3$d - Glas gehört nicht in den Rahmen einer Turbine
+
+# en: %1$d, %2$d, %3$d - Glass can only be used as part of a turbine's exterior
+multiblock.validation.turbine.glass_invalid_on_interior=%1$d, %2$d, %3$d - Glas gehört nur in die Außenseite einer Turbine
+
+# en: %1$d, %2$d, %3$d - %4$s is not valid for a turbine's exterior
+multiblock.validation.turbine.invalid_block_for_exterior=%1$d, %2$d, %3$d - %4$s passt nicht in die Außenseite einer Turbine
+
+# en: %1$d, %2$d, %3$d is invalid for a turbine interior. Only rotor parts, metal blocks and empty space are allowed
+multiblock.validation.turbine.invalid_block_for_interior=%1$d, %2$d, %3$d passt nicht ins Innere einer Turbine. Erlaubt sind nur Rotorteile, Metallblöcke und Luft
+
+# en: Found %1$d metal blocks which were not in a ring around the rotor. All metal blocks must be in rings, or partial rings, around the rotor
+multiblock.validation.turbine.invalid_metals_shape=%1$d Metallblöcke liegen nicht in einem Ring um den Rotor. Alle Metallblöcke müssen ganze oder teilweise Ringe um den Rotor bilden
+
+# en: %1$d, %2$d, %3$d - Only turbine housing may be used as part of the turbine's frame
+multiblock.validation.turbine.invalid_part_for_frame=%1$d, %2$d, %3$d - Der Rahmen der Turbine darf nur aus Turbinengehäuse bestehen
+
+# en: %1$d, %2$d, %3$d - This part is not valid for the interior of a turbine
+multiblock.validation.turbine.invalid_part_for_interior=%1$d, %2$d, %3$d - Dieses Teil passt nicht ins Innere einer Turbine
+
+# en: Rotor parts may only be placed in the turbine interior
+multiblock.validation.turbine.invalid_rotor_position=Rotorteile gehören nur ins Innere der Turbine
+
+# en: %1$s - Metal blocks must by placed further from the rotor bearing than all rotor blades
+multiblock.validation.turbine.metal_too_near=%1$s - Metallblöcke müssen weiter vom Rotorlager entfernt sein als alle Rotorblätter
+
+# en: Redstone Flux and Testa power taps cannot be used in the same turbine
+multiblock.validation.turbine.mixed_power_systems=Energieabgriffe für Redstone Flux und Tesla gehen nicht zusammen in einer Turbine
+
+# en: All blocks in the turbine must be of the same tier
+multiblock.validation.turbine.mixed_tiers=Alle Blöcke der Turbine müssen dieselbe Stufe haben
+
+# en: The rotor shaft must extend the entire length of the turbine interior
+multiblock.validation.turbine.shaft_too_short=Die Rotorwelle muss durch die ganze Länge des Turbineninneren reichen

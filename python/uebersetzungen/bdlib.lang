@@ -62,3 +62,9 @@ bdlib.rsmode.rs_off=Bei Redstone aus
 
 # en: Enable on redstone
 bdlib.rsmode.rs_on=Bei Redstone an
+
+# en: Too many outputs connected, unable to attach new connection
+bdlib.multiblock.toomanyoutputs=Zu viele Ausgänge angeschlossen, eine weitere Verbindung ist nicht möglich
+
+# en: Checking ore distribution in (%s,%s,%s) to (%s,%s,%s) dim %s
+bdlib.oredistribution.start1=Prüfe die Erzverteilung in (%s,%s,%s) bis (%s,%s,%s) Dim %s

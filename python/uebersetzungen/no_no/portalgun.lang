@@ -1,0 +1,169 @@
+# portalgun (PortalGun-1.12.2-7.1.0.jar)
+
+# en: Portal Block
+block.portalgun.block.portal.name=Portalblokk
+
+# en: Portal Projectile
+entity.EntityPortalProjectile.name=Portalprosjektil
+
+# en: Ender Pearl Dust
+item.portalgun.item.dustEnderPearl.name=Enderperlestøv
+
+# en: Miniature Black Hole
+item.portalgun.item.miniatureBlackHole.name=Sort minihull
+
+# en: Portal Gun
+item.portalgun.item.portalgun.name=Portalpistol
+
+# en: Config options relating to the use of the Portal Gun
+portalgun.config.cat.portalgun.comment=Innstillinger for bruk av portalpistolen
+
+# en: Portal Gun Settings
+portalgun.config.cat.portalgun.name=Innstillinger for portalpistolen
+
+# en: Can the projectile fired by the Portal Gun go through glass?
+portalgun.config.prop.canFireThroughGlass.comment=Kan prosjektilet fra portalpistolen gå gjennom glass?
+
+# en: Portals Can Go Through Glass
+portalgun.config.prop.canFireThroughGlass.name=Portaler kan gå gjennom glass
+
+# en: Can the projectile fired by the Portal Gun go through liquid?
+portalgun.config.prop.canFireThroughLiquid.comment=Kan prosjektilet fra portalpistolen gå gjennom væske?
+
+# en: Portals Can Go Through Liquid
+portalgun.config.prop.canFireThroughLiquid.name=Portaler kan gå gjennom væske
+
+# en: Portal Projectiles Can Chunk Load
+portalgun.config.prop.canPortalProjectilesChunkload.name=Portalprosjektiler kan holde verdensbiter lastet
+
+# en: Portals Can Be Resized When Created
+portalgun.config.prop.canPortalsResizeWhenCreated.name=Portaler kan endre størrelse når de lages
+
+# en: Entity Grab Weight Base
+portalgun.config.prop.entityGrabWeightBase.name=Grunnvekt for å løfte entiteter
+
+# en: Play a sound when the Portal Gun is equipped?
+portalgun.config.prop.equipItemSound.comment=Skal det spilles en lyd når portalpistolen tas i hånden?
+
+# en: Enable Portal Gun equip sound
+portalgun.config.prop.equipItemSound.name=Lyd når portalpistolen tas i hånden
+
+# en: Fancy Portals
+portalgun.config.prop.fancyPortals.name=Fine portaler
+
+# en: Key to grab blocks/entities with the Portal Gun
+portalgun.config.prop.keyGrab.comment=Tast for å gripe blokker/entiteter med portalpistolen
+
+# en: Grab Key
+portalgun.config.prop.keyGrab.name=Gripetast
+
+# en: Key to reset portals of your Portal Gun
+portalgun.config.prop.keyReset.comment=Tast for å nullstille portalene til portalpistolen
+
+# en: Reset Portal Key
+portalgun.config.prop.keyReset.name=Tast for å nullstille portaler
+
+# en: Key to zoom and unzoom the Portal Gun
+portalgun.config.prop.keyZoom.comment=Tast for å zoome inn og ut med portalpistolen
+
+# en: Zoom Key
+portalgun.config.prop.keyZoom.name=Zoomtast
+
+# en: Maximum distance to fire portals from the Portal Gun.
+portalgun.config.prop.maxShootDistance.comment=Største avstand portalpistolen kan skyte portaler.
+
+# en: Maximum Portal Firing Distance
+portalgun.config.prop.maxShootDistance.name=Største skuddavstand for portaler
+
+# en: Portal Gun Indicator Size
+portalgun.config.prop.portalgunIndicatorSize.name=Størrelse på portalpistolens sikte
+
+# en: See Through Portals
+portalgun.config.prop.seeThroughPortals.name=Se gjennom portaler
+
+# en: Channel: %s
+portalgun.info.channel=Kanal: %s
+
+# en: Global Portal Gun
+portalgun.info.global=Global portalpistol
+
+# en: Grab Strength: Errornous
+portalgun.info.grabStrength0=Gripestyrke: feil
+
+# en: Grab Strength: Small Entities
+portalgun.info.grabStrength1=Gripestyrke: små entiteter
+
+# en: Grab Strength: Blocks + Entities
+portalgun.info.grabStrength2=Gripestyrke: blokker + entiteter
+
+# en: Grab Strength: Tile Entities + Large Entities
+portalgun.info.grabStrength3=Gripestyrke: blokkentiteter + store entiteter
+
+# en: Grab Strength: Tile Entities + Very Large Entities
+portalgun.info.grabStrength4=Gripestyrke: blokkentiteter + svært store entiteter
+
+# en: Newly Crafted Portal Gun
+portalgun.info.newPortalGun=Nylaget portalpistol
+
+# en: %s's Portal Gun
+portalgun.info.owner=Portalpistolen til %s
+
+# en: Size: %1$s x %2$s
+portalgun.info.size=Størrelse: %1$s x %2$s
+
+# en: Entering portal
+subtitles.portalgun.portal.portalenter=Går inn i portal
+
+# en: Exiting portal
+subtitles.portalgun.portal.portalexit=Kommer ut av portal
+
+# en: Portal closing
+subtitles.portalgun.portal.portalfizzle=Portal lukkes
+
+# en: Portal failing to place
+subtitles.portalgun.portal.portalinvalid=Portal kan ikke plasseres
+
+# en: Portal opening
+subtitles.portalgun.portal.portalopen=Portal åpnes
+
+# en: Portal gun equipping
+subtitles.portalgun.portalgun.equip=Portalpistol tas i hånden
+
+# en: Portal gun firing
+subtitles.portalgun.portalgun.fire=Portalpistol skyter
+
+# en: Portal failing to place
+subtitles.portalgun.portalgun.invalidsurface=Portal kan ikke plasseres
+
+# en: Portal gun resetting
+subtitles.portalgun.portalgun.reset=Portalpistol nullstilles
+
+# en: Portal gun unable to lift
+subtitles.portalgun.portalgun.usefail=Portalpistol klarer ikke å løfte
+
+# en: Portal gun humming
+subtitles.portalgun.portalgun.useloop=Portalpistol nynner
+
+# en: Portal gun grabbing
+subtitles.portalgun.portalgun.usestart=Portalpistol griper
+
+# en: Portal gun releasing
+subtitles.portalgun.portalgun.usestop=Portalpistol slipper
+
+# en: Can the portal projectile (that you fire from the portal gun) chunk load?\nDisabling this might cause issues.
+portalgun.config.prop.canPortalProjectilesChunkload.comment=Kan portalprosjektilet (som du skyter med portalpistolen) holde verdensbiter lastet?\nDet kan gi problemer å slå dette av.
+
+# en: Can the portal that spawns from the projectile be resized downwards if the full size won't fit?
+portalgun.config.prop.canPortalsResizeWhenCreated.comment=Kan portalen fra prosjektilet gjøres mindre hvis den ikke får plass i full størrelse?
+
+# en: Base Weight that the Portal Gun is allowed to carry, in percentile (%)\nSet this to 0 to disable grabbing of blocks and entities which are not part of this mod.
+portalgun.config.prop.entityGrabWeightBase.comment=Grunnvekten portalpistolen kan bære, i prosent (%)\nSett til 0 for å slå av løfting av blokker og entiteter som ikke hører til denne modden.
+
+# en: Enable rendering portals with shaders?\n\nIf your PC does not support this, shaders will not be used even if this was enabled.
+portalgun.config.prop.fancyPortals.comment=Vise portaler med shadere?\n\nStøtter ikke PC-en din dette, brukes ikke shadere selv om det er slått på.
+
+# en: The size of the indicator around the crosshairs when you hold the Portal Gun.\nValue is in percentage\n0 to disable.
+portalgun.config.prop.portalgunIndicatorSize.comment=Størrelsen på siktet rundt trådkorset når du holder portalpistolen.\nVerdien er i prosent\n0 slår det av.
+
+# en: Enable rendering to see through portals?\n\nIf your PC does not support this, you will not be able to see through portals even if this was enabled.
+portalgun.config.prop.seeThroughPortals.comment=Vise det som er på den andre siden av portaler?\n\nStøtter ikke PC-en din dette, kan du ikke se gjennom portaler selv om det er slått på.

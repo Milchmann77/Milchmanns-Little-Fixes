@@ -11,3 +11,6 @@ config.jei.advanced.optimizeMemoryUsage.comment=Optimiert die Speichernutzung vo
 
 # en: Toggle Hide/Edit Mode
 key.jei.toggleEditMode=Ausblenden/Bearbeiten umschalten
+
+# en: When true, adds new bookmarks to the front of the bookmark list. When false, adds new bookmarks to the end of the bookmark list.
+config.jei.advanced.addBookmarksToFront.comment=Bei true kommen neue Lesezeichen an den Anfang der Liste, bei false ans Ende.

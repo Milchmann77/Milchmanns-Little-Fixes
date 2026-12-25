@@ -917,3 +917,36 @@ genetics.machine.sequencer.tooltips.slots.unsequenced.dna=Nicht sequenzierte DNA
 
 # en: Genetics
 genetics.tab.genetics=Genetik
+
+# en: Add a bee, tree, flower or butterfly to the top left slot. DNA Dye is required if it has not been analysed yet. This dye can also convert vanilla items to breedable individuals.
+genetics.gui.analyst.desc=Lege eine Biene, einen Baum, eine Blume oder einen Schmetterling in den Platz oben links. Ist er noch nicht analysiert, brauchst du DNA-Farbstoff. Dieser Farbstoff macht auch aus normalen Gegenständen züchtbare Lebewesen.
+
+# en: The Splicer is an incredibly powerful machine that is used to insert genes into individuals. This process is fast, but requires monumental amounts of power.
+genetics.machine.adv_machine.splicer.info=Der Spleißer ist eine unglaublich leistungsfähige Maschine, die Gene in Lebewesen einsetzt. Das geht schnell, braucht aber ungeheuer viel Energie.
+
+# en: The Inoculator uses serums to add genes to breedable individuals. This process is very slow and requires a Bacteria Vector, but is always successful.
+genetics.machine.inoculator.info=Der Impfer fügt züchtbaren Lebewesen mit Seren Gene hinzu. Das ist sehr langsam und braucht einen Bakterienvektor, gelingt aber immer.
+
+# en: The Isolator takes a random allele from a bee, tree or other individual and copies it into an empty sequence vial. This requires the use of ethanol as a solvent and an enzyme to cut up the DNA. The unsequenced serums can then be amplified in a Polymeriser and sequenced in a Sequencer.
+genetics.machine.isolator.info=Der Isolator nimmt ein zufälliges Allel einer Biene, eines Baums oder eines anderen Lebewesens und kopiert es in eine leere Sequenzphiole. Dafür braucht er Ethanol als Lösungsmittel und ein Enzym, das die DNA zerschneidet. Die nicht sequenzierten Seren kann man dann in einem Polymerisator vervielfältigen und in einem Sequenzer sequenzieren.
+
+# en: The Acclimatizer uses acclimatizing items to adjust the temperature and humidity tolerance of individuals.
+genetics.machine.lab_machine.acclimatiser.info=Der Akklimatisierer passt mit Akklimatisierungsgegenständen an, welche Temperatur und Luftfeuchtigkeit Lebewesen vertragen.
+
+# en: The Analyzer takes breedable individuals and DNA sequencers and analyzes them to determine the genes present. This requires DNA Dye, created from purple dye and glowstone
+genetics.machine.lab_machine.analyser.info=Der Analysator untersucht züchtbare Lebewesen und DNA-Sequenzen und bestimmt, welche Gene sie enthalten. Dafür braucht er DNA-Farbstoff aus violettem Farbstoff und Glowstone
+
+# en: The Genepool uses enzymes and ethanol to break down living things into DNA. During this process, all genetic information is lost and the source of the DNA is destroyed.
+genetics.machine.lab_machine.genepool.info=Der Genpool zerlegt Lebewesen mit Enzymen und Ethanol in DNA. Dabei gehen alle genetischen Informationen verloren, und die Quelle der DNA wird zerstört.
+
+# en: The Incubator combines liquids and items and allows them to sit at an ideal temperature to encourage bacterial growth.
+genetics.machine.lab_machine.incubator.info=Der Inkubator bringt Flüssigkeiten und Gegenstände zusammen und hält sie auf der idealen Temperatur, damit sich Bakterien vermehren.
+
+# en: The Lab Stand is a block on which an Apiarist Database, Arborist Database, Botanist Database or Gene Database can be placed by right clicking on the placed stand with the database, attaching it and allowing the database to be accessed by right clicking on the stand.
+genetics.machine.lab_machine.lab_machine.info=Auf den Laborständer kann eine Datenbank für Imkerei, Baumkunde, Botanik oder Gene gestellt werden: Klicke den aufgestellten Ständer mit der Datenbank rechts an, dann sitzt sie fest und öffnet sich künftig mit einem Rechtsklick auf den Ständer.
+
+# en: The Polymeriser fills empty serums with Raw DNA and replicating bacteria. This process can be accelerated using gold nuggets.
+genetics.machine.polymeriser.info=Der Polymerisator füllt leere Seren mit Roh-DNA und sich vermehrenden Bakterien. Mit Goldklumpen geht es schneller.
+
+# en: The Sequencer takes unsequenced serums and determines which allele is present in them. This process is slow and requires the use of fluorescent dye.
+genetics.machine.sequencer.info=Der Sequenzer bestimmt, welches Allel in nicht sequenzierten Seren steckt. Das ist langsam und braucht fluoreszierenden Farbstoff.

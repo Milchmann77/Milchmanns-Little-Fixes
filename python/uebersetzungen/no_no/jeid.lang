@@ -1,0 +1,19 @@
+# jeid (RoughlyEnoughIDs-2.3.1.jar)
+
+# en: Debug
+cfg.reid.debug=Feilsøking
+
+# en: RoughlyEnoughIDs Config
+cfg.reid.mainTitle=Oppsett for RoughlyEnoughIDs
+
+# en: REID detected Not Enough IDs (NEID) is installed.
+msg.reid.neidcompat.warning1=REID oppdaget at Not Enough IDs (NEID) er installert.
+
+# en: Having both can cause issues with worldgen/loading!
+msg.reid.neidcompat.warning2=Å ha begge kan gi problemer med generering og lasting av verdenen!
+
+# en: Please remove NEID.
+msg.reid.neidcompat.warning3=Fjern NEID.
+
+# en: Don't worry, even without NEID, REID will safely convert NEID worlds.
+msg.reid.neidcompat.warning4=Ikke vær redd, selv uten NEID gjør REID NEID-verdener trygt om.

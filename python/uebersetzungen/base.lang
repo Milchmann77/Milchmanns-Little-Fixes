@@ -158,3 +158,27 @@ item.base.wrench.name=Schraubenschlüssel
 
 # en: B.A.S.E Materials
 itemGroup.materials.base=B.A.S.E-Materialien
+
+# en: Part at %1$d, %2$d, %3$d is incompatible with this machine
+base.api.multiblock.validation.invalid_part=Das Teil bei %1$d, %2$d, %3$d verträgt sich nicht mit dieser Maschine
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's bottom layer
+base.api.multiblock.validation.invalid_part_for_bottom=Der Block bei %1$d, %2$d, %3$d ist in der untersten Schicht der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's frame
+base.api.multiblock.validation.invalid_part_for_frame=Der Block bei %1$d, %2$d, %3$d ist im Rahmen der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's interior
+base.api.multiblock.validation.invalid_part_for_interior=Der Block bei %1$d, %2$d, %3$d ist im Inneren der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's sides
+base.api.multiblock.validation.invalid_part_for_sides=Der Block bei %1$d, %2$d, %3$d ist in den Seiten der Maschine nicht erlaubt
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's top layer
+base.api.multiblock.validation.invalid_part_for_top=Der Block bei %1$d, %2$d, %3$d ist in der obersten Schicht der Maschine nicht erlaubt
+
+# en: Machine is too large, it may be at most %1$d blocks in the %2$s dimension.
+base.api.multiblock.validation.machine_too_large=Die Maschine ist zu groß, in der Richtung %2$s sind höchstens %1$d Blöcke erlaubt.
+
+# en: Machine is too small, it must be at least %1$d blocks in the %2$s dimension.
+base.api.multiblock.validation.machine_too_small=Die Maschine ist zu klein, in der Richtung %2$s sind mindestens %1$d Blöcke nötig.

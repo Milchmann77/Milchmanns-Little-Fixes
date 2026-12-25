@@ -14,3 +14,15 @@ bspkrs.configgui.generateUniqueNamesFile=Datei UniqueNames.txt erzeugen
 
 # en: Show Mobs on Main Menu
 bspkrs.configgui.showMainMenuMobs=Mobs im Hauptmenü zeigen
+
+# en: Set to true to allow checking for updates for ALL of my mods, false to disable.
+bspkrs.configgui.allowUpdateCheck.tooltip=true sucht nach Updates für ALLE meine Mods, false schaltet das ab.
+
+# en: When true a file called UniqueNames.txt will be generated in the config folder for convenience. The names found in the file are the string representation of blocks and items in Minecraft. Mods such as Treecapitator and StartingInventory use them in their config files since IDs are gone.
+bspkrs.configgui.generateUniqueNamesFile.tooltip=Bei true entsteht im Config-Ordner die Datei UniqueNames.txt. Darin stehen die Textnamen aller Blöcke und Items. Mods wie TreeCapitator und StartingInventory verwenden sie in ihren Konfigurationen, weil es keine IDs mehr gibt.
+
+# en: Set to true to show your logged-in player and a random mob on the main menu, false to disable.
+bspkrs.configgui.showMainMenuMobs.tooltip=true zeigt im Hauptmenü deinen angemeldeten Spieler und eine zufällige Kreatur, false nicht.
+
+# en: The timeout in milliseconds for the version update check.
+bspkrs.configgui.updateTimeoutMilliseconds.tooltip=Wartezeit der Update-Prüfung in Millisekunden.

@@ -1706,3 +1706,171 @@ weaponstat.range.name=Reichweite
 
 # en: Ricochet
 weaponstat.ricochet.name=Abpraller
+
+# en: Dashes the player forward/n/double tap forward to active/n/while in the air
+biotic_stat.air_dash.details=Lässt den Spieler nach vorn schnellen/n/in der Luft zweimal die Vorwärtstaste/n/antippen
+
+# en: Automatically actives the Shield Ability/n/when attacked at a range
+biotic_stat.auto_shield.details=Schaltet den Schild von selbst ein,/n/wenn du aus der Ferne angegriffen wirst
+
+# en: Allows the player to go invisible. /n/While active, drains %1$s per tick /n/A battery capable of extracting %1$s is required
+biotic_stat.cloak.details=Macht den Spieler unsichtbar. /n/Verbraucht dabei %1$s je Tick /n/Braucht eine Batterie, die %1$s liefern kann
+
+# en: Internal Space-Time Equalizer /n/that negates the gravitational effects/n/of Gravitational Anomalies
+biotic_stat.equalizer.details=Eingebauter Raum-Zeit-Ausgleicher, /n/der die Schwerkraft von/n/Gravitationsanomalien aufhebt
+
+# en: Gives %s change to instantly/n/cool a weapon down when overheated/n/Drains %s on each cooldown
+biotic_stat.flash_cooling.details=%s Chance, eine überhitzte Waffe/n/sofort abzukühlen/n/Verbraucht je Abkühlung %s
+
+# en: Enables higher jumping /n/Drains %1$s on jump /n/A battery capable of extracting %1$s is required
+biotic_stat.high_jump.details=Ermöglicht höhere Sprünge /n/Verbraucht je Sprung %1$s /n/Braucht eine Batterie, die %1$s liefern kann
+
+# en: Attracts dropped items/n/Drains %s while pulling items
+biotic_stat.item_magnet.details=Zieht herumliegende Gegenstände an/n/Verbraucht dabei %s
+
+# en: Heals woulds using Energy %s/s/n/Increases Health by %s
+biotic_stat.nanobots.details=Heilt Wunden mit %s/s Energie/n/Erhöht das Leben um %s
+
+# en: Enables night vision. /n/While active, drains %1$s/t /n/A battery capable of extracting %1$s is required
+biotic_stat.nightvision.details=Schaltet Nachtsicht ein. /n/Verbraucht dabei %1$s/t /n/Braucht eine Batterie, die %1$s liefern kann
+
+# en: Releases a burst of kinetic energy/n/that damages and knocks/n/nearby enemies up to %1$s blocks/n/Activated with '%2$s'
+biotic_stat.shockwave.details=Setzt einen Stoß Bewegungsenergie frei,/n/der Gegner bis zu %1$s Blöcke weit/n/verletzt und zurückwirft/n/Auslösen mit „%2$s“
+
+# en: Short range teleportation with '%1$s' key /n/Drains %2$s on teleport /n/A battery capable of extracting %2$s is required
+biotic_stat.teleport.details=Teleportiert dich mit der Taste „%1$s“ über kurze Strecken /n/Verbraucht je Teleport %2$s /n/Braucht eine Batterie, die %2$s liefern kann
+
+# en: Charges items in hotbar/n/except held item/n/Charge speed: %s/t FE
+biotic_stat.wireless_charger.details=Lädt Gegenstände in der Schnellleiste/n/außer dem in der Hand/n/Ladetempo: %s/t FE
+
+# en: You-you-you have to help me, buddy, you see.
+dialog.mad_scientist.junkie.cocktail_quest.0.line=Du-du-du musst mir helfen, Kumpel, weißt du.
+
+# en: I have-have this [§6burp§r] amazing recipe, buddy, just amazing things with stuff mixed together, buddy.
+dialog.mad_scientist.junkie.cocktail_quest.1.line=Ich hab-hab da dieses [§6Rülps§r] unglaubliche Rezept, Kumpel, einfach unglaubliche Sachen, mit Zeug zusammengemischt, Kumpel.
+
+# en: It - it's gonna be better than... no it's incomparable, buddy, it's the pinnacle of perfection, buddy [§6burp§r].
+dialog.mad_scientist.junkie.cocktail_quest.2.line=Das - das wird besser als ... nein, es ist unvergleichlich, Kumpel, der Gipfel der Vollkommenheit, Kumpel [§6Rülps§r].
+
+# en: But you see I need these things, buddy! I-I need some of that creeper POWDER, buddy and-and [§6burp§r] some mushrooms from the NETHER!
+dialog.mad_scientist.junkie.cocktail_quest.3.line=Aber weißt du, ich brauch diese Sachen, Kumpel! Ich-ich brauch was von diesem Creeper-PULVER, Kumpel, und-und [§6Rülps§r] ein paar Pilze aus dem NETHER!
+
+# en: But see here now, buddy! Hey, stop scratching your ass, buddy, it's v-v-very important!
+dialog.mad_scientist.junkie.cocktail_quest.4.line=Aber jetzt hör mal her, Kumpel! Hey, hör auf, dich am Hintern zu kratzen, Kumpel, das ist w-w-wirklich wichtig!
+
+# en: That powder stuff from the creeper keeps its potency only if you kill it with a shovel, buddy.
+dialog.mad_scientist.junkie.cocktail_quest.5.line=Das Pulverzeug aus dem Creeper wirkt nur, wenn du ihn mit einer Schaufel umbringst, Kumpel.
+
+# en: Yes, a shovel, buddy, you-you have to smash its brains out, repeated blunt traumas, buddy, to get the good stuff!
+dialog.mad_scientist.junkie.cocktail_quest.6.line=Ja, mit einer Schaufel, Kumpel, du-du musst ihm den Schädel einschlagen, immer wieder stumpfe Gewalt, Kumpel, dann kommt das gute Zeug raus!
+
+# en: Ah yes, now let me get these thing out of you buddy, take the burden of your shoulders, let me just mix up a batch and.... [§6junkie scientist mixes up the ingredients and takes a snort....§r]
+dialog.mad_scientist.junkie.cocktail_quest.line=Ah ja, dann nehm ich dir das mal ab, Kumpel, nehm dir die Last von den Schultern, ich misch nur schnell eine Ladung und ... [§6der Junkie-Wissenschaftler mischt die Zutaten und zieht sich eine Nase voll rein ...§r]
+
+# en: Ah %1$s, good to see you! What brings you here?
+dialog.mad_scientist.main.line.0.android=Ah, %1$s, schön, dich zu sehen! Was führt dich her?
+
+# en: NO! I can't even look at you. So fragile!
+dialog.mad_scientist.main.line.1.human=NEIN! Ich kann dich nicht einmal ansehen. So zerbrechlich!
+
+# en: It seems your left eye is out of alignment. I'll be glad to fix it.
+dialog.mad_scientist.main.line.2.android=Dein linkes Auge ist anscheinend verstellt. Ich richte es dir gern.
+
+# en: Are you ok ? You look trapped! How can you stand that flesh?
+dialog.mad_scientist.main.line.2.human=Geht es dir gut? Du siehst aus wie eingesperrt! Wie hältst du es nur in diesem Fleisch aus?
+
+# en: Finally!<br>Getting rid of that fragile body is the best choice.<br>The only problem is that I need you to bring me a set of Android parts before we begin.
+dialog.mad_scientist.requirements.line=Endlich!<br>Diesen zerbrechlichen Körper loszuwerden, ist die beste Entscheidung.<br>Das einzige Problem: Bevor wir anfangen, musst du mir einen Satz Android-Teile bringen.
+
+# en: It can't be! I thought it was lost when he died. I can't thank you enough for this. Here take this..
+dialog.mad_scientist.trade_route_quest.0.line=Das kann nicht sein! Ich dachte, es wäre bei seinem Tod verloren gegangen. Ich kann dir gar nicht genug danken. Hier, nimm das ..
+
+# en: Do you know anything about this trade route agreement?
+dialog.mad_scientist.trade_route_quest.0.question=Weißt du etwas über dieses Handelsroutenabkommen?
+
+# en: What do you mean? It's nothing really, just some self-sealing stem bolts.
+dialog.mad_scientist.trade_route_quest.1.line=Wie meinst du das? Es ist wirklich nichts Besonderes, nur ein paar selbstdichtende Schaftbolzen.
+
+# en: Why would you want to do that? The only way is by swallowing a blue pill. It can be found in dungeons, but your best bet is to buy it from someone. I think I had some in my workshop. I'll have to check.
+dialog.mad_scientist.undo.line=Warum solltest du das wollen? Es geht nur, wenn du eine blaue Pille schluckst. Man findet sie in Verliesen, aber am besten kaufst du sie jemandem ab. Ich glaube, in meiner Werkstatt hatte ich welche. Da muss ich nachsehen.
+
+# en: You are now an Android! You will no longer need food, sleep or oxygen. You can upgrade yourself with wonderful abilities in an Android Station and you will be able to see and do things you never imagined.
+dialog.mad_scientist.whatDidYouDo.line=Du bist jetzt ein Android! Du brauchst weder Nahrung noch Schlaf noch Sauerstoff. In einer Android-Station kannst du dir wunderbare Fähigkeiten geben und wirst Dinge sehen und tun, die du dir nie hättest träumen lassen.
+
+# en: Take the blue pill /n and you will wake up in your bed none the wiser
+item.matteroverdrive.android_pill_blue.details=Nimm die blaue Pille /n und du wachst in deinem Bett auf und weißt von nichts
+
+# en: Take the red pill /n and lose what's holding you back
+item.matteroverdrive.android_pill_red.details=Nimm die rote Pille /n und verlier, was dich zurückhält
+
+# en: Contains most replicatable items /n Right Click while sneaking to reload
+item.matteroverdrive.creative_pattern_drive.details=Enthält fast alle replizierbaren Gegenstände /n Zum Neuladen schleichen und rechtsklicken
+
+# en: Can be worn on the chest to negate gravitational forces
+item.matteroverdrive.spacetime_equalizer.details=Hebt auf der Brust getragen die Schwerkraft auf
+
+# en: Used to mark locations for quick use with Teleporter
+item.matteroverdrive.transport_flash_drive.details=Merkt sich Orte, um sie schnell mit dem Teleporter zu benutzen
+
+# en: There is no easy way to say this, but we need you to die for us. For science! Have you ever encountered strange gravitational anomalies? We can't figure out exactly what happens then matter is introduced into their event horizon. We can see it growing, but where does all that matter go ? We want you to travel into the event horizon of a gravitational anomaly and see what mysteries lie within. Be careful, it might hurt a bit.
+quest.beast_belly.info=Es gibt keine schonende Art, das zu sagen, aber wir brauchen dich, damit du für uns stirbst. Für die Wissenschaft! Bist du schon einmal seltsamen Gravitationsanomalien begegnet? Wir bekommen nicht heraus, was genau geschieht, wenn Materie in ihren Ereignishorizont gelangt. Wir sehen, wie sie wachsen, aber wohin geht all die Materie? Wir möchten, dass du in den Ereignishorizont einer Gravitationsanomalie reist und nachsiehst, welche Geheimnisse dort verborgen sind. Sei vorsichtig, es könnte ein bisschen wehtun.
+
+# en: A Crazy scientist has asked you to bring him %2$s gunpowder from a shoveled creeper and %3$s red mushrooms from the darkest depths of the Nether, for his Cocktail Of Ascension.
+quest.cocktail_of_ascension.info=Ein verrückter Wissenschaftler hat dich gebeten, ihm für seinen Cocktail des Aufstiegs %2$s Schwarzpulver von einem mit der Schaufel erschlagenen Creeper und %3$s rote Pilze aus den finstersten Tiefen des Nethers zu bringen.
+
+# en: Captain's Log stardate 48940.8./n//n/I've had to initiate emergency landing procedures. My ship's port nacelle is completely fried. I have enough emergency rations to last me for a while, but the watter tank was ruptured./n/I must get out and find fresh water pronto./n/From what I can gather by looking at the star charts , I seem to have crashed somewhere in the orion sector. Last I heard the whole sector was overwhelmed with Edux rejects./n/I guess that means I won't find anybody to talk to in a while./n/To think this happened just before I got to finally visit Emily for the first time, in 5 years.
+quest.crash_landing.info=Logbuch des Captains, Sternzeit 48940.8./n//n/Ich musste eine Notlandung einleiten. Die Backbordgondel meines Schiffs ist völlig durchgeschmort. Ich habe genug Notrationen für eine Weile, aber der Wassertank ist geplatzt./n/Ich muss schleunigst hinaus und frisches Wasser finden./n/Nach den Sternenkarten zu urteilen, bin ich wohl irgendwo im Orion-Sektor abgestürzt. Zuletzt hieß es, der ganze Sektor sei von Edux-Ausschuss überrannt./n/Das heißt wohl, dass ich eine Weile niemanden zum Reden finden werde./n/Und das ausgerechnet jetzt, kurz bevor ich Emily endlich zum ersten Mal seit 5 Jahren besuchen konnte.
+
+# en: Build a $craftItem and try to hack the terminal to contact the captain's family.
+quest.crash_landing.objective.0=Baue ein $craftItem und versuche, das Terminal zu hacken, um die Familie des Captains zu benachrichtigen.
+
+# en: To all willing hands. This is a job offer from the department of agriculture. We operate in the desolate world of Barus V and you can image the obstacles we face when it comes to growing %3$s. As our plans for hydroponic farms come to turn, our people starve to death. We are searching for capable parties to aid us in the supplying of %3$s shipments to our citizens in need.
+quest.department_of_agriculture.info=An alle, die mit anpacken wollen. Dies ist ein Stellenangebot des Landwirtschaftsministeriums. Wir arbeiten auf der trostlosen Welt Barus V, und du kannst dir denken, welche Hindernisse sich beim Anbau von %3$s auftun. Während sich unsere Pläne für Hydrokulturen hinziehen, verhungern unsere Leute. Wir suchen fähige Leute, die uns helfen, unsere notleidenden Bürger mit %3$s zu beliefern.
+
+# en: Replicating vegetables! That's just absurd!/n/They taste awful, all those replicated stuff feel just like eating plastic./n/No no, we need something different. I just got my new biolistic particle delivery system and I can't wait to test that baby out. I see all these pathetic villagers planting their crops, crawling in the dirt like animals. I just need to get my hands on some crop gene sequences. The thing is these brainless, villagers won't let me anywhere near the crops. Can you use my Data Pad and scan some for me? I'm sure I can give you something for the favor. I had some old android parts laying around.
+quest.gmo.info=Gemüse replizieren! Das ist doch absurd!/n/Es schmeckt furchtbar, all das replizierte Zeug fühlt sich an, als würde man Plastik essen./n/Nein, nein, wir brauchen etwas anderes. Ich habe gerade mein neues biolistisches Teilchen-Abgabesystem bekommen und kann es kaum erwarten, das gute Stück auszuprobieren. Ich sehe all diese erbärmlichen Dorfbewohner ihre Felder bestellen und wie Tiere im Dreck kriechen. Ich brauche nur ein paar Gensequenzen von Feldfrüchten. Das Dumme ist, dass mich diese hirnlosen Dorfbewohner nicht einmal in die Nähe der Felder lassen. Kannst du mein Datenpad nehmen und ein paar für mich scannen? Für den Gefallen kann ich dir bestimmt etwas geben. Hier liegen noch ein paar alte Android-Teile herum.
+
+# en: Scan $scanAmount/$maxScanAmount $block with the Scientist's Data Pad.
+quest.gmo.objective.0=Scanne $scanAmount/$maxScanAmount $block mit dem Datenpad des Wissenschaftlers.
+
+# en: Our investors have finally decided to let us begin human trails. We are all ready to proceed whenever you are. We have done rigorous testing on animals and inanimate objects and the fail rate is well below 25%. We can assure you that everything will go according to plan. Of course there is still the matter of the psychological barriers, we don't know how exactly the Edux got over them, but we are positive you can push yourself to do it. Just step onto the platform and close your eyes.
+quest.is_it_really_me.info=Unsere Geldgeber haben uns endlich erlaubt, mit Versuchen an Menschen zu beginnen. Wir sind bereit, sobald du es bist. Wir haben gründlich an Tieren und Gegenständen getestet, und die Ausfallquote liegt deutlich unter 25%. Wir können dir versichern, dass alles nach Plan laufen wird. Bleibt natürlich noch die seelische Hürde. Wie genau die Edux sie überwunden haben, wissen wir nicht, aber wir sind sicher, dass du dich überwinden kannst. Tritt einfach auf die Plattform und schließ die Augen.
+
+# en: The are taking over the world! I don't know how exactly they got here, but there numbers are growing by the day. It's seems like there's no end to them. We must fight for if we don't, we will all perish. The fight starts with you $player! We need you to help us kill as many of them as possible, before they get us all.
+quest.kill_androids.info=Sie übernehmen die Weltherrschaft! Ich weiß nicht, wie genau sie hierhergekommen sind, aber es werden von Tag zu Tag mehr. Sie scheinen kein Ende zu nehmen. Wir müssen kämpfen, sonst werden wir alle untergehen. Der Kampf beginnt bei dir, $player! Hilf uns, so viele wie möglich zu töten, bevor sie uns alle erwischen.
+
+# en: I'm so happy! You can't even imagine what a joyous moment this is! Merry has finally agreed to merry me. You don't even know how many times I've tried to win her heart. At long last her father gave us his blessing. I know our love is more than enough to keeps us going, but I wanted to give her something special. I was hoping you can find me a diamond so I can put a marvelous ring onto her precious finger. I will forever be in dept and I will be more than happy to compensate for you troubles.
+quest.one_true_love.info=Ich bin so glücklich! Du kannst dir gar nicht vorstellen, was für ein freudiger Augenblick das ist! Merry hat endlich eingewilligt, mich zu heiraten. Du ahnst nicht, wie oft ich versucht habe, ihr Herz zu gewinnen. Nun hat uns ihr Vater endlich seinen Segen gegeben. Ich weiß, dass uns unsere Liebe mehr als genug Kraft gibt, aber ich wollte ihr etwas Besonderes schenken. Ich hatte gehofft, du könntest mir einen Diamanten besorgen, damit ich ihr einen prächtigen Ring an den kostbaren Finger stecken kann. Ich werde ewig in deiner Schuld stehen und dich gern für deine Mühe entschädigen.
+
+# en: I have spoken to scientist, who is obviously mad, but makes quite the offering. He has agreed to turn me into an android. All I need to do is collect a full set of Android Parts for the procedure. Rouge Androids seem to be the only ones who drop these parts.
+quest.puny_humans.info=Ich habe mit einem Wissenschaftler gesprochen, der offensichtlich verrückt ist, aber ein verlockendes Angebot macht. Er ist bereit, mich in einen Androiden zu verwandeln. Dafür muss ich nur einen vollständigen Satz Android-Teile sammeln. Anscheinend lassen nur abtrünnige Androiden diese Teile fallen.
+
+# en: We are the Dark Vail. We have begun restoring an ancient artifact, the effects of which will remain a secret. All we need from you $player is to sacrifice $maxKillCount animal newborns in the name of the dark lord, whose name strikes fear in the hearts of the innocent. Barry the dark lord. You will be compensated handsomely for your efforts.
+quest.sacrifice.info=Wir sind der Dunkle Schleier. Wir haben begonnen, ein uraltes Artefakt wiederherzustellen, dessen Wirkung ein Geheimnis bleiben wird. Von dir, $player, brauchen wir nur, dass du $maxKillCount neugeborene Tiere im Namen des dunklen Herrschers opferst, dessen Name die Herzen der Unschuldigen mit Furcht erfüllt. Barry, der dunkle Herrscher. Du wirst für deine Mühe fürstlich entlohnt.
+
+# en: After speaking with the Mad Scientist, you were left with an unwary feeling. The scientist was keeping something from you./n/You had that feeling ever since you saw the trade route agreement, so you decided to make a copy, before giving it to the scientist. You realise you might have missed something.
+quest.stem_bolts.info.0=Nach dem Gespräch mit dem verrückten Wissenschaftler bleibt dir ein ungutes Gefühl. Der Wissenschaftler hat dir etwas verschwiegen./n/Dieses Gefühl hattest du schon, seit du das Handelsroutenabkommen gesehen hast; darum hast du eine Abschrift gemacht, bevor du es dem Wissenschaftler gegeben hast. Dir wird klar, dass du etwas übersehen haben könntest.
+
+# en: You found it! A small text at the end, reefers to a disclaimer stating that the shipping party will not be responsible for any undesirable mutations caused by Ionizing radiation. You begin to wonder what sort of cargo can have mutations. You decide to revisit the cargo ship for more clues.
+quest.stem_bolts.info.1=Du hast es gefunden! Ein kleiner Text am Ende weist darauf hin, dass der Versender nicht für unerwünschte Mutationen durch ionisierende Strahlung haftet. Du fragst dich, welche Art von Fracht wohl mutieren kann. Du beschließt, das Frachtschiff noch einmal nach Hinweisen zu durchsuchen.
+
+# en: Before I can begin work on my ascension from my limiting mortality I need to ensure a consistent source of power.
+quest.to_the_power_of.info=Bevor ich mit der Arbeit an meinem Aufstieg aus der beengenden Sterblichkeit beginnen kann, muss ich für eine verlässliche Energiequelle sorgen.
+
+# en: I know the Orion sector is not the safest place to go through, but where is, these days. I can't even wrap my head around how the Edux managed to miss such a potential flaw. I mean what were they thinking? Were they that selfish?/n/Anyhow, I know I've lost a lot of friends traveling through the Orion sector, but the pay is just too damn good./n/The crew will be dropping the cargo in the nearest village, I might even join them, but first, I have to take care of something I promised to a friend.
+quest.trade_route.info=Ich weiß, der Orion-Sektor ist nicht die sicherste Strecke, aber was ist heutzutage schon sicher. Mir will nicht in den Kopf, wie die Edux einen so offensichtlichen Mangel übersehen konnten. Was haben die sich gedacht? Waren sie wirklich so selbstsüchtig?/n/Jedenfalls habe ich auf Reisen durch den Orion-Sektor viele Freunde verloren, aber die Bezahlung ist einfach zu verdammt gut./n/Die Mannschaft wird die Fracht im nächsten Dorf abladen, vielleicht schließe ich mich sogar an, aber zuerst muss ich noch etwas erledigen, das ich einem Freund versprochen habe.
+
+# en: As you open the captain's chest, you find a $itemName, signed with a digital seal, indicating the establishment of a trade route between Ticonderoga and Overworld. You don't fully understand the language but you quickly notice the unmistakable price. A ridiculous amount of emeralds even for a trade route. You start to wonder, exactly what trade requires such an enormous amount of emeralds. Maybe you should ask one of the Scientists down on the planet.
+quest.trade_route.info.2=In der Truhe des Captains findest du ein $itemName mit digitalem Siegel, das die Einrichtung einer Handelsroute zwischen Ticonderoga und der Oberwelt bestätigt. Du verstehst die Sprache nicht ganz, aber der Preis springt dir sofort ins Auge: eine lächerlich hohe Menge Smaragde, selbst für eine Handelsroute. Du fragst dich, welches Geschäft so gewaltig viele Smaragde erfordert. Vielleicht solltest du einen der Wissenschaftler unten auf dem Planeten fragen.
+
+# en: Thank you for contacting us./n/I still find this whole ordeal shocking. I know we weren't on the best of terms for quite some time, but I just can't imagine what my daughter feels right now./n/Emily is quite a strong woman, but she didn't take the news very well./n/I have one last request of you. As his commanding officer It's my duty to honor the death of a fellow solder. Hell it's the least I can do./n/Will you put down the $block I've sent you so that we can retrieve all of his logs. I know he cared deeply for my Emily and I hope there is something in there to put my daughter's mind at ease.
+quest.we_must_know.info=Danke, dass du dich bei uns gemeldet hast./n/Mich erschüttert das alles noch immer. Ich weiß, dass wir seit geraumer Zeit nicht das beste Verhältnis hatten, aber ich kann mir nicht vorstellen, was meine Tochter jetzt empfindet./n/Emily ist eine starke Frau, doch die Nachricht hat sie schwer getroffen./n/Ich habe noch eine letzte Bitte an dich. Als sein befehlshabender Offizier ist es meine Pflicht, den Tod eines Kameraden zu ehren. Verdammt, das ist das Mindeste, was ich tun kann./n/Stellst du bitte den $block auf, den ich dir geschickt habe, damit wir alle seine Aufzeichnungen bergen können? Ich weiß, wie viel ihm meine Emily bedeutet hat, und hoffe, dass etwas dabei ist, das meiner Tochter Frieden gibt.
+
+# en: Place the $block near the ship at $distance away.
+quest.we_must_know.objective.0=Stelle den $block in der Nähe des Schiffs auf, $distance entfernt.
+
+# en: They have oppressed us for long enough! Our proud people will no longer stand for this. Years of oppression, end now! We may be broken in body be we are strong in spirit. This is where we need your help. It may not be pretty, but war is coming and we need a way to defend ourselves. They will throw everything they have at us. The first step of many, is to build anvils use them to forge the weapons we desperately need.
+quest.weapons_of_war.info=Sie haben uns lange genug unterdrückt! Unser stolzes Volk nimmt das nicht länger hin. Mit den Jahren der Unterdrückung ist jetzt Schluss! Unsere Körper mögen gebrochen sein, unser Geist ist stark. Und hier brauchen wir deine Hilfe. Schön wird es nicht, aber der Krieg kommt, und wir müssen uns verteidigen können. Sie werden alles gegen uns aufbieten, was sie haben. Der erste von vielen Schritten ist, Ambosse zu bauen und darauf die Waffen zu schmieden, die wir so dringend brauchen.
+
+# en: Used to route Machines or Switches from one Sub Local Network to Another
+tile.network_router.details=Leitet Maschinen oder Switches von einem lokalen Teilnetz in ein anderes

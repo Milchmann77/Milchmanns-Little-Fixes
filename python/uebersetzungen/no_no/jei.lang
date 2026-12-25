@@ -1,0 +1,148 @@
+# jei (jei_1.12.2-4.16.1.1003.jar)
+
+# en: Prepend New Bookmarks
+config.jei.advanced.addBookmarksToFront=Legg nye bokmerker først
+
+# en: Center Search Bar
+config.jei.advanced.centerSearchBarEnabled=Midtstill søkefeltet
+
+# en: Give Mode
+config.jei.advanced.giveMode=Gi-modus
+
+# en: The maximum width of the ingredient list.
+config.jei.advanced.maxColumns.comment=Maksimal bredde på ingredienslisten.
+
+# en: Max Recipe GUI Height
+config.jei.advanced.maxRecipeGuiHeight=Maks høyde på oppskriftsvinduet
+
+# en: The maximum height of the recipe GUI.
+config.jei.advanced.maxRecipeGuiHeight.comment=Maksimal høyde på oppskriftsvinduet.
+
+# en: Mod Name Format
+config.jei.advanced.modNameFormat=Format for modnavn
+
+# en: Optimize Memory Usage
+config.jei.advanced.optimizeMemoryUsage=Optimaliser minnebruk
+
+# en: Enable JEI memory usage optimizations.
+config.jei.advanced.optimizeMemoryUsage.comment=Slå på JEIs optimaliseringer av minnebruk.
+
+# en: Show Bookmarks
+config.jei.interface.bookmarkOverlayEnabled=Vis bokmerker
+
+# en: %%CreativeTab
+config.jei.search.creativeTabSearchMode=%%Kreativfane
+
+# en: Search mode for Creative Tab Names (prefix: %)
+config.jei.search.creativeTabSearchMode.comment=Søkemodus for navn på kreativfaner (prefiks: %)
+
+# en: &ResourceId
+config.jei.search.resourceIdSearchMode=&Ressurs-ID
+
+# en: Search mode for resources ids (prefix: &)
+config.jei.search.resourceIdSearchMode.comment=Søkemodus for ressurs-ID-er (prefiks: &)
+
+# en: Smelts %s items
+gui.jei.category.fuel.smeltCount=Smelter %s gjenstander
+
+# en: Smelts 1 item
+gui.jei.category.fuel.smeltCount.single=Smelter 1 gjenstand
+
+# en: Smelting
+gui.jei.category.smelting=Smelting
+
+# en: %s XP
+gui.jei.category.smelting.experience=%s XP
+
+# en: JEI Bookmarks
+jei.tooltip.bookmarks=JEI-bokmerker
+
+# en: Press %s to toggle it.
+jei.tooltip.cheat.mode.how.to.disable.hotkey=Trykk %s for å slå det av eller på.
+
+# en: %s-click here to toggle it.
+jei.tooltip.cheat.mode.how.to.disable.no.hotkey=%s-klikk her for å slå det av eller på.
+
+# en: Tooltip error, see log
+jei.tooltip.error.crash=Feil i verktøytips, se loggen
+
+# en: The server must have JEI installed
+jei.tooltip.error.recipe.transfer.no.server=Serveren må ha JEI installert
+
+# en: Unknown Error, see logs
+jei.tooltip.error.recipe.transfer.unknown=Ukjent feil, se loggene
+
+# en: The JEI overlay is disabled.
+jei.tooltip.ingredient.list.disabled=JEI-overlegget er slått av.
+
+# en: Press %s to enable it.
+jei.tooltip.ingredient.list.disabled.how.to.fix=Trykk %s for å slå det på.
+
+# en: %,d mB
+jei.tooltip.liquid.amount=%,d mB
+
+# en: %,d / %,d mB
+jei.tooltip.liquid.amount.with.capacity=%,d / %,d mB
+
+# en: Recipe By: %s
+jei.tooltip.recipe.by=Oppskrift fra: %s
+
+# en: Recipe ID: %s
+jei.tooltip.recipe.id=Oppskrifts-ID: %s
+
+# en: Add/Remove a Bookmarked Ingredient
+key.jei.bookmark=Legg til/fjern et bokmerket element
+
+# en: CTRL
+key.jei.ctrl=CTRL
+
+# en: CMD
+key.jei.ctrl.mac=CMD
+
+# en: Show Next Page
+key.jei.nextPage=Vis neste side
+
+# en: Show Previous Page
+key.jei.previousPage=Vis forrige side
+
+# en: Show/Hide Bookmarked Ingredients
+key.jei.toggleBookmarkOverlay=Vis/skjul bokmerkede elementer
+
+# en: Toggle Hide/Edit Mode
+key.jei.toggleEditMode=Slå skjule-/redigeringsmodus av/på
+
+# en: Move the JEI search bar to the bottom center of the screen.
+config.jei.advanced.centerSearchBarEnabled.comment=Flytt JEI-søkefeltet nederst til midten av skjermen.
+
+# en: Show the list of bookmarks next to open GUIs.
+config.jei.interface.bookmarkOverlayEnabled.comment=Vis listen over bokmerker ved siden av åpne vinduer.
+
+# en: Wooden Doors can be opened/closed via Redstone Circuits.
+description.jei.wooden.door.3=Tredører kan åpnes/lukkes med redstone-kretser.
+
+# en: You do not have permission to use JEI's Cheat Mode.
+jei.chat.error.no.cheat.permission.1=Du har ikke tillatelse til å bruke juksemodusen i JEI.
+
+# en: There is not enough space to display bookmarks here.
+jei.tooltip.bookmarks.not.enough.space=Det er ikke nok plass til å vise bokmerker her.
+
+# en: Hover over an ingredient and press "%s" to bookmark it.
+jei.tooltip.bookmarks.usage.key=Hold musepekeren over en ingrediens og trykk "%s" for å sette bokmerke.
+
+# en: Add a key binding for JEI bookmarks in your Controls settings.
+jei.tooltip.bookmarks.usage.nokey=Velg en tast for JEI-bokmerker i kontrollinnstillingene.
+
+# en: Recipe is too large to craft in the 2x2 player crafting grid.
+jei.tooltip.error.recipe.transfer.too.large.player.inventory=Oppskriften er for stor for spillerens 2x2-rutenett.
+
+# en: When true, adds new bookmarks to the front of the bookmark list. When false, adds new bookmarks to the end of the bookmark list.
+config.jei.advanced.addBookmarksToFront.comment=Når dette er på, legges nye bokmerker først i bokmerkelisten. Når det er av, legges de sist.
+
+# en: Wooden Doors allow you to block monsters from entering your building.\nTesting sentences.
+description.jei.wooden.door.1=Med tredører kan du stenge monstre ute fra bygningen din.\nTestsetninger.
+
+# en: Clicking on a door changes its state from open to closed and visa versa.
+description.jei.wooden.door.2=Klikker du på en dør, går den fra åpen til lukket og omvendt.
+
+# en: Permission is given to players who can /give items or are in Creative Mode.
+jei.chat.error.no.cheat.permission.2=Spillere som kan bruke /give eller er i kreativ modus, har tillatelse.

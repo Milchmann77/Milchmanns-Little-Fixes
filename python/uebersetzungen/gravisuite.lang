@@ -194,3 +194,12 @@ message.text.energyLevel=Energiestand
 
 # en: Power supply
 message.text.powerSupply=Stromversorgung
+
+# en: Can't change tool mode - accurate mode disabled in config file!
+gravisuite.vajra.silkTouchDisabled=Der Werkzeugmodus lässt sich nicht wechseln - der genaue Modus ist in der Konfiguration abgeschaltet!
+
+# en: Warning ! Your's energy cell is depleted ! Gravitation engine off
+message.graviChestPlate.shutdown=Achtung ! Deine Energiezelle ist leer ! Gravitationstriebwerk aus
+
+# en: Can't set default teleport point. Teleport point not found.
+message.relocator.text.cantSetPointPoint=Der Standard-Teleportpunkt lässt sich nicht festlegen. Teleportpunkt nicht gefunden.

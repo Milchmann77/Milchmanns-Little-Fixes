@@ -33,6 +33,7 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.google.gson.stream.JsonReader;
 
+import net.milchmann77.milifi.Milchmann77ConfigHandler;
 import net.minecraft.block.Block;
 import net.minecraft.block.properties.IProperty;
 import net.minecraft.block.state.IBlockState;
@@ -57,9 +58,12 @@ import net.minecraftforge.oredict.OreDictionary;
  * das Erz entsteht, und auf Wunsch wie viele Erzbloecke je Chunk diese Variante
  * heute bekommt. Gleiche Erze erkennt milifi am OreDict (oreCopper), nicht am
  * Namen; oreNetherCopper und oreEndCopper sind auch Kupfer. Mindere Erze
- * (orePoorCopper, Railcraft) zaehlen zum selben Element, sind aber nur 1/9 wert:
- * Sie bekommen gleich viele Adern wie die anderen Varianten, jede mit 9-mal so
- * vielen Bloecken.
+ * (orePoorCopper, Railcraft) zaehlen zum selben Element, sind aber nur 1/3 wert
+ * (3 Nuggets statt eines Barrens aus 9): Sie bekommen orePoorShare (Config,
+ * Vorgabe 0,25) so viele Bloecke wie eine normale Variante, in gewoehnlichen
+ * Adern; das Metall, das sie nicht tragen, geht an die normalen Varianten (bis
+ * 14.12.2026: gleich viele Adern, jede mit 9-mal so vielen Bloecken - minderes
+ * Eisen war viel zu haeufig; bis 15.12.2026 zaehlten sie irrtuemlich 1/9).
  *
  * Wie viel es von einer Erzart gibt:
  *   - Stehen Mengen in der vierten Spalte: deren Mittel, so viel wie bei einer
@@ -100,6 +104,12 @@ import net.minecraftforge.oredict.OreDictionary;
  * Oberwelt mit denselben Mengen, auch die Vanilla-Erze, und die Erzuebernahme,
  * wenn die Oberwelt sie hat. Eine Dimension mit Faktor (die Mining World mit
  * ihrem oreGenMultiplier) bekommt eigene Eintraege mit so vielfachen Mengen.
+ *
+ * Mit Mystcraft oder RFTools Dimensions kommt je Erzart der Oberwelt, des Nethers und
+ * des Ends eine Kopie mit doppelten Mengen dazu (milifi_erz_dicht_...,
+ * milifi_vanilla_dicht_...), die zuerst in keiner Dimension gilt: OreAges traegt dort
+ * Zeitalter mit dem Symbol "Dichte Erze" und RFTools-Dimensionen mit dem Merkmal
+ * "OresAPlenty" ein.
  */
 public final class OreBalance {
 
@@ -111,12 +121,17 @@ public final class OreBalance {
     /** Die Vanilla-Erze, so wie CoFH World sie mitbringt */
     static final String VANILLA_SOURCE = "00_minecraft.json";
     static final String VANILLA_PREFIX = "milifi_vanilla_";
+    /** Kopien mit doppelten Mengen fuer "Dichte Erze" und "OresAPlenty" (OreAges), zuerst in keiner Dimension. */
+    static final String DENSE_PREFIX = "milifi_erz_dicht_";
+    static final String VANILLA_DENSE_PREFIX = VANILLA_PREFIX + "dicht_";
+    /** So viel mehr gibt es in einem Zeitalter mit "Dichte Erze" bzw. einer RFTools-Dimension mit "OresAPlenty". */
+    static final int DENSE_FACTOR = 2;
     static final int OVERWORLD = 0;
     static final int NETHER = -1;
     static final int END = 1;
 
-    /** So viel ist ein minderes Erz (orePoorCopper) wert - seine Adern legen 1 / POOR_VALUE so viele Bloecke. */
-    static final double POOR_VALUE = 1.0 / 9.0;
+    /** So viel ist ein minderes Erz (orePoorCopper) wert: 3 Nuggets, ein normales 1 Barren = 9 Nuggets. */
+    static final double POOR_VALUE = 1.0 / 3.0;
 
     /** Gestein, das es in der Oberwelt gibt (Railcraft: Abyssal-Stein der Geoden, railcraft:generic:8). */
     static final Set<String> OVERWORLD_HOSTS = new HashSet<String>(Arrays.asList(
@@ -202,7 +217,7 @@ public final class OreBalance {
         /** Block und Gestein fuer CoFH World, als JSON */
         final String oreJson;
         final String hostJson;
-        /** ein minderes Erz (orePoorCopper): 1/9 wert, Adern mit 9-mal so vielen Bloecken */
+        /** ein minderes Erz (orePoorCopper): 1/3 wert (POOR_VALUE) */
         final boolean poor;
 
         Variant(Line line, IBlockState state, String oreJson, String hostJson) {
@@ -239,6 +254,39 @@ public final class OreBalance {
 
         double perVariant() {
             return total / variants.size();
+        }
+
+        private int poorCount() {
+            int poor = 0;
+            for (Variant v : variants) {
+                if (v.poor) {
+                    poor++;
+                }
+            }
+            return poor;
+        }
+
+        /**
+         * Erzbloecke je Chunk einer normalen Variante: Die minderen bekommen orePoorShare so viele
+         * Bloecke wie eine normale (in gewoehnlichen Adern, keine Riesenadern mehr) - das Metall, das
+         * sie nicht tragen, geht an die normalen Varianten. Gesamtmenge des Metalls wie bisher.
+         */
+        double normalAmount() {
+            int poor = poorCount();
+            int normal = variants.size() - poor;
+            if (poor == 0) {
+                return perVariant();
+            }
+            return normal == 0 ? 0 : total / (normal + poor * poorShare() * POOR_VALUE);
+        }
+
+        /** Erzbloecke je Chunk einer minderen Variante; 0: keine. Gibt es nur mindere, tragen sie alles. */
+        double poorAmount() {
+            int poor = poorCount();
+            if (poor == 0) {
+                return 0;
+            }
+            return poor == variants.size() ? total / POOR_VALUE / poor : normalAmount() * poorShare();
         }
 
         boolean hasPoor() {
@@ -332,8 +380,13 @@ public final class OreBalance {
         List<String[]> vanilla = new ArrayList<String[]>();
         List<String> vanillaReport = new ArrayList<String>();
         Map<Integer, Set<String>> fromVanilla = new HashMap<Integer, Set<String>>();
+        // Kopien mit doppelten Mengen fuer Mystcraft-Zeitalter mit "Dichte Erze" und RFTools-Dimensionen mit
+        // "OresAPlenty" (OreAges)
+        boolean dense = takeover.contains(OVERWORLD)
+                && (Loader.isModLoaded("mystcraft") && Milchmann77ConfigHandler.oreMystcraftAgesLikeOverworld
+                || Loader.isModLoaded("rftoolsdim") && Milchmann77ConfigHandler.oreRftoolsLikeOverworld);
         if (!takeover.isEmpty() && vanillaRoot != null) {
-            vanilla = vanilla(vanillaRoot, covered(balanced), takeover, like, isOre, fromVanilla, vanillaReport);
+            vanilla = vanilla(vanillaRoot, covered(balanced), takeover, like, isOre, fromVanilla, vanillaReport, dense);
         }
         boolean written;
         Set<Integer> active = all;
@@ -343,7 +396,7 @@ public final class OreBalance {
                     out, ElementWorldGen.AUTO_KEY, active.isEmpty() ? "" : "; Erzuebernahme nach der Datei");
             written = false;
         } else {
-            written = write(out, json(balanced, vanilla, all, like), log);
+            written = write(out, json(balanced, vanilla, all, like, dense), log);
         }
         Set<Element> elements = EnumSet.noneOf(Element.class);
         if (written) {
@@ -800,7 +853,7 @@ public final class OreBalance {
 
     /**
      * Die Gesamtmenge einer Erzart - siehe oben, gerechnet in normalen Erzen: Die
-     * Menge eines minderen zaehlt 1/9. Zu verteilen gibt es nur etwas, wenn sie
+     * Menge eines minderen zaehlt 1/3. Zu verteilen gibt es nur etwas, wenn sie
      * ueber 0 liegt.
      */
     static boolean amount(Kind kind) {
@@ -898,6 +951,16 @@ public final class OreBalance {
      */
     static String json(List<Kind> kinds, List<String[]> vanilla, Collection<Integer> takeover,
                        Map<Integer, Integer> like) {
+        return json(kinds, vanilla, takeover, like, false);
+    }
+
+    /**
+     * @param dense dazu je Erzart der Oberwelt, des Nethers und des Ends eine Kopie mit doppelten Mengen,
+     *              die zuerst in keiner Dimension gilt - fuer Mystcraft-Zeitalter mit "Dichte Erze" und
+     *              RFTools-Dimensionen mit "OresAPlenty" (OreAges traegt sie zur Laufzeit ein)
+     */
+    static String json(List<Kind> kinds, List<String[]> vanilla, Collection<Integer> takeover,
+                       Map<Integer, Integer> like, boolean dense) {
         Map<Integer, List<Integer>> groups = byFactor(like);
         StringBuilder out = new StringBuilder();
         out.append("// Gleiche Erze verschiedener Mods gleich oft - von milifi bei jedem Start aus\n");
@@ -936,6 +999,10 @@ public final class OreBalance {
                 dims.addAll(groups.get(1));
             }
             first = entries(out, first, names, "milifi_erz_" + place + key, kind, 1, dims);
+            if (dense && (kind.dimension == OVERWORLD || kind.dimension == NETHER || kind.dimension == END)) {
+                first = entries(out, first, names, DENSE_PREFIX + place + key, kind, DENSE_FACTOR,
+                        Collections.<Integer>emptyList());
+            }
             // ... und je anderem Faktor eigene Eintraege mit so vielfachen Mengen
             if (kind.dimension == OVERWORLD) {
                 for (Map.Entry<Integer, List<Integer>> group : groups.entrySet()) {
@@ -966,11 +1033,17 @@ public final class OreBalance {
      */
     private static boolean entries(StringBuilder out, boolean first, Set<String> names, String base, Kind kind,
                                    int factor, List<Integer> dims) {
-        ElementWorldGen.Vein normal = ElementWorldGen.vein(kind.perVariant() * factor, ElementWorldGen.Placer.COFH_WORLD);
-        ElementWorldGen.Vein poor = poorVein(normal);
+        ElementWorldGen.Vein normal = ElementWorldGen.vein(kind.normalAmount() * factor,
+                ElementWorldGen.Placer.COFH_WORLD);
+        double poorBlocks = kind.poorAmount() * factor;
+        ElementWorldGen.Vein poor = poorBlocks > 0 ? ElementWorldGen.vein(poorBlocks, ElementWorldGen.Placer.COFH_WORLD)
+                : null;
         int n = 0;
         for (Variant v : kind.variants) {
             ElementWorldGen.Vein vein = v.poor ? poor : normal;
+            if (vein == null) {
+                continue; // mindere Erze abgeschaltet
+            }
             String name;
             do {
                 name = base + "_" + (++n);
@@ -1006,9 +1079,26 @@ public final class OreBalance {
         return first;
     }
 
-    /** Die Adern eines minderen Erzes: gleich viele, jede mit 1 / POOR_VALUE so vielen Bloecken. */
+    /** Die Adern eines minderen Erzes: gleich viele, jede mit 1 / POOR_VALUE so vielen Bloecken (frueher). */
     static ElementWorldGen.Vein poorVein(ElementWorldGen.Vein normal) {
         return ElementWorldGen.richer(normal, 1 / POOR_VALUE, ElementWorldGen.Placer.COFH_WORLD);
+    }
+
+    /** Wie viele Bloecke ein minderes Erz im Vergleich zu einem normalen bekommt (Config, 0 bis 1). */
+    static double poorShare() {
+        double share = Milchmann77ConfigHandler.orePoorShare;
+        return Double.isNaN(share) ? 0.25 : Math.max(0, Math.min(1, share));
+    }
+
+    /** Fuer den Bericht: die Adern der minderen Erze einer Erzart. */
+    private static String poorText(Kind kind) {
+        double amount = kind.poorAmount();
+        if (amount <= 0) {
+            return ", keine minderen Erze";
+        }
+        ElementWorldGen.Vein vein = ElementWorldGen.vein(amount, ElementWorldGen.Placer.COFH_WORLD);
+        return ", mindere Erze je " + vein.count + (vein.count == 1 ? " Ader" : " Adern") + " zu " + vein.size
+                + (vein.chunkChance > 1 ? " in jedem " + vein.chunkChance + ". Chunk" : "");
     }
 
     private static boolean write(File file, String json, Logger log) {
@@ -1190,6 +1280,13 @@ public final class OreBalance {
     static List<String[]> vanilla(JsonObject root, Map<Integer, Set<String>> covered, Set<Integer> takeover,
                                   Map<Integer, Integer> like, java.util.function.Predicate<String> isOre,
                                   Map<Integer, Set<String>> fromVanilla, List<String> report) {
+        return vanilla(root, covered, takeover, like, isOre, fromVanilla, report, false);
+    }
+
+    /** @param dense dazu je Eintrag eine Kopie mit doppelter cluster-count in keiner Dimension (OreAges) */
+    static List<String[]> vanilla(JsonObject root, Map<Integer, Set<String>> covered, Set<Integer> takeover,
+                                  Map<Integer, Integer> like, java.util.function.Predicate<String> isOre,
+                                  Map<Integer, Set<String>> fromVanilla, List<String> report, boolean dense) {
         Map<Integer, List<Integer>> groups = byFactor(like);
         List<String[]> features = new ArrayList<String[]>();
         Gson gson = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
@@ -1219,6 +1316,19 @@ public final class OreBalance {
             String key = entry.getKey().toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", "_");
             List<String> where = new ArrayList<String>();
             features.add(new String[] {VANILLA_PREFIX + key, gson.toJson(copy(feature, dims, 1, ores, fromVanilla, where))});
+            if (dense && (overworld || dims.contains(NETHER) || dims.contains(END))) {
+                List<Integer> none = Collections.<Integer>emptyList();
+                List<String> unused = new ArrayList<String>();
+                JsonObject twice = copy(feature, none, DENSE_FACTOR, ores, fromVanilla, unused);
+                if (twice != null) {
+                    features.add(new String[] {VANILLA_DENSE_PREFIX + key, gson.toJson(twice)});
+                } else {
+                    JsonObject single = copy(feature, none, 1, ores, fromVanilla, unused);
+                    for (int i = 1; i <= DENSE_FACTOR; i++) {
+                        features.add(new String[] {VANILLA_DENSE_PREFIX + key + "_" + i, gson.toJson(single)});
+                    }
+                }
+            }
             if (overworld) {
                 for (Map.Entry<Integer, List<Integer>> group : groups.entrySet()) {
                     int factor = group.getKey();
@@ -1387,12 +1497,12 @@ public final class OreBalance {
         log.info("Erze: {} Zeilen in {}, {} Erzarten mit {} Varianten gleich verteilt{}:", lines, LIST,
                 balanced.size(), variants, written ? "" : " (Datei nicht geschrieben)");
         for (Kind kind : balanced) {
-            ElementWorldGen.Vein vein = ElementWorldGen.vein(kind.perVariant(), ElementWorldGen.Placer.COFH_WORLD);
+            ElementWorldGen.Vein vein = ElementWorldGen.vein(kind.normalAmount(), ElementWorldGen.Placer.COFH_WORLD);
             log.info("Erze:   {}: {} ({}), {} {} je {} {} zu {}{}{} - {}", kind.label,
                     ElementWorldGen.describe(kind.total), kind.basis, kind.variants.size(),
                     kind.variants.size() == 1 ? "Variante" : "Varianten", vein.count, vein.count == 1 ? "Ader" : "Adern",
                     vein.size, vein.chunkChance > 1 ? " in jedem " + vein.chunkChance + ". Chunk" : " je Chunk",
-                    kind.hasPoor() ? ", mindere Erze zu " + poorVein(vein).size : "", String.join(", ", ids(kind)));
+                    kind.hasPoor() ? poorText(kind) : "", String.join(", ", ids(kind)));
         }
         if (!vanilla.isEmpty()) {
             log.info("Erze: Vanilla aus {}: {}", VANILLA_SOURCE, String.join(", ", vanilla));

@@ -1,0 +1,1840 @@
+# thermalfoundation (ThermalFoundation-1.12.2-2.6.7.1-universal.jar)
+
+# en: Unable to install augment.
+chat.thermalfoundation.augment.install.failure=Kan ikke sette inn tillegget.
+
+# en: Augment successfully installed!
+chat.thermalfoundation.augment.install.success=Tillegget er satt inn!
+
+# en: Unable to upgrade block.
+chat.thermalfoundation.upgrade.install.failure=Kan ikke oppgradere blokken.
+
+# en: Block successfully upgraded!
+chat.thermalfoundation.upgrade.install.success=Blokken er oppgradert!
+
+# en: %1$s had their world rocked!
+death.attack.basalz=%1$s fikk verden sin rystet!
+
+# en: %1$s was tragically enlightened!
+death.attack.blitz=%1$s ble tragisk opplyst!
+
+# en: %1$s met a frigid fate!
+death.attack.blizz=%1$s møtte en iskald skjebne!
+
+# en: %1$s froze to death!
+death.attack.cryotheum=%1$s frøs i hjel!
+
+# en: %1$s froze to death trying to escape %2$s!
+death.attack.cryotheum.player=%1$s frøs i hjel på flukt fra %2$s!
+
+# en: %1$s had their reality torn apart by Flux!
+death.attack.flux=%1$s fikk virkeligheten revet i stykker av Flux!
+
+# en: %1$s was Fluxed to death by %2$s!
+death.attack.flux.player=%1$s ble fluxet i hjel av %2$s!
+
+# en: %1$s was torn apart by raw Mana!
+death.attack.mana=%1$s ble revet i stykker av rå mana!
+
+# en: %1$s ran into another state of being attempting to escape %2$s!
+death.attack.mana.player=%1$s gikk over i en annen tilstand på flukt fra %2$s!
+
+# en: %1$s got all shook up!
+death.attack.petrotheum=%1$s ble helt rystet!
+
+# en: %1$s shattered while trying to escape %2$s!
+death.attack.petrotheum.player=%1$s gikk i tusen knas på flukt fra %2$s!
+
+# en: %1$s mistook Pyrotheum for Water!
+death.attack.pyrotheum=%1$s trodde pyrotheum var vann!
+
+# en: %1$s burned alive trying to escape %2$s!
+death.attack.pyrotheum.player=%1$s brant opp på flukt fra %2$s!
+
+# en: Basalz
+entity.thermalfoundation.basalz.name=Basalz
+
+# en: Blitz
+entity.thermalfoundation.blitz.name=Blitz
+
+# en: Blizz
+entity.thermalfoundation.blizz.name=Blizz
+
+# en: Zephyrean Aerotheum
+fluid.aerotheum=Zefyrisk aerotheum
+
+# en: Biocrude
+fluid.biocrude=Bioråolje
+
+# en: Liquifacted Coal
+fluid.coal=Flytende kull
+
+# en: Molten Constantan
+fluid.constantan=Smeltet konstantan
+
+# en: Crude Oil
+fluid.crude_oil=Råolje
+
+# en: Gelid Cryotheum
+fluid.cryotheum=Iskald cryotheum
+
+# en: Resonant Ender
+fluid.ender=Resonant Ender
+
+# en: Molten Enderium
+fluid.enderium=Smeltet enderium
+
+# en: Essence of Knowledge
+fluid.experience=Kunnskapens essens
+
+# en: Energized Glowstone
+fluid.glowstone=Energisert glødestein
+
+# en: Molten Invar
+fluid.invar=Smeltet invar
+
+# en: Molten Iridium
+fluid.iridium=Smeltet iridium
+
+# en: Molten Lumium
+fluid.lumium=Smeltet lumium
+
+# en: Primal Mana
+fluid.mana=Opprinnelig mana
+
+# en: Mushroom Stew
+fluid.mushroom_stew=Soppstuing
+
+# en: Tectonic Petrotheum
+fluid.petrotheum=Tektonisk petrotheum
+
+# en: Molten Platinum
+fluid.platinum=Smeltet platina
+
+# en: Potion
+fluid.potion=Eliksir
+
+# en: Lingering Potion
+fluid.potion_lingering=Vedvarende eliksir
+
+# en: Splash Potion
+fluid.potion_splash=Kastbar eliksir
+
+# en: Blazing Pyrotheum
+fluid.pyrotheum=Flammende pyrotheum
+
+# en: Destabilized Redstone
+fluid.redstone=Destabilisert redstone
+
+# en: Grassoline
+fluid.refined_biofuel=Gressolin
+
+# en: Refined Fuel
+fluid.refined_fuel=Raffinert drivstoff
+
+# en: Naphtha
+fluid.refined_oil=Nafta
+
+# en: Resin
+fluid.resin=Harpiks
+
+# en: Sap
+fluid.sap=Sevje
+
+# en: Seed Oil
+fluid.seed_oil=Frøolje
+
+# en: Molten Signalum
+fluid.signalum=Smeltet signalum
+
+# en: Syrup
+fluid.syrup=Sirup
+
+# en: Tree Oil
+fluid.tree_oil=Treolje
+
+# en: Clear Preference
+gui.thermalfoundation.lexicon.clearPreference=Fjern preferanse
+
+# en: Next Entry
+gui.thermalfoundation.lexicon.nextEntry=Neste oppføring
+
+# en: Previous Entry
+gui.thermalfoundation.lexicon.prevEntry=Forrige oppføring
+
+# en: Search
+gui.thermalfoundation.lexicon.search=Søk
+
+# en: Set Preference
+gui.thermalfoundation.lexicon.setPreference=Velg preferanse
+
+# en: Only One Entry
+gui.thermalfoundation.lexicon.singleEntry=Bare én oppføring
+
+# en: Lexicon - Knowledge
+gui.thermalfoundation.lexicon.study=Leksikon - Kunnskap
+
+# en: Lexicon - Transmutation
+gui.thermalfoundation.lexicon.transmute=Leksikon - Forvandling
+
+# en: Use while sneaking to erase.
+info.thermalfoundation.diagram.erase=Bruk den mens du sniker for å slette.
+
+# en: Use on a block to copy its settings.
+info.thermalfoundation.diagram.redprint.0=Bruk den på en blokk for å kopiere innstillingene.
+
+# en: Use on a block to transfer stored settings.
+info.thermalfoundation.diagram.redprint.1=Bruk den på en blokk for å overføre lagrede innstillinger.
+
+# en: Hold in offhand to automatically use when placing a block.
+info.thermalfoundation.offhandUse=Hold den i den andre hånden for å bruke den automatisk når du plasserer en blokk.
+
+# en: Use on securable blocks or combine with securable items.
+info.thermalfoundation.security.lock=Bruk den på blokker som kan sikres, eller sett den sammen med gjenstander som kan sikres.
+
+# en: Stores experience within its pages.
+info.thermalfoundation.tome.experience.0=Lagrer erfaring mellom sidene.
+
+# en: Use to store knowledge in the tome.
+info.thermalfoundation.tome.experience.1=Bruk den for å lagre kunnskap i boken.
+
+# en: Use while sneaking to retrieve stored knowledge.
+info.thermalfoundation.tome.experience.2=Bruk den mens du sniker for å hente ut lagret kunnskap.
+
+# en: §bPress (%s) to enable auto-collect.§r
+info.thermalfoundation.tome.experience.a.0=§bTrykk (%s) for å slå på automatisk innsamling.§r
+
+# en: §ePress (%s) to disable auto-collect.§r
+info.thermalfoundation.tome.experience.a.1=§eTrykk (%s) for å slå av automatisk innsamling.§r
+
+# en: Converts items to equivalent forms.
+info.thermalfoundation.tome.lexicon.0=Gjør gjenstander om til likeverdige former.
+
+# en: Also known as a Thesoreus.
+info.thermalfoundation.tome.lexicon.1=Også kjent som Synonymordboken.
+
+# en: Right click (open) to study.
+info.thermalfoundation.tome.lexicon.a.0=Høyreklikk (åpne) for å studere.
+
+# en: Right click (open) to transmute items.
+info.thermalfoundation.tome.lexicon.a.1=Høyreklikk (åpne) for å forvandle gjenstander.
+
+# en: §bPress (%s) to gain wisdom!§r
+info.thermalfoundation.tome.lexicon.b.0=§bTrykk (%s) for å få visdom!§r
+
+# en: §ePress (%s) to forsake knowledge.§r
+info.thermalfoundation.tome.lexicon.b.1=§eTrykk (%s) for å gi avkall på kunnskap.§r
+
+# en: Converts a block to a Creative version.
+info.thermalfoundation.upgrade.creative.0=Gjør en blokk om til en kreativ versjon.
+
+# en: May be used on any tier of block.
+info.thermalfoundation.upgrade.creative.1=Kan brukes på blokker av alle nivåer.
+
+# en: Fully upgrades a block to a given tier.
+info.thermalfoundation.upgrade.full.0=Oppgraderer en blokk helt til et bestemt nivå.
+
+# en: May be used on any lower tier.
+info.thermalfoundation.upgrade.full.1=Kan brukes på alle lavere nivåer.
+
+# en: Incrementally upgrades a block.
+info.thermalfoundation.upgrade.incremental.0=Oppgraderer en blokk trinnvis.
+
+# en: Requires tier immediately preceding.
+info.thermalfoundation.upgrade.incremental.1=Krever nivået rett under.
+
+# en: Provides information about things.
+info.thermalfoundation.util.multimeter.0=Gir informasjon om ting.
+
+# en: Use while sneaking to configure some blocks.
+info.thermalfoundation.util.multimeter.1=Bruk den mens du sniker for å stille inn noen blokker.
+
+# en: Rotates and dismantles blocks.
+info.thermalfoundation.util.wrench.0=Roterer og demonterer blokker.
+
+# en: Actually a wrench, but anything is a hammer if you need it to be one.
+info.thermalfoundation.util.wrench.1=Egentlig en skiftenøkkel, men alt er en hammer hvis du trenger det.
+
+# en: Aluminum Boots
+item.thermalfoundation.armor.aluminumBoots.name=Aluminiumsstøvler
+
+# en: Aluminum Chestplate
+item.thermalfoundation.armor.aluminumChestplate.name=Aluminiumsbrystplate
+
+# en: Aluminum Helmet
+item.thermalfoundation.armor.aluminumHelmet.name=Aluminiumshjelm
+
+# en: Aluminum Leggings
+item.thermalfoundation.armor.aluminumLegs.name=Aluminiumsbenplater
+
+# en: Bronze Boots
+item.thermalfoundation.armor.bronzeBoots.name=Bronsestøvler
+
+# en: Bronze Chestplate
+item.thermalfoundation.armor.bronzeChestplate.name=Bronsebrystplate
+
+# en: Bronze Helmet
+item.thermalfoundation.armor.bronzeHelmet.name=Bronsehjelm
+
+# en: Bronze Leggings
+item.thermalfoundation.armor.bronzeLegs.name=Bronsebenplater
+
+# en: Constantan Boots
+item.thermalfoundation.armor.constantanBoots.name=Konstantanstøvler
+
+# en: Constantan Chestplate
+item.thermalfoundation.armor.constantanChestplate.name=Konstantanbrystplate
+
+# en: Constantan Helmet
+item.thermalfoundation.armor.constantanHelmet.name=Konstantanhjelm
+
+# en: Constantan Leggings
+item.thermalfoundation.armor.constantanLegs.name=Konstantanbenplater
+
+# en: Copper Boots
+item.thermalfoundation.armor.copperBoots.name=Kobberstøvler
+
+# en: Copper Chestplate
+item.thermalfoundation.armor.copperChestplate.name=Kobberbrystplate
+
+# en: Copper Helmet
+item.thermalfoundation.armor.copperHelmet.name=Kobberhjelm
+
+# en: Copper Leggings
+item.thermalfoundation.armor.copperLegs.name=Kobberbenplater
+
+# en: Electrum Boots
+item.thermalfoundation.armor.electrumBoots.name=Elektrumstøvler
+
+# en: Electrum Chestplate
+item.thermalfoundation.armor.electrumChestplate.name=Elektrumbrystplate
+
+# en: Electrum Helmet
+item.thermalfoundation.armor.electrumHelmet.name=Elektrumhjelm
+
+# en: Electrum Leggings
+item.thermalfoundation.armor.electrumLegs.name=Elektrumbenplater
+
+# en: Invar Boots
+item.thermalfoundation.armor.invarBoots.name=Invarstøvler
+
+# en: Invar Chestplate
+item.thermalfoundation.armor.invarChestplate.name=Invarbrystplate
+
+# en: Invar Helmet
+item.thermalfoundation.armor.invarHelmet.name=Invarhjelm
+
+# en: Invar Leggings
+item.thermalfoundation.armor.invarLegs.name=Invarbenplater
+
+# en: Lead Boots
+item.thermalfoundation.armor.leadBoots.name=Blystøvler
+
+# en: Lead Chestplate
+item.thermalfoundation.armor.leadChestplate.name=Blybrystplate
+
+# en: Lead Helmet
+item.thermalfoundation.armor.leadHelmet.name=Blyhjelm
+
+# en: Lead Leggings
+item.thermalfoundation.armor.leadLegs.name=Blybenplater
+
+# en: Nickel Boots
+item.thermalfoundation.armor.nickelBoots.name=Nikkelstøvler
+
+# en: Nickel Chestplate
+item.thermalfoundation.armor.nickelChestplate.name=Nikkelbrystplate
+
+# en: Nickel Helmet
+item.thermalfoundation.armor.nickelHelmet.name=Nikkelhjelm
+
+# en: Nickel Leggings
+item.thermalfoundation.armor.nickelLegs.name=Nikkelbenplater
+
+# en: Platinum Boots
+item.thermalfoundation.armor.platinumBoots.name=Platinastøvler
+
+# en: Platinum Chestplate
+item.thermalfoundation.armor.platinumChestplate.name=Platinabrystplate
+
+# en: Platinum Helmet
+item.thermalfoundation.armor.platinumHelmet.name=Platinahjelm
+
+# en: Platinum Leggings
+item.thermalfoundation.armor.platinumLegs.name=Platinabenplater
+
+# en: Silver Boots
+item.thermalfoundation.armor.silverBoots.name=Sølvstøvler
+
+# en: Silver Chestplate
+item.thermalfoundation.armor.silverChestplate.name=Sølvbrystplate
+
+# en: Silver Helmet
+item.thermalfoundation.armor.silverHelmet.name=Sølvhjelm
+
+# en: Silver Leggings
+item.thermalfoundation.armor.silverLegs.name=Sølvbenplater
+
+# en: Steel Boots
+item.thermalfoundation.armor.steelBoots.name=Stålstøvler
+
+# en: Steel Chestplate
+item.thermalfoundation.armor.steelChestplate.name=Stålbrystplate
+
+# en: Steel Helmet
+item.thermalfoundation.armor.steelHelmet.name=Stålhjelm
+
+# en: Steel Leggings
+item.thermalfoundation.armor.steelLegs.name=Stålbenplater
+
+# en: Tin Boots
+item.thermalfoundation.armor.tinBoots.name=Tinnstøvler
+
+# en: Tin Chestplate
+item.thermalfoundation.armor.tinChestplate.name=Tinnbrystplate
+
+# en: Tin Helmet
+item.thermalfoundation.armor.tinHelmet.name=Tinnhjelm
+
+# en: Tin Leggings
+item.thermalfoundation.armor.tinLegs.name=Tinnbenplater
+
+# en: Aqua-Chow
+item.thermalfoundation.bait.baitBasic.name=Vanngodt
+
+# en: Fluxed Aqua-Chow
+item.thermalfoundation.bait.baitFlux.name=Fluxet vanngodt
+
+# en: Rich Aqua-Chow
+item.thermalfoundation.bait.baitRich.name=Fyldig vanngodt
+
+# en: Aluminum Coin
+item.thermalfoundation.coin.coinAluminum.name=Aluminiumsmynt
+
+# en: Bronze Coin
+item.thermalfoundation.coin.coinBronze.name=Bronsemynt
+
+# en: Constantan Coin
+item.thermalfoundation.coin.coinConstantan.name=Konstantanmynt
+
+# en: Copper Coin
+item.thermalfoundation.coin.coinCopper.name=Kobbermynt
+
+# en: Electrum Coin
+item.thermalfoundation.coin.coinElectrum.name=Elektrummynt
+
+# en: Enderium Coin
+item.thermalfoundation.coin.coinEnderium.name=Enderiummynt
+
+# en: Gold Coin
+item.thermalfoundation.coin.coinGold.name=Gullmynt
+
+# en: Invar Coin
+item.thermalfoundation.coin.coinInvar.name=Invarmynt
+
+# en: Iridium Coin
+item.thermalfoundation.coin.coinIridium.name=Iridiummynt
+
+# en: Iron Coin
+item.thermalfoundation.coin.coinIron.name=Jernmynt
+
+# en: Lead Coin
+item.thermalfoundation.coin.coinLead.name=Blymynt
+
+# en: Lumium Coin
+item.thermalfoundation.coin.coinLumium.name=Lumiummynt
+
+# en: Mana Infused Coin
+item.thermalfoundation.coin.coinMithril.name=Manafylt mynt
+
+# en: Nickel Coin
+item.thermalfoundation.coin.coinNickel.name=Nikkelmynt
+
+# en: Platinum Coin
+item.thermalfoundation.coin.coinPlatinum.name=Platinamynt
+
+# en: Signalum Coin
+item.thermalfoundation.coin.coinSignalum.name=Signalummynt
+
+# en: Silver Coin
+item.thermalfoundation.coin.coinSilver.name=Sølvmynt
+
+# en: Steel Coin
+item.thermalfoundation.coin.coinSteel.name=Stålmynt
+
+# en: Tin Coin
+item.thermalfoundation.coin.coinTin.name=Tinnmynt
+
+# en: Formula
+item.thermalfoundation.diagram.formula.name=Formel
+
+# en: Pattern
+item.thermalfoundation.diagram.pattern.name=Mønster
+
+# en: Redprint
+item.thermalfoundation.diagram.redprint.name=Rødtrykk
+
+# en: Schematic
+item.thermalfoundation.diagram.schematic.name=Byggetegning
+
+# en: Scroll
+item.thermalfoundation.diagram.scroll.name=Skriftrull
+
+# en: Black Pigment
+item.thermalfoundation.dye.dyeBlack.name=Svart pigment
+
+# en: Blue Pigment
+item.thermalfoundation.dye.dyeBlue.name=Blått pigment
+
+# en: Brown Pigment
+item.thermalfoundation.dye.dyeBrown.name=Brunt pigment
+
+# en: Cyan Pigment
+item.thermalfoundation.dye.dyeCyan.name=Turkis pigment
+
+# en: Gray Pigment
+item.thermalfoundation.dye.dyeGray.name=Grått pigment
+
+# en: Green Pigment
+item.thermalfoundation.dye.dyeGreen.name=Grønt pigment
+
+# en: Light Blue Pigment
+item.thermalfoundation.dye.dyeLightBlue.name=Lyseblått pigment
+
+# en: Light Gray Pigment
+item.thermalfoundation.dye.dyeLightGray.name=Lysegrått pigment
+
+# en: Lime Pigment
+item.thermalfoundation.dye.dyeLime.name=Limegrønt pigment
+
+# en: Magenta Pigment
+item.thermalfoundation.dye.dyeMagenta.name=Lyselilla pigment
+
+# en: Orange Pigment
+item.thermalfoundation.dye.dyeOrange.name=Oransje pigment
+
+# en: Pink Pigment
+item.thermalfoundation.dye.dyePink.name=Rosa pigment
+
+# en: Purple Pigment
+item.thermalfoundation.dye.dyePurple.name=Lilla pigment
+
+# en: Red Pigment
+item.thermalfoundation.dye.dyeRed.name=Rødt pigment
+
+# en: White Pigment
+item.thermalfoundation.dye.dyeWhite.name=Hvitt pigment
+
+# en: Yellow Pigment
+item.thermalfoundation.dye.dyeYellow.name=Gult pigment
+
+# en: Phyto-Gro
+item.thermalfoundation.fertilizer.fertilizerBasic.name=Phyto-Gro
+
+# en: Fluxed Phyto-Gro
+item.thermalfoundation.fertilizer.fertilizerFlux.name=Fluxet Phyto-Gro
+
+# en: Rich Phyto-Gro
+item.thermalfoundation.fertilizer.fertilizerRich.name=Fyldig Phyto-Gro
+
+# en: Geode
+item.thermalfoundation.geode.geode.name=Geode
+
+# en: Aluminum Horse Armor
+item.thermalfoundation.horseArmor.aluminum.name=Hesterustning av aluminium
+
+# en: Bronze Horse Armor
+item.thermalfoundation.horseArmor.bronze.name=Hesterustning av bronse
+
+# en: Constantan Horse Armor
+item.thermalfoundation.horseArmor.constantan.name=Hesterustning av konstantan
+
+# en: Copper Horse Armor
+item.thermalfoundation.horseArmor.copper.name=Hesterustning av kobber
+
+# en: Electrum Horse Armor
+item.thermalfoundation.horseArmor.electrum.name=Hesterustning av elektrum
+
+# en: Invar Horse Armor
+item.thermalfoundation.horseArmor.invar.name=Hesterustning av invar
+
+# en: Lead Horse Armor
+item.thermalfoundation.horseArmor.lead.name=Hesterustning av bly
+
+# en: Nickel Horse Armor
+item.thermalfoundation.horseArmor.nickel.name=Hesterustning av nikkel
+
+# en: Platinum Horse Armor
+item.thermalfoundation.horseArmor.platinum.name=Hesterustning av platina
+
+# en: Silver Horse Armor
+item.thermalfoundation.horseArmor.silver.name=Hesterustning av sølv
+
+# en: Steel Horse Armor
+item.thermalfoundation.horseArmor.steel.name=Hesterustning av stål
+
+# en: Tin Horse Armor
+item.thermalfoundation.horseArmor.tin.name=Hesterustning av tinn
+
+# en: Cinnabar
+item.thermalfoundation.material.crystalCinnabar.name=Sinober
+
+# en: Bitumen
+item.thermalfoundation.material.crystalCrudeOil.name=Bitumen
+
+# en: Resonant Clathrate
+item.thermalfoundation.material.crystalEnder.name=Resonant klatrat
+
+# en: Energized Clathrate
+item.thermalfoundation.material.crystalGlowstone.name=Energisert klatrat
+
+# en: Destabilized Clathrate
+item.thermalfoundation.material.crystalRedstone.name=Destabilisert klatrat
+
+# en: Slag
+item.thermalfoundation.material.crystalSlag.name=Slagg
+
+# en: Rich Slag
+item.thermalfoundation.material.crystalSlagRich.name=Fyldig slagg
+
+# en: Aerotheum Dust
+item.thermalfoundation.material.dustAerotheum.name=Aerotheumstøv
+
+# en: Pulverized Aluminum
+item.thermalfoundation.material.dustAluminum.name=Aluminiumsstøv
+
+# en: Basalz Powder
+item.thermalfoundation.material.dustBasalz.name=Basalzpulver
+
+# en: Pulped Bioblend
+item.thermalfoundation.material.dustBioblend.name=Moset bioblanding
+
+# en: Rich Bioblend
+item.thermalfoundation.material.dustBioblendRich.name=Fyldig bioblanding
+
+# en: Pulped Biomass
+item.thermalfoundation.material.dustBiomass.name=Moset biomasse
+
+# en: Rich Biomass
+item.thermalfoundation.material.dustBiomassRich.name=Fyldig biomasse
+
+# en: Blitz Powder
+item.thermalfoundation.material.dustBlitz.name=Blitzpulver
+
+# en: Blizz Powder
+item.thermalfoundation.material.dustBlizz.name=Blizzpulver
+
+# en: Bronze Blend
+item.thermalfoundation.material.dustBronze.name=Bronseblanding
+
+# en: Pulverized Charcoal
+item.thermalfoundation.material.dustCharcoal.name=Trekullstøv
+
+# en: Pulverized Coal
+item.thermalfoundation.material.dustCoal.name=Kullstøv
+
+# en: Constantan Blend
+item.thermalfoundation.material.dustConstantan.name=Konstantanblanding
+
+# en: Pulverized Copper
+item.thermalfoundation.material.dustCopper.name=Kobberstøv
+
+# en: Cryotheum Dust
+item.thermalfoundation.material.dustCryotheum.name=Cryotheumstøv
+
+# en: Electrum Blend
+item.thermalfoundation.material.dustElectrum.name=Elektrumblanding
+
+# en: Enderium Blend
+item.thermalfoundation.material.dustEnderium.name=Enderiumblanding
+
+# en: Pulverized Gold
+item.thermalfoundation.material.dustGold.name=Gullstøv
+
+# en: Invar Blend
+item.thermalfoundation.material.dustInvar.name=Invarblanding
+
+# en: Pulverized Iridium
+item.thermalfoundation.material.dustIridium.name=Iridiumstøv
+
+# en: Pulverized Iron
+item.thermalfoundation.material.dustIron.name=Jernstøv
+
+# en: Pulverized Lead
+item.thermalfoundation.material.dustLead.name=Blystøv
+
+# en: Lumium Blend
+item.thermalfoundation.material.dustLumium.name=Lumiumblanding
+
+# en: Mana Dust
+item.thermalfoundation.material.dustMana.name=Manastøv
+
+# en: Pulverized Mana Infused Metal
+item.thermalfoundation.material.dustMithril.name=Støv av manafylt metall
+
+# en: Pulverized Nickel
+item.thermalfoundation.material.dustNickel.name=Nikkelstøv
+
+# en: Niter
+item.thermalfoundation.material.dustNiter.name=Salpeter
+
+# en: Pulverized Obsidian
+item.thermalfoundation.material.dustObsidian.name=Obsidianstøv
+
+# en: Petrotheum Dust
+item.thermalfoundation.material.dustPetrotheum.name=Petrotheumstøv
+
+# en: Pulverized Platinum
+item.thermalfoundation.material.dustPlatinum.name=Platinastøv
+
+# en: Pyrotheum Dust
+item.thermalfoundation.material.dustPyrotheum.name=Pyrotheumstøv
+
+# en: Signalum Blend
+item.thermalfoundation.material.dustSignalum.name=Signalumblanding
+
+# en: Pulverized Silver
+item.thermalfoundation.material.dustSilver.name=Sølvstøv
+
+# en: Steel Blend
+item.thermalfoundation.material.dustSteel.name=Stålblanding
+
+# en: Sulfur
+item.thermalfoundation.material.dustSulfur.name=Svovel
+
+# en: Pulverized Tin
+item.thermalfoundation.material.dustTin.name=Tinnstøv
+
+# en: Sawdust
+item.thermalfoundation.material.dustWood.name=Sagflis
+
+# en: Compressed Sawdust
+item.thermalfoundation.material.dustWoodCompressed.name=Presset sagflis
+
+# en: Coal Coke
+item.thermalfoundation.material.fuelCoke.name=Kullkoks
+
+# en: Aluminum Gear
+item.thermalfoundation.material.gearAluminum.name=Aluminiumstannhjul
+
+# en: Bronze Gear
+item.thermalfoundation.material.gearBronze.name=Bronsetannhjul
+
+# en: Constantan Gear
+item.thermalfoundation.material.gearConstantan.name=Konstantantannhjul
+
+# en: Copper Gear
+item.thermalfoundation.material.gearCopper.name=Kobbertannhjul
+
+# en: Diamond Gear
+item.thermalfoundation.material.gearDiamond.name=Diamanttannhjul
+
+# en: Electrum Gear
+item.thermalfoundation.material.gearElectrum.name=Elektrumtannhjul
+
+# en: Emerald Gear
+item.thermalfoundation.material.gearEmerald.name=Smaragdtannhjul
+
+# en: Enderium Gear
+item.thermalfoundation.material.gearEnderium.name=Enderiumtannhjul
+
+# en: Gold Gear
+item.thermalfoundation.material.gearGold.name=Gulltannhjul
+
+# en: Invar Gear
+item.thermalfoundation.material.gearInvar.name=Invartannhjul
+
+# en: Iridium Gear
+item.thermalfoundation.material.gearIridium.name=Iridiumtannhjul
+
+# en: Iron Gear
+item.thermalfoundation.material.gearIron.name=Jerntannhjul
+
+# en: Lead Gear
+item.thermalfoundation.material.gearLead.name=Blytannhjul
+
+# en: Lumium Gear
+item.thermalfoundation.material.gearLumium.name=Lumiumtannhjul
+
+# en: Mana Infused Gear
+item.thermalfoundation.material.gearMithril.name=Manafylt tannhjul
+
+# en: Nickel Gear
+item.thermalfoundation.material.gearNickel.name=Nikkeltannhjul
+
+# en: Platinum Gear
+item.thermalfoundation.material.gearPlatinum.name=Platinatannhjul
+
+# en: Signalum Gear
+item.thermalfoundation.material.gearSignalum.name=Signalumtannhjul
+
+# en: Silver Gear
+item.thermalfoundation.material.gearSilver.name=Sølvtannhjul
+
+# en: Steel Gear
+item.thermalfoundation.material.gearSteel.name=Ståltannhjul
+
+# en: Stone Gear
+item.thermalfoundation.material.gearStone.name=Steintannhjul
+
+# en: Tin Gear
+item.thermalfoundation.material.gearTin.name=Tinntannhjul
+
+# en: Wooden Gear
+item.thermalfoundation.material.gearWood.name=Tretannhjul
+
+# en: Rosin
+item.thermalfoundation.material.globRosin.name=Kolofonium
+
+# en: Tar
+item.thermalfoundation.material.globTar.name=Tjære
+
+# en: Aluminum Ingot
+item.thermalfoundation.material.ingotAluminum.name=Aluminiumsbarre
+
+# en: Bronze Ingot
+item.thermalfoundation.material.ingotBronze.name=Bronsebarre
+
+# en: Constantan Ingot
+item.thermalfoundation.material.ingotConstantan.name=Konstantanbarre
+
+# en: Copper Ingot
+item.thermalfoundation.material.ingotCopper.name=Kobberbarre
+
+# en: Electrum Ingot
+item.thermalfoundation.material.ingotElectrum.name=Elektrumbarre
+
+# en: Enderium Ingot
+item.thermalfoundation.material.ingotEnderium.name=Enderiumbarre
+
+# en: Invar Ingot
+item.thermalfoundation.material.ingotInvar.name=Invarbarre
+
+# en: Iridium Ingot
+item.thermalfoundation.material.ingotIridium.name=Iridiumbarre
+
+# en: Lead Ingot
+item.thermalfoundation.material.ingotLead.name=Blybarre
+
+# en: Lumium Ingot
+item.thermalfoundation.material.ingotLumium.name=Lumiumbarre
+
+# en: Mana Infused Ingot
+item.thermalfoundation.material.ingotMithril.name=Manafylt barre
+
+# en: Nickel Ingot
+item.thermalfoundation.material.ingotNickel.name=Nikkelbarre
+
+# en: Platinum Ingot
+item.thermalfoundation.material.ingotPlatinum.name=Platinabarre
+
+# en: Signalum Ingot
+item.thermalfoundation.material.ingotSignalum.name=Signalumbarre
+
+# en: Silver Ingot
+item.thermalfoundation.material.ingotSilver.name=Sølvbarre
+
+# en: Steel Ingot
+item.thermalfoundation.material.ingotSteel.name=Stålbarre
+
+# en: Tin Ingot
+item.thermalfoundation.material.ingotTin.name=Tinnbarre
+
+# en: Aluminum Nugget
+item.thermalfoundation.material.nuggetAluminum.name=Aluminiumsklump
+
+# en: Bronze Nugget
+item.thermalfoundation.material.nuggetBronze.name=Bronseklump
+
+# en: Constantan Nugget
+item.thermalfoundation.material.nuggetConstantan.name=Konstantanklump
+
+# en: Copper Nugget
+item.thermalfoundation.material.nuggetCopper.name=Kobberklump
+
+# en: Diamond Nugget
+item.thermalfoundation.material.nuggetDiamond.name=Diamantklump
+
+# en: Electrum Nugget
+item.thermalfoundation.material.nuggetElectrum.name=Elektrumklump
+
+# en: Emerald Nugget
+item.thermalfoundation.material.nuggetEmerald.name=Smaragdklump
+
+# en: Enderium Nugget
+item.thermalfoundation.material.nuggetEnderium.name=Enderiumklump
+
+# en: Invar Nugget
+item.thermalfoundation.material.nuggetInvar.name=Invarklump
+
+# en: Iridium Nugget
+item.thermalfoundation.material.nuggetIridium.name=Iridiumklump
+
+# en: Iron Nugget
+item.thermalfoundation.material.nuggetIron.name=Jernklump
+
+# en: Lead Nugget
+item.thermalfoundation.material.nuggetLead.name=Blyklump
+
+# en: Lumium Nugget
+item.thermalfoundation.material.nuggetLumium.name=Lumiumklump
+
+# en: Mana Infused Nugget
+item.thermalfoundation.material.nuggetMithril.name=Manafylt klump
+
+# en: Nickel Nugget
+item.thermalfoundation.material.nuggetNickel.name=Nikkelklump
+
+# en: Platinum Nugget
+item.thermalfoundation.material.nuggetPlatinum.name=Platinaklump
+
+# en: Signalum Nugget
+item.thermalfoundation.material.nuggetSignalum.name=Signalumklump
+
+# en: Silver Nugget
+item.thermalfoundation.material.nuggetSilver.name=Sølvklump
+
+# en: Steel Nugget
+item.thermalfoundation.material.nuggetSteel.name=Stålklump
+
+# en: Tin Nugget
+item.thermalfoundation.material.nuggetTin.name=Tinnklump
+
+# en: Drill Head
+item.thermalfoundation.material.partDrillHead.name=Borehode
+
+# en: Saw Blade
+item.thermalfoundation.material.partSawBlade.name=Sagblad
+
+# en: Tool Casing
+item.thermalfoundation.material.partToolCasing.name=Verktøyhus
+
+# en: Aluminum Plate
+item.thermalfoundation.material.plateAluminum.name=Aluminiumsplate
+
+# en: Bronze Plate
+item.thermalfoundation.material.plateBronze.name=Bronseplate
+
+# en: Constantan Plate
+item.thermalfoundation.material.plateConstantan.name=Konstantanplate
+
+# en: Copper Plate
+item.thermalfoundation.material.plateCopper.name=Kobberplate
+
+# en: Electrum Plate
+item.thermalfoundation.material.plateElectrum.name=Elektrumplate
+
+# en: Enderium Plate
+item.thermalfoundation.material.plateEnderium.name=Enderiumplate
+
+# en: Gold Plate
+item.thermalfoundation.material.plateGold.name=Gullplate
+
+# en: Invar Plate
+item.thermalfoundation.material.plateInvar.name=Invarplate
+
+# en: Iridium Plate
+item.thermalfoundation.material.plateIridium.name=Iridiumplate
+
+# en: Iron Plate
+item.thermalfoundation.material.plateIron.name=Jernplate
+
+# en: Lead Plate
+item.thermalfoundation.material.plateLead.name=Blyplate
+
+# en: Lumium Plate
+item.thermalfoundation.material.plateLumium.name=Lumiumplate
+
+# en: Mana Infused Plate
+item.thermalfoundation.material.plateMithril.name=Manafylt plate
+
+# en: Nickel Plate
+item.thermalfoundation.material.plateNickel.name=Nikkelplate
+
+# en: Platinum Plate
+item.thermalfoundation.material.platePlatinum.name=Platinaplate
+
+# en: Signalum Plate
+item.thermalfoundation.material.plateSignalum.name=Signalumplate
+
+# en: Silver Plate
+item.thermalfoundation.material.plateSilver.name=Sølvplate
+
+# en: Steel Plate
+item.thermalfoundation.material.plateSteel.name=Stålplate
+
+# en: Tin Plate
+item.thermalfoundation.material.plateTin.name=Tinnplate
+
+# en: Redstone Conductance Coil
+item.thermalfoundation.material.powerCoilElectrum.name=Redstone-ledespole
+
+# en: Redstone Reception Coil
+item.thermalfoundation.material.powerCoilGold.name=Redstone-mottakerspole
+
+# en: Redstone Transmission Coil
+item.thermalfoundation.material.powerCoilSilver.name=Redstone-senderspole
+
+# en: Redstone Servo
+item.thermalfoundation.material.redstoneServo.name=Redstone-servo
+
+# en: Basalz Rod
+item.thermalfoundation.material.rodBasalz.name=Basalzstav
+
+# en: Blitz Rod
+item.thermalfoundation.material.rodBlitz.name=Blitzstav
+
+# en: Blizz Rod
+item.thermalfoundation.material.rodBlizz.name=Blizzstav
+
+# en: Tome of Knowledge
+item.thermalfoundation.tome.experience.name=Kunnskapens bok
+
+# en: Forge Lexicon
+item.thermalfoundation.tome.lexicon.name=Forge-leksikon
+
+# en: Aluminum Axe
+item.thermalfoundation.tool.aluminumAxe.name=Aluminiumsøks
+
+# en: Aluminum Reinforced Bow
+item.thermalfoundation.tool.aluminumBow.name=Forsterket aluminiumsbue
+
+# en: Aluminum Excavator
+item.thermalfoundation.tool.aluminumExcavator.name=Aluminiumsstorspade
+
+# en: Aluminum Fishing Rod
+item.thermalfoundation.tool.aluminumFishingRod.name=Aluminiumsfiskestang
+
+# en: Aluminum Hammer
+item.thermalfoundation.tool.aluminumHammer.name=Aluminiumshammer
+
+# en: Aluminum Hoe
+item.thermalfoundation.tool.aluminumHoe.name=Aluminiumsgrev
+
+# en: Aluminum Pickaxe
+item.thermalfoundation.tool.aluminumPickaxe.name=Aluminiumshakke
+
+# en: Aluminum Shears
+item.thermalfoundation.tool.aluminumShears.name=Aluminiumssaks
+
+# en: Aluminum Shield
+item.thermalfoundation.tool.aluminumShield.name=Aluminiumsskjold
+
+# en: Aluminum Shovel
+item.thermalfoundation.tool.aluminumShovel.name=Aluminiumsspade
+
+# en: Aluminum Sickle
+item.thermalfoundation.tool.aluminumSickle.name=Aluminiumssigd
+
+# en: Aluminum Sword
+item.thermalfoundation.tool.aluminumSword.name=Aluminiumssverd
+
+# en: Bronze Axe
+item.thermalfoundation.tool.bronzeAxe.name=Bronseøks
+
+# en: Bronze Reinforced Bow
+item.thermalfoundation.tool.bronzeBow.name=Forsterket bronsebue
+
+# en: Bronze Excavator
+item.thermalfoundation.tool.bronzeExcavator.name=Bronsestorspade
+
+# en: Bronze Fishing Rod
+item.thermalfoundation.tool.bronzeFishingRod.name=Bronsefiskestang
+
+# en: Bronze Hammer
+item.thermalfoundation.tool.bronzeHammer.name=Bronsehammer
+
+# en: Bronze Hoe
+item.thermalfoundation.tool.bronzeHoe.name=Bronsegrev
+
+# en: Bronze Pickaxe
+item.thermalfoundation.tool.bronzePickaxe.name=Bronsehakke
+
+# en: Bronze Shears
+item.thermalfoundation.tool.bronzeShears.name=Bronsesaks
+
+# en: Bronze Shield
+item.thermalfoundation.tool.bronzeShield.name=Bronseskjold
+
+# en: Bronze Shovel
+item.thermalfoundation.tool.bronzeShovel.name=Bronsespade
+
+# en: Bronze Sickle
+item.thermalfoundation.tool.bronzeSickle.name=Bronsesigd
+
+# en: Bronze Sword
+item.thermalfoundation.tool.bronzeSword.name=Bronsesverd
+
+# en: Constantan Axe
+item.thermalfoundation.tool.constantanAxe.name=Konstantanøks
+
+# en: Constantan Reinforced Bow
+item.thermalfoundation.tool.constantanBow.name=Forsterket konstantanbue
+
+# en: Constantan Excavator
+item.thermalfoundation.tool.constantanExcavator.name=Konstantanstorspade
+
+# en: Constantan Fishing Rod
+item.thermalfoundation.tool.constantanFishingRod.name=Konstantanfiskestang
+
+# en: Constantan Hammer
+item.thermalfoundation.tool.constantanHammer.name=Konstantanhammer
+
+# en: Constantan Hoe
+item.thermalfoundation.tool.constantanHoe.name=Konstantangrev
+
+# en: Constantan Pickaxe
+item.thermalfoundation.tool.constantanPickaxe.name=Konstantanhakke
+
+# en: Constantan Shears
+item.thermalfoundation.tool.constantanShears.name=Konstantansaks
+
+# en: Constantan Shield
+item.thermalfoundation.tool.constantanShield.name=Konstantanskjold
+
+# en: Constantan Shovel
+item.thermalfoundation.tool.constantanShovel.name=Konstantanspade
+
+# en: Constantan Sickle
+item.thermalfoundation.tool.constantanSickle.name=Konstantansigd
+
+# en: Constantan Sword
+item.thermalfoundation.tool.constantanSword.name=Konstantansverd
+
+# en: Copper Axe
+item.thermalfoundation.tool.copperAxe.name=Kobberøks
+
+# en: Copper Reinforced Bow
+item.thermalfoundation.tool.copperBow.name=Forsterket kobberbue
+
+# en: Copper Excavator
+item.thermalfoundation.tool.copperExcavator.name=Kobberstorspade
+
+# en: Copper Fishing Rod
+item.thermalfoundation.tool.copperFishingRod.name=Kobberfiskestang
+
+# en: Copper Hammer
+item.thermalfoundation.tool.copperHammer.name=Kobberhammer
+
+# en: Copper Hoe
+item.thermalfoundation.tool.copperHoe.name=Kobbergrev
+
+# en: Copper Pickaxe
+item.thermalfoundation.tool.copperPickaxe.name=Kobberhakke
+
+# en: Copper Shears
+item.thermalfoundation.tool.copperShears.name=Kobbersaks
+
+# en: Copper Shield
+item.thermalfoundation.tool.copperShield.name=Kobberskjold
+
+# en: Copper Shovel
+item.thermalfoundation.tool.copperShovel.name=Kobberspade
+
+# en: Copper Sickle
+item.thermalfoundation.tool.copperSickle.name=Kobbersigd
+
+# en: Copper Sword
+item.thermalfoundation.tool.copperSword.name=Kobbersverd
+
+# en: Diamond Reinforced Bow
+item.thermalfoundation.tool.diamondBow.name=Forsterket diamantbue
+
+# en: Diamond Excavator
+item.thermalfoundation.tool.diamondExcavator.name=Diamantstorspade
+
+# en: Diamond Fishing Rod
+item.thermalfoundation.tool.diamondFishingRod.name=Diamantfiskestang
+
+# en: Diamond Hammer
+item.thermalfoundation.tool.diamondHammer.name=Diamanthammer
+
+# en: Diamond Shears
+item.thermalfoundation.tool.diamondShears.name=Diamantsaks
+
+# en: Diamond Shield
+item.thermalfoundation.tool.diamondShield.name=Diamantskjold
+
+# en: Diamond Sickle
+item.thermalfoundation.tool.diamondSickle.name=Diamantsigd
+
+# en: Electrum Axe
+item.thermalfoundation.tool.electrumAxe.name=Elektrumøks
+
+# en: Electrum Reinforced Bow
+item.thermalfoundation.tool.electrumBow.name=Forsterket elektrumbue
+
+# en: Electrum Excavator
+item.thermalfoundation.tool.electrumExcavator.name=Elektrumstorspade
+
+# en: Electrum Fishing Rod
+item.thermalfoundation.tool.electrumFishingRod.name=Elektrumfiskestang
+
+# en: Electrum Hammer
+item.thermalfoundation.tool.electrumHammer.name=Elektrumhammer
+
+# en: Electrum Hoe
+item.thermalfoundation.tool.electrumHoe.name=Elektrumgrev
+
+# en: Electrum Pickaxe
+item.thermalfoundation.tool.electrumPickaxe.name=Elektrumhakke
+
+# en: Electrum Shears
+item.thermalfoundation.tool.electrumShears.name=Elektrumsaks
+
+# en: Electrum Shield
+item.thermalfoundation.tool.electrumShield.name=Elektrumskjold
+
+# en: Electrum Shovel
+item.thermalfoundation.tool.electrumShovel.name=Elektrumspade
+
+# en: Electrum Sickle
+item.thermalfoundation.tool.electrumSickle.name=Elektrumsigd
+
+# en: Electrum Sword
+item.thermalfoundation.tool.electrumSword.name=Elektrumsverd
+
+# en: Gold Reinforced Bow
+item.thermalfoundation.tool.goldBow.name=Forsterket gullbue
+
+# en: Gold Excavator
+item.thermalfoundation.tool.goldExcavator.name=Gullstorspade
+
+# en: Gold Fishing Rod
+item.thermalfoundation.tool.goldFishingRod.name=Gullfiskestang
+
+# en: Gold Hammer
+item.thermalfoundation.tool.goldHammer.name=Gullhammer
+
+# en: Gold Shears
+item.thermalfoundation.tool.goldShears.name=Gullsaks
+
+# en: Gold Shield
+item.thermalfoundation.tool.goldShield.name=Gullskjold
+
+# en: Gold Sickle
+item.thermalfoundation.tool.goldSickle.name=Gullsigd
+
+# en: Invar Axe
+item.thermalfoundation.tool.invarAxe.name=Invarøks
+
+# en: Invar Reinforced Bow
+item.thermalfoundation.tool.invarBow.name=Forsterket invarbue
+
+# en: Invar Excavator
+item.thermalfoundation.tool.invarExcavator.name=Invarstorspade
+
+# en: Invar Fishing Rod
+item.thermalfoundation.tool.invarFishingRod.name=Invarfiskestang
+
+# en: Invar Hammer
+item.thermalfoundation.tool.invarHammer.name=Invarhammer
+
+# en: Invar Hoe
+item.thermalfoundation.tool.invarHoe.name=Invargrev
+
+# en: Invar Pickaxe
+item.thermalfoundation.tool.invarPickaxe.name=Invarhakke
+
+# en: Invar Shears
+item.thermalfoundation.tool.invarShears.name=Invarsaks
+
+# en: Invar Shield
+item.thermalfoundation.tool.invarShield.name=Invarskjold
+
+# en: Invar Shovel
+item.thermalfoundation.tool.invarShovel.name=Invarspade
+
+# en: Invar Sickle
+item.thermalfoundation.tool.invarSickle.name=Invarsigd
+
+# en: Invar Sword
+item.thermalfoundation.tool.invarSword.name=Invarsverd
+
+# en: Iron Reinforced Bow
+item.thermalfoundation.tool.ironBow.name=Forsterket jernbue
+
+# en: Iron Excavator
+item.thermalfoundation.tool.ironExcavator.name=Jernstorspade
+
+# en: Iron Fishing Rod
+item.thermalfoundation.tool.ironFishingRod.name=Jernfiskestang
+
+# en: Iron Hammer
+item.thermalfoundation.tool.ironHammer.name=Jernhammer
+
+# en: Iron Shears
+item.thermalfoundation.tool.ironShears.name=Jernsaks
+
+# en: Iron Shield
+item.thermalfoundation.tool.ironShield.name=Jernskjold
+
+# en: Iron Sickle
+item.thermalfoundation.tool.ironSickle.name=Jernsigd
+
+# en: Lead Axe
+item.thermalfoundation.tool.leadAxe.name=Blyøks
+
+# en: Lead Reinforced Bow
+item.thermalfoundation.tool.leadBow.name=Forsterket blybue
+
+# en: Lead Excavator
+item.thermalfoundation.tool.leadExcavator.name=Blystorspade
+
+# en: Lead Fishing Rod
+item.thermalfoundation.tool.leadFishingRod.name=Blyfiskestang
+
+# en: Lead Hammer
+item.thermalfoundation.tool.leadHammer.name=Blyhammer
+
+# en: Lead Hoe
+item.thermalfoundation.tool.leadHoe.name=Blygrev
+
+# en: Lead Pickaxe
+item.thermalfoundation.tool.leadPickaxe.name=Blyhakke
+
+# en: Lead Shears
+item.thermalfoundation.tool.leadShears.name=Blysaks
+
+# en: Lead Shield
+item.thermalfoundation.tool.leadShield.name=Blyskjold
+
+# en: Lead Shovel
+item.thermalfoundation.tool.leadShovel.name=Blyspade
+
+# en: Lead Sickle
+item.thermalfoundation.tool.leadSickle.name=Blysigd
+
+# en: Lead Sword
+item.thermalfoundation.tool.leadSword.name=Blysverd
+
+# en: Nickel Axe
+item.thermalfoundation.tool.nickelAxe.name=Nikkeløks
+
+# en: Nickel Reinforced Bow
+item.thermalfoundation.tool.nickelBow.name=Forsterket nikkelbue
+
+# en: Nickel Excavator
+item.thermalfoundation.tool.nickelExcavator.name=Nikkelstorspade
+
+# en: Nickel Fishing Rod
+item.thermalfoundation.tool.nickelFishingRod.name=Nikkelfiskestang
+
+# en: Nickel Hammer
+item.thermalfoundation.tool.nickelHammer.name=Nikkelhammer
+
+# en: Nickel Hoe
+item.thermalfoundation.tool.nickelHoe.name=Nikkelgrev
+
+# en: Nickel Pickaxe
+item.thermalfoundation.tool.nickelPickaxe.name=Nikkelhakke
+
+# en: Nickel Shears
+item.thermalfoundation.tool.nickelShears.name=Nikkelsaks
+
+# en: Nickel Shield
+item.thermalfoundation.tool.nickelShield.name=Nikkelskjold
+
+# en: Nickel Shovel
+item.thermalfoundation.tool.nickelShovel.name=Nikkelspade
+
+# en: Nickel Sickle
+item.thermalfoundation.tool.nickelSickle.name=Nikkelsigd
+
+# en: Nickel Sword
+item.thermalfoundation.tool.nickelSword.name=Nikkelsverd
+
+# en: Platinum Axe
+item.thermalfoundation.tool.platinumAxe.name=Platinaøks
+
+# en: Platinum Reinforced Bow
+item.thermalfoundation.tool.platinumBow.name=Forsterket platinabue
+
+# en: Platinum Excavator
+item.thermalfoundation.tool.platinumExcavator.name=Platinastorspade
+
+# en: Platinum Fishing Rod
+item.thermalfoundation.tool.platinumFishingRod.name=Platinafiskestang
+
+# en: Platinum Hammer
+item.thermalfoundation.tool.platinumHammer.name=Platinahammer
+
+# en: Platinum Hoe
+item.thermalfoundation.tool.platinumHoe.name=Platinagrev
+
+# en: Platinum Pickaxe
+item.thermalfoundation.tool.platinumPickaxe.name=Platinahakke
+
+# en: Platinum Shears
+item.thermalfoundation.tool.platinumShears.name=Platinasaks
+
+# en: Platinum Shield
+item.thermalfoundation.tool.platinumShield.name=Platinaskjold
+
+# en: Platinum Shovel
+item.thermalfoundation.tool.platinumShovel.name=Platinaspade
+
+# en: Platinum Sickle
+item.thermalfoundation.tool.platinumSickle.name=Platinasigd
+
+# en: Platinum Sword
+item.thermalfoundation.tool.platinumSword.name=Platinasverd
+
+# en: Silver Axe
+item.thermalfoundation.tool.silverAxe.name=Sølvøks
+
+# en: Silver Reinforced Bow
+item.thermalfoundation.tool.silverBow.name=Forsterket sølvbue
+
+# en: Silver Excavator
+item.thermalfoundation.tool.silverExcavator.name=Sølvstorspade
+
+# en: Silver Fishing Rod
+item.thermalfoundation.tool.silverFishingRod.name=Sølvfiskestang
+
+# en: Silver Hammer
+item.thermalfoundation.tool.silverHammer.name=Sølvhammer
+
+# en: Silver Hoe
+item.thermalfoundation.tool.silverHoe.name=Sølvgrev
+
+# en: Silver Pickaxe
+item.thermalfoundation.tool.silverPickaxe.name=Sølvhakke
+
+# en: Silver Shears
+item.thermalfoundation.tool.silverShears.name=Sølvsaks
+
+# en: Silver Shield
+item.thermalfoundation.tool.silverShield.name=Sølvskjold
+
+# en: Silver Shovel
+item.thermalfoundation.tool.silverShovel.name=Sølvspade
+
+# en: Silver Sickle
+item.thermalfoundation.tool.silverSickle.name=Sølvsigd
+
+# en: Silver Sword
+item.thermalfoundation.tool.silverSword.name=Sølvsverd
+
+# en: Steel Axe
+item.thermalfoundation.tool.steelAxe.name=Ståløks
+
+# en: Steel Reinforced Bow
+item.thermalfoundation.tool.steelBow.name=Forsterket stålbue
+
+# en: Steel Excavator
+item.thermalfoundation.tool.steelExcavator.name=Stålstorspade
+
+# en: Steel Fishing Rod
+item.thermalfoundation.tool.steelFishingRod.name=Stålfiskestang
+
+# en: Steel Hammer
+item.thermalfoundation.tool.steelHammer.name=Stålhammer
+
+# en: Steel Hoe
+item.thermalfoundation.tool.steelHoe.name=Stålgrev
+
+# en: Steel Pickaxe
+item.thermalfoundation.tool.steelPickaxe.name=Stålhakke
+
+# en: Steel Shears
+item.thermalfoundation.tool.steelShears.name=Stålsaks
+
+# en: Steel Shield
+item.thermalfoundation.tool.steelShield.name=Stålskjold
+
+# en: Steel Shovel
+item.thermalfoundation.tool.steelShovel.name=Stålspade
+
+# en: Steel Sickle
+item.thermalfoundation.tool.steelSickle.name=Stålsigd
+
+# en: Steel Sword
+item.thermalfoundation.tool.steelSword.name=Stålsverd
+
+# en: Stone Reinforced Bow
+item.thermalfoundation.tool.stoneBow.name=Forsterket steinbue
+
+# en: Stone Excavator
+item.thermalfoundation.tool.stoneExcavator.name=Steinstorspade
+
+# en: Stone Fishing Rod
+item.thermalfoundation.tool.stoneFishingRod.name=Steinfiskestang
+
+# en: Stone Hammer
+item.thermalfoundation.tool.stoneHammer.name=Steinhammer
+
+# en: Stone Shears
+item.thermalfoundation.tool.stoneShears.name=Steinsaks
+
+# en: Stone Shield
+item.thermalfoundation.tool.stoneShield.name=Steinskjold
+
+# en: Stone Sickle
+item.thermalfoundation.tool.stoneSickle.name=Steinsigd
+
+# en: Tin Axe
+item.thermalfoundation.tool.tinAxe.name=Tinnøks
+
+# en: Tin Reinforced Bow
+item.thermalfoundation.tool.tinBow.name=Forsterket tinnbue
+
+# en: Tin Excavator
+item.thermalfoundation.tool.tinExcavator.name=Tinnstorspade
+
+# en: Tin Fishing Rod
+item.thermalfoundation.tool.tinFishingRod.name=Tinnfiskestang
+
+# en: Tin Hammer
+item.thermalfoundation.tool.tinHammer.name=Tinnhammer
+
+# en: Tin Hoe
+item.thermalfoundation.tool.tinHoe.name=Tinngrev
+
+# en: Tin Pickaxe
+item.thermalfoundation.tool.tinPickaxe.name=Tinnhakke
+
+# en: Tin Shears
+item.thermalfoundation.tool.tinShears.name=Tinnsaks
+
+# en: Tin Shield
+item.thermalfoundation.tool.tinShield.name=Tinnskjold
+
+# en: Tin Shovel
+item.thermalfoundation.tool.tinShovel.name=Tinnspade
+
+# en: Tin Sickle
+item.thermalfoundation.tool.tinSickle.name=Tinnsigd
+
+# en: Tin Sword
+item.thermalfoundation.tool.tinSword.name=Tinnsverd
+
+# en: Wooden Excavator
+item.thermalfoundation.tool.woodExcavator.name=Trestorspade
+
+# en: Wooden Hammer
+item.thermalfoundation.tool.woodHammer.name=Trehammer
+
+# en: Wooden Shears
+item.thermalfoundation.tool.woodShears.name=Tresaks
+
+# en: Wooden Shield
+item.thermalfoundation.tool.woodShield.name=Treskjold
+
+# en: Wooden Sickle
+item.thermalfoundation.tool.woodSickle.name=Tresigd
+
+# en: Creative Conversion Kit
+item.thermalfoundation.upgrade.creative.name=Kreativt ombyggingssett
+
+# en: Hardened Conversion Kit
+item.thermalfoundation.upgrade.full1.name=Herdet ombyggingssett
+
+# en: Reinforced Conversion Kit
+item.thermalfoundation.upgrade.full2.name=Forsterket ombyggingssett
+
+# en: Signalum Conversion Kit
+item.thermalfoundation.upgrade.full3.name=Signalum-ombyggingssett
+
+# en: Resonant Conversion Kit
+item.thermalfoundation.upgrade.full4.name=Resonant ombyggingssett
+
+# en: Hardened Upgrade Kit
+item.thermalfoundation.upgrade.incremental1.name=Herdet oppgraderingssett
+
+# en: Reinforced Upgrade Kit
+item.thermalfoundation.upgrade.incremental2.name=Forsterket oppgraderingssett
+
+# en: Signalum Upgrade Kit
+item.thermalfoundation.upgrade.incremental3.name=Signalum-oppgraderingssett
+
+# en: Resonant Upgrade Kit
+item.thermalfoundation.upgrade.incremental4.name=Resonant oppgraderingssett
+
+# en: Signalum Security Lock
+item.thermalfoundation.util.lock.name=Sikkerhetslås av signalum
+
+# en: Multimeter
+item.thermalfoundation.util.multimeter.name=Multimeter
+
+# en: Crescent Hammer
+item.thermalfoundation.util.wrench0.name=Halvmånehammer
+
+# en: Crescent Hammer (Hardened)
+item.thermalfoundation.util.wrench1.name=Halvmånehammer (herdet)
+
+# en: Crescent Hammer (Reinforced)
+item.thermalfoundation.util.wrench2.name=Halvmånehammer (forsterket)
+
+# en: Crescent Hammer (Signalum)
+item.thermalfoundation.util.wrench3.name=Halvmånehammer (signalum)
+
+# en: Crescent Hammer (Resonant)
+item.thermalfoundation.util.wrench4.name=Halvmånehammer (resonant)
+
+# en: Thermal Foundation
+itemGroup.thermalfoundation.creativeTab=Thermal Foundation
+
+# en: Thermal Foundation: Armor
+itemGroup.thermalfoundation.creativeTabArmor=Thermal Foundation: Rustning
+
+# en: Thermal Foundation: Tools
+itemGroup.thermalfoundation.creativeTabTools=Thermal Foundation: Verktøy
+
+# en: Thermal Foundation: Utilities
+itemGroup.thermalfoundation.creativeTabUtils=Thermal Foundation: Nytteting
+
+# en: Thermal Series: Blocks
+itemGroup.thermalseries.creativeTabBlocks=Thermal Series: Blokker
+
+# en: Thermal Series: Items
+itemGroup.thermalseries.creativeTabItems=Thermal Series: Gjenstander
+
+# en: Thermal Series: Miscellaneous
+itemGroup.thermalseries.creativeTabMisc=Thermal Series: Diverse
+
+# en: Thermal Series: Tools
+itemGroup.thermalseries.creativeTabTools=Thermal Series: Verktøy
+
+# en: Thermal Series: Utilities
+itemGroup.thermalseries.creativeTabUtils=Thermal Series: Nytteting
+
+# en: Consult the knowledge of the world and alter your personal destiny.
+tab.thermalfoundation.lexicon.study.0=Søk råd i verdens kunnskap og endre din egen skjebne.
+
+# en: Empower the Lexicon to force the world to obey your choices.
+tab.thermalfoundation.lexicon.study.1=Gi leksikonet kraft til å tvinge verden til å følge valgene dine.
+
+# en: Transmute equivalent items according to an arcane set of rules laid down by higher powers.
+tab.thermalfoundation.lexicon.transmute.0=Forvandle likeverdige gjenstander etter gåtefulle regler gitt av høyere makter.
+
+# en: Quell the Lexicon to relinquish mastery over the world.
+tab.thermalfoundation.lexicon.transmute.1=Tem leksikonet for å gi avkall på herredømmet over verden.
+
+# en: Zephyrean Aerotheum
+tile.thermalfoundation.fluid.aerotheum.name=Zefyrisk aerotheum
+
+# en: Crude Oil
+tile.thermalfoundation.fluid.crude_oil.name=Råolje
+
+# en: Gelid Cryotheum
+tile.thermalfoundation.fluid.cryotheum.name=Iskald cryotheum
+
+# en: Resonant Ender
+tile.thermalfoundation.fluid.ender.name=Resonant Ender
+
+# en: Energized Glowstone
+tile.thermalfoundation.fluid.glowstone.name=Energisert glødestein
+
+# en: Primal Mana
+tile.thermalfoundation.fluid.mana.name=Opprinnelig mana
+
+# en: Tectonic Petrotheum
+tile.thermalfoundation.fluid.petrotheum.name=Tektonisk petrotheum
+
+# en: Blazing Pyrotheum
+tile.thermalfoundation.fluid.pyrotheum.name=Flammende pyrotheum
+
+# en: Destabilized Redstone
+tile.thermalfoundation.fluid.redstone.name=Destabilisert redstone
+
+# en: Hardened Aluminum Glass
+tile.thermalfoundation.glass.aluminum.name=Herdet aluminiumsglass
+
+# en: Hardened Bronze Glass
+tile.thermalfoundation.glass.bronze.name=Herdet bronseglass
+
+# en: Hardened Constantan Glass
+tile.thermalfoundation.glass.constantan.name=Herdet konstantanglass
+
+# en: Hardened Copper Glass
+tile.thermalfoundation.glass.copper.name=Herdet kobberglass
+
+# en: Hardened Electrum Glass
+tile.thermalfoundation.glass.electrum.name=Herdet elektrumglass
+
+# en: Hardened Enderium Glass
+tile.thermalfoundation.glass.enderium.name=Herdet enderiumglass
+
+# en: Hardened Invar Glass
+tile.thermalfoundation.glass.invar.name=Herdet invarglass
+
+# en: Hardened Iridium Glass
+tile.thermalfoundation.glass.iridium.name=Herdet iridiumglass
+
+# en: Hardened Glass
+tile.thermalfoundation.glass.lead.name=Herdet glass
+
+# en: Hardened Lumium Glass
+tile.thermalfoundation.glass.lumium.name=Herdet lumiumglass
+
+# en: Hardened Mana Infused Glass
+tile.thermalfoundation.glass.mithril.name=Herdet manafylt glass
+
+# en: Hardened Nickel Glass
+tile.thermalfoundation.glass.nickel.name=Herdet nikkelglass
+
+# en: Hardened Platinum Glass
+tile.thermalfoundation.glass.platinum.name=Herdet platinaglass
+
+# en: Hardened Signalum Glass
+tile.thermalfoundation.glass.signalum.name=Herdet signalumglass
+
+# en: Hardened Silver Glass
+tile.thermalfoundation.glass.silver.name=Herdet sølvglass
+
+# en: Hardened Steel Glass
+tile.thermalfoundation.glass.steel.name=Herdet stålglass
+
+# en: Hardened Tin Glass
+tile.thermalfoundation.glass.tin.name=Herdet tinnglass
+
+# en: Aluminum Ore
+tile.thermalfoundation.ore.aluminum.name=Aluminiumsmalm
+
+# en: Copper Ore
+tile.thermalfoundation.ore.copper.name=Kobbermalm
+
+# en: Oil Shale
+tile.thermalfoundation.ore.crude_oil_gravel.name=Oljeskifer
+
+# en: Oil Sand
+tile.thermalfoundation.ore.crude_oil_red_sand.name=Oljesand
+
+# en: Oil Sand
+tile.thermalfoundation.ore.crude_oil_sand.name=Oljesand
+
+# en: Resonant End Stone
+tile.thermalfoundation.ore.ender.name=Resonant End-stein
+
+# en: Energized Netherrack
+tile.thermalfoundation.ore.glowstone.name=Energisert netherrack
+
+# en: Iridium Ore
+tile.thermalfoundation.ore.iridium.name=Iridiummalm
+
+# en: Lead Ore
+tile.thermalfoundation.ore.lead.name=Blymalm
+
+# en: Mana Infused Ore
+tile.thermalfoundation.ore.mithril.name=Manafylt malm
+
+# en: Nickel Ore
+tile.thermalfoundation.ore.nickel.name=Nikkelmalm
+
+# en: Platinum Ore
+tile.thermalfoundation.ore.platinum.name=Platinamalm
+
+# en: Destabilized Redstone Ore
+tile.thermalfoundation.ore.redstone.name=Destabilisert redstonemalm
+
+# en: Silver Ore
+tile.thermalfoundation.ore.silver.name=Sølvmalm
+
+# en: Tin Ore
+tile.thermalfoundation.ore.tin.name=Tinnmalm
+
+# en: Black Rockwool
+tile.thermalfoundation.rockwool.black.name=Svart steinull
+
+# en: Blue Rockwool
+tile.thermalfoundation.rockwool.blue.name=Blå steinull
+
+# en: Brown Rockwool
+tile.thermalfoundation.rockwool.brown.name=Brun steinull
+
+# en: Cyan Rockwool
+tile.thermalfoundation.rockwool.cyan.name=Turkis steinull
+
+# en: Gray Rockwool
+tile.thermalfoundation.rockwool.gray.name=Grå steinull
+
+# en: Green Rockwool
+tile.thermalfoundation.rockwool.green.name=Grønn steinull
+
+# en: Light Blue Rockwool
+tile.thermalfoundation.rockwool.light_blue.name=Lyseblå steinull
+
+# en: Lime Rockwool
+tile.thermalfoundation.rockwool.lime.name=Limegrønn steinull
+
+# en: Magenta Rockwool
+tile.thermalfoundation.rockwool.magenta.name=Lyselilla steinull
+
+# en: Orange Rockwool
+tile.thermalfoundation.rockwool.orange.name=Oransje steinull
+
+# en: Pink Rockwool
+tile.thermalfoundation.rockwool.pink.name=Rosa steinull
+
+# en: Purple Rockwool
+tile.thermalfoundation.rockwool.purple.name=Lilla steinull
+
+# en: Red Rockwool
+tile.thermalfoundation.rockwool.red.name=Rød steinull
+
+# en: Light Gray Rockwool
+tile.thermalfoundation.rockwool.silver.name=Lysegrå steinull
+
+# en: White Rockwool
+tile.thermalfoundation.rockwool.white.name=Hvit steinull
+
+# en: Yellow Rockwool
+tile.thermalfoundation.rockwool.yellow.name=Gul steinull
+
+# en: Block of Aluminum
+tile.thermalfoundation.storage.aluminum.name=Aluminiumsblokk
+
+# en: Block of Bronze
+tile.thermalfoundation.storage.bronze.name=Bronseblokk
+
+# en: Block of Charcoal
+tile.thermalfoundation.storage.charcoal.name=Trekullblokk
+
+# en: Block of Coal Coke
+tile.thermalfoundation.storage.coke.name=Kullkoksblokk
+
+# en: Block of Constantan
+tile.thermalfoundation.storage.constantan.name=Konstantanblokk
+
+# en: Block of Copper
+tile.thermalfoundation.storage.copper.name=Kobberblokk
+
+# en: Block of Electrum
+tile.thermalfoundation.storage.electrum.name=Elektrumblokk
+
+# en: Block of Enderium
+tile.thermalfoundation.storage.enderium.name=Enderiumblokk
+
+# en: Block of Invar
+tile.thermalfoundation.storage.invar.name=Invarblokk
+
+# en: Block of Iridium
+tile.thermalfoundation.storage.iridium.name=Iridiumblokk
+
+# en: Block of Lead
+tile.thermalfoundation.storage.lead.name=Blyblokk
+
+# en: Block of Lumium
+tile.thermalfoundation.storage.lumium.name=Lumiumblokk
+
+# en: Block of Mana Infused Metal
+tile.thermalfoundation.storage.mithril.name=Blokk av manafylt metall
+
+# en: Block of Nickel
+tile.thermalfoundation.storage.nickel.name=Nikkelblokk
+
+# en: Block of Platinum
+tile.thermalfoundation.storage.platinum.name=Platinablokk
+
+# en: Block of Signalum
+tile.thermalfoundation.storage.signalum.name=Signalumblokk
+
+# en: Block of Silver
+tile.thermalfoundation.storage.silver.name=Sølvblokk
+
+# en: Block of Steel
+tile.thermalfoundation.storage.steel.name=Stålblokk
+
+# en: Block of Tin
+tile.thermalfoundation.storage.tin.name=Tinnblokk

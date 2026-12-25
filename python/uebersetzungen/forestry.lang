@@ -479,3 +479,339 @@ tile.for.greenhouse.deprecated1=Dieser Gegenstand ist veraltet
 
 # en: Habitat Former
 tile.for.habitat_former.name=Habitatformer
+
+# en: Add itemStacks for the %s's backpack here in the format 'modid:name:meta'. For wildcard metadata the format is 'modid:name'.
+for.config.backpacks.item.stacks.format=Hier Gegenstände für den Rucksack der Klasse %s im Format 'modid:name:meta' hinzufügen. Für beliebige Metadaten gilt das Format 'modid:name'.
+
+# en: Add ore dictionary names for the %s's backpack here in the format 'oreDictName'. Regular expressions may also be used.
+for.config.backpacks.ore.dict.format=Hier OreDict-Namen für den Rucksack der Klasse %s im Format 'oreDictName' hinzufügen. Auch reguläre Ausdrücke sind möglich.
+
+# en: Accepted flowers allow bees to work. Format is 'modid:name:meta', one per line. The format for wildcard  metadata is 'modid:name'.
+for.config.beekeeping.flowers.accepted.comment=Mit akzeptierten Blumen können Bienen arbeiten. Das Format ist 'modid:name:meta', eine je Zeile. Für beliebige Metadaten gilt das Format 'modid:name'.
+
+# en: Plantable flowers are placed by bees. All plantable flowers are automatically accepted flowers. Format is 'modid:name:meta', one per line. The format for wildcard  metadata is 'modid:name'.
+for.config.beekeeping.flowers.plantable.comment=Pflanzbare Blumen werden von Bienen gepflanzt. Alle pflanzbaren Blumen sind automatisch auch akzeptierte Blumen. Das Format ist 'modid:name:meta', eine je Zeile. Für beliebige Metadaten gilt das Format 'modid:name'.
+
+# en: The maximum number of flowers for hives to spawn nearby over time.
+for.config.beekeeping.flowers.spawn.comment=So viele Blumen lassen Bienenstöcke mit der Zeit höchstens in der Nähe wachsen.
+
+# en: The bees only attack the player if he starts to destroy the hive.
+for.config.beekeeping.hivedamage.onlyAfterAttack.comment=Die Bienen greifen den Spieler nur an, wenn er anfängt, den Bienenstock zu zerstören.
+
+# en: Whether bees can damage other entities than the player.
+for.config.beekeeping.hivedamage.onlyPlayers.comment=Ob Bienen außer dem Spieler auch andere Wesen verletzen können.
+
+# en: Whether bees can damage a player playing on peaceful mode.
+for.config.beekeeping.hivedamage.peaceful.comment=Ob Bienen einen Spieler verletzen können, der auf „Friedlich“ spielt.
+
+# en: Whether bees can damage a player while they are underwater.
+for.config.beekeeping.hivedamage.underwater.comment=Ob Bienen einen Spieler verletzen können, während er unter Wasser ist.
+
+# en: Percent chance of a second princess drop, for limited/skyblock maps.
+for.config.beekeeping.second.princess.comment=Chance in Prozent auf eine zweite Prinzessin, für begrenzte Karten und Skyblock.
+
+# en: If true bees will pollinate leaves with themselves to speed up getting a homozgous genome.
+for.config.beekeeping.self.pollination.comment=Wenn an, bestäuben Bienen Laub mit dessen eigenen Pollen, damit schneller ein homozygotes Genom entsteht.
+
+# en: Loot drops from cocoons. Format is modid:name:meta;chance
+for.config.butterfly.alleles.loot=Beute aus Kokons. Das Format ist modid:name:meta;chance
+
+# en: Get the butterfly spawn rarity by their uid, one per line.
+for.config.butterfly.alleles.rarity=Wie selten Schmetterlinge spawnen, nach ihrer uid, einer je Zeile.
+
+# en: Whether cocoons containing butterfiles should generate in the world
+for.config.butterfly.cocoons.generate.comment=Ob in der Welt Kokons mit Schmetterlingen entstehen
+
+# en: Butterflies will fly home if they are too far away from it.
+for.config.butterfly.entities.maxDistance.comment=Schmetterlinge fliegen nach Hause, wenn sie zu weit davon entfernt sind.
+
+# en: New butterflies will stay in item form and will not take flight once this limit is reached.
+for.config.butterfly.entities.maximum.comment=Ist diese Grenze erreicht, bleiben neue Schmetterlinge Gegenstände und fliegen nicht los.
+
+# en: Whether butterflies should spawn from the leaves of trees.
+for.config.butterfly.entities.spawn.leaves.comment=Ob Schmetterlinge aus dem Laub von Bäumen spawnen.
+
+# en: Butterflies will stop natural spawning once this limit is reached.
+for.config.butterfly.entities.spawn.limit.comment=Ist diese Grenze erreicht, spawnen keine Schmetterlinge mehr von selbst.
+
+# en: Enables the crafting recipe for stamps. Disable to use stamps as a currency.
+for.config.crafting.stamps.enabled.comment=Schaltet das Rezept für Briefmarken ein. Ausschalten, um Briefmarken als Währung zu benutzen.
+
+# en: Added items. The format is 'modid:meta:name'. For wildcard metadata the format is 'modid:name'.
+for.config.crates.items.accepted.comment=Zusätzliche Gegenstände. Das Format ist 'modid:meta:name'. Für beliebige Metadaten gilt das Format 'modid:name'.
+
+# en: Blacklisted items. The format is 'modid:meta:name'. For wildcard metadata the format is 'modid:name'.
+for.config.crates.items.rejected.comment=Verbotene Gegenstände. Das Format ist 'modid:meta:name'. Für beliebige Metadaten gilt das Format 'modid:name'.
+
+# en: Added oredict. Format is 'oreDictName'. Regular expressions may also be used. See backpack config for more information.
+for.config.crates.oredict.accepted.comment=Zusätzliche OreDict-Einträge. Das Format ist 'oreDictName'. Auch reguläre Ausdrücke sind möglich. Mehr dazu steht in der Rucksack-Konfiguration.
+
+# en: Blacklisted oredict. Format is 'oreDictName'. Regular expressions may also be used. See backpack config for more information.
+for.config.crates.oredict.rejected.comment=Verbotene OreDict-Einträge. Das Format ist 'oreDictName'. Auch reguläre Ausdrücke sind möglich. Mehr dazu steht in der Rucksack-Konfiguration.
+
+# en: Set to your preferred game mode. Mismatch with the server may cause visual glitches with recipes.
+for.config.difficulty.game.mode.comment=Hier den gewünschten Spielmodus einstellen. Weicht er vom Server ab, werden Rezepte vielleicht falsch angezeigt.
+
+# en: Forces recreation of the game mode definitions in config/forestry/gamemodes.
+for.config.difficulty.recreate.definitions.comment=Erzwingt, dass die Spielmodus-Dateien in config/forestry/gamemodes neu angelegt werden.
+
+# en: Add fertilizers to Forestry. An entry has to look like this: modID:itemName:MetaData;fertilizerValue. You need to separate every entry in a separate line. You can't remove auto generated entries you only can deactivate them if you set their value to 0.
+for.config.farm.fertilizers.items=Fügt Forestry weitere Dünger hinzu. Ein Eintrag sieht so aus: modID:itemName:MetaData;fertilizerValue. Jeder Eintrag braucht eine eigene Zeile. Automatisch angelegte Einträge lassen sich nicht entfernen, nur abschalten, indem man ihren Wert auf 0 setzt.
+
+# en: Modifies the energy required to activate machines, as well as the max amount of energy stored and accepted.
+for.config.gamemode.energy.demand.modifier.comment=Ändert, wie viel Energie Maschinen zum Laufen brauchen und wie viel sie höchstens speichern und annehmen.
+
+# en: Modifies the time a piece of fertilizer lasts in a farm.
+for.config.gamemode.farms.fertilizer.modifier.value.comment=Ändert, wie lange ein Stück Dünger in einer Farm reicht.
+
+# en: modifies the amount of cycles compost can keep a fermenter going.
+for.config.gamemode.fermenter.cycles.compost.comment=Ändert, wie viele Durchgänge ein Gärbottich mit Kompost läuft.
+
+# en: modifies the amount of cycles fertilizer can keep a fermenter going.
+for.config.gamemode.fermenter.cycles.fertilizer.comment=Ändert, wie viele Durchgänge ein Gärbottich mit Dünger läuft.
+
+# en: modifies the amount of cycles mulch can keep a fermenter going.
+for.config.gamemode.fermenter.cycles.mulch.comment=Ändert, wie viele Durchgänge ein Gärbottich mit Mulch läuft.
+
+# en: modifies the amount of biomass per cycle a fermenter will produce using compost.
+for.config.gamemode.fermenter.value.compost.comment=Ändert, wie viel Biomasse ein Gärbottich mit Kompost je Durchgang erzeugt.
+
+# en: modifies the amount of biomass per cycle a fermenter will produce using fertilizer.
+for.config.gamemode.fermenter.value.fertilizer.comment=Ändert, wie viel Biomasse ein Gärbottich mit Dünger je Durchgang erzeugt.
+
+# en: modifies the amount of biomass per cycle a fermenter will produce using mulch.
+for.config.gamemode.fermenter.value.mulch.comment=Ändert, wie viel Biomasse ein Gärbottich mit Mulch je Durchgang erzeugt.
+
+# en: modifies the amount of biomass a piece of cactus will yield in a fermenter.
+for.config.gamemode.fermenter.yield.cactus.comment=Ändert, wie viel Biomasse ein Kaktus im Gärbottich ergibt.
+
+# en: modifies the amount of biomass a piece of sugar cane will yield in a fermenter.
+for.config.gamemode.fermenter.yield.cane.comment=Ändert, wie viel Biomasse ein Zuckerrohr im Gärbottich ergibt.
+
+# en: modifies the amount of biomass a mushroom will yield in a fermenter.
+for.config.gamemode.fermenter.yield.mushroom.comment=Ändert, wie viel Biomasse ein Pilz im Gärbottich ergibt.
+
+# en: modifies the base amount of biomass a sapling will yield in a fermenter, affected by sappiness trait.
+for.config.gamemode.fermenter.yield.sapling.comment=Ändert, wie viel Biomasse ein Setzling im Gärbottich grundsätzlich ergibt; auch seine Saftigkeit spielt mit.
+
+# en: modifies the amount of biomass a piece of wheat will yield in a fermenter.
+for.config.gamemode.fermenter.yield.wheat.comment=Ändert, wie viel Biomasse ein Weizen im Gärbottich ergibt.
+
+# en: modifies the energy provided by Biomass in Biogas Engines.
+for.config.gamemode.fuel.biomass.biogas.comment=Ändert, wie viel Energie Biomasse in Biomassemotoren liefert.
+
+# en: modifies the energy provided by Biomass in a Bio Generator.
+for.config.gamemode.fuel.biomass.generator.comment=Ändert, wie viel Energie Biomasse in einem Biogenerator liefert.
+
+# en: modifies the energy provided by ethanol in Buildcraft Combustion Engines.
+for.config.gamemode.fuel.ethanol.combustion.comment=Ändert, wie viel Energie Ethanol in Verbrennungsmotoren von BuildCraft liefert.
+
+# en: modifies the energy provided by ethanol in a Bio Generator.
+for.config.gamemode.fuel.ethanol.generator.comment=Ändert, wie viel Energie Ethanol in einem Biogenerator liefert.
+
+# en: amount of bog earth yielded by the recipe using buckets.
+for.config.gamemode.recipe.output.bogearth.bucket.comment=Wie viel Moorerde das Rezept mit Eimern ergibt.
+
+# en: amount of bog earth yielded by the recipes using cans, cells or capsules.
+for.config.gamemode.recipe.output.bogearth.can.comment=Wie viel Moorerde die Rezepte mit Büchsen, Zellen oder Kapseln ergeben.
+
+# en: amount of compost yielded by the recipe using ash.
+for.config.gamemode.recipe.output.compost.ash.comment=Wie viel Kompost das Rezept mit Asche ergibt.
+
+# en: amount of compost yielded by the recipe using wheat.
+for.config.gamemode.recipe.output.compost.wheat.comment=Wie viel Kompost das Rezept mit Weizen ergibt.
+
+# en: amount of fertilizer yielded by the recipe using apatite.
+for.config.gamemode.recipe.output.fertilizer.apatite.comment=Wie viel Dünger das Rezept mit Apatit ergibt.
+
+# en: amount of fertilizer yielded by the recipe using ash.
+for.config.gamemode.recipe.output.fertilizer.ash.comment=Wie viel Dünger das Rezept mit Asche ergibt.
+
+# en: amount of humus yielded by the recipe using compost.
+for.config.gamemode.recipe.output.humus.compost.comment=Wie viel Humus das Rezept mit Kompost ergibt.
+
+# en: amount of humus yielded by the recipe using fertilizer.
+for.config.gamemode.recipe.output.humus.fertilizer.comment=Wie viel Humus das Rezept mit Dünger ergibt.
+
+# en: modifies the amount of juice squeezed from a single apple. other sources are based off this.
+for.config.gamemode.squeezer.liquid.apple.comment=Ändert, wie viel Saft aus einem einzelnen Apfel gepresst wird. Andere Quellen richten sich danach.
+
+# en: modifies the amount of seed oil squeezed from a single seed. other sources are based off this.
+for.config.gamemode.squeezer.liquid.seed.comment=Ändert, wie viel Samenkernöl aus einem einzelnen Samen gepresst wird. Andere Quellen richten sich danach.
+
+# en: Allow bees to pollinate vanilla tree leaves. When disabled, vanilla trees must be analyzed before they can be pollinated.
+for.config.genetics.pollinate.vanilla.trees.comment=Erlaubt Bienen, das Laub normaler Bäume zu bestäuben. Wenn aus, müssen normale Bäume erst analysiert werden.
+
+# en: The maximum percentage boost that can be applied by researching a mutation in the Escritoire.
+for.config.genetics.research.boost.max.percent.comment=Um so viel Prozent erhöht das Erforschen einer Mutation am Schreibtisch die Chance höchstens.
+
+# en: Multiplies the chance of a mutation when it has been discovered in the Escritoire.
+for.config.genetics.research.boost.multiplier.comment=Mit diesem Wert wird die Chance einer Mutation malgenommen, wenn sie am Schreibtisch entdeckt wurde.
+
+# en: List of enabled machines. Note that some things may be impossible to do if you change this!
+for.config.machines.enabled.comment=Liste der eingeschalteten Maschinen. Achtung: Änderungen hier können manches unmöglich machen!
+
+# en: Enable backpack resupply. You may want to set this to false on busy servers.
+for.config.performance.backpacks.resupply.comment=Schaltet den Nachschub für Rucksäcke ein. Auf gut besuchten Servern besser ausschalten.
+
+# en: Enables particle effects. Note that Forestry respects Minecraft's reduced particle video settings.
+for.config.performance.particleFX.comment=Schaltet Partikeleffekte ein. Forestry beachtet auch Minecrafts Einstellung für weniger Partikel.
+
+# en: The format power will be displayed in in engine/machine interfaces.
+for.config.power.display.mode.comment=In welcher Einheit Motoren und Maschinen ihre Energie anzeigen.
+
+# en: Add species to blacklist identified by their uid, one per line.
+for.config.species.blacklist.comment=Arten, die verboten werden sollen, nach ihrer uid, eine je Zeile.
+
+# en: Players who enter the world for the first time get a Forester's Manual.
+for.config.tweaks.book.spawn.comment=Wer die Welt zum ersten Mal betritt, bekommt ein Försterhandbuch.
+
+# en: Enables the function that cans and capsules can pick up fluids from the world.
+for.config.tweaks.capsule.capsulePickup.comment=Büchsen und Kapseln können damit Flüssigkeiten aus der Welt aufnehmen.
+
+# en: The base amount that the wood pile will drop if the wall blocks are no registered pile waal blocks.
+for.config.tweaks.charcoal.amount.base.comment=So viel gibt der Holzstoß grundsätzlich, wenn die Wandblöcke nicht als Meilerwand eingetragen sind.
+
+# en: Sets the amount of blocks that the wood pile will check if it is a valid charcoal pile wall block.
+for.config.tweaks.charcoal.check.range.comment=Wie viele Blöcke weit der Holzstoß prüft, ob ein gültiger Wandblock für den Holzkohlehaufen da ist.
+
+# en: Sets the size of the farmland that is used by all cultivation farms.
+for.config.tweaks.cultivation.extend.comment=Wie groß die Ackerfläche aller Anbaufarmen ist.
+
+# en: Makes cultivation farms use a ring layout like the layout of the old farms. The farmland size of the ring layout is always one block smaller.
+for.config.tweaks.cultivation.ring.comment=Lässt Anbaufarmen ringförmig pflanzen, so wie die alten Farmen. Die Ackerfläche ist dann immer einen Block kleiner.
+
+# en: Sets the size of the inner ring of the ring layout.
+for.config.tweaks.cultivation.ring_size.comment=Wie groß der innere Ring der ringförmigen Anordnung ist.
+
+# en: Enables farm support for Extra Utilities Ender-lily seeds.
+for.config.tweaks.farms.enderlily.comment=Farmen können damit auch Enderlilien-Samen von Extra Utilities anbauen.
+
+# en: Sets the multiplier of the multifarm and the cultivation farms. All cultivation farms alway use the double amount of fertilizer.
+for.config.tweaks.farms.fertilizer.comment=Wie viel Dünger die Multifarm und die Anbaufarmen verbrauchen. Alle Anbaufarmen brauchen immer die doppelte Menge.
+
+# en: Makes farms use a square layout instead of a diamond one.
+for.config.tweaks.farms.square.comment=Lässt Farmen eine quadratische statt einer rautenförmigen Fläche benutzen.
+
+# en: Horizontal Position of the mail alert box on the screen.
+for.config.tweaks.gui.mail.alert.xPosition.comment=Waagerechte Position der Post-Benachrichtigung auf dem Bildschirm.
+
+# en: Vertical Position of the mail alert box on the screen.
+for.config.tweaks.gui.mail.alert.yPosition.comment=Senkrechte Position der Post-Benachrichtigung auf dem Bildschirm.
+
+# en: Enables the hints tab on machine and engine guis.
+for.config.tweaks.gui.tabs.hints.comment=Zeigt in den Fenstern von Maschinen und Motoren einen Reiter mit Tipps.
+
+# en: Set the speed at which the gui side tabs open and close.
+for.config.tweaks.gui.tabs.speed.comment=Wie schnell die Seitenreiter in den Fenstern auf- und zugehen.
+
+# en: Set how many stages humus has before it turns into sand.
+for.config.tweaks.humus.degradeDelimiter.comment=Wie viele Stufen Humus durchläuft, bevor er zu Sand wird.
+
+# en: Disables the generation of a specific hive in a specific biome or in a biome with a specific biome type. Just add the registry name of the biome or the name of the biome type to the property of the hive. Every biome type / registry name has to be in a seperate line. The global type can be used to blacklist a biome from all hive generation.
+for.config.world.generate.beehives.blacklist.category_comment=Verhindert, dass ein bestimmter Bienenstock in einem bestimmten Biom oder in Biomen eines bestimmten Typs entsteht. Trage dafür beim Bienenstock den Registrierungsnamen des Bioms oder den Namen des Biomtyps ein. Jeder Typ und jeder Name braucht eine eigene Zeile. Mit dem Typ „global“ schließt man ein Biom für alle Bienenstöcke aus.
+
+# en: Force Forestry to generate a beehive at every possible location. (This will break your world. Only useful to developers)
+for.config.world.generate.beehives.debug.comment=Zwingt Forestry, an jeder möglichen Stelle einen Bienenstock zu erzeugen. (Das macht deine Welt kaputt. Nur für Entwickler sinnvoll)
+
+# en: Disables the generation of all hives in the specified dimensions. Enter one dimension id per line.
+for.config.world.generate.beehives.dimBlacklist.comment=Verhindert Bienenstöcke in den genannten Dimensionen. Eine Dimensions-ID je Zeile eingeben.
+
+# en: Disables the generation of all ore in the specified dimensions. Enter one dimension id per line.
+for.config.world.generate.ore.dimBlacklist.comment=Verhindert Erze in den genannten Dimensionen. Eine Dimensions-ID je Zeile eingeben.
+
+# en: Creates Forestry world generation in all chunks, even if they were generated there before.
+for.config.world.generate.retrogen.forced.comment=Führt die Weltgenerierung von Forestry in allen Chunks aus, auch wenn sie dort schon gelaufen ist.
+
+# en: Creates Forestry world generation in chunks that were created before the mod was added.
+for.config.world.generate.retrogen.normal.comment=Führt die Weltgenerierung von Forestry in Chunks aus, die schon vor dem Mod da waren.
+
+# en: The habitat former cannot reach the targeted humidity with the inserted fluid.
+for.errors.wrong_resource.help=Mit der eingefüllten Flüssigkeit kann der Habitatformer die gewünschte Luftfeuchtigkeit nicht erreichen.
+
+# en: You can use the habitat buttons, the two climate bars in the upper center or the two text fields to change the targeted climate.
+for.hints.formergui.desc=Das gewünschte Klima änderst du mit den Habitatknöpfen, mit den beiden Klimabalken oben in der Mitte oder mit den beiden Textfeldern.
+
+# en: The habitat former uses energy to alter its temperature. And fluids like lava, water or crushed ice to alter its humidity and a small amount of its temperature.
+for.hints.formerresources.desc=Der Habitatformer ändert mit Energie seine Temperatur und mit Flüssigkeiten wie Lava, Wasser oder zerstoßenem Eis seine Luftfeuchtigkeit und ein wenig auch die Temperatur.
+
+# en: Additional to the other options you can use the slot next to the habitat buttons to change the targeted climate to the preferred climate of a bee. Simply click with a bee on it.
+for.hints.formersettings.desc=Außerdem kannst du über den Platz neben den Habitatknöpfen das Lieblingsklima einer Biene einstellen: Klicke ihn einfach mit einer Biene an.
+
+# en: Extra inventory that can hold whatever is set in the configs in /config/forestry/backpacks.cfg
+for.jei.description.adventurer_bag=Zusätzliches Inventar für alles, was in /config/forestry/backpacks.cfg eingestellt ist
+
+# en: Block version of the Portable Genetic Analyzer. Requires power and liquid honey.
+for.jei.description.analyzer=Der Tragbare Genomanalysierer als Block. Braucht Energie und flüssigen Honig.
+
+# en: Slowly turns into peat if left to soak near water for a while.
+for.jei.description.bog_earth=Wird langsam zu Torf, wenn man sie eine Weile in der Nähe von Wasser liegen lässt.
+
+# en: Extra inventory that automatically picks up building-related items.
+for.jei.description.builder_bag=Zusätzliches Inventar, das Baumaterial von selbst aufsammelt.
+
+# en: Circuit Boards can be fitted with Electron Tubes by using a Soldering Iron. Once complete, they can be placed in the sockets on machine guis. Use a Soldering Iron to remove them from a socket.
+for.jei.description.chipsets=Leiterplatten werden mit einem Lötkolben mit Elektronenröhren bestückt. Fertig bestückt passen sie in die Sockel in den Maschinenfenstern. Mit einem Lötkolben nimmt man sie dort wieder heraus.
+
+# en: Extra inventory that automatically picks up dirt, cobble, and other low-value mining-related items.
+for.jei.description.digger_bag=Zusätzliches Inventar, das Erde, Bruchstein und anderes einfaches Bergbaumaterial von selbst aufsammelt.
+
+# en: Play a matching mini-game to research bee, tree, and butterfly mutations. Gives research notes that boost mutation rates, and other rewards.
+for.jei.description.escritoire=Mit einem Merkspiel erforschst du Mutationen von Bienen, Bäumen und Schmetterlingen. Dafür gibt es Forschungsnotizen, die Mutationen wahrscheinlicher machen, und andere Belohnungen.
+
+# en: Rich fertilizer. Can be used as bonemeal on crops and saplings. Required in order to run a Forestry farm.
+for.jei.description.fertilizer_compound=Reichhaltiger Dünger. Wirkt auf Feldfrüchte und Setzlinge wie Knochenmehl. Eine Farm von Forestry braucht ihn zum Laufen.
+
+# en: Extra inventory that automatically picks up plants and related items.
+for.jei.description.forester_bag=Zusätzliches Inventar, das Pflanzen und Ähnliches von selbst aufsammelt.
+
+# en: Guarantees a sapling drop when breaking Forestry leaves. Has a very limited number of uses.
+for.jei.description.grafter=Baut man Laub von Forestry damit ab, fällt garantiert ein Setzling. Lässt sich nur wenige Male benutzen.
+
+# en: Guarantees a sapling drop when breaking Forestry leaves. They can only be purchased from villagers.
+for.jei.description.grafter_proven=Baut man Laub von Forestry damit ab, fällt garantiert ein Setzling. Gibt es nur bei Dorfbewohnern zu kaufen.
+
+# en: Rich soil that can grow plants and doesn't require water. Degrades into sand over time.
+for.jei.description.humus=Reichhaltiger Boden, auf dem Pflanzen auch ohne Wasser wachsen. Wird mit der Zeit zu Sand.
+
+# en: Extra inventory that automatically picks up mob drops and related items.
+for.jei.description.hunter_bag=Zusätzliches Inventar, das die Beute von Kreaturen und Ähnliches von selbst aufsammelt.
+
+# en: Used to infuse Mead with Pollen Clusters and create Curative Mead.
+for.jei.description.infuser=Versetzt Met mit Pollen und macht daraus Heilmet.
+
+# en: A stackable package that contains a bronze pickaxe. Use it in your hand to open.
+for.jei.description.kit_pickaxe=Ein stapelbares Paket mit einer Bronzespitzhacke. Zum Öffnen in der Hand benutzen.
+
+# en: A stackable package that contains a bronze shovel. Use it in your hand to open.
+for.jei.description.kit_shovel=Ein stapelbares Paket mit einer Bronzeschaufel. Zum Öffnen in der Hand benutzen.
+
+# en: Allows players to send letters to trade stations and other players. Opening any mailbox will show the player their own mail.
+for.jei.description.mailbox=Damit schicken Spieler Briefe an Handelsstationen und an andere Spieler. In jedem Briefkasten sieht ein Spieler seine eigene Post.
+
+# en: Extra inventory that automatically picks up ores and valuable mining-related items.
+for.jei.description.miner_bag=Zusätzliches Inventar, das Erze und andere wertvolle Bergbaufunde von selbst aufsammelt.
+
+# en: Can pick up small amounts of liquid. In Forestry GUIs, you can hold a pipette and click the tanks to fill or drain them directly.
+for.jei.description.pipette=Nimmt kleine Mengen Flüssigkeit auf. In den Fenstern von Forestry kannst du mit der Pipette in der Hand auf Tanks klicken, um sie direkt zu füllen oder zu leeren.
+
+# en: Collects water when it rains. Can automatically output water from the bottom side.
+for.jei.description.raintank=Sammelt Wasser, wenn es regnet. Gibt es an der Unterseite von selbst weiter.
+
+# en: Right click with the Soldering Iron in hand to open the soldering gui. There, you can select the type of circuit to make and attach Electron Tubes to Circuit Boards. Can be used to remove a circuit board from a socket.
+for.jei.description.soldering_iron=Rechtsklick mit dem Lötkolben in der Hand öffnet das Lötfenster. Dort wählst du die Art der Schaltung und lötest Elektronenröhren auf Leiterplatten. Außerdem holt er Leiterplatten wieder aus einem Sockel.
+
+# en: Creative-only. Collects all the stamps used by mailing letters. Useful for servers with a stamp economy.
+for.jei.description.stamp_collector=Nur im Kreativmodus. Sammelt alle Briefmarken, die beim Verschicken von Briefen verbraucht werden. Praktisch für Server, auf denen Briefmarken als Geld dienen.
+
+# en: Electron Tubes can be attached to Circuit Boards using a Soldering Iron. They have many purposes displayed on the tooltip, which depend on the circuit type selected in the Soldering Iron. Once soldered, they cannot be removed from a Circuit Board.
+for.jei.description.thermionic_tubes=Elektronenröhren werden mit einem Lötkolben auf Leiterplatten gelötet. Sie haben viele Aufgaben, die im Tooltip stehen und von der im Lötkolben gewählten Schaltung abhängen. Einmal angelötet, bekommt man sie nicht mehr von der Leiterplatte herunter.
+
+# en: An automatic mailbox that lets players set up a trading deal.
+for.jei.description.trade_station=Ein automatischer Briefkasten, mit dem Spieler ein Tauschangebot einrichten.
+
+# en: Advanced crafting table with an inventory. Remembers up to 9 recipes. Has the ability to choose the crafting result when there is a recipe conflict.
+for.jei.description.worktable=Verbesserte Werkbank mit eigenem Inventar. Merkt sich bis zu 9 Rezepte. Passen mehrere Rezepte, kann man das Ergebnis auswählen.
+
+# en: Place in crafting grid to get some resources back
+tile.for.greenhouse.deprecated2=Ins Fertigungsfeld legen, um einen Teil der Rohstoffe zurückzubekommen

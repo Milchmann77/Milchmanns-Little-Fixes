@@ -44,3 +44,27 @@ tile._rock.name=Erstarrte Schmelze
 
 # en: Meteorite
 tile.meteorite.name=Meteorit
+
+# en: are air blocks affected by blasts, if this is false, mobs in air might not take damage.
+thutcore.config.affectAir.tooltip=Ob Explosionen auch auf Luftblöcke wirken. Bei „false“ nehmen Kreaturen in der Luft vielleicht keinen Schaden.
+
+# en: Custom block definitions for subbiomes, format is <subbiome>-><blockinfo>, Example: crystalcave->quark:crystal would result in areas with quark crystal blocks being crystalcave subbiomes.
+thutcore.config.customBiomeMappings.tooltip=Eigene Blockzuordnungen für Unterbiome im Format <subbiome>-><blockinfo>. Beispiel: crystalcave->quark:crystal macht Gegenden mit Quark-Kristallblöcken zum Unterbiom crystalcave.
+
+# en: Maximum radius of effect of explosions, lower this to reduce RAM use of blasts.
+thutcore.config.explosionRadius.tooltip=Größter Wirkungsradius von Explosionen. Kleinere Werte sparen RAM.
+
+# en: Rate at which explosions are calculated, Lower values result in explosions taking longer, but less lag.
+thutcore.config.explosionRate.tooltip=Wie schnell Explosionen berechnet werden. Mit kleineren Werten dauern sie länger, machen aber weniger Lag.
+
+# en: Explosions will terminate once their strength drops below this.
+thutcore.config.minBlastEffect.tooltip=Explosionen enden, sobald ihre Stärke darunter sinkt.
+
+# en: If true, will not load subbbiomes from nbt, thereby resetting them.
+thutcore.config.resetAllTerrain.tooltip=Bei „true“ werden Unterbiome nicht aus dem NBT geladen und damit zurückgesetzt.
+
+# en: Number of AI threads to make at startup, custom mob AI is distrobuted to these threads.
+thutcore.config.threadCount.tooltip=Zahl der KI-Threads beim Start; die eigene KI der Kreaturen verteilt sich auf diese Threads.
+
+# en: Tile Entity ids which are confirmed to work with block entities.
+thutcore.config.whitelist.tooltip=IDs von Block-Entities, die sicher mit Blockwesen funktionieren.

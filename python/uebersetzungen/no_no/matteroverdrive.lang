@@ -1,0 +1,1876 @@
+# matteroverdrive (MatterOverdrive-1.12.2-0.7.1.0-universal.jar)
+
+# en: A new version is available!
+alert.new_update=En ny versjon er tilgjengelig!
+
+# en: Access denied to $0
+alert.no_access_default=Ingen tilgang til $0
+
+# en: No Rights to Access the $0
+alert.no_rights=Du har ikke rettigheter til $0
+
+# en: Only the owner can break the $0
+alert.no_rights.break=Bare eieren kan bryte $0
+
+# en: Only the owner can dismantle the $0
+alert.no_rights.dismantle=Bare eieren kan demontere $0
+
+# en: Biological Entity Detected! Access Denied!
+alert.not_android=Biologisk vesen oppdaget! Ingen tilgang!
+
+# en: Battery Use
+attribute.name.android.batteryUse=Batteribruk
+
+# en: Glitch Time
+attribute.name.android.glitchTime=Feiltid
+
+# en: Arms
+biopart.arms.name=Armer
+
+# en: Battery
+biopart.battery.name=Batteri
+
+# en: Chest
+biopart.chest.name=Brystkasse
+
+# en: Head
+biopart.head.name=Hode
+
+# en: Legs
+biopart.legs.name=Bein
+
+# en: Other
+biopart.other.name=Annet
+
+# en: Air Dash
+biotic_stat.air_dash.name=Luftsprint
+
+# en: Increases attack power by %1$s
+biotic_stat.attack.details=Øker angrepskraften med %1$s
+
+# en: Attack Boost
+biotic_stat.attack.name=Angrepsløft
+
+# en: Automatically actives the Shield Ability/n/when attacked at a range
+biotic_stat.auto_shield.details=Slår automatisk på skjoldet/n/når du angripes på avstand
+
+# en: Emergency Shields
+biotic_stat.auto_shield.name=Nødskjold
+
+# en: Cloak
+biotic_stat.cloak.name=Tilsløring
+
+# en: Space-Time Equalizer
+biotic_stat.equalizer.name=Rom-tid-utjevner
+
+# en: Flash Cooling
+biotic_stat.flash_cooling.name=Hurtigkjøling
+
+# en: Enables floating when in water
+biotic_stat.floatation.details=Lar deg flyte i vann
+
+# en: Air Bags
+biotic_stat.floatation.name=Kollisjonsputer
+
+# en: High Jump
+biotic_stat.high_jump.name=Høyt hopp
+
+# en: Negate fall damage by %s
+biotic_stat.inertial_dampers.details=Opphever %s av fallskaden
+
+# en: Inertial Dampers
+biotic_stat.inertial_dampers.name=Treghetsdempere
+
+# en: Attracts dropped items/n/Drains %s while pulling items
+biotic_stat.item_magnet.details=Trekker til seg gjenstander/n/Bruker %s når den trekker
+
+# en: Item Magnet
+biotic_stat.item_magnet.name=Gjenstandsmagnet
+
+# en: Adds a minimap to the HUD
+biotic_stat.minimap.details=Legger et minikart til HUD-en
+
+# en: Minimap
+biotic_stat.minimap.name=Minikart
+
+# en: Absorbs %1$s of incoming damage
+biotic_stat.nano_armor.details=Tar opp %1$s av skaden
+
+# en: Nano Armor
+biotic_stat.nano_armor.name=Nanorustning
+
+# en: Heals woulds using Energy %s/s/n/Increases Health by %s
+biotic_stat.nanobots.details=Leger sår med energi %s/s/n/Øker helsen med %s
+
+# en: Nanobots
+biotic_stat.nanobots.name=Nanoboter
+
+# en: Night Vision
+biotic_stat.nightvision.name=Nattsyn
+
+# en: Removes the need for oxygen.
+biotic_stat.oxygen.details=Fjerner behovet for oksygen.
+
+# en: Respirocytes
+biotic_stat.oxygen.name=Respirocytter
+
+# en: Protects the player from projectiles
+biotic_stat.shield.details=Beskytter spilleren mot prosjektiler
+
+# en: Plasma Shield
+biotic_stat.shield.name=Plasmaskjold
+
+# en: Sonic Shockwave
+biotic_stat.shockwave.name=Lydsjokkbølge
+
+# en: Increases movement by %1$s
+biotic_stat.speed.details=Øker farten med %1$s
+
+# en: Limb Overclocking
+biotic_stat.speed.name=Overklokking av lemmer
+
+# en: Automatic step assistance/n/for steps 1 block high
+biotic_stat.step_assist.details=Hjelper deg automatisk/n/opp steg på én blokk
+
+# en: Step Assist
+biotic_stat.step_assist.name=Stighjelp
+
+# en: Ender Teleporter
+biotic_stat.teleport.name=Enderteleporter
+
+# en: Wireless Charger
+biotic_stat.wireless_charger.name=Trådløs lader
+
+# en: Removes nutritional requirements
+biotic_stat.zero_calories.details=Fjerner behovet for mat
+
+# en: Zero Calories
+biotic_stat.zero_calories.name=Null kalorier
+
+# en: Light Blue
+color.lightBlue=Lyseblå
+
+# en: Android Abilities
+config.abilities.name=Androidevner
+
+# en: Bionic Abilities Position
+config.android_hud.bionicStats.position=Plassering av bioniske evner
+
+# en: HUD Color
+config.android_hud.color=HUD-farge
+
+# en: Hide Vanilla HUD elements
+config.android_hud.hide_vanilla=Skjul vanlige HUD-elementer
+
+# en: Minimap Position
+config.android_hud.minimap.position=Plassering av minikart
+
+# en: Android HUD
+config.android_hud.name=Android-HUD
+
+# en: HUD Opacity
+config.android_hud.opacity=Gjennomsiktighet på HUD-en
+
+# en: HUD Elements Background Opacity
+config.android_hud.opacity_background=Gjennomsiktighet på bakgrunnen til HUD-elementer
+
+# en: Stats Position
+config.android_hud.stats.position=Plassering av verdier
+
+# en: Client Options
+config.client.name=Klientvalg
+
+# en: Compatibility
+config.compatibility.name=Kompatibilitet
+
+# en: Debug
+config.debug.name=Feilsøking
+
+# en: Entities
+config.entities.name=Entiteter
+
+# en: Machines
+config.machine_options.name=Maskiner
+
+# en: Matter Network
+config.matter_network.name=Materienettverk
+
+# en: Blacklist
+config.matter_registry.item_blacklist.name=Svarteliste
+
+# en: Override
+config.matter_registry.item_overrides.name=Overstyr
+
+# en: Matter Registry
+config.matter_registry.name=Materieregister
+
+# en: New
+config.matter_registry.new_items.name=Ny
+
+# en: Ore Dimension Blacklist
+config.ore_gen_blacklist.name=Svarteliste for dimensjoner med malm
+
+# en: Server Options
+config.server.name=Tjenervalg
+
+# en: Spawn Ores
+config.spawn_ores.name=Lag malmer
+
+# en: Star Map Options
+config.starmap.name=Valg for stjernekart
+
+# en: World Generation
+config.world_gen.name=Verdensgenerering
+
+# en: Replicator
+container.replicator.name=Replikator
+
+# en: Tritanium Crate
+container.tritanium_crate=Tritaniumkasse
+
+# en: %1$s has ended his biological existence
+death.attack.android_transformation=%1$s har avsluttet sin biologiske tilværelse
+
+# en: %1$s was crushed by a Gravitational Anomaly
+death.attack.blackHole=%1$s ble knust av en gravitasjonsanomali
+
+# en: %1$s was disintegrated by %2$s
+death.attack.phaser=%1$s ble oppløst av %2$s
+
+# en: %1$s was disintegrated by %2$s using %3$s
+death.attack.phaser.item=%1$s ble oppløst av %2$s med %3$s
+
+# en: %1$s was shot by %2$s
+death.attack.plasmaBolt=%1$s ble skutt av %2$s
+
+# en: %1$s was shot by %2$s using %3$s
+death.attack.plasmaBolt.item=%1$s ble skutt av %2$s med %3$s
+
+# en: Never mind.
+dialog.generic.back.0.question=Glem det.
+
+# en: Let's talk about something else.
+dialog.generic.back.1.question=La oss snakke om noe annet.
+
+# en: I don't care.
+dialog.generic.back.2.question=Det bryr meg ikke.
+
+# en: See you later.
+dialog.generic.quit.0.question=Sees senere.
+
+# en: I must go.
+dialog.generic.quit.1.question=Jeg må gå.
+
+# en: I'm in a hurry.
+dialog.generic.quit.2.question=Jeg har det travelt.
+
+# en: Goodbye.
+dialog.generic.quit.3.question=Ha det bra.
+
+# en: Farewell.
+dialog.generic.quit.4.question=Farvel.
+
+# en: Bye.
+dialog.generic.quit.5.question=Ha det.
+
+# en: I want to trade.
+dialog.generic.trade.0.question=Jeg vil handle.
+
+# en: Let's trade.
+dialog.generic.trade.1.question=La oss handle.
+
+# en: Let me see your goods.
+dialog.generic.trade.2.question=La meg se varene dine.
+
+# en: What do you have for sale?
+dialog.generic.trade.3.question=Hva har du til salgs?
+
+# en: I have all the parts!
+dialog.mad_scientist.convert.question=Jeg har alle delene!
+
+# en: You-you-you have to help me, buddy, you see.
+dialog.mad_scientist.junkie.cocktail_quest.0.line=Du-du-du må hjelpe meg, kompis, skjønner du.
+
+# en: [scratch your ass]
+dialog.mad_scientist.junkie.cocktail_quest.4.question=[klø deg i baken]
+
+# en: sorry.
+dialog.mad_scientist.junkie.cocktail_quest.5.question=unnskyld.
+
+# en: A shovel ?
+dialog.mad_scientist.junkie.cocktail_quest.6.question=En spade?
+
+# en: Now, go, buddy, quickly, buddy, go!
+dialog.mad_scientist.junkie.cocktail_quest.7.line=Gå nå, kompis, fort, kompis, gå!
+
+# en: Are you ok?
+dialog.mad_scientist.junkie.cocktail_quest.are_you_ok.question=Går det bra med deg?
+
+# en: I have all the ingredients for your cocktail.
+dialog.mad_scientist.junkie.cocktail_quest.complete.question=Jeg har alle ingrediensene til cocktailen din.
+
+# en: You said something about a cocktail?
+dialog.mad_scientist.junkie.cocktail_quest.question=Sa du noe om en cocktail?
+
+# en: §aYes!
+dialog.mad_scientist.junkie.cocktail_quest.question.accept=§aJa!
+
+# en: §cNO!
+dialog.mad_scientist.junkie.cocktail_quest.question.decline=§cNEI!
+
+# en: Hey there buddy [§6burp§r].
+dialog.mad_scientist.junkie.main.0.line=Hei der, kompis [§6rap§r].
+
+# en: What's going on buddy.
+dialog.mad_scientist.junkie.main.1.line=Hva skjer, kompis.
+
+# en: Ah %1$s, good to see you! What brings you here?
+dialog.mad_scientist.main.line.0.android=Å, %1$s, godt å se deg! Hva bringer deg hit?
+
+# en: I don't deal with humans.
+dialog.mad_scientist.main.line.0.human=Jeg har ikke noe med mennesker å gjøre.
+
+# en: Hello there. You look splendid today!
+dialog.mad_scientist.main.line.1.android=Hei der. Så strålende du ser ut i dag!
+
+# en: NO! I can't even look at you. So fragile!
+dialog.mad_scientist.main.line.1.human=NEI! Jeg orker ikke å se på deg. Så skjør!
+
+# en: Are you ok ? You look trapped! How can you stand that flesh?
+dialog.mad_scientist.main.line.2.human=Går det bra med deg? Du ser fanget ut! Hvordan holder du ut det kjøttet?
+
+# en: I want to become an android.
+dialog.mad_scientist.requirements.question=Jeg vil bli en android.
+
+# en: Do you know anything about this trade route agreement?
+dialog.mad_scientist.trade_route_quest.0.question=Vet du noe om denne handelsruteavtalen?
+
+# en: I noticed the price, what are you trading?
+dialog.mad_scientist.trade_route_quest.1.question=Jeg la merke til prisen, hva handler du med?
+
+# en: How do I reverse it!
+dialog.mad_scientist.undo.question=Hvordan gjør jeg det om!
+
+# en: What did you do to me?
+dialog.mad_scientist.whatDidYouDo.question=Hva har du gjort med meg?
+
+# en: Overclock
+enchantment.matteroverdrive.weapon.damage=Overklokking
+
+# en: Failed Chicken
+entity.failed_chicken.name=Mislykket kylling
+
+# en: Failed Cow
+entity.failed_cow.name=Mislykket ku
+
+# en: Failed Pig
+entity.failed_pig.name=Mislykket gris
+
+# en: Failed Sheep
+entity.failed_sheep.name=Mislykket sau
+
+# en: Mad Scientist Junkie
+entity.mad_scientist.junkie.name=Den gale vitenskapsmannens junkie
+
+# en: Mad Scientist
+entity.mad_scientist.name=Gal vitenskapsmann
+
+# en: Failed Chicken
+entity.matteroverdrive.failed_chicken.name=Mislykket kylling
+
+# en: Failed Cow
+entity.matteroverdrive.failed_cow.name=Mislykket ku
+
+# en: Failed Pig
+entity.matteroverdrive.failed_pig.name=Mislykket gris
+
+# en: Failed Sheep
+entity.matteroverdrive.failed_sheep.name=Mislykket sau
+
+# en: Mad Scientist Junkie
+entity.matteroverdrive.mad_scientist.junkie.name=Den gale vitenskapsmannens junkie
+
+# en: Mad Scientist
+entity.matteroverdrive.mad_scientist.name=Gal vitenskapsmann
+
+# en: Mutant Scientist
+entity.matteroverdrive.mutant_scientist.name=Mutert vitenskapsmann
+
+# en: Ranged Rogue Android
+entity.matteroverdrive.ranged_rogue_android.name=Løpsk android (avstand)
+
+# en: Melee Rogue Android
+entity.matteroverdrive.rogue_android.name=Løpsk android (nærkamp)
+
+# en: Mutant Scientist
+entity.mutant_scientist.name=Mutert vitenskapsmann
+
+# en: Ranged Rogue Android
+entity.ranged_rogue_android.name=Løpsk android (avstand)
+
+# en: Melee Rogue Android
+entity.rogue_android.name=Løpsk android (nærkamp)
+
+# en: Mad Scientist
+entitymatteroverdrive..mad_scientist.name=Gal vitenskapsmann
+
+# en: Matter Plasma
+fluid.matter_plasma=Materieplasma
+
+# en: Molten Tritanium
+fluid.molten_tritanium=Smeltet tritanium
+
+# en: GRAVITATIONAL${newline}ANOMALY${newline}TOO${newline}FAR
+fusion_reactor.info.anomaly_too_far=GRAVITASJONS-${newline}ANOMALIEN${newline}ER FOR${newline}LANGT UNNA
+
+# en: INVALID${newline}MATERIALS
+fusion_reactor.info.invalid_materials=UGYLDIGE${newline}MATERIALER
+
+# en: INVALID${newline}STRUCTURE
+fusion_reactor.info.invalid_structure=UGYLDIG${newline}STRUKTUR
+
+# en: NEED${newline}MORE${newline}COILS
+fusion_reactor.info.need_coils=TRENGER${newline}FLERE${newline}SPOLER
+
+# en: NO${newline}GRAVITATIONAL${newline}ANOMALY
+fusion_reactor.info.no_anomaly=INGEN${newline}GRAVITASJONS-${newline}ANOMALI
+
+# en: POWER ${power}${newline}CHARGE ${charge}${newline}MATTER ${matter}
+fusion_reactor.info.ok=STRØM ${power}${newline}LADNING ${charge}${newline}MATERIE ${matter}
+
+# en: Booting up System
+gui.android_hud.transforming.line.0=Starter systemet
+
+# en: Constructing Neural Pathways
+gui.android_hud.transforming.line.1=Bygger nevrale baner
+
+# en: Neural Configurations in Progress
+gui.android_hud.transforming.line.2=Nevral konfigurering pågår
+
+# en: Installing Drivers
+gui.android_hud.transforming.line.3=Installerer drivere
+
+# en: Adjusting Artificial Limbs
+gui.android_hud.transforming.line.4=Justerer kunstige lemmer
+
+# en: Updating Privacy Policy
+gui.android_hud.transforming.line.5=Oppdaterer personvernreglene
+
+# en: Transformation in Progress
+gui.android_hud.transforming.line.final=Forvandlingen pågår
+
+# en: Charging Station
+gui.charging_station.name=Ladestasjon
+
+# en: Address
+gui.config.mnet.address=Adresse
+
+# en: Owner
+gui.config.owner=Eier
+
+# en: Redstone
+gui.config.redstone=Redstone
+
+# en: Contracts
+gui.contract_market.name=Kontrakter
+
+# en: Matter Decomposer
+gui.decomposer.name=Materienedbryter
+
+# en: Fusion Reactor
+gui.fusion_reactor.name=Fusjonsreaktor
+
+# en: ACCESS DENIED
+gui.hologram.access_denied=INGEN TILGANG
+
+# en: Molecular Inscriber
+gui.inscriber.name=Molekylær preger
+
+# en: Accept
+gui.label.accept=Godta
+
+# en: Auto Line Size
+gui.label.auto_line_size=Automatisk linjestørrelse
+
+# en: Add
+gui.label.button.add=Legg til
+
+# en: Import
+gui.label.button.import=Importer
+
+# en: Destination Too Far
+gui.label.button.import.too_far=Målet er for langt unna
+
+# en: New
+gui.label.button.new=Ny
+
+# en: Remove
+gui.label.button.remove=Fjern
+
+# en: Reset
+gui.label.button.reset=Nullstill
+
+# en: Save
+gui.label.button.save=Lagre
+
+# en: Send Scout
+gui.label.button.scout=Send speider
+
+# en: Matter Analyzer
+gui.matter_analyzer.name=Materieanalysator
+
+# en: Network Router
+gui.network_router.name=Nettverksruter
+
+# en: Network Switch
+gui.network_switch.name=Nettverkssvitsj
+
+# en: Network Pattern Monitor
+gui.pattern_monitor.name=Mønstermonitor for nettverk
+
+# en: Pattern Storage
+gui.pattern_storage.name=Mønsterlager
+
+# en: Matter Recycler
+gui.recycler.name=Materiegjenvinner
+
+# en: Disabled
+gui.redstone_mode.disabled=Slått av
+
+# en: High
+gui.redstone_mode.high=Høy
+
+# en: Low
+gui.redstone_mode.low=Lav
+
+# en: Pattern Replicator
+gui.replicator.name=Mønsterkopierer
+
+# en: Solar Panel
+gui.solar_panel.name=Solcellepanel
+
+# en: Next Quest in: %1$s
+gui.time_until_next_quest=Neste oppdrag om: %1$s
+
+# en: Refresh List
+gui.tooltip.button.refresh=Oppdater listen
+
+# en: Send Requests
+gui.tooltip.button.request=Send forespørsler
+
+# en: Close
+gui.tooltip.close=Lukk
+
+# en: Close Menu
+gui.tooltip.close_menu=Lukk menyen
+
+# en: Input/Output
+gui.tooltip.energy.io=Inn/ut
+
+# en: Locks
+gui.tooltip.locks=Låser
+
+# en: Matter
+gui.tooltip.matter=Materie
+
+# en: None
+gui.tooltip.matter.none=Ingen
+
+# en: Open Menu
+gui.tooltip.open_menu=Åpne menyen
+
+# en: Configurations
+gui.tooltip.page.configurations=Oppsett
+
+# en: Galaxy
+gui.tooltip.page.galaxy=Galakse
+
+# en: Home
+gui.tooltip.page.home=Hjem
+
+# en: Planet
+gui.tooltip.page.planet=Planet
+
+# en: Quadrant
+gui.tooltip.page.quadrant=Kvadrant
+
+# en: Scan Info
+gui.tooltip.page.scan_info=Skanneinfo
+
+# en: Planetary System
+gui.tooltip.page.star=Planetsystem
+
+# en: Tasks
+gui.tooltip.page.tasks=Oppgaver
+
+# en: Upgrades
+gui.tooltip.page.upgrades=Oppgraderinger
+
+# en: Parent
+gui.tooltip.parent=Overordnet
+
+# en: Abandon Selected Quest
+gui.tooltip.quest.abandon=Gi opp valgt oppdrag
+
+# en: Accept Quest
+gui.tooltip.quest.accept=Godta oppdrag
+
+# en: Current Quests
+gui.tooltip.quest.active_quests=Nåværende oppdrag
+
+# en: Complete Quest
+gui.tooltip.quest.complete=Fullfør oppdrag
+
+# en: Requires
+gui.tooltip.requires=Krever
+
+# en: Arms
+gui.tooltip.slot.bionic.arms=Armer
+
+# en: Battery
+gui.tooltip.slot.bionic.battery=Batteri
+
+# en: Chest
+gui.tooltip.slot.bionic.chest=Brystkasse
+
+# en: Head
+gui.tooltip.slot.bionic.head=Hode
+
+# en: Legs
+gui.tooltip.slot.bionic.legs=Bein
+
+# en: Other
+gui.tooltip.slot.bionic.other=Annet
+
+# en: Pattern Database
+gui.tooltip.slot.database=Mønsterdatabase
+
+# en: FE Energy
+gui.tooltip.slot.energy=FE-energi
+
+# en: Network Filter
+gui.tooltip.slot.filter=Nettverksfilter
+
+# en: Matter
+gui.tooltip.slot.matter=Materie
+
+# en: Pattern Drive Slot
+gui.tooltip.slot.pattern_storage=Plass for mønsterdisk
+
+# en: Recyclable
+gui.tooltip.slot.recycle=Kan gjenvinnes
+
+# en: Shielding
+gui.tooltip.slot.shielding=Skjerming
+
+# en: Upgrade
+gui.tooltip.slot.upgrade=Oppgradering
+
+# en: Weapon
+gui.tooltip.slot.weapon=Våpen
+
+# en: Weapon Station
+gui.weapon_station.name=Våpenstasjon
+
+# en: Android
+guide.category.android.name=Android
+
+# en: Basic
+guide.category.general.name=Enkel
+
+# en: Weapons
+guide.category.weapons.name=Våpen
+
+# en: Rogue Android Parts
+guide.entry.android.parts.name=Deler til løpske androider
+
+# en: Pills
+guide.entry.android.pills.name=Piller
+
+# en: Batteries
+guide.entry.batteries.name=Batterier
+
+# en: Drinks
+guide.entry.drinks.name=Drikke
+
+# en: Food
+guide.entry.food.name=Mat
+
+# en: Fusion Reactor
+guide.entry.fusion_reactor.name=Fusjonsreaktor
+
+# en: Matter Replication Failure
+guide.entry.matter_fail.name=Feil i materiereplikering
+
+# en: Matter Plasma
+guide.entry.matter_plasma.name=Materieplasma
+
+# en: Matter Transport
+guide.entry.matter_transport.name=Materietransport
+
+# en: Tritanium Armor
+guide.entry.tritanium_armor.name=Tritaniumrustning
+
+# en: Tritanium Tools
+guide.entry.tritanium_tools.name=Tritaniumverktøy
+
+# en: Upgrades
+guide.entry.upgrades.name=Oppgraderinger
+
+# en: Weapon Barrels
+guide.entry.weapon.modules.barrels.name=Våpenløp
+
+# en: Weapon Colors
+guide.entry.weapon.modules.colors.name=Våpenfarger
+
+# en: Armor
+guide.group.armor.name=Rustning
+
+# en: Blocks
+guide.group.blocks.name=Blokker
+
+# en: Drinks
+guide.group.drinks.name=Drikke
+
+# en: Food
+guide.group.food.name=Mat
+
+# en: Items
+guide.group.items.name=Gjenstander
+
+# en: Machines
+guide.group.machines.name=Maskiner
+
+# en: Matter
+guide.group.matter.name=Materie
+
+# en: Network
+guide.group.matter_network.name=Nettverk
+
+# en: Parts
+guide.group.parts.name=Deler
+
+# en: Power
+guide.group.power.name=Kraft
+
+# en: Resources
+guide.group.resources.name=Ressurser
+
+# en: Weapons
+guide.group.weapons.name=Våpen
+
+# en: download
+info.matteroverdrive.updater.download=last ned
+
+# en: Click to download the latest version.
+info.matteroverdrive.updater.hover=Klikk for å laste ned den nyeste versjonen.
+
+# en: Blue Pill
+item.matteroverdrive.android_pill_blue.name=Blå pille
+
+# en: Take the red pill /n and lose what's holding you back
+item.matteroverdrive.android_pill_red.details=Ta den røde pillen /n og mist det som holder deg tilbake
+
+# en: Red Pill
+item.matteroverdrive.android_pill_red.name=Rød pille
+
+# en: Used to reset all unlocked Android Abilities
+item.matteroverdrive.android_pill_yellow.details=Nullstiller alle androidevner du har låst opp
+
+# en: Yellow Pill
+item.matteroverdrive.android_pill_yellow.name=Gul pille
+
+# en: Unknown Artifact
+item.matteroverdrive.artifact.name=Ukjent gjenstand
+
+# en: Battery
+item.matteroverdrive.battery.name=Batteri
+
+# en: Contract
+item.matteroverdrive.contract.name=Kontrakt
+
+# en: Creative Battery
+item.matteroverdrive.creative_battery.name=Kreativt batteri
+
+# en: Contains most replicatable items /n Right Click while sneaking to reload
+item.matteroverdrive.creative_pattern_drive.details=Inneholder de fleste gjenstander som kan replikeres /n Høyreklikk mens du sniker for å laste på nytt
+
+# en: Creative Pattern Drive
+item.matteroverdrive.creative_pattern_drive.name=Kreativ mønsterdisk
+
+# en: Holds information on all of MatterOverdrive Items
+item.matteroverdrive.data_pad.details=Inneholder informasjon om alle gjenstandene i MatterOverdrive
+
+# en: Data Pad
+item.matteroverdrive.data_pad.name=Databrett
+
+# en: Dilithium Crystal
+item.matteroverdrive.dilithium_crystal.name=Dilithiumkrystall
+
+# en: Tea. Earl Grey. Hot.
+item.matteroverdrive.earl_gray_tea.name=Te. Earl Grey. Varm.
+
+# en: Emergency Ration
+item.matteroverdrive.emergency_ration.name=Nødrasjon
+
+# en: Used for rapid charging/nTo 'reload' energy weapons
+item.matteroverdrive.energy_pack.details=Til hurtiglading/nog for å «lade om» energivåpen
+
+# en: Energy Pack
+item.matteroverdrive.energy_pack.name=Energipakke
+
+# en: Force Field Emitter
+item.matteroverdrive.forcefield_emitter.name=Kraftfeltsender
+
+# en: Heisenberg Compensator
+item.matteroverdrive.h_compensator.name=Heisenbergkompensator
+
+# en: High Capacity Battery
+item.matteroverdrive.hc_battery.name=Batteri med høy kapasitet
+
+# en: Integration Matrix
+item.matteroverdrive.integration_matrix.name=Integrasjonsmatrise
+
+# en: Ion Sniper
+item.matteroverdrive.ion_sniper.name=Ionesnikskytter
+
+# en: Isolinear Circuit Mk1
+item.matteroverdrive.isolinear_circuit.mk1.name=Isolineær krets Mk1
+
+# en: Isolinear Circuit Mk2
+item.matteroverdrive.isolinear_circuit.mk2.name=Isolineær krets Mk2
+
+# en: Isolinear Circuit Mk3
+item.matteroverdrive.isolinear_circuit.mk3.name=Isolineær krets Mk3
+
+# en: Isolinear Circuit Mk4
+item.matteroverdrive.isolinear_circuit.mk4.name=Isolineær krets Mk4
+
+# en: Machine Casing
+item.matteroverdrive.machine_casing.name=Maskinkabinett
+
+# en: Empty Matter Container
+item.matteroverdrive.matter_container_empty.name=Tom materiebeholder
+
+# en: Matter Container
+item.matteroverdrive.matter_container_full.name=Materiebeholder
+
+# en: Put in a recycler to refine
+item.matteroverdrive.matter_dust.details=Legg det i en gjenvinner for å raffinere det
+
+# en: Matter Dust
+item.matteroverdrive.matter_dust.name=Materiestøv
+
+# en: Refined Matter Dust
+item.matteroverdrive.matter_dust_refined.name=Raffinert materiestøv
+
+# en: Matter Scanner
+item.matteroverdrive.matter_scanner.name=Materieskanner
+
+# en: Matter-Energy Conversion Matrix
+item.matteroverdrive.me_conversion_matrix.name=Matrise for omforming av materie til energi
+
+# en: Used as a filter in Matter Network devices
+item.matteroverdrive.network_flash_drive.details=Brukes som filter i enheter i materienettverket
+
+# en: Network Flash Drive
+item.matteroverdrive.network_flash_drive.name=Nettverksminnepinne
+
+# en: Omni Tool
+item.matteroverdrive.omni_tool.name=Omniverktøy
+
+# en: Stores 2 Item Patterns
+item.matteroverdrive.pattern_drive.details=Lagrer 2 gjenstandsmønstre
+
+# en: Pattern Drive
+item.matteroverdrive.pattern_drive.name=Mønsterdisk
+
+# en: Phaser
+item.matteroverdrive.phaser.name=Faser
+
+# en: Phaser Rifle
+item.matteroverdrive.phaser_rifle.name=Fasergevær
+
+# en: Plasma Core
+item.matteroverdrive.plasma_core.name=Plasmakjerne
+
+# en: Plasma Shotgun
+item.matteroverdrive.plasma_shotgun.name=Plasmahagle
+
+# en: Decomposes picked up items into Matter Plasma
+item.matteroverdrive.portable_decomposer.details=Bryter ned gjenstander du plukker opp, til materieplasma
+
+# en: Portable Decomposer
+item.matteroverdrive.portable_decomposer.name=Bærbar nedbryter
+
+# en: Quantum Fold Manipulator
+item.matteroverdrive.quantum_fold_manipulator.name=Kvantefoldmanipulator
+
+# en: BoxCat Games - Trace Route
+item.matteroverdrive.record.matteroverdrive.transformation.desc=BoxCat Games - Trace Route
+
+# en: Android Arm
+item.matteroverdrive.rogue_android_part.arms.name=Androidarm
+
+# en: Android Torso
+item.matteroverdrive.rogue_android_part.chest.name=Androidoverkropp
+
+# en: Android Head
+item.matteroverdrive.rogue_android_part.head.name=Androidhode
+
+# en: Android Leg
+item.matteroverdrive.rogue_android_part.legs.name=Androidbein
+
+# en: Melee Android
+item.matteroverdrive.rogue_android_part.melee=Nærkampandroid
+
+# en: Range Android
+item.matteroverdrive.rogue_android_part.range=Avstandsandroid
+
+# en: Highly intoxicating alcoholic beverage of Romulan origin
+item.matteroverdrive.romulan_ale.details=Sterkt berusende alkoholholdig drikk fra Romulus
+
+# en: Romulan Ale
+item.matteroverdrive.romulan_ale.name=Romulansk øl
+
+# en: Superconductor Magnet
+item.matteroverdrive.s_magnet.name=Superledermagnet
+
+# en: Allows to access claimed Machines
+item.matteroverdrive.security_protocol.access.details=Gir tilgang til maskiner som er tatt i eie
+
+# en: Security Protocol [Access]
+item.matteroverdrive.security_protocol.access.name=Sikkerhetsprotokoll [tilgang]
+
+# en: Claims Machines
+item.matteroverdrive.security_protocol.claim.details=Tar maskiner i eie
+
+# en: Security Protocol [Claim]
+item.matteroverdrive.security_protocol.claim.name=Sikkerhetsprotokoll [ta i eie]
+
+# en: Security Protocol
+item.matteroverdrive.security_protocol.empty.name=Sikkerhetsprotokoll
+
+# en: Invalid Security Protocol
+item.matteroverdrive.security_protocol.invalid=Ugyldig sikkerhetsprotokoll
+
+# en: Removes Claim from Machines
+item.matteroverdrive.security_protocol.remove.details=Fjerner eierskapet til maskiner
+
+# en: Security Protocol [Remove]
+item.matteroverdrive.security_protocol.remove.name=Sikkerhetsprotokoll [fjern]
+
+# en: Sniper Scope
+item.matteroverdrive.sniper_scope.name=Snikskyttersikte
+
+# en: Can be worn on the chest to negate gravitational forces
+item.matteroverdrive.spacetime_equalizer.details=Kan bæres på brystet for å oppheve gravitasjonskrefter
+
+# en: Space-Time Equalizer
+item.matteroverdrive.spacetime_equalizer.name=Rom-tid-utjevner
+
+# en: Used to mark locations for quick use with Teleporter
+item.matteroverdrive.transport_flash_drive.details=Merker steder for rask bruk med teleporteren
+
+# en: Transport Flash Drive
+item.matteroverdrive.transport_flash_drive.name=Transportminnepinne
+
+# en: Pure Trilithium Crystal
+item.matteroverdrive.trilithium_crystal.name=Ren trilithiumkrystall
+
+# en: Tritanium Axe
+item.matteroverdrive.tritanium_axe.name=Tritaniumøks
+
+# en: Tritanium Boots
+item.matteroverdrive.tritanium_boots.name=Tritaniumstøvler
+
+# en: Tritanium Chestplate
+item.matteroverdrive.tritanium_chestplate.name=Tritaniumbrystplate
+
+# en: Tritanium Dust
+item.matteroverdrive.tritanium_dust.name=Tritaniumstøv
+
+# en: Tritanium Helmet
+item.matteroverdrive.tritanium_helmet.name=Tritaniumhjelm
+
+# en: Tritanium Hoe
+item.matteroverdrive.tritanium_hoe.name=Tritaniumgrev
+
+# en: Tritanium Ingot
+item.matteroverdrive.tritanium_ingot.name=Tritaniumbarre
+
+# en: Tritanium Leggings
+item.matteroverdrive.tritanium_leggings.name=Tritaniumbenplater
+
+# en: Tritanium Nugget
+item.matteroverdrive.tritanium_nugget.name=Tritaniumklump
+
+# en: Tritanium Pickaxe
+item.matteroverdrive.tritanium_pickaxe.name=Tritaniumhakke
+
+# en: Tritanium Plate
+item.matteroverdrive.tritanium_plate.name=Tritaniumplate
+
+# en: Tritanium Shovel
+item.matteroverdrive.tritanium_shovel.name=Tritaniumspade
+
+# en: Tritanium Spine
+item.matteroverdrive.tritanium_spine.name=Tritaniumryggrad
+
+# en: Tritanium Sword
+item.matteroverdrive.tritanium_sword.name=Tritaniumsverd
+
+# en: Safely disassembles and rotates machines
+item.matteroverdrive.tritanium_wrench.details=Demonterer og dreier maskiner trygt
+
+# en: Tritanium Wrench
+item.matteroverdrive.tritanium_wrench.name=Tritaniumskiftenøkkel
+
+# en: Upgrade Shell
+item.matteroverdrive.upgrade.base.name=Oppgraderingsskall
+
+# en: Fail-Safe Upgrade
+item.matteroverdrive.upgrade.failsafe.name=Nødstoppoppgradering
+
+# en: Hyper Speed Upgrade
+item.matteroverdrive.upgrade.hyper_speed.name=Hyperfartsoppgradering
+
+# en: Matter Storage Upgrade
+item.matteroverdrive.upgrade.matter_storage.name=Materielageroppgradering
+
+# en: Power Upgrade
+item.matteroverdrive.upgrade.power.name=Strømoppgradering
+
+# en: Power Storage Upgrade
+item.matteroverdrive.upgrade.power_storage.name=Strømlageroppgradering
+
+# en: Range Upgrade
+item.matteroverdrive.upgrade.range.name=Rekkeviddeoppgradering
+
+# en: Speed Upgrade
+item.matteroverdrive.upgrade.speed.name=Fartsoppgradering
+
+# en: Weapon Handle
+item.matteroverdrive.weapon_handle.name=Våpenskjefte
+
+# en: Voxel Exaggerating Nullification Obliteration Matrix (VENOM)
+item.matteroverdrive.weapon_module_barrel.block.name=Vokselforsterkende nullifiserings- og utslettelsesmatrise (VENOM)
+
+# en: Dilithium Focusing Matrix
+item.matteroverdrive.weapon_module_barrel.damage.name=Fokuseringsmatrise av dilithium
+
+# en: Degenerative Explosive Focusing Matrix (Doomsday)
+item.matteroverdrive.weapon_module_barrel.doomsday.name=Degenerativ eksplosiv fokuseringsmatrise (Dommedag)
+
+# en: Burst Inductive Drum
+item.matteroverdrive.weapon_module_barrel.explosion.name=Induktiv salvetrommel
+
+# en: Incendiary Filter
+item.matteroverdrive.weapon_module_barrel.fire.name=Brannfilter
+
+# en: Regenerative Converter
+item.matteroverdrive.weapon_module_barrel.heal.name=Regenerativ omformer
+
+# en: Color Module
+item.matteroverdrive.weapon_module_color.name=Fargemodul
+
+# en: Shot Rebound Module
+item.matteroverdrive.weapon_module_ricochet.name=Rikosjettmodul
+
+# en: Weapon Receiver
+item.matteroverdrive.weapon_receiver.name=Våpenmottaker
+
+# en: Configured
+item.overdrivef.info.configured=Konfigurert
+
+# en: Matter Overdrive
+itemGroup.tabMO=Matter Overdrive
+
+# en: Matter Overdrive Android Parts
+itemGroup.tabMO_androidParts=Matter Overdrive: androiddeler
+
+# en: Matter Overdrive Contracts
+itemGroup.tabMO_contracts=Matter Overdrive: kontrakter
+
+# en: Matter Overdrive Modules
+itemGroup.tabMO_modules=Matter Overdrive: moduler
+
+# en: Charged
+machine.tooltip.energy=Ladet
+
+# en: Matter
+machine.tooltip.matter=Materie
+
+# en: Tritanium
+material.tritanium=Tritanium
+
+# en: Inscriber
+mo.jei.inscriber=Preger
+
+# en: %d seconds
+mo.jei.time=%d sekunder
+
+# en: Max Health
+modifier.bionic.max_health=Maks. helse
+
+# en: Barrel Module
+module.barrel.name=Løpsmodul
+
+# en: Battery Module
+module.battery.name=Batterimodul
+
+# en: Black
+module.color.black=Svart
+
+# en: Blue
+module.color.blue=Blå
+
+# en: Brown
+module.color.brown=Brun
+
+# en: Gold
+module.color.gold=Gull
+
+# en: Green
+module.color.green=Grønn
+
+# en: Gray
+module.color.grey=Grå
+
+# en: Lime Green
+module.color.lime_green=Limegrønn
+
+# en: Color Module
+module.color.name=Fargemodul
+
+# en: Pink
+module.color.pink=Rosa
+
+# en: Red
+module.color.red=Rød
+
+# en: Sky Blue
+module.color.sky_blue=Himmelblå
+
+# en: Other Module
+module.other.name=Annen modul
+
+# en: Sights Module
+module.sights.name=Siktemodul
+
+# en: Slot not set, please report to module author
+moduleslot.-1.name=Plassen er ikke angitt, meld fra til den som laget modulen
+
+# en: Applicable to Battery slot
+moduleslot.0.name=Passer i batteriplassen
+
+# en: Applicable to Color slot
+moduleslot.1.name=Passer i fargeplassen
+
+# en: Applicable to Barrel slot
+moduleslot.2.name=Passer i løpsplassen
+
+# en: Applicable to Sights slot
+moduleslot.3.name=Passer i sikteplassen
+
+# en: Applicable to Misc slot
+moduleslot.4.name=Passer i plassen for annet
+
+# en: Travel into an anomaly's horizon
+quest.beast_belly.objective.0=Reis inn i horisonten til en anomali
+
+# en: The belly of the beast
+quest.beast_belly.title=Beistets buk
+
+# en: Kill %2$s/%3$s creepers with a shovel
+quest.cocktail_of_ascension.objective.0=Drep %2$s/%3$s creepere med en spade
+
+# en: Pickup %2$s/%3$s gunpowder
+quest.cocktail_of_ascension.objective.1=Plukk opp %2$s/%3$s krutt
+
+# en: Pickup %2$s/%3$s red mushrooms from the Nether
+quest.cocktail_of_ascension.objective.2=Plukk opp %2$s/%3$s røde sopper fra Nether
+
+# en: Talk to the crazy scientist junkie
+quest.cocktail_of_ascension.objective.3=Snakk med den gale vitenskapsmannens junkie
+
+# en: Cocktail of Ascension
+quest.cocktail_of_ascension.title=Himmelfartscocktailen
+
+# en: Crash Landing
+quest.crash_landing.title=Krasjlanding
+
+# en: Gather %2$s/%3$s %4$s
+quest.department_of_agriculture.objective.0=Samle %2$s/%3$s %4$s
+
+# en: Department of Agriculture
+quest.department_of_agriculture.title=Landbruksdepartementet
+
+# en: Scan $scanAmount/$maxScanAmount $block with the Scientist's Data Pad.
+quest.gmo.objective.0=Skann $scanAmount/$maxScanAmount $block med vitenskapsmannens databrett.
+
+# en: Now scan $scanAmount/$maxScanAmount $block.
+quest.gmo.objective.1=Skann nå $scanAmount/$maxScanAmount $block.
+
+# en: Use a Transporter
+quest.is_it_really_me.objective.0=Bruk en transportør
+
+# en: Is it really me ?
+quest.is_it_really_me.title=Er det virkelig meg?
+
+# en: Kill $killCount/$maxKillCount Rogue Androids.
+quest.kill_androids.objective.0=Drep $killCount/$maxKillCount løpske androider.
+
+# en: They will kill us all!
+quest.kill_androids.title=De kommer til å drepe oss alle!
+
+# en: Mine $mineAmount/$maxMineAmount Diamonds
+quest.one_true_love.objective.0=Utvinn $mineAmount/$maxMineAmount diamanter
+
+# en: One true love
+quest.one_true_love.title=En sann kjærlighet
+
+# en: Collect a full set of android parts
+quest.puny_humans.objective.0=Samle et fullt sett androiddeler
+
+# en: Talk to the mad scientist
+quest.puny_humans.objective.1=Snakk med den gale vitenskapsmannen
+
+# en: Puny Humans
+quest.puny_humans.title=Ynkelige mennesker
+
+# en: Kill $killCount/$maxKillCount Babies
+quest.sacrifice.objective.0=Drep $killCount/$maxKillCount unger
+
+# en: Sacrifice
+quest.sacrifice.title=Offer
+
+# en: Read the $itemName
+quest.stem_bolts.objective.0=Les $itemName
+
+# en: Return to the cargo ship
+quest.stem_bolts.objective.1=Dra tilbake til lasteskipet
+
+# en: Self-Sealing Stem Bolts
+quest.stem_bolts.title=Selvforseglende stammebolter
+
+# en: Create $craftAmount/$craftMaxAmount $craftItem
+quest.to_the_power_of.objective.0=Lag $craftAmount/$craftMaxAmount $craftItem
+
+# en: To the power of
+quest.to_the_power_of.title=Opphøyd i
+
+# en: Find the captain's chest and open it
+quest.trade_route.objective.0=Finn kapteinens kiste og åpne den
+
+# en: Read the $itemName
+quest.trade_route.objective.1=Les $itemName
+
+# en: Talk to a $target
+quest.trade_route.objective.2=Snakk med $target
+
+# en: Trading Routes
+quest.trade_route.title=Handelsruter
+
+# en: Place the $block near the ship at $distance away.
+quest.we_must_know.objective.0=Plasser $block nær skipet, $distance unna.
+
+# en: We must know
+quest.we_must_know.title=Vi må få vite det
+
+# en: Craft $craftAmount/$craftMaxAmount $craftItem
+quest.weapons_of_war.objective.0=Lag $craftAmount/$craftMaxAmount $craftItem
+
+# en: Craft $craftAmount swords.
+quest.weapons_of_war.objective.1=Lag $craftAmount sverd.
+
+# en: Weapons of war
+quest.weapons_of_war.title=Krigsvåpen
+
+# en: Legendary
+rarity.legendary=Legendarisk
+
+# en: Searching for Available Replicators.
+task.replicate_pattern.state.WAITING.description=Leter etter ledige replikatorer.
+
+# en: Task is Complete.
+task.state.FINISHED.description=Oppgaven er fullført.
+
+# en: Finished
+task.state.FINISHED.name=Ferdig
+
+# en: Task is not a Valid.
+task.state.INVALID.description=Oppgaven er ikke gyldig.
+
+# en: Invalid
+task.state.INVALID.name=Ugyldig
+
+# en: Waiting to finish Processing.
+task.state.PROCESSING.description=Venter på å bli ferdig behandlet.
+
+# en: Processing
+task.state.PROCESSING.name=Behandling
+
+# en: Receiver Found.\nWaiting to process.
+task.state.QUEUED.description=Fant en mottaker.\nVenter på behandling.
+
+# en: Queued
+task.state.QUEUED.name=I kø
+
+# en: Unknown
+task.state.UNKNOWN.description=Ukjent
+
+# en: Unknown
+task.state.UNKNOWN.name=Ukjent
+
+# en: Waiting to find Receiver.
+task.state.WAITING.description=Venter på en mottaker.
+
+# en: Waiting
+task.state.WAITING.name=Venter
+
+# en: Item Pattern Successfully Stored.
+task.store_pattern.state.FINISHED.description=Gjenstandsmønsteret er lagret.
+
+# en: Currently Storing Item Pattern.
+task.store_pattern.state.PROCESSING.description=Lagrer gjenstandsmønsteret.
+
+# en: Queued in Machine.\n Waiting for Processing.
+task.store_pattern.state.QUEUED.description=I kø i maskinen.\n Venter på behandling.
+
+# en: Searching for Pattern Storage.
+task.store_pattern.state.WAITING.description=Leter etter mønsterlager.
+
+# en: Rogue Android Spawner
+tile.android_spawner.name=Spawner for løpske androider
+
+# en: Android Upgrade Management
+tile.android_station.details=Behandling av androidoppgraderinger
+
+# en: Android Station
+tile.android_station.name=Androidstasjon
+
+# en: Bounding Block
+tile.bounding_box.name=Grenseblokk
+
+# en: Used to Charge Androids
+tile.charging_station.details=Lader androider
+
+# en: Charging Station
+tile.charging_station.name=Ladestasjon
+
+# en: Contract Market
+tile.contract_market.name=Kontraktmarked
+
+# en: Decomposing Cost
+tile.decomposer.config.cost.decompose=Pris for nedbryting
+
+# en: Decomposing Speed
+tile.decomposer.config.speed.decompose=Nedbrytingsfart
+
+# en: Energy Storage
+tile.decomposer.config.storage.energy=Energilager
+
+# en: Matter Storage
+tile.decomposer.config.storage.matter=Materielager
+
+# en: Decomposes Items into Matter Plasma
+tile.decomposer.details=Bryter ned gjenstander til materieplasma
+
+# en: Matter Decomposer
+tile.decomposer.name=Materienedbryter
+
+# en: Tritanium Grate
+tile.decorative.beams.name=Tritaniumrist
+
+# en: Carbon Fiber Plate
+tile.decorative.carbon_fiber_plate.name=Karbonfiberplate
+
+# en: Tritanium Smooth Plate
+tile.decorative.clean.name=Glatt tritaniumplate
+
+# en: Coils
+tile.decorative.coils.name=Spoler
+
+# en: Engine Exhaust Plasma
+tile.decorative.engine_exhaust_plasma.name=Plasma fra motoreksos
+
+# en: Linoleum Floor
+tile.decorative.floor_noise.name=Linoleumsgulv
+
+# en: White Floor Tiles
+tile.decorative.floor_tile_white.name=Hvite gulvfliser
+
+# en: Floor Tiles
+tile.decorative.floor_tiles.name=Gulvfliser
+
+# en: Green Floor Tiles
+tile.decorative.floor_tiles_green.name=Grønne gulvfliser
+
+# en: Holographic Matrix
+tile.decorative.holo_matrix.name=Holografisk matrise
+
+# en: Matter Tube
+tile.decorative.matter_tube.name=Materierør
+
+# en: Tritanium Rail
+tile.decorative.separator.name=Tritaniumrekkverk
+
+# en: Yellow Stripes
+tile.decorative.stripes.name=Gule striper
+
+# en: Tritanium Lamp
+tile.decorative.tritanium_lamp.name=Tritaniumlampe
+
+# en: Tritanium Plate
+tile.decorative.tritanium_plate.name=Tritaniumplate
+
+# en: Colored Tritanium Plate
+tile.decorative.tritanium_plate_colored.name=Farget tritaniumplate
+
+# en: Tritanium Plate Guided
+tile.decorative.tritanium_plate_stripe.name=Tritaniumplate med føring
+
+# en: Vent
+tile.decorative.vent.bright.name=Ventil
+
+# en: Dark Vent
+tile.decorative.vent.dark.name=Mørk ventil
+
+# en: Soft Wall Plates
+tile.decorative.white_plate.name=Myke veggplater
+
+# en: Dilithium Ore
+tile.dilithium_ore.name=Dilithiummalm
+
+# en: Used to confine the Plasma in Fusion Reactors
+tile.fusion_reactor_coil.details=Holder plasmaet inne i fusjonsreaktorer
+
+# en: Fusion Reactor Coil
+tile.fusion_reactor_coil.name=Fusjonsreaktorspole
+
+# en: Structure Check Delay
+tile.fusion_reactor_controller.config.check.delay=Tid mellom struktursjekker
+
+# en: Max Anomaly Distance
+tile.fusion_reactor_controller.config.distance.anomaly=Største avstand til anomalien
+
+# en: Matter Drain
+tile.fusion_reactor_controller.config.drain.matter=Materieforbruk
+
+# en: Energy Output
+tile.fusion_reactor_controller.config.output.energy=Energi ut
+
+# en: Energy Storage
+tile.fusion_reactor_controller.config.storage.energy=Energilager
+
+# en: Matter Storage
+tile.fusion_reactor_controller.config.storage.matter=Materielager
+
+# en: Main Controller for Fusion Reactors
+tile.fusion_reactor_controller.details=Hovedkontroller for fusjonsreaktorer
+
+# en: Fusion Reactor Controller
+tile.fusion_reactor_controller.name=Fusjonsreaktorkontroller
+
+# en: Fusion Reactor IO
+tile.fusion_reactor_io.name=Fusjonsreaktor-I/O
+
+# en: Gravitational Anomaly
+tile.gravitational_anomaly.name=Gravitasjonsanomali
+
+# en: Used to suppress the effects of Gravitational Anomalies
+tile.gravitational_stabilizer.details=Demper virkningene av gravitasjonsanomalier
+
+# en: Gravitational Stabilizer
+tile.gravitational_stabilizer.name=Gravitasjonsstabilisator
+
+# en: Transports Matter Plasma
+tile.heavy_matter_pipe.details=Transporterer materieplasma
+
+# en: Heavy Duty Matter Transport Pipe
+tile.heavy_matter_pipe.name=Kraftig materierør
+
+# en: Holographic Sign
+tile.holo_sign.name=Holografisk skilt
+
+# en: Industrial Glass
+tile.industrial_glass.name=Industriglass
+
+# en: Molecular Inscriber
+tile.inscriber.name=Molekylær preger
+
+# en: Machine Hull
+tile.machine_hull.name=Maskinskrog
+
+# en: Analyzes Items Patterns
+tile.matter_analyzer.details=Analyserer gjenstandsmønstre
+
+# en: Matter Analyzer
+tile.matter_analyzer.name=Materieanalysator
+
+# en: Transports Matter Plasma
+tile.matter_pipe.details=Transporterer materieplasma
+
+# en: Matter Transport Pipe
+tile.matter_pipe.name=Materietransportrør
+
+# en: Matter Plasma
+tile.matter_plasma.name=Materieplasma
+
+# en: Used to recycle items, ready for decomposing
+tile.matter_recycler.details=Gjenvinner gjenstander så de kan brytes ned
+
+# en: Matter Recycler
+tile.matter_recycler.name=Materiegjenvinner
+
+# en: Microwave
+tile.microwave.name=Mikrobølgeovn
+
+# en: Molten Tritanium
+tile.molten_tritanium.name=Smeltet tritanium
+
+# en: Connects Devices to a Matter Network
+tile.network_pipe.details=Kobler enheter til et materienettverk
+
+# en: Matter Network Cable
+tile.network_pipe.name=Materienettverkskabel
+
+# en: Matter Network Router
+tile.network_router.name=Materienettverksruter
+
+# en: Used to connect Machines in a local Network
+tile.network_switch.details=Kobler sammen maskiner i et lokalt nettverk
+
+# en: Matter Network Switch
+tile.network_switch.name=Materienettverkssvitsj
+
+# en: Used to Queue Replication Tasks
+tile.pattern_monitor.details=Setter replikeringsoppgaver i kø
+
+# en: Pattern Monitor
+tile.pattern_monitor.name=Mønstermonitor
+
+# en: Vent Particles
+tile.pattern_storage.config.particles.vent=Ventilpartikler
+
+# en: Energy Storage
+tile.pattern_storage.config.storage.energy=Energilager
+
+# en: Energy Transfer Speed
+tile.pattern_storage.config.transfer.energy=Energioverføringsfart
+
+# en: Stores item patterns, for replication
+tile.pattern_storage.details=Lagrer gjenstandsmønstre til replikering
+
+# en: Pattern Storage
+tile.pattern_storage.name=Mønsterlager
+
+# en: Dimensional Pylon
+tile.pylon.name=Dimensjonspylon
+
+# en: Energy Cost per Matter
+tile.replicator.config.cost.replication.energy=Energipris per materie
+
+# en: Fail Chance
+tile.replicator.config.fail=Feilsjanse
+
+# en: Vent Particles
+tile.replicator.config.particles.vent=Ventilpartikler
+
+# en: Speed per Matter
+tile.replicator.config.speed.replication=Fart per materie
+
+# en: Energy Storage
+tile.replicator.config.storage.energy=Energilager
+
+# en: Matter Storage
+tile.replicator.config.storage.matter=Materielager
+
+# en: Replication Volume
+tile.replicator.config.volume.replicate=Replikeringsvolum
+
+# en: Replicates Items and Blocks from Matter Plasma
+tile.replicator.details=Replikerer gjenstander og blokker av materieplasma
+
+# en: Matter Replicator
+tile.replicator.name=Materiereplikator
+
+# en: Matter Replicator
+tile.replicator_active.name=Materiereplikator
+
+# en: Produces energy from Sunlight
+tile.solar_panel.details=Lager energi av sollys
+
+# en: Solar Panel
+tile.solar_panel.name=Solcellepanel
+
+# en: Speeds up blocks and machines
+tile.spacetime_accelerator.details=Gjør blokker og maskiner raskere
+
+# en: Space-Time Accelerator
+tile.spacetime_accelerator.name=Rom-tid-akselerator
+
+# en: Purely Decoration
+tile.star_map.details=Bare til pynt
+
+# en: Star Map
+tile.star_map.name=Stjernekart
+
+# en: Teleports entities
+tile.transporter.details=Teleporterer entiteter
+
+# en: Transporter
+tile.transporter.name=Transportør
+
+# en: Tritanium Block
+tile.tritanium_block.name=Tritaniumblokk
+
+# en: Tritanium Crate
+tile.tritanium_crate.name=Tritaniumkasse
+
+# en: Black Tritanium Crate
+tile.tritanium_crate_black.name=Svart tritaniumkasse
+
+# en: Blue Tritanium Crate
+tile.tritanium_crate_blue.name=Blå tritaniumkasse
+
+# en: Brown Tritanium Crate
+tile.tritanium_crate_brown.name=Brun tritaniumkasse
+
+# en: Cyan Tritanium Crate
+tile.tritanium_crate_cyan.name=Turkis tritaniumkasse
+
+# en: Gray Tritanium Crate
+tile.tritanium_crate_gray.name=Grå tritaniumkasse
+
+# en: Green Tritanium Crate
+tile.tritanium_crate_green.name=Grønn tritaniumkasse
+
+# en: Light Blue Tritanium Crate
+tile.tritanium_crate_light_blue.name=Lyseblå tritaniumkasse
+
+# en: Lime Tritanium Crate
+tile.tritanium_crate_lime.name=Limegrønn tritaniumkasse
+
+# en: Magenta Tritanium Crate
+tile.tritanium_crate_magenta.name=Lyselilla tritaniumkasse
+
+# en: Orange Tritanium Crate
+tile.tritanium_crate_orange.name=Oransje tritaniumkasse
+
+# en: Pink Tritanium Crate
+tile.tritanium_crate_pink.name=Rosa tritaniumkasse
+
+# en: Purple Tritanium Crate
+tile.tritanium_crate_purple.name=Lilla tritaniumkasse
+
+# en: Red Tritanium Crate
+tile.tritanium_crate_red.name=Rød tritaniumkasse
+
+# en: Light Gray Tritanium Crate
+tile.tritanium_crate_silver.name=Lysegrå tritaniumkasse
+
+# en: White Tritanium Crate
+tile.tritanium_crate_white.name=Hvit tritaniumkasse
+
+# en: Yellow Tritanium Crate
+tile.tritanium_crate_yellow.name=Gul tritaniumkasse
+
+# en: Tritanium Ore
+tile.tritanium_ore.name=Tritaniummalm
+
+# en: Used to upgrade and charge weapons
+tile.weapon_station.details=Oppgraderer og lader våpen
+
+# en: Weapon Station
+tile.weapon_station.name=Våpenstasjon
+
+# en: Failure
+upgradetype.Fail.name=Feil
+
+# en: Matter Storage
+upgradetype.MatterStorage.name=Materielager
+
+# en: Matter Usage
+upgradetype.MatterUsage.name=Materiebruk
+
+# en: Output
+upgradetype.Output.name=Ut
+
+# en: Power Storage
+upgradetype.PowerStorage.name=Strømlager
+
+# en: Power Usage
+upgradetype.PowerUsage.name=Strømbruk
+
+# en: Range
+upgradetype.Range.name=Rekkevidde
+
+# en: Secondary Output
+upgradetype.SecondOutput.name=Ekstra uttak
+
+# en: Time
+upgradetype.Speed.name=Tid
+
+# en: Accuracy
+weaponstat.accuracy.name=Treffsikkerhet
+
+# en: Ammo
+weaponstat.ammo.name=Ammunisjon
+
+# en: Block Damage
+weaponstat.block_damage.name=Skade på blokker
+
+# en: Damage
+weaponstat.damage.name=Skade
+
+# en: Effect
+weaponstat.effect.name=Virkning
+
+# en: Explosion Damage
+weaponstat.explosion_damage.name=Eksplosjonsskade
+
+# en: Fire Damage
+weaponstat.fire_damage.name=Ildskade
+
+# en: Fire Rate
+weaponstat.fire_rate.name=Skuddtakt
+
+# en: Heal
+weaponstat.heal.name=Helbred
+
+# en: Max Heat
+weaponstat.max_heat.name=Maks. varme
+
+# en: Range
+weaponstat.range.name=Rekkevidde
+
+# en: Ricochet
+weaponstat.ricochet.name=Rikosjett
+
+# en: Dashes the player forward/n/double tap forward to active/n/while in the air
+biotic_stat.air_dash.details=Gir spilleren et byks fremover/n/dobbelttrykk fremover for å bruke det/n/mens du er i luften
+
+# en: Allows the player to go invisible. /n/While active, drains %1$s per tick /n/A battery capable of extracting %1$s is required
+biotic_stat.cloak.details=Gjør spilleren usynlig. /n/Bruker %1$s per tikk når den er på /n/Krever et batteri som kan gi %1$s
+
+# en: Internal Space-Time Equalizer /n/that negates the gravitational effects/n/of Gravitational Anomalies
+biotic_stat.equalizer.details=Intern romtidsutjevner /n/som opphever tyngdevirkningene/n/fra gravitasjonsanomalier
+
+# en: Gives %s change to instantly/n/cool a weapon down when overheated/n/Drains %s on each cooldown
+biotic_stat.flash_cooling.details=Gir %s sjanse for å kjøle ned/n/et overopphetet våpen med en gang/n/Bruker %s ved hver nedkjøling
+
+# en: Enables higher jumping /n/Drains %1$s on jump /n/A battery capable of extracting %1$s is required
+biotic_stat.high_jump.details=Gir høyere hopp /n/Bruker %1$s per hopp /n/Krever et batteri som kan gi %1$s
+
+# en: Enables night vision. /n/While active, drains %1$s/t /n/A battery capable of extracting %1$s is required
+biotic_stat.nightvision.details=Gir nattsyn. /n/Bruker %1$s/t når den er på /n/Krever et batteri som kan gi %1$s
+
+# en: Releases a burst of kinetic energy/n/that damages and knocks/n/nearby enemies up to %1$s blocks/n/Activated with '%2$s'
+biotic_stat.shockwave.details=Slipper løs en bølge av bevegelsesenergi/n/som skader og slår bort/n/fiender opptil %1$s blokker unna/n/Utløses med '%2$s'
+
+# en: Short range teleportation with '%1$s' key /n/Drains %2$s on teleport /n/A battery capable of extracting %2$s is required
+biotic_stat.teleport.details=Teleportering over korte avstander med tasten '%1$s' /n/Bruker %2$s per teleportering /n/Krever et batteri som kan gi %2$s
+
+# en: Charges items in hotbar/n/except held item/n/Charge speed: %s/t FE
+biotic_stat.wireless_charger.details=Lader gjenstander på verktøylinjen/n/unntatt den i hånden/n/Ladefart: %s/t FE
+
+# en: I have-have this [§6burp§r] amazing recipe, buddy, just amazing things with stuff mixed together, buddy.
+dialog.mad_scientist.junkie.cocktail_quest.1.line=Jeg har-har en [§6rap§r] fantastisk oppskrift, kompis, bare fantastiske ting med greier blandet sammen, kompis.
+
+# en: It - it's gonna be better than... no it's incomparable, buddy, it's the pinnacle of perfection, buddy [§6burp§r].
+dialog.mad_scientist.junkie.cocktail_quest.2.line=Den - den blir bedre enn ... nei, den er uten sidestykke, kompis, selve toppen av fullkommenhet, kompis [§6rap§r].
+
+# en: But you see I need these things, buddy! I-I need some of that creeper POWDER, buddy and-and [§6burp§r] some mushrooms from the NETHER!
+dialog.mad_scientist.junkie.cocktail_quest.3.line=Men skjønner du, jeg trenger disse tingene, kompis! J-jeg trenger litt av det creeper-PULVERET, kompis, og-og [§6rap§r] noen sopper fra NETHER!
+
+# en: But see here now, buddy! Hey, stop scratching your ass, buddy, it's v-v-very important!
+dialog.mad_scientist.junkie.cocktail_quest.4.line=Men hør her nå, kompis! Hei, slutt å klø deg i rumpa, kompis, det er v-v-veldig viktig!
+
+# en: That powder stuff from the creeper keeps its potency only if you kill it with a shovel, buddy.
+dialog.mad_scientist.junkie.cocktail_quest.5.line=Det pulveret fra creeperen beholder bare kraften hvis du dreper den med en spade, kompis.
+
+# en: Yes, a shovel, buddy, you-you have to smash its brains out, repeated blunt traumas, buddy, to get the good stuff!
+dialog.mad_scientist.junkie.cocktail_quest.6.line=Ja, en spade, kompis, du-du må knuse skallen på den, slag på slag, kompis, for å få de gode sakene!
+
+# en: It seems your left eye is out of alignment. I'll be glad to fix it.
+dialog.mad_scientist.main.line.2.android=Det ser ut til at venstre øye er ute av stilling. Jeg ordner det gjerne.
+
+# en: It can't be! I thought it was lost when he died. I can't thank you enough for this. Here take this..
+dialog.mad_scientist.trade_route_quest.0.line=Det kan ikke være sant! Jeg trodde den gikk tapt da han døde. Jeg kan ikke få takket deg nok. Her, ta denne..
+
+# en: What do you mean? It's nothing really, just some self-sealing stem bolts.
+dialog.mad_scientist.trade_route_quest.1.line=Hva mener du? Det er ingenting, egentlig, bare noen selvtettende stammebolter.
+
+# en: Take the blue pill /n and you will wake up in your bed none the wiser
+item.matteroverdrive.android_pill_blue.details=Ta den blå pillen /n så våkner du i sengen din og er ikke klokere enn før
+
+# en: Build a $craftItem and try to hack the terminal to contact the captain's family.
+quest.crash_landing.objective.0=Bygg en $craftItem og prøv å hacke terminalen for å kontakte familien til kapteinen.
+
+# en: Before I can begin work on my ascension from my limiting mortality I need to ensure a consistent source of power.
+quest.to_the_power_of.info=Før jeg kan begynne på oppstigningen fra min begrensende dødelighet, må jeg sikre en stabil strømkilde.
+
+# en: Used to route Machines or Switches from one Sub Local Network to Another
+tile.network_router.details=Leder maskiner eller brytere fra ett lokalt delnett til et annet
+
+# en: Ah yes, now let me get these thing out of you buddy, take the burden of your shoulders, let me just mix up a batch and.... [§6junkie scientist mixes up the ingredients and takes a snort....§r]
+dialog.mad_scientist.junkie.cocktail_quest.line=Å ja, la meg nå ta disse tingene fra deg, kompis, lette byrden på skuldrene dine. La meg bare blande en porsjon og ... [§6junkieforskeren blander ingrediensene og tar et snus ...§r]
+
+# en: Finally!<br>Getting rid of that fragile body is the best choice.<br>The only problem is that I need you to bring me a set of Android parts before we begin.
+dialog.mad_scientist.requirements.line=Endelig!<br>Det beste valget er å kvitte seg med den skjøre kroppen.<br>Det eneste problemet er at jeg trenger at du skaffer meg et sett androiddeler før vi begynner.
+
+# en: Why would you want to do that? The only way is by swallowing a blue pill. It can be found in dungeons, but your best bet is to buy it from someone. I think I had some in my workshop. I'll have to check.
+dialog.mad_scientist.undo.line=Hvorfor vil du gjøre det? Den eneste måten er å svelge en blå pille. Den finnes i fangehull, men du har størst sjanse hvis du kjøper den av noen. Jeg tror jeg hadde noen i verkstedet. Jeg må se etter.
+
+# en: You are now an Android! You will no longer need food, sleep or oxygen. You can upgrade yourself with wonderful abilities in an Android Station and you will be able to see and do things you never imagined.
+dialog.mad_scientist.whatDidYouDo.line=Nå er du en android! Du trenger ikke lenger mat, søvn eller oksygen. Du kan oppgradere deg med vidunderlige evner i en androidstasjon, og du kommer til å kunne se og gjøre ting du aldri har forestilt deg.
+
+# en: There is no easy way to say this, but we need you to die for us. For science! Have you ever encountered strange gravitational anomalies? We can't figure out exactly what happens then matter is introduced into their event horizon. We can see it growing, but where does all that matter go ? We want you to travel into the event horizon of a gravitational anomaly and see what mysteries lie within. Be careful, it might hurt a bit.
+quest.beast_belly.info=Det finnes ingen enkel måte å si dette på, men vi trenger at du dør for oss. For vitenskapen! Har du noen gang støtt på merkelige gravitasjonsanomalier? Vi klarer ikke å finne ut nøyaktig hva som skjer når materie kommer inn i hendelseshorisonten deres. Vi kan se at de vokser, men hvor blir det av all materien? Vi vil at du reiser inn i hendelseshorisonten til en gravitasjonsanomali og ser hvilke mysterier som skjuler seg der. Vær forsiktig, det kan gjøre litt vondt.
+
+# en: A Crazy scientist has asked you to bring him %2$s gunpowder from a shoveled creeper and %3$s red mushrooms from the darkest depths of the Nether, for his Cocktail Of Ascension.
+quest.cocktail_of_ascension.info=En gal vitenskapsmann har bedt deg om å skaffe ham %2$s krutt fra en creeper drept med spade og %3$s røde sopper fra de mørkeste dypene i Nether til Himmelfartscocktailen hans.
+
+# en: Captain's Log stardate 48940.8./n//n/I've had to initiate emergency landing procedures. My ship's port nacelle is completely fried. I have enough emergency rations to last me for a while, but the watter tank was ruptured./n/I must get out and find fresh water pronto./n/From what I can gather by looking at the star charts , I seem to have crashed somewhere in the orion sector. Last I heard the whole sector was overwhelmed with Edux rejects./n/I guess that means I won't find anybody to talk to in a while./n/To think this happened just before I got to finally visit Emily for the first time, in 5 years.
+quest.crash_landing.info=Kapteinens logg, stjernedato 48940.8./n//n/Jeg har måttet sette i gang nødlanding. Skipets babord nacelle er helt utbrent. Jeg har nok nødrasjoner til å klare meg en stund, men vanntanken er sprukket./n/Jeg må ut og finne ferskvann med en gang./n/Etter det jeg kan lese ut av stjernekartene, har jeg styrtet et sted i Orion-sektoren. Sist jeg hørte noe, var hele sektoren oversvømt av Edux-utskudd./n/Det betyr vel at jeg ikke finner noen å snakke med på en stund./n/Tenk at dette skulle skje rett før jeg endelig skulle få besøke Emily for første gang på 5 år.
+
+# en: To all willing hands. This is a job offer from the department of agriculture. We operate in the desolate world of Barus V and you can image the obstacles we face when it comes to growing %3$s. As our plans for hydroponic farms come to turn, our people starve to death. We are searching for capable parties to aid us in the supplying of %3$s shipments to our citizens in need.
+quest.department_of_agriculture.info=Til alle villige hender. Dette er et jobbtilbud fra landbruksdepartementet. Vi arbeider i den øde verdenen Barus V, og du kan tenke deg hvilke hindringer vi møter når det gjelder å dyrke %3$s. Mens planene våre om hydroponiske gårder går i vasken, sulter folket vårt i hjel. Vi leter etter dyktige folk som kan hjelpe oss med å levere %3$s til våre nødlidende innbyggere.
+
+# en: Replicating vegetables! That's just absurd!/n/They taste awful, all those replicated stuff feel just like eating plastic./n/No no, we need something different. I just got my new biolistic particle delivery system and I can't wait to test that baby out. I see all these pathetic villagers planting their crops, crawling in the dirt like animals. I just need to get my hands on some crop gene sequences. The thing is these brainless, villagers won't let me anywhere near the crops. Can you use my Data Pad and scan some for me? I'm sure I can give you something for the favor. I had some old android parts laying around.
+quest.gmo.info=Å replikere grønnsaker! Det er jo helt absurd!/n/De smaker forferdelig, alt det replikerte er som å spise plast./n/Nei nei, vi trenger noe annet. Jeg har nettopp fått det nye biolistiske partikkeltilførselssystemet mitt, og jeg gleder meg til å prøve det. Jeg ser alle disse ynkelige landsbyboerne plante avlingene sine og krype i jorden som dyr. Jeg må bare få tak i noen gensekvenser fra avlinger. Problemet er at disse hjerneløse landsbyboerne ikke lar meg komme i nærheten av avlingene. Kan du bruke databrettet mitt og skanne noen for meg? Jeg kan sikkert gi deg noe for tjenesten. Jeg hadde noen gamle androiddeler liggende.
+
+# en: Our investors have finally decided to let us begin human trails. We are all ready to proceed whenever you are. We have done rigorous testing on animals and inanimate objects and the fail rate is well below 25%. We can assure you that everything will go according to plan. Of course there is still the matter of the psychological barriers, we don't know how exactly the Edux got over them, but we are positive you can push yourself to do it. Just step onto the platform and close your eyes.
+quest.is_it_really_me.info=Investorene våre har endelig bestemt seg for å la oss begynne med forsøk på mennesker. Vi er klare til å gå videre når du er. Vi har gjort grundige forsøk på dyr og livløse gjenstander, og feilprosenten er godt under 25%. Vi kan forsikre deg om at alt vil gå etter planen. Så er det selvsagt spørsmålet om de psykologiske sperrene. Vi vet ikke nøyaktig hvordan Edux kom over dem, men vi er sikre på at du kan presse deg til å gjøre det. Bare gå opp på plattformen og lukk øynene.
+
+# en: The are taking over the world! I don't know how exactly they got here, but there numbers are growing by the day. It's seems like there's no end to them. We must fight for if we don't, we will all perish. The fight starts with you $player! We need you to help us kill as many of them as possible, before they get us all.
+quest.kill_androids.info=De tar over verden! Jeg vet ikke nøyaktig hvordan de kom hit, men de blir flere for hver dag. Det ser ikke ut til å være noen ende på dem. Vi må kjempe, for gjør vi ikke det, går vi alle under. Kampen begynner med deg, $player! Vi trenger at du hjelper oss med å drepe så mange av dem som mulig før de tar oss alle.
+
+# en: I'm so happy! You can't even imagine what a joyous moment this is! Merry has finally agreed to merry me. You don't even know how many times I've tried to win her heart. At long last her father gave us his blessing. I know our love is more than enough to keeps us going, but I wanted to give her something special. I was hoping you can find me a diamond so I can put a marvelous ring onto her precious finger. I will forever be in dept and I will be more than happy to compensate for you troubles.
+quest.one_true_love.info=Jeg er så lykkelig! Du kan ikke engang forestille deg hvilket gledelig øyeblikk dette er! Merry har endelig sagt ja til å gifte seg med meg. Du aner ikke hvor mange ganger jeg har prøvd å vinne hjertet hennes. Nå har faren hennes endelig gitt oss sin velsignelse. Jeg vet at kjærligheten vår er mer enn nok til å holde oss gående, men jeg ville gi henne noe spesielt. Jeg håpet at du kunne finne en diamant til meg, så jeg kan sette en praktfull ring på den dyrebare fingeren hennes. Jeg vil stå i evig takknemlighetsgjeld til deg og gir deg mer enn gjerne noe for bryet.
+
+# en: I have spoken to scientist, who is obviously mad, but makes quite the offering. He has agreed to turn me into an android. All I need to do is collect a full set of Android Parts for the procedure. Rouge Androids seem to be the only ones who drop these parts.
+quest.puny_humans.info=Jeg har snakket med en vitenskapsmann som åpenbart er gal, men som kommer med litt av et tilbud. Han har gått med på å gjøre meg til en android. Alt jeg trenger å gjøre, er å samle et fullt sett androiddeler til inngrepet. Løpske androider ser ut til å være de eneste som slipper slike deler.
+
+# en: We are the Dark Vail. We have begun restoring an ancient artifact, the effects of which will remain a secret. All we need from you $player is to sacrifice $maxKillCount animal newborns in the name of the dark lord, whose name strikes fear in the hearts of the innocent. Barry the dark lord. You will be compensated handsomely for your efforts.
+quest.sacrifice.info=Vi er Dark Vail. Vi har begynt å gjenopprette en eldgammel gjenstand, og virkningene av den skal forbli en hemmelighet. Alt vi trenger av deg, $player, er at du ofrer $maxKillCount nyfødte dyr i den mørke herrens navn, han som sprer frykt i de uskyldiges hjerter. Barry, den mørke herren. Du blir rikelig belønnet for innsatsen.
+
+# en: After speaking with the Mad Scientist, you were left with an unwary feeling. The scientist was keeping something from you./n/You had that feeling ever since you saw the trade route agreement, so you decided to make a copy, before giving it to the scientist. You realise you might have missed something.
+quest.stem_bolts.info.0=Etter at du snakket med den gale vitenskapsmannen, satt du igjen med en urolig følelse. Vitenskapsmannen holdt noe skjult for deg./n/Du har hatt den følelsen helt siden du så avtalen om handelsruten, så du bestemte deg for å lage en kopi før du ga den til vitenskapsmannen. Du innser at du kanskje har oversett noe.
+
+# en: You found it! A small text at the end, reefers to a disclaimer stating that the shipping party will not be responsible for any undesirable mutations caused by Ionizing radiation. You begin to wonder what sort of cargo can have mutations. You decide to revisit the cargo ship for more clues.
+quest.stem_bolts.info.1=Du fant det! En liten tekst på slutten viser til en ansvarsfraskrivelse om at transportøren ikke er ansvarlig for uønskede mutasjoner forårsaket av ioniserende stråling. Du begynner å lure på hva slags last som kan få mutasjoner. Du bestemmer deg for å dra tilbake til lasteskipet for å finne flere spor.
+
+# en: I know the Orion sector is not the safest place to go through, but where is, these days. I can't even wrap my head around how the Edux managed to miss such a potential flaw. I mean what were they thinking? Were they that selfish?/n/Anyhow, I know I've lost a lot of friends traveling through the Orion sector, but the pay is just too damn good./n/The crew will be dropping the cargo in the nearest village, I might even join them, but first, I have to take care of something I promised to a friend.
+quest.trade_route.info=Jeg vet at Orion-sektoren ikke er det tryggeste stedet å reise gjennom, men hvor er det trygt nå for tiden? Jeg fatter ikke hvordan Edux klarte å overse en slik mulig feil. Hva tenkte de på? Var de så egoistiske?/n/Uansett, jeg vet at jeg har mistet mange venner på reiser gjennom Orion-sektoren, men betalingen er bare altfor god./n/Mannskapet slipper lasten i den nærmeste landsbyen. Kanskje jeg blir med dem, men først må jeg ordne noe jeg har lovet en venn.
+
+# en: As you open the captain's chest, you find a $itemName, signed with a digital seal, indicating the establishment of a trade route between Ticonderoga and Overworld. You don't fully understand the language but you quickly notice the unmistakable price. A ridiculous amount of emeralds even for a trade route. You start to wonder, exactly what trade requires such an enormous amount of emeralds. Maybe you should ask one of the Scientists down on the planet.
+quest.trade_route.info.2=Når du åpner kapteinens kiste, finner du $itemName, signert med et digitalt segl, som viser at det er opprettet en handelsrute mellom Ticonderoga og oververdenen. Du forstår ikke språket helt, men du legger fort merke til den umiskjennelige prisen. En latterlig mengde smaragder, selv for en handelsrute. Du begynner å lure på hva slags handel som krever en så enorm mengde smaragder. Kanskje du burde spørre en av vitenskapsmennene nede på planeten.
+
+# en: Thank you for contacting us./n/I still find this whole ordeal shocking. I know we weren't on the best of terms for quite some time, but I just can't imagine what my daughter feels right now./n/Emily is quite a strong woman, but she didn't take the news very well./n/I have one last request of you. As his commanding officer It's my duty to honor the death of a fellow solder. Hell it's the least I can do./n/Will you put down the $block I've sent you so that we can retrieve all of his logs. I know he cared deeply for my Emily and I hope there is something in there to put my daughter's mind at ease.
+quest.we_must_know.info=Takk for at du tok kontakt med oss./n/Jeg synes fortsatt at hele denne prøvelsen er sjokkerende. Jeg vet at vi ikke har vært på talefot på ganske lenge, men jeg kan ikke forestille meg hva datteren min føler akkurat nå./n/Emily er en ganske sterk kvinne, men hun tok ikke nyheten særlig godt./n/Jeg har en siste bønn til deg. Som hans overordnede offiser er det min plikt å hedre en falt medsoldat. Det er pokker meg det minste jeg kan gjøre./n/Kan du sette ned $block som jeg har sendt deg, så vi kan hente ut alle loggene hans? Jeg vet at han var svært glad i Emily min, og jeg håper det er noe der som kan gi datteren min ro i sjelen.
+
+# en: They have oppressed us for long enough! Our proud people will no longer stand for this. Years of oppression, end now! We may be broken in body be we are strong in spirit. This is where we need your help. It may not be pretty, but war is coming and we need a way to defend ourselves. They will throw everything they have at us. The first step of many, is to build anvils use them to forge the weapons we desperately need.
+quest.weapons_of_war.info=De har undertrykt oss lenge nok! Vårt stolte folk finner seg ikke lenger i dette. Årene med undertrykkelse tar slutt nå! Vi er kanskje brutt ned på kroppen, men vi er sterke i ånden. Det er her vi trenger din hjelp. Det blir kanskje ikke pent, men krigen kommer, og vi trenger en måte å forsvare oss på. De kommer til å kaste alt de har, mot oss. Det første av mange steg er å bygge ambolter og bruke dem til å smi våpnene vi så sårt trenger.

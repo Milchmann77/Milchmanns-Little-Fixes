@@ -1,0 +1,100 @@
+# brandonscore (BrandonsCore-1.12.2-2.4.20.162-universal.jar)
+
+# en: The specified dimension does not exist.
+bc.commands.tpx.invalid_dim=Den angitte dimensjonen finnes ikke.
+
+# en: Did not find a player or dimension matching %s
+bc.commands.tpx.player_or_dim_not_found=Fant ingen spiller eller dimensjon som passer til %s
+
+# en: Teleported %s to %s, %s, %s, in dimension %s
+bc.commands.tpx.success.coordinates=Teleporterte %s til %s, %s, %s, i dimensjonen %s
+
+# en: Teleported %s to dimension %s
+bc.commands.tpx.success.dim=Teleporterte %s til dimensjonen %s
+
+# en: Cancel
+generic.cancel.txt=Avbryt
+
+# en: Configure Redstone Control
+generic.configureRedstone.txt=Still inn redstone-styring
+
+# en: Mode
+generic.de.Mode.txt=Modus
+
+# en: Energy Cost
+generic.de.energyCost.txt=Energipris
+
+# en: Edit
+generic.edit.txt=Rediger
+
+# en: No
+generic.no.txt=Nei
+
+# en: OK
+generic.ok.txt=OK
+
+# en: Options
+generic.options.txt=Valg
+
+# en: Remove
+generic.remove.txt=Fjern
+
+# en: Yes
+generic.yes.txt=Ja
+
+# en: Downloading Image
+gui.bc.downloading_image.info=Laster ned bilde
+
+# en: Image Download failed! Shift + Left click to retry.
+gui.bc.downloading_image_failed.info=Nedlasting av bildet mislyktes! Shift + venstreklikk for å prøve igjen.
+
+# en: Save
+gui.button.save=Lagre
+
+# en: Close
+gui.de.button.close=Lukk
+
+# en: Extract
+gui.de.button.extract=Ta ut
+
+# en: Start
+gui.de.button.start=Start
+
+# en: Toggle
+gui.de.button.toggle=Slå av/på
+
+# en: Toggle Off
+gui.de.button.toggleOff=Slå av
+
+# en: Toggle On
+gui.de.button.toggleOn=Slå på
+
+# en: Black List
+gui.entityFilter.button.blackList=Svarteliste
+
+# en: Edit List
+gui.entityFilter.button.editList=Rediger liste
+
+# en: Hostile
+gui.entityFilter.button.hostile=Fiendtlig
+
+# en: Other
+gui.entityFilter.button.other=Annet
+
+# en: Passive
+gui.entityFilter.button.passive=Passiv
+
+# en: Players
+gui.entityFilter.button.players=Spillere
+
+# en: White List
+gui.entityFilter.button.whiteList=Hviteliste
+
+# en: Player usernames must be formatted as [player]:username
+gui.entityFilter.customTip.txt=Spillernavn må skrives som [player]:brukernavn
+
+# en: Filter
+gui.entityFilter.filter.txt=Filter
+
+# en: /tpx [target player] <destination player> OR /tpx [target player] <destination dimension> OR /tpx [target player] <x> <y> <z> [dimension] [<yaw> <pitch>]
+bc.commands.tpx.usage=/tpx [target player] <destination player> ELLER /tpx [target player] <destination dimension> ELLER /tpx [target player] <x> <y> <z> [dimension] [<yaw> <pitch>]

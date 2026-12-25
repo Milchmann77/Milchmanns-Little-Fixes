@@ -14,12 +14,16 @@ import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumHand;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.network.IGuiHandler;
 
 /**
  * Die Fenster von milifi: die Geldboerse - x sagt, in welcher Hand sie liegt
- * (0 rechts, 1 links) - und an (x, y, z) der Schwerionenbeschleuniger oder
- * eine Blei- oder Wolframtruhe.
+ * (0 rechts, 1 links) - und an (x, y, z) der Schwerionenbeschleuniger, eine
+ * Blei- oder Wolframtruhe, der Geldautomat oder der Tausch-O-Mat von IC2.
+ *
+ * Der Tausch-O-Mat laeuft ueber compat/ic2/TradeOMat und client/TradeOMatClient:
+ * deren Klassen kennen IC2 und werden nur mit IC2 geladen.
  *
  * GuiWallet ist eine Client-Klasse. Sie steht nur in getClientGuiElement, und
  * das ruft FML ausschliesslich auf dem Client auf.
@@ -31,6 +35,10 @@ public class MilifiGuis implements IGuiHandler {
     public static final int SHIELDED_CHEST = 2;
     /** Der Geldautomat an (x, y, z) - siehe atm/ContainerAtm. */
     public static final int ATM = 3;
+    /** Der Tausch-O-Mat von IC2 an (x, y, z), fuer seinen Besitzer - siehe compat/ic2/TradeOMat. */
+    public static final int TRADE_OMAT_OWNER = 4;
+    /** Der Tausch-O-Mat von IC2 an (x, y, z), fuer alle anderen. */
+    public static final int TRADE_OMAT_CUSTOMER = 5;
 
     @Override
     public Object getServerGuiElement(int id, EntityPlayer player, World world, int x, int y, int z) {
@@ -57,6 +65,9 @@ public class MilifiGuis implements IGuiHandler {
                 return new net.milchmann77.milifi.atm.ContainerAtm(player.inventory,
                         (net.milchmann77.milifi.atm.TileEntityAtm) te);
             }
+        }
+        if ((id == TRADE_OMAT_OWNER || id == TRADE_OMAT_CUSTOMER) && Loader.isModLoaded("ic2")) {
+            return net.milchmann77.milifi.compat.ic2.TradeOMat.serverGui(id, player, world, x, y, z);
         }
         return null;
     }
@@ -85,6 +96,9 @@ public class MilifiGuis implements IGuiHandler {
                 return new net.milchmann77.milifi.client.GuiAtm(new net.milchmann77.milifi.atm.ContainerAtm(
                         player.inventory, (net.milchmann77.milifi.atm.TileEntityAtm) te));
             }
+        }
+        if ((id == TRADE_OMAT_OWNER || id == TRADE_OMAT_CUSTOMER) && Loader.isModLoaded("ic2")) {
+            return net.milchmann77.milifi.client.TradeOMatClient.gui(id, player, world, x, y, z);
         }
         return null;
     }

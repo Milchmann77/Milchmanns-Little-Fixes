@@ -1,0 +1,37 @@
+# sereneseasons (SereneSeasons-1.12.2-1.2.18-universal.jar)
+
+# en: Seasons are currently disabled!
+commands.sereneseasons.setseason.disabled=Årstider er slått av for øyeblikket!
+
+# en: Invalid season %s
+commands.sereneseasons.setseason.fail=Ugyldig årstid %s
+
+# en: Set season to %s
+commands.sereneseasons.setseason.success=Årstid satt til %s
+
+# en: /sereneseasons <setseason> [args]
+commands.sereneseasons.usage=/sereneseasons <setseason> [argumenter]
+
+# en: Season Clock
+item.season_clock.name=Årstidsklokke
+
+# en: SS Icon
+item.ss_icon.name=SS-ikon
+
+# en: Serene Seasons
+itemGroup.tabSereneSeasons=Serene Seasons
+
+# en: Greenhouse Glass
+tile.greenhouse_glass.name=Drivhusglass
+
+# en: Season Sensor
+tile.season_sensor_autumn.name=Årstidssensor
+
+# en: Season Sensor
+tile.season_sensor_spring.name=Årstidssensor
+
+# en: Season Sensor
+tile.season_sensor_summer.name=Årstidssensor
+
+# en: Season Sensor
+tile.season_sensor_winter.name=Årstidssensor

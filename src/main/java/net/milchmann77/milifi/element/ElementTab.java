@@ -30,11 +30,14 @@ public final class ElementTab extends CreativeTabs {
         return new ItemStack(Items.IRON_INGOT);
     }
 
-    /** Je Element Erz, Barren, Staub, Block - Gase und Fluessigkeiten als Eimer. */
+    /** Je Element Erz, Barren, Staub, Block - Gase und Fluessigkeiten als Eimer. Von vorhandenen nur der Staub. */
     @Override
     @SideOnly(Side.CLIENT)
     public void displayAllRelevantItems(NonNullList<ItemStack> items) {
         for (Element e : Element.values()) {
+            if (Elements.hasExtraDust(e)) {
+                items.add(ElementContent.stack(e, ElementForm.DUST, 1));
+            }
             if (!Elements.isActive(e)) {
                 continue;
             }

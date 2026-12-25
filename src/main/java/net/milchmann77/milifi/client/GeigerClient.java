@@ -146,7 +146,7 @@ public final class GeigerClient {
     private final List<Ore> scanOres = new ArrayList<Ore>();
     private List<Ore> ores = Collections.<Ore>emptyList();
     private int blocksDimension;
-    private long[] blocks = new long[0];
+    private BlockPos[] blocks = new BlockPos[0];
     private byte[] blockLevels = new byte[0];
     private Element[][] blockElements = new Element[0][];
     private int[] entities = new int[0];
@@ -341,7 +341,7 @@ public final class GeigerClient {
      * Entities haben Strahlendes dabei - so stark strahlt das Staerkste darin,
      * und das sind die staerksten Elemente (Ordnungszahlen).
      */
-    public void sources(int dimension, long[] positions, byte[] levels, byte[][] elements, int[] entityIds,
+    public void sources(int dimension, BlockPos[] positions, byte[] levels, byte[][] elements, int[] entityIds,
                         byte[] entityLevels, byte[][] entityElements) {
         blocksDimension = dimension;
         blocks = positions;
@@ -409,7 +409,7 @@ public final class GeigerClient {
             for (int i = 0; i < blocks.length && i < blockLevels.length; i++) {
                 Element.Radiation level = level(blockLevels[i]);
                 if (level != Element.Radiation.NONE) {
-                    spots.add(Spot.block(BlockPos.fromLong(blocks[i]), level,
+                    spots.add(Spot.block(blocks[i], level,
                             i < blockElements.length ? blockElements[i] : RadioactiveElements.NONE));
                 }
             }

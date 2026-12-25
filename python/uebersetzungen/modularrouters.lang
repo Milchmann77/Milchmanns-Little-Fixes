@@ -587,3 +587,366 @@ tile.item_router.name=Gegenstandsrouter
 
 # en: Template Frame
 tile.template_frame.name=Vorlagenrahmen
+
+# en: Tint module GUI backgrounds with the same color as the module item
+gui.config.backgroundTint=Färbt den Hintergrund der Modulfenster in der Farbe des Moduls
+
+# en: Show particle effects when a Breaker Module breaks a block
+gui.config.breakerParticles=Zeigt Partikel, wenn ein Abbaumodul einen Block abbaut
+
+# en: Key to press (in the Item Router GUI) to configure installed Modules
+gui.config.configKey=Taste, die (im Fenster des Gegenstandsrouters) eingebaute Module einstellt
+
+# en: If a router in eco-mode is idle for this many server ticks, it will go into low-power mode
+gui.config.ecoTimeout=Hat ein Router im Sparmodus so viele Server-Ticks lang nichts zu tun, wechselt er in den Energiesparbetrieb
+
+# en: Base Range for Extruder Module Mk2 (no Range Upgrades)
+gui.config.extruder2BaseRange=Grundreichweite des Extrudermoduls Mk2 (ohne Reichweiten-Upgrades)
+
+# en: Hard Maximum Range for Extruder Module Mk2 (with Range Upgrades)
+gui.config.extruder2MaxRange=Höchste Reichweite des Extrudermoduls Mk2 (mit Reichweiten-Upgrades)
+
+# en: Base Range for Extruder Module Mk1 (no Range Upgrades)
+gui.config.extruderBaseRange=Grundreichweite des Extrudermoduls Mk1 (ohne Reichweiten-Upgrades)
+
+# en: Hard Maximum Range for Extruder Module Mk1 (with Range Upgrades)
+gui.config.extruderMaxRange=Höchste Reichweite des Extrudermoduls Mk1 (mit Reichweiten-Upgrades)
+
+# en: The Extruder Mk1/2 modules can push entities along when extending
+gui.config.extruderPushEntities=Die Extrudermodule Mk1/2 schieben beim Ausfahren Wesen mit
+
+# en: Play sounds when an Extruder Module extends or withdraws
+gui.config.extruderSound=Spielt Geräusche ab, wenn ein Extrudermodul aus- oder einfährt
+
+# en: Play sound and smoke effect when a Flinger Module flings an item
+gui.config.flingerEffects=Spielt Geräusch und Raucheffekt ab, wenn ein Schleudermodul einen Gegenstand wirft
+
+# en: An eco-mode router in low-power mode will only tick every this many server ticks
+gui.config.lowPowerTickRate=Ein Router im Energiesparbetrieb arbeitet nur alle so viele Server-Ticks
+
+# en: Show particle effects when a Placer Module places a block
+gui.config.placerParticles=Zeigt Partikel, wenn ein Platziermodul einen Block setzt
+
+# en: Base Range for Puller Module Mk2 (no Range Upgrades)
+gui.config.puller2BaseRange=Grundreichweite des Ziehmoduls Mk2 (ohne Reichweiten-Upgrades)
+
+# en: Hard Maximum Range for Puller Module Mk2 (with Range Upgrades)
+gui.config.puller2MaxRange=Höchste Reichweite des Ziehmoduls Mk2 (mit Reichweiten-Upgrades)
+
+# en: Show particle effects when a Puller Module pulls an item
+gui.config.pullerParticles=Zeigt Partikel, wenn ein Ziehmodul einen Gegenstand holt
+
+# en: Base Range for Sender Module Mk1 (no Range Upgrades)
+gui.config.sender1BaseRange=Grundreichweite des Sendermoduls Mk1 (ohne Reichweiten-Upgrades)
+
+# en: Hard Maximum Range for Sender Module Mk1 (with Range Upgrades)
+gui.config.sender1MaxRange=Höchste Reichweite des Sendermoduls Mk1 (mit Reichweiten-Upgrades)
+
+# en: Base Range for Sender Module Mk2 (no Range Upgrades)
+gui.config.sender2BaseRange=Grundreichweite des Sendermoduls Mk2 (ohne Reichweiten-Upgrades)
+
+# en: Hard Maximum Range for Sender Module Mk2 (with Range Upgrades)
+gui.config.sender2MaxRange=Höchste Reichweite des Sendermoduls Mk2 (mit Reichweiten-Upgrades)
+
+# en: Show particle effects when a Sender Module sends an item
+gui.config.senderParticles=Zeigt Partikel, wenn ein Sendermodul einen Gegenstand schickt
+
+# en: New players start with a copy of the guide book
+gui.config.startWithGuide=Neue Spieler bekommen zu Beginn ein Handbuch
+
+# en: Hard Maximum Range for Vacuum Module (with Range Upgrades)
+gui.config.vacuumMaxRange=Höchste Reichweite des Saugmoduls (mit Reichweiten-Upgrades)
+
+# en: Show particle effects when a Vacuum Module absorbs an item
+gui.config.vacuumParticles=Zeigt Partikel, wenn ein Saugmodul einen Gegenstand aufnimmt
+
+# en: §a§nAction \n \n§rThe activator module can simulate: \n- Activating a block (e.g. flipping a lever); \n- Right-clicking an item (e.g. using a flint & steel, which must be in the router's buffer); \n- or right-clicking the nearest entity (e.g. milking a cow with a bucket in the router's buffer).
+guiText.popup.activator.action=§a§nAktion \n \n§rDas Aktivatormodul kann: \n- einen Block betätigen (z. B. einen Hebel umlegen); \n- mit einem Gegenstand rechtsklicken (z. B. mit einem Feuerzeug, das im Puffer des Routers liegen muss); \n- oder das nächste Wesen rechtsklicken (z. B. eine Kuh mit einem Eimer aus dem Puffer melken).
+
+# en: §a§nLook Direction \n \n§rWhen right-clicking, the router can: \n- Face level, targeting a block directly in the module's direction, up to 4 blocks away; \n- Look upward, targeting the block directly above the block in the module's direction; \n- Look downward, targeting the block directly below the block in the module's direction.
+guiText.popup.activator.look=§a§nBlickrichtung \n \n§rBeim Rechtsklicken kann der Router: \n- geradeaus schauen und den Block direkt in Richtung des Moduls anvisieren, bis zu 4 Blöcke weit; \n- nach oben schauen und den Block direkt über dem Block in Richtung des Moduls anvisieren; \n- nach unten schauen und den Block direkt unter dem Block in Richtung des Moduls anvisieren.
+
+# en: §a§nSneak \n \n§rToggle whether the router should simulate sneaking while doing its right-click operation.
+guiText.popup.activator.sneak=§a§nSchleichen \n \n§rLegt fest, ob der Router beim Rechtsklicken so tut, als würde er schleichen.
+
+# en: §a§nAugments \n \n§rThese four slots can take Module Augments, craftable items which can be inserted into a module to modify or enhance its functionality in some way. \n \nSee the item tooltips on augment items for more information on what each augment does. \n \nNote that augments can only be inserted/removed when you are holding a single module item, to avoid augments being duplicated.
+guiText.popup.augments=§a§nErweiterungen \n \n§rIn diese vier Plätze kommen Modulerweiterungen, herstellbare Gegenstände, die die Funktion eines Moduls verändern oder verbessern. \n \nWas eine Erweiterung bewirkt, steht in ihrem Tooltip. \n \nErweiterungen lassen sich nur einsetzen und entnehmen, wenn du ein einzelnes Modul in der Hand hältst, damit man sie nicht vervielfältigen kann.
+
+# en: §a§nRedstone Signal Level \n \n§rHere can you define the redstone signal level, an integer quantity between 0 and 15 inclusive.  A signal of this strength will be emitted in the module's direction when the filter matches the buffer item.
+guiText.popup.detector.signalLevel=§a§nRedstone-Signalstärke \n \n§rHier legst du die Stärke des Redstone-Signals fest, eine ganze Zahl von 0 bis 15.  Ein Signal dieser Stärke kommt in Richtung des Moduls heraus, wenn der Filter zum Gegenstand im Puffer passt.
+
+# en: §a§nRedstone Signal Strength \n \n§r- A §oweak§r redstone signal will power the adjacent block only; \n- A §ostrong§r redstone signal will power the adjacent block and blocks adjacent to that block (like a vanilla Repeater).
+guiText.popup.detector.weakStrong=§a§nArt des Redstone-Signals \n \n§r- Ein §oschwaches§r Redstone-Signal versorgt nur den Nachbarblock; \n- ein §ostarkes§r Redstone-Signal versorgt den Nachbarblock und auch dessen Nachbarn (wie ein normaler Redstone-Verstärker).
+
+# en: §a§nDirection Control \n \n§rThis area of the GUI allows you to define the direction the module operates in. This direction is relative to the front of the router. The default direction is NONE, which for most modules means the module will not run; you will need to define a direction.
+guiText.popup.direction=§a§nRichtung \n \n§rHier legst du fest, in welche Richtung das Modul arbeitet, gesehen von der Vorderseite des Routers. Voreingestellt ist KEINE, damit laufen die meisten Module nicht; du musst also eine Richtung wählen.
+
+# en: §a§nDistribution Strategy \n \n§rFour possible strategies exist: \n \n§eRound Robin§r - Each targeted inventory will be attempted in turn. \n \n§eRandom§r - A random inventory is attempted on each tick. \n \n§eNearest First§r - The closest inventory with space to insert will be used. \n \n§eFurthest First§r - The most distant inventory with space to insert will be used.
+guiText.popup.distributor.strategy=§a§nVerteilungsstrategie \n \n§rEs gibt vier Strategien: \n \n§eReihum§r - die Ziele kommen der Reihe nach dran. \n \n§eZufällig§r - in jedem Tick ein zufälliges Ziel. \n \n§eNächstes zuerst§r - das nächstgelegene Inventar, in dem Platz ist. \n \n§eEntferntestes zuerst§r - das am weitesten entfernte Inventar, in dem Platz ist.
+
+# en: §a§nTemplate \n \n§rHere you can define a template of blocks to extrude; note that real blocks are not placed, but rather special uncraftable & unlootable template blocks. \n \nPut ghost copies of blocks in the template to define what is extruded; blocks will be extruded from left to right and top to bottom in order. You can extrude more than one of each block if you want (left- or right-click blocks in the template to adjust). \n \nNote you can also place non-block items (e.g. a stick) in the template; while they obviously can't be placed, they are used as spacers to "place" one or more air blocks in the pattern.
+guiText.popup.extruder2.template=§a§nVorlage \n \n§rHier legst du fest, welche Blöcke ausgefahren werden. Gesetzt werden keine echten Blöcke, sondern besondere Vorlagenblöcke, die man weder herstellen noch erbeuten kann. \n \nLege Abbilder von Blöcken in die Vorlage; ausgefahren werden sie der Reihe nach von links nach rechts und von oben nach unten. Von jedem Block gehen auch mehrere (Links- oder Rechtsklick auf Blöcke in der Vorlage ändert die Zahl). \n \nAuch Gegenstände, die keine Blöcke sind (z. B. ein Stock), sind möglich; setzen lassen sie sich natürlich nicht, sie dienen als Abstandhalter für einen oder mehrere Luftblöcke im Muster.
+
+# en: §a§nFilter \n \n§rPlace ghost copies of items here to filter what this module works on.  If the item in the router's buffer doesn't match the filter item(s) here, then the module will not run.  See also the filter control buttons below.
+guiText.popup.filter=§a§nFilter \n \n§rLege hier Abbilder von Gegenständen hinein, um festzulegen, womit dieses Modul arbeitet.  Passt der Gegenstand im Puffer des Routers nicht zum Filter, läuft das Modul nicht.  Siehe auch die Filterknöpfe darunter.
+
+# en: §a§nFilter Control \n \n§rThese buttons control how the filter is applied to the item in the router's buffer. See individual tooltips on each button for more information.
+guiText.popup.filterControl=§a§nFiltersteuerung \n \n§rDiese Knöpfe bestimmen, wie der Filter auf den Gegenstand im Puffer des Routers angewendet wird. Mehr dazu steht im Tooltip jedes Knopfs.
+
+# en: §a§nFlinger Pitch \n \n§rThis is the vertical offset in degrees: \n \n- When the module faces horizontally, it's the offset up or down from that horizontal (X or Z) axis \n- When the module faces up or down, it's the offset from the vertical (Y) axis.
+guiText.popup.flinger.pitch=§a§nNeigung \n \n§rDie senkrechte Abweichung in Grad: \n \n- Zeigt das Modul waagerecht, ist es die Abweichung nach oben oder unten von dieser waagerechten Achse (X oder Z) \n- Zeigt das Modul nach oben oder unten, ist es die Abweichung von der senkrechten Achse (Y).
+
+# en: §a§nFlinger Speed \n \n§rThis is the speed which is imparted to the item when thrown from the router. \n \nAs a rough guide, a speed of 1.0 and a pitch of 30 (and a horizontal module facing) will fling an item about 20 blocks in that direction.
+guiText.popup.flinger.speed=§a§nTempo \n \n§rSo schnell ist der Gegenstand, wenn ihn der Router wirft. \n \nAls grober Anhaltspunkt: Mit Tempo 1.0 und Neigung 30 (bei waagerechtem Modul) fliegt ein Gegenstand etwa 20 Blöcke weit in diese Richtung.
+
+# en: §a§nFlinger Yaw \n \n§rThis is the horizontal offset in degrees: \n \n- When the module faces horizontally, it's the offset left or right from that horizontal (X or Z) axis \n- When the module faces up or down, it's the offset from the vertical (Y) axis.  This is only useful if you also have a non-zero pitch.
+guiText.popup.flinger.yaw=§a§nDrehung \n \n§rDie waagerechte Abweichung in Grad: \n \n- Zeigt das Modul waagerecht, ist es die Abweichung nach links oder rechts von dieser waagerechten Achse (X oder Z) \n- Zeigt das Modul nach oben oder unten, ist es die Abweichung von der senkrechten Achse (Y).  Das hat nur Sinn, wenn die Neigung nicht null ist.
+
+# en: §a§nTransfer Direction \n \n§rHere you can control whether the router pushes fluid out to the world or tank, or pulls fluid from the world or tank.
+guiText.popup.fluid.direction=§a§nÜbertragungsrichtung \n \n§rHier legst du fest, ob der Router Flüssigkeit in die Welt oder den Tank abgibt oder aus Welt oder Tank holt.
+
+# en: §a§nXP Force Empty \n \n§rWhen you empty a bucket of any fluid into a pool of that fluid in Minecraft, the fluid in the bucket is lost & gone forever. This is not necessarily desirable. \n \nThe Fluid Module, by default, will not attempt to pour out any fluid into the world, unless the target block is completely empty, i.e. air.  You can override this behaviour by toggling the "Force" button; when enabled, the Fluid Module will not hesitate to pour fluid into an existing pool - just be aware that you may lose fluids by doing this...
+guiText.popup.fluid.forceEmpty=§a§nLeeren erzwingen \n \n§rLeerst du in Minecraft einen Eimer in ein Becken derselben Flüssigkeit, ist der Inhalt für immer verloren. Das ist nicht unbedingt erwünscht. \n \nDas Flüssigkeitsmodul gießt darum normalerweise nichts in die Welt, außer der Zielblock ist völlig leer, also Luft.  Mit dem Knopf „Erzwingen“ änderst du das: Dann gießt es Flüssigkeit auch in ein vorhandenes Becken – dabei kann allerdings welche verloren gehen ...
+
+# en: §a§nMax Transfer \n \n§rThis is the maximum amount of fluid that the router will attempt to transfer in one operation. \n \nNote that the transfer rate is still limited by the number of Fluid Transfer Upgrades in the router, as well as the transfer rate of the external tank (if there is one). So this number should be considered a limit rather than a target.
+guiText.popup.fluid.maxTransfer=§a§nHöchste Übertragung \n \n§rSo viel Flüssigkeit überträgt der Router höchstens in einem Vorgang. \n \nBegrenzt wird das außerdem durch die Zahl der Flüssigkeitstransfer-Upgrades im Router und durch die Übertragungsrate des äußeren Tanks (falls es einen gibt). Die Zahl ist also eher eine Grenze als ein Ziel.
+
+# en: §a§nDirection Control \n \n§rThis area of the GUI allows you to define the direction the module operates in. This direction is relative to the router's facing. \n \nThis module does not have the concept of a direction, so this area is empty.
+guiText.popup.noDirection=§a§nRichtung \n \n§rHier legst du fest, in welche Richtung das Modul arbeitet, gesehen von der Vorderseite des Routers. \n \nDieses Modul kennt keine Richtung, darum ist dieser Bereich leer.
+
+# en: §a§nPlayer Module \n \n§rHere you can define: \n- Whether the router transfers items from the player to the router, or from the router to the player; \n- Which section of the player inventory should be interacted with.
+guiText.popup.player.control=§a§nSpielermodul \n \n§rHier legst du fest: \n- ob der Router Gegenstände vom Spieler holt oder dem Spieler gibt; \n- welchen Teil des Spielerinventars er dafür benutzt.
+
+# en: §a§nXP Collection Type \n \n§rHere you can define how XP orbs are collected. The options available depend on what other mods are installed and what experience fluids are available; however vanilla Bottles o' Enchanting are always available. \n \nIf collecting experience in fluid form, you must either insert a tank into the router's buffer capable of storing fluid by the mB (i.e. not a vanilla bucket), or place a tank adjacent to the router and check the Eject button below.
+guiText.popup.xpVacuum=§a§nErfahrung sammeln \n \n§rHier legst du fest, wie Erfahrungskugeln gesammelt werden. Die Auswahl hängt davon ab, welche anderen Mods installiert sind und welche Erfahrungsflüssigkeiten es gibt; normale Erfahrungsfläschchen gehen aber immer. \n \nSammelst du Erfahrung als Flüssigkeit, brauchst du im Puffer des Routers einen Tank, der mB genau speichert (also keinen normalen Eimer), oder du stellst einen Tank neben den Router und schaltest unten „Auswerfen“ ein.
+
+# en: §a§nXP Fluid Ejection \n \n§rIf checked, the router will attempt to eject any XP fluid into a suitable adjacent tank (sides checked in order: D, U, N, S, W, E). Note that only XP fluids are considered for ejection, not solid XP items. \n \nThis may be useful if you don't have a mod that provides a tank which can be filled as an item in the router's buffer.
+guiText.popup.xpVacuum.eject=§a§nErfahrungsflüssigkeit auswerfen \n \n§rWenn an, gibt der Router Erfahrungsflüssigkeit in einen passenden Tank daneben ab (die Seiten kommen in dieser Reihenfolge dran: unten, oben, Nord, Süd, West, Ost). Das gilt nur für Erfahrungsflüssigkeiten, nicht für feste Erfahrung. \n \nPraktisch, wenn kein Mod einen Tank mitbringt, der sich als Gegenstand im Puffer des Routers füllen lässt.
+
+# en: Match Metadata\ne.g. distinguish between different colors of wool
+guiText.tooltip.IGNORE_META.1=Metadaten beachten\nz. B. verschiedene Wollfarben unterscheiden
+
+# en: Ignore Metadata\ne.g. adding a wool to the filter will match any color of wool
+guiText.tooltip.IGNORE_META.2=Metadaten nicht beachten\nz. B. passt eine Wolle im Filter zu jeder Wollfarbe
+
+# en: Match NBT\ne.g. take the enchantments on an item into account when matching
+guiText.tooltip.IGNORE_NBT.1=NBT beachten\nz. B. Verzauberungen beim Vergleich berücksichtigen
+
+# en: Ignore NBT\ne.g. ignore the enchantments on an item when matching
+guiText.tooltip.IGNORE_NBT.2=NBT nicht beachten\nz. B. Verzauberungen beim Vergleich übergehen
+
+# en: Use Oredict\nItems with the same ore dictionary tag (e.g. "oreIron") as any item in the filter will match
+guiText.tooltip.IGNORE_OREDICT.1=Ore Dictionary verwenden\nGegenstände mit demselben Ore-Dictionary-Eintrag (z. B. „oreIron“) wie einer im Filter passen
+
+# en: Continue Execution on Match\nThe item router will continue executing subsequent modules, even if this module processes an item.
+guiText.tooltip.TERMINATE.1=Bei Treffer weitermachen\nDer Gegenstandsrouter führt auch die folgenden Module aus, wenn dieses einen Gegenstand verarbeitet hat.
+
+# en: Terminate Execution on Match\nIf this module processes an item, the item router won't execute any subsequent modules on this tick.
+guiText.tooltip.TERMINATE.2=Bei Treffer aufhören\nHat dieses Modul einen Gegenstand verarbeitet, führt der Gegenstandsrouter in diesem Tick keine weiteren Module aus.
+
+# en: Eco Mode §edisabled \n§7Router will always run at normal speed.
+guiText.tooltip.eco.false=Sparmodus §eaus \n§7Der Router läuft immer mit normalem Tempo.
+
+# en: Eco Mode §aenabled \n§7If router is idle for >%f seconds, it will enter low-power mode and only run every %f seconds.  It will leave low-power mode upon processing any item and return to running at normal speed.
+guiText.tooltip.eco.true=Sparmodus §aan \n§7Hat der Router länger als %f Sekunden nichts zu tun, wechselt er in den Energiesparbetrieb und läuft nur alle %f Sekunden.  Sobald er einen Gegenstand verarbeitet, läuft er wieder mit normalem Tempo.
+
+# en: §bTemplate\nPlace copies of block items here to be used as the extruder template.\n• §eLeft-Click:§7 reduce stack size\n• §eRight-Click:§7 increase stack size\n• §eShift + Left-Click:§7 clear stack
+guiText.tooltip.extruder2.template=§bVorlage\nLege hier Abbilder von Blöcken als Vorlage für den Extruder hinein.\n• §eLinksklick:§7 Stapel verkleinern\n• §eRechtsklick:§7 Stapel vergrößern\n• §eShift + Linksklick:§7 Stapel löschen
+
+# en: §bForce Emptying Disabled \nIf the block next to the router is not completely empty, no fluid will be transferred out of the router.
+guiText.tooltip.fluidForceEmpty.false=§bLeeren erzwingen: aus \nIst der Block neben dem Router nicht völlig leer, gibt der Router keine Flüssigkeit ab.
+
+# en: §bForce Emptying Enabled \nFluid will always be transferred out of the router if possible, even if that would cause fluid to be lost (e.g. emptying water into an existing water block)
+guiText.tooltip.fluidForceEmpty.true=§bLeeren erzwingen: an \nDer Router gibt wenn möglich immer Flüssigkeit ab, auch wenn dabei welche verloren geht (z. B. Wasser in einen vorhandenen Wasserblock)
+
+# en: §bFluid Regulation Enabled\nWhen transferring from router: only insert when destination tank(s) are less than this full.\nWhen transferring to router: only extract if source tank(s) are more than this full.
+guiText.tooltip.fluidRegulatorTooltip=§bFlüssigkeitsregelung an\nAus dem Router: nur einfüllen, wenn die Zieltanks weniger voll sind als eingestellt.\nIn den Router: nur entnehmen, wenn die Quelltanks voller sind als eingestellt.
+
+# en: §bMax Fluid Transfer\nMaximum (in mB) that will be attempted in one operation.\nThis is still limited by the router's overall transfer rate (Fluid and Speed Upgrades)
+guiText.tooltip.fluidTransferTooltip=§bHöchste Flüssigkeitsübertragung\nSo viel (in mB) wird höchstens in einem Vorgang übertragen.\nEs gilt weiterhin die gesamte Übertragungsrate des Routers (Flüssigkeits- und Geschwindigkeits-Upgrades)
+
+# en: Load Filter\n from §e%s§r @ %s\n§oExisting filter contents will be overwritten!
+guiText.tooltip.loadFilter=Filter laden\n aus §e%s§r @ %s\n§oDer bisherige Filterinhalt wird überschrieben!
+
+# en: • Transfer Rate: %d mB every %d ticks (%d mB / tick)
+guiText.tooltip.maxFluidPerOp=• Übertragungsrate: %d mB alle %d Ticks (%d mB / Tick)
+
+# en: • §e§oCursor Up/Down§7 or mouse wheel: adjust\n• Hold §e§oShift§7: coarse adjust\n• Hold §e§oCtrl§7: fine adjust\n• §e§oPage Up/Down§7: set to max/min
+guiText.tooltip.numberFieldTooltip=• §e§oPfeil hoch/runter§7 oder Mausrad: ändern\n• §e§oShift§7 halten: in großen Schritten\n• §e§oStrg§7 halten: in kleinen Schritten\n• §e§oBild auf/ab§7: auf Höchst-/Mindestwert
+
+# en: §bItem Regulation Enabled\nWhen inserting: only insert when inventory has fewer than this many of the item.\nWhen extracting: only extract if inventory has more than this many of the item.
+guiText.tooltip.regulatorTooltip=§bMengenregelung an\nEinlagern: nur, wenn das Inventar weniger als so viele davon enthält.\nEntnehmen: nur, wenn das Inventar mehr als so viele davon enthält.
+
+# en: This item forms the base of all augments.  It has no use other than as a crafting component.
+guidebook.para.augmentCore=Die Grundlage aller Erweiterungen.  Dient nur als Bauteil.
+
+# en: Augments replace the older Module Enhancements system in previous versions of Modular Routers.  Module Augments are items which can be inserted into a module to modify or improve its functionality in various ways.  Augments can be inserted or removed at will via a module's GUI.
+guidebook.para.augmentOverview=Erweiterungen ersetzen die Modulverbesserungen früherer Versionen von Modular Routers.  Es sind Gegenstände, die in ein Modul gesteckt werden und seine Funktion auf verschiedene Weise verändern oder verbessern.  Im Fenster des Moduls lassen sie sich jederzeit einsetzen und entnehmen.
+
+# en: This item forms the base of all router modules.  It has no use other than as a crafting component.
+guidebook.para.blankModule=Die Grundlage aller Routermodule.  Dient nur als Bauteil.
+
+# en: This item forms the base of all router upgrades.  It has no use other than as a crafting component.
+guidebook.para.blankUpgrade=Die Grundlage aller Router-Upgrades.  Dient nur als Bauteil.
+
+# en: Filters can be inserted into a module's filter slots in place of regular items.  Instead of just trying to match against the item directly, filters have special matching functionality.  There are %d different filter types.
+guidebook.para.filterOverview=Filter kommen statt normaler Gegenstände in die Filterplätze eines Moduls.  Statt nur den Gegenstand selbst zu vergleichen, haben sie besondere Vergleichsfunktionen.  Es gibt %d verschiedene Filterarten.
+
+# en: §lWelcome to Modular Routers!\n\This is a highly flexible mod for moving items around the world in various ways.  With a single block - the Item Router - and one or more plug-in modules, you can pull items from an inventory (including modded inventories like Storage Drawers), send them to other inventories near & far, place items as blocks, break blocks, drop items into the world, sort items, and much more.\n\nThink of the Item Router like a super-configurable Hopper on steroids...
+guidebook.para.introText=§lWillkommen bei Modular Routers!\nMit diesem sehr vielseitigen Mod bewegst du Gegenstände auf unterschiedlichste Weise durch die Welt.  Mit einem einzigen Block – dem Gegenstandsrouter – und einem oder mehreren Modulen holst du Gegenstände aus Inventaren (auch aus denen von Mods wie Storage Drawers), schickst sie in andere nahe und ferne Inventare, setzt sie als Blöcke, baust Blöcke ab, wirfst Gegenstände in die Welt, sortierst sie und vieles mehr.\n\nStell dir den Gegenstandsrouter als einen Trichter vor, der sich bis ins Letzte einstellen lässt ...
+
+# en: There are %d different module types, each of which has a specific function.  All modules have some characteristics in common, however; in particular, all modules include a filter which can be used to control exactly which item(s) a module will process.\n\nIn addition most (but not all) modules have a defined direction, which is relative to the router's facing; e.g. a §lPlacer Module§r facing to the §oRight§r will place blocks to the right of the router (as you face it).\n\nFinally, some modules have extra settings; e.g. the §lDetector Module§r allows you to set the strength of the redstone signal it produces.\n\nAll of these settings can be configured in the module's GUI, which you can access by Right-Clicking the module in hand.  For your convenience, you can also configure an installed module in a router by pressing §1%s§r while hovering, or middle-clicking the module, without needing to remove it.
+guidebook.para.moduleOverview=Es gibt %d verschiedene Modularten, jede mit einer eigenen Aufgabe.  Einiges haben aber alle gemeinsam; vor allem hat jedes Modul einen Filter, mit dem du genau festlegst, welche Gegenstände es verarbeitet.\n\nDie meisten (aber nicht alle) Module haben außerdem eine Richtung, gesehen von der Vorderseite des Routers; ein §lPlatziermodul§r, das nach §oRechts§r zeigt, setzt also Blöcke rechts vom Router (wenn du davorstehst).\n\nManche Module haben noch eigene Einstellungen; im §lDetektormodul§r zum Beispiel legst du die Stärke des Redstone-Signals fest.\n\nAll das stellst du im Fenster des Moduls ein, das du mit einem Rechtsklick mit dem Modul in der Hand öffnest.  Ein eingebautes Modul kannst du auch direkt im Router einstellen: Drücke §1%s§r, während die Maus darüber ist, oder klicke es mit der mittleren Maustaste an.
+
+# en: §lEco Mode§r is a CPU-saving mechanism designed to reduce the load on a server from constantly-running routers.  If a router is in Eco Mode and doesn't process an item for a certain duration (default: 15 seconds), it enters §llow-power mode§r, where it only ticks every 5 seconds (by default), regardless of how many speed upgrades are installed.  If any item is processed while in low-power mode, the router will leave low-power mode and return to full speed.\n\nWhen should Eco Mode be used?  You will see most benefit from routers which only occasionally process items and where instant response is not required, and especially for modules which need to scan large inventories (looking at you, Actually Additions crates...), such as the Puller Module, or the Sorter Module.  In this case, frequent scans may not be necessary, and just a waste of CPU time.
+guidebook.para.routerEcoMode=Der §lSparmodus§r schont den Prozessor und entlastet Server von ständig laufenden Routern.  Verarbeitet ein Router im Sparmodus eine Zeit lang nichts (voreingestellt: 15 Sekunden), geht er in den §lEnergiesparbetrieb§r und arbeitet nur noch alle 5 Sekunden (voreingestellt), egal wie viele Geschwindigkeits-Upgrades eingebaut sind.  Sobald er wieder einen Gegenstand verarbeitet, läuft er mit vollem Tempo weiter.\n\nWann lohnt sich der Sparmodus?  Am meisten bringt er bei Routern, die nur gelegentlich etwas zu tun haben und nicht sofort reagieren müssen, vor allem bei Modulen, die große Inventare durchsuchen (ja, ihr Kisten von Actually Additions ...), etwa dem Ziehmodul oder dem Sortiermodul.  Häufiges Durchsuchen ist dann oft unnötig und vergeudet nur Rechenzeit.
+
+# en: The §lItem Router§r is the central block of the routing system.  By itself, it does nothing other than serve as a one-slot inventory (which can be piped into and out of by hoppers and other mod piping systems).\n\nTo do anything useful with a router, however, you need to install one or more (up to nine) §lModules§r.  Every time a router ticks - once per second by default - it will execute every installed module, in order.  Each of these modules will operate on the item(s) in the buffer or on the world around the router in a specific way - see the §lModules§r section for info on each individual module type.\n\nThe router's operation can also be modified with §lUpgrades§r - speed it up, let it handle more items per tick, increase the range of certain modules...
+guidebook.para.routerText=Der §lGegenstandsrouter§r ist das Herzstück des Ganzen.  Für sich allein ist er nur ein Inventar mit einem Platz (das Trichter und Rohre anderer Mods füllen und leeren können).\n\nDamit er etwas Nützliches tut, musst du ein oder mehrere (bis zu neun) §lModule§r einbauen.  Bei jedem Arbeitsschritt – voreingestellt einmal pro Sekunde – führt der Router alle eingebauten Module der Reihe nach aus.  Jedes davon macht etwas Bestimmtes mit den Gegenständen im Puffer oder der Welt um den Router herum; Näheres zu jeder Modulart steht im Abschnitt §lModule§r.\n\nMit §lUpgrades§r änderst du, wie der Router arbeitet: Er wird schneller, bewältigt mehr Gegenstände je Tick, manche Module reichen weiter ...
+
+# en: Upgrades improve an Item Router's functionality in various ways.  There are %d different upgrade types, and %d upgrade slots in an Item Router.\n\nYou can put multiple upgrades in an upgrade slot, although there is a soft limit on how many upgrades of a particular type are actually useful; see the individual upgrade pages or upgrade item tooltips for more information on this.
+guidebook.para.upgradeOverview=Upgrades verbessern einen Gegenstandsrouter auf verschiedene Weise.  Es gibt %d verschiedene Arten, und ein Gegenstandsrouter hat %d Plätze dafür.\n\nIn einen Platz passen mehrere Upgrades, ab einer bestimmten Zahl bringen weitere derselben Art aber nichts mehr; mehr dazu steht auf den Seiten der einzelnen Upgrades und in ihren Tooltips.
+
+# en: §oPress §e§o[%s]§7§o or §e§oMiddle-Click§7§o to configure
+itemText.misc.configureHint=§oZum Einstellen §e§o[%s]§7§o drücken oder §e§omit der mittleren Maustaste klicken§7§o
+
+# en: This module can also be crafted with a §bSilk Touch§7 or §bFortune§7 Enchanted Book.
+itemText.misc.enchantBreakerHint=Dieses Modul lässt sich auch mit einem verzauberten Buch (§bBehutsamkeit§7 oder §bGlück§7) herstellen.
+
+# en: This module can also be crafted with a §bSilk Touch§7 Enchanted Book.
+itemText.misc.enchantExtruderHint=Dieses Modul lässt sich auch mit einem verzauberten Buch (§bBehutsamkeit§7) herstellen.
+
+# en: §eSpeed: §b%f§f | §ePitch: §b%f§f | §eYaw: §b%f
+itemText.misc.flingerDetails=§eTempo: §b%f§f | §eNeigung: §b%f§f | §eDrehung: §b%f
+
+# en: Hold §e§oShift§7 for settings, §e§oCtrl§7 for info
+itemText.misc.holdShiftCtrl=§e§oShift§7 halten für Einstellungen, §e§oStrg§7 für Infos
+
+# en: • Sneak + Right-Click an inventory to set target,\n• Sneak + Right-Click any non-inventory block to clear target
+itemText.targetingHint=• Schleichen + Rechtsklick auf ein Inventar legt es als Ziel fest,\n• Schleichen + Rechtsklick auf einen anderen Block löscht das Ziel
+
+# en: • Sneak + Right-Click an unselected inventory to select it,\n• Sneak + Right-Click a selected inventory to unselect it
+itemText.targetingHintMulti=• Schleichen + Rechtsklick auf ein Inventar wählt es aus,\n• noch einmal Schleichen + Rechtsklick wählt es wieder ab
+
+# en: Simulates right-clicking blocks and entities using the item(s) in the router's buffer.\nActs as if the router is a fake player.
+itemText.usage.item.activator_module=Klickt mit den Gegenständen im Puffer des Routers rechts auf Blöcke und Wesen.\nDer Router verhält sich dabei wie ein Spieler.
+
+# en: Makes the router immune to explosion damage and boss destruction.
+itemText.usage.item.blast_upgrade=Macht den Router immun gegen Explosionen und die Zerstörung durch Bosse.
+
+# en: Breaks a block adjacent to the router in the module's configured direction, pulling it as an item into the router's buffer.
+itemText.usage.item.breaker_module=Baut in der eingestellten Richtung des Moduls einen Block neben dem Router ab und holt ihn als Gegenstand in den Puffer.
+
+# en: High-capacity, high-performance filter for large numbers of items. Place in a router module's filter like any other item.\n• Sneak + Right-click any inventory: merge contents into filter.\n• Right-click: view/configure.
+itemText.usage.item.bulkitem_filter=Leistungsfähiger Filter für sehr viele Gegenstände. Kommt wie jeder andere Gegenstand in den Filter eines Moduls.\n• Schleichen + Rechtsklick auf ein Inventar: Inhalt in den Filter übernehmen.\n• Rechtsklick: ansehen/einstellen.
+
+# en: Makes the router look like another block.\n• Sneak + Right-click a solid block to copy its appearance onto the upgrade.
+itemText.usage.item.camouflage_upgrade=Lässt den Router wie einen anderen Block aussehen.\n• Schleichen + Rechtsklick auf einen festen Block überträgt dessen Aussehen auf das Upgrade.
+
+# en: Emits a redstone signal from the router in the module's configured direction IF the item in the router's buffer passes the module's filter.
+itemText.usage.item.detector_module=Der Router gibt in der eingestellten Richtung des Moduls ein Redstone-Signal aus, WENN der Gegenstand im Puffer zum Filter des Moduls passt.
+
+# en: Distributes items from the router's buffer to multiple inventories, with a choice of round-robin, random, nearest-first or furthest-first.
+itemText.usage.item.distributor_module=Verteilt Gegenstände aus dem Puffer des Routers auf mehrere Inventare: reihum, zufällig, das nächste zuerst oder das entfernteste zuerst.
+
+# en: Drops items from the router's buffer in the module's configured direction.
+itemText.usage.item.dropper_module=Lässt Gegenstände aus dem Puffer des Routers in der eingestellten Richtung des Moduls fallen.
+
+# en: Operates like the Extruder Mk1, but places template blocks from an internal pattern buffer instead of real blocks from the router's buffer.
+itemText.usage.item.extruder2_module=Arbeitet wie das Extrudermodul Mk1, setzt aber Vorlagenblöcke aus einem eigenen Muster statt echter Blöcke aus dem Puffer des Routers.
+
+# en: Places or removes blocks in a line along the module's direction, depending on the router's redstone signal level.\nDefault is to place with a signal and remove with no signal; add Redstone Augment to the module for custom behaviour.
+itemText.usage.item.extruder_module=Setzt oder entfernt je nach Redstone-Signal des Routers eine Reihe von Blöcken in Richtung des Moduls.\nVoreingestellt ist Setzen mit Signal und Entfernen ohne Signal; mit der Redstone-Erweiterung lässt sich das ändern.
+
+# en: Allow the Vacuum Module to ignore the normal pickup delays on dropped items.
+itemText.usage.item.fast_pickup_augment=Damit wartet das Saugmodul nicht, bis sich geworfene Gegenstände normalerweise aufheben lassen.
+
+# en: Throws items from the router's buffer potentially over a long distance.  Adjust speed, pitch & yaw from the module's GUI.
+itemText.usage.item.flinger_module=Wirft Gegenstände aus dem Puffer des Routers, auch über weite Strecken.  Tempo, Neigung und Drehung stellst du im Fenster des Moduls ein.
+
+# en: Transfers fluids to or from the router in the module's direction.\n• Router's buffer must have a fluid container item in it.\n• Can transfer to/from tanks or the world.
+itemText.usage.item.fluid_module=Überträgt Flüssigkeiten in Richtung des Moduls in den Router oder aus ihm heraus.\n• Im Puffer des Routers muss ein Flüssigkeitsbehälter liegen.\n• Geht mit Tanks und mit der Welt.
+
+# en: Increases the amount of fluid a router can transfer (in each direction) by %d mB/tick.
+itemText.usage.item.fluid_upgrade=Der Router überträgt (in jede Richtung) %d mB/Tick mehr Flüssigkeit.
+
+# en: Filter items by inspecting various properties of the item. Place in a router module's filter like any other item.\n• Right-click: view/configure.
+itemText.usage.item.inspection_filter=Filtert Gegenstände nach verschiedenen Eigenschaften. Kommt wie jeder andere Gegenstand in den Filter eines Moduls.\n• Rechtsklick: ansehen/einstellen.
+
+# en: Allows the fake blocks placed by the Extruder Mk2 to also mimic lighting, redstone emission, hardness and blast resistance of the blocks whose appearance is being mimicked.
+itemText.usage.item.mimic_augment=Die Scheinblöcke des Extrudermoduls Mk2 übernehmen damit auch Licht, Redstone-Signal, Härte und Explosionsfestigkeit der nachgeahmten Blöcke.
+
+# en: Filter items by the mods they come from. Place in a router module's filter like any other item.\n• Right-click: view/configure.
+itemText.usage.item.mod_filter=Filtert Gegenstände nach dem Mod, aus dem sie stammen. Kommt wie jeder andere Gegenstand in den Filter eines Moduls.\n• Rechtsklick: ansehen/einstellen.
+
+# en: Places items from the router's buffer into an adjacent inventory, IF there are already items from the same mod in that inventory.
+itemText.usage.item.modsorter_module=Legt Gegenstände aus dem Puffer des Routers in ein angrenzendes Inventar, WENN dort schon Gegenstände desselben Mods liegen.
+
+# en: Suppresses sound & particle effects from routers/modules:\n• 1 upgrade will suppress sound effects\n• 2 or more will also suppress particle effects\n• 3 or more will also suppress the router-active animation.
+itemText.usage.item.muffler_upgrade=Unterdrückt Geräusche und Partikel von Routern und Modulen:\n• 1 Upgrade unterdrückt Geräusche\n• ab 2 auch Partikel\n• ab 3 auch die Animation des laufenden Routers.
+
+# en: Increases the pickup delay time for dropped or flung items by 10 ticks per augment.
+itemText.usage.item.pickup_delay_augment=Fallen gelassene oder geworfene Gegenstände lassen sich je Erweiterung erst 10 Ticks später aufheben.
+
+# en: Places an item from the router's buffer as a block in the module's configured direction, if possible.
+itemText.usage.item.placer_module=Setzt einen Gegenstand aus dem Puffer des Routers wenn möglich als Block in die eingestellte Richtung des Moduls.
+
+# en: Remotely transfers items between a player's main or armor inventory and the router's buffer.
+itemText.usage.item.player_module=Überträgt aus der Ferne Gegenstände zwischen dem Haupt- oder Rüstungsinventar eines Spielers und dem Puffer des Routers.
+
+# en: Extracts items from any nearby inventory into the router's buffer.
+itemText.usage.item.puller2_module=Holt Gegenstände aus einem beliebigen Inventar in der Nähe in den Puffer des Routers.
+
+# en: Extracts items from an adjacent inventory in the module's configured direction into the router's buffer.
+itemText.usage.item.puller_module=Holt Gegenstände aus dem angrenzenden Inventar in der eingestellten Richtung des Moduls in den Puffer des Routers.
+
+# en: Increases the force by which Extruder Mk1/2 can push entities away when extruding blocks.  Can be stacked.
+itemText.usage.item.pushing_augment=Die Extrudermodule Mk1/2 schieben Wesen beim Ausfahren stärker weg.  Lässt sich stapeln.
+
+# en: Increases range of modules by 1 block per augment (up to hard maximum - see module tooltip)
+itemText.usage.item.range_up_augment=Module reichen je Erweiterung 1 Block weiter (bis zur Höchstgrenze - siehe Tooltip des Moduls)
+
+# en: Allows a module to define its own specific redstone behaviour, overriding the router's redstone behaviour.
+itemText.usage.item.redstone_augment=Damit hat ein Modul seine eigene Redstone-Steuerung, die der des Routers vorgeht.
+
+# en: Filter items by matching their display names against one or more regular expressions. Place in a router module's filter like any other item.\n• Right-click: view/configure.
+itemText.usage.item.regex_filter=Filtert Gegenstände, deren Anzeigename zu einem oder mehreren regulären Ausdrücken passt. Kommt wie jeder andere Gegenstand in den Filter eines Moduls.\n• Rechtsklick: ansehen/einstellen.
+
+# en: Allow precise control over how many items are kept in an inventory.
+itemText.usage.item.regulator_augment=Damit legst du genau fest, wie viele Gegenstände in einem Inventar bleiben.
+
+# en: Protects router; only listed players can access the router.\n• Right-click a player to add them to this upgrade\n• Sneak + Right-click player to remove them
+itemText.usage.item.security_upgrade=Schützt den Router; nur eingetragene Spieler können ihn benutzen.\n• Rechtsklick auf einen Spieler trägt ihn ein\n• Schleichen + Rechtsklick auf einen Spieler streicht ihn
+
+# en: Sends items from the router's buffer to any inventory directly along an X/Y/Z axis.\nClear line of sight required; opaque blocks will prevent sending.
+itemText.usage.item.sender1_module=Schickt Gegenstände aus dem Puffer des Routers in ein Inventar, das genau auf einer X/Y/Z-Achse liegt.\nBraucht freie Sicht; undurchsichtige Blöcke sind im Weg.
+
+# en: Sends items from the router's buffer to any nearby inventory.\nClear line of sight NOT required.
+itemText.usage.item.sender2_module=Schickt Gegenstände aus dem Puffer des Routers in ein beliebiges Inventar in der Nähe.\nBraucht KEINE freie Sicht.
+
+# en: Sends items from the router's buffer to any inventory in any dimension.
+itemText.usage.item.sender3_module=Schickt Gegenstände aus dem Puffer des Routers in ein beliebiges Inventar in einer beliebigen Dimension.
+
+# en: Places items from the router's buffer into an adjacent inventory, IF there are already matching items in that inventory
+itemText.usage.item.sorter_module=Legt Gegenstände aus dem Puffer des Routers in ein angrenzendes Inventar, WENN dort schon passende Gegenstände liegen
+
+# en: Increases the router tick rate.\n• Router will tick every %.02f sec (%d ticks)\n• Max. useful upgrades: %d
+itemText.usage.item.speed_upgrade=Lässt den Router öfter arbeiten.\n• Der Router arbeitet alle %.02f s (%d Ticks)\n• Höchstens sinnvolle Upgrades: %d
+
+# en: Allows the module to process multiple items per tick.\nThis overrides Stack Upgrades inserted in the router.
+itemText.usage.item.stack_augment=Damit verarbeitet das Modul mehrere Gegenstände je Tick.\nGeht den Stapel-Upgrades im Router vor.
+
+# en: Increases the number of items processed per router tick.\n• Max. items processed per operation: %d\n• Max. useful upgrades: %d
+itemText.usage.item.stack_upgrade=Der Router verarbeitet je Arbeitsschritt mehr Gegenstände.\n• Höchstens je Vorgang: %d\n• Höchstens sinnvolle Upgrades: %d
+
+# en: Makes routers activate together.\n• Right-click: open tuning GUI\n• Sneak + Right-click: tune to a random value.\n• All routers with the same-tuned Sync Upgrade (and same number of Speed Upgrades) will run at the same time.
+itemText.usage.item.sync_upgrade=Lässt Router gleichzeitig arbeiten.\n• Rechtsklick: Abstimmung öffnen\n• Schleichen + Rechtsklick: zufällig abstimmen.\n• Alle Router mit gleich abgestimmtem Synchron-Upgrade (und gleich vielen Geschwindigkeits-Upgrades) arbeiten zur selben Zeit.
+
+# en: Absorbs nearby items in the world into the router's buffer. Operates in all directions by default, but can be configured to operate in one direction only.
+itemText.usage.item.vacuum_module=Nimmt Gegenstände, die in der Nähe herumliegen, in den Puffer des Routers auf. Arbeitet zunächst in alle Richtungen, lässt sich aber auf eine einzige einstellen.
+
+# en: Allows the Vacuum Module to collect XP orbs instead of items.\nXP can be converted into a variety of solid & liquid forms, depending on what other mods are installed, but vanilla Bottles o' Enchanting are always available. Liquid XP conversion requires a tank capable of storing liquids by the mB either in the router's buffer as an item, or placed adjacent to the router as a block (with Eject mode enabled in the module GUI).
+itemText.usage.item.xp_vacuum_augment=Damit sammelt das Saugmodul Erfahrungskugeln statt Gegenstände.\nDaraus werden je nach installierten Mods verschiedene feste und flüssige Formen, normale Erfahrungsfläschchen gehen aber immer. Für flüssige Erfahrung brauchst du einen Tank, der mB genau speichert, entweder als Gegenstand im Puffer des Routers oder als Block neben dem Router (dann muss im Fenster des Moduls „Auswerfen“ an sein).
+
+# en: Completely resets the module to its newly-crafted state.  Beware: ALL data, including filter settings and enchantments, will be lost (but any installed augments will be returned)
+jei.recipe.reset.description=Setzt das Modul vollständig auf den Zustand frisch von der Werkbank zurück.  Vorsicht: ALLE Daten gehen verloren, auch Filter und Verzauberungen (eingesetzte Erweiterungen bekommst du aber zurück)

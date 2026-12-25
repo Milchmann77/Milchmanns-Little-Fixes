@@ -3,6 +3,7 @@ package net.milchmann77.milifi.util;
 import io.netty.buffer.ByteBuf;
 import net.milchmann77.milifi.client.GeigerClient;
 import net.minecraft.entity.player.EntityPlayerMP;
+import net.minecraft.util.math.BlockPos;
 import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.common.network.NetworkRegistry;
 import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
@@ -39,8 +40,8 @@ public final class GeigerNetwork {
         channel.registerMessage(Sources.Handler.class, Sources.class, 0, Side.CLIENT);
     }
 
-    public static void send(EntityPlayerMP player, int dimension, long[] positions, byte[] levels, byte[][] elements,
-                            int[] entities, byte[] entityLevels, byte[][] entityElements) {
+    public static void send(EntityPlayerMP player, int dimension, BlockPos[] positions, byte[] levels,
+                            byte[][] elements, int[] entities, byte[] entityLevels, byte[][] entityElements) {
         if (channel != null) {
             channel.sendTo(new Sources(dimension, positions, levels, elements, entities, entityLevels, entityElements),
                     player);
@@ -48,7 +49,8 @@ public final class GeigerNetwork {
     }
 
     /**
-     * Die Bloecke mit strahlendem Inhalt, als BlockPos.toLong, und die Entities
+     * Die Bloecke mit strahlendem Inhalt, als je drei int (x, y, z - bis 26w51
+     * BlockPos.toLong mit nur 12 Bit fuer y), und die Entities
      * mit Strahlendem dabei, als ihre Nummer - je die naechsten zuerst, mit der
      * Stufe (Element.Radiation.ordinal) des Staerksten darin und den
      * Ordnungszahlen der staerksten Elemente (hoechstens
@@ -56,7 +58,7 @@ public final class GeigerNetwork {
      */
     public static class Sources implements IMessage {
         int dimension;
-        long[] positions = new long[0];
+        BlockPos[] positions = new BlockPos[0];
         byte[] levels = new byte[0];
         byte[][] elements = new byte[0][];
         int[] entities = new int[0];
@@ -66,7 +68,7 @@ public final class GeigerNetwork {
         public Sources() {
         }
 
-        Sources(int dimension, long[] positions, byte[] levels, byte[][] elements, int[] entities,
+        Sources(int dimension, BlockPos[] positions, byte[] levels, byte[][] elements, int[] entities,
                 byte[] entityLevels, byte[][] entityElements) {
             this.dimension = dimension;
             this.positions = positions;
@@ -81,13 +83,13 @@ public final class GeigerNetwork {
         public void fromBytes(ByteBuf buf) {
             dimension = buf.readInt();
             int count = Math.min(buf.readUnsignedShort(), MAX_POSITIONS);
-            long[] pos = new long[count];
+            BlockPos[] pos = new BlockPos[count];
             byte[] lv = new byte[count];
             byte[][] el = new byte[count][];
             int n = 0;
-            // Je Block mindestens 8 + 1 + 1 Bytes - ein kaputtes Paket liest nicht ueber sein Ende.
-            while (n < count && buf.readableBytes() >= 10) {
-                pos[n] = buf.readLong();
+            // Je Block mindestens 12 + 1 + 1 Bytes - ein kaputtes Paket liest nicht ueber sein Ende.
+            while (n < count && buf.readableBytes() >= 14) {
+                pos[n] = new BlockPos(buf.readInt(), buf.readInt(), buf.readInt());
                 lv[n] = buf.readByte();
                 el[n] = readElements(buf);
                 n++;
@@ -118,7 +120,9 @@ public final class GeigerNetwork {
             buf.writeInt(dimension);
             buf.writeShort(count);
             for (int i = 0; i < count; i++) {
-                buf.writeLong(positions[i]);
+                buf.writeInt(positions[i].getX());
+                buf.writeInt(positions[i].getY());
+                buf.writeInt(positions[i].getZ());
                 buf.writeByte(levels[i]);
                 writeElements(buf, elements, i);
             }

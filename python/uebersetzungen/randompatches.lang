@@ -164,3 +164,6 @@ randompatches.config.timeouts.patchNetworkManager=NetworkManager patchen
 
 # en: Read timeout
 randompatches.config.timeouts.readTimeout=Zeitlimit beim Lesen
+
+# en: Attempt to fix "TickNextTick list out of synch" IllegalStateException
+randompatches.config.misc.fixTickNextTickListOutOfSynch=Versucht, den Fehler „TickNextTick list out of synch“ (IllegalStateException) zu beheben

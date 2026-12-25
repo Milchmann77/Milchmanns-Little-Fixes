@@ -1,0 +1,199 @@
+# toughasnails (ToughAsNails-1.12.2-3.1.0.1-universal.jar)
+
+# en: Body Temperature is currently disabled!
+commands.toughasnails.settemp.disabled=Kroppstemperatur er slått av for øyeblikket!
+
+# en: Set player temperature to %s
+commands.toughasnails.settemp.success=Spillerens temperatur satt til %s
+
+# en: /toughasnails <tempinfo|settemp> [args]
+commands.toughasnails.usage=/toughasnails <tempinfo|settemp> [argumenter]
+
+# en: Cooling
+enchantment.cooling=Avkjøling
+
+# en: Increases body temperature just like the wool clothing
+enchantment.toughasnails.warming.desc=Øker kroppstemperaturen akkurat som ullklærne
+
+# en: Warming
+enchantment.warming=Oppvarming
+
+# en: Purified Water
+fluid.purified_water=Renset vann
+
+# en: Air Filter
+item.air_filter.name=Luftfilter
+
+# en: Bottle of Blackdamp
+item.bottle_of_blackdamp.name=Flaske med kvelegass
+
+# en: Bottle of Firedamp
+item.bottle_of_firedamp.name=Flaske med gruvegass
+
+# en: Bottle of Stinkdamp
+item.bottle_of_stinkdamp.name=Flaske med stinkgass
+
+# en: Bottle of Whitedamp
+item.bottle_of_whitedamp.name=Flaske med kullos
+
+# en: Canteen
+item.canteen.name=Feltflaske
+
+# en: Charcoal Filter
+item.charcoal_filter.name=Kullfilter
+
+# en: Ice Cube
+item.ice_cube.name=Isbit
+
+# en: Jelled Slime
+item.jelled_slime.name=Geléslim
+
+# en: Jelled Slime Boots
+item.jelled_slime_boots.name=Geléslimstøvler
+
+# en: Jelled Slime Chestplate
+item.jelled_slime_chestplate.name=Geléslimbrystplate
+
+# en: Jelled Slime Helmet
+item.jelled_slime_helmet.name=Geléslimhjelm
+
+# en: Jelled Slime Leggings
+item.jelled_slime_leggings.name=Geléslimbenplater
+
+# en: Apple Juice
+item.juice_apple.name=Eplejuice
+
+# en: Beetroot Juice
+item.juice_beetroot.name=Rødbetejuice
+
+# en: Cactus Juice
+item.juice_cactus.name=Kaktusjuice
+
+# en: Carrot Juice
+item.juice_carrot.name=Gulrotjuice
+
+# en: Chorus Fruit Juice
+item.juice_chorus_fruit.name=Refrengfruktjuice
+
+# en: Glistering Melon Juice
+item.juice_glistering_melon.name=Glitrende melonjuice
+
+# en: Golden Apple Juice
+item.juice_golden_apple.name=Gulleplejuice
+
+# en: Golden Carrot Juice
+item.juice_golden_carrot.name=Gyllen gulrotjuice
+
+# en: Melon Juice
+item.juice_melon.name=Melonjuice
+
+# en: Pumpkin Juice
+item.juice_pumpkin.name=Gresskarjuice
+
+# en: Magma Shard
+item.magma_shard.name=Magmaskår
+
+# en: Purified Water Bottle
+item.purified_water_bottle.name=Flaske med renset vann
+
+# en: Respirator
+item.respirator.name=Åndedrettsvern
+
+# en: Thermometer
+item.thermometer.name=Termometer
+
+# en: Wool Boots
+item.wool_boots.name=Ullstøvler
+
+# en: Wool Jacket
+item.wool_chestplate.name=Ulljakke
+
+# en: Wool Hood
+item.wool_helmet.name=Ullhette
+
+# en: Wool Pants
+item.wool_leggings.name=Ullbukse
+
+# en: Tough As Nails
+itemGroup.tabToughAsNails=Tough As Nails
+
+# en: Lingering Potion of Cold Resistance
+lingering_potion.effect.cold_resistance_type=Vedvarende kuldemotstandsbrygg
+
+# en: Lingering Potion of Heat Resistance
+lingering_potion.effect.heat_resistance_type=Vedvarende varmemotstandsbrygg
+
+# en: Lingering Potion of Cold Resistance
+lingering_potion.effect.long_cold_resistance_type=Vedvarende kuldemotstandsbrygg
+
+# en: Lingering Potion of Heat Resistance
+lingering_potion.effect.long_heat_resistance_type=Vedvarende varmemotstandsbrygg
+
+# en: Cold Resistance
+potion.cold_resistance=Kuldemotstand
+
+# en: Potion of Cold Resistance
+potion.effect.cold_resistance_type=Kuldemotstandsbrygg
+
+# en: Potion of Heat Resistance
+potion.effect.heat_resistance_type=Varmemotstandsbrygg
+
+# en: Potion of Cold Resistance
+potion.effect.long_cold_resistance_type=Kuldemotstandsbrygg
+
+# en: Potion of Heat Resistance
+potion.effect.long_heat_resistance_type=Varmemotstandsbrygg
+
+# en: Heat Resistance
+potion.heat_resistance=Varmemotstand
+
+# en: Hydration
+potion.hydration=Væskebalanse
+
+# en: Hyperthermia
+potion.hyperthermia=Hypertermi
+
+# en: Hypothermia
+potion.hypothermia=Hypotermi
+
+# en: Thirst
+potion.thirst=Tørst
+
+# en: Splash Potion of Cold Resistance
+splash_potion.effect.cold_resistance_type=Kastbart kuldemotstandsbrygg
+
+# en: Splash Potion of Heat Resistance
+splash_potion.effect.heat_resistance_type=Kastbart varmemotstandsbrygg
+
+# en: Splash Potion of Cold Resistance
+splash_potion.effect.long_cold_resistance_type=Kastbart kuldemotstandsbrygg
+
+# en: Splash Potion of Heat Resistance
+splash_potion.effect.long_heat_resistance_type=Kastbart varmemotstandsbrygg
+
+# en: Campfire
+tile.campfire.name=Leirbål
+
+# en: Rain Collector
+tile.rain_collector.name=Regnoppsamler
+
+# en: Cooling Coil
+tile.temperature_coil.cooling_coil.name=Kjølespiral
+
+# en: Heating Coil
+tile.temperature_coil.heating_coil.name=Varmespiral
+
+# en: Arrow of Cold Resistance
+tipped_arrow.effect.cold_resistance_type=Kuldemotstandspil
+
+# en: Arrow of Heat Resistance
+tipped_arrow.effect.heat_resistance_type=Varmemotstandspil
+
+# en: Arrow of Cold Resistance
+tipped_arrow.effect.long_cold_resistance_type=Kuldemotstandspil
+
+# en: Arrow of Heat Resistance
+tipped_arrow.effect.long_heat_resistance_type=Varmemotstandspil
+
+# en: Decreases body temperature just like the jelled slime armor
+enchantment.toughasnails.cooling.desc=Senker kroppstemperaturen, akkurat som rustningen av slimgelé

@@ -1,0 +1,100 @@
+# spiceoflife (SpiceOfLife-mc1.12-1.3.12.jar)
+
+# en: Food Journal
+item.spiceoflife.bookfoodjournal.name=Matdagbok
+
+# en: Lunch Bag
+item.spiceoflife.lunchbag.name=Matpose
+
+# en: Lunch Box
+item.spiceoflife.lunchbox.name=Matboks
+
+# en: All-time food eaten
+spiceoflife.gui.alltime.food.eaten=Mat spist totalt
+
+# en: Expires after eating any food %s more %s
+spiceoflife.gui.expires.in.food=Utløper når du har spist mat %s %s til
+
+# en: Expires in %s
+spiceoflife.gui.expires.in.time=Utløper om %s
+
+# en: Food #%d
+spiceoflife.gui.food.num=Mat nr. %d
+
+# en: %d-%d of %d
+spiceoflife.gui.items.on.page=%d-%d av %d
+
+# en: Food history not logged until diminishing returns start
+spiceoflife.gui.no.food.history.yet=Mathistorikken loggføres ikke før avtagende nytte starter
+
+# en: No food eaten recently
+spiceoflife.gui.no.recent.food.eaten=Ingen mat spist nylig
+
+# en: Eaten %s ago
+spiceoflife.gui.time.elapsed.since.food.eaten=Spist for %s siden
+
+# en: %s day
+spiceoflife.gui.x.day=%s dag
+
+# en: %s days
+spiceoflife.gui.x.days=%s dager
+
+# en: once
+spiceoflife.quantity.one.time=én gang
+
+# en: twice
+spiceoflife.quantity.two.times=to ganger
+
+# en: %d times
+spiceoflife.quantity.x.times=%d ganger
+
+# en: Food can spill out while open
+spiceoflife.tooltip.can.spill.food=Mat kan falle ut når den er åpen
+
+# en: Eaten %s out of the last %d foods
+spiceoflife.tooltip.eaten.recently=Spist %s av de siste %d matvarene
+
+# en: Eaten %s in the last %s hunger
+spiceoflife.tooltip.eaten.recently.hunger=Spist %s i løpet av de siste %s sultpoengene
+
+# en: Eaten %s in the last %s days
+spiceoflife.tooltip.eaten.recently.time=Spist %s de siste %s dagene
+
+# en: Food Group: 
+spiceoflife.tooltip.food.group=Matgruppe: 
+
+# en: Food Groups: 
+spiceoflife.tooltip.food.groups=Matgrupper: 
+
+# en: Diminishing returns start after
+spiceoflife.tooltip.food.until.enabled.1=Avtagende nytte starter etter
+
+# en: eating any food %d more %s
+spiceoflife.tooltip.food.until.enabled.2=at du har spist mat %d %s til
+
+# en: Hold %s for details
+spiceoflife.tooltip.hold.key.for.details=Hold %s inne for detaljer
+
+# en: hunger
+spiceoflife.tooltip.hunger=sult
+
+# en: Not eaten recently
+spiceoflife.tooltip.not.eaten.recently=Ikke spist nylig
+
+# en: Nutritional value: 
+spiceoflife.tooltip.nutritional.value=Næringsverdi: 
+
+# en: times
+spiceoflife.tooltip.times.plural=ganger
+
+# en: time
+spiceoflife.tooltip.times.singular=gang
+
+# en: Use while sneaking to close
+spiceoflife.tooltip.to.close.food.container=Bruk mens du sniker for å lukke
+
+# en: Use while sneaking to open
+spiceoflife.tooltip.to.open.food.container=Bruk mens du sniker for å åpne
+
+# en: Expires after eating %s hunger worth of any food
+spiceoflife.gui.expires.in.hunger=Utløper etter at du har spist %s sultpoeng av hvilken som helst mat

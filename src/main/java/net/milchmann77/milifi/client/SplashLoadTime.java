@@ -195,7 +195,8 @@ public final class SplashLoadTime {
         return (FontRenderer) f.get(null);
     }
 
-    private static int splashInt(String name, int fallback) {
+    /** Eine Farbe aus Forges SplashProgress (config/splash.properties); auch fuer client/WorldLoadBar. */
+    static int splashInt(String name, int fallback) {
         try {
             Field f = Class.forName(SPLASH).getDeclaredField(name);
             f.setAccessible(true);

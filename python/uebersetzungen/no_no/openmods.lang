@@ -1,0 +1,220 @@
+# openmods (OpenModsLib-1.12.2-0.12.2.jar)
+
+# en: Page %d of %d
+openmodslib.book.page=Side %d av %d
+
+# en: Black
+openmodslib.color.black=Svart
+
+# en: Blue
+openmodslib.color.blue=Blå
+
+# en: Brown
+openmodslib.color.brown=Brun
+
+# en: Cyan
+openmodslib.color.cyan=Turkis
+
+# en: Gray
+openmodslib.color.gray=Grå
+
+# en: Green
+openmodslib.color.green=Grønn
+
+# en: Light Blue
+openmodslib.color.lightBlue=Lyseblå
+
+# en: Light Gray
+openmodslib.color.lightGray=Lysegrå
+
+# en: Lime
+openmodslib.color.lime=Limegrønn
+
+# en: Magenta
+openmodslib.color.magenta=Lyselilla
+
+# en: Orange
+openmodslib.color.orange=Oransje
+
+# en: Pink
+openmodslib.color.pink=Rosa
+
+# en: Purple
+openmodslib.color.purple=Lilla
+
+# en: Red
+openmodslib.color.red=Rød
+
+# en: White
+openmodslib.color.white=Hvit
+
+# en: Yellow
+openmodslib.color.yellow=Gul
+
+# en: API information: name='%s', ownerMod='%s', version='%s'
+openmodslib.command.api_class=API-informasjon: name='%s', ownerMod='%s', version='%s'
+
+# en: Popped calculator, stack size: %s
+openmodslib.command.calc_after_pop=Tok kalkulator av stabelen, stabelstørrelse: %s
+
+# en: Pushed calculator, stack size: %s
+openmodslib.command.calc_after_push=La kalkulator på stabelen, stabelstørrelse: %s
+
+# en: Failed to set property
+openmodslib.command.calc_cant_set=Kunne ikke sette egenskapen
+
+# en: Failed to execute: '%s'
+openmodslib.command.calc_error=Kunne ikke utføre: '%s'
+
+# en: Executed %d commands
+openmodslib.command.calc_executed_count=Utførte %d kommandoer
+
+# en: Unparsed arguments left in command: %s
+openmodslib.command.calc_extra_args=Utolkede argumenter igjen i kommandoen: %s
+
+# en: Defined function %s
+openmodslib.command.calc_function_defined=Definerte funksjonen %s
+
+# en: Invalid property name
+openmodslib.command.calc_invalid_key=Ugyldig egenskapsnavn
+
+# en: Invalid calculator mode. Allowed modes: %s
+openmodslib.command.calc_invalid_mode=Ugyldig kalkulatormodus. Tillatte moduser: %s
+
+# en: Invalid calculator name
+openmodslib.command.calc_invalid_name=Ugyldig kalkulatornavn
+
+# en: '%s' is not valid number
+openmodslib.command.calc_invalid_number='%s' er ikke et gyldig tall
+
+# en: Invalid calculator type. Allowed types: %s
+openmodslib.command.calc_invalid_type=Ugyldig kalkulatortype. Tillatte typer: %s
+
+# en: Please provide name of property
+openmodslib.command.calc_no_key=Oppgi navnet på egenskapen
+
+# en: Please provide calculator name
+openmodslib.command.calc_no_name=Oppgi navnet på kalkulatoren
+
+# en: Please provide new calculator type
+openmodslib.command.calc_no_type=Oppgi ny kalkulatortype
+
+# en: Please provide new value of property
+openmodslib.command.calc_no_value=Oppgi ny verdi for egenskapen
+
+# en: Path %s is not child of %s
+openmodslib.command.calc_not_child=Banen %s ligger ikke under %s
+
+# en: Path %s is not valid file
+openmodslib.command.calc_not_file=Banen %s er ikke en gyldig fil
+
+# en: Failed to execute command '%s': 
+openmodslib.command.calc_runtime_error_path=Kunne ikke utføre kommandoen '%s': 
+
+# en: Value %s set to %s
+openmodslib.command.calc_set=Verdien %s er satt til %s
+
+# en: Stack size: %s
+openmodslib.command.calc_stack_size=Stabelstørrelse: %s
+
+# en: Calculator stack underflow
+openmodslib.command.calc_stack_underflow=For få verdier i kalkulatorstabelen
+
+# en: Failed to parse command '%s': 
+openmodslib.command.calc_syntax_error_path=Kunne ikke tolke kommandoen '%s': 
+
+# en: Config change cancelled!
+openmodslib.command.cancelled=Endringen av oppsettet ble avbrutt!
+
+# en: Class provided by file %s (mods: %s)
+openmodslib.command.class_provider=Klassen kommer fra filen %s (mods: %s)
+
+# en: Class '%s' loaded from '%s'
+openmodslib.command.class_source=Klassen '%s' er lastet fra '%s'
+
+# en: Invalid class name %s
+openmodslib.command.invalid_class_name=Ugyldig klassenavn %s
+
+# en: Invalid command '%s'
+openmodslib.command.invalid_command=Ugyldig kommando '%s'
+
+# en: Can't convert value %s to %s
+openmodslib.command.invalid_type=Kan ikke gjøre om verdien %s til %s
+
+# en: Not enough arguments
+openmodslib.command.no_enough_args=For få argumenter
+
+# en: Can't find subcommand: %s
+openmodslib.command.no_subcommand=Finner ikke underkommandoen: %s
+
+# en: Command has no subcommands
+openmodslib.command.no_subcommands=Kommandoen har ingen underkommandoer
+
+# en: Not enough arguments
+openmodslib.command.not_enough_arguments=For få argumenter
+
+# en: This property doesn't accept multiple values
+openmodslib.command.not_multiple=Denne egenskapen tar ikke flere verdier
+
+# en: Config property changed. New value will be applied after restart
+openmodslib.command.offline_change=Egenskapen er endret. Den nye verdien gjelder etter omstart
+
+# en: Config property changed. Using new value. 
+openmodslib.command.online_change=Egenskapen er endret. Den nye verdien er i bruk. 
+
+# en: Saved configuration to %s
+openmodslib.command.saved=Oppsettet er lagret i %s
+
+# en: Unknown error during config property change: %s
+openmodslib.command.unknown_error=Ukjent feil da egenskapen ble endret: %s
+
+# en: Unknown error. Please check logs for more details.
+openmodslib.command.unknown_error_details=Ukjent feil. Se i loggene for flere detaljer.
+
+# en: Unknown mod id
+openmodslib.command.unknown_modid=Ukjent mod-ID
+
+# en: Unknown config value
+openmodslib.command.unknown_value=Ukjent oppsettsverdi
+
+# en: Mod specific configuration
+openmodslib.config.config=Oppsett for hver enkelt mod
+
+# en: Enable/disable features
+openmodslib.config.features=Slå funksjoner av/på
+
+# en: Enable/disable blocks
+openmodslib.config.features.blocks=Slå blokker av/på
+
+# en: Enable/disable items
+openmodslib.config.features.items=Slå gjenstander av/på
+
+# en: Watch video
+openmodslib.gui.watch_video=Se video
+
+# en: End City
+openmodslib.structure.endcity=End-by
+
+# en: Nether Fortress
+openmodslib.structure.fortress=Nether-festning
+
+# en: Woodland Mansion
+openmodslib.structure.mansion=Skogvilla
+
+# en: Mineshaft
+openmodslib.structure.mineshaft=Gruvesjakt
+
+# en: Ocean Monument
+openmodslib.structure.monument=Havmonument
+
+# en: Stronghold
+openmodslib.structure.stronghold=Festning
+
+# en: Shrine
+openmodslib.structure.temple=Helligdom
+
+# en: Village
+openmodslib.structure.village=Landsby
+
+# en: §c§lNote:§r to change configuration in runtime, use §l/om_config_s§r or §l/om_config_m§r commands
+openmodslib.config.update_warning=§c§lMerk:§r For å endre oppsettet mens spillet går, bruker du kommandoene §l/om_config_s§r eller §l/om_config_m§r

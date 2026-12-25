@@ -1,0 +1,16 @@
+# resourcereloader (ResourceReloader-1.0.2.5.jar)
+
+# en: Registry group not found!
+command.reload_resources.no_group=Fant ikke registergruppen!
+
+# en: Registry name not found!
+command.reload_resources.no_name=Fant ikke registernavnet!
+
+# en: Registry group '%s' reloaded in %s!
+command.reload_resources.reloaded_group=Registergruppen '%s' ble lastet på nytt på %s!
+
+# en: Registry '%s' reloaded in %s!
+command.reload_resources.reloaded_name=Registeret '%s' ble lastet på nytt på %s!
+
+# en: /reload_resources <name|#group|$ [id]>
+command.reload_resources.usage=/reload_resources <name|#group|$ [id]>

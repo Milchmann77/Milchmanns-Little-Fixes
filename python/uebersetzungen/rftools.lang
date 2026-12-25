@@ -516,3 +516,87 @@ tile.rftools.timer_block.name=Timer
 
 # en: Wire
 tile.rftools.wire_block.name=Kabel
+
+# en: @fThis logic block can do\n@fcalculations on analog redstone
+message.rftools.analog=@fDieser Logikblock rechnet mit\n@fanalogen Redstone-Signalen
+
+# en: @fThis blocks gives entities directly on top of this\n@fblock a temporary effect\n@eInfusing bonus: reduced power consumption
+message.rftools.booster=@fDieser Block gibt Wesen, die direkt auf ihm stehen,\n@fvorübergehend einen Effekt\n@eInfusionsbonus: geringerer Energieverbrauch
+
+# en: @fThis block can quarry areas, pump liquids,\n@fmove/copy/swap structures, collect items\n@fand XP, move entities, build structures, ...\n@eInfusing bonus: reduced power consumption\n@eand increased speed.
+message.rftools.builder=@fDieser Block baut Bereiche ab, pumpt Flüssigkeiten,\n@fversetzt/kopiert/vertauscht Bauwerke, sammelt Items\n@fund EP, versetzt Wesen, errichtet Bauwerke, ...\n@eInfusionsbonus: geringerer Energieverbrauch\n@eund höhere Geschwindigkeit.
+
+# en: @fThis machine produces RF (%s RF/t)\n@ffrom coal or charcoal\n@eInfusing bonus: more power generation\n@eand lasts longer on a single fuel
+message.rftools.coalgenerator=@fDiese Maschine erzeugt RF (%s RF/t)\n@faus Kohle oder Holzkohle\n@eInfusionsbonus: mehr Energie, und\n@eder Brennstoff hält länger
+
+# en: @fThis block can construct more complex\n@fshape cards for the Builder or Shield\n@fby creating combinations of other shape\n@fcards
+message.rftools.composer=@fDieser Block baut verwickeltere Formkarten\n@ffür den Baumeister oder den Schild, indem\n@fer andere Formkarten miteinander\n@fverbindet
+
+# en: @aCounter: %s\n@aCurrent: %s\n@fThis logic block counts redstone pulses and emits\n@fa signal once a certain number has been reached.
+message.rftools.counter=@aZähler: %s\n@aAktuell: %s\n@fDieser Logikblock zählt Redstone-Impulse und gibt\n@fnach einer bestimmten Zahl ein Signal aus.
+
+# en: @fThis logic block is just a simple\n@fdigit that shows the redstone input value
+message.rftools.digit=@fDieser Logikblock ist eine einfache Ziffer,\n@fdie den Wert des Redstone-Signals anzeigt
+
+# en: @fThis machine needs to be placed at a certain\n@flevel pointing towards where a moving platform\n@fwill be. Only the lowest elevator needs power\n@eInfusing bonus: reduced power consumption
+message.rftools.elevator=@fDiese Maschine muss auf der richtigen Höhe stehen\n@fund dorthin zeigen, wo die bewegliche Plattform\n@fsein soll. Nur der unterste Fahrstuhl braucht Energie\n@eInfusionsbonus: geringerer Energieverbrauch
+
+# en: @fGenerate power out of ender pearls. You need at\n@fleast two generators for this to work and the setup\n@fis relatively complicated. Timing is crucial.\n@eInfusing bonus: increased power generation and\n@ereduced powerloss for holding pearls.
+message.rftools.endergenic=@fErzeugt Energie aus Enderperlen. Du brauchst\n@fmindestens zwei Generatoren, und der Aufbau ist\n@frecht verwickelt. Es kommt auf das Timing an.\n@eInfusionsbonus: mehr Energie und weniger\n@eEnergieverlust beim Halten von Perlen.
+
+# en: @aArea: radius %s (between %s and %s)\n@fControl the environment around you with various\n@fmodules. There are modules for things like regeneration,\n@fspeed...\n@eInfusing bonus: reduced power consumption.
+message.rftools.environmental_controller=@aBereich: Radius %s (zwischen %s und %s)\n@fSteuere deine Umgebung mit verschiedenen\n@fModulen. Es gibt Module für Regeneration,\n@fSchnelligkeit und vieles mehr\n@eInfusionsbonus: geringerer Energieverbrauch.
+
+# en: @fWith this machine you can improve most other machines\n@fin RFTools in various ways. This needs dimensional\n@fshards.\n@eInfusing bonus: reduced power consumption.
+message.rftools.infuser=@fMit dieser Maschine verbesserst du die meisten\n@fanderen Maschinen von RFTools. Dafür brauchst du\n@fDimensionsscherben.\n@eInfusionsbonus: geringerer Energieverbrauch.
+
+# en: @fThis logic block gives a redstone signal\n@fif the amount of items in an inventory slot.\n@fexceeds a certain value
+message.rftools.invchecker=@fDieser Logikblock gibt ein Redstone-Signal,\n@fwenn in einem Inventarplatz mehr Items liegen\n@fals eingestellt
+
+# en: @aContents: %s stacks\n@fWith this block you can direct items from any side\n@fto any other side. This allows you to make item\n@ffilters for quarries, tree farms, mob farms, ...
+message.rftools.itemfilter=@aInhalt: %s Stapel\n@fMit diesem Block leitest du Items von jeder Seite\n@fzu jeder anderen. So baust du Filter für\n@fSteinbrüche, Baumfarmen, Mobfarmen, ...
+
+# en: @fThis device monitors the amount of liquid in an adjacent\n@fmachine (select it with the GUI). It can also send\n@fout a redstone signal if the liquid goes above or below\n@fsome value.
+message.rftools.liquid_monitor=@fDieses Gerät überwacht die Flüssigkeitsmenge in einer\n@fMaschine daneben (wähle sie im Fenster aus). Es gibt\n@fauch ein Redstone-Signal aus, wenn die Menge über oder\n@funter einen bestimmten Wert geht.
+
+# en: @fPlace this block on top of a Scanner\n@fto extend its functionality with the ability\n@fto locate entities and machines using power
+message.rftools.locator=@fSetze diesen Block auf einen Scanner,\n@fdamit dieser auch Wesen und Maschinen\n@fmit Energie aufspüren kann
+
+# en: @aContents: %s stacks\n@fThis will inject an ender pearl in an adjacent\n@fendergenic generator when a redstone signal is\n@freceived.
+message.rftools.pearl_injector=@aInhalt: %s Stapel\n@fSetzt bei einem Redstone-Signal eine Enderperle\n@fin einen endergenen Generator ein, der\n@fdaneben steht.
+
+# en: @fThis block can project the contents\n@fof a shape card like a hologram
+message.rftools.projector=@fDieser Block zeigt den Inhalt einer\n@fFormkarte wie ein Hologramm an
+
+# en: @fThis device can (based on a redstone signal) limit\n@fthe amount of RF that can go through this. Using this\n@fyou can throttle down (or even disable) a number of\n@fmachines in case power is low.
+message.rftools.relay=@fDieses Gerät begrenzt (abhängig von einem Redstone-Signal)\n@fdie Menge an RF, die hindurchfließt. So kannst du\n@fMaschinen drosseln (oder sogar abschalten),\n@fwenn die Energie knapp ist.
+
+# en: @2Scan id: %s\n@fThis block can scan an area and link\n@fto shape cards for the Builder or Shield.\n@fThe resulting shape card can also be used\n@fin the Composer\n@6This version can scan scan through a\n@6dialed matter transmitter which should be\n@6located above it
+message.rftools.remote_scanner=@2Scan-ID: %s\n@fDieser Block scannt einen Bereich und verbindet\n@fihn mit Formkarten für Baumeister oder Schild.\n@fDie entstandene Formkarte geht auch im\n@fKomponisten\n@6Diese Fassung scannt auch durch einen\n@6angewählten Materiesender, der darüber\n@6stehen muss
+
+# en: @fThis device monitors the amount of RF in an adjacent\n@fmachine (select it with the GUI). It can also send\n@fout a redstone signal if the power goes above or below\n@fsome value.
+message.rftools.rf_monitor=@fDieses Gerät überwacht die Menge an RF in einer\n@fMaschine daneben (wähle sie im Fenster aus). Es gibt\n@fauch ein Redstone-Signal aus, wenn die Energie über oder\n@funter einen bestimmten Wert geht.
+
+# en: @2Scan id: %s\n@fThis block can scan an area and link\n@fto shape cards for the Builder or Shield.\n@fThe resulting shape card can also be used\n@fin the Composer
+message.rftools.scanner=@2Scan-ID: %s\n@fDieser Block scannt einen Bereich und verbindet\n@fihn mit Formkarten für Baumeister oder Schild.\n@fDie entstandene Formkarte geht auch im\n@fKomponisten
+
+# en: @aContents: %s stacks\n@fThis block manages your security cards
+message.rftools.security_manager=@aInhalt: %s Stapel\n@fDieser Block verwaltet deine Sicherheitskarten
+
+# en: @fThis logic block gives a redstone signal\n@fdepending on various circumstances in\n@ffront of it. Like block placement, crop\n@fgrowth level, number of entities, ...
+message.rftools.sensor=@fDieser Logikblock gibt ein Redstone-Signal,\n@fje nachdem, was vor ihm geschieht: ob dort\n@fein Block steht, wie weit Pflanzen sind,\n@fwie viele Wesen da sind, ...
+
+# en: @aDelay: %s\n@aMode: %s\n@aBits: %s\n@fThis logic block emits a series of redstone\n@fsignals in a pattern that you can set in the GUI.
+message.rftools.sequencer=@aVerzögerung: %s\n@aModus: %s\n@aBits: %s\n@fDieser Logikblock gibt eine Reihe von Redstone-\n@fSignalen nach einem Muster aus, das du im Fenster einstellst.
+
+# en: @fThis block can spawn creatures. It needs a syringe\n@fof the appropriate type, RF power and also it\n@fneeds beams of energized matter.\n@eInfusing bonus: reduced power usage.
+message.rftools.spawner=@fDieser Block erschafft Kreaturen. Dafür braucht er\n@feine passende Spritze, RF und Strahlen aus\n@fenergiegeladener Materie.\n@eInfusionsbonus: geringerer Energieverbrauch.
+
+# en: @fThis logic block can do various logical\n@foperations on three inputs.
+message.rftools.threelogic=@fDieser Logikblock verknüpft drei Eingänge\n@flogisch miteinander.
+
+# en: @aDelay: %s\n@fThis logic block emits a redstone pulse\n@fafter a certain amount of time unless it\n@freceives a redstone pulse itself before that.
+message.rftools.timer=@aVerzögerung: %s\n@fDieser Logikblock gibt nach einer bestimmten\n@fZeit einen Redstone-Impuls aus, es sei denn, er\n@fbekommt vorher selbst einen Redstone-Impuls.
+
+# en: @fThis logic block is just a simple\n@flag free redstone wire
+message.rftools.wire=@fDieser Logikblock ist eine einfache\n@fRedstone-Leitung ohne Lag

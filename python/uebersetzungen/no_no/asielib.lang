@@ -1,0 +1,19 @@
+# asielib (Computronics-1.12.2-1.6.6.jar)
+
+# en: Nickname changed to %s
+commands.nick.done=Kallenavnet er endret til %s
+
+# en: /nick [target] <nickname> ('-' to remove a nickname)
+commands.nick.usage.op=/nick [target] <nickname> ('-' for å fjerne et kallenavn)
+
+# en: The real name of this person is %s
+commands.realname.is=Det egentlige navnet til denne personen er %s
+
+# en: This person has no real name!
+commands.realname.isNot=Denne personen har ikke noe egentlig navn!
+
+# en: /realname <nickname>
+commands.realname.usage=/realname <nickname>
+
+# en: Unknown Part
+item.asielib.unknown.name=Ukjent del

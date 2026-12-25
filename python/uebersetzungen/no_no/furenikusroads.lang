@@ -1,0 +1,1924 @@
+# furenikusroads (Furenikus_Roads-1.2.6.jar)
+
+# en: Red
+colour.red=Rød
+
+# en: White
+colour.white=Hvit
+
+# en: Yellow
+colour.yellow=Gul
+
+# en: Red Paint
+fluid.red_paint=Rød maling
+
+# en: White Paint
+fluid.white_paint=Hvit maling
+
+# en: Yellow Paint
+fluid.yellow_paint=Gul maling
+
+# en: Cement Dust
+item.cement_dust.name=Sementstøv
+
+# en: Clinker Mix
+item.clinker_mix.name=Klinkerblanding
+
+# en: Dried Coal
+item.coal_coke.name=Tørket kull
+
+# en: Diamond Nugget
+item.diamond_nugget.name=Diamantklump
+
+# en: Large Glass Tank
+item.large_glass_tank.name=Stor glasstank
+
+# en: Limestone Dust
+item.limestone_dust.name=Kalksteinsstøv
+
+# en: Machine Frame
+item.machine_frame.name=Maskinramme
+
+# en: Electric Machine Frame
+item.machine_frame_electric.name=Elektrisk maskinramme
+
+# en: Paint Gun
+item.paint_gun.name=Malepistol
+
+# en: Paint Gun Barrel
+item.paint_gun_barrel.name=Løp til malepistol
+
+# en: Paint Gun Display
+item.paint_gun_display.name=Malepistolvisning
+
+# en: Paint Scraper
+item.paint_scraper.name=Malingsskrape
+
+# en: Pneumatic Drill
+item.pneumatic_drill.name=Trykkluftbor
+
+# en: Pneumatic Drill Bit
+item.pneumatic_drill_bit.name=Borkrone til trykkluftbor
+
+# en: Clean Sidewalk Fragment
+item.sidewalk_fragment_clean.name=Rent fortausfragment
+
+# en: Dark Sidewalk Fragment
+item.sidewalk_fragment_dark.name=Mørkt fortausfragment
+
+# en: Sidewalk Fragment
+item.sidewalk_fragment_standard.name=Fortausfragment
+
+# en: Tan Sidewalk Fragment
+item.sidewalk_fragment_tan.name=Gyllenbrunt fortausfragment
+
+# en: Small Glass Tank
+item.small_glass_tank.name=Liten glasstank
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_1_diamond.name=Diamantblad til asfaltkutter
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_1_gold.name=Gullblad til asfaltkutter
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_1_iron.name=Jernblad til asfaltkutter
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_2_diamond.name=Diamantblad til asfaltkutter
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_2_gold.name=Gullblad til asfaltkutter
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_2_iron.name=Jernblad til asfaltkutter
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_4_diamond.name=Diamantblad til asfaltkutter
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_4_gold.name=Gullblad til asfaltkutter
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_4_iron.name=Jernblad til asfaltkutter
+
+# en: Diamond Tarmac Cutter Blade
+item.tarmac_cutter_blade_8_diamond.name=Diamantblad til asfaltkutter
+
+# en: Gold Tarmac Cutter Blade
+item.tarmac_cutter_blade_8_gold.name=Gullblad til asfaltkutter
+
+# en: Iron Tarmac Cutter Blade
+item.tarmac_cutter_blade_8_iron.name=Jernblad til asfaltkutter
+
+# en: Blue Road Fragment
+item.tarmac_fragment_blue.name=Blått veifragment
+
+# en: Concrete Road Fragment
+item.tarmac_fragment_concrete_1.name=Betongveifragment
+
+# en: Concrete Road Fragment
+item.tarmac_fragment_concrete_2.name=Betongveifragment
+
+# en: Dark Road Fragment
+item.tarmac_fragment_dark.name=Mørkt veifragment
+
+# en: Dirt Road Fragment
+item.tarmac_fragment_dirt.name=Jordveifragment
+
+# en: Fine Road Fragment
+item.tarmac_fragment_fine.name=Fint veifragment
+
+# en: Grass Road Fragment
+item.tarmac_fragment_grass.name=Gressveifragment
+
+# en: Gravel Road Fragment
+item.tarmac_fragment_gravel.name=Grusveifragment
+
+# en: Green Road Fragment
+item.tarmac_fragment_green.name=Grønt veifragment
+
+# en: Light Road Fragment
+item.tarmac_fragment_light.name=Lyst veifragment
+
+# en: Mud Road Fragment
+item.tarmac_fragment_muddy.name=Gjørmeveifragment
+
+# en: Pale Road Fragment
+item.tarmac_fragment_pale.name=Blekt veifragment
+
+# en: Red Road Fragment
+item.tarmac_fragment_red.name=Rødt veifragment
+
+# en: Sand Road Fragment
+item.tarmac_fragment_sand.name=Sandveifragment
+
+# en: Tarmac Road Fragment
+item.tarmac_fragment_standard.name=Asfaltfragment
+
+# en: Stone Road Fragment
+item.tarmac_fragment_stone.name=Steinveifragment
+
+# en: White Road Fragment
+item.tarmac_fragment_white.name=Hvitt veifragment
+
+# en: Yellow Road Fragment
+item.tarmac_fragment_yellow.name=Gult veifragment
+
+# en: Tarmac Rammer
+item.tarmac_rammer.name=Asfaltstamper
+
+# en: Tool Handle
+item.tool_handle.name=Verktøyskaft
+
+# en: Press Shift to see more information
+item.tooltip.more_info=Trykk Shift for å se mer informasjon
+
+# en: Color:
+item.tooltip.paint_gun.colour=Farge:
+
+# en: Red level:
+item.tooltip.paint_gun.red=Rødnivå:
+
+# en: Selection:
+item.tooltip.paint_gun.selection=Valg:
+
+# en: White level:
+item.tooltip.paint_gun.white=Hvitnivå:
+
+# en: Yellow level:
+item.tooltip.paint_gun.yellow=Gulnivå:
+
+# en: Place paint in the world!
+item.tooltip.paint_gun_1=Mal på veier i verdenen!
+
+# en: Shift right click to open UI.
+item.tooltip.paint_gun_2=Shift-høyreklikk for å åpne menyen.
+
+# en: Used to increase the height of blocks
+item.tooltip.tarmac_rammer_1=Gjør blokker høyere
+
+# en: Right click, requires fragments in inventory
+item.tooltip.tarmac_rammer_2=Høyreklikk, krever fragmenter i inventaret
+
+# en: Used to make minor adjustments to certain blocks
+item.tooltip.wrench_1=Gjør små justeringer på enkelte blokker
+
+# en: Right-click the air to switch modes
+item.tooltip.wrench_2=Høyreklikk i luften for å bytte modus
+
+# en: Current mode:
+item.tooltip.wrench_3=Nåværende modus:
+
+# en: Wrench
+item.wrench.name=Skiftenøkkel
+
+# en: [Fureniku's Roads] Diagonal Connectors
+itemGroup.tab_diagonals=[Fureniku's Roads] Diagonale koblinger
+
+# en: [Fureniku's Roads] Custom Paints
+itemGroup.tab_paint_customs=[Fureniku's Roads] Egen maling
+
+# en: [Fureniku's Roads] Icon Paints
+itemGroup.tab_paint_icons=[Fureniku's Roads] Ikonmaling
+
+# en: [Fureniku's Roads] Junction Paints
+itemGroup.tab_paint_junction=[Fureniku's Roads] Kryssmaling
+
+# en: [Fureniku's Roads] Letter Paints
+itemGroup.tab_paint_letters=[Fureniku's Roads] Bokstavmaling
+
+# en: [Fureniku's Roads] Line Paints
+itemGroup.tab_paint_lines=[Fureniku's Roads] Linjemaling
+
+# en: [Fureniku's Roads] Text Paints
+itemGroup.tab_paint_text=[Fureniku's Roads] Tekstmaling
+
+# en: [Fureniku's Roads] Road Parts
+itemGroup.tab_road_parts=[Fureniku's Roads] Veideler
+
+# en: [Fureniku's Roads] Roads
+itemGroup.tab_roads=[Fureniku's Roads] Veier
+
+# en: [Fureniku's Roads] Sidewalks
+itemGroup.tab_sidewalks=[Fureniku's Roads] Fortau
+
+# en: [Fureniku's Roads] Tools
+itemGroup.tab_tools=[Fureniku's Roads] Verktøy
+
+# en: Empty Bucket for fluid
+roads.gui.bucketInputSlot=Tom bøtte til væske
+
+# en: Empty Bucket from fluid
+roads.gui.bucketOutputSlot=Tom bøtte fra væske
+
+# en: Tarmac Fragments
+roads.gui.compactor.fragmentSlot=Asfaltfragmenter
+
+# en: Compactor
+roads.gui.compactor.name=Komprimator
+
+# en: Size to compress to
+roads.gui.compactor.size=Størrelse å presse til
+
+# en: Compacts Road Fragments into new Road Blocks
+roads.gui.compactor.tooltip_1=Presser veifragmenter til nye veiblokker
+
+# en: Compactor
+roads.gui.compactor_electric.name=Komprimator
+
+# en: Crusher
+roads.gui.crusher.name=Knuser
+
+# en: Crushes blocks to make different blocks!
+roads.gui.crusher.tooltip_1=Knuser blokker til andre blokker!
+
+# en: Crusher
+roads.gui.electric_crusher.name=Knuser
+
+# en: Fabricator
+roads.gui.electric_fabricator.name=Fabrikator
+
+# en: Paint Filler
+roads.gui.electric_paint_filler.name=Malingsfyller
+
+# en: Road Factory
+roads.gui.electric_road_factory.name=Veifabrikk
+
+# en: Tar Distiller
+roads.gui.electric_tar_distiller.name=Tjæredestillator
+
+# en: Tarmac Cutter
+roads.gui.electric_tarmac_cutter.name=Asfaltkutter
+
+# en: Fabricator
+roads.gui.fabricator.name=Fabrikator
+
+# en: Click to select recipe
+roads.gui.fabricator.recipe_select=Klikk for å velge oppskrift
+
+# en: Requires: 
+roads.gui.fabricator.requirement=Krever: 
+
+# en: Crafts decorative blocks to prettify your roads!
+roads.gui.fabricator.tooltip_1=Lager dekorative blokker som gjør veiene penere!
+
+# en: Fluid Bucket Input
+roads.gui.fluidInputSlot=Inntak for væskebøtter
+
+# en: Fluid Bucket Output
+roads.gui.fluidOutputSlot=Uttak for væskebøtter
+
+# en: Road Fragments
+roads.gui.fragment_generic_name=Veifragmenter
+
+# en: Fuel
+roads.gui.fuelSlot=Drivstoff
+
+# en: Input
+roads.gui.inputSlot=Inn
+
+# en: Output
+roads.gui.outputSlot=Ut
+
+# en: Paint Filler
+roads.gui.paint_filler.name=Malingsfyller
+
+# en: Paint Gun Mount
+roads.gui.paint_filler.paint_gun_slot=Feste til malepistol
+
+# en: Red Dye Converter
+roads.gui.paint_filler.red_slot=Omformer for rødt fargestoff
+
+# en: Used to create paint, then fill a paint gun.
+roads.gui.paint_filler.tooltip_1=Lager maling og fyller den på en malepistol.
+
+# en: Fuel, then add white, yellow or red dye to begin!
+roads.gui.paint_filler.tooltip_2=Fyll på brensel, og legg så i hvitt, gult eller rødt fargestoff!
+
+# en: White Dye Converter
+roads.gui.paint_filler.white_slot=Omformer for hvitt fargestoff
+
+# en: Yellow Dye Converter
+roads.gui.paint_filler.yellow_slot=Omformer for gult fargestoff
+
+# en: Allows pumping of items and paints in/out of the Paint Filler.
+roads.gui.paint_filler_hopper.tooltip_1=Pumper gjenstander og maling inn i og ut av malingsfylleren.
+
+# en: Dye
+roads.gui.paint_oven.dye_slot=Fargestoff
+
+# en: Mixes dyes with water for higher paint yields.
+roads.gui.paint_oven.tooltip_1=Blander fargestoff med vann for å få mer maling.
+
+# en: Requires some method of transporting the paint!
+roads.gui.paint_oven.tooltip_2=Krever en måte å transportere malingen på!
+
+# en: Tar Distiller not found.
+roads.gui.road_factory.connect_failed_1=Fant ingen tjæredestillator.
+
+# en: Place Tar Distiller to the left,
+roads.gui.road_factory.connect_failed_2=Plasser en tjæredestillator til venstre,
+
+# en: or manually add Tar.
+roads.gui.road_factory.connect_failed_3=eller fyll på tjære for hånd.
+
+# en: Tar Distiller Linked
+roads.gui.road_factory.connect_pass=Tjæredestillator koblet til
+
+# en: Link
+roads.gui.road_factory.link=Koble til
+
+# en: Modifier Slot
+roads.gui.road_factory.modifierSlot=Modifikatorplass
+
+# en: Blue Dye
+roads.gui.road_factory.modifierSlot.blue_dye=Blått fargestoff
+
+# en: Green Dye
+roads.gui.road_factory.modifierSlot.green_dye=Grønt fargestoff
+
+# en: Red Dye
+roads.gui.road_factory.modifierSlot.red_dye=Rødt fargestoff
+
+# en: Use Standard Tarmac or Crushed Rock & Tar with
+roads.gui.road_factory.modifierSlot.tooltip_1=Bruk vanlig asfalt eller knust stein og tjære med
+
+# en: a dye to craft coloured roads
+roads.gui.road_factory.modifierSlot.tooltip_2=et fargestoff for å lage fargede veier
+
+# en: White Dye
+roads.gui.road_factory.modifierSlot.white_dye=Hvitt fargestoff
+
+# en: Yellow Dye
+roads.gui.road_factory.modifierSlot.yellow_dye=Gult fargestoff
+
+# en: Road Factory
+roads.gui.road_factory.name=Veifabrikk
+
+# en: All recipes require 1000mb of Tar per 8 blocks
+roads.gui.road_factory.tar_required=Alle oppskrifter krever 1000 mB tjære per 8 blokker
+
+# en: Create road blocks from their base block.
+roads.gui.road_factory.tooltip_1=Lag veiblokker av grunnblokken deres.
+
+# en: Tip: Place to the right of a Tar Distiller!
+roads.gui.road_factory.tooltip_2=Tips: Plasser den til høyre for en tjæredestillator!
+
+# en: Road Block
+roads.gui.road_generic_name=Veiblokk
+
+# en: Road Block (Cut)
+roads.gui.road_generic_name_cut=Veiblokk (kuttet)
+
+# en: Tar Bucket Input
+roads.gui.tarInputSlot=Inntak for tjærebøtter
+
+# en: Tar Bucket Output
+roads.gui.tarOutputSlot=Uttak for tjærebøtter
+
+# en: Tar Distiller
+roads.gui.tar_distiller.name=Tjæredestillator
+
+# en: Creates tar from input items.
+roads.gui.tar_distiller.tooltip_1=Lager tjære av gjenstandene du legger i.
+
+# en: Currently only takes coal. Fuel with lava.
+roads.gui.tar_distiller.tooltip_2=Tar foreløpig bare kull. Fyres med lava.
+
+# en: Cutter Blade
+roads.gui.tarmac_cutter.bladeSlot=Kutteblad
+
+# en: Tarmac Cutter
+roads.gui.tarmac_cutter.name=Asfaltkutter
+
+# en: Cuts tarmac down to size
+roads.gui.tarmac_cutter.tooltip_1=Kutter asfalt til riktig størrelse
+
+# en: Use Tarmac Cutter Blades to set the required size.
+roads.gui.tarmac_cutter.tooltip_2=Bruk kutteblad for asfalt for å velge størrelsen.
+
+# en: Currently unused
+roads.gui.unused=Brukes ikke for øyeblikket
+
+# en: Valid Recipes:
+roads.gui.valid=Gyldige oppskrifter:
+
+# en: Bars (Edge)
+tile.furenikusroads.barrier_bars_edge.name=Stenger (kant)
+
+# en: Bars (Edge)
+tile.furenikusroads.barrier_bars_edge_2.name=Stenger (kant)
+
+# en: Bars (Edge)
+tile.furenikusroads.barrier_bars_edge_3.name=Stenger (kant)
+
+# en: Bars with Concrete Post (Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_1.name=Stenger med betongstolpe (kant)
+
+# en: Bars with Concrete Post (Double Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_1_double.name=Stenger med betongstolpe (dobbel kant)
+
+# en: Bars with Concrete Post (Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_2.name=Stenger med betongstolpe (kant)
+
+# en: Bars with Concrete Post (Double Edge)
+tile.furenikusroads.barrier_bars_edge_concrete_2_double.name=Stenger med betongstolpe (dobbel kant)
+
+# en: Bars (Double Edge)
+tile.furenikusroads.barrier_bars_edge_double.name=Stenger (dobbel kant)
+
+# en: Bars (Double Edge)
+tile.furenikusroads.barrier_bars_edge_double_2.name=Stenger (dobbel kant)
+
+# en: Bars (Double Edge)
+tile.furenikusroads.barrier_bars_edge_double_3.name=Stenger (dobbel kant)
+
+# en: Bars (Mid)
+tile.furenikusroads.barrier_bars_mid.name=Stenger (midt)
+
+# en: Bars (Mid)
+tile.furenikusroads.barrier_bars_mid_2.name=Stenger (midt)
+
+# en: Bars (Mid)
+tile.furenikusroads.barrier_bars_mid_3.name=Stenger (midt)
+
+# en: Bars with Concrete Post (Mid)
+tile.furenikusroads.barrier_bars_mid_concrete_1.name=Stenger med betongstolpe (midt)
+
+# en: Bars with Concrete Post (Mid)
+tile.furenikusroads.barrier_bars_mid_concrete_2.name=Stenger med betongstolpe (midt)
+
+# en: Concrete Barrier (Mid)
+tile.furenikusroads.barrier_concrete_1_mid.name=Betongsperre (midt)
+
+# en: Concrete Barrier (Mid)
+tile.furenikusroads.barrier_concrete_2_mid.name=Betongsperre (midt)
+
+# en: Concrete Barrier (Edge)
+tile.furenikusroads.barrier_concrete_edge_1.name=Betongsperring (kant)
+
+# en: Concrete Barrier (Edge)
+tile.furenikusroads.barrier_concrete_edge_2.name=Betongsperring (kant)
+
+# en: Road Barrier Standard End (Mid)
+tile.furenikusroads.barrier_end.0.name=Vanlig autovernende (midt)
+
+# en: Barrier Low (Edge)
+tile.furenikusroads.barrier_low_edge.name=Lav sperre (kant)
+
+# en: Barrier Low (Mid)
+tile.furenikusroads.barrier_low_mid.name=Lav sperre (midt)
+
+# en: Road Barrier Standard (Edge)
+tile.furenikusroads.barrier_standard_edge.name=Vanlig autovern (kant)
+
+# en: Road Barrier Standard (Double Edge)
+tile.furenikusroads.barrier_standard_edge_double.name=Vanlig autovern (dobbel kant)
+
+# en: Road Barrier Standard (Mid)
+tile.furenikusroads.barrier_standard_mid.name=Vanlig autovern (midt)
+
+# en: Road Barrier Tall (Edge)
+tile.furenikusroads.barrier_tall_edge.name=Høyt autovern (kant)
+
+# en: Road Barrier Tall (Double Edge)
+tile.furenikusroads.barrier_tall_edge_double.name=Høyt autovern (dobbel kant)
+
+# en: Road Barrier Tall (Mid)
+tile.furenikusroads.barrier_tall_mid.name=Høyt autovern (midt)
+
+# en: Concrete Wall (Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_1.name=Betongvegg (kant)
+
+# en: Concrete Wall (Double Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_1_double.name=Betongvegg (dobbel kant)
+
+# en: Concrete Wall (Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_2.name=Betongvegg (kant)
+
+# en: Concrete Wall (Double Edge)
+tile.furenikusroads.barrier_wall_edge_concrete_2_double.name=Betongvegg (dobbel kant)
+
+# en: Concrete Wall (Mid)
+tile.furenikusroads.barrier_wall_mid_concrete_1.name=Betongvegg (midt)
+
+# en: Concrete Wall (Mid)
+tile.furenikusroads.barrier_wall_mid_concrete_2.name=Betongvegg (midt)
+
+# en: Concrete Wall with Pole (Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_1.name=Betongvegg med stolpe (kant)
+
+# en: Concrete Wall with Pole (Double Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_1_double.name=Betongvegg med stolpe (dobbel kant)
+
+# en: Concrete Wall with Pole (Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_2.name=Betongvegg med stolpe (kant)
+
+# en: Concrete Wall with Pole (Double Edge)
+tile.furenikusroads.barrier_wall_pole_edge_concrete_2_double.name=Betongvegg med stolpe (dobbel kant)
+
+# en: Concrete Wall with Pole (Mid)
+tile.furenikusroads.barrier_wall_pole_mid_concrete_1.name=Betongvegg med stolpe (midt)
+
+# en: Concrete Wall with Pole (Mid)
+tile.furenikusroads.barrier_wall_pole_mid_concrete_2.name=Betongvegg med stolpe (midt)
+
+# en: Thick Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.0.name=Tykk trafikkpullert (venstrekjøring)
+
+# en: Thick Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.1.name=Tykk trafikkpullert (venstrekjøring)
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.10.name=ikke implementert
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.11.name=ikke implementert
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.12.name=ikke implementert
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.13.name=ikke implementert
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.14.name=ikke implementert
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.15.name=ikke implementert
+
+# en: Thick Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.2.name=Tykk trafikkpullert (høyrekjøring)
+
+# en: Thick Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.3.name=Tykk trafikkpullert (høyrekjøring)
+
+# en: Thin Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.4.name=Tynn trafikkpullert (venstrekjøring)
+
+# en: Thin Traffic Bollard (Left-Side Drive)
+tile.furenikusroads.bollard_1.5.name=Tynn trafikkpullert (venstrekjøring)
+
+# en: Thin Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.6.name=Tynn trafikkpullert (høyrekjøring)
+
+# en: Thin Traffic Bollard (Right-Side Drive)
+tile.furenikusroads.bollard_1.7.name=Tynn trafikkpullert (høyrekjøring)
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.8.name=ikke implementert
+
+# en: unimplemented
+tile.furenikusroads.bollard_1.9.name=ikke implementert
+
+# en: Concrete Bollard 1
+tile.furenikusroads.bollard_2.0.name=Betongpullert 1
+
+# en: Concrete Bollard 2
+tile.furenikusroads.bollard_2.1.name=Betongpullert 2
+
+# en: Bollard (Topped)
+tile.furenikusroads.bollard_2.10.name=Pullert (med topp)
+
+# en: Bollard (Topped, Ring)
+tile.furenikusroads.bollard_2.11.name=Pullert (med topp og ring)
+
+# en: Metal Bollard (Light)
+tile.furenikusroads.bollard_2.12.name=Metallpullert (lys)
+
+# en: Metal Bollard (Black, Light)
+tile.furenikusroads.bollard_2.13.name=Metallpullert (svart, lys)
+
+# en: Portable Bollard (Orange)
+tile.furenikusroads.bollard_2.14.name=Flyttbar pullert (oransje)
+
+# en: Portable Bollard (Yellow)
+tile.furenikusroads.bollard_2.15.name=Flyttbar pullert (gul)
+
+# en: Metal Bollard
+tile.furenikusroads.bollard_2.2.name=Metallpullert
+
+# en: Metal Bollard (Striped)
+tile.furenikusroads.bollard_2.3.name=Metallpullert (stripet)
+
+# en: Metal Bollard (Rings)
+tile.furenikusroads.bollard_2.4.name=Metallpullert (ringer)
+
+# en: Metal Bollard (Yellow)
+tile.furenikusroads.bollard_2.5.name=Metallpullert (gul)
+
+# en: Thin Metal Bollard
+tile.furenikusroads.bollard_2.6.name=Tynn metallpullert
+
+# en: Thin Metal Bollard (Striped)
+tile.furenikusroads.bollard_2.7.name=Tynn metallpullert (stripet)
+
+# en: Thin Metal Bollard (Rings)
+tile.furenikusroads.bollard_2.8.name=Tynn metallpullert (ringer)
+
+# en: Thin Metal Bollard (Yellow)
+tile.furenikusroads.bollard_2.9.name=Tynn metallpullert (gul)
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.0.name=Senkbar metallpullert
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.1.name=Senkbar metallpullert
+
+# en: Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.10.name=Senkbar metallpullert (ringer)
+
+# en: Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.11.name=Senkbar metallpullert (ringer)
+
+# en: Thin Metal Retractable Bollard
+tile.furenikusroads.bollard_3.12.name=Tynn senkbar metallpullert
+
+# en: Thin Metal Retractable Bollard
+tile.furenikusroads.bollard_3.13.name=Tynn senkbar metallpullert
+
+# en: Thin Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.14.name=Tynn senkbar metallpullert (ringer)
+
+# en: Thin Metal Retractable Bollard (Rings)
+tile.furenikusroads.bollard_3.15.name=Tynn senkbar metallpullert (ringer)
+
+# en: Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.2.name=Senkbar metallpullert (svart)
+
+# en: Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.3.name=Senkbar metallpullert (svart)
+
+# en: Tall Metal Retractable Bollard
+tile.furenikusroads.bollard_3.4.name=Høy senkbar metallpullert
+
+# en: Tall Metal Retractable Bollard 
+tile.furenikusroads.bollard_3.5.name=Høy senkbar metallpullert 
+
+# en: Tall Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.6.name=Høy senkbar metallpullert (svart)
+
+# en: Tall Metal Retractable Bollard (Black)
+tile.furenikusroads.bollard_3.7.name=Høy senkbar metallpullert (svart)
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.8.name=Senkbar metallpullert
+
+# en: Metal Retractable Bollard
+tile.furenikusroads.bollard_3.9.name=Senkbar metallpullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.0.name=Svart nedfellbar pullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.1.name=Svart nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.10.name=Svart bred nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.11.name=Svart bred nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.12.name=Svart bred nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.13.name=Svart bred nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.14.name=Svart bred nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.15.name=Svart bred nedfellbar pullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.2.name=Svart nedfellbar pullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.3.name=Svart nedfellbar pullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.4.name=Svart nedfellbar pullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.5.name=Svart nedfellbar pullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.6.name=Svart nedfellbar pullert
+
+# en: Black Folding Bollard
+tile.furenikusroads.bollard_folding_black.7.name=Svart nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.8.name=Svart bred nedfellbar pullert
+
+# en: Black Wide Folding Bollard
+tile.furenikusroads.bollard_folding_black.9.name=Svart bred nedfellbar pullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.0.name=Nedfellbar metallpullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.1.name=Nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.10.name=Bred nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.11.name=Bred nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.12.name=Bred nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.13.name=Bred nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.14.name=Bred nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.15.name=Bred nedfellbar metallpullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.2.name=Nedfellbar metallpullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.3.name=Nedfellbar metallpullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.4.name=Nedfellbar metallpullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.5.name=Nedfellbar metallpullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.6.name=Nedfellbar metallpullert
+
+# en: Metal Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.7.name=Nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.8.name=Bred nedfellbar metallpullert
+
+# en: Metal Wide Folding Bollard
+tile.furenikusroads.bollard_folding_smooth_metal.9.name=Bred nedfellbar metallpullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.0.name=Gul nedfellbar pullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.1.name=Gul nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.10.name=Gul bred nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.11.name=Gul bred nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.12.name=Gul bred nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.13.name=Gul bred nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.14.name=Gul bred nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.15.name=Gul bred nedfellbar pullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.2.name=Gul nedfellbar pullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.3.name=Gul nedfellbar pullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.4.name=Gul nedfellbar pullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.5.name=Gul nedfellbar pullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.6.name=Gul nedfellbar pullert
+
+# en: Yellow Folding Bollard
+tile.furenikusroads.bollard_folding_white.7.name=Gul nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.8.name=Gul bred nedfellbar pullert
+
+# en: Yellow Wide Folding Bollard
+tile.furenikusroads.bollard_folding_white.9.name=Gul bred nedfellbar pullert
+
+# en: Blue Reflector
+tile.furenikusroads.cats_eye_blue.name=Blå refleks
+
+# en: Blue Reflectors
+tile.furenikusroads.cats_eye_blue_double.name=Blå reflekser
+
+# en: Green Reflector
+tile.furenikusroads.cats_eye_green.name=Grønn refleks
+
+# en: Green Reflectors
+tile.furenikusroads.cats_eye_green_double.name=Grønne reflekser
+
+# en: Red Reflector
+tile.furenikusroads.cats_eye_red.name=Rød refleks
+
+# en: Red Reflectors
+tile.furenikusroads.cats_eye_red_double.name=Røde reflekser
+
+# en: Red/Green Reflector
+tile.furenikusroads.cats_eye_red_green.name=Rød/grønn refleks
+
+# en: Red/Green Reflectors
+tile.furenikusroads.cats_eye_red_green_double.name=Røde/grønne reflekser
+
+# en: White Reflector
+tile.furenikusroads.cats_eye_white.name=Hvit refleks
+
+# en: White Reflectors
+tile.furenikusroads.cats_eye_white_double.name=Hvite reflekser
+
+# en: White/Green Reflector
+tile.furenikusroads.cats_eye_white_green.name=Hvit/grønn refleks
+
+# en: White/Green Reflectors
+tile.furenikusroads.cats_eye_white_green_double.name=Hvite/grønne reflekser
+
+# en: White/Red Reflector
+tile.furenikusroads.cats_eye_white_red.name=Hvit/rød refleks
+
+# en: White/Red Reflectors
+tile.furenikusroads.cats_eye_white_red_double.name=Hvite/røde reflekser
+
+# en: White/Yellow Reflector
+tile.furenikusroads.cats_eye_white_yellow.name=Hvit/gul refleks
+
+# en: White/Yellow Reflectors
+tile.furenikusroads.cats_eye_white_yellow_double.name=Hvite/gule reflekser
+
+# en: Yellow Reflector
+tile.furenikusroads.cats_eye_yellow.name=Gul refleks
+
+# en: Yellow Reflectors
+tile.furenikusroads.cats_eye_yellow_double.name=Gule reflekser
+
+# en: Yellow/Red Reflector
+tile.furenikusroads.cats_eye_yellow_red.name=Gul/rød refleks
+
+# en: Yellow/Red Reflectors
+tile.furenikusroads.cats_eye_yellow_red_double.name=Gule/røde reflekser
+
+# en: Compactor
+tile.furenikusroads.compactor.name=Komprimator
+
+# en: Electric Compactor
+tile.furenikusroads.compactor_electric.name=Elektrisk komprimator
+
+# en: Crusher
+tile.furenikusroads.crusher.name=Knuser
+
+# en: Electric Crusher
+tile.furenikusroads.crusher_electric.name=Elektrisk knuser
+
+# en: Drain Cover
+tile.furenikusroads.drain_cover_1.name=Sluklokk
+
+# en: Drain Cover
+tile.furenikusroads.drain_cover_2.name=Sluklokk
+
+# en: Fabricator
+tile.furenikusroads.fabricator.name=Fabrikator
+
+# en: Electric Fabricator
+tile.furenikusroads.fabricator_electric.name=Elektrisk fabrikator
+
+# en: Crushed Rock
+tile.furenikusroads.generic_blocks.0.name=Knust stein
+
+# en: Clinker
+tile.furenikusroads.generic_blocks.1.name=Klinker
+
+# en: Cement
+tile.furenikusroads.generic_blocks.2.name=Sement
+
+# en: Limestone
+tile.furenikusroads.generic_blocks.3.name=Kalkstein
+
+# en: Hatching Box
+tile.furenikusroads.hatch_box_white.0.name=Sperrefelt
+
+# en: Curb (Unpainted)
+tile.furenikusroads.kerb_standard.0.name=Fortauskant (umalt)
+
+# en: Curb (Red)
+tile.furenikusroads.kerb_standard.12.name=Fortauskant (rød)
+
+# en: Curb (White)
+tile.furenikusroads.kerb_standard.4.name=Fortauskant (hvit)
+
+# en: Curb (Yellow)
+tile.furenikusroads.kerb_standard.8.name=Fortauskant (gul)
+
+# en: Crossing Line
+tile.furenikusroads.line_white_crossing_diagonal.0.name=Krysslinje
+
+# en: Edge Side Line (Connecting)
+tile.furenikusroads.line_white_far_side.0.name=Kantlinje (tilkoblet)
+
+# en: Edge Side Line
+tile.furenikusroads.line_white_far_side.6.name=Kantlinje
+
+# en: Thick Edge Side Line (Connecting)
+tile.furenikusroads.line_white_far_side_thick.0.name=Tykk kantlinje (tilkoblet)
+
+# en: Thick Edge Side Line
+tile.furenikusroads.line_white_far_side_thick.6.name=Tykk kantlinje
+
+# en: Thick Straight Short Line
+tile.furenikusroads.line_white_filter_lane.0.name=Tykk rett kort linje
+
+# en: Straight Double Line (Dashed)
+tile.furenikusroads.line_white_middle_dash_double.0.name=Rett dobbel linje (stiplet)
+
+# en: Straight Double Line (Half)
+tile.furenikusroads.line_white_middle_half_double.0.name=Rett dobbel linje (halv)
+
+# en: Straight Short Line
+tile.furenikusroads.line_white_middle_short.0.name=Rett kort linje
+
+# en: Double Side Line (Connecting)
+tile.furenikusroads.line_white_side_double.0.name=Dobbel sidelinje (tilkoblet)
+
+# en: Double Side Line
+tile.furenikusroads.line_white_side_double.6.name=Dobbel sidelinje
+
+# en: Thick Double Side Line (Connecting)
+tile.furenikusroads.line_white_side_double_thick.0.name=Tykk dobbel sidelinje (tilkoblet)
+
+# en: Thick Double Side Line
+tile.furenikusroads.line_white_side_double_thick.6.name=Tykk dobbel sidelinje
+
+# en: Side Short Line
+tile.furenikusroads.line_white_side_short.0.name=Kort sidelinje
+
+# en: Side Line (Connecting)
+tile.furenikusroads.line_white_side_single.0.name=Sidelinje (tilkoblet)
+
+# en: Side Line
+tile.furenikusroads.line_white_side_single.6.name=Sidelinje
+
+# en: Thick Side Line (Connecting)
+tile.furenikusroads.line_white_side_single_thick.0.name=Tykk sidelinje (tilkoblet)
+
+# en: Thick Side Line
+tile.furenikusroads.line_white_side_single_thick.6.name=Tykk sidelinje
+
+# en: Straight Double Line
+tile.furenikusroads.line_white_straight_double.0.name=Rett dobbel linje
+
+# en: Straight Double Line (Connecting)
+tile.furenikusroads.line_white_straight_double.2.name=Rett dobbel linje (tilkoblet)
+
+# en: Thick Straight Double Line
+tile.furenikusroads.line_white_straight_double_thick.0.name=Tykk rett dobbel linje
+
+# en: Thick Straight Double Line (Connecting)
+tile.furenikusroads.line_white_straight_double_thick.2.name=Tykk rett dobbel linje (tilkoblet)
+
+# en: Straight Line
+tile.furenikusroads.line_white_straight_full.0.name=Rett linje
+
+# en: Straight Line (Connecting)
+tile.furenikusroads.line_white_straight_full.2.name=Rett linje (tilkoblet)
+
+# en: Thick Straight Line
+tile.furenikusroads.line_white_straight_thick.0.name=Tykk rett linje
+
+# en: Thick Straight Line (Connecting)
+tile.furenikusroads.line_white_straight_thick.2.name=Tykk rett linje (tilkoblet)
+
+# en: Crossing (Thin)
+tile.furenikusroads.line_white_thin_crossing.0.name=Overgang (tynn)
+
+# en: Crosswalk (Thin)
+tile.furenikusroads.line_white_thin_crossing.name=Fotgjengerfelt (tynt)
+
+# en: Manhole Cover
+tile.furenikusroads.manhole_cover_round.name=Kumlokk
+
+# en: Manhole Cover
+tile.furenikusroads.manhole_cover_square.name=Kumlokk
+
+# en: Paint Filler
+tile.furenikusroads.paint_filler.name=Malingsfyller
+
+# en: Electric Paint Filler
+tile.furenikusroads.paint_filler_electric.name=Elektrisk malingsfyller
+
+# en: Paint Filler Hopper
+tile.furenikusroads.paint_filler_hopper.name=Trakt til malingsfyller
+
+# en: Number 0
+tile.furenikusroads.paint_letter_white_01.0.name=Tall 0
+
+# en: Number 1
+tile.furenikusroads.paint_letter_white_01.8.name=Tall 1
+
+# en: Number 2
+tile.furenikusroads.paint_letter_white_23.0.name=Tall 2
+
+# en: Number 3
+tile.furenikusroads.paint_letter_white_23.8.name=Tall 3
+
+# en: Number 4
+tile.furenikusroads.paint_letter_white_45.0.name=Tall 4
+
+# en: Number 5
+tile.furenikusroads.paint_letter_white_45.8.name=Tall 5
+
+# en: Number 6
+tile.furenikusroads.paint_letter_white_67.0.name=Tall 6
+
+# en: Number 7
+tile.furenikusroads.paint_letter_white_67.8.name=Tall 7
+
+# en: Number 8
+tile.furenikusroads.paint_letter_white_89.0.name=Tall 8
+
+# en: Number 9
+tile.furenikusroads.paint_letter_white_89.8.name=Tall 9
+
+# en: Letter A
+tile.furenikusroads.paint_letter_white_ab.0.name=Bokstaven A
+
+# en: Letter B
+tile.furenikusroads.paint_letter_white_ab.8.name=Bokstaven B
+
+# en: Letter C
+tile.furenikusroads.paint_letter_white_cd.0.name=Bokstaven C
+
+# en: Letter D
+tile.furenikusroads.paint_letter_white_cd.8.name=Bokstaven D
+
+# en: Letter E
+tile.furenikusroads.paint_letter_white_ef.0.name=Bokstaven E
+
+# en: Letter F
+tile.furenikusroads.paint_letter_white_ef.8.name=Bokstaven F
+
+# en: Letter G
+tile.furenikusroads.paint_letter_white_gh.0.name=Bokstaven G
+
+# en: Letter H
+tile.furenikusroads.paint_letter_white_gh.8.name=Bokstaven H
+
+# en: Letter I
+tile.furenikusroads.paint_letter_white_ij.0.name=Bokstaven I
+
+# en: Letter J
+tile.furenikusroads.paint_letter_white_ij.8.name=Bokstaven J
+
+# en: Letter K
+tile.furenikusroads.paint_letter_white_kl.0.name=Bokstaven K
+
+# en: Letter L
+tile.furenikusroads.paint_letter_white_kl.8.name=Bokstaven L
+
+# en: Letter M
+tile.furenikusroads.paint_letter_white_mn.0.name=Bokstaven M
+
+# en: Letter N
+tile.furenikusroads.paint_letter_white_mn.8.name=Bokstaven N
+
+# en: Letter O
+tile.furenikusroads.paint_letter_white_op.0.name=Bokstaven O
+
+# en: Letter P
+tile.furenikusroads.paint_letter_white_op.8.name=Bokstaven P
+
+# en: Letter Q
+tile.furenikusroads.paint_letter_white_qr.0.name=Bokstaven Q
+
+# en: Letter R
+tile.furenikusroads.paint_letter_white_qr.8.name=Bokstaven R
+
+# en: Letter S
+tile.furenikusroads.paint_letter_white_st.0.name=Bokstaven S
+
+# en: Letter T
+tile.furenikusroads.paint_letter_white_st.8.name=Bokstaven T
+
+# en: Letter U
+tile.furenikusroads.paint_letter_white_uv.0.name=Bokstaven U
+
+# en: Letter V
+tile.furenikusroads.paint_letter_white_uv.8.name=Bokstaven V
+
+# en: Letter W
+tile.furenikusroads.paint_letter_white_wx.0.name=Bokstaven W
+
+# en: Letter X
+tile.furenikusroads.paint_letter_white_wx.8.name=Bokstaven X
+
+# en: Letter Y
+tile.furenikusroads.paint_letter_white_yz.0.name=Bokstaven Y
+
+# en: Letter Z
+tile.furenikusroads.paint_letter_white_yz.8.name=Bokstaven Z
+
+# en: Paint Oven
+tile.furenikusroads.paint_oven.name=Malingsovn
+
+# en: Electric Paint Oven
+tile.furenikusroads.paint_oven_electric.name=Elektrisk malingsovn
+
+# en: Red Paint
+tile.furenikusroads.paint_red_fluid.name=Rød maling
+
+# en: White Paint
+tile.furenikusroads.paint_white_fluid.name=Hvit maling
+
+# en: Yellow Paint
+tile.furenikusroads.paint_yellow_fluid.name=Gul maling
+
+# en: Horizontal Post (Large)
+tile.furenikusroads.post_large_horizontal.name=Vannrett stolpe (stor)
+
+# en: Post (Large)
+tile.furenikusroads.post_large_vertical.name=Stolpe (stor)
+
+# en: Post (Large)
+tile.furenikusroads.post_large_vertical_2.name=Stolpe (stor)
+
+# en: Horizontal Post (Medium)
+tile.furenikusroads.post_medium_horizontal.name=Vannrett stolpe (middels)
+
+# en: Post (Medium)
+tile.furenikusroads.post_medium_vertical.name=Stolpe (middels)
+
+# en: Post (Medium)
+tile.furenikusroads.post_medium_vertical_2.name=Stolpe (middels)
+
+# en: Horizontal Post (Small)
+tile.furenikusroads.post_small_horizontal.name=Vannrett stolpe (liten)
+
+# en: Post (Small)
+tile.furenikusroads.post_small_vertical.name=Stolpe (liten)
+
+# en: Post (Small)
+tile.furenikusroads.post_small_vertical_2.name=Stolpe (liten)
+
+# en: §cChevron (Left)
+tile.furenikusroads.red_chevron_left_a.name=§cVinkelstripe (venstre)
+
+# en: §cChevron (Left, Thin)
+tile.furenikusroads.red_chevron_left_a_thin.name=§cVinkelstripe (venstre, tynn)
+
+# en: §cChevron (Right)
+tile.furenikusroads.red_chevron_right_a.name=§cVinkelstripe (høyre)
+
+# en: §cChevron (Right, Thin)
+tile.furenikusroads.red_chevron_right_a_thin.name=§cVinkelstripe (høyre, tynn)
+
+# en: §cCentral Divider (Full)
+tile.furenikusroads.red_chevron_side_line.name=§cMidtdeler (hel)
+
+# en: §cFilter Lane (Left)
+tile.furenikusroads.red_junction_filter_left.name=§cSvingefelt (venstre)
+
+# en: §cFilter Lane (Left, Hidden)
+tile.furenikusroads.red_junction_filter_left_empty.name=§cSvingefelt (venstre, skjult)
+
+# en: §cFilter Lane (Left, Thin)
+tile.furenikusroads.red_junction_filter_left_thin.name=§cSvingefelt (venstre, tynt)
+
+# en: §cFilter Lane (Right)
+tile.furenikusroads.red_junction_filter_right.name=§cSvingefelt (høyre)
+
+# en: §cFilter Lane (Right, Hidden)
+tile.furenikusroads.red_junction_filter_right_empty.name=§cSvingefelt (høyre, skjult)
+
+# en: §cFilter Lane (Right, Thin)
+tile.furenikusroads.red_junction_filter_right_thin.name=§cSvingefelt (høyre, tynt)
+
+# en: Blue Tarmac Road
+tile.furenikusroads.road_block_blue.name=Blå asfaltvei
+
+# en: Concrete Road
+tile.furenikusroads.road_block_concrete_1.name=Betongvei
+
+# en: Concrete Road
+tile.furenikusroads.road_block_concrete_2.name=Betongvei
+
+# en: Dark Tarmac Road
+tile.furenikusroads.road_block_dark.name=Mørk asfaltvei
+
+# en: Diagonal Connector (1/1)
+tile.furenikusroads.road_block_diagonal_1_1.name=Diagonal kobling (1/1)
+
+# en: Diagonal Connector (1/1 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_1_mirror.name=Diagonal kobling (1/1 speilvendt)
+
+# en: Diagonal Connector (1/2)
+tile.furenikusroads.road_block_diagonal_1_2.name=Diagonal kobling (1/2)
+
+# en: Diagonal Connector (1/2 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_2_mirror.name=Diagonal kobling (1/2 speilvendt)
+
+# en: Diagonal Connector (1/4)
+tile.furenikusroads.road_block_diagonal_1_4.name=Diagonal kobling (1/4)
+
+# en: Diagonal Connector (1/4 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_4_mirror.name=Diagonal kobling (1/4 speilvendt)
+
+# en: Diagonal Connector (1/8)
+tile.furenikusroads.road_block_diagonal_1_8.name=Diagonal kobling (1/8)
+
+# en: Diagonal Connector (1/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_1_8_mirror.name=Diagonal kobling (1/8 speilvendt)
+
+# en: Diagonal Connector (2/4)
+tile.furenikusroads.road_block_diagonal_2_4.name=Diagonal kobling (2/4)
+
+# en: Diagonal Connector (2/4 Mirrored)
+tile.furenikusroads.road_block_diagonal_2_4_mirror.name=Diagonal kobling (2/4 speilvendt)
+
+# en: Diagonal Connector (2/8)
+tile.furenikusroads.road_block_diagonal_2_8.name=Diagonal kobling (2/8)
+
+# en: Diagonal Connector (2/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_2_8_mirror.name=Diagonal kobling (2/8 speilvendt)
+
+# en: Diagonal Connector (3/8)
+tile.furenikusroads.road_block_diagonal_3_8.name=Diagonal kobling (3/8)
+
+# en: Diagonal Connector (3/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_3_8_mirror.name=Diagonal kobling (3/8 speilvendt)
+
+# en: Diagonal Connector (4/8)
+tile.furenikusroads.road_block_diagonal_4_8.name=Diagonal kobling (4/8)
+
+# en: Diagonal Connector (4/8 Mirrored)
+tile.furenikusroads.road_block_diagonal_4_8_mirror.name=Diagonal kobling (4/8 speilvendt)
+
+# en: Dirt Road
+tile.furenikusroads.road_block_dirt.name=Jordvei
+
+# en: Fine Tarmac Road
+tile.furenikusroads.road_block_fine.name=Fin asfaltvei
+
+# en: Grass Road
+tile.furenikusroads.road_block_grass.name=Gressvei
+
+# en: Gravel Road
+tile.furenikusroads.road_block_gravel.name=Grusvei
+
+# en: Green Tarmac Road
+tile.furenikusroads.road_block_green.name=Grønn asfaltvei
+
+# en: Light Tarmac Road
+tile.furenikusroads.road_block_light.name=Lys asfaltvei
+
+# en: Mud Road
+tile.furenikusroads.road_block_muddy.name=Gjørmevei
+
+# en: Dried Mud Road
+tile.furenikusroads.road_block_muddy_dried.name=Uttørket gjørmevei
+
+# en: Pale Tarmac Road
+tile.furenikusroads.road_block_pale.name=Blek asfaltvei
+
+# en: Red Tarmac Road
+tile.furenikusroads.road_block_red.name=Rød asfaltvei
+
+# en: Sand Road
+tile.furenikusroads.road_block_sand.name=Sandvei
+
+# en: Standard Tarmac Road
+tile.furenikusroads.road_block_standard.name=Vanlig asfaltvei
+
+# en: Stone Road
+tile.furenikusroads.road_block_stone.name=Steinvei
+
+# en: White Tarmac Road
+tile.furenikusroads.road_block_white.name=Hvit asfaltvei
+
+# en: Yellow Tarmac Road
+tile.furenikusroads.road_block_yellow.name=Gul asfaltvei
+
+# en: Road Factory
+tile.furenikusroads.road_factory.name=Veifabrikk
+
+# en: Electric Road Factory
+tile.furenikusroads.road_factory_electric.name=Elektrisk veifabrikk
+
+# en: Snow (But magic snow that settles on roads)
+tile.furenikusroads.road_snow.name=Snø (magisk snø som legger seg på veier)
+
+# en: Sidewalk
+tile.furenikusroads.sidewalk.name=Fortau
+
+# en: Clean Sidewalk
+tile.furenikusroads.sidewalk_clean.name=Rent fortau
+
+# en: Dark Sidewalk
+tile.furenikusroads.sidewalk_dark.name=Mørkt fortau
+
+# en: Tan Sidewalk
+tile.furenikusroads.sidewalk_tan.name=Gyllenbrunt fortau
+
+# en: Black Speed Bump
+tile.furenikusroads.speed_bump.0.name=Svart fartshump
+
+# en: Black Speed Bump
+tile.furenikusroads.speed_bump.1.name=Svart fartshump
+
+# en: White Tarmac Speed Bump
+tile.furenikusroads.speed_bump.10.name=Hvit fartshump av asfalt
+
+# en: White Tarmac Speed Bump
+tile.furenikusroads.speed_bump.11.name=Hvit fartshump av asfalt
+
+# en: Yellow Tarmac Speed Bump
+tile.furenikusroads.speed_bump.12.name=Gul fartshump av asfalt
+
+# en: Yellow Tarmac Speed Bump
+tile.furenikusroads.speed_bump.13.name=Gul fartshump av asfalt
+
+# en: Red Tarmac Speed Bump
+tile.furenikusroads.speed_bump.14.name=Rød fartshump av asfalt
+
+# en: Red Tarmac Speed Bump
+tile.furenikusroads.speed_bump.15.name=Rød fartshump av asfalt
+
+# en: Yellow Speed Bump
+tile.furenikusroads.speed_bump.2.name=Gul fartshump
+
+# en: Yellow Speed Bump
+tile.furenikusroads.speed_bump.3.name=Gul fartshump
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.4.name=Fartshump av betong
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.5.name=Fartshump av betong
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.6.name=Fartshump av betong
+
+# en: Concrete Speed Bump
+tile.furenikusroads.speed_bump.7.name=Fartshump av betong
+
+# en: Standard Tarmac Speed Bump
+tile.furenikusroads.speed_bump.8.name=Fartshump av vanlig asfalt
+
+# en: Standard Tarmac Speed Bump
+tile.furenikusroads.speed_bump.9.name=Fartshump av vanlig asfalt
+
+# en: Sidewalk (Brick)
+tile.furenikusroads.street_block_a.0.name=Fortau (murstein)
+
+# en: Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_a.1.name=Fortau (krysslagt murstein)
+
+# en: Tan Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_a.10.name=Gyllenbrunt fortau (små fliser)
+
+# en: Tan Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_a.11.name=Gyllenbrunt fortau (middels flis)
+
+# en: Tan Sidewalk (Large Tile)
+tile.furenikusroads.street_block_a.12.name=Gyllenbrunt fortau (stor flis)
+
+# en: Tan Sidewalk (Large Brick)
+tile.furenikusroads.street_block_a.13.name=Gyllenbrunt fortau (stor murstein)
+
+# en: Tan Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_a.14.name=Gyllenbrunt fortau (vannrett helle)
+
+# en: Tan Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_a.15.name=Gyllenbrunt fortau (loddrett helle)
+
+# en: Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_a.2.name=Fortau (små fliser)
+
+# en: Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_a.3.name=Fortau (middels flis)
+
+# en: Sidewalk (Large Tile)
+tile.furenikusroads.street_block_a.4.name=Fortau (stor flis)
+
+# en: Sidewalk (Large Brick)
+tile.furenikusroads.street_block_a.5.name=Fortau (stor murstein)
+
+# en: Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_a.6.name=Fortau (vannrett helle)
+
+# en: Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_a.7.name=Fortau (loddrett helle)
+
+# en: Tan Sidewalk (Brick)
+tile.furenikusroads.street_block_a.8.name=Gyllenbrunt fortau (murstein)
+
+# en: Tan Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_a.9.name=Gyllenbrunt fortau (krysslagt murstein)
+
+# en: Clean Sidewalk (Brick)
+tile.furenikusroads.street_block_b.0.name=Rent fortau (murstein)
+
+# en: Clean Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_b.1.name=Rent fortau (krysslagt murstein)
+
+# en: Dark Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_b.10.name=Mørkt fortau (små fliser)
+
+# en: Dark Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_b.11.name=Mørkt fortau (middels flis)
+
+# en: Dark Sidewalk (Large Tile)
+tile.furenikusroads.street_block_b.12.name=Mørkt fortau (stor flis)
+
+# en: Dark Sidewalk (Large Brick)
+tile.furenikusroads.street_block_b.13.name=Mørkt fortau (stor murstein)
+
+# en: Dark Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_b.14.name=Mørkt fortau (vannrett helle)
+
+# en: Dark Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_b.15.name=Mørkt fortau (loddrett helle)
+
+# en: Clean Sidewalk (Small Tiles)
+tile.furenikusroads.street_block_b.2.name=Rent fortau (små fliser)
+
+# en: Clean Sidewalk (Medium Tile)
+tile.furenikusroads.street_block_b.3.name=Rent fortau (middels flis)
+
+# en: Clean Sidewalk (Large Tile)
+tile.furenikusroads.street_block_b.4.name=Rent fortau (stor flis)
+
+# en: Clean Sidewalk (Large Brick)
+tile.furenikusroads.street_block_b.5.name=Rent fortau (stor murstein)
+
+# en: Clean Sidewalk (Horizontal Slab)
+tile.furenikusroads.street_block_b.6.name=Rent fortau (vannrett helle)
+
+# en: Clean Sidewalk (Vertical Slab)
+tile.furenikusroads.street_block_b.7.name=Rent fortau (loddrett helle)
+
+# en: Dark Sidewalk (Brick)
+tile.furenikusroads.street_block_b.8.name=Mørkt fortau (murstein)
+
+# en: Dark Sidewalk (Crossed Brick)
+tile.furenikusroads.street_block_b.9.name=Mørkt fortau (krysslagt murstein)
+
+# en: Street Light
+tile.furenikusroads.street_light_1.name=Gatelykt
+
+# en: Street Light (Long)
+tile.furenikusroads.street_light_2.name=Gatelykt (lang)
+
+# en: Street Light
+tile.furenikusroads.street_light_3.name=Gatelykt
+
+# en: Street Light (Long)
+tile.furenikusroads.street_light_4.name=Gatelykt (lang)
+
+# en: Street Light (Slant)
+tile.furenikusroads.street_light_5.name=Gatelykt (skrå)
+
+# en: Street Light (Slant)
+tile.furenikusroads.street_light_6.name=Gatelykt (skrå)
+
+# en: Tactile Sidewalk
+tile.furenikusroads.tactile_crossing_bumps.name=Taktilt fortau
+
+# en: Tar Distiller
+tile.furenikusroads.tar_distiller.name=Tjæredestillator
+
+# en: Electric Tar Distiller
+tile.furenikusroads.tar_distiller_electric.name=Elektrisk tjæredestillator
+
+# en: Tar
+tile.furenikusroads.tar_fluid.name=Tjære
+
+# en: Tarmac Cutter
+tile.furenikusroads.tarmac_cutter.name=Asfaltkutter
+
+# en: Electric Tarmac Cutter
+tile.furenikusroads.tarmac_cutter_electric.name=Elektrisk asfaltkutter
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.0.name=Hjulstopper av betong
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.1.name=Hjulstopper av betong
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.10.name=Gul hjulstopper
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.11.name=Gul hjulstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.12.name=Svart hjulstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.13.name=Svart hjulstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.14.name=Svart hjulstopper
+
+# en: Black Wheel Stop
+tile.furenikusroads.wheel_stop.15.name=Svart hjulstopper
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.2.name=Hjulstopper av betong
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.3.name=Hjulstopper av betong
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.4.name=Hjulstopper av betong
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.5.name=Hjulstopper av betong
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.6.name=Hjulstopper av betong
+
+# en: Concrete Wheel Stop
+tile.furenikusroads.wheel_stop.7.name=Hjulstopper av betong
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.8.name=Gul hjulstopper
+
+# en: Yellow Wheel Stop
+tile.furenikusroads.wheel_stop.9.name=Gul hjulstopper
+
+# en: Arrow (Forward)
+tile.furenikusroads.white_arrow.0.name=Pil (fremover)
+
+# en: Arrow (Side)
+tile.furenikusroads.white_arrow.4.name=Pil (side)
+
+# en: Arrow (Diagonal)
+tile.furenikusroads.white_arrow_diagonal.0.name=Pil (diagonal)
+
+# en: Arrow (Diagonal Line)
+tile.furenikusroads.white_arrow_diagonal.4.name=Pil (diagonal linje)
+
+# en: Arrow (Line)
+tile.furenikusroads.white_arrow_line.0.name=Pil (linje)
+
+# en: Prefab Text: Bike (Small)
+tile.furenikusroads.white_bike.0.name=Ferdig tekst: Bike (liten)
+
+# en: Prefab Text: Bike (Large)
+tile.furenikusroads.white_bike.4.name=Ferdig tekst: Bike (stor)
+
+# en: Bike Icon (Small)
+tile.furenikusroads.white_bike_icon.0.name=Sykkelikon (lite)
+
+# en: Bike Icon (Large)
+tile.furenikusroads.white_bike_icon.4.name=Sykkelikon (stort)
+
+# en: Prefab Text: Bus (Small)
+tile.furenikusroads.white_bus.0.name=Ferdig tekst: Bus (liten)
+
+# en: Prefab Text: Bus (Large)
+tile.furenikusroads.white_bus.4.name=Ferdig tekst: Bus (stor)
+
+# en: Chevron Icon
+tile.furenikusroads.white_chevron.0.name=Vinkelstripeikon
+
+# en: Chevron (Left)
+tile.furenikusroads.white_chevron_left_a.0.name=Vinkelstripe (venstre)
+
+# en: Chevron (Left, Thin)
+tile.furenikusroads.white_chevron_left_a_thin.0.name=Vinkelstripe (venstre, tynn)
+
+# en: Chevron (Mid)
+tile.furenikusroads.white_chevron_mid.0.name=Vinkelstripe (midt)
+
+# en: Chevron (Mid, Thin)
+tile.furenikusroads.white_chevron_mid.12.name=Vinkelstripe (midt, tynn)
+
+# en: Chevron (Mid)
+tile.furenikusroads.white_chevron_mid.4.name=Vinkelstripe (midt)
+
+# en: Chevron (Mid, Thin)
+tile.furenikusroads.white_chevron_mid.8.name=Vinkelstripe (midt, tynn)
+
+# en: Central Divider (Half, Left)
+tile.furenikusroads.white_chevron_mid_left.0.name=Midtdeler (halv, venstre)
+
+# en: Central Divider (Half, Left, Thin)
+tile.furenikusroads.white_chevron_mid_left.12.name=Midtdeler (halv, venstre, tynn)
+
+# en: Central Divider (Half, Left)
+tile.furenikusroads.white_chevron_mid_left.4.name=Midtdeler (halv, venstre)
+
+# en: Central Divider (Half, Left, Thin)
+tile.furenikusroads.white_chevron_mid_left.8.name=Midtdeler (halv, venstre, tynn)
+
+# en: Central Divider (Half, Right)
+tile.furenikusroads.white_chevron_mid_right.0.name=Midtdeler (halv, høyre)
+
+# en: Central Divider (Half, Right, Thin)
+tile.furenikusroads.white_chevron_mid_right.12.name=Midtdeler (halv, høyre, tynn)
+
+# en: Central Divider (Half, Right)
+tile.furenikusroads.white_chevron_mid_right.4.name=Midtdeler (halv, høyre)
+
+# en: Central Divider (Half, Right, Thin)
+tile.furenikusroads.white_chevron_mid_right.8.name=Midtdeler (halv, høyre, tynn)
+
+# en: Chevron (Right)
+tile.furenikusroads.white_chevron_right_a.0.name=Vinkelstripe (høyre)
+
+# en: Chevron (Right, Thin)
+tile.furenikusroads.white_chevron_right_a_thin.0.name=Vinkelstripe (høyre, tynn)
+
+# en: Central Divider (Full)
+tile.furenikusroads.white_chevron_side_line.0.name=Midtdeler (hel)
+
+# en: Prefab Text: City (Small)
+tile.furenikusroads.white_city.0.name=Ferdig tekst: City (liten)
+
+# en: Prefab Text: City (Large)
+tile.furenikusroads.white_city.4.name=Ferdig tekst: City (stor)
+
+# en: Prefab Text: Clear (Small)
+tile.furenikusroads.white_clear.0.name=Ferdig tekst: Clear (liten)
+
+# en: Prefab Text: Clear (Large)
+tile.furenikusroads.white_clear.4.name=Ferdig tekst: Clear (stor)
+
+# en: Crosswalk
+tile.furenikusroads.white_crossing_paint.0.name=Fotgjengerfelt
+
+# en: Prefab Text: C'tre (Small)
+tile.furenikusroads.white_ctre.0.name=Ferdig tekst: C'tre (liten)
+
+# en: Prefab Text: C'tre (Large)
+tile.furenikusroads.white_ctre.4.name=Ferdig tekst: C'tre (stor)
+
+# en: Prefab Text: Entry (Small)
+tile.furenikusroads.white_entry.0.name=Ferdig tekst: Entry (liten)
+
+# en: Prefab Text: Entry (Large)
+tile.furenikusroads.white_entry.4.name=Ferdig tekst: Entry (stor)
+
+# en: Give Way Icon
+tile.furenikusroads.white_give_way.0.name=Vikepliktikon
+
+# en: Junction Enter Right
+tile.furenikusroads.white_junction_a.0.name=Kryss: innkjøring høyre
+
+# en: Junction Exit Left
+tile.furenikusroads.white_junction_a.4.name=Kryss: utkjøring venstre
+
+# en: Junction Enter Right Mid
+tile.furenikusroads.white_junction_a.8.name=Kryss: innkjøring høyre, midt
+
+# en: Junction Enter Left
+tile.furenikusroads.white_junction_b.0.name=Kryss: innkjøring venstre
+
+# en: Junction Exit Right
+tile.furenikusroads.white_junction_b.4.name=Kryss: utkjøring høyre
+
+# en: Junction Enter Left Mid
+tile.furenikusroads.white_junction_b.8.name=Kryss: innkjøring venstre, midt
+
+# en: Filter Lane (Left)
+tile.furenikusroads.white_junction_filter_left.0.name=Svingefelt (venstre)
+
+# en: Filter Lane (Left, Hidden)
+tile.furenikusroads.white_junction_filter_left_empty.0.name=Svingefelt (venstre, skjult)
+
+# en: Filter Lane (Left, Thin)
+tile.furenikusroads.white_junction_filter_left_thin.0.name=Svingefelt (venstre, tynt)
+
+# en: Filter Lane (Right)
+tile.furenikusroads.white_junction_filter_right.0.name=Svingefelt (høyre)
+
+# en: Filter Lane (Right, Hidden)
+tile.furenikusroads.white_junction_filter_right_empty.0.name=Svingefelt (høyre, skjult)
+
+# en: Filter Lane (Right, Thin)
+tile.furenikusroads.white_junction_filter_right_thin.0.name=Svingefelt (høyre, tynt)
+
+# en: Junction Fork (Chevron)
+tile.furenikusroads.white_junction_fork_chevron_mid.0.name=Veidele (vinkelstripe)
+
+# en: Junction Fork (Chevron, Thin)
+tile.furenikusroads.white_junction_fork_chevron_mid_thin.0.name=Veidele (vinkelstripe, tynn)
+
+# en: Junction Fork
+tile.furenikusroads.white_junction_fork_mid.0.name=Veidele
+
+# en: Junction Fork (Thin)
+tile.furenikusroads.white_junction_fork_mid_thin.0.name=Veidele (tynt)
+
+# en: Thin Mid Line to Thick Filter Line L
+tile.furenikusroads.white_junction_mid_line_connection.0.name=Tynn midtlinje til tykk svingefeltlinje V
+
+# en: Thick Mid Line to Thick Filter Line R
+tile.furenikusroads.white_junction_mid_line_connection.12.name=Tykk midtlinje til tykk svingefeltlinje H
+
+# en: Thin Mid Line to Thick Filter Line R
+tile.furenikusroads.white_junction_mid_line_connection.4.name=Tynn midtlinje til tykk svingefeltlinje H
+
+# en: Thick Mid Line to Thick Filter Line R
+tile.furenikusroads.white_junction_mid_line_connection.8.name=Tykk midtlinje til tykk svingefeltlinje H
+
+# en: Filter Lane Thin->Thick L Back Continuous
+tile.furenikusroads.white_junction_side_line_connection.0.name=Svingefelt tynn->tykk V bak, sammenhengende
+
+# en: Filter Lane Thin->Thick L Forward
+tile.furenikusroads.white_junction_side_line_connection.12.name=Svingefelt tynn->tykk V frem
+
+# en: Filter Lane Thin->Thick L Back
+tile.furenikusroads.white_junction_side_line_connection.4.name=Svingefelt tynn->tykk V bak
+
+# en: Filter Lane Thin->Thick L Forward Continuous
+tile.furenikusroads.white_junction_side_line_connection.8.name=Svingefelt tynn->tykk V frem, sammenhengende
+
+# en: Filter Lane Thick->Thick L Back Continuous
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.0.name=Svingefelt tykk->tykk V bak, sammenhengende
+
+# en: Filter Lane Thick->Thick L Forward
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.12.name=Svingefelt tykk->tykk V frem
+
+# en: Filter Lane Thick->Thick L Back
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.4.name=Svingefelt tykk->tykk V bak
+
+# en: Filter Lane Thick->Thick L Forward Continuous
+tile.furenikusroads.white_junction_side_line_connection_thick_thick.8.name=Svingefelt tykk->tykk V frem, sammenhengende
+
+# en: Filter Lane Thin->Thin L Back Continuous
+tile.furenikusroads.white_junction_side_line_connection_thin.0.name=Svingefelt tynn->tynn V bak, sammenhengende
+
+# en: Filter Lane Thin->Thin L Forward
+tile.furenikusroads.white_junction_side_line_connection_thin.12.name=Svingefelt tynn->tynn V frem
+
+# en: Filter Lane Thin->Thin L Back
+tile.furenikusroads.white_junction_side_line_connection_thin.4.name=Svingefelt tynn->tynn V bak
+
+# en: Filter Lane Thin->Thin L Forward Continuous
+tile.furenikusroads.white_junction_side_line_connection_thin.8.name=Svingefelt tynn->tynn V frem, sammenhengende
+
+# en: Prefab Text: Keep (Small)
+tile.furenikusroads.white_keep.0.name=Ferdig tekst: Keep (liten)
+
+# en: Prefab Text: Keep (Large)
+tile.furenikusroads.white_keep.4.name=Ferdig tekst: Keep (stor)
+
+# en: Prefab Text: Lane (Small)
+tile.furenikusroads.white_lane.0.name=Ferdig tekst: Lane (liten)
+
+# en: Prefab Text: Lane (Large)
+tile.furenikusroads.white_lane.4.name=Ferdig tekst: Lane (stor)
+
+# en: Prefab Text: Left (Small)
+tile.furenikusroads.white_left.0.name=Ferdig tekst: Left (liten)
+
+# en: Prefab Text: Left (Large)
+tile.furenikusroads.white_left.4.name=Ferdig tekst: Left (stor)
+
+# en: Merge Arrow Icon
+tile.furenikusroads.white_merge_arrow.0.name=Flettepilikon
+
+# en: Prefab Text: No (Small)
+tile.furenikusroads.white_no.0.name=Ferdig tekst: No (liten)
+
+# en: Prefab Text: No (Large)
+tile.furenikusroads.white_no.4.name=Ferdig tekst: No (stor)
+
+# en: Prefab Text: Only (Small)
+tile.furenikusroads.white_only.0.name=Ferdig tekst: Only (liten)
+
+# en: Prefab Text: Only (Large)
+tile.furenikusroads.white_only.4.name=Ferdig tekst: Only (stor)
+
+# en: Pedestrian Icon
+tile.furenikusroads.white_pedestrian.0.name=Fotgjengerikon
+
+# en: Prefab Text: Right (Small)
+tile.furenikusroads.white_right.0.name=Ferdig tekst: Right (liten)
+
+# en: Prefab Text: Right (Large)
+tile.furenikusroads.white_right.4.name=Ferdig tekst: Right (stor)
+
+# en: Prefab Text: Slow (Small)
+tile.furenikusroads.white_slow.0.name=Ferdig tekst: Slow (liten)
+
+# en: Prefab Text: Slow (Large)
+tile.furenikusroads.white_slow.4.name=Ferdig tekst: Slow (stor)
+
+# en: Prefab Text: Stop (Small)
+tile.furenikusroads.white_stop.0.name=Ferdig tekst: Stop (liten)
+
+# en: Prefab Text: Stop (Large)
+tile.furenikusroads.white_stop.4.name=Ferdig tekst: Stop (stor)
+
+# en: Prefab Text: Taxi (Small)
+tile.furenikusroads.white_taxi.0.name=Ferdig tekst: Taxi (liten)
+
+# en: Prefab Text: Taxi (Large)
+tile.furenikusroads.white_taxi.4.name=Ferdig tekst: Taxi (stor)
+
+# en: Prefab Text: Town (Small)
+tile.furenikusroads.white_town.0.name=Ferdig tekst: Town (liten)
+
+# en: Prefab Text: Town (Large)
+tile.furenikusroads.white_town.4.name=Ferdig tekst: Town (stor)
+
+# en: Prefab Text: Turn (Small)
+tile.furenikusroads.white_turn.0.name=Ferdig tekst: Turn (liten)
+
+# en: Prefab Text: Turn (Large)
+tile.furenikusroads.white_turn.4.name=Ferdig tekst: Turn (stor)
+
+# en: Handicapped Icon
+tile.furenikusroads.white_wheelchair_icon.0.name=HC-ikon
+
+# en: §eChevron (Left)
+tile.furenikusroads.yellow_chevron_left_a.name=§eVinkelstripe (venstre)
+
+# en: §eChevron (Left, Thin)
+tile.furenikusroads.yellow_chevron_left_a_thin.name=§eVinkelstripe (venstre, tynn)
+
+# en: §eChevron (Right)
+tile.furenikusroads.yellow_chevron_right_a.name=§eVinkelstripe (høyre)
+
+# en: §eChevron (Right, Thin)
+tile.furenikusroads.yellow_chevron_right_a_thin.name=§eVinkelstripe (høyre, tynn)
+
+# en: §eCentral Divider (Full)
+tile.furenikusroads.yellow_chevron_side_line.name=§eMidtdeler (hel)
+
+# en: §eFilter Lane (Left)
+tile.furenikusroads.yellow_junction_filter_left.name=§eSvingefelt (venstre)
+
+# en: §eFilter Lane (Left, Hidden)
+tile.furenikusroads.yellow_junction_filter_left_empty.name=§eSvingefelt (venstre, skjult)
+
+# en: §eFilter Lane (Left, Thin)
+tile.furenikusroads.yellow_junction_filter_left_thin.name=§eSvingefelt (venstre, tynt)
+
+# en: §eFilter Lane (Right)
+tile.furenikusroads.yellow_junction_filter_right.name=§eSvingefelt (høyre)
+
+# en: §eFilter Lane (Right, Hidden)
+tile.furenikusroads.yellow_junction_filter_right_empty.name=§eSvingefelt (høyre, skjult)
+
+# en: §eFilter Lane (Right, Thin)
+tile.furenikusroads.yellow_junction_filter_right_thin.name=§eSvingefelt (høyre, tynt)
+
+# en: Used to destroy tarmac blocks (left click). Can also reduce the height by one (right click)
+item.tooltip.pneumatic_drill=Ødelegger asfaltblokker (venstreklikk). Kan også senke høyden med én (høyreklikk)

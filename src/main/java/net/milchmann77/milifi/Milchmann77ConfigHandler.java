@@ -51,6 +51,34 @@ public class Milchmann77ConfigHandler
   @Name("Thaw snow blocks with Winter Wonderland?")
   public static boolean snowThawBlocks = true;
 
+  @Comment({"Snow falls: a snow layer or snow block drops like sand when the block below it is "
+          + "removed, and a snow block put into the air falls right away. Falling layers add up "
+          + "when they land on a layer - 5 and 6 make a full block with 3 on top. Where snow cannot "
+          + "lie - on a torch, a sapling, a flower, a fence, a slab, in water - it breaks into "
+          + "snowballs as if mined: a layer of n gives n + 1, a snow block as many as set below; in "
+          + "lava it evaporates. A layer that loses its hold without room to fall breaks right "
+          + "there. Snow that already floats only falls once something below it changes. "
+          + "[Default: true]"})
+  @Name("Snow falls?")
+  public static boolean snowGravity = true;
+
+  @Comment({"How many snowballs a snow block gives when mined, melted, blown up or broken by "
+          + "falling (vanilla: 4). Mods that press snowballs into snow blocks then need at least as "
+          + "many: the IC2 compressor, the Storage Drawers compacting drawer, the Cyclic packager "
+          + "and the Blood Magic sigil of compression; in ProjectE a snow block is worth at least "
+          + "that many snowballs. Otherwise snowballs could be multiplied out of nothing. "
+          + "[Default: 16]"})
+  @Name("Snowballs per snow block")
+  @RangeInt(min = 1, max = 16)
+  @RequiresMcRestart
+  public static int snowBlockSnowballs = 16;
+
+  @Comment({"Keep the vanilla crafting recipe of 4 snowballs into a snow block. Off, because with "
+          + "more than 4 snowballs per snow block it would multiply snowballs. [Default: false]"})
+  @Name("Craft snow blocks from 4 snowballs?")
+  @RequiresMcRestart
+  public static boolean snowBlockRecipe = false;
+
   //GRASS
   @Comment({"After rain, grass grows on grass blocks that are open to the sky - through random "
           + "ticks, the way dirt turns into grass: first a sprout, which then grows on stage by "
@@ -787,6 +815,37 @@ public class Milchmann77ConfigHandler
   @RequiresMcRestart
   public static int[] oreOverworldLikeDimensions = new int[] { 7, -6, -12, 111, -11325 };
 
+  @Comment({"Mystcraft ages get milifi's ore list like the overworld: every age, also the ones written later, "
+          + "gets the entries of the overworld, the nether and the end with the same amounts - each only places ores "
+          + "in its own rock: stone, sand ... the overworld ores, netherrack the nether ores (Netherending Ores too), "
+          + "end stone the end ores - and the ore takeover (ores only from that list, in cubic worlds together with "
+          + "TSITL), whenever the overworld is in the list of the ore takeover. With Mystcraft's symbol Dense Ores "
+          + "the amounts are doubled. Cubes and chunks that already exist stay as they are. Off: the ores of all "
+          + "mods, as before. [Default: true]"})
+  @Name("Mystcraft ages like the overworld for ores?")
+  @RequiresMcRestart
+  public static boolean oreMystcraftAgesLikeOverworld = true;
+
+  @Comment({"RFTools dimensions get milifi's ore list like the overworld, just like the Mystcraft ages: the entries "
+          + "of the overworld, the nether and the end with the same amounts, each only in its own rock, and the ore "
+          + "takeover (ores only from that list - also instead of RFTools' dimensional shards, OresAPlenty and the "
+          + "ore blocks of the feature Oregen), whenever the overworld is in the list of the ore takeover. With the "
+          + "feature dimlet OresAPlenty the amounts are doubled. Terrain made of an ore block (material dimlet) "
+          + "stays. Cubes and chunks that already exist stay as they are. Off: the ores of all mods, as before. "
+          + "[Default: true]"})
+  @Name("RFTools dimensions like the overworld for ores?")
+  @RequiresMcRestart
+  public static boolean oreRftoolsLikeOverworld = true;
+
+  @Comment({"Poor ores (Railcraft, orePoor...) compared with a normal ore of the same metal: 0.25 = a quarter as "
+          + "many blocks, in ordinary veins (no giant veins); 0 = none; 1 = as many. The metal they don't carry goes "
+          + "to the normal ores - in total there is as much of each metal as before. An ore that only exists as a "
+          + "poor ore keeps all of it. [Range: 0 - 1, Default: 0.5]"})
+  @Name("Ores: poor ores compared with normal ones?")
+  @RangeDouble(min = 0, max = 1)
+  @RequiresMcRestart
+  public static double orePoorShare = 0.5;
+
   @Comment({"Radioactive elements in the inventory give IndustrialCraft 2's radiation sickness, "
           + "like its uranium does; a full hazmat suit protects. Blocks are nine times as "
           + "radioactive as ingots and dust, ores never radiate. Without IC2 it is wither "
@@ -828,6 +887,28 @@ public class Milchmann77ConfigHandler
           + "too, and a radiation sign on everything that irradiates. [Default: true]"})
   @Name("Show chemical symbols?")
   public static boolean elementSymbolTooltips = true;
+
+  @Comment({"Minerals split into their elements in the Centrifugal Separator of Thermal Expansion: one crystal "
+          + "or dust is one formula unit, every atom of a solid element gives one dust (or the item or gem the "
+          + "pack has for it: silicon as itemSilicon), every atom of a gas 1000 mB. Anglesite PbSO4 gives 1 lead "
+          + "dust, 1 sulfur dust and 4000 mB oxygen. For that the separator gets two more output slots and a "
+          + "second tank, both tanks hold 32000 mB; oxygen goes into the first tank, other gases into the second. "
+          + "Elements the pack only has as ingots (magnesium) get milifi's dust. Recipes other mods already have "
+          + "stay. Restart needed. [Default: true]"})
+  @Name("Centrifuge: split minerals into elements?")
+  @RequiresMcRestart
+  public static boolean centrifugeMinerals = true;
+
+  @Comment({"Galacticraft's compressors make minerals from their elements - the reverse of the centrifuge: put one "
+          + "formula unit into the grid, solid elements as dust, ingot, item or gem (one per atom), gases and liquids "
+          + "in any container - bucket, cell, tank, Mekanism gas tank - 1000 mB per atom. Only the contents are used "
+          + "up, the container stays. Stacks count: a slot may hold more, the compressor takes what one run needs. "
+          + "Nothing else may lie in the grid except empty containers and one piece of the mineral as a template: it "
+          + "stays and decides which form comes out (without one the first, e.g. nether quartz; ruby before "
+          + "sapphire). One normal run of the compressor; Galacticraft's own recipes come first. JEI shows the "
+          + "recipes after a restart. [Default: true]"})
+  @Name("Compressor: make minerals from their elements?")
+  public static boolean compressorMinerals = true;
 
   @Comment({"Radiation hurts mobs as well, not only players: radioactive things nearby and "
           + "radioactive items they hold or wear, the same way as for players. No mob is immune - "
@@ -878,6 +959,19 @@ public class Milchmann77ConfigHandler
   @RequiresMcRestart
   public static boolean axesAndShears = true;
 
+  @Comment({"Gold tools, weapons and armor of every mod sit exactly between iron and diamond: durability, "
+          + "attack damage, attack speed, armor and toughness are the average of the iron and the diamond "
+          + "version, the harvest level is that of iron. Gold keeps its strengths - mining speed and "
+          + "enchantability stay. Counts for every item with \"gold\" in its registry name and a "
+          + "durability; iron and diamond are the items of the same mod named alike, with iron/diamond "
+          + "instead of golden/gold (golden_sword -> iron_sword, diamond_sword). Without them, items "
+          + "made of vanilla gold measure against the vanilla tools or armor of their kind; all others "
+          + "stay as they are and are listed in the log. Special values of single mods (arrow damage of "
+          + "bows, luck of fishing rods ...) stay. [Default: true]"})
+  @Name("Gold tools: between iron and diamond?")
+  @RequiresMcRestart
+  public static boolean goldTools = true;
+
   @Comment({"Tough Expansion's Thirst Quencher only takes purified water (ToughAsNails' purified_water) - "
           + "from tanks, pipes, a right click on a tank or a block of purified water - and gives purified "
           + "water back. A right click on plain water no longer fills it. Off: plain water as well, like "
@@ -908,6 +1002,16 @@ public class Milchmann77ConfigHandler
   @RequiresMcRestart
   public static boolean ic2CablesLossless = true;
 
+  @Comment({"No passive energy loss: machines that are switched on but have nothing to do no longer drain their "
+          + "storage. Galacticraft: cargo loader and unloader (only with a rocket to load or unload), short range "
+          + "telepad (only while teleporting - a teleport still costs its energy), launch controller (only with a "
+          + "rocket on its pad), terraformer (only while its bubble grows or it has something to plant or turn "
+          + "green), More Planets' space warp pad (a warp still costs its energy) and the slow discharge of all "
+          + "machines. Railcraft: charge networks lose nothing (its own config only goes down to 0.2). EnderIO: the "
+          + "simple machines lose nothing per tick. Efficiencies stay as they are. Works at once. [Default: true]"})
+  @Name("No passive energy loss (Galacticraft, Railcraft, EnderIO)?")
+  public static boolean noPassiveEnergyLoss = true;
+
   @Comment({"Anvils cost experience points instead of levels: as many points as it takes to climb "
           + "from level 0 to the shown cost - the same on every level. 30 levels cost 1,395 points "
           + "(27,900 mB of liquid experience at 20 mB per point), whether you are on level 30 or 300. "
@@ -917,6 +1021,17 @@ public class Milchmann77ConfigHandler
           + "JEI's anvil recipes. Off: vanilla levels. [Default: true]"})
   @Name("Anvil: cost in experience points instead of levels?")
   public static boolean anvilXpPoints = true;
+
+  @Comment({"Enchanted books work on every item that doesn't stack - tools, weapons, armour and the matter "
+          + "tools of milifi and ProjectE alike, from every mod -, as in creative mode. Only the kind of "
+          + "item no longer matters: enchantments that exclude each other (Silk Touch and Fortune, "
+          + "Sharpness and Smite ...) still don't go together, the highest level and the cost stay as "
+          + "Minecraft, Apotheosis or Anvil Patch compute them. Items that stack (wood, dirt ...) stay as "
+          + "they are; items that refuse books on purpose (Tinkers' tools) take them too. Applies to "
+          + "every anvil with the vanilla window (also Apotheosis' and Mekanism's robit) and to Anvil "
+          + "Patch. Off: vanilla rules. [Default: true]"})
+  @Name("Anvil: enchanted books on every single item?")
+  public static boolean anvilBooksAnyItem = true;
 
   @Comment({"Thermal Expansion's Arcane Ensorcellator combines two identical enchanted books into the "
           + "next level (Efficiency I + Efficiency I = Efficiency II), exactly as the anvil would - same "
@@ -955,6 +1070,34 @@ public class Milchmann77ConfigHandler
   @Name("ATM: oldest crypto price for trading, in minutes?")
   @RangeInt(min = 1, max = 1440)
   public static int atmQuoteMaxAgeMinutes = 10;
+
+  @Comment({"Cubic Chunks: in dimensions players create themselves, every newly generated cube (16x16x16 "
+          + "blocks) costs something. Mystcraft ages (descriptive book): money from their owner - from his "
+          + "ForgeEssentials account if it holds enough, otherwise as EMC from ProjectE (EMC only while he is "
+          + "online); the owner is the player who used the new descriptive book first (ages from before and "
+          + "from commands are free). RFTools dimensions: only RF, from the energy buffer of the dimension that "
+          + "its dimension builder fills - in return they need no upkeep, low power has no consequences and "
+          + "the buffer has no limit. If a whole cube can't be paid, no new cubes appear in that dimension "
+          + "until there is enough again; what is already generated stays and loads for free. Before entering "
+          + "(Mystcraft link, RFTools matter transmitter or charged porter) the cubes that will probably be "
+          + "generated around the arrival point at the current view distances are counted - if the balance "
+          + "doesn't cover them, the player can't go in. A new Mystcraft age is only created if its creator "
+          + "can pay for his first arrival. OFF: free, RFTools as usual. SERVER: only on a dedicated server, "
+          + "never in singleplayer or LAN. ALWAYS: also there, to try it out. Applies to dimensions loaded "
+          + "afterwards. [Default: OFF]"})
+  @Name("Own dimensions: new cubes cost money?")
+  @Config.RequiresWorldRestart
+  public static net.milchmann77.milifi.compat.cubic.CubeBilling.BillingMode cubeBillingMode =
+          net.milchmann77.milifi.compat.cubic.CubeBilling.BillingMode.OFF;
+
+  @Comment({"What one new cube in an own dimension costs, in euros - 4096 is one euro per block. Mystcraft: "
+          + "taken whole from the ForgeEssentials account (converted with \"ATM: euros per ForgeEssentials "
+          + "unit\", rounded up to whole units) or whole as EMC (1 EMC = 1 euro), never split between the two. "
+          + "RFTools: 1000 RF per euro from the energy buffer of the dimension (1000 RF = 1 EMC), so 4096000 RF "
+          + "per cube at 4096. Applies at once. [Default: 4096]"})
+  @Name("Own dimensions: euros per new cube?")
+  @RangeInt(min = 1)
+  public static int cubeBillingPrice = 4096;
 
   //MAPS
   @Comment({"Maps hanging in an item frame update themselves when something changes in their area - "
@@ -1024,6 +1167,52 @@ public class Milchmann77ConfigHandler
   @RequiresMcRestart
   public static int journeyMapWebMinZoom = -8;
 
+  @Comment({"JourneyMap shows waypoint distances (beacons in the world and the waypoint list) in kilometres "
+          + "from this many metres on: below 100 km with one decimal (12.3km), above in whole kilometres "
+          + "(12,345km instead of 12345678m); comma and point follow the game language. 0 = always metres. "
+          + "[Range: 0 ~ 100000000, Default: 10000]"})
+  @Name("JourneyMap: kilometres from (metres)")
+  @RangeInt(min = 0, max = 100000000)
+  public static int journeyMapKilometersFrom = 10000;
+
+  //WAYSTONES
+  @Comment({"Show the target of the waystone compass (name and distance) under the crosshair while it is in a "
+          + "hand. [Default: true]"})
+  @Name("Waystone compass: show target and distance?")
+  public static boolean waystoneCompassHud = true;
+
+  @Comment({"The waystone compass also points to towns whose waystone the server has not seen yet: in Terra++ "
+          + "worlds the towns of The Sky Is The Limit (one village with a waystone per real town), in other "
+          + "worlds without Cubic Chunks the nearest village that is not generated yet. Off: only waystones "
+          + "the server has seen in loaded chunks. [Default: true]"})
+  @Name("Waystone compass: also towns not explored yet?")
+  public static boolean waystoneCompassTowns = true;
+
+  @Comment({"Every new village gets its waystone. Waystones only adds it as one more random building of the village "
+          + "(\"Generate in Villages\" is just the chance that it may appear at all), so many villages got none - "
+          + "also the villages of The Sky Is The Limit in Terra++ worlds. Now a village that should have one but did "
+          + "not get it has the building closest to its centre replaced by the waystone; if it fits nowhere, that "
+          + "village is not generated (The Sky Is The Limit then rolls the town again). Villages that already have "
+          + "a waystone stay exactly as they were, already generated ones are not changed. [Default: true]"})
+  @Name("Waystones: a waystone in every village?")
+  public static boolean waystoneEveryVillage = true;
+
+  @Comment({"Waystones take experience points instead of levels, like the anvil: by distance (blocks per "
+          + "point below), and where there is no distance (into another dimension) or with 0 blocks per point "
+          + "the levels Waystones computes, as the points needed to get from level 0 to that level (1 level "
+          + "= 7 points, 2 = 16, 3 = 27). This applies wherever Waystones charges experience: waystones, warp "
+          + "stones, warp scrolls and the inventory button. Off: levels as in Waystones. [Default: true]"})
+  @Name("Waystones: cost in experience points instead of levels?")
+  public static boolean waystoneXpPoints = true;
+
+  @Comment({"With experience points: a teleport costs one point per this many blocks between you and the "
+          + "target waystone (straight line, like Waystones measures it); 16 = 1 point per 16 blocks, 5 km "
+          + "= 312 points. Waystones' Blocks per XP Level, Maximum XP Cost and Short Travel is Free do not "
+          + "apply then. 0 = the levels Waystones computes, as points. [Range: 0 ~ 1000000, Default: 16]"})
+  @Name("Waystones: blocks per experience point")
+  @RangeInt(min = 0, max = 1000000)
+  public static int waystoneXpBlocksPerPoint = 16;
+
   //LOADING SCREEN
   @Comment({"Show an extra bar in Forge's loading screen that grows with the time the game has been "
           + "starting, measured against the average of all earlier starts - milifi measures every start "
@@ -1033,6 +1222,52 @@ public class Milchmann77ConfigHandler
           + "setting straight from this file; starts are measured either way. [Default: true]"})
   @Name("Loading screen: show load time bar?")
   public static boolean splashLoadTimeBar = true;
+
+  @Comment({"Show two bars on the dirt screen while a world is created or loaded, in the style of Forge's loading "
+          + "screen (colors from config/splash.properties): the upper one for the whole thing with the time so far, "
+          + "the lower one for the step it is at - preparing mods, loading dimensions, preparing the spawn area "
+          + "(with Cubic Chunks cube by cube) and starting mods - with the numbers counting up. Only for worlds "
+          + "of your own, purely cosmetic, works right away. [Default: true]"})
+  @Name("Loading screen: progress bars while a world loads?")
+  public static boolean worldLoadBar = true;
+
+  @Comment({"Tips of the Tips mod (the text at the bottom of loading screens) sit flush with the bottom edge: a "
+          + "longer tip grows upwards instead of running off the bottom of the screen; a tip of two lines stays "
+          + "where it was. Off: as in the Tips mod (title at a fixed height, the text below it). [Default: true]"})
+  @Name("Loading screen: tips flush with the bottom edge?")
+  public static boolean tipsAtBottom = true;
+
+  //SVG TEXTURES
+  @Comment({"Textures may be SVG files instead of PNG: whenever Minecraft or a mod asks for name.png and a "
+          + "name.svg lies in the same or a higher resource pack, milifi draws the SVG and uses it instead - "
+          + "blocks, items, GUIs, entities, fonts, color maps. How large, see the resolution below. In the same "
+          + "pack the SVG wins, so the PNG can stay there for players without milifi. Animations and other "
+          + "settings still come from name.png.mcmeta (an animation is a strip of frames, one below the other). "
+          + "Simple CSS in <style> works (type, class and id selectors); nothing is loaded from outside the SVG. "
+          + "An SVG that cannot be drawn is skipped with a warning in the log. Takes effect with the next "
+          + "resource reload (F3+T). [Default: true]"})
+  @Name("Textures: SVG instead of PNG?")
+  public static boolean svgTextures = true;
+
+  @Comment({"How finely milifi draws SVG textures, as the width of a block or item in pixels: 16 (like Minecraft's "
+          + "own textures), 32, 64, 128, 256, 512 or 1024. All other textures (GUIs, entities ...) grow by the same "
+          + "factor compared to the PNG the SVG replaces - 64 is four times as wide and high, at most 2048 pixels. "
+          + "An SVG that is not square is centered in the square of the block or item. svg: exactly as large as the "
+          + "SVG says itself (width and height, otherwise the viewBox). If too many large ones do not fit into the "
+          + "texture atlas, milifi draws the rest smaller. With true vectors (below) this only matters at a "
+          + "distance, in windows and for animations - 64 is plenty then. Takes effect with the next resource "
+          + "reload (F3+T). [Default: 64]"})
+  @Name("Textures: resolution of SVG textures")
+  public static String svgResolution = "64";
+
+  @Comment({"Up close, the graphics card draws SVG textures on blocks and items directly from their shapes instead of "
+          + "pixels: perfectly sharp no matter how near you are. At a distance (where the block covers fewer than "
+          + "about 15 to 25 pixels on the screen), for animations, particles and in Farplane Two the texture in the "
+          + "resolution above is used. Not with a shader pack or OptiFine's antialiasing / anisotropic filtering, "
+          + "and not for SVGs with images, masks, filters or patterns - they stay textures. Needs OpenGL 3.0. "
+          + "Switching off works right away, switching on with the next resource reload (F3+T). [Default: true]"})
+  @Name("Textures: true vectors on blocks and items?")
+  public static boolean svgVectors = true;
 
   //FALLS
   @Comment({"Minecraft counts a fall from every movement a player's game reports, but clears it on ladders "
@@ -1075,6 +1310,19 @@ public class Milchmann77ConfigHandler
   @Name("Wallet: show money dropped and picked up?")
   public static boolean walletMoneyHud = true;
 
+  //IC2 TRADE-O-MAT
+  @Comment({"IndustrialCraft 2's Trade-O-Mat trades goods for money instead of goods for goods. Whoever places it "
+          + "owns it and sets the goods per trade, the price (e.g. 12,345.67) and the direction: selling (customers "
+          + "pay, the goods come from chests next to it) or buying (customers bring the goods, they go into the "
+          + "chests, the money comes from the machine's till). Other players only see the price. They pay with coins "
+          + "or put in their whole wallet - it pays once if it holds enough; their credit is shown, and \"Money back\" "
+          + "or closing the window returns it. The till is the coins in the chests next to it: what customers pay "
+          + "goes in there, change and the money for goods bought come from there - the machine never makes coins. "
+          + "Needs Thermal Foundation's coins. Works at once. Off: IC2's goods for goods. Either way a Trade-O-Mat "
+          + "never has infinite stock any more, not even for operators. [Default: true]"})
+  @Name("IC2 Trade-O-Mat: trade for money?")
+  public static boolean ic2TradeOMatMoney = true;
+
   //DESH
   @Comment({"Unrefined Desh (Galacticraft) from EnderIO's alloy smelter: dilithium (gemDilithium) + einsteinium "
           + "(ingot or dust) + 1000 mB hydrogen -> 1 unrefined Desh. The hydrogen comes in any container - cell, "
@@ -1083,6 +1331,14 @@ public class Milchmann77ConfigHandler
           + "Planets. Restart needed. [Default: true]"})
   @Name("Desh: alloy smelter recipe from dilithium?")
   public static boolean deshAlloyRecipe = true;
+
+  @Comment({"Oxygen tanks work as fluid containers filled with oxygen: every item with oxygen_tank in its registry "
+          + "name (Galacticraft, ExtraPlanets, GalaxySpace). The amount is the tank's damage: full at 0, one point "
+          + "= 1 mB of Galacticraft's fluid \"oxygen\". Pipes, tanks and machines of other mods can fill and empty "
+          + "them; filling also takes what milifi counts as oxygen (ic2oxygen, liquid oxygen). Works at once. "
+          + "[Default: true]"})
+  @Name("Oxygen tanks as fluid containers?")
+  public static boolean oxygenTankContainers = true;
 
   //CRAFTING
   @Comment({"When several crafting recipes fit the same items (e.g. a single cactus), a small button below the "
@@ -1093,6 +1349,358 @@ public class Milchmann77ConfigHandler
           + "result slot. [Default: true]"})
   @Name("Crafting: choose between recipes for the same items?")
   public static boolean craftingRecipeChoice = true;
+
+  //OTHER MODS
+  @Comment({"Hide the warning FarPlane Two sends every time you enter a world (\"FarPlaneTwo pre-pre-pre-alpha "
+          + "build: use at your own risk!\"). Client side. [Default: true]"})
+  @Name("FarPlane Two: hide the warning when entering a world?")
+  public static boolean farPlaneHideJoinWarning = true;
+
+  @Comment({"FarPlane Two shows far terrain. In worlds without a rough generator of their own (CubicWorldGen, flat "
+          + "worlds, milifi's End planet) it generates the real cubes for that instead - out to the full far view, "
+          + "which hardly ends, makes the world huge, lets Terra++ load map data and costs the owner of an own "
+          + "dimension every cube. On: there the far view only shows what already exists and generates nothing. "
+          + "Server side, for worlds loaded afterwards. [Default: true]"})
+  @Name("FarPlane Two: far view only from existing terrain?")
+  @Config.RequiresWorldRestart
+  public static boolean farPlaneNoGeneration = true;
+
+  @Comment({"TekTopia gives every new player a guide book on the first login that only contains a link to a "
+          + "website. Off: new players don't get it; books already handed out stay. [Default: false]"})
+  @Name("TekTopia: give new players the guide book?")
+  public static boolean tektopiaStarterBook = false;
+
+  @Comment({"Gulliver Reborn checks every tick for every living creature whether a giant crushes something "
+          + "below it, which costs a lot with many mobs. milifi lets it check only every n ticks (1 = every tick, "
+          + "as the mod does). The damage stays the same: a creature can only be hurt every 10 ticks anyway. On "
+          + "the client, while the creature sneaks and with crushing off in Gulliver's config it doesn't check "
+          + "at all - nothing would happen there. [Range: 1 ~ 20, Default: 5]"})
+  @Name("Gulliver Reborn: check for crushing every n ticks")
+  @RangeInt(min = 1, max = 20)
+  public static int gulliverCrushInterval = 5;
+
+  @Comment({"TheOneProbe does not show the vehicle you are sitting in. In a train of Immersive Railroading your "
+          + "eyes are inside the vehicle, so Minecraft always aims at it and the probe window at the top showed it "
+          + "all the time. Other vehicles you look at are still shown, animals you ride too. [Default: true]"})
+  @Name("TheOneProbe: hide the vehicle you sit in?")
+  public static boolean topHideVehicle = true;
+
+  @Comment({"Vehicles and parts from the packs of Immersive Vehicles are made by milifi's recipes instead of the "
+          + "packs' own: from many different parts and materials of many mods, rare elements included - vehicles "
+          + "depending on their kind and weight, parts on their kind and size (engines, wheels, body parts, weapons, "
+          + "ammo, instruments, signs, items and decor of all packs). Parts a pack already asks for stay. At most 14 "
+          + "different ingredients per recipe, so the bench shows them all at once; everything fits into the "
+          + "inventory. Ingredients that don't exist in the game are left out, and typos of the packs in the extra "
+          + "ingredients of variants (paint) are corrected - such variants could never be made. Your own "
+          + "config/mtscraftingoverrides.json still comes first. Off: the packs' recipes. [Default: true]"})
+  @Name("Immersive Vehicles: vehicles by milifi's recipes?")
+  @RequiresMcRestart
+  public static boolean ivRecipes = true;
+
+  @Comment({"Only milifi's recipes at the benches of Immersive Vehicles: what has no recipe from milifi can't be made "
+          + "there - that is only what the packs themselves keep out of reach (barrier, lore, admin tools) and what "
+          + "packs added later bring along. The packs' crafting table recipes no longer work for items with a recipe "
+          + "from milifi; those of the benches and tools of Immersive Vehicles itself stay. Off: everything else "
+          + "keeps the recipes of its pack. Needs milifi's recipes on. [Default: true]"})
+  @Name("Immersive Vehicles: only milifi's recipes?")
+  @RequiresMcRestart
+  public static boolean ivRecipesOnly = true;
+
+  //MEKANISM WALKIE-TALKIE
+  @Comment({"Makes Mekanism's walkie-talkie work (Mekanism 9.8.3). Mekanism only saw the very first moment of the "
+          + "talk key, so it never sent anything; now it sends as long as the key is held and no window is open "
+          + "(chat), in pieces of 20 ms right away instead of quarter seconds, without keeping a processor core busy. "
+          + "Playback no longer trips over half samples (that shifted everything after it into noise). In LAN only "
+          + "the host needs the voice server switched on (WalkieTalkieServerEnabled in config/mekanism.cfg), guests "
+          + "follow the server. Off: as in Mekanism. [Default: true]"})
+  @Name("Mekanism: working walkie-talkie?")
+  public static boolean mekanismWalkieTalkie = true;
+
+  @Comment({"Replaces the time-lapse of SleepingOverhaul. SleepingOverhaul speeds up the whole server through "
+          + "Tickrate Changer (every dimension, saving, networking), so a busy server hardly gets faster - and with "
+          + "its vote action NONE it never starts at all. On: while everyone sleeps (or its sleep vote has passed), "
+          + "milifi runs extra overworld ticks after each server tick - everything as usual (time, weather, plants, "
+          + "machines, animals, monsters, sleeping players with hunger and thirst), but without the other "
+          + "dimensions, saving and networking per extra tick. Getting up ends it. Needs SleepingOverhaul; "
+          + "Tickrate Changer is no longer needed for it. [Default: true]"})
+  @Name("SleepingOverhaul: faster time-lapse")
+  public static boolean sleepTimeLapse = true;
+
+  @Comment({"The time-lapse runs at most this many times as fast as normal; 50 = a night in about 10 seconds. "
+          + "If the server cannot manage that within the time per tick below, it runs correspondingly slower. "
+          + "[Range: 2 ~ 1000, Default: 50]"})
+  @Name("SleepingOverhaul: time-lapse at most times as fast")
+  @RangeInt(min = 2, max = 1000)
+  public static int sleepTimeLapseSpeed = 50;
+
+  @Comment({"Milliseconds the time-lapse may compute after each server tick. More = faster, but the server "
+          + "answers more slowly - the players are asleep anyway. The log then says \"Can't keep up\", that is "
+          + "intended. [Range: 5 ~ 2000, Default: 100]"})
+  @Name("SleepingOverhaul: time-lapse milliseconds per tick")
+  @RangeInt(min = 5, max = 2000)
+  public static int sleepTimeLapseBudget = 100;
+
+  @Comment({"Tough As Nails ignores drinks from drink_stats.json (juices, milk, wine ...) as long as the thirst bar "
+          + "is full, so their points were lost. On: they count anyway - the bar stays full and the hydration (the "
+          + "light blue outline of the drops) rises as it does at 19 of 20 thirst, by thirst x hydration x 2, up to "
+          + "20. Water bottles and potions stay as they are. [Default: true]"})
+  @Name("Tough As Nails: drinks count into hydration with a full thirst bar?")
+  public static boolean tanDrinksWhenFull = true;
+
+  @Comment({"Immersive Railroading trains drive through BetterPortals portals as one train: the world they came "
+          + "from keeps running the whole train until the last car is through, the cars already on the other "
+          + "side follow the track there, and passengers ride along. Near a portal trains break no blocks. Lay the "
+          + "track up to the portal and continue it behind the portal on the other side; leave the track out behind "
+          + "the portal on this side. Off: every car goes through on its own and the train comes apart, as without "
+          + "milifi. Needs BetterPortals. [Default: true]"})
+  @Name("Immersive Railroading: trains drive through portals in one piece?")
+  public static boolean irPortalTrains = true;
+
+  @Comment({"Draw a piece of Immersive Railroading track inside the bottom portal block of a BetterPortals portal "
+          + "when track lies right in front of the portal on this side and right behind the other portal in the other "
+          + "world. Real track cannot lie in a portal block, so without this there is a gap of one block. Only drawn, "
+          + "trains do not need it. Needs BetterPortals. [Default: true]"})
+  @Name("Immersive Railroading: draw track inside the portal block?")
+  public static boolean irPortalPhantomRails = true;
+
+  @Comment({"Track gauge (Immersive Railroading): the sideways (lateral) acceleration in m/s^2 that its recommended top "
+          + "speed allows in a curve, v = sqrt(a * r). Immersive Railroading track has no cant (superelevation), so all of "
+          + "it pulls sideways. 0.65 is comfortable for passengers, 0.85 is what railways allow on track without cant "
+          + "(about 130 mm cant deficiency on standard gauge), 1.0 to 1.5 is sporty. [Range: 0.1 ~ 5.0, Default: 0.85]"})
+  @Name("Track gauge: lateral acceleration for the recommended speed (m/s^2)")
+  @RangeDouble(min = 0.1D, max = 5.0D)
+  public static double trackGaugeLateralAcceleration = 0.85D;
+
+  @Comment({"How far away the track gauge measures the track you look at, in blocks. [Range: 5 ~ 128, Default: 64]"})
+  @Name("Track gauge: range in blocks")
+  @RangeInt(min = 5, max = 128)
+  public static int trackGaugeRange = 64;
+
+  @Comment({"Track gauge: while you hold it or wear it as a bauble, all Immersive Railroading track around you is "
+          + "coloured by the speed its curves allow (same lateral acceleration), rounded down to 10 km/h steps: red "
+          + "is slow, then yellow, green is fast or straight. A white mark stands exactly where the step changes, "
+          + "the number (km/h) floats above every slower section. [Default: true]"})
+  @Name("Track gauge: colour the track by speed?")
+  public static boolean trackGaugeOverlay = true;
+
+  @Comment({"How far around you the track gauge colours the track, in blocks. [Range: 16 ~ 512, Default: 128]"})
+  @Name("Track gauge: colouring range in blocks")
+  @RangeInt(min = 16, max = 512)
+  public static int trackGaugeOverlayRange = 128;
+
+  @Comment({"From this speed in km/h on, the track gauge colours a curve green without a number - like a straight. "
+          + "[Range: 30 ~ 400, Default: 160]"})
+  @Name("Track gauge: green from (km/h)")
+  @RangeInt(min = 30, max = 400)
+  public static int trackGaugeGreenSpeed = 160;
+
+  @Comment({"A faster section between two slower ones that is shorter than this (in blocks) is coloured like the "
+          + "faster of its two neighbours - no train speeds up for a few metres and brakes again. Slower sections "
+          + "are never merged away, however short, and no boundary moves. 0: every section as it is. "
+          + "[Range: 0 ~ 200, Default: 10]"})
+  @Name("Track gauge: merge faster sections shorter than (blocks)")
+  @RangeInt(min = 0, max = 200)
+  public static int trackGaugeMergeLength = 10;
+
+  @Comment({"Chainage of the track gauge (right-click a track with it): hectometre boards every 100 m are shown up to "
+          + "this many blocks away. [Range: 16 ~ 1024, Default: 256]"})
+  @Name("Track gauge: chainage boards up to (blocks)")
+  @RangeInt(min = 16, max = 1024)
+  public static int trackChainageRange = 256;
+
+  @Comment({"Chainage of the track gauge: small numbers every metre on the track up to this many blocks away. "
+          + "0: no metre numbers. [Range: 0 ~ 64, Default: 24]"})
+  @Name("Track gauge: chainage metre numbers up to (blocks)")
+  @RangeInt(min = 0, max = 64)
+  public static int trackChainageMeterRange = 24;
+
+  //ODOMETER AND DRIVER'S DISPLAY (IMMERSIVE RAILROADING)
+  @Comment({"Odometer for Immersive Railroading: milifi counts the real distance every locomotive and car travels "
+          + "(1 block = 1 m). Immersive Railroading's own counter only turns the wheels and starts again at 0 after "
+          + "32 km. Shown in the window of diesel and electric locomotives and in the tooltip of a vehicle item - "
+          + "picking a vehicle up keeps it. Off: nothing is counted or shown. [Default: true]"})
+  @Name("Immersive Railroading: odometer?")
+  public static boolean irOdometer = true;
+
+  @Comment({"Electric locomotives get a driver's display instead of the diesel tank window of Immersive Railroading: "
+          + "power source, speed, odometer, estimated range with the batteries, consumption or regenerative braking, "
+          + "pantograph and battery level, with the two battery slots. Off: the tank window as before. "
+          + "[Default: true]"})
+  @Name("Immersive Railroading: driver's display for electric locomotives?")
+  public static boolean irCabScreen = true;
+
+  @Comment({"Shows which gradient a locomotive or train can climb, worked out with Immersive Railroading's own "
+          + "physics from power, tractive effort, adhesion and weight: in the tooltip of a locomotive item for the "
+          + "locomotive alone (empty, dry rail), and in the track gauge display for the train you look at or ride "
+          + "in (as loaded, in the current weather) - starting from a stop and at top speed, with every locomotive "
+          + "at full power. [Default: true]"})
+  @Name("Immersive Railroading: show which gradient locomotives and trains can climb?")
+  public static boolean irGradeInfo = true;
+
+  //ELECTRIC LOCOMOTIVES (IMMERSIVE RAILROADING)
+  @Comment({"Immersive Railroading 1.10 only knows steam and diesel, so packs define electric locomotives and trams "
+          + "as diesels that burn fuel. With this on, every locomotive whose model has a pantograph (an animation, "
+          + "control or model part named PANT, PANTO, PANTOGRAPH ... or STROMABNEHMER) runs on electricity instead: "
+          + "from the overhead wire with the pantograph raised - fed by a substation placed under a catenary pole "
+          + "(or a track with wire) of that line, which feeds everything connected to it - or from Forge Energy "
+          + "batteries in its two fuel slots, which the wire recharges. It no longer takes fuel. Full power draws its "
+          + "horsepower x 735.5 W (1 RF = 1 J). Off: everything stays diesel. [Default: true]"})
+  @Name("Immersive Railroading: locomotives with a pantograph run on electricity?")
+  public static boolean irElectric = true;
+
+  @Comment({"Locomotives that run on electricity even though no pantograph was found, one per line: the file name "
+          + "of the definition without .json (e.g. br425) or the whole id (rolling_stock/locomotives/br425.json). "
+          + "[Default: none]"})
+  @Name("Immersive Railroading: always electric")
+  public static String[] irElectricAlways = new String[] {};
+
+  @Comment({"Locomotives that stay diesel although they have a pantograph, written like the list above. "
+          + "[Default: none]"})
+  @Name("Immersive Railroading: never electric")
+  public static String[] irElectricNever = new String[] {};
+
+  @Comment({"Words that mark a track type as track with an overhead wire (or as the wire itself), looked for in the "
+          + "name and id of the track type, upper or lower case alike. The tram pack calls its types \"Tram rails "
+          + "(wire)\", \"Catenary pole\", \"Wire\" ... The wire counts under a bogie and up to the height below "
+          + "above it, so a wire laid as its own \"track\" above the rails works too. [Default: wire, catenary, "
+          + "overhead, oberleitung, fahrleitung, fahrdraht]"})
+  @Name("Immersive Railroading: words for overhead wire track types")
+  public static String[] irCatenaryWords = new String[] {"wire", "catenary", "overhead", "oberleitung", "fahrleitung", "fahrdraht"};
+
+  @Comment({"Further track types with an overhead wire, one per line: the name from the pack's track.json (e.g. "
+          + "rails_wire) or the whole id. [Default: none]"})
+  @Name("Immersive Railroading: more overhead wire track types")
+  public static String[] irCatenaryTracks = new String[] {};
+
+  @Comment({"How many blocks above the track the wire may hang when it is laid as its own track type (the tram "
+          + "pack's \"Wire\"), and how far above a substation its pole may be. Wire pieces, poles and tracks with "
+          + "wire count as connected when one is at most this many blocks above the other and at most two blocks "
+          + "to the side. 0: only track types with the wire built in. [Range: 0 ~ 32, Default: 8]"})
+  @Name("Immersive Railroading: overhead wire search height")
+  @RangeInt(min = 0, max = 32)
+  public static int irCatenaryHeight = 8;
+
+  @Comment({"Power consumption of electric locomotives in percent of horsepower x 735.5 W at full power. 100 is "
+          + "exactly that. What counts is the power that really reaches the rails (tractive force times speed): at "
+          + "top speed only what it takes to hold it, nothing while standing or coasting. "
+          + "[Range: 0 ~ 1000, Default: 100]"})
+  @Name("Immersive Railroading: electric consumption in percent")
+  @RangeInt(min = 0, max = 1000)
+  public static int irElectricConsumptionPercent = 100;
+
+  @Comment({"What a switched-on electric locomotive draws without traction - standing or coasting with the "
+          + "throttle at zero (lights, compressor, heating) - in percent of its full power. 0 = nothing; then it "
+          + "only draws power while the throttle pulls. [Range: 0 ~ 100, Default: 0]"})
+  @Name("Immersive Railroading: electric standby consumption in percent")
+  @RangeInt(min = 0, max = 100)
+  public static int irElectricIdlePercent = 0;
+
+  @Comment({"How much RF a substation stores. Several substations on the same overhead wire add up: first goes what "
+          + "they hold above their charging limit (see below), then the one nearest to the locomotive gives first. "
+          + "Only loaded substations give power. [Range: 1000.0 ~ 9.0E15, Default: 2147483648 (2^31)]"})
+  @Name("Immersive Railroading: substation storage in RF")
+  @RangeDouble(min = 1000.0D, max = 9.0E15D)
+  public static double irSubstationStorage = 2147483648.0D;
+
+  @Comment({"Up to how many percent of its storage a substation charges itself from the supply: it takes RF from the "
+          + "energy blocks next to it and from cables, any amount per tick. The rest stays free for the energy of "
+          + "braking locomotives; as long as it holds more than this, it takes nothing new from the supply. 50 of "
+          + "2^31 RF is 2^30 RF. 100: it fills up completely, and braking energy only fits in once locomotives have "
+          + "drawn some. 0: it only stores braking energy. [Range: 0 ~ 100, Default: 50]"})
+  @Name("Immersive Railroading: substation charges itself up to this percentage")
+  @RangeInt(min = 0, max = 100)
+  public static int irSubstationChargePercent = 50;
+
+  @Comment({"How fast the overhead wire recharges the batteries in an electric locomotive, in RF per tick, on top "
+          + "of what it draws for driving. 0: the wire never charges them. [Range: 0 ~ 2000000000, Default: 20000]"})
+  @Name("Immersive Railroading: battery charging rate in RF per tick")
+  @RangeInt(min = 0, max = 2000000000)
+  public static int irBatteryChargeRate = 20000;
+
+  @Comment({"Regenerative braking of electric locomotives: while one is switched on, does not pull and brakes (train "
+          + "brake or independent brake), this share of the energy it loses - its motion (1/2 m v^2) and, downhill, "
+          + "its height (m g h) - becomes electricity again: first into the overhead wire (the substations of that "
+          + "line), whatever does not fit there into the batteries in its slots. At most its full power per tick, "
+          + "scaled by the consumption percentage like the consumption. A decimal number: 0.0 = off, 0.7 = 70 "
+          + "percent, 1.0 = everything (no real motor does that). [Range: 0.0 ~ 1.0, Default: 0.7]"})
+  @Name("Immersive Railroading: regenerative braking efficiency (0.0 - 1.0)")
+  @RangeDouble(min = 0.0D, max = 1.0D)
+  public static double irRegenerativeBraking = 0.7D;
+
+  @Comment({"All locomotives keep their manufacturer's top speed - a train is as fast as its slowest locomotive, "
+          + "wagons alone have no limit. If it would go faster (downhill, pushed), it brakes by itself without "
+          + "moving the throttle; the energy comes back like regenerative braking (electric: overhead wire, then "
+          + "batteries; diesel: batteries in its tank slots, see below). Works at once. [Default: true]"})
+  @Name("Immersive Railroading: hold the top speed?")
+  public static boolean irSpeedGovernor = true;
+
+  @Comment({"Diesel locomotives take batteries (Forge Energy) in their two tank slots besides fuel containers. "
+          + "Braking - with the brakes, or while the top speed is held - charges them with the efficiency of "
+          + "regenerative braking. They never drive with them. A battery in a slot blocks refuelling with "
+          + "buckets; pipes and fluid loaders still work. Works at once. [Default: true]"})
+  @Name("Immersive Railroading: diesel locomotives charge batteries when braking?")
+  public static boolean irDieselBatteries = true;
+
+  //DERAILMENT (IMMERSIVE RAILROADING)
+  @Comment({"Immersive Railroading trains derail when they take a curve faster than the speed the track gauge "
+          + "recommends (v = sqrt(a * r) with its lateral acceleration and the radius under a bogie) plus the "
+          + "tolerance below. The car leaves its train, slides on along its direction of travel and outwards, and "
+          + "stays next to the track as a wreck lying on its side. Sneak and hit the wreck to pick it up, as with "
+          + "any rolling stock. [Default: true]"})
+  @Name("Immersive Railroading: derailments?")
+  public static boolean irDerail = true;
+
+  @Comment({"How much faster than the recommended speed a car may take a curve before it derails, in percent. "
+          + "10: it derails above 110 percent of the recommended speed. [Range: 0 ~ 1000, Default: 10]"})
+  @Name("Immersive Railroading: derailment tolerance in percent")
+  @RangeInt(min = 0, max = 1000)
+  public static int irDerailTolerancePercent = 10;
+
+  @Comment({"A derailing car explodes, the faster the stronger (strength below). Off: it only crashes. "
+          + "[Default: true]"})
+  @Name("Immersive Railroading: derailment explosion?")
+  public static boolean irDerailExplosion = true;
+
+  @Comment({"Strength of the derailment explosion at 100 km/h. It grows with the speed (half as strong at 50 km/h), "
+          + "up to three times this value. 4 is TNT. [Range: 0.0 ~ 20.0, Default: 4.0]"})
+  @Name("Immersive Railroading: derailment explosion strength at 100 km/h")
+  @RangeDouble(min = 0.0D, max = 20.0D)
+  public static double irDerailExplosionStrength = 4.0D;
+
+  @Comment({"The derailment explosion breaks blocks. Off: it only hurts players and mobs. It never destroys other "
+          + "rolling stock. [Default: true]"})
+  @Name("Immersive Railroading: derailment explosion breaks blocks?")
+  public static boolean irDerailBlockDamage = true;
+
+  @Comment({"Damage the passengers of a derailing car take at 100 km/h, in half hearts. It grows with the speed. "
+          + "They are thrown out of the car; the explosion spares them. 0: no damage. "
+          + "[Range: 0.0 ~ 1000.0, Default: 10.0]"})
+  @Name("Immersive Railroading: passenger damage at 100 km/h")
+  @RangeDouble(min = 0.0D, max = 1000.0D)
+  public static double irDerailPassengerDamage = 10.0D;
+
+  @Comment({"When a car derails, the rest of its train gets an emergency brake application, as when the brake pipe "
+          + "tears: train brake and independent brake fully on, throttle off. [Default: true]"})
+  @Name("Immersive Railroading: emergency braking after a derailment?")
+  public static boolean irDerailEmergencyBrake = true;
+
+  @Comment({"A car that runs over the end of a track derails (when it was at least as fast as the speed below) "
+          + "instead of just stopping there as before. It rolls on straight ahead and stays next to the end as a "
+          + "wreck. [Default: true]"})
+  @Name("Immersive Railroading: derail at the end of a track?")
+  public static boolean irDerailTrackEnd = true;
+
+  @Comment({"From this speed (km/h) a car derails at the end of a track. Slower, it stops there as before. "
+          + "[Range: 0 ~ 1000, Default: 5]"})
+  @Name("Immersive Railroading: track end derails from km/h")
+  @RangeInt(min = 0, max = 1000)
+  public static int irDerailTrackEndSpeed = 5;
+
+  @Comment({"A solid block right in front of a car at the end of a track (a buffer stop, a wall) stops it up to this "
+          + "speed (km/h); a faster car crashes into it and derails. [Range: 0 ~ 1000, Default: 15]"})
+  @Name("Immersive Railroading: buffer stop holds up to km/h")
+  @RangeInt(min = 0, max = 1000)
+  public static int irDerailBufferStopSpeed = 15;
 
   //END
   @Comment({"The End as in Minecraft 1.14 to 26.2: from 370,728 blocks out the outer islands stop, and further out "
@@ -1106,12 +1714,58 @@ public class Milchmann77ConfigHandler
   @RequiresMcRestart
   public static boolean endRings = true;
 
+  @Comment({"What the rings of the End are made of, if the End is a Cubic Chunks world. SOLID: each ring is one solid "
+          + "torus of end stone. ISLANDS: floating end islands fill the torus at every height, in layers of 128 blocks, "
+          + "like an asteroid belt; where they reach the edge of the torus they are cut off. Either way the End gets "
+          + "the height the widest ring (Y=-58928 to 58928) and the planet need, whatever cubicchunks.cfg says. Only for "
+          + "cubes generated after the change. [Default: SOLID]"})
+  @Name("End: rings made of")
+  @Config.RequiresWorldRestart
+  public static net.milchmann77.milifi.util.EndRings.Fill endRingFill = net.milchmann77.milifi.util.EndRings.Fill.SOLID;
+
   @Comment({"Radius of the planet in the middle of the End, in blocks, if the End is a Cubic Chunks world. Its centre is "
-          + "exactly at 0/0/0, so its top is at Y=radius, and the dragon fight takes place up there: the obsidian pillars, "
-          + "the exit portal, the gateways and the platform you arrive on, which lies on the surface. Only for new worlds. "
-          + "[Default: 300]"})
+          + "exactly at 0/0/0, so it reaches from Y=-radius to Y=radius, and the dragon fight takes place on top: the "
+          + "obsidian pillars, the exit portal, the gateways and the platform you arrive on, which lies on the surface. "
+          + "A planet wider than 1000 blocks swallows the outer islands in reach; the gateways then lead beyond its edge. "
+          + "The End always gets room for the planet plus 256 blocks for the fight, whatever cubicchunks.cfg says. "
+          + "Only for new worlds. [Default: 58928]"})
   @Name("End: planet radius?")
-  @RangeInt(min = 128, max = 900)
-  public static int endPlanetRadius = 300;
+  @RangeInt(min = 128, max = 300000)
+  public static int endPlanetRadius = 58928;
+
+  @Comment({"How rough the planet and the rings of the End are, if the End is a Cubic Chunks world: the height of their "
+          + "hills in blocks. 0 makes them perfectly round. Above 0 the surface rolls in highlands, basins and hills down "
+          + "to bumps of a few blocks, and is pocked with craters of every size with a wall around each - like a real "
+          + "planet or moon. Most of the surface stays within about this value of the round shape, the deepest craters "
+          + "and highest peaks reach up to three times as far. Hills are at most an eighth of the planet's radius or of "
+          + "a ring's thickness. The circle around the north pole with the dragon fight stays smooth. The End gets the "
+          + "extra height it needs. Only for cubes generated after the change. [Default: 128]"})
+  @Name("End: hill height?")
+  @RangeInt(min = 0, max = 4096)
+  @Config.RequiresWorldRestart
+  public static int endHills = 128;
+
+  @Comment({"If V10verlap is installed and the world is a Cubic Chunks world: milifi enters the heights at which V10verlap "
+          + "moves you into the next dimension into V10verlap.cfg, for every dimension linked there - this many blocks "
+          + "(see below) above the build limit of Cubic Chunks (maxY) and below the bottom of the world (minY). It takes "
+          + "the heights the worlds really have, including the End with its planet; a dimension not loaded yet counts "
+          + "with the height of the overworld. Done whenever a world starts, so a new height in cubicchunks.cfg carries "
+          + "over to new worlds. [Default: true]"})
+  @Name("V10verlap: heights from Cubic Chunks?")
+  public static boolean v10verlapHeights = true;
+
+  @Comment({"How far above the build limit and below the bottom of the world V10verlap moves you into the next "
+          + "dimension, in blocks (see above). [Default: 1600]"})
+  @Name("V10verlap: blocks beyond the build limit?")
+  @RangeInt(min = 0, max = 100000000)
+  public static int v10verlapMargin = 1600;
+
+  @Comment({"In a dimension V10verlap links downwards, void damage starts this many blocks below V10verlap's minY instead "
+          + "of 64 blocks below the bottom of the world - otherwise you would die in the void on the way down to the next "
+          + "dimension. Never higher up than without milifi. -1 leaves the void damage where Cubic Chunks puts it. "
+          + "[Default: 64]"})
+  @Name("V10verlap: void damage below the limit?")
+  @RangeInt(min = -1, max = 100000000)
+  public static int v10verlapVoid = 64;
 
 }

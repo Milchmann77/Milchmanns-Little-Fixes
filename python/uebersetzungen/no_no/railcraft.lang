@@ -1,0 +1,2155 @@
+# railcraft (railcraft-12.0.0.jar)
+
+# en: Sleeping while riding the bed cart
+advancements.railcraft.carts.bed_cart.desc=Sov mens du kjører i sengevognen
+
+# en: Dreams on the wheels
+advancements.railcraft.carts.bed_cart.name=Drømmer på hjul
+
+# en: Play a record in a jukebox cart
+advancements.railcraft.carts.jukebox_cart.desc=Spill en plate i en platespillervogn
+
+# en: Moving Music
+advancements.railcraft.carts.jukebox_cart.name=Bevegende musikk
+
+# en: Never forget to sneak!
+advancements.railcraft.carts.link_carts.desc=Glem aldri å snike!
+
+# en: Linking Carts
+advancements.railcraft.carts.link_carts.name=Koble vogner
+
+# en: Power your train with locomotives
+advancements.railcraft.carts.locomotive.desc=Trekk toget ditt med lokomotiver
+
+# en: Rolling Through
+advancements.railcraft.carts.locomotive.name=Ruller forbi
+
+# en: Vehicles and magic from Railcraft
+advancements.railcraft.carts.root.desc=Kjøretøy og magi fra Railcraft
+
+# en: Carts
+advancements.railcraft.carts.root.name=Vogner
+
+# en: Tweak with a seasons crowbar the season of a cart
+advancements.railcraft.carts.seasons.desc=Endre årstiden på en vogn med årstidenes brekkjern
+
+# en: Anachronism
+advancements.railcraft.carts.seasons.name=Anakronisme
+
+# en: Explode a seasonal cart and collect (really?) gifts
+advancements.railcraft.carts.surprise.desc=Spreng en årstidsvogn og sank (virkelig?) gaver
+
+# en: Opportune Kaboom
+advancements.railcraft.carts.surprise.name=Et beleilig smell
+
+# en: Build a blast furnace
+advancements.railcraft.tracks.blast_furnace.desc=Bygg en masovn
+
+# en: Steel Mill
+advancements.railcraft.tracks.blast_furnace.name=Stålverk
+
+# en: Read a coke oven brick's tooltip and build a complete one
+advancements.railcraft.tracks.coke_oven.desc=Les verktøytipset til koksovnsmursteinen og bygg en hel ovn
+
+# en: Coke Head
+advancements.railcraft.tracks.coke_oven.name=Kokshode
+
+# en: Intractable Energy
+advancements.railcraft.tracks.firestone.name=Ustyrlig energi
+
+# en: Get some high speed tracks and ride your carts on them
+advancements.railcraft.tracks.high_speed_track.desc=Skaff deg høyhastighetsspor og kjør vognene dine på dem
+
+# en: Fired up Carts
+advancements.railcraft.tracks.high_speed_track.name=Fyrige vogner
+
+# en: Turn a regular track into turnouts, wyes, and intersections with a spike maul
+advancements.railcraft.tracks.junctions.desc=Gjør et vanlig spor om til sporveksler, Y-sporveksler og kryss med en skinneslegge
+
+# en: Better Forks
+advancements.railcraft.tracks.junctions.name=Bedre gafler
+
+# en: Build a manual rolling machine out of alloys
+advancements.railcraft.tracks.manual_rolling_machine.desc=Bygg en manuell valsemaskin av legeringer
+
+# en: Tireless Rolling
+advancements.railcraft.tracks.manual_rolling_machine.name=Utrettelig valsing
+
+# en: Manufacture tracks made of regular rails
+advancements.railcraft.tracks.regular_track.desc=Lag spor av vanlige skinner
+
+# en: Reasonably Priced
+advancements.railcraft.tracks.regular_track.name=Rimelig pris
+
+# en: Build a rock crusher
+advancements.railcraft.tracks.rock_crusher.desc=Bygg en steinknuser
+
+# en: Heavy Machinery
+advancements.railcraft.tracks.rock_crusher.name=Tunge maskiner
+
+# en: Railcraft Inc.'s dedication
+advancements.railcraft.tracks.root.desc=Dedikasjonen til Railcraft Inc.
+
+# en: Tracks
+advancements.railcraft.tracks.root.name=Spor
+
+# en: Multifunctional Rails
+advancements.railcraft.tracks.track_kit.name=Multifunksjonsskinner
+
+# en: Get some strap iron tracks that require very few iron
+advancements.railcraft.tracks.wooden_track.desc=Skaff deg båndjernsspor, som bare krever litt jern
+
+# en: Wood Age
+advancements.railcraft.tracks.wooden_track.name=Trealderen
+
+# en: Error: Outdated API, please check your log for more info.
+chat.railcraft.api.error=Feil: Utdatert API, se loggen for mer informasjon.
+
+# en: Aliases: %s
+command.railcraft.aliases=Andre navn: %s
+
+# en: No valid block was found at the target location.
+command.railcraft.block.notFound=Fant ingen gyldig blokk på målstedet.
+
+# en: Type '%s' for help.
+command.railcraft.help=Skriv '%s' for hjelp.
+
+# en: Available Sub-Commands:
+command.railcraft.list=Tilgjengelige underkommandoer:
+
+# en: You do not have permission to use this command.
+command.railcraft.noperms=Du har ikke tilgang til denne kommandoen.
+
+# en: Permission Level: %s
+command.railcraft.permlevel=Tilgangsnivå: %s
+
+# en: - %s : Admin Tools
+command.railcraft.railcraft.admin.desc=- %s : Adminverktøy
+
+# en: Format: /%s
+command.railcraft.railcraft.admin.format=Format: /%s
+
+# en: Tools for administration.
+command.railcraft.railcraft.admin.help=Verktøy for administrasjon.
+
+# en: - %s : Kill Animals
+command.railcraft.railcraft.admin.kill.animals.desc=- %s : Drep dyr
+
+# en: Format: /%s
+command.railcraft.railcraft.admin.kill.animals.format=Format: /%s
+
+# en: Kills all animals in the current world.
+command.railcraft.railcraft.admin.kill.animals.help=Dreper alle dyr i denne verdenen.
+
+# en: - %s : Kill Tasks
+command.railcraft.railcraft.admin.kill.desc=- %s : Drepeoppgaver
+
+# en: Format: /%s
+command.railcraft.railcraft.admin.kill.format=Format: /%s
+
+# en: Tools for killing things.
+command.railcraft.railcraft.admin.kill.help=Verktøy for å drepe ting.
+
+# en: - %s : Kill Minecarts
+command.railcraft.railcraft.admin.kill.minecarts.desc=- %s : Fjern gruvevogner
+
+# en: Format: /%s
+command.railcraft.railcraft.admin.kill.minecarts.format=Format: /%s
+
+# en: Kills all minecarts in the current world.
+command.railcraft.railcraft.admin.kill.minecarts.help=Fjerner alle gruvevogner i denne verdenen.
+
+# en: - %s : Test blast furnace recipe outputs
+command.railcraft.railcraft.crafting.blast.furnace.desc=- %s : Test hva masovnsoppskrifter gir
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.blast.furnace.format=Format: /%s
+
+# en: - %s : Test blast furnace fuel values
+command.railcraft.railcraft.crafting.blast.furnace.fuel.desc=- %s : Test brenselverdier for masovnen
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.blast.furnace.fuel.format=Format: /%s
+
+# en: Tests a blast furnace fuel's value. The fuel is the item held in main hand.
+command.railcraft.railcraft.crafting.blast.furnace.fuel.help=Tester brenselverdien i en masovn. Brenselet er det du holder i hovedhånden.
+
+# en: In a blast furnace, burn time for input item stack %s is %s.
+command.railcraft.railcraft.crafting.blast.furnace.fuel.message=I en masovn er brenntiden for stabelen %s %s.
+
+# en: Tests a blast furnace recipe's output. The input is the item held in main hand.
+command.railcraft.railcraft.crafting.blast.furnace.help=Tester hva en masovnsoppskrift gir. Råvaren er det du holder i hovedhånden.
+
+# en: In a blast furnace, output for input item stack %s is %s.
+command.railcraft.railcraft.crafting.blast.furnace.message=I en masovn gir stabelen %s %s.
+
+# en: - %s : Test coke oven recipe outputs
+command.railcraft.railcraft.crafting.coke.oven.desc=- %s : Test hva koksovnsoppskrifter gir
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.coke.oven.format=Format: /%s
+
+# en: Tests a coke oven recipe's output. The input is the item held in main hand.
+command.railcraft.railcraft.crafting.coke.oven.help=Tester hva en koksovnsoppskrift gir. Råvaren er det du holder i hovedhånden.
+
+# en: In a coke oven, output for input item stack %s is %s.
+command.railcraft.railcraft.crafting.coke.oven.message=I en koksovn gir stabelen %s %s.
+
+# en: - %s : Recipe Testings
+command.railcraft.railcraft.crafting.desc=- %s : Oppskriftstester
+
+# en: Format: /%s
+command.railcraft.railcraft.crafting.format=Format: /%s
+
+# en: Tests recipes' outputs and effects.
+command.railcraft.railcraft.crafting.help=Tester hva oppskrifter gir og gjør.
+
+# en: - %s : Debug Tools
+command.railcraft.railcraft.debug.desc=- %s : Feilsøkingsverktøy
+
+# en: Format: /%s
+command.railcraft.railcraft.debug.format=Format: /%s
+
+# en: Tools for debugging difficult issues.
+command.railcraft.railcraft.debug.help=Verktøy for vanskelige feil.
+
+# en: - %s : Controller Debug Tools
+command.railcraft.railcraft.debug.tile.controller.desc=- %s : Feilsøking for kontrollere
+
+# en: Format: /%s [<x> <y> <z>]
+command.railcraft.railcraft.debug.tile.controller.format=Format: /%s [<x> <y> <z>]
+
+# en: Tools for debugging Controller tiles.
+command.railcraft.railcraft.debug.tile.controller.help=Verktøy for feilsøking av kontrollerblokker.
+
+# en: - %s : Tile Debug Tools
+command.railcraft.railcraft.debug.tile.desc=- %s : Feilsøking for blokker
+
+# en: Format: /%s [<x> <y> <z>]
+command.railcraft.railcraft.debug.tile.format=Format: /%s [<x> <y> <z>]
+
+# en: Tools for debugging tiles.
+command.railcraft.railcraft.debug.tile.help=Verktøy for feilsøking av blokker.
+
+# en: - %s : Receiver Debug Tools
+command.railcraft.railcraft.debug.tile.receiver.desc=- %s : Feilsøking for mottakere
+
+# en: Format: /%s [<x> <y> <z>]
+command.railcraft.railcraft.debug.tile.receiver.format=Format: /%s [<x> <y> <z>]
+
+# en: Tools for debugging Receiver tiles.
+command.railcraft.railcraft.debug.tile.receiver.help=Verktøy for feilsøking av mottakerblokker.
+
+# en: - %s : Clear trains
+command.railcraft.railcraft.debug.train.clear.desc=- %s : Tøm tog
+
+# en: Format: /%s
+command.railcraft.railcraft.debug.train.clear.format=Format: /%s
+
+# en: Clears the train save data.
+command.railcraft.railcraft.debug.train.clear.help=Tømmer lagrede togdata.
+
+# en: - %s : Train Debug Tools
+command.railcraft.railcraft.debug.train.desc=- %s : Feilsøking for tog
+
+# en: Format: /%s
+command.railcraft.railcraft.debug.train.format=Format: /%s
+
+# en: Tools for debugging trains.
+command.railcraft.railcraft.debug.train.help=Verktøy for feilsøking av tog.
+
+# en: Format: /%s <sub-command>
+command.railcraft.railcraft.format=Format: /%s <sub-command>
+
+# en: Various commands for Railcraft
+command.railcraft.railcraft.help=Diverse kommandoer for Railcraft
+
+# en: - %s : Tile Tools
+command.railcraft.railcraft.tile.desc=- %s : Blokkverktøy
+
+# en: Format: /%s
+command.railcraft.railcraft.tile.format=Format: /%s
+
+# en: Tools for tiles.
+command.railcraft.railcraft.tile.help=Verktøy for blokker.
+
+# en: - %s : Clear Block Owner
+command.railcraft.railcraft.tile.owner.clear.desc=- %s : Fjern blokkeier
+
+# en: Format: /%s [<x> <y> <z>]
+command.railcraft.railcraft.tile.owner.clear.format=Format: /%s [<x> <y> <z>]
+
+# en: Sets the block owner to [railcraft].
+command.railcraft.railcraft.tile.owner.clear.help=Setter blokkeieren til [railcraft].
+
+# en: - %s : Block Owner
+command.railcraft.railcraft.tile.owner.desc=- %s : Blokkeier
+
+# en: Format: /%s [<x> <y> <z>]
+command.railcraft.railcraft.tile.owner.format=Format: /%s [<x> <y> <z>]
+
+# en: Prints the block owner.
+command.railcraft.railcraft.tile.owner.help=Viser eieren av blokken.
+
+# en: Owner: %s
+command.railcraft.railcraft.tile.owner.message=Eier: %s
+
+# en: - %s : Track Tools
+command.railcraft.railcraft.track.desc=- %s : Sporverktøy
+
+# en: Format: /%s
+command.railcraft.railcraft.track.format=Format: /%s
+
+# en: Tools for tracks.
+command.railcraft.railcraft.track.help=Verktøy for spor.
+
+# en: - %s : Messenger Track Actionbar
+command.railcraft.railcraft.track.message.actionbar.desc=- %s : Meldingsspor, handlingslinje
+
+# en: Format: /%s [<x> <y> <z>] <json message or "string">
+command.railcraft.railcraft.track.message.actionbar.format=Format: /%s [<x> <y> <z>] <json-melding eller "tekst">
+
+# en: Sets the Messenger Track actionbar message. See vanilla '/title' command.
+command.railcraft.railcraft.track.message.actionbar.help=Setter meldingen på handlingslinjen for meldingssporet. Se kommandoen '/title'.
+
+# en: - %s : Messenger Track
+command.railcraft.railcraft.track.message.desc=- %s : Meldingsspor
+
+# en: Format: /%s [<x> <y> <z>] <json message or "string">
+command.railcraft.railcraft.track.message.format=Format: /%s [<x> <y> <z>] <json-melding eller "tekst">
+
+# en: Sets the Messenger Track title. See vanilla '/title' command.
+command.railcraft.railcraft.track.message.help=Setter tittelen for meldingssporet. Se kommandoen '/title'.
+
+# en: - %s : Messenger Track Subtitle
+command.railcraft.railcraft.track.message.subtitle.desc=- %s : Meldingsspor, undertittel
+
+# en: Format: /%s [<x> <y> <z>] <json message or "string">
+command.railcraft.railcraft.track.message.subtitle.format=Format: /%s [<x> <y> <z>] <json-melding eller "tekst">
+
+# en: Sets the Messenger Track subtitle. See vanilla '/title' command.
+command.railcraft.railcraft.track.message.subtitle.help=Setter undertittelen for meldingssporet. Se kommandoen '/title'.
+
+# en: - %s : Messenger Track Title
+command.railcraft.railcraft.track.message.title.desc=- %s : Meldingsspor, tittel
+
+# en: Format: /%s [<x> <y> <z>] <json message or "string">
+command.railcraft.railcraft.track.message.title.format=Format: /%s [<x> <y> <z>] <json-melding eller "tekst">
+
+# en: Sets the Messenger Track title. See vanilla '/title' command.
+command.railcraft.railcraft.track.message.title.help=Setter tittelen for meldingssporet. Se kommandoen '/title'.
+
+# en: %s was on the wrong side of progress
+death.railcraft.bore.6=%s sto på feil side av fremskrittet
+
+# en: %s tripped near heavy machinery
+death.railcraft.crusher.1=%s snublet nær tunge maskiner
+
+# en: %s is not the man of steel, they crush just like the rest of us
+death.railcraft.crusher.2=%s er ikke laget av stål, men lar seg knuse som alle andre
+
+# en: %s stared into the abyss, then they slipped
+death.railcraft.crusher.3=%s stirret ned i avgrunnen og skled
+
+# en: %s is going to need to replace their stuff
+death.railcraft.crusher.4=%s må visst skaffe seg nye ting
+
+# en: %s ignored the "Watch Your Step!" signs
+death.railcraft.crusher.5=%s overså skiltene med «Se hvor du går!»
+
+# en: On sale now! %s Blood Jelly
+death.railcraft.crusher.6=Nå på tilbud! Blodgelé av %s
+
+# en: %s was turned into paste
+death.railcraft.crusher.7=%s ble gjort til lapskaus
+
+# en: %s should have read the manual
+death.railcraft.crusher.8=%s burde ha lest håndboken
+
+# en: %s is saying hello to Nikola Tesla.
+death.railcraft.electric.1=%s hilser på Nikola Tesla.
+
+# en: %s discovered the meaning of "High Voltage"
+death.railcraft.electric.2=%s oppdaget hva «høyspenning» betyr
+
+# en: %s was enlightened to wonders of electrification
+death.railcraft.electric.3=%s ble opplyst om elektrisitetens undere
+
+# en: %s should have read the warning label
+death.railcraft.electric.4=%s burde ha lest advarselen
+
+# en: %s made a shocking revelation
+death.railcraft.electric.5=%s gjorde en sjokkerende oppdagelse
+
+# en: %s learned something about electricity, IT HURTS!
+death.railcraft.electric.6=%s lærte noe om strøm: DET GJØR VONDT!
+
+# en: %s discovered that Steam baths are best left to saunas
+death.railcraft.steam.6=%s oppdaget at dampbad er best i badstuen
+
+# en: %s pissed on an electrified track
+death.railcraft.track.electric.1=%s tisset på et elektrisk spor
+
+# en: %s discovered the meaning of "High Voltage"
+death.railcraft.track.electric.2=%s oppdaget hva «høyspenning» betyr
+
+# en: %s was enlightened to wonders of electrification
+death.railcraft.track.electric.3=%s ble opplyst om elektrisitetens undere
+
+# en: %s tripped on the third rail
+death.railcraft.track.electric.4=%s snublet i strømskinnen
+
+# en: %s made a shocking revelation
+death.railcraft.track.electric.5=%s gjorde en sjokkerende oppdagelse
+
+# en: %s learned something about electricity, IT HURTS!
+death.railcraft.track.electric.6=%s lærte noe om strøm: DET GJØR VONDT!
+
+# en: %s should have worn their Overalls
+death.railcraft.train.6=%s burde ha brukt kjeledress
+
+# en: Destruction
+enchantment.railcraft.destruction=Ødeleggelse
+
+# en: Implosion
+enchantment.railcraft.implosion=Implosjon
+
+# en: Smack
+enchantment.railcraft.smack=Smekk
+
+# en: Wrecking
+enchantment.railcraft.wrecking=Riving
+
+# en: Alloy Smith
+entity.Villager.alloyer=Legeringssmed
+
+# en: Cartman
+entity.Villager.cartman=Vognmann
+
+# en: Steel Forger
+entity.Villager.steel_forger=Stålsmed
+
+# en: Trackman
+entity.Villager.trackman=Banearbeider
+
+# en: Bed Cart
+entity.railcraft.cart_bed.name=Sengevogn
+
+# en: Cargo Cart
+entity.railcraft.cart_cargo.name=Lastevogn
+
+# en: Metals Chest Cart
+entity.railcraft.cart_chest_metals.name=Metallkistevogn
+
+# en: Void Chest Cart
+entity.railcraft.cart_chest_void.name=Tomromskistevogn
+
+# en: Command Block Cart
+entity.railcraft.cart_command_block.name=Kommandoblokkvogn
+
+# en: Hopper Cart
+entity.railcraft.cart_hopper.name=Traktvogn
+
+# en: Jukebox Cart
+entity.railcraft.cart_jukebox.name=Platespillervogn
+
+# en: Redstone Flux Cart
+entity.railcraft.cart_redstone_flux.name=Redstone Flux-vogn
+
+# en: Spawner Cart
+entity.railcraft.cart_spawner.name=Spawnervogn
+
+# en: Trade Station Cart
+entity.railcraft.cart_trade_station.name=Handelsstasjonsvogn
+
+# en: Perpetuum Locomotive
+entity.railcraft.locomotive_creative.name=Perpetuum-lokomotiv
+
+# en: Electric Locomotive
+entity.railcraft.locomotive_electric.name=Elektrisk lokomotiv
+
+# en: Track Layer Cart
+entity.railcraft.mow_track_layer.name=Sporleggervogn
+
+# en: Track Remover Cart
+entity.railcraft.mow_track_remover.name=Sporfjernervogn
+
+# en: No
+forestry.allele.false=Nei
+
+# en: Yes
+forestry.allele.true=Ja
+
+# en: Switch on Aspect
+gui.railcraft.actuator.motor.action=Skift etter signalbilde
+
+# en: Ignore Redstone
+gui.railcraft.actuator.motor.redstone=Ignorer redstone
+
+# en: Blink Red
+gui.railcraft.aspect.blink.red.name=Blinkende rødt
+
+# en: Blink Yellow
+gui.railcraft.aspect.blink.yellow.name=Blinkende gult
+
+# en: Green
+gui.railcraft.aspect.green.name=Grønn
+
+# en: Off
+gui.railcraft.aspect.off.name=Av
+
+# en: Red
+gui.railcraft.aspect.red.name=Rød
+
+# en: Yellow
+gui.railcraft.aspect.yellow.name=Gul
+
+# en: Falling Edge
+gui.railcraft.box.capacitor.falling.name=Fallende flanke
+
+# en: Start timer when the last input signal turns off.
+gui.railcraft.box.capacitor.falling.tips=Start tidsuret når det siste inngangssignalet slås av.
+
+# en: Rising Edge
+gui.railcraft.box.capacitor.rising.name=Stigende flanke
+
+# en: Start timer as soon as the input signal is received.
+gui.railcraft.box.capacitor.rising.tips=Start tidsuret så snart inngangssignalet kommer.
+
+# en: Press %1$s to dismount - Press %2$s to sleep at night
+gui.railcraft.cart.bed.key=Trykk %1$s for å gå av - Trykk %2$s for å sove om natten
+
+# en: Cart -> Charge: %s c | Draw: %s c/t | Loss: %s c/t
+gui.railcraft.charge.meter.cart=Vogn -> Ladning: %s c | Uttak: %s c/t | Tap: %s c/t
+
+# en: Node -> Draw: %s c/t | Loss: %s c/t
+gui.railcraft.charge.meter.node=Node -> Uttak: %s c/t | Tap: %s c/t
+
+# en: Recording data over %s seconds...
+gui.railcraft.charge.meter.start=Registrerer data i %s sekunder …
+
+# en: Network Usage: {percent}
+gui.railcraft.charge.network.usage=Nettverksbruk: {percent}
+
+# en: Greater Than
+gui.railcraft.detector.item.greater_than=Større enn
+
+# en: Less Than
+gui.railcraft.detector.item.less_than=Mindre enn
+
+# en: Train Size = %s
+gui.railcraft.detector.train.size=Toglengde = %s
+
+# en: Wait till Empty
+gui.railcraft.energy.unloader.wait=Vent til tom
+
+# en: Currently has %d force tracks
+gui.railcraft.force.track.emitter.info=Har nå %d kraftspor
+
+# en: Shunting
+gui.railcraft.goggles.aura.shunting=Skifting
+
+# en: Signalling
+gui.railcraft.goggles.aura.signalling=Signalering
+
+# en: Surveying
+gui.railcraft.goggles.aura.surveying=Oppmåling
+
+# en: Rate: %s EU
+gui.railcraft.ic2.energy.rate=Takt: %s EU
+
+# en: Blast Furnace Smelting
+gui.railcraft.jei.category.blast_furnace=Smelting i masovn
+
+# en: Coke Oven Smelting
+gui.railcraft.jei.category.coke=Koksing i koksovn
+
+# en: Rock Crushing
+gui.railcraft.jei.category.crushing=Steinknusing
+
+# en: Metal Rolling
+gui.railcraft.jei.category.rolling=Metallvalsing
+
+# en: Copy NBT
+gui.railcraft.jei.recipe.copy=Kopier NBT
+
+# en: Paint
+gui.railcraft.jei.recipe.paint=Mal
+
+# en: Repair
+gui.railcraft.jei.recipe.repair=Reparer
+
+# en: Setup
+gui.railcraft.jei.recipe.setup=Oppsett
+
+# en: Split
+gui.railcraft.jei.recipe.split=Del opp
+
+# en: %s sec
+gui.railcraft.jei.seconds=%s sek
+
+# en: Link Broken
+gui.railcraft.link.broken=Koblingen er brutt
+
+# en: Link Created
+gui.railcraft.link.created=Koblingen er opprettet
+
+# en: Link Failed
+gui.railcraft.link.failed=Koblingen mislyktes
+
+# en: Link Started
+gui.railcraft.link.started=Koblingen er startet
+
+# en: Makes the Locomotive move.
+gui.railcraft.locomotive.electric.tips.button.mode.running=Får lokomotivet til å kjøre.
+
+# en: Stops the locomotive.
+gui.railcraft.locomotive.electric.tips.button.mode.shutdown=Stopper lokomotivet.
+
+# en: The signal aspect is %s
+gui.railcraft.mag.glass.aspect=Signalbildet er %s
+
+# en: The signal aspect is %1$s at top and %2$s at bottom
+gui.railcraft.mag.glass.aspect.dual=Signalbildet er %1$s øverst og %2$s nederst
+
+# en: This furnace cart has fuel left for %d ticks
+gui.railcraft.mag.glass.cart.furnace=Denne ovnsvognen har drivstoff igjen til %d tikk
+
+# en: Next cart number: %d
+gui.railcraft.mag.glass.cart.number=Nummer på neste vogn: %d
+
+# en: Invalid Constant
+gui.railcraft.routing.logic.constant.invalid=Ugyldig konstant
+
+# en: Invalid Operand
+gui.railcraft.routing.logic.operand.invalid=Ugyldig operand
+
+# en: Invalid Regex Pattern
+gui.railcraft.routing.logic.regex.invalid=Ugyldig regex-mønster
+
+# en: Regex Unsupported
+gui.railcraft.routing.logic.regex.unsupported=Regex støttes ikke
+
+# en: Christmas
+gui.railcraft.season.christmas=Jul
+
+# en: Default
+gui.railcraft.season.default=Standard
+
+# en: Halloween
+gui.railcraft.season.halloween=Halloween
+
+# en: None
+gui.railcraft.season.none=Ingen
+
+# en: Valid Items:
+gui.railcraft.slot.map.valid=Gyldige gjenstander:
+
+# en: Auto-Coupler
+gui.railcraft.track.coupler.mode.auto.coupler=Autokobling
+
+# en: Coupler
+gui.railcraft.track.coupler.mode.coupler=Kobling
+
+# en: Decoupler
+gui.railcraft.track.coupler.mode.decoupler=Frakobler
+
+# en: Force = %s
+gui.railcraft.track.launcher.force=Kraft = %s
+
+# en: Delay = %s ticks
+gui.railcraft.track.locking.delay.delay=Forsinkelse = %s tikk
+
+# en: Boarding
+gui.railcraft.track.locking.mode.boarding=Påstigning
+
+# en: Train Boarding
+gui.railcraft.track.locking.mode.boarding.train=Togpåstigning
+
+# en: Holding
+gui.railcraft.track.locking.mode.holding=Holder
+
+# en: Train Holding
+gui.railcraft.track.locking.mode.holding.train=Togopphold
+
+# en: Lockdown
+gui.railcraft.track.locking.mode.lockdown=Sperring
+
+# en: Train Lockdown
+gui.railcraft.track.locking.mode.lockdown.train=Togsperring
+
+# en: Changed to %s Mode
+gui.railcraft.track.mode.change=Byttet til modusen %s
+
+# en: §c§oCannot be placed on curves
+gui.railcraft.track_kit.item.invalid.curve=§c§oKan ikke plasseres i kurver
+
+# en: §c§oCannot be placed on slopes
+gui.railcraft.track_kit.item.invalid.slope=§c§oKan ikke plasseres i stigninger
+
+# en: §c§oInvalid Track, not Flex Track or already outfitted
+gui.railcraft.track_kit.item.invalid.track=§c§oUgyldig spor, ikke fleksibelt spor eller allerede utstyrt
+
+# en: §c§oInvalid Track Type
+gui.railcraft.track_kit.item.invalid.track_type=§c§oUgyldig sportype
+
+# en: §o§7Optional actionbar message here
+gui.railcraft.track_kit.messenger.actionbar.default=§o§7Valgfri melding på handlingslinjen her
+
+# en: Track actionbar message set
+gui.railcraft.track_kit.messenger.actionbar.set=Meldingen på handlingslinjen er satt
+
+# en: §o§7To change, type "/rc track msg help" into chat
+gui.railcraft.track_kit.messenger.subtitle.default=§o§7Skriv "/rc track msg help" i nettpraten for å endre
+
+# en: Track subtitle set
+gui.railcraft.track_kit.messenger.subtitle.set=Undertittelen er satt
+
+# en: §o§7Track Message
+gui.railcraft.track_kit.messenger.subtitle.standard=§o§7Spormelding
+
+# en: No message set
+gui.railcraft.track_kit.messenger.title.default=Ingen melding satt
+
+# en: Track title set
+gui.railcraft.track_kit.messenger.title.set=Tittelen er satt
+
+# en: Random Trade
+gui.railcraft.trade.station.dice.tips=Tilfeldig handel
+
+# en: Controller pairing Abandoned
+gui.railcraft.tuner.abandon.player=Paring av kontroller er avbrutt
+
+# en: Railcraft %s is available from <http://railcraft.info>
+gui.railcraft.update.message=Railcraft %s er tilgjengelig fra <http://railcraft.info>
+
+# en: %s pairing was cancelled
+gui.railcraft.worldspike.pair.cancel=Paringen av %s ble avbrutt
+
+# en: %s is in a different dimension than the target
+gui.railcraft.worldspike.pair.fail.dimension=%s er i en annen dimensjon enn målet
+
+# en: This is not a valid target for pairing with the %s
+gui.railcraft.worldspike.pair.fail.invalid=Dette er ikke et gyldig mål for paring med %s
+
+# en: Target was unloaded while attempting to pair with %s
+gui.railcraft.worldspike.pair.fail.unloaded=Målet ble lastet ut under paringen med %s
+
+# en: Protection against the\n dangers of track-working
+item.railcraft.armor.overalls.tips=Beskytter mot farene\n ved arbeid på sporet
+
+# en: Bleached Clay
+item.railcraft.bleached.clay.name=Bleket leire
+
+# en: Bronze Bore Head
+item.railcraft.borehead.bronze.name=Borehode av bronse
+
+# en: Charge Coil
+item.railcraft.charge.coil.name=Ladningsspole
+
+# en: Iron Electrode
+item.railcraft.charge.electrode.iron.name=Jernelektrode
+
+# en: Nickel Electrode
+item.railcraft.charge.electrode.nickel.name=Nikkelelektrode
+
+# en: Zinc Electrode
+item.railcraft.charge.electrode.zinc.name=Sinkelektrode
+
+# en: Charge Motor
+item.railcraft.charge.motor.name=Ladningsmotor
+
+# en: Large Charge Wire Spool
+item.railcraft.charge.spool.large.name=Stor spole med ladningsledning
+
+# en: Medium Charge Wire Spool
+item.railcraft.charge.spool.medium.name=Middels spole med ladningsledning
+
+# en: Small Charge Wire Spool
+item.railcraft.charge.spool.small.name=Liten spole med ladningsledning
+
+# en: Charge Terminal
+item.railcraft.charge.terminal.name=Ladningsterminal
+
+# en: Radio Circuit
+item.railcraft.circuit.radio.name=Radiokrets
+
+# en: Bag of Cement
+item.railcraft.concrete.name=Sementsekk
+
+# en: Coal Dust
+item.railcraft.dust.coal.name=Kullstøv
+
+# en: Ender Powder
+item.railcraft.dust.ender.name=Enderpulver
+
+# en: Ground Blast Furnace Slag
+item.railcraft.dust.slag.name=Malt masovnslagg
+
+# en: Void Powder
+item.railcraft.dust.void.name=Tomromspulver
+
+# en: Machine designed for digging tunnels and laying track.
+item.railcraft.entity.bore.desc=Maskin som graver tunneler og legger spor.
+
+# en: Bed Cart
+item.railcraft.entity.cart.bed.name=Sengevogn
+
+# en: Cargo Cart
+item.railcraft.entity.cart.cargo.name=Lastevogn
+
+# en: Metals Chest Cart
+item.railcraft.entity.cart.chest.metals.name=Metallkistevogn
+
+# en: Void Chest Cart
+item.railcraft.entity.cart.chest.void.name=Tomromskistevogn
+
+# en: Merry Christmas
+item.railcraft.entity.cart.gift.tips=God jul
+
+# en: Jukebox Cart
+item.railcraft.entity.cart.jukebox.name=Platespillervogn
+
+# en: Trick or Treat
+item.railcraft.entity.cart.pumpkin.tips=Knask eller knep
+
+# en: Redstone Flux Cart
+item.railcraft.entity.cart.redstone.flux.name=Redstone Flux-vogn
+
+# en: Spawner Cart
+item.railcraft.entity.cart.spawner.name=Spawnervogn
+
+# en: Trade Station Cart
+item.railcraft.entity.cart.trade.station.name=Handelsstasjonsvogn
+
+# en: Chunkloader\n§o§c- Activator Track will disable -
+item.railcraft.entity.cart.worldspike.admin.tips=Holder verdensbiter lastet\n§o§c- Aktivatorspor slår av -
+
+# en: Chunkloader\n§o§c- Activator Track will disable -
+item.railcraft.entity.cart.worldspike.personal.tips=Holder verdensbiter lastet\n§o§c- Aktivatorspor slår av -
+
+# en: Chunkloader\n§o§c- Activator Track will disable -
+item.railcraft.entity.cart.worldspike.standard.tips=Holder verdensbiter lastet\n§o§c- Aktivatorspor slår av -
+
+# en: Perpetuum Locomotive
+item.railcraft.entity.locomotive.creative.name=Perpetuum-lokomotiv
+
+# en: §o§9Creative Only
+item.railcraft.entity.locomotive.creative.tips=§o§9Bare kreativ
+
+# en: Electric Locomotive
+item.railcraft.entity.locomotive.electric.name=Elektrisk lokomotiv
+
+# en: Track Layer Cart
+item.railcraft.entity.mow.track.layer.name=Sporleggervogn
+
+# en: Lays track as it moves
+item.railcraft.entity.mow.track.layer.tips=Legger spor mens den kjører
+
+# en: Replaces one track\n with another
+item.railcraft.entity.mow.track.relayer.tips=Bytter ut ett spor\n med et annet
+
+# en: Track Remover Cart
+item.railcraft.entity.mow.track.remover.name=Sporfjernervogn
+
+# en: Removes tracks it passes over
+item.railcraft.entity.mow.track.remover.tips=Fjerner sporene den kjører over
+
+# en: Replaces the blocks\n under the track
+item.railcraft.entity.mow.undercutter.tips=Bytter ut blokkene\n under sporet
+
+# en: Can be used in Item (Un)Loaders and Item Detectors to match any bee.
+item.railcraft.filter.bee.desc=Kan brukes i gjenstandslastere, -avlastere og -detektorer for å treffe alle bier.
+
+# en: Bee Genome Filter
+item.railcraft.filter.bee.genome.name=Bigenomfilter
+
+# en: Craft with analyzed\n bees to setup filter.\n Use to cycle Chromosome.
+item.railcraft.filter.bee.genome.tips=Slå sammen med analyserte\n bier for å sette filteret.\n Bruk for å bytte kromosom.
+
+# en: §aActive Allele: §7%s
+item.railcraft.filter.bee.genome.tips.active=§aAktivt allel: §7%s
+
+# en: §aChromosome: §7%s
+item.railcraft.filter.bee.genome.tips.chromosome=§aKromosom: §7%s
+
+# en: §aInactive Allele: §7%s
+item.railcraft.filter.bee.genome.tips.inactive=§aInaktivt allel: §7%s
+
+# en: §aBee Type: §7%s
+item.railcraft.filter.bee.genome.tips.type=§aBietype: §7%s
+
+# en: Any
+item.railcraft.filter.bee.genome.tips.wildcard=Alle
+
+# en: Bee Filter
+item.railcraft.filter.bee.name=Biefilter
+
+# en: Matches any Bee.
+item.railcraft.filter.bee.tips=Passer for alle bier.
+
+# en: Blank Filter
+item.railcraft.filter.blank.desc=Tomt filter
+
+# en: Blank Filter
+item.railcraft.filter.blank.name=Tomt filter
+
+# en: Ore Dictionary Filter
+item.railcraft.filter.ore.dict.name=Malmordbokfilter
+
+# en: Craft with Ore Dictionary\n tagged item to set prototype.
+item.railcraft.filter.ore.dict.tips=Slå sammen med en gjenstand\n fra malmordboken for å velge prototype.
+
+# en: §aTags matched:
+item.railcraft.filter.ore.dict.tips.tags=§aMerker som passer:
+
+# en: §aPrototype Item:
+item.railcraft.filter.tips.prototype=§aPrototype:
+
+# en: Item Type Filter
+item.railcraft.filter.type.name=Filter for gjenstandstype
+
+# en: Craft with any\n item to set prototype.
+item.railcraft.filter.type.tips=Slå sammen med en gjenstand\n for å velge prototype.
+
+# en: Brass Gear
+item.railcraft.gear.brass.name=Messingtannhjul
+
+# en: Bronze Gear
+item.railcraft.gear.bronze.name=Bronsetannhjul
+
+# en: Gear Bushing
+item.railcraft.gear.bushing.name=Tannhjulsbøssing
+
+# en: Invar Gear
+item.railcraft.gear.invar.name=Invartannhjul
+
+# en: Brass Ingot
+item.railcraft.ingot.brass.name=Messingbarre
+
+# en: Bronze Ingot
+item.railcraft.ingot.bronze.name=Bronsebarre
+
+# en: Copper Ingot
+item.railcraft.ingot.copper.name=Kobberbarre
+
+# en: Invar Ingot
+item.railcraft.ingot.invar.name=Invarbarre
+
+# en: Lead Ingot
+item.railcraft.ingot.lead.name=Blybarre
+
+# en: Nickel Ingot
+item.railcraft.ingot.nickel.name=Nikkelbarre
+
+# en: Silver Ingot
+item.railcraft.ingot.silver.name=Sølvbarre
+
+# en: Tin Ingot
+item.railcraft.ingot.tin.name=Tinnbarre
+
+# en: Zinc Ingot
+item.railcraft.ingot.zinc.name=Sinkbarre
+
+# en: Brass Nugget
+item.railcraft.nugget.brass.name=Messingklump
+
+# en: Bronze Nugget
+item.railcraft.nugget.bronze.name=Bronseklump
+
+# en: Copper Nugget
+item.railcraft.nugget.copper.name=Kobberklump
+
+# en: Invar Nugget
+item.railcraft.nugget.invar.name=Invarklump
+
+# en: Lead Nugget
+item.railcraft.nugget.lead.name=Blyklump
+
+# en: Nickel Nugget
+item.railcraft.nugget.nickel.name=Nikkelklump
+
+# en: Silver Nugget
+item.railcraft.nugget.silver.name=Sølvklump
+
+# en: Tin Nugget
+item.railcraft.nugget.tin.name=Tinnklump
+
+# en: Zinc Nugget
+item.railcraft.nugget.zinc.name=Sinkklump
+
+# en: Brass Plate
+item.railcraft.plate.brass.name=Messingplate
+
+# en: Bronze Plate
+item.railcraft.plate.bronze.name=Bronseplate
+
+# en: Copper Plate
+item.railcraft.plate.copper.name=Kobberplate
+
+# en: Gold Plate
+item.railcraft.plate.gold.name=Gullplate
+
+# en: Invar Plate
+item.railcraft.plate.invar.name=Invarplate
+
+# en: Lead Plate
+item.railcraft.plate.lead.name=Blyplate
+
+# en: Nickel Plate
+item.railcraft.plate.nickel.name=Nikkelplate
+
+# en: Silver Plate
+item.railcraft.plate.silver.name=Sølvplate
+
+# en: Zinc Plate
+item.railcraft.plate.zinc.name=Sinkplate
+
+# en: Electric Rail
+item.railcraft.rail.electric.name=Elektrisk skinne
+
+# en: Charge Meter
+item.railcraft.tool.charge.meter.name=Ladningsmåler
+
+# en: §oright click on Charge blocks to inspect
+item.railcraft.tool.charge.meter.tips=§ohøyreklikk på ladningsblokker for å måle
+
+# en: Crowbar of Seasons
+item.railcraft.tool.crowbar.seasons.name=Årstidenes brekkjern
+
+# en: A touch of holiday magic
+item.railcraft.tool.crowbar.seasons.tips=Et snev av høytidsmagi
+
+# en: Season: %s
+item.railcraft.tool.crowbar.seasons.tips.mode=Årstid: %s
+
+# en: Void Metal Crowbar
+item.railcraft.tool.crowbar.void.name=Brekkjern av tomromsmetall
+
+# en: Copied settings from %s
+item.railcraft.tool.notepad.action.copy=Kopierte innstillingene fra %s
+
+# en: Nothing to copy. Not a valid target.
+item.railcraft.tool.notepad.action.copy.fail=Ingenting å kopiere. Ikke et gyldig mål.
+
+# en: Nothing to paste. Click on a target while sneaking to copy.
+item.railcraft.tool.notepad.action.empty=Ingenting å lime inn. Snikklikk på et mål for å kopiere.
+
+# en: Pasted settings to %s
+item.railcraft.tool.notepad.action.paste=Limte inn innstillingene i %s
+
+# en: Nothing to paste. %s is not a valid target.
+item.railcraft.tool.notepad.action.paste.fail=Ingenting å lime inn. %s er ikke et gyldig mål.
+
+# en: Trackman's Notepad
+item.railcraft.tool.notepad.name=Banearbeiderens notisblokk
+
+# en: §oright click to paste, sneak right click to copy \n§osneak right click air to clear
+item.railcraft.tool.notepad.tips=§ohøyreklikk for å lime inn, snik og høyreklikk for å kopiere \n§osnik og høyreklikk i luften for å tømme
+
+# en: Contents: %s
+item.railcraft.tool.notepad.tips.contents=Innhold: %s
+
+# en: §4Empty
+item.railcraft.tool.notepad.tips.contents.empty=§4Tom
+
+# en: §eCart Filters
+item.railcraft.tool.notepad.tips.contents.filter.cart=§eVognfiltre
+
+# en: §bFluid Filters
+item.railcraft.tool.notepad.tips.contents.filter.fluid=§bVæskefiltre
+
+# en: §2Item Filters
+item.railcraft.tool.notepad.tips.contents.filter.items=§2Gjenstandsfiltre
+
+# en: Paste Mode: %s
+item.railcraft.tool.notepad.tips.mode=Innlimingsmodus: %s
+
+# en: All
+item.railcraft.tool.notepad.tips.mode.all=Alle
+
+# en: Carts Filter
+item.railcraft.tool.notepad.tips.mode.cart.filter=Vognfilter
+
+# en: Item/Fluid Filters
+item.railcraft.tool.notepad.tips.mode.loader.filters=Gjenstands-/væskefiltre
+
+# en: Signal Label
+item.railcraft.tool.signal.label.name=Signaletikett
+
+# en: §9- rename in anvil -\n§oright click while sneaking\n§oto name a signal or signal box
+item.railcraft.tool.signal.label.tips=§9- gi nytt navn i ambolt -\n§osnik og høyreklikk\n§ofor å gi navn til et signal eller en signalboks
+
+# en: Links Signals together
+item.railcraft.tool.signal.surveyor.tips=Kobler signaler sammen
+
+# en: Links Controllers to Receivers
+item.railcraft.tool.signal.tuner.tips=Kobler kontrollere til mottakere
+
+# en: Iron Spike Maul
+item.railcraft.tool.spike.maul.iron.name=Skinneslegge av jern
+
+# en: Steel Spike Maul
+item.railcraft.tool.spike.maul.steel.name=Skinneslegge av stål
+
+# en: Converts Track to Switches and Junctions
+item.railcraft.tool.spike.maul.tips=Gjør spor om til sporveksler og kryss
+
+# en: Stone Carver
+item.railcraft.tool.stone.carver.name=Steinhuggerverktøy
+
+# en: Track Parts
+item.railcraft.track.parts.name=Spordeler
+
+# en: Used in crafting Track Kits
+item.railcraft.track.parts.tips=Brukes til å lage sporsett
+
+# en: {track_kit} Track Kit
+item.railcraft.track_kit.name=Sporsett: {track_kit}
+
+# en: Railcraft
+itemGroup.railcraft.general=Railcraft
+
+# en: Railcraft Decorative Blocks
+itemGroup.railcraft.structure=Railcraft: Pynteblokker
+
+# en: Railcraft Outfitted Tracks
+itemGroup.railcraft.track=Railcraft: Utstyrte spor
+
+# en: Bed Cart Sleep Key
+keybind.railcraft.cart.bed=Sov i sengevogn
+
+# en: Locomotive Reverse
+keybind.railcraft.loco.reverse=Lokomotiv: Revers
+
+# en: Lingering Potion of Creosote
+lingering_potion.effect.railcraft.creosote=Vedvarende kreosotbrygg
+
+# en: Potion of Creosote
+potion.effect.railcraft.creosote=Kreosotbrygg
+
+# en: Creosote
+potion.railcraft.creosote=Kreosot
+
+# en: Surveying Aura
+railcraft.keybind.aura.surveying=Oppmålingsaura
+
+# en: Tuning Aura
+railcraft.keybind.aura.tuning=Innstillingsaura
+
+# en: Worldspike Aura
+railcraft.keybind.aura.worldspike=Ankeraura
+
+# en: Standard Electric
+railcraft.locomotive.model.electric.default.name=Standard elektrisk
+
+# en: This is not the master block
+railcraft.multiblock.state.master.false=Dette er ikke hovedblokken
+
+# en: This is the master block
+railcraft.multiblock.state.master.true=Dette er hovedblokken
+
+# en: Splash Potion of Creosote
+splash_potion.effect.railcraft.creosote=Kastbart kreosotbrygg
+
+# en: Electric locomotive whistles
+subtitles.railcraft.locomotive.electric.whistle=Elektrisk lokomotiv fløyter
+
+# en: Steam locomotive whistles
+subtitles.railcraft.locomotive.steam.whistle=Damplokomotiv fløyter
+
+# en: Steam bursts
+subtitles.railcraft.machine.steamburst=Damp slår ut
+
+# en: Steam hisses
+subtitles.railcraft.machine.steamhiss=Damp hveser
+
+# en: Machine zaps
+subtitles.railcraft.machine.zap=Maskin gnistrer
+
+# en: Void metal Crowbar
+thaumcraft.research.RC_Crowbar_Void.name=Brekkjern av tomromsmetall
+
+# en: [RC] Gordon would be proud...
+thaumcraft.research.RC_Crowbar_Void.text=[RC] Gordon ville vært stolt …
+
+# en: Controls adjacent Switch Tracks\n§o§9Manual Operation
+tile.railcraft.actuator.lever.tips=Styrer sporveksler ved siden av\n§o§9Betjenes for hånd
+
+# en: Admin Steam Producer
+tile.railcraft.admin.steam.producer.name=Admin-dampprodusent
+
+# en: Provides Unlimited Steam
+tile.railcraft.admin.steam.producer.tips=Gir ubegrenset damp
+
+# en: Slightly Damaged Steel Anvil
+tile.railcraft.anvil.slightlyDamaged.name=Litt skadet stålambolt
+
+# en: Very Damaged Steel Anvil
+tile.railcraft.anvil.veryDamaged.name=Svært skadet stålambolt
+
+# en: Nickel-Iron Battery
+tile.railcraft.battery.nickel.iron.name=Nikkel-jern-batteri
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.nickel.iron.tips=§9Batteri for ladningsnettverk
+
+# en: Nickel-Zinc Battery
+tile.railcraft.battery.nickel.zinc.name=Nikkel-sink-batteri
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.nickel.zinc.tips=§9Batteri for ladningsnettverk
+
+# en: Disabled
+tile.railcraft.battery.state.disabled=Slått av
+
+# en: Disposable
+tile.railcraft.battery.state.disposable=Engangs
+
+# en: Infinite
+tile.railcraft.battery.state.infinite=Uendelig
+
+# en: Rechargeable
+tile.railcraft.battery.state.rechargeable=Oppladbart
+
+# en: Source
+tile.railcraft.battery.state.source=Kilde
+
+# en: Capacity: %s c
+tile.railcraft.battery.tips.capacity=Kapasitet: %s c
+
+# en: Efficiency: %s%%
+tile.railcraft.battery.tips.efficiency=Virkningsgrad: %s%%
+
+# en: Loss: %s  c/t
+tile.railcraft.battery.tips.loss=Tap: %s  c/t
+
+# en: MaxDraw: %s c/t
+tile.railcraft.battery.tips.maxdraw=Maks. uttak: %s c/t
+
+# en: Type: %s
+tile.railcraft.battery.tips.type=Type: %s
+
+# en: Zinc-Carbon Battery
+tile.railcraft.battery.zinc.carbon.name=Sink-karbon-batteri
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.zinc.carbon.tips=§9Batteri for ladningsnettverk
+
+# en: Zinc-Silver Battery
+tile.railcraft.battery.zinc.silver.name=Sink-sølv-batteri
+
+# en: §9Charge Network Battery
+tile.railcraft.battery.zinc.silver.tips=§9Batteri for ladningsnettverk
+
+# en: Andesite Brick
+tile.railcraft.brick.andesite.brick.name=Andesittmurstein
+
+# en: Andesite Cobblestone
+tile.railcraft.brick.andesite.cobble.name=Andesittbrostein
+
+# en: Etched Andesite
+tile.railcraft.brick.andesite.etched.name=Etset andesitt
+
+# en: Fitted Andesite
+tile.railcraft.brick.andesite.fitted.name=Tilpasset andesitt
+
+# en: Ornate Andesite
+tile.railcraft.brick.andesite.ornate.name=Utsmykket andesitt
+
+# en: Diorite Brick
+tile.railcraft.brick.diorite.brick.name=Diorittmurstein
+
+# en: Diorite Cobblestone
+tile.railcraft.brick.diorite.cobble.name=Diorittbrostein
+
+# en: Etched Diorite
+tile.railcraft.brick.diorite.etched.name=Etset dioritt
+
+# en: Fitted Diorite
+tile.railcraft.brick.diorite.fitted.name=Tilpasset dioritt
+
+# en: Ornate Diorite
+tile.railcraft.brick.diorite.ornate.name=Utsmykket dioritt
+
+# en: Granite Brick
+tile.railcraft.brick.granite.brick.name=Granittmurstein
+
+# en: Granite Cobblestone
+tile.railcraft.brick.granite.cobble.name=Granittbrostein
+
+# en: Etched Granite
+tile.railcraft.brick.granite.etched.name=Etset granitt
+
+# en: Fitted Granite
+tile.railcraft.brick.granite.fitted.name=Tilpasset granitt
+
+# en: Ornate Granite
+tile.railcraft.brick.granite.ornate.name=Utsmykket granitt
+
+# en: Pearlized Block
+tile.railcraft.brick.pearlized.block.name=Perlemorblokk
+
+# en: Pearlized Brick
+tile.railcraft.brick.pearlized.brick.name=Perlemormurstein
+
+# en: Pearlized Cobblestone
+tile.railcraft.brick.pearlized.cobble.name=Perlemorbrostein
+
+# en: Etched Pearlized Stone
+tile.railcraft.brick.pearlized.etched.name=Etset perlemorstein
+
+# en: Fitted Pearlized Stone
+tile.railcraft.brick.pearlized.fitted.name=Tilpasset perlemorstein
+
+# en: Ornate Pearlized Stone
+tile.railcraft.brick.pearlized.ornate.name=Utsmykket perlemorstein
+
+# en: Red Nether Block
+tile.railcraft.brick.red.nether.block.name=Rød netherblokk
+
+# en: Red Nether Cobblestone
+tile.railcraft.brick.red.nether.cobble.name=Rød netherbrostein
+
+# en: Etched Red Nether Stone
+tile.railcraft.brick.red.nether.etched.name=Etset rød netherstein
+
+# en: Fitted Red Nether Stone
+tile.railcraft.brick.red.nether.fitted.name=Tilpasset rød netherstein
+
+# en: Ornate Red Nether Stone
+tile.railcraft.brick.red.nether.ornate.name=Utsmykket rød netherstein
+
+# en: Red Sandy Block
+tile.railcraft.brick.red.sandy.block.name=Rød sandblokk
+
+# en: Red Sandy Brick
+tile.railcraft.brick.red.sandy.brick.name=Rød sandmurstein
+
+# en: Red Sandy Cobblestone
+tile.railcraft.brick.red.sandy.cobble.name=Rød sandbrostein
+
+# en: Etched Red Sandy Stone
+tile.railcraft.brick.red.sandy.etched.name=Etset rød sandstein
+
+# en: Fitted Red Sandy Stone
+tile.railcraft.brick.red.sandy.fitted.name=Tilpasset rød sandstein
+
+# en: Ornate Red Sandy Stone
+tile.railcraft.brick.red.sandy.ornate.name=Utsmykket rød sandstein
+
+# en: Admin Charge Feeder Unit
+tile.railcraft.charge.feeder.admin.name=Admin-ladningsmater
+
+# en: Provides Unlimited Railcraft Charge\n§o§c- Requires Redstone input -
+tile.railcraft.charge.feeder.admin.tips=Gir ubegrenset Railcraft-ladning\n§o§c- Krever redstone-signal -
+
+# en: IC2 Charge Feeder Unit
+tile.railcraft.charge.feeder.ic2.name=IC2-ladningsmater
+
+# en: Converts IndustrialCraft\n Electricity to Railcraft Charge\n§o§c- Requires Redstone input -
+tile.railcraft.charge.feeder.ic2.tips=Gjør IndustrialCraft-strøm\n om til Railcraft-ladning\n§o§c- Krever redstone-signal -
+
+# en: Charge Trap
+tile.railcraft.charge.trap.name=Ladningsfelle
+
+# en: Metals Chest
+tile.railcraft.chest.metals.name=Metallkiste
+
+# en: Condenses Metals to Blocks
+tile.railcraft.chest.metals.tips=Gjør metaller om til blokker
+
+# en: Feeds animals\n§o§c- Redstone will disable -
+tile.railcraft.equipment.feed.station.tips=Mater dyr\n§o§c- Redstone slår av -
+
+# en: Manual Rolling Machine
+tile.railcraft.equipment.rolling.manual.name=Manuell valsemaskin
+
+# en: Crafting bench for various metal items
+tile.railcraft.equipment.rolling.manual.tips=Arbeidsbenk for ulike metalldeler
+
+# en: Crafting bench for various metal items
+tile.railcraft.equipment.rolling.powered.tips=Arbeidsbenk for ulike metalldeler
+
+# en: Emits smoke particles. Can be disabled with Redstone.
+tile.railcraft.equipment.smoker.desc=Sender ut røykpartikler. Kan slås av med redstone.
+
+# en: Emits smoke particles\n§o§c- Redstone will disable -
+tile.railcraft.equipment.smoker.tips=Sender ut røykpartikler\n§o§c- Redstone slår av -
+
+# en: Flux Transformer
+tile.railcraft.flux.transformer.name=Fluxtransformator
+
+# en: Multi-Block: 2x2x2\n Converts Redstone Flux to Railcraft Charge\n 80% Efficiency
+tile.railcraft.flux.transformer.tips=Multiblokk: 2x2x2\n Gjør Redstone Flux om til Railcraft-ladning\n 80% virkningsgrad
+
+# en: Force Track Emitter
+tile.railcraft.force.track.emitter.name=Kraftsporsender
+
+# en: Projects energy-based tracks
+tile.railcraft.force.track.emitter.tips=Lager spor av energi
+
+# en: Wire Support Frame
+tile.railcraft.frame.name=Ledningsstativ
+
+# en: Use to place Track on Shunting Wire
+tile.railcraft.frame.tips=Brukes til å plassere spor på overføringsledning
+
+# en: Black Strengthened Glass
+tile.railcraft.glass.black.name=Svart styrket glass
+
+# en: Blue Strengthened Glass
+tile.railcraft.glass.blue.name=Blått styrket glass
+
+# en: Brown Strengthened Glass
+tile.railcraft.glass.brown.name=Brunt styrket glass
+
+# en: Cyan Strengthened Glass
+tile.railcraft.glass.cyan.name=Turkis styrket glass
+
+# en: Gray Strengthened Glass
+tile.railcraft.glass.gray.name=Grått styrket glass
+
+# en: Green Strengthened Glass
+tile.railcraft.glass.green.name=Grønt styrket glass
+
+# en: Light Blue Strengthened Glass
+tile.railcraft.glass.light.blue.name=Lyseblått styrket glass
+
+# en: Light Gray Strengthened Glass
+tile.railcraft.glass.light.gray.name=Lysegrått styrket glass
+
+# en: Lime Strengthened Glass
+tile.railcraft.glass.lime.name=Limegrønt styrket glass
+
+# en: Magenta Strengthened Glass
+tile.railcraft.glass.magenta.name=Lyselilla styrket glass
+
+# en: Orange Strengthened Glass
+tile.railcraft.glass.orange.name=Oransje styrket glass
+
+# en: Pink Strengthened Glass
+tile.railcraft.glass.pink.name=Rosa styrket glass
+
+# en: Purple Strengthened Glass
+tile.railcraft.glass.purple.name=Lilla styrket glass
+
+# en: Red Strengthened Glass
+tile.railcraft.glass.red.name=Rødt styrket glass
+
+# en: Strengthened Glass
+tile.railcraft.glass.white.name=Styrket glass
+
+# en: Yellow Strengthened Glass
+tile.railcraft.glass.yellow.name=Gult styrket glass
+
+# en: Copper Lantern
+tile.railcraft.lantern.metal.copper.name=Kobberlykt
+
+# en: Gold Lantern
+tile.railcraft.lantern.metal.gold.name=Gullykt
+
+# en: Iron Lantern
+tile.railcraft.lantern.metal.iron.name=Jernlykt
+
+# en: Lead Lantern
+tile.railcraft.lantern.metal.lead.name=Blylykt
+
+# en: Steel Lantern
+tile.railcraft.lantern.metal.steel.name=Stållykt
+
+# en: Tin Lantern
+tile.railcraft.lantern.metal.tin.name=Tinnlykt
+
+# en: Logbook
+tile.railcraft.logbook.name=Loggbok
+
+# en: Records visitors
+tile.railcraft.logbook.tips=Noterer besøkende
+
+# en: Loads Fluids into Carts\n§o§c- Place 1-2 blocks above Track -
+tile.railcraft.manipulator.loader.fluid.tips=Laster væske i vogner\n§o§c- Plasser 1-2 blokker over sporet -
+
+# en: Loads Items into Carts\n§o§9- Hit with Crowbar to change orientation -
+tile.railcraft.manipulator.loader.item.advanced.tips=Laster gjenstander i vogner\n§o§9- Slå med brekkjern for å snu -
+
+# en: Loads Items into Carts\n§o§c- Place over Track -
+tile.railcraft.manipulator.loader.item.tips=Laster gjenstander i vogner\n§o§c- Plasser over sporet -
+
+# en: Redstone Flux Loader
+tile.railcraft.manipulator.loader.rf.name=Redstone Flux-laster
+
+# en: Unloads Fluids from Carts\n§o§c- Place under Track -
+tile.railcraft.manipulator.unloader.fluid.tips=Tømmer væske fra vogner\n§o§c- Plasser under sporet -
+
+# en: Unloads Items from Carts\n§o§9- Hit with Crowbar to rotate -
+tile.railcraft.manipulator.unloader.item.advanced.tips=Tar gjenstander ut av vogner\n§o§9- Slå med brekkjern for å snu -
+
+# en: Unloads Items from Carts\n§o§c- Place under Track -
+tile.railcraft.manipulator.unloader.item.tips=Tar gjenstander ut av vogner\n§o§c- Plasser under sporet -
+
+# en: Redstone Flux Unloader
+tile.railcraft.manipulator.unloader.rf.name=Redstone Flux-avlaster
+
+# en: Block of Brass
+tile.railcraft.metal_brass.name=Messingblokk
+
+# en: Block of Bronze
+tile.railcraft.metal_bronze.name=Bronseblokk
+
+# en: Block of Copper
+tile.railcraft.metal_copper.name=Kobberblokk
+
+# en: Block of Invar
+tile.railcraft.metal_invar.name=Invarblokk
+
+# en: Block of Lead
+tile.railcraft.metal_lead.name=Blyblokk
+
+# en: Block of Nickel
+tile.railcraft.metal_nickel.name=Nikkelblokk
+
+# en: Block of Silver
+tile.railcraft.metal_silver.name=Sølvblokk
+
+# en: Block of Steel
+tile.railcraft.metal_steel.name=Stålblokk
+
+# en: Block of Tin
+tile.railcraft.metal_tin.name=Tinnblokk
+
+# en: Block of Zinc
+tile.railcraft.metal_zinc.name=Sinkblokk
+
+# en: Firestone Ore
+tile.railcraft.ore.magic.firestone.name=Ildsteinsmalm
+
+# en: Copper Ore
+tile.railcraft.ore.metal.copper.name=Kobbermalm
+
+# en: Lead Ore
+tile.railcraft.ore.metal.lead.name=Blymalm
+
+# en: Nickel Ore
+tile.railcraft.ore.metal.nickel.name=Nikkelmalm
+
+# en: Poor Copper Ore
+tile.railcraft.ore.metal.poor.copper.name=Fattig kobbermalm
+
+# en: Poor Gold Ore
+tile.railcraft.ore.metal.poor.gold.name=Fattig gullmalm
+
+# en: Poor Iron Ore
+tile.railcraft.ore.metal.poor.iron.name=Fattig jernmalm
+
+# en: Poor Lead Ore
+tile.railcraft.ore.metal.poor.lead.name=Fattig blymalm
+
+# en: Poor Nickel Ore
+tile.railcraft.ore.metal.poor.nickel.name=Fattig nikkelmalm
+
+# en: Poor Silver Ore
+tile.railcraft.ore.metal.poor.silver.name=Fattig sølvmalm
+
+# en: Poor Tin Ore
+tile.railcraft.ore.metal.poor.tin.name=Fattig tinnmalm
+
+# en: Poor Zinc Ore
+tile.railcraft.ore.metal.poor.zinc.name=Fattig sinkmalm
+
+# en: Silver Ore
+tile.railcraft.ore.metal.silver.name=Sølvmalm
+
+# en: Tin Ore
+tile.railcraft.ore.metal.tin.name=Tinnmalm
+
+# en: Zinc Ore
+tile.railcraft.ore.metal.zinc.name=Sinkmalm
+
+# en: Black Reinforced Concrete
+tile.railcraft.reinforced.concrete.black.name=Svart armert betong
+
+# en: Blue Reinforced Concrete
+tile.railcraft.reinforced.concrete.blue.name=Blå armert betong
+
+# en: Brown Reinforced Concrete
+tile.railcraft.reinforced.concrete.brown.name=Brun armert betong
+
+# en: Cyan Reinforced Concrete
+tile.railcraft.reinforced.concrete.cyan.name=Turkis armert betong
+
+# en: Gray Reinforced Concrete
+tile.railcraft.reinforced.concrete.gray.name=Grå armert betong
+
+# en: Green Reinforced Concrete
+tile.railcraft.reinforced.concrete.green.name=Grønn armert betong
+
+# en: Light Blue Reinforced Concrete
+tile.railcraft.reinforced.concrete.light.blue.name=Lyseblå armert betong
+
+# en: Reinforced Concrete
+tile.railcraft.reinforced.concrete.light.gray.name=Armert betong
+
+# en: Lime Reinforced Concrete
+tile.railcraft.reinforced.concrete.lime.name=Limegrønn armert betong
+
+# en: Magenta Reinforced Concrete
+tile.railcraft.reinforced.concrete.magenta.name=Lyselilla armert betong
+
+# en: Orange Reinforced Concrete
+tile.railcraft.reinforced.concrete.orange.name=Oransje armert betong
+
+# en: Pink Reinforced Concrete
+tile.railcraft.reinforced.concrete.pink.name=Rosa armert betong
+
+# en: Purple Reinforced Concrete
+tile.railcraft.reinforced.concrete.purple.name=Lilla armert betong
+
+# en: Red Reinforced Concrete
+tile.railcraft.reinforced.concrete.red.name=Rød armert betong
+
+# en: White Reinforced Concrete
+tile.railcraft.reinforced.concrete.white.name=Hvit armert betong
+
+# en: Yellow Reinforced Concrete
+tile.railcraft.reinforced.concrete.yellow.name=Gul armert betong
+
+# en: Analog Signal Controller Box
+tile.railcraft.signal.box.analog.name=Analog signalkontrollerboks
+
+# en: This signal contains two Distant Signals. They can be paired to different Controllers.
+tile.railcraft.signal.dual.distant.desc=Dette signalet har to forsignaler. De kan pares med hver sin kontroller.
+
+# en: Dual-Head Token Signal
+tile.railcraft.signal.dual.token.name=Tokensignal med to hoder
+
+# en: Token Signal
+tile.railcraft.signal.token.name=Tokensignal
+
+# en: Copper Slab
+tile.railcraft.slab.copper.name=Kobberhelle
+
+# en: Lead Slab
+tile.railcraft.slab.lead.name=Blyhelle
+
+# en: Obsidian Slab
+tile.railcraft.slab.obsidian.name=Obsidianhelle
+
+# en: Packed Ice Slab
+tile.railcraft.slab.packed.ice.name=Pakkishelle
+
+# en: Steel Slab
+tile.railcraft.slab.steel.name=Stålhelle
+
+# en: Tin Slab
+tile.railcraft.slab.tin.name=Tinnhelle
+
+# en: Copper Stairs
+tile.railcraft.stair.copper.name=Kobbertrapp
+
+# en: Lead Stairs
+tile.railcraft.stair.lead.name=Blytrapp
+
+# en: Obsidian Stairs
+tile.railcraft.stair.obsidian.name=Obsidiantrapp
+
+# en: Packed Ice Stairs
+tile.railcraft.stair.packed.ice.name=Pakkistrapp
+
+# en: Steel Stairs
+tile.railcraft.stair.steel.name=Ståltrapp
+
+# en: Tin Stairs
+tile.railcraft.stair.tin.name=Tinntrapp
+
+# en: Automatic Locomotive Coupler
+tile.railcraft.track.autolococoupler.name=Automatisk lokomotivkobler
+
+# en: Electric Junction Track
+tile.railcraft.track.electric.junction.name=Elektrisk kryss
+
+# en: Electric Switch Track
+tile.railcraft.track.electric.switch.name=Elektrisk sporveksel
+
+# en: Electric Wye Track
+tile.railcraft.track.electric.wye.name=Elektrisk Y-sporveksel
+
+# en: Allows vertical Minecart movement\n§o§c- Apply Redstone at top to go up -
+tile.railcraft.track.elevator.tips=Lar gruvevogner kjøre loddrett\n§o§c- Gi redstone øverst for å kjøre opp -
+
+# en: Abandoned Track
+tile.railcraft.track.flex.abandoned.name=Forlatt spor
+
+# en: §9Danger: Derailment Risk\nCan be suspended over gaps in terrain.
+tile.railcraft.track.flex.abandoned.tips=§9Fare: Kan spore av\nKan henge over hull i terrenget.
+
+# en: Electric Track
+tile.railcraft.track.flex.electric.name=Elektrisk spor
+
+# en: High Speed Track
+tile.railcraft.track.flex.high.speed.name=Høyhastighetsspor
+
+# en: High Speed Electric Track
+tile.railcraft.track.flex.hs.electric.name=Elektrisk høyhastighetsspor
+
+# en: Reinforced Track
+tile.railcraft.track.flex.reinforced.name=Forsterket spor
+
+# en: 125% of the speed of normal track\n Explosion resistant
+tile.railcraft.track.flex.reinforced.tips=125% av farten på vanlig spor\n Tåler eksplosjoner
+
+# en: Strap Iron Track
+tile.railcraft.track.flex.strap.iron.name=Båndjernsspor
+
+# en: 30% of the speed of Iron Track
+tile.railcraft.track.flex.strap.iron.tips=30% av farten på jernspor
+
+# en: Force Track
+tile.railcraft.track.force.name=Kraftspor
+
+# en: Its a one-way gate\n§o§c- Apply Redstone to open -
+tile.railcraft.track.gated.oneway.tips=Dette er en enveisport\n§o§c- Gi redstone for å åpne -
+
+# en: Its a gate\n§o§c- Apply Redstone to open -
+tile.railcraft.track.gated.tips=Dette er en port\n§o§c- Gi redstone for å åpne -
+
+# en: Replaced by Locking Track
+tile.railcraft.track.holding.tips=Erstattet av låsespor
+
+# en: Locking Track
+tile.railcraft.track.locking.name=Låsespor
+
+# en: 125% of the speed of normal track\n Explosion resistant\n§o§c- Apply Redstone to enable -
+tile.railcraft.track.reinforced.boost.tips=125% av farten på vanlig spor\n Tåler eksplosjoner\n§o§c- Gi redstone for å slå på -
+
+# en: 125% of the speed of normal track\n Explosion resistant
+tile.railcraft.track.reinforced.junction.tips=125% av farten på vanlig spor\n Tåler eksplosjoner
+
+# en: 30% of the speed of normal track
+tile.railcraft.track.slow.junction.tips=30% av farten på vanlig spor
+
+# en: 30% of the speed of normal track\n §o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.slow.switch.tips=30% av farten på vanlig spor\n §o§c- Krever sporvekselmotor eller -spak for å skifte -
+
+# en: 30% of the speed of normal track\n §o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.slow.wye.tips=30% av farten på vanlig spor\n §o§c- Krever sporvekselmotor eller -spak for å skifte -
+
+# en: §o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.switch.tips=§o§c- Krever sporvekselmotor eller -spak for å skifte -
+
+# en: §o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.wye.tips=§o§c- Krever sporvekselmotor eller -spak for å skifte -
+
+# en: {track_type} {track_kit} Track
+tile.railcraft.track_outfitted.name={track_kit} ({track_type})
+
+# en: Trade Station
+tile.railcraft.trade.station.name=Handelsstasjon
+
+# en: Charge Shunting Wire
+tile.railcraft.wire.name=Overføringsledning for ladning
+
+# en: Transfers Charge over short distances\n Place under Track using Wire Support Frames\n High loss
+tile.railcraft.wire.tips=Overfører ladning over korte strekninger\n Plasseres under sporet med ledningsstativer\n Stort tap
+
+# en: Chunkloader\n§o§c- Redstone will disable -
+tile.railcraft.worldspike.admin.tips=Holder verdensbiter lastet\n§o§c- Redstone slår av -
+
+# en: Passive Worldspike
+tile.railcraft.worldspike.passive.name=Passivt anker
+
+# en: Chunkloader\n§o§c- Redstone will disable -
+tile.railcraft.worldspike.passive.tips=Holder verdensbiter lastet\n§o§c- Redstone slår av -
+
+# en: Chunkloader\n§o§c- Redstone will disable -
+tile.railcraft.worldspike.personal.tips=Holder verdensbiter lastet\n§o§c- Redstone slår av -
+
+# en: Expands Worldspike Chunkload area\n§o§9- Pair to Worldspike using Crowbar -
+tile.railcraft.worldspike.point.tips=Utvider området ankeret holder lastet\n§o§9- Par med ankeret ved hjelp av brekkjern -
+
+# en: Chunkloader\n§o§c- Redstone will disable -
+tile.railcraft.worldspike.standard.tips=Holder verdensbiter lastet\n§o§c- Redstone slår av -
+
+# en: Arrow of Creosote
+tipped_arrow.effect.railcraft.creosote=Kreosotpil
+
+# en: Crowbar
+tooltip.wawla.tooltype.crowbar=Brekkjern
+
+# en: Activator
+track_kit.railcraft.railcraft_activator.name=Aktivatorspor
+
+# en: Activates passing carts\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_activator.tips=Aktiverer vogner som passerer\n§o§c- Gi redstone for å slå på -
+
+# en: Booster
+track_kit.railcraft.railcraft_booster.name=Boosterspor
+
+# en: Buffer Stop
+track_kit.railcraft.railcraft_buffer.name=Sporstopper
+
+# en: End of the Line\n§o§9- Hit with Crowbar to change direction -
+track_kit.railcraft.railcraft_buffer.tips=Endestasjon\n§o§9- Slå med brekkjern for å snu -
+
+# en: Control
+track_kit.railcraft.railcraft_control.name=Kontrollspor
+
+# en: Coupler
+track_kit.railcraft.railcraft_coupler.name=Kobling
+
+# en: Delayed Locking
+track_kit.railcraft.railcraft_delayed.name=Forsinket låsespor
+
+# en: Detector
+track_kit.railcraft.railcraft_detector.name=Detektorspor
+
+# en: Disembarking
+track_kit.railcraft.railcraft_disembarking.name=Avstigningsspor
+
+# en: Dumping
+track_kit.railcraft.railcraft_dumping.name=Tømmespor
+
+# en: Embarking
+track_kit.railcraft.railcraft_embarking.name=Påstigningsspor
+
+# en: Gated
+track_kit.railcraft.railcraft_gated.name=Portspor
+
+# en: Junction
+track_kit.railcraft.railcraft_junction.name=Kryss
+
+# en: Launcher
+track_kit.railcraft.railcraft_launcher.name=Utskytningsspor
+
+# en: Locking
+track_kit.railcraft.railcraft_locking.name=Låsespor
+
+# en: Locomotive
+track_kit.railcraft.railcraft_locomotive.name=Lokomotivspor
+
+# en: Messenger
+track_kit.railcraft.railcraft_messenger.name=Meldingsspor
+
+# en: Invalid
+track_kit.railcraft.railcraft_missing.name=Ugyldig
+
+# en: Placeholder
+track_kit.railcraft.railcraft_missing.tips=Plassholder
+
+# en: One-Way
+track_kit.railcraft.railcraft_one_way.name=Enveisspor
+
+# en: Priming
+track_kit.railcraft.railcraft_priming.name=Tennspor
+
+# en: Routing
+track_kit.railcraft.railcraft_routing.name=Rutespor
+
+# en: Sets a passing Locomotive's Ticket\n§o§9- Hit with Crowbar to change ticket -
+track_kit.railcraft.railcraft_routing.tips=Setter billetten til lokomotiv som passerer\n§o§9- Slå med brekkjern for å bytte billett -
+
+# en: Throttle
+track_kit.railcraft.railcraft_throttle.name=Fartsspor
+
+# en: Transition
+track_kit.railcraft.railcraft_transition.name=Overgangsspor
+
+# en: Transitions to/from High Speed\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_transition.tips=Overgang til/fra høy hastighet\n§o§c- Gi redstone for å slå på -
+
+# en: Turnout
+track_kit.railcraft.railcraft_turnout.name=Sporveksel
+
+# en: Whistle
+track_kit.railcraft.railcraft_whistle.name=Fløytespor
+
+# en: Passing Locomotives\n will blow their Whistle\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_whistle.tips=Lokomotiv som passerer\n blåser i fløyten\n§o§c- Gi redstone for å slå på -
+
+# en: Wye
+track_kit.railcraft.railcraft_wye.name=Y-sporveksel
+
+# en: Abandoned
+track_type.railcraft.railcraft_abandoned.name=forlatt
+
+# en: Electric
+track_type.railcraft.railcraft_electric.name=elektrisk
+
+# en: Iron
+track_type.railcraft.railcraft_iron.name=jern
+
+# en: Reinforced
+track_type.railcraft.railcraft_reinforced.name=forsterket
+
+# en: Strap Iron
+track_type.railcraft.railcraft_strap_iron.name=båndjern
+
+# en: Find a firestone ore on the floor of nether lava ocean and crush it with a rock crusher
+advancements.railcraft.tracks.firestone.desc=Finn ildsteinsmalm på bunnen av lavahavet i Nether, og knus den med en steinknuser
+
+# en: Make and place track kits on your flex tracks to empower them like this buffer stop one
+advancements.railcraft.tracks.track_kit.desc=Lag sporsett og sett dem på fleksisporene dine for å gi dem en funksjon, som denne sporstopperen
+
+# en: Net -> Size: %s | Charge: %s c | Draw: %s c/t | MaxDraw: %s c/t | Loss: %s c/t | Eff: %s%%
+gui.railcraft.charge.meter.network=Nett -> Størrelse: %s | Ladning: %s c | Forbruk: %s c/t | Maks. forbruk: %s c/t | Tap: %s c/t | Eff.: %s%%
+
+# en: Supply -> Charge: %s c | Production: %s c/t | MaxDraw: %s c/t | Loss: %s c/t | Eff: %s%%
+gui.railcraft.charge.meter.producer=Forsyning -> Ladning: %s c | Produksjon: %s c/t | Maks. forbruk: %s c/t | Tap: %s c/t | Eff.: %s%%
+
+# en: This cart is private to\n {owner}.\n It can only be controlled\n by them or an Op.
+gui.railcraft.locomotive.tips.button.private=Denne vognen er privat for\n {owner}.\n Bare eieren eller en\n operatør kan styre den.
+
+# en: Example Script:\n   Dest=TheFarLands\n   Color=Black,Red\n   AND\n   NOT\n   Owner=RichardG\n   Dest=SecretHideout/OceanEntrance
+gui.railcraft.routing.table.manual.page9=Eksempelskript:\n   Dest=TheFarLands\n   Color=Black,Red\n   AND\n   NOT\n   Owner=RichardG\n   Dest=SecretHideout/OceanEntrance
+
+# en: Loads a 5x5 area of chunks at world load and keeps them loaded. Cannot be crafted and never requires fuel.
+item.railcraft.entity.cart.worldspike.admin.desc=Laster et område på 5x5 verdensbiter når verdenen lastes, og holder det lastet. Kan ikke lages og trenger aldri drivstoff.
+
+# en: Loads a 5x5 area of chunks at world load and keeps them loaded. May require fuel depending on config settings.
+item.railcraft.entity.cart.worldspike.standard.desc=Laster et område på 5x5 verdensbiter når verdenen lastes, og holder det lastet. Kan trenge drivstoff, avhengig av oppsettet.
+
+# en: Taking things one step further, you have applied your master of arcane materials to create the ultimate Crowbar.
+thaumcraft.research.RC_Crowbar_Void.page.1=Du har gått et skritt videre og brukt kunnskapen din om arkane materialer til å skape det ultimate brekkjernet.
+
+# en: Controls adjacent Switch Tracks\n§o§9Aerial Linkages: 1x Receiver\n§o§9Redstone Linkage: Listen\n§o§cRelevant Tools:\n§o§c- Signal Tuner
+tile.railcraft.actuator.motor.tips=Styrer sporveksler ved siden av\n§o§9Trådløse koblinger: 1x mottaker\n§o§9Redstone-kobling: lytter\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer
+
+# en: Controls adjacent Switch Tracks\n§o§9Scripted Logic Operation\n§o§cRelevant Tools:\n§o§c- Routing Table
+tile.railcraft.actuator.routing.tips=Styrer sporveksler ved siden av\n§o§9Styres av skript\n§o§cAktuelle verktøy:\n§o§c- Rutetabell
+
+# en: A battery designed to work with the charge network. Good for general purpose usage. Can be recycled in the Rock Crusher.
+tile.railcraft.battery.nickel.iron.desc=Et batteri til ladningsnettverket. Godt til allmenn bruk. Kan gjenvinnes i steinknuseren.
+
+# en: A battery designed to work with the charge network. Good for low draw, long term storage. Can be recycled in the Rock Crusher.
+tile.railcraft.battery.nickel.zinc.desc=Et batteri til ladningsnettverket. Godt til langtidslagring med lavt forbruk. Kan gjenvinnes i steinknuseren.
+
+# en: A battery designed to work with the charge network. Good for cheap, single use storage. Can be recycled in the Rock Crusher.
+tile.railcraft.battery.zinc.carbon.desc=Et batteri til ladningsnettverket. Godt til billig engangslagring. Kan gjenvinnes i steinknuseren.
+
+# en: A battery designed to work with the charge network. Good for large, single use storage. Can be recycled in the Rock Crusher.
+tile.railcraft.battery.zinc.silver.desc=Et batteri til ladningsnettverket. Godt til stor engangslagring. Kan gjenvinnes i steinknuseren.
+
+# en: Allows you to feed nearby animals automatically. Can be disabled with Redstone. Will stop feeding if there are too many animals nearby to prevent over-population.
+tile.railcraft.equipment.feed.station.desc=Mater dyr i nærheten automatisk. Kan slås av med redstone. Slutter å mate når det er for mange dyr i nærheten, så de ikke blir for mange.
+
+# en: Machine for rolling various shapes of metal. If there is only enough items in the grid for one cycle, you can click the output display to force crafting.
+tile.railcraft.equipment.rolling.manual.desc=Maskin som valser metall i ulike former. Er det bare nok til én omgang i rutenettet, kan du klikke på resultatet for å tvinge den i gang.
+
+# en: The Logbook records any player that passes within a 16 block radius of the block and they day they visited. It can only be broken by the owner.
+tile.railcraft.logbook.desc=Loggboken noterer alle spillere som kommer innenfor 16 blokker, og dagen de var der. Bare eieren kan ødelegge den.
+
+# en: Dispenses Carts onto Tracks\n§o§9- Pair with Control Track -\n§o§9- Hit with Crowbar to change orientation -\n§o§c- Apply Redstone to dispense Cart -
+tile.railcraft.manipulator.dispenser.cart.tips=Setter vogner på sporet\n§o§9- Bruk sammen med styrespor -\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Gi redstone for å sette ut en vogn -
+
+# en: Dispenses linked Trains onto Tracks\n§o§9- Pair with Control Track -\n§o§9- Hit with Crowbar to change orientation -\n§o§c- Apply Redstone to dispense Train -
+tile.railcraft.manipulator.dispenser.train.tips=Setter sammenkoblede tog på sporet\n§o§9- Bruk sammen med styrespor -\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Gi redstone for å sette ut et tog -
+
+# en: Loads EU into Ic2 Energy Carts\n§o§9- Hit with Crowbar to change orientation -\n§o§c- Only accepts Ic2 power
+tile.railcraft.manipulator.loader.ic2.tips=Fyller EU i IC2-energivogner\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Tar bare imot IC2-strøm
+
+# en: Loads RF into RF Carts\n§o§9- Hit with Crowbar to change orientation -\n§o§c- Only accepts RF power
+tile.railcraft.manipulator.loader.rf.tips=Fyller RF i RF-vogner\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Tar bare imot RF-strøm
+
+# en: Unloads EU from Ic2 Energy Carts\n§o§9- Hit with Crowbar to change orientation -\n§o§c- Only emits Ic2 power
+tile.railcraft.manipulator.unloader.ic2.tips=Henter EU ut av IC2-energivogner\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Gir bare fra seg IC2-strøm
+
+# en: Unloads RF from RF Carts\n§o§9- Hit with Crowbar to rotate -\n§o§c- Only emits RF power
+tile.railcraft.manipulator.unloader.rf.tips=Henter RF ut av RF-vogner\n§o§9- Slå med brekkjern for å dreie -\n§o§c- Gir bare fra seg RF-strøm
+
+# en: Burning everything except flesh,\n you can feel the air change\n around you as you hold it...
+tile.railcraft.ore.magic.firestone.tips.name=Den brenner alt unntatt kjøtt,\n og du kan kjenne luften endre seg\n rundt deg når du holder den ...
+
+# en: Detects Carts in Signal Block\n§o§9Aerial Linkages:\n§o§9- 1x Signal Block\n§o§9- 1x Controller\n§o§cRelevant Tools:\n§o§c- Signal Surveyor
+tile.railcraft.signal.block.tips=Oppdager vogner i signalblokken\n§o§9Trådløse koblinger:\n§o§9- 1x signalblokk\n§o§9- 1x kontroller\n§o§cAktuelle verktøy:\n§o§c- Signaloppmåler
+
+# en: Sends signals to Receivers\n§o§9Aerial Linkages: 1x Controller\n§o§9Adjacent Linkages: None\n§o§9Redstone Linkages: Listen\n§o§cRelevant Tools:\n§o§c- Signal Tuner
+tile.railcraft.signal.box.analog.tips=Sender signaler til mottakere\n§o§9Trådløse koblinger: 1x kontroller\n§o§9Nabokoblinger: ingen\n§o§9Redstone-koblinger: lytter\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer
+
+# en: Sends signals to Receivers\n§o§9Aerial Linkages: None\n§o§9Adjacent Linkages: Listen, Emit\n§o§9Redstone Linkages: Listen to Repeater, Emit
+tile.railcraft.signal.box.capacitor.tips=Sender signaler til mottakere\n§o§9Trådløse koblinger: ingen\n§o§9Nabokoblinger: lytter, sender\n§o§9Redstone-koblinger: lytter til forsterker, sender
+
+# en: Sends signals to Receivers\n§o§9Aerial Linkages: 1x Controller\n§o§9Adjacent Linkages: Listen\n§o§9Redstone Linkages: Listen\n§o§cRelevant Tools:\n§o§c- Signal Tuner
+tile.railcraft.signal.box.controller.tips=Sender signaler til mottakere\n§o§9Trådløse koblinger: 1x kontroller\n§o§9Nabokoblinger: lytter\n§o§9Redstone-koblinger: lytter\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer
+
+# en: Listens to Controller signals\n§o§9Aerial Linkages: 1x Receiver\n§o§9Adjacent Linkages: Emit\n§o§9Redstone Linkages: Emit\n§o§cRelevant Tools:\n§o§c- Signal Tuner
+tile.railcraft.signal.box.receiver.tips=Lytter til signaler fra kontrollere\n§o§9Trådløse koblinger: 1x mottaker\n§o§9Nabokoblinger: sender\n§o§9Redstone-koblinger: sender\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer
+
+# en: This type of signal is primarily intended for cosmetic usage. It doesn't interface with carts at all and simply displays the aspect sent to it from a paired Controller.
+tile.railcraft.signal.distant.desc=Denne signaltypen er først og fremst til pynt. Den har ingenting med vogner å gjøre og viser bare signalbildet fra kontrolleren den er paret med.
+
+# en: Displays aspect of linked Controller\n§o§9Aerial Linkages: 1x Receiver\n§o§cRelevant Tools:\n§o§c- Signal Tuner
+tile.railcraft.signal.distant.tips=Viser signalbildet til den tilkoblede kontrolleren\n§o§9Trådløse koblinger: 1x mottaker\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer
+
+# en: This signal contains a standard Block Signal on the upper lamp and a Distant Signal on the lower. It is both a Controller and a Receiver.
+tile.railcraft.signal.dual.block.desc=Signalet har et vanlig blokksignal øverst og et forsignal nederst. Det er både kontroller og mottaker.
+
+# en: Displays aspects of linked Controllers\n§o§9Aerial Linkages: 2x Receiver\n§o§cRelevant Tools:\n§o§c- Signal Tuner
+tile.railcraft.signal.dual.distant.tips=Viser signalbildene til de tilkoblede kontrollerne\n§o§9Trådløse koblinger: 2x mottaker\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer
+
+# en: This signal a Token Signal on the upper lamp and Distant Signal on the lower. It is both a Controller and a Receiver.
+tile.railcraft.signal.dual.token.desc=Signalet har et tokensignal øverst og et forsignal nederst. Det er både kontroller og mottaker.
+
+# en: Detects Carts entering/leaving Token Area\n§o§9Aerial Linkages:\n§o§9- 1x Token Area\n§o§9- 1x Receiver\n§o§cRelevant Tools:\n§o§c- Signal Surveyor
+tile.railcraft.signal.token.tips=Oppdager vogner som kjører inn i eller ut av tokenområdet\n§o§9Trådløse koblinger:\n§o§9- 1x tokenområde\n§o§9- 1x mottaker\n§o§cAktuelle verktøy:\n§o§c- Signaloppmåler
+
+# en: Sets Passing Locomotives To\nLink With First Cart They \nCollide With And Then Automatically\nSwitch To Shunting Speed.\n§o§c- Apply Redstone to enable -
+tile.railcraft.track.autolococoupler.tips=Får lokomotiver som passerer, til å\nkoble seg til den første vognen\nde støter borti, og så automatisk\ngå over til skiftefart.\n§o§c- Gi redstone for å slå på -
+
+# en: Applies a small omni-directional boost\n§o§9- Hit with Crowbar to change direction -\n§o§c- Apply Redstone to change direction -
+tile.railcraft.track.control.tips=Gir et lite dytt i alle retninger\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Gi redstone for å endre retning -
+
+# en: Emits Redstone when a cart passes\n in the indicated direction\n§o§9- Hit with Crowbar to change direction -
+tile.railcraft.track.detector.direction.tips=Gir redstone-signal når en vogn passerer\n i den viste retningen\n§o§9- Slå med brekkjern for å endre retning -
+
+# en: Dismounts riding Entities in direction of arrow\n§o§9- Hit with Crowbar to change direction -\n§o§c- Apply Redstone to enable -
+tile.railcraft.track.disembarking.tips=Får passasjerer til å stige av i pilens retning\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Gi redstone for å slå på -
+
+# en: §9Danger: High Voltage\n §rPowered by Electricity\n Use with Electric Locomotive\n Use Electric Feeder Units to power\n Use Shunting Wire to bridge gaps
+tile.railcraft.track.electric.junction.tips=§9Fare: Høyspenning\n §rGår på strøm\n Brukes med elektrisk lokomotiv\n Bruk elektriske matere til strømmen\n Bruk overføringsledning over mellomrom
+
+# en: §9Danger: High Voltage\n §rPowered by Electricity\n Use with Electric Locomotive\n Use Electric Feeder Units to power\n Use Shunting Wire to bridge gaps
+tile.railcraft.track.flex.electric.tips=§9Fare: Høyspenning\n §rGår på strøm\n Brukes med elektrisk lokomotiv\n Bruk elektriske matere til strømmen\n Bruk overføringsledning over mellomrom
+
+# en: §9Danger: High Speed\n §rVery Fast\n Requires Boosters/Transitions to reach speed\n Cannot make corners at High Speed
+tile.railcraft.track.flex.high.speed.tips=§9Fare: Høy fart\n §rSvært raskt\n Krever booster-/overgangsspor for å nå farten\n Kan ikke gå i kurver i høy fart
+
+# en: §9Danger: High Voltage/Speed\n §rVery Fast\n §rPowered by Electricity\n Use with Electric Locomotive\n Requires Boosters/Transitions to reach speed\n Cannot make corners at High Speed
+tile.railcraft.track.flex.hs.electric.tips=§9Fare: Høyspenning og høy fart\n §rSvært raskt\n §rGår på strøm\n Brukes med elektrisk lokomotiv\n Krever booster-/overgangsspor for å nå farten\n Kan ikke gå i kurver i høy fart
+
+# en: Stops and holds carts\n§o§9- Hit with Crowbar to change mode -\n§o§c- Apply Redstone to enable -
+tile.railcraft.track.locking.tips=Stopper og holder vogner\n§o§9- Slå med brekkjern for å bytte modus -\n§o§c- Gi redstone for å slå på -
+
+# en: 125% of the speed of normal track\n Explosion resistant\n§o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.reinforced.switch.tips=125% av farten på vanlig spor\n Tåler eksplosjoner\n§o§c- Krever sporvekselmotor/-stang for å skifte -
+
+# en: 125% of the speed of normal track\n Explosion resistant\n§o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.reinforced.wye.tips=125% av farten på vanlig spor\n Tåler eksplosjoner\n§o§c- Krever sporvekselmotor/-stang for å skifte -
+
+# en: §9Dangerous\n §rMore than twice as fast as normal track\n Maintains High Speed\n§o§c- Apply Redstone to boost -
+tile.railcraft.track.speed.boost.tips=§9Farlig\n §rMer enn dobbelt så raskt som vanlig spor\n Holder høy fart\n§o§c- Gi redstone for å øke farten -
+
+# en: §9Dangerous\n Do not attempt to diverge at High Speed\n §o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.speed.switch.tips=§9Farlig\n Ikke sving av i høy fart\n §o§c- Krever sporvekselmotor/-stang for å skifte -
+
+# en: §9Dangerous\n §rMore than twice as fast as normal track\n Transitions to/from High Speed\n§o§c- Apply Redstone to boost -
+tile.railcraft.track.speed.transition.tips=§9Farlig\n §rMer enn dobbelt så raskt som vanlig spor\n Overgang til og fra høy fart\n§o§c- Gi redstone for å øke farten -
+
+# en: §9Dangerous\n Do not attempt to traverse at High Speed\n §o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.speed.wye.tips=§9Farlig\n Ikke kjør over i høy fart\n §o§c- Krever sporvekselmotor/-stang for å skifte -
+
+# en: Loads a 3x3 area of chunks at world load and keeps them loaded. Cannot be crafted and never requires fuel.
+tile.railcraft.worldspike.admin.desc=Laster et område på 3x3 verdensbiter når verdenen lastes, og holder det lastet. Kan ikke lages og trenger aldri drivstoff.
+
+# en: Keeps a 3x3 area of chunks loaded, but will not load them at world load. May require fuel depending on config settings.
+tile.railcraft.worldspike.passive.desc=Holder et område på 3x3 verdensbiter lastet, men laster det ikke når verdenen lastes. Kan trenge drivstoff, avhengig av oppsettet.
+
+# en: The Worldspike Point can be paired to a Worldspike to load a single line of chunks over a great distance.
+tile.railcraft.worldspike.point.desc=Ankerspissen kan pares med et anker for å laste en enkelt rekke verdensbiter over lang avstand.
+
+# en: Loads a 3x3 area of chunks at world load and keeps them loaded. May require fuel depending on config settings.
+tile.railcraft.worldspike.standard.desc=Laster et område på 3x3 verdensbiter når verdenen lastes, og holder det lastet. Kan trenge drivstoff, avhengig av oppsettet.
+
+# en: Applies a boost force to the cart\nSlows if unpowered\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_booster.tips=Gir vognen ekstra fart\nBremser uten strøm\n§o§c- Gi redstone for å slå på -
+
+# en: Applies a small force to the cart\n§o§9- Hit with Crowbar to change direction -\n§o§c- Apply Redstone to change direction -
+track_kit.railcraft.railcraft_control.tips=Gir vognen et lite dytt\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Gi redstone for å endre retning -
+
+# en: Couples/Decouples passing Carts\n§o§9- Hit with Crowbar to change mode -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_coupler.tips=Kobler vogner som passerer, sammen eller fra hverandre\n§o§9- Slå med brekkjern for å bytte modus -\n§o§c- Gi redstone for å slå på -
+
+# en: Locks a train for a few ticks before releasing it\n§o§9- Hit with Crowbar to change delay time -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_delayed.tips=Holder et tog i noen tikk før det slippes\n§o§9- Slå med brekkjern for å endre ventetiden -\n§o§c- Gi redstone for å slå på -
+
+# en: Dismounts riding Entities in direction of arrow\n§o§9- Hit with Crowbar to change direction -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_disembarking.tips=Får passasjerer til å stige av i pilens retning\n§o§9- Slå med brekkjern for å endre retning -\n§o§c- Gi redstone for å slå på -
+
+# en: Suspended track\n Drops Entities or Items through the track\n§o§c- Apply Redstone to disable -
+track_kit.railcraft.railcraft_dumping.tips=Opphengt spor\n Slipper skapninger eller gjenstander gjennom sporet\n§o§c- Gi redstone for å slå av -
+
+# en: Loads entities into Carts\n§o§9- Hit with Crowbar to change range -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_embarking.tips=Laster skapninger om bord i vogner\n§o§9- Slå med brekkjern for å endre rekkevidden -\n§o§c- Gi redstone for å slå på -
+
+# en: Track with built-in Gate\n§o§9- Hit with Crowbar to change mode -\n§o§c- Apply Redstone to open -
+track_kit.railcraft.railcraft_gated.tips=Spor med innebygd grind\n§o§9- Slå med brekkjern for å bytte modus -\n§o§c- Gi redstone for å åpne -
+
+# en: Makes carts fly!\n§o§9- Hit with Crowbar to change force -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_launcher.tips=Får vogner til å fly!\n§o§9- Slå med brekkjern for å endre kraften -\n§o§c- Gi redstone for å slå på -
+
+# en: Stops and holds carts\n§o§9- Hit with Crowbar to change mode -\n§o§c- Apply Redstone to release carts -
+track_kit.railcraft.railcraft_locking.tips=Stopper og holder vogner\n§o§9- Slå med brekkjern for å bytte modus -\n§o§c- Gi redstone for å slippe vognene -
+
+# en: Starts/Stops Locomotives\n§o§9- Hit with Crowbar to change mode -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_locomotive.tips=Starter/stopper lokomotiver\n§o§9- Slå med brekkjern for å bytte modus -\n§o§c- Gi redstone for å slå på -
+
+# en: Carts can only pass\n in the direction of the arrow\n§o§9- Hit with Crowbar to change direction -
+track_kit.railcraft.railcraft_one_way.tips=Vogner kan bare passere\n i pilens retning\n§o§9- Slå med brekkjern for å endre retning -
+
+# en: Ignites TNT Carts\n Adjustable Fuse\n§o§9- Hit with Crowbar to change fuse -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_priming.tips=Tenner TNT-vogner\n Justerbar lunte\n§o§9- Slå med brekkjern for å endre lunten -\n§o§c- Gi redstone for å slå på -
+
+# en: Adjusts the speed\n of passing Locomotives\n§o§9- Hit with Crowbar to change mode -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_throttle.tips=Endrer farten\n til lokomotiver som passerer\n§o§9- Slå med brekkjern for å bytte modus -\n§o§c- Gi redstone for å slå på -
+
+# en: Result:\n   The script on the previous page will\n   match a Locomotive with a destination\n   of "TheFarLands/Milliways",\n   or that is painted black and red,\n   or that has a destination of\n   "SecretHideout/OceanEntrance",\n   but only if its not owned by RichardG.
+gui.railcraft.routing.table.manual.page10=Resultat:\n   Skriptet på forrige side treffer\n   et lokomotiv med målet\n   "TheFarLands/Milliways",\n   eller som er malt svart og rødt,\n   eller som har målet\n   "SecretHideout/OceanEntrance",\n   men bare hvis det ikke eies av RichardG.
+
+# en: Regular Expressions:\n   Some Conditions support\n   Regular Expressions.\n   To use a regex, add a '?' before the '='.\n   Rules are standard Java Patterns.\nSupporting Conditions:\n   Dest, Name\nExample:\n   Dest?=.*Hill
+gui.railcraft.routing.table.manual.page11=Regulære uttrykk:\n   Noen vilkår støtter\n   regulære uttrykk.\n   For å bruke et regex setter du '?' foran '='.\n   Reglene er vanlige Java-mønstre.\nVilkår som støtter det:\n   Dest, Name\nEksempel:\n   Dest?=.*Hill
+
+# en: Analog Output:\n   IF can be used with integer constants for\n   analog output. Ints and IF can only be\n   used at top level, or as then or else to\n   IF. TRUE and FALSE are usable anywhere.\nExample:\n   IF\n   Dest=Town\n   8\n   IF\n   Dest=City\n   4\n   FALSE
+gui.railcraft.routing.table.manual.page12=Analogt signal:\n   IF kan brukes med heltall for\n   analoge signaler. Heltall og IF kan bare\n   brukes på øverste nivå, eller som then eller else til\n   IF. TRUE og FALSE kan brukes overalt.\nEksempel:\n   IF\n   Dest=Town\n   8\n   IF\n   Dest=City\n   4\n   FALSE
+
+# en: Condition Keywords:\n   Loco=<string>\n      True if locomotive matches parameter string.\n      Accepted strings: electric, steam, creative, none.\n      Using parameter none will only return true if there is no locomotive.
+gui.railcraft.routing.table.manual.page8=Nøkkelord for vilkår:\n   Loco=<string>\n      Sant hvis lokomotivet stemmer med teksten i parameteren.\n      Godtatte tekster: electric, steam, creative, none.\n      Parameteren none gir bare sant hvis det ikke er noe lokomotiv.
+
+# en: Keeps a 5x5 area of chunks loaded, but will not load them at world load. Additionally it stops keeping them loaded when the owner logs off. May require fuel depending on config settings.
+item.railcraft.entity.cart.worldspike.personal.desc=Holder et område på 5x5 verdensbiter lastet, men laster dem ikke når verdenen lastes. Den slutter også å holde dem lastet når eieren logger av. Kan kreve drivstoff, avhengig av oppsettet.
+
+# en: Can be used in Item (Un)Loaders and Item Detectors to match analyzed bees. Craft with analyzed bees to setup. Bee above sets the type of bee, left sets the active allele, right sets the inactive. You don't need to have a bee in each slot, missing bees will be treated as wildcards. Use the filter from the hotbar to cycle the Chromosome.
+item.railcraft.filter.bee.genome.desc=Kan brukes i gjenstandslastere, -avlastere og -detektorer for å treffe analyserte bier. Stilles inn ved å sette det sammen med analyserte bier. Bien over angir bietypen, til venstre det aktive allelet, til høyre det inaktive. Du trenger ikke å ha en bie i hver plass, manglende bier regnes som jokere. Bruk filteret fra verktøylinjen for å bytte kromosom.
+
+# en: Can be used in Item (Un)Loaders and Item Detectors to match any item that shares an Ore Dictionary tag with the prototype item. Craft with Ore Dictionary tagged item to set prototype.
+item.railcraft.filter.ore.dict.desc=Kan brukes i gjenstandslastere, -avlastere og -detektorer for å treffe alle gjenstander som deler et navn i malmordboken med mønstergjenstanden. Sett det sammen med en gjenstand fra malmordboken for å angi mønsteret.
+
+# en: Can be used in Item (Un)Loaders and Item Detectors to match any item that shares an Item class. In other words, it ignores Metadata and NBT. Craft with any item to set prototype.
+item.railcraft.filter.type.desc=Kan brukes i gjenstandslastere, -avlastere og -detektorer for å treffe alle gjenstander av samme gjenstandsklasse. Med andre ord ser det bort fra metadata og NBT. Sett det sammen med en hvilken som helst gjenstand for å angi mønsteret.
+
+# en: Machine for rolling various shapes of metal. Can be automated by simply piping items in and out. If there is only enough items in the grid for one cycle, you can click the output display to force crafting.
+tile.railcraft.equipment.rolling.powered.desc=Maskin for å valse ulike former av metall. Kan automatiseres ved å føre gjenstander inn og ut med rør. Er det bare nok gjenstander i rutenettet til én runde, kan du klikke på resultatfeltet for å tvinge frem fremstillingen.
+
+# en: This is the basic signal used for cart detection. It pairs one-to-one with an adjacent Block Signal and will detect any carts between the two and sends the resulting aspect to a paired Receiver.
+tile.railcraft.signal.block.desc=Dette er det grunnleggende signalet for å oppdage vogner. Det pares én til én med et blokksignal i nærheten, oppdager alle vogner mellom de to og sender signalbildet til en paret mottaker.
+
+# en: Permits only one aspect signal to pass\n§o§9Aerial Linkages:\n§o§9- 1x Controller\n§o§9- 1x Receiver\n§o§9Adjacent Linkages:\n§o§9- Interlock\n§o§9- Listen (Limit Output)\n§o§cRelevant Tools:\n§o§c- Signal Tuner
+tile.railcraft.signal.box.interlock.tips=Lar bare ett signalbilde slippe gjennom\n§o§9Trådløse koblinger:\n§o§9- 1x kontroller\n§o§9- 1x mottaker\n§o§9Nabokoblinger:\n§o§9- forrigling\n§o§9- lytter (begrens utgang)\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer
+
+# en: Creates chains of Signal Blocks\n§o§9Aerial Linkages: 2x Signal Block\n§o§9Adjacent Linkages: Emit\n§o§9Redstone Linkages: Emit\n§o§cRelevant Tools:\n§o§c- Signal Surveyor
+tile.railcraft.signal.box.relay.tips=Lager kjeder av signalblokker\n§o§9Trådløse koblinger: 2x signalblokk\n§o§9Nabokoblinger: sender\n§o§9Redstone-koblinger: sender\n§o§cAktuelle verktøy:\n§o§c- Signaloppmåler
+
+# en: Loops through adjacent blocks\n§o§9Adjacent Linkages:\n§o§9- Sequencer\n§o§9- Listen (Clock)\n§o§9- Emit\n§o§9Redstone Linkages:\n§o§9- Listen to Repeater (Clock)\n§o§9- Emit
+tile.railcraft.signal.box.sequencer.tips=Går i løkke gjennom blokkene ved siden av\n§o§9Nabokoblinger:\n§o§9- sekvensator\n§o§9- lytter (klokke)\n§o§9- sender\n§o§9Redstone-koblinger:\n§o§9- lytter til forsterker (klokke)\n§o§9- sender
+
+# en: Detects Carts in Signal Block\nDisplays aspect of linked Controller\n§o§9Aerial Linkages:\n§o§9- 1x Signal Blocks\n§o§9- 1x Controller\n§o§9- 1x Receiver\n§o§cRelevant Tools:\n§o§c- Signal Tuner\n§o§c- Signal Surveyor
+tile.railcraft.signal.dual.block.tips=Oppdager vogner i signalblokken\nViser signalbildet til den koblede kontrolleren\n§o§9Trådløse koblinger:\n§o§9- 1x signalblokk\n§o§9- 1x kontroller\n§o§9- 1x mottaker\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer\n§o§c- Signaloppmåler
+
+# en: Detects Carts entering/leaving Token Area\nDisplays aspect of linked Controller\n§o§9Aerial Linkages:\n§o§9- 1x Token Area\n§o§9- 1x Controller\n§o§9- 1x Receiver\n§o§cRelevant Tools:\n§o§c- Signal Tuner\n§o§c- Signal Surveyor
+tile.railcraft.signal.dual.token.tips=Oppdager vogner som kjører inn i/ut av tokenområdet\nViser signalbildet til den koblede kontrolleren\n§o§9Trådløse koblinger:\n§o§9- 1x tokenområde\n§o§9- 1x kontroller\n§o§9- 1x mottaker\n§o§cAktuelle verktøy:\n§o§c- Signaljusterer\n§o§c- Signaloppmåler
+
+# en: This signal can be used to define an area to monitor for carts entering and leaving. It pairs into a net of signals, with no particular limit to the number of signals defining the area. Recommended for junctions and diagonals. It will send the resulting aspect to a paired Receiver.
+tile.railcraft.signal.token.desc=Med dette signalet kan du avgrense et område og overvåke vogner som kjører inn og ut. Det pares til et nett av signaler, uten noen særlig grense for hvor mange signaler som avgrenser området. Anbefales for sporkryss og diagonaler. Det sender signalbildet til en paret mottaker.
+
+# en: §9Danger: High Voltage\n §rPowered by Electricity\n Use with Electric Locomotive\n Use Electric Feeder Units to power\n Use Shunting Wire to bridge gaps\n§o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.electric.switch.tips=§9Fare: høyspenning\n §rDrives med strøm\n Brukes med elektriske lokomotiver\n Får strøm fra ladningsmatere\n Bruk overføringsledning for å bygge bro over hull\n§o§c- Krever sporvekselmotor/-spak for å skifte -
+
+# en: §9Danger: High Voltage\n §rPowered by Electricity\n Use with Electric Locomotive\n Use Electric Feeder Units to power\n Use Shunting Wire to bridge gaps\n§o§c- Requires Switch Motor/Lever to switch -
+tile.railcraft.track.electric.wye.tips=§9Fare: høyspenning\n §rDrives med strøm\n Brukes med elektriske lokomotiver\n Får strøm fra ladningsmatere\n Bruk overføringsledning for å bygge bro over hull\n§o§c- Krever sporvekselmotor/-spak for å skifte -
+
+# en: Keeps a 3x3 area of chunks loaded, but will not load them at world load. Additionally it stops keeping them loaded when the owner logs off, however other things make continue to keep the chunks active anyway. May require fuel depending on config settings.
+tile.railcraft.worldspike.personal.desc=Holder et område på 3x3 verdensbiter lastet, men laster dem ikke når verdenen lastes. Den slutter også å holde dem lastet når eieren logger av, men andre ting kan likevel holde verdensbitene aktive. Kan kreve drivstoff, avhengig av oppsettet.
+
+# en: Emits Redstone when a cart passes\n in the indicated direction\n§o§9- Hit with Crowbar to change detection direction -\n§o§c- Can be used to get Comparator output from carts -
+track_kit.railcraft.railcraft_detector.tips=Sender redstone når en vogn passerer\n i den viste retningen\n§o§9- Slå med brekkjernet for å endre retningen -\n§o§c- Kan brukes til å få sammenlignersignal fra vogner -
+
+# en: Sends a message to the riders\n of the minecart passing the track\n§o§9- See chat command "/rc track msg help" for usage -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_messenger.tips=Sender en melding til dem som sitter\n i gruvevognen som passerer sporet\n§o§9- Se chatkommandoen "/rc track msg help" for bruk -\n§o§c- Gi redstone-signal for å slå på -

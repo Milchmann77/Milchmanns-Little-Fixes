@@ -191,3 +191,240 @@ tile.rustic:leaves0.name=Dynamisches Laub
 
 # en: Dynamic Olive Tree
 tile.rustic:olivebranch.name=Dynamischer Olivenbaum
+
+# en: Alchemy is the process of brewing elixirs in condensers. Alchemy is done in condensers, which are require retorts to be attached to them. Creating elixirs requires water, a glass bottle, ingredients (and optionally modifiers), as well as fuel to operate the condenser. Any furnace fuel should work.
+book.rustic.text.alchemy=Alchemie ist das Brauen von Elixieren in Kondensatoren. An einem Kondensator müssen Retorten hängen. Für Elixiere braucht man Wasser, eine Glasflasche, Zutaten (und auf Wunsch Modifikatoren) sowie Brennstoff, damit der Kondensator läuft. Jeder Ofenbrennstoff sollte gehen.
+
+# en: Advanced condensers are very similar to their more basic counterpart, but they have a few key differences. First, instead of regular retorts, they require advanced retorts, and they need three advanced retorts attached to them in order to operate. The advanced retorts must be attached on the bottom half of the advanced condenser, on the left, right, and back sides, relative to the direction the advanced condenser is facing.
+book.rustic.text.alchemy_advanced=Erweiterte Kondensatoren ähneln den einfachen sehr, haben aber ein paar entscheidende Unterschiede. Erstens brauchen sie statt normaler Retorten erweiterte, und zwar drei davon. Sie gehören an die untere Hälfte des erweiterten Kondensators, und zwar links, rechts und hinten, gesehen in seiner Blickrichtung.
+
+# en: Advanced condensers can also be used to create elixirs with up to three ingredients, as well as another ingredient called a modifier. Modifiers can optionally be added to most recipes, and they can change certain aspects of the resulting elixir. In the advanced condenser's GUI, modifiers can be added in the slot located in the top-middle of the interface, directly above the fuel slot. The GUI also has a third ingredient slot, over the basic condenser's two.
+book.rustic.text.alchemy_advanced_1=Erweiterte Kondensatoren machen auch Elixiere mit bis zu drei Zutaten und einer weiteren Zutat, dem Modifikator. Modifikatoren lassen sich den meisten Rezepten hinzufügen und ändern bestimmte Eigenschaften des Elixiers. Im Fenster des erweiterten Kondensators gehören sie in den Platz oben in der Mitte, direkt über dem Brennstoff. Außerdem hat das Fenster einen dritten Platz für Zutaten statt nur zwei.
+
+# en: Finally, advanced condensers are moderatley faster than basic ones. Any elixir that can be made in a basic condenser can also be made in an advanced condenser.
+book.rustic.text.alchemy_advanced_2=Schließlich arbeiten erweiterte Kondensatoren etwas schneller als einfache. Jedes Elixier aus einem einfachen Kondensator lässt sich auch im erweiterten herstellen.
+
+# en: A basic condenser can be used to make elixirs with two ingredients or fewer. In order to operate, basic condensers must have two retorts attached to them, one on the left, and one on the right, relative to the direction the condenser is facing. The retorts themselves must be facing the condenser, so that their tubes are connected to it. Condensers have an internal tank, which can be filled or emptied by interacting with the condenser with a bucket.
+book.rustic.text.alchemy_basic=Ein einfacher Kondensator macht Elixiere mit höchstens zwei Zutaten. Damit er läuft, müssen zwei Retorten an ihm hängen, eine links und eine rechts, gesehen in seiner Blickrichtung. Die Retorten selbst müssen zum Kondensator zeigen, sodass ihre Rohre mit ihm verbunden sind. Der Kondensator hat einen eingebauten Tank, den du mit einem Eimer füllst und leerst.
+
+# en: Interacting with the condenser with an empty hand while sneaking will totally empty the internal tank, destroying any fluid stored inside. The fluid in the tank can be seen in the condenser's GUI. The two slots on the left of the GUI are for ingredients, and the exact configuration of ingredients in these slots is meaningless. The slot on the top-right of the condenser's GUI is for glass bottles, and the large slot beneath that is the condenser's output slot.
+book.rustic.text.alchemy_basic_1=Mit Schleichen und leerer Hand leerst du den Tank vollständig, dabei geht die Flüssigkeit verloren. Wie viel darin ist, siehst du im Fenster des Kondensators. Die beiden Plätze links sind für die Zutaten, wie herum sie liegen, ist egal. Der Platz oben rechts ist für Glasflaschen, und in den großen Platz darunter kommt das Ergebnis.
+
+# en: The slot in the bottom-middle of the gui is for fuel. If you are using a basic condenser, it is recommended that you upgrade to an advanced condenser as soon as possible.
+book.rustic.text.alchemy_basic_2=Der Platz unten in der Mitte ist für den Brennstoff. Benutzt du einen einfachen Kondensator, solltest du so bald wie möglich auf einen erweiterten umsteigen.
+
+# en: Alcoholic beverages, or booze, can be created by brewing certain fluids in a brewing barrel. Such beverages can provide unique and poweful effects if used correctly, but can otherwise lead to disastrous consequences. All booze has a quality between 0 and 1. Drinking booze with a quality of at least 0.5 will have a positive effect, and drinking booze with a quality below 0.5 will have negative effects.
+book.rustic.text.alcoholic_beverages=Alkoholische Getränke entstehen, wenn man bestimmte Flüssigkeiten in einem Braufass gären lässt. Richtig genossen, haben sie einzigartige und mächtige Wirkungen, sonst können die Folgen verheerend sein. Jeder Alkohol hat eine Qualität zwischen 0 und 1. Ab einer Qualität von 0.5 wirkt er gut, darunter schlecht.
+
+# en: The strength or duration of either sort of effect is relative to the quality of the booze, with the strength/duration increasing as the quality approaches 0 or 1. If you aquire booze with a quality below 0.5, it is best so simply dispose of it. For convenience, simply placing a bottle of booze in a crafting table will return an empty glass bottle.
+book.rustic.text.alcoholic_beverages_1=Wie stark oder wie lange er wirkt, hängt von der Qualität ab: Je näher sie an 0 oder 1 liegt, desto stärker oder länger. Alkohol mit einer Qualität unter 0.5 entsorgst du am besten. Leg dafür einfach die Flasche auf eine Werkbank, dann bekommst du eine leere Glasflasche zurück.
+
+# en: Regardless of the quality of your drink, there is always a chance that drinking alcohol beverages will inebriate you. Inebriation is a debuff, but it cannot be cured with milk. Continuing to drink while inebriated can increase the duration and severity of the effect. An inebriation debuff of level I or II, will do nothing. At level III, the debuff will continuously inflict slowness I and blindness I on it's victim. At level IV, it inflicts slowness II, blindess I, and nausea II.
+book.rustic.text.alcoholic_beverages_2=Egal wie gut dein Getränk ist, es kann dich immer betrunken machen. Trunkenheit ist ein schlechter Effekt, den auch Milch nicht heilt. Trinkst du betrunken weiter, hält sie länger an und wird schlimmer. Trunkenheit der Stufe I oder II macht gar nichts. Stufe III verursacht ständig Langsamkeit I und Blindheit I, Stufe IV Langsamkeit II, Blindheit I und Übelkeit II.
+
+# en: Ale is a very saturating drink, and it applies the Full Stomach effect, which decreases damage taken from starvation.
+book.rustic.text.ale=Bier ist sehr sättigend und gibt den Effekt Voller Magen, der den Schaden durch Verhungern verringert.
+
+# en: Ale is brewed with ale wort, which is made by combining a water bucket, bread, and sugar in a crafting table.
+book.rustic.text.ale_wort=Bier wird aus Bierwürze gebraut. Die entsteht auf der Werkbank aus einem Wassereimer, Brot und Zucker.
+
+# en: Aloe vera spawns in sandy biomes, savanna biomes, and mesa biomes.
+book.rustic.text.aloe=Aloe vera wächst in sandigen Biomen, Savannen und Tafelbergen.
+
+# en: In order to use any bees you find, you must make them a new home. When bees are housed in the apiary, they will reproduce, create honeycomb, and also fertilize nearby crops, speeding up their growth. Bees will fertilize crops within four blocks of their apiary horizontally, and one block vertically. The rate at which bees create honeycomb, reproduce, and fertilize crops is dependent on the number of bees in the apiary.
+book.rustic.text.apiaries=Willst du gefundene Bienen nutzen, musst du ihnen ein neues Zuhause bauen. In einem Bienenhaus vermehren sie sich, machen Bienenwaben und düngen Feldfrüchte in der Nähe, sodass diese schneller wachsen. Sie düngen bis zu vier Blöcke weit zur Seite und einen Block nach oben und unten. Wie schnell sie Bienenwaben machen, sich vermehren und düngen, hängt von der Zahl der Bienen im Bienenhaus ab.
+
+# en: Apple juice is produced along with apple seeds from crushing apples in a crushing tub. It can be drank from a bottle, or brewed into cider.
+book.rustic.text.apple_juice=Apfelsaft entsteht zusammen mit Apfelsamen, wenn man Äpfel in einer Zerkleinerungswanne zerstampft. Man kann ihn aus der Flasche trinken oder zu Apfelwein vergären.
+
+# en: Apple trees can be grown from apple saplings, which grow from apple seeds. Apple seeds can be obtained by crushing apples in a crushing tub. Apple trees produce oak wood, but apple trees are much better at producing apples than normal oak trees. Apple leaves slowly grow apples inside of themselves if they are exposed to air (unless they are only exposed to air from the top).
+book.rustic.text.apple_trees=Apfelbäume wachsen aus Apfelsetzlingen und diese aus Apfelsamen. Apfelsamen bekommst du, wenn du Äpfel in einer Zerkleinerungswanne zerstampfst. Apfelbäume geben Eichenholz, tragen aber viel mehr Äpfel als normale Eichen. Im Apfelbaumlaub wachsen langsam Äpfel, wenn es an Luft grenzt (Luft nur von oben genügt nicht).
+
+# en: Fully grown apples can be harvested from apple leaves by either interacting with or breaking the leaf block. It is better not to break leaves, as leaves will not regrow. Apple leaves drop apple saplings, as well as any apples they contained when destroyed.
+book.rustic.text.apple_trees_1=Reife Äpfel erntest du, indem du das Laub anklickst oder abbaust. Lass es besser stehen, denn Laub wächst nicht nach. Beim Abbauen gibt Apfelbaumlaub Apfelsetzlinge und alle Äpfel, die darin hingen.
+
+# en: Liquid barrels hold up to 16 buckets of liquid, and will retain their contents when destroyed. Liquid Barrels can only hold liquids that are not gaseous, and are below a certain temperature. When left out in the rain, they will slowly collect water.
+book.rustic.text.barrel_fluid=Flüssigkeitsfässer fassen bis zu 16 Eimer und behalten ihren Inhalt beim Abbauen. Es passen nur Flüssigkeiten hinein, die nicht gasförmig und nicht zu heiß sind. Stehen sie im Regen, sammelt sich langsam Wasser darin.
+
+# en: Barrels are a decorative storage option. They can hold 27 items, the same amount as a single chest.
+book.rustic.text.barrel_item=Fässer sind ein dekoratives Lager. Sie haben 27 Plätze, so viele wie eine einzelne Truhe.
+
+# en: Bees can be found in beehives throughout the world, and can be used to produce honeycomb. Beehives can be found in trees, underneath leaves. To get bees from the hive, just break the hive block.
+book.rustic.text.bees=Bienen findest du überall in der Welt in Bienenstöcken, und sie liefern dir Bienenwaben. Die Bienenstöcke hängen in Bäumen unter dem Laub. Um an die Bienen zu kommen, baust du den Bienenstock einfach ab.
+
+# en: Brewing is the process of fermenting fluids to get alcohol, and it is done with a brewing barrel. The brewing process involves up to three fluids: the input, the output, and optionally the starter culture fluid. Starter culture fluid can only be added to a recipe if it is the same type of fluid as the recipe's output. A brewing barrel's interface has three tanks for holding these fluids, as well as a slot above and below each tank.
+book.rustic.text.brewing=Beim Brauen lässt man Flüssigkeiten in einem Braufass zu Alkohol vergären. Beteiligt sind bis zu drei Flüssigkeiten: die Ausgangsflüssigkeit, das Ergebnis und auf Wunsch eine Starterkultur. Als Starterkultur geht nur dieselbe Flüssigkeit, die das Rezept ergibt. Das Fenster des Braufasses hat drei Tanks dafür und je einen Platz über und unter jedem Tank.
+
+# en: The slots above the tanks are used for inputing and/or outputing from each tank by placing either full or empty fluid containers, like buckets or bottles, inside of them. The barrel will attempt to fill tanks from full fluid containers, and empty tanks into empty containers. The result of either interaction appears in the slot beneath the relevant tank. The tank in the middle of the interface is for inputs, the tank on the right is for outputs.
+book.rustic.text.brewing_1=In die Plätze über den Tanks legst du volle oder leere Flüssigkeitsbehälter wie Eimer und Flaschen. Das Fass füllt seine Tanks aus vollen Behältern und leert sie in leere. Das Ergebnis erscheint im Platz unter dem jeweiligen Tank. Der mittlere Tank ist für die Ausgangsflüssigkeit, der rechte für das Ergebnis.
+
+# en: The tank on the left is for starter culture fluids.
+book.rustic.text.brewing_2=Der linke Tank ist für die Starterkultur.
+
+# en: The brewing process takes half of a day (10 minutes), and will commence as soon as any amount of valid fluid is in the input tank, as long as either the starter culture tank is empty, or the fluid in the starter culture tank is valid for the input's recipe. Brewing without any fluid in the starter culture tank will produce an output with a random quality between 0.05 and 0.75.
+book.rustic.text.brewing_3=Das Brauen dauert einen halben Tag (10 Minuten) und beginnt, sobald eine passende Flüssigkeit im Eingangstank ist und der Tank für die Starterkultur entweder leer ist oder die passende Flüssigkeit enthält. Ohne Starterkultur hat das Ergebnis eine zufällige Qualität zwischen 0.05 und 0.75.
+
+# en: Brewing with some pre-brewed booze in the starter culture tank can negate most of the randomness, and will insure that the quality of the output is no less than the quality of the starter culture booze minus 0.01, and no greater than the quality of the starter culture booze plus 0.04. For example, putting honey in the input tank and mead with a quality of 0.7 in the starter culture tank will produce mead with a quality between 0.69 and 0.74.
+book.rustic.text.brewing_4=Mit fertigem Alkohol als Starterkultur ist das Ergebnis kaum noch zufällig: Seine Qualität liegt höchstens 0.01 unter und höchstens 0.04 über der der Starterkultur. Honig im Eingangstank und Met mit einer Qualität von 0.7 als Starterkultur ergeben zum Beispiel Met mit einer Qualität zwischen 0.69 und 0.74.
+
+# en: Fluid in the starter culture tank is not consumed in the brewing process.
+book.rustic.text.brewing_5=Die Starterkultur wird beim Brauen nicht verbraucht.
+
+# en: The best way to go about brewing is to continue making booze with random qualities until you get something with a quality around 0.5, although higher is better. Then, use that as a starter culture for the next batch, and if the product of that is of a greater quality than the preivious batch, use the new stuff as a starter culture for another batch, and so forth, until a satisfactory quality has been achieved.
+book.rustic.text.brewing_6=Am besten braust du so lange Alkohol mit zufälliger Qualität, bis du etwa 0.5 oder mehr erreichst. Das nimmst du als Starterkultur für die nächste Ladung. Ist sie besser geworden, dient sie wieder als Starterkultur und so weiter, bis du mit der Qualität zufrieden bist.
+
+# en: Cabinets are a nicer-looking alternative to chests. They can be oriented in any of the four cardinal directions, and can also be mirrored, allowing for many different placement configurations. Placing a cabinet on top of an existing single cabinet will connect the two to form a double cabinet, as long as they are oriented the same way. Cabinets as many items as a single chest, and double cabinets can as many items as a double chest. Cabinets can only be opened from the front.
+book.rustic.text.cabinets=Schränke sind ein hübscherer Ersatz für Truhen. Sie lassen sich in alle vier Himmelsrichtungen drehen und auch spiegeln, sodass viele Aufstellungen möglich sind. Setzt du einen Schrank auf einen gleich ausgerichteten einzelnen Schrank, verbinden sich beide zu einem Doppelschrank. Ein Schrank fasst so viel wie eine einzelne Truhe, ein Doppelschrank so viel wie eine Doppeltruhe. Öffnen lassen sie sich nur von vorn.
+
+# en: Candles are decorative light sources. They can be placed on the sides or top of solid blocks, just like torches. They look especially nice when placed on the sides of a chandelier ring.
+book.rustic.text.candles=Kerzen sind dekorative Lichtquellen. Wie Fackeln kannst du sie an die Seiten oder auf fester Blöcke setzen. Besonders schön sehen sie rund um einen Kronleuchter aus.
+
+# en: Chain can be used as a replacement for ladders, or for decoration. Chains can be placed horizontally off of solid blocks, or vertically, hanging from a solid block or more chain. Using chain on an existing chain block will attempt to place the chain in your hand underneath the chain block. This allows you to easily create long lines of vertical chain.
+book.rustic.text.chain=Ketten ersetzen Leitern oder dienen als Dekoration. Du kannst sie waagerecht an festen Blöcken befestigen oder senkrecht unter einen festen Block oder eine andere Kette hängen. Klickst du mit einer Kette auf eine vorhandene, wird sie darunter angehängt. So baust du im Nu lange senkrechte Ketten.
+
+# en: Chairs are decorative blocks. The planks used in crafting affect the type of chair you get. Right-clicking a chair will allow you to sit in it, and sneaking will allow you to dismount.
+book.rustic.text.chairs=Stühle sind Dekoblöcke. Die Bretter, aus denen du sie herstellst, bestimmen ihre Art. Mit einem Rechtsklick setzt du dich hin, mit Schleichen stehst du auf.
+
+# en: Chamomile spawns in plains biomes, forest biomes and swamp biomes.
+book.rustic.text.chamomile=Kamille wächst in Ebenen, Wäldern und Sümpfen.
+
+# en: Chandeliers are blocks that are useful for decoration, as torches and candles can be placed on the sides of the block. Chandeliers will fall unless connected to a rope, chain, or solid block above them, and a falling chandelier will do massive damage to anything unfortunate enough to be underneath it.
+book.rustic.text.chandeliers=Kronleuchter eignen sich gut zum Dekorieren, denn an ihre Seiten passen Fackeln und Kerzen. Sie fallen herunter, wenn sie nicht an einem Seil, einer Kette oder einem festen Block hängen, und ein fallender Kronleuchter schadet allem, was unglücklicherweise darunter steht, gewaltig.
+
+# en: Chili peppers are the fruit of chili pepper plants, which can be grown on crop stakes. Chili Pepper seeds can be found by breaking tall grass, and can be planted by interacting with a crop stake with the seeds in hand. The seeds can only be planted on crop stakes that are above farmland or fertile soil. When mature, chili pepper plants produce chili peppers. When the plant has chili peppers, it can also grow upward onto crop stakes, but only up to a height of 2 blocks tall.
+book.rustic.text.chili_peppers=Chilischoten sind die Früchte der Chilipflanze, die an Holzpflöcken wächst. Die Samen findest du in hohem Gras; klicke damit einen Holzpflock an, um sie zu pflanzen. Das geht nur an Pflöcken über Ackerboden oder fruchtbarem Boden. Ausgewachsene Pflanzen tragen Chilischoten. Dann können sie auch an Holzpflöcken weiter nach oben wachsen, aber nur bis zu einer Höhe von 2 Blöcken.
+
+# en: Chili peppers can be harvested from mature plants by interacting with or breaking the plant. It is better not to break the plant, as broken plants will need to regrow before bearing more chili peppers. Chili peppers can be eaten, but doing so will cause some fire damage due to the spiciness of the crop. However, eating them also gives a short buff to the consumer's speed. Chili peppers can also be used as an alchemy ingredient.
+book.rustic.text.chili_peppers_1=Chilischoten erntest du, indem du die ausgewachsene Pflanze anklickst oder abbaust. Lass sie besser stehen, denn sonst muss sie erst nachwachsen. Chilischoten kann man essen, wegen ihrer Schärfe nimmt man dabei aber etwas Feuerschaden. Dafür machen sie dich kurz schneller. Auch in der Alchemie sind sie eine Zutat.
+
+# en: Cider applies magic resistance effect, which reduces damage taken from magical sources, including poison.
+book.rustic.text.cider=Apfelwein gibt den Effekt Magieresistenz, der Schaden durch Magie verringert, auch durch Gift.
+
+# en: Clay walls make for an attractive building material. There are three different clay wall blocks, each with a different support beam pattern.
+book.rustic.text.clay_walls=Lehmwände sind ein schönes Baumaterial. Es gibt drei verschiedene, jede mit einem anderen Muster aus Stützbalken.
+
+# en: Cloudsbluff spawns in mountain biomes. It is edible and gives the levitation effect on consumption.
+book.rustic.text.cloudsbluff=Cloudsbluff wächst in Bergen. Es ist essbar und lässt dich dann schweben.
+
+# en: Crop Stakes are wooden poles used to support the growth of tall crops, like chili peppers and tomatoes. Crop stakes can also have ropes tied to them.
+book.rustic.text.crop_stakes=Holzpflöcke stützen hohe Pflanzen wie Chili und Tomaten. An Holzpflöcken lassen sich auch Seile befestigen.
+
+# en: Crushing tubs are used to crush solids into liquids. They can hold up to one stack of items, and up to eight buckets of liquid. To use a crushing tub, place it in the world an insert items into it by interacting with the block with items in hand. Remove items by interacting with the tub with an empty hand. Once a tub has items inside, if the items are a valid recipe, jumping on the tub will crush the items into their corresponding fluid, one at a time.
+book.rustic.text.crushing=In Zerkleinerungswannen werden feste Dinge zu Flüssigkeiten zerstampft. Sie fassen bis zu einen Stapel Gegenstände und bis zu acht Eimer Flüssigkeit. Stell die Wanne in die Welt und klicke sie mit den Gegenständen in der Hand an, um sie hineinzulegen. Mit leerer Hand holst du sie wieder heraus. Passen die Gegenstände zu einem Rezept, zerstampfst du sie einen nach dem anderen, indem du auf der Wanne herumspringst.
+
+# en: If the tub is too full of fluid, crushing will not occur. If necessary, you can void all fluid contained in the tub by interacting with the block with an empty hand while sneaking. Some crushing recipes produce both fluid and items. If a recipe has an item byproduct, then the item will appear in the world above the tub when crushing occurs.
+book.rustic.text.crushing_1=Ist die Wanne zu voll, wird nichts zerstampft. Mit Schleichen und leerer Hand schüttest du die Flüssigkeit bei Bedarf weg. Manche Rezepte ergeben Flüssigkeit und Gegenstände; diese erscheinen beim Zerstampfen über der Wanne.
+
+# en: Drying basins are used to extract items from fluids through evaporation. They can hold up to one stack of items, and up to six buckets of liquid. To use an evaporation basin, place it in the world. Then, insert fluid into it by interacting with the block with a filled bucket in hand. Remove fluid by interacting with the block with an empty bucket in hand, or by interacting with the basin with an empty hand while sneaking, which destroys any fluid in the basin.
+book.rustic.text.drying=Trockenbecken gewinnen durch Verdunsten Gegenstände aus Flüssigkeiten. Sie fassen bis zu einen Stapel Gegenstände und bis zu sechs Eimer Flüssigkeit. Stell das Becken in die Welt und klicke es mit einem vollen Eimer an, um Flüssigkeit einzufüllen. Mit einem leeren Eimer holst du sie wieder heraus; mit Schleichen und leerer Hand schüttest du sie weg.
+
+# en: Evaporating will occur automatically over time. Fluid in the basin evaporates at a rate of 1/50 of a bucket every second. Once enough fluid has evaporated to form a valid recipe, the output will appear in the basin, assuming there is space in the basin's inventory. Items can be extracted by interacting with the basin with an empty hand.
+book.rustic.text.drying_1=Die Flüssigkeit verdunstet mit der Zeit von selbst, jede Sekunde 1/50 Eimer. Ist genug für ein gültiges Rezept verdunstet, erscheint das Ergebnis im Becken, sofern dort Platz ist. Mit leerer Hand holst du es heraus.
+
+# en: Elixirs are magical concoctions created through alchemy in condensers. They are very similar in nature to potions, however they can be stacked up to sixteen, and they cannot be crafted with arrows, or made into splash or lingering variants.
+book.rustic.text.elixirs=Elixiere sind magische Gebräue, die durch Alchemie in Kondensatoren entstehen. Sie ähneln Tränken sehr, lassen sich aber bis zu sechzehn stapeln. Dafür kann man sie nicht mit Pfeilen verbinden und auch nicht zu Wurf- oder Verweiltränken machen.
+
+# en: Fertile soil acts like vanilla farmland, but it doesn't require water to stay hydrated, it can't be trampled, and sugar cane can grow on it without an adjacent water block.
+book.rustic.text.fertile_soil=Fruchtbarer Boden ist wie normaler Ackerboden, braucht aber kein Wasser und kann nicht zertrampelt werden; Zuckerrohr wächst darauf auch ohne Wasser daneben.
+
+# en: Gargoyles are statues of monstrous creatures. They can be oriented in an of the four cardinal directions.
+book.rustic.text.gargoyles=Wasserspeier sind Statuen von Ungeheuern. Sie lassen sich in alle vier Himmelsrichtungen drehen.
+
+# en: Ginseng spawns in plains and forest biomes. It is edible.
+book.rustic.text.ginseng=Ginseng wächst in Ebenen und Wäldern. Er ist essbar.
+
+# en: Grape juice can be made by crushing grapes in a crushing tub. It can be drank from a bottle, or brewed into wine.
+book.rustic.text.grape_juice=Traubensaft entsteht, wenn man Trauben in einer Zerkleinerungswanne zerstampft. Man kann ihn aus der Flasche trinken oder zu Wein vergären.
+
+# en: Grapes come from grape vines, which are grown with grape seeds on farmland or fertile soil. Grape seeds can be found by breaking vines. Grape seeds grow into grape stems, which, if they have horizontal ropes above them, grow onto the ropes, forming vines. The vines then spread one block outward along the rope, so long as there is rope to grow onto. The outer vines will grow grapes so long as there isn't a block directly underneath them.
+book.rustic.text.grapes=Trauben wachsen an Weinreben, die aus Traubensamen auf Ackerboden oder fruchtbarem Boden entstehen. Traubensamen findest du beim Abbauen von Ranken. Aus ihnen wächst ein Weinstock; sind über ihm waagerechte Seile gespannt, rankt er sich daran entlang. Die Reben breiten sich am Seil einen Block weit nach außen aus. An den äußeren Reben wachsen Trauben, solange direkt darunter kein Block ist.
+
+# en: Grapes can be harvested from grape vines by interacting with or breaking fully grown vines. It is better not to break the vine, as broken vines must regrow before producing more grapes. Grapes can be eaten, taking half as long to eat as normal foods.
+book.rustic.text.grapes_1=Trauben erntest du, indem du ausgewachsene Reben anklickst oder abbaust. Lass sie besser stehen, denn sonst müssen sie erst nachwachsen. Trauben kann man essen, und zwar doppelt so schnell wie normales Essen.
+
+# en: Herbs spawn naturally throughout the overworld and nether in a variety of different climates. Some Herbs are edible, and all herbs can be used as ingredients or modifiers in alchemy. Once gathered, all herbs can be planted as crops and regrown.
+book.rustic.text.herbs=Kräuter wachsen überall in der Oberwelt und im Nether in ganz unterschiedlichem Klima. Manche sind essbar, und alle lassen sich in der Alchemie als Zutat oder Modifikator verwenden. Gesammelte Kräuter kannst du anpflanzen und nachwachsen lassen.
+
+# en: Honey comes from crushing honeycomb. It can be drank from a bottle, or brewed into mead. When placed in the world, it slows down anything that tries to move through it.
+book.rustic.text.honey=Honig entsteht, wenn man Bienenwaben zerstampft. Man kann ihn aus der Flasche trinken oder zu Met vergären. In die Welt gegossen, bremst er alles, was sich hindurchbewegen will.
+
+# en: The honeycomb produced by bees has a number of uses. It can be smelted into beeswax, for use in candles, it can be used as an ingredient in alchemy, or it can be crushed in a crushing tub to get liquid honey.
+book.rustic.text.honeycomb=Die Bienenwaben der Bienen sind vielseitig: Im Ofen werden sie zu Bienenwachs für Kerzen, sie sind eine Zutat in der Alchemie, und in einer Zerkleinerungswanne werden sie zu flüssigem Honig.
+
+# en: Horsetail spawns in jungle, swamp, plains and forest biomes.
+book.rustic.text.horsetail=Schachtelhalm wächst in Dschungeln, Sümpfen, Ebenen und Wäldern.
+
+# en: Leaving ironberry juice in a drying basin will slowly produce tiny piles of iron dust. These piles can be smelted into iron nuggets.
+book.rustic.text.iron_dust=Lässt man Eisenbeerensaft in einem Trockenbecken stehen, entstehen langsam winzige Häufchen Eisenstaub. Im Ofen werden daraus Eisenklumpen.
+
+# en: Iron wine grants the drinker absorption hearts with no time limit, up to ten extra hearts.
+book.rustic.text.iron_wine=Eisenwein gibt dir bis zu zehn zusätzliche Absorptionsherzen, die nicht wieder verschwinden.
+
+# en: Ironberry Juice come from crushing ironberries in a crushing tub. It can be drank, if stored in a bottle, but doing so paralyzes the consumer. Ironberry juice is better used for brewing iron wine, or for getting iron dust.
+book.rustic.text.ironberry_juice=Eisenbeerensaft entsteht, wenn man Eisenbeeren in einer Zerkleinerungswanne zerstampft. Man kann ihn aus der Flasche trinken, das lähmt aber. Besser macht man daraus Eisenwein oder gewinnt Eisenstaub.
+
+# en: Ironwood Trees grow naturally in the overworld in forests, plains, mountains, swamps, and jungles. They do not grow naturally in dry biomes. The logs can be crafted into ironwood planks, which can be used to make ironwood variants of many wood blocks. Ironwood leaves drop ironwood saplings and ironberries.
+book.rustic.text.ironwood_trees=Eisenholzbäume wachsen in der Oberwelt in Wäldern, Ebenen, Bergen, Sümpfen und Dschungeln, nicht aber in trockenen Biomen. Aus den Stämmen werden Eisenholzbretter, aus denen du viele Holzblöcke in Eisenholz herstellst. Eisenholzlaub gibt Eisenholzsetzlinge und Eisenbeeren.
+
+# en: Lanterns emit light, making them a more stylish alternative to torches. They can be placed on any face of a block.
+book.rustic.text.lanterns=Laternen leuchten und sind ein schickerer Ersatz für Fackeln. Sie passen an jede Seite eines Blocks.
+
+# en: Lattice is a decorative block. It will connect to adjacent lattice blocks, solid blocks, and chains. Using leaves on a lattice block will give the lattice a leafy covering.
+book.rustic.text.lattice=Gitterwerk ist ein Dekoblock. Es verbindet sich mit angrenzendem Gitterwerk, festen Blöcken und Ketten. Klickst du es mit Laub an, wird es von Blättern überwuchert.
+
+# en: Marsh mallow spawns in jungle and swamp biomes. It is edible.
+book.rustic.text.marsh_mallow=Echter Eibisch wächst in Dschungeln und Sümpfen. Er ist essbar.
+
+# en: Mead applies the wither ward effect, which reduces damage taken from the wither effect.
+book.rustic.text.mead=Met gibt den Effekt Witherschutz, der den Schaden durch Verdorren verringert.
+
+# en: Crushing olives in a crushing tub yields olive oil. Olive oil is much to flavorful to be consumed by itself, it is much better to combine it with food items in a crafting table. Doing so will add the olive oil to the food, which makes the food more filling and more saturating. Olive oil can be applied to virtually any food.
+book.rustic.text.olive_oil=Zerstampft man Oliven in einer Zerkleinerungswanne, bekommt man Olivenöl. Pur schmeckt es viel zu kräftig, besser verbindest du es auf der Werkbank mit Essen. Das Essen wird dadurch nahrhafter und sättigender. Olivenöl passt zu so gut wie jedem Essen.
+
+# en: Olive trees grow naturally in the overworld in forests, plains, and mountains, but not in places where it can snow. The logs can be crafted into olive wood planks, which can be used to make olive wood variants of many wood blocks. Olive leaves drop olive saplings and olives. Raw, unprocessed olives should not be consumed, as they contain some harmful toxins.
+book.rustic.text.olive_trees=Olivenbäume wachsen in der Oberwelt in Wäldern, Ebenen und Bergen, aber nicht, wo es schneien kann. Aus den Stämmen werden Olivenholzbretter, aus denen du viele Holzblöcke in Olivenholz herstellst. Olivenlaub gibt Olivensetzlinge und Oliven. Rohe, unverarbeitete Oliven sollte man nicht essen, denn sie enthalten schädliche Giftstoffe.
+
+# en: Wood planks can be painted sixteen different colors to give your constructions more visual flavor.
+book.rustic.text.painted_wood=Holzbretter lassen sich in sechzehn Farben anmalen, damit deine Bauten mehr hermachen.
+
+# en: Stone pillars can be crafted from a variety of stone types, and can be placed along any of the three axes.
+book.rustic.text.pillars=Steinsäulen lassen sich aus verschiedenen Steinsorten herstellen und entlang aller drei Achsen setzen.
+
+# en: Pots are a decorative storage option. They can hold 27 items, the same amount as a single chest. Pots can have a variety of different designs. You can select the design of a pot by holding one in your main hand and scrolling the mouse wheel while sneaking.
+book.rustic.text.pots=Töpfe sind ein dekoratives Lager. Sie haben 27 Plätze, so viele wie eine einzelne Truhe. Es gibt sie in verschiedenen Formen: Halte einen Topf in der Haupthand und drehe beim Schleichen das Mausrad, um die Form zu wählen.
+
+# en: Rope can be used as a replacement for ladders, for decoration, or for growing grapes. Ropes can be placed horizontally off of solid blocks, or vertically, hanging from a solid block or more rope. Using rope on an existing rope block will attempt to place the rope in your hand underneath the rope block. This allows you to easily create long lines of vertical rope. Dispensers with rope inside can mimic this behavior if pointed at a rope block.
+book.rustic.text.rope=Seile ersetzen Leitern, dienen als Dekoration oder zum Anbau von Trauben. Du kannst sie waagerecht an festen Blöcken befestigen oder senkrecht unter einen festen Block oder ein anderes Seil hängen. Klickst du mit einem Seil auf ein vorhandenes, wird es darunter angehängt. So baust du im Nu lange senkrechte Seile. Werfer mit Seilen darin machen dasselbe, wenn sie auf ein Seil zeigen.
+
+# en: Ropes can also be tied to crop stakes. Tied crop stakes count as solid blocks for supporting rope. Shooting a rope with an arrow will break the rope.
+book.rustic.text.rope_1=Seile lassen sich auch an Holzpflöcken befestigen. Solche Pflöcke gelten für Seile als feste Blöcke. Ein Pfeil zerreißt ein Seil.
+
+# en: Slate is a stone variant that spawns throughout the overworld. It can be crafted into a variety of decorative building blocks, but is most known as a material to make rooves out of.
+book.rustic.text.slate=Schiefer ist eine Steinsorte, die es überall in der Oberwelt gibt. Daraus lassen sich viele dekorative Baublöcke herstellen, vor allem ist er aber als Material für Dächer bekannt.
+
+# en: Slate is a stone variant that spawns throughout the nether. It can be crafted into a variety of decorative building blocks, but is most known as a material to make rooves out of.
+book.rustic.text.slate_alt_nether=Schiefer ist eine Steinsorte, die es überall im Nether gibt. Daraus lassen sich viele dekorative Baublöcke herstellen, vor allem ist er aber als Material für Dächer bekannt.
+
+# en: Tables are decorative blocks. The planks used in crafting affect the type of table you get. Tables connect to adjacent tables so that only the corners of connected tables have legs.
+book.rustic.text.tables=Tische sind Dekoblöcke. Die Bretter, aus denen du sie herstellst, bestimmen ihre Art. Nebeneinander verbinden sie sich, sodass nur die Ecken der ganzen Tafel Beine haben.
+
+# en: Tomatoes are the fruit of tomato plants, which can be grown on crop stakes. Tomato seeds can be found by breaking tall grass, and can be planted by interacting with a crop stake with the seeds in hand. The seeds can only be planted on crop stakes that are above farmland or fertile soil. Tomato seeds will then grow into vines, which will eventually grow tomatoes.
+book.rustic.text.tomatoes=Tomaten sind die Früchte der Tomatenpflanze, die an Holzpflöcken wächst. Die Samen findest du in hohem Gras; klicke damit einen Holzpflock an, um sie zu pflanzen. Das geht nur an Pflöcken über Ackerboden oder fruchtbarem Boden. Aus den Samen wachsen Ranken, die irgendwann Tomaten tragen.
+
+# en: Tomato vines can grow upwards onto crop stakes, but only up to a height of three blocks tall. Tomatoes can be harvested from fully grown tomato vines by interacting with a fully grown vine, or by breaking the vine. It is better not to break the vine, however, because broken vines will have to grow back before producing more tomatoes. Tomatoes can be eaten, but they can also be thrown (sneak while using), which has been known to induce shame in victims.
+book.rustic.text.tomatoes_1=Tomatenranken wachsen an Holzpflöcken nach oben, aber nur bis zu einer Höhe von drei Blöcken. Tomaten erntest du, indem du ausgewachsene Ranken anklickst oder abbaust. Lass sie besser stehen, denn sonst müssen sie erst nachwachsen. Tomaten kann man essen, aber auch werfen (beim Benutzen schleichen), was bei den Opfern erfahrungsgemäß Scham auslöst.
+
+# en: Wildberries come from wildberry bushes. Wildberry bushes spawn naturally throughout the overworld in warm, but not dry climates. Wildberries can be harvested from fully grown bushes by interacting with the bush. Breaking the bush also works, but then the bush must be replaced.
+book.rustic.text.wildberries=Wildbeeren wachsen an Wildbeerenbüschen, die es überall in der Oberwelt in warmem, aber nicht trockenem Klima gibt. Ausgewachsene Büsche erntest du, indem du sie anklickst. Abbauen geht auch, aber dann musst du den Busch neu setzen.
+
+# en: Wildberry bushes will not reproduce naturally, but bonemeal can be applied to make them spread. Wildberries can be eaten, but they are not very filling. However, they can be eaten faster than normal foods, and they grow very quickly.
+book.rustic.text.wildberries_1=Wildbeerenbüsche vermehren sich nicht von selbst, mit Knochenmehl breiten sie sich aber aus. Wildbeeren kann man essen, sie machen allerdings kaum satt. Dafür isst man sie schneller als normales Essen, und sie wachsen sehr schnell.
+
+# en: Crushing wildberries in a crushing tub yields the berries' juice. When drank from a bottle, wildberry juice fills some hunger and saturation, with a chance of providing a regeneration buff, and a smaller chance of poisoning the consumer. Wildberry juice can also be brewed into wildberry wine.
+book.rustic.text.wildberry_juice=Zerstampft man Wildbeeren in einer Zerkleinerungswanne, bekommt man ihren Saft. Aus der Flasche getrunken, stillt er etwas Hunger und sättigt, lässt dich manchmal regenerieren und vergiftet dich seltener auch. Man kann ihn außerdem zu Wildbeerenwein vergären.
+
+# en: Wildberry wine increases the level of all positive effects, up to level III.
+book.rustic.text.wildberry_wine=Wildbeerenwein erhöht die Stufe aller guten Effekte, höchstens bis Stufe III.
+
+# en: Wine increases the duration of all positive effects by up to ten minutes.
+book.rustic.text.wine=Wein verlängert alle guten Effekte um bis zu zehn Minuten.

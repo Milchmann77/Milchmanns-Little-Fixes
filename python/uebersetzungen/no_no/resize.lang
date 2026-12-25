@@ -1,0 +1,124 @@
+# resize (resizingpotion-2.2.jar)
+
+# en: Potion Recipe Item
+config.resize.recipe=Gjenstand til bryggeoppskriften
+
+# en: Ingredient for the Growth Potion
+config.resize.recipe.potion.growth=Ingrediens til vokstebrygget
+
+# en: default: minecraft:red_mushroom
+config.resize.recipe.potion.growth.tooltip=standard: minecraft:red_mushroom
+
+# en: Ingredient for the Shrinking Potion
+config.resize.recipe.potion.shrinking=Ingrediens til krympebrygget
+
+# en: default: minecraft:brown_mushroom
+config.resize.recipe.potion.shrinking.tooltip=standard: minecraft:brown_mushroom
+
+# en: Change the items used to brew the potions
+config.resize.recipe.tooltip=Endre gjenstandene som brukes til bryggene
+
+# en: Resizing Potion GUI Config
+config.resize.title=Oppsett for Resizing Potion
+
+# en: Growth
+effect.growth=Vekst
+
+# en: Shrinking
+effect.shrinking=Krymping
+
+# en: Potion of Growth
+growth.info=Vokstebrygg
+
+# en: +50%% Attack Damage
+item.growth_bauble.attackdamage=+50%% angrepsskade
+
+# en: -20%% Attack Speed
+item.growth_bauble.attackspeed=-20%% angrepsfart
+
+# en:  - Grows the player up
+item.growth_bauble.info1= - Får spilleren til å vokse
+
+# en:     to 150%% their height.
+item.growth_bauble.info2=    til 150%% av høyden.
+
+# en: +200%% Jump Height
+item.growth_bauble.jumpheight=+200%% hopphøyde
+
+# en: +50%% Knockback Resistance
+item.growth_bauble.knockbackresist=+50%% motstand mot tilbakeslag
+
+# en: Growth Trinket
+item.growth_bauble.name=Vokstesmykke
+
+# en: +25%% Step Height
+item.growth_bauble.stepheight=+25%% trinnhøyde
+
+# en: Use when the Shrinking or
+item.inert_bauble.info1=Bruk når krympebrygget eller
+
+# en: Growth potions are active.
+item.inert_bauble.info2=vokstebrygget virker.
+
+# en: Empty Trinket
+item.inert_bauble.name=Tomt smykke
+
+# en: -25%% Attack Damage
+item.shrinking_bauble.attackdamage=-25%% angrepsskade
+
+# en: +50%% Attack Speed
+item.shrinking_bauble.attackspeed=+50%% angrepsfart
+
+# en:  - Shrinks the player down
+item.shrinking_bauble.info1= - Krymper spilleren
+
+# en:     to 50%% their height.
+item.shrinking_bauble.info2=    til 50%% av høyden.
+
+# en: +250%% Jump Height
+item.shrinking_bauble.jumpheight=+250%% hopphøyde
+
+# en: -50%% Knockback Resistance
+item.shrinking_bauble.knockbackresist=-50%% motstand mot tilbakeslag
+
+# en: Shrinking Trinket
+item.shrinking_bauble.name=Krympesmykke
+
+# en: +50%% Speed
+item.shrinking_bauble.speed=+50%% fart
+
+# en: -25%% Step Height
+item.shrinking_bauble.stepheight=-25%% trinnhøyde
+
+# en: Lingering Potion of Resizing
+lingering_potion.effect.growth=Vedvarende størrelsesbrygg
+
+# en: Lingering Potion of Resizing
+lingering_potion.effect.shrinking=Vedvarende størrelsesbrygg
+
+# en: Potion of Resizing
+potion.effect.growth=Størrelsesbrygg
+
+# en: Potion of Resizing
+potion.effect.shrinking=Størrelsesbrygg
+
+# en: <<Press SHIFT For More Info>>
+shift.prompt=<<Trykk SHIFT for mer info>>
+
+# en: Potion of Shrinking
+shrinking.info=Krympebrygg
+
+# en: Splash Potion of Resizing
+splash_potion.effect.growth=Kastbart størrelsesbrygg
+
+# en: Splash Potion of Resizing
+splash_potion.effect.shrinking=Kastbart størrelsesbrygg
+
+# en: Arrow of Growth
+tipped_arrow.effect.growth=Vokstepil
+
+# en: Arrow of Shrinking
+tipped_arrow.effect.shrinking=Krympepil
+
+# en: When Worn:
+whenworn.string=Når den bæres:

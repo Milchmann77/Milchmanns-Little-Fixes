@@ -42,6 +42,9 @@ public class ClientProxy extends CommonProxy {
 		MinecraftForge.EVENT_BUS.register(ElementClient.class);
 		RenderingRegistry.registerEntityRenderingHandler(EntityPoop.class, RenderPoop.FACTORY);
 		RenderingRegistry.registerEntityRenderingHandler(EntitySeat.class, RenderSeat.FACTORY);
+		// Fallender Schnee sieht aus wie Minecrafts fallender Block (entity/EntityFallingSnow).
+		RenderingRegistry.registerEntityRenderingHandler(net.milchmann77.milifi.entity.EntityFallingSnow.class,
+				net.minecraft.client.renderer.entity.RenderFallingBlock::new);
 		// Blei- und Wolframtruhe mit Minecrafts Truhenmodell und Deckel.
 		net.minecraftforge.fml.client.registry.ClientRegistry.bindTileEntitySpecialRenderer(
 				net.milchmann77.milifi.chest.TileEntityShieldedChest.class, new net.milchmann77.milifi.client.RenderShieldedChest());
@@ -49,6 +52,9 @@ public class ClientProxy extends CommonProxy {
 		if (MilifiItems.hasGeigerCounter()) {
 			Ic2SoundPack.install();
 		}
+		// SVG-Texturen: weiss, wann Minecraft den Textur-Atlas baut, und laedt danach die Formen auf die Grafikkarte
+		// (client/SvgVectors) - ebenfalls vor dem ersten Atlas.
+		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.client.SvgVectors.class);
 		// Eigene Musikstuecke aus dem Netz statt aus der Jar - eingehaengt vor dem ersten
 		// Laden der Ressourcen, heruntergeladen im Hintergrund (client/MusicPack).
 		MusicPack.start();
@@ -75,6 +81,12 @@ public class ClientProxy extends CommonProxy {
 
 		// Passen mehrere Rezepte auf dieselben Zutaten: Knopf unter dem Ergebnisfeld (client/RecipeChoiceButton).
 		MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.client.RecipeChoiceButton());
+
+		// FarPlane Two warnt bei jedem Betreten einer Welt im Chat - die Nachricht faellt hier heraus.
+		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.client.FarPlaneWarning.class);
+
+		// Durstleiste von Tough As Nails nicht schwarz hinterlegt (F5, F3): Alpha-Test vor der Luftleiste an.
+		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.client.HudAlpha.class);
 
 		// Die chemischen Elemente in ihrer Farbe, ihr Symbol im Tooltip.
 		ElementClient.registerColors();
@@ -107,6 +119,10 @@ public class ClientProxy extends CommonProxy {
 		// Ladezeit bis zum Hauptmenue messen - fuer den Balken im Ladebildschirm (client/SplashLoadTime).
 		MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.client.SplashLoadTime.MenuListener());
 
+		// Balken auf dem Erd-Bildschirm, waehrend eine Welt erzeugt oder geladen wird: Dimensionen und Chunks zaehlen
+		// (util/WorldLoadProgress, gezeichnet von client/WorldLoadBar).
+		MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.util.WorldLoadProgress.class);
+
 		// Eine als Bauble getragene Karte klein im Bild (client/WornMapHud).
 		if (Loader.isModLoaded("baubles")) {
 			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.client.WornMapHud());
@@ -118,6 +134,36 @@ public class ClientProxy extends CommonProxy {
 			MinecraftForge.EVENT_BUS.register(GeigerClient.get());
 		}
 
+		// Das Gleisbogenmessgeraet: Radius und empfohlene Hoechstgeschwindigkeit unter dem Fadenkreuz,
+		// dazu alle Gleise ringsum nach der erlaubten Geschwindigkeit gefaerbt (client/TrackSpeedOverlay)
+		// und die Kilometrierung mit Hektometertafeln (client/TrackChainageOverlay).
+		if (MilifiItems.hasTrackGauge()) {
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.client.TrackGaugeHud());
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.client.TrackSpeedOverlay());
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.client.TrackChainageOverlay());
+		}
+
+		// Der Waystone-Kompass: Nadel zum naechsten Waystone, Ziel und Entfernung unter dem Fadenkreuz.
+		if (MilifiItems.hasWaystoneCompass()) {
+			MilifiItems.waystoneCompass.addPropertyOverride(new ResourceLocation("milifi", "angle"),
+					net.milchmann77.milifi.client.WaystoneCompassClient.NEEDLE);
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.client.WaystoneCompassClient());
+		}
+
+		// Elektrische Loks: Anzeige beim Fahren und Tooltip der Lok-Items - compat/ir/ElectricClient;
+		// Kilometerstand im Tooltip der Fahrzeug-Items - compat/ir/TrainCabClient;
+		// welche Steigung eine Lok allein schafft, im Tooltip der Lok-Items - compat/ir/TrainGradeClient.
+		if (Loader.isModLoaded("immersiverailroading")) {
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ir.ElectricClient());
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ir.TrainCabClient());
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ir.TrainGradeClient());
+		}
+
+		// Gleis im Portalblock von BetterPortals (nur gezeichnet) - compat/ir/PortalPhantomRails.
+		if (Loader.isModLoaded("immersiverailroading") && Loader.isModLoaded("betterportals")) {
+			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ir.PortalPhantomRails());
+		}
+
 		// Gesamtenergie auch bei den Brennstaeben von IC2 - siehe compat/ic2/Ic2RodTooltip.
 		if (Loader.isModLoaded("ic2")) {
 			MinecraftForge.EVENT_BUS.register(new net.milchmann77.milifi.compat.ic2.Ic2RodTooltip());
@@ -126,6 +172,11 @@ public class ClientProxy extends CommonProxy {
 		// Tough Expansion setzt zwei Tooltip-Zeilen fest auf Englisch zusammen.
 		if (Loader.isModLoaded("tanaddons")) {
 			MinecraftForge.EVENT_BUS.register(new ToughExpansionTooltips());
+		}
+
+		// Fenster des Zentrifugalseparators: zweiter Tank und zwei Ausgaben mehr - client/CentrifugeGui.
+		if (Loader.isModLoaded("thermalexpansion")) {
+			MinecraftForge.EVENT_BUS.register(net.milchmann77.milifi.client.CentrifugeGui.class);
 		}
 
 		// Kursabfrage nur clientseitig: die Preise stehen ausschliesslich im

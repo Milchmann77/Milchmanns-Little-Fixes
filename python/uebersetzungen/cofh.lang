@@ -329,3 +329,114 @@ tipped_arrow.effect.absorption=Pfeil der Absorption
 
 # en: Arrow of Misfortune
 tipped_arrow.effect.unluck=Pfeil des Pechs
+
+# en: Clears specified blocks from a specified area in the world.
+chat.cofh.command.clearblocks=Entfernt bestimmte Blöcke aus einem bestimmten Bereich der Welt.
+
+# en: Clearing %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.clearblocks.start=Entferne %s Blöcke von %s:%s:%s bis %s:%s:%s.
+
+# en: Successfully cleared %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.clearblocks.success=%s Blöcke von %s:%s:%s bis %s:%s:%s entfernt.
+
+# en: /cofh clearblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+chat.cofh.command.clearblocks.syntax=/cofh clearblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+
+# en: Counts specified blocks from a specified area in the world.
+chat.cofh.command.countblocks=Zählt bestimmte Blöcke in einem bestimmten Bereich der Welt.
+
+# en: Counting %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.countblocks.start=Zähle %s Blöcke von %s:%s:%s bis %s:%s:%s.
+
+# en: Found %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.countblocks.success=%s Blöcke von %s:%s:%s bis %s:%s:%s gefunden.
+
+# en: /cofh countblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+chat.cofh.command.countblocks.syntax=/cofh countblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+
+# en: Improved /enchant. Has no limits on level or applicability.
+chat.cofh.command.enchant=Besseres /enchant. Ohne Grenzen für Stufe oder Eignung.
+
+# en: The command to add and remove friends from your friend list.
+chat.cofh.command.friend=Der Befehl, mit dem du Freunde zu deiner Freundesliste hinzufügst oder daraus entfernst.
+
+# en: The command to help you out with other commands!
+chat.cofh.command.help=Der Befehl, der dir bei anderen Befehlen hilft!
+
+# en: Kills all of the entities of the given name, and kills all hostile mobs by default.
+chat.cofh.command.killall=Tötet alle Wesen mit dem angegebenen Namen, ohne Namen alle feindlichen Kreaturen.
+
+# en: Unknown command. Try /cofh help for a list of commands
+chat.cofh.command.notFound=Unbekannter Befehl. Mit /cofh help siehst du eine Liste der Befehle
+
+# en: Pre-generates chunks in a specified area in the world.
+chat.cofh.command.pregen=Erzeugt Chunks in einem bestimmten Bereich der Welt im Voraus.
+
+# en: Pre-generating %s chunks from %s:%s to %s:%s.
+chat.cofh.command.pregen.start=Erzeuge %s Chunks von %s:%s bis %s:%s im Voraus.
+
+# en: /cofh pregen {<user> <x chunk radius> <z chunk radius> | <x chunk start> <z chunk start> <x chunk end> <z chunk end>}
+chat.cofh.command.pregen.syntax=/cofh pregen {<user> <x chunk radius> <z chunk radius> | <x chunk start> <z chunk start> <x chunk end> <z chunk end>}
+
+# en: Replaces specified blocks from a specified area in the world.
+chat.cofh.command.replaceblocks=Ersetzt bestimmte Blöcke in einem bestimmten Bereich der Welt.
+
+# en: Replacing %s blocks from %s:%s:%s to %s:%s:%s with %s.
+chat.cofh.command.replaceblocks.start=Ersetze %s Blöcke von %s:%s:%s bis %s:%s:%s durch %s.
+
+# en: Successfully replaced %s blocks from %s:%s:%s to %s:%s:%s with %s.
+chat.cofh.command.replaceblocks.success=%s Blöcke von %s:%s:%s bis %s:%s:%s durch %s ersetzt.
+
+# en: /cofh replaceblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} <replaceBlock#meta> [block#meta] [block#meta] ...
+chat.cofh.command.replaceblocks.syntax=/cofh replaceblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} <replaceBlock#meta> [block#meta] [block#meta] ...
+
+# en: The command to help you out with the syntax other commands!
+chat.cofh.command.syntax=Der Befehl, der dir bei der Schreibweise anderer Befehle hilft!
+
+# en: Gets the Ticks Per Second on the server. On a perfect server this should be 20.
+chat.cofh.command.tps=Zeigt die Ticks pro Sekunde des Servers. Auf einem perfekten Server sind es 20.
+
+# en: A improved version of the /tp command that works in between dimensions.
+chat.cofh.command.tpx=Eine bessere Fassung des Befehls /tp, die auch zwischen Dimensionen funktioniert.
+
+# en: Successfully teleported %s to The %2$s at %3$.2f %4$.2f %5$.2f
+chat.cofh.command.tpx.dimensionOther=%s nach %2$s teleportiert: %3$s %4$s %5$s
+
+# en: Successfully teleported %s to %s in %3$s at %4$.2f %5$.2f %6$.2f
+chat.cofh.command.tpx.dimensionOtherTo=%s zu %s in %3$s teleportiert: %4$s %5$s %6$s
+
+# en: Successfully teleported %s to themself in %2$s at %3$.2f %4$.2f %5$.2f
+chat.cofh.command.tpx.dimensionOtherToSelf=%s zu sich selbst in %2$s teleportiert: %3$s %4$s %5$s
+
+# en: Successfully teleported to The %1$s at %2$.2f %3$.2f %4$.2f
+chat.cofh.command.tpx.dimensionSelf=Nach %1$s teleportiert: %2$s %3$s %4$s
+
+# en: Successfully teleported %s to %s at %.2f %.2f %.2f
+chat.cofh.command.tpx.otherTo=%s zu %s teleportiert: %s %s %s
+
+# en: Successfully teleported %s to themself at %.2f %.2f %.2f
+chat.cofh.command.tpx.otherToSelf=%s zu sich selbst teleportiert: %s %s %s
+
+# en: /cofh tpx [player] {(<player> | <dimension>) | <x> <y> <z> [dimension]}
+chat.cofh.command.tpx.syntax=/cofh tpx [player] {(<player> | <dimension>) | <x> <y> <z> [dimension]}
+
+# en: Notice: Server Ops are able to freely access 'secure' blocks on this server.
+chat.cofh.secure.notice=Hinweis: Server-Ops haben auf diesem Server freien Zugriff auf „sichere“ Blöcke.
+
+# en: This is private and belongs to %s! You could have lost your hand!
+chat.cofh.secure.warning=Das ist privat und gehört %s! Du hättest deine Hand verlieren können!
+
+# en: The bow will fire additional arrows with each shot. Only one arrow is consumed.
+enchantment.cofhcore.multishot.desc=Der Bogen verschießt bei jedem Schuss zusätzliche Pfeile. Verbraucht wird nur ein Pfeil.
+
+# en: Harvested ores will be smashed to pieces, improving yield.
+enchantment.cofhcore.smashing.desc=Abgebaute Erze werden zerkleinert, was mehr Ertrag bringt.
+
+# en: Harvested blocks will automatically be smelted, as if by a Furnace.
+enchantment.cofhcore.smelting.desc=Abgebaute Blöcke werden sofort geschmolzen, wie in einem Ofen.
+
+# en: The item will remain with the owner after an untimely demise.
+enchantment.cofhcore.soulbound.desc=Der Gegenstand bleibt auch nach einem vorzeitigen Ableben bei seinem Besitzer.
+
+# en: Friends are able to access your secure blocks and items, if you allow them to.
+tab.cofh.friendList.1=Freunde haben Zugriff auf deine sicheren Blöcke und Gegenstände, wenn du es ihnen erlaubst.

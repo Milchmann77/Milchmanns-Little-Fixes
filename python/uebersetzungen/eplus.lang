@@ -71,3 +71,36 @@ tile.eplus.decorative.book.vanilla.name=Zauberbuch
 
 # en: Pale Book
 tile.eplus.decorative.book.white.name=Blasses Buch
+
+# en: The armor slots on the side are the same as your player inventory.
+eplus.info.tip.armor=Die Rüstungsplätze an der Seite sind dieselben wie in deinem Inventar.
+
+# en: You can place bookshelves around to reduce the cost of enchantments.
+eplus.info.tip.books=Bücherregale ringsum machen Verzauberungen billiger.
+
+# en: Curses can only be modified near midnight on nights with a full moon.
+eplus.info.tip.curse=Flüche lassen sich nur bei Vollmond gegen Mitternacht ändern.
+
+# en: Hold %s over the enchantment slider for a description.
+eplus.info.tip.description=Halte %s über dem Regler einer Verzauberung, um ihre Beschreibung zu sehen.
+
+# en: Every player has their own inventory in the table. Breaking the table will cause the contents of all the inventories to drop.
+eplus.info.tip.inventory=Jeder Spieler hat in diesem Tisch sein eigenes Inventar. Wird der Tisch abgebaut, fällt der Inhalt aller Inventare heraus.
+
+# en: The advanced table will store it's inventory like a chest.
+eplus.info.tip.storage=Der erweiterte Tisch behält seinen Inhalt wie eine Truhe.
+
+# en: Treasure enchantments require a floor of prescious materials, and daylight.
+eplus.info.tip.treasure=Schatzverzauberungen brauchen einen Boden aus kostbarem Material und Tageslicht.
+
+# en: This table can be used to enchant items with specific enchantments that you want.
+jei.eplus.advancedtable=An diesem Tisch verzauberst du Gegenstände genau mit den Verzauberungen, die du willst.
+
+# en: These books are primarily decorative. They count as bookshelves to enchanting tables. They can also interact with comparators under the right circumstances.
+jei.eplus.decorative=Diese Bücher sind vor allem Zierde. Für Zaubertische gelten sie als Bücherregale. Unter den richtigen Umständen reagieren auch Komparatoren auf sie.
+
+# en: Upgrades an existing enchanting table to an advanced one. Requires a shift right click on the block.
+jei.eplus.upgrade=Macht aus einem vorhandenen Zaubertisch einen erweiterten. Dazu mit Shift + Rechtsklick auf den Block klicken.
+
+# en: No description found. Consider ask the author of %s to add one, or contributing one to the Enchanting Plus mod. Localization key is %s
+tooltip.eplus.missing=Keine Beschreibung gefunden. Bitte den Autor von %s, eine hinzuzufügen, oder steuere selbst eine zum Mod Enchanting Plus bei. Der Sprachschlüssel ist %s

@@ -258,3 +258,129 @@ upgrade.ironbackpacks.lock.desc=Nur der Besitzer kann den Rucksack öffnen.
 
 # en: Latch Upgrade
 upgrade.ironbackpacks.lock.name=Riegel-Upgrade
+
+# en: example, if you specify an iron sword, any iron sword, regardless of durability, will go straight into the backpack. \n
+For=example, if you specify an iron sword, any iron sword, regardless of durability, will go straight into the backpack. \n
+
+# en: To add an upgrade, simply craft it with the desired backpack in a crafting grid.
+jei.description.addUpgrade=Um ein Upgrade einzubauen, lege es einfach mit dem gewünschten Rucksack auf die Werkbank.
+
+# en: The backpack must be a high enough tier, have enough upgrade points available, and meet any §2special cases§r to accept the upgrade.
+jei.description.addUpgrade.additional=Der Rucksack braucht dafür eine genügend hohe Stufe, genügend Upgrade-Punkte und muss eventuelle §2Sonderbedingungen§r erfüllen.
+
+# en: If the upgrade is configurable, you must have enough space for another configurable upgrade. Also, the upgrade must not conflict with any already applied.
+jei.description.addUpgrade.specialConditions=Ist das Upgrade einstellbar, muss noch Platz für ein weiteres einstellbares Upgrade sein. Außerdem muss es sich mit den schon eingebauten vertragen.
+
+# en: The most basic of all the backpacks, it can store a limited number of items and has a small amount of upgrade points. When upgrading this backpack you must make the important decision of deciding to prioritize either upgrade points or raw storage.
+jei.description.backpack.basic=Der einfachste aller Rucksäcke: Er fasst nur wenige Gegenstände und hat wenige Upgrade-Punkte. Beim Aufrüsten musst du dich entscheiden, was dir wichtiger ist: Upgrade-Punkte oder reiner Platz.
+
+# en: The highest tier of backpack, able to apply any upgrade (assuming you have the upgrade points for it).\n \n \n \n \n \n
+jei.description.backpack.diamond=Die höchste Rucksackstufe. Hier passt jedes Upgrade hinein (wenn du genug Upgrade-Punkte dafür hast).\n \n \n \n \n \n
+
+# en: To access the backpack's inventory, simply right click the item. Some upgrades, including the inbuilt ability of renaming backpacks, can be configured. The way to open up this configurable inventory is to simply shift right click the backpack.\nEvery backpack can also be equipped by use of a 'equip backpack' hotkey (default 'v'), and will render a backpack on the player. To open this backpack, use the 'open backpack' hotkey (default 'c'), this also works with the configurable inventory.\nWhen altering a backpack (either by adding or removing an upgrade or by increasing it's tier), note that all the data of the backpack will be saved (i.e. items in the backpack, other upgrades, etc).\n\n\nFinally, a nifty feature is that when you have the inventory for any backpack open, by simply right clicking on a different backpack in your inventory you can directly open that backpack's inventory!
+jei.description.backpack.generic=Das Inventar des Rucksacks öffnest du einfach mit einem Rechtsklick. Manche Upgrades lassen sich einstellen, auch das eingebaute Umbenennen. Das Fenster dafür öffnest du mit Shift + Rechtsklick auf den Rucksack.\nJeden Rucksack kannst du mit der Taste „Rucksack anlegen“ (Standard „V“) auf dem Rücken tragen, wo man ihn auch sieht. Einen getragenen Rucksack öffnest du mit der Taste „Rucksack öffnen“ (Standard „C“), das geht auch mit dem Einstellungsfenster.\nÄnderst du einen Rucksack (durch Ein- oder Ausbau eines Upgrades oder eine höhere Stufe), bleibt alles erhalten (also Inhalt, andere Upgrades und so weiter).\n\n\nUnd noch etwas Praktisches: Hast du einen Rucksack offen und klickst in deinem Inventar einen anderen rechts an, öffnet sich gleich dessen Inventar!
+
+# en: The penultimate tier of backpack, with even more storage space and upgrade points.\n \n \n \n \n \n
+jei.description.backpack.gold=Die vorletzte Rucksackstufe mit noch mehr Platz und Upgrade-Punkten.\n \n \n \n \n \n
+
+# en: The main tier of backpack, more upgrades (but not all) are now available to be applied. More space is now available to store more items as well.\n \n \n \n \n
+jei.description.backpack.iron=Die wichtigste Rucksackstufe: Jetzt passen mehr (aber noch nicht alle) Upgrades hinein, und auch Platz für Gegenstände gibt es mehr.\n \n \n \n \n
+
+# en: As you have chosen this backpack to specialize in storage it will have a lot of inventory space, at the cost of less upgrade points. This emphasis is best for storing items (as opposed to manipulating them).\n \n
+jei.description.backpack.storage=Du hast bei diesem Rucksack den Schwerpunkt auf Platz gelegt. Er hat viel Inventar, dafür weniger Upgrade-Punkte. Am besten eignet er sich zum Lagern (weniger zum Verarbeiten).\n \n
+
+# en: As you have chosen this backpack to specialize in upgrades it will have a lot of upgrade points, at the cost of less raw inventory space. This emphasis is best for manipulating items (as opposed to storing them).\n \n
+jei.description.backpack.upgrade=Du hast bei diesem Rucksack den Schwerpunkt auf Upgrades gelegt. Er hat viele Upgrade-Punkte, dafür weniger Platz. Am besten eignet er sich zum Verarbeiten (weniger zum Lagern).\n \n
+
+# en: To increase the tier of a backpack, simply follow the desired §2crafting recipe§r. You may have to choose between different types of backpacks when upgrading. Choose wisely!
+jei.description.increaseTier=Um einen Rucksack auf eine höhere Stufe zu bringen, folge einfach dem gewünschten §2Rezept§r. Dabei musst du dich vielleicht zwischen verschiedenen Arten entscheiden. Wähle klug!
+
+# en: Note that when upgrading to a new tier you automatically keep all items, upgrades, configurations, etc. present in the previous backpack!
+jei.description.increaseTier.tooltip=Beim Aufrüsten auf eine neue Stufe bleiben alle Gegenstände, Upgrades, Einstellungen und so weiter des alten Rucksacks erhalten!
+
+# en: To remove an upgrade, place the desired backpack in the correct slot of the crafting grid.
+jei.description.removeUpgrade=Um ein Upgrade auszubauen, lege den Rucksack in den richtigen Platz des Fertigungsfelds.
+
+# en: The upgrade will be returned to you when you pick up the backpack; it will be placed back in the crafting grid.
+jei.description.removeUpgrade.additional=Das Upgrade bekommst du zurück, sobald du den Rucksack herausnimmst; es liegt dann im Fertigungsfeld.
+
+# en: The slot the backpack is in corresponds to the upgrade removed. For example, if it is in the first slot it will remove the first upgrade, the second slot the second upgrade, etc.
+jei.description.removeUpgrade.locationDependent=In welchem Platz der Rucksack liegt, bestimmt, welches Upgrade ausgebaut wird: im ersten Platz das erste Upgrade, im zweiten das zweite und so weiter.
+
+# en: This upgrade adds additional upgrade points to the backpack so you can put more upgrades on. It can only be applied as many times as the tooltip on the backpack indicates.
+jei.description.upgrade.additionalUpgradePoints=Dieses Upgrade gibt dem Rucksack zusätzliche Upgrade-Punkte, damit mehr Upgrades hineinpassen. Wie oft es geht, steht im Tooltip des Rucksacks.
+
+# en: This upgrade adds 4 buttons to the default inventory and a variable number of buttons to the configurable which respectively perform these actions:\n \n \n \nMoves everything from the backpack to your inventory. \n \nMoves everything from your inventory (the slots above your hot-bar) to the backpack. \n \nMoves everything from your hot-bar to the backpack. \n \nSorts the backpack (condenses each stack of items and rearranges the backpack according to each item's ID). \n \nAdds buttons to each category in the configurable inventory which quickly clears the items in the category of the respective button.
+jei.description.upgrade.button=Dieses Upgrade fügt dem normalen Inventar 4 Knöpfe hinzu und dem Einstellungsfenster je nach Bedarf weitere. Sie machen der Reihe nach Folgendes:\n \n \n \nAlles aus dem Rucksack in dein Inventar legen. \n \nAlles aus deinem Inventar (den Plätzen über der Schnellleiste) in den Rucksack legen. \n \nAlles aus deiner Schnellleiste in den Rucksack legen. \n \nDen Rucksack sortieren (Stapel zusammenlegen und nach Gegenstands-ID ordnen). \n \nIm Einstellungsfenster bekommt jede Kategorie einen Knopf, der ihre Gegenstände auf einmal löscht.
+
+# en: This upgrade is one that adds to the configurable inventory (accessed by shift-right clicking), and it adds a variable number of slots for items to be placed in. The items in this inventory are ghost items; they are not consumed and they cannot be used for anything else. Simply right click with an item over the slot to add it to the desired slot. Whenever you pick up an item this item (and any on the same row of slots, i.e. the same upgrade) will then be checked and the unique upgrade's effects will occur for items like the ones specified.
+jei.description.upgrade.configurable=Dieses Upgrade gehört zu denen, die das Einstellungsfenster (Shift + Rechtsklick) erweitern: Es fügt einige Plätze für Gegenstände hinzu. Darin liegen nur Abbilder; sie werden nicht verbraucht und taugen zu nichts anderem. Klicke einfach mit einem Gegenstand rechts auf einen Platz, um ihn dort einzutragen. Hebst du etwas auf, wird es mit diesem Gegenstand (und allen anderen in derselben Reihe, also desselben Upgrades) verglichen, und das Upgrade wirkt auf die passenden Gegenstände.
+
+# en: This upgrade has other upgrades that cannot be simultaneously applied alongside it, so keep that in mind when trying to apply it. For example, you cannot have both a Nesting Upgrade and an Advanced Nesting Upgrade on the same backpack.
+jei.description.upgrade.conflicting=Manche Upgrades vertragen sich nicht mit diesem, denk beim Einbauen daran. Ein Rucksack kann zum Beispiel nicht gleichzeitig ein Verschachtelungs-Upgrade und ein Erweitertes Verschachtelungs-Upgrade haben.
+
+# en: This upgrade adds the effect that each item in its slots will try to crafted into a new resulting item (which will be placed in the backpack). This upgrade specifically simulates the item(s) specified being placed 3x3 in a crafting grid, so completely full, and looking for the result. For example, if you have redstone in the crafting slot, and 64 redstone in your backpack, when you pick up an item you will now have 7 blocks of redstone and 1 (leftover) redstone and in your backpack. This upgrade will sort your backpack after it condenses an item. Since this upgrade occurs only when an item goes into the backpack it needs a filter upgrade to work. It also works fine with the restocking upgrade.
+jei.description.upgrade.crafting=Mit diesem Upgrade wird aus jedem Gegenstand in seinen Plätzen nach Möglichkeit etwas Neues hergestellt (und in den Rucksack gelegt), so als läge er 3x3 auf einer Werkbank, also in allen Feldern. Ein Beispiel: Steht Redstone in den Plätzen und hast du 64 Redstone im Rucksack, werden daraus beim nächsten Aufheben 7 Redstone-Blöcke, und 1 Redstone bleibt übrig. Danach wird der Rucksack sortiert. Weil das nur geschieht, wenn etwas in den Rucksack kommt, braucht es zusätzlich ein Filter-Upgrade. Mit dem Nachfüll-Upgrade verträgt es sich ebenfalls.
+
+# en: This upgrade adds the effect that each item in its slots will try to crafted into a new resulting item (which will be placed in the backpack). This upgrade specifically simulates the item(s) specified being placed 2x2 in a crafting grid and looking for the result. For example, if you have sand in the crafting slot, and 64 sand in your backpack, when you pick up an item you will now have 16 blocks of sandstone in your backpack. This upgrade will sort your backpack after it condenses an item. Since this upgrade occurs only when an item goes into the backpack it needs a filter upgrade to work. It also works fine with the restocking upgrade.
+jei.description.upgrade.craftingSmall=Mit diesem Upgrade wird aus jedem Gegenstand in seinen Plätzen nach Möglichkeit etwas Neues hergestellt (und in den Rucksack gelegt), so als läge er 2x2 im Fertigungsfeld. Ein Beispiel: Steht Sand in den Plätzen und hast du 64 Sand im Rucksack, werden daraus beim nächsten Aufheben 16 Sandsteinblöcke. Danach wird der Rucksack sortiert. Weil das nur geschieht, wenn etwas in den Rucksack kommt, braucht es zusätzlich ein Filter-Upgrade. Mit dem Nachfüll-Upgrade verträgt es sich ebenfalls.
+
+# en: This upgrade adds the effect that each item in its slots will try to crafted into a new resulting item (which will be placed in the backpack). This upgrade specifically simulates the item(s) specified being placed 1x1 in a crafting grid, so simply crafting it by itself, and looking for the result. For example, if you have an oak log in the crafting slot, and 16 oak logs in your backpack, when you pick up an item you will now have 64 oak planks in your backpack. This upgrade will sort your backpack after it condenses an item. Since this upgrade occurs only when an item goes into the backpack it needs a filter upgrade to work. It also works fine with the restocking upgrade.
+jei.description.upgrade.craftingTiny=Mit diesem Upgrade wird aus jedem Gegenstand in seinen Plätzen nach Möglichkeit etwas Neues hergestellt (und in den Rucksack gelegt), so als läge er 1x1, also ganz allein, im Fertigungsfeld. Ein Beispiel: Steht Eichenholz in den Plätzen und hast du 16 Eichenholz im Rucksack, werden daraus beim nächsten Aufheben 64 Eichenholzbretter. Danach wird der Rucksack sortiert. Weil das nur geschieht, wenn etwas in den Rucksack kommt, braucht es zusätzlich ein Filter-Upgrade. Mit dem Nachfüll-Upgrade verträgt es sich ebenfalls.
+
+# en: This upgrades adds a damage bar to the backpack which reflects how full it is (in regards to it's total capacity), meaning that you can simply glance down at the backpack to get a quick visual representation of how much space you have left. The level of fullness is representative of the total storage, not just the total slots used (so if it is "full" of items that have a stack size of 1 (with a maximum stack size of 64), the damage bar will not be fooled into thinking that the backpack is really full).
+jei.description.upgrade.damageBar=Mit diesem Upgrade zeigt ein Haltbarkeitsbalken am Rucksack, wie voll er ist (gemessen an allem, was hineinpasst). So siehst du auf einen Blick, wie viel Platz noch ist. Es zählt der gesamte Inhalt, nicht nur die Zahl der belegten Plätze (ist er mit einzelnen statt mit 64er-Stapeln „voll“, lässt sich der Balken davon nicht täuschen).
+
+# en: This upgrade allows other backpacks's configurable upgrades to still function when they are nested inside a backpack with this upgrade. For example, say you had an Iron Backpack (with a mining filter upgrade) inside of a Gold Backpack (with a nesting upgrade obviously), and you had the gold backpack equipped. Then, when you picked up an ore it would go directly into your Iron Backpack (even though it is already nested inside your Gold Backpack). This only works with one level of nesting (i.e. you couldn't put another backpack inside the Iron Backpack and have that one pick items up). It also works with nested backpacks that have the quick deposit or restocking upgrades.
+jei.description.upgrade.depth=Damit wirken die einstellbaren Upgrades anderer Rucksäcke auch dann, wenn sie in einem Rucksack mit diesem Upgrade stecken. Ein Beispiel: Du hast einen Eisenrucksack (mit Bergbau-Filter-Upgrade) in einem Goldrucksack (natürlich mit Verschachtelungs-Upgrade) und trägst den Goldrucksack. Hebst du nun ein Erz auf, wandert es direkt in den Eisenrucksack (obwohl der im Goldrucksack steckt). Das geht nur eine Ebene tief (ein Rucksack im Eisenrucksack würde also nichts mehr aufheben). Es funktioniert auch mit Rucksäcken, die ein Schnellablage- oder Nachfüll-Upgrade haben.
+
+# en: This upgrade allows you to keep the backpack and all of it's contents when you die. However, the upgrade will disappear after it is used, you will have to make and apply a new one if you want to keep the effect for the next time you die.
+jei.description.upgrade.eternity=Mit diesem Upgrade behältst du den Rucksack samt Inhalt, wenn du stirbst. Dabei wird das Upgrade verbraucht; soll es auch beim nächsten Mal wirken, musst du ein neues herstellen und einbauen.
+
+# en: \nThe item(s) in the filter slot(s) are configurable between exact, fuzzy, ore dictionary, mod specific, and void detection. \nSimply click the button underneath the desired slot to rotate through the options. This upgrade has 18 slots instead of 9 to filter from, you can get to them by either pressing the buttons on either side, or hovering your mouse over any slot and using the scroll wheel. \n \n
+jei.description.upgrade.filter.advanced=\nFür die Gegenstände in den Filterplätzen lässt sich einstellen: exakt, ungenau, nach OreDict, nach Mod oder vernichten. \nKlicke einfach auf den Knopf unter dem Platz, um durchzuschalten. Dieses Upgrade hat 18 statt 9 Filterplätze; zu den übrigen kommst du mit den Knöpfen an den Seiten oder mit dem Mausrad über einem Platz. \n \n
+
+# en: \nThe item(s) in the filter slot(s) must exactly match the item being picked up. \n \n
+jei.description.upgrade.filter.basic=\nDie Gegenstände in den Filterplätzen müssen genau mit dem aufgehobenen Gegenstand übereinstimmen. \n \n
+
+# en: \nThe item(s) in the filter slot(s) can have different damage values and can still be picked up. \n \n
+jei.description.upgrade.filter.fuzzy=\nDie Gegenstände in den Filterplätzen dürfen andere Schadenswerte haben und werden trotzdem aufgehoben. \n \n
+
+# en: This is a filter upgrade, meaning that you can put items in the filter slot of the configurable inventory, and when that item is picked up it will be placed directly in your backpack (instead of just going into your main inventory). There are special conditions for each filter.
+jei.description.upgrade.filter.generic=Ein Filter-Upgrade: Lege Gegenstände in seine Plätze im Einstellungsfenster. Hebst du so etwas auf, landet es direkt im Rucksack (statt in deinem normalen Inventar). Jeder Filter hat eigene Bedingungen.
+
+# en: \nThis upgrade automatically picks up and ores, gems, or dust, and places it directly in the backpack. There are 9 slots as well that act lke the basic filter, so you can specify items like cobblestone and gravel to be picked up while on a long mining expedition. \n \n
+jei.description.upgrade.filter.mining=\nMit diesem Upgrade landen Erze, Edelsteine und Staub beim Aufheben von selbst im Rucksack. Dazu kommen 9 Plätze, die wie der einfache Filter wirken; so kannst du auf einer langen Bergbautour auch Bruchstein, Kies und Ähnliches aufnehmen lassen. \n \n
+
+# en: \nThe item(s) in the filter slot(s) can match simply by being in the same mod. For example, if you place a yellow flower from Botania in the slot, any item from Botania that you pick up will go straight into the backpack. \n \n
+jei.description.upgrade.filter.modSpecific=\nFür die Gegenstände in den Filterplätzen genügt derselbe Mod. Legst du zum Beispiel eine gelbe Blume von Botania hinein, wandert alles von Botania, das du aufhebst, direkt in den Rucksack. \n \n
+
+# en: \nThe item(s) in the filter slot(s) can match by the ore dictionary and can still be picked up. For example, you can place an oak log in the slot, and any log you pick up, regardless of type of wood, will go straight into the backpack. \n \n
+jei.description.upgrade.filter.oreDict=\nFür die Gegenstände in den Filterplätzen genügt derselbe OreDict-Eintrag. Legst du zum Beispiel Eichenholz hinein, wandert jeder Stamm, den du aufhebst, egal von welcher Holzart, direkt in den Rucksack. \n \n
+
+# en: \nThe item(s) in the filter slot(s) will be DELETED when they are picked up. This upgrade matches by fuzzy detection, so damage values are ignored. \n \n
+jei.description.upgrade.filter.void=\nDie Gegenstände in den Filterplätzen werden beim Aufheben GELÖSCHT. Verglichen wird ungenau, Schadenswerte spielen also keine Rolle. \n \n
+
+# en: This upgrade allows you to place backpacks of any previous tier inside this backpack. Recall that you can right click any backpack while you have the inventory of any other backpack open to directly open the one you clicked on.
+jei.description.upgrade.nesting=Damit passen Rucksäcke jeder niedrigeren Stufe in diesen Rucksack. Denk daran: Hast du einen Rucksack offen, öffnet ein Rechtsklick auf einen anderen Rucksack gleich dessen Inventar.
+
+# en: This upgrade allows you to place backpacks of any tier inside this backpack. \nRecall that you can right click any backpack while you have the inventory of any other backpack open to directly open the one you clicked on.
+jei.description.upgrade.nestingAdvanced=Damit passen Rucksäcke jeder Stufe in diesen Rucksack. \nDenk daran: Hast du einen Rucksack offen, öffnet ein Rechtsklick auf einen anderen Rucksack gleich dessen Inventar.
+
+# en: This upgrade allows the player to shift right click on any inventory to deposit the contents of the backpack directly into said inventory. For example, you can come home with a backpack brimming with items after a mining trip, and instead of manually clicking the items into your (sorting) chest you can just shift right click the backpack's items into the chest. \n \n \n \n \n \n
+jei.description.upgrade.quickDeposit=Damit lädst du mit Shift + Rechtsklick auf ein Inventar den ganzen Inhalt des Rucksacks dort ab. Kommst du zum Beispiel mit einem randvollen Rucksack aus der Mine, musst du nicht alles einzeln in deine (Sortier-)Truhe klicken, sondern lädst es mit Shift + Rechtsklick auf einmal ab. \n \n \n \n \n \n
+
+# en: This upgrade allows the player to shift right click on any inventory to deposit the contents of the backpack directly into said inventory, but the items will only be transferred if they already exist in the targeted inventory. For example, if you have an ores chest and you use this upgrade, only the ores already in the chest will be deposited from the backpack for a convenient but basic sorting mechanism. \n \n \n \n
+jei.description.upgrade.quickDepositPrecise=Damit lädst du mit Shift + Rechtsklick auf ein Inventar den Inhalt des Rucksacks dort ab, aber nur Gegenstände, die es in diesem Inventar schon gibt. Hast du zum Beispiel eine Erztruhe, wandern nur die Erze hinein, die schon darin liegen – einfaches, praktisches Sortieren. \n \n \n \n
+
+# en: This upgrade will add a bar in the configurable inventory where you can type in a new name for the backpack and then rename it (much like in an anvil).
+jei.description.upgrade.renaming=Damit bekommt das Einstellungsfenster ein Textfeld, in dem du dem Rucksack einen neuen Namen gibst (so ähnlich wie im Amboss).
+
+# en: This upgrade will allow whatever is placed in its slots to refill the player's inventory from the backpack's supply. For example, if you put a piece of steak in the slot, whenever you eat a piece of steak the stack in your inventory will be refilled from the backpack (assuming it has steak). \n \n
+jei.description.upgrade.restocking=Damit füllt der Rucksack in deinem Inventar alles nach, was in den Plätzen des Upgrades steht. Legst du zum Beispiel ein Steak hinein, wird der Steakstapel in deinem Inventar nach jedem Bissen aus dem Rucksack aufgefüllt (solange er Steak enthält). \n \n
+
+# en: To increase the tier of a backpack, simply follow the desired §2crafting recipe§r. You may have to choose between different types of backpacks when upgrading. Choose wisely!
+jei.ironbackpacks.increaseTier.desc=Um einen Rucksack auf eine höhere Stufe zu bringen, folge einfach dem gewünschten §2Rezept§r. Dabei musst du dich vielleicht zwischen verschiedenen Arten entscheiden. Wähle klug!
+
+# en: Note that when upgrading to a new tier you automatically keep all items, upgrades, configurations, etc. present in the previous backpack!
+jei.ironbackpacks.increaseTier.desc2=Beim Aufrüsten auf eine neue Stufe bleiben alle Gegenstände, Upgrades, Einstellungen und so weiter des alten Rucksacks erhalten!

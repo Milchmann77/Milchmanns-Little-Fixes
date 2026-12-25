@@ -1,0 +1,25 @@
+# vefluids (VE-FluidHandling-1.12.2-0.11.0b17.jar)
+
+# en: Milk
+fluid.milk=Melk
+
+# en: Voids Fluids in Creative Mode
+item.vefluids:bucket.creative.void=Sletter væsker i kreativ modus
+
+# en: The cow seem to dislike the bucket
+item.vefluids:bucket.error.fluid.milk.notRegistered=Kua liker visst ikke bøtten
+
+# en: Amount
+item.vefluids:bucket.fluid.amount.name=Mengde
+
+# en: Fluid
+item.vefluids:bucket.fluid.name=Væske
+
+# en: Bucket
+item.vefluids:bucket.name=Bøtte
+
+# en: Need a 1000mb to place a full block of fluid
+item.vefluids:bucket.volume.notEnoughForFullBlock=Trenger 1000 mB for å plassere en hel blokk væske
+
+# en: Iron Bucket
+item.vefluids:ironBucket.name=Jernbøtte

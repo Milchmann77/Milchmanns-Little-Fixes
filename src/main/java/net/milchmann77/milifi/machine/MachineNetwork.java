@@ -62,6 +62,21 @@ public final class MachineNetwork {
         }
     }
 
+    /**
+     * Position als drei int. Bis 26w51 stand sie als BlockPos.toLong im Paket - darin hat y nur 12 Bit (-2048 bis
+     * 2047): Mit Cubic Chunks (Ende bei Y 59.000) kam die Maschine dann an falscher Hoehe an, das Fenster blieb leer
+     * und Knoepfe taten nichts.
+     */
+    static void writePos(ByteBuf buf, BlockPos pos) {
+        buf.writeInt(pos.getX());
+        buf.writeInt(pos.getY());
+        buf.writeInt(pos.getZ());
+    }
+
+    static BlockPos readPos(ByteBuf buf) {
+        return new BlockPos(buf.readInt(), buf.readInt(), buf.readInt());
+    }
+
     public static class State implements IMessage {
         BlockPos pos = BlockPos.ORIGIN;
         NBTTagCompound data = new NBTTagCompound();
@@ -76,14 +91,14 @@ public final class MachineNetwork {
 
         @Override
         public void fromBytes(ByteBuf buf) {
-            pos = BlockPos.fromLong(buf.readLong());
+            pos = readPos(buf);
             NBTTagCompound read = ByteBufUtils.readTag(buf);
             data = read == null ? new NBTTagCompound() : read;
         }
 
         @Override
         public void toBytes(ByteBuf buf) {
-            buf.writeLong(pos.toLong());
+            writePos(buf, pos);
             ByteBufUtils.writeTag(buf, data);
         }
 
@@ -113,14 +128,14 @@ public final class MachineNetwork {
 
         @Override
         public void fromBytes(ByteBuf buf) {
-            pos = BlockPos.fromLong(buf.readLong());
+            pos = readPos(buf);
             action = buf.readInt();
             value = buf.readInt();
         }
 
         @Override
         public void toBytes(ByteBuf buf) {
-            buf.writeLong(pos.toLong());
+            writePos(buf, pos);
             buf.writeInt(action);
             buf.writeInt(value);
         }

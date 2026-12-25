@@ -1,0 +1,748 @@
+# conarm (conarm-1.12.2-1.2.5.10.jar)
+
+# en: Chestplate Accessory
+accessory.chest.tooltip=Tilbehør til brystplaten
+
+# en: Boots Accessory
+accessory.feet.tooltip=Tilbehør til støvlene
+
+# en: Helmet Accessory
+accessory.head.tooltip=Tilbehør til hjelmen
+
+# en: Leggings Accessory
+accessory.legs.tooltip=Tilbehør til benplatene
+
+# en: Active
+accessory.toggle.active=Aktiv
+
+# en: Inactive
+accessory.toggle.inactive=Inaktiv
+
+# en: Status: %s
+accessory.toggle.tooltip=Status: %s
+
+# en: Classic
+appearance.classic.name=Klassisk
+
+# en: Compact GUI
+conarm.general.compactview=Kompakt vindu
+
+# en: Set to true to disable the armor preview panel in the Armor Station/Forge GUI
+conarm.general.compactview.tooltip=Slå på for å skjule forhåndsvisningen av rustningen i rustningsstasjonen og rustningssmien
+
+# en: Base XP Requirement
+conarm.general.leveling.basexp=XP som kreves fra start
+
+# en: Base XP needed for armor
+conarm.general.leveling.basexp.tooltip=XP rustningen trenger fra start
+
+# en: Damage to XP Multiplier
+conarm.general.leveling.damagetoxp=Faktor fra skade til XP
+
+# en: Multiplier to calculate xp from damage (e.g 0.25 means 25% of damage will be given as XP)
+conarm.general.leveling.damagetoxp.tooltip=Faktor for å regne ut XP fra skade (0.25 betyr f.eks. at 25% av skaden gis som XP)
+
+# en: Leveling Multiplier
+conarm.general.leveling.levelingmultiplier=Nivåfaktor
+
+# en: How much to multiply the experience needed for each level
+conarm.general.leveling.levelingmultiplier.tooltip=Hvor mye mer erfaring som trengs for hvert nivå
+
+# en: Maximum Levels
+conarm.general.leveling.maximumlevels=Høyeste antall nivåer
+
+# en: Maximum achievable levels. If set to 0 or lower there is no upper limit.
+conarm.general.leveling.maximumlevels.tooltip=Høyeste nivå som kan nås. 0 eller lavere betyr ingen øvre grense.
+
+# en: Starting Modifier Amount
+conarm.general.leveling.newarmorminmodifiers=Antall modifikatorer fra start
+
+# en: Reduces the amount of modifiers a newly built armor gets if the value is lower than the regular amount of modifiers the armor would have.
+conarm.general.leveling.newarmorminmodifiers.tooltip=Reduserer antall modifikatorer en ny rustning får, hvis verdien er lavere enn det rustningen vanligvis ville hatt.
+
+# en: XP Gain Cap
+conarm.general.leveling.xpgaincap=Øvre grense for XP
+
+# en: Maximum amount of XP that a single hit can give
+conarm.general.leveling.xpgaincap.tooltip=Mest XP et enkelt treff kan gi
+
+# en: Spawn With Book
+conarm.general.spawnwithbook=Start med bok
+
+# en: Set to true to give an Armory Book to players who enter a world for the first time
+conarm.general.spawnwithbook.tooltip=Slå på for å gi en rustningsbok til spillere som kommer inn i en verden for første gang
+
+# en: Armor Forge
+gui.armorforge.name=Rustningssmie
+
+# en: Armor Station
+gui.armorstation.name=Rustningsstasjon
+
+# en: Preview
+gui.armorstation.preview=Forhåndsvisning
+
+# en: Modifiers can only be applied on the Armor Forge.
+gui.error.modifier_on_station=Modifikatorer kan bare settes på i rustningssmien.
+
+# en: Armor Plates
+item.conarm.armor_plate.name=Rustningsplater
+
+# en: Armor Trim
+item.conarm.armor_trim.name=Rustningskant
+
+# en: Materials and You - Armory Addendum
+item.conarm.book.name=Materialer og deg - tillegg om rustning
+
+# en: The addendum to the book every Tinker needs\nby C4
+item.conarm.book.tooltip=Tillegget til boken enhver håndverker trenger\nav C4
+
+# en: The Boots make sure that you never have to worry about stubbed toes ever again.
+item.conarm.boots.desc=Støvlene sørger for at du aldri mer trenger å bekymre deg for å slå tåen.
+
+# en: Boots
+item.conarm.boots.name=Støvler
+
+# en: Boots Core
+item.conarm.boots_core.name=Støvelkjerne
+
+# en: Chestplate Core
+item.conarm.chest_core.name=Brystplatekjerne
+
+# en: The Chestplate helps prevent wounds and injuries to your chest.
+item.conarm.chestplate.desc=Brystplaten hjelper til å hindre sår og skader på brystet.
+
+# en: Chestplate
+item.conarm.chestplate.name=Brystplate
+
+# en: Frosty Soles
+item.conarm.frosty_soles.name=Frostsåler
+
+# en: Frosty Modifier
+item.conarm.frosty_soles.tooltip=Modifikator: Frosset
+
+# en: Gauntlet (Base)
+item.conarm.gauntlet_mat.name=Stridshanske (grunnlag)
+
+# en: Gauntlet of Power
+item.conarm.gauntlet_mat_attack.name=Kraftens stridshanske
+
+# en: Powerful Modifier
+item.conarm.gauntlet_mat_attack.tooltip=Modifikator: Kraftig
+
+# en: Gauntlet of Far Reach
+item.conarm.gauntlet_mat_reach.name=Rekkeviddens stridshanske
+
+# en: Telekinetic Modifier
+item.conarm.gauntlet_mat_reach.tooltip=Modifikator: Telekinetisk
+
+# en: Gauntlet of Dexterity
+item.conarm.gauntlet_mat_speed.name=Fingerferdighetens stridshanske
+
+# en: Dexterous Modifier
+item.conarm.gauntlet_mat_speed.tooltip=Modifikator: Fingernem
+
+# en: The Helmet protects your head from dangers.\nImproved vision sold separately.
+item.conarm.helmet.desc=Hjelmen beskytter hodet mot farer.\nBedre syn selges separat.
+
+# en: Helmet
+item.conarm.helmet.name=Hjelm
+
+# en: Helmet Core
+item.conarm.helmet_core.name=Hjelmkjerne
+
+# en: Invisible Ink
+item.conarm.invisible_ink.name=Usynlig blekk
+
+# en: Concealed Modifier
+item.conarm.invisible_ink.tooltip=Modifikator: Skjult
+
+# en: The Leggings are perfect for keeping your legs safe and sound.
+item.conarm.leggings.desc=Benplatene er perfekte til å holde beina hele og trygge.
+
+# en: Leggings
+item.conarm.leggings.name=Benplater
+
+# en: Leggings Core
+item.conarm.leggings_core.name=Benplatekjerne
+
+# en: Polishing Kit
+item.conarm.polishing_kit.name=Poleringssett
+
+# en: Combine with sand\nUpgrades your armor to the material's toughness level.
+item.conarm.polishing_kit.tooltip=Sett sammen med sand\nOppgraderer rustningen til materialets seighetsnivå.
+
+# en: Resistance
+item.conarm.resist_mat.name=Motstand
+
+# en: Resistant Modifier
+item.conarm.resist_mat.tooltip=Modifikator: Motstandsdyktig
+
+# en: Blast Resistance
+item.conarm.resist_mat_blast.name=Eksplosjonsmotstand
+
+# en: Blast Resistant Modifier
+item.conarm.resist_mat_blast.tooltip=Modifikator: Eksplosjonssikker
+
+# en: Fire Resistance
+item.conarm.resist_mat_fire.name=Flammemotstand
+
+# en: Fire Resistant Modifier
+item.conarm.resist_mat_fire.tooltip=Modifikator: Brannsikker
+
+# en: Projectile Resistance
+item.conarm.resist_mat_proj.name=Prosjektilmotstand
+
+# en: Projectile Resistant Modifier
+item.conarm.resist_mat_proj.tooltip=Modifikator: Prosjektilsikker
+
+# en: Traveller's Belt (Storage)
+item.conarm.travel_belt.name=Reisebelte (oppbevaring)
+
+# en: Traveller's Belt (Base)
+item.conarm.travel_belt_base.name=Reisebelte (grunnlag)
+
+# en: Traveller's Cloak (Base)
+item.conarm.travel_cloak.name=Reisekappe (grunnlag)
+
+# en: Traveller's Goggles (Zoom)
+item.conarm.travel_goggles.name=Reisebriller (zoom)
+
+# en: Traveller's Goggles (Base)
+item.conarm.travel_goggles_base.name=Reisebriller (grunnlag)
+
+# en: Traveller's Goggles (Night Vision)
+item.conarm.travel_night.name=Reisebriller (nattsyn)
+
+# en: Traveller's Belt (Alchemy)
+item.conarm.travel_potion.name=Reisebelte (alkymi)
+
+# en: Traveller's Knapsack
+item.conarm.travel_sack.name=Reisesekk
+
+# en: Traveller's Cloak (Slow Fall)
+item.conarm.travel_slowfall.name=Reisekappe (langsomt fall)
+
+# en: Traveller's Cloak (Invisibility)
+item.conarm.travel_sneak.name=Reisekappe (usynlighet)
+
+# en: Traveller's Goggles (Soul Sight)
+item.conarm.travel_soul.name=Reisebriller (sjelesyn)
+
+# en: Construct's Armory Accessories
+key.conarm.category=Tilbehør fra Construct's Armory
+
+# en: Boots
+key.conarm.toggle_boots.desc=Støvler
+
+# en: Chestplate
+key.conarm.toggle_chest.desc=Brystplate
+
+# en: Helmet
+key.conarm.toggle_helm.desc=Hjelm
+
+# en: Leggings
+key.conarm.toggle_leg.desc=Benplater
+
+# en: §oMore absorbent than other brands.§r\nYour armor gets stronger in water and rain.
+modifier.absorbent_armor.desc=§oMer sugende enn andre merker.§r\nRustningen blir sterkere i vann og regn.
+
+# en: Absorbent
+modifier.absorbent_armor.name=Absorberende
+
+# en: modifier.alien.desc
+modifier.alien_armor.desc=modifier.alien.desc
+
+# en: modifier.alien.name
+modifier.alien_armor.name=modifier.alien.name
+
+# en: §oOn your way to glory!§r\nYou gain additional XP.
+modifier.ambitious_armor.desc=§oPå vei mot ære!§r\nDu får ekstra XP.
+
+# en: Ambitious
+modifier.ambitious_armor.name=Ambisiøs
+
+# en: §oUnderwater fashion.§r\nAllows you to breath underwater for a limited time.
+modifier.amphibious_armor.desc=§oUndervannsmote.§r\nLar deg puste under vann en begrenset tid.
+
+# en: Stored Oxygen: %d
+modifier.amphibious_armor.extra=Lagret oksygen: %d
+
+# en: Amphibious
+modifier.amphibious_armor.name=Amfibisk
+
+# en: §oIt's getting wet in here!§r\nThe armor is unhindered by water and loves rainy evenings.
+modifier.aquaspeed_armor.desc=§oDet begynner å bli vått her!§r\nVann hindrer ikke rustningen, og den elsker regnfulle kvelder.
+
+# en: Aquaspeed
+modifier.aquaspeed_armor.name=Vannrask
+
+# en: §oTurn up the heat!§r\nThe armor works better in hotter environments.
+modifier.aridiculous_armor.desc=§oSkru opp varmen!§r\nRustningen virker bedre i varme omgivelser.
+
+# en: modifier.aridiculous.name
+modifier.aridiculous_armor.name=modifier.aridiculous.name
+
+# en: §oSo hot, it fixes itself!§r\nThe armor repairs itself in fire.
+modifier.autoforge_armor.desc=§oSå varm at den reparerer seg selv!§r\nRustningen reparerer seg selv i ild.
+
+# en: Autoforge
+modifier.autoforge_armor.name=Selvsmiende
+
+# en: §oBACON!§r\nGetting hit sometimes gives bacon.
+modifier.baconlicious_armor.desc=§oBACON!§r\nNår du blir truffet, får du av og til bacon.
+
+# en: modifier.baconlicious.name
+modifier.baconlicious_armor.name=modifier.baconlicious.name
+
+# en: §oTake cover!§r\nAdditional protection against explosions.
+modifier.blast_resistant_armor.desc=§oSøk dekning!§r\nEkstra beskyttelse mot eksplosjoner.
+
+# en: Blast Resistant
+modifier.blast_resistant_armor.name=Eksplosjonssikker
+
+# en: §oUndead, beware.§r\nWeakens undead on contact.
+modifier.blessed_armor.desc=§oPass dere, vandøde.§r\nSvekker vandøde ved berøring.
+
+# en: Blessed
+modifier.blessed_armor.name=Velsignet
+
+# en: §oAlways a bounce house!§r\nYour armor tends to bounce around.
+modifier.bouncy_armor.desc=§oAlltid et hoppeslott!§r\nRustningen din har lett for å sprette rundt.
+
+# en: Bouncy
+modifier.bouncy_armor.name=Sprettende
+
+# en: §oFor stronger bones.§r\nMilk rejuvenates both you and your armor.
+modifier.calcic_armor.desc=§oFor sterkere bein.§r\nMelk forfrisker både deg og rustningen.
+
+# en: Calcic
+modifier.calcic_armor.name=Kalkrik
+
+# en: §oMore bang for your buck!§r\nIncreases durability gained when repairing the armor.
+modifier.cheap_armor.desc=§oMer for pengene!§r\nØker holdbarheten du får når du reparerer rustningen.
+
+# en: modifier.cheap.name
+modifier.cheap_armor.name=modifier.cheap.name
+
+# en: §oMight be a knockoff!§r\nStone is bad. Your armor has less durability.
+modifier.cheapskate_armor.desc=§oKan være en kopi!§r\nStein er dårlig. Rustningen din har mindre holdbarhet.
+
+# en: modifier.cheapskate.name
+modifier.cheapskate_armor.name=modifier.cheapskate.name
+
+# en: §oThis armor is on fiiiire!§r\nSets fire to surrounding creatures when ignited.
+modifier.combustible_armor.desc=§oDenne rustningen er i fyr!§r\nSetter fyr på skapninger rundt deg når den antennes.
+
+# en: Combustible
+modifier.combustible_armor.name=Antennelig
+
+# en: §oWhat are you wearing?§r\nYour armor becomes invisible.
+modifier.concealed_armor.desc=§oHva har du på deg?§r\nRustningen din blir usynlig.
+
+# en: Concealed
+modifier.concealed_armor.name=Skjult
+
+# en: §oHard...er.§r\nYour armor lasts longer when it has less durability.
+modifier.dense_armor.desc=§oHard ... ere.§r\nRustningen varer lenger når den har mindre holdbarhet igjen.
+
+# en: modifier.dense.name
+modifier.dense_armor.name=modifier.dense.name
+
+# en: §oSleightest of hands.§r\nAttack speed increased.
+modifier.dexterous_armor.desc=§oRaske hender.§r\nØkt angrepsfart.
+
+# en: Dexterous
+modifier.dexterous_armor.name=Fingernem
+
+# en: modifier.diamond.desc
+modifier.diamond_armor.desc=modifier.diamond.desc
+
+# en: modifier.diamond.name
+modifier.diamond_armor.name=modifier.diamond.name
+
+# en: §oWhat a rush!§r\nMight save you in a pinch? Who knows!
+modifier.dramatic_armor.desc=§oFor et kick!§r\nKan kanskje redde deg i en knipe? Hvem vet!
+
+# en: Dramatic
+modifier.dramatic_armor.name=Dramatisk
+
+# en: §oDoesn't taste as good as it sounds.§r\nYour armor lasts longer...most of the time.
+modifier.duritos_ranch_armor.desc=§oSmaker ikke så godt som det høres ut.§r\nRustningen varer lenger ... som regel.
+
+# en: modifier.duritos.name
+modifier.duritos_ranch_armor.name=modifier.duritos.name
+
+# en: modifier.ecological.desc
+modifier.ecological_armor.desc=modifier.ecological.desc
+
+# en: modifier.ecological.name
+modifier.ecological_armor.name=modifier.ecological.name
+
+# en: modifier.emerald.desc
+modifier.emerald_armor.desc=modifier.emerald.desc
+
+# en: modifier.emerald.name
+modifier.emerald_armor.name=modifier.emerald.name
+
+# en: §oJust in time!§r\nMight teleport you out of dangerous situations.
+modifier.enderport_armor.desc=§oAkkurat i tide!§r\nKan teleportere deg ut av farlige situasjoner.
+
+# en: Enderport
+modifier.enderport_armor.name=Ender-teleport
+
+# en: modifier.extratrait.desc
+modifier.extratrait_armor.desc=modifier.extratrait.desc
+
+# en: modifier.extratrait.name
+modifier.extratrait_armor.name=modifier.extratrait.name
+
+# en: §oLight as a feather.§r\nYou're so light, you take less fall damage.
+modifier.featherweight_armor.desc=§oLett som en fjær.§r\nDu er så lett at du tar mindre fallskade.
+
+# en: Featherweight
+modifier.featherweight_armor.name=Fjærlett
+
+# en: §oImmolation is bad.§r\nAdditional protection against fire.
+modifier.fire_resistant_armor.desc=§oÅ brenne opp er dumt.§r\nEkstra beskyttelse mot ild.
+
+# en: Fire Resistant
+modifier.fire_resistant_armor.name=Brannsikker
+
+# en: §oAlways stay frosty.§r\nYour feet are so cold, they freeze the water around you.
+modifier.frostwalker_armor.desc=§oAlltid iskald.§r\nFøttene dine er så kalde at vannet rundt deg fryser.
+
+# en: Frosty
+modifier.frostwalker_armor.name=Frosset
+
+# en: §oShine bright§r\nWhenever it gets too dark, your boots sacrifice a part of themselves to light up your way.
+modifier.glowing_armor.desc=§oSkinn klart§r\nNår det blir for mørkt, ofrer støvlene en del av seg selv for å lyse opp veien din.
+
+# en: Glowing
+modifier.glowing_armor.name=Glødende
+
+# en: §oDo you even lift?§r\nSubdues knockback.
+modifier.heavy_armor.desc=§oTrener du i det hele tatt?§r\nDemper tilbakeslag.
+
+# en: modifier.heavy.name
+modifier.heavy_armor.name=modifier.heavy.name
+
+# en: §oJumping is for barbarians.§r\nYou can walk up higher steps.
+modifier.high_stride_armor.desc=§oÅ hoppe er for barbarer.§r\nDu kan gå opp høyere trinn.
+
+# en: High Stride
+modifier.high_stride_armor.name=Høye steg
+
+# en: §oNever give up!§r\nMakes your armor more effective.
+modifier.indomitable_armor.desc=§oGi aldri opp!§r\nGjør rustningen mer effektiv.
+
+# en: Indomitable
+modifier.indomitable_armor.name=Ukuelig
+
+# en: §oThe latest in demonic fashion.§r\nExtra protection from non-Nether mobs.
+modifier.infernal_armor.desc=§oDet siste innen demonmote.§r\nEkstra beskyttelse mot skapninger utenfor Nether.
+
+# en: Vs Non-Nether: +%s
+modifier.infernal_armor.extra=Mot skapninger utenfor Nether: +%s
+
+# en: Infernal
+modifier.infernal_armor.name=Infernalsk
+
+# en: §oThis feels great!§r\nSomehow, you feel healthier.
+modifier.invigorating_armor.desc=§oDette føles flott!§r\nPå et vis føler du deg friskere.
+
+# en: Invigorating
+modifier.invigorating_armor.name=Oppkvikkende
+
+# en: §oSwift like the wind!§r\nIncreases your overall movement speed.
+modifier.lightweight_armor.desc=§oRask som vinden!§r\nDu beveger deg raskere.
+
+# en: Bonus-Speed: +%s
+modifier.lightweight_armor.extra=Ekstra fart: +%s
+
+# en: modifier.lightweight.name
+modifier.lightweight_armor.name=modifier.lightweight.name
+
+# en: §oAttractive armor!§r\nItems can't help but be drawn to you.
+modifier.magnetic_armor.desc=§oTiltrekkende rustning!§r\nTing kan ikke la være å trekkes mot deg.
+
+# en: modifier.magnetic.name
+modifier.magnetic_armor.name=modifier.magnetic.name
+
+# en: §oIt's alive!§r\nPicked up XP is stored in the armor. It will slowly use up the XP to regenerate durability.
+modifier.mending_armor.desc=§oDen lever!§r\nXP du plukker opp, lagres i rustningen. Den bruker sakte opp XP for å få tilbake holdbarhet.
+
+# en: Stored XP: %d
+modifier.mending_armor.extra=Lagret XP: %d
+
+# en: modifier.mending_moss.name
+modifier.mending_armor.name=modifier.mending_moss.name
+
+# en: Vs Unarmed: +%s
+modifier.mundane1_armor.extra=Mot dem uten våpen: +%s
+
+# en: §oWeapons are for chumps!§r\nBonus protection against unarmed attackers.
+modifier.mundane_armor.desc=§oVåpen er for tapere!§r\nEkstra beskyttelse mot angripere uten våpen.
+
+# en: Mundane
+modifier.mundane_armor.name=Hverdagslig
+
+# en: §oI am the night.§r\nYou can see in the dark.
+modifier.night_vision_armor.desc=§oJeg er natten.§r\nDu kan se i mørket.
+
+# en: Traveller's Goggles (Night Vision)
+modifier.night_vision_armor.name=Reisebriller (nattsyn)
+
+# en: §oTogether foreverrr...§r\nYour armor will feed off you to repair itself.
+modifier.parasitic_armor.desc=§oSammen for allltid ...§r\nRustningen lever av deg for å reparere seg selv.
+
+# en: Parasitic
+modifier.parasitic_armor.name=Parasittisk
+
+# en: §oSo much stone, must see it all!§r\nYour armor loves stone, it operates better around it.
+modifier.petravidity_armor.desc=§oSå mye stein, jeg må se alt!§r\nRustningen elsker stein og virker bedre i nærheten av den.
+
+# en: Petravidity
+modifier.petravidity_armor.name=Steinnær
+
+# en: §oThe shinier, the better!§r\nToughness increased to the same level as %s.
+modifier.polished_armor.desc=§oJo blankere, jo bedre!§r\nSeigheten er økt til samme nivå som %s.
+
+# en: Polished
+modifier.polished_armor.name=Polert
+
+# en: §oFor potion lovers.§r\nGives you a special potion storage.
+modifier.potion_belt_armor.desc=§oFor eliksirelskere.§r\nGir deg et eget sted for eliksirer.
+
+# en: Traveller's Belt (Alchemy)
+modifier.potion_belt_armor.name=Reisebelte (alkymi)
+
+# en: §oThis hand of mine is burning red...ish white!§r\nAttack damage increased.
+modifier.powerful_armor.desc=§oDenne hånden min brenner rødt ... hvitaktig!§r\nØkt angrepsskade.
+
+# en: Powerful
+modifier.powerful_armor.name=Kraftig
+
+# en: §oWhat's narcissism?§r\nYou're tougher after getting attacked, at the cost of durability.
+modifier.prideful_armor.desc=§oHva er narsissisme?§r\nDu blir seigere etter å ha blitt angrepet, men det koster holdbarhet.
+
+# en: Prideful
+modifier.prideful_armor.name=Stolt
+
+# en: §oCome closer, you cowards!§r\nAdditional protection against projectile attacks.
+modifier.projectile_resistant_armor.desc=§oKom nærmere, feiginger!§r\nEkstra beskyttelse mot prosjektiler.
+
+# en: Projectile Resistant
+modifier.projectile_resistant_armor.name=Prosjektilsikker
+
+# en: modifier.reinforced.desc
+modifier.reinforced_armor.desc=modifier.reinforced.desc
+
+# en: Reinforced: %s
+modifier.reinforced_armor.extra=Forsterket: %s
+
+# en: modifier.reinforced.name
+modifier.reinforced_armor.name=modifier.reinforced.name
+
+# en: §oHarder, stronger!§r\nAdditional protection against all attacks.
+modifier.resistant_armor.desc=§oHardere, sterkere!§r\nEkstra beskyttelse mot alle angrep.
+
+# en: Resistant
+modifier.resistant_armor.name=Motstandsdyktig
+
+# en: §oPlease don't touch.§r\nDamages attackers on contact based on durability.
+modifier.rough_armor.desc=§oVennligst ikke rør.§r\nSkader angripere ved berøring, ut fra holdbarheten.
+
+# en: Rough Damage: +%s
+modifier.rough_armor.extra=Ru skade: +%s
+
+# en: Rough
+modifier.rough_armor.name=Ru
+
+# en: §oNot so special now, huh?§r\nAdditional protection from magical attacks.
+modifier.shielding_armor.desc=§oIkke så spesiell nå, hva?§r\nEkstra beskyttelse mot magiske angrep.
+
+# en: Shielding
+modifier.shielding_armor.name=Skjermende
+
+# en: §oLook, up in the sky!§r\nIncreases your jumping power.
+modifier.shulkerweight_armor.desc=§oSe, oppe på himmelen!§r\nDu hopper høyere.
+
+# en: Shulkerweight
+modifier.shulkerweight_armor.name=Shulkerlett
+
+# en: §oTough as...bones?§r\nMakes your armor tougher.
+modifier.skeletal_armor.desc=§oSeig som ... bein?§r\nGjør rustningen seigere.
+
+# en: Skeletal
+modifier.skeletal_armor.name=Beinaktig
+
+# en: modifier.slimey.desc
+modifier.slimey_armor.desc=modifier.slimey.desc
+
+# en: modifier.slimey.name
+modifier.slimey_armor.name=modifier.slimey.name
+
+# en: §oHeart is a great power.§r\nYou can see the souls of nearby creatures.
+modifier.soul_sight_armor.desc=§oHjerte er en stor kraft.§r\nDu kan se sjelene til skapninger i nærheten.
+
+# en: Traveller's Goggles (Soul Sight)
+modifier.soul_sight_armor.name=Reisebriller (sjelesyn)
+
+# en: §oA merry couple!§r\nYou love your armor. Not even death can part you.
+modifier.soulbound_armor.desc=§oEt lykkelig par!§r\nDu elsker rustningen din. Ikke engang døden kan skille dere.
+
+# en: modifier.soulbound.name
+modifier.soulbound_armor.name=modifier.soulbound.name
+
+# en: §oGotta go fast!§r\nIncreases your overall movement speed.
+modifier.speedy_armor.desc=§oMå gå fort!§r\nDu beveger deg raskere.
+
+# en: Bonus-Speed: +%s
+modifier.speedy_armor.extra=Ekstra fart: +%s
+
+# en: Speedy
+modifier.speedy_armor.name=Rask
+
+# en: Speedier
+modifier.speedy_armor.name2=Raskere
+
+# en: Speediest
+modifier.speedy_armor.name3=Raskest
+
+# en: §oThey're called spines, not spikes!§r\nGetting hurt deals damage to the attacker at the cost of durability.
+modifier.spiny_armor.desc=§oDet heter torner, ikke pigger!§r\nNår du blir skadet, tar angriperen skade, men det koster holdbarhet.
+
+# en: Spiny
+modifier.spiny_armor.name=Tornete
+
+# en: §oStand your ground!§r\nLess knockback for you, more for your attacker.
+modifier.steady_armor.desc=§oStå imot!§r\nMindre tilbakeslag for deg, mer for angriperen.
+
+# en: Steady
+modifier.steady_armor.name=Stødig
+
+# en: §oGet it off, get it off!§r\nSlows down anyone who attacks you.
+modifier.sticky_armor.desc=§oFå det av, få det av!§r\nSinker alle som angriper deg.
+
+# en: Sticky
+modifier.sticky_armor.name=Klebrig
+
+# en: §oWe have to go deeper!§r\nYour armor is more durable below sea level.
+modifier.subterranean_armor.desc=§oVi må dypere ned!§r\nRustningen holder bedre under havnivå.
+
+# en: Subterranean
+modifier.subterranean_armor.name=Underjordisk
+
+# en: §oSUPER. HOT.§r\nYou run faster when you're on fire!
+modifier.superhot_armor.desc=§oSUPER. HET.§r\nDu løper raskere når du brenner!
+
+# en: Superhot
+modifier.superhot_armor.name=Glohet
+
+# en: §oOm Nom Nom§r\nSmells so good...You'd rather eat your armor than starve.
+modifier.tasty_armor.desc=§oNam nam nam§r\nLukter så godt ... Du ville heller spise rustningen enn å sulte.
+
+# en: modifier.tasty.name
+modifier.tasty_armor.name=modifier.tasty.name
+
+# en: §oNo longer bound by reality.§r\nYou can reach further.
+modifier.telekinetic_armor.desc=§oIkke lenger bundet av virkeligheten.§r\nDu når lenger.
+
+# en: Telekinetic
+modifier.telekinetic_armor.name=Telekinetisk
+
+# en: §oStrength training!§r\nGives you a second hotbar.
+modifier.travel_belt_armor.desc=§oStyrketrening!§r\nGir deg en verktøylinje til.
+
+# en: Traveller's Belt (Storage)
+modifier.travel_belt_armor.name=Reisebelte (oppbevaring)
+
+# en: §oStraiiight through your armor.§r\nYou can zoom in on far sights.
+modifier.travel_goggles_armor.desc=§oRett gjennom rustningen.§r\nDu kan zoome inn på ting langt borte.
+
+# en: Traveller's Goggles (Zoom)
+modifier.travel_goggles_armor.name=Reisebriller (zoom)
+
+# en: §oKeep your valuables together!§r\nGives you a second storage space.
+modifier.travel_sack_armor.desc=§oHold på verdisakene dine!§r\nGir deg et ekstra lagringssted.
+
+# en: Traveller's Knapsack
+modifier.travel_sack_armor.name=Reisesekk
+
+# en: §oLet the wind carry you.§r\nYou fall much slower.
+modifier.travel_slowfall_armor.desc=§oLa vinden bære deg.§r\nDu faller mye langsommere.
+
+# en: Traveller's Cloak (Slow Fall)
+modifier.travel_slowfall_armor.name=Reisekappe (langsomt fall)
+
+# en: §oSneaky sneaky~§r\nGrants you invisibility.
+modifier.travel_sneak_armor.desc=§oSnik, snik~§r\nGjør deg usynlig.
+
+# en: Traveller's Cloak (Invisibility)
+modifier.travel_sneak_armor.name=Reisekappe (usynlighet)
+
+# en: §oThey'll pay for this!§r\nYour attackers might not feel great after hitting you.
+modifier.vengeful_armor.desc=§oDette skal de få betale for!§r\nAngriperne dine har det kanskje ikke så godt etter å ha truffet deg.
+
+# en: Vengeful
+modifier.vengeful_armor.name=Hevngjerrig
+
+# en: §oBiribiri!§r\nGetting hit charges your armor. Once fully charged, get hit again to discharge and deal damage to all surrounding creatures.
+modifier.voltaic_armor.desc=§oBiribiri!§r\nTreff lader opp rustningen. Når den er fulladet, lades den ut ved neste treff og skader alle skapninger rundt deg.
+
+# en: Voltaic
+modifier.voltaic_armor.name=Elektrisk
+
+# en: How much defense a material has.\nArmor depends on both defense value and armor slot.
+stat.core.defense.desc=Hvor mye forsvar et materiale har.\nRustningen avhenger både av forsvarsverdien og av plassen den har på kroppen.
+
+# en: Defense
+stat.core.defense.name=Forsvar
+
+# en: The base multiplier value for durability calculations.\nUsually an integral part to the overall durability of an armor piece.
+stat.core.durability.desc=Grunnfaktoren for utregning av holdbarhet.\nVanligvis en viktig del av et rustningsstykkes samlede holdbarhet.
+
+# en: Durability
+stat.core.durability.name=Holdbarhet
+
+# en: Core
+stat.core.name=Kjerne
+
+# en: How well the material can be worn.\nArmor durability multiplier will be changed by this amount.
+stat.plates.durability.desc=Hvor god materialet er å ha på seg.\nRustningens holdbarhetsfaktor endres med dette.
+
+# en: stat.core.durability.name
+stat.plates.durability.name=stat.core.durability.name
+
+# en: How suitable the armor material is as armor plating.\nThe total durability of the armor will be multiplied by this.
+stat.plates.modifier.desc=Hvor godt materialet egner seg som rustningsplate.\nRustningens samlede holdbarhet ganges med dette.
+
+# en: Modifier
+stat.plates.modifier.name=Modifikator
+
+# en: Plates
+stat.plates.name=Plater
+
+# en: How many toughness points an armor piece has.
+stat.plates.toughness.desc=Hvor mye seighet et rustningsstykke har.
+
+# en: Toughness
+stat.plates.toughness.name=Seighet
+
+# en: How much the trim changes the armor durability multiplier.
+stat.trim.durability.desc=Hvor mye kanten endrer rustningens holdbarhetsfaktor.
+
+# en: stat.core.durability.name
+stat.trim.durability.name=stat.core.durability.name
+
+# en: Trim
+stat.trim.name=Kant
+
+# en: Armor Forge
+tile.conarm.armorforge.name=Rustningssmie
+
+# en: Armor Station
+tile.conarm.armorstation.name=Rustningsstasjon
+
+# en: Unstable Obsidian
+tile.conarm.soft_obsidian.name=Ustabil obsidian

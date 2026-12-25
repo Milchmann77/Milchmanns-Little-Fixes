@@ -1,0 +1,61 @@
+# thuttech (thuttech-1.12.2-6.1.6.jar)
+
+# en: Elevator
+entity.lift.name=Heis
+
+# en: Device Linker
+item.devicelinker.name=Enhetskobler
+
+# en: Set is Call Panel to %s
+msg.callPanel.name=Tilkallingspanel er satt til %s
+
+# en: Edit Mode set to %s
+msg.editMode.name=Redigeringsmodus er satt til %s
+
+# en: Floor Display Mode set to %s
+msg.floorDisplay.name=Etasjevisning er satt til %s
+
+# en: Set this Floor to %s
+msg.floorSet.name=Denne etasjen er satt til %s
+
+# en: Successfully Made Elevator.
+msg.lift.create=Heisen er laget.
+
+# en: Failed to create the Elevator.
+msg.lift.fail=Kunne ikke lage heisen.
+
+# en: Killed Elevator
+msg.lift.killed=Heisen er fjernet
+
+# en: This Elevator is owned by %s
+msg.lift.owner=Denne heisen eies av %s
+
+# en: Set first corner of the Elevator to %s
+msg.lift.setcorner=Det første hjørnet av heisen er satt til %s
+
+# en: You cannot make an Elevator this big.
+msg.lift.toobig=Du kan ikke lage en så stor heis.
+
+# en: Elevator bound to Linker
+msg.liftSet.name=Heisen er bundet til kobleren
+
+# en: Reset Device Linker
+msg.linker.reset=Enhetskobleren er nullstilt
+
+# en: Elevator
+tile.lift.name=Heis
+
+# en: Elevator Rail
+tile.liftRail.name=Heisskinne
+
+# en: Elevator Controller Block
+tile.liftcontroller.name=Heiskontroller
+
+# en: Block Cannon
+tile.railgun.name=Blokkanon
+
+# en: You need to have %s Elevator blocks in your inventory to make an Elevator of this size.
+msg.lift.noblock=Du må ha %s heisblokker i inventaret for å lage en heis av denne størrelsen.
+
+# en: {pages:["[\"\",{\"text\":\"Welcome the ThutTech Manual.\",\"color\":\"dark_green\"},{\"text\":\"\\n\\nThe following pages will describe how to create and operate an elevator system.\",\"color\":\"none\"}]","[\"\",{\"text\":\"Getting Started\",\"color\":\"dark_green\"},{\"text\":\"\\n\\nThe first thing you will need to do, is craft several Elevator Blocks, Two or more Elevator Control Blocks, and a Device Linker.\",\"color\":\"none\"}]","[\"\",{\"text\":\"To start with, build the structure which you want to convert into the Elevator.\\n\\nThen right click the first corner of it with your Device Linker, It should get outlined in \"},{\"text\":\"red\",\"color\":\"red\"}]","[\"\",{\"text\":\"Next, sneak and right click the other corner, the selected red box will be converted into the Elevator.\\n\\nIf you do not have enough Elevator blocks, it will fail to create, and will tell you how many you need.\"}]","[\"\",{\"text\":\"Next Shift-Right-Click the elevator with the Device Linker.  This will bind the linker to the Elevator.\\n\\nIf you wish to remove the Elevator, shift right click it with a stick, and it will convert back into the blocks it was made from.\"}]","[\"\",{\"text\":\"Next place the Control Blocks.\\n\\nThe Control Blocks need to be placed 2 blocks above where the Elevator should stop.\\n\\nRight click the face of the block that you want buttons on with the Device Linker.\"}]","[\"\",{\"text\":\"Right clicking again with the Linker will cycle through the 4 different pages of buttons.\\n\\nIf you right click the face with a stick, it will toggle that face on and off.\"}]","[\"\",{\"text\":\"Control Blocks which are physically touching will be linked to the same floor.\\n\\nYou can make a Controller block into a call controller by shift right clicking the face with an unlinked Device Linker.\"}]","[\"\",{\"text\":\"To actually Link the Elevator to the block, shift right click the number you want that floor to be with the Device Linker, and that block will be assigned as that floor.\"}]","[\"\",{\"text\":\"To then use, right click the required floor with empty hand, or any item that is not the Device Linker or Stick.\"}]","[\"\",{\"text\":\"You may also put chests or Controller Blocks in your Elevator.\\n\\nIf you place a controller block in it, make sure to enable the face before creating the Elevator.\"}]","[\"\",{\"text\":\"The Control Block is compatible with OpenComputers, and has the following Methods available:\\n\\nsetFloor(number)\\ngetFloor(number)\\ncallFloor(number)\\ncall(X/Y/Z)Value(number)\\nget(X/Y/Z)Value()\\ngetFloorYValue(number)\"}]"],title:"ThutTech Manual",author:Thutmose}
+ttinfobook.json={pages:["[\"\",{\"text\":\"Velkommen til håndboken for ThutTech.\",\"color\":\"dark_green\"},{\"text\":\"\\n\\nDe neste sidene forklarer hvordan du lager og bruker en heis.\",\"color\":\"none\"}]","[\"\",{\"text\":\"Kom i gang\",\"color\":\"dark_green\"},{\"text\":\"\\n\\nFørst må du lage flere heisblokker, to eller flere heiskontrollere og en enhetskobler.\",\"color\":\"none\"}]","[\"\",{\"text\":\"Begynn med å bygge det du vil gjøre om til en heis.\\n\\nHøyreklikk så på det første hjørnet med enhetskobleren. Det skal få en omriss i \"},{\"text\":\"rødt\",\"color\":\"red\"}]","[\"\",{\"text\":\"Snik så og høyreklikk på det andre hjørnet. Den valgte røde boksen blir til heisen.\\n\\nHar du ikke nok heisblokker, blir den ikke laget, og du får vite hvor mange du trenger.\"}]","[\"\",{\"text\":\"Shift-høyreklikk så på heisen med enhetskobleren.  Da bindes kobleren til heisen.\\n\\nVil du fjerne heisen, Shift-høyreklikker du på den med en pinne, så blir den til blokkene den ble laget av.\"}]","[\"\",{\"text\":\"Plasser så kontrollerne.\\n\\nKontrollerne må stå 2 blokker over stedet der heisen skal stoppe.\\n\\nHøyreklikk med enhetskobleren på den siden av blokken der du vil ha knapper.\"}]","[\"\",{\"text\":\"Høyreklikker du igjen med kobleren, blar du gjennom de 4 sidene med knapper.\\n\\nHøyreklikker du på siden med en pinne, slår du den av og på.\"}]","[\"\",{\"text\":\"Kontrollere som berører hverandre, kobles til samme etasje.\\n\\nDu kan gjøre en kontroller til et tilkallingspanel ved å Shift-høyreklikke på siden med en enhetskobler som ikke er koblet.\"}]","[\"\",{\"text\":\"For å koble heisen til blokken Shift-høyreklikker du med enhetskobleren på tallet etasjen skal ha, så får blokken den etasjen.\"}]","[\"\",{\"text\":\"For å bruke heisen høyreklikker du på ønsket etasje med tom hånd eller med noe annet enn enhetskobleren eller en pinne.\"}]","[\"\",{\"text\":\"Du kan også sette kister eller kontrollere i heisen.\\n\\nSetter du en kontroller i den, må du slå på siden før du lager heisen.\"}]","[\"\",{\"text\":\"Kontrolleren virker med OpenComputers og har disse metodene:\\n\\nsetFloor(number)\\ngetFloor(number)\\ncallFloor(number)\\ncall(X/Y/Z)Value(number)\\nget(X/Y/Z)Value()\\ngetFloorYValue(number)\"}]"],title:"Håndbok for ThutTech",author:Thutmose}

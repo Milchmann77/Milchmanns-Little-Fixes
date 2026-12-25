@@ -1,0 +1,655 @@
+# bigreactors (ExtremeReactors-1.12.2-0.4.5.68.jar)
+
+# en: Client-only configs
+config.bigreactors.client=Oppsett bare for klienten
+
+# en: Disable Reactor Fuel Rods animation
+config.bigreactors.client.disableReactorFuelRodRender=Slå av animasjonen av brenselstaver i reaktoren
+
+# en: Disable all particles in the Reactor
+config.bigreactors.client.disableReactorParticles=Slå av alle partikler i reaktoren
+
+# en: Disable all particles in the Turbine
+config.bigreactors.client.disableTurbineParticles=Slå av alle partikler i turbinen
+
+# en: Disable Turbine Rotor animation
+config.bigreactors.client.disableTurbineRotorRender=Slå av animasjonen av turbinrotoren
+
+# en: Compatibility
+config.bigreactors.compatibility=Kompatibilitet
+
+# en: Add uranium as a reactor reactant
+config.bigreactors.compatibility.autoAddUranium=Legg til uran som reaktorbrensel
+
+# en: Use Metallurgy fantasy metals in turbines
+config.bigreactors.compatibility.enableMetallurgyFantasyMetalsInTurbines=Bruk fantasimetaller fra Metallurgy i turbiner
+
+# en: General
+config.bigreactors.general=Generelt
+
+# en: Comedy
+config.bigreactors.general.enableComedy=Komedie
+
+# en: Fuel usage multiplier
+config.bigreactors.general.fuelUsageMultiplier=Faktor for brenselforbruk
+
+# en: Power production multiplier
+config.bigreactors.general.powerProductionMultiplier=Faktor for strømproduksjon
+
+# en: Register creative parts
+config.bigreactors.general.registerCreativeMultiblockParts=Registrer kreative deler
+
+# en: Ticks per redstone update
+config.bigreactors.general.ticksPerRedstoneUpdate=Tikk per redstone-oppdatering
+
+# en: Reactor
+config.bigreactors.reactor=Reaktor
+
+# en: Max height (Y)
+config.bigreactors.reactor.maxReactorHeight=Maks. høyde (Y)
+
+# en: Max size (X/Z)
+config.bigreactors.reactor.maxReactorSize=Maks. størrelse (X/Z)
+
+# en: Power production multiplier
+config.bigreactors.reactor.reactorPowerProductionMultiplier=Faktor for strømproduksjon
+
+# en: Recipes
+config.bigreactors.recipes=Oppskrifter
+
+# en: Craft cyanite from yellorium
+config.bigreactors.recipes.enableCyaniteFromYelloriumRecipe=Lag cyanitt av yellorium
+
+# en: Allow Reactor Power Taps
+config.bigreactors.recipes.enableReactorPowerTapRecipe=Tillat strømuttak på reaktoren
+
+# en: Smelt charcoal into graphite
+config.bigreactors.recipes.registerCharcoalForSmelting=Smelt trekull til grafitt
+
+# en: Smelt coal into graphite
+config.bigreactors.recipes.registerCoalForSmelting=Smelt kull til grafitt
+
+# en: Register creative parts
+config.bigreactors.recipes.registerCreativeMultiblockParts=Registrer kreative deler
+
+# en: Craft graphite from charcoal and gravel
+config.bigreactors.recipes.registerGraphiteCharcoalCraftingRecipes=Lag grafitt av trekull og grus
+
+# en: Craft graphite from coal and gravel
+config.bigreactors.recipes.registerGraphiteCoalCraftingRecipes=Lag grafitt av kull og grus
+
+# en: Smelt yellorite ore into uranium ingots
+config.bigreactors.recipes.registerYelloriteSmeltToUranium=Smelt yellorittmalm til uranbarrer
+
+# en: Use uranium/plutonium instead of yellorium/blutonium
+config.bigreactors.recipes.registerYelloriumAsUranium=Bruk uran/plutonium i stedet for yellorium/blutonium
+
+# en: Use hardened or reinforced glass
+config.bigreactors.recipes.requireObsidianGlass=Bruk herdet eller forsterket glass
+
+# en: Use steel instead of iron ingots [NOT USED]
+config.bigreactors.recipes.requireSteelInsteadOfIron=Bruk stål i stedet for jernbarrer [IKKE I BRUK]
+
+# en: Turbine
+config.bigreactors.turbine=Turbin
+
+# en: Max height (Y)
+config.bigreactors.turbine.maxTurbineHeight=Maks. høyde (Y)
+
+# en: Max size (X/Z)
+config.bigreactors.turbine.maxTurbineSize=Maks. størrelse (X/Z)
+
+# en: Aero drag multiplier
+config.bigreactors.turbine.turbineAeroDragMultiplier=Faktor for luftmotstand
+
+# en: Coil drag multiplier
+config.bigreactors.turbine.turbineCoilDragMultiplier=Faktor for spolemotstand
+
+# en: Fluid per blade multiplier
+config.bigreactors.turbine.turbineFluidPerBladeMultiplier=Faktor for væske per blad
+
+# en: Mass drag multiplier
+config.bigreactors.turbine.turbineMassDragMultiplier=Faktor for massemotstand
+
+# en: Power production multiplier
+config.bigreactors.turbine.turbinePowerProductionMultiplier=Faktor for strømproduksjon
+
+# en: World Gen
+config.bigreactors.worldgen=Verdensgenerering
+
+# en: Generate anglesite ore
+config.bigreactors.worldgen.anglesiteOreEnableWorldGen=Lag anglesittmalm
+
+# en: Max number of cluster of anglesite ore per chunks
+config.bigreactors.worldgen.anglesiteOreMaxClustersPerChunk=Største antall klynger med anglesittmalm per verdensbit
+
+# en: Maximum number of anglesite ore per cluster
+config.bigreactors.worldgen.anglesiteOrePerCluster=Største antall anglesittmalm per klynge
+
+# en: Generate benitoite ore
+config.bigreactors.worldgen.benitoiteOreEnableWorldGen=Lag benitoittmalm
+
+# en: Max number of cluster of benitoite ore per chunks
+config.bigreactors.worldgen.benitoiteOreMaxClustersPerChunk=Største antall klynger med benitoittmalm per verdensbit
+
+# en: Maximum number of benitoite ore per cluster
+config.bigreactors.worldgen.benitoiteOrePerCluster=Største antall benitoittmalm per klynge
+
+# en: Allowed dimensions (IDs) for yellorite generation
+config.bigreactors.worldgen.dimensionWhitelist=Tillatte dimensjoner (ID-er) for yelloritt
+
+# en: Enable world generation
+config.bigreactors.worldgen.enableWorldGen=Slå på verdensgenerering
+
+# en: Re-generate existing chunks
+config.bigreactors.worldgen.enableWorldRegeneration=Generer eksisterende verdensbiter på nytt
+
+# en: User-set world generation version
+config.bigreactors.worldgen.userWorldGenVersion=Egen versjon av verdensgenereringen
+
+# en: Generate yellorite ore
+config.bigreactors.worldgen.yelloriteOreEnableWorldGen=Lag yellorittmalm
+
+# en: Max number of cluster of yellorite ore per chunks
+config.bigreactors.worldgen.yelloriteOreMaxClustersPerChunk=Største antall klynger med yellorittmalm per verdensbit
+
+# en: Yellorite ore maximum height
+config.bigreactors.worldgen.yelloriteOreMaxY=Største høyde for yellorittmalm
+
+# en: Maximum number of yellorite ore per cluster
+config.bigreactors.worldgen.yelloriteOrePerCluster=Største antall yellorittmalm per klynge
+
+# en: Active: %1$s
+debug.bigreactors.active=Aktiv: %1$s
+
+# en: Assembled: %1$s
+debug.bigreactors.assembled=Satt sammen: %1$s
+
+# en: Attached Blocks: %1$s
+debug.bigreactors.attached=Tilkoblede blokker: %1$s
+
+# en: Capacity (per): %1$d mB
+debug.bigreactors.fluidhelper.capacity=Kapasitet (per): %1$d mB
+
+# en: [%1$s] %2$s: %3$s, %4$d mB
+debug.bigreactors.fluidhelper.tank=[%1$s] %2$s: %3$s, %4$d mB
+
+# en: Last validation error: %1$s
+debug.bigreactors.lastvalidationerror=Siste valideringsfeil: %1$s
+
+# en: Part not attached to a controller
+debug.bigreactors.notattached=Delen er ikke koblet til en kontroller
+
+# en: Capacity: %1$d mB
+debug.bigreactors.reactantcontainer.capacity=Kapasitet: %1$d mB
+
+# en: Actively Cooled: %1$s
+debug.bigreactors.reactor.activelycooled=Aktivt kjølt: %1$s
+
+# en: Casing Heat: %1$.4f
+debug.bigreactors.reactor.casingheat=Kabinettvarme: %1$.4f
+
+# en: Coolant Tanks:
+debug.bigreactors.reactor.coolanttanksIntro:=Kjølevæsketanker:
+
+# en: Fuel Heat: %1$.4f
+debug.bigreactors.reactor.fuelheat=Brenselvarme: %1$.4f
+
+# en: Reactant Tanks:
+debug.bigreactors.reactor.reactanttanksIntro=Brenseltanker:
+
+# en: Stored Energy: %1$.4f %2$s
+debug.bigreactors.storedenergy=Lagret energi: %1$.4f %2$s
+
+# en: Tile Entity class: %1$s
+debug.bigreactors.teclass=Blokkenhetsklasse: %1$s
+
+# en: Blade Surface Area: %1$d
+debug.bigreactors.turbine.bladearea=Bladareal: %1$d
+
+# en: Blade Drag: %1$.2f
+debug.bigreactors.turbine.bladedrag=Bladmotstand: %1$.2f
+
+# en: Coil Size: %1$d
+debug.bigreactors.turbine.coilsize=Spolestørrelse: %1$d
+
+# en: Fluid Tanks:
+debug.bigreactors.turbine.fluidtanksInfo=Væsketanker:
+
+# en: Frict Drag: %1$.2f
+debug.bigreactors.turbine.frictdrag=Friksjonsmotstand: %1$.2f
+
+# en: Inductor Engaged: %1$s
+debug.bigreactors.turbine.inductorengaged=Induktor tilkoblet: %1$s
+
+# en: - Inlet : %1$s %2$d mB
+debug.bigreactors.turbine.input=- Innløp : %1$s %2$d mB
+
+# en: - Inlet : empty
+debug.bigreactors.turbine.inputempty=- Innløp : tomt
+
+# en: Max Intake Rate: %1$d
+debug.bigreactors.turbine.maxintakerate=Maks. inntak: %1$d
+
+# en: - Outlet : %1$s %2$d mB
+debug.bigreactors.turbine.output=- Utløp : %1$s %2$d mB
+
+# en: - Outlet : empty
+debug.bigreactors.turbine.outputempty=- Utløp : tomt
+
+# en: Rotor Blades: %1$d
+debug.bigreactors.turbine.rotorblades=Rotorblader: %1$d
+
+# en: Rotor Drag Coefficient: %1$.2f
+debug.bigreactors.turbine.rotordragcoeff=Motstandstall for rotoren: %1$.2f
+
+# en: Rotor Energy: %1$.4f
+debug.bigreactors.turbine.rotorenergy=Rotorenergi: %1$.4f
+
+# en: Rotor Mass: %1$d
+debug.bigreactors.turbine.rotormass=Rotormasse: %1$d
+
+# en: Rotor Shafts: %1$d
+debug.bigreactors.turbine.rotorshafts=Rotoraksler: %1$d
+
+# en: Rotor Speed: %1$.4f RPM
+debug.bigreactors.turbine.rotorspeed=Rotorfart: %1$.4f RPM
+
+# en: Vent Status: %1$s
+debug.bigreactors.turbine.ventstatus=Ventilstatus: %1$s
+
+# en: Fluid Cyanite
+fluid.cyanite=Flytende cyanitt
+
+# en: Fluid Blutonium
+fluid.tile.blutonium=Flytende blutonium
+
+# en: Fluid Cyanite
+fluid.tile.cyanite=Flytende cyanitt
+
+# en: Fluid Yellorium
+fluid.tile.yellorium=Flytende yellorium
+
+# en: Fluid Yellorium
+fluid.yellorium=Flytende yellorium
+
+# en: Blutonium Dust
+item.bigreactors:dustblutonium.name=Blutoniumstøv
+
+# en: Cyanite Dust
+item.bigreactors:dustcyanite.name=Cyanittstøv
+
+# en: Graphite Dust
+item.bigreactors:dustgraphite.name=Grafittstøv
+
+# en: Ludicrite Dust
+item.bigreactors:dustludicrite.name=Ludicrittstøv
+
+# en: Steel Dust
+item.bigreactors:duststeel.name=Stålstøv
+
+# en: Yellorium Dust
+item.bigreactors:dustyellorium.name=Yelloriumstøv
+
+# en: Blutonium Ingot
+item.bigreactors:ingotblutonium.name=Blutoniumbarre
+
+# en: Cyanite Ingot
+item.bigreactors:ingotcyanite.name=Cyanittbarre
+
+# en: Graphite Bar
+item.bigreactors:ingotgraphite.name=Grafittbarre
+
+# en: Ludicrite Ingot
+item.bigreactors:ingotludicrite.name=Ludicrittbarre
+
+# en: Steel Ingot
+item.bigreactors:ingotsteel.name=Stålbarre
+
+# en: Yellorium Ingot
+item.bigreactors:ingotyellorium.name=Yelloriumbarre
+
+# en: Anglesite (PbSO4)
+item.bigreactors:mineralanglesite.name=Anglesitt (PbSO4)
+
+# en: Benitoite (BaTiSi3O9)
+item.bigreactors:mineralbenitoite.name=Benitoitt (BaTiSi3O9)
+
+# en: Reactor Casing Core (Basic)
+item.bigreactors:reactorcasingcores.basic.name=Reaktorkabinettkjerne (enkel)
+
+# en: Reactor Casing Core (Legacy)
+item.bigreactors:reactorcasingcores.name=Reaktorkabinettkjerne (gammel)
+
+# en: Turbine Housing Core (Basic)
+item.bigreactors:turbinehousingcores.basic.name=Turbinhuskjerne (enkel)
+
+# en: Turbine Housing Core (Legacy)
+item.bigreactors:turbinehousingcores.name=Turbinhuskjerne (gammel)
+
+# en: Machine client/server sync requested
+item.bigreactors:wrench.machine.update=Synkronisering av maskinen mellom klient og tjener er bestilt
+
+# en: Extreme Wrench
+item.bigreactors:wrench.name=Extreme-skiftenøkkel
+
+# en: Extreme Reactors
+itemGroup.bigreactors=Extreme Reactors
+
+# en: %1$d, %2$d, %3$d - Only reactor casings can be used here
+multiblock.validation.reactor.invalid_base_for_fuel_assembly=%1$d, %2$d, %3$d - Bare reaktorkabinetter kan brukes her
+
+# en: %1$d, %2$d, %3$d - %4$s is not valid for the reactor's exterior
+multiblock.validation.reactor.invalid_block_for_exterior=%1$d, %2$d, %3$d - %4$s kan ikke brukes på utsiden av reaktoren
+
+# en: %1$d, %2$d, %3$d - %4$s is not valid for the reactor's interior
+multiblock.validation.reactor.invalid_block_for_interior=%1$d, %2$d, %3$d - %4$s kan ikke brukes inne i reaktoren
+
+# en: %1$d, %2$d, %3$d - Only fuel rods can be used here
+multiblock.validation.reactor.invalid_block_in_fuel_assembly=%1$d, %2$d, %3$d - Bare brenselstaver kan brukes her
+
+# en: Control rods may only be placed on one side of the reactor
+multiblock.validation.reactor.invalid_control_side=Kontrollstaver kan bare plasseres på én side av reaktoren
+
+# en: All blocks in the reactor must be of the same tier
+multiblock.validation.reactor.mixed_tiers=Alle blokkene i reaktoren må ha samme nivå
+
+# en: Not enough controllers. Reactors require at least 1
+multiblock.validation.reactor.too_few_controllers=For få kontrollere. Reaktorer trenger minst 1
+
+# en: Not enough control rods. Reactors require at least 1
+multiblock.validation.reactor.too_few_rods=For få kontrollstaver. Reaktorer trenger minst 1
+
+# en: The turbine is not yet complete
+multiblock.validation.turbine.incomplete=Turbinen er ikke ferdig ennå
+
+# en: %1$d, %2$d, %3$d - %4$s is not valid for a turbine's exterior
+multiblock.validation.turbine.invalid_block_for_exterior=%1$d, %2$d, %3$d - %4$s kan ikke brukes på utsiden av en turbin
+
+# en: Turbines require exactly 1 rotor bearing
+multiblock.validation.turbine.invalid_rotor_count=Turbiner trenger nøyaktig 1 rotorlager
+
+# en: Rotor must end against a turbine housing block
+multiblock.validation.turbine.invalid_rotor_end=Rotoren må ende mot en turbinhusblokk
+
+# en: Rotor parts may only be placed in the turbine interior
+multiblock.validation.turbine.invalid_rotor_position=Rotordeler kan bare plasseres inne i turbinen
+
+# en: All blocks in the turbine must be of the same tier
+multiblock.validation.turbine.mixed_tiers=Alle blokkene i turbinen må ha samme nivå
+
+# en: The rotor shaft must extend the entire length of the turbine interior
+multiblock.validation.turbine.shaft_too_short=Rotorakselen må gå gjennom hele lengden av turbinen
+
+# en: Blutonium Block
+tile.bigreactors:blockblutonium.name=Blutoniumblokk
+
+# en: Cyanite Block
+tile.bigreactors:blockcyanite.name=Cyanittblokk
+
+# en: Graphite Block
+tile.bigreactors:blockgraphite.name=Grafittblokk
+
+# en: Ludicrite Block
+tile.bigreactors:blockludicrite.name=Ludicrittblokk
+
+# en: Steel Block
+tile.bigreactors:blocksteel.name=Stålblokk
+
+# en: Yellorium Block
+tile.bigreactors:blockyellorium.name=Yelloriumblokk
+
+# en: Anglesite Ore
+tile.bigreactors:oreanglesite.name=Anglesittmalm
+
+# en: Benitoite Ore
+tile.bigreactors:orebenitoite.name=Benitoittmalm
+
+# en: Yellorite Ore
+tile.bigreactors:oreyellorite.name=Yellorittmalm
+
+# en: Reactor Access Port (Basic)
+tile.bigreactors:reactoraccessport.basic.name=Reaktortilgangsport (enkel)
+
+# en: Reactor Access Port (Legacy)
+tile.bigreactors:reactoraccessport.name=Reaktortilgangsport (gammel)
+
+# en: Reactor Casing (Basic)
+tile.bigreactors:reactorcasing.basic.name=Reaktorkabinett (enkelt)
+
+# en: Reactor Casing (Legacy)
+tile.bigreactors:reactorcasing.name=Reaktorkabinett (gammelt)
+
+# en: Reactor Computer Port (Basic)
+tile.bigreactors:reactorcomputerport.basic.name=Reaktordatamaskinport (enkel)
+
+# en: Reactor Computer Port (Legacy)
+tile.bigreactors:reactorcomputerport.name=Reaktordatamaskinport (gammel)
+
+# en: Reactor Controller (Basic)
+tile.bigreactors:reactorcontroller.basic.name=Reaktorkontroller (enkel)
+
+# en: Reactor Controller (Legacy)
+tile.bigreactors:reactorcontroller.name=Reaktorkontroller (gammel)
+
+# en: Reactor Control Rod (Basic)
+tile.bigreactors:reactorcontrolrod.basic.name=Reaktorkontrollstav (enkel)
+
+# en: Reactor Control Rod (Legacy)
+tile.bigreactors:reactorcontrolrod.name=Reaktorkontrollstav (gammel)
+
+# en: Reactor Coolant Port (Basic)
+tile.bigreactors:reactorcoolantport.basic.name=Reaktorkjølevæskeport (enkel)
+
+# en: Reactor Coolant Port (Legacy)
+tile.bigreactors:reactorcoolantport.name=Reaktorkjølevæskeport (gammel)
+
+# en: Reactor Creative Coolant Port (Basic)
+tile.bigreactors:reactorcreativecoolantport.basic.name=Kreativ reaktorkjølevæskeport (enkel)
+
+# en: Reactor Creative Coolant Port (Legacy)
+tile.bigreactors:reactorcreativecoolantport.name=Kreativ reaktorkjølevæskeport (gammel)
+
+# en: Reactor Fuel Rod (Basic)
+tile.bigreactors:reactorfuelrod.basic.name=Reaktorbrenselstav (enkel)
+
+# en: Reactor Fuel Rod (Legacy)
+tile.bigreactors:reactorfuelrod.name=Reaktorbrenselstav (gammel)
+
+# en: Reactor Glass (Basic)
+tile.bigreactors:reactorglass.basic.name=Reaktorglass (enkelt)
+
+# en: Reactor Glass (Legacy)
+tile.bigreactors:reactorglass.name=Reaktorglass (gammelt)
+
+# en: Reactor Redstone Flux Power Tap (Basic)
+tile.bigreactors:reactorpowertaprf.basic.name=Redstone Flux-uttak til reaktor (enkelt)
+
+# en: Reactor Redstone Flux Power Tap (Legacy)
+tile.bigreactors:reactorpowertaprf.name=Redstone Flux-uttak til reaktor (gammelt)
+
+# en: Reactor Tesla Power Tap (Basic)
+tile.bigreactors:reactorpowertaptesla.basic.name=Tesla-uttak til reaktor (enkelt)
+
+# en: Reactor Tesla Power Tap (Legacy)
+tile.bigreactors:reactorpowertaptesla.name=Tesla-uttak til reaktor (gammelt)
+
+# en: Reactor RedNet Port (Basic)
+tile.bigreactors:reactorrednetport.basic.name=Reaktor-RedNet-port (enkel)
+
+# en: Reactor RedNet Port (Legacy)
+tile.bigreactors:reactorrednetport.name=Reaktor-RedNet-port (gammel)
+
+# en: Reactor Redstone Port (Basic)
+tile.bigreactors:reactorredstoneport.basic.name=Reaktor-redstone-port (enkel)
+
+# en: Reactor Redstone Port (Legacy)
+tile.bigreactors:reactorredstoneport.name=Reaktor-redstone-port (gammel)
+
+# en: Turbine Rotor Bearing (Basic)
+tile.bigreactors:turbinebearing.basic.name=Turbinrotorlager (enkelt)
+
+# en: Turbine Rotor Bearing (Legacy)
+tile.bigreactors:turbinebearing.name=Turbinrotorlager (gammelt)
+
+# en: Turbine Computer Port (Basic)
+tile.bigreactors:turbinecomputerport.basic.name=Turbindatamaskinport (enkel)
+
+# en: Turbine Computer Port (Legacy)
+tile.bigreactors:turbinecomputerport.name=Turbindatamaskinport (gammel)
+
+# en: Turbine Controller (Basic)
+tile.bigreactors:turbinecontroller.basic.name=Turbinkontroller (enkel)
+
+# en: Turbine Controller (Legacy)
+tile.bigreactors:turbinecontroller.name=Turbinkontroller (gammel)
+
+# en: Turbine Creative Steam Generator (Basic)
+tile.bigreactors:turbinecreativesteamgenerator.basic.name=Kreativ turbindampgenerator (enkel)
+
+# en: Turbine Creative Steam Generator (Legacy)
+tile.bigreactors:turbinecreativesteamgenerator.name=Kreativ turbindampgenerator (gammel)
+
+# en: Turbine Fluid Port (Basic)
+tile.bigreactors:turbinefluidport.basic.name=Turbinvæskeport (enkel)
+
+# en: Turbine Fluid Port (Legacy)
+tile.bigreactors:turbinefluidport.name=Turbinvæskeport (gammel)
+
+# en: Turbine Glass (Basic)
+tile.bigreactors:turbineglass.basic.name=Turbinglass (enkelt)
+
+# en: Turbine Glass (Legacy)
+tile.bigreactors:turbineglass.name=Turbinglass (gammelt)
+
+# en: Turbine Housing (Basic)
+tile.bigreactors:turbinehousing.basic.name=Turbinhus (enkelt)
+
+# en: Turbine Housing (Legacy)
+tile.bigreactors:turbinehousing.name=Turbinhus (gammelt)
+
+# en: Turbine Redstone Flux Power Tap (Basic)
+tile.bigreactors:turbinepowertaprf.basic.name=Redstone Flux-uttak til turbin (enkelt)
+
+# en: Turbine Redstone Flux Power Tap (Legacy)
+tile.bigreactors:turbinepowertaprf.name=Redstone Flux-uttak til turbin (gammelt)
+
+# en: Turbine Tesla Power Tap (Basic)
+tile.bigreactors:turbinepowertaptesla.basic.name=Tesla-uttak til turbin (enkelt)
+
+# en: Turbine Tesla Power Tap (Legacy)
+tile.bigreactors:turbinepowertaptesla.name=Tesla-uttak til turbin (gammelt)
+
+# en: Turbine Rotor Blade (Basic)
+tile.bigreactors:turbinerotorblade.basic.name=Turbinrotorblad (enkelt)
+
+# en: Turbine Rotor Blade (Legacy)
+tile.bigreactors:turbinerotorblade.name=Turbinrotorblad (gammelt)
+
+# en: Turbine Rotor Shaft (Basic)
+tile.bigreactors:turbinerotorshaft.basic.name=Turbinrotoraksel (enkel)
+
+# en: Turbine Rotor Shaft (Legacy)
+tile.bigreactors:turbinerotorshaft.name=Turbinrotoraksel (gammel)
+
+# en: Cyanite Reprocesssor
+tile.blockbrdevice.0.name=Cyanittgjenvinner
+
+# en: Radiothermal Generator
+tile.blockradiothermalgen.0=Radiotermisk generator
+
+# en: Fluid Blutonium
+tile.fluid.blutonium.still.name=Flytende blutonium
+
+# en: Fluid Cyanite
+tile.fluid.cyanite.still.name=Flytende cyanitt
+
+# en: Fluid Yellorium
+tile.fluid.yellorium.still.name=Flytende yellorium
+
+# en: The machine start at %1$d, %2$d, %3$d and end at %4$d, %5$d, %6$d
+item.bigreactors:wrench.machine.coords=Maskinen begynner på %1$d, %2$d, %3$d og slutter på %4$d, %5$d, %6$d
+
+# en: Block is not connected to a reactor. This could be due to lag, or a bug. If the problem persists, try breaking and re-placing the block
+multiblock.validation.block_not_connected=Blokken er ikke koblet til en reaktor. Det kan skyldes forsinkelse eller en feil. Prøv å bryte blokken og sette den ned igjen hvis problemet fortsetter
+
+# en: %1$d, %2$d, %3$d - Control rods may only be placed at the end of a sequence of fuel rods
+multiblock.validation.reactor.invalid_control_rods_column=%1$d, %2$d, %3$d - Kontrollstaver kan bare plasseres på enden av en rekke brenselstaver
+
+# en: %1$d, %2$d, %3$d - Control rods may only be placed at the end of a sequence of fuel rods
+multiblock.validation.reactor.invalid_control_rods_position=%1$d, %2$d, %3$d - Kontrollstaver kan bare plasseres på enden av en rekke brenselstaver
+
+# en: %1$d, %2$d, %3$d - The fluid %4$s is not valid for the reactor's interior
+multiblock.validation.reactor.invalid_fluid_for_interior=%1$d, %2$d, %3$d - Væsken %4$s kan ikke brukes inne i reaktoren
+
+# en: %1$d, %2$d, %3$d - Only casing may be used as part of a reactor's frame
+multiblock.validation.reactor.invalid_frame_block=%1$d, %2$d, %3$d - Bare kabinett kan brukes i rammen til reaktoren
+
+# en: All fuel rods must belong to a fuel assembly behind a control rod
+multiblock.validation.reactor.invalid_fuel_rods=Alle brenselstaver må høre til en brenselpakke bak en kontrollstav
+
+# en: Fuel rod at %1$d, %2$d, %3$d must be part of a vertical column that reaches the entire height of the reactor, with a control rod on top
+multiblock.validation.reactor.invalid_fuelrod_column=Brenselstaven på %1$d, %2$d, %3$d må være del av en loddrett søyle gjennom hele reaktorens høyde, med en kontrollstav på toppen
+
+# en: %1$d, %2$d, %3$d - fuel rods may only be placed in the reactor interior
+multiblock.validation.reactor.invalid_fuelrod_position=%1$d, %2$d, %3$d - Brenselstaver kan bare plasseres inne i reaktoren
+
+# en: %1$d, %2$d, %3$d - Reactor glass may only be used on the exterior faces, not as part of a reactor's frame or interior
+multiblock.validation.reactor.invalid_glass_position=%1$d, %2$d, %3$d - Reaktorglass kan bare brukes på de ytre flatene, ikke i rammen eller inne i reaktoren
+
+# en: %1$d, %2$d, %3$d - This reactor part may not be placed in the reactor's interior
+multiblock.validation.reactor.invalid_part_for_interior=%1$d, %2$d, %3$d - Denne reaktordelen kan ikke plasseres inne i reaktoren
+
+# en: Redstone Flux and Testa power taps cannot be used in the same reactor
+multiblock.validation.reactor.mixed_power_systems=Uttak for Redstone Flux og Tesla kan ikke brukes i samme reaktor
+
+# en: %1$d, %2$d, %3$d - Null block found, not valid for the reactor's interior
+multiblock.validation.reactor.null_block_found=%1$d, %2$d, %3$d - Fant en tom blokk, kan ikke brukes inne i reaktoren
+
+# en: %1$d, %2$d, %3$d - Redstone ports may only be placed on a reactor's external side faces, not the bottom
+multiblock.validation.reactor.redstoneport_invalid_on_bottom=%1$d, %2$d, %3$d - Redstone-porter kan bare plasseres på ytre sideflater, ikke på bunnen
+
+# en: %1$d, %2$d, %3$d - Redstone ports may only be placed on a reactor's external side faces, not as part of the frame
+multiblock.validation.reactor.redstoneport_invalid_on_frame=%1$d, %2$d, %3$d - Redstone-porter kan bare plasseres på ytre sideflater, ikke i rammen
+
+# en: %1$d, %2$d, %3$d - Redstone ports may not be placed in a reactor's interior
+multiblock.validation.reactor.redstoneport_invalid_on_interior=%1$d, %2$d, %3$d - Redstone-porter kan ikke plasseres inne i en reaktor
+
+# en: %1$d, %2$d, %3$d - Redstone ports may only be placed on a reactor's external side faces, not the top
+multiblock.validation.reactor.redstoneport_invalid_on_top=%1$d, %2$d, %3$d - Redstone-porter kan bare plasseres på ytre sideflater, ikke på toppen
+
+# en: %1$s - Rotor blades must be placed closer to the rotor bearing than all other parts inside a turbine
+multiblock.validation.turbine.blades_too_far=%1$s - Rotorblader må stå nærmere rotorlageret enn alle andre deler inne i turbinen
+
+# en: %1$s - This block must contain a rotor. The rotor must begin at the bearing and run the entire length of the turbine
+multiblock.validation.turbine.block_must_be_rotor=%1$s - Denne blokken må inneholde en rotor. Rotoren må begynne ved lageret og gå gjennom hele turbinen
+
+# en: Found %1$d rotor blades that are not attached to the rotor. All rotor blades must extend continuously from the rotor's shaft
+multiblock.validation.turbine.found_loose_rotor_blades=Fant %1$d rotorblader som ikke er festet til rotoren. Alle rotorblader må gå sammenhengende ut fra rotorakselen
+
+# en: %1$d, %2$d, %3$d - Glass cannot be used as part of a turbine's frame
+multiblock.validation.turbine.glass_invalid_on_frame=%1$d, %2$d, %3$d - Glass kan ikke brukes i rammen til en turbin
+
+# en: %1$d, %2$d, %3$d - Glass can only be used as part of a turbine's exterior
+multiblock.validation.turbine.glass_invalid_on_interior=%1$d, %2$d, %3$d - Glass kan bare brukes på utsiden av en turbin
+
+# en: %1$d, %2$d, %3$d is invalid for a turbine interior. Only rotor parts, metal blocks and empty space are allowed
+multiblock.validation.turbine.invalid_block_for_interior=%1$d, %2$d, %3$d kan ikke brukes inne i en turbin. Bare rotordeler, metallblokker og tomrom er tillatt
+
+# en: Found %1$d metal blocks which were not in a ring around the rotor. All metal blocks must be in rings, or partial rings, around the rotor
+multiblock.validation.turbine.invalid_metals_shape=Fant %1$d metallblokker som ikke sto i en ring rundt rotoren. Alle metallblokker må stå i hele eller delvise ringer rundt rotoren
+
+# en: %1$d, %2$d, %3$d - Only turbine housing may be used as part of the turbine's frame
+multiblock.validation.turbine.invalid_part_for_frame=%1$d, %2$d, %3$d - Bare turbinhus kan brukes i rammen til turbinen
+
+# en: %1$d, %2$d, %3$d - This part is not valid for the interior of a turbine
+multiblock.validation.turbine.invalid_part_for_interior=%1$d, %2$d, %3$d - Denne delen kan ikke brukes inne i en turbin
+
+# en: %1$s - Metal blocks must by placed further from the rotor bearing than all rotor blades
+multiblock.validation.turbine.metal_too_near=%1$s - Metallblokker må stå lenger fra rotorlageret enn alle rotorbladene
+
+# en: Redstone Flux and Testa power taps cannot be used in the same turbine
+multiblock.validation.turbine.mixed_power_systems=Uttak for Redstone Flux og Tesla kan ikke brukes i samme turbin
+
+# en: Found %1$d rotor blocks that are not attached to the main rotor. All rotor blocks must be in a column extending the entire length of the turbine, starting from the bearing
+multiblock.validation.turbine.found_loose_rotor_blocks=Fant %1$d rotorblokker som ikke er festet til hovedrotoren. Alle rotorblokker må stå i en søyle som går gjennom hele turbinens lengde og begynner ved lageret

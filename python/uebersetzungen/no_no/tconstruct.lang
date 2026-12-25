@@ -1,0 +1,2557 @@
+# tconstruct (TConstruct-1.12.2-2.13.0.183.jar)
+
+# en: Configuration synced with server.
+config.synced.ok=Oppsettet er synkronisert med serveren.
+
+# en: Your configuration has been updated to match the server. Restart Minecraft.
+config.synced.restart=Oppsettet ditt er oppdatert så det stemmer med serveren. Start Minecraft på nytt.
+
+# en: %1$s bled to death from %2$s attack
+death.attack.bleed=%1$s blødde i hjel etter et angrep fra %2$s
+
+# en: %1$s bled to death from %2$s attack with %3$s
+death.attack.bleed.item=%1$s blødde i hjel etter et angrep fra %2$s med %3$s
+
+# en: %s tried to create molten player
+death.attack.smeltery=%s prøvde å lage smeltet spiller
+
+# en: %s caught a splinter. Must've been massive
+death.attack.splinter=%s fikk en flis i fingeren. Den må ha vært enorm
+
+# en: Blue Slime
+entity.tconstruct.blueslime.name=Blått slim
+
+# en: Molten Aluminum Brass
+fluid.tconstruct.alubrass.name=Smeltet aluminiumsmessing
+
+# en: Molten Aluminum
+fluid.tconstruct.aluminum.name=Smeltet aluminium
+
+# en: Molten Ardite
+fluid.tconstruct.ardite.name=Smeltet arditt
+
+# en: Blood
+fluid.tconstruct.blood.name=Blod
+
+# en: Liquid Blue Slime
+fluid.tconstruct.blueslime.name=Flytende blått slim
+
+# en: Molten Brass
+fluid.tconstruct.brass.name=Smeltet messing
+
+# en: Molten Bronze
+fluid.tconstruct.bronze.name=Smeltet bronse
+
+# en: Molten Clay
+fluid.tconstruct.clay.name=Smeltet leire
+
+# en: Molten Cobalt
+fluid.tconstruct.cobalt.name=Smeltet kobolt
+
+# en: Molten Copper
+fluid.tconstruct.copper.name=Smeltet kobber
+
+# en: Liquid Dirt
+fluid.tconstruct.dirt.name=Flytende jord
+
+# en: Molten Electrum
+fluid.tconstruct.electrum.name=Smeltet elektrum
+
+# en: Molten Emerald
+fluid.tconstruct.emerald.name=Smeltet smaragd
+
+# en: Molten Glass
+fluid.tconstruct.glass.name=Smeltet glass
+
+# en: Molten Gold
+fluid.tconstruct.gold.name=Smeltet gull
+
+# en: Molten Iron
+fluid.tconstruct.iron.name=Smeltet jern
+
+# en: Molten Knightslime
+fluid.tconstruct.knightslime.name=Smeltet ridderslim
+
+# en: Molten Lead
+fluid.tconstruct.lead.name=Smeltet bly
+
+# en: Molten Manyullyn
+fluid.tconstruct.manyullyn.name=Smeltet manyullyn
+
+# en: Milk
+fluid.tconstruct.milk.name=Melk
+
+# en: Molten Nickel
+fluid.tconstruct.nickel.name=Smeltet nikkel
+
+# en: Molten Obsidian
+fluid.tconstruct.obsidian.name=Smeltet obsidian
+
+# en: Molten Pigiron
+fluid.tconstruct.pigiron.name=Smeltet grisejern
+
+# en: Liquid Purple Slime
+fluid.tconstruct.purpleslime.name=Flytende lilla slim
+
+# en: Molten Silver
+fluid.tconstruct.silver.name=Smeltet sølv
+
+# en: Molten Steel
+fluid.tconstruct.steel.name=Smeltet stål
+
+# en: Seared Stone
+fluid.tconstruct.stone.name=Svidd stein
+
+# en: Molten Tin
+fluid.tconstruct.tin.name=Smeltet tinn
+
+# en: Molten Zinc
+fluid.tconstruct.zinc.name=Smeltet sink
+
+# en: Cast Chest
+gui.castchest.name=Støpeformkiste
+
+# en: Crafting Station
+gui.craftingstation.name=Arbeidsstasjon
+
+# en: Drying Rack
+gui.dryingrack.name=Tørkestativ
+
+# en: ERROR
+gui.error=FEIL
+
+# en: The tool already has an embossment, it can only have one.
+gui.error.already_has_extratrait=Verktøyet har allerede en preging, og det kan bare ha én.
+
+# en: Modifying this tool with these items was prevented by another mod.
+gui.error.craftevent.modifier.default=En annen mod hindret at verktøyet ble modifisert med disse gjenstandene.
+
+# en: Replacing this toolpart was prevented by another mod.
+gui.error.craftevent.replace.default=En annen mod hindret at denne verktøydelen ble byttet.
+
+# en: Crafting of this item was prevented by another mod.
+gui.error.craftevent.tool.default=En annen mod hindret at denne gjenstanden ble laget.
+
+# en: Crafting of this toolpart was prevented by another mod.
+gui.error.craftevent.toolpart.default=En annen mod hindret at denne verktøydelen ble laget.
+
+# en: Modifier %s cannot be combined with enchantment %s
+gui.error.incompatible_enchantments=Modifikatoren %s kan ikke kombineres med fortryllelsen %s
+
+# en: Modifiers %s and %s cannot be applied together
+gui.error.incompatible_modifiers=Modifikatorene %s og %s kan ikke brukes sammen
+
+# en: Modifier %s can not be used together with trait %s
+gui.error.incompatible_trait=Modifikatoren %s kan ikke brukes sammen med egenskapen %s
+
+# en: Pattern does not contain a valid tool part!
+gui.error.invalid_pattern=Mønsteret inneholder ingen gyldig verktøydel!
+
+# en: Maximum Level for %s already reached.
+gui.error.max_level_modifier=%s har allerede nådd høyeste nivå.
+
+# en: No modifier found for %s.
+gui.error.no_modifier_for_item=Fant ingen modifikator for %s.
+
+# en: This tool cannot be renamed
+gui.error.no_rename=Dette verktøyet kan ikke få nytt navn
+
+# en: Not enough durability to replace parts!\n%d more durability required.
+gui.error.not_enough_durability=Ikke nok holdbarhet til å bytte deler!\n%d mer holdbarhet trengs.
+
+# en: Not enough Modifiers. (%d needed)
+gui.error.not_enough_modifiers=Ikke nok modifikatorer. (%d trengs)
+
+# en: %s can only be applied once.
+gui.error.single_modifier=%s kan bare brukes én gang.
+
+# en: This part can not be used to craft any tool!\nEither the material %s is missing some information or no tool uses a(n) %s in its crafting.
+gui.error.useless_tool_part=Denne delen kan ikke brukes til å lage noe verktøy!\nEnten mangler materialet %s informasjon, eller så bruker ikke noe verktøy delen %s.
+
+# en: One or multiple items have an unsupported material for this tool.
+gui.error.wrong_material_part=Én eller flere gjenstander er av et materiale som ikke støttes for dette verktøyet.
+
+# en: Hover over the entries for more info
+gui.general.hover=Hold musepekeren over oppføringene for mer info
+
+# en: Item Rack
+gui.itemrack.name=Gjenstandsstativ
+
+# en: Alloying
+gui.jei.alloy.title=Legering
+
+# en: Consumes cast!
+gui.jei.casting.consume=Bruker opp støpeformen!
+
+# en: Casting
+gui.jei.casting.title=Støping
+
+# en: Drying
+gui.jei.drying.title=Tørking
+
+# en: Smelting
+gui.jei.smelting.title=Smelting
+
+# en: Here you can craft tool parts to fulfill your tinkering fantasies.\n\nTo craft a part simply put its pattern into the left slot. The two remaining slots hold the material you want to craft your part out of.
+gui.partbuilder.info=Her kan du lage verktøydeler til alle håndverksdrømmene dine.\n\nLegg mønsteret til delen i den venstre ruten. I de to andre rutene legger du materialet delen skal lages av.
+
+# en: Material Value: %s %s
+gui.partbuilder.material_value=Materialverdi: %s %s
+
+# en: Part Builder
+gui.partbuilder.name=Delebygger
+
+# en: Part Chest
+gui.partchest.name=Delekiste
+
+# en: Part Crafter
+gui.partcrafter.name=Delearbeidsbenk
+
+# en: Pattern Chest
+gui.patternchest.name=Mønsterkiste
+
+# en: Seared Furnace
+gui.searedfurnace.name=Svidd smelteovn
+
+# en: Item is finished smelting
+gui.searedfurnace.progress.complete=Gjenstanden er ferdig smeltet
+
+# en: No valid fuel in seared furnace
+gui.searedfurnace.progress.no_fuel=Ikke noe gyldig brensel i den svidde smelteovnen
+
+# en: Not enough heat to smelt this item
+gui.searedfurnace.progress.no_heat=Ikke nok varme til å smelte denne gjenstanden
+
+# en: Item can't be smelted
+gui.searedfurnace.progress.no_recipe=Gjenstanden kan ikke smeltes
+
+# en: Resulting stack is too large for the slot
+gui.searedfurnace.progress.no_space=Resultatet får ikke plass i ruten
+
+# en: Capacity:
+gui.smeltery.capacity=Kapasitet:
+
+# en: Free:
+gui.smeltery.capacity_available=Ledig:
+
+# en: Used:
+gui.smeltery.capacity_used=Brukt:
+
+# en: Fuel
+gui.smeltery.fuel=Brensel
+
+# en: No fuel found
+gui.smeltery.fuel.empty=Fant ikke noe brensel
+
+# en: Temperature: %d
+gui.smeltery.fuel.heat=Temperatur: %d
+
+# en: §4%s is not a valid smeltery fuel!
+gui.smeltery.fuel.invalid=§4%s er ikke gyldig brensel for smelteverket!
+
+# en: Blocks
+gui.smeltery.liquid.block=Blokker
+
+# en: Gems
+gui.smeltery.liquid.gem=Edelsteiner
+
+# en: Ingots
+gui.smeltery.liquid.ingot=Barrer
+
+# en: kb
+gui.smeltery.liquid.kilobucket=kb
+
+# en: mb
+gui.smeltery.liquid.millibucket=mb
+
+# en: Nuggets
+gui.smeltery.liquid.nugget=Klumper
+
+# en: Smeltery
+gui.smeltery.name=Smelteverk
+
+# en: No valid fuel in smeltery
+gui.smeltery.progress.no_fuel=Ikke noe gyldig brensel i smelteverket
+
+# en: Not enough heat to melt this item
+gui.smeltery.progress.no_heat=Ikke nok varme til å smelte denne gjenstanden
+
+# en: Item can't be molten
+gui.smeltery.progress.no_recipe=Gjenstanden kan ikke smeltes
+
+# en: Not enough free space in the smeltery
+gui.smeltery.progress.no_space=Ikke nok ledig plass i smelteverket
+
+# en: Stencil Table
+gui.stenciltable.name=Sjablongbord
+
+# en: Tinker Tank
+gui.tinkertank.name=Tinker-tank
+
+# en: Tool Forge
+gui.toolforge.name=Verktøysmie
+
+# en: Components
+gui.toolstation.components=Komponenter
+
+# en: The main way to repair or change your tools. Place a tool and a material on the left to get started.
+gui.toolstation.info=Den viktigste måten å reparere eller endre verktøyet ditt på. Legg et verktøy og et materiale til venstre for å begynne.
+
+# en: Tool Station
+gui.toolstation.name=Verktøystasjon
+
+# en: None :[
+gui.toolstation.noTraits=Ingen :[
+
+# en: Repair & Modify
+gui.toolstation.repair=Reparer og modifiser
+
+# en: Traits
+gui.toolstation.traits=Egenskaper
+
+# en: Progress: %s
+gui.waila.casting.progress=Fremdrift: %s
+
+# en: Recipe: %s
+gui.waila.casting.recipe=Oppskrift: %s
+
+# en: Amount: %d / %d mb
+gui.waila.tank.amount=Mengde: %d / %d mb
+
+# en: Empty
+gui.waila.tank.empty=Tom
+
+# en: Liquid: %s
+gui.waila.tank.fluid=Væske: %s
+
+# en: WARNING
+gui.warning=ADVARSEL
+
+# en: Bucket o' Blood
+item.forge.bucketFilled.blood=Bøtte med blod
+
+# en: The Arrows are the ammo used for Tinkers' Bows. One stack provides many shots, and they can be modified as any tool.
+item.tconstruct.arrow.desc=Pilene er ammunisjonen til Tinkers' buer. Én stabel gir mange skudd, og de kan modifiseres som alt annet verktøy.
+
+# en: Arrow
+item.tconstruct.arrow.name=Pil
+
+# en: Arrow Head
+item.tconstruct.arrow_head.name=Pilspiss
+
+# en: Arrow Shaft
+item.tconstruct.arrow_shaft.name=Pilskaft
+
+# en: Axe Head
+item.tconstruct.axe_head.name=Øksehode
+
+# en: The Battleaxe is a heavy offensive weapon, bringing the berserker out. It is capable of bringing down small trees and can send foes flying.\nRight Click: Berserk
+item.tconstruct.battleaxe.desc=Stridsøksen er et tungt angrepsvåpen som får fram berserken i deg. Den kan felle små trær og sende fiender til værs.\nHøyreklikk: Gå berserk
+
+# en: Battleaxe
+item.tconstruct.battleaxe.name=Stridsøks
+
+# en: The Battlesign is the ultimate defensive weapon. An advance in weapon technology worthy of Zombie Pigmen everywhere.\nCan be used as a shield, reflects projectiles.
+item.tconstruct.battlesign.desc=Stridsskiltet er det ultimate forsvarsvåpenet. Et framskritt i våpenteknologi, verdig zombiegrisemenn overalt.\nKan brukes som skjold og kaster prosjektiler tilbake.
+
+# en: Battlesign
+item.tconstruct.battlesign.name=Stridsskilt
+
+# en: Binding
+item.tconstruct.binding.name=Binding
+
+# en: The Bolts are the ammo used for Tinkers' Crossbows. One stack provides many shots, and they can be modified as any tool.\nPartially penetrates enemy armor.
+item.tconstruct.bolt.desc=Boltene er ammunisjonen til Tinkers' armbrøster. Én stabel gir mange skudd, og de kan modifiseres som alt annet verktøy.\nGår delvis gjennom fiendens rustning.
+
+# en: Bolt
+item.tconstruct.bolt.name=Armbrøstbolt
+
+# en: Bolt Core
+item.tconstruct.bolt_core.name=Boltkjerne
+
+# en: Materials and You
+item.tconstruct.book.name=Materialer og deg
+
+# en: The book every Tinker needs\nby Skyla
+item.tconstruct.book.tooltip=Boken enhver håndverker trenger\nav Skyla
+
+# en: Bowlimb
+item.tconstruct.bow_limb.name=Buearm
+
+# en: Bowstring
+item.tconstruct.bow_string.name=Buestreng
+
+# en: Broad Axe Head
+item.tconstruct.broad_axe_head.name=Bredt øksehode
+
+# en: The Broadsword is a universal weapon. Sweep attacks keep enemy hordes at bay.\nAlso good against cobwebs!
+item.tconstruct.broadsword.desc=Bredsverdet er et allsidig våpen. Feiende angrep holder fiendehorder på avstand.\nOgså godt mot spindelvev!
+
+# en: Broadsword
+item.tconstruct.broadsword.name=Bredsverd
+
+# en: Blank Cast
+item.tconstruct.cast.blank=Tom støpeform
+
+# en: %s Cast
+item.tconstruct.cast.name=Støpeform: %s
+
+# en: Gear Cast
+item.tconstruct.cast_custom.gear.name=Støpeform for tannhjul
+
+# en: Gem Cast
+item.tconstruct.cast_custom.gem.name=Støpeform for edelsteiner
+
+# en: Ingot Cast
+item.tconstruct.cast_custom.ingot.name=Støpeform for barrer
+
+# en: Nugget Cast
+item.tconstruct.cast_custom.nugget.name=Støpeform for klumper
+
+# en: Plate Cast
+item.tconstruct.cast_custom.plate.name=Støpeform for plater
+
+# en: %s Clay Cast
+item.tconstruct.clay_cast.name=Støpeform av leire: %s
+
+# en: The Cleaver is a heavy offensive weapon. It has powerful strikes, but is difficult to wield.\nCleavers benefit from high damage.\nSlow, requires two hands!
+item.tconstruct.cleaver.desc=Kløyveren er et tungt angrepsvåpen. Den slår kraftig, men er vanskelig å håndtere.\nKløyvere har nytte av høy skade.\nLangsom, krever to hender!
+
+# en: Cleaver
+item.tconstruct.cleaver.name=Kløyver
+
+# en: Cross Guard
+item.tconstruct.cross_guard.name=Parerstang
+
+# en: The Crossbow is a slow but very powerful weapon. It has to be loaded beforehand by holding rightclick, but can be fired at any moment afterwards.\nUses Tinkers' Bolts.
+item.tconstruct.crossbow.desc=Armbrøsten er et langsomt, men svært kraftig våpen. Den må lades på forhånd ved å holde inne høyreklikk, men kan så avfyres når som helst.\nBruker Tinkers' bolter.
+
+# en: Crossbow
+item.tconstruct.crossbow.name=Armbrøst
+
+# en: Cutlass
+item.tconstruct.cutlass.name=Huggert
+
+# en: Dagger
+item.tconstruct.dagger.name=Dolk
+
+# en: Bacon
+item.tconstruct.edible.bacon.name=Bacon
+
+# en: Beef Jerky
+item.tconstruct.edible.jerky_beef.name=Tørket storfekjøtt
+
+# en: Chicken Jerky
+item.tconstruct.edible.jerky_chicken.name=Tørket kylling
+
+# en: Clownfish Jerky
+item.tconstruct.edible.jerky_clownfish.name=Tørket klovnefisk
+
+# en: Fish Jerky
+item.tconstruct.edible.jerky_fish.name=Tørket fisk
+
+# en: Monster Jerky
+item.tconstruct.edible.jerky_monster.name=Tørket monsterkjøtt
+
+# en: Mutton Jerky
+item.tconstruct.edible.jerky_mutton.name=Tørket sauekjøtt
+
+# en: Bacon Jerky
+item.tconstruct.edible.jerky_pork.name=Tørket bacon
+
+# en: Fugu Jerky
+item.tconstruct.edible.jerky_pufferfish.name=Tørket fugu
+
+# en: Rabbit Jerky
+item.tconstruct.edible.jerky_rabbit.name=Tørket kanin
+
+# en: Salmon Jerky
+item.tconstruct.edible.jerky_salmon.name=Tørket laks
+
+# en: Coagulated Blood
+item.tconstruct.edible.slimeball_blood.name=Størknet blod
+
+# en: Slimeball
+item.tconstruct.edible.slimeball_blue.name=Slimball
+
+# en: Slimeball
+item.tconstruct.edible.slimeball_magma.name=Slimball
+
+# en: Slimeball
+item.tconstruct.edible.slimeball_pink.name=Slimball
+
+# en: Slimeball
+item.tconstruct.edible.slimeball_purple.name=Slimball
+
+# en: Coagulated Blood Drop
+item.tconstruct.edible.slimedrop_blood.name=Størknet bloddråpe
+
+# en: Gelatinous Slime Drop
+item.tconstruct.edible.slimedrop_blue.name=Geléaktig slimdråpe
+
+# en: Gelatinous Slime Drop
+item.tconstruct.edible.slimedrop_green.name=Geléaktig slimdråpe
+
+# en: Gelatinous Slime Drop
+item.tconstruct.edible.slimedrop_magma.name=Geléaktig slimdråpe
+
+# en: Gelatinous Slime Drop
+item.tconstruct.edible.slimedrop_purple.name=Geléaktig slimdråpe
+
+# en: The Excavator is a broad digging tool. It digs up large areas of soil and snow in a wide range.\nTerraforming!
+item.tconstruct.excavator.desc=Storspaden er et bredt graveverktøy. Den graver opp store flater med jord og snø.\nOmforming av terreng!
+
+# en: Excavator
+item.tconstruct.excavator.name=Storspade
+
+# en: Excavator Head
+item.tconstruct.excavator_head.name=Storspadeblad
+
+# en: Aluminium Brass Item Frame
+item.tconstruct.fancy_frame.alubrass.name=Gjenstandsramme av aluminiumsmessing
+
+# en: Ardite Item Frame
+item.tconstruct.fancy_frame.ardite.name=Gjenstandsramme av arditt
+
+# en: Clear Item Frame
+item.tconstruct.fancy_frame.clear.name=Gjennomsiktig gjenstandsramme
+
+# en: Cobalt Item Frame
+item.tconstruct.fancy_frame.cobalt.name=Gjenstandsramme av kobolt
+
+# en: Golden Item Frame
+item.tconstruct.fancy_frame.gold.name=Gjenstandsramme av gull
+
+# en: Fancy Item Frame
+item.tconstruct.fancy_frame.jewel.name=Fin gjenstandsramme
+
+# en: Manyullyn Item Frame
+item.tconstruct.fancy_frame.manyullyn.name=Gjenstandsramme av manyullyn
+
+# en: Fletching
+item.tconstruct.fletching.name=Styrefjær
+
+# en: The Frying Pan is a heavy weapon with knockback to create some distance. It also goes BOING!\nRight Click: Heavy Blow
+item.tconstruct.frypan.desc=Stekepannen er et tungt våpen med tilbakeslag som skaper litt avstand. Den sier også BOING!\nHøyreklikk: Tungt slag
+
+# en: Frypan
+item.tconstruct.frypan.name=Stekepanne
+
+# en: Full Guard
+item.tconstruct.full_guard.name=Full håndbeskytter
+
+# en: The Hammer is a broad mining tool. It harvests blocks in a wide range.\nAlso effective against undead.
+item.tconstruct.hammer.desc=Hammeren er et bredt gruveverktøy. Den hugger ut blokker over et stort område.\nOgså effektiv mot vandøde.
+
+# en: Hammer
+item.tconstruct.hammer.name=Hammer
+
+# en: Hammer Head
+item.tconstruct.hammer_head.name=Hammerhode
+
+# en: Hand Guard
+item.tconstruct.hand_guard.name=Håndbeskytter
+
+# en: The Hatchet chops up wood and makes short work of leaves. It also makes for a passable weapon.\nChop chop!
+item.tconstruct.hatchet.desc=Håndøksen hugger tre og gjør kort prosess med løv. Den duger også som våpen.\nHugg, hugg!
+
+# en: Hatchet
+item.tconstruct.hatchet.name=Håndøks
+
+# en: Aluminum Brass Ingot
+item.tconstruct.ingots.alubrass.name=Barre av aluminiumsmessing
+
+# en: Ardite Ingot
+item.tconstruct.ingots.ardite.name=Ardittbarre
+
+# en: Cobalt Ingot
+item.tconstruct.ingots.cobalt.name=Koboltbarre
+
+# en: Knightslime Ingot
+item.tconstruct.ingots.knightslime.name=Ridderslimbarre
+
+# en: Slimy yet metallic but also stone? Fascinating!
+item.tconstruct.ingots.knightslime.tooltip=Slimete, men metallisk, og så stein også? Fascinerende!
+
+# en: Manyullyn Ingot
+item.tconstruct.ingots.manyullyn.name=Manyullynbarre
+
+# en: Pigiron Ingot
+item.tconstruct.ingots.pigiron.name=Grisejernbarre
+
+# en: Oink!
+item.tconstruct.ingots.pigiron.tooltip=Nøff!
+
+# en: The Kama is a precision reaping tool, mowing down plants and shearing animals.\nRight Click: Harvest and replant crops
+item.tconstruct.kama.desc=Kamaen er et presist høsteverktøy som slår planter og klipper dyr.\nHøyreklikk: Høst og plant avlinger på nytt
+
+# en: Kama
+item.tconstruct.kama.name=Kama
+
+# en: Kama Head
+item.tconstruct.kama_head.name=Kamablad
+
+# en: Knife Blade
+item.tconstruct.knife_blade.name=Knivblad
+
+# en: Large Plate
+item.tconstruct.large_plate.name=Stor plate
+
+# en: Large Sword Blade
+item.tconstruct.large_sword_blade.name=Stort sverdblad
+
+# en: The Longbow is a powerful long range weapon. It provides high damage but is less mobile than its short brother.\nUses Tinkers' Arrows.
+item.tconstruct.longbow.desc=Langbuen er et kraftig våpen for lange avstander. Den gjør mye skade, men er mindre bevegelig enn sin korte bror.\nBruker Tinkers' piler.
+
+# en: Longbow
+item.tconstruct.longbow.name=Langbue
+
+# en: The Longsword is an offensive weapon. It is often used for charging into battle at full speed.\nRight Click: Lunge
+item.tconstruct.longsword.desc=Langsverdet er et angrepsvåpen. Det brukes ofte til å storme inn i kampen i full fart.\nHøyreklikk: Utfall
+
+# en: Longsword
+item.tconstruct.longsword.name=Langsverd
+
+# en: The Lumber Axe is a broad chopping tool. It can fell entire trees in one swoop or gather wood in a wide range.\nTimber!
+item.tconstruct.lumberaxe.desc=Tømmerøksen er et bredt hoggeverktøy. Den kan felle hele trær med ett hugg eller samle tre over et stort område.\nTre faller!
+
+# en: Lumberaxe
+item.tconstruct.lumberaxe.name=Tømmerøks
+
+# en: Creative Modifier
+item.tconstruct.materials.creative_modifier.name=Kreativ modifikator
+
+# en: Adds an additional modifier
+item.tconstruct.materials.creative_modifier.tooltip=Gir plass til én modifikator til
+
+# en: Dried Brick
+item.tconstruct.materials.dried_brick.name=Tørket murstein
+
+# en: Expander (Vertical)
+item.tconstruct.materials.expander_h.name=Utvider (loddrett)
+
+# en: Do you even lift?
+item.tconstruct.materials.expander_h.tooltip=Trener du i det hele tatt?
+
+# en: Expander (Horizontal)
+item.tconstruct.materials.expander_w.name=Utvider (vannrett)
+
+# en: Don't skip leg day!
+item.tconstruct.materials.expander_w.tooltip=Ikke dropp beindagen!
+
+# en: Mending Moss
+item.tconstruct.materials.mending_moss.name=Reparasjonsmose
+
+# en: Mending Moss Modifier
+item.tconstruct.materials.mending_moss.tooltip=Modifikator: Reparasjonsmose
+
+# en: Ball of Moss
+item.tconstruct.materials.moss.name=Moseball
+
+# en: Right click a Bookshelf with this\nto convert it into Mending Moss.\n§oConsumes 10 Levels
+item.tconstruct.materials.moss.tooltip=Høyreklikk på en bokhylle med denne\nfor å gjøre den om til reparasjonsmose.\n§oBruker 10 nivåer
+
+# en: Mud Brick
+item.tconstruct.materials.mud_brick.name=Leirmurstein
+
+# en: Building blocks for small and big
+item.tconstruct.materials.mud_brick.tooltip=Byggeklosser for store og små
+
+# en: Necrotic Bone
+item.tconstruct.materials.necrotic_bone.name=Nekrotisk bein
+
+# en: Necrotic Modifier
+item.tconstruct.materials.necrotic_bone.tooltip=Modifikator: Nekrotisk
+
+# en: Reinforcement
+item.tconstruct.materials.reinforcement.name=Forsterkning
+
+# en: Reinforced Modifier
+item.tconstruct.materials.reinforcement.tooltip=Modifikator: Forsterket
+
+# en: Seared Brick
+item.tconstruct.materials.seared_brick.name=Svidd murstein
+
+# en: Silky Cloth
+item.tconstruct.materials.silky_cloth.name=Silkemykt stoff
+
+# en: Silky Jewel
+item.tconstruct.materials.silky_jewel.name=Silkemyk juvel
+
+# en: Silktouch Modifier
+item.tconstruct.materials.silky_jewel.tooltip=Modifikator: Silkeberøring
+
+# en: Blue Slime Crystal
+item.tconstruct.materials.slimecrystal_blue.name=Blå slimkrystall
+
+# en: item.tconstruct.materials.slimecrystal_green.tooltip
+item.tconstruct.materials.slimecrystal_blue.tooltip=item.tconstruct.materials.slimecrystal_green.tooltip
+
+# en: Green Slime Crystal
+item.tconstruct.materials.slimecrystal_green.name=Grønn slimkrystall
+
+# en: Used to craft Slime Tools
+item.tconstruct.materials.slimecrystal_green.tooltip=Brukes til å lage slimverktøy
+
+# en: Magma Slime Crystal
+item.tconstruct.materials.slimecrystal_magma.name=Magmaslimkrystall
+
+# en: item.tconstruct.materials.slimecrystal_green.tooltip
+item.tconstruct.materials.slimecrystal_magma.tooltip=item.tconstruct.materials.slimecrystal_green.tooltip
+
+# en: The Cutter Mattock is a versatile farming tool. It is effective on wood, dirt, and plants. It also packs quite a punch.\nRight Click: Hoe ground
+item.tconstruct.mattock.desc=Flåhakken er et allsidig gårdsredskap. Den er effektiv på tre, jord og planter. Den slår også ganske hardt.\nHøyreklikk: Hakk opp jorden
+
+# en: Mattock
+item.tconstruct.mattock.name=Flåhakke
+
+# en: Delicious!
+item.tconstruct.moms_spaghetti.desc=Nydelig!
+
+# en: Mom's Spaghetti
+item.tconstruct.moms_spaghetti.name=Mammas spagetti
+
+# en: §oI guess they're all right... but it's just not the same.\nThey definitely need some sauce, but it has to be red.
+item.tconstruct.moms_spaghetti.tooltip1=§oDe er vel greie nok ... men det er bare ikke det samme.\nDe trenger absolutt litt saus, og den må være rød.
+
+# en: §oSomething is missing.. could use some meat. Mama always used ALL the meat.\nI should get at least three different meat types.
+item.tconstruct.moms_spaghetti.tooltip2=§oNoe mangler ... litt kjøtt hadde vært fint. Mamma brukte alltid ALT kjøttet.\nJeg bør skaffe minst tre ulike slag kjøtt.
+
+# en: §oJust like mama used to make them.
+item.tconstruct.moms_spaghetti.tooltip3=§oAkkurat slik mamma pleide å lage den.
+
+# en: Aluminum Brass Nugget
+item.tconstruct.nuggets.alubrass.name=Klump av aluminiumsmessing
+
+# en: Ardite Nugget
+item.tconstruct.nuggets.ardite.name=Ardittklump
+
+# en: Cobalt Nugget
+item.tconstruct.nuggets.cobalt.name=Koboltklump
+
+# en: Knightslime Nugget
+item.tconstruct.nuggets.knightslime.name=Ridderslimklump
+
+# en: Manyullyn Nugget
+item.tconstruct.nuggets.manyullyn.name=Manyullynklump
+
+# en: Pigiron Nugget
+item.tconstruct.nuggets.pigiron.name=Grisejernklump
+
+# en: Pan
+item.tconstruct.pan_head.name=Panne
+
+# en: Blank Pattern
+item.tconstruct.pattern.blank=Tomt mønster
+
+# en: %s Pattern
+item.tconstruct.pattern.name=Mønster: %s
+
+# en: Pickaxe Head
+item.tconstruct.pick_head.name=Hakkehode
+
+# en: The Pickaxe is a precise mining tool. It is effective on stone and ores.\nIt breaks blocks, OK?
+item.tconstruct.pickaxe.desc=Hakken er et presist gruveverktøy. Den er effektiv på stein og malm.\nDen ødelegger blokker, OK?
+
+# en: Pickaxe
+item.tconstruct.pickaxe.name=Hakke
+
+# en: Piggybackpack
+item.tconstruct.piggybackpack.name=Ryggridesekk
+
+# en: Right-click mobs to pick them up
+item.tconstruct.piggybackpack.tooltip=Høyreklikk på skapninger for å løfte dem opp
+
+# en: The Rapier is a special weapon that relies on quick strikes to defeat foes.\nRight Click: Backpedal
+item.tconstruct.rapier.desc=Kården er et spesielt våpen som satser på raske støt for å beseire fiender.\nHøyreklikk: Hopp bakover
+
+# en: Rapier
+item.tconstruct.rapier.name=Kårde
+
+# en: The Scythe is a broad reaping tool, mowing down plants and foes alike.\nHas an AOE Attack.\nRight Click: Harvest and replant crops
+item.tconstruct.scythe.desc=Ljåen er et bredt høsteverktøy som meier ned både planter og fiender.\nHar et områdeangrep.\nHøyreklikk: Høst og plant avlinger på nytt
+
+# en: Scythe
+item.tconstruct.scythe.name=Ljå
+
+# en: Scythe Head
+item.tconstruct.scythe_head.name=Ljåblad
+
+# en: Shard
+item.tconstruct.shard.name=Skår
+
+# en: Sharpening Kit
+item.tconstruct.sharpening_kit.name=Slipesett
+
+# en: Combine with a flint\nUpgrades your tool to the material's mining level.
+item.tconstruct.sharpening_kit.tooltip=Sett sammen med flint\nOppgraderer verktøyet til materialets gruvenivå.
+
+# en: The Shortbow is a quick and nimble weapon. It allows for fast movements while shooting arrows at a rapid rate.\nUses Tinkers' Arrows.
+item.tconstruct.shortbow.desc=Kortbuen er et raskt og smidig våpen. Du kan bevege deg fort mens du skyter piler i høyt tempo.\nBruker Tinkers' piler.
+
+# en: Shortbow
+item.tconstruct.shortbow.name=Kortbue
+
+# en: The Shovel digs up dirt. It is effective on dirt, sand, gravel and snow.\nJust don't dig your own grave!
+item.tconstruct.shovel.desc=Spaden graver opp jord. Den er effektiv på jord, sand, grus og snø.\nBare ikke grav din egen grav!
+
+# en: Shovel
+item.tconstruct.shovel.name=Spade
+
+# en: Shovel Head
+item.tconstruct.shovel_head.name=Spadeblad
+
+# en: The Shuriken is a fast, short ranged throwing weapon. It has high quantities but low damage.\nCan be thrown from the off-hand.
+item.tconstruct.shuriken.desc=Shurikenen er et raskt kastevåpen med kort rekkevidde. Du får mange, men de gjør lite skade.\nKan kastes med den andre hånden.
+
+# en: Shuriken
+item.tconstruct.shuriken.name=Shuriken
+
+# en: Sign Plate
+item.tconstruct.sign_head.name=Skiltplate
+
+# en: Congealed Blood Boots
+item.tconstruct.slime_boots.blood.name=Størknede blodstøvler
+
+# en: Slime Boots
+item.tconstruct.slime_boots.blue.name=Slimstøvler
+
+# en: Slime Boots
+item.tconstruct.slime_boots.green.name=Slimstøvler
+
+# en: Slime Boots
+item.tconstruct.slime_boots.magma.name=Slimstøvler
+
+# en: Slime Boots
+item.tconstruct.slime_boots.pink.name=Slimstøvler
+
+# en: Slime Boots
+item.tconstruct.slime_boots.purple.name=Slimstøvler
+
+# en: Makes you bounce when landing
+item.tconstruct.slime_boots.tooltip=Får deg til å sprette når du lander
+
+# en: Congealed Bloodsling
+item.tconstruct.slimesling.blood.name=Størknet blodslynge
+
+# en: Slimesling
+item.tconstruct.slimesling.blue.name=Slimslynge
+
+# en: Slimesling
+item.tconstruct.slimesling.green.name=Slimslynge
+
+# en: Slimesling
+item.tconstruct.slimesling.magma.name=Slimslynge
+
+# en: Slimesling
+item.tconstruct.slimesling.pink.name=Slimslynge
+
+# en: Slimesling
+item.tconstruct.slimesling.purple.name=Slimslynge
+
+# en: Charge up, aim low, get flinging!\nUse Slime Boots if you value your life!
+item.tconstruct.slimesling.tooltip=Lad opp, sikt lavt og fyr løs!\nBruk slimstøvler hvis du har livet kjært!
+
+# en: Cold Dried Noodles
+item.tconstruct.spaghetti.cold.name=Kalde, tørkede nudler
+
+# en: Well, that's better, but they still taste gross.\nWarming them up should make them edible.\nThey might even be good enough to get you off your weak knees.
+item.tconstruct.spaghetti.cold.tooltip=Vel, det er bedre, men de smaker fortsatt vondt.\nVarmer du dem opp, blir de nok spiselige.\nKanskje til og med gode nok til å få deg opp på de svake knærne.
+
+# en: Impossibly Hard Wheat Sticks
+item.tconstruct.spaghetti.hard.name=Umulig harde hvetepinner
+
+# en: Completely inedible like that.\nThey need to be softened up, even your sweaty palms aren't enough for that.\nThey should probably soak in some water for a while.
+item.tconstruct.spaghetti.hard.tooltip=Helt uspiselige slik.\nDe må mykes opp, og selv de svette håndflatene dine er ikke nok til det.\nDe bør nok ligge i vann en stund.
+
+# en: Soggy Noodles
+item.tconstruct.spaghetti.soggy.name=Gjennombløte nudler
+
+# en: Now they're all wet, even your spaghetti arms can bend them now.\nLet's hang them up and get them dry.
+item.tconstruct.spaghetti.soggy.tooltip=Nå er de helt våte, og selv spagettiarmene dine klarer å bøye dem.\nLa oss henge dem opp til tørk.
+
+# en: Stone Rod
+item.tconstruct.stone_stick.name=Steinpinne
+
+# en: Sword Blade
+item.tconstruct.sword_blade.name=Sverdblad
+
+# en: EFLN
+item.tconstruct.throwball.efln.name=EFLN
+
+# en: Explodes! Safe for mining
+item.tconstruct.throwball.efln.tooltip=Eksploderer! Trygg til gruvedrift
+
+# en: Glowball
+item.tconstruct.throwball.glow.name=Glødeball
+
+# en: Not suited for consumption.
+item.tconstruct.throwball.glow.tooltip=Ikke egnet til å spise.
+
+# en: Tool Rod
+item.tconstruct.tool_rod.name=Verktøyskaft
+
+# en: Tough Binding
+item.tconstruct.tough_binding.name=Solid binding
+
+# en: Tough Tool Rod
+item.tconstruct.tough_tool_rod.name=Solid verktøyskaft
+
+# en: Wide Guard
+item.tconstruct.wide_guard.name=Bred parerplate
+
+# en: Slower, cheaper variant of the hopper
+item.tconstruct.wooden_hopper.tooltip=En langsommere og billigere variant av trakten
+
+# en: Tinkers' Gadgets
+itemGroup.TinkerGadgets=Tinkers' dingser
+
+# en: Tinkers' General Items
+itemGroup.TinkerGeneral=Tinkers' diverse
+
+# en: Tinkers' Smeltery
+itemGroup.TinkerSmeltery=Tinkers' smelteverk
+
+# en: Tinkers' Toolparts
+itemGroup.TinkerToolParts=Tinkers' verktøydeler
+
+# en: Tinkers' Tools
+itemGroup.TinkerTools=Tinkers' verktøy
+
+# en: Tinkers' World
+itemGroup.TinkerWorld=Tinkers' verden
+
+# en: Ardite
+material.ardite.name=Arditt
+
+# en: Blazerod
+material.blaze.name=Flammestav
+
+# en: Blue Slime
+material.blueslime.name=Blått slim
+
+# en: Slime %s
+material.blueslime.prefix=%s av slim
+
+# en: Bone
+material.bone.name=Bein
+
+# en: Bronze
+material.bronze.name=Bronse
+
+# en: Cactus
+material.cactus.name=Kaktus
+
+# en: Cobalt
+material.cobalt.name=Kobolt
+
+# en: Copper
+material.copper.name=Kobber
+
+# en: Electrum
+material.electrum.name=Elektrum
+
+# en: Endrod
+material.endrod.name=End-stav
+
+# en: End
+material.endstone.name=Ende
+
+# en: Feather
+material.feather.name=Fjær
+
+# en: Firewood
+material.firewood.name=Ildtre
+
+# en: Flint
+material.flint.name=Flint
+
+# en: Ice
+material.ice.name=Is
+
+# en: Iron
+material.iron.name=Jern
+
+# en: Knightslime
+material.knightslime.name=Ridderslim
+
+# en: Lead
+material.lead.name=Bly
+
+# en: Leaf
+material.leaf.name=Løv
+
+# en: Magma Slime
+material.magmaslime.name=Magmaslim
+
+# en: Manyullyn
+material.manyullyn.name=Manyullyn
+
+# en: Netherrack
+material.netherrack.name=Netherrack
+
+# en: Obsidian
+material.obsidian.name=Obsidian
+
+# en: Paper
+material.paper.name=Papir
+
+# en: Pig Iron
+material.pigiron.name=Grisejern
+
+# en: Prismarine
+material.prismarine.name=Prismarin
+
+# en: Reeds
+material.reed.name=Siv
+
+# en: Silver
+material.silver.name=Sølv
+
+# en: Slime
+material.slime.name=Slim
+
+# en: Slimeleaf
+material.slimeleaf_blue.name=Slimblad
+
+# en: material.slimeleaf_blue.name
+material.slimeleaf_orange.name=material.slimeleaf_blue.name
+
+# en: material.slimeleaf_blue.name
+material.slimeleaf_purple.name=material.slimeleaf_blue.name
+
+# en: Slimevine
+material.slimevine_blue.name=Slimranke
+
+# en: material.slimevine_blue.name
+material.slimevine_orange.name=material.slimevine_blue.name
+
+# en: material.slimevine_blue.name
+material.slimevine_purple.name=material.slimevine_blue.name
+
+# en: Sponge
+material.sponge.name=Svamp
+
+# en: Steel
+material.steel.name=Stål
+
+# en: Stone
+material.stone.name=Stein
+
+# en: String
+material.string.name=Tråd
+
+# en: Vines
+material.vine.name=Lianer
+
+# en: Wood
+material.wood.name=Tre
+
+# en: Wooden %s
+material.wood.prefix=%s av tre
+
+# en: Mending moss requires at least %s levels
+message.mending_moss.not_enough_levels=Reparasjonsmose krever minst %s nivåer
+
+# en: Mob cannot be picked up
+message.piggybackpack.cannot_pick_up=Skapningen kan ikke løftes opp
+
+# en: §oThe stats feel off...§r\n..as if they're changing! Maybe time will tell?
+modifier.alien.desc=§oVerdiene virker rare ...§r\n..som om de endrer seg! Kanskje tiden vil vise?
+
+# en: Alien
+modifier.alien.name=Fremmed
+
+# en: §oIt's getting wet in here!§r\nThe tool is unhindered by water and loves rainy evenings.
+modifier.aquadynamic.desc=§oDet begynner å bli vått her!§r\nVann hindrer ikke verktøyet, og det elsker regnfulle kvelder.
+
+# en: Aquadynamic
+modifier.aquadynamic.name=Vannvant
+
+# en: §oTurn up the heat!§r\nThe tool works better in hotter environments.
+modifier.aridiculous.desc=§oSkru opp varmen!§r\nVerktøyet virker bedre i varme omgivelser.
+
+# en: Aridiculous
+modifier.aridiculous.name=Ørkenvant
+
+# en: §oA furnace in tool form!§r\nHarvested blocks get smelted.
+modifier.autosmelt.desc=§oEn smelteovn i verktøyform!§r\nBlokker du hugger ut, blir smeltet.
+
+# en: Autosmelt
+modifier.autosmelt.name=Selvsmeltende
+
+# en: §oBACON!§r\nHitting things sometimes gives bacon.
+modifier.baconlicious.desc=§oBACON!§r\nNår du slår noe, får du av og til bacon.
+
+# en: Baconlicious
+modifier.baconlicious.name=Baconlekker
+
+# en: §oAnti-Spider!§r\nDeal massive damage to spiders.
+modifier.bane_of_arthopods.desc=§oMot edderkopper!§r\nGjør enorm skade på edderkopper.
+
+# en: Vs Spiders: +%s
+modifier.bane_of_arthopods.extra=Mot edderkopper: +%s
+
+# en: Bane of Arthropods
+modifier.bane_of_arthopods.name=Leddyrbane
+
+# en: §oOff with his head!§r\nEach level adds a 10% chance to get the enemies head on kill.
+modifier.beheading.desc=§oAv med hodet!§r\nHvert nivå gir 10% større sjanse for å få hodet til fienden du dreper.
+
+# en: Beheading
+modifier.beheading.name=Halshugging
+
+# en: §oKa-Boom!§r\nYou can break non-effective blocks like normal blocks, but they might get destroyed.
+modifier.blasting.desc=§oKaboom!§r\nDu kan ødelegge blokker verktøyet ikke er laget for, like fort som andre, men de kan bli ødelagt.
+
+# en: Blast Power: %s
+modifier.blasting.extra=Sprengkraft: %s
+
+# en: Blasting
+modifier.blasting.name=Sprengende
+
+# en: §oThis side up!§r\nProjectiles have a 50% chance to break on impact.
+modifier.breakable.desc=§oDenne siden opp!§r\nProsjektiler har 50% sjanse for å knekke når de treffer.
+
+# en: Breakable
+modifier.breakable.name=Skjør
+
+# en: §oMore bang for your buck!§r\nIncreases durability gained when repairing the tool.
+modifier.cheap.desc=§oMer for pengene!§r\nØker holdbarheten du får når du reparerer verktøyet.
+
+# en: Cheap
+modifier.cheap.name=Billig
+
+# en: §oCheeky!§r\nStone is bad. Your tool has less durability.
+modifier.cheapskate.desc=§oFrekt!§r\nStein er dårlig. Verktøyet ditt har mindre holdbarhet.
+
+# en: Cheapskate
+modifier.cheapskate.name=Gjerrigknark
+
+# en: §oSavage!§r\nDeal increased damage to targets at full health.
+modifier.coldblooded.desc=§oBrutalt!§r\nGjør mer skade på mål med fullt liv.
+
+# en: Cold-Blooded
+modifier.coldblooded.name=Kaldblodig
+
+# en: §oArmor is for cowards!§r\nBonus damage against unarmored targets.
+modifier.crude.desc=§oRustning er for feiginger!§r\nEkstra skade på mål uten rustning.
+
+# en: Vs Unarmored: +%s
+modifier.crude.extra=Mot dem uten rustning: +%s
+
+# en: Crude
+modifier.crude.name=Rå
+
+# en: §oCrumble rumble rumble§r\nThe tool breaks soft blocks that don't need a tool faster.
+modifier.crumbling.desc=§oSmuldre buldre buldre§r\nVerktøyet ødelegger myke blokker som ikke krever verktøy, raskere.
+
+# en: Crumbling
+modifier.crumbling.name=Smuldrende
+
+# en: §oHard...er.§r\nYour tool lasts longer when it has less durability.
+modifier.dense.desc=§oHard ... ere.§r\nVerktøyet varer lenger når det har mindre holdbarhet igjen.
+
+# en: Dense
+modifier.dense.name=Tett
+
+# en: §oShiny!§r\nIncreased durability!
+modifier.diamond.desc=§oSkinnende!§r\nØkt holdbarhet!
+
+# en: Diamond
+modifier.diamond.name=Diamant
+
+# en: §oDoesn't taste as good as it sounds.§r\nYour tool lasts longer ...most of the time.
+modifier.duritos.desc=§oSmaker ikke så godt som det høres ut.§r\nVerktøyet varer lenger ... som regel.
+
+# en: Duritae
+modifier.duritos.name=Duritae
+
+# en: §oGreen Power!§r\nRenewable resources are so good, they regenerate by themselves!
+modifier.ecological.desc=§oGrønn kraft!§r\nFornybare ressurser er så bra at de fornyer seg av seg selv!
+
+# en: Ecological
+modifier.ecological.name=Økologisk
+
+# en: §oFancy!§r\nIncreases durability depending on base stats!
+modifier.emerald.desc=§oFint!§r\nØker holdbarheten ut fra grunnverdiene!
+
+# en: Emerald
+modifier.emerald.name=Smaragd
+
+# en: §oAnti-Teleport!§r\nPrevents Endermen from teleporting around for a short time.
+modifier.enderference.desc=§oIngen teleportering!§r\nHindrer endermenn i å teleportere en kort stund.
+
+# en: Enderference
+modifier.enderference.name=Ender-forstyrrelse
+
+# en: §oQuantum speed!§r\nProjectiles instantly travel to their destination.
+modifier.endspeed.desc=§oKvantefart!§r\nProsjektiler når målet med en gang.
+
+# en: Endspeed
+modifier.endspeed.name=Ender-fart
+
+# en: §oFree bonus XP!§r\nYou gain additional XP.
+modifier.established.desc=§oGratis bonus-XP!§r\nDu får ekstra XP.
+
+# en: Well-Established
+modifier.established.name=Veletablert
+
+# en: §oLike magic, but better!§r\nEmbossed with the power of %s, obtaining some of its traits.
+modifier.extratrait.desc=§oSom magi, bare bedre!§r\nPreget med kraften fra %s og har fått noen av egenskapene.
+
+# en: Embossment
+modifier.extratrait.name=Preging
+
+# en: §oSo hot right now!§r\nBonus fire damage, sets your enemies on fire.
+modifier.fiery.desc=§oSå hett akkurat nå!§r\nEkstra brannskade, setter fyr på fiendene dine.
+
+# en: Fire Damage: +%s
+modifier.fiery.extra=Brannskade: +%s
+
+# en: Burn Duration: %ss
+modifier.fiery.extra2=Brenntid: %ss
+
+# en: Fiery
+modifier.fiery.name=Flammende
+
+# en: §oSomething's fishy...§r\nAttaching fins to the projectiles makes them travel like normal underwater.
+modifier.fins.desc=§oHer er det noe fiskete ...§r\nMed finner beveger prosjektilene seg som normalt under vann.
+
+# en: Fins
+modifier.fins.name=Finner
+
+# en: §oCan't have enough fire!§r\nBlocking blocks fire damage and getting hit sets the attacker on fire.
+modifier.flammable.desc=§oDet blir aldri nok ild!§r\nBlokkering stopper brannskade, og den som treffer deg, tar fyr.
+
+# en: Flammable
+modifier.flammable.name=Brennbar
+
+# en: §oHarder, better, faster, stronger!§r\nMining level increased to the same level as %s.
+modifier.fortify.desc=§oHardere, bedre, raskere, sterkere!§r\nGruvenivået er økt til samme nivå som %s.
+
+# en: Fortified
+modifier.fortify.name=Befestet
+
+# en: §oHurt!§r\nYour tools damage is increased.
+modifier.fractured.desc=§oAu!§r\nVerktøyet gjør mer skade.
+
+# en: Fractured
+modifier.fractured.name=Splintret
+
+# en: §oWinter is Coming§r\nSuccessful hits slow your target more and more.
+modifier.freezing.desc=§oVinteren kommer§r\nTreff sinker målet mer og mer.
+
+# en: Freezing
+modifier.freezing.name=Frysende
+
+# en: §oShine bright§r\nWhenever it gets too dark your tool sacrifices a part of itself to light up your way.
+modifier.glowing.desc=§oSkinn klart§r\nNår det blir for mørkt, ofrer verktøyet en del av seg selv for å lyse opp veien din.
+
+# en: Glowing
+modifier.glowing.name=Glødende
+
+# en: §oExpand!§r\nIncreases the height of the area affected by your tool. The effect is tool specific.
+modifier.harvestheight.desc=§oUtvid!§r\nØker høyden på området verktøyet virker på. Effekten avhenger av verktøyet.
+
+# en: Height++
+modifier.harvestheight.name=Høyde++
+
+# en: §oExpand!§r\nIncreases the width of the area affected by your tool. The effect is tool specific.
+modifier.harvestwidth.desc=§oUtvid!§r\nØker bredden på området verktøyet virker på. Effekten avhenger av verktøyet.
+
+# en: Width++
+modifier.harvestwidth.name=Bredde++
+
+# en: §oWeeeeeee!§r\nThe redstone impulse when using your tool motivates your tool to move even faster.
+modifier.haste.desc=§oJippiiii!§r\nRedstone-impulsen når du bruker verktøyet, får det til å gå enda raskere.
+
+# en: Bonus-Speed: +%s
+modifier.haste.extra=Ekstra fart: +%s
+
+# en: Haste
+modifier.haste.name=Hast
+
+# en: Haster
+modifier.haste.name2=Raskere
+
+# en: Hastest
+modifier.haste.name3=Raskest
+
+# en: Hastester
+modifier.haste.name4=Raskestere
+
+# en: Hastestest
+modifier.haste.name5=Raskesterest
+
+# en: §oDo you even lift?§r\nPrevents knockback.
+modifier.heavy.desc=§oTrener du i det hele tatt?§r\nHindrer at du blir slått bakover.
+
+# en: Heavy
+modifier.heavy.name=Tung
+
+# en: §oFrom down below!§r\nDeal bonus damage to non-Nether mobs.
+modifier.hellish.desc=§oNedenfra!§r\nGjør ekstra skade på skapninger utenfor Nether.
+
+# en: Vs Non-Nether: +%s
+modifier.hellish.extra=Mot skapninger utenfor Nether: +%s
+
+# en: Hellish
+modifier.hellish.name=Helvetes
+
+# en: §oRadiant!§r\nDeal bonus damage to undead enemies.
+modifier.holy.desc=§oStrålende!§r\nGjør ekstra skade på vandøde fiender.
+
+# en: modifier.smite.extra
+modifier.holy.extra=modifier.smite.extra
+
+# en: Holy
+modifier.holy.name=Hellig
+
+# en: §oFree like the wind§r\nProjectiles move slower but don't mind gravity as much.
+modifier.hovering.desc=§oFri som vinden§r\nProsjektiler går langsommere, men bryr seg ikke så mye om tyngdekraften.
+
+# en: Hovering
+modifier.hovering.name=Svevende
+
+# en: §oDevour!§r\nDuring combat you deal more and more damage but also consume more and more durability.
+modifier.insatiable.desc=§oSluk!§r\nI kamp gjør du mer og mer skade, men bruker også mer og mer holdbarhet.
+
+# en: Insatiable
+modifier.insatiable.name=Umettelig
+
+# en: §oMoves like jagged!§r\nEvery point durability lost increases damage.
+modifier.jagged.desc=§oBeveger seg taggete!§r\nHvert tapte poeng holdbarhet øker skaden.
+
+# en: Jagged Damage: +%s
+modifier.jagged.extra=Taggete skade: +%s
+
+# en: Jagged
+modifier.jagged.name=Taggete
+
+# en: §oHomerun!§r\nTeach things how to fly - the cool way.
+modifier.knockback.desc=§oHomerun!§r\nLær ting å fly - på den kule måten.
+
+# en: Knockback
+modifier.knockback.name=Tilbakeslag
+
+# en: §oSwift like the wind!§r\nIncreases the overall speed of your tool when mining and attacking.
+modifier.lightweight.desc=§oRask som vinden!§r\nØker farten på verktøyet både når du graver og når du angriper.
+
+# en: Bonus Speed: +%s
+modifier.lightweight.extra=Ekstra fart: +%s
+
+# en: Lightweight
+modifier.lightweight.name=Lett
+
+# en: §oShiny!§r\nYou're getting all the nice things. And a lot of them.
+modifier.luck.desc=§oSkinnende!§r\nDu får alle de fine tingene. Og mange av dem.
+
+# en: Luck
+modifier.luck.name=Flaks
+
+# en: §oHow do they work?!§r\nHitting things attracts nearby things?!
+modifier.magnetic.desc=§oHvordan virker de?!§r\nNår du slår noe, trekkes ting i nærheten til?!
+
+# en: Magnetic
+modifier.magnetic.name=Magnetisk
+
+# en: §oIt's alive!§r\nPicked up XP is stored in the tool. It will slowly use up the XP to regenerate durability.
+modifier.mending_moss.desc=§oDen lever!§r\nXP du plukker opp, lagres i verktøyet. Det bruker sakte opp XP for å få tilbake holdbarhet.
+
+# en: Stored XP: %d
+modifier.mending_moss.extra=Lagret XP: %d
+
+# en: Mending Moss
+modifier.mending_moss.name=Reparasjonsmose
+
+# en: §oFaster, keep going!§r\nMining blocks increases your speed, as long as you keep going.
+modifier.momentum.desc=§oRaskere, fortsett!§r\nDu blir raskere av å grave ut blokker, så lenge du ikke stopper.
+
+# en: Momentum
+modifier.momentum.name=Driv
+
+# en: §oI feel so Alive!!§r\nHitting enemies returns health to you depending on damage dealt.
+modifier.necrotic.desc=§oJeg føler meg så levende!!§r\nNår du treffer fiender, får du tilbake liv ut fra skaden du gjør.
+
+# en: Lifesteal: +%s
+modifier.necrotic.extra=Livstapping: +%s
+
+# en: Necrotic
+modifier.necrotic.name=Nekrotisk
+
+# en: §oSo much stone, must see it all!§r\nYour tool loves stone, it literally wants to absorb it (for durability).
+modifier.petramor.desc=§oSå mye stein, jeg må se alt!§r\nVerktøyet elsker stein og vil bokstavelig talt suge den i seg (som holdbarhet).
+
+# en: Petramor
+modifier.petramor.name=Steinelsker
+
+# en: §oNot exactly lead-free!§r\nPoisons enemies on hit.
+modifier.poisonous.desc=§oIkke akkurat blyfri!§r\nForgifter fiender når du treffer.
+
+# en: Poisonous
+modifier.poisonous.name=Giftig
+
+# en: §oOuch!§r\nNobody is safe from those thorns, they always hurt.
+modifier.prickly.desc=§oAu!§r\nIngen er trygge for disse tornene, de gjør alltid vondt.
+
+# en: Prickly
+modifier.prickly.name=Stikkende
+
+# en: §oSo strong!§r\nEach level adds a %s chance to not use durability.
+modifier.reinforced.desc=§oSå sterk!§r\nHvert nivå gir %s sjanse for at holdbarhet ikke brukes.
+
+# en: Reinforced: %s
+modifier.reinforced.extra=Forsterket: %s
+
+# en: Reinforced
+modifier.reinforced.name=Forsterket
+
+# en: Unbreakable
+modifier.reinforced.unbreakable=Uknuselig
+
+# en: §oCan even cut words!§r\nHitting an enemy leaves them bleeding for a short time.
+modifier.sharp.desc=§oKan til og med kutte ord!§r\nFiender du treffer, blør en kort stund.
+
+# en: Sharp
+modifier.sharp.name=Skarp
+
+# en: §oOuch!§r\nSo sharp, it hurts to look at it.
+modifier.sharpness.desc=§oAu!§r\nSå skarp at det gjør vondt å se på den.
+
+# en: Sharp
+modifier.sharpness.name=Skarp
+
+# en: Sharper
+modifier.sharpness.name2=Skarpere
+
+# en: Sharpest
+modifier.sharpness.name3=Skarpest
+
+# en: Sharpester
+modifier.sharpness.name4=Skarpestere
+
+# en: Sharpestest
+modifier.sharpness.name5=Skarpesterest
+
+# en: §oBzzzzzt!§r\nRunning around, breaking blocks or hitting things charges your tool. Hitting an enemy discharges it, dealing damage and providing a speed boost. Mining a block discharges it, giving a mining speed boost.
+modifier.shocking.desc=§oBzzzzzt!§r\nÅ løpe rundt, ødelegge blokker eller slå ting lader opp verktøyet. Treffer du en fiende, lades det ut, gjør skade og gir deg mer fart. Graver du ut en blokk, lades det ut og gir deg raskere graving.
+
+# en: Shocking
+modifier.shocking.name=Støtende
+
+# en: §oUp up and away!§r\nHitting foes causes them to float away.
+modifier.shulking.desc=§oOpp og bort!§r\nFiender du treffer, svever av sted.
+
+# en: Float Duration: %ss
+modifier.shulking.extra=Svevetid: %ss
+
+# en: Shulking
+modifier.shulking.name=Shulkeraktig
+
+# en: §oSmooth as silk!§r\nMined blocks drop themselves instead of the usual items.
+modifier.silktouch.desc=§oMyk som silke!§r\nBlokker du graver ut, slipper seg selv i stedet for det vanlige.
+
+# en: Silktouch
+modifier.silktouch.name=Silkeberøring
+
+# en: §oEww, gooey!§r\nIt'll wash off.
+modifier.slimey.desc=§oÆsj, klissete!§r\nDet går av i vask.
+
+# en: Slimey
+modifier.slimey.name=Slimete
+
+# en: §oFor Justice!§r\nDeal massive damage to undead.
+modifier.smite.desc=§oFor rettferdigheten!§r\nGjør enorm skade på vandøde.
+
+# en: Vs Undead: +%s
+modifier.smite.extra=Mot vandøde: +%s
+
+# en: Smite
+modifier.smite.name=Hellig slag
+
+# en: §oA merry couple!§r\nYou love your tool. Not even death can part you.
+modifier.soulbound.desc=§oEt lykkelig par!§r\nDu elsker verktøyet ditt. Ikke engang døden kan skille dere.
+
+# en: Soulbound
+modifier.soulbound.name=Sjelebundet
+
+# en: §oAll the meat!§r\nIncreases the nourishment value
+modifier.spaghetti_meat.desc=§oAlt kjøttet!§r\nØker næringsverdien
+
+# en: with Meat
+modifier.spaghetti_meat.name=med kjøtt
+
+# en: §oWith beets by mom§r\nIncreases the saturation
+modifier.spaghetti_sauce.desc=§oMed rødbeter fra mamma§r\nØker metningen
+
+# en: with Sauce
+modifier.spaghetti_sauce.name=med saus
+
+# en: §o200% cooler with spikes!§r\nBlocking and getting hurt deals damage to the attacker.
+modifier.spiky.desc=§o200% kulere med pigger!§r\nNår du blokkerer og blir skadet, tar angriperen skade.
+
+# en: Spiky
+modifier.spiky.name=Piggete
+
+# en: §oA souvenir for your enemies!§r\nHit them more to deal more damage.
+modifier.splintering.desc=§oEn suvenir til fiendene dine!§r\nTreff dem flere ganger for å gjøre mer skade.
+
+# en: Splintering
+modifier.splintering.name=Splintrende
+
+# en: §oOuch!§r\nBe careful not to catch a splinter!
+modifier.splinters.desc=§oAu!§r\nPass deg så du ikke får en flis!
+
+# en: Splinters
+modifier.splinters.name=Fliser
+
+# en: §oTwo for one!§r\nThe sudden acceleration of releasing an arrow might cause it to split into two.
+modifier.splitting.desc=§oTo for én!§r\nDen plutselige farten når du slipper en pil, kan få den til å dele seg i to.
+
+# en: Splitting
+modifier.splitting.name=Kløyvende
+
+# en: §oCute.§r\nYour tool is so soft and squeaky it gained silktouch, but deals no damage.
+modifier.squeaky.desc=§oSøtt.§r\nVerktøyet er så mykt og pipende at det har fått silkeberøring, men det gjør ingen skade.
+
+# en: Squeaky
+modifier.squeaky.name=Pipende
+
+# en: §oUnmoving!§r\nBlocking reduces the damage taken even more.
+modifier.stiff.desc=§oUrokkelig!§r\nBlokkering demper skaden enda mer.
+
+# en: Stiff
+modifier.stiff.name=Stiv
+
+# en: §oYour tool absolutely loves stone!§r\nThe tool mines faster as it wears out, but does less damage.
+modifier.stonebound.desc=§oVerktøyet ditt elsker stein!§r\nDet graver raskere etter hvert som det slites, men gjør mindre skade.
+
+# en: Stonebound Speed: +%s
+modifier.stonebound.extra=Steinbundet fart: +%s
+
+# en: Stonebound
+modifier.stonebound.name=Steinbundet
+
+# en: §oTurn up the heat!§r\nDeal bonus damage to enemies on fire.
+modifier.superheat.desc=§oSkru opp varmen!§r\nGjør ekstra skade på fiender som brenner.
+
+# en: Vs Burning: +%s
+modifier.superheat.extra=Mot brennende: +%s
+
+# en: Superheat
+modifier.superheat.name=Overopphetet
+
+# en: §oOm Nom Nom§r\nSmells so good.. You'd rather eat your tool than starve.
+modifier.tasty.desc=§oNam nam nam§r\nLukter så godt ... Du ville heller spise verktøyet enn å sulte.
+
+# en: Tasty
+modifier.tasty.name=Smakfull
+
+# en: §oAbomination!§r\nThe tool mines faster the higher its mining level is above the required one.
+modifier.unnatural.desc=§oVederstyggelighet!§r\nVerktøyet graver raskere jo høyere gruvenivået er over det som kreves.
+
+# en: Unnatural
+modifier.unnatural.name=Unaturlig
+
+# en: §oYuck!§r\nEntangle your foes in cobwebs, slowing them.
+modifier.webbed.desc=§oÆsj!§r\nFang fiendene i spindelvev så de blir langsommere.
+
+# en: Webbed
+modifier.webbed.name=Innspunnet
+
+# en: §oIntellectual!§r\nMore words. More Modifiers. It's only logical!
+modifier.writable.desc=§oIntellektuelt!§r\nFlere ord. Flere modifikatorer. Det er bare logisk!
+
+# en: Writable
+modifier.writable.name=Skrivbar
+
+# en: Casting Recipe
+option.tconstruct.casting=Støpeoppskrift
+
+# en: Recipe Progress
+option.tconstruct.progress=Fremdrift for oppskrift
+
+# en: Tank Liquid
+option.tconstruct.tank=Væske i tank
+
+# en: Piggybacking
+potion.carry=Bærer på ryggen
+
+# en: Bonus damage dealt on hit.\nThe force of the arrow.
+stat.bow.damage.desc=Ekstra skade ved treff.\nKraften i pilen.
+
+# en: Bonus Damage
+stat.bow.damage.name=Ekstra skade
+
+# en: How fast you can draw the bow.
+stat.bow.drawspeed.desc=Hvor raskt du kan spenne buen.
+
+# en: Drawspeed
+stat.bow.drawspeed.name=Spennfart
+
+# en: Bow
+stat.bow.name=Bue
+
+# en: How far the projectile can be propelled.
+stat.bow.range.desc=Hvor langt prosjektilet kan skytes.
+
+# en: Range Multiplier
+stat.bow.range.name=Rekkeviddefaktor
+
+# en: Tool durability will be multiplied by this.
+stat.bowstring.modifier.desc=Verktøyets holdbarhet ganges med dette.
+
+# en: Modifier
+stat.bowstring.modifier.name=Modifikator
+
+# en: Bowstring
+stat.bowstring.name=Buestreng
+
+# en: How much durability this part contributes when used as an accessory.
+stat.extra.durability.desc=Hvor mye holdbarhet denne delen gir når den brukes som tilbehør.
+
+# en: stat.head.durability.name
+stat.extra.durability.name=stat.head.durability.name
+
+# en: Extra
+stat.extra.name=Ekstra
+
+# en: How stable the flight path will be using this fletching.\nAffects the overall accuracy of the projectile.
+stat.fletching.accuracy.desc=Hvor stabil flukten blir med denne styrefjæren.\nPåvirker prosjektilets treffsikkerhet.
+
+# en: Accuracy
+stat.fletching.accuracy.name=Treffsikkerhet
+
+# en: How many arrows you can craft with this.\nProjectile ammo will be multiplied by this.
+stat.fletching.modifier.desc=Hvor mange piler du kan lage med dette.\nAntall prosjektiler ganges med dette.
+
+# en: Modifier
+stat.fletching.modifier.name=Modifikator
+
+# en: Fletching
+stat.fletching.name=Styrefjær
+
+# en: How well the material can be held.\nTool durability will be changed by this amount.
+stat.handle.durability.desc=Hvor godt materialet ligger i hånden.\nVerktøyets holdbarhet endres med dette.
+
+# en: stat.head.durability.name
+stat.handle.durability.name=stat.head.durability.name
+
+# en: How suitable the tool material is as a handle.\nThe total durability of the tool will be multiplied by this.
+stat.handle.modifier.desc=Hvor godt materialet egner seg som skaft.\nVerktøyets samlede holdbarhet ganges med dette.
+
+# en: Modifier
+stat.handle.modifier.name=Modifikator
+
+# en: Handle
+stat.handle.name=Skaft
+
+# en: Base value for attack calculations.\nThe end result depends on the tool itself and the other components used.
+stat.head.attack.desc=Grunnverdi for utregning av angrep.\nResultatet avhenger av verktøyet selv og de andre delene.
+
+# en: Attack
+stat.head.attack.name=Angrep
+
+# en: The base-value for durability calculations.\nUsually an integral part to the overall durability of a tool.
+stat.head.durability.desc=Grunnverdien for utregning av holdbarhet.\nVanligvis en viktig del av verktøyets samlede holdbarhet.
+
+# en: Durability
+stat.head.durability.name=Holdbarhet
+
+# en: What range of blocks a tool with a tool head of this material can mine.
+stat.head.harvestlevel.desc=Hvilke blokker et verktøy med et hode av dette materialet kan grave ut.
+
+# en: Mining Level
+stat.head.harvestlevel.name=Gruvenivå
+
+# en: How fast a tool with a tool head of this material can mine blocks.\nMay be influenced by other toolparts.
+stat.head.miningspeed.desc=Hvor raskt et verktøy med et hode av dette materialet kan grave ut blokker.\nKan påvirkes av andre verktøydeler.
+
+# en: Mining Speed
+stat.head.miningspeed.name=Gravefart
+
+# en: Head
+stat.head.name=Hode
+
+# en: Axe Level
+stat.mattock.axelevel.name=Øksenivå
+
+# en: Shovel Level
+stat.mattock.shovellevel.name=Spadenivå
+
+# en: Ammo
+stat.projectile.ammo.name=Ammunisjon
+
+# en: Projectile
+stat.projectile.name=Prosjektil
+
+# en: How many arrows you can get out of it.\nThis much flat ammo will be added.
+stat.shaft.ammo.desc=Hvor mange piler du får ut av det.\nSå mye ammunisjon legges til.
+
+# en: Bonus-Ammo
+stat.shaft.ammo.name=Ekstra ammunisjon
+
+# en: Each arrow needs a suiting core. It determines how well it lasts.\nThe total ammo count of the tool will be multiplied by this.
+stat.shaft.modifier.desc=Hver pil trenger en passende kjerne. Den avgjør hvor lenge pilen varer.\nVerktøyets samlede ammunisjon ganges med dette.
+
+# en: Modifier
+stat.shaft.modifier.name=Modifikator
+
+# en: Arrow Shaft
+stat.shaft.name=Pilskaft
+
+# en: Nourishment
+stat.spaghetti.nourishment.name=Næring
+
+# en: Saturation
+stat.spaghetti.saturation.name=Metning
+
+# en: Noms
+stat.spaghetti.uses.name=Jafs
+
+# en: Set side to flow inwards
+tconstruct.channel.connected.in=Siden er satt til å strømme innover
+
+# en: Disallowed flowing on side
+tconstruct.channel.connected.none=Strømming er slått av på siden
+
+# en: Set side to flow outwards
+tconstruct.channel.connected.out=Siden er satt til å strømme utover
+
+# en: Allowed flowing down
+tconstruct.channel.connected_down.allow=Strømming nedover er tillatt
+
+# en: Disallowed flowing down
+tconstruct.channel.connected_down.disallow=Strømming nedover er ikke tillatt
+
+# en: Brownstone Bricks
+tile.tconstruct.brownstone.brick.name=Murstein av brun sandstein
+
+# en: Cracked Brownstone Bricks
+tile.tconstruct.brownstone.brick_cracked.name=Sprukket murstein av brun sandstein
+
+# en: Fancy Brownstone Bricks
+tile.tconstruct.brownstone.brick_fancy.name=Fin murstein av brun sandstein
+
+# en: Small Brownstone Bricks
+tile.tconstruct.brownstone.brick_small.name=Liten murstein av brun sandstein
+
+# en: Square Brownstone Bricks
+tile.tconstruct.brownstone.brick_square.name=Firkantet murstein av brun sandstein
+
+# en: Triangle Brownstone Bricks
+tile.tconstruct.brownstone.brick_triangle.name=Trekantet murstein av brun sandstein
+
+# en: Brownstone Creeperface
+tile.tconstruct.brownstone.creeper.name=Creeperansikt i brun sandstein
+
+# en: Brownstone Paver
+tile.tconstruct.brownstone.paver.name=Belegningsstein av brun sandstein
+
+# en: Brownstone Road
+tile.tconstruct.brownstone.road.name=Vei av brun sandstein
+
+# en: Rough Brownstone
+tile.tconstruct.brownstone.rough.name=Ru brun sandstein
+
+# en: Smooth Brownstone
+tile.tconstruct.brownstone.smooth.name=Glatt brun sandstein
+
+# en: Brownstone Tiles
+tile.tconstruct.brownstone.tile.name=Fliser av brun sandstein
+
+# en: You move a bit faster on it
+tile.tconstruct.brownstone.tooltip=Du beveger deg litt raskere på den
+
+# en: Brownstone Bricks Slab
+tile.tconstruct.brownstone_slab.brick.name=Mursteinshelle av brun sandstein
+
+# en: Cracked Brownstone Bricks Slab
+tile.tconstruct.brownstone_slab.brick_cracked.name=Sprukket mursteinshelle av brun sandstein
+
+# en: Fancy Brownstone Bricks Slab
+tile.tconstruct.brownstone_slab.brick_fancy.name=Fin mursteinshelle av brun sandstein
+
+# en: Square Brownstone Bricks Slab
+tile.tconstruct.brownstone_slab.brick_square.name=Firkantet mursteinshelle av brun sandstein
+
+# en: Brownstone Paver Slab
+tile.tconstruct.brownstone_slab.paver.name=Belegningshelle av brun sandstein
+
+# en: Brownstone Road Slab
+tile.tconstruct.brownstone_slab.road.name=Veihelle av brun sandstein
+
+# en: Rough Brownstone Slab
+tile.tconstruct.brownstone_slab.rough.name=Ru helle av brun sandstein
+
+# en: Smooth Brownstone Slab
+tile.tconstruct.brownstone_slab.smooth.name=Glatt helle av brun sandstein
+
+# en: Small Brownstone Bricks Slab
+tile.tconstruct.brownstone_slab2.brick_small.name=Liten mursteinshelle av brun sandstein
+
+# en: Triangle Brownstone Bricks Slab
+tile.tconstruct.brownstone_slab2.brick_triangle.name=Trekantet mursteinshelle av brun sandstein
+
+# en: Brownstone Creeperface Slab
+tile.tconstruct.brownstone_slab2.creeper.name=Helle med creeperansikt av brun sandstein
+
+# en: Brownstone Tile Slab
+tile.tconstruct.brownstone_slab2.tile.name=Flishelle av brun sandstein
+
+# en: Brownstone Bricks Stairs
+tile.tconstruct.brownstone_stairs_brick.name=Mursteinstrapp av brun sandstein
+
+# en: Cracked Brownstone Bricks Stairs
+tile.tconstruct.brownstone_stairs_brick_cracked.name=Sprukket mursteinstrapp av brun sandstein
+
+# en: Fancy Brownstone Bricks Stairs
+tile.tconstruct.brownstone_stairs_brick_fancy.name=Fin mursteinstrapp av brun sandstein
+
+# en: Small Brownstone Bricks Stairs
+tile.tconstruct.brownstone_stairs_brick_small.name=Liten mursteinstrapp av brun sandstein
+
+# en: Square Brownstone Bricks Stairs
+tile.tconstruct.brownstone_stairs_brick_square.name=Firkantet mursteinstrapp av brun sandstein
+
+# en: Triangle Brownstone Bricks Stairs
+tile.tconstruct.brownstone_stairs_brick_triangle.name=Trekantet mursteinstrapp av brun sandstein
+
+# en: Brownstone Creeperface Stairs
+tile.tconstruct.brownstone_stairs_creeper.name=Trapp med creeperansikt av brun sandstein
+
+# en: Brownstone Paver Stairs
+tile.tconstruct.brownstone_stairs_paver.name=Belegningstrapp av brun sandstein
+
+# en: Brownstone Road Stairs
+tile.tconstruct.brownstone_stairs_road.name=Veitrapp av brun sandstein
+
+# en: Rough Brownstone Stairs
+tile.tconstruct.brownstone_stairs_rough.name=Ru trapp av brun sandstein
+
+# en: Smooth Brownstone Stairs
+tile.tconstruct.brownstone_stairs_smooth.name=Glatt trapp av brun sandstein
+
+# en: Brownstone Tile Stairs
+tile.tconstruct.brownstone_stairs_tile.name=Flistrapp av brun sandstein
+
+# en: Casting Basin
+tile.tconstruct.casting.basin.name=Støpekar
+
+# en: Casting Table
+tile.tconstruct.casting.table.name=Støpebord
+
+# en: Cast items using molten metals from a Smeltery
+tile.tconstruct.casting.tooltip=Støp gjenstander av smeltet metall fra et smelteverk
+
+# en: Casting Channel
+tile.tconstruct.channel.name=Støperenne
+
+# en: Filled with faucets to move liquids for casting
+tile.tconstruct.channel.tooltip=Fylles av tappekraner og leder væske til støping
+
+# en: Clear Glass
+tile.tconstruct.clear_glass.name=Klart glass
+
+# en: Clear Black Stained Glass
+tile.tconstruct.clear_stained_glass.black.name=Klart svart glass
+
+# en: Clear Blue Stained Glass
+tile.tconstruct.clear_stained_glass.blue.name=Klart blått glass
+
+# en: Clear Brown Stained Glass
+tile.tconstruct.clear_stained_glass.brown.name=Klart brunt glass
+
+# en: Clear Cyan Stained Glass
+tile.tconstruct.clear_stained_glass.cyan.name=Klart turkis glass
+
+# en: Clear Gray Stained Glass
+tile.tconstruct.clear_stained_glass.gray.name=Klart grått glass
+
+# en: Clear Green Stained Glass
+tile.tconstruct.clear_stained_glass.green.name=Klart grønt glass
+
+# en: Clear Light Blue Stained Glass
+tile.tconstruct.clear_stained_glass.light_blue.name=Klart lyseblått glass
+
+# en: Clear Light Green Stained Glass
+tile.tconstruct.clear_stained_glass.lime.name=Klart limegrønt glass
+
+# en: Clear Magenta Stained Glass
+tile.tconstruct.clear_stained_glass.magenta.name=Klart lyselilla glass
+
+# en: Clear Orange Stained Glass
+tile.tconstruct.clear_stained_glass.orange.name=Klart oransje glass
+
+# en: Clear Pink Stained Glass
+tile.tconstruct.clear_stained_glass.pink.name=Klart rosa glass
+
+# en: Clear Purple Stained Glass
+tile.tconstruct.clear_stained_glass.purple.name=Klart lilla glass
+
+# en: Clear Red Stained Glass
+tile.tconstruct.clear_stained_glass.red.name=Klart rødt glass
+
+# en: Clear Light Gray Stained Glass
+tile.tconstruct.clear_stained_glass.silver.name=Klart lysegrått glass
+
+# en: Clear White Stained Glass
+tile.tconstruct.clear_stained_glass.white.name=Klart hvitt glass
+
+# en: Clear Yellow Stained Glass
+tile.tconstruct.clear_stained_glass.yellow.name=Klart gult glass
+
+# en: Mud Bricks
+tile.tconstruct.deco_ground.mudbrick.name=Leirmurstein
+
+# en: Mud Bricks Slab
+tile.tconstruct.deco_ground_slab.mudbrick.name=Helle av leirmurstein
+
+# en: Dried Bricks Stairs
+tile.tconstruct.dried_brick_stairs.name=Trapp av tørket murstein
+
+# en: Dried Bricks
+tile.tconstruct.dried_clay.brick.name=Tørkede murstein
+
+# en: Dried Clay
+tile.tconstruct.dried_clay.clay.name=Tørket leire
+
+# en: Dried Bricks Slab
+tile.tconstruct.dried_clay_slab.brick.name=Helle av tørket murstein
+
+# en: Dried Clay Slab
+tile.tconstruct.dried_clay_slab.clay.name=Helle av tørket leire
+
+# en: Dried Clay Stairs
+tile.tconstruct.dried_clay_stairs.name=Trapp av tørket leire
+
+# en: Seared Faucet
+tile.tconstruct.faucet.name=Svidd tappekran
+
+# en: Drains liquids from Smelteries and Tanks
+tile.tconstruct.faucet.tooltip=Tapper væske fra smelteverk og tanker
+
+# en: Firewood
+tile.tconstruct.firewood.firewood.name=Ildtre
+
+# en: Lavawood
+tile.tconstruct.firewood.lavawood.name=Lavatre
+
+# en: Firewood Slab
+tile.tconstruct.firewood_slab.firewood.name=Helle av ildtre
+
+# en: Lavawood Slab
+tile.tconstruct.firewood_slab.lavawood.name=Helle av lavatre
+
+# en: Firewood Stairs
+tile.tconstruct.firewood_stairs.name=Trapp av ildtre
+
+# en: Glow
+tile.tconstruct.glow.name=Glød
+
+# en: Lavawood Stairs
+tile.tconstruct.lavawood_stairs.name=Trapp av lavatre
+
+# en: Block of Aluminum Brass
+tile.tconstruct.metal.alubrass.name=Blokk av aluminiumsmessing
+
+# en: Block of Ardite
+tile.tconstruct.metal.ardite.name=Ardittblokk
+
+# en: Block of Cobalt
+tile.tconstruct.metal.cobalt.name=Koboltblokk
+
+# en: Block of Knightslime
+tile.tconstruct.metal.knightslime.name=Ridderslimblokk
+
+# en: Block of Manyullyn
+tile.tconstruct.metal.manyullyn.name=Manyullynblokk
+
+# en: Block of Pigiron
+tile.tconstruct.metal.pigiron.name=Grisejernblokk
+
+# en: Silky Block of Jewel
+tile.tconstruct.metal.silky_jewel.name=Silkemyk juvelblokk
+
+# en: Can be used as beacon base
+tile.tconstruct.metal.tooltip=Kan brukes som sokkel for en varde
+
+# en: Mud Bricks Stairs
+tile.tconstruct.mudbrick_stairs.name=Trapp av leirmurstein
+
+# en: Ardite Ore
+tile.tconstruct.ore.ardite.name=Ardittmalm
+
+# en: Cobalt Ore
+tile.tconstruct.ore.cobalt.name=Koboltmalm
+
+# en: Punji Sticks
+tile.tconstruct.punji.name=Punji-pinner
+
+# en: Pointy! Also sticks to walls.
+tile.tconstruct.punji.tooltip=Spisse! Fester seg også til vegger.
+
+# en: Drying Rack
+tile.tconstruct.rack.drying.name=Tørkestativ
+
+# en: Used to dry items
+tile.tconstruct.rack.drying.tooltip=Brukes til å tørke gjenstander
+
+# en: Item Rack
+tile.tconstruct.rack.item.name=Gjenstandsstativ
+
+# en: For decoration purpose only
+tile.tconstruct.rack.item.tooltip=Bare til pynt
+
+# en: Seared Bricks
+tile.tconstruct.seared.brick.name=Svidde murstein
+
+# en: Cracked Seared Bricks
+tile.tconstruct.seared.brick_cracked.name=Sprukne svidde murstein
+
+# en: Fancy Seared Bricks
+tile.tconstruct.seared.brick_fancy.name=Fine svidde murstein
+
+# en: Small Seared Bricks
+tile.tconstruct.seared.brick_small.name=Små svidde murstein
+
+# en: Square Seared Bricks
+tile.tconstruct.seared.brick_square.name=Firkantede svidde murstein
+
+# en: Triangle Seared Bricks
+tile.tconstruct.seared.brick_triangle.name=Trekantede svidde murstein
+
+# en: Seared Cobblestone
+tile.tconstruct.seared.cobble.name=Svidd brostein
+
+# en: Seared Creeperface
+tile.tconstruct.seared.creeper.name=Svidd creeperansikt
+
+# en: Seared Paver
+tile.tconstruct.seared.paver.name=Svidd belegningsstein
+
+# en: Seared Road
+tile.tconstruct.seared.road.name=Svidd vei
+
+# en: Seared Stone
+tile.tconstruct.seared.stone.name=Svidd stein
+
+# en: Seared Tiles
+tile.tconstruct.seared.tile.name=Svidde fliser
+
+# en: Part of the Smeltery. Safe for decoration.
+tile.tconstruct.seared.tooltip=Del av smelteverket. Trygg til pynt.
+
+# en: Seared Furnace Controller
+tile.tconstruct.seared_furnace_controller.name=Kontroller for svidd smelteovn
+
+# en: Seared Glass
+tile.tconstruct.seared_glass.glass.name=Svidd glass
+
+# en: Part of the Smeltery. Safe for decoration.\nCannot store liquids.
+tile.tconstruct.seared_glass.glass.tooltip=Del av smelteverket. Trygg til pynt.\nKan ikke lagre væske.
+
+# en: Seared Bricks Slab
+tile.tconstruct.seared_slab.brick.name=Helle av svidd murstein
+
+# en: Cracked Seared Bricks Slab
+tile.tconstruct.seared_slab.brick_cracked.name=Helle av sprukket svidd murstein
+
+# en: Fancy Seared Bricks Slab
+tile.tconstruct.seared_slab.brick_fancy.name=Helle av fin svidd murstein
+
+# en: Square Seared Bricks Slab
+tile.tconstruct.seared_slab.brick_square.name=Helle av firkantet svidd murstein
+
+# en: Seared Cobblestone Slab
+tile.tconstruct.seared_slab.cobble.name=Helle av svidd brostein
+
+# en: Seared Paver Slab
+tile.tconstruct.seared_slab.paver.name=Helle av svidd belegningsstein
+
+# en: Seared Road Slab
+tile.tconstruct.seared_slab.road.name=Helle av svidd vei
+
+# en: Seared Stone Slab
+tile.tconstruct.seared_slab.stone.name=Helle av svidd stein
+
+# en: Small Seared Bricks Slab
+tile.tconstruct.seared_slab2.brick_small.name=Helle av små svidde murstein
+
+# en: Triangle Seared Bricks Slab
+tile.tconstruct.seared_slab2.brick_triangle.name=Helle av trekantet svidd murstein
+
+# en: Seared Creeperface Slab
+tile.tconstruct.seared_slab2.creeper.name=Helle med svidd creeperansikt
+
+# en: Seared Tile Slab
+tile.tconstruct.seared_slab2.tile.name=Helle av svidde fliser
+
+# en: Seared Bricks Stairs
+tile.tconstruct.seared_stairs_brick.name=Trapp av svidd murstein
+
+# en: Cracked Seared Bricks Stairs
+tile.tconstruct.seared_stairs_brick_cracked.name=Trapp av sprukket svidd murstein
+
+# en: Fancy Seared Bricks Stairs
+tile.tconstruct.seared_stairs_brick_fancy.name=Trapp av fin svidd murstein
+
+# en: Small Seared Bricks Stairs
+tile.tconstruct.seared_stairs_brick_small.name=Trapp av små svidde murstein
+
+# en: Square Seared Bricks Stairs
+tile.tconstruct.seared_stairs_brick_square.name=Trapp av firkantet svidd murstein
+
+# en: Triangle Seared Bricks Stairs
+tile.tconstruct.seared_stairs_brick_triangle.name=Trapp av trekantet svidd murstein
+
+# en: Seared Cobblestone Stairs
+tile.tconstruct.seared_stairs_cobble.name=Trapp av svidd brostein
+
+# en: Seared Creeperface Stairs
+tile.tconstruct.seared_stairs_creeper.name=Trapp med svidd creeperansikt
+
+# en: Seared Paver Stairs
+tile.tconstruct.seared_stairs_paver.name=Trapp av svidd belegningsstein
+
+# en: Seared Road Stairs
+tile.tconstruct.seared_stairs_road.name=Trapp av svidd vei
+
+# en: Seared Stone Stairs
+tile.tconstruct.seared_stairs_stone.name=Trapp av svidd stein
+
+# en: Seared Tile Stairs
+tile.tconstruct.seared_stairs_tile.name=Trapp av svidde fliser
+
+# en: Seared Gauge
+tile.tconstruct.seared_tank.gauge.name=Svidd måler
+
+# en: Seared Tank
+tile.tconstruct.seared_tank.tank.name=Svidd tank
+
+# en: Heart of the Smeltery\nRetains liquid when broken.
+tile.tconstruct.seared_tank.tooltip=Smelteverkets hjerte\nBeholder væsken når den ødelegges.
+
+# en: Seared Window
+tile.tconstruct.seared_tank.window.name=Svidd vindu
+
+# en: Blood Slime Block
+tile.tconstruct.slime.blood.name=Blodslimblokk
+
+# en: Slime Block
+tile.tconstruct.slime.blue.name=Slimblokk
+
+# en: Slime Block
+tile.tconstruct.slime.green.name=Slimblokk
+
+# en: Slime Block
+tile.tconstruct.slime.magma.name=Slimblokk
+
+# en: Slime Block
+tile.tconstruct.slime.pink.name=Slimblokk
+
+# en: Slime Block
+tile.tconstruct.slime.purple.name=Slimblokk
+
+# en: Works with pistons!
+tile.tconstruct.slime.tooltip=Virker sammen med stempler!
+
+# en: Blood Channel
+tile.tconstruct.slime_channel.blood.name=Blodrenne
+
+# en: Slime Channel
+tile.tconstruct.slime_channel.blue.name=Slimrenne
+
+# en: Slime Channel
+tile.tconstruct.slime_channel.green.name=Slimrenne
+
+# en: Slime Channel
+tile.tconstruct.slime_channel.magma.name=Slimrenne
+
+# en: Slime Channel
+tile.tconstruct.slime_channel.pink.name=Slimrenne
+
+# en: Slime Channel
+tile.tconstruct.slime_channel.purple.name=Slimrenne
+
+# en: Flows like water, feels like gelatin
+tile.tconstruct.slime_channel.tooltip=Strømmer som vann, kjennes ut som gelé
+
+# en: Congealed Bloodblock
+tile.tconstruct.slime_congealed.blood.name=Størknet blodblokk
+
+# en: Congealed Slime Block
+tile.tconstruct.slime_congealed.blue.name=Størknet slimblokk
+
+# en: Congealed Slime Block
+tile.tconstruct.slime_congealed.green.name=Størknet slimblokk
+
+# en: Congealed Slime Block
+tile.tconstruct.slime_congealed.magma.name=Størknet slimblokk
+
+# en: Congealed Slime Block
+tile.tconstruct.slime_congealed.pink.name=Størknet slimblokk
+
+# en: Congealed Slime Block
+tile.tconstruct.slime_congealed.purple.name=Størknet slimblokk
+
+# en: Lets you jump really high
+tile.tconstruct.slime_congealed.tooltip=Lar deg hoppe skikkelig høyt
+
+# en: Blood Slimy Dirt
+tile.tconstruct.slime_dirt.blood.name=Blodslimete jord
+
+# en: Blue Slimy Dirt
+tile.tconstruct.slime_dirt.blue.name=Blå slimete jord
+
+# en: Green Slimy Dirt
+tile.tconstruct.slime_dirt.green.name=Grønn slimete jord
+
+# en: Magma Slimy Dirt
+tile.tconstruct.slime_dirt.magma.name=Magmaslimete jord
+
+# en: Purple Slimy Dirt
+tile.tconstruct.slime_dirt.purple.name=Lilla slimete jord
+
+# en: Slimy, but lets you jump higher
+tile.tconstruct.slime_dirt.tooltip=Slimete, men lar deg hoppe høyere
+
+# en: Blood Slimy Grass
+tile.tconstruct.slime_grass.blood.name=Blodslimete gress
+
+# en: Blue Slimy Grass
+tile.tconstruct.slime_grass.blue.name=Blått slimete gress
+
+# en: Green Slimy Grass
+tile.tconstruct.slime_grass.green.name=Grønt slimete gress
+
+# en: Magma Slimy Grass
+tile.tconstruct.slime_grass.magma.name=Magmaslimete gress
+
+# en: Purple Slimy Grass
+tile.tconstruct.slime_grass.purple.name=Lilla slimete gress
+
+# en: So soft! Lets you jump higher
+tile.tconstruct.slime_grass.tooltip=Så mykt! Lar deg hoppe høyere
+
+# en: Slimy Grass
+tile.tconstruct.slime_grass.vanilla.name=Slimete gress
+
+# en: Slimy Fern
+tile.tconstruct.slime_grass_tall.fern.name=Slimete bregne
+
+# en: Tall Slimy Grass
+tile.tconstruct.slime_grass_tall.tall_grass.name=Høyt slimete gress
+
+# en: Slimy Leaves
+tile.tconstruct.slime_leaves.blue.name=Slimete løv
+
+# en: Slimy Leaves
+tile.tconstruct.slime_leaves.orange.name=Slimete løv
+
+# en: Slimy Leaves
+tile.tconstruct.slime_leaves.purple.name=Slimete løv
+
+# en: Blue Slime Sapling
+tile.tconstruct.slime_sapling.blue.name=Blå slimspire
+
+# en: Magma Slime Sapling
+tile.tconstruct.slime_sapling.orange.name=Magmaslimspire
+
+# en: Purple Slime Sapling
+tile.tconstruct.slime_sapling.purple.name=Lilla slimspire
+
+# en: Only grows on slimy dirt/grass
+tile.tconstruct.slime_sapling.tooltip=Vokser bare på slimete jord eller gress
+
+# en: Blue Slimy Vine
+tile.tconstruct.slime_vine_blue.name=Blå slimete ranke
+
+# en: Blue Slimy Vine
+tile.tconstruct.slime_vine_blue_end.name=Blå slimete ranke
+
+# en: Blue Slimy Vine
+tile.tconstruct.slime_vine_blue_mid.name=Blå slimete ranke
+
+# en: Purple Slimy Vine
+tile.tconstruct.slime_vine_purple.name=Lilla slimete ranke
+
+# en: Purple Slimy Vine
+tile.tconstruct.slime_vine_purple_end.name=Lilla slimete ranke
+
+# en: Purple Slimy Vine
+tile.tconstruct.slime_vine_purple_mid.name=Lilla slimete ranke
+
+# en: Smeltery Controller
+tile.tconstruct.smeltery_controller.name=Smelteverkskontroller
+
+# en: Brain of the Smeltery
+tile.tconstruct.smeltery_controller.tooltip=Smelteverkets hjerne
+
+# en: Seared Drain
+tile.tconstruct.smeltery_io.drain.name=Svidd avløp
+
+# en: Fluid in- and output for the Smeltery and Tinker Tank
+tile.tconstruct.smeltery_io.drain.tooltip=Inn- og utgang for væske i smelteverket og Tinker-tanken
+
+# en: Consecrated Soil
+tile.tconstruct.soil.consecrated.name=Vigslet jord
+
+# en: Hurts undead
+tile.tconstruct.soil.consecrated.tooltip=Skader vandøde
+
+# en: Graveyard Soil
+tile.tconstruct.soil.graveyard.name=Kirkegårdsjord
+
+# en: Heals undead
+tile.tconstruct.soil.graveyard.tooltip=Helbreder vandøde
+
+# en: Grout
+tile.tconstruct.soil.grout.name=Ildfast mørtel
+
+# en: I am Grout!
+tile.tconstruct.soil.grout.tooltip=Jeg er Mørtel!
+
+# en: Blue Slimy Mud
+tile.tconstruct.soil.slimy_mud_blue.name=Blå slimete gjørme
+
+# en: tile.tconstruct.soil.slimy_mud_green.tooltip
+tile.tconstruct.soil.slimy_mud_blue.tooltip=tile.tconstruct.soil.slimy_mud_green.tooltip
+
+# en: Green Slimy Mud
+tile.tconstruct.soil.slimy_mud_green.name=Grønn slimete gjørme
+
+# en: Slows, but lets you jump even higher
+tile.tconstruct.soil.slimy_mud_green.tooltip=Sinker deg, men lar deg hoppe enda høyere
+
+# en: Slimy Magma Mud
+tile.tconstruct.soil.slimy_mud_magma.name=Slimete magmagjørme
+
+# en: tile.tconstruct.soil.slimy_mud_green.tooltip
+tile.tconstruct.soil.slimy_mud_magma.tooltip=tile.tconstruct.soil.slimy_mud_green.tooltip
+
+# en: Stone Ladder
+tile.tconstruct.stone_ladder.name=Steinstige
+
+# en: Stone Torch
+tile.tconstruct.stone_torch.name=Steinfakkel
+
+# en: Tinker Tank Controller
+tile.tconstruct.tinker_tank_controller.name=Tinker-tankkontroller
+
+# en: Tool Forge
+tile.tconstruct.toolforge.name=Verktøysmie
+
+# en: Crafting Station
+tile.tconstruct.tooltables.craftingstation.name=Arbeidsstasjon
+
+# en: Part Builder
+tile.tconstruct.tooltables.partbuilder.name=Delebygger
+
+# en: Part Chest
+tile.tconstruct.tooltables.partchest.name=Delekiste
+
+# en: Can hold a large amount of toolparts
+tile.tconstruct.tooltables.partchest.tooltip=Kan romme mange verktøydeler
+
+# en: Pattern Chest
+tile.tconstruct.tooltables.patternchest.name=Mønsterkiste
+
+# en: Holds either patterns or casts
+tile.tconstruct.tooltables.patternchest.tooltip=Rommer enten mønstre eller støpeformer
+
+# en: Stencil Table
+tile.tconstruct.tooltables.stenciltable.name=Sjablongbord
+
+# en: Tool Station
+tile.tconstruct.tooltables.toolstation.name=Verktøystasjon
+
+# en: Wooden Rail
+tile.tconstruct.wood_rail.name=Treskinne
+
+# en: Wooden Rail with a Trapdoor
+tile.tconstruct.wood_rail_trapdoor.name=Treskinne med fallem
+
+# en: Minecarts with a Hopper can\ninsert into the block below
+tile.tconstruct.wood_rail_trapdoor.tooltip=Gruvevogner med trakt kan\nlegge ting i blokken under
+
+# en: Wooden Hopper
+tile.tconstruct.wooden_hopper.name=Tretrakt
+
+# en: Contains %d item(s)
+tooltip.chest.has_items=Inneholder %d gjenstand(er)
+
+# en: Material added by %s
+tooltip.part.material_added_by=Materiale lagt til av %s
+
+# en: Part has no data
+tooltip.part.missing_info=Delen har ingen data
+
+# en: Missing material: %s
+tooltip.part.missing_material=Manglende materiale: %s
+
+# en: Material is missing the required stats:\n%s
+tooltip.part.missing_stats=Materialet mangler disse nødvendige verdiene:\n%s
+
+# en: Material Cost: %d
+tooltip.pattern.cost=Materialkostnad: %d
+
+# en: Contains %d cast(s)
+tooltip.patternchest.holds_casts=Inneholder %d støpeform(er)
+
+# en: Contains %d pattern(s)
+tooltip.patternchest.holds_patterns=Inneholder %d mønster/mønstre
+
+# en: %d mb
+tooltip.tank.amount=%d mb
+
+# en: Hold §e§oShift§r§7 for buckets
+tooltip.tank.holdShift=Hold §e§oShift§r§7 for bøtter
+
+# en: Broken
+tooltip.tool.broken=Ødelagt
+
+# en: Empty
+tooltip.tool.empty=Tom
+
+# en: Hold §e§bCtrl§r§7 for more
+tooltip.tool.holdCtrl=Hold §e§bCtrl§r§7 for mer
+
+# en: Hold §e§oShift§r§7 for Stats
+tooltip.tool.holdShift=Hold §e§oShift§r§7 for verdier
+
+# en: Modifiers
+tooltip.tool.modifiers=Modifikatorer
+
+# en: Cobalt
+ui.mininglevel.cobalt=Kobolt
+
+# en: Diamond
+ui.mininglevel.diamond=Diamant
+
+# en: Iron
+ui.mininglevel.iron=Jern
+
+# en: Obsidian
+ui.mininglevel.obsidian=Obsidian
+
+# en: Stone
+ui.mininglevel.stone=Stein
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.ardite.prefix=%s av arditt
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.blaze.prefix=%s av flammestav
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.bone.prefix=%s av bein
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.bronze.prefix=%s av bronse
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.cactus.prefix=%s av kaktus
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.cobalt.prefix=%s av kobolt
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.copper.prefix=%s av kobber
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.electrum.prefix=%s av elektrum
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.endrod.prefix=%s av End-stav
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.endstone.prefix=%s av End-stein
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.feather.prefix=%s av fjær
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.firewood.prefix=%s av ildtre
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.flint.prefix=%s av flint
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.ice.prefix=%s av is
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.iron.prefix=%s av jern
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.knightslime.prefix=%s av ridderslim
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.lead.prefix=%s av bly
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.leaf.prefix=%s av løv
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.magmaslime.prefix=%s av magmaslim
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.manyullyn.prefix=%s av manyullyn
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.netherrack.prefix=%s av netherrack
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.obsidian.prefix=%s av obsidian
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.paper.prefix=%s av papir
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.pigiron.prefix=%s av grisejern
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.prismarine.prefix=%s av prismarin
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.reed.prefix=%s av siv
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.silver.prefix=%s av sølv
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.slime.prefix=%s av slim
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.slimeleaf_blue.prefix=%s av slimblader
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.slimeleaf_orange.prefix=%s av slimblader
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.slimeleaf_purple.prefix=%s av slimblader
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.slimevine_blue.prefix=%s av slimranker
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.slimevine_orange.prefix=%s av slimranker
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.slimevine_purple.prefix=%s av slimranker
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.sponge.prefix=%s av svamp
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.steel.prefix=%s av stål
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.stone.prefix=%s av stein
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.string.prefix=%s av tråd
+
+# neu: Material hinter dem Namen des Werkzeugs oder Teils ("Hammer av jern")
+material.vine.prefix=%s av lianer

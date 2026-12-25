@@ -1,0 +1,199 @@
+# wearablebackpacks (WearableBackpacks-1.12.2-3.1.4.jar)
+
+# en: You already have a backpack equipped.
+chat.wearablebackpacks.cantEquip=Du har allerede en ryggsekk på deg.
+
+# en: You can't equip a backpack while wearing a chestplate.
+chat.wearablebackpacks.cantEquip.chestplate=Du kan ikke ta på en ryggsekk når du har brystplate på.
+
+# en: Armor
+config.wearablebackpacks.backpack.armor=Rustning
+
+# en: Armor points of regular backpacks.
+config.wearablebackpacks.backpack.armor.tooltip=Rustningspoeng for vanlige ryggsekker.
+
+# en: Durability
+config.wearablebackpacks.backpack.durability=Holdbarhet
+
+# en: Controls the durability of the regular backpack (0 for unbreakable).
+config.wearablebackpacks.backpack.durability.tooltip=Styrer holdbarheten til den vanlige ryggsekken (0 for uknuselig).
+
+# en: Enabled
+config.wearablebackpacks.backpack.enabled=På
+
+# en: Controls whether the regular backpack is enabled.
+config.wearablebackpacks.backpack.enabled.tooltip=Styrer om den vanlige ryggsekken er på.
+
+# en: Storage Size
+config.wearablebackpacks.backpack.size=Lagerstørrelse
+
+# en: Backpack Settings
+config.wearablebackpacks.category.backpack=Ryggsekkinnstillinger
+
+# en: Controls settings regarding regular backpacks.
+config.wearablebackpacks.category.backpack.tooltip=Styrer innstillinger for vanlige ryggsekker.
+
+# en: Cosmetic Settings
+config.wearablebackpacks.category.cosmetic=Utseende
+
+# en: Controls cosmetic (client only) settings that don't affect gameplay.
+config.wearablebackpacks.category.cosmetic.tooltip=Styrer utseendet (bare på klienten), påvirker ikke spillet.
+
+# en: Entity Settings
+config.wearablebackpacks.category.entity=Skapningsinnstillinger
+
+# en: Controls settings regarding entities wearing backpacks
+config.wearablebackpacks.category.entity.tooltip=Styrer innstillinger for entiteter med ryggsekk
+
+# en: Enchant Effect Opacity
+config.wearablebackpacks.cosmetic.enchantEffectOpacity=Gjennomsiktighet på fortryllelsesglansen
+
+# en: Backpack
+config.wearablebackpacks.entity.backpack=Ryggsekk
+
+# en: Item ID of the backpack to spawn on the entity.
+config.wearablebackpacks.entity.backpack.tooltip=Gjenstands-ID til ryggsekken som entiteten får.
+
+# en: Chance
+config.wearablebackpacks.entity.chance=Sjanse
+
+# en: Entity ID
+config.wearablebackpacks.entity.entityID=Entitets-ID
+
+# en: Internal identifier of the entity, such as "minecraft:zombie".
+config.wearablebackpacks.entity.entityID.tooltip=Entitetens interne navn, f.eks. "minecraft:zombie".
+
+# en: %1$s entries
+config.wearablebackpacks.entity.entry=%1$s oppføringer
+
+# en: No entries!
+config.wearablebackpacks.entity.entry.0=Ingen oppføringer!
+
+# en: 1 entry
+config.wearablebackpacks.entity.entry.1=1 oppføring
+
+# en: Entity Entries
+config.wearablebackpacks.entity.list=Oppføringer for entiteter
+
+# en: Loot Table
+config.wearablebackpacks.entity.lootTable=Byttetabell
+
+# en: ID of the loot table used to fill this backpack.
+config.wearablebackpacks.entity.lootTable.tooltip=ID til byttetabellen som fyller denne ryggsekken.
+
+# en: Render Options
+config.wearablebackpacks.entity.renderOptions=Visning
+
+# en: Controls the position, rotation and scale of the backpack on this entity.
+config.wearablebackpacks.entity.renderOptions.tooltip=Styrer plassering, dreining og størrelse på ryggsekken til denne entiteten.
+
+# en: Rotation
+config.wearablebackpacks.entity.rotate=Dreining
+
+# en: Controls the render rotation of the backpack on this entity
+config.wearablebackpacks.entity.rotate.tooltip=Styrer dreiningen av ryggsekken på denne entiteten
+
+# en: Scale
+config.wearablebackpacks.entity.scale=Størrelse
+
+# en: Controls the render scale (size) of the backpack on this entity
+config.wearablebackpacks.entity.scale.tooltip=Styrer størrelsen på ryggsekken på denne entiteten
+
+# en: Spawn From Spawners
+config.wearablebackpacks.entity.spawnFromSpawners=Fra spawnere
+
+# en: Controls whether mobs spawned from spawners can randomly be wearing backpacks
+config.wearablebackpacks.entity.spawnFromSpawners.tooltip=Styrer om skapninger fra spawnere av og til kan ha ryggsekk
+
+# en: Spawn Naturally
+config.wearablebackpacks.entity.spawnNaturally=Naturlig
+
+# en: Controls whether mobs spawned naturally can randomly be wearing backpacks
+config.wearablebackpacks.entity.spawnNaturally.tooltip=Styrer om skapninger som dukker opp naturlig, av og til kan ha ryggsekk
+
+# en: The specified entity couldn't be found. Entry will be ignored.
+config.wearablebackpacks.entity.status.entityNotFound=Fant ikke denne entiteten. Oppføringen blir ignorert.
+
+# en: Position
+config.wearablebackpacks.entity.translate=Posisjon
+
+# en: Controls the render position of the backpack on this entity
+config.wearablebackpacks.entity.translate.tooltip=Styrer hvor ryggsekken tegnes på denne entiteten
+
+# en: Drop as Block on Death
+config.wearablebackpacks.general.dropAsBlockOnDeath=Blir en blokk når du dør
+
+# en: Enable Equipped Interaction
+config.wearablebackpacks.general.enableEquippedInteraction=Tillat bruk mens den er på ryggen
+
+# en: Controls whether players can access equipped backpacks on other players (and entities).
+config.wearablebackpacks.general.enableEquippedInteraction.tooltip=Styrer om spillere kan åpne ryggsekker som andre spillere (og entiteter) har på.
+
+# en: Enable Machine Interaction
+config.wearablebackpacks.general.enableMachineInteraction=Tillat bruk av maskiner
+
+# en: Controls whether machines (such as hoppers) can interact with placed backpacks.
+config.wearablebackpacks.general.enableMachineInteraction.tooltip=Styrer om maskiner (f.eks. trakter) kan bruke ryggsekker som er satt ned.
+
+# en: Enable Self Interaction
+config.wearablebackpacks.general.enableSelfInteraction=Tillat bruk på seg selv
+
+# en: Controls whether players can access their own equipped backpack using a keybind.
+config.wearablebackpacks.general.enableSelfInteraction.tooltip=Styrer om spillere kan åpne ryggsekken på ryggen med en tast.
+
+# en: Equip as Chest Armor
+config.wearablebackpacks.general.equipAsChestArmor=Bær som brystrustning
+
+# en: Controls whether equipped backpacks take up the chest armor equipment slot.
+config.wearablebackpacks.general.equipAsChestArmor.tooltip=Styrer om ryggsekker på ryggen tar plassen til brystplaten.
+
+# en: No effect if not equipped as armor. [general.equipAsChestArmor = false]
+config.wearablebackpacks.general.status.chestplate=Har ingen virkning hvis den ikke bæres som rustning. [general.equipAsChestArmor = false]
+
+# en: Value is out of range (%1$s - %1$s).
+config.wearablebackpacks.general.status.outOfRange=Verdien er utenfor området (%1$s - %1$s).
+
+# en: Setting "%1$s" is required for this setting.
+config.wearablebackpacks.general.status.required=Innstillingen "%1$s" kreves for denne innstillingen.
+
+# en: Cancel
+config.wearablebackpacks.gui.cancel=Avbryt
+
+# en: Backpack
+container.wearablebackpacks.backpack=Ryggsekk
+
+# en: Backpack
+item.wearablebackpacks.backpack.name=Ryggsekk
+
+# en: Open Backpack
+key.wearablebackpacks.open=Åpne ryggsekken
+
+# en: Place down and break\nwhile sneaking to equip.
+tooltip.wearablebackpacks.equipHint=Sett den ned og bryt den\nmens du sniker for å ta den på.
+
+# en: Hold %1$s for more info.
+tooltip.wearablebackpacks.moreInfo=Hold %1$s for mer info.
+
+# en: Press %1$s to open while equipped.
+tooltip.wearablebackpacks.openHint=Trykk %1$s for å åpne den mens du har den på.
+
+# en: Sneak and right click ground\nwith empty hand to unequip.
+tooltip.wearablebackpacks.unequipHint=Snik og høyreklikk på bakken\nmed tom hånd for å ta den av.
+
+# en: Currently being used by a player.
+tooltip.wearablebackpacks.used=En spiller bruker den akkurat nå.
+
+# en: Controls the storage size of regular backpacks. Does not affect currently placed or equipped backpacks, turn them back into an item to apply changes.
+config.wearablebackpacks.backpack.size.tooltip=Styrer lagerstørrelsen på vanlige ryggsekker. Påvirker ikke ryggsekker som er satt ned eller er i bruk; gjør dem om til gjenstander igjen for at det skal virke.
+
+# en: Controls the opacity / visibility of the enchantment effect on equipped and placed backpacks, if present.
+config.wearablebackpacks.cosmetic.enchantEffectOpacity.tooltip=Styrer hvor tydelig fortryllelsesglansen vises på ryggsekker som er satt ned eller er på ryggen.
+
+# en: Chance of 1 in X that an entity spawns with this backpack (100 = 1%%, 1000 = 0.1%%). Set to 0 to disable.
+config.wearablebackpacks.entity.chance.tooltip=Sjansen på 1 av X for at en entitet har denne ryggsekken (100 = 1%%, 1000 = 0.1%%). Sett til 0 for å slå av.
+
+# en: Controls whether backpacks place themselves down upon death, instead of scattering their contents.
+config.wearablebackpacks.general.dropAsBlockOnDeath.tooltip=Styrer om ryggsekker setter seg selv ned når du dør, i stedet for å spre innholdet.
+
+# en: Sneak and break to equip.\nSneak and right click ground\nwith empty hand to unequip.
+tooltip.wearablebackpacks.equipHint.extended=Snik og bryt den for å ta den på.\nSnik og høyreklikk på bakken\nmed tom hånd for å ta den av.

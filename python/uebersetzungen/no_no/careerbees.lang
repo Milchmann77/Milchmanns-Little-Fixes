@@ -1,0 +1,931 @@
+# careerbees (careerbees-0.4.0.jar)
+
+# en: Career Bee Modifiers:
+beemod.text.career.bee.modifiers=Career Bees-virkninger:
+
+# en: Confiscated Items:
+beemod.text.confiscated.items=Beslaglagte gjenstander:
+
+# en: Empty
+beemod.text.empty=Tom
+
+# en: Honey Glazing: %s Absorbtion Hearts
+beemod.text.honey.glazing.s.absorbtion.hearts=Honningglasur: %s absorpsjonshjerter
+
+# en: Killed at %s in %s
+beemod.text.killed.at.s.in.s=Drept ved %s i %s
+
+# en: Lifespan: x%s
+beemod.text.lifespan.xs=Levetid: x%s
+
+# en: Made by the "Honey-Smelter Bees" special effect from iron ingots.
+beemod.text.made.by.the.honeysmelter.bees.special=Lages av jernbarrer med spesialvirkningen til honningsmelterbiene.
+
+# en: Must have been a nearby explosion in the last 10 seconds
+beemod.text.must.have.been.a.nearby.explosion=Det må ha vært en eksplosjon i nærheten de siste 10 sekundene
+
+# en: Production: x%s
+beemod.text.production.xs=Produksjon: x%s
+
+# en: Signed: Officer
+beemod.text.signed.officer=Signert: Betjenten
+
+# en: Signed: Officer %s
+beemod.text.signed.officer.s=Signert: Betjent %s
+
+# en: Signed: Officer %s (#%s)
+beemod.text.signed.officer.s.s=Signert: Betjent %s (nr. %s)
+
+# en: Taxpayer: %s
+beemod.text.taxpayer.s=Skattebetaler: %s
+
+# en: Unknown Dimension
+beemod.text.unknown.dimension=Ukjent dimensjon
+
+# en: Agoraphobic
+careerbees.allele.agoraphobic=Agorafobisk
+
+# en: Catholic
+careerbees.allele.catholic=Katolsk
+
+# en: Accelerate
+careerbees.allele.effect.accelerate=Akselerer
+
+# en: Increases the flow of time within their territory.
+careerbees.allele.effect.accelerate.desc=Får tiden til å gå raskere i territoriet deres.
+
+# en: Armorer
+careerbees.allele.effect.armorer=Rustningssmed
+
+# en: Buffs armors placed on nearby flower pedastals
+careerbees.allele.effect.armorer.desc=Forsterker rustning på blomsterpidestaller i nærheten
+
+# en: Assassin
+careerbees.allele.effect.assassin=Snikmorder
+
+# en: Business
+careerbees.allele.effect.buisness=Forretning
+
+# en: Burning
+careerbees.allele.effect.burning=Brennende
+
+# en: Everyone is different. No two people are not on fire.
+careerbees.allele.effect.burning.desc=Alle er forskjellige. Ingen to mennesker brenner ikke.
+
+# en: Butcher
+careerbees.allele.effect.butcher=Slakter
+
+# en: Clockwinding
+careerbees.allele.effect.clockwinding=Urverk
+
+# en: Winds up any Clockwork Engines in their territory, giving free power.
+careerbees.allele.effect.clockwinding.desc=Trekker opp alle urverksmotorer i territoriet og gir gratis strøm.
+
+# en: Explosion "Prevention"
+careerbees.allele.effect.creeper=«Forebygging» av eksplosjoner
+
+# en: Crusher
+careerbees.allele.effect.crusher=Knuser
+
+# en: Curative
+careerbees.allele.effect.curative=Helbredende
+
+# en: Retraining
+careerbees.allele.effect.effect.restore=Omskolering
+
+# en: Electrifying
+careerbees.allele.effect.electrifying=Elektrifiserende
+
+# en: Science!!!!
+careerbees.allele.effect.exploding=Vitenskap!!!!
+
+# en: Honey Glazing
+careerbees.allele.effect.glazing=Honningglasur
+
+# en: Healing
+careerbees.allele.effect.healing=Helbredelse
+
+# en: Heals any entity within its territory and gives a regen effect
+careerbees.allele.effect.healing.desc=Helbreder alle skapninger i territoriet og gir regenerasjon
+
+# en: Iron Honeyfication
+careerbees.allele.effect.honey_comb=Jernhonningering
+
+# en: Infused iron ingots with a honey comb structure
+careerbees.allele.effect.honey_comb.desc=Jernbarrer med innlagt bikakestruktur
+
+# en: Husbandry
+careerbees.allele.effect.husbandy=Husdyrhold
+
+# en: Breeds animals together within its territory
+careerbees.allele.effect.husbandy.desc=Avler dyr innenfor territoriet
+
+# en: Jazz
+careerbees.allele.effect.jazz=Jazz
+
+# en: Junk Sale
+careerbees.allele.effect.junk_sale=Loppemarked
+
+# en: Bark Biter
+careerbees.allele.effect.lumber=Barkbiter
+
+# en: Lumination
+careerbees.allele.effect.lumination=Belysning
+
+# en: Lumination Description
+careerbees.allele.effect.lumination.desc=Beskrivelse av belysning
+
+# en: Masonry
+careerbees.allele.effect.mason=Murverk
+
+# en: Chisels cobblestone into stone bricks.
+careerbees.allele.effect.mason.desc=Meisler brostein til steinmur.
+
+# en: Mining
+careerbees.allele.effect.miner=Graving
+
+# en: Mines ores within their territory (ignoring y restrictions).
+careerbees.allele.effect.miner.desc=Utvinner malmer i territoriet (uansett høyde).
+
+# en: Fortune Mining
+careerbees.allele.effect.miner.fortune=Formuegraving
+
+# en: Mines ores (with Fortune 3)
+careerbees.allele.effect.miner.fortune.desc=Utvinner malmer (med Formue 3)
+
+# en: Silky Mining
+careerbees.allele.effect.miner.silky=Silkegraving
+
+# en: Mines ores (with Silk-touch)
+careerbees.allele.effect.miner.silky.desc=Utvinner malmer (med Silkeberøring)
+
+# en: Novabinovication
+careerbees.allele.effect.novabynova=Novabinovikasjon
+
+# en: Build the ultimate in base aesthetics!
+careerbees.allele.effect.novabynova.desc=Bygg det ypperste innen baseestetikk!
+
+# en: Painting
+careerbees.allele.effect.painting=Maling
+
+# en: Creates works of art and hangs them up nearby.
+careerbees.allele.effect.painting.desc=Skaper kunstverk og henger dem opp i nærheten.
+
+# en: Wombling
+careerbees.allele.effect.pickup=Womblesamling
+
+# en: Picks up items in their territory.
+careerbees.allele.effect.pickup.desc=Plukker opp gjenstander i territoriet.
+
+# en: Fund Raising
+careerbees.allele.effect.politics=Pengeinnsamling
+
+# en: Does nothing for you.
+careerbees.allele.effect.politics.desc=Gjør ingenting for deg.
+
+# en: Priest
+careerbees.allele.effect.priest=Prest
+
+# en: Repair
+careerbees.allele.effect.repair=Reparasjon
+
+# en: Repairs items placed on nearby flower pedastals.
+careerbees.allele.effect.repair.desc=Reparerer gjenstander på blomsterpidestaller i nærheten.
+
+# en: RF Inducing
+careerbees.allele.effect.rf=RF-induserende
+
+# en: Induces a RF charge in blocks placed next to their housing.
+careerbees.allele.effect.rf.desc=Lader blokker ved siden av boligen med RF.
+
+# en: Sharpening
+careerbees.allele.effect.sharpen=Kvesser
+
+# en: Sharpens weapons placed on nearby flower pedastals.
+careerbees.allele.effect.sharpen.desc=Kvesser våpen på blomsterpidestaller i nærheten.
+
+# en: Smelting
+careerbees.allele.effect.smelt=Smelting
+
+# en: Smelts items placed on nearby flower pedastals.
+careerbees.allele.effect.smelt.desc=Smelter gjenstander på blomsterpidestaller i nærheten.
+
+# en: Soaring
+careerbees.allele.effect.soaring=Svevende
+
+# en: Makes bees practical
+careerbees.allele.effect.soaring.desc=Gjør bier praktiske
+
+# en: Stealing
+careerbees.allele.effect.steal=Tyveri
+
+# en: Steal Description
+careerbees.allele.effect.steal.desc=Beskrivelse av tyveri
+
+# en: A nearby bee stole your "%1$s"
+careerbees.allele.effect.steal.message=En bie i nærheten stjal «%1$s»
+
+# en: One of %2$s's bees stole your "%1$s"
+careerbees.allele.effect.steal.message.player=En av biene til %2$s stjal «%1$s»
+
+# en: Policing
+careerbees.allele.effect.steal.mob=Politi
+
+# en: Yoink!
+careerbees.allele.effect.steal.player=Napp!
+
+# en: Steals items from nearby players.
+careerbees.allele.effect.steal.player.desc=Stjeler gjenstander fra spillere i nærheten.
+
+# en: A nearby bee stole your "%1$s"
+careerbees.allele.effect.steal.player.message=En bie i nærheten stjal «%1$s»
+
+# en: One of %2$s's thief bees stole your "%1$s"
+careerbees.allele.effect.steal.player.message.player=En av tyvbiene til %2$s stjal «%1$s»
+
+# en: One of your thief bees stole your "%1$s"
+careerbees.allele.effect.steal.player.message.self=En av tyvbiene dine stjal «%1$s»
+
+# en: Taxation
+careerbees.allele.effect.taxation=Beskatning
+
+# en: Extracts drops from nearby mobs without hurting or killing them
+careerbees.allele.effect.taxation.desc=Henter bytte fra skapninger i nærheten uten å skade eller drepe dem
+
+# en: Teleposition
+careerbees.allele.effect.teleposition=Teleposisjonering
+
+# en: Randomly swaps nearby blocks of a similar material
+careerbees.allele.effect.teleposition.desc=Bytter tilfeldig om på blokker av lignende materiale
+
+# en: Eternal
+careerbees.allele.eternal=Evig
+
+# en: immortal
+careerbees.allele.immortal=udødelig
+
+# en: Lazy
+careerbees.allele.lazy=Lat
+
+# en: Prolific
+careerbees.allele.prolific=Produktiv
+
+# en: Robotic
+careerbees.allele.robotic=Robotaktig
+
+# en: Temporal
+careerbees.bees.binomial.species.careerbees.acceleration=Tid
+
+# en: Armorer
+careerbees.bees.binomial.species.careerbees.armorer=Rustningssmed
+
+# en: Artist
+careerbees.bees.binomial.species.careerbees.artist=Kunstner
+
+# en: Assassin
+careerbees.bees.binomial.species.careerbees.assassin=Snikmorder
+
+# en: Bensen
+careerbees.bees.binomial.species.careerbees.bensen=Bensen
+
+# en: Buisness
+careerbees.bees.binomial.species.careerbees.buisnessman=Forretning
+
+# en: Butcher
+careerbees.bees.binomial.species.careerbees.butcher=Slakter
+
+# en: Clock
+careerbees.bees.binomial.species.careerbees.clock=Klokke
+
+# en: Collector
+careerbees.bees.binomial.species.careerbees.collectors=Samler
+
+# en: Cooking
+careerbees.bees.binomial.species.careerbees.cook=Matlaging
+
+# en: Crafting
+careerbees.bees.binomial.species.careerbees.crafting=Fremstilling
+
+# en: Crusher
+careerbees.bees.binomial.species.careerbees.crusher=Knuser
+
+# en: Devil
+careerbees.bees.binomial.species.careerbees.devil=Djevel
+
+# en: Mining
+careerbees.bees.binomial.species.careerbees.digging=Graving
+
+# en: Fortunate Mining
+careerbees.bees.binomial.species.careerbees.digging.fortune=Lykkegraver
+
+# en: Silky Mining
+careerbees.bees.binomial.species.careerbees.digging.silky=Silkegraving
+
+# en: Dire
+careerbees.bees.binomial.species.careerbees.dire=Dire
+
+# en: Doctor
+careerbees.bees.binomial.species.careerbees.doctor=Lege
+
+# en: Electrician
+careerbees.bees.binomial.species.careerbees.electrician=Elektriker
+
+# en: Energy
+careerbees.bees.binomial.species.careerbees.energy=Energi
+
+# en: Engineer
+careerbees.bees.binomial.species.careerbees.engineer=Ingeniør
+
+# en: Graduate
+careerbees.bees.binomial.species.careerbees.graduate=Kandidat
+
+# en: Honey-Smelter
+careerbees.bees.binomial.species.careerbees.honey_smelter=Honningsmelter
+
+# en: Husbandry
+careerbees.bees.binomial.species.careerbees.husbandry=Husdyrhold
+
+# en: Junk Seller
+careerbees.bees.binomial.species.careerbees.junk_seller=Skrothandler
+
+# en: Glowing
+careerbees.bees.binomial.species.careerbees.light=Glødende
+
+# en: Lumber
+careerbees.bees.binomial.species.careerbees.lumber=Tømmer
+
+# en: Mad Scientist
+careerbees.bees.binomial.species.careerbees.mad_scientist=Gal vitenskapsmann
+
+# en: Mason
+careerbees.bees.binomial.species.careerbees.mason=Murer
+
+# en: Phd
+careerbees.bees.binomial.species.careerbees.phd=Doktorgrad
+
+# en: Plague Doctor
+careerbees.bees.binomial.species.careerbees.plaguedoctor=Pestlege
+
+# en: Police
+careerbees.bees.binomial.species.careerbees.police=Politi
+
+# en: Politician
+careerbees.bees.binomial.species.careerbees.politician=Politiker
+
+# en: Priest
+careerbees.bees.binomial.species.careerbees.priest=Prest
+
+# en: Quantum Charming
+careerbees.bees.binomial.species.careerbees.quantum_charm=Kvantesjarm
+
+# en: Quantum Strange
+careerbees.bees.binomial.species.careerbees.quantum_strange=Kvantesær
+
+# en: Rainbow
+careerbees.bees.binomial.species.careerbees.rainbow=Regnbue
+
+# en: Repair
+careerbees.bees.binomial.species.careerbees.repair=Reparasjon
+
+# en: Robot
+careerbees.bees.binomial.species.careerbees.robot=Robot
+
+# en: Science
+careerbees.bees.binomial.species.careerbees.science=Vitenskap
+
+# en: Sharpening
+careerbees.bees.binomial.species.careerbees.sharpening=Kvesser
+
+# en: Smelter
+careerbees.bees.binomial.species.careerbees.smelter=Smelter
+
+# en: Soaring
+careerbees.bees.binomial.species.careerbees.soaring=Svevende
+
+# en: Student
+careerbees.bees.binomial.species.careerbees.student=Student
+
+# en: Tax
+careerbees.bees.binomial.species.careerbees.taxcollector=Skatt
+
+# en: Thief
+careerbees.bees.binomial.species.careerbees.thief=Tyv
+
+# en: Yente
+careerbees.bees.binomial.species.careerbees.yente=Yente
+
+# en: Temporal
+careerbees.bees.species.careerbees.acceleration=Tid
+
+# en: Armorer
+careerbees.bees.species.careerbees.armorer=Rustningssmed
+
+# en: Artistic
+careerbees.bees.species.careerbees.artist=Kunstnerisk
+
+# en: Assassin
+careerbees.bees.species.careerbees.assassin=Snikmorder
+
+# en: Bensen
+careerbees.bees.species.careerbees.bensen=Bensen
+
+# en: Buisness
+careerbees.bees.species.careerbees.buisnessman=Forretning
+
+# en: Butcher
+careerbees.bees.species.careerbees.butcher=Slakter
+
+# en: Clockwork
+careerbees.bees.species.careerbees.clock=Urverk
+
+# en: Collecting
+careerbees.bees.species.careerbees.collectors=Innsamling
+
+# en: Chef
+careerbees.bees.species.careerbees.cook=Kokk
+
+# en: Crafting
+careerbees.bees.species.careerbees.crafting=Fremstilling
+
+# en: Ore Crusher
+careerbees.bees.species.careerbees.crusher=Malmknuser
+
+# en: Devil
+careerbees.bees.species.careerbees.devil=Djevel
+
+# en: Miner
+careerbees.bees.species.careerbees.digging=Gruvearbeider
+
+# en: Fortunate Miner
+careerbees.bees.species.careerbees.digging.fortune=Lykkegraver
+
+# en: Silky Miner
+careerbees.bees.species.careerbees.digging.silky=Silkegraver
+
+# en: Dire
+careerbees.bees.species.careerbees.dire=Dire
+
+# en: Doctor
+careerbees.bees.species.careerbees.doctor=Lege
+
+# en: Electrician
+careerbees.bees.species.careerbees.electrician=Elektriker
+
+# en: Energy
+careerbees.bees.species.careerbees.energy=Energi
+
+# en: Engineer
+careerbees.bees.species.careerbees.engineer=Ingeniør
+
+# en: Graduate
+careerbees.bees.species.careerbees.graduate=Kandidat
+
+# en: Honey-Smelter
+careerbees.bees.species.careerbees.honey_smelter=Honningsmelter
+
+# en: Husbandry
+careerbees.bees.species.careerbees.husbandry=Husdyrhold
+
+# en: Junk Seller
+careerbees.bees.species.careerbees.junk_seller=Skrothandler
+
+# en: Light
+careerbees.bees.species.careerbees.light=Lys
+
+# en: Lumber
+careerbees.bees.species.careerbees.lumber=Tømmer
+
+# en: Mad Scientist
+careerbees.bees.species.careerbees.mad_scientist=Gal vitenskapsmann
+
+# en: Mason
+careerbees.bees.species.careerbees.mason=Murer
+
+# en: PHD
+careerbees.bees.species.careerbees.phd=Doktorgrad
+
+# en: Plague
+careerbees.bees.species.careerbees.plaguedoctor=Pest
+
+# en: Police
+careerbees.bees.species.careerbees.police=Politi
+
+# en: Politician
+careerbees.bees.species.careerbees.politician=Politiker
+
+# en: Priest
+careerbees.bees.species.careerbees.priest=Prest
+
+# en: Quantum Charming
+careerbees.bees.species.careerbees.quantum_charm=Kvantesjarm
+
+# en: Quantum Strange
+careerbees.bees.species.careerbees.quantum_strange=Kvantesær
+
+# en: Rainbow
+careerbees.bees.species.careerbees.rainbow=Regnbue
+
+# en: Repair
+careerbees.bees.species.careerbees.repair=Reparasjon
+
+# en: Robot
+careerbees.bees.species.careerbees.robot=Robot
+
+# en: Science
+careerbees.bees.species.careerbees.science=Vitenskap
+
+# en: Sharpening
+careerbees.bees.species.careerbees.sharpening=Kvesser
+
+# en: Smelter
+careerbees.bees.species.careerbees.smelter=Smelter
+
+# en: Soaring
+careerbees.bees.species.careerbees.soaring=Svevende
+
+# en: Student
+careerbees.bees.species.careerbees.student=Student
+
+# en: Taxcollector
+careerbees.bees.species.careerbees.taxcollector=Skatteoppkrever
+
+# en: Thief
+careerbees.bees.species.careerbees.thief=Tyv
+
+# en: Yente
+careerbees.bees.species.careerbees.yente=Yente
+
+# en: Strange bees from another time and place.
+careerbees.description.careerbees.acceleration=Merkelige bier fra en annen tid og et annet sted.
+
+# en: Will keep you protected
+careerbees.description.careerbees.armorer=Holder deg beskyttet
+
+# en: "It's good, but is it art?"
+careerbees.description.careerbees.artist="Det er bra, men er det kunst?"
+
+# en: Nothing is true. Everything is Permitted. Hay cancels fall damage.
+careerbees.description.careerbees.assassin=Ingenting er sant. Alt er tillatt. Høy opphever fallskade.
+
+# en: Ya like jazz?
+careerbees.description.careerbees.bensen=Liker du jazz?
+
+# en: Would sell their own grandmother for an emerald
+careerbees.description.careerbees.buisnessman=Ville solgt sin egen bestemor for en smaragd
+
+# en: They love meat
+careerbees.description.careerbees.butcher=De elsker kjøtt
+
+# en: Bees made from mechanical parts.
+careerbees.description.careerbees.clock=Bier laget av mekaniske deler.
+
+# en: Collecting the things that the everyday folks leave behind
+careerbees.description.careerbees.collectors=Samler på det vanlige folk etterlater seg
+
+# en: Bee our guest
+careerbees.description.careerbees.cook=Bie vår gjest
+
+# en: Crafting Description
+careerbees.description.careerbees.crafting=Beskrivelse av fremstilling
+
+# en: I've got a crush on ya
+careerbees.description.careerbees.crusher=Jeg er helt knust i deg
+
+# en: Cigars are evil, you won't miss 'em.
+careerbees.description.careerbees.devil=Sigarer er av det onde, du kommer ikke til å savne dem.
+
+# en: Diggy Diggy Hole!
+careerbees.description.careerbees.digging=Grave, grave hull!
+
+# en: Lucky Lucky Dig!
+careerbees.description.careerbees.digging.fortune=Lykke-lykkegrav!
+
+# en: Silky Silky Dig!
+careerbees.description.careerbees.digging.silky=Silke-silkegrav!
+
+# en: Taking it easy
+careerbees.description.careerbees.dire=Tar det med ro
+
+# en: State the nature of the medical emergency
+careerbees.description.careerbees.doctor=Oppgi hva den medisinske nødssituasjonen gjelder
+
+# en: Power Overwhelming!
+careerbees.description.careerbees.energy=Overveldende kraft!
+
+# en: "Bit of Duct tape will fix that"
+careerbees.description.careerbees.engineer="Litt gaffateip ordner det"
+
+# en: Loaded with student debt
+careerbees.description.careerbees.graduate=Lesset ned med studielån
+
+# en: This honey tastes... metal-y?
+careerbees.description.careerbees.honey_smelter=Denne honningen smaker … metall?
+
+# en: Starting a love train!
+careerbees.description.careerbees.husbandry=Vi starter et kjærlighetstog!
+
+# en: Cheap as free!
+careerbees.description.careerbees.junk_seller=Billig som gratis!
+
+# en: Let there be light
+careerbees.description.careerbees.light=Det bli lys
+
+# en: "I'm a Lumber Bee and I'm okay"
+careerbees.description.careerbees.lumber="Jeg er en tømmerbie, og jeg har det bra"
+
+# en: "Buuurp"
+careerbees.description.careerbees.mad_scientist="Raaaap"
+
+# en: *secret bee handshake* *wink*
+careerbees.description.careerbees.mason=*hemmelig bihåndtrykk* *blunk*
+
+# en: Creepers don't damage blocks. Explosions damage blocks.
+careerbees.description.careerbees.nca=Creepere skader ikke blokker. Eksplosjoner skader blokker.
+
+# en: Not that kind of Doctor
+careerbees.description.careerbees.phd=Ikke den slags doktor
+
+# en: "I prescribe leaches"
+careerbees.description.careerbees.plaguedoctor="Jeg foreskriver igler"
+
+# en: Freeze!
+careerbees.description.careerbees.police=Stå stille!
+
+# en: I promise to lay down your life for our country.
+careerbees.description.careerbees.politician=Jeg lover å ofre livet ditt for landet vårt.
+
+# en: Wololoo
+careerbees.description.careerbees.priest=Wololoo
+
+# en: "err, Mr. Scientist, I feel really..."
+careerbees.description.careerbees.quantum_charm="øh, herr vitenskapsmann, jeg føler meg veldig …"
+
+# en: "...weird, is this normal?"
+careerbees.description.careerbees.quantum_strange="… rar, er det normalt?"
+
+# en: Paint with all the colors...
+careerbees.description.careerbees.rainbow=Mal med alle fargene …
+
+# en: Some chewing gum, and it'll be right as rain.
+careerbees.description.careerbees.repair=Litt tyggegummi, så er det så godt som nytt.
+
+# en: Bite my shiny bee ass.
+careerbees.description.careerbees.robot=Bit meg i den skinnende biebaken.
+
+# en: "Why do we all have to wear these ridiculous ties?"
+careerbees.description.careerbees.science="Hvorfor må vi alle gå med disse latterlige slipsene?"
+
+# en: "If on your journey, you should encounter God... God will be cut."
+careerbees.description.careerbees.sharpening="Møter du Gud på reisen din … blir Gud hogget."
+
+# en: Burn, baby burn!
+careerbees.description.careerbees.smelter=Brenn, baby, brenn!
+
+# en: We love Soaryn and I'm sure he loves us! <3 :D
+careerbees.description.careerbees.soaring=Vi elsker Soaryn, og han elsker sikkert oss! <3 :D
+
+# en: "Will this be on the final test?"
+careerbees.description.careerbees.student="Kommer dette på eksamen?"
+
+# en: There's one for you, nineteen for me
+careerbees.description.careerbees.taxcollector=Én til deg, nitten til meg
+
+# en: "You have shinies? No! I have shinies!"
+careerbees.description.careerbees.thief="Har du blanke ting? Nei! Jeg har blanke ting!"
+
+# en: Yente will make matches for your bees.
+careerbees.description.careerbees.yente=Yente finner make til biene dine.
+
+# en: Yente will watch this hive and find husbands for the young princesses
+careerbees.message.placed.yente.bee=Yente holder øye med kuben og finner ektemenn til de unge prinsessene
+
+# en: Bea
+carrerbees.queen.names.0=Bea
+
+# en: Beetrice
+carrerbees.queen.names.1=Beetrice
+
+# en: Beeritany
+carrerbees.queen.names.10=Beeritany
+
+# en: Debee
+carrerbees.queen.names.11=Debee
+
+# en: Kolbee
+carrerbees.queen.names.12=Kolbee
+
+# en: Sabee
+carrerbees.queen.names.13=Sabee
+
+# en: Tabee
+carrerbees.queen.names.14=Tabee
+
+# en: Beeja
+carrerbees.queen.names.15=Beeja
+
+# en: Beetrix
+carrerbees.queen.names.16=Beetrix
+
+# en: Rebeeca
+carrerbees.queen.names.17=Rebeeca
+
+# en: Beetriss
+carrerbees.queen.names.18=Beetriss
+
+# en: Beetrissa
+carrerbees.queen.names.19=Beetrissa
+
+# en: Beeckett
+carrerbees.queen.names.2=Beeckett
+
+# en: Beetrise
+carrerbees.queen.names.20=Beetrise
+
+# en: Beetriz
+carrerbees.queen.names.21=Beetriz
+
+# en: Beeauty
+carrerbees.queen.names.22=Beeauty
+
+# en: Beeast
+carrerbees.queen.names.23=Beeast
+
+# en: Darbee
+carrerbees.queen.names.24=Darbee
+
+# en: Debeeorah
+carrerbees.queen.names.3=Debeeorah
+
+# en: Melisandbee
+carrerbees.queen.names.4=Melisandbee
+
+# en: Phoebee
+carrerbees.queen.names.5=Phoebee
+
+# en: Beeanca
+carrerbees.queen.names.6=Beeanca
+
+# en: Abbee
+carrerbees.queen.names.7=Abbee
+
+# en: Beetty
+carrerbees.queen.names.8=Beetty
+
+# en: Rubee
+carrerbees.queen.names.9=Rubee
+
+# en: Bee Armor Chestplate
+item.careerbees:bee.armor.chest.name=Bierustningsbrystplate
+
+# en: Bee Armor Boots
+item.careerbees:bee.armor.feet.name=Bierustningsstøvler
+
+# en: Bee Armor Helmet
+item.careerbees:bee.armor.head.name=Bierustningshjelm
+
+# en: Bee Armor Leggings
+item.careerbees:bee.armor.legs.name=Bierustningsbenplater
+
+# en: Bee-Bee Gun
+item.careerbees:beegun.name=Biegevær
+
+# en: Eternal Frame
+item.careerbees:eternalframe.name=Evig ramme
+
+# en: Tree Bark
+item.careerbees:ingredients.bark.name=Trebark
+
+# en: blank
+item.careerbees:ingredients.blank.name=tom
+
+# en: Bronze Dust
+item.careerbees:ingredients.dustbronze.name=Bronsestøv
+
+# en: Copper Dust
+item.careerbees:ingredients.dustcopper.name=Kobberstøv
+
+# en: Gold Dust
+item.careerbees:ingredients.dustgold.name=Gullstøv
+
+# en: Iron Dust
+item.careerbees:ingredients.dustiron.name=Jernstøv
+
+# en: Tin Dust
+item.careerbees:ingredients.dusttin.name=Tinnstøv
+
+# en: Hydrophobic Wax
+item.careerbees:ingredients.hydrophobic_wax.name=Vannavstøtende voks
+
+# en: Honey-Comb Ingot
+item.careerbees:ingredients.ingothoneycolm.name=Bikakebarre
+
+# en: Ingredients
+item.careerbees:ingredients.name=Ingredienser
+
+# en: note
+item.careerbees:ingredients.note.name=notat
+
+# en: Vial of Pheremones
+item.careerbees:ingredients.pheremones.name=Flaske med feromoner
+
+# en: Police Incident Report
+item.careerbees:ingredients.report.name=Politirapport
+
+# en: tax_receipt
+item.careerbees:ingredients.tax_receipt.name=tax_receipt
+
+# en: Triquetra
+item.careerbees:ingredients.triquetra.name=Triquetra
+
+# en: Yang Essence
+item.careerbees:ingredients.yang.name=Yang-essens
+
+# en: Ying Essence
+item.careerbees:ingredients.ying.name=Yin-essens
+
+# en: Mutation Frame
+item.careerbees:mutationframe.name=Mutasjonsramme
+
+# en: Pheremone Frame
+item.careerbees:pheremoneframe.name=Feromonramme
+
+# en: Poison Frame
+item.careerbees:poisonframe.name=Giftramme
+
+# en: Settings Frame
+item.careerbees:settingsframe.name=Innstillingsramme
+
+# en: Career Bees
+itemgroup.careerbees=Career Bees
+
+# en: Career Bees (Spam Items)
+itemgroup.careerbees.spam=Career Bees (skrotgjenstander)
+
+# en: Alveary Frame Holder
+tile.careerbees:alveary_frame.name=Rammeholder til storbikube
+
+# en: Flower Pedastal
+tile.careerbees:flower_pedastal.name=Blomsterpidestall
+
+# en: Instantly kills active queens in nearby hives. Place in a bee gun for full regicide experience.
+careerbees.allele.effect.assassin.desc=Dreper straks aktive dronninger i kuber i nærheten. Legg den i et biegevær for den fulle kongemorderopplevelsen.
+
+# en: Grabs items from adjacent inventories and sells them on the Testificate market for emeralds. May take a small commission on each sale.
+careerbees.allele.effect.buisness.desc=Henter gjenstander fra beholdere ved siden av og selger dem på landsbymarkedet for smaragder. Kan ta en liten provisjon på hvert salg.
+
+# en: Humanely slaughters any grown animals in its territory. Will keep one pair of each animal alive to breed.
+careerbees.allele.effect.butcher.desc=Slakter på en human måte alle voksne dyr i området sitt. Lar et par av hvert dyr leve, så de kan formere seg.
+
+# en: The only thing that can stop a bad creeper about to explode is a *good* creeper about to explode!
+careerbees.allele.effect.creeper.desc=Det eneste som kan stoppe en ond creeper som er i ferd med å eksplodere, er en *god* creeper som er i ferd med å eksplodere!
+
+# en: Grinds up any metal ores placed on flower pedastals, to give 2x-3x dust.
+careerbees.allele.effect.crusher.desc=Maler opp metallmalm på blomsterpidestaller og gir 2x-3x støv.
+
+# en: Cures any negative potion effects on entities within its territory, and provides slight healing.
+careerbees.allele.effect.curative.desc=Kurerer alle negative eliksirvirkninger på skapninger i området sitt og helbreder litt.
+
+# en: Restores the effect chromosomes of any purebred career bee if it has lost them. Place the bee you wish to retrain on a nearby flower pedastal.
+careerbees.allele.effect.effect.restore.desc=Gir en raseren karrierebie tilbake virkningskromosomene hvis den har mistet dem. Sett bien som skal omskoleres, på en blomsterpidestall i nærheten.
+
+# en: Zaps nearby entities causing a small amount of lightning damage. Can have strange effects on certain mobs and animals.
+careerbees.allele.effect.electrifying.desc=Gir skapninger i nærheten støt og litt lynskade. Kan ha merkelige virkninger på enkelte skapninger og dyr.
+
+# en: Advances scientific progress and only occasionally causes a random explosion. These explosions only break non-'tile entity' blocks.
+careerbees.allele.effect.exploding.desc=Driver vitenskapen fremover og forårsaker bare av og til en tilfeldig eksplosjon. Eksplosjonene ødelegger bare blokker uten blokkentitet.
+
+# en: Gives a special honey glazing to any food item, placed on a nearby flower pedastal. When eaten, honey-glazed food gives absorbtion hearts.
+careerbees.allele.effect.glazing.desc=Gir mat på en blomsterpidestall i nærheten en spesiell honningglasur. Når den spises, gir honningglasert mat absorpsjonshjerter.
+
+# en: Plays the best jazz that random number generators can generate. Gather a large band for best effect.
+careerbees.allele.effect.jazz.desc=Spiller den beste jazzen tilfeldige tall kan skape. Samle et stort band for best virkning.
+
+# en: Grabs emeralds from adjacent inventories and buys random objects on the Testificate market.
+careerbees.allele.effect.junk_sale.desc=Henter smaragder fra beholdere ved siden av og kjøper tilfeldige ting på landsbymarkedet.
+
+# en: Bites small pieces of bark off of nearby trees. The trees are not permanently harmed by this, and the pieces of bark can be crafted into full logs.
+careerbees.allele.effect.lumber.desc=Biter av små biter bark fra trær i nærheten. Trærne tar ikke varig skade, og barkbitene kan settes sammen til hele stokker.
+
+# en: Enchants items placed on nearby flower pedastals. Their skills can be boosted with bookshelves.
+careerbees.allele.effect.priest.desc=Fortryller gjenstander på blomsterpidestaller i nærheten. Bokhyller gjør dem flinkere.
+
+# en: Attacks nearby mobs and picks up items when they die (at a very high luck rating)
+careerbees.allele.effect.steal.mob.desc=Angriper skapninger i nærheten og plukker opp det de slipper når de dør (med svært høyt hell)
+
+# en: Not only will this kill you, it will hurt the whole time you're dying.
+careerbees.description.careerbees.electrician=Ikke nok med at dette dreper deg, det gjør vondt hele tiden mens du dør.
+
+# en: They try to build pretty things. They're not very good at it.
+careerbees.description.careerbees.species.dire=De prøver å bygge pene ting. De er ikke særlig flinke til det.
+
+# en: Unpaid Student Internship: Drone will watch this hive and alert when the queen is gone
+careerbees.message.placed.student.bee=Ulønnet studentpraksis: Dronen passer på denne kuben og sier fra når dronningen er borte
+
+# en: Unpaid Student Internship: Shift-right click a hive to make this student drone to watch and alert when the queen is dead
+careerbees.message.student.bee=Ulønnet studentpraksis: Shift-høyreklikk på en kube for at denne studentdronen skal passe på og si fra når dronningen er død
+
+# en: On Day %s at %s, in the "%s" dimension, an incident occured in which a subject (identified as "%s") was caught trespassing in restricted area. Subject was duly cautioned, and then stung to death.
+beemod.text.on.day.s.at.s.in.the.s.dimension=På dag %s klokken %s, i dimensjonen "%s", skjedde det en hendelse der en person (identifisert som "%s") ble tatt i å trenge seg inn på et sperret område. Vedkommende fikk en behørig advarsel og ble deretter stukket i hjel.
+
+# en: These Fresh face'd young bees have the 'Retraining' effect, which will restore a bee's natural effect trait if they lose it. Just place a bee within a plant item frame nearby to a hive of graduate bees.
+careerbees.description.careerbees.species.graduate=Disse unge biene med friske ansikter har virkningen 'Omskolering', som gir en bie tilbake den naturlige virkningen sin hvis den mister den. Bare legg en bie i en planteramme i nærheten av en kube med kandidatbier.

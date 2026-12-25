@@ -1,0 +1,109 @@
+# wolfarmor (WolfArmorAndStorage-3.8.1+1.12.2.alpha.1-SNAPSHOT-signed.jar)
+
+# en: Equip your wolf with some armor
+advancements.husbandry.armor_up.description=Gi ulven din en rustning
+
+# en: Armor Up!
+advancements.husbandry.armor_up.title=Rust deg!
+
+# en: Equip your wolf with a chest
+advancements.husbandry.wolf_pack.description=Gi ulven din en kiste
+
+# en: Wolf Pack
+advancements.husbandry.wolf_pack.title=Ulveoppakning
+
+# en: Enable Wild Wolf Howling
+config.wolfarmor.behavior.enableHowlingUntamedWolves=La ville ulver ule
+
+# en: Enables or disables wild wolves howling at the full moon.
+config.wolfarmor.behavior.enableHowlingUntamedWolves.comment=Slår av eller på at ville ulver uler ved fullmåne.
+
+# en: Enable Auto-Healing Wolves
+config.wolfarmor.behavior.shouldWolvesEatWhenDamaged=La ulver helbrede seg selv
+
+# en: Show Wolf Armor in Inventory
+config.wolfarmor.client.enableWolfArmorDisplay=Vis ulverustning i inventaret
+
+# en: Show Wolf Armor Model
+config.wolfarmor.client.enableWolfArmorRender=Vis modellen av ulverustningen
+
+# en: Enables or disables rendering of wolf armor.
+config.wolfarmor.client.enableWolfArmorRender.comment=Slår visningen av ulverustning av eller på.
+
+# en: Show Wolf Chest Model
+config.wolfarmor.client.enableWolfChestRender=Vis modellen av ulvekisten
+
+# en: Enables or disables rendering of wolf backpacks.
+config.wolfarmor.client.enableWolfChestRender.comment=Slår visningen av ulvesekker av eller på.
+
+# en: Show Wolf Health in Inventory
+config.wolfarmor.client.enableWolfHealthDisplay=Vis ulvens helse i inventaret
+
+# en: Horizontal Chest Size
+config.wolfarmor.general.chestSize.horizontal=Kistens bredde
+
+# en: Sets the horizontal size of the wolf chest
+config.wolfarmor.general.chestSize.horizontal.comment=Bestemmer bredden på ulvekisten
+
+# en: Vertical Chest Size
+config.wolfarmor.general.chestSize.vertical=Kistens høyde
+
+# en: Sets the vertical size of the wolf chest
+config.wolfarmor.general.chestSize.vertical.comment=Bestemmer høyden på ulvekisten
+
+# en: Enable Wolf Chests
+config.wolfarmor.general.enableChests=Tillat ulvekister
+
+# en: Enables or disables wolf backpacks.
+config.wolfarmor.general.enableChests.comment=Slår ulvesekker av eller på.
+
+# en: Wolf
+entity.wolfarmor.wolf_armored.name=Ulv
+
+# en: Wolf Armor Mod
+gui.wolfarmor.config=Wolf Armor-modden
+
+# en: Custom Behaviors
+gui.wolfarmor.config.category.behavior=Egen oppførsel
+
+# en: Client-Side Settings
+gui.wolfarmor.config.category.client=Innstillinger for klienten
+
+# en: UI Settings
+gui.wolfarmor.config.category.client.gui=Innstillinger for grensesnittet
+
+# en: Rendering Settings
+gui.wolfarmor.config.category.client.render=Innstillinger for visning
+
+# en: General Settings
+gui.wolfarmor.config.category.general=Generelle innstillinger
+
+# en: Configuration Settings
+gui.wolfarmor.config.subtitle=Oppsettsinnstillinger
+
+# en: Remove Chest
+gui.wolfarmor.inventory.remove_chest=Fjern kiste
+
+# en: Chain Wolf Armor
+item.wolfarmor.chainWolfArmor.name=Ulverustning av ringbrynje
+
+# en: Diamond Wolf Armor
+item.wolfarmor.diamondWolfArmor.name=Diamantulverustning
+
+# en: Gold Wolf Armor
+item.wolfarmor.goldWolfArmor.name=Gullulverustning
+
+# en: Iron Wolf Armor
+item.wolfarmor.ironWolfArmor.name=Jernulverustning
+
+# en: Leather Wolf Armor
+item.wolfarmor.leatherWolfArmor.name=Lærulverustning
+
+# en: If enabled, wolves will automatically eat meat that is stored in their inventories.
+config.wolfarmor.behavior.shouldWolvesEatWhenDamaged.comment=Når dette er på, spiser ulver automatisk kjøtt de har i inventaret.
+
+# en: Enables or disables displaying a wolf's armor value in the wolf inventory screen.
+config.wolfarmor.client.enableWolfArmorDisplay.comment=Slår visningen av ulvens rustningsverdi i ulvens inventarvindu av eller på.
+
+# en: Enables or disables displaying a wolf's health value in the wolf inventory screen.
+config.wolfarmor.client.enableWolfHealthDisplay.comment=Slår visningen av ulvens helse i ulvens inventarvindu av eller på.

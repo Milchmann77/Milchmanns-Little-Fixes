@@ -1,0 +1,511 @@
+# industrialwires (IndustrialWires-1.7-36.jar)
+
+# en: %1$s was electrocuted by a Jacob's Ladder
+death.attack.industrialwires.jacobs_ladder=%1$s fikk dødelig støt av en Jakobsstige
+
+# en: %1$s was struck by lightning produced by a Marx generator
+death.attack.industrialwires.marx=%1$s ble truffet av et lyn fra en Marx-generator
+
+# en: Mechanical Multiblock part: 4-phase commutator
+desc.immersiveengineering.info.multiblock.industrialwires:comm_four=Del til mekanisk multiblokk: Firefasekommutator
+
+# en: Mechanical Multiblock part: Commutator
+desc.immersiveengineering.info.multiblock.industrialwires:commutator=Del til mekanisk multiblokk: Kommutator
+
+# en: Example Mechanical Multiblock
+desc.immersiveengineering.info.multiblock.industrialwires:example_mech_mb=Eksempel på mekanisk multiblokk
+
+# en: Mechanical Multiblock part: Flywheel
+desc.immersiveengineering.info.multiblock.industrialwires:flywheel=Del til mekanisk multiblokk: Svinghjul
+
+# en: Mechanical Multiblock part: 4-phase coils
+desc.immersiveengineering.info.multiblock.industrialwires:four_coils=Del til mekanisk multiblokk: Firefasespoler
+
+# en: Mechanical Multiblock part: 4-phase electrodes
+desc.immersiveengineering.info.multiblock.industrialwires:four_electrodes=Del til mekanisk multiblokk: Firefaseelektroder
+
+# en: Mechanical Multiblock
+desc.immersiveengineering.info.multiblock.industrialwires:mech_mb=Mekanisk multiblokk
+
+# en: Mechanical Multiblock part: Shaft
+desc.immersiveengineering.info.multiblock.industrialwires:shaft=Del til mekanisk multiblokk: Aksel
+
+# en: Mechanical Multiblock part: Single-phase coil
+desc.immersiveengineering.info.multiblock.industrialwires:single_coil=Del til mekanisk multiblokk: Enfasespole
+
+# en: Mechanical Multiblock part: Speedometer
+desc.immersiveengineering.info.multiblock.industrialwires:speedometer=Del til mekanisk multiblokk: Turteller
+
+# en: Mechanical Multiblock part: Single-phase electrodes
+desc.immersiveengineering.info.multiblock.industrialwires:two_electrodes=Del til mekanisk multiblokk: Enfaseelektroder
+
+# en: Marx Generator
+desc.immersiveengineering.info.multiblock.iw:marx_generator=Marx-generator
+
+# en: Control Panels
+ie.manual.category.control_panels.name=Kontrollpaneler
+
+# en: Industrial Wires
+ie.manual.category.industrialwires.name=Industrial Wires
+
+# en: Panel Components
+ie.manual.entry.industrialwires.components.name=Panelkomponenter
+
+# en: More than just two
+ie.manual.entry.industrialwires.components.subtext=Mer enn bare to
+
+# en: A small indicator that brightens as the input redstone signal is increased. The color can be changed.
+ie.manual.entry.industrialwires.indicator_light=En liten indikator som lyser sterkere når redstone-signalet øker. Fargen kan endres.
+
+# en: Introduction
+ie.manual.entry.industrialwires.intro.name=Innledning
+
+# en: Jacob's Ladders
+ie.manual.entry.industrialwires.jacobs.name=Jakobsstiger
+
+# en: Probably contain PCB's!
+ie.manual.entry.industrialwires.jacobs.subtext=Inneholder sannsynligvis PCB!
+
+# en: Marx Generator
+ie.manual.entry.industrialwires.marx.name=Marx-generator
+
+# en: I'm Erwin-Otto, not Karl!
+ie.manual.entry.industrialwires.marx.subtext=Jeg er Erwin-Otto, ikke Karl!
+
+# en: Mechanical Converters
+ie.manual.entry.industrialwires.mechConv.name=Mekaniske omformere
+
+# en: I made rotational energy for this!
+ie.manual.entry.industrialwires.mechConv.subtext=Jeg laget rotasjonsenergi for dette!
+
+# en: Mechanical Multiblocks
+ie.manual.entry.industrialwires.mech_mb.name=Mekaniske multiblokker
+
+# en: Mechanical Multiblock Parts
+ie.manual.entry.industrialwires.mech_mb_parts.name=Deler til mekaniske multiblokker
+
+# en: Panel Creator
+ie.manual.entry.industrialwires.panel_creator.name=Panelbygger
+
+# en: Redstone Connections
+ie.manual.entry.industrialwires.redstone.name=Redstone-koblinger
+
+# en: Could also be blood vessels
+ie.manual.entry.industrialwires.redstone.subtext=Kunne også vært blodårer
+
+# en: the switch. The color of the cover can be configured.
+ie.manual.entry.industrialwires.toggle_switch1=bryteren. Fargen på dekselet kan velges.
+
+# en: Industrial Wires
+ie.manual.entry.industrialwires.wires.name=Industrial Wires
+
+# en: No complex impedance!
+ie.manual.entry.industrialwires.wires.subtext=Ingen kompleks impedans!
+
+# en: Current speed: %s radians/second = %s RPM
+industrialwires.chat.currSpeed=Nåværende fart: %s radianer/sekund = %s o/min
+
+# en: Last discharge was %s kJ per block
+industrialwires.chat.marxEnergy=Siste utladning var %s kJ per blokk
+
+# en: Highest measurable speed: %s
+industrialwires.chat.maxSpeed=Høyeste målbare fart: %s
+
+# en: Linking is only possible with a stack of size 1
+industrialwires.chat.stackSize=Kan bare kobles med en stabel på 1
+
+# en: This coil does not contain enough wire for this connection
+industrialwires.chat.tooLong=Denne spolen har ikke nok ledning til forbindelsen
+
+# en: Replacement
+industrialwires.desc.alt=Utskifting
+
+# en: Angle
+industrialwires.desc.angle=Vinkel
+
+# en: The panel's angle to the surface it is placed on. 0=-45°, 100=45°
+industrialwires.desc.angle_info=Vinkelen mellom panelet og flaten det står på. 0=-45°, 100=45°
+
+# en: Blue
+industrialwires.desc.blue=Blå
+
+# en: Create a new control panel
+industrialwires.desc.create_panel=Lag et nytt kontrollpanel
+
+# en: Disassemble the panel
+industrialwires.desc.disassemble=Ta panelet fra hverandre
+
+# en: Green
+industrialwires.desc.green=Grønn
+
+# en: Height
+industrialwires.desc.height=Høyde
+
+# en: The Height of the panel in the middle
+industrialwires.desc.height_info=Høyden på panelet i midten
+
+# en: Ideal Energy
+industrialwires.desc.ideal_e=Ideell energi
+
+# en: Inertia
+industrialwires.desc.inertia=Treghetsmoment
+
+# en: Input
+industrialwires.desc.input=Inn
+
+# en:  (alternative)
+industrialwires.desc.jei.alt= (alternativ)
+
+# en: Marx Generator
+industrialwires.desc.jei.marx=Marx-generator
+
+# en:  (max.)
+industrialwires.desc.jei.max= (maks.)
+
+# en: The text in this label
+industrialwires.desc.label_text=Teksten på denne etiketten
+
+# en: Latching
+industrialwires.desc.latching=Låsende
+
+# en: Does this button stay on indefinitely?
+industrialwires.desc.latching_info=Blir denne knappen stående på?
+
+# en: Length
+industrialwires.desc.length=Lengde
+
+# en: Material
+industrialwires.desc.material=Materiale
+
+# en: Max. speed
+industrialwires.desc.max_speed=Maks. fart
+
+# en: Main Output
+industrialwires.desc.output=Hovedutgang
+
+# en: Please check the Engineer's manual for recipe details
+industrialwires.desc.recipe=Se ingeniørhåndboken for detaljer om oppskriften
+
+# en: Red
+industrialwires.desc.red=Rød
+
+# en: Remove all components from this panel
+industrialwires.desc.remove_all=Fjern alle komponenter fra dette panelet
+
+# en: The color of the channel to use for the blue signal
+industrialwires.desc.rschannel_blue=Fargen på kanalen for det blå signalet
+
+# en: The color of the channel to use for the green signal
+industrialwires.desc.rschannel_green=Fargen på kanalen for det grønne signalet
+
+# en: The color of the channel to use
+industrialwires.desc.rschannel_info=Fargen på kanalen som brukes
+
+# en: The color of the channel to use for the second signal
+industrialwires.desc.rschannel_info2=Fargen på kanalen for det andre signalet
+
+# en: The color of the channel to use for the red signal
+industrialwires.desc.rschannel_red=Fargen på kanalen for det røde signalet
+
+# en: The ID of the redstone wire controller for the blue signal
+industrialwires.desc.rsid_blue=ID-en til redstone-styringen for det blå signalet
+
+# en: The ID of the redstone wire controller for the green signal
+industrialwires.desc.rsid_green=ID-en til redstone-styringen for det grønne signalet
+
+# en: The ID of the redstone wire controller to interact with
+industrialwires.desc.rsid_info=ID-en til redstone-styringen som skal brukes
+
+# en: The ID of the redstone wire controller for the second signal. -1 to disable.
+industrialwires.desc.rsid_info2=ID-en til redstone-styringen for det andre signalet. -1 slår av.
+
+# en: The ID of the redstone wire controller for the red signal
+industrialwires.desc.rsid_red=ID-en til redstone-styringen for det røde signalet
+
+# en: Allow free placing of components
+industrialwires.desc.snap0=Plasser komponenter fritt
+
+# en: Snap to grid
+industrialwires.desc.snap1=Fest til rutenettet
+
+# en: Snap to other components
+industrialwires.desc.snap2=Fest til andre komponenter
+
+# en: Wide Format
+industrialwires.desc.wide_info=Bredt format
+
+# en: Wire length: %s block(s)
+industrialwires.desc.wireLength=Ledningslengde: %s blokk(er)
+
+# en: Jacob's ladder hums
+industrialwires.subtitle.jacobs_ladder=Jakobsstige summer
+
+# en: Marx generator discharges
+industrialwires.subtitle.marx_bang=Marx-generator utlades
+
+# en: Marx generator misfires
+industrialwires.subtitle.marx_pop=Marx-generator feiltenner
+
+# en: You have a tinnitus
+industrialwires.subtitle.tinnitus=Du har øresus
+
+# en: %s EU/t=%s IF/t
+industrialwires.tooltip.energy_per_tick=%s EU/t=%s IF/t
+
+# en: Horizontal
+industrialwires.tooltip.horizontal=Vannrett
+
+# en: %s EU/t (%s IF/t) per connector
+industrialwires.tooltip.input_rate=%s EU/t (%s IF/t) per kobling
+
+# en: Turns off after half a second
+industrialwires.tooltip.instantaneous=Slår seg av etter et halvt sekund
+
+# en: Stays on indefinitely
+industrialwires.tooltip.latching=Blir stående på
+
+# en: Length: %1s
+industrialwires.tooltip.length=Lengde: %1s
+
+# en: Narrow
+industrialwires.tooltip.narrow=Smal
+
+# en: Power Tier: %s
+industrialwires.tooltip.power_tier=Effektnivå: %s
+
+# en: Redstone Connector ID: %1s
+industrialwires.tooltip.rsId=ID til redstone-koblingen: %1s
+
+# en: Text: %1s
+industrialwires.tooltip.text=Tekst: %1s
+
+# en: Burns at %s EU/t (%s IF/t)
+industrialwires.tooltip.transfer_rate=Brenner ved %s EU/t (%s IF/t)
+
+# en: Vertical
+industrialwires.tooltip.vertical=Loddrett
+
+# en: Wide
+industrialwires.tooltip.wide=Bred
+
+# en: Copper Wire Coil
+item.industrialwires.ic2_wire_coil.copper.name=Kobberledningsspole
+
+# en: Insulated Copper Wire Coil
+item.industrialwires.ic2_wire_coil.copper_ins.name=Isolert kobberledningsspole
+
+# en: Glass Fiber Wire Coil
+item.industrialwires.ic2_wire_coil.glass.name=Glassfiber-ledningsspole
+
+# en: Gold Wire Coil
+item.industrialwires.ic2_wire_coil.gold.name=Gulledningsspole
+
+# en: Insulated Gold Wire Coil
+item.industrialwires.ic2_wire_coil.gold_ins.name=Isolert gulledningsspole
+
+# en: IC2 HV Wire Coil
+item.industrialwires.ic2_wire_coil.hv.name=IC2-HV-ledningsspole
+
+# en: Tin Wire Coil
+item.industrialwires.ic2_wire_coil.tin.name=Tinnledningsspole
+
+# en: Insulated Tin Wire Coil
+item.industrialwires.ic2_wire_coil.tin_ins.name=Isolert tinnledningsspole
+
+# en: Blank Key
+item.industrialwires.key.blank_key.name=Blank nøkkel
+
+# en: Key
+item.industrialwires.key.key.name=Nøkkel
+
+# en: Key for
+item.industrialwires.key.key_named.name=Nøkkel til
+
+# en: Key Ring
+item.industrialwires.key.key_ring.name=Nøkkelring
+
+# en: 7-Segment Display
+item.industrialwires.panel_component.7seg.name=7-segmentsdisplay
+
+# en: Indicator Light
+item.industrialwires.panel_component.indicator_light.name=Indikatorlampe
+
+# en: Label
+item.industrialwires.panel_component.label.name=Etikett
+
+# en: Lighted Button
+item.industrialwires.panel_component.lighted_button.name=Lysknapp
+
+# en: Lock Switch
+item.industrialwires.panel_component.lock.name=Låsbryter
+
+# en: Panel Meter
+item.industrialwires.panel_component.panel_meter.name=Panelmåler
+
+# en: RGB Indicator
+item.industrialwires.panel_component.rgb_led.name=RGB-indikator
+
+# en: Slider
+item.industrialwires.panel_component.slider.name=Skyvebryter
+
+# en: Toggle Switch
+item.industrialwires.panel_component.toggle_switch.name=Vippebryter
+
+# en: Covered Toggle Switch
+item.industrialwires.panel_component.toggle_switch_covered.name=Vippebryter med deksel
+
+# en: Variac®
+item.industrialwires.panel_component.variac.name=Variac®
+
+# en: Industrial Wires
+itemGroup.industrialwires=Industrial Wires
+
+# en: Tinnitus
+potion.industrialwires.tinnitus=Øresus
+
+# en: Control Panel Creator
+tile.industrialwires.control_panel.creator.name=Kontrollpanelbygger
+
+# en: Panel Connector
+tile.industrialwires.control_panel.dummy.name=Panelkobling
+
+# en: Redstone Controller: Others
+tile.industrialwires.control_panel.other_rs_wires.name=Redstone-styring: Annet
+
+# en: Redstone Controller: Wires
+tile.industrialwires.control_panel.rs_wire.name=Redstone-styring: Ledninger
+
+# en: Control Panel
+tile.industrialwires.control_panel.top.name=Kontrollpanel
+
+# en: Unfinished Control Panel
+tile.industrialwires.control_panel.unfinished.name=Uferdig kontrollpanel
+
+# en: Discharge Energy Meter
+tile.industrialwires.general_hv.discharge_meter.name=Måler for utladningsenergi
+
+# en: Copper Wire Connector
+tile.industrialwires.ic2_connector.copper_conn.name=Kobberledningskobling
+
+# en: Copper Wire Relay
+tile.industrialwires.ic2_connector.copper_relay.name=Kobberledningsrelé
+
+# en: Glass Fiber Wire Connector
+tile.industrialwires.ic2_connector.glass_conn.name=Glassfiber-ledningskobling
+
+# en: Glass Fiber Wire Relay
+tile.industrialwires.ic2_connector.glass_relay.name=Glassfiber-ledningsrelé
+
+# en: Gold Wire Connector
+tile.industrialwires.ic2_connector.gold_conn.name=Gulledningskobling
+
+# en: Gold Wire Relay
+tile.industrialwires.ic2_connector.gold_relay.name=Gulledningsrelé
+
+# en: Universal HV Wire Connector
+tile.industrialwires.ic2_connector.hv_conn.name=Universell HV-ledningskobling
+
+# en: Universal HV Wire Relay
+tile.industrialwires.ic2_connector.hv_relay.name=Universelt HV-ledningsrelé
+
+# en: Tin Wire Connector
+tile.industrialwires.ic2_connector.tin_conn.name=Tinnledningskobling
+
+# en: Tin Wire Relay
+tile.industrialwires.ic2_connector.tin_relay.name=Tinnledningsrelé
+
+# en: Huge Jacob's ladder
+tile.industrialwires.jacobs_ladder.huge.name=Enorm Jakobsstige
+
+# en: Jacob's ladder
+tile.industrialwires.jacobs_ladder.normal.name=Jakobsstige
+
+# en: Small Jacob's ladder
+tile.industrialwires.jacobs_ladder.small.name=Liten Jakobsstige
+
+# en: Converter: Kinetic To Rotational
+tile.industrialwires.mechanical_converter.ic2_to_ie.name=Omformer: kinetisk til rotasjon
+
+# en: Rotational Motor
+tile.industrialwires.mechanical_converter.ie_motor.name=Rotasjonsmotor
+
+# en: Converter: Rotational To Kinetic
+tile.industrialwires.mechanical_converter.ie_to_ic2.name=Omformer: rotasjon til kinetisk
+
+# en: A text that can be placed on the control panel, for example to indicate the purpose of some other component. The color and obviously the text can be edited.
+ie.manual.entry.industrialwires.label=En tekst til kontrollpanelet, for eksempel for å vise hva en annen komponent gjør. Fargen og selvsagt teksten kan endres.
+
+# en: Seven-Segment Displays are a way of displaying analog redstone signals precisely. Signal strengths 0-9 are displayed as one would expect, levels 10-15 are represented by the letters A-E. Some of the letters are lower-case to differentiate them from digits (e.g. 8 vs B).
+ie.manual.entry.industrialwires.7seg=Syvsegmentsdisplayer viser analoge redstone-signaler nøyaktig. Signalstyrkene 0-9 vises slik man venter, nivåene 10-15 vises med bokstavene A-E. Noen av bokstavene er små for å skille dem fra sifrene (f.eks. 8 og B).
+
+# en: A simple button that activates a redstone signal when pressed. Its color can be changed. The button either stays on until clicked again (latching) or tuns off after half a second (non-latching).
+ie.manual.entry.industrialwires.button=En enkel knapp som slår på et redstone-signal når den trykkes. Fargen kan endres. Knappen blir enten stående på til du klikker igjen (låsende), eller slår seg av etter et halvt sekund (ikke låsende).
+
+# en: The settings of any component can be copied to a component of the same type by placing the components directly above each other in a crafting bench. The settings of the upper component will be copied to the lower.<br>Components can be placed in the world by shift-right-clicking to create small control panels containing just that component. These interact with redstone signals in the world directly, just like a lever does, rather than through redstone wire controllers like normal control panels would.
+ie.manual.entry.industrialwires.components.general=Innstillingene til en komponent kan kopieres til en komponent av samme type ved å legge komponentene rett over hverandre på en arbeidsbenk. Innstillingene til den øverste kopieres til den nederste.<br>Komponenter kan settes ut i verdenen med Shift-høyreklikk og blir da til små kontrollpaneler med bare den ene komponenten. De virker direkte med redstone-signaler i verdenen, akkurat som en spak, og ikke gjennom redstone-styringer for ledninger som vanlige kontrollpaneler.
+
+# en: Control Panels allow you to monitor and control a large amount of redstone signals using only a few blocks. Those signals can currently be connected using redstone wires and connectors.<br>Buttons, switches, indicator lights and other things that can be placed on a control panel are called §l(Panel) Components§r<br>To create a control panel you will need a Panel Creator, the individual components and an Unfinished Panel (which determines the shape of the panel). Each component is described in the entry "Panel Components". Right-clicking with a panel component opens up a GUI in which the properties of the component, like the redstone channel and ID or the color, can be configured.<np><&0>A §l(panel) network§r is formed by panel blocks connected to each other, directly or through other panel blocks. Panel blocks include the control panel itself, the panel connector and the Redstone Wire Controller. If multiple components in one network are configured to modify the same redstone signal, the resulting signal will be the highest of the individual signals. Having multiple components accepting the same signal on a network is valid as well.<np><&1>The §lUnfinished Control Panel§r is used as the casing of a control panel. It can be configured by putting it into an Engineer's Workbench. The slider labeled "Height" changes the height in the middle of the panel. The "Angle" slider changes the angle of the panel relative to the surface it is placed on, creating tilted panels. The sliders will automatically clamp to the highest/lowest angle/height the panel can have without being partially outside the block. The values might not visually clamp due to the way the Workbench works, closing and re-opening the GUI should fix this.<br>The texture of the panel can be changed to the texture of most blocks by placing the unfinished panel in a crafting table with the block.<br>All settings (height, angle and texture) of an unfinished panel can be copied by placing it in a crafting table above another unfinished control panel.
+ie.manual.entry.industrialwires.intro=Med kontrollpaneler kan du overvåke og styre en stor mengde redstone-signaler med bare noen få blokker. Signalene kan foreløpig kobles til med redstone-ledninger og -koblinger.<br>Knapper, brytere, indikatorlamper og annet som kan settes på et kontrollpanel, kalles §l(panel)komponenter§r<br>For å lage et kontrollpanel trenger du en panelbygger, de enkelte komponentene og et uferdig panel (som bestemmer formen på panelet). Hver komponent er beskrevet i oppføringen "Panelkomponenter". Høyreklikk med en panelkomponent for å åpne et vindu der du stiller inn egenskapene til komponenten, som redstone-kanal og ID eller farge.<np><&0>Et §l(panel)nettverk§r dannes av panelblokker som er koblet til hverandre, direkte eller gjennom andre panelblokker. Panelblokker er selve kontrollpanelet, panelkoblingen og redstone-styringen for ledninger. Er flere komponenter i ett nettverk stilt inn til å endre samme redstone-signal, blir resultatet det høyeste av de enkelte signalene. Det går også fint å ha flere komponenter som mottar samme signal i et nettverk.<np><&1>Det §luferdige kontrollpanelet§r er kabinettet til et kontrollpanel. Det stilles inn på en ingeniørarbeidsbenk. Skyvebryteren "Høyde" endrer høyden midt på panelet. Skyvebryteren "Vinkel" endrer vinkelen på panelet i forhold til flaten det står på, så du får skrå paneler. Skyvebryterne stopper automatisk ved den høyeste/laveste vinkelen/høyden panelet kan ha uten å stikke ut av blokken. På grunn av måten arbeidsbenken virker på, vises det kanskje ikke med en gang; lukk vinduet og åpne det igjen for å rette det opp.<br>Teksturen på panelet kan byttes til teksturen til de fleste blokker ved å legge det uferdige panelet på en arbeidsbenk sammen med blokken.<br>Alle innstillingene (høyde, vinkel og tekstur) til et uferdig panel kan kopieres ved å legge det på en arbeidsbenk over et annet uferdig kontrollpanel.
+
+# en: By applying a high voltage between 2 electrodes forming a "V" one can create an arc travelling upwards. They don't serve a particular purpose apart from being a nice-looking waste of power. Power can be supplied using either Flux or EU. The energy usage varies with the size of the ladder.
+ie.manual.entry.industrialwires.jacobs0=Setter du høyspenning på 2 elektroder som danner en "V", får du en lysbue som vandrer oppover. De har ingen spesiell nytte ut over å være pen sløsing med strøm. De kan få strøm som enten Flux eller EU. Energiforbruket avhenger av størrelsen på stigen.
+
+# en: These are the required power values in EU: <config;dA;iwJacobsUsage>. Due to the voltages involved touching the ladder while active is not a good idea. Applying salt to the electrodes will cause the arc to be colored orange for a short time due to the sodium contained in the salt.
+ie.manual.entry.industrialwires.jacobs1=Så mye strøm trengs i EU: <config;dA;iwJacobsUsage>. Spenningen er så høy at det ikke er lurt å berøre stigen mens den er på. Har du salt på elektrodene, blir lysbuen oransje en kort stund på grunn av natriumet i saltet.
+
+# en: A lock switch activates a redstone signal when a key is inserted and turned. A newly crafted lock will have a unique key configuration. By placing a blank key and a lock in a crafting table a key for the lock can be created. Multiple locks fitting the same key can be created using component copying (see page 1). Keys can be named in a GUI opened by right-clicking with them.
+ie.manual.entry.industrialwires.lock=En låsbryter slår på et redstone-signal når en nøkkel settes i og vris om. En nylaget lås har sin egen nøkkelkode. Legg en blank nøkkel og en lås på en arbeidsbenk for å lage en nøkkel til låsen. Flere låser som passer til samme nøkkel, lages ved å kopiere komponenten (se side 1). Nøkler kan få navn i et vindu som åpnes når du høyreklikker med dem.
+
+# en: Up to <config;I;iwKeysOnRing> can be combined on a key ring. Keys are added to the ring by placing both in a crafting table. Shift-right-click the key ring to cycle through the keys on the ring. The selected key can be removed from the ring by placing the ring in a crafting table. The key ring will work just as the selected key would on lock switches.
+ie.manual.entry.industrialwires.lock1=Opptil <config;I;iwKeysOnRing> kan samles på en nøkkelring. Legg nøkkelen og ringen på en arbeidsbenk for å sette nøkkelen på ringen. Shift-høyreklikk med nøkkelringen for å bla gjennom nøklene. Den valgte nøkkelen tas av ved å legge ringen på en arbeidsbenk. På låsbrytere virker nøkkelringen akkurat som den valgte nøkkelen.
+
+# en: A Marx Generator is a device use to produce high-voltage high-energy pulses. These pulses are visible as lightning between the output terminals and can be used to process ores. Each type of ore has an ideal amount of processing energy (see <link;industrialwires.marx;§oAppendix B§r;7>). The precise values are unknown, estimate values with 10%% accuracy can be found at the end of this entry. The factor between the actual value and the estimate is the same for all types of ore.<br>§lConstruction§r<&0><br>The above plan shows a 5-stage generator capable of producing 3 block lightning. It is formed by hitting the side of the bottom left capacitor (The same side that the redstone connector is on) with an Engineer's hammer. An arbitrary amount of stages can be added by increasing the number of "middle" layers. Power (either IF or EU) is connected to the HV connector, the redstone wire for the control signals is connected to the redstone connector<br>§lEnergy§r<br>Each stage of the Marx generator consists of a 1.6μF capacitor that is charged to up to 250kV (see <link;industrialwires.marx;§oAppendix A§r;6>). When the generator is fully charged the voltage of each capacitor is roughly equal to the charging voltage. The total energy is the sum of the energy stored in the individual capacitors and is split equally between the ores to be processed.<br>§lControl signals§r<br>Voltages are represented by 2 signals: The first signal is simply proportional to the voltage to represent. The second signal is proportional to the voltage in the "gap" between 2 values of the first signal, thus allowing more precise control/measurements. Panel components capable of interacting with analog signals usually support this dual-channel setup. The charging voltage is controlled by the white and yellow signals. The voltages of the top and bottom capacitor are output to the magenta and pink resp. the orange and lime signals. The light blue signal is a firing control. If it is high the generator will attempt to fire. If the voltage of the bottom capacitor is lower than 125 kV or the total voltage is lower than 30%% of the maximum output voltage the generator will misfire, discharging the capacitors without actually producing lightning.<br>§lSafety§r<br>Due to the high voltages and energies involved in firing a Marx generator a safe distance should be maintained to avoid injury or death. Even outside of this area hearing protection (As provided by Immersive Engineering) is obligatory. Formulas to calculate the safe distances can be found in <link;industrialwires.marx;§oAppendix A§r;6>.<np>§lAppendix A: Formulas§r<br>Energy stored in a capacitor:<br>E=0.5*C*U^2<br>E: Energy, C: Capacitance, U: Voltage<br><br>Voltage from redstone signals:<br>U=250/255*(16*a+b)<br>U: Voltage (kV), a: First signal, b: Second signal<br><br>Safe distance (Physical damage):<br>r=sqrt(e/50,000)<br>r: Safe distance, e: Energy stored<br><br>Safe distance (Ear damage):<br>r=sqrt(e)/50<br>r: Safe distance, e: Energy stored<np>§lAppendix B: Ore Energy Values§r<br>
+ie.manual.entry.industrialwires.marx=En Marx-generator er et apparat som lager energirike høyspenningspulser. Pulsene er synlige som lyn mellom utgangsklemmene og kan brukes til å behandle malmer. Hver malmtype har en ideell mengde behandlingsenergi (se <link;industrialwires.marx;§otillegg B§r;7>). De nøyaktige verdiene er ukjente, men du finner anslag med 10%% nøyaktighet på slutten av denne oppføringen. Forholdet mellom den virkelige verdien og anslaget er det samme for alle malmtyper.<br>§lBygging§r<&0><br>Tegningen over viser en generator med 5 trinn som kan lage lyn på 3 blokker. Den dannes ved å slå på siden av kondensatoren nederst til venstre (samme side som redstone-koblingen er på) med en ingeniørhammer. Du kan legge til så mange trinn du vil, ved å øke antall "midtre" lag. Strøm (enten IF eller EU) kobles til HV-koblingen, redstone-ledningen for styresignalene til redstone-koblingen<br>§lEnergi§r<br>Hvert trinn i Marx-generatoren består av en kondensator på 1.6μF som lades til opptil 250kV (se <link;industrialwires.marx;§otillegg A§r;6>). Når generatoren er helt ladet, er spenningen i hver kondensator omtrent lik ladespenningen. Den samlede energien er summen av energien i de enkelte kondensatorene og fordeles likt på malmene som skal behandles.<br>§lStyresignaler§r<br>Spenninger vises med 2 signaler: Det første signalet er rett og slett proporsjonalt med spenningen. Det andre er proporsjonalt med spenningen i "gapet" mellom 2 verdier av det første signalet, så styring og måling blir mer nøyaktig. Panelkomponenter som kan bruke analoge signaler, støtter vanligvis dette oppsettet med to kanaler. Ladespenningen styres av det hvite og det gule signalet. Spenningen i den øverste kondensatoren vises med det lyselilla og det rosa signalet, i den nederste med det oransje og det limegrønne. Det lyseblå signalet styrer avfyringen. Er det høyt, prøver generatoren å fyre av. Er spenningen i den nederste kondensatoren lavere enn 125 kV, eller er den samlede spenningen lavere enn 30%% av den høyeste utgangsspenningen, feiltenner generatoren, så kondensatorene lades ut uten at det blir noe lyn.<br>§lSikkerhet§r<br>På grunn av de høye spenningene og energiene når en Marx-generator fyres av, bør du holde trygg avstand for å unngå skade eller død. Også utenfor dette området er hørselvern (slik Immersive Engineering tilbyr) påbudt. Formler for trygg avstand finner du i <link;industrialwires.marx;§otillegg A§r;6>.<np>§lTillegg A: Formler§r<br>Energi lagret i en kondensator:<br>E=0.5*C*U^2<br>E: energi, C: kapasitans, U: spenning<br><br>Spenning fra redstone-signaler:<br>U=250/255*(16*a+b)<br>U: spenning (kV), a: første signal, b: andre signal<br><br>Trygg avstand (fysisk skade):<br>r=sqrt(e/50,000)<br>r: trygg avstand, e: lagret energi<br><br>Trygg avstand (hørselsskade):<br>r=sqrt(e)/50<br>r: trygg avstand, e: lagret energi<np>§lTillegg B: Energiverdier for malmer§r<br>
+
+# en: Both the IC2 and IE company produce products that run on kinetic energy of some sort. The new converters from IndustrialWires allow you to convert between these two forms of energy!<br>To use the "Converter: Rotational To Kinetic" attach a source of IE rotational energy
+ie.manual.entry.industrialwires.mechConv0=Både IC2 og IE lager produkter som går på en form for bevegelsesenergi. Med de nye omformerne fra IndustrialWires kan du omforme mellom disse to energiformene!<br>For å bruke "Omformer: rotasjon til kinetisk" fester du en kilde til IE-rotasjonsenergi,
+
+# en: like a waterwheel or a motor (see page 3) to the side marked with a gear and a consumer of IC2 kinetic energy to the opposite side. The "Converter: Kinetic To Rotational" is used in a similar way (Rotational and kinetic energy have to be swapped).<br>Unfortunately some energy is
+ie.manual.entry.industrialwires.mechConv1=som et vannhjul eller en motor (se side 3), til siden merket med et tannhjul og en forbruker av kinetisk IC2-energi til motsatt side. "Omformer: kinetisk til rotasjon" brukes på samme måte (bytt om på rotasjonsenergi og kinetisk energi).<br>Dessverre går litt energi
+
+# en: lost with each conversion.<br>As a little extra the "Mechanical converter" product series also contains a Rotational Motor: It consumes IF to produce IE rotational energy. As with the converters this is not a lossless process.
+ie.manual.entry.industrialwires.mechConv2=tapt i hver omforming.<br>Som en liten bonus inneholder produktserien "Mekaniske omformere" også en rotasjonsmotor: Den bruker IF til å lage IE-rotasjonsenergi. Som med omformerne er dette ikke tapsfritt.
+
+# en: Mechanical multiblocks serve two main purposes: storing large amounts of energy and converting DC (tradename EU) to FE (tradename Flux and many others) and vice versa.<br>The multiblock is formed by placing the desired parts (see <link;industrialwires.mech_mb_parts;here;0>) in a row and adding two heavy engineering blocks stacked on top of each other on either side. <&0>The above plan shows a schematic for an energy storage setup with a single lead flywheel. The multiblock is formed by hitting one of the upper heavy engineering blocks with an Engineer's hammer.<br>§lMechanical§r: Some components have a maximum speed (specified in radians per second). If this speed is exceeded or the multiblock is broken while turning at more than 10%% of the maximum speed (5%% for the part being broken) the component will fail violently, usually damaging nearby objects in the process. The <link;industrialwires.mech_mb_parts;speedometer;6> can be used to check the speed of a mechanical multiblock. Due to slight friction the multiblock will slow down over time, by 5%% per hour.<br>§lElectrical§r: Electricity is transfered in contiguous sections of parts that can interact with electricity. Only one type of electricity will be transferred in each section.<br>Both AC and DC come in two major variants: Single-phase and Four-phase. Four phase electricity is required for most high-power parts. AC power has an additional property: synchronous or asynchronous (relative to the speed of the multiblock). This is only relevant for rectifying/ commutating parts: Power added from outside sources is asynchronous, AC power produced in the multiblock (by coils or by commutation of DC) is synchronous. Only synchronous AC can be rectified (converted to DC) using mechanical multiblocks, attempting to rectify asynchronous AC will produce an unusable waveform. If the speed of the multiblock is within 10%% of 20 radians/second both types of AC are equal: At this speed mechanical rectification work on asynchronous AC power.<br>§lEnergy storage§r: As mentioned earlier one of the main uses of mechanical multiblocks is as energy storage. The stored energy (in joules, one joule is <config;d;iwFluxPerJoule> Flux) can be calculated as 0.5*I*w² where w is the speed of the multiblock (in radians/second) and I is the moment of inertia. The former can be obtained using a <link;industrialwires.mech_mb_parts;speedometer;6>, the latter is the sum of the inertia of each part of the multiblock (which can be found in the entry on <link;industrialwires.mech_mb_parts;mechnical multiblock parts;0>).
+ie.manual.entry.industrialwires.mech_mb=Mekaniske multiblokker har to hovedformål: å lagre store mengder energi og å omforme likestrøm (handelsnavn EU) til FE (handelsnavn Flux og mange andre) og omvendt.<br>Multiblokken dannes ved å sette de ønskede delene (se <link;industrialwires.mech_mb_parts;her;0>) på rekke og legge til to tunge ingeniørblokker oppå hverandre på hver side. <&0>Tegningen over viser et energilager med ett enkelt svinghjul av bly. Multiblokken dannes ved å slå på en av de øverste tunge ingeniørblokkene med en ingeniørhammer.<br>§lMekanisk§r: Noen komponenter har en største fart (oppgitt i radianer per sekund). Overskrides denne farten, eller brytes multiblokken mens den roterer med mer enn 10%% av den største farten (5%% for delen som brytes), ryker komponenten voldsomt og skader som regel ting i nærheten. Med <link;industrialwires.mech_mb_parts;turtelleren;6> kan du sjekke farten til en mekanisk multiblokk. På grunn av svak friksjon mister multiblokken fart over tid, 5%% i timen.<br>§lElektrisk§r: Strøm overføres i sammenhengende avsnitt av deler som kan bruke strøm. Bare én type strøm overføres i hvert avsnitt.<br>Både vekselstrøm og likestrøm finnes i to hovedvarianter: enfaset og firefaset. Firefasestrøm kreves for de fleste deler med høy effekt. Vekselstrøm har en egenskap til: synkron eller asynkron (i forhold til farten på multiblokken). Det har bare betydning for deler som likeretter/kommuterer: Strøm fra kilder utenfor er asynkron, vekselstrøm laget i multiblokken (av spoler eller ved kommutering av likestrøm) er synkron. Bare synkron vekselstrøm kan likerettes (gjøres om til likestrøm) med mekaniske multiblokker. Prøver du å likerette asynkron vekselstrøm, får du en ubrukelig bølgeform. Er farten på multiblokken innenfor 10%% av 20 radianer/sekund, er begge typer vekselstrøm like: Ved denne farten virker mekanisk likeretting også på asynkron vekselstrøm.<br>§lEnergilagring§r: Som nevnt er en av hovedbrukene av mekaniske multiblokker å lagre energi. Den lagrede energien (i joule, én joule er <config;d;iwFluxPerJoule> Flux) kan regnes ut som 0.5*I*w², der w er farten på multiblokken (i radianer/sekund) og I er treghetsmomentet. Farten måler du med en <link;industrialwires.mech_mb_parts;turteller;6>, treghetsmomentet er summen av tregheten til hver del av multiblokken (som du finner i oppføringen om <link;industrialwires.mech_mb_parts;deler til mekaniske multiblokker;0>).
+
+# en: The shaft is the simplest part imaginable: It does not do anything. This can be useful for seperating electrical sections of the multiblock. It consists of a single heavy engineering block in the middle of the multiblock.<np><&0>The flywheel is another very simple part: Its only job is to add inertia to increase energy storage. Various materials can be used instead of the lead blocks in the above schematic. The table on the next page shows all available materials, their inertia and their maximum speed.<&1><np><&2>Coils produce synchronous AC power from the multiblocks rotation or convert AC power (both synchronous and asynchronous will work) into multiblock rotation. For a four-phase coil replace the light engineering blocks on the level of the shaft with copper coil blocks. The maximum speed is 100 radians/second for a single-phase coil and 500 radians/second for a four-phase coil, the maximum energy transfer is 200 kW (4096 Flux/tick) for single-phase coil and 8 times as much on the four-phase version.<np><&3>Electrodes are the standard way of transferring energy out of or into a mechanical multiblock. The above plan shows the four-phase version, the single phase version if formed from a single generator block in the place of the shaft. Both AC and DC power can be connected to it. The maximum energy transfer rates match those of the corresponding coils, but is split equally between the connections. The energy connections can be set to input, output and not connected by hitting them with an Engineer's hammer.<np>The speedometer does what one would expect it to do: It measures the speed the multiblock is turning at. It consists of a single redstone engineering block in the place of the shaft. Right-clicking with a Voltmeter will give the exact speed, but its most common use is to automatically limit the speed of a multiblock. One side (the one marked with a line) will output a redstone signal proportional to the speed, the other one (marked "ln") will output a signal proportional to the logarithm of the speed plus one. To change what speed equates to a full strength signal you can (shift-) right-click the speedometer with an engineer's hammer.<br>Both signals have hysteresis to prevent flickering: For the signal to drop from n to n-1 the exact signal strength has to drop below n-0.1. To rise from n to n+1 the exact strength has to be above n+1.1.
+ie.manual.entry.industrialwires.mech_mb_parts=Akselen er den enkleste delen man kan tenke seg: Den gjør ingenting. Det kan være nyttig for å skille elektriske avsnitt av multiblokken. Den består av én tung ingeniørblokk midt i multiblokken.<np><&0>Svinghjulet er en annen svært enkel del: Den eneste jobben er å gi mer treghet, så det kan lagres mer energi. Du kan bruke ulike materialer i stedet for blyblokkene på tegningen over. Tabellen på neste side viser alle materialene, tregheten og den største farten deres.<&1><np><&2>Spoler lager synkron vekselstrøm av rotasjonen til multiblokken eller gjør vekselstrøm (både synkron og asynkron virker) om til rotasjon. For en firefasespole bytter du ut de lette ingeniørblokkene i høyde med akselen med kobberspoleblokker. Den største farten er 100 radianer/sekund for en enfasespole og 500 radianer/sekund for en firefasespole. Den største energioverføringen er 200 kW (4096 Flux/tikk) for enfasespolen og 8 ganger så mye for firefaseutgaven.<np><&3>Elektroder er den vanlige måten å overføre energi til eller fra en mekanisk multiblokk på. Tegningen over viser firefaseutgaven, enfaseutgaven dannes av én enkelt generatorblokk på plassen til akselen. Både vekselstrøm og likestrøm kan kobles til den. Den største energioverføringen er den samme som for de tilhørende spolene, men fordeles likt på koblingene. Energikoblingene kan settes til inn, ut eller ikke tilkoblet ved å slå på dem med en ingeniørhammer.<np>Turtelleren gjør det man venter av den: Den måler hvor raskt multiblokken roterer. Den består av én redstone-ingeniørblokk på plassen til akselen. Høyreklikk med et voltmeter for å få den nøyaktige farten, men den brukes oftest til å begrense farten til en multiblokk automatisk. Den ene siden (merket med en strek) gir et redstone-signal proporsjonalt med farten, den andre (merket "ln") gir et signal proporsjonalt med logaritmen av farten pluss én. For å endre hvilken fart som gir fullt signal, (Shift-)høyreklikker du på turtelleren med en ingeniørhammer.<br>Begge signalene har hysterese for å hindre flimring: For at signalet skal falle fra n til n-1, må den nøyaktige signalstyrken falle under n-0.1. For å stige fra n til n+1 må den være over n+1.1.
+
+# en: <np><&4>The commutator converts synchronous AC to DC and vice versa. This will only work if the multiblock is turning at more than 5 radians/second, with 100%% efficiency only above 10 radians/second. The above plan shows the four-phase version, the single-phase version consists of a single kinetic generator from IC2 in the place of the shaft. It transfers half as much power as the corresponding electrodes can.
+ie.manual.entry.industrialwires.mech_mb_parts.commutator=<np><&4>Kommutatoren gjør synkron vekselstrøm om til likestrøm og omvendt. Det virker bare hvis multiblokken roterer med mer enn 5 radianer/sekund, og med 100%% virkningsgrad bare over 10 radianer/sekund. Tegningen over viser firefaseutgaven, enfaseutgaven består av én kinetisk generator fra IC2 på plassen til akselen. Den overfører halvparten så mye strøm som de tilhørende elektrodene kan.
+
+# en: The GUI of the panel creator consists of two major sections: The controls on the left and the panel on the right. Components can be placed on the panel by "placing" the items in the corresponding point in the GUI. If the component is surrounded by a red area, it can not be placed in that
+ie.manual.entry.industrialwires.panel_creator0=Vinduet til panelbyggeren har to hoveddeler: kontrollene til venstre og panelet til høyre. Komponenter settes på panelet ved å "plassere" gjenstandene på det tilsvarende stedet i vinduet. Er det et rødt område rundt komponenten, kan den ikke plasseres på det
+
+# en: position on the panel. This usually means that it is either overlapping with an other component or isn't completely on the panel.<br>The top button on the left (D) disassembles an existing control panel when it is placed in the slot beneath the button: The components of that panel are placed in the GUI, allowing them to be repositioned. The casing is lost in this process.<br>The next button (C) places the components from the right of the GUI on an Unfinished Control Panel in the slot in the
+ie.manual.entry.industrialwires.panel_creator1=stedet på panelet. Det betyr vanligvis at den enten overlapper en annen komponent eller ikke er helt på panelet.<br>Den øverste knappen til venstre (D) tar et ferdig kontrollpanel fra hverandre når det ligger i plassen under knappen: Komponentene legges i vinduet, så du kan flytte på dem. Kabinettet går tapt.<br>Den neste knappen (C) setter komponentene fra høyre del av vinduet på et uferdig kontrollpanel i plassen til
+
+# en: left of the GUI, turning it into a regular Control Panel.<br>The button labeled R removes all components from the GUI panel area and places them in your inventory.<br>Finally the last button (S) changes the snapping mode. Components can be placed anywhere by default. The first snapping option forces the component to align with the 16x16 grid, the second option forces it to align with components already placed on the panel.
+ie.manual.entry.industrialwires.panel_creator2=venstre i vinduet og gjør det om til et vanlig kontrollpanel.<br>Knappen merket R fjerner alle komponentene fra panelområdet og legger dem i inventaret ditt.<br>Den siste knappen (S) endrer hvordan komponentene festes. Som standard kan de plasseres hvor som helst. Det første valget fester dem til rutenettet på 16x16, det andre fester dem til komponenter som allerede er på panelet.
+
+# en: A panel meter can be used to show display analog redstone signals with some accuracy. Panel meters are available in two different formats, wide and narrow. The difference between the formats is purely visual.
+ie.manual.entry.industrialwires.panel_meter=En panelmåler viser analoge redstone-signaler med en viss nøyaktighet. Panelmålere finnes i to formater, bred og smal. Forskjellen er bare utseendet.
+
+# en: A panel network can contain any amount of §lRedstone Controllers§r. Each controller can be assigned a different ID in its GUI, though having multiple controllers with the same ID is also possible. Each component that interacts with redstone signals has two settings in its GUI: A redstone channel color and a controller ID. The §lRedstone Controller: Wires§r can be used to interface with IE redstone wires, the §lRedstone Controller: Others§r will connect to redstone wires from Project:Red and Charset (and wires/devices compatible with either system), if available.
+ie.manual.entry.industrialwires.redstone=Et panelnettverk kan inneholde så mange §lredstone-styringer§r du vil. Hver styring kan få sin egen ID i vinduet, men flere styringer kan også ha samme ID. Hver komponent som bruker redstone-signaler, har to innstillinger i vinduet: en farge for redstone-kanalen og en styrings-ID. §lRedstone-styring: Ledninger§r brukes sammen med redstone-ledninger fra IE, §lRedstone-styring: Annet§r kobler til redstone-ledninger fra Project:Red og Charset (og ledninger/enheter som virker med et av systemene), hvis de finnes.
+
+# en: RGB Indicators consist of 3 indicator lights placed close together: one is red, one green and one blue. They can be controlled independently, allowing for many different colors to be shown without having to disassemble and recreate the panel.
+ie.manual.entry.industrialwires.rgb_led=RGB-indikatorer består av 3 indikatorlamper tett sammen: én rød, én grønn og én blå. De kan styres hver for seg, så mange ulike farger kan vises uten at du må ta panelet fra hverandre og lage det på nytt.
+
+# en: A sliding switch that can set an output redstone signal to any desired signal strength. It can be either vertically or horizontally aligned and can have any length between one eighth of a block and one block. The color of the sliding knob can be changed.
+ie.manual.entry.industrialwires.slider=En skyvebryter som kan sette et redstone-signal ut til hvilken signalstyrke du vil. Den kan stå loddrett eller vannrett og være mellom en åttedels blokk og én blokk lang. Fargen på skyveknappen kan endres.
+
+# en: A switch to turn a signal on or off. The covered version includes a cover to prevent accidental activation: When clicked for the first time the cover will open, the signal will be turned on by clicking once again. Another click will close the cover and turn off the output signal. If the cover was opened by accident it can be closed by shift-right-clicking
+ie.manual.entry.industrialwires.toggle_switch=En bryter som slår et signal på eller av. Utgaven med deksel hindrer at den slås på ved et uhell: Klikker du første gang, åpnes dekselet, og klikker du en gang til, slås signalet på. Et nytt klikk lukker dekselet og slår av signalet. Er dekselet åpnet ved et uhell, lukkes det med Shift-høyreklikk
+
+# en: A Variac® is a variable autotransformer. The output signal of the transformer increases as the knob is turned to the right. The signal strenght can only be increased by one unit per click.
+ie.manual.entry.industrialwires.variac=En Variac® er en regulerbar spartransformator. Signalet ut øker når knappen vris mot høyre. Signalstyrken kan bare økes med én enhet per klikk.
+
+# en: Wires from the IndustrialWires company behave nearly like wires provided by Immersive Engineering with two important differences:<br>1. They can transfer both DC (EU) and AC (IF). However they can not transfer both at the same time, sources of DC and sources of AC should never be connected to one another.<br>2. The amount of wire consumed for a connection depends on the length of the connection. The maximum stack size for the wire coils is 1, however this single coil can contain up to 1024 or 2048 meters/blocks of wire.<br><&0>The wire coils can be created by placing any combination of existing wire coils of this type, wire coils from Immersive Engineering of the corresponding type and IndustrialCraft cables of the corresponding type. Wire coils will combine automatically when picked up.
+ie.manual.entry.industrialwires.wires=Ledninger fra IndustrialWires oppfører seg nesten som ledningene fra Immersive Engineering, med to viktige forskjeller:<br>1. De kan overføre både likestrøm (EU) og vekselstrøm (IF). Men de kan ikke overføre begge samtidig, og kilder til likestrøm og vekselstrøm må aldri kobles til hverandre.<br>2. Hvor mye ledning en forbindelse bruker, avhenger av hvor lang den er. Ledningsspolene kan ikke stables, men én spole kan inneholde opptil 1024 eller 2048 meter/blokker ledning.<br><&0>Ledningsspolene lages av en hvilken som helst kombinasjon av spoler av denne typen, tilsvarende ledningsspoler fra Immersive Engineering og tilsvarende kabler fra IndustrialCraft. Ledningsspoler slås automatisk sammen når de plukkes opp.

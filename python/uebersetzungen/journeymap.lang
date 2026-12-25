@@ -416,3 +416,114 @@ key.journeymap.minimap_toggle_alt=Minikarte ein-/ausblenden
 
 # en: Toggle all Waypoints
 key.journeymap.toggle_waypoints=Alle Wegpunkte umschalten
+
+# en: Get the latest betas and releases on Curseforge.com
+jm.common.download.tooltip=Hol dir die neuesten Betas und Versionen auf Curseforge.com
+
+# en: Blends foliage colors between biomes. Disable to improve performance.
+jm.common.map_style_blendfoliage.tooltip=Überblendet Laubfarben zwischen Biomen. Ausschalten verbessert die Leistung.
+
+# en: Blends grass colors between biomes. Disable to improve performance.
+jm.common.map_style_blendgrass.tooltip=Überblendet Grasfarben zwischen Biomen. Ausschalten verbessert die Leistung.
+
+# en: Blends water colors between biomes. Disable to improve performance.
+jm.common.map_style_blendwater.tooltip=Überblendet Wasserfarben zwischen Biomen. Ausschalten verbessert die Leistung.
+
+# en: Topo: %1$s (%2$s) + %3$s (%4$s) = %5$s chunks in %6$sms (avg %7$sms)
+jm.common.renderstats_debug_topo=Topo: %1$s (%2$s) + %3$s (%4$s) = %5$s Chunks in %6$sms (Schnitt %7$sms)
+
+# en: Show names of pets, NPCs, etc. on the map
+jm.common.show_entity_names.tooltip=Zeigt Namen von Haustieren, NPCs und so weiter auf der Karte an
+
+# en: §1[Enable/Disable]§f: Enabling this dimension will override the global properties for this dimension.
+jm.server.edit.chkbox.enable.tooltip=§1[An/Aus]§f: Ist das an, gelten für diese Dimension eigene Einstellungen statt der globalen.
+
+# en: §1[Enable/Disable]§f: If §a[disabled]§f will prevent teleporting to, from, and within this dimension.
+jm.server.edit.chkbox.teleport.dimension.tooltip=§1[An/Aus]§f: Steht dies auf §a[aus]§f, ist Teleportieren in diese Dimension, aus ihr und in ihr nicht möglich.
+
+# en: If §a[enabled]§f will allow teleporting within this dimension and to dimensions with teleport §a[enabled]§f.
+jm.server.edit.chkbox.teleport.dimension.tooltip2=Steht dies auf §a[an]§f, ist Teleportieren in dieser Dimension und in Dimensionen erlaubt, in denen Teleportieren auch auf §a[an]§f steht.
+
+# en: §1[Enable/Disable]§f: Allows or prevents teleport teleporting via waypoint manager.
+jm.server.edit.chkbox.teleport.tooltip=§1[An/Aus]§f: Erlaubt oder verhindert Teleportieren über den Wegpunkt-Manager.
+
+# en: §1[Enable/Disable]§f: Enabling will change the save directory for this servers mapping data.
+jm.server.edit.chkbox.world.id.tooltip=§1[An/Aus]§f: Ist das an, ändert sich der Speicherordner für die Kartendaten dieses Servers.
+
+# en: The primary use is to prevent maps and settings from being over-written when using a multi-world setup and when users do not give servers unique names.
+jm.server.edit.chkbox.world.id.tooltip2=Vor allem verhindert das, dass Karten und Einstellungen überschrieben werden, wenn es mehrere Welten gibt oder Server keine eindeutigen Namen haben.
+
+# en: §4WARNING§f: If §c[disabled]§f and then §9[enabling]§f on an active server will reset all user mapping data.
+jm.server.edit.chkbox.world.id.tooltip3=§4WARNUNG§f: War dies §c[aus]§f und wird auf einem laufenden Server §9[angeschaltet]§f, gehen alle Kartendaten der Benutzer verloren.
+
+# en: The settings here will be the default for any new dimensions created.
+jm.server.edit.label.selection.default.tooltip=Diese Einstellungen gelten für alle neu angelegten Dimensionen.
+
+# en: If §a[enabled]§f these properties will override the global properties.
+jm.server.edit.label.selection.dimension.tooltip=Steht dies auf §a[an]§f, gehen diese Einstellungen über die globalen.
+
+# en: These are the default properties for the server. Enable individual dimension properties to override the global properties.
+jm.server.edit.label.selection.global.tooltip=Das sind die Standardeinstellungen des Servers. Sollen für eine Dimension andere gelten, schalte ihre eigenen Einstellungen an.
+
+# en: You are in single player mode. Some options may not function or exist. Any option set to §a[Ops]§f will effectively disable it in single player mode.
+jm.server.edit.label.worldId.singleplayer.tooltip=Du bist im Einzelspielermodus. Manche Einstellungen wirken nicht oder fehlen. Was auf §a[Ops]§f steht, ist im Einzelspielermodus praktisch aus.
+
+# en: This is the unique identifier so player's map data does not overwrite if you are using a multi-world setup or if the user does not give their servers a unique name.
+jm.server.edit.label.worldId.tooltip=Das ist die eindeutige Kennung. Mit ihr werden die Kartendaten der Spieler nicht überschrieben, wenn es mehrere Welten gibt oder der Server keinen eindeutigen Namen hat.
+
+# en: Here is where you can fine tune the mapping options for users on the server.
+jm.server.edit.mapping.label.tooltip=Hier stellst du die Karte für die Benutzer des Servers genauer ein.
+
+# en: §1[Enable/Disable]§f: If players can see animals on the map.
+jm.server.edit.radar.chkbox.animal.tooltip=§1[An/Aus]§f: Ob Spieler Tiere auf der Karte sehen.
+
+# en: §1[Enable/Disable]§f: If players can see monsters or hostile entities on the map.
+jm.server.edit.radar.chkbox.mob.tooltip=§1[An/Aus]§f: Ob Spieler Monster oder feindliche Wesen auf der Karte sehen.
+
+# en: §1[Enable/Disable]§f: If players can see other players on the map.
+jm.server.edit.radar.chkbox.player.tooltip=§1[An/Aus]§f: Ob Spieler andere Spieler auf der Karte sehen.
+
+# en: §1[Enable/Disable]§f: If players can see villagers on the map.
+jm.server.edit.radar.chkbox.villager.tooltip=§1[An/Aus]§f: Ob Spieler Dorfbewohner auf der Karte sehen.
+
+# en: Here is where you can fine tune the radar options for users on the server.
+jm.server.edit.radar.label.tooltip=Hier stellst du das Radar für die Benutzer des Servers genauer ein.
+
+# en: If set to §a[All]§f it will allow you to fine tune radar options for non §bop§f users.
+jm.server.edit.radar.toggle.tooltip1=Bei §a[Alle]§f kannst du das Radar für Benutzer genauer einstellen, die keine §bOps§f sind.
+
+# en: If set to §a[Ops]§f or §a[All]§f -> Ops will have all radar features enabled.
+jm.server.edit.radar.toggle.tooltip2=Bei §a[Ops]§f oder §a[Alle]§f -> Ops haben alle Radarfunktionen.
+
+# en: How often the client can poll the server to get player location updates.
+jm.server.edit.slider.update.tooltip=Wie oft der Client beim Server nachfragen darf, wo die Spieler sind.
+
+# en: §a[None]§f: No-One can use this feature it is §9[disabled].
+jm.server.edit.toggle.base.none=§a[Niemand]§f: Niemand kann diese Funktion nutzen, sie ist §9[aus].
+
+# en: §a[Op]§f: Only Ops/Admins can use this feature.
+jm.server.edit.toggle.base.op=§a[Op]§f: Nur Ops/Admins können diese Funktion nutzen.
+
+# en: If §a[player radar]§f is §a[enabled]§f this feature allows the server to track players outside of the range of the client.
+jm.server.edit.tracking.tooltip1=Steht das §a[Spielerradar]§f auf §a[an]§f, kann der Server damit auch Spieler verfolgen, die für den Client zu weit weg sind.
+
+# en: Players can see each other on the map no matter the distance as long as they are in the same dimension.
+jm.server.edit.tracking.tooltip2=Spieler sehen einander auf der Karte unabhängig von der Entfernung, solange sie in derselben Dimension sind.
+
+# en: If this is §a[enabled]§f and player radar is §c[disabled]§f this feature will not work.
+jm.server.edit.tracking.tooltip3=Steht dies auf §a[an]§f und das Spielerradar auf §c[aus]§f, wirkt diese Funktion nicht.
+
+# en: If this is §c[disabled]§f and player radar is §a[enabled]§f this feature will not work, but proximity radar will still work.
+jm.server.edit.tracking.tooltip4=Steht dies auf §c[aus]§f und das Spielerradar auf §a[an]§f, wirkt diese Funktion nicht, das Nahbereichsradar aber schon.
+
+# en: The distance which the death waypoint is removed, minimum 2 or it will get removed when created.
+jm.waypoint.auto_deathpoint_remove_distance.tooltip=Ab dieser Entfernung wird der Todes-Wegpunkt entfernt, mindestens 2, sonst verschwindet er gleich beim Anlegen.
+
+# en: The minimum distance from you (in blocks/meters) that a waypoint beacon should be displayed. Set to 0 for no minimum.
+jm.waypoint.min_distance.tooltip=So weit (in Blöcken/Metern) muss ein Wegpunkt mindestens entfernt sein, damit sein Leuchtfeuer angezeigt wird. 0 = kein Mindestabstand.
+
+# en: Disables death waypoint the label on the fullscreen and minimap.
+jm.waypoint.show_death_point_label_on_map.tooltip=Blendet die Beschriftung des Todes-Wegpunkts auf der großen Karte und der Minikarte aus.
+
+# en: Set the teleport command for your server. Create the custom command for your server with these keys. Player Name:{name} - Waypoint Coordinates:{x} {y} {z} - Target Dimension:{dim}.
+jm.waypoint.teleport_command.tooltip=Lege den Teleportbefehl deines Servers fest. Baue ihn aus diesen Platzhaltern: Spielername:{name} - Koordinaten des Wegpunkts:{x} {y} {z} - Zieldimension:{dim}.

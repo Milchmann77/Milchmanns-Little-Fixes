@@ -173,3 +173,15 @@ terraplusplus.preset.bte=Build the Earth
 
 # en: Default
 terraplusplus.preset.default=Standard
+
+# en: Please specify a player or execute from a player!
+terraplusplus.error.playeronly=Bitte gib einen Spieler an oder führe den Befehl als Spieler aus!
+
+# en: Convert [x,z] to [lat,lon], and [lat,lon] to [x,z]
+terraplusplus.fragment.terra.convert.purpose=Wandelt [x,z] in [lat,lon] um und [lat,lon] in [x,z]
+
+# en: Directions are those of minecraft, pink dot is minecraft 0,0.
+terraplusplus.gui.world_info=Die Himmelsrichtungen sind die von Minecraft, der rosa Punkt ist 0,0 in Minecraft.
+
+# en: Choose a world preset to begin, and / or select Customize for more options
+terraplusplus.presetscreen.title=Wähle eine Weltvorlage und/oder klicke für weitere Einstellungen auf „Anpassen“

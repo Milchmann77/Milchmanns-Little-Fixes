@@ -1,0 +1,1795 @@
+# opensignals (OpenSignals-1.12.2-3.6.3.jar)
+
+# en: Pathway Requester
+Pathway Requester.name=Togveibestiller
+
+# en: HL bridge signal
+block.opensignals.hlsignalbridge=HL-brosignal
+
+# en: HV - Main/Distant bridge signal
+block.opensignals.hvsignalbridge=HV - hoved-/forsignal på bro
+
+# en: KS bridge signal
+block.opensignals.kssignalbridge=KS-brosignal
+
+# en: HV Semaphore bridge signal
+block.opensignals.semaphoresignalbridge=HV-semaforsignal på bro
+
+# en: Base
+block.opensignals.signalbridge_base=Sokkel
+
+# en: Cantilever
+block.opensignals.signalbridge_cantilever=Utligger
+
+# en: Cantilever End Left
+block.opensignals.signalbridge_cantilever_end_left=Utliggerende venstre
+
+# en: Cantilever End Right
+block.opensignals.signalbridge_cantilever_end_right=Utliggerende høyre
+
+# en: Mast
+block.opensignals.signalbridge_mast=Mast
+
+# en: Mast Cage
+block.opensignals.signalbridge_mast_cage=Mastekurv
+
+# en: Mast Head Left
+block.opensignals.signalbridge_mast_head_left=Mastehode venstre
+
+# en: Mast Head Middle
+block.opensignals.signalbridge_mast_head_middle=Mastehode midten
+
+# en: Mast Head Right
+block.opensignals.signalbridge_mast_head_right=Mastehode høyre
+
+# en: Zs3/Zs2
+block.opensignals.zs32=Zs3/Zs2
+
+# en: Apply
+btn.apply=Bruk
+
+# en: Connect trainnumber
+btn.connect.trainnumber=Koble til tognummer
+
+# en: Editor
+btn.edit=Redigering
+
+# en: Edit Signal
+btn.gui.editsignal=Rediger signal
+
+# en: Operation
+btn.main=Operasjon
+
+# en: No
+btn.no=Nei
+
+# en: Parse
+btn.parse=Tolk
+
+# en: Remove
+btn.remove=Fjern
+
+# en: Back
+btn.return=Tilbake
+
+# en: Save
+btn.save=Lagre
+
+# en: Linking
+btn.settings=Kobling
+
+# en: Add / Edit
+btn.signalbridge.editonplane=Legg til / rediger
+
+# en: Rename
+btn.signalbridge.rename=Gi nytt navn
+
+# en: Subsidiary
+btn.subsidiary=Hjelpesignal
+
+# en: Here you can turn on subsidiary signals.
+btn.subsidiary.desc=Her kan du slå på hjelpesignaler.
+
+# en: Yes
+btn.yes=Ja
+
+# en: Reset Path
+button.reset=Nullstill togvei
+
+# en: Reset the drive path.
+button.reset.desc=Nullstill kjøreveien.
+
+# en: Right-click to change preview. Preview mode: %b
+controller.preview=Høyreklikk for å endre forhåndsvisningen. Forhåndsvisning: %b
+
+# en: Already used
+error.already_used=Allerede i bruk
+
+# en: No equal path types
+error.no_equal_path_type=Ikke samme type togvei
+
+# en: No signalbox connected
+error.no_intersignalbox_selected=Ingen signalstilling koblet til
+
+# en: No path available
+error.no_path=Ingen togvei tilgjengelig
+
+# en: No Output Update
+error.nooutputupdate=Ingen oppdatering av utgangen
+
+# en: No available path found.
+error.nopathfound=Fant ingen ledig togvei.
+
+# en: Not in grid
+error.not_in_grid=Ikke i rutenettet
+
+# en: Overstepped
+error.overstepping=Overskredet
+
+# en: Accepted
+gui.accepted=Godtatt
+
+# en: Hold [LSHIFT] for more info!%nHold [CTRL] to hide.
+gui.keyprompt=Hold [LSHIFT] for mer info!%nHold [CTRL] for å skjule.
+
+# en: Not Valid
+gui.notvalid=Ikke gyldig
+
+# en: New path
+gui.pwr.newpath=Ny togvei
+
+# en: Select...
+gui.pwr.newpath.set=Velg …
+
+# en: Return
+gui.return=Tilbake
+
+# en: Saved
+gui.saved=Lagret
+
+# en: Choose pathway type
+gui.signalbox.choosetypes=Velg type togvei
+
+# en: Create
+gui.signalbridge.create=Lag
+
+# en: Edit
+gui.signalbridge.edit=Rediger
+
+# en: Signal Name
+gui.signalbridge.name=Signalnavn
+
+# en: Name not valid!
+gui.signalbridge.namenotvalid=Navnet er ikke gyldig!
+
+# en: Here you can select and configure a new signal.
+gui.signalbridge.plusbutton.desc=Her kan du velge og stille inn et nytt signal.
+
+# en: Preview
+gui.signalbridge.preview=Forhåndsvisning
+
+# en: In preview mode, signals can be added to the signal bridge.
+gui.signalbridge.preview.desc=I forhåndsvisningen kan du legge signaler til signalbroen.
+
+# en: Rename
+gui.signalbridge.rename=Gi nytt navn
+
+# en: Signal
+gui.signalbridge.signals=Signal
+
+# en: Signalbridge
+gui.signalbridge.title=Signalbro
+
+# en: Not valid
+gui.tile.notvalid=Ikke gyldig
+
+# en: Set
+gui.trainnumber.change_set=Angi
+
+# en: Select point
+gui.trainnumber.setpoint=Velg punkt
+
+# en: Unlink
+gui.unlink=Koble fra
+
+# en: Dead signal
+info.arrow=Slukket signal
+
+# en: Level crossing tile
+info.bue=Planovergangsfelt
+
+# en: Diagonal path
+info.corner=Diagonal togvei
+
+# en: Description
+info.description=Beskrivelse
+
+# en: Place/Remove element
+info.editor.key.lmb=Sett inn/fjern element
+
+# en: Rotate element
+info.editor.key.r=Drei element
+
+# en: Track end tile
+info.end=Endesporfelt
+
+# en: Main signal
+info.hp=Hovedsignal
+
+# en: Incoming connection
+info.in_connection=Innkommende forbindelse
+
+# en: Info
+info.info=Info
+
+# en: Info & Help
+info.infolabel=Info og hjelp
+
+# en: Remove other?
+info.key.removeother=Fjerne den andre?
+
+# en: Controls
+info.keys=Styring
+
+# en: Ne1 - Trapezoid sign
+info.ne1=Ne1 - trapesskilt
+
+# en: Ne5 - Holding sign
+info.ne5=Ne5 - stoppskilt
+
+# en: Next element
+info.nextelement=Neste element
+
+# en: Labeling
+info.node.text=Merking
+
+# en: Outcoming connection
+info.out_connection=Utgående forbindelse
+
+# en: Path saved
+info.pathwaysaver=Togveien er lagret
+
+# en: Platform tile
+info.platform=Plattformfelt
+
+# en: Shunting holding sign
+info.ra10=Stoppskilt for skifting
+
+# en: Shunting signal
+info.rs=Skiftesignal
+
+# en: Track blocking tile
+info.sh2=Sporsperrefelt
+
+# en: Straight path
+info.straight=Rett togvei
+
+# en: Train number field
+info.train_number=Tognummerfelt
+
+# en: Change
+info.usage.change=Endre
+
+# en: Set train number
+info.usage.changetrainnumber=Angi tognummer
+
+# en: Configure
+info.usage.edit=Still inn
+
+# en: Here you enter the edit mode for the tile.
+info.usage.edit.desc=Her går du til redigeringsmodus for feltet.
+
+# en: Use
+info.usage.key.lmb=Bruk
+
+# en: Select node
+info.usage.key.rmb=Velg node
+
+# en: RS Output
+info.usage.manuel=RS-utgang
+
+# en: Change the manual redstone output, e.g. for manual switch control.
+info.usage.manuel.desc=Endre den manuelle redstone-utgangen, f.eks. for å styre sporveksler for hånd.
+
+# en: Selection
+info.usage.node=Valg
+
+# en: Deactivated
+info.usage.rs.false=Deaktivert
+
+# en: Activated
+info.usage.rs.true=Aktivert
+
+# en: Saved path
+info.usage.savedpathways=Lagret togvei
+
+# en: Emergency
+info.usage.sh=Nødstilfelle
+
+# en: Sets all signals to stop.
+info.usage.sh.desc=Stiller alle signaler til stopp.
+
+# en: Show
+info.usage.show=Vis
+
+# en: Status
+info.usage.status=Status
+
+# en: Blocked
+info.usage.status.blocked=Sperret
+
+# en: Free
+info.usage.status.free=Ledig
+
+# en: Active Subsidiary
+info.usage.subsidiary=Aktivt hjelpesignal
+
+# en: Train number
+info.usage.trainnumber=Tognummer
+
+# en: Distant signal
+info.vp=Forsignal
+
+# en: Zs3 - Speed indicator signal
+info.zs3=Zs3 - hastighetssignal
+
+# en: Train Leader Jacket
+item.conductorchestplate.name=Togførerjakke
+
+# en: Train Leader Cap
+item.conductorhead.name=Togførerlue
+
+# en: Train Leader Pants
+item.conductorpants.name=Togførerbukse
+
+# en: Train Leader Shoes
+item.conductorshoes.name=Togførersko
+
+# en: Green Hand Trowel
+item.conductortrowelgreen.name=Grønn signalspade
+
+# en: Red Hand Trowel
+item.conductortrowelred.name=Rød signalspade
+
+# en: Dispatcher Jacket
+item.dispatcherchestplate.name=Togekspeditørjakke
+
+# en: Dispatcher Cap
+item.dispatcherhead.name=Togekspeditørlue
+
+# en: Dispatcher Pants
+item.dispatcherpants.name=Togekspeditørbukse
+
+# en: Dispatcher Shoes
+item.dispatchershoes.name=Togekspeditørsko
+
+# en: Electric Parts
+item.electricparts.name=Elektriske deler
+
+# en: K-Board
+item.kboard.name=K-skilt
+
+# en: Lamps
+item.lamps.name=Lamper
+
+# en: L-Board
+item.lboard.name=L-skilt
+
+# en: Signal Linker
+item.linkingtool.name=Signalkobler
+
+# en: Manipulator
+item.manipulator.name=Manipulator
+
+# en: Signal Multi Linker
+item.multilinkingtool.name=Multisignalkobler
+
+# en: Signal Placer
+item.placementtool.name=Signalplasserer
+
+# en: Shunter Vest
+item.reflectivechestplate.name=Skiftevest
+
+# en: Shunter Safety Helmet
+item.reflectivehead.name=Skiftehjelm
+
+# en: Shunter Overalls
+item.reflectivepants.name=Skiftekjeledress
+
+# en: Shunter Safety Shoes
+item.reflectiveshoes.name=Skiftevernesko
+
+# en: Signal Bridge Configurator
+item.signalbridgeitem.name=Signalbrokonfigurator
+
+# en: Signalplate
+item.signalplate.name=Signalplate
+
+# en: Signalshield
+item.signalshield.name=Signalskilt
+
+# en: Sign Placer
+item.signplacementtool.name=Skiltplasserer
+
+# en: Station Supervisor Jacket
+item.stationmanagerchestplate.name=Stasjonslederjakke
+
+# en: Station Supervisor Cap
+item.stationmanagerhead.name=Stasjonslederlue
+
+# en: Station Supervisor Pants
+item.stationmanagerpants.name=Stasjonslederbukse
+
+# en: Station Supervisor Shoes
+item.stationmanagershoes.name=Stasjonsledersko
+
+# en: Engineer Jacket
+item.traindriverchestplate.name=Lokførerjakke
+
+# en: Engineer Cap
+item.traindriverhead.name=Lokførerlue
+
+# en: Engineer Pants
+item.traindriverpants.name=Lokførerbukse
+
+# en: Engineer Shoes
+item.traindrivershoes.name=Lokførersko
+
+# en: Warning Flag
+item.warningflag.name=Varselflagg
+
+# en: Open Signals
+itemGroup.Open Signals=Open Signals
+
+# en: Linked to
+label.linkedto=Koblet til
+
+# en: §2Linked with: {%d, %d, %d§2}§r
+lt.linkedpos=§2Koblet til: {%d, %d, %d§2}§r
+
+# en: §cNot linked!§r
+lt.notlinked=§cIkke koblet til!§r
+
+# en: §cThe linker has been reset.§r
+lt.reset=§cKobleren er nullstilt.§r
+
+# en: §2Saved: {%d, %d, %d§2}§r
+lt.setpos=§2Lagret: {%d, %d, %d§2}§r
+
+# en: §cLink reset§r
+lt.unlink=§cKoblingen er nullstilt§r
+
+# en: The signal box is already in use.
+msg.isblocked=Signalstillingen er allerede i bruk.
+
+# en: Blocked Path
+property.BLOCKED=Sperret togvei
+
+# en: Level Crossing
+property.BUE=Planovergang
+
+# en: Corner
+property.CORNER=Hjørne
+
+# en: Bumper
+property.END=Endebutt
+
+# en: End point
+property.EndPoint.name=Sluttpunkt
+
+# en: Free
+property.FREE=Ledig
+
+# en: Main Signal
+property.HP=Hovedsignal
+
+# en: Incoming connection
+property.IN_CONNECTION=Innkommende forbindelse
+
+# en: Not Available
+property.NONE=Ikke tilgjengelig
+
+# en: Outcoming connection
+property.OUT_CONNECTION=Utgående forbindelse
+
+# en: Platform
+property.PLATFORM=Plattform
+
+# en: Prepared
+property.PREPARED=Klargjort
+
+# en: Holding Sign
+property.RA10=Stoppskilt
+
+# en: Switching Signal
+property.RS=Skiftesignal
+
+# en: Selected Path
+property.SELECTED=Valgt togvei
+
+# en: Sh2 Plate
+property.SH2=Sh2-plate
+
+# en: Shunting
+property.SHUNTING=Skifting
+
+# en: Straight
+property.STRAIGHT=Rett
+
+# en: Signal
+property.Signal.name=Signal
+
+# en: Start point
+property.StartPoint.name=Startpunkt
+
+# en: Train number field
+property.TRAIN_NUMBER=Tognummerfelt
+
+# en: Distant Signal
+property.VP=Forsignal
+
+# en: Zs3/Zs2
+property.ZS3=Zs3/Zs2
+
+# en: Zs Signals
+property.ZS32.name=Zs-signaler
+
+# en: Switches between different types of traffic lights
+property.ac_addition.desc=Bytter mellom ulike typer trafikklys
+
+# en: Traffic Lights
+property.ac_addition.name=Trafikklys
+
+# en: Enables the flashing light
+property.ac_blink_light.desc=Slår på det blinkende lyset
+
+# en: Flashing Light
+property.ac_blink_light.name=Blinkende lys
+
+# en: Traffic light
+property.ac_car.desc=Trafikklys
+
+# en: Traffic Light
+property.ac_car.name=Trafikklys
+
+# en: Indicates whether the track has an overhead line
+property.ac_electricity.desc=Viser om sporet har kontaktledning
+
+# en: Overhead Flash
+property.ac_electricity.name=Kontaktledningslyn
+
+# en: Enables the warning sound
+property.ac_sound.desc=Slår på varsellyden
+
+# en: Alert
+property.ac_sound.name=Varsel
+
+# en: Indicates which track the signal applies to
+property.arrow.desc=Viser hvilket spor signalet gjelder for
+
+# en: Direction Arrow
+property.arrow.name=Retningspil
+
+# en: Controls the Rottenwarn system.
+property.atws.desc=Styrer varslingsanlegget for arbeidslag (Rottenwarn).
+
+# en: Train Detection Warning System
+property.atws.name=Varslingsanlegg for tog
+
+# en: Auto pathways
+property.auto_pathway.name=Automatiske togveier
+
+# en: Changes the length of the barrier between 2 and 7 meters.
+property.barrier_length.desc=Endrer lengden på bommen mellom 2 og 7 meter.
+
+# en: Barrier Length
+property.barrier_length.name=Bomlengde
+
+# en: Opens or closes the barrier.
+property.barrier_open.desc=Åpner eller lukker bommen.
+
+# en: Barrier Control
+property.barrier_open.name=Bomstyring
+
+# en: Block End Signal
+property.blockexitsignal.name=Blokkendesignal
+
+# en: Block signal
+property.blocksignal.name=Blokksignal
+
+# en: Bü4 & Bü5 Addition
+property.bueadd.name=Tillegg for Bü4 og Bü5
+
+# en: Controls the surveillance signal
+property.buelight.desc=Styrer overvåkingssignalet
+
+# en: Monitoring Signal
+property.buelight.name=Overvåkingssignal
+
+# en: Controls the variant of the surveillance signal
+property.buelighttype.desc=Styrer utgaven av overvåkingssignalet
+
+# en: Variant of Monitoring Signal
+property.buelighttype.name=Utgave av overvåkingssignal
+
+# en: The signal is in shortened braking distance
+property.bueshort.desc=Signalet står i forkortet bremseavstand
+
+# en: Bü2 Short Brake Distance
+property.bueshort.name=Bü2 kort bremseavstand
+
+# en: Bü Signals
+property.buetype.name=Bü-signaler
+
+# en: Can be skipped
+property.can_be_overstepped.name=Kan hoppes over
+
+# en: Delay time
+property.delay.name=Forsinkelse
+
+# en: Disabled
+property.disabled.name=Slått av
+
+# en: Distant signal
+property.distantsignal.name=Forsignal
+
+# en: Change, if the text should displayed doublesided.
+property.doublesided.desc=Angir om teksten skal vises på begge sider.
+
+# en: Double Sided Text
+property.doublesided.name=Tosidig tekst
+
+# en: Indicates the direction the signal applies to
+property.elarrow.desc=Viser hvilken retning signalet gjelder for
+
+# en: Direction Arrow
+property.elarrow.name=Retningspil
+
+# en: El Signals
+property.eltype.name=El-signaler
+
+# en: Mode
+property.enummode.name=Modus
+
+# en: ETCS Signals
+property.etcs_type.name=ETCS-signaler
+
+# en: Exit signal
+property.exitsignal.name=Utkjørsignal
+
+# en: Indicates whether the switch is a fallback switch
+property.fallback_switch.desc=Viser om sporvekselen er en tilbakefallssporveksel
+
+# en: Fallback Switch
+property.fallback_switch.name=Tilbakefallssporveksel
+
+# en: Here you can choose between different block categories.
+property.gui.bridge.type.desc=Her kan du velge mellom ulike blokkategorier.
+
+# en: Part
+property.gui.bridge.type.name=Del
+
+# en: Path memory
+property.gui.pwr.addtosave.name=Togveiminne
+
+# en: Path element
+property.gui.setpoint.name=Togveielement
+
+# en: Signal screen
+property.hltype.name=Signalskjerm
+
+# en: Second wing for slow travel
+property.hp2.desc=Andre vinge for langsom kjøring
+
+# en: Second wing
+property.hp2.name=Andre vinge
+
+# en: §nHp0§r: Stop%n§nHp1§r: Go
+property.hpblock.desc=§nHp0§r: Stopp%n§nHp1§r: Kjør
+
+# en: Block signal
+property.hpblock.name=Blokksignal
+
+# en: §nHp0§r: Stop%n§nHp1§r: Go%n§nHp2§r: Slow
+property.hphome.desc=§nHp0§r: Stopp%n§nHp1§r: Kjør%n§nHp2§r: Langsomt
+
+# en: Entrance signal
+property.hphome.name=Innkjørsignal
+
+# en: Signal screen
+property.hptype.name=Signalskjerm
+
+# en: §nIdentify Light§r: The signal is turned off for operational reasons
+property.identifier.desc=§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: Recognition light
+property.identifier.name=Kjennelys
+
+# en: Incoming connection
+property.inconnection.name=Innkommende forbindelse
+
+# en: Digit for speed x10
+property.indicator.desc=Siffer for hastighet x10
+
+# en: Digit
+property.indicator.name=Siffer
+
+# en: Multiple Block Signal
+property.kombisignal.name=Flerblokksignal
+
+# en: Distant Signal
+property.kombisignal_distant.name=Forsignal
+
+# en: Exit Signal
+property.kombisignal_main.name=Utkjørsignal
+
+# en: Signal Shield
+property.kombitype.name=Signalskjerm
+
+# en: Indicates the direction
+property.lfarrow.desc=Viser retningen
+
+# en: Direction Arrow
+property.lfarrow.name=Retningspil
+
+# en: Lf Signals
+property.lftype.name=Lf-signaler
+
+# en: Multi-section signal
+property.mainlightsignal.name=Flerseksjonssignal
+
+# en: Distant signal
+property.mainlightsignal_distant.name=Forsignal
+
+# en: Light Bar
+property.mainlightsignallightbar.name=Lysstripe
+
+# en: Switch Lever On/Off
+property.manual.name=Sporvekselstang på/av
+
+# en: Change the manual redstone output, e.g. for manual switch control.
+property.manuell_rs.desc=Endre den manuelle redstone-utgangen, f.eks. for å styre sporveksler for hånd.
+
+# en: Manual Redstone Output
+property.manuell_rs.name=Manuell redstone-utgang
+
+# en: Mast sign
+property.mastsign.name=Masteskilt
+
+# en: Distant Mast Sign
+property.mastsigndistant.name=Masteskilt for forsignal
+
+# en: Select track element
+property.mode_select.name=Velg sporelement
+
+# en: Controls the return switch
+property.ne13.desc=Styrer tilbakefallssporvekselen
+
+# en: Fallback Switch
+property.ne13.name=Tilbakefallssporveksel
+
+# en: Indicates whether the signal is a distant signal.
+property.ne2.desc=Viser om signalet er et forsignal.
+
+# en: Ne2
+property.ne2.name=Ne2
+
+# en: Indicates whether the distant signal is in a shortened braking distance.
+property.ne2_2.desc=Viser om forsignalet står i forkortet bremseavstand.
+
+# en: Ne2 shortened distance
+property.ne2_2.name=Ne2 forkortet avstand
+
+# en: Ne2 three-aspect signal
+property.ne2_3.name=Ne2 trebegrepssignal
+
+# en: Indicates whether the signal is a distant signal repeater.
+property.ne2_4.desc=Viser om signalet er en forsignalgjentaker.
+
+# en: Distant Signal Repeater
+property.ne2_4.name=Forsignalgjentaker
+
+# en: Indicates where a train of a certain length must stop
+property.ne5_addition.desc=Viser hvor et tog med en viss lengde må stoppe
+
+# en: Ne5 Addition
+property.ne5_addition.name=Tillegg for Ne5
+
+# en: Ne2 Addition
+property.neaddition.name=Tillegg for Ne2
+
+# en: Ne Signals
+property.netype.name=Ne-signaler
+
+# en: Other Signals
+property.othertype.name=Andre signaler
+
+# en: Additional pathway costs
+property.pathway_costs.name=Ekstra togveikostnader
+
+# en: Controls whether the signal outputs a Redstone signal to switch the switch
+property.powered.desc=Styrer om signalet gir et redstone-signal for å legge om sporvekselen
+
+# en: Redstone Output
+property.powered.name=Redstone-utgang
+
+# en: Define Presignals
+property.presignals.name=Angi forsignaler
+
+# en: Redstone Profile
+property.profile.name=Redstone-profil
+
+# en: Down Off
+property.profileOff.down.name=Ned av
+
+# en: East Off
+property.profileOff.east.name=Øst av
+
+# en: North Off
+property.profileOff.north.name=Nord av
+
+# en: South Off
+property.profileOff.south.name=Sør av
+
+# en: Up Off
+property.profileOff.up.name=Opp av
+
+# en: West Off
+property.profileOff.west.name=Vest av
+
+# en: Down On
+property.profileOn.down.name=Ned på
+
+# en: East On
+property.profileOn.east.name=Øst på
+
+# en: North On
+property.profileOn.north.name=Nord på
+
+# en: South On
+property.profileOn.south.name=Sør på
+
+# en: Up On
+property.profileOn.up.name=Opp på
+
+# en: West On
+property.profileOn.west.name=Vest på
+
+# en: Blocking
+property.prop.INPUT.blocking.name=Sperrer
+
+# en: Select a redstone input which will trigger the overlap reset.
+property.prop.INPUT.protectionway_reset.desc=Velg en redstone-inngang som utløser nullstillingen av sikkerhetsavstanden.
+
+# en: Overlap reset
+property.prop.INPUT.protectionway_reset.name=Nullstilling av sikkerhetsavstand
+
+# en: Resetting
+property.prop.INPUT.resetting.name=Nullstiller
+
+# en: Here you can set the redstone output. For example, for switch control
+property.prop.OUTPUT.desc=Her kan du angi redstone-utgangen. For eksempel for sporvekselstyring
+
+# en: Redstone Output
+property.prop.OUTPUT.name=Redstone-utgang
+
+# en: Here you choose the associated signal in the world.
+property.prop.SIGNAL.desc=Her velger du det tilhørende signalet i verdenen.
+
+# en: Signal
+property.prop.SIGNAL.name=Signal
+
+# en: Signalbox
+property.prop.SIGNALBOX.name=Signalstilling
+
+# en: Overlap
+property.protectionway.name=Sikkerhetsavstand
+
+# en: §nSh1§r: Switching travel permitted
+property.ra12.desc=§nSh1§r: Skifting tillatt
+
+# en: Sh1/Ra12
+property.ra12.name=Sh1/Ra12
+
+# en: Only for the posts
+property.railroadcrossing.desc=Bare for stolpene
+
+# en: Baken Addition
+property.railroadcrossing.name=Tillegg for avstandsmerker
+
+# en: Indicates whether or not a Shunting operation is allowed.
+property.ralight.desc=Viser om skifting er tillatt eller ikke.
+
+# en: Sh1/Ra12 Lamps
+property.ralight.name=Sh1/Ra12-lamper
+
+# en: Release Signal
+property.ralightsignal.name=Frigivingssignal
+
+# en: Ra Signals
+property.ratype.name=Ra-signaler
+
+# en: Delay-Overlap-reset
+property.reset_protectionway_delay.name=Forsinket nullstilling av sikkerhetsavstand
+
+# en: Ro Signal
+property.rotype.name=Ro-signal
+
+# en: Signal type
+property.sematype.name=Signaltype
+
+# en: Semaphore distant signal
+property.semavr.name=Forsignal (semafor)
+
+# en: §nSh1§r: Prohibition on driving lifted
+property.sh1.desc=§nSh1§r: Kjøreforbudet er opphevet
+
+# en: Sh1
+property.sh1.name=Sh1
+
+# en: Protection holding signals give or lift a prohibition on driving.
+property.sh_high.desc=Beskyttelsesstoppsignaler gir eller opphever et kjøreforbud.
+
+# en: Change signal height
+property.sh_high.name=Endre signalhøyden
+
+# en: Protection stop signal
+property.sh_light_bottom.name=Beskyttelsesstoppsignal
+
+# en: Protection stop signal
+property.sh_mech.name=Beskyttelsesstoppsignal
+
+# en: Here you can change the sorting filter.
+property.showtypes.desc=Her kan du endre sorteringsfilteret.
+
+# en: Sorting
+property.showtypes.name=Sortering
+
+# en: Signal
+property.signal.name=Signal
+
+# en: Signal repeater
+property.signal_repeater.name=Signalgjentaker
+
+# en: Traffic light
+property.signalcar.desc=Trafikklys
+
+# en: Traffic light
+property.signalcar.name=Trafikklys
+
+# en: Pedestrian traffic light
+property.signalped.desc=Fotgjengerlys
+
+# en: Pedestrian traffic light
+property.signalped.name=Fotgjengerlys
+
+# en: Tram signal
+property.signaltram.name=Trikkesignal
+
+# en: Request to travel
+property.signaltrama.desc=Anmodning om kjøring
+
+# en: Journey request
+property.signaltrama.name=Kjøreanmodning
+
+# en: Tram additional
+property.signaltramadd.name=Tilleggssignal for trikk
+
+# en: Left, right, straight with and without locked switch
+property.signaltramswitch.desc=Venstre, høyre, rett frem, med og uten låst sporveksel
+
+# en: Switch signal
+property.signaltramswitch.name=Sporvekselsignal
+
+# en: Disposal recommendation
+property.signaltramt.desc=Anbefaling om avgang
+
+# en: Dispatch recommendation
+property.signaltramt.name=Avgangsanbefaling
+
+# en: Here you can switch between TRAM signals and traffic lights.
+property.signaltramtype.desc=Her kan du bytte mellom trikkesignaler og trafikklys.
+
+# en: Signal type
+property.signaltramtype.name=Signaltype
+
+# en: Here you can switch between the different signal systems.
+property.signaltype.desc=Her kan du bytte mellom de ulike signalsystemene.
+
+# en: Signal system
+property.signaltype.name=Signalsystem
+
+# en: Speed
+property.speed.name=Fart
+
+# en: Platform numbers and digits
+property.stationnumber.desc=Plattformnumre og -sifre
+
+# en: Platform Number
+property.stationnumber.name=Plattformnummer
+
+# en: Status
+property.status=Status
+
+# en: §nIdentify Light§r: The signal is turned off for operational reasons
+property.statuslight.desc=§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: Identify Light
+property.statuslight.name=Kjennelys
+
+# en: Exit signal
+property.stopsignal.name=Utkjørsignal
+
+# en: Placement Side
+property.switchplaceside.name=Plasseringsside
+
+# en: Indicates which direction the diverging track is pointing
+property.switchside.desc=Viser hvilken retning avvikssporet peker
+
+# en: Direction of Switch
+property.switchside.name=Retning på sporveksel
+
+# en: Tram Signals
+property.tramsigns.name=Trikkesignaler
+
+# en: Ts Signals
+property.tstype.name=Ts-signaler
+
+# en: All
+property.value.ALL=Alle
+
+# en: Base
+property.value.BASE=Sokkel
+
+# en: Black Dots
+property.value.BLACK_DOTS=Svarte prikker
+
+# en: Black-white
+property.value.BLACK_WHITE=Svart-hvit
+
+# en: Black-white W
+property.value.BLACK_WHITE_W=Svart-hvit W
+
+# en: Black-yellow
+property.value.BLACK_YELLOW=Svart-gul
+
+# en: Block signal
+property.value.BLOCK=Blokksignal
+
+# en: Block end signal
+property.value.BLOCK_EXIT=Blokkendesignal
+
+# en: Cantilever
+property.value.CANTILEVER=Utligger
+
+# en: Cantilever End
+property.value.CANTILEVER_END=Utliggerende
+
+# en: Car
+property.value.CAR=Bil
+
+# en: Crossing
+property.value.CROSS=Kryss
+
+# en: Distant signal
+property.value.DIST=Forsignal
+
+# en: Distant signal
+property.value.DISTANT=Forsignal
+
+# en: Distant signal left
+property.value.DISTANT_LEFT=Forsignal venstre
+
+# en: Distant signal right
+property.value.DISTANT_RIGHT=Forsignal høyre
+
+# en: Exit signal
+property.value.EXIT=Utkjørsignal
+
+# en: Fence
+property.value.FENCE=Gjerde
+
+# en: Fire torch
+property.value.FIRETORCH=Brannfakkel
+
+# en: Green
+property.value.GREEN=Grønn
+
+# en: GSMR Plate
+property.value.GSMR=GSMR-skilt
+
+# en: Multi-section signal
+property.value.HL_MAIN=Flerseksjonssignal
+
+# en: Hectometer (one-sided)
+property.value.HM=Hektometer (ensidig)
+
+# en: Hectometer (two-sided)
+property.value.HM2=Hektometer (tosidig)
+
+# en: Block signal
+property.value.HPBLOCK=Blokksignal
+
+# en: Entrance signal
+property.value.HPHOME=Innkjørsignal
+
+# en: Redstone Input
+property.value.INPUT=Redstone-inngang
+
+# en: Keep distance
+property.value.KEEP_DISTANCE=Hold avstand
+
+# en: Exit signal
+property.value.KS_MAIN=Utkjørsignal
+
+# en: Exit signal left
+property.value.KS_MAIN_LEFT=Utkjørsignal venstre
+
+# en: Exit signal right
+property.value.KS_MAIN_RIGHT=Utkjørsignal høyre
+
+# en: Multi-section signal
+property.value.KS_STOPSIGNAL=Flerseksjonssignal
+
+# en: Multi-section signal left
+property.value.KS_STOPSIGNAL_LEFT=Flerseksjonssignal venstre
+
+# en: Multi-section signal right
+property.value.KS_STOPSIGNAL_RIGHT=Flerseksjonssignal høyre
+
+# en: LZB
+property.value.LZB=LZB
+
+# en: Main signal
+property.value.MAIN=Hovedsignal
+
+# en: Main signal (small)
+property.value.MAIN_SMALL=Hovedsignal (lite)
+
+# en: Manual Mode
+property.value.MANUELL=Manuell modus
+
+# en: Mast
+property.value.MAST=Mast
+
+# en: Mast Head
+property.value.MAST_HEAD=Mastehode
+
+# en: New
+property.value.MODERN=Ny
+
+# en: MUX Mode
+property.value.MUX=MUX-modus
+
+# en: Narrowing
+property.value.NARROWING=Innsnevring
+
+# en: Note train traffic
+property.value.NOTE_TRAIN_TRAFFIC=Se opp for tog
+
+# en: No entry
+property.value.NO_PASS=Innkjøring forbudt
+
+# en: Local control area
+property.value.OB=Lokalområde
+
+# en: Off
+property.value.OFF=Av
+
+# en: Old
+property.value.OLD=Gammel
+
+# en: Redstone Output
+property.value.OUTPUT=Redstone-utgang
+
+# en: Pedestrian
+property.value.PEDESTRIAN=Fotgjenger
+
+# en: Reduced distance
+property.value.PRE1=Redusert avstand
+
+# en: Three-aspect signal
+property.value.PRE2=Trebegrepssignal
+
+# en: Bake 1
+property.value.RC1=Avstandsmerke 1
+
+# en: Bake 2
+property.value.RC2=Avstandsmerke 2
+
+# en: Bake 3
+property.value.RC3=Avstandsmerke 3
+
+# en: Red-Yellow
+property.value.RED_YELLOW=Rød-gul
+
+# en: Redstone Input
+property.value.RS_INPUT=Redstone-inngang
+
+# en: Signal
+property.value.SIGNAL=Signal
+
+# en: Signalbox
+property.value.SIGNALBOX=Signalstilling
+
+# en: Redstone Mode
+property.value.SINGLE=Redstone-modus
+
+# en: Exit signal
+property.value.STOPSIGNAL=Utkjørsignal
+
+# en: Protection
+property.value.STOP_PROTECTING=Beskyttelse
+
+# en: Switch
+property.value.SWITCH=Sporveksel
+
+# en: Tram
+property.value.TRAM=Trikk
+
+# en: WSWSW
+property.value.WBWBW=WSWSW
+
+# en: White-Black
+property.value.WHITE_BLACK=Hvit-svart
+
+# en: White-Black W
+property.value.WHITE_BLACK_W=Hvit-svart W
+
+# en: WRW
+property.value.WRW=WRW
+
+# en: WGWGW
+property.value.WYWYW=WGWGW
+
+# en: Yellow
+property.value.YELLOW=Gul
+
+# en: Yellow-Black
+property.value.YELLOW_BLACK=Gul-svart
+
+# en: Zp8
+property.value.ZP8=Zp8
+
+# en: Zp9
+property.value.ZP9=Zp9
+
+# en: Zs10
+property.value.ZS10=Zs10
+
+# en: Zs13
+property.value.ZS13=Zs13
+
+# en: Zs6
+property.value.ZS6=Zs6
+
+# en: Zs8
+property.value.ZS8=Zs8
+
+# en: Used to mark a shortened braking distance, signal repeater, or operational shutdown 
+property.vrlight.desc=Merker forkortet bremseavstand, signalgjentaker eller driftsstans 
+
+# en: Vr additional light
+property.vrlight.name=Vr-tilleggslys
+
+# en: Switch Weight
+property.weightcolor.name=Sporvekselvekt
+
+# en: First wing for travel
+property.wing1.desc=Første vinge for kjøring
+
+# en: First wing
+property.wing1.name=Første vinge
+
+# en: Second wing for slow travel
+property.wing2.desc=Andre vinge for langsom kjøring
+
+# en: Second wing
+property.wing2.name=Andre vinge
+
+# en: §nWn1§r: Straight branch%n§nWn2§r: Curved branch
+property.wn_mech.desc=§nWn1§r: Rett spor%n§nWn2§r: Avvikende spor
+
+# en: Switch Signal
+property.wn_mech.name=Sporvekselsignal
+
+# en: Crossing Switch Signal
+property.wncross.name=Signal for kryssporveksel
+
+# en: Switch Signal
+property.wnnormal.name=Sporvekselsignal
+
+# en: Switch Type
+property.wntype.name=Sporvekseltype
+
+# en: Zp9
+property.zp9.name=Zp9
+
+# en: Zs1
+property.zs1.name=Zs1
+
+# en: Zs12
+property.zs12.name=Zs12
+
+# en: Zs2
+property.zs2.name=Zs2
+
+# en: Zs2v
+property.zs2v.name=Zs2v
+
+# en: Zs3
+property.zs3.name=Zs3
+
+# en: Zs2/Zs3 sign
+property.zs3plate.name=Zs2/Zs3-skilt
+
+# en: Zs3v
+property.zs3v.name=Zs3v
+
+# en: Zs2v/Zs3v sign
+property.zs3vplate.name=Zs2v/Zs3v-skilt
+
+# en: Zs7
+property.zs7.name=Zs7
+
+# en: Zs8
+property.zs8.name=Zs8
+
+# en: All pathways will be reset!
+sb.allreset=Alle togveier blir nullstilt!
+
+# en: Turn off
+sb.disablesubsidiary=Slå av
+
+# en: Change to Edit Mode?
+sb.editmode=Bytte til redigeringsmodus?
+
+# en: Reset pathway?
+sb.pathwayreset=Nullstille togveien?
+
+# en: Pathway
+sb.resetpage=Togvei
+
+# en: Remove
+sb.trainnumber.remove=Fjern
+
+# en: Save
+sb.trainnumber.save=Lagre
+
+# en: Pass
+serror.pass=Passering
+
+# en: Andrews Cross
+tile.andreascross.name=Andreaskors
+
+# en: Bü - Monitoring signal
+tile.buelight.name=Bü - overvåkingssignal
+
+# en: Bü - Level crossing signal
+tile.buesignal.name=Bü - planovergangssignal
+
+# en: Combined Redstone Input
+tile.combiredstoneinput.name=Kombinert redstone-inngang
+
+# en: El - Overhead line signal
+tile.elsignal.name=El - kontaktledningssignal
+
+# en: ETCS Signal
+tile.etcssignal.name=ETCS-signal
+
+# en: Hl - Light main signal
+tile.hlsignal.name=Hl - lyshovedsignal
+
+# en: HL bridge signal
+tile.hlsignalbridge.name=HL-brosignal
+
+# en: HV - Main/Distant signal
+tile.hvsignal.name=HV - hoved-/forsignal
+
+# en: HV - Main/Distant bridge signal
+tile.hvsignalbridge.name=HV - hoved-/forsignal på bro
+
+# en: Signal Controller
+tile.hvsignalcontroller.name=Signalkontroller
+
+# en: Ks - Combination signal
+tile.kssignal.name=Ks - kombinasjonssignal
+
+# en: KS bridge signal
+tile.kssignalbridge.name=KS-brosignal
+
+# en: Lf - Slow signal
+tile.lfsignal.name=Lf - langsomkjøringssignal
+
+# en: Ne - Side signal
+tile.nesignal.name=Ne - tilleggsskilt
+
+# en: Other signals
+tile.othersignal.name=Andre signaler
+
+# en: Pathway Requester
+tile.pathwayrequester=Togveibestiller
+
+# en: Pole
+tile.post.name=Stolpe
+
+# en: Connectable Pole
+tile.postconnectable.name=Tilkoblbar stolpe
+
+# en: Railroad crossing
+tile.railroadgate.name=Planovergang
+
+# en: Ra - Switching signal
+tile.rasignal.name=Ra - skiftesignal
+
+# en: Redstone Input
+tile.redstonein.name=Redstone-inngang
+
+# en: Redstone Output
+tile.redstoneout.name=Redstone-utgang
+
+# en: Ro - Rotten warning signal
+tile.rosignal.name=Ro - varselsignal for arbeidslag
+
+# en: HV Semaphore signal
+tile.semaphoresignal.name=HV-semaforsignal
+
+# en: HV Semaphore bridge signal
+tile.semaphoresignalbridge.name=HV-semaforsignal på bro
+
+# en: Sh - Protection hold (electric)
+tile.shlight.name=Sh - beskyttelsesstopp (elektrisk)
+
+# en: Sh - Protection hold (mechanical)
+tile.shmech.name=Sh - beskyttelsesstopp (mekanisk)
+
+# en: Sh - Stop signal
+tile.shsignal.name=Sh - stoppsignal
+
+# en: Signalbox
+tile.signalbox.name=Signalstilling
+
+# en: Station sign
+tile.signname.name=Stasjonsskilt
+
+# en: Platform number
+tile.stationnumberplate.name=Plattformnummer
+
+# en: Switch lever and signal
+tile.switchhandle.name=Sporvekselstang og -signal
+
+# en: Train-number block
+tile.trainnumberblock.name=Tognummerblokk
+
+# en: Train-number block
+tile.trainnumberchanger=Tognummerblokk
+
+# en: Traffic and Tram signal
+tile.tramsignal.name=Trafikk- og trikkesignal
+
+# en: Tram signs
+tile.tramsignsignal.name=Trikkeskilt
+
+# en: Ts - Shovelling locomotive signal
+tile.tssignal.name=Ts - signal for skyvelokomotiv
+
+# en: Wn - Switch signal
+tile.wnsignal.name=Wn - sporvekselsignal
+
+# en: Zs3/Zs2
+tile.zs32.name=Zs3/Zs2
+
+# en: Redstone Input
+type.INPUT=Redstone-inngang
+
+# en: Redstone Output
+type.OUTPUT=Redstone-utgang
+
+# en: Signal
+type.SIGNAL=Signal
+
+# en: Signalbox
+type.SIGNALBOX=Signalstilling
+
+# en: The counter counts supsidiary signal operations and auxiliary route terminations. At a value of 1000, it starts counting from the beginning.
+btn.counter.tooltip=Telleren teller betjeninger av erstatningssignaler og nødoppløsninger av togveier. Etter 1000 begynner den forfra.
+
+# en: Here you can define a new path for the pathway requestor. Left-click to select your start and destination signal in the grid.
+gui.pwr.newpath.desc=Her legger du inn en ny togvei for togveibestilleren. Venstreklikk for å velge start- og målsignal i rutenettet.
+
+# en: You can't place the signalbridge because there is a block in the way.
+gui.signalbridge.collision=Du kan ikke plassere signalbroen fordi en blokk er i veien.
+
+# en: Here you can enter a train number for the respective train in the path, which then moves through the signal box.
+gui.trainnumber.info.change=Her kan du skrive inn et tognummer for toget i togveien. Nummeret følger deretter toget gjennom signalstillingen.
+
+# en: Here you can select a point in the signalbox where the train number is to be entered.
+gui.trainnumber.setpoint.desc=Her kan du velge et punkt i signalstillingen der tognummeret skal legges inn.
+
+# en: If the torch is crossed out, the manual mode cannot be used because a driving path is present. Otherwise, the manual redstone mode can be switched.
+info.usage.rs.desc=Er fakkelen krysset ut, kan manuell modus ikke brukes fordi det finnes en kjørevei. Ellers kan den manuelle redstone-modusen slås av og på.
+
+# en: All saved pathways are listed here. You can display or delete the pathways.
+info.usage.savedpathways.desc=Her står alle lagrede togveier. Du kan vise eller slette dem.
+
+# en: Here you can enter a train number for the respective train in the path, which then moves through the signal box.
+info.usage.trainnumber.desc=Her kan du skrive inn et tognummer for toget i togveien. Nummeret følger deretter toget gjennom signalstillingen.
+
+# en: §l§9Please click on a linkable block (e.g. signal) to link.§r
+lt.notlinked.msg=§l§9Klikk på en blokk som kan kobles til (f.eks. et signal).§r
+
+# en: §cNo linked signal. Please click on a signal or valid object first.§r
+lt.notset=§cIkke noe signal koblet til. Klikk først på et signal eller et gyldig objekt.§r
+
+# en: §l§9Please click on a control block (e.g. signal controller or signal box) to establish the link.§r
+lt.setpos.msg=§l§9Klikk på en styreblokk (f.eks. signalkontroller eller signalstilling) for å opprette koblingen.§r
+
+# en: Specify the end point of the desired driving path here. You can get the coordinates by right-clicking on the respective signal in the signal box.
+property.EndPoint.desc=Angi sluttpunktet for kjøreveien her. Koordinatene får du ved å høyreklikke på signalet i signalstillingen.
+
+# en: Specify the starting point of the desired driving path here. You can get the coordinates by right-clicking on the respective signal in the signal box.
+property.StartPoint.desc=Angi startpunktet for kjøreveien her. Koordinatene får du ved å høyreklikke på signalet i signalstillingen.
+
+# en: In the auto-pathway mode, a manually set driving path automatically sets itself again after blocking and resetting, as long as the auto-pathway mode is active.
+property.auto_pathway.desc=Med automatiske togveier stilles en kjørevei du har stilt for hånd, av seg selv på nytt etter sperring og nullstilling, så lenge modusen er på.
+
+# en: The signal can be skipped. This means that the pathway can be set to the next signal and this signal shows identifier light (turned off).
+property.can_be_overstepped.desc=Signalet kan hoppes over. Da kan togveien stilles til neste signal, og dette signalet viser kjennelys (slått av).
+
+# en: Here you can enter a signal label/caption. Use §l[n]§r to move to the next line if the signal does not have autoscaling.
+property.customname.desc=Her kan du skrive inn en tekst til signalet. Bruk §l[n]§r for ny linje hvis signalet ikke skalerer teksten selv.
+
+# en: Here you can set a time from 0 to 60 seconds in which the route definition is to be delayed. This is particularly useful for railroad crossings.
+property.delay.desc=Her kan du velge en tid fra 0 til 60 sekunder som togveien skal forsinkes med. Det er særlig nyttig ved planoverganger.
+
+# en: Distant signals announce what the next main signal will show.%n§nVr0§r: Expect stop%n§nVr1§r: Expect go%n§nVr2§r: Expect slow
+property.distantsignal.desc=Forsignaler varsler hva neste hovedsignal viser.%n§nVr0§r: Vent stopp%n§nVr1§r: Vent kjør%n§nVr2§r: Vent langsomt
+
+# en: §nNe14 ETCS stop sign§r: Stop for trains with ETCS operating mode SR%n§nBlock identifier§r: Indicates a block section
+property.etcs_type.desc=§nNe14 ETCS-stoppskilt§r: Stopp for tog i ETCS-driftsmåten SR%n§nBlokkskilt§r: Viser en blokkstrekning
+
+# en: De/activates the option whether requested pathways should be saved in the path memory.
+property.gui.pwr.addtosave.desc=Slår av eller på om bestilte togveier skal lagres i togveiminnet.
+
+# en: Select the point in the signalbox where the train number of the respective path is to be displayed.
+property.gui.setpoint.desc=Velg punktet i signalstillingen der tognummeret til togveien skal vises.
+
+# en: Specify the signal to which the incoming driving path is to be set here. You can get the coordinates by right-clicking on the respective signal in the signal box.
+property.inconnection.desc=Angi signalet som den innkommende kjøreveien skal stilles til. Koordinatene får du ved å høyreklikke på signalet i signalstillingen.
+
+# en: Light bar for Hl signals - Additional for Hl signals to allow more precise speed signaling.%n§nOff§r: 40km/h%n§nYellow§r: 60km/h%n§nGreen§r: 100km/h
+property.mainlightsignallightbar.desc=Lysstripe for Hl-signaler - tillegg som gir mer nøyaktig hastighetssignalering.%n§nAv§r: 40 km/t%n§nGul§r: 60 km/t%n§nGrønn§r: 100 km/t
+
+# en: Controls whether the switch is a manual lever switch or just a switch signal
+property.manual.desc=Bestemmer om sporvekselen har en stang for hånd eller bare et sporvekselsignal
+
+# en: The distant signal mast sign is attached to main signals that have a distant signal function.
+property.mastsigndistant.desc=Masteskiltet for forsignal settes på hovedsignaler som også virker som forsignal.
+
+# en: Indicates whether the corresponding main signal is a three-aspect form signal (slow travel).
+property.ne2_3.desc=Viser om det tilhørende hovedsignalet er et trebegreps semaforsignal (langsom kjøring).
+
+# en: Here you can define corresponding distant signals that also activate when the main signal is in the driving position, even without an active pathway.
+property.presignals.desc=Her kan du velge forsignaler som også slås på når hovedsignalet viser kjør, selv uten en aktiv togvei.
+
+# en: Here you can save different redstone profiles that can then be loaded according to the selected side of the signal controller block.
+property.profile.desc=Her kan du lagre ulike redstone-profiler som lastes etter hvilken side av signalkontrolleren som er valgt.
+
+# en: Loads the set profile when the Redstone input from §lDown§r is set to §lOff§r.
+property.profileOff.down.desc=Laster profilen når redstone-inngangen §lned§r er §lav§r.
+
+# en: Loads the set profile when the Redstone input from §lEast§r is set to §lOff§r.
+property.profileOff.east.desc=Laster profilen når redstone-inngangen §løst§r er §lav§r.
+
+# en: Loads the set profile when the Redstone input from §lNorth§r is set to §lOff§r.
+property.profileOff.north.desc=Laster profilen når redstone-inngangen §lnord§r er §lav§r.
+
+# en: Loads the set profile when the Redstone input from §lSouth§r is set to §lOff§r.
+property.profileOff.south.desc=Laster profilen når redstone-inngangen §lsør§r er §lav§r.
+
+# en: Loads the set profile when the Redstone input from §lUp§r is set to §lOff§r.
+property.profileOff.up.desc=Laster profilen når redstone-inngangen §lopp§r er §lav§r.
+
+# en: Loads the set profile when the Redstone input from §lWest§r is set to §lOff§r.
+property.profileOff.west.desc=Laster profilen når redstone-inngangen §lvest§r er §lav§r.
+
+# en: Loads the set profile when the Redstone input from §lDown§r is set to §lOn§r.
+property.profileOn.down.desc=Laster profilen når redstone-inngangen §lned§r er §lpå§r.
+
+# en: Loads the set profile when the Redstone input from §lEast§r is set to §lOn§r.
+property.profileOn.east.desc=Laster profilen når redstone-inngangen §løst§r er §lpå§r.
+
+# en: Loads the set profile when the Redstone input from §lNorth§r is set to §lOn§r.
+property.profileOn.north.desc=Laster profilen når redstone-inngangen §lnord§r er §lpå§r.
+
+# en: Loads the set profile when the Redstone input from §lSouth§r is set to §lOn§r.
+property.profileOn.south.desc=Laster profilen når redstone-inngangen §lsør§r er §lpå§r.
+
+# en: Loads the set profile when the Redstone input from §lUp§r is set to §lOn§r.
+property.profileOn.up.desc=Laster profilen når redstone-inngangen §lopp§r er §lpå§r.
+
+# en: Loads the set profile when the Redstone input from §lWest§r is set to §lOn§r.
+property.profileOn.west.desc=Laster profilen når redstone-inngangen §lvest§r er §lpå§r.
+
+# en: Blocks a path. Paths can be blocked directly behind a signal or on an empty field (e.g. for permanent blockage)
+property.prop.INPUT.blocking.desc=Sperrer en togvei. Togveier kan sperres rett bak et signal eller på et tomt felt (f.eks. for permanent sperring)
+
+# en: Resets a path. Paths are reset directly in front of a signal or on an empty piece (e.g. for partial path resolution)
+property.prop.INPUT.resetting.desc=Nullstiller en togvei. Togveier nullstilles rett foran et signal eller på et tomt felt (f.eks. for å løse opp en del av togveien)
+
+# en: Select the signal box here. You must then close and reopen the window to select the appropriate input connection.
+property.prop.SIGNALBOX.desc=Velg signalstillingen her. Lukk og åpne vinduet på nytt for å velge riktig inngang.
+
+# en: §nRa6§r: Stop release forbidden.%n§nRa7§r: Slow release.%n§nRa8§r: Moderate speed release.%n§nRa9§r: Release.
+property.ralightsignal.desc=§nRa6§r: Skyving forbudt.%n§nRa7§r: Skyv langsomt.%n§nRa8§r: Skyv moderat raskt.%n§nRa9§r: Skyv av.
+
+# en: §nRo4§r: Identification of the track side that must be cleared upon the sounding of Rottenwarn signals.
+property.rotype.desc=§nRo4§r: Viser hvilken side av sporet som må ryddes når det varsles med Rottenwarn-signaler.
+
+# en: Distant signals announce what the next main signal will show.%n§nVr0§r: Expect stop%n§nVr1§r: Expect go%n§nVr2§r: Expect slow
+property.semavr.desc=Forsignaler varsler hva neste hovedsignal viser.%n§nVr0§r: Vent stopp%n§nVr1§r: Vent kjør%n§nVr2§r: Vent langsomt
+
+# en: §nSH0§r: Prohibition on driving%n§nSh1§r: Prohibition on driving lifted%n§nIdentification light§r: The signal is operationally switched off
+property.sh_light_bottom.desc=§nSH0§r: Kjøring forbudt%n§nSh1§r: Kjøreforbudet er opphevet%n§nKjennelys§r: Signalet er slått av i driften
+
+# en: §nSH0§r: Prohibition on driving%n§nSh1§r: Prohibition on driving lifted%n§nGsp2§r: Track block removed
+property.sh_mech.desc=§nSH0§r: Kjøring forbudt%n§nSh1§r: Kjøreforbudet er opphevet%n§nGsp2§r: Sporsperren er fjernet
+
+# en: Here you can define whether the distant signal is a repeater or not. If the distant signal is a repeater, the corresponding indicator light also comes on.
+property.signal_repeater.desc=Her bestemmer du om forsignalet er en gjentaker eller ikke. Er det en gjentaker, lyser også det tilhørende kjennelyset.
+
+# en: Here you can choose between A, T and A as well as T.%n§nA§r: Request to travel%n§nT§r: Disposal recommendation
+property.signaltramadd.desc=Her kan du velge mellom A, T og A samt T.%n§nA§r: Oppfordring til avgang%n§nT§r: Klargjøring anbefales
+
+# en: Here you can choose a speed limit for an adjacent path. 0 is unlimited.
+property.speed.desc=Her kan du velge en fartsgrense for en togvei ved siden av. 0 er ubegrenset.
+
+# en: §nHp0§r: Stop%n§nHp1§r: Proceed%n§nHp2§r: Proceed at reduced speed%n§nSh1§r: Shunting operation permitted
+property.stopsignal.desc=§nHp0§r: Stopp%n§nHp1§r: Kjør%n§nHp2§r: Kjør med redusert hastighet%n§nSh1§r: Skifting tillatt
+
+# en: Changes whether the signal is placed on the right or left side of a switch
+property.switchplaceside.desc=Bestemmer om signalet står på høyre eller venstre side av sporvekselen
+
+# en: §nTs1§r: Set push-back%n§nTs2§r: Stop for returning shunting locomotives and blockades%n§nTs3§r: Proceed for returning shunting locomotives and blockades
+property.tstype.desc=§nTs1§r: Begynn å skyve%n§nTs2§r: Stopp for skyvelokomotiv på vei tilbake og ved sperring%n§nTs3§r: Kjør for skyvelokomotiv på vei tilbake og ved sperring
+
+# en: §nWn1§r: The switch is set for travel through the straight track.%n§nWn2§r: The switch is set for travel through the curved track.
+property.wnnormal.desc=§nWn1§r: Sporvekselen ligger til det rette sporet.%n§nWn2§r: Sporvekselen ligger til det avvikende sporet.
+
+# en: Switches between Wn signals for a normal switch and a double crossover switch
+property.wntype.desc=Bytter mellom Wn-signaler for en vanlig sporveksel og en dobbel kryssporveksel
+
+# en: Zp9 Departure: The signal is given by the train conductor and the driver of the multiple unit is to depart.
+property.zp9.desc=Zp9 Avgang: Signalet gis av konduktøren, og føreren skal kjøre.
+
+# en: §nZs1 Replacement signal§r - Pass the signal Hp0 or the disturbed light main signal without written orders.
+property.zs1.desc=§nZs1 Erstatningssignal§r - Kjør forbi signalet Hp0 eller et lyshovedsignal med feil uten skriftlig ordre.
+
+# en: §nZs12 M-Board§r - Pass Hp0 signal or disturbed main light signal with verbal order.
+property.zs12.desc=§nZs12 M-skilt§r - Kjør forbi Hp0 eller et lyshovedsignal med feil etter muntlig ordre.
+
+# en: §nZs2v Direction distant indicator§r: A direction indicator (Zs2) with the same letter is expected.
+property.zs2v.desc=§nZs2v Forsignal for retning§r: Vent et retningssignal (Zs2) med samme bokstav.
+
+# en: §nZs7 Precautionary signal§r - Pass the signal Hp0 or the disturbed light main signal without written orders. Continue on sight.
+property.zs7.desc=§nZs7 Forsiktighetssignal§r - Kjør forbi signalet Hp0 eller et lyshovedsignal med feil uten skriftlig ordre. Kjør videre på sikt.
+
+# en: §nZs8 Opposite track drive substitute signal§r - Drive past signal Hp0 or disturbed main light signal without written order. The drive leads into the opposite track.
+property.zs8.desc=§nZs8 Erstatningssignal for venstre spor§r - Kjør forbi signalet Hp0 eller et lyshovedsignal med feil uten skriftlig ordre. Kjøringen går over på motsatt spor.
+
+# en: You can't place the signal because there is a block in the way.
+pt.blockinway=Du kan ikke plassere signalet fordi en blokk er i veien.
+
+# en: No signal configuration selected. Please set the tool first (sneak + right click on a block)
+pt.itemnotset=Ikke valgt noe signaloppsett. Still inn verktøyet først (snik + høyreklikk på en blokk)
+
+# en: Here you can enter a train number for the respective train in the path, which then moves through the signal box.
+sb.trainnumber.change=Her kan du skrive inn et tognummer for toget i togveien. Nummeret følger deretter toget gjennom signalstillingen.
+
+# en: No start block selected! Please select a start block with shift+rightclick in the editor.
+signalbridge.nostartblock=Ingen startblokk valgt! Velg en startblokk med Shift+høyreklikk i redigereren.
+
+# en: In edit mode, the signal bridge can be assembled from individual blocks. To do this, various blocks can be selected on the right edge and placed in the grid. Then use CTRL and right-click to select a 'start block', i.e. the block that will be placed in the position you looking at.
+gui.signalbridge.edit.desc=I redigeringsmodus kan signalbroen settes sammen av enkeltblokker. Velg ulike blokker på høyre kant og plasser dem i rutenettet. Bruk så CTRL og høyreklikk for å velge en 'startblokk', altså blokken som plasseres på stedet du ser på.
+
+# en: §nZs2 Direction indicator§r: The Zs2 indicates the direction of the track through a code letter.%n§nZs3 Speed indicator§r: The Zs3 indicates the speed that must not be exceeded from the signal on the subsequent switch area or until the next main signal through a code number.%n§nZs6 Change of track indicator§r: The track leads to the opposite track.%n§nZs8 Opposite track replacement signal§r: The track leads from the disturbed signal to the opposite track.%n§nZs13 Dead-end track and early stop indicator§r: Travel to a track with shortened entrance track or to a dead-end track.%n§nZp8 Close doors§r: The signal is given by the train conductor and the driver of the multiple unit is to close the doors.%n§nZp9 Departure§r: The signal is given by the train conductor and the driver of the multiple unit is to depart.
+property.ZS32.desc=§nZs2 retningsviser§r: Zs2 viser med en kjennebokstav hvilken retning togveien går.%n§nZs3 hastighetsviser§r: Zs3 viser med et kjennetall hastigheten som ikke må overskrides fra signalet og gjennom det påfølgende sporvekselområdet eller til neste hovedsignal.%n§nZs6 sporbytteviser§r: Togveien går over på motsatt spor.%n§nZs8 erstatningssignal for motsatt spor§r: Togveien går fra det defekte signalet over på motsatt spor.%n§nZs13 viser for blindspor og tidlig stopp§r: Kjøring til et spor med forkortet innkjørtogvei eller til et blindspor.%n§nZp8 Lukk dørene§r: Signalet gis av konduktøren, og lokføreren skal lukke dørene.%n§nZp9 Avgang§r: Signalet gis av konduktøren, og lokføreren skal kjøre.
+
+# en: §nHp0§r: Stop%n§nHl1§r: Proceed + Expect to stop%n§nZs1§r: Pass signal Hp0 or defective main light signal without written command.%n§nRa12§r: Shunting allowed%n§nIdentify Light§r: The signal is operationally deactivated
+property.blockexitsignal.desc=§nHp0§r: Stopp%n§nHl1§r: Kjør + vent stopp%n§nZs1§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre.%n§nRa12§r: Skifting tillatt%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: §nHp0§r: Stop%n§nHl1§r: Proceed + Expect to stop%n§nHl10§r: Expect to stop%n§nZs1§r: Pass signal Hp0 or defective main light signal without written command.%n§nIdentify Light§r: The signal is operationally deactivated
+property.blocksignal.desc=§nHp0§r: Stopp%n§nHl1§r: Kjør + vent stopp%n§nHl10§r: Vent stopp%n§nZs1§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre.%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: Addition for Bü4/5 signal.%nTwo vertical black stripes: If there is a stop between the Bü4/5 signal and the level crossing, a repeating Bü4/5 signal is located directly at the stop and the signal in front of the stop receives the additional sign.%nSecond Bü4: If two Bü4 signals are mounted, whistle at the sign and shortly before the level crossing.
+property.bueadd.desc=Tillegg for signalet Bü4/5.%nTo loddrette svarte striper: Ligger det et stoppested mellom signalet Bü4/5 og planovergangen, står det et gjentakende Bü4/5-signal rett ved stoppestedet, og signalet foran stoppestedet får tilleggsskiltet.%nAndre Bü4: Er det satt opp to Bü4-signaler, skal det plystres ved skiltet og kort før planovergangen.
+
+# en: §nBü Level crossing signals§r%n§nBü2 Expect surveillance signal§r: A surveillance signal is expected.%n§nBü3 Level crossing system switch-on contact§r: This is the switch-on contact for the level crossing system. Up to 3 more diamond-shaped signs can follow the diamond-shaped sign with 4 diamonds for better recognition of the surveillance signal.%n§nBü4 Whistle sign§r: Whistle%n§nBü5 Bell sign§r: Ring bell%n§nHET§r: Indicates the location for securing level crossings
+property.buetype.desc=§nBü planovergangssignaler§r%n§nBü2 vent overvåkingssignal§r: Et overvåkingssignal kan ventes.%n§nBü3 innkoblingskontakt for planovergangsanlegget§r: Her ligger innkoblingskontakten til planovergangsanlegget. Etter rombeskiltet med 4 romber kan det komme opptil 3 rombeskilt til, så overvåkingssignalet blir lettere å se.%n§nBü4 fløyteskilt§r: Fløyt%n§nBü5 ringeskilt§r: Ring%n§nHET§r: Viser stedet for sikring av planoverganger
+
+# en: §nEl Overhead line signals§r - Overhead line signals provide information about the overhead line.%n§nEl1v§r: Expect main switch off.%n§nEl1 Switch-off signal§r: Main switch off.%n§nEl2 Switch-on signal§r: Main switch on.%n§nEl3 Pantograph down announcement signal§r: Expect pantograph down.%n§nEl4 Pantograph down signal§r: Pantograph down.%n§nEl5 Pantograph up signal§r: Pantograph up.%n§nEl6§r: Stop for vehicles with raised pantograph.
+property.eltype.desc=§nEl kontaktledningssignaler§r - Kontaktledningssignaler gir informasjon om kontaktledningen.%n§nEl1v§r: Vent hovedbryter av.%n§nEl1 utkoblingssignal§r: Slå av hovedbryteren.%n§nEl2 innkoblingssignal§r: Slå på hovedbryteren.%n§nEl3 varselsignal for strømavtaker ned§r: Vent strømavtaker ned.%n§nEl4 signal for strømavtaker ned§r: Senk strømavtakeren.%n§nEl5 signal for strømavtaker opp§r: Hev strømavtakeren.%n§nEl6§r: Stopp for kjøretøy med hevet strømavtaker.
+
+# en: Here you can switch between Manual Mode and Redstone Mode and MUX Mode. In Manual Mode you can change the signal through the GUI, in Redstone Mode you can connect Redstone to the signal controller to control the signal.
+property.enummode.desc=Her kan du bytte mellom manuell modus, redstone-modus og MUX-modus. I manuell modus endrer du signalet i vinduet, i redstone-modus kan du koble redstone til signalkontrolleren for å styre signalet.
+
+# en: §nHp0§r: Stop%n§nHl1§r: Proceed + Expect to stop%n§nHl2§r: Proceed at 100km/h + Expect to stop%n§nHl3a§r: Proceed at 40km/h + Expect to stop%n§nHl3b§r: Proceed at 60km/h + Expect to stop%n§nZs1§r: Pass signal Hp0 or defective main light signal without written command.%n§nRa12§r: Shunting allowed%n§nIdentify Light§r: The signal is operationally deactivated
+property.exitsignal.desc=§nHp0§r: Stopp%n§nHl1§r: Kjør + vent stopp%n§nHl2§r: Kjør med 100 km/t + vent stopp%n§nHl3a§r: Kjør med 40 km/t + vent stopp%n§nHl3b§r: Kjør med 60 km/t + vent stopp%n§nZs1§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre.%n§nRa12§r: Skifting tillatt%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: Main signals indicate whether the subsequent track section may be travelled on. HL signals can have an distant signal function, which allows the position of the next signal to be recognized.%n§nMulti-section signal§r: Has a distant signal function. Can be used, for example, as an entrance or intermediate signal. This signal can allow switching travel.%n§nDistant signal§r: Is a pure distant signal that announces the position of the next main signal.%n§nExit signal§r: Used, for example, for the exit from a railway station. This signal can allow switching travel.%n§nBlock signal§r: Indicates whether the next block section is free. This signal has a distant signal function.%n§nBlock end signal§r: Indicates whether the next block section is free. This signal can allow switching travel.
+property.hltype.desc=Hovedsignaler viser om den påfølgende sporstrekningen kan kjøres. HL-signaler kan ha forsignalfunksjon, så man kan se stillingen til neste signal.%n§nFlerstrekningssignal§r: Har forsignalfunksjon. Kan for eksempel brukes som innkjørsignal eller mellomsignal. Dette signalet kan tillate skifting.%n§nForsignal§r: Er et rent forsignal som varsler stillingen til neste hovedsignal.%n§nUtkjørsignal§r: Brukes for eksempel til utkjøring fra en stasjon. Dette signalet kan tillate skifting.%n§nBlokksignal§r: Viser om neste blokkstrekning er fri. Dette signalet har forsignalfunksjon.%n§nBlokkendesignal§r: Viser om neste blokkstrekning er fri. Dette signalet kan tillate skifting.
+
+# en: Main signals indicate whether the subsequent track section may be driven on.%n§nExit signal§r: Used, for example, for exiting a railway station. This signal may allow a shunting operation.%n§nEntrance signal§r: Used, for example, for entering a railway station.%n§nBlock signal§r: Used, for example, as a block signal for the open track.
+property.hptype.desc=Hovedsignaler viser om den påfølgende sporstrekningen kan kjøres.%n§nUtkjørsignal§r: Brukes for eksempel til utkjøring fra en stasjon. Dette signalet kan tillate skifting.%n§nInnkjørsignal§r: Brukes for eksempel til innkjøring på en stasjon.%n§nBlokksignal§r: Brukes for eksempel som blokksignal på fri linje.
+
+# en: §nHp0§r: Stop%n§nKs1§r: Proceed + Expect to stop%n§nKs1 Blink§r: Proceed + Expect speed change%n§nKs1 Blink Light§r: Proceed + Expect speed change within shortened braking distance%n§nKs2§r: Proceed + Expect to stop%n§nKs2 Light§r: Proceed + Expect to stop within shortened braking distance%n§nZs1§r: Pass signal Hp0 or defective main light signal without written command%n§nZs7§r: Pass signal Hp0 or defective main light signal without written command in sight.%n§nSh1§r: Shunting allowed%n§nIdentify Light§r: The signal is operationally deactivated
+property.kombisignal.desc=§nHp0§r: Stopp%n§nKs1§r: Kjør + vent stopp%n§nKs1 Blink§r: Kjør + vent hastighetsendring%n§nKs1 Blink Light§r: Kjør + vent hastighetsendring innenfor forkortet bremseavstand%n§nKs2§r: Kjør + vent stopp%n§nKs2 Light§r: Kjør + vent stopp innenfor forkortet bremseavstand%n§nZs1§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre%n§nZs7§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre på sikt.%n§nSh1§r: Skifting tillatt%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: §nKs1§r:Expect to proceed%n§nKs1 Repeat§r:Expect to proceed (repeater)%n§nKs1 Blink§r:Expect speed change%n§nKs1 Blink Light§r: Expect speed change within shortened braking distance%n§nKs2§r:Expect to stop%n§nKs2 Light§r:Expect to stop within shortened braking distance%n§nZs1§r: Pass signal Hp0 or defective main light signal without written command%n§nZs7§r: Pass signal Hp0 or defective main light signal without written command in sight.%n§nSh1§r: Shunting allowed%n§nIdentify Light§r: The signal is operationally deactivated
+property.kombisignal_distant.desc=§nKs1§r:Vent kjør%n§nKs1 Repeat§r:Vent kjør (gjentaker)%n§nKs1 Blink§r:Vent hastighetsendring%n§nKs1 Blink Light§r: Vent hastighetsendring innenfor forkortet bremseavstand%n§nKs2§r:Vent stopp%n§nKs2 Light§r:Vent stopp innenfor forkortet bremseavstand%n§nZs1§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre%n§nZs7§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre på sikt.%n§nSh1§r: Skifting tillatt%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: §nHp0§r: Stop%n§nKs1§r: Proceed + Expect to stop%n§nZs1§r: Pass signal Hp0 or defective main light signal without written command%n§nZs7§r: Pass signal Hp0 or defective main light signal without written command in sight.%n§nSh1§r: Shunting allowed%n§nKennlicht§r: The signal is operationally deactivated
+property.kombisignal_main.desc=§nHp0§r: Stopp%n§nKs1§r: Kjør + vent stopp%n§nZs1§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre%n§nZs7§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre på sikt.%n§nSh1§r: Skifting tillatt%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: Main signals indicate whether the following track section may be traveled on. KS signals can have a distant signal function, which allows you to see the position of the next signal.%n§nMulti-aspect signal§r: Has a distant signal function. Can be used as a block, approach or intermediate signal. This signal may allow shunting.%n§nExit signal§r: Used, for example, for exiting a railway station. This signal may allow shunting.%n§nDistant signal§r: Is a pure distant signal that announces the position of the next main signal.
+property.kombitype.desc=Hovedsignaler viser om den påfølgende sporstrekningen kan kjøres. KS-signaler kan ha forsignalfunksjon, så du kan se stillingen til neste signal.%n§nFlerbegrepssignal§r: Har forsignalfunksjon. Kan brukes som blokksignal, innkjørsignal eller mellomsignal. Dette signalet kan tillate skifting.%n§nUtkjørsignal§r: Brukes for eksempel til utkjøring fra en stasjon. Dette signalet kan tillate skifting.%n§nForsignal§r: Er et rent forsignal som varsler stillingen til neste hovedsignal.
+
+# en: §nLf Slow-speed signals§r - Slow-speed signals are used to mark permanent and temporary slow-speed areas.%n§nLf1 Slow-speed disc§r: A temporary slow-speed area follows.%n§nLf1/2 Slow-speed start disc§r: Beginning of a temporary slow-speed area.%n§nLf2 Start disc§r: Beginning of a temporary slow-speed area.%n§nLf3 End disc§r: End of a temporary slow-speed area.%n§nLf4 Speed table§r: A permanent slow-speed area follows. %n§nLf5 Start table§r: The speed restriction must be carried out.%n§nLf6 Speed-announcement signal§r: A speed signal (Lf7) is expected.%n§nLf7 Speed signal§r: The indicated speed must not be exceeded from this signal on.
+property.lftype.desc=§nLf langsomkjøringssignaler§r - Langsomkjøringssignaler merker varige og midlertidige strekninger med langsomkjøring.%n§nLf1 langsomkjøringsskive§r: En midlertidig langsomkjøring følger.%n§nLf1/2 startskive for langsomkjøring§r: Midlertidig langsomkjøring begynner.%n§nLf2 startskive§r: Midlertidig langsomkjøring begynner.%n§nLf3 sluttskive§r: Midlertidig langsomkjøring slutter.%n§nLf4 hastighetstavle§r: En varig langsomkjøring følger. %n§nLf5 starttavle§r: Hastighetsnedsettelsen må være utført.%n§nLf6 varselsignal for hastighet§r: Et hastighetssignal (Lf7) kan ventes.%n§nLf7 hastighetssignal§r: Den viste hastigheten må ikke overskrides fra dette signalet.
+
+# en: §nHp0§r: Stop%n§nHl1§r: Proceed + Expect to stop%n§nHl2§r: Proceed at 100km/h + Expect to stop%n§nHl3a§r: Proceed at 40km/h + Expect to stop%n§nHl3b§r: Proceed at 60km/h + Expect to stop%n§nHl4§r: Proceed + Expect to proceed at 100km/h%n§nHl5§r: Proceed at 100km/h + Expect to proceed at 100km/h%n§nHl6a§r: Proceed at 40km/h + Expect to proceed at 100km/h%n§nHl6b§r: Proceed at 60km/h + Expect to proceed at 100km/h%n§nHl7§r: Proceed + Expect to proceed at 40/60 km/h%n§nHl8§r: Proceed at 100km/h + Expect to proceed at 40/60 km/h%n§nHl9a§r: Proceed at 40km/h + Expect to proceed at 40/60 km/h%n§nHl9b§r: Proceed at 60km/h + Expect to proceed at 40/60 km/h%n§nHl10§r: Expect to stop%n§nHl11§r: Proceed at 100km/h + Expect to stop%n§nHl12a§r: Proceed at 40km/h + Expect to stop%n§nHl12b§r: Proceed at 60km/h + Expect to stop%n§nZs1§r: Pass signal Hp0 or defective main light signal without written command.%n§nRa12§r: Shunting allowed%n§nIdentify Light§r: The signal is operationally deactivated
+property.mainlightsignal.desc=§nHp0§r: Stopp%n§nHl1§r: Kjør + vent stopp%n§nHl2§r: Kjør med 100 km/t + vent stopp%n§nHl3a§r: Kjør med 40 km/t + vent stopp%n§nHl3b§r: Kjør med 60 km/t + vent stopp%n§nHl4§r: Kjør + vent kjør med 100 km/t%n§nHl5§r: Kjør med 100 km/t + vent kjør med 100 km/t%n§nHl6a§r: Kjør med 40 km/t + vent kjør med 100 km/t%n§nHl6b§r: Kjør med 60 km/t + vent kjør med 100 km/t%n§nHl7§r: Kjør + vent kjør med 40/60 km/t%n§nHl8§r: Kjør med 100 km/t + vent kjør med 40/60 km/t%n§nHl9a§r: Kjør med 40 km/t + vent kjør med 40/60 km/t%n§nHl9b§r: Kjør med 60 km/t + vent kjør med 40/60 km/t%n§nHl10§r: Vent stopp%n§nHl11§r: Kjør med 100 km/t + vent stopp%n§nHl12a§r: Kjør med 40 km/t + vent stopp%n§nHl12b§r: Kjør med 60 km/t + vent stopp%n§nZs1§r: Passer signalet Hp0 eller et defekt lyshovedsignal uten skriftlig ordre.%n§nRa12§r: Skifting tillatt%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: §nHl1§r: Expect movement%n§nHl4§r: Expect movement at 100 km/h%n§nHl7§r: Expect movement at 40/60 km/h%n§nHl10§r: Expect stop%n§nIdentify Light§r: The signal is operationally switched off
+property.mainlightsignal_distant.desc=§nHl1§r: Vent kjør%n§nHl4§r: Vent kjør med 100 km/t%n§nHl7§r: Vent kjør med 40/60 km/t%n§nHl10§r: Vent stopp%n§nKjennelys§r: Signalet er slått av av driftsmessige årsaker
+
+# en: Controls the behavior in case of disturbed light signal.%n§nWhite-red-white§r: Trains may only pass with Zs1, Zs7, Zs8 or written orders. Shunting movements may only pass with the consent of the responsible signalman at the signal.%n§nWhite-yellow-white-yellow-white§r: If it is not possible to communicate with the train dispatcher after stopping, trains may pass without consent on sight.%n§nWhite-black-white-black-white§r: Trains may pass on sight after stopping without consent.%nMain signals with this mast sign also have a distant signal function.
+property.mastsign.desc=Bestemmer hva som gjelder når lyssignalet er defekt.%n§nHvit-rød-hvit§r: Tog kan bare passere med Zs1, Zs7, Zs8 eller skriftlig ordre. Skiftebevegelser kan bare passere med samtykke fra den ansvarlige ved signalet.%n§nHvit-gul-hvit-gul-hvit§r: Får man ikke kontakt med togekspeditøren etter å ha stoppet, kan tog passere på sikt uten samtykke.%n§nHvit-svart-hvit-svart-hvit§r: Tog kan etter å ha stoppet passere på sikt uten samtykke.%nHovedsignaler med dette masteskiltet har også forsignalfunksjon.
+
+# en: Only for Ne2!%n§nTriangle pointing down§r: This sign indicates that the signal is in shortened braking distance%n§nTriangle pointing up with black dot§r: Shortened braking distance for three-aspect form signals (only in combination with Ne2.1)
+property.neaddition.desc=Bare for Ne2!%n§nTrekant som peker ned§r: Skiltet viser at signalet står i forkortet bremseavstand%n§nTrekant som peker opp, med svart prikk§r: Forkortet bremseavstand for trebegreps formsignaler (bare sammen med Ne2.1)
+
+# en: §nNe1 Trapezoid sign§r: Indicates the location where certain trains must stop in front of a work site.%n§nNe2 Distant signal board§r: Indicates the location of a distant signal or a signal with distant signal function.%n§nNe2.1§r: Distant signal in shortened braking distance%n§nNe3 Distant signal post§r: A distant signal is expected. The single-stripe post is 100m in front of the distant signal, the multi-stripe ones are each 75m further.%n§nNe4 Checkerboard sign§r: The main signal is not immediately to the right or above the track.%n§nNe5 Stop sign§r: Indicates the stopping point for the front of the train.%n§nNe6 Stop points§r: A stop point is expected%n§nNe7A Snowplow sign§r: Raise plow blade%n§nNe7B Snowplow sign§r: Lower plow blade%n§nNe12 Announcement post§r: Pay attention to the surveillance signal of a return switch%n§nNe13 Return switch§r%n§nSo1 End sign§r: End driving on sight%n§nSo19 Main signal post§r: A main signal is expected%n§nSo106 Cross sign§r: A main signal is expected
+property.netype.desc=§nNe1 trapesskilt§r: Viser stedet der visse tog må stoppe foran et driftssted.%n§nNe2 forsignalskilt§r: Viser stedet for et forsignal eller et signal med forsignalfunksjon.%n§nNe2.1§r: Forsignal i forkortet bremseavstand%n§nNe3 avstandsmerker§r: Et forsignal kan ventes. Merket med én stripe står 100 m foran forsignalet, de med flere striper står 75 m lenger unna hver.%n§nNe4 sjakkbrettskilt§r: Hovedsignalet står ikke rett til høyre for eller over sporet.%n§nNe5 stoppskilt§r: Viser stedet der fronten av toget skal stoppe.%n§nNe6 holdeplass§r: En holdeplass kan ventes%n§nNe7A snøplogskilt§r: Hev plogskjæret%n§nNe7B snøplogskilt§r: Senk plogskjæret%n§nNe12 varselmerke§r: Følg med på overvåkingssignalet til en tilbakefallssporveksel%n§nNe13 tilbakefallssporveksel§r%n§nSo1 sluttskilt§r: Kjøring på sikt slutter%n§nSo19 avstandsmerker for hovedsignal§r: Et hovedsignal kan ventes%n§nSo106 kryssskilt§r: Et hovedsignal kan ventes
+
+# en: §nHM Hectorometer sign§r: Indicates the track kilometer. The upper number indicates the kilometer, the lower the hectometer.%n§nOB Local control area§r: Begins the area that is not controlled from a control tower.%n§nInvalidity cross§r: The signal is invalid%n§nLZB§r: Beginning of a LZB track%n§nZs10 End signal§r: End of speed restriction%n§nFlame torch sign§r: Stop firing steam locomotive
+property.othertype.desc=§nHM hektometerskilt§r: Viser kilometreringen av strekningen. Det øverste tallet viser kilometeren, det nederste hektometeren.%n§nOB lokalområde§r: Her begynner området som ikke styres fra et stillverk.%n§nUgyldighetskryss§r: Signalet er ugyldig%n§nLZB§r: En LZB-strekning begynner%n§nZs10 sluttsignal§r: Hastighetsnedsettelsen slutter%n§nBrannfakkelskilt§r: Slutt å fyre i damplokomotivet
+
+# en: This option can be used to increase the 'costs' for certain path elements so that the path algorithm avoids this path if possible. This is particularly helpful if you want to influence the pathway manually.
+property.pathway_costs.desc=Med dette valget kan du øke 'kostnadene' for visse togveielementer, så algoritmen helst unngår denne veien. Det er særlig nyttig hvis du vil påvirke togveien for hånd.
+
+# en: Select a section of path behind the destination signal. The overlap is set up to this point. The overlap (pass-through path) is a protective section behind the destination signal that must be secured and kept clear if trains do not come to a stop in front of the signal as planned and path-through past the signal.
+property.protectionway.desc=Velg en del av strekningen bak målsignalet. Sikkerhetsavstanden settes opp til dit. Sikkerhetsavstanden er en beskyttelsesstrekning bak målsignalet som må sikres og holdes fri i tilfelle tog ikke stopper foran signalet som planlagt og sklir forbi det.
+
+# en: %n§nRa10 Shunting stop sign§r: Shunting operations must not be carried out beyond this sign.%n§nRa11a Waiting signal§r: This signal requires the Sh1 light signal or verbal command to pass.%n§nRa11b Waiting signal§r: This signal requires a verbal command to pass.%n§nRa12 Boundary sign§r: The track must not be occupied beyond this signal. §nRa6-9 Backing signals§r%n§nRa11 dwarf§r: Waiting signal as dwarf signal
+property.ratype.desc=%n§nRa10 stoppskilt for skifting§r: Det må ikke skiftes forbi dette skiltet.%n§nRa11a ventesignal§r: For å passere dette signalet kreves lyssignalet Sh1 eller en muntlig ordre.%n§nRa11b ventesignal§r: For å passere dette signalet kreves en muntlig ordre.%n§nRa12 grensemerke§r: Sporet må ikke være belagt forbi dette signalet. §nRa6-9 signaler for skiftebakke§r%n§nRa11 dverg§r: Ventesignal som dvergsignal
+
+# en: Switches between distant signal, main signal and main signal (small)%nMain signals indicate whether the subsequent track section may be travelled on.%nDistant signals announce what the next main signal shows.
+property.sematype.desc=Bytter mellom forsignal, hovedsignal og hovedsignal (lite)%nHovedsignaler viser om den påfølgende sporstrekningen kan kjøres.%nForsignaler varsler hva neste hovedsignal viser.
+
+# en: §nF0§r: Stop%n§nF1§r: Travel%n§nF2§r: Travel right%n§nF3§r: Travel left%n§nF4§r: Wait for stop%n§nF5§r: Travel with consideration of turning rules
+property.signaltram.desc=§nF0§r: Stopp%n§nF1§r: Kjør%n§nF2§r: Kjør til høyre%n§nF3§r: Kjør til venstre%n§nF4§r: Vent stopp%n§nF5§r: Kjør og følg svingereglene
+
+# en: Signal signs for tram%n§nSh1§r: Compulsory stop%n§nSo1§r: Beginning of a track with train protection%n§nSo2§r: End of a track with train protection%n§nSo5§r: Meeting prohibition beginning%n§nSo5.1§r: Meeting prohibition priority%n§nSo5.2§r: Meeting prohibition grant priority%n§nSo6§r: Meeting prohibition end%n§nSt1§r: Signal contact%n§nSt2§r: Switch contact%n§nSt7§r: Track separator
+property.tramsigns.desc=Signalskilt for trikk%n§nSh1§r: Tvungen stopp%n§nSo1§r: Strekning med togsikring begynner%n§nSo2§r: Strekning med togsikring slutter%n§nSo5§r: Møteforbud begynner%n§nSo5.1§r: Møteforbud, forkjørsrett%n§nSo5.2§r: Møteforbud, vikeplikt%n§nSo6§r: Møteforbud slutter%n§nSt1§r: Signalkontakt%n§nSt2§r: Sporvekselkontakt%n§nSt7§r: Seksjonsskille
+
+# en: Describes the usage of the switch lever%n§nWhite-Black§r: Basic position%n§nWhite-Black W§r: Only changeable with the approval of the switchman%n§nYellow§r: No basic position required%n§nYellow-Black§r: Fallback switch%n§nRed-Yellow§r: Switch without peak closure
+property.weightcolor.desc=Beskriver bruken av sporvekselspaken%n§nHvit-svart§r: Grunnstilling%n§nHvit-svart W§r: Kan bare legges om med samtykke fra sporvekselbetjeneren%n§nGul§r: Ingen grunnstilling kreves%n§nGul-svart§r: Tilbakefallssporveksel%n§nRød-gul§r: Sporveksel uten tungelås
+
+# en: §nWn3§r: The track leads from the left to the right branch.%n§nWn4§r: The track leads from the right to the left branch.%n§nWn5§r: The track leads from the left to the left branch.%n§nWn6§r: The track leads from the right to the right branch.
+property.wncross.desc=§nWn3§r: Togveien går fra venstre til høyre gren.%n§nWn4§r: Togveien går fra høyre til venstre gren.%n§nWn5§r: Togveien går fra venstre til venstre gren.%n§nWn6§r: Togveien går fra høyre til høyre gren.
+
+# en: §nZs2 Direction indicator§r: The Zs2 indicates the direction of the track by means of a letter code.§nZs6 Track change indicator§r: The track leads to the opposite track.%n§nZs13 Dead-end track and early stop indicator§r: Travel on a track with shortened approach or on a dead-end track.
+property.zs2.desc=§nZs2 retningsviser§r: Zs2 viser med en kjennebokstav hvilken retning togveien går.§nZs6 sporbytteviser§r: Togveien går over på motsatt spor.%n§nZs13 viser for blindspor og tidlig stopp§r: Kjøring til et spor med forkortet innkjørtogvei eller til et blindspor.
+
+# en: §nZs2 Direction indicator§r: The Zs2 indicates the direction of the track through a code letter.%n§nZs3 Speed indicator§r: The Zs3 indicates the speed that must not be exceeded from the signal on the subsequent switch area or until the next main signal through a code number.%n§nZs6 Change of track indicator§r: The track leads to the opposite track.%n§nZs8 Opposite track replacement signal§r: The track leads from the disturbed signal to the opposite track.%n§nZs13 Dead-end track and early stop indicator§r: Travel to a track with shortened entrance track or to a dead-end track.%n§nZp8 Close doors§r: The signal is given by the train conductor and the driver of the multiple unit is to close the doors.%n§nZp9 Departure§r: The signal is given by the train conductor and the driver of the multiple unit is to depart.
+property.zs3.desc=§nZs2 retningsviser§r: Zs2 viser med en kjennebokstav hvilken retning togveien går.%n§nZs3 hastighetsviser§r: Zs3 viser med et kjennetall hastigheten som ikke må overskrides fra signalet og gjennom det påfølgende sporvekselområdet eller til neste hovedsignal.%n§nZs6 sporbytteviser§r: Togveien går over på motsatt spor.%n§nZs8 erstatningssignal for motsatt spor§r: Togveien går fra det defekte signalet over på motsatt spor.%n§nZs13 viser for blindspor og tidlig stopp§r: Kjøring til et spor med forkortet innkjørtogvei eller til et blindspor.%n§nZp8 Lukk dørene§r: Signalet gis av konduktøren, og lokføreren skal lukke dørene.%n§nZp9 Avgang§r: Signalet gis av konduktøren, og lokføreren skal kjøre.
+
+# en: §nZs2 Direction indicator§r: The Zs2 indicates the direction of the track through a code letter.%n§nZs3 Speed indicator§r: The Zs3 indicates the speed that must not be exceeded from the signal on the subsequent switch area or until the next main signal through a code number.%n§nZs6 Change of track indicator§r: The track leads to the opposite track.%n§nZs13 Dead-end track and early stop indicator§r: Travel to a track with shortened entrance track or to a dead-end track.
+property.zs3plate.desc=§nZs2 retningsviser§r: Zs2 viser med en kjennebokstav hvilken retning togveien går.%n§nZs3 hastighetsviser§r: Zs3 viser med et kjennetall hastigheten som ikke må overskrides fra signalet og gjennom det påfølgende sporvekselområdet eller til neste hovedsignal.%n§nZs6 sporbytteviser§r: Togveien går over på motsatt spor.%n§nZs13 viser for blindspor og tidlig stopp§r: Kjøring til et spor med forkortet innkjørtogvei eller til et blindspor.
+
+# en: §nZs2v Direction distant indicator§r: A direction indicator (Zs2) with the same letter is to be expected.%n§nZs3v Speed distant indicator§r: A speed indicator (Zs3) with the same number is to be expected.
+property.zs3v.desc=§nZs2v forsignal for retning§r: En retningsviser (Zs2) med samme bokstav kan ventes.%n§nZs3v forsignal for hastighet§r: En hastighetsviser (Zs3) med samme tall kan ventes.
+
+# en: §nZs2v Direction distant indicator§r: A direction indicator (Zs2) with the same letter is to be expected.%n§nZs3v Speed distant indicator§r: A speed indicator (Zs3) with the same number is to be expected.
+property.zs3vplate.desc=§nZs2v forsignal for retning§r: En retningsviser (Zs2) med samme bokstav kan ventes.%n§nZs3v forsignal for hastighet§r: En hastighetsviser (Zs3) med samme tall kan ventes.

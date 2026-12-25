@@ -62,3 +62,60 @@ tooltip.enchdesc.addedby=Hinzugefügt von
 
 # en: Enchantment
 tooltip.enchdesc.name=Verzauberung
+
+# en: Increases damage against arthropods such as Spiders and Silverfish.
+enchantment.minecraft.bane_of_arthropods.desc=Erhöht den Schaden gegen Gliederfüßer wie Spinnen und Silberfischchen.
+
+# en: Prevents the enchanted item from being removed from an armor slot.
+enchantment.minecraft.binding_curse.desc=Verhindert, dass sich der verzauberte Gegenstand aus einem Rüstungsplatz nehmen lässt.
+
+# en: Causes additional fire damage when used to attack a mob.
+enchantment.minecraft.fire_aspect.desc=Macht beim Angriff auf eine Kreatur zusätzlichen Feuerschaden.
+
+# en: Reduces the effects of fire damage. Also reduces the burn time when set on fire.
+enchantment.minecraft.fire_protection.desc=Verringert Feuerschaden und verkürzt die Zeit, die man brennt.
+
+# en: Arrows fired from the bow will deal additional fire damage. 
+enchantment.minecraft.flame.desc=Pfeile aus dem Bogen machen zusätzlichen Feuerschaden. 
+
+# en: Some blocks like coal and diamond ore may drop additional items.
+enchantment.minecraft.fortune.desc=Manche Blöcke wie Steinkohle und Diamanterz lassen vielleicht mehr fallen.
+
+# en: Allows the bow to fire normal arrows for free. You must have at least one arrow for this to work.
+enchantment.minecraft.infinity.desc=Der Bogen verschießt normale Pfeile, ohne sie zu verbrauchen. Mindestens ein Pfeil muss vorhanden sein.
+
+# en: Increases the chance of getting good loot while fishing.
+enchantment.minecraft.luck_of_the_sea.desc=Erhöht die Chance auf gute Beute beim Angeln.
+
+# en: Decreases the amount of time it takes for a fish to bite the hook.
+enchantment.minecraft.lure.desc=Verkürzt die Zeit, bis ein Fisch anbeißt.
+
+# en: Repairs the durability of armor and tools with EXP.
+enchantment.minecraft.mending.desc=Repariert Rüstung und Werkzeuge mit EP.
+
+# en: Increases the damage of arrows fired from the bow.
+enchantment.minecraft.power.desc=Erhöht den Schaden von Pfeilen aus dem Bogen.
+
+# en: Reduces damage from projectiles such as arrows and fire balls.
+enchantment.minecraft.projectile_protection.desc=Verringert den Schaden durch Geschosse wie Pfeile und Feuerbälle.
+
+# en: Increases the knockback strength of arrows fired by the bow.
+enchantment.minecraft.punch.desc=Pfeile aus dem Bogen werfen Gegner weiter zurück.
+
+# en: Extends the amount of time the player can spend under water. Also improves vision while under water.
+enchantment.minecraft.respiration.desc=Verlängert die Zeit, die man unter Wasser bleiben kann. Verbessert auch die Sicht unter Wasser.
+
+# en: Allows fragile blocks such as glass to be collected.
+enchantment.minecraft.silk_touch.desc=Zerbrechliche Blöcke wie Glas lassen sich einsammeln.
+
+# en: Increases damage against undead mobs such as zombies and skeletons.
+enchantment.minecraft.smite.desc=Erhöht den Schaden gegen untote Kreaturen wie Zombies und Skelette.
+
+# en: Causes the tool to lose durability at a slower rate.
+enchantment.minecraft.unbreaking.desc=Das Werkzeug verliert langsamer an Haltbarkeit.
+
+# en: Destroyes the enchanted item if you die with it in your inventory.
+enchantment.minecraft.vanishing_curse.desc=Zerstört den verzauberten Gegenstand, wenn du mit ihm im Inventar stirbst.
+
+# en: No description found. Please ask the author of %s to add one. Localization key is %s
+tooltip.enchdesc.missing=Keine Beschreibung gefunden. Bitte den Autor von %s, eine hinzuzufügen. Der Sprachschlüssel ist %s

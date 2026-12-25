@@ -1,0 +1,727 @@
+# chiselsandbits (chiselsandbits-14.33.jar)
+
+# en: Black
+chiselsandbits.color.black=Svart
+
+# en: Blue
+chiselsandbits.color.blue=Blå
+
+# en: Brown
+chiselsandbits.color.brown=Brun
+
+# en: Cyan
+chiselsandbits.color.cyan=Turkis
+
+# en: Gray
+chiselsandbits.color.gray=Grå
+
+# en: Green
+chiselsandbits.color.green=Grønn
+
+# en: Light Blue
+chiselsandbits.color.lightBlue=Lyseblå
+
+# en: Lime
+chiselsandbits.color.lime=Limegrønn
+
+# en: Magenta
+chiselsandbits.color.magenta=Lyselilla
+
+# en: Orange
+chiselsandbits.color.orange=Oransje
+
+# en: Pink
+chiselsandbits.color.pink=Rosa
+
+# en: Purple
+chiselsandbits.color.purple=Lilla
+
+# en: Red
+chiselsandbits.color.red=Rød
+
+# en: Light Gray
+chiselsandbits.color.silver=Lysegrå
+
+# en: White
+chiselsandbits.color.white=Hvit
+
+# en: Yellow
+chiselsandbits.color.yellow=Gul
+
+# en: Block cannot be chiseled.
+commands.setbit.cannotChiselBlock=Blokken kan ikke meisles.
+
+# en: Invalid Bit Type
+commands.setbit.invalidState=Ugyldig bittype
+
+# en: The bit couldn't be placed
+commands.setbit.noChange=Biten kunne ikke plasseres
+
+# en: Cannot place block outside of the world
+commands.setbit.outOfWorld=Kan ikke plassere blokker utenfor verdenen
+
+# en: Bit cannot be placed space is occupied
+commands.setbit.spaceOccupied=Biten kan ikke plasseres, plassen er opptatt
+
+# en: Bit placed
+commands.setbit.success=Biten er plassert
+
+# en: /setbit <x> <y> <z> <bitx> <bity> <bitz> <TileName> [dataValue]
+commands.setbit.usage=/setbit <x> <y> <z> <bitx> <bity> <bitz> <TileName> [dataValue]
+
+# en: Chiseled Bit Bag
+item.mod.chiselsandbits.bit_bag.name=Pose med meislede biter
+
+# en: Diamond Bit Saw
+item.mod.chiselsandbits.bitsaw_diamond.name=Diamantbitsag
+
+# en: Chiseled Bit
+item.mod.chiselsandbits.block_bit.name=Meislet bit
+
+# en: Diamond Chisel
+item.mod.chiselsandbits.chisel_diamond.name=Diamantmeisel
+
+# en: Golden Chisel
+item.mod.chiselsandbits.chisel_gold.name=Gullmeisel
+
+# en: Iron Chisel
+item.mod.chiselsandbits.chisel_iron.name=Jernmeisel
+
+# en: Stone Chisel
+item.mod.chiselsandbits.chisel_stone.name=Steinmeisel
+
+# en: Mirror Chisel Design
+item.mod.chiselsandbits.mirrorprint.name=Speilvendt meiseldesign
+
+# en: Mirror Chisel Design - Written
+item.mod.chiselsandbits.mirrorprint_written.name=Speilvendt meiseldesign - beskrevet
+
+# en: Negative Chisel Design
+item.mod.chiselsandbits.negativeprint.name=Negativt meiseldesign
+
+# en: Negative Chisel Design - Written
+item.mod.chiselsandbits.negativeprint_written.name=Negativt meiseldesign - beskrevet
+
+# en: Positive Chisel Design
+item.mod.chiselsandbits.positiveprint.name=Positivt meiseldesign
+
+# en: Positive Chisel Design - Written
+item.mod.chiselsandbits.positiveprint_written.name=Positivt meiseldesign - beskrevet
+
+# en: Tape Measure
+item.mod.chiselsandbits.tape_measure.name=Målebånd
+
+# en: Wooden Wrench
+item.mod.chiselsandbits.wrench_wood.name=Treskiftenøkkel
+
+# en: Chisels & Bits
+itemGroup.chiselsandbits=Chisels & Bits
+
+# en: Chisels & Bits Clipboard
+itemGroup.chiselsandbits.Clipboard=Chisels & Bits: utklippstavle
+
+# en: Place
+mod.chiselsandbits.bitoption.place=Plasser
+
+# en: Replace
+mod.chiselsandbits.bitoption.replace=Erstatt
+
+# en: Connected Material
+mod.chiselsandbits.chiselmode.connected_material=Sammenhengende materiale
+
+# en: Connected Plane
+mod.chiselsandbits.chiselmode.connected_plane=Sammenhengende flate
+
+# en: Large Cube
+mod.chiselsandbits.chiselmode.cube_large=Stor kube
+
+# en: Medium Cube
+mod.chiselsandbits.chiselmode.cube_medium=Middels kube
+
+# en: Small Cube
+mod.chiselsandbits.chiselmode.cube_small=Liten kube
+
+# en: Drawn Region
+mod.chiselsandbits.chiselmode.drawn_region=Tegnet område
+
+# en: Line
+mod.chiselsandbits.chiselmode.line=Linje
+
+# en: Plane
+mod.chiselsandbits.chiselmode.plane=Flate
+
+# en: Same Material
+mod.chiselsandbits.chiselmode.same_material=Samme materiale
+
+# en: Single Bit
+mod.chiselsandbits.chiselmode.single=Én bit
+
+# en: Grid Snapped 1/8 Size Cube
+mod.chiselsandbits.chiselmode.snap2=Kube på 1/8 etter rutenettet
+
+# en: Grid Snapped 1/4 Size Cube
+mod.chiselsandbits.chiselmode.snap4=Kube på 1/4 etter rutenettet
+
+# en: Grid Snapped 1/2 Size Cube
+mod.chiselsandbits.chiselmode.snap8=Kube på 1/2 etter rutenettet
+
+# en: Show Bits in JEI
+mod.chiselsandbits.config.ShowBitsInJEI=Vis biter i JEI
+
+# en: Add Broken Blocks to Creative clipboard
+mod.chiselsandbits.config.addBrokenBlocksToCreativeClipboard=Legg ødelagte blokker på den kreative utklippstavlen
+
+# en: Bit Bag - Bit Stack Size
+mod.chiselsandbits.config.bagStackSize=Bitpose - stabelstørrelse
+
+# en: Stack size of bits in the bag: Minimum of 64, maximum of 99,999
+mod.chiselsandbits.config.bagStackSize.tooltip=Stabelstørrelse for biter i posen: minst 64, høyst 99 999
+
+# en: Percentage of block for max light level
+mod.chiselsandbits.config.bitLightPercentage=Prosent av blokken for høyeste lysnivå
+
+# en: Black List Ticking Blocks
+mod.chiselsandbits.config.blacklistTickingBlocks=Svartelist blokker som tikker
+
+# en: Notify mode changes with chat
+mod.chiselsandbits.config.chatModeNotification=Vis bytte av modus i nettpratet
+
+# en: Enhance Mod compatibility
+mod.chiselsandbits.config.compatabilityMode=Bedre samspill med mods
+
+# en: Creative Clip Board Size
+mod.chiselsandbits.config.creativeClipboardSize=Størrelse på kreativ utklippstavle
+
+# en: Tools take damage
+mod.chiselsandbits.config.damageTools=Verktøy tar skade
+
+# en: Default To Dynamic Renderer
+mod.chiselsandbits.config.defaultToDynamicRenderer=Bruk dynamisk tegning som standard
+
+# en: Diamond Chisel Uses
+mod.chiselsandbits.config.diamondChiselUses=Bruk av diamantmeisel
+
+# en: Disable Using Custom Vertex Formats
+mod.chiselsandbits.config.disableCustomVertexFormats=Slå av egne vertexformater
+
+# en: Display Measuring Tape In Chat
+mod.chiselsandbits.config.displayMeasuringTapeInChat=Vis målebåndet i nettpratet
+
+# en: Maximum Number of Concurrent Updates
+mod.chiselsandbits.config.dynamicMaxConcurrentTessalators=Maks. antall samtidige oppdateringer
+
+# en: Max faces for static render
+mod.chiselsandbits.config.dynamicModelFaceCount=Maks. flater for statisk tegning
+
+# en: Models more complicated than this will use dynamic rendering.
+mod.chiselsandbits.config.dynamicModelFaceCount.tooltip=Modeller som er mer innviklet enn dette, tegnes dynamisk.
+
+# en: Minimize Latency for dynamic renders
+mod.chiselsandbits.config.dynamicModelMinimizeLatancy=Kortest mulig forsinkelse for dynamisk tegning
+
+# en: Disabling can improve performance at the cost of responsiveness.
+mod.chiselsandbits.config.dynamicModelMinimizeLatancy.tooltip=Å slå dette av kan gi bedre ytelse, men tregere respons.
+
+# en: Max Distance for dynamic render
+mod.chiselsandbits.config.dynamicModelRange=Største avstand for dynamisk tegning
+
+# en: Dynamically rendered blocks outside of this range will not render.
+mod.chiselsandbits.config.dynamicModelRange.tooltip=Dynamisk tegnede blokker utenfor denne avstanden vises ikke.
+
+# en: Dynamic Renderer Full Chunks Only
+mod.chiselsandbits.config.dynamicRenderFullChunksOnly=Dynamisk tegning bare i hele verdensbiter
+
+# en: Enable API Testing Item
+mod.chiselsandbits.config.enableAPITestingItem=Slå på API-testgjenstand
+
+# en: Enable Chiseled Bit Bag
+mod.chiselsandbits.config.enableBitBag=Slå på bitpose
+
+# en: Chiseled blocks can emit light
+mod.chiselsandbits.config.enableBitLightSource=Meislede blokker kan gi lys
+
+# en: Enable Chiseling Blocks in Crafting Table
+mod.chiselsandbits.config.enableChiselCrafting=Slå på meisling av blokker i arbeidsbenken
+
+# en: Enable Mode - Connected Material
+mod.chiselsandbits.config.enableChiselMode_ConnectedMaterial=Slå på modus - sammenhengende materiale
+
+# en: Enable Mode - Connected Plane
+mod.chiselsandbits.config.enableChiselMode_ConnectedPlane=Slå på modus - sammenhengende flate
+
+# en: Enable Mode - Drawn Region
+mod.chiselsandbits.config.enableChiselMode_DrawnRegion=Slå på modus - tegnet område
+
+# en: Enable Mode - Large Cube
+mod.chiselsandbits.config.enableChiselMode_LargeCube=Slå på modus - stor kube
+
+# en: Enable Mode - Line
+mod.chiselsandbits.config.enableChiselMode_Line=Slå på modus - linje
+
+# en: Enable Mode - Medium Cube
+mod.chiselsandbits.config.enableChiselMode_MediumCube=Slå på modus - middels kube
+
+# en: Enable Mode - Plane
+mod.chiselsandbits.config.enableChiselMode_Plane=Slå på modus - flate
+
+# en: Enable Mode - Same Material
+mod.chiselsandbits.config.enableChiselMode_SameMaterial=Slå på modus - samme materiale
+
+# en: Enable Mode - Small Cube
+mod.chiselsandbits.config.enableChiselMode_SmallCube=Slå på modus - liten kube
+
+# en: Enable Mode - Grid Snapped 1/8 Cube
+mod.chiselsandbits.config.enableChiselMode_Snap2=Slå på modus - kube på 1/8 etter rutenettet
+
+# en: Enable Mode - Grid Snapped 1/4 Cube
+mod.chiselsandbits.config.enableChiselMode_Snap4=Slå på modus - kube på 1/4 etter rutenettet
+
+# en: Enable Mode - Grid Snapped 1/2 Cube
+mod.chiselsandbits.config.enableChiselMode_Snap8=Slå på modus - kube på 1/2 etter rutenettet
+
+# en: Check tool types / levels for chisels
+mod.chiselsandbits.config.enableChiselToolHarvestCheck=Sjekk verktøytype / -nivå for meisler
+
+# en: To harvest obsidian bits you require a dimaond chisel.
+mod.chiselsandbits.config.enableChiselToolHarvestCheck.tooltip=For å høste obsidianbiter trenger du en diamantmeisel.
+
+# en: Tool types emulated by chisels
+mod.chiselsandbits.config.enableChiselToolHarvestCheckTools=Verktøytyper som meisler etterligner
+
+# en: Enable Chiseled Bits
+mod.chiselsandbits.config.enableChisledBits=Slå på meislede biter
+
+# en: Enable Diamond Chisel
+mod.chiselsandbits.config.enableDiamondChisel=Slå på diamantmeisel
+
+# en: Use Model Analysis to get Lightmap Data.
+mod.chiselsandbits.config.enableFaceLightmapExtraction=Hent lyskartdata fra modellanalyse.
+
+# en: Enable Golden Chisel
+mod.chiselsandbits.config.enableGoldChisel=Slå på gullmeisel
+
+# en: Enable Iron Chisel
+mod.chiselsandbits.config.enableIronChisel=Slå på jernmeisel
+
+# en: Enable Mirror Chisel Design
+mod.chiselsandbits.config.enableMirrorPrint=Slå på speilvendt meiseldesign
+
+# en: Compress Vertex Data In Memory
+mod.chiselsandbits.config.enableModelCompression=Komprimer vertexdata i minnet
+
+# en: Enable Negative Chisel Design
+mod.chiselsandbits.config.enableNegativePrint=Slå på negativt meiseldesign
+
+# en: Invert Negative Chisel Designs
+mod.chiselsandbits.config.enableNegativePrintInversionCrafting=Inverter negative meiseldesign
+
+# en: Craft a filled negative design with a blank negative design.
+mod.chiselsandbits.config.enableNegativePrintInversionCrafting.tooltip=Lag et utfylt negativt design sammen med et tomt negativt design.
+
+# en: Enable Mode - Additive
+mod.chiselsandbits.config.enablePositivePatternMode_Additive=Slå på modus - additiv
+
+# en: Enable Mode - Impose
+mod.chiselsandbits.config.enablePositivePatternMode_Impose=Slå på modus - påtving
+
+# en: Enable Mode - Placement
+mod.chiselsandbits.config.enablePositivePatternMode_Placement=Slå på modus - plassering
+
+# en: Enable Mode - Replace
+mod.chiselsandbits.config.enablePositivePatternMode_Replace=Slå på modus - erstatt
+
+# en: Enable Positive Chisel Design
+mod.chiselsandbits.config.enablePositivePrint=Slå på positivt meiseldesign
+
+# en: Crafting with Positive Chisel Design
+mod.chiselsandbits.config.enablePositivePrintCrafting=Fremstilling med positivt meiseldesign
+
+# en: Cycle Chisel mode on right click
+mod.chiselsandbits.config.enableRightClickModeChange=Bytt meiselmodus med høyreklikk
+
+# en: Enable /setbit Command
+mod.chiselsandbits.config.enableSetBitCommand=Slå på kommandoen /setbit
+
+# en: Craft Chiseled Blocks to Remove Rotation
+mod.chiselsandbits.config.enableStackableCrafting=Fjern dreiningen ved å legge meislede blokker i fremstillingsrutenettet
+
+# en: Enable Stone Chisel
+mod.chiselsandbits.config.enableStoneChisel=Slå på steinmeisel
+
+# en: Enable Mode - Bit
+mod.chiselsandbits.config.enableTapeMeasure_Bit=Slå på modus - bit
+
+# en: Enable Mode - Block
+mod.chiselsandbits.config.enableTapeMeasure_Block=Slå på modus - blokk
+
+# en: Enable Mode - Distance
+mod.chiselsandbits.config.enableTapeMeasure_Distance=Slå på modus - avstand
+
+# en: Check tool level when breaking blocks
+mod.chiselsandbits.config.enableToolHarvestLevels=Sjekk verktøynivået når blokker brytes
+
+# en: Breaking an primary obsidian chiseled block will require a diamond level tool.
+mod.chiselsandbits.config.enableToolHarvestLevels.tooltip=For å bryte en meislet blokk som mest er obsidian, trenger du diamantverktøy.
+
+# en: Show mode icon for chisel in tool bar
+mod.chiselsandbits.config.enableToolbarIcons=Vis modusikonet til meiselen på verktøylinjen
+
+# en: Enable Vivecraft Compatibility
+mod.chiselsandbits.config.enableVivecraftCompatibility=Slå på samspill med Vivecraft
+
+# en: Enable Wooden Wrench
+mod.chiselsandbits.config.enableWoodenWrench=Slå på treskiftenøkkel
+
+# en: Click through Fluid Bits.
+mod.chiselsandbits.config.fluidBitsAreClickThrough=Klikk gjennom væskebiter.
+
+# en: Disable Static Renderer
+mod.chiselsandbits.config.forceDynamicRenderer=Slå av statisk tegning
+
+# en: Debug Setting, that disable the static render entirely.
+mod.chiselsandbits.config.forceDynamicRenderer.tooltip=Feilsøking: slår helt av den statiske tegningen.
+
+# en: Gold Chisel uses
+mod.chiselsandbits.config.goldChiselUses=Bruk av gullmeisel
+
+# en: Invert damage bar on bit-bag.
+mod.chiselsandbits.config.invertBitBagFullness=Snu skademåleren på bitposen.
+
+# en: Iron Chisel Uses
+mod.chiselsandbits.config.ironChiselUses=Bruk av jernmeisel
+
+# en: Notify mode changes with tool highlight
+mod.chiselsandbits.config.itemNameModeDisplay=Vis bytte av modus over verktøylinjen
+
+# en: Log Exceptions when calculating Eligibility
+mod.chiselsandbits.config.logEligibilityErrors=Loggfør feil når det sjekkes om blokker passer
+
+# en: Max Drawn Region Size
+mod.chiselsandbits.config.maxDrawnRegionSize=Største tegnede område
+
+# en: Max Milliseconds Per Block
+mod.chiselsandbits.config.maxMillisecondsPerBlock=Maks. millisekunder per blokk
+
+# en: Max Milliseconds Uploading/Cycle
+mod.chiselsandbits.config.maxMillisecondsUploadingPerFrame=Maks. millisekunder opplasting per syklus
+
+# en: Max Tape Measures
+mod.chiselsandbits.config.maxTapeMeasures=Maks. antall målebånd
+
+# en: Max Undo Level
+mod.chiselsandbits.config.maxUndoLevel=Maks. antall angresteg
+
+# en: Store selected mode per chisel
+mod.chiselsandbits.config.perChiselMode=Husk valgt modus per meisel
+
+# en: Save/Load Creative Clipboard Contents
+mod.chiselsandbits.config.persistCreativeClipboard=Lagre/last inn den kreative utklippstavlen
+
+# en: 'Click' volume for radial menu.
+mod.chiselsandbits.config.radialMenuVolume=Klikkvolum for hjulmenyen.
+
+# en: Setting to Zero will disable it.
+mod.chiselsandbits.config.radialMenuVolume.tooltip=Null slår det av.
+
+# en: Require Inventory/Bag Space
+mod.chiselsandbits.config.requireBagSpace=Krev plass i inventar/pose
+
+# en: Add help text to item descriptions
+mod.chiselsandbits.config.showUsage=Legg til hjelpetekst i beskrivelsen av gjenstander
+
+# en: Stone Chisel Uses
+mod.chiselsandbits.config.stoneChiselUses=Bruk av steinmeisel
+
+# en: Use Get Light Value to get light value of blocks.
+mod.chiselsandbits.config.useGetLightValue=Bruk Get Light Value for å hente lysverdien til blokker.
+
+# en: Use VBOs
+mod.chiselsandbits.config.useVBO=Bruk VBO-er
+
+# en: By Default uses the same setting as MC, but can be overridden.
+mod.chiselsandbits.config.useVBO.tooltip=Bruker vanligvis samme innstilling som MC, men kan overstyres.
+
+# en: Void Excess Bits
+mod.chiselsandbits.config.voidExcessBits=Kast overflødige biter
+
+# en: Wrench Uses
+mod.chiselsandbits.config.wrenchUses=Bruk av skiftenøkkel
+
+# en: {} to chisel;{} to place;Use {} to display menu.
+mod.chiselsandbits.help.bit={} for å meisle;{} for å plassere;Bruk {} for å vise menyen.
+
+# en: Automatically re-stock, and store bits.
+mod.chiselsandbits.help.bit_bag=Fyller på og lagrer biter automatisk.
+
+# en: Craft with Blocks or Chiseled blocks;Cut along any of the 3 axis.
+mod.chiselsandbits.help.bitsaw=Lag med blokker eller meislede blokker;Sag langs hvilken som helst av de 3 aksene.
+
+# en: Fill with fluid and extract bits.
+mod.chiselsandbits.help.bittank=Fyll med væske og ta ut biter.
+
+# en: {} to chisel;Use {} to display menu.
+mod.chiselsandbits.help.chisel={} for å meisle;Bruk {} for å vise menyen.
+
+# en: {} to place;{} to ignore block grid;Mouse Wheel to cycle placement rotation.
+mod.chiselsandbits.help.chiseled_block={} for å plassere;{} for å se bort fra rutenettet;Musehjulet dreier plasseringen.
+
+# en: Empty
+mod.chiselsandbits.help.empty=Tom
+
+# en: Filled
+mod.chiselsandbits.help.filled=Fylt
+
+# en: Left Alt
+mod.chiselsandbits.help.leftalt=Venstre Alt
+
+# en: Left Shift
+mod.chiselsandbits.help.leftshift=Venstre Shift
+
+# en: {} to write;{} to chisel.;Mouse Wheel to cycle rotation.
+mod.chiselsandbits.help.negativeprint={} for å skrive;{} for å meisle.;Musehjulet dreier.
+
+# en: No Key Bind
+mod.chiselsandbits.help.nobind=Ingen tast
+
+# en: Click again to confirm deletion of all
+mod.chiselsandbits.help.reallytrash=Klikk igjen for å bekrefte at alt slettes
+
+# en: Click again to confirm deletion of %s
+mod.chiselsandbits.help.reallytrash_blank=Klikk igjen for å bekrefte at %s slettes
+
+# en: Right Alt
+mod.chiselsandbits.help.rightalt=Høyre Alt
+
+# en: Right Shift
+mod.chiselsandbits.help.rightshift=Høyre Shift
+
+# en: <Hold Shift For Details>
+mod.chiselsandbits.help.shiftdetails=<Hold Shift for detaljer>
+
+# en: Condense and Combine
+mod.chiselsandbits.help.sort=Komprimer og slå sammen
+
+# en: {} and drag to measure;{} + {} to clear;Use {} to display menu.
+mod.chiselsandbits.help.tape_measure={} og dra for å måle;{} + {} for å fjerne;Bruk {} for å vise menyen.
+
+# en: Delete Bag Contents, Hold Item to filter.
+mod.chiselsandbits.help.trash=Slett innholdet i posen, hold en gjenstand for å filtrere.
+
+# en: Cannot delete %s
+mod.chiselsandbits.help.trash.invalid=Kan ikke slette %s
+
+# en: Delete only %s
+mod.chiselsandbits.help.trashitem=Slett bare %s
+
+# en: {} blocks to rotate.
+mod.chiselsandbits.help.wrench={} blokker for å dreie dem.
+
+# en: Pick Block to Clipboard
+mod.chiselsandbits.other.add_to_clipboard=Kopier blokk til utklippstavlen
+
+# en: Radial Menu
+mod.chiselsandbits.other.mode=Hjulmeny
+
+# en: Place Off Grid
+mod.chiselsandbits.other.offgrid=Plasser utenfor rutenettet
+
+# en: Pick Bit
+mod.chiselsandbits.other.pickbit=Velg bit
+
+# en: Redo
+mod.chiselsandbits.other.redo=Gjør om
+
+# en: Rotate X Clockwise
+mod.chiselsandbits.other.roll_x=Roter X med klokken
+
+# en: Rotate Z Clockwise
+mod.chiselsandbits.other.roll_z=Roter Z med klokken
+
+# en: Rotate Held Counter Clockwise
+mod.chiselsandbits.other.rotate.ccw=Roter gjenstanden i hånden mot klokken
+
+# en: Rotate Held Clockwise
+mod.chiselsandbits.other.rotate.cw=Roter gjenstanden i hånden med klokken
+
+# en: Undo
+mod.chiselsandbits.other.undo=Angre
+
+# en: Additive
+mod.chiselsandbits.positivepatternmode.additive=Additiv
+
+# en: Impose
+mod.chiselsandbits.positivepatternmode.impose=Påtving
+
+# en: Placement
+mod.chiselsandbits.positivepatternmode.placement=Plassering
+
+# en: Replace
+mod.chiselsandbits.positivepatternmode.replace=Erstatt
+
+# en: East/West
+mod.chiselsandbits.pretty.axis-x=Øst/vest
+
+# en: Up/Down
+mod.chiselsandbits.pretty.axis-y=Opp/ned
+
+# en: North/South
+mod.chiselsandbits.pretty.axis-z=Nord/sør
+
+# en: Down
+mod.chiselsandbits.pretty.facing-down=Ned
+
+# en: East
+mod.chiselsandbits.pretty.facing-east=Øst
+
+# en: North
+mod.chiselsandbits.pretty.facing-north=Nord
+
+# en: South
+mod.chiselsandbits.pretty.facing-south=Sør
+
+# en: Up
+mod.chiselsandbits.pretty.facing-up=Opp
+
+# en: West
+mod.chiselsandbits.pretty.facing-west=Vest
+
+# en: Block has changed
+mod.chiselsandbits.result.has_changed=Blokken er endret
+
+# en: Not enough bits or chisel durability!
+mod.chiselsandbits.result.missing_bits=For få biter eller for lite holdbarhet på meiselen!
+
+# en: Nothing to Redo
+mod.chiselsandbits.result.nothing_to_redo=Ingenting å gjøre om
+
+# en: Nothing to Undo
+mod.chiselsandbits.result.nothing_to_undo=Ingenting å angre
+
+# en: Not close enough
+mod.chiselsandbits.result.out_of_range=Ikke nær nok
+
+# en: Your inventory has filled up, any excess bits have been voided!
+mod.chiselsandbits.result.void_excess=Inventaret ditt er fullt, overflødige biter er borte!
+
+# en: Bit
+mod.chiselsandbits.tapemeasure.bit=Bit
+
+# en: Block
+mod.chiselsandbits.tapemeasure.block=Blokk
+
+# en: Distance
+mod.chiselsandbits.tapemeasure.distance=Avstand
+
+# en: Chiseled Fluid Bit Tank
+tile.mod.chiselsandbits.bittank.name=Tank for meislede væskebiter
+
+# en: Chiseled Clay
+tile.mod.chiselsandbits.chiseled_clay.name=Meislet leire
+
+# en: Chiseled Cloth
+tile.mod.chiselsandbits.chiseled_cloth.name=Meislet tøy
+
+# en: Chiseled Fluid
+tile.mod.chiselsandbits.chiseled_fluid.name=Meislet væske
+
+# en: Chiseled Glass
+tile.mod.chiselsandbits.chiseled_glass.name=Meislet glass
+
+# en: Chiseled Grass
+tile.mod.chiselsandbits.chiseled_grass.name=Meislet gress
+
+# en: Chiseled Ground
+tile.mod.chiselsandbits.chiseled_ground.name=Meislet jord
+
+# en: Chiseled Ice
+tile.mod.chiselsandbits.chiseled_ice.name=Meislet is
+
+# en: Chiseled Metal
+tile.mod.chiselsandbits.chiseled_iron.name=Meislet metall
+
+# en: Chiseled Leaves
+tile.mod.chiselsandbits.chiseled_leaves.name=Meislet løv
+
+# en: Chiseled Packed Ice
+tile.mod.chiselsandbits.chiseled_packedIce.name=Meislet pakkis
+
+# en: Chiseled Rock
+tile.mod.chiselsandbits.chiseled_rock.name=Meislet stein
+
+# en: Chiseled Sand
+tile.mod.chiselsandbits.chiseled_sand.name=Meislet sand
+
+# en: Chiseled Snow
+tile.mod.chiselsandbits.chiseled_snow.name=Meislet snø
+
+# en: Chiseled Wood
+tile.mod.chiselsandbits.chiseled_wood.name=Meislet tre
+
+# en: Number of items that can be stored on the creative clipboard before they begin to be removed, 0 will disable it.
+mod.chiselsandbits.config.creativeClipboardSize.tooltip=Hvor mange gjenstander den kreative utklippstavlen kan huske før de eldste fjernes. 0 slår den av.
+
+# en: When this number is exceeded updates will begin pausing to prevent memory saturation.
+mod.chiselsandbits.config.dynamicMaxConcurrentTessalators.tooltip=Når dette tallet overskrides, settes oppdateringer på pause for å spare minnet.
+
+# en: When disabled light emiting bits will simply glow and the block will emit no light level.
+mod.chiselsandbits.config.enableBitLightSource.tooltip=Når dette er av, gløder lysende biter bare, og blokken gir ikke noe lys.
+
+# en: Crafting a positive design with bits/bags of bits will let you craft the block.
+mod.chiselsandbits.config.enablePositivePrintCrafting.tooltip=Setter du et positivt design sammen med biter eller poser med biter, kan du lage blokken.
+
+# en: You can use this feature to stack the same design by stripping the rotation.
+mod.chiselsandbits.config.enableStackableCrafting.tooltip=Med denne funksjonen kan du stable like design ved å fjerne dreiningen.
+
+# en: Requires there to be an empty slot in a bag or in the player's inventory before allowing them to use the chisel.
+mod.chiselsandbits.config.requireBagSpace.tooltip=Krever en ledig plass i en pose eller i spillerens inventar før meiselen kan brukes.
+
+# en: Voids any bits that couldn't be fit into a bag or your inventory. Improves server performance. The undo action could have issues as some bits are voided.
+mod.chiselsandbits.config.voidExcessBits.tooltip=Sletter biter som ikke får plass i en pose eller i inventaret. Gjør tjeneren raskere. Angring kan gi problemer fordi noen biter er slettet.
+
+# en: Left-click to chisel the highlighted area. Right-click to place at the designated area.
+mod.chiselsandbits.help.bit.long=Venstreklikk for å meisle det markerte området. Høyreklikk for å plassere på det valgte området.
+
+# en: Automatically re-stocks, and store bits when you exceed or go under a stack in your inventory.\n\nCraft with any dye to color.
+mod.chiselsandbits.help.bit_bag.long=Fyller på og lagrer biter automatisk når du har mer eller mindre enn en stabel i inventaret.\n\nSett den sammen med et fargestoff for å farge den.
+
+# en: Left-click any compatible block to chisel. Right-click to cycle through chisel modes, you can also use Shift + Mouse Wheel to cycle modes.
+mod.chiselsandbits.help.chisel.long=Venstreklikk på en passende blokk for å meisle. Høyreklikk for å bla gjennom meiselmodusene, eller bruk Shift + musehjul.
+
+# en: Left-click to place the block. Sneak while placing to ignore block grid. Shift + Mouse Wheel to cycle placement rotation.
+mod.chiselsandbits.help.chiseled_block.long=Venstreklikk for å plassere blokken. Snik mens du plasserer for å se bort fra blokkrutenettet. Shift + musehjul endrer dreiningen.
+
+# en: {} the face you wish to mirror from;Craft with positive/negative design to transfer.
+mod.chiselsandbits.help.mirrorprint={} på siden du vil speile fra;Sett sammen med positivt/negativt design for å overføre.
+
+# en: {} to write;{} to chisel/place or Craft with bits/bags.;Mouse Wheel to cycle rotation;Use {} to display menu.
+mod.chiselsandbits.help.positiveprint={} for å skrive;{} for å meisle/plassere, eller sett sammen med biter/poser.;Musehjulet endrer dreiningen;Bruk {} for å vise menyen.
+
+# en: Left-click to and drag to measure spaces. Sneak Use to remove previously created measurements. Use the menu to switch between measurement modes.
+mod.chiselsandbits.help.tape_measure.long=Venstreklikk og dra for å måle. Snik og bruk for å fjerne tidligere mål. Bruk menyen for å bytte målemodus.
+
+# en: Right-click blocks to rotate them around the axis of the face you click.
+mod.chiselsandbits.help.wrench.long=Høyreklikk på blokker for å dreie dem rundt aksen til siden du klikker på.
+
+# en: You need empty slots in your inventory or a bag before you can use this item!
+mod.chiselsandbits.result.require_bag=Du trenger ledige plasser i inventaret eller i en pose før du kan bruke denne gjenstanden!
+
+# en: By default C&B uses the static renderer, and changes to the Dynamic Renderer on update, This setting reverse that; After determining the detail of the model it will decide to revert to the static renderer, helpful for more complicated scenes that cause stalls when using the static renderer.
+mod.chiselsandbits.config.defaultToDynamicRenderer.tooltip=Som standard bruker C&B den statiske tegneren og bytter til den dynamiske ved oppdatering. Denne innstillingen snur det: Når modellens detaljgrad er funnet, avgjøres det om den skal gå tilbake til den statiske tegneren. Nyttig for mer kompliserte scener som hakker med den statiske tegneren.
+
+# en: Prevents Subdividing of dynamically rendered chunks into single blocks. This increases performance for most common cases ( chunks with a handful of complicated blocks ), but decreases performance for the worst cases ( chunks full of super complicated designs ).
+mod.chiselsandbits.config.dynamicRenderFullChunksOnly.tooltip=Hindrer at dynamisk tegnede verdensbiter deles opp i enkeltblokker. Det gir bedre ytelse i de fleste vanlige tilfeller (verdensbiter med en håndfull kompliserte blokker), men dårligere ytelse i de verste tilfellene (verdensbiter fulle av superkompliserte design).
+
+# en: Craft this saw with supported blocks, or symmetrical chiseled blocks to cut them in half. The axis of cutting is determined by the position of the saw related the block, cut along the X axis with the saw to the side, along the Y axis if the saw is above or below, and Z is if the saw is diagonal.
+mod.chiselsandbits.help.bitsaw.long=Sett sagen sammen med støttede blokker eller symmetriske meislede blokker for å dele dem i to. Snittaksen bestemmes av hvor sagen ligger i forhold til blokken: langs X-aksen med sagen ved siden av, langs Y-aksen hvis sagen er over eller under, og langs Z hvis sagen ligger på skrå.
+
+# en: Right-click with a bucket to insert/remove fluid. Right-click without a bucket to extract bits from a filled tank, shift+right click inserts bits in your hand, inserting with an empty hand will attempt to insert as many bits as possible. You can use automation such as hoppers to extract bits from a tank with fluid in it.
+mod.chiselsandbits.help.bittank.long=Høyreklikk med en bøtte for å fylle på/tømme ut væske. Høyreklikk uten bøtte for å ta biter ut av en fylt tank. Shift + høyreklikk legger inn bitene i hånden din, og med tom hånd legges så mange biter som mulig inn. Du kan bruke automatisering, for eksempel trakter, til å hente biter fra en tank med væske.
+
+# en: Right-click on a chiseled block face on wish to mirror from, clicking an east facing face will mirror it along the east->west axis. Craft written design with a positive or negative design to transfer the mirror image to the type of design you want.
+mod.chiselsandbits.help.mirrorprint.long=Høyreklikk på den siden av en meislet blokk du vil speile fra. Klikker du på en side som vender mot øst, speiles den langs øst-vest-aksen. Sett det ferdige designet sammen med et positivt eller negativt design for å overføre speilbildet til den typen design du vil ha.
+
+# en: Right-click on a chiseled block to write the design. Right-click on a block to chisel it removing any bits that are not in the negative design. Shift + Mouse Wheel can be used to cycle rotations without moving.
+mod.chiselsandbits.help.negativeprint.long=Høyreklikk på en meislet blokk for å lagre designet. Høyreklikk på en blokk for å meisle den og fjerne alle biter som ikke er i det negative designet. Med Shift + musehjulet kan du bla gjennom dreininger uten å flytte deg.
+
+# en: Right-click on a chiseled block to write the design. Right-click on a block to chisel it adding and removing any bits that do not match the design. You can also place the design in a crafting table and Craft with bits/bags. Shift + Mouse Wheel can be used to cycle rotations without moving.
+mod.chiselsandbits.help.positiveprint.long=Høyreklikk på en meislet blokk for å lagre designet. Høyreklikk på en blokk for å meisle den og legge til og fjerne alle biter som ikke stemmer med designet. Du kan også legge designet i en arbeidsbenk og fremstille det med biter/poser. Med Shift + musehjulet kan du bla gjennom dreininger uten å flytte deg.

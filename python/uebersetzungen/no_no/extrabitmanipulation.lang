@@ -1,0 +1,223 @@
+# extrabitmanipulation (ExtraBitManipulation-1.12.2-3.4.1.jar)
+
+# en: The vanity slots capability was not found for the specified player.
+command.extrabitmanipulation.vanity.failure.capability=Fant ikke pynteplassene til den angitte spilleren.
+
+# en: Bit Wrench
+item.extrabitmanipulation:bit_wrench.name=Bitskiftenøkkel
+
+# en: Bit Wrench Head
+item.extrabitmanipulation:bit_wrench_head.name=Hode til bitskiftenøkkel
+
+# en: Chiseled Diamond Boots
+item.extrabitmanipulation:chiseled_boots.name=Meislede diamantstøvler
+
+# en: Chiseled Iron Boots
+item.extrabitmanipulation:chiseled_boots_iron.name=Meislede jernstøvler
+
+# en: Chiseled Diamond Chestplate
+item.extrabitmanipulation:chiseled_chestplate.name=Meislet diamantbrystplate
+
+# en: Chiseled Iron Chestplate
+item.extrabitmanipulation:chiseled_chestplate_iron.name=Meislet jernbrystplate
+
+# en: Chiseled Diamond Helmet
+item.extrabitmanipulation:chiseled_helmet.name=Meislet diamanthjelm
+
+# en: Chiseled Iron Helmet
+item.extrabitmanipulation:chiseled_helmet_iron.name=Meislet jernhjelm
+
+# en: Chiseled Diamond Leggings
+item.extrabitmanipulation:chiseled_leggings.name=Meislede diamantbenplater
+
+# en: Chiseled Iron Leggings
+item.extrabitmanipulation:chiseled_leggings_iron.name=Meislede jernbenplater
+
+# en: Diamond Nugget
+item.extrabitmanipulation:diamond_nugget.name=Diamantklump
+
+# en: Modeling Tool
+item.extrabitmanipulation:modeling_tool.name=Modelleringsverktøy
+
+# en: Modeling Tool Head
+item.extrabitmanipulation:modeling_tool_head.name=Hode til modelleringsverktøy
+
+# en: Curved Sculpting Wire
+item.extrabitmanipulation:sculpting_loop.name=Buet modelleringstråd
+
+# en: Curved Sculpting Wire Head
+item.extrabitmanipulation:sculpting_loop_head.name=Hode til buet modelleringstråd
+
+# en: Curved Sculpting Spade
+item.extrabitmanipulation:sculpting_spade_curved.name=Buet modelleringsspade
+
+# en: Curved Sculpting Spade Head
+item.extrabitmanipulation:sculpting_spade_curved_head.name=Hode til buet modelleringsspade
+
+# en: Flat Sculpting Spade
+item.extrabitmanipulation:sculpting_spade_squared.name=Flat modelleringsspade
+
+# en: Flat Sculpting Spade Head
+item.extrabitmanipulation:sculpting_spade_squared_head.name=Hode til flat modelleringsspade
+
+# en: Straight Sculpting Wire
+item.extrabitmanipulation:sculpting_square.name=Rett modelleringstråd
+
+# en: Straight Sculpting Wire Head
+item.extrabitmanipulation:sculpting_square_head.name=Hode til rett modelleringstråd
+
+# en: Extra Bit Manipulation
+itemGroup.extrabitmanipulation=Extra Bit Manipulation
+
+# en: Chiseled Armor
+jei.extrabitmanipulation.category.chiseled_armor=Meislet rustning
+
+# en: Modeling
+jei.extrabitmanipulation.category.model=Modellering
+
+# en: C&B Sculpting Shapes
+jei.extrabitmanipulation.category.shape=C&B-modelleringsformer
+
+# en: Chiseled Armor GUI
+jei.extrabitmanipulation.chiseled_armor.name.chiseled_armor_gui=Vindu for meislet rustning
+
+# en: Vanity Slots
+jei.extrabitmanipulation.chiseled_armor.name.chiseled_armor_slots_gui=Pynteplasser
+
+# en: Chiseled Armor
+jei.extrabitmanipulation.chiseled_armor.name.chiseled_helmet=Meislet rustning
+
+# en: Block Collection
+jei.extrabitmanipulation.chiseled_armor.name.collection=Samling av blokker
+
+# en: Template Creation
+jei.extrabitmanipulation.chiseled_armor.name.creation=Laging av mal
+
+# en: Render items and blocks as moving parts of armor pieces.
+jei.extrabitmanipulation.chiseled_armor.text.chiseled_helmet=Vis gjenstander og blokker som bevegelige deler av rustningen.
+
+# en:  Example of a 1:4\nscale helmet model
+jei.extrabitmanipulation.chiseled_armor.tooltip.chiseled_helmet= Eksempel på en hjelmmodell\ni skala 1:4
+
+# en:  Collecting the\nchiseled blocks 
+jei.extrabitmanipulation.chiseled_armor.tooltip.collection= Samling av de\nmeislede blokkene 
+
+# en:  Settings the\nhead template
+jei.extrabitmanipulation.chiseled_armor.tooltip.creation= Innstillinger for\nhodemalen
+
+# en: Village
+jei.extrabitmanipulation.model.name.village=Landsby
+
+# en: Model of Village
+jei.extrabitmanipulation.model.name.village_model=Modell av landsby
+
+# en:    Create Chisels & Bits\nBlock Models of the World
+jei.extrabitmanipulation.model.tooltip=   Lag Chisels & Bits-\nblokkmodeller av verdenen
+
+# en: Closed
+jei.extrabitmanipulation.shape.name.closed=Lukket
+
+# en: Cuboid
+jei.extrabitmanipulation.shape.name.cuboid=Kvader
+
+# en: Ellipsoid
+jei.extrabitmanipulation.shape.name.ellipsoid=Ellipsoide
+
+# en: Elliptic Cone
+jei.extrabitmanipulation.shape.name.elliptic_cone=Elliptisk kjegle
+
+# en: Elliptic Cylinder
+jei.extrabitmanipulation.shape.name.elliptic_cylinder=Elliptisk sylinder
+
+# en: Hollow
+jei.extrabitmanipulation.shape.name.hollow=Hul
+
+# en: Open
+jei.extrabitmanipulation.shape.name.open=Åpen
+
+# en: Rectangular Pyramid
+jei.extrabitmanipulation.shape.name.rectangular_pyramid=Rektangulær pyramide
+
+# en: Solid
+jei.extrabitmanipulation.shape.name.solid=Massiv
+
+# en: Bit Tool ALT Replacement
+keybinding.extrabitmanipulation.alt=Erstatning for ALT for bitverktøy
+
+# en: Open Modeling Tool GUI
+keybinding.extrabitmanipulation.bitmapping=Åpne vinduet til modelleringsverktøyet
+
+# en: Open Chiseled Armor GUI
+keybinding.extrabitmanipulation.chiseledarmor=Åpne vinduet for meislet rustning
+
+# en: Open Chiseled Armor Vanity Slots
+keybinding.extrabitmanipulation.chiseledarmor.slots=Åpne pynteplassene for meislet rustning
+
+# en: Open Chiseled Armor GUI Vanity
+keybinding.extrabitmanipulation.chiseledarmor.vanity=Åpne pynt i vinduet for meislet rustning
+
+# en: Bit Tool CONTROL Replacement
+keybinding.extrabitmanipulation.control=Erstatning for CTRL for bitverktøy
+
+# en: Edit Chisel Design
+keybinding.extrabitmanipulation.design=Rediger meiseldesign
+
+# en: Bit Tool SHIFT Replacement
+keybinding.extrabitmanipulation.shift=Erstatning for SHIFT for bitverktøy
+
+# en: Throw Bit
+keybinding.extrabitmanipulation.throw.bit=Kast bit
+
+# en: Throw Bit From Bit Bag
+keybinding.extrabitmanipulation.throw.bit.bitbag=Kast bit fra bitposen
+
+# en: Bodypart Template
+tile.extrabitmanipulation:bodypart_template.name=Kroppsdelmal
+
+# en: An NBT data tag must be specified, as only chiseled armor with items to render can be placed in vanity slots.
+command.extrabitmanipulation.vanity.failure.nbt=Du må oppgi en NBT-tagg, for bare meislet rustning med gjenstander å vise kan legges i pynteplasser.
+
+# en: The specified entity must be a player, as only players have chiseled armor vanity slots.
+command.extrabitmanipulation.vanity.failure.player=Den angitte entiteten må være en spiller, for bare spillere har pynteplasser for meislet rustning.
+
+# en: Items (and rendering operations to apply to them) of worn armor pieces can be added and modified by pressing @.
+jei.extrabitmanipulation.chiseled_armor.text.chiseled_armor_gui=Trykk @ for å legge til og endre gjenstander (og hvordan de vises) på rustning du har på deg.
+
+# en: Armor worn in one of the added inventory vanity slots renders on the player, but doesn't take up an armor slot.
+jei.extrabitmanipulation.chiseled_armor.text.chiseled_armor_slots_gui=Rustning i en av de ekstra pynteplassene vises på spilleren, men tar ikke opp en rustningsplass.
+
+# en: Once your model is created, draw a box around it in collection mode to copy and import the intersecting blocks.
+jei.extrabitmanipulation.chiseled_armor.text.collection=Når modellen er ferdig, tegner du en boks rundt den i samlemodus for å kopiere og hente inn blokkene.
+
+# en: To import copies of blocks from the world, start by setting a bodypart template area.
+jei.extrabitmanipulation.chiseled_armor.text.creation=For å hente inn kopier av blokker fra verdenen begynner du med å velge et område for kroppsdelmalen.
+
+# en:  All render data can\nbe modified in the GUI\n    §b(add any item)
+jei.extrabitmanipulation.chiseled_armor.tooltip.chiseled_armor_gui= Alle visningsdata kan\nendres i vinduet\n    §b(legg til en gjenstand)
+
+# en: Click the helmet icon (if displayed) in the survival player inventory or press @ to access
+jei.extrabitmanipulation.chiseled_armor.tooltip.chiseled_armor_slots_gui=Klikk på hjelmikonet (hvis det vises) i inventaret i overlevelsesmodus, eller trykk @ for å åpne
+
+# en:    Chisels & Bits\n Sculpting Shapes\n  §bSpades Add Bits\n §bWires Remove Bits
+jei.extrabitmanipulation.shape.tooltip=   Chisels & Bits\n Modelleringsformer\n  §bSpader legger til biter\n §bTråder fjerner biter
+
+# en: Press Extra Bit Manipulation's Throw Bit key binding (default: R) to throw bits like snowballs. They can be deployed from vanilla dispensers, as well. Upon block collision, they place in the world, if possible. If not possible (or if thrown at entities) they drop as items.\nIf not disabled via config, bits with a material of lava ignite blocks/entities and bit with a material of water extinguish them. Throwing a water bit at a Blaze will damage it.
+jei.description.chiselsandbits:block_bit=Trykk på tasten Kast bit fra Extra Bit Manipulation (standard: R) for å kaste biter som snøballer. De kan også skytes ut fra vanlige utskytere. Når de treffer en blokk, plasseres de i verdenen hvis det går. Går det ikke (eller kastes de på skapninger), faller de som gjenstander.\nHvis det ikke er slått av i oppsettet, setter biter av lava fyr på blokker/skapninger, og biter av vann slukker dem. Kaster du en vannbit på et flammeskrømt, tar den skade.
+
+# en: This wrench can§l rotate§r,§l mirror§r,§l translate§r, or§l invert§r chiseled blocks from Chisels & Bits by right clicking them.\n\nHold the §nChisels and Bits radial menu key§r to change tool settings.\n\nScrolling the mouse wheel while sneaking will cycle through the four modes:\n\n§l§nRotation§l\nClockwise if not sneaking, counter-clockwise if sneaking.\n\n\n§l§nMirroring§l\nFront-to-back if not sneaking, left-to-right if sneaking.\n\n§l§nTranslation§l\nAway from you if not sneaking, towards you if sneaking.\n\n\n§l§nInversion§l\nInverts all bits regardless of whether or not you are sneaking.
+jei.description.extrabitmanipulation:bit_wrench=Denne skiftenøkkelen kan§l rotere§r,§l speile§r,§l flytte§r eller§l invertere§r meislede blokker fra Chisels & Bits når du høyreklikker på dem.\n\nHold §ntasten for hjulmenyen til Chisels & Bits§r for å endre verktøyinnstillingene.\n\nRuller du musehjulet mens du sniker, blar du gjennom de fire modusene:\n\n§l§nRotasjon§l\nMed klokken hvis du ikke sniker, mot klokken hvis du sniker.\n\n\n§l§nSpeiling§l\nForfra og bakover hvis du ikke sniker, fra venstre til høyre hvis du sniker.\n\n§l§nFlytting§l\nBort fra deg hvis du ikke sniker, mot deg hvis du sniker.\n\n\n§l§nInvertering§l\nInverterer alle biter, enten du sniker eller ikke.
+
+# en: The bits of this block are ignored by armor pieces when importing bits in collection mode. This gives a solid surface to place bits on when creating the armor models.\n\n\n\nSetting the bodypart template area with an armor piece in block collection mode will additionally fill the area with bits of this block.
+jei.description.extrabitmanipulation:bodypart_template=Bitene i denne blokken ignoreres av rustningsdeler når du importerer biter i samlemodus. Det gir en fast overflate å plassere biter på når du lager rustningsmodellene.\n\n\n\nAngir du området for kroppsdelmalen med en rustningsdel i samlemodus for blokker, fylles området i tillegg med biter av denne blokken.
+
+# en: Chiseled armor pieces allow any number of items (not just item blocks - any items) to be rendered for every moving part of an armor piece.\n\nHold the §nChisels and Bits radial menu key§r to change tool settings.\n§nLeft click§r blocks to set the area that represents the bodypart associated with the moving part that blocks will be added to.\n\n§nShift left click§r blocks to do so and fill that area with bodypart template blocks (which will be ignored when importing bits of blocks into the armor piece).\n\n§nControl right click§r to toggle §lmode§r:\n\n§l1) Template Creation§r - click a block to create an area that orients imported blocks in reference to an armor piece's moving part.\n\n§l2) Block Collection§r - click a point on a block and release on another point to import copies of all interesting bits into an armor piece's moving part.\n§nControl scroll§r the mouse wheel to cycle the scale at which imported blocks will render as.\n\n(since actual blocks in the world don't change size, the bodypart template reference area will get larger for scales smaller that 1:1)\n§nX right click§r to toggle the collection mode targets between blocks and bits, where the defined area will be from one block/bit to another block/bit.\n\n\n\n§nX scroll§r the mouse wheel to cycle the selected moving part of an armor piece. The selected moving part is what collected blocks are imported into, and also dictates the type of bodypart template collection area rendered/used.
+jei.description.extrabitmanipulation:chiseled_armor=Med meislede rustningsdeler kan et ubegrenset antall gjenstander (ikke bare blokker - alle gjenstander) tegnes for hver bevegelig del av en rustningsdel.\n\nHold §ntasten for hjulmenyen til Chisels & Bits§r for å endre verktøyinnstillingene.\n§nVenstreklikk§r på blokker for å angi området som tilsvarer kroppsdelen til den bevegelige delen blokkene skal legges til.\n\n§nShift + venstreklikk§r på blokker for å gjøre dette og fylle området med kroppsdelmalblokker (som ignoreres når biter av blokker importeres i rustningsdelen).\n\n§nCtrl + høyreklikk§r for å bytte §lmodus§r:\n\n§l1) Laging av mal§r - klikk på en blokk for å lage et område som retter inn importerte blokker etter den bevegelige delen av en rustningsdel.\n\n§l2) Samling av blokker§r - klikk på et punkt på en blokk og slipp på et annet punkt for å importere kopier av alle bitene mellom dem i den bevegelige delen av en rustningsdel.\n§nCtrl + rull§r musehjulet for å bla gjennom målestokkene importerte blokker tegnes i.\n\n(siden blokkene i verdenen ikke endrer størrelse, blir referanseområdet til kroppsdelmalen større for målestokker under 1:1)\n§nX + høyreklikk§r for å bytte samlemodus mellom blokker og biter, der området går fra én blokk/bit til en annen blokk/bit.\n\n\n\n§nX + rull§r musehjulet for å bla gjennom de bevegelige delene av en rustningsdel. Den valgte bevegelige delen er den samlede blokker importeres i, og bestemmer også hvilken type samleområde for kroppsdelmalen som vises/brukes.
+
+# en: Press Extra Bit Manipulation's Edit Chisel Design key binding (default: R) to see the block states in the design, preview the result up-close, and to remove bits or replace bits with different bits.
+jei.description.extrabitmanipulation:designs=Trykk på tasten Rediger meiseldesign fra Extra Bit Manipulation (standard: R) for å se blokktilstandene i designet, se resultatet på nært hold og fjerne biter eller bytte dem ut med andre biter.
+
+# en: This modeling tool can create chiseled block models of areas of blocks in the world. Hold the §nChisels and Bits radial menu key§r to change tool settings.\n\n§nLeft click§r blocks to read areas of blocks (up to 16^3 meters). See the tooltip for more specific information about this area, as it is mode-dependent.\n\n§nRight click§r a block to spawn on it a chiseled block model of the read area.\n\n§nShift right click§r to open mapping/preview GUI.\n§nShift scroll§r the mouse wheel to cycle §larea mode§r:\n\n§l1) Centered§r - click block to read a 16^3 m area centered on the nearest block grid vertex (block corner).\n\n\n§l2) Corner§r - click block to read a 16^3 m area with closet corner on the nearest block grid vertex (block corner).\n\n§l3) Drawn§r - click a block and release on another block to read all blocks within the enclosed area.\n§nControl right click§r to toggle whether bit mapping GUI opens upon reading an area.\n\n§nControl scroll§r the mouse wheel to cycle §lchunk snap mode§r:\n\n§l1) Off§r - the area does not snap at all.\n§l2) XYZ§r - the area snaps in the X and Z axes, as described above, and additionally snaps in the Y axis to the 'vertical chunk' (as visualized by pressing F3 + G) the block the player is looking at is in.\n\n\n§l3) XZ§r - the area snaps in the X and Z axes (Y axis is unaffected) to whichever chunk the block the player is looking at is in.
+jei.description.extrabitmanipulation:modeling_tool=Modelleringsverktøyet kan lage modeller av områder i verdenen som meislede blokker. Hold §ntasten for hjulmenyen til Chisels & Bits§r for å endre verktøyinnstillingene.\n\n§nVenstreklikk§r på blokker for å lese områder av blokker (opptil 16^3 meter). Se verktøytipset for nærmere informasjon om området, for det avhenger av modusen.\n\n§nHøyreklikk§r på en blokk for å sette en meislet modell av det leste området på den.\n\n§nShift + høyreklikk§r for å åpne vinduet for tilordning/forhåndsvisning.\n§nShift + rull§r musehjulet for å bla gjennom §lområdemodusene§r:\n\n§l1) Sentrert§r - klikk på en blokk for å lese et område på 16^3 m sentrert på det nærmeste rutenettpunktet (blokkhjørnet).\n\n\n§l2) Hjørne§r - klikk på en blokk for å lese et område på 16^3 m med det nærmeste hjørnet på det nærmeste rutenettpunktet (blokkhjørnet).\n\n§l3) Tegnet§r - klikk på en blokk og slipp på en annen blokk for å lese alle blokkene i området mellom dem.\n§nCtrl + høyreklikk§r for å bestemme om vinduet for bittilordning åpnes når et område leses.\n\n§nCtrl + rull§r musehjulet for å bla gjennom §lfestemodusene for verdensbiter§r:\n\n§l1) Av§r - området festes ikke i det hele tatt.\n§l2) XYZ§r - området festes langs X- og Z-aksen som beskrevet over, og i tillegg langs Y-aksen til den 'loddrette verdensbiten' (som vises når du trykker F3 + G) der blokken spilleren ser på, er.\n\n\n§l3) XZ§r - området festes langs X- og Z-aksen (Y-aksen påvirkes ikke) til verdensbiten der blokken spilleren ser på, er.
+
+# en: These sculpting wires and spades remove/add cuboidal, ellipsoidal, cylindrical, conic, or pyramidal areas of bits from chiseled/chiselable blocks.\n\nHold the §nChisels and Bits radial menu key§r to change tool settings.\n§l§nSpades§r\n\n§nLeft click§r blocks to add areas of bits.\n\n§nShift left click§r blocks to set the bit type to add.\n\n\n§l§nWires§r\n\n§nLeft click§r blocks to remove areas of bits.\n\n§nShift left click§r blocks to set the bit type to remove (clicking nothing clears selection, i.e. remove anything).\n§nRight click§r to cycle §lmode§r:\n\n§l1) Drawn§r - click a point on a block and release on another point to alter bits of all chiseled/chiselable blocks intersecting a cuboidal, ellipsoidal, rectangular, or elliptic shape.\n§l2) Global§r - click a point on a block to alter bits of all chiseled/chiselable blocks intersecting a cubic, spherical, square, or circular shape.\n\n§l3) Local§r - click a point on a block to alter bits of that clicked block.\n§nShift scroll§r the mouse wheel to change the removal area radius.\n\n§nControl right click§r to change sculpting shape.\n\n§nControl left click§r to toggle between targeting bits and targeting bit grid vertices (for local/global modes).\n\n§nControl scroll§r the mouse wheel to cycle through sculpting shapes.\n\n§nX right click§r to toggle shapes hollow or solid.\n§nX left click§r to toggle ends of hollow shapes open or closed.\n\n§nX scroll§r the mouse wheel to change wall thickness of hollow shapes.
+jei.description.extrabitmanipulation:sculpting=Disse modelleringstrådene og -spadene fjerner/legger til kvaderformede, ellipsoide, sylindriske, kjegleformede eller pyramideformede områder av biter fra meislede blokker og blokker som kan meisles.\n\nHold §ntasten for hjulmenyen til Chisels & Bits§r for å endre verktøyinnstillingene.\n§l§nSpader§r\n\n§nVenstreklikk§r på blokker for å legge til områder av biter.\n\n§nShift + venstreklikk§r på blokker for å velge bittypen som legges til.\n\n\n§l§nTråder§r\n\n§nVenstreklikk§r på blokker for å fjerne områder av biter.\n\n§nShift + venstreklikk§r på blokker for å velge bittypen som fjernes (klikker du på ingenting, fjernes valget, altså fjernes alt).\n§nHøyreklikk§r for å bytte §lmodus§r:\n\n§l1) Tegnet§r - klikk på et punkt på en blokk og slipp på et annet punkt for å endre biter i alle meislede/meislbare blokker som skjæres av en kvader, ellipsoide, et rektangel eller en ellipse.\n§l2) Global§r - klikk på et punkt på en blokk for å endre biter i alle meislede/meislbare blokker som skjæres av en terning, kule, et kvadrat eller en sirkel.\n\n§l3) Lokal§r - klikk på et punkt på en blokk for å endre biter i den blokken.\n§nShift + rull§r musehjulet for å endre radiusen til området.\n\n§nCtrl + høyreklikk§r for å bytte modelleringsform.\n\n§nCtrl + venstreklikk§r for å bytte mellom å sikte på biter og på punktene i bitrutenettet (for lokal/global modus).\n\n§nCtrl + rull§r musehjulet for å bla gjennom modelleringsformene.\n\n§nX + høyreklikk§r for å gjøre formene hule eller massive.\n§nX + venstreklikk§r for å åpne eller lukke endene av hule former.\n\n§nX + rull§r musehjulet for å endre veggtykkelsen til hule former.

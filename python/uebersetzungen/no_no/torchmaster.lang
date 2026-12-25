@@ -1,0 +1,76 @@
+# torchmaster (torchmaster_1.12.2-1.8.5.0.jar)
+
+# en: Entities have been dumped to the log file.
+command.torchmaster.entity_dump.completed=Entitetene er skrevet til loggfilen.
+
+# en: Torches have been dumped to the log file.
+command.torchmaster.torch_list.completed=Faklene er skrevet til loggfilen.
+
+# en: Terrain Lighter
+container.torchmaster.terrain_lighter=Terrengopplyser
+
+# en: No Redstone Signal
+gui.torchmaster.block.state.no_signal=Ikke noe redstone-signal
+
+# en: The lantern will place lights everywhere
+gui.torchmaster.feral_flare_lantern.state.los_off.description=Lykten setter lys overalt
+
+# en: Line of Sight: §Cdisabled§r
+gui.torchmaster.feral_flare_lantern.state.los_off.short=Siktlinje: §Cav§r
+
+# en: Line of Sight: §Aenabled§r
+gui.torchmaster.feral_flare_lantern.state.los_on.short=Siktlinje: §Apå§r
+
+# en: Frozen Pearl
+item.torchmaster.frozen_pearl.name=Frossen perle
+
+# en: Clears residual lights from a Feral Flare Lantern.
+item.torchmaster.frozen_pearl.tooltip=Fjerner gjenværende lys fra en vill blusslykt.
+
+# en: TorchMaster
+itemGroup.torchmaster=TorchMaster
+
+# en: Dread Lamp
+tile.torchmaster.dread_lamp.name=Skrekklampe
+
+# en: Feral Flare Lantern
+tile.torchmaster.feral_flare_lantern.name=Vill blusslykt
+
+# en: Time left: %s.%s:%s:%s
+tile.torchmaster.mega_torch.lit.burntime_left=Tid igjen: %s.%s:%s:%s
+
+# en: Mega Torch
+tile.torchmaster.mega_torch.lit.name=Megafakkel
+
+# en: §2The torch is burning§r
+tile.torchmaster.mega_torch.torch_is_lit=§2Fakkelen brenner§r
+
+# en: Unlit Mega Torch
+tile.torchmaster.mega_torch.unlit.name=Utent megafakkel
+
+# en: Terrain Lighter
+tile.torchmaster.terrain_lighter.name=Terrengopplyser
+
+# en: §CYou dont have enough items to light the torch§r
+tile.torchmaster.mega_torch.light_failed_itemcount=§CDu har ikke nok gjenstander til å tenne fakkelen§r
+
+# en: §CYour item was too damaged to light the torch§r
+tile.torchmaster.mega_torch.light_failed_itemtoodamaged=§CGjenstanden din var for skadet til å tenne fakkelen§r
+
+# en: Automatically places torches. Needs torches, fuel and a redstone signal.
+tile.torchmaster.terrain_lighter.tooltip=Setter ut fakler automatisk. Trenger fakler, drivstoff og et redstone-signal.
+
+# en: The lantern will only place lights $n at locations it can directly see
+gui.torchmaster.feral_flare_lantern.state.los_on.description=Lykten setter bare lys $n på steder den har fri sikt til
+
+# en: Prevents natural spawning of passive animals like squids, bats or ocelots in a big radius around the lamp.
+tile.torchmaster.dread_lamp.tooltip=Hindrer at fredelige dyr som blekkspruter, flaggermus og ozeloter dukker opp i en stor radius rundt lampen.
+
+# en: Slowly illuminates a large area. Removing the lantern causes the lights to slowly decay.
+tile.torchmaster.feral_flare_lantern.tooltip=Lyser langsomt opp et stort område. Fjernes lykten, forsvinner lysene langsomt.
+
+# en: Prevents natural spawning of hostile monsters in a decent radius around the torch.
+tile.torchmaster.mega_torch.lit.tooltip=Hindrer at fiendtlige monstre dukker opp naturlig i en god radius rundt fakkelen.
+
+# en: Prevents natural spawning of hostile monsters in a decent radius around the torch.
+tile.torchmaster.mega_torch.unlit.tooltip=Hindrer at fiendtlige monstre dukker opp naturlig i en god radius rundt fakkelen.

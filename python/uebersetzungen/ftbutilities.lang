@@ -803,3 +803,30 @@ team_config.ftbutilities.fake_players=Fake-Spielern erlauben, Blöcke zu benutze
 
 # en: Required Level for Using Items
 team_config.ftbutilities.use_items=Nötige Stufe zum Benutzen von Gegenständen
+
+# en: Team %s is not a server team! Use /team create_server_team <name>
+commands.chunks.claim_as.not_server_team=Das Team %s ist kein Serverteam! Benutze /team create_server_team <name>
+
+# en: Invalid rank ID: '%s'. It must be alphanumeric & lowercase!
+commands.ranks.create.id_invalid=Ungültige Rang-ID: '%s'. Nur Kleinbuchstaben und Ziffern sind erlaubt!
+
+# en: /ranks set_permission <rank> <permission> <true|false|value|none>
+commands.ranks.set_permission.usage=/ranks set_permission <rank> <permission> <true|false|value|none>
+
+# en: Could not find a valid location to teleport to!
+ftbutilities.lang.rtp.fail=Kein geeigneter Ort zum Teleportieren gefunden!
+
+# en: Max amount of chunks that player can load\n0 - Disabled
+permission.ftbutilities.chunkloader.max_chunks.tooltip=So viele Chunks kann ein Spieler höchstens laden\n0 - Aus
+
+# en: Max hours player can be offline until he's chunks unload\n0 - Disabled, will unload instantly when he disconnects\n-1 - Chunk will always be loaded
+permission.ftbutilities.chunkloader.offline_timer.tooltip=So viele Stunden darf ein Spieler offline sein, bis seine Chunks entladen werden\n0 - Aus, sie werden sofort entladen, wenn er geht\n-1 - Die Chunks bleiben immer geladen
+
+# en: Max amount of chunks that player can claim\n0 - Disabled
+permission.ftbutilities.claims.max_chunks.tooltip=So viele Chunks kann ein Spieler höchstens beanspruchen\n0 - Aus
+
+# en: Heals player to max health and saturation, and extinguishes if player is on fire
+sidebar_button.ftbutilities.heal.tooltip=Füllt Gesundheit und Sättigung des Spielers auf und löscht ihn, falls er brennt
+
+# en: Opens a trash can. Items from it disappear after you close the GUI, but will remain there as long as it's open
+sidebar_button.ftbutilities.trash_can.tooltip=Öffnet einen Mülleimer. Der Inhalt verschwindet, wenn du das Fenster schließt; solange es offen ist, bleibt er da

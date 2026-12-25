@@ -1,0 +1,4441 @@
+# mystcraft (mystcraft-1.12.2-0.13.7.06.jar)
+
+# en: The Way Back
+achievement.myst.safe=Der Weg zurück
+
+# en: Travel to a dimension while carrying a linking book.
+achievement.myst.safe.desc=Reise mit einem Verbindungsbuch in eine Dimension.
+
+# en: Mystcraft
+advancements.myst.root.title=Mystcraft
+
+# en: 0 in Black
+item.banner.mystcraft_0.black=0 in Schwarz
+
+# en: 0 in Blue
+item.banner.mystcraft_0.blue=0 in Blau
+
+# en: 0 in Brown
+item.banner.mystcraft_0.brown=0 in Braun
+
+# en: 0 in Cyan
+item.banner.mystcraft_0.cyan=0 in Türkis
+
+# en: 0 in Gray
+item.banner.mystcraft_0.gray=0 in Grau
+
+# en: 0 in Green
+item.banner.mystcraft_0.green=0 in Grün
+
+# en: 0 in Light Blue
+item.banner.mystcraft_0.lightBlue=0 in Hellblau
+
+# en: 0 in Lime
+item.banner.mystcraft_0.lime=0 in Hellgrün
+
+# en: 0 in Magenta
+item.banner.mystcraft_0.magenta=0 in Magenta
+
+# en: 0 in Orange
+item.banner.mystcraft_0.orange=0 in Orange
+
+# en: 0 in Pink
+item.banner.mystcraft_0.pink=0 in Rosa
+
+# en: 0 in Purple
+item.banner.mystcraft_0.purple=0 in Violett
+
+# en: 0 in Red
+item.banner.mystcraft_0.red=0 in Rot
+
+# en: 0 in Silver
+item.banner.mystcraft_0.silver=0 in Hellgrau
+
+# en: 0 in White
+item.banner.mystcraft_0.white=0 in Weiß
+
+# en: 0 in Yellow
+item.banner.mystcraft_0.yellow=0 in Gelb
+
+# en: 1 in Black
+item.banner.mystcraft_1.black=1 in Schwarz
+
+# en: 1 in Blue
+item.banner.mystcraft_1.blue=1 in Blau
+
+# en: 1 in Brown
+item.banner.mystcraft_1.brown=1 in Braun
+
+# en: 1 in Cyan
+item.banner.mystcraft_1.cyan=1 in Türkis
+
+# en: 1 in Gray
+item.banner.mystcraft_1.gray=1 in Grau
+
+# en: 1 in Green
+item.banner.mystcraft_1.green=1 in Grün
+
+# en: 1 in Light Blue
+item.banner.mystcraft_1.lightBlue=1 in Hellblau
+
+# en: 1 in Lime
+item.banner.mystcraft_1.lime=1 in Hellgrün
+
+# en: 1 in Magenta
+item.banner.mystcraft_1.magenta=1 in Magenta
+
+# en: 1 in Orange
+item.banner.mystcraft_1.orange=1 in Orange
+
+# en: 1 in Pink
+item.banner.mystcraft_1.pink=1 in Rosa
+
+# en: 1 in Purple
+item.banner.mystcraft_1.purple=1 in Violett
+
+# en: 1 in Red
+item.banner.mystcraft_1.red=1 in Rot
+
+# en: 1 in Silver
+item.banner.mystcraft_1.silver=1 in Hellgrau
+
+# en: 1 in White
+item.banner.mystcraft_1.white=1 in Weiß
+
+# en: 1 in Yellow
+item.banner.mystcraft_1.yellow=1 in Gelb
+
+# en: 10 in Black
+item.banner.mystcraft_10.black=10 in Schwarz
+
+# en: 10 in Blue
+item.banner.mystcraft_10.blue=10 in Blau
+
+# en: 10 in Brown
+item.banner.mystcraft_10.brown=10 in Braun
+
+# en: 10 in Cyan
+item.banner.mystcraft_10.cyan=10 in Türkis
+
+# en: 10 in Gray
+item.banner.mystcraft_10.gray=10 in Grau
+
+# en: 10 in Green
+item.banner.mystcraft_10.green=10 in Grün
+
+# en: 10 in Light Blue
+item.banner.mystcraft_10.lightBlue=10 in Hellblau
+
+# en: 10 in Lime
+item.banner.mystcraft_10.lime=10 in Hellgrün
+
+# en: 10 in Magenta
+item.banner.mystcraft_10.magenta=10 in Magenta
+
+# en: 10 in Orange
+item.banner.mystcraft_10.orange=10 in Orange
+
+# en: 10 in Pink
+item.banner.mystcraft_10.pink=10 in Rosa
+
+# en: 10 in Purple
+item.banner.mystcraft_10.purple=10 in Violett
+
+# en: 10 in Red
+item.banner.mystcraft_10.red=10 in Rot
+
+# en: 10 in Silver
+item.banner.mystcraft_10.silver=10 in Hellgrau
+
+# en: 10 in White
+item.banner.mystcraft_10.white=10 in Weiß
+
+# en: 10 in Yellow
+item.banner.mystcraft_10.yellow=10 in Gelb
+
+# en: 11 in Black
+item.banner.mystcraft_11.black=11 in Schwarz
+
+# en: 11 in Blue
+item.banner.mystcraft_11.blue=11 in Blau
+
+# en: 11 in Brown
+item.banner.mystcraft_11.brown=11 in Braun
+
+# en: 11 in Cyan
+item.banner.mystcraft_11.cyan=11 in Türkis
+
+# en: 11 in Gray
+item.banner.mystcraft_11.gray=11 in Grau
+
+# en: 11 in Green
+item.banner.mystcraft_11.green=11 in Grün
+
+# en: 11 in Light Blue
+item.banner.mystcraft_11.lightBlue=11 in Hellblau
+
+# en: 11 in Lime
+item.banner.mystcraft_11.lime=11 in Hellgrün
+
+# en: 11 in Magenta
+item.banner.mystcraft_11.magenta=11 in Magenta
+
+# en: 11 in Orange
+item.banner.mystcraft_11.orange=11 in Orange
+
+# en: 11 in Pink
+item.banner.mystcraft_11.pink=11 in Rosa
+
+# en: 11 in Purple
+item.banner.mystcraft_11.purple=11 in Violett
+
+# en: 11 in Red
+item.banner.mystcraft_11.red=11 in Rot
+
+# en: 11 in Silver
+item.banner.mystcraft_11.silver=11 in Hellgrau
+
+# en: 11 in White
+item.banner.mystcraft_11.white=11 in Weiß
+
+# en: 11 in Yellow
+item.banner.mystcraft_11.yellow=11 in Gelb
+
+# en: 12 in Black
+item.banner.mystcraft_12.black=12 in Schwarz
+
+# en: 12 in Blue
+item.banner.mystcraft_12.blue=12 in Blau
+
+# en: 12 in Brown
+item.banner.mystcraft_12.brown=12 in Braun
+
+# en: 12 in Cyan
+item.banner.mystcraft_12.cyan=12 in Türkis
+
+# en: 12 in Gray
+item.banner.mystcraft_12.gray=12 in Grau
+
+# en: 12 in Green
+item.banner.mystcraft_12.green=12 in Grün
+
+# en: 12 in Light Blue
+item.banner.mystcraft_12.lightBlue=12 in Hellblau
+
+# en: 12 in Lime
+item.banner.mystcraft_12.lime=12 in Hellgrün
+
+# en: 12 in Magenta
+item.banner.mystcraft_12.magenta=12 in Magenta
+
+# en: 12 in Orange
+item.banner.mystcraft_12.orange=12 in Orange
+
+# en: 12 in Pink
+item.banner.mystcraft_12.pink=12 in Rosa
+
+# en: 12 in Purple
+item.banner.mystcraft_12.purple=12 in Violett
+
+# en: 12 in Red
+item.banner.mystcraft_12.red=12 in Rot
+
+# en: 12 in Silver
+item.banner.mystcraft_12.silver=12 in Hellgrau
+
+# en: 12 in White
+item.banner.mystcraft_12.white=12 in Weiß
+
+# en: 12 in Yellow
+item.banner.mystcraft_12.yellow=12 in Gelb
+
+# en: 13 in Black
+item.banner.mystcraft_13.black=13 in Schwarz
+
+# en: 13 in Blue
+item.banner.mystcraft_13.blue=13 in Blau
+
+# en: 13 in Brown
+item.banner.mystcraft_13.brown=13 in Braun
+
+# en: 13 in Cyan
+item.banner.mystcraft_13.cyan=13 in Türkis
+
+# en: 13 in Gray
+item.banner.mystcraft_13.gray=13 in Grau
+
+# en: 13 in Green
+item.banner.mystcraft_13.green=13 in Grün
+
+# en: 13 in Light Blue
+item.banner.mystcraft_13.lightBlue=13 in Hellblau
+
+# en: 13 in Lime
+item.banner.mystcraft_13.lime=13 in Hellgrün
+
+# en: 13 in Magenta
+item.banner.mystcraft_13.magenta=13 in Magenta
+
+# en: 13 in Orange
+item.banner.mystcraft_13.orange=13 in Orange
+
+# en: 13 in Pink
+item.banner.mystcraft_13.pink=13 in Rosa
+
+# en: 13 in Purple
+item.banner.mystcraft_13.purple=13 in Violett
+
+# en: 13 in Red
+item.banner.mystcraft_13.red=13 in Rot
+
+# en: 13 in Silver
+item.banner.mystcraft_13.silver=13 in Hellgrau
+
+# en: 13 in White
+item.banner.mystcraft_13.white=13 in Weiß
+
+# en: 13 in Yellow
+item.banner.mystcraft_13.yellow=13 in Gelb
+
+# en: 14 in Black
+item.banner.mystcraft_14.black=14 in Schwarz
+
+# en: 14 in Blue
+item.banner.mystcraft_14.blue=14 in Blau
+
+# en: 14 in Brown
+item.banner.mystcraft_14.brown=14 in Braun
+
+# en: 14 in Cyan
+item.banner.mystcraft_14.cyan=14 in Türkis
+
+# en: 14 in Gray
+item.banner.mystcraft_14.gray=14 in Grau
+
+# en: 14 in Green
+item.banner.mystcraft_14.green=14 in Grün
+
+# en: 14 in Light Blue
+item.banner.mystcraft_14.lightBlue=14 in Hellblau
+
+# en: 14 in Lime
+item.banner.mystcraft_14.lime=14 in Hellgrün
+
+# en: 14 in Magenta
+item.banner.mystcraft_14.magenta=14 in Magenta
+
+# en: 14 in Orange
+item.banner.mystcraft_14.orange=14 in Orange
+
+# en: 14 in Pink
+item.banner.mystcraft_14.pink=14 in Rosa
+
+# en: 14 in Purple
+item.banner.mystcraft_14.purple=14 in Violett
+
+# en: 14 in Red
+item.banner.mystcraft_14.red=14 in Rot
+
+# en: 14 in Silver
+item.banner.mystcraft_14.silver=14 in Hellgrau
+
+# en: 14 in White
+item.banner.mystcraft_14.white=14 in Weiß
+
+# en: 14 in Yellow
+item.banner.mystcraft_14.yellow=14 in Gelb
+
+# en: 15 in Black
+item.banner.mystcraft_15.black=15 in Schwarz
+
+# en: 15 in Blue
+item.banner.mystcraft_15.blue=15 in Blau
+
+# en: 15 in Brown
+item.banner.mystcraft_15.brown=15 in Braun
+
+# en: 15 in Cyan
+item.banner.mystcraft_15.cyan=15 in Türkis
+
+# en: 15 in Gray
+item.banner.mystcraft_15.gray=15 in Grau
+
+# en: 15 in Green
+item.banner.mystcraft_15.green=15 in Grün
+
+# en: 15 in Light Blue
+item.banner.mystcraft_15.lightBlue=15 in Hellblau
+
+# en: 15 in Lime
+item.banner.mystcraft_15.lime=15 in Hellgrün
+
+# en: 15 in Magenta
+item.banner.mystcraft_15.magenta=15 in Magenta
+
+# en: 15 in Orange
+item.banner.mystcraft_15.orange=15 in Orange
+
+# en: 15 in Pink
+item.banner.mystcraft_15.pink=15 in Rosa
+
+# en: 15 in Purple
+item.banner.mystcraft_15.purple=15 in Violett
+
+# en: 15 in Red
+item.banner.mystcraft_15.red=15 in Rot
+
+# en: 15 in Silver
+item.banner.mystcraft_15.silver=15 in Hellgrau
+
+# en: 15 in White
+item.banner.mystcraft_15.white=15 in Weiß
+
+# en: 15 in Yellow
+item.banner.mystcraft_15.yellow=15 in Gelb
+
+# en: 16 in Black
+item.banner.mystcraft_16.black=16 in Schwarz
+
+# en: 16 in Blue
+item.banner.mystcraft_16.blue=16 in Blau
+
+# en: 16 in Brown
+item.banner.mystcraft_16.brown=16 in Braun
+
+# en: 16 in Cyan
+item.banner.mystcraft_16.cyan=16 in Türkis
+
+# en: 16 in Gray
+item.banner.mystcraft_16.gray=16 in Grau
+
+# en: 16 in Green
+item.banner.mystcraft_16.green=16 in Grün
+
+# en: 16 in Light Blue
+item.banner.mystcraft_16.lightBlue=16 in Hellblau
+
+# en: 16 in Lime
+item.banner.mystcraft_16.lime=16 in Hellgrün
+
+# en: 16 in Magenta
+item.banner.mystcraft_16.magenta=16 in Magenta
+
+# en: 16 in Orange
+item.banner.mystcraft_16.orange=16 in Orange
+
+# en: 16 in Pink
+item.banner.mystcraft_16.pink=16 in Rosa
+
+# en: 16 in Purple
+item.banner.mystcraft_16.purple=16 in Violett
+
+# en: 16 in Red
+item.banner.mystcraft_16.red=16 in Rot
+
+# en: 16 in Silver
+item.banner.mystcraft_16.silver=16 in Hellgrau
+
+# en: 16 in White
+item.banner.mystcraft_16.white=16 in Weiß
+
+# en: 16 in Yellow
+item.banner.mystcraft_16.yellow=16 in Gelb
+
+# en: 17 in Black
+item.banner.mystcraft_17.black=17 in Schwarz
+
+# en: 17 in Blue
+item.banner.mystcraft_17.blue=17 in Blau
+
+# en: 17 in Brown
+item.banner.mystcraft_17.brown=17 in Braun
+
+# en: 17 in Cyan
+item.banner.mystcraft_17.cyan=17 in Türkis
+
+# en: 17 in Gray
+item.banner.mystcraft_17.gray=17 in Grau
+
+# en: 17 in Green
+item.banner.mystcraft_17.green=17 in Grün
+
+# en: 17 in Light Blue
+item.banner.mystcraft_17.lightBlue=17 in Hellblau
+
+# en: 17 in Lime
+item.banner.mystcraft_17.lime=17 in Hellgrün
+
+# en: 17 in Magenta
+item.banner.mystcraft_17.magenta=17 in Magenta
+
+# en: 17 in Orange
+item.banner.mystcraft_17.orange=17 in Orange
+
+# en: 17 in Pink
+item.banner.mystcraft_17.pink=17 in Rosa
+
+# en: 17 in Purple
+item.banner.mystcraft_17.purple=17 in Violett
+
+# en: 17 in Red
+item.banner.mystcraft_17.red=17 in Rot
+
+# en: 17 in Silver
+item.banner.mystcraft_17.silver=17 in Hellgrau
+
+# en: 17 in White
+item.banner.mystcraft_17.white=17 in Weiß
+
+# en: 17 in Yellow
+item.banner.mystcraft_17.yellow=17 in Gelb
+
+# en: 18 in Black
+item.banner.mystcraft_18.black=18 in Schwarz
+
+# en: 18 in Blue
+item.banner.mystcraft_18.blue=18 in Blau
+
+# en: 18 in Brown
+item.banner.mystcraft_18.brown=18 in Braun
+
+# en: 18 in Cyan
+item.banner.mystcraft_18.cyan=18 in Türkis
+
+# en: 18 in Gray
+item.banner.mystcraft_18.gray=18 in Grau
+
+# en: 18 in Green
+item.banner.mystcraft_18.green=18 in Grün
+
+# en: 18 in Light Blue
+item.banner.mystcraft_18.lightBlue=18 in Hellblau
+
+# en: 18 in Lime
+item.banner.mystcraft_18.lime=18 in Hellgrün
+
+# en: 18 in Magenta
+item.banner.mystcraft_18.magenta=18 in Magenta
+
+# en: 18 in Orange
+item.banner.mystcraft_18.orange=18 in Orange
+
+# en: 18 in Pink
+item.banner.mystcraft_18.pink=18 in Rosa
+
+# en: 18 in Purple
+item.banner.mystcraft_18.purple=18 in Violett
+
+# en: 18 in Red
+item.banner.mystcraft_18.red=18 in Rot
+
+# en: 18 in Silver
+item.banner.mystcraft_18.silver=18 in Hellgrau
+
+# en: 18 in White
+item.banner.mystcraft_18.white=18 in Weiß
+
+# en: 18 in Yellow
+item.banner.mystcraft_18.yellow=18 in Gelb
+
+# en: 19 in Black
+item.banner.mystcraft_19.black=19 in Schwarz
+
+# en: 19 in Blue
+item.banner.mystcraft_19.blue=19 in Blau
+
+# en: 19 in Brown
+item.banner.mystcraft_19.brown=19 in Braun
+
+# en: 19 in Cyan
+item.banner.mystcraft_19.cyan=19 in Türkis
+
+# en: 19 in Gray
+item.banner.mystcraft_19.gray=19 in Grau
+
+# en: 19 in Green
+item.banner.mystcraft_19.green=19 in Grün
+
+# en: 19 in Light Blue
+item.banner.mystcraft_19.lightBlue=19 in Hellblau
+
+# en: 19 in Lime
+item.banner.mystcraft_19.lime=19 in Hellgrün
+
+# en: 19 in Magenta
+item.banner.mystcraft_19.magenta=19 in Magenta
+
+# en: 19 in Orange
+item.banner.mystcraft_19.orange=19 in Orange
+
+# en: 19 in Pink
+item.banner.mystcraft_19.pink=19 in Rosa
+
+# en: 19 in Purple
+item.banner.mystcraft_19.purple=19 in Violett
+
+# en: 19 in Red
+item.banner.mystcraft_19.red=19 in Rot
+
+# en: 19 in Silver
+item.banner.mystcraft_19.silver=19 in Hellgrau
+
+# en: 19 in White
+item.banner.mystcraft_19.white=19 in Weiß
+
+# en: 19 in Yellow
+item.banner.mystcraft_19.yellow=19 in Gelb
+
+# en: 2 in Black
+item.banner.mystcraft_2.black=2 in Schwarz
+
+# en: 2 in Blue
+item.banner.mystcraft_2.blue=2 in Blau
+
+# en: 2 in Brown
+item.banner.mystcraft_2.brown=2 in Braun
+
+# en: 2 in Cyan
+item.banner.mystcraft_2.cyan=2 in Türkis
+
+# en: 2 in Gray
+item.banner.mystcraft_2.gray=2 in Grau
+
+# en: 2 in Green
+item.banner.mystcraft_2.green=2 in Grün
+
+# en: 2 in Light Blue
+item.banner.mystcraft_2.lightBlue=2 in Hellblau
+
+# en: 2 in Lime
+item.banner.mystcraft_2.lime=2 in Hellgrün
+
+# en: 2 in Magenta
+item.banner.mystcraft_2.magenta=2 in Magenta
+
+# en: 2 in Orange
+item.banner.mystcraft_2.orange=2 in Orange
+
+# en: 2 in Pink
+item.banner.mystcraft_2.pink=2 in Rosa
+
+# en: 2 in Purple
+item.banner.mystcraft_2.purple=2 in Violett
+
+# en: 2 in Red
+item.banner.mystcraft_2.red=2 in Rot
+
+# en: 2 in Silver
+item.banner.mystcraft_2.silver=2 in Hellgrau
+
+# en: 2 in White
+item.banner.mystcraft_2.white=2 in Weiß
+
+# en: 2 in Yellow
+item.banner.mystcraft_2.yellow=2 in Gelb
+
+# en: 20 in Black
+item.banner.mystcraft_20.black=20 in Schwarz
+
+# en: 20 in Blue
+item.banner.mystcraft_20.blue=20 in Blau
+
+# en: 20 in Brown
+item.banner.mystcraft_20.brown=20 in Braun
+
+# en: 20 in Cyan
+item.banner.mystcraft_20.cyan=20 in Türkis
+
+# en: 20 in Gray
+item.banner.mystcraft_20.gray=20 in Grau
+
+# en: 20 in Green
+item.banner.mystcraft_20.green=20 in Grün
+
+# en: 20 in Light Blue
+item.banner.mystcraft_20.lightBlue=20 in Hellblau
+
+# en: 20 in Lime
+item.banner.mystcraft_20.lime=20 in Hellgrün
+
+# en: 20 in Magenta
+item.banner.mystcraft_20.magenta=20 in Magenta
+
+# en: 20 in Orange
+item.banner.mystcraft_20.orange=20 in Orange
+
+# en: 20 in Pink
+item.banner.mystcraft_20.pink=20 in Rosa
+
+# en: 20 in Purple
+item.banner.mystcraft_20.purple=20 in Violett
+
+# en: 20 in Red
+item.banner.mystcraft_20.red=20 in Rot
+
+# en: 20 in Silver
+item.banner.mystcraft_20.silver=20 in Hellgrau
+
+# en: 20 in White
+item.banner.mystcraft_20.white=20 in Weiß
+
+# en: 20 in Yellow
+item.banner.mystcraft_20.yellow=20 in Gelb
+
+# en: 21 in Black
+item.banner.mystcraft_21.black=21 in Schwarz
+
+# en: 21 in Blue
+item.banner.mystcraft_21.blue=21 in Blau
+
+# en: 21 in Brown
+item.banner.mystcraft_21.brown=21 in Braun
+
+# en: 21 in Cyan
+item.banner.mystcraft_21.cyan=21 in Türkis
+
+# en: 21 in Gray
+item.banner.mystcraft_21.gray=21 in Grau
+
+# en: 21 in Green
+item.banner.mystcraft_21.green=21 in Grün
+
+# en: 21 in Light Blue
+item.banner.mystcraft_21.lightBlue=21 in Hellblau
+
+# en: 21 in Lime
+item.banner.mystcraft_21.lime=21 in Hellgrün
+
+# en: 21 in Magenta
+item.banner.mystcraft_21.magenta=21 in Magenta
+
+# en: 21 in Orange
+item.banner.mystcraft_21.orange=21 in Orange
+
+# en: 21 in Pink
+item.banner.mystcraft_21.pink=21 in Rosa
+
+# en: 21 in Purple
+item.banner.mystcraft_21.purple=21 in Violett
+
+# en: 21 in Red
+item.banner.mystcraft_21.red=21 in Rot
+
+# en: 21 in Silver
+item.banner.mystcraft_21.silver=21 in Hellgrau
+
+# en: 21 in White
+item.banner.mystcraft_21.white=21 in Weiß
+
+# en: 21 in Yellow
+item.banner.mystcraft_21.yellow=21 in Gelb
+
+# en: 22 in Black
+item.banner.mystcraft_22.black=22 in Schwarz
+
+# en: 22 in Blue
+item.banner.mystcraft_22.blue=22 in Blau
+
+# en: 22 in Brown
+item.banner.mystcraft_22.brown=22 in Braun
+
+# en: 22 in Cyan
+item.banner.mystcraft_22.cyan=22 in Türkis
+
+# en: 22 in Gray
+item.banner.mystcraft_22.gray=22 in Grau
+
+# en: 22 in Green
+item.banner.mystcraft_22.green=22 in Grün
+
+# en: 22 in Light Blue
+item.banner.mystcraft_22.lightBlue=22 in Hellblau
+
+# en: 22 in Lime
+item.banner.mystcraft_22.lime=22 in Hellgrün
+
+# en: 22 in Magenta
+item.banner.mystcraft_22.magenta=22 in Magenta
+
+# en: 22 in Orange
+item.banner.mystcraft_22.orange=22 in Orange
+
+# en: 22 in Pink
+item.banner.mystcraft_22.pink=22 in Rosa
+
+# en: 22 in Purple
+item.banner.mystcraft_22.purple=22 in Violett
+
+# en: 22 in Red
+item.banner.mystcraft_22.red=22 in Rot
+
+# en: 22 in Silver
+item.banner.mystcraft_22.silver=22 in Hellgrau
+
+# en: 22 in White
+item.banner.mystcraft_22.white=22 in Weiß
+
+# en: 22 in Yellow
+item.banner.mystcraft_22.yellow=22 in Gelb
+
+# en: 23 in Black
+item.banner.mystcraft_23.black=23 in Schwarz
+
+# en: 23 in Blue
+item.banner.mystcraft_23.blue=23 in Blau
+
+# en: 23 in Brown
+item.banner.mystcraft_23.brown=23 in Braun
+
+# en: 23 in Cyan
+item.banner.mystcraft_23.cyan=23 in Türkis
+
+# en: 23 in Gray
+item.banner.mystcraft_23.gray=23 in Grau
+
+# en: 23 in Green
+item.banner.mystcraft_23.green=23 in Grün
+
+# en: 23 in Light Blue
+item.banner.mystcraft_23.lightBlue=23 in Hellblau
+
+# en: 23 in Lime
+item.banner.mystcraft_23.lime=23 in Hellgrün
+
+# en: 23 in Magenta
+item.banner.mystcraft_23.magenta=23 in Magenta
+
+# en: 23 in Orange
+item.banner.mystcraft_23.orange=23 in Orange
+
+# en: 23 in Pink
+item.banner.mystcraft_23.pink=23 in Rosa
+
+# en: 23 in Purple
+item.banner.mystcraft_23.purple=23 in Violett
+
+# en: 23 in Red
+item.banner.mystcraft_23.red=23 in Rot
+
+# en: 23 in Silver
+item.banner.mystcraft_23.silver=23 in Hellgrau
+
+# en: 23 in White
+item.banner.mystcraft_23.white=23 in Weiß
+
+# en: 23 in Yellow
+item.banner.mystcraft_23.yellow=23 in Gelb
+
+# en: 24 in Black
+item.banner.mystcraft_24.black=24 in Schwarz
+
+# en: 24 in Blue
+item.banner.mystcraft_24.blue=24 in Blau
+
+# en: 24 in Brown
+item.banner.mystcraft_24.brown=24 in Braun
+
+# en: 24 in Cyan
+item.banner.mystcraft_24.cyan=24 in Türkis
+
+# en: 24 in Gray
+item.banner.mystcraft_24.gray=24 in Grau
+
+# en: 24 in Green
+item.banner.mystcraft_24.green=24 in Grün
+
+# en: 24 in Light Blue
+item.banner.mystcraft_24.lightBlue=24 in Hellblau
+
+# en: 24 in Lime
+item.banner.mystcraft_24.lime=24 in Hellgrün
+
+# en: 24 in Magenta
+item.banner.mystcraft_24.magenta=24 in Magenta
+
+# en: 24 in Orange
+item.banner.mystcraft_24.orange=24 in Orange
+
+# en: 24 in Pink
+item.banner.mystcraft_24.pink=24 in Rosa
+
+# en: 24 in Purple
+item.banner.mystcraft_24.purple=24 in Violett
+
+# en: 24 in Red
+item.banner.mystcraft_24.red=24 in Rot
+
+# en: 24 in Silver
+item.banner.mystcraft_24.silver=24 in Hellgrau
+
+# en: 24 in White
+item.banner.mystcraft_24.white=24 in Weiß
+
+# en: 24 in Yellow
+item.banner.mystcraft_24.yellow=24 in Gelb
+
+# en: 25 in Black
+item.banner.mystcraft_25.black=25 in Schwarz
+
+# en: 25 in Blue
+item.banner.mystcraft_25.blue=25 in Blau
+
+# en: 25 in Brown
+item.banner.mystcraft_25.brown=25 in Braun
+
+# en: 25 in Cyan
+item.banner.mystcraft_25.cyan=25 in Türkis
+
+# en: 25 in Gray
+item.banner.mystcraft_25.gray=25 in Grau
+
+# en: 25 in Green
+item.banner.mystcraft_25.green=25 in Grün
+
+# en: 25 in Light Blue
+item.banner.mystcraft_25.lightBlue=25 in Hellblau
+
+# en: 25 in Lime
+item.banner.mystcraft_25.lime=25 in Hellgrün
+
+# en: 25 in Magenta
+item.banner.mystcraft_25.magenta=25 in Magenta
+
+# en: 25 in Orange
+item.banner.mystcraft_25.orange=25 in Orange
+
+# en: 25 in Pink
+item.banner.mystcraft_25.pink=25 in Rosa
+
+# en: 25 in Purple
+item.banner.mystcraft_25.purple=25 in Violett
+
+# en: 25 in Red
+item.banner.mystcraft_25.red=25 in Rot
+
+# en: 25 in Silver
+item.banner.mystcraft_25.silver=25 in Hellgrau
+
+# en: 25 in White
+item.banner.mystcraft_25.white=25 in Weiß
+
+# en: 25 in Yellow
+item.banner.mystcraft_25.yellow=25 in Gelb
+
+# en: 3 in Black
+item.banner.mystcraft_3.black=3 in Schwarz
+
+# en: 3 in Blue
+item.banner.mystcraft_3.blue=3 in Blau
+
+# en: 3 in Brown
+item.banner.mystcraft_3.brown=3 in Braun
+
+# en: 3 in Cyan
+item.banner.mystcraft_3.cyan=3 in Türkis
+
+# en: 3 in Gray
+item.banner.mystcraft_3.gray=3 in Grau
+
+# en: 3 in Green
+item.banner.mystcraft_3.green=3 in Grün
+
+# en: 3 in Light Blue
+item.banner.mystcraft_3.lightBlue=3 in Hellblau
+
+# en: 3 in Lime
+item.banner.mystcraft_3.lime=3 in Hellgrün
+
+# en: 3 in Magenta
+item.banner.mystcraft_3.magenta=3 in Magenta
+
+# en: 3 in Orange
+item.banner.mystcraft_3.orange=3 in Orange
+
+# en: 3 in Pink
+item.banner.mystcraft_3.pink=3 in Rosa
+
+# en: 3 in Purple
+item.banner.mystcraft_3.purple=3 in Violett
+
+# en: 3 in Red
+item.banner.mystcraft_3.red=3 in Rot
+
+# en: 3 in Silver
+item.banner.mystcraft_3.silver=3 in Hellgrau
+
+# en: 3 in White
+item.banner.mystcraft_3.white=3 in Weiß
+
+# en: 3 in Yellow
+item.banner.mystcraft_3.yellow=3 in Gelb
+
+# en: 4 in Black
+item.banner.mystcraft_4.black=4 in Schwarz
+
+# en: 4 in Blue
+item.banner.mystcraft_4.blue=4 in Blau
+
+# en: 4 in Brown
+item.banner.mystcraft_4.brown=4 in Braun
+
+# en: 4 in Cyan
+item.banner.mystcraft_4.cyan=4 in Türkis
+
+# en: 4 in Gray
+item.banner.mystcraft_4.gray=4 in Grau
+
+# en: 4 in Green
+item.banner.mystcraft_4.green=4 in Grün
+
+# en: 4 in Light Blue
+item.banner.mystcraft_4.lightBlue=4 in Hellblau
+
+# en: 4 in Lime
+item.banner.mystcraft_4.lime=4 in Hellgrün
+
+# en: 4 in Magenta
+item.banner.mystcraft_4.magenta=4 in Magenta
+
+# en: 4 in Orange
+item.banner.mystcraft_4.orange=4 in Orange
+
+# en: 4 in Pink
+item.banner.mystcraft_4.pink=4 in Rosa
+
+# en: 4 in Purple
+item.banner.mystcraft_4.purple=4 in Violett
+
+# en: 4 in Red
+item.banner.mystcraft_4.red=4 in Rot
+
+# en: 4 in Silver
+item.banner.mystcraft_4.silver=4 in Hellgrau
+
+# en: 4 in White
+item.banner.mystcraft_4.white=4 in Weiß
+
+# en: 4 in Yellow
+item.banner.mystcraft_4.yellow=4 in Gelb
+
+# en: 5 in Black
+item.banner.mystcraft_5.black=5 in Schwarz
+
+# en: 5 in Blue
+item.banner.mystcraft_5.blue=5 in Blau
+
+# en: 5 in Brown
+item.banner.mystcraft_5.brown=5 in Braun
+
+# en: 5 in Cyan
+item.banner.mystcraft_5.cyan=5 in Türkis
+
+# en: 5 in Gray
+item.banner.mystcraft_5.gray=5 in Grau
+
+# en: 5 in Green
+item.banner.mystcraft_5.green=5 in Grün
+
+# en: 5 in Light Blue
+item.banner.mystcraft_5.lightBlue=5 in Hellblau
+
+# en: 5 in Lime
+item.banner.mystcraft_5.lime=5 in Hellgrün
+
+# en: 5 in Magenta
+item.banner.mystcraft_5.magenta=5 in Magenta
+
+# en: 5 in Orange
+item.banner.mystcraft_5.orange=5 in Orange
+
+# en: 5 in Pink
+item.banner.mystcraft_5.pink=5 in Rosa
+
+# en: 5 in Purple
+item.banner.mystcraft_5.purple=5 in Violett
+
+# en: 5 in Red
+item.banner.mystcraft_5.red=5 in Rot
+
+# en: 5 in Silver
+item.banner.mystcraft_5.silver=5 in Hellgrau
+
+# en: 5 in White
+item.banner.mystcraft_5.white=5 in Weiß
+
+# en: 5 in Yellow
+item.banner.mystcraft_5.yellow=5 in Gelb
+
+# en: 6 in Black
+item.banner.mystcraft_6.black=6 in Schwarz
+
+# en: 6 in Blue
+item.banner.mystcraft_6.blue=6 in Blau
+
+# en: 6 in Brown
+item.banner.mystcraft_6.brown=6 in Braun
+
+# en: 6 in Cyan
+item.banner.mystcraft_6.cyan=6 in Türkis
+
+# en: 6 in Gray
+item.banner.mystcraft_6.gray=6 in Grau
+
+# en: 6 in Green
+item.banner.mystcraft_6.green=6 in Grün
+
+# en: 6 in Light Blue
+item.banner.mystcraft_6.lightBlue=6 in Hellblau
+
+# en: 6 in Lime
+item.banner.mystcraft_6.lime=6 in Hellgrün
+
+# en: 6 in Magenta
+item.banner.mystcraft_6.magenta=6 in Magenta
+
+# en: 6 in Orange
+item.banner.mystcraft_6.orange=6 in Orange
+
+# en: 6 in Pink
+item.banner.mystcraft_6.pink=6 in Rosa
+
+# en: 6 in Purple
+item.banner.mystcraft_6.purple=6 in Violett
+
+# en: 6 in Red
+item.banner.mystcraft_6.red=6 in Rot
+
+# en: 6 in Silver
+item.banner.mystcraft_6.silver=6 in Hellgrau
+
+# en: 6 in White
+item.banner.mystcraft_6.white=6 in Weiß
+
+# en: 6 in Yellow
+item.banner.mystcraft_6.yellow=6 in Gelb
+
+# en: 7 in Black
+item.banner.mystcraft_7.black=7 in Schwarz
+
+# en: 7 in Blue
+item.banner.mystcraft_7.blue=7 in Blau
+
+# en: 7 in Brown
+item.banner.mystcraft_7.brown=7 in Braun
+
+# en: 7 in Cyan
+item.banner.mystcraft_7.cyan=7 in Türkis
+
+# en: 7 in Gray
+item.banner.mystcraft_7.gray=7 in Grau
+
+# en: 7 in Green
+item.banner.mystcraft_7.green=7 in Grün
+
+# en: 7 in Light Blue
+item.banner.mystcraft_7.lightBlue=7 in Hellblau
+
+# en: 7 in Lime
+item.banner.mystcraft_7.lime=7 in Hellgrün
+
+# en: 7 in Magenta
+item.banner.mystcraft_7.magenta=7 in Magenta
+
+# en: 7 in Orange
+item.banner.mystcraft_7.orange=7 in Orange
+
+# en: 7 in Pink
+item.banner.mystcraft_7.pink=7 in Rosa
+
+# en: 7 in Purple
+item.banner.mystcraft_7.purple=7 in Violett
+
+# en: 7 in Red
+item.banner.mystcraft_7.red=7 in Rot
+
+# en: 7 in Silver
+item.banner.mystcraft_7.silver=7 in Hellgrau
+
+# en: 7 in White
+item.banner.mystcraft_7.white=7 in Weiß
+
+# en: 7 in Yellow
+item.banner.mystcraft_7.yellow=7 in Gelb
+
+# en: 8 in Black
+item.banner.mystcraft_8.black=8 in Schwarz
+
+# en: 8 in Blue
+item.banner.mystcraft_8.blue=8 in Blau
+
+# en: 8 in Brown
+item.banner.mystcraft_8.brown=8 in Braun
+
+# en: 8 in Cyan
+item.banner.mystcraft_8.cyan=8 in Türkis
+
+# en: 8 in Gray
+item.banner.mystcraft_8.gray=8 in Grau
+
+# en: 8 in Green
+item.banner.mystcraft_8.green=8 in Grün
+
+# en: 8 in Light Blue
+item.banner.mystcraft_8.lightBlue=8 in Hellblau
+
+# en: 8 in Lime
+item.banner.mystcraft_8.lime=8 in Hellgrün
+
+# en: 8 in Magenta
+item.banner.mystcraft_8.magenta=8 in Magenta
+
+# en: 8 in Orange
+item.banner.mystcraft_8.orange=8 in Orange
+
+# en: 8 in Pink
+item.banner.mystcraft_8.pink=8 in Rosa
+
+# en: 8 in Purple
+item.banner.mystcraft_8.purple=8 in Violett
+
+# en: 8 in Red
+item.banner.mystcraft_8.red=8 in Rot
+
+# en: 8 in Silver
+item.banner.mystcraft_8.silver=8 in Hellgrau
+
+# en: 8 in White
+item.banner.mystcraft_8.white=8 in Weiß
+
+# en: 8 in Yellow
+item.banner.mystcraft_8.yellow=8 in Gelb
+
+# en: 9 in Black
+item.banner.mystcraft_9.black=9 in Schwarz
+
+# en: 9 in Blue
+item.banner.mystcraft_9.blue=9 in Blau
+
+# en: 9 in Brown
+item.banner.mystcraft_9.brown=9 in Braun
+
+# en: 9 in Cyan
+item.banner.mystcraft_9.cyan=9 in Türkis
+
+# en: 9 in Gray
+item.banner.mystcraft_9.gray=9 in Grau
+
+# en: 9 in Green
+item.banner.mystcraft_9.green=9 in Grün
+
+# en: 9 in Light Blue
+item.banner.mystcraft_9.lightBlue=9 in Hellblau
+
+# en: 9 in Lime
+item.banner.mystcraft_9.lime=9 in Hellgrün
+
+# en: 9 in Magenta
+item.banner.mystcraft_9.magenta=9 in Magenta
+
+# en: 9 in Orange
+item.banner.mystcraft_9.orange=9 in Orange
+
+# en: 9 in Pink
+item.banner.mystcraft_9.pink=9 in Rosa
+
+# en: 9 in Purple
+item.banner.mystcraft_9.purple=9 in Violett
+
+# en: 9 in Red
+item.banner.mystcraft_9.red=9 in Rot
+
+# en: 9 in Silver
+item.banner.mystcraft_9.silver=9 in Hellgrau
+
+# en: 9 in White
+item.banner.mystcraft_9.white=9 in Weiß
+
+# en: 9 in Yellow
+item.banner.mystcraft_9.yellow=9 in Gelb
+
+# en: Balance in Black
+item.banner.mystcraft_balance.black=Gleichgewicht in Schwarz
+
+# en: Balance in Blue
+item.banner.mystcraft_balance.blue=Gleichgewicht in Blau
+
+# en: Balance in Brown
+item.banner.mystcraft_balance.brown=Gleichgewicht in Braun
+
+# en: Balance in Cyan
+item.banner.mystcraft_balance.cyan=Gleichgewicht in Türkis
+
+# en: Balance in Gray
+item.banner.mystcraft_balance.gray=Gleichgewicht in Grau
+
+# en: Balance in Green
+item.banner.mystcraft_balance.green=Gleichgewicht in Grün
+
+# en: Balance in Light Blue
+item.banner.mystcraft_balance.lightBlue=Gleichgewicht in Hellblau
+
+# en: Balance in Lime
+item.banner.mystcraft_balance.lime=Gleichgewicht in Hellgrün
+
+# en: Balance in Magenta
+item.banner.mystcraft_balance.magenta=Gleichgewicht in Magenta
+
+# en: Balance in Orange
+item.banner.mystcraft_balance.orange=Gleichgewicht in Orange
+
+# en: Balance in Pink
+item.banner.mystcraft_balance.pink=Gleichgewicht in Rosa
+
+# en: Balance in Purple
+item.banner.mystcraft_balance.purple=Gleichgewicht in Violett
+
+# en: Balance in Red
+item.banner.mystcraft_balance.red=Gleichgewicht in Rot
+
+# en: Balance in Silver
+item.banner.mystcraft_balance.silver=Gleichgewicht in Hellgrau
+
+# en: Balance in White
+item.banner.mystcraft_balance.white=Gleichgewicht in Weiß
+
+# en: Balance in Yellow
+item.banner.mystcraft_balance.yellow=Gleichgewicht in Gelb
+
+# en: Believe in Black
+item.banner.mystcraft_believe.black=Glauben in Schwarz
+
+# en: Believe in Blue
+item.banner.mystcraft_believe.blue=Glauben in Blau
+
+# en: Believe in Brown
+item.banner.mystcraft_believe.brown=Glauben in Braun
+
+# en: Believe in Cyan
+item.banner.mystcraft_believe.cyan=Glauben in Türkis
+
+# en: Believe in Gray
+item.banner.mystcraft_believe.gray=Glauben in Grau
+
+# en: Believe in Green
+item.banner.mystcraft_believe.green=Glauben in Grün
+
+# en: Believe in Light Blue
+item.banner.mystcraft_believe.lightBlue=Glauben in Hellblau
+
+# en: Believe in Lime
+item.banner.mystcraft_believe.lime=Glauben in Hellgrün
+
+# en: Believe in Magenta
+item.banner.mystcraft_believe.magenta=Glauben in Magenta
+
+# en: Believe in Orange
+item.banner.mystcraft_believe.orange=Glauben in Orange
+
+# en: Believe in Pink
+item.banner.mystcraft_believe.pink=Glauben in Rosa
+
+# en: Believe in Purple
+item.banner.mystcraft_believe.purple=Glauben in Violett
+
+# en: Believe in Red
+item.banner.mystcraft_believe.red=Glauben in Rot
+
+# en: Believe in Silver
+item.banner.mystcraft_believe.silver=Glauben in Hellgrau
+
+# en: Believe in White
+item.banner.mystcraft_believe.white=Glauben in Weiß
+
+# en: Believe in Yellow
+item.banner.mystcraft_believe.yellow=Glauben in Gelb
+
+# en: Celestial in Black
+item.banner.mystcraft_celestial.black=Himmel in Schwarz
+
+# en: Celestial in Blue
+item.banner.mystcraft_celestial.blue=Himmel in Blau
+
+# en: Celestial in Brown
+item.banner.mystcraft_celestial.brown=Himmel in Braun
+
+# en: Celestial in Cyan
+item.banner.mystcraft_celestial.cyan=Himmel in Türkis
+
+# en: Celestial in Gray
+item.banner.mystcraft_celestial.gray=Himmel in Grau
+
+# en: Celestial in Green
+item.banner.mystcraft_celestial.green=Himmel in Grün
+
+# en: Celestial in Light Blue
+item.banner.mystcraft_celestial.lightBlue=Himmel in Hellblau
+
+# en: Celestial in Lime
+item.banner.mystcraft_celestial.lime=Himmel in Hellgrün
+
+# en: Celestial in Magenta
+item.banner.mystcraft_celestial.magenta=Himmel in Magenta
+
+# en: Celestial in Orange
+item.banner.mystcraft_celestial.orange=Himmel in Orange
+
+# en: Celestial in Pink
+item.banner.mystcraft_celestial.pink=Himmel in Rosa
+
+# en: Celestial in Purple
+item.banner.mystcraft_celestial.purple=Himmel in Violett
+
+# en: Celestial in Red
+item.banner.mystcraft_celestial.red=Himmel in Rot
+
+# en: Celestial in Silver
+item.banner.mystcraft_celestial.silver=Himmel in Hellgrau
+
+# en: Celestial in White
+item.banner.mystcraft_celestial.white=Himmel in Weiß
+
+# en: Celestial in Yellow
+item.banner.mystcraft_celestial.yellow=Himmel in Gelb
+
+# en: Chain in Black
+item.banner.mystcraft_chain.black=Kette in Schwarz
+
+# en: Chain in Blue
+item.banner.mystcraft_chain.blue=Kette in Blau
+
+# en: Chain in Brown
+item.banner.mystcraft_chain.brown=Kette in Braun
+
+# en: Chain in Cyan
+item.banner.mystcraft_chain.cyan=Kette in Türkis
+
+# en: Chain in Gray
+item.banner.mystcraft_chain.gray=Kette in Grau
+
+# en: Chain in Green
+item.banner.mystcraft_chain.green=Kette in Grün
+
+# en: Chain in Light Blue
+item.banner.mystcraft_chain.lightBlue=Kette in Hellblau
+
+# en: Chain in Lime
+item.banner.mystcraft_chain.lime=Kette in Hellgrün
+
+# en: Chain in Magenta
+item.banner.mystcraft_chain.magenta=Kette in Magenta
+
+# en: Chain in Orange
+item.banner.mystcraft_chain.orange=Kette in Orange
+
+# en: Chain in Pink
+item.banner.mystcraft_chain.pink=Kette in Rosa
+
+# en: Chain in Purple
+item.banner.mystcraft_chain.purple=Kette in Violett
+
+# en: Chain in Red
+item.banner.mystcraft_chain.red=Kette in Rot
+
+# en: Chain in Silver
+item.banner.mystcraft_chain.silver=Kette in Hellgrau
+
+# en: Chain in White
+item.banner.mystcraft_chain.white=Kette in Weiß
+
+# en: Chain in Yellow
+item.banner.mystcraft_chain.yellow=Kette in Gelb
+
+# en: Change in Black
+item.banner.mystcraft_change.black=Wandel in Schwarz
+
+# en: Change in Blue
+item.banner.mystcraft_change.blue=Wandel in Blau
+
+# en: Change in Brown
+item.banner.mystcraft_change.brown=Wandel in Braun
+
+# en: Change in Cyan
+item.banner.mystcraft_change.cyan=Wandel in Türkis
+
+# en: Change in Gray
+item.banner.mystcraft_change.gray=Wandel in Grau
+
+# en: Change in Green
+item.banner.mystcraft_change.green=Wandel in Grün
+
+# en: Change in Light Blue
+item.banner.mystcraft_change.lightBlue=Wandel in Hellblau
+
+# en: Change in Lime
+item.banner.mystcraft_change.lime=Wandel in Hellgrün
+
+# en: Change in Magenta
+item.banner.mystcraft_change.magenta=Wandel in Magenta
+
+# en: Change in Orange
+item.banner.mystcraft_change.orange=Wandel in Orange
+
+# en: Change in Pink
+item.banner.mystcraft_change.pink=Wandel in Rosa
+
+# en: Change in Purple
+item.banner.mystcraft_change.purple=Wandel in Violett
+
+# en: Change in Red
+item.banner.mystcraft_change.red=Wandel in Rot
+
+# en: Change in Silver
+item.banner.mystcraft_change.silver=Wandel in Hellgrau
+
+# en: Change in White
+item.banner.mystcraft_change.white=Wandel in Weiß
+
+# en: Change in Yellow
+item.banner.mystcraft_change.yellow=Wandel in Gelb
+
+# en: Chaos in Black
+item.banner.mystcraft_chaos.black=Chaos in Schwarz
+
+# en: Chaos in Blue
+item.banner.mystcraft_chaos.blue=Chaos in Blau
+
+# en: Chaos in Brown
+item.banner.mystcraft_chaos.brown=Chaos in Braun
+
+# en: Chaos in Cyan
+item.banner.mystcraft_chaos.cyan=Chaos in Türkis
+
+# en: Chaos in Gray
+item.banner.mystcraft_chaos.gray=Chaos in Grau
+
+# en: Chaos in Green
+item.banner.mystcraft_chaos.green=Chaos in Grün
+
+# en: Chaos in Light Blue
+item.banner.mystcraft_chaos.lightBlue=Chaos in Hellblau
+
+# en: Chaos in Lime
+item.banner.mystcraft_chaos.lime=Chaos in Hellgrün
+
+# en: Chaos in Magenta
+item.banner.mystcraft_chaos.magenta=Chaos in Magenta
+
+# en: Chaos in Orange
+item.banner.mystcraft_chaos.orange=Chaos in Orange
+
+# en: Chaos in Pink
+item.banner.mystcraft_chaos.pink=Chaos in Rosa
+
+# en: Chaos in Purple
+item.banner.mystcraft_chaos.purple=Chaos in Violett
+
+# en: Chaos in Red
+item.banner.mystcraft_chaos.red=Chaos in Rot
+
+# en: Chaos in Silver
+item.banner.mystcraft_chaos.silver=Chaos in Hellgrau
+
+# en: Chaos in White
+item.banner.mystcraft_chaos.white=Chaos in Weiß
+
+# en: Chaos in Yellow
+item.banner.mystcraft_chaos.yellow=Chaos in Gelb
+
+# en: Civilization in Black
+item.banner.mystcraft_civilization.black=Zivilisation in Schwarz
+
+# en: Civilization in Blue
+item.banner.mystcraft_civilization.blue=Zivilisation in Blau
+
+# en: Civilization in Brown
+item.banner.mystcraft_civilization.brown=Zivilisation in Braun
+
+# en: Civilization in Cyan
+item.banner.mystcraft_civilization.cyan=Zivilisation in Türkis
+
+# en: Civilization in Gray
+item.banner.mystcraft_civilization.gray=Zivilisation in Grau
+
+# en: Civilization in Green
+item.banner.mystcraft_civilization.green=Zivilisation in Grün
+
+# en: Civilization in Light Blue
+item.banner.mystcraft_civilization.lightBlue=Zivilisation in Hellblau
+
+# en: Civilization in Lime
+item.banner.mystcraft_civilization.lime=Zivilisation in Hellgrün
+
+# en: Civilization in Magenta
+item.banner.mystcraft_civilization.magenta=Zivilisation in Magenta
+
+# en: Civilization in Orange
+item.banner.mystcraft_civilization.orange=Zivilisation in Orange
+
+# en: Civilization in Pink
+item.banner.mystcraft_civilization.pink=Zivilisation in Rosa
+
+# en: Civilization in Purple
+item.banner.mystcraft_civilization.purple=Zivilisation in Violett
+
+# en: Civilization in Red
+item.banner.mystcraft_civilization.red=Zivilisation in Rot
+
+# en: Civilization in Silver
+item.banner.mystcraft_civilization.silver=Zivilisation in Hellgrau
+
+# en: Civilization in White
+item.banner.mystcraft_civilization.white=Zivilisation in Weiß
+
+# en: Civilization in Yellow
+item.banner.mystcraft_civilization.yellow=Zivilisation in Gelb
+
+# en: Constraint in Black
+item.banner.mystcraft_constraint.black=Zwang in Schwarz
+
+# en: Constraint in Blue
+item.banner.mystcraft_constraint.blue=Zwang in Blau
+
+# en: Constraint in Brown
+item.banner.mystcraft_constraint.brown=Zwang in Braun
+
+# en: Constraint in Cyan
+item.banner.mystcraft_constraint.cyan=Zwang in Türkis
+
+# en: Constraint in Gray
+item.banner.mystcraft_constraint.gray=Zwang in Grau
+
+# en: Constraint in Green
+item.banner.mystcraft_constraint.green=Zwang in Grün
+
+# en: Constraint in Light Blue
+item.banner.mystcraft_constraint.lightBlue=Zwang in Hellblau
+
+# en: Constraint in Lime
+item.banner.mystcraft_constraint.lime=Zwang in Hellgrün
+
+# en: Constraint in Magenta
+item.banner.mystcraft_constraint.magenta=Zwang in Magenta
+
+# en: Constraint in Orange
+item.banner.mystcraft_constraint.orange=Zwang in Orange
+
+# en: Constraint in Pink
+item.banner.mystcraft_constraint.pink=Zwang in Rosa
+
+# en: Constraint in Purple
+item.banner.mystcraft_constraint.purple=Zwang in Violett
+
+# en: Constraint in Red
+item.banner.mystcraft_constraint.red=Zwang in Rot
+
+# en: Constraint in Silver
+item.banner.mystcraft_constraint.silver=Zwang in Hellgrau
+
+# en: Constraint in White
+item.banner.mystcraft_constraint.white=Zwang in Weiß
+
+# en: Constraint in Yellow
+item.banner.mystcraft_constraint.yellow=Zwang in Gelb
+
+# en: Contradict in Black
+item.banner.mystcraft_contradict.black=Widerspruch in Schwarz
+
+# en: Contradict in Blue
+item.banner.mystcraft_contradict.blue=Widerspruch in Blau
+
+# en: Contradict in Brown
+item.banner.mystcraft_contradict.brown=Widerspruch in Braun
+
+# en: Contradict in Cyan
+item.banner.mystcraft_contradict.cyan=Widerspruch in Türkis
+
+# en: Contradict in Gray
+item.banner.mystcraft_contradict.gray=Widerspruch in Grau
+
+# en: Contradict in Green
+item.banner.mystcraft_contradict.green=Widerspruch in Grün
+
+# en: Contradict in Light Blue
+item.banner.mystcraft_contradict.lightBlue=Widerspruch in Hellblau
+
+# en: Contradict in Lime
+item.banner.mystcraft_contradict.lime=Widerspruch in Hellgrün
+
+# en: Contradict in Magenta
+item.banner.mystcraft_contradict.magenta=Widerspruch in Magenta
+
+# en: Contradict in Orange
+item.banner.mystcraft_contradict.orange=Widerspruch in Orange
+
+# en: Contradict in Pink
+item.banner.mystcraft_contradict.pink=Widerspruch in Rosa
+
+# en: Contradict in Purple
+item.banner.mystcraft_contradict.purple=Widerspruch in Violett
+
+# en: Contradict in Red
+item.banner.mystcraft_contradict.red=Widerspruch in Rot
+
+# en: Contradict in Silver
+item.banner.mystcraft_contradict.silver=Widerspruch in Hellgrau
+
+# en: Contradict in White
+item.banner.mystcraft_contradict.white=Widerspruch in Weiß
+
+# en: Contradict in Yellow
+item.banner.mystcraft_contradict.yellow=Widerspruch in Gelb
+
+# en: Control in Black
+item.banner.mystcraft_control.black=Kontrolle in Schwarz
+
+# en: Control in Blue
+item.banner.mystcraft_control.blue=Kontrolle in Blau
+
+# en: Control in Brown
+item.banner.mystcraft_control.brown=Kontrolle in Braun
+
+# en: Control in Cyan
+item.banner.mystcraft_control.cyan=Kontrolle in Türkis
+
+# en: Control in Gray
+item.banner.mystcraft_control.gray=Kontrolle in Grau
+
+# en: Control in Green
+item.banner.mystcraft_control.green=Kontrolle in Grün
+
+# en: Control in Light Blue
+item.banner.mystcraft_control.lightBlue=Kontrolle in Hellblau
+
+# en: Control in Lime
+item.banner.mystcraft_control.lime=Kontrolle in Hellgrün
+
+# en: Control in Magenta
+item.banner.mystcraft_control.magenta=Kontrolle in Magenta
+
+# en: Control in Orange
+item.banner.mystcraft_control.orange=Kontrolle in Orange
+
+# en: Control in Pink
+item.banner.mystcraft_control.pink=Kontrolle in Rosa
+
+# en: Control in Purple
+item.banner.mystcraft_control.purple=Kontrolle in Violett
+
+# en: Control in Red
+item.banner.mystcraft_control.red=Kontrolle in Rot
+
+# en: Control in Silver
+item.banner.mystcraft_control.silver=Kontrolle in Hellgrau
+
+# en: Control in White
+item.banner.mystcraft_control.white=Kontrolle in Weiß
+
+# en: Control in Yellow
+item.banner.mystcraft_control.yellow=Kontrolle in Gelb
+
+# en: Convey in Black
+item.banner.mystcraft_convey.black=Übermittlung in Schwarz
+
+# en: Convey in Blue
+item.banner.mystcraft_convey.blue=Übermittlung in Blau
+
+# en: Convey in Brown
+item.banner.mystcraft_convey.brown=Übermittlung in Braun
+
+# en: Convey in Cyan
+item.banner.mystcraft_convey.cyan=Übermittlung in Türkis
+
+# en: Convey in Gray
+item.banner.mystcraft_convey.gray=Übermittlung in Grau
+
+# en: Convey in Green
+item.banner.mystcraft_convey.green=Übermittlung in Grün
+
+# en: Convey in Light Blue
+item.banner.mystcraft_convey.lightBlue=Übermittlung in Hellblau
+
+# en: Convey in Lime
+item.banner.mystcraft_convey.lime=Übermittlung in Hellgrün
+
+# en: Convey in Magenta
+item.banner.mystcraft_convey.magenta=Übermittlung in Magenta
+
+# en: Convey in Orange
+item.banner.mystcraft_convey.orange=Übermittlung in Orange
+
+# en: Convey in Pink
+item.banner.mystcraft_convey.pink=Übermittlung in Rosa
+
+# en: Convey in Purple
+item.banner.mystcraft_convey.purple=Übermittlung in Violett
+
+# en: Convey in Red
+item.banner.mystcraft_convey.red=Übermittlung in Rot
+
+# en: Convey in Silver
+item.banner.mystcraft_convey.silver=Übermittlung in Hellgrau
+
+# en: Convey in White
+item.banner.mystcraft_convey.white=Übermittlung in Weiß
+
+# en: Convey in Yellow
+item.banner.mystcraft_convey.yellow=Übermittlung in Gelb
+
+# en: Creativity in Black
+item.banner.mystcraft_creativity.black=Kreativität in Schwarz
+
+# en: Creativity in Blue
+item.banner.mystcraft_creativity.blue=Kreativität in Blau
+
+# en: Creativity in Brown
+item.banner.mystcraft_creativity.brown=Kreativität in Braun
+
+# en: Creativity in Cyan
+item.banner.mystcraft_creativity.cyan=Kreativität in Türkis
+
+# en: Creativity in Gray
+item.banner.mystcraft_creativity.gray=Kreativität in Grau
+
+# en: Creativity in Green
+item.banner.mystcraft_creativity.green=Kreativität in Grün
+
+# en: Creativity in Light Blue
+item.banner.mystcraft_creativity.lightBlue=Kreativität in Hellblau
+
+# en: Creativity in Lime
+item.banner.mystcraft_creativity.lime=Kreativität in Hellgrün
+
+# en: Creativity in Magenta
+item.banner.mystcraft_creativity.magenta=Kreativität in Magenta
+
+# en: Creativity in Orange
+item.banner.mystcraft_creativity.orange=Kreativität in Orange
+
+# en: Creativity in Pink
+item.banner.mystcraft_creativity.pink=Kreativität in Rosa
+
+# en: Creativity in Purple
+item.banner.mystcraft_creativity.purple=Kreativität in Violett
+
+# en: Creativity in Red
+item.banner.mystcraft_creativity.red=Kreativität in Rot
+
+# en: Creativity in Silver
+item.banner.mystcraft_creativity.silver=Kreativität in Hellgrau
+
+# en: Creativity in White
+item.banner.mystcraft_creativity.white=Kreativität in Weiß
+
+# en: Creativity in Yellow
+item.banner.mystcraft_creativity.yellow=Kreativität in Gelb
+
+# en: Cycle in Black
+item.banner.mystcraft_cycle.black=Kreislauf in Schwarz
+
+# en: Cycle in Blue
+item.banner.mystcraft_cycle.blue=Kreislauf in Blau
+
+# en: Cycle in Brown
+item.banner.mystcraft_cycle.brown=Kreislauf in Braun
+
+# en: Cycle in Cyan
+item.banner.mystcraft_cycle.cyan=Kreislauf in Türkis
+
+# en: Cycle in Gray
+item.banner.mystcraft_cycle.gray=Kreislauf in Grau
+
+# en: Cycle in Green
+item.banner.mystcraft_cycle.green=Kreislauf in Grün
+
+# en: Cycle in Light Blue
+item.banner.mystcraft_cycle.lightBlue=Kreislauf in Hellblau
+
+# en: Cycle in Lime
+item.banner.mystcraft_cycle.lime=Kreislauf in Hellgrün
+
+# en: Cycle in Magenta
+item.banner.mystcraft_cycle.magenta=Kreislauf in Magenta
+
+# en: Cycle in Orange
+item.banner.mystcraft_cycle.orange=Kreislauf in Orange
+
+# en: Cycle in Pink
+item.banner.mystcraft_cycle.pink=Kreislauf in Rosa
+
+# en: Cycle in Purple
+item.banner.mystcraft_cycle.purple=Kreislauf in Violett
+
+# en: Cycle in Red
+item.banner.mystcraft_cycle.red=Kreislauf in Rot
+
+# en: Cycle in Silver
+item.banner.mystcraft_cycle.silver=Kreislauf in Hellgrau
+
+# en: Cycle in White
+item.banner.mystcraft_cycle.white=Kreislauf in Weiß
+
+# en: Cycle in Yellow
+item.banner.mystcraft_cycle.yellow=Kreislauf in Gelb
+
+# en: Dependence in Black
+item.banner.mystcraft_dependence.black=Abhängigkeit in Schwarz
+
+# en: Dependence in Blue
+item.banner.mystcraft_dependence.blue=Abhängigkeit in Blau
+
+# en: Dependence in Brown
+item.banner.mystcraft_dependence.brown=Abhängigkeit in Braun
+
+# en: Dependence in Cyan
+item.banner.mystcraft_dependence.cyan=Abhängigkeit in Türkis
+
+# en: Dependence in Gray
+item.banner.mystcraft_dependence.gray=Abhängigkeit in Grau
+
+# en: Dependence in Green
+item.banner.mystcraft_dependence.green=Abhängigkeit in Grün
+
+# en: Dependence in Light Blue
+item.banner.mystcraft_dependence.lightBlue=Abhängigkeit in Hellblau
+
+# en: Dependence in Lime
+item.banner.mystcraft_dependence.lime=Abhängigkeit in Hellgrün
+
+# en: Dependence in Magenta
+item.banner.mystcraft_dependence.magenta=Abhängigkeit in Magenta
+
+# en: Dependence in Orange
+item.banner.mystcraft_dependence.orange=Abhängigkeit in Orange
+
+# en: Dependence in Pink
+item.banner.mystcraft_dependence.pink=Abhängigkeit in Rosa
+
+# en: Dependence in Purple
+item.banner.mystcraft_dependence.purple=Abhängigkeit in Violett
+
+# en: Dependence in Red
+item.banner.mystcraft_dependence.red=Abhängigkeit in Rot
+
+# en: Dependence in Silver
+item.banner.mystcraft_dependence.silver=Abhängigkeit in Hellgrau
+
+# en: Dependence in White
+item.banner.mystcraft_dependence.white=Abhängigkeit in Weiß
+
+# en: Dependence in Yellow
+item.banner.mystcraft_dependence.yellow=Abhängigkeit in Gelb
+
+# en: Discover in Black
+item.banner.mystcraft_discover.black=Entdeckung in Schwarz
+
+# en: Discover in Blue
+item.banner.mystcraft_discover.blue=Entdeckung in Blau
+
+# en: Discover in Brown
+item.banner.mystcraft_discover.brown=Entdeckung in Braun
+
+# en: Discover in Cyan
+item.banner.mystcraft_discover.cyan=Entdeckung in Türkis
+
+# en: Discover in Gray
+item.banner.mystcraft_discover.gray=Entdeckung in Grau
+
+# en: Discover in Green
+item.banner.mystcraft_discover.green=Entdeckung in Grün
+
+# en: Discover in Light Blue
+item.banner.mystcraft_discover.lightBlue=Entdeckung in Hellblau
+
+# en: Discover in Lime
+item.banner.mystcraft_discover.lime=Entdeckung in Hellgrün
+
+# en: Discover in Magenta
+item.banner.mystcraft_discover.magenta=Entdeckung in Magenta
+
+# en: Discover in Orange
+item.banner.mystcraft_discover.orange=Entdeckung in Orange
+
+# en: Discover in Pink
+item.banner.mystcraft_discover.pink=Entdeckung in Rosa
+
+# en: Discover in Purple
+item.banner.mystcraft_discover.purple=Entdeckung in Violett
+
+# en: Discover in Red
+item.banner.mystcraft_discover.red=Entdeckung in Rot
+
+# en: Discover in Silver
+item.banner.mystcraft_discover.silver=Entdeckung in Hellgrau
+
+# en: Discover in White
+item.banner.mystcraft_discover.white=Entdeckung in Weiß
+
+# en: Discover in Yellow
+item.banner.mystcraft_discover.yellow=Entdeckung in Gelb
+
+# en: Dynamic in Black
+item.banner.mystcraft_dynamic.black=Dynamik in Schwarz
+
+# en: Dynamic in Blue
+item.banner.mystcraft_dynamic.blue=Dynamik in Blau
+
+# en: Dynamic in Brown
+item.banner.mystcraft_dynamic.brown=Dynamik in Braun
+
+# en: Dynamic in Cyan
+item.banner.mystcraft_dynamic.cyan=Dynamik in Türkis
+
+# en: Dynamic in Gray
+item.banner.mystcraft_dynamic.gray=Dynamik in Grau
+
+# en: Dynamic in Green
+item.banner.mystcraft_dynamic.green=Dynamik in Grün
+
+# en: Dynamic in Light Blue
+item.banner.mystcraft_dynamic.lightBlue=Dynamik in Hellblau
+
+# en: Dynamic in Lime
+item.banner.mystcraft_dynamic.lime=Dynamik in Hellgrün
+
+# en: Dynamic in Magenta
+item.banner.mystcraft_dynamic.magenta=Dynamik in Magenta
+
+# en: Dynamic in Orange
+item.banner.mystcraft_dynamic.orange=Dynamik in Orange
+
+# en: Dynamic in Pink
+item.banner.mystcraft_dynamic.pink=Dynamik in Rosa
+
+# en: Dynamic in Purple
+item.banner.mystcraft_dynamic.purple=Dynamik in Violett
+
+# en: Dynamic in Red
+item.banner.mystcraft_dynamic.red=Dynamik in Rot
+
+# en: Dynamic in Silver
+item.banner.mystcraft_dynamic.silver=Dynamik in Hellgrau
+
+# en: Dynamic in White
+item.banner.mystcraft_dynamic.white=Dynamik in Weiß
+
+# en: Dynamic in Yellow
+item.banner.mystcraft_dynamic.yellow=Dynamik in Gelb
+
+# en: Elevate in Black
+item.banner.mystcraft_elevate.black=Erhebung in Schwarz
+
+# en: Elevate in Blue
+item.banner.mystcraft_elevate.blue=Erhebung in Blau
+
+# en: Elevate in Brown
+item.banner.mystcraft_elevate.brown=Erhebung in Braun
+
+# en: Elevate in Cyan
+item.banner.mystcraft_elevate.cyan=Erhebung in Türkis
+
+# en: Elevate in Gray
+item.banner.mystcraft_elevate.gray=Erhebung in Grau
+
+# en: Elevate in Green
+item.banner.mystcraft_elevate.green=Erhebung in Grün
+
+# en: Elevate in Light Blue
+item.banner.mystcraft_elevate.lightBlue=Erhebung in Hellblau
+
+# en: Elevate in Lime
+item.banner.mystcraft_elevate.lime=Erhebung in Hellgrün
+
+# en: Elevate in Magenta
+item.banner.mystcraft_elevate.magenta=Erhebung in Magenta
+
+# en: Elevate in Orange
+item.banner.mystcraft_elevate.orange=Erhebung in Orange
+
+# en: Elevate in Pink
+item.banner.mystcraft_elevate.pink=Erhebung in Rosa
+
+# en: Elevate in Purple
+item.banner.mystcraft_elevate.purple=Erhebung in Violett
+
+# en: Elevate in Red
+item.banner.mystcraft_elevate.red=Erhebung in Rot
+
+# en: Elevate in Silver
+item.banner.mystcraft_elevate.silver=Erhebung in Hellgrau
+
+# en: Elevate in White
+item.banner.mystcraft_elevate.white=Erhebung in Weiß
+
+# en: Elevate in Yellow
+item.banner.mystcraft_elevate.yellow=Erhebung in Gelb
+
+# en: Encourage in Black
+item.banner.mystcraft_encourage.black=Ermutigung in Schwarz
+
+# en: Encourage in Blue
+item.banner.mystcraft_encourage.blue=Ermutigung in Blau
+
+# en: Encourage in Brown
+item.banner.mystcraft_encourage.brown=Ermutigung in Braun
+
+# en: Encourage in Cyan
+item.banner.mystcraft_encourage.cyan=Ermutigung in Türkis
+
+# en: Encourage in Gray
+item.banner.mystcraft_encourage.gray=Ermutigung in Grau
+
+# en: Encourage in Green
+item.banner.mystcraft_encourage.green=Ermutigung in Grün
+
+# en: Encourage in Light Blue
+item.banner.mystcraft_encourage.lightBlue=Ermutigung in Hellblau
+
+# en: Encourage in Lime
+item.banner.mystcraft_encourage.lime=Ermutigung in Hellgrün
+
+# en: Encourage in Magenta
+item.banner.mystcraft_encourage.magenta=Ermutigung in Magenta
+
+# en: Encourage in Orange
+item.banner.mystcraft_encourage.orange=Ermutigung in Orange
+
+# en: Encourage in Pink
+item.banner.mystcraft_encourage.pink=Ermutigung in Rosa
+
+# en: Encourage in Purple
+item.banner.mystcraft_encourage.purple=Ermutigung in Violett
+
+# en: Encourage in Red
+item.banner.mystcraft_encourage.red=Ermutigung in Rot
+
+# en: Encourage in Silver
+item.banner.mystcraft_encourage.silver=Ermutigung in Hellgrau
+
+# en: Encourage in White
+item.banner.mystcraft_encourage.white=Ermutigung in Weiß
+
+# en: Encourage in Yellow
+item.banner.mystcraft_encourage.yellow=Ermutigung in Gelb
+
+# en: Energy in Black
+item.banner.mystcraft_energy.black=Energie in Schwarz
+
+# en: Energy in Blue
+item.banner.mystcraft_energy.blue=Energie in Blau
+
+# en: Energy in Brown
+item.banner.mystcraft_energy.brown=Energie in Braun
+
+# en: Energy in Cyan
+item.banner.mystcraft_energy.cyan=Energie in Türkis
+
+# en: Energy in Gray
+item.banner.mystcraft_energy.gray=Energie in Grau
+
+# en: Energy in Green
+item.banner.mystcraft_energy.green=Energie in Grün
+
+# en: Energy in Light Blue
+item.banner.mystcraft_energy.lightBlue=Energie in Hellblau
+
+# en: Energy in Lime
+item.banner.mystcraft_energy.lime=Energie in Hellgrün
+
+# en: Energy in Magenta
+item.banner.mystcraft_energy.magenta=Energie in Magenta
+
+# en: Energy in Orange
+item.banner.mystcraft_energy.orange=Energie in Orange
+
+# en: Energy in Pink
+item.banner.mystcraft_energy.pink=Energie in Rosa
+
+# en: Energy in Purple
+item.banner.mystcraft_energy.purple=Energie in Violett
+
+# en: Energy in Red
+item.banner.mystcraft_energy.red=Energie in Rot
+
+# en: Energy in Silver
+item.banner.mystcraft_energy.silver=Energie in Hellgrau
+
+# en: Energy in White
+item.banner.mystcraft_energy.white=Energie in Weiß
+
+# en: Energy in Yellow
+item.banner.mystcraft_energy.yellow=Energie in Gelb
+
+# en: Entropy in Black
+item.banner.mystcraft_entropy.black=Entropie in Schwarz
+
+# en: Entropy in Blue
+item.banner.mystcraft_entropy.blue=Entropie in Blau
+
+# en: Entropy in Brown
+item.banner.mystcraft_entropy.brown=Entropie in Braun
+
+# en: Entropy in Cyan
+item.banner.mystcraft_entropy.cyan=Entropie in Türkis
+
+# en: Entropy in Gray
+item.banner.mystcraft_entropy.gray=Entropie in Grau
+
+# en: Entropy in Green
+item.banner.mystcraft_entropy.green=Entropie in Grün
+
+# en: Entropy in Light Blue
+item.banner.mystcraft_entropy.lightBlue=Entropie in Hellblau
+
+# en: Entropy in Lime
+item.banner.mystcraft_entropy.lime=Entropie in Hellgrün
+
+# en: Entropy in Magenta
+item.banner.mystcraft_entropy.magenta=Entropie in Magenta
+
+# en: Entropy in Orange
+item.banner.mystcraft_entropy.orange=Entropie in Orange
+
+# en: Entropy in Pink
+item.banner.mystcraft_entropy.pink=Entropie in Rosa
+
+# en: Entropy in Purple
+item.banner.mystcraft_entropy.purple=Entropie in Violett
+
+# en: Entropy in Red
+item.banner.mystcraft_entropy.red=Entropie in Rot
+
+# en: Entropy in Silver
+item.banner.mystcraft_entropy.silver=Entropie in Hellgrau
+
+# en: Entropy in White
+item.banner.mystcraft_entropy.white=Entropie in Weiß
+
+# en: Entropy in Yellow
+item.banner.mystcraft_entropy.yellow=Entropie in Gelb
+
+# en: Ethereal in Black
+item.banner.mystcraft_ethereal.black=Äther in Schwarz
+
+# en: Ethereal in Blue
+item.banner.mystcraft_ethereal.blue=Äther in Blau
+
+# en: Ethereal in Brown
+item.banner.mystcraft_ethereal.brown=Äther in Braun
+
+# en: Ethereal in Cyan
+item.banner.mystcraft_ethereal.cyan=Äther in Türkis
+
+# en: Ethereal in Gray
+item.banner.mystcraft_ethereal.gray=Äther in Grau
+
+# en: Ethereal in Green
+item.banner.mystcraft_ethereal.green=Äther in Grün
+
+# en: Ethereal in Light Blue
+item.banner.mystcraft_ethereal.lightBlue=Äther in Hellblau
+
+# en: Ethereal in Lime
+item.banner.mystcraft_ethereal.lime=Äther in Hellgrün
+
+# en: Ethereal in Magenta
+item.banner.mystcraft_ethereal.magenta=Äther in Magenta
+
+# en: Ethereal in Orange
+item.banner.mystcraft_ethereal.orange=Äther in Orange
+
+# en: Ethereal in Pink
+item.banner.mystcraft_ethereal.pink=Äther in Rosa
+
+# en: Ethereal in Purple
+item.banner.mystcraft_ethereal.purple=Äther in Violett
+
+# en: Ethereal in Red
+item.banner.mystcraft_ethereal.red=Äther in Rot
+
+# en: Ethereal in Silver
+item.banner.mystcraft_ethereal.silver=Äther in Hellgrau
+
+# en: Ethereal in White
+item.banner.mystcraft_ethereal.white=Äther in Weiß
+
+# en: Ethereal in Yellow
+item.banner.mystcraft_ethereal.yellow=Äther in Gelb
+
+# en: Exist in Black
+item.banner.mystcraft_exist.black=Dasein in Schwarz
+
+# en: Exist in Blue
+item.banner.mystcraft_exist.blue=Dasein in Blau
+
+# en: Exist in Brown
+item.banner.mystcraft_exist.brown=Dasein in Braun
+
+# en: Exist in Cyan
+item.banner.mystcraft_exist.cyan=Dasein in Türkis
+
+# en: Exist in Gray
+item.banner.mystcraft_exist.gray=Dasein in Grau
+
+# en: Exist in Green
+item.banner.mystcraft_exist.green=Dasein in Grün
+
+# en: Exist in Light Blue
+item.banner.mystcraft_exist.lightBlue=Dasein in Hellblau
+
+# en: Exist in Lime
+item.banner.mystcraft_exist.lime=Dasein in Hellgrün
+
+# en: Exist in Magenta
+item.banner.mystcraft_exist.magenta=Dasein in Magenta
+
+# en: Exist in Orange
+item.banner.mystcraft_exist.orange=Dasein in Orange
+
+# en: Exist in Pink
+item.banner.mystcraft_exist.pink=Dasein in Rosa
+
+# en: Exist in Purple
+item.banner.mystcraft_exist.purple=Dasein in Violett
+
+# en: Exist in Red
+item.banner.mystcraft_exist.red=Dasein in Rot
+
+# en: Exist in Silver
+item.banner.mystcraft_exist.silver=Dasein in Hellgrau
+
+# en: Exist in White
+item.banner.mystcraft_exist.white=Dasein in Weiß
+
+# en: Exist in Yellow
+item.banner.mystcraft_exist.yellow=Dasein in Gelb
+
+# en: Explore in Black
+item.banner.mystcraft_explore.black=Erkundung in Schwarz
+
+# en: Explore in Blue
+item.banner.mystcraft_explore.blue=Erkundung in Blau
+
+# en: Explore in Brown
+item.banner.mystcraft_explore.brown=Erkundung in Braun
+
+# en: Explore in Cyan
+item.banner.mystcraft_explore.cyan=Erkundung in Türkis
+
+# en: Explore in Gray
+item.banner.mystcraft_explore.gray=Erkundung in Grau
+
+# en: Explore in Green
+item.banner.mystcraft_explore.green=Erkundung in Grün
+
+# en: Explore in Light Blue
+item.banner.mystcraft_explore.lightBlue=Erkundung in Hellblau
+
+# en: Explore in Lime
+item.banner.mystcraft_explore.lime=Erkundung in Hellgrün
+
+# en: Explore in Magenta
+item.banner.mystcraft_explore.magenta=Erkundung in Magenta
+
+# en: Explore in Orange
+item.banner.mystcraft_explore.orange=Erkundung in Orange
+
+# en: Explore in Pink
+item.banner.mystcraft_explore.pink=Erkundung in Rosa
+
+# en: Explore in Purple
+item.banner.mystcraft_explore.purple=Erkundung in Violett
+
+# en: Explore in Red
+item.banner.mystcraft_explore.red=Erkundung in Rot
+
+# en: Explore in Silver
+item.banner.mystcraft_explore.silver=Erkundung in Hellgrau
+
+# en: Explore in White
+item.banner.mystcraft_explore.white=Erkundung in Weiß
+
+# en: Explore in Yellow
+item.banner.mystcraft_explore.yellow=Erkundung in Gelb
+
+# en: Flow in Black
+item.banner.mystcraft_flow.black=Fluss in Schwarz
+
+# en: Flow in Blue
+item.banner.mystcraft_flow.blue=Fluss in Blau
+
+# en: Flow in Brown
+item.banner.mystcraft_flow.brown=Fluss in Braun
+
+# en: Flow in Cyan
+item.banner.mystcraft_flow.cyan=Fluss in Türkis
+
+# en: Flow in Gray
+item.banner.mystcraft_flow.gray=Fluss in Grau
+
+# en: Flow in Green
+item.banner.mystcraft_flow.green=Fluss in Grün
+
+# en: Flow in Light Blue
+item.banner.mystcraft_flow.lightBlue=Fluss in Hellblau
+
+# en: Flow in Lime
+item.banner.mystcraft_flow.lime=Fluss in Hellgrün
+
+# en: Flow in Magenta
+item.banner.mystcraft_flow.magenta=Fluss in Magenta
+
+# en: Flow in Orange
+item.banner.mystcraft_flow.orange=Fluss in Orange
+
+# en: Flow in Pink
+item.banner.mystcraft_flow.pink=Fluss in Rosa
+
+# en: Flow in Purple
+item.banner.mystcraft_flow.purple=Fluss in Violett
+
+# en: Flow in Red
+item.banner.mystcraft_flow.red=Fluss in Rot
+
+# en: Flow in Silver
+item.banner.mystcraft_flow.silver=Fluss in Hellgrau
+
+# en: Flow in White
+item.banner.mystcraft_flow.white=Fluss in Weiß
+
+# en: Flow in Yellow
+item.banner.mystcraft_flow.yellow=Fluss in Gelb
+
+# en: Force in Black
+item.banner.mystcraft_force.black=Kraft in Schwarz
+
+# en: Force in Blue
+item.banner.mystcraft_force.blue=Kraft in Blau
+
+# en: Force in Brown
+item.banner.mystcraft_force.brown=Kraft in Braun
+
+# en: Force in Cyan
+item.banner.mystcraft_force.cyan=Kraft in Türkis
+
+# en: Force in Gray
+item.banner.mystcraft_force.gray=Kraft in Grau
+
+# en: Force in Green
+item.banner.mystcraft_force.green=Kraft in Grün
+
+# en: Force in Light Blue
+item.banner.mystcraft_force.lightBlue=Kraft in Hellblau
+
+# en: Force in Lime
+item.banner.mystcraft_force.lime=Kraft in Hellgrün
+
+# en: Force in Magenta
+item.banner.mystcraft_force.magenta=Kraft in Magenta
+
+# en: Force in Orange
+item.banner.mystcraft_force.orange=Kraft in Orange
+
+# en: Force in Pink
+item.banner.mystcraft_force.pink=Kraft in Rosa
+
+# en: Force in Purple
+item.banner.mystcraft_force.purple=Kraft in Violett
+
+# en: Force in Red
+item.banner.mystcraft_force.red=Kraft in Rot
+
+# en: Force in Silver
+item.banner.mystcraft_force.silver=Kraft in Hellgrau
+
+# en: Force in White
+item.banner.mystcraft_force.white=Kraft in Weiß
+
+# en: Force in Yellow
+item.banner.mystcraft_force.yellow=Kraft in Gelb
+
+# en: Form in Black
+item.banner.mystcraft_form.black=Form in Schwarz
+
+# en: Form in Blue
+item.banner.mystcraft_form.blue=Form in Blau
+
+# en: Form in Brown
+item.banner.mystcraft_form.brown=Form in Braun
+
+# en: Form in Cyan
+item.banner.mystcraft_form.cyan=Form in Türkis
+
+# en: Form in Gray
+item.banner.mystcraft_form.gray=Form in Grau
+
+# en: Form in Green
+item.banner.mystcraft_form.green=Form in Grün
+
+# en: Form in Light Blue
+item.banner.mystcraft_form.lightBlue=Form in Hellblau
+
+# en: Form in Lime
+item.banner.mystcraft_form.lime=Form in Hellgrün
+
+# en: Form in Magenta
+item.banner.mystcraft_form.magenta=Form in Magenta
+
+# en: Form in Orange
+item.banner.mystcraft_form.orange=Form in Orange
+
+# en: Form in Pink
+item.banner.mystcraft_form.pink=Form in Rosa
+
+# en: Form in Purple
+item.banner.mystcraft_form.purple=Form in Violett
+
+# en: Form in Red
+item.banner.mystcraft_form.red=Form in Rot
+
+# en: Form in Silver
+item.banner.mystcraft_form.silver=Form in Hellgrau
+
+# en: Form in White
+item.banner.mystcraft_form.white=Form in Weiß
+
+# en: Form in Yellow
+item.banner.mystcraft_form.yellow=Form in Gelb
+
+# en: Future in Black
+item.banner.mystcraft_future.black=Zukunft in Schwarz
+
+# en: Future in Blue
+item.banner.mystcraft_future.blue=Zukunft in Blau
+
+# en: Future in Brown
+item.banner.mystcraft_future.brown=Zukunft in Braun
+
+# en: Future in Cyan
+item.banner.mystcraft_future.cyan=Zukunft in Türkis
+
+# en: Future in Gray
+item.banner.mystcraft_future.gray=Zukunft in Grau
+
+# en: Future in Green
+item.banner.mystcraft_future.green=Zukunft in Grün
+
+# en: Future in Light Blue
+item.banner.mystcraft_future.lightBlue=Zukunft in Hellblau
+
+# en: Future in Lime
+item.banner.mystcraft_future.lime=Zukunft in Hellgrün
+
+# en: Future in Magenta
+item.banner.mystcraft_future.magenta=Zukunft in Magenta
+
+# en: Future in Orange
+item.banner.mystcraft_future.orange=Zukunft in Orange
+
+# en: Future in Pink
+item.banner.mystcraft_future.pink=Zukunft in Rosa
+
+# en: Future in Purple
+item.banner.mystcraft_future.purple=Zukunft in Violett
+
+# en: Future in Red
+item.banner.mystcraft_future.red=Zukunft in Rot
+
+# en: Future in Silver
+item.banner.mystcraft_future.silver=Zukunft in Hellgrau
+
+# en: Future in White
+item.banner.mystcraft_future.white=Zukunft in Weiß
+
+# en: Future in Yellow
+item.banner.mystcraft_future.yellow=Zukunft in Gelb
+
+# en: Growth in Black
+item.banner.mystcraft_growth.black=Wachstum in Schwarz
+
+# en: Growth in Blue
+item.banner.mystcraft_growth.blue=Wachstum in Blau
+
+# en: Growth in Brown
+item.banner.mystcraft_growth.brown=Wachstum in Braun
+
+# en: Growth in Cyan
+item.banner.mystcraft_growth.cyan=Wachstum in Türkis
+
+# en: Growth in Gray
+item.banner.mystcraft_growth.gray=Wachstum in Grau
+
+# en: Growth in Green
+item.banner.mystcraft_growth.green=Wachstum in Grün
+
+# en: Growth in Light Blue
+item.banner.mystcraft_growth.lightBlue=Wachstum in Hellblau
+
+# en: Growth in Lime
+item.banner.mystcraft_growth.lime=Wachstum in Hellgrün
+
+# en: Growth in Magenta
+item.banner.mystcraft_growth.magenta=Wachstum in Magenta
+
+# en: Growth in Orange
+item.banner.mystcraft_growth.orange=Wachstum in Orange
+
+# en: Growth in Pink
+item.banner.mystcraft_growth.pink=Wachstum in Rosa
+
+# en: Growth in Purple
+item.banner.mystcraft_growth.purple=Wachstum in Violett
+
+# en: Growth in Red
+item.banner.mystcraft_growth.red=Wachstum in Rot
+
+# en: Growth in Silver
+item.banner.mystcraft_growth.silver=Wachstum in Hellgrau
+
+# en: Growth in White
+item.banner.mystcraft_growth.white=Wachstum in Weiß
+
+# en: Growth in Yellow
+item.banner.mystcraft_growth.yellow=Wachstum in Gelb
+
+# en: Harmony in Black
+item.banner.mystcraft_harmony.black=Harmonie in Schwarz
+
+# en: Harmony in Blue
+item.banner.mystcraft_harmony.blue=Harmonie in Blau
+
+# en: Harmony in Brown
+item.banner.mystcraft_harmony.brown=Harmonie in Braun
+
+# en: Harmony in Cyan
+item.banner.mystcraft_harmony.cyan=Harmonie in Türkis
+
+# en: Harmony in Gray
+item.banner.mystcraft_harmony.gray=Harmonie in Grau
+
+# en: Harmony in Green
+item.banner.mystcraft_harmony.green=Harmonie in Grün
+
+# en: Harmony in Light Blue
+item.banner.mystcraft_harmony.lightBlue=Harmonie in Hellblau
+
+# en: Harmony in Lime
+item.banner.mystcraft_harmony.lime=Harmonie in Hellgrün
+
+# en: Harmony in Magenta
+item.banner.mystcraft_harmony.magenta=Harmonie in Magenta
+
+# en: Harmony in Orange
+item.banner.mystcraft_harmony.orange=Harmonie in Orange
+
+# en: Harmony in Pink
+item.banner.mystcraft_harmony.pink=Harmonie in Rosa
+
+# en: Harmony in Purple
+item.banner.mystcraft_harmony.purple=Harmonie in Violett
+
+# en: Harmony in Red
+item.banner.mystcraft_harmony.red=Harmonie in Rot
+
+# en: Harmony in Silver
+item.banner.mystcraft_harmony.silver=Harmonie in Hellgrau
+
+# en: Harmony in White
+item.banner.mystcraft_harmony.white=Harmonie in Weiß
+
+# en: Harmony in Yellow
+item.banner.mystcraft_harmony.yellow=Harmonie in Gelb
+
+# en: Honor in Black
+item.banner.mystcraft_honor.black=Ehre in Schwarz
+
+# en: Honor in Blue
+item.banner.mystcraft_honor.blue=Ehre in Blau
+
+# en: Honor in Brown
+item.banner.mystcraft_honor.brown=Ehre in Braun
+
+# en: Honor in Cyan
+item.banner.mystcraft_honor.cyan=Ehre in Türkis
+
+# en: Honor in Gray
+item.banner.mystcraft_honor.gray=Ehre in Grau
+
+# en: Honor in Green
+item.banner.mystcraft_honor.green=Ehre in Grün
+
+# en: Honor in Light Blue
+item.banner.mystcraft_honor.lightBlue=Ehre in Hellblau
+
+# en: Honor in Lime
+item.banner.mystcraft_honor.lime=Ehre in Hellgrün
+
+# en: Honor in Magenta
+item.banner.mystcraft_honor.magenta=Ehre in Magenta
+
+# en: Honor in Orange
+item.banner.mystcraft_honor.orange=Ehre in Orange
+
+# en: Honor in Pink
+item.banner.mystcraft_honor.pink=Ehre in Rosa
+
+# en: Honor in Purple
+item.banner.mystcraft_honor.purple=Ehre in Violett
+
+# en: Honor in Red
+item.banner.mystcraft_honor.red=Ehre in Rot
+
+# en: Honor in Silver
+item.banner.mystcraft_honor.silver=Ehre in Hellgrau
+
+# en: Honor in White
+item.banner.mystcraft_honor.white=Ehre in Weiß
+
+# en: Honor in Yellow
+item.banner.mystcraft_honor.yellow=Ehre in Gelb
+
+# en: Image in Black
+item.banner.mystcraft_image.black=Bild in Schwarz
+
+# en: Image in Blue
+item.banner.mystcraft_image.blue=Bild in Blau
+
+# en: Image in Brown
+item.banner.mystcraft_image.brown=Bild in Braun
+
+# en: Image in Cyan
+item.banner.mystcraft_image.cyan=Bild in Türkis
+
+# en: Image in Gray
+item.banner.mystcraft_image.gray=Bild in Grau
+
+# en: Image in Green
+item.banner.mystcraft_image.green=Bild in Grün
+
+# en: Image in Light Blue
+item.banner.mystcraft_image.lightBlue=Bild in Hellblau
+
+# en: Image in Lime
+item.banner.mystcraft_image.lime=Bild in Hellgrün
+
+# en: Image in Magenta
+item.banner.mystcraft_image.magenta=Bild in Magenta
+
+# en: Image in Orange
+item.banner.mystcraft_image.orange=Bild in Orange
+
+# en: Image in Pink
+item.banner.mystcraft_image.pink=Bild in Rosa
+
+# en: Image in Purple
+item.banner.mystcraft_image.purple=Bild in Violett
+
+# en: Image in Red
+item.banner.mystcraft_image.red=Bild in Rot
+
+# en: Image in Silver
+item.banner.mystcraft_image.silver=Bild in Hellgrau
+
+# en: Image in White
+item.banner.mystcraft_image.white=Bild in Weiß
+
+# en: Image in Yellow
+item.banner.mystcraft_image.yellow=Bild in Gelb
+
+# en: Infinite in Black
+item.banner.mystcraft_infinite.black=Unendlichkeit in Schwarz
+
+# en: Infinite in Blue
+item.banner.mystcraft_infinite.blue=Unendlichkeit in Blau
+
+# en: Infinite in Brown
+item.banner.mystcraft_infinite.brown=Unendlichkeit in Braun
+
+# en: Infinite in Cyan
+item.banner.mystcraft_infinite.cyan=Unendlichkeit in Türkis
+
+# en: Infinite in Gray
+item.banner.mystcraft_infinite.gray=Unendlichkeit in Grau
+
+# en: Infinite in Green
+item.banner.mystcraft_infinite.green=Unendlichkeit in Grün
+
+# en: Infinite in Light Blue
+item.banner.mystcraft_infinite.lightBlue=Unendlichkeit in Hellblau
+
+# en: Infinite in Lime
+item.banner.mystcraft_infinite.lime=Unendlichkeit in Hellgrün
+
+# en: Infinite in Magenta
+item.banner.mystcraft_infinite.magenta=Unendlichkeit in Magenta
+
+# en: Infinite in Orange
+item.banner.mystcraft_infinite.orange=Unendlichkeit in Orange
+
+# en: Infinite in Pink
+item.banner.mystcraft_infinite.pink=Unendlichkeit in Rosa
+
+# en: Infinite in Purple
+item.banner.mystcraft_infinite.purple=Unendlichkeit in Violett
+
+# en: Infinite in Red
+item.banner.mystcraft_infinite.red=Unendlichkeit in Rot
+
+# en: Infinite in Silver
+item.banner.mystcraft_infinite.silver=Unendlichkeit in Hellgrau
+
+# en: Infinite in White
+item.banner.mystcraft_infinite.white=Unendlichkeit in Weiß
+
+# en: Infinite in Yellow
+item.banner.mystcraft_infinite.yellow=Unendlichkeit in Gelb
+
+# en: Inhibit in Black
+item.banner.mystcraft_inhibit.black=Hemmung in Schwarz
+
+# en: Inhibit in Blue
+item.banner.mystcraft_inhibit.blue=Hemmung in Blau
+
+# en: Inhibit in Brown
+item.banner.mystcraft_inhibit.brown=Hemmung in Braun
+
+# en: Inhibit in Cyan
+item.banner.mystcraft_inhibit.cyan=Hemmung in Türkis
+
+# en: Inhibit in Gray
+item.banner.mystcraft_inhibit.gray=Hemmung in Grau
+
+# en: Inhibit in Green
+item.banner.mystcraft_inhibit.green=Hemmung in Grün
+
+# en: Inhibit in Light Blue
+item.banner.mystcraft_inhibit.lightBlue=Hemmung in Hellblau
+
+# en: Inhibit in Lime
+item.banner.mystcraft_inhibit.lime=Hemmung in Hellgrün
+
+# en: Inhibit in Magenta
+item.banner.mystcraft_inhibit.magenta=Hemmung in Magenta
+
+# en: Inhibit in Orange
+item.banner.mystcraft_inhibit.orange=Hemmung in Orange
+
+# en: Inhibit in Pink
+item.banner.mystcraft_inhibit.pink=Hemmung in Rosa
+
+# en: Inhibit in Purple
+item.banner.mystcraft_inhibit.purple=Hemmung in Violett
+
+# en: Inhibit in Red
+item.banner.mystcraft_inhibit.red=Hemmung in Rot
+
+# en: Inhibit in Silver
+item.banner.mystcraft_inhibit.silver=Hemmung in Hellgrau
+
+# en: Inhibit in White
+item.banner.mystcraft_inhibit.white=Hemmung in Weiß
+
+# en: Inhibit in Yellow
+item.banner.mystcraft_inhibit.yellow=Hemmung in Gelb
+
+# en: Intelligence in Black
+item.banner.mystcraft_intelligence.black=Intelligenz in Schwarz
+
+# en: Intelligence in Blue
+item.banner.mystcraft_intelligence.blue=Intelligenz in Blau
+
+# en: Intelligence in Brown
+item.banner.mystcraft_intelligence.brown=Intelligenz in Braun
+
+# en: Intelligence in Cyan
+item.banner.mystcraft_intelligence.cyan=Intelligenz in Türkis
+
+# en: Intelligence in Gray
+item.banner.mystcraft_intelligence.gray=Intelligenz in Grau
+
+# en: Intelligence in Green
+item.banner.mystcraft_intelligence.green=Intelligenz in Grün
+
+# en: Intelligence in Light Blue
+item.banner.mystcraft_intelligence.lightBlue=Intelligenz in Hellblau
+
+# en: Intelligence in Lime
+item.banner.mystcraft_intelligence.lime=Intelligenz in Hellgrün
+
+# en: Intelligence in Magenta
+item.banner.mystcraft_intelligence.magenta=Intelligenz in Magenta
+
+# en: Intelligence in Orange
+item.banner.mystcraft_intelligence.orange=Intelligenz in Orange
+
+# en: Intelligence in Pink
+item.banner.mystcraft_intelligence.pink=Intelligenz in Rosa
+
+# en: Intelligence in Purple
+item.banner.mystcraft_intelligence.purple=Intelligenz in Violett
+
+# en: Intelligence in Red
+item.banner.mystcraft_intelligence.red=Intelligenz in Rot
+
+# en: Intelligence in Silver
+item.banner.mystcraft_intelligence.silver=Intelligenz in Hellgrau
+
+# en: Intelligence in White
+item.banner.mystcraft_intelligence.white=Intelligenz in Weiß
+
+# en: Intelligence in Yellow
+item.banner.mystcraft_intelligence.yellow=Intelligenz in Gelb
+
+# en: Love in Black
+item.banner.mystcraft_love.black=Liebe in Schwarz
+
+# en: Love in Blue
+item.banner.mystcraft_love.blue=Liebe in Blau
+
+# en: Love in Brown
+item.banner.mystcraft_love.brown=Liebe in Braun
+
+# en: Love in Cyan
+item.banner.mystcraft_love.cyan=Liebe in Türkis
+
+# en: Love in Gray
+item.banner.mystcraft_love.gray=Liebe in Grau
+
+# en: Love in Green
+item.banner.mystcraft_love.green=Liebe in Grün
+
+# en: Love in Light Blue
+item.banner.mystcraft_love.lightBlue=Liebe in Hellblau
+
+# en: Love in Lime
+item.banner.mystcraft_love.lime=Liebe in Hellgrün
+
+# en: Love in Magenta
+item.banner.mystcraft_love.magenta=Liebe in Magenta
+
+# en: Love in Orange
+item.banner.mystcraft_love.orange=Liebe in Orange
+
+# en: Love in Pink
+item.banner.mystcraft_love.pink=Liebe in Rosa
+
+# en: Love in Purple
+item.banner.mystcraft_love.purple=Liebe in Violett
+
+# en: Love in Red
+item.banner.mystcraft_love.red=Liebe in Rot
+
+# en: Love in Silver
+item.banner.mystcraft_love.silver=Liebe in Hellgrau
+
+# en: Love in White
+item.banner.mystcraft_love.white=Liebe in Weiß
+
+# en: Love in Yellow
+item.banner.mystcraft_love.yellow=Liebe in Gelb
+
+# en: Machine in Black
+item.banner.mystcraft_machine.black=Maschine in Schwarz
+
+# en: Machine in Blue
+item.banner.mystcraft_machine.blue=Maschine in Blau
+
+# en: Machine in Brown
+item.banner.mystcraft_machine.brown=Maschine in Braun
+
+# en: Machine in Cyan
+item.banner.mystcraft_machine.cyan=Maschine in Türkis
+
+# en: Machine in Gray
+item.banner.mystcraft_machine.gray=Maschine in Grau
+
+# en: Machine in Green
+item.banner.mystcraft_machine.green=Maschine in Grün
+
+# en: Machine in Light Blue
+item.banner.mystcraft_machine.lightBlue=Maschine in Hellblau
+
+# en: Machine in Lime
+item.banner.mystcraft_machine.lime=Maschine in Hellgrün
+
+# en: Machine in Magenta
+item.banner.mystcraft_machine.magenta=Maschine in Magenta
+
+# en: Machine in Orange
+item.banner.mystcraft_machine.orange=Maschine in Orange
+
+# en: Machine in Pink
+item.banner.mystcraft_machine.pink=Maschine in Rosa
+
+# en: Machine in Purple
+item.banner.mystcraft_machine.purple=Maschine in Violett
+
+# en: Machine in Red
+item.banner.mystcraft_machine.red=Maschine in Rot
+
+# en: Machine in Silver
+item.banner.mystcraft_machine.silver=Maschine in Hellgrau
+
+# en: Machine in White
+item.banner.mystcraft_machine.white=Maschine in Weiß
+
+# en: Machine in Yellow
+item.banner.mystcraft_machine.yellow=Maschine in Gelb
+
+# en: Merge in Black
+item.banner.mystcraft_merge.black=Verschmelzung in Schwarz
+
+# en: Merge in Blue
+item.banner.mystcraft_merge.blue=Verschmelzung in Blau
+
+# en: Merge in Brown
+item.banner.mystcraft_merge.brown=Verschmelzung in Braun
+
+# en: Merge in Cyan
+item.banner.mystcraft_merge.cyan=Verschmelzung in Türkis
+
+# en: Merge in Gray
+item.banner.mystcraft_merge.gray=Verschmelzung in Grau
+
+# en: Merge in Green
+item.banner.mystcraft_merge.green=Verschmelzung in Grün
+
+# en: Merge in Light Blue
+item.banner.mystcraft_merge.lightBlue=Verschmelzung in Hellblau
+
+# en: Merge in Lime
+item.banner.mystcraft_merge.lime=Verschmelzung in Hellgrün
+
+# en: Merge in Magenta
+item.banner.mystcraft_merge.magenta=Verschmelzung in Magenta
+
+# en: Merge in Orange
+item.banner.mystcraft_merge.orange=Verschmelzung in Orange
+
+# en: Merge in Pink
+item.banner.mystcraft_merge.pink=Verschmelzung in Rosa
+
+# en: Merge in Purple
+item.banner.mystcraft_merge.purple=Verschmelzung in Violett
+
+# en: Merge in Red
+item.banner.mystcraft_merge.red=Verschmelzung in Rot
+
+# en: Merge in Silver
+item.banner.mystcraft_merge.silver=Verschmelzung in Hellgrau
+
+# en: Merge in White
+item.banner.mystcraft_merge.white=Verschmelzung in Weiß
+
+# en: Merge in Yellow
+item.banner.mystcraft_merge.yellow=Verschmelzung in Gelb
+
+# en: Momentum in Black
+item.banner.mystcraft_momentum.black=Schwung in Schwarz
+
+# en: Momentum in Blue
+item.banner.mystcraft_momentum.blue=Schwung in Blau
+
+# en: Momentum in Brown
+item.banner.mystcraft_momentum.brown=Schwung in Braun
+
+# en: Momentum in Cyan
+item.banner.mystcraft_momentum.cyan=Schwung in Türkis
+
+# en: Momentum in Gray
+item.banner.mystcraft_momentum.gray=Schwung in Grau
+
+# en: Momentum in Green
+item.banner.mystcraft_momentum.green=Schwung in Grün
+
+# en: Momentum in Light Blue
+item.banner.mystcraft_momentum.lightBlue=Schwung in Hellblau
+
+# en: Momentum in Lime
+item.banner.mystcraft_momentum.lime=Schwung in Hellgrün
+
+# en: Momentum in Magenta
+item.banner.mystcraft_momentum.magenta=Schwung in Magenta
+
+# en: Momentum in Orange
+item.banner.mystcraft_momentum.orange=Schwung in Orange
+
+# en: Momentum in Pink
+item.banner.mystcraft_momentum.pink=Schwung in Rosa
+
+# en: Momentum in Purple
+item.banner.mystcraft_momentum.purple=Schwung in Violett
+
+# en: Momentum in Red
+item.banner.mystcraft_momentum.red=Schwung in Rot
+
+# en: Momentum in Silver
+item.banner.mystcraft_momentum.silver=Schwung in Hellgrau
+
+# en: Momentum in White
+item.banner.mystcraft_momentum.white=Schwung in Weiß
+
+# en: Momentum in Yellow
+item.banner.mystcraft_momentum.yellow=Schwung in Gelb
+
+# en: Motion in Black
+item.banner.mystcraft_motion.black=Bewegung in Schwarz
+
+# en: Motion in Blue
+item.banner.mystcraft_motion.blue=Bewegung in Blau
+
+# en: Motion in Brown
+item.banner.mystcraft_motion.brown=Bewegung in Braun
+
+# en: Motion in Cyan
+item.banner.mystcraft_motion.cyan=Bewegung in Türkis
+
+# en: Motion in Gray
+item.banner.mystcraft_motion.gray=Bewegung in Grau
+
+# en: Motion in Green
+item.banner.mystcraft_motion.green=Bewegung in Grün
+
+# en: Motion in Light Blue
+item.banner.mystcraft_motion.lightBlue=Bewegung in Hellblau
+
+# en: Motion in Lime
+item.banner.mystcraft_motion.lime=Bewegung in Hellgrün
+
+# en: Motion in Magenta
+item.banner.mystcraft_motion.magenta=Bewegung in Magenta
+
+# en: Motion in Orange
+item.banner.mystcraft_motion.orange=Bewegung in Orange
+
+# en: Motion in Pink
+item.banner.mystcraft_motion.pink=Bewegung in Rosa
+
+# en: Motion in Purple
+item.banner.mystcraft_motion.purple=Bewegung in Violett
+
+# en: Motion in Red
+item.banner.mystcraft_motion.red=Bewegung in Rot
+
+# en: Motion in Silver
+item.banner.mystcraft_motion.silver=Bewegung in Hellgrau
+
+# en: Motion in White
+item.banner.mystcraft_motion.white=Bewegung in Weiß
+
+# en: Motion in Yellow
+item.banner.mystcraft_motion.yellow=Bewegung in Gelb
+
+# en: Mutual in Black
+item.banner.mystcraft_mutual.black=Gegenseitigkeit in Schwarz
+
+# en: Mutual in Blue
+item.banner.mystcraft_mutual.blue=Gegenseitigkeit in Blau
+
+# en: Mutual in Brown
+item.banner.mystcraft_mutual.brown=Gegenseitigkeit in Braun
+
+# en: Mutual in Cyan
+item.banner.mystcraft_mutual.cyan=Gegenseitigkeit in Türkis
+
+# en: Mutual in Gray
+item.banner.mystcraft_mutual.gray=Gegenseitigkeit in Grau
+
+# en: Mutual in Green
+item.banner.mystcraft_mutual.green=Gegenseitigkeit in Grün
+
+# en: Mutual in Light Blue
+item.banner.mystcraft_mutual.lightBlue=Gegenseitigkeit in Hellblau
+
+# en: Mutual in Lime
+item.banner.mystcraft_mutual.lime=Gegenseitigkeit in Hellgrün
+
+# en: Mutual in Magenta
+item.banner.mystcraft_mutual.magenta=Gegenseitigkeit in Magenta
+
+# en: Mutual in Orange
+item.banner.mystcraft_mutual.orange=Gegenseitigkeit in Orange
+
+# en: Mutual in Pink
+item.banner.mystcraft_mutual.pink=Gegenseitigkeit in Rosa
+
+# en: Mutual in Purple
+item.banner.mystcraft_mutual.purple=Gegenseitigkeit in Violett
+
+# en: Mutual in Red
+item.banner.mystcraft_mutual.red=Gegenseitigkeit in Rot
+
+# en: Mutual in Silver
+item.banner.mystcraft_mutual.silver=Gegenseitigkeit in Hellgrau
+
+# en: Mutual in White
+item.banner.mystcraft_mutual.white=Gegenseitigkeit in Weiß
+
+# en: Mutual in Yellow
+item.banner.mystcraft_mutual.yellow=Gegenseitigkeit in Gelb
+
+# en: Nature in Black
+item.banner.mystcraft_nature.black=Natur in Schwarz
+
+# en: Nature in Blue
+item.banner.mystcraft_nature.blue=Natur in Blau
+
+# en: Nature in Brown
+item.banner.mystcraft_nature.brown=Natur in Braun
+
+# en: Nature in Cyan
+item.banner.mystcraft_nature.cyan=Natur in Türkis
+
+# en: Nature in Gray
+item.banner.mystcraft_nature.gray=Natur in Grau
+
+# en: Nature in Green
+item.banner.mystcraft_nature.green=Natur in Grün
+
+# en: Nature in Light Blue
+item.banner.mystcraft_nature.lightBlue=Natur in Hellblau
+
+# en: Nature in Lime
+item.banner.mystcraft_nature.lime=Natur in Hellgrün
+
+# en: Nature in Magenta
+item.banner.mystcraft_nature.magenta=Natur in Magenta
+
+# en: Nature in Orange
+item.banner.mystcraft_nature.orange=Natur in Orange
+
+# en: Nature in Pink
+item.banner.mystcraft_nature.pink=Natur in Rosa
+
+# en: Nature in Purple
+item.banner.mystcraft_nature.purple=Natur in Violett
+
+# en: Nature in Red
+item.banner.mystcraft_nature.red=Natur in Rot
+
+# en: Nature in Silver
+item.banner.mystcraft_nature.silver=Natur in Hellgrau
+
+# en: Nature in White
+item.banner.mystcraft_nature.white=Natur in Weiß
+
+# en: Nature in Yellow
+item.banner.mystcraft_nature.yellow=Natur in Gelb
+
+# en: Nurture in Black
+item.banner.mystcraft_nurture.black=Fürsorge in Schwarz
+
+# en: Nurture in Blue
+item.banner.mystcraft_nurture.blue=Fürsorge in Blau
+
+# en: Nurture in Brown
+item.banner.mystcraft_nurture.brown=Fürsorge in Braun
+
+# en: Nurture in Cyan
+item.banner.mystcraft_nurture.cyan=Fürsorge in Türkis
+
+# en: Nurture in Gray
+item.banner.mystcraft_nurture.gray=Fürsorge in Grau
+
+# en: Nurture in Green
+item.banner.mystcraft_nurture.green=Fürsorge in Grün
+
+# en: Nurture in Light Blue
+item.banner.mystcraft_nurture.lightBlue=Fürsorge in Hellblau
+
+# en: Nurture in Lime
+item.banner.mystcraft_nurture.lime=Fürsorge in Hellgrün
+
+# en: Nurture in Magenta
+item.banner.mystcraft_nurture.magenta=Fürsorge in Magenta
+
+# en: Nurture in Orange
+item.banner.mystcraft_nurture.orange=Fürsorge in Orange
+
+# en: Nurture in Pink
+item.banner.mystcraft_nurture.pink=Fürsorge in Rosa
+
+# en: Nurture in Purple
+item.banner.mystcraft_nurture.purple=Fürsorge in Violett
+
+# en: Nurture in Red
+item.banner.mystcraft_nurture.red=Fürsorge in Rot
+
+# en: Nurture in Silver
+item.banner.mystcraft_nurture.silver=Fürsorge in Hellgrau
+
+# en: Nurture in White
+item.banner.mystcraft_nurture.white=Fürsorge in Weiß
+
+# en: Nurture in Yellow
+item.banner.mystcraft_nurture.yellow=Fürsorge in Gelb
+
+# en: Order in Black
+item.banner.mystcraft_order.black=Ordnung in Schwarz
+
+# en: Order in Blue
+item.banner.mystcraft_order.blue=Ordnung in Blau
+
+# en: Order in Brown
+item.banner.mystcraft_order.brown=Ordnung in Braun
+
+# en: Order in Cyan
+item.banner.mystcraft_order.cyan=Ordnung in Türkis
+
+# en: Order in Gray
+item.banner.mystcraft_order.gray=Ordnung in Grau
+
+# en: Order in Green
+item.banner.mystcraft_order.green=Ordnung in Grün
+
+# en: Order in Light Blue
+item.banner.mystcraft_order.lightBlue=Ordnung in Hellblau
+
+# en: Order in Lime
+item.banner.mystcraft_order.lime=Ordnung in Hellgrün
+
+# en: Order in Magenta
+item.banner.mystcraft_order.magenta=Ordnung in Magenta
+
+# en: Order in Orange
+item.banner.mystcraft_order.orange=Ordnung in Orange
+
+# en: Order in Pink
+item.banner.mystcraft_order.pink=Ordnung in Rosa
+
+# en: Order in Purple
+item.banner.mystcraft_order.purple=Ordnung in Violett
+
+# en: Order in Red
+item.banner.mystcraft_order.red=Ordnung in Rot
+
+# en: Order in Silver
+item.banner.mystcraft_order.silver=Ordnung in Hellgrau
+
+# en: Order in White
+item.banner.mystcraft_order.white=Ordnung in Weiß
+
+# en: Order in Yellow
+item.banner.mystcraft_order.yellow=Ordnung in Gelb
+
+# en: Possibility in Black
+item.banner.mystcraft_possibility.black=Möglichkeit in Schwarz
+
+# en: Possibility in Blue
+item.banner.mystcraft_possibility.blue=Möglichkeit in Blau
+
+# en: Possibility in Brown
+item.banner.mystcraft_possibility.brown=Möglichkeit in Braun
+
+# en: Possibility in Cyan
+item.banner.mystcraft_possibility.cyan=Möglichkeit in Türkis
+
+# en: Possibility in Gray
+item.banner.mystcraft_possibility.gray=Möglichkeit in Grau
+
+# en: Possibility in Green
+item.banner.mystcraft_possibility.green=Möglichkeit in Grün
+
+# en: Possibility in Light Blue
+item.banner.mystcraft_possibility.lightBlue=Möglichkeit in Hellblau
+
+# en: Possibility in Lime
+item.banner.mystcraft_possibility.lime=Möglichkeit in Hellgrün
+
+# en: Possibility in Magenta
+item.banner.mystcraft_possibility.magenta=Möglichkeit in Magenta
+
+# en: Possibility in Orange
+item.banner.mystcraft_possibility.orange=Möglichkeit in Orange
+
+# en: Possibility in Pink
+item.banner.mystcraft_possibility.pink=Möglichkeit in Rosa
+
+# en: Possibility in Purple
+item.banner.mystcraft_possibility.purple=Möglichkeit in Violett
+
+# en: Possibility in Red
+item.banner.mystcraft_possibility.red=Möglichkeit in Rot
+
+# en: Possibility in Silver
+item.banner.mystcraft_possibility.silver=Möglichkeit in Hellgrau
+
+# en: Possibility in White
+item.banner.mystcraft_possibility.white=Möglichkeit in Weiß
+
+# en: Possibility in Yellow
+item.banner.mystcraft_possibility.yellow=Möglichkeit in Gelb
+
+# en: Power in Black
+item.banner.mystcraft_power.black=Macht in Schwarz
+
+# en: Power in Blue
+item.banner.mystcraft_power.blue=Macht in Blau
+
+# en: Power in Brown
+item.banner.mystcraft_power.brown=Macht in Braun
+
+# en: Power in Cyan
+item.banner.mystcraft_power.cyan=Macht in Türkis
+
+# en: Power in Gray
+item.banner.mystcraft_power.gray=Macht in Grau
+
+# en: Power in Green
+item.banner.mystcraft_power.green=Macht in Grün
+
+# en: Power in Light Blue
+item.banner.mystcraft_power.lightBlue=Macht in Hellblau
+
+# en: Power in Lime
+item.banner.mystcraft_power.lime=Macht in Hellgrün
+
+# en: Power in Magenta
+item.banner.mystcraft_power.magenta=Macht in Magenta
+
+# en: Power in Orange
+item.banner.mystcraft_power.orange=Macht in Orange
+
+# en: Power in Pink
+item.banner.mystcraft_power.pink=Macht in Rosa
+
+# en: Power in Purple
+item.banner.mystcraft_power.purple=Macht in Violett
+
+# en: Power in Red
+item.banner.mystcraft_power.red=Macht in Rot
+
+# en: Power in Silver
+item.banner.mystcraft_power.silver=Macht in Hellgrau
+
+# en: Power in White
+item.banner.mystcraft_power.white=Macht in Weiß
+
+# en: Power in Yellow
+item.banner.mystcraft_power.yellow=Macht in Gelb
+
+# en: Question in Black
+item.banner.mystcraft_question.black=Frage in Schwarz
+
+# en: Question in Blue
+item.banner.mystcraft_question.blue=Frage in Blau
+
+# en: Question in Brown
+item.banner.mystcraft_question.brown=Frage in Braun
+
+# en: Question in Cyan
+item.banner.mystcraft_question.cyan=Frage in Türkis
+
+# en: Question in Gray
+item.banner.mystcraft_question.gray=Frage in Grau
+
+# en: Question in Green
+item.banner.mystcraft_question.green=Frage in Grün
+
+# en: Question in Light Blue
+item.banner.mystcraft_question.lightBlue=Frage in Hellblau
+
+# en: Question in Lime
+item.banner.mystcraft_question.lime=Frage in Hellgrün
+
+# en: Question in Magenta
+item.banner.mystcraft_question.magenta=Frage in Magenta
+
+# en: Question in Orange
+item.banner.mystcraft_question.orange=Frage in Orange
+
+# en: Question in Pink
+item.banner.mystcraft_question.pink=Frage in Rosa
+
+# en: Question in Purple
+item.banner.mystcraft_question.purple=Frage in Violett
+
+# en: Question in Red
+item.banner.mystcraft_question.red=Frage in Rot
+
+# en: Question in Silver
+item.banner.mystcraft_question.silver=Frage in Hellgrau
+
+# en: Question in White
+item.banner.mystcraft_question.white=Frage in Weiß
+
+# en: Question in Yellow
+item.banner.mystcraft_question.yellow=Frage in Gelb
+
+# en: Rebirth in Black
+item.banner.mystcraft_rebirth.black=Wiedergeburt in Schwarz
+
+# en: Rebirth in Blue
+item.banner.mystcraft_rebirth.blue=Wiedergeburt in Blau
+
+# en: Rebirth in Brown
+item.banner.mystcraft_rebirth.brown=Wiedergeburt in Braun
+
+# en: Rebirth in Cyan
+item.banner.mystcraft_rebirth.cyan=Wiedergeburt in Türkis
+
+# en: Rebirth in Gray
+item.banner.mystcraft_rebirth.gray=Wiedergeburt in Grau
+
+# en: Rebirth in Green
+item.banner.mystcraft_rebirth.green=Wiedergeburt in Grün
+
+# en: Rebirth in Light Blue
+item.banner.mystcraft_rebirth.lightBlue=Wiedergeburt in Hellblau
+
+# en: Rebirth in Lime
+item.banner.mystcraft_rebirth.lime=Wiedergeburt in Hellgrün
+
+# en: Rebirth in Magenta
+item.banner.mystcraft_rebirth.magenta=Wiedergeburt in Magenta
+
+# en: Rebirth in Orange
+item.banner.mystcraft_rebirth.orange=Wiedergeburt in Orange
+
+# en: Rebirth in Pink
+item.banner.mystcraft_rebirth.pink=Wiedergeburt in Rosa
+
+# en: Rebirth in Purple
+item.banner.mystcraft_rebirth.purple=Wiedergeburt in Violett
+
+# en: Rebirth in Red
+item.banner.mystcraft_rebirth.red=Wiedergeburt in Rot
+
+# en: Rebirth in Silver
+item.banner.mystcraft_rebirth.silver=Wiedergeburt in Hellgrau
+
+# en: Rebirth in White
+item.banner.mystcraft_rebirth.white=Wiedergeburt in Weiß
+
+# en: Rebirth in Yellow
+item.banner.mystcraft_rebirth.yellow=Wiedergeburt in Gelb
+
+# en: Remember in Black
+item.banner.mystcraft_remember.black=Erinnerung in Schwarz
+
+# en: Remember in Blue
+item.banner.mystcraft_remember.blue=Erinnerung in Blau
+
+# en: Remember in Brown
+item.banner.mystcraft_remember.brown=Erinnerung in Braun
+
+# en: Remember in Cyan
+item.banner.mystcraft_remember.cyan=Erinnerung in Türkis
+
+# en: Remember in Gray
+item.banner.mystcraft_remember.gray=Erinnerung in Grau
+
+# en: Remember in Green
+item.banner.mystcraft_remember.green=Erinnerung in Grün
+
+# en: Remember in Light Blue
+item.banner.mystcraft_remember.lightBlue=Erinnerung in Hellblau
+
+# en: Remember in Lime
+item.banner.mystcraft_remember.lime=Erinnerung in Hellgrün
+
+# en: Remember in Magenta
+item.banner.mystcraft_remember.magenta=Erinnerung in Magenta
+
+# en: Remember in Orange
+item.banner.mystcraft_remember.orange=Erinnerung in Orange
+
+# en: Remember in Pink
+item.banner.mystcraft_remember.pink=Erinnerung in Rosa
+
+# en: Remember in Purple
+item.banner.mystcraft_remember.purple=Erinnerung in Violett
+
+# en: Remember in Red
+item.banner.mystcraft_remember.red=Erinnerung in Rot
+
+# en: Remember in Silver
+item.banner.mystcraft_remember.silver=Erinnerung in Hellgrau
+
+# en: Remember in White
+item.banner.mystcraft_remember.white=Erinnerung in Weiß
+
+# en: Remember in Yellow
+item.banner.mystcraft_remember.yellow=Erinnerung in Gelb
+
+# en: Resilience in Black
+item.banner.mystcraft_resilience.black=Widerstandskraft in Schwarz
+
+# en: Resilience in Blue
+item.banner.mystcraft_resilience.blue=Widerstandskraft in Blau
+
+# en: Resilience in Brown
+item.banner.mystcraft_resilience.brown=Widerstandskraft in Braun
+
+# en: Resilience in Cyan
+item.banner.mystcraft_resilience.cyan=Widerstandskraft in Türkis
+
+# en: Resilience in Gray
+item.banner.mystcraft_resilience.gray=Widerstandskraft in Grau
+
+# en: Resilience in Green
+item.banner.mystcraft_resilience.green=Widerstandskraft in Grün
+
+# en: Resilience in Light Blue
+item.banner.mystcraft_resilience.lightBlue=Widerstandskraft in Hellblau
+
+# en: Resilience in Lime
+item.banner.mystcraft_resilience.lime=Widerstandskraft in Hellgrün
+
+# en: Resilience in Magenta
+item.banner.mystcraft_resilience.magenta=Widerstandskraft in Magenta
+
+# en: Resilience in Orange
+item.banner.mystcraft_resilience.orange=Widerstandskraft in Orange
+
+# en: Resilience in Pink
+item.banner.mystcraft_resilience.pink=Widerstandskraft in Rosa
+
+# en: Resilience in Purple
+item.banner.mystcraft_resilience.purple=Widerstandskraft in Violett
+
+# en: Resilience in Red
+item.banner.mystcraft_resilience.red=Widerstandskraft in Rot
+
+# en: Resilience in Silver
+item.banner.mystcraft_resilience.silver=Widerstandskraft in Hellgrau
+
+# en: Resilience in White
+item.banner.mystcraft_resilience.white=Widerstandskraft in Weiß
+
+# en: Resilience in Yellow
+item.banner.mystcraft_resilience.yellow=Widerstandskraft in Gelb
+
+# en: Resurrect in Black
+item.banner.mystcraft_resurrect.black=Auferstehung in Schwarz
+
+# en: Resurrect in Blue
+item.banner.mystcraft_resurrect.blue=Auferstehung in Blau
+
+# en: Resurrect in Brown
+item.banner.mystcraft_resurrect.brown=Auferstehung in Braun
+
+# en: Resurrect in Cyan
+item.banner.mystcraft_resurrect.cyan=Auferstehung in Türkis
+
+# en: Resurrect in Gray
+item.banner.mystcraft_resurrect.gray=Auferstehung in Grau
+
+# en: Resurrect in Green
+item.banner.mystcraft_resurrect.green=Auferstehung in Grün
+
+# en: Resurrect in Light Blue
+item.banner.mystcraft_resurrect.lightBlue=Auferstehung in Hellblau
+
+# en: Resurrect in Lime
+item.banner.mystcraft_resurrect.lime=Auferstehung in Hellgrün
+
+# en: Resurrect in Magenta
+item.banner.mystcraft_resurrect.magenta=Auferstehung in Magenta
+
+# en: Resurrect in Orange
+item.banner.mystcraft_resurrect.orange=Auferstehung in Orange
+
+# en: Resurrect in Pink
+item.banner.mystcraft_resurrect.pink=Auferstehung in Rosa
+
+# en: Resurrect in Purple
+item.banner.mystcraft_resurrect.purple=Auferstehung in Violett
+
+# en: Resurrect in Red
+item.banner.mystcraft_resurrect.red=Auferstehung in Rot
+
+# en: Resurrect in Silver
+item.banner.mystcraft_resurrect.silver=Auferstehung in Hellgrau
+
+# en: Resurrect in White
+item.banner.mystcraft_resurrect.white=Auferstehung in Weiß
+
+# en: Resurrect in Yellow
+item.banner.mystcraft_resurrect.yellow=Auferstehung in Gelb
+
+# en: Sacrifice in Black
+item.banner.mystcraft_sacrifice.black=Opfer in Schwarz
+
+# en: Sacrifice in Blue
+item.banner.mystcraft_sacrifice.blue=Opfer in Blau
+
+# en: Sacrifice in Brown
+item.banner.mystcraft_sacrifice.brown=Opfer in Braun
+
+# en: Sacrifice in Cyan
+item.banner.mystcraft_sacrifice.cyan=Opfer in Türkis
+
+# en: Sacrifice in Gray
+item.banner.mystcraft_sacrifice.gray=Opfer in Grau
+
+# en: Sacrifice in Green
+item.banner.mystcraft_sacrifice.green=Opfer in Grün
+
+# en: Sacrifice in Light Blue
+item.banner.mystcraft_sacrifice.lightBlue=Opfer in Hellblau
+
+# en: Sacrifice in Lime
+item.banner.mystcraft_sacrifice.lime=Opfer in Hellgrün
+
+# en: Sacrifice in Magenta
+item.banner.mystcraft_sacrifice.magenta=Opfer in Magenta
+
+# en: Sacrifice in Orange
+item.banner.mystcraft_sacrifice.orange=Opfer in Orange
+
+# en: Sacrifice in Pink
+item.banner.mystcraft_sacrifice.pink=Opfer in Rosa
+
+# en: Sacrifice in Purple
+item.banner.mystcraft_sacrifice.purple=Opfer in Violett
+
+# en: Sacrifice in Red
+item.banner.mystcraft_sacrifice.red=Opfer in Rot
+
+# en: Sacrifice in Silver
+item.banner.mystcraft_sacrifice.silver=Opfer in Hellgrau
+
+# en: Sacrifice in White
+item.banner.mystcraft_sacrifice.white=Opfer in Weiß
+
+# en: Sacrifice in Yellow
+item.banner.mystcraft_sacrifice.yellow=Opfer in Gelb
+
+# en: Society in Black
+item.banner.mystcraft_society.black=Gesellschaft in Schwarz
+
+# en: Society in Blue
+item.banner.mystcraft_society.blue=Gesellschaft in Blau
+
+# en: Society in Brown
+item.banner.mystcraft_society.brown=Gesellschaft in Braun
+
+# en: Society in Cyan
+item.banner.mystcraft_society.cyan=Gesellschaft in Türkis
+
+# en: Society in Gray
+item.banner.mystcraft_society.gray=Gesellschaft in Grau
+
+# en: Society in Green
+item.banner.mystcraft_society.green=Gesellschaft in Grün
+
+# en: Society in Light Blue
+item.banner.mystcraft_society.lightBlue=Gesellschaft in Hellblau
+
+# en: Society in Lime
+item.banner.mystcraft_society.lime=Gesellschaft in Hellgrün
+
+# en: Society in Magenta
+item.banner.mystcraft_society.magenta=Gesellschaft in Magenta
+
+# en: Society in Orange
+item.banner.mystcraft_society.orange=Gesellschaft in Orange
+
+# en: Society in Pink
+item.banner.mystcraft_society.pink=Gesellschaft in Rosa
+
+# en: Society in Purple
+item.banner.mystcraft_society.purple=Gesellschaft in Violett
+
+# en: Society in Red
+item.banner.mystcraft_society.red=Gesellschaft in Rot
+
+# en: Society in Silver
+item.banner.mystcraft_society.silver=Gesellschaft in Hellgrau
+
+# en: Society in White
+item.banner.mystcraft_society.white=Gesellschaft in Weiß
+
+# en: Society in Yellow
+item.banner.mystcraft_society.yellow=Gesellschaft in Gelb
+
+# en: Spur in Black
+item.banner.mystcraft_spur.black=Ansporn in Schwarz
+
+# en: Spur in Blue
+item.banner.mystcraft_spur.blue=Ansporn in Blau
+
+# en: Spur in Brown
+item.banner.mystcraft_spur.brown=Ansporn in Braun
+
+# en: Spur in Cyan
+item.banner.mystcraft_spur.cyan=Ansporn in Türkis
+
+# en: Spur in Gray
+item.banner.mystcraft_spur.gray=Ansporn in Grau
+
+# en: Spur in Green
+item.banner.mystcraft_spur.green=Ansporn in Grün
+
+# en: Spur in Light Blue
+item.banner.mystcraft_spur.lightBlue=Ansporn in Hellblau
+
+# en: Spur in Lime
+item.banner.mystcraft_spur.lime=Ansporn in Hellgrün
+
+# en: Spur in Magenta
+item.banner.mystcraft_spur.magenta=Ansporn in Magenta
+
+# en: Spur in Orange
+item.banner.mystcraft_spur.orange=Ansporn in Orange
+
+# en: Spur in Pink
+item.banner.mystcraft_spur.pink=Ansporn in Rosa
+
+# en: Spur in Purple
+item.banner.mystcraft_spur.purple=Ansporn in Violett
+
+# en: Spur in Red
+item.banner.mystcraft_spur.red=Ansporn in Rot
+
+# en: Spur in Silver
+item.banner.mystcraft_spur.silver=Ansporn in Hellgrau
+
+# en: Spur in White
+item.banner.mystcraft_spur.white=Ansporn in Weiß
+
+# en: Spur in Yellow
+item.banner.mystcraft_spur.yellow=Ansporn in Gelb
+
+# en: Static in Black
+item.banner.mystcraft_static.black=Stillstand in Schwarz
+
+# en: Static in Blue
+item.banner.mystcraft_static.blue=Stillstand in Blau
+
+# en: Static in Brown
+item.banner.mystcraft_static.brown=Stillstand in Braun
+
+# en: Static in Cyan
+item.banner.mystcraft_static.cyan=Stillstand in Türkis
+
+# en: Static in Gray
+item.banner.mystcraft_static.gray=Stillstand in Grau
+
+# en: Static in Green
+item.banner.mystcraft_static.green=Stillstand in Grün
+
+# en: Static in Light Blue
+item.banner.mystcraft_static.lightBlue=Stillstand in Hellblau
+
+# en: Static in Lime
+item.banner.mystcraft_static.lime=Stillstand in Hellgrün
+
+# en: Static in Magenta
+item.banner.mystcraft_static.magenta=Stillstand in Magenta
+
+# en: Static in Orange
+item.banner.mystcraft_static.orange=Stillstand in Orange
+
+# en: Static in Pink
+item.banner.mystcraft_static.pink=Stillstand in Rosa
+
+# en: Static in Purple
+item.banner.mystcraft_static.purple=Stillstand in Violett
+
+# en: Static in Red
+item.banner.mystcraft_static.red=Stillstand in Rot
+
+# en: Static in Silver
+item.banner.mystcraft_static.silver=Stillstand in Hellgrau
+
+# en: Static in White
+item.banner.mystcraft_static.white=Stillstand in Weiß
+
+# en: Static in Yellow
+item.banner.mystcraft_static.yellow=Stillstand in Gelb
+
+# en: Stimulate in Black
+item.banner.mystcraft_stimulate.black=Anregung in Schwarz
+
+# en: Stimulate in Blue
+item.banner.mystcraft_stimulate.blue=Anregung in Blau
+
+# en: Stimulate in Brown
+item.banner.mystcraft_stimulate.brown=Anregung in Braun
+
+# en: Stimulate in Cyan
+item.banner.mystcraft_stimulate.cyan=Anregung in Türkis
+
+# en: Stimulate in Gray
+item.banner.mystcraft_stimulate.gray=Anregung in Grau
+
+# en: Stimulate in Green
+item.banner.mystcraft_stimulate.green=Anregung in Grün
+
+# en: Stimulate in Light Blue
+item.banner.mystcraft_stimulate.lightBlue=Anregung in Hellblau
+
+# en: Stimulate in Lime
+item.banner.mystcraft_stimulate.lime=Anregung in Hellgrün
+
+# en: Stimulate in Magenta
+item.banner.mystcraft_stimulate.magenta=Anregung in Magenta
+
+# en: Stimulate in Orange
+item.banner.mystcraft_stimulate.orange=Anregung in Orange
+
+# en: Stimulate in Pink
+item.banner.mystcraft_stimulate.pink=Anregung in Rosa
+
+# en: Stimulate in Purple
+item.banner.mystcraft_stimulate.purple=Anregung in Violett
+
+# en: Stimulate in Red
+item.banner.mystcraft_stimulate.red=Anregung in Rot
+
+# en: Stimulate in Silver
+item.banner.mystcraft_stimulate.silver=Anregung in Hellgrau
+
+# en: Stimulate in White
+item.banner.mystcraft_stimulate.white=Anregung in Weiß
+
+# en: Stimulate in Yellow
+item.banner.mystcraft_stimulate.yellow=Anregung in Gelb
+
+# en: Survival in Black
+item.banner.mystcraft_survival.black=Überleben in Schwarz
+
+# en: Survival in Blue
+item.banner.mystcraft_survival.blue=Überleben in Blau
+
+# en: Survival in Brown
+item.banner.mystcraft_survival.brown=Überleben in Braun
+
+# en: Survival in Cyan
+item.banner.mystcraft_survival.cyan=Überleben in Türkis
+
+# en: Survival in Gray
+item.banner.mystcraft_survival.gray=Überleben in Grau
+
+# en: Survival in Green
+item.banner.mystcraft_survival.green=Überleben in Grün
+
+# en: Survival in Light Blue
+item.banner.mystcraft_survival.lightBlue=Überleben in Hellblau
+
+# en: Survival in Lime
+item.banner.mystcraft_survival.lime=Überleben in Hellgrün
+
+# en: Survival in Magenta
+item.banner.mystcraft_survival.magenta=Überleben in Magenta
+
+# en: Survival in Orange
+item.banner.mystcraft_survival.orange=Überleben in Orange
+
+# en: Survival in Pink
+item.banner.mystcraft_survival.pink=Überleben in Rosa
+
+# en: Survival in Purple
+item.banner.mystcraft_survival.purple=Überleben in Violett
+
+# en: Survival in Red
+item.banner.mystcraft_survival.red=Überleben in Rot
+
+# en: Survival in Silver
+item.banner.mystcraft_survival.silver=Überleben in Hellgrau
+
+# en: Survival in White
+item.banner.mystcraft_survival.white=Überleben in Weiß
+
+# en: Survival in Yellow
+item.banner.mystcraft_survival.yellow=Überleben in Gelb
+
+# en: Sustain in Black
+item.banner.mystcraft_sustain.black=Erhaltung in Schwarz
+
+# en: Sustain in Blue
+item.banner.mystcraft_sustain.blue=Erhaltung in Blau
+
+# en: Sustain in Brown
+item.banner.mystcraft_sustain.brown=Erhaltung in Braun
+
+# en: Sustain in Cyan
+item.banner.mystcraft_sustain.cyan=Erhaltung in Türkis
+
+# en: Sustain in Gray
+item.banner.mystcraft_sustain.gray=Erhaltung in Grau
+
+# en: Sustain in Green
+item.banner.mystcraft_sustain.green=Erhaltung in Grün
+
+# en: Sustain in Light Blue
+item.banner.mystcraft_sustain.lightBlue=Erhaltung in Hellblau
+
+# en: Sustain in Lime
+item.banner.mystcraft_sustain.lime=Erhaltung in Hellgrün
+
+# en: Sustain in Magenta
+item.banner.mystcraft_sustain.magenta=Erhaltung in Magenta
+
+# en: Sustain in Orange
+item.banner.mystcraft_sustain.orange=Erhaltung in Orange
+
+# en: Sustain in Pink
+item.banner.mystcraft_sustain.pink=Erhaltung in Rosa
+
+# en: Sustain in Purple
+item.banner.mystcraft_sustain.purple=Erhaltung in Violett
+
+# en: Sustain in Red
+item.banner.mystcraft_sustain.red=Erhaltung in Rot
+
+# en: Sustain in Silver
+item.banner.mystcraft_sustain.silver=Erhaltung in Hellgrau
+
+# en: Sustain in White
+item.banner.mystcraft_sustain.white=Erhaltung in Weiß
+
+# en: Sustain in Yellow
+item.banner.mystcraft_sustain.yellow=Erhaltung in Gelb
+
+# en: System in Black
+item.banner.mystcraft_system.black=System in Schwarz
+
+# en: System in Blue
+item.banner.mystcraft_system.blue=System in Blau
+
+# en: System in Brown
+item.banner.mystcraft_system.brown=System in Braun
+
+# en: System in Cyan
+item.banner.mystcraft_system.cyan=System in Türkis
+
+# en: System in Gray
+item.banner.mystcraft_system.gray=System in Grau
+
+# en: System in Green
+item.banner.mystcraft_system.green=System in Grün
+
+# en: System in Light Blue
+item.banner.mystcraft_system.lightBlue=System in Hellblau
+
+# en: System in Lime
+item.banner.mystcraft_system.lime=System in Hellgrün
+
+# en: System in Magenta
+item.banner.mystcraft_system.magenta=System in Magenta
+
+# en: System in Orange
+item.banner.mystcraft_system.orange=System in Orange
+
+# en: System in Pink
+item.banner.mystcraft_system.pink=System in Rosa
+
+# en: System in Purple
+item.banner.mystcraft_system.purple=System in Violett
+
+# en: System in Red
+item.banner.mystcraft_system.red=System in Rot
+
+# en: System in Silver
+item.banner.mystcraft_system.silver=System in Hellgrau
+
+# en: System in White
+item.banner.mystcraft_system.white=System in Weiß
+
+# en: System in Yellow
+item.banner.mystcraft_system.yellow=System in Gelb
+
+# en: Terrain in Black
+item.banner.mystcraft_terrain.black=Landschaft in Schwarz
+
+# en: Terrain in Blue
+item.banner.mystcraft_terrain.blue=Landschaft in Blau
+
+# en: Terrain in Brown
+item.banner.mystcraft_terrain.brown=Landschaft in Braun
+
+# en: Terrain in Cyan
+item.banner.mystcraft_terrain.cyan=Landschaft in Türkis
+
+# en: Terrain in Gray
+item.banner.mystcraft_terrain.gray=Landschaft in Grau
+
+# en: Terrain in Green
+item.banner.mystcraft_terrain.green=Landschaft in Grün
+
+# en: Terrain in Light Blue
+item.banner.mystcraft_terrain.lightBlue=Landschaft in Hellblau
+
+# en: Terrain in Lime
+item.banner.mystcraft_terrain.lime=Landschaft in Hellgrün
+
+# en: Terrain in Magenta
+item.banner.mystcraft_terrain.magenta=Landschaft in Magenta
+
+# en: Terrain in Orange
+item.banner.mystcraft_terrain.orange=Landschaft in Orange
+
+# en: Terrain in Pink
+item.banner.mystcraft_terrain.pink=Landschaft in Rosa
+
+# en: Terrain in Purple
+item.banner.mystcraft_terrain.purple=Landschaft in Violett
+
+# en: Terrain in Red
+item.banner.mystcraft_terrain.red=Landschaft in Rot
+
+# en: Terrain in Silver
+item.banner.mystcraft_terrain.silver=Landschaft in Hellgrau
+
+# en: Terrain in White
+item.banner.mystcraft_terrain.white=Landschaft in Weiß
+
+# en: Terrain in Yellow
+item.banner.mystcraft_terrain.yellow=Landschaft in Gelb
+
+# en: Time in Black
+item.banner.mystcraft_time.black=Zeit in Schwarz
+
+# en: Time in Blue
+item.banner.mystcraft_time.blue=Zeit in Blau
+
+# en: Time in Brown
+item.banner.mystcraft_time.brown=Zeit in Braun
+
+# en: Time in Cyan
+item.banner.mystcraft_time.cyan=Zeit in Türkis
+
+# en: Time in Gray
+item.banner.mystcraft_time.gray=Zeit in Grau
+
+# en: Time in Green
+item.banner.mystcraft_time.green=Zeit in Grün
+
+# en: Time in Light Blue
+item.banner.mystcraft_time.lightBlue=Zeit in Hellblau
+
+# en: Time in Lime
+item.banner.mystcraft_time.lime=Zeit in Hellgrün
+
+# en: Time in Magenta
+item.banner.mystcraft_time.magenta=Zeit in Magenta
+
+# en: Time in Orange
+item.banner.mystcraft_time.orange=Zeit in Orange
+
+# en: Time in Pink
+item.banner.mystcraft_time.pink=Zeit in Rosa
+
+# en: Time in Purple
+item.banner.mystcraft_time.purple=Zeit in Violett
+
+# en: Time in Red
+item.banner.mystcraft_time.red=Zeit in Rot
+
+# en: Time in Silver
+item.banner.mystcraft_time.silver=Zeit in Hellgrau
+
+# en: Time in White
+item.banner.mystcraft_time.white=Zeit in Weiß
+
+# en: Time in Yellow
+item.banner.mystcraft_time.yellow=Zeit in Gelb
+
+# en: Tradition in Black
+item.banner.mystcraft_tradition.black=Tradition in Schwarz
+
+# en: Tradition in Blue
+item.banner.mystcraft_tradition.blue=Tradition in Blau
+
+# en: Tradition in Brown
+item.banner.mystcraft_tradition.brown=Tradition in Braun
+
+# en: Tradition in Cyan
+item.banner.mystcraft_tradition.cyan=Tradition in Türkis
+
+# en: Tradition in Gray
+item.banner.mystcraft_tradition.gray=Tradition in Grau
+
+# en: Tradition in Green
+item.banner.mystcraft_tradition.green=Tradition in Grün
+
+# en: Tradition in Light Blue
+item.banner.mystcraft_tradition.lightBlue=Tradition in Hellblau
+
+# en: Tradition in Lime
+item.banner.mystcraft_tradition.lime=Tradition in Hellgrün
+
+# en: Tradition in Magenta
+item.banner.mystcraft_tradition.magenta=Tradition in Magenta
+
+# en: Tradition in Orange
+item.banner.mystcraft_tradition.orange=Tradition in Orange
+
+# en: Tradition in Pink
+item.banner.mystcraft_tradition.pink=Tradition in Rosa
+
+# en: Tradition in Purple
+item.banner.mystcraft_tradition.purple=Tradition in Violett
+
+# en: Tradition in Red
+item.banner.mystcraft_tradition.red=Tradition in Rot
+
+# en: Tradition in Silver
+item.banner.mystcraft_tradition.silver=Tradition in Hellgrau
+
+# en: Tradition in White
+item.banner.mystcraft_tradition.white=Tradition in Weiß
+
+# en: Tradition in Yellow
+item.banner.mystcraft_tradition.yellow=Tradition in Gelb
+
+# en: Transform in Black
+item.banner.mystcraft_transform.black=Verwandlung in Schwarz
+
+# en: Transform in Blue
+item.banner.mystcraft_transform.blue=Verwandlung in Blau
+
+# en: Transform in Brown
+item.banner.mystcraft_transform.brown=Verwandlung in Braun
+
+# en: Transform in Cyan
+item.banner.mystcraft_transform.cyan=Verwandlung in Türkis
+
+# en: Transform in Gray
+item.banner.mystcraft_transform.gray=Verwandlung in Grau
+
+# en: Transform in Green
+item.banner.mystcraft_transform.green=Verwandlung in Grün
+
+# en: Transform in Light Blue
+item.banner.mystcraft_transform.lightBlue=Verwandlung in Hellblau
+
+# en: Transform in Lime
+item.banner.mystcraft_transform.lime=Verwandlung in Hellgrün
+
+# en: Transform in Magenta
+item.banner.mystcraft_transform.magenta=Verwandlung in Magenta
+
+# en: Transform in Orange
+item.banner.mystcraft_transform.orange=Verwandlung in Orange
+
+# en: Transform in Pink
+item.banner.mystcraft_transform.pink=Verwandlung in Rosa
+
+# en: Transform in Purple
+item.banner.mystcraft_transform.purple=Verwandlung in Violett
+
+# en: Transform in Red
+item.banner.mystcraft_transform.red=Verwandlung in Rot
+
+# en: Transform in Silver
+item.banner.mystcraft_transform.silver=Verwandlung in Hellgrau
+
+# en: Transform in White
+item.banner.mystcraft_transform.white=Verwandlung in Weiß
+
+# en: Transform in Yellow
+item.banner.mystcraft_transform.yellow=Verwandlung in Gelb
+
+# en: Void in Black
+item.banner.mystcraft_void.black=Leere in Schwarz
+
+# en: Void in Blue
+item.banner.mystcraft_void.blue=Leere in Blau
+
+# en: Void in Brown
+item.banner.mystcraft_void.brown=Leere in Braun
+
+# en: Void in Cyan
+item.banner.mystcraft_void.cyan=Leere in Türkis
+
+# en: Void in Gray
+item.banner.mystcraft_void.gray=Leere in Grau
+
+# en: Void in Green
+item.banner.mystcraft_void.green=Leere in Grün
+
+# en: Void in Light Blue
+item.banner.mystcraft_void.lightBlue=Leere in Hellblau
+
+# en: Void in Lime
+item.banner.mystcraft_void.lime=Leere in Hellgrün
+
+# en: Void in Magenta
+item.banner.mystcraft_void.magenta=Leere in Magenta
+
+# en: Void in Orange
+item.banner.mystcraft_void.orange=Leere in Orange
+
+# en: Void in Pink
+item.banner.mystcraft_void.pink=Leere in Rosa
+
+# en: Void in Purple
+item.banner.mystcraft_void.purple=Leere in Violett
+
+# en: Void in Red
+item.banner.mystcraft_void.red=Leere in Rot
+
+# en: Void in Silver
+item.banner.mystcraft_void.silver=Leere in Hellgrau
+
+# en: Void in White
+item.banner.mystcraft_void.white=Leere in Weiß
+
+# en: Void in Yellow
+item.banner.mystcraft_void.yellow=Leere in Gelb
+
+# en: Weave in Black
+item.banner.mystcraft_weave.black=Geflecht in Schwarz
+
+# en: Weave in Blue
+item.banner.mystcraft_weave.blue=Geflecht in Blau
+
+# en: Weave in Brown
+item.banner.mystcraft_weave.brown=Geflecht in Braun
+
+# en: Weave in Cyan
+item.banner.mystcraft_weave.cyan=Geflecht in Türkis
+
+# en: Weave in Gray
+item.banner.mystcraft_weave.gray=Geflecht in Grau
+
+# en: Weave in Green
+item.banner.mystcraft_weave.green=Geflecht in Grün
+
+# en: Weave in Light Blue
+item.banner.mystcraft_weave.lightBlue=Geflecht in Hellblau
+
+# en: Weave in Lime
+item.banner.mystcraft_weave.lime=Geflecht in Hellgrün
+
+# en: Weave in Magenta
+item.banner.mystcraft_weave.magenta=Geflecht in Magenta
+
+# en: Weave in Orange
+item.banner.mystcraft_weave.orange=Geflecht in Orange
+
+# en: Weave in Pink
+item.banner.mystcraft_weave.pink=Geflecht in Rosa
+
+# en: Weave in Purple
+item.banner.mystcraft_weave.purple=Geflecht in Violett
+
+# en: Weave in Red
+item.banner.mystcraft_weave.red=Geflecht in Rot
+
+# en: Weave in Silver
+item.banner.mystcraft_weave.silver=Geflecht in Hellgrau
+
+# en: Weave in White
+item.banner.mystcraft_weave.white=Geflecht in Weiß
+
+# en: Weave in Yellow
+item.banner.mystcraft_weave.yellow=Geflecht in Gelb
+
+# en: Wisdom in Black
+item.banner.mystcraft_wisdom.black=Weisheit in Schwarz
+
+# en: Wisdom in Blue
+item.banner.mystcraft_wisdom.blue=Weisheit in Blau
+
+# en: Wisdom in Brown
+item.banner.mystcraft_wisdom.brown=Weisheit in Braun
+
+# en: Wisdom in Cyan
+item.banner.mystcraft_wisdom.cyan=Weisheit in Türkis
+
+# en: Wisdom in Gray
+item.banner.mystcraft_wisdom.gray=Weisheit in Grau
+
+# en: Wisdom in Green
+item.banner.mystcraft_wisdom.green=Weisheit in Grün
+
+# en: Wisdom in Light Blue
+item.banner.mystcraft_wisdom.lightBlue=Weisheit in Hellblau
+
+# en: Wisdom in Lime
+item.banner.mystcraft_wisdom.lime=Weisheit in Hellgrün
+
+# en: Wisdom in Magenta
+item.banner.mystcraft_wisdom.magenta=Weisheit in Magenta
+
+# en: Wisdom in Orange
+item.banner.mystcraft_wisdom.orange=Weisheit in Orange
+
+# en: Wisdom in Pink
+item.banner.mystcraft_wisdom.pink=Weisheit in Rosa
+
+# en: Wisdom in Purple
+item.banner.mystcraft_wisdom.purple=Weisheit in Violett
+
+# en: Wisdom in Red
+item.banner.mystcraft_wisdom.red=Weisheit in Rot
+
+# en: Wisdom in Silver
+item.banner.mystcraft_wisdom.silver=Weisheit in Hellgrau
+
+# en: Wisdom in White
+item.banner.mystcraft_wisdom.white=Weisheit in Weiß
+
+# en: Wisdom in Yellow
+item.banner.mystcraft_wisdom.yellow=Weisheit in Gelb
+
+# en: Mystcraft Banners
+itemGroup.mystcraft.banners=Mystcraft-Banner
+
+# en: Intra-Linking Only
+linkeffect.intralinkingonly.name=Nur Intra-Linking
+
+# en: Black Color
+myst.symbol.modcolorblack.name=Schwarze Farbe
+
+# en: Blue Color
+myst.symbol.modcolorblue.name=Blaue Farbe
+
+# en: Cyan Color
+myst.symbol.modcolorcyan.name=Türkise Farbe
+
+# en: Dark Green Color
+myst.symbol.modcolordarkgreen.name=Dunkelgrüne Farbe
+
+# en: Green Color
+myst.symbol.modcolorgreen.name=Grüne Farbe
+
+# en: Grey Color
+myst.symbol.modcolorgrey.name=Graue Farbe
+
+# en: Magenta Color
+myst.symbol.modcolormagenta.name=Magentafarbe
+
+# en: Maroon Color
+myst.symbol.modcolormaroon.name=Kastanienbraune Farbe
+
+# en: Navy Color
+myst.symbol.modcolornavy.name=Marinblaue Farbe
+
+# en: Olive Color
+myst.symbol.modcolorolive.name=Olivgrüne Farbe
+
+# en: Purple Color
+myst.symbol.modcolorpurple.name=Violette Farbe
+
+# en: Red Color
+myst.symbol.modcolorred.name=Rote Farbe
+
+# en: Silver Color
+myst.symbol.modcolorsilver.name=Silberne Farbe
+
+# en: Teal Color
+myst.symbol.modcolorteal.name=Blaugrüne Farbe
+
+# en: White Color
+myst.symbol.modcolorwhite.name=Weiße Farbe
+
+# en: Yellow Color
+myst.symbol.modcoloryellow.name=Gelbe Farbe
+
+# en: Star Fissure
+myst.symbol.starfissure.name=Sternenkluft
+
+# en: Flat World
+myst.symbol.terrainflat.name=Flache Welt
+
+# en: Void World
+myst.symbol.terrainvoid.name=Leere Welt

@@ -95,3 +95,15 @@ item.wolfarmor.ironWolfArmor.name=Eisenrüstung für Wölfe
 
 # en: Leather Wolf Armor
 item.wolfarmor.leatherWolfArmor.name=Lederrüstung für Wölfe
+
+# en: Enables or disables wild wolves howling at the full moon.
+config.wolfarmor.behavior.enableHowlingUntamedWolves.comment=Legt fest, ob wilde Wölfe bei Vollmond heulen.
+
+# en: If enabled, wolves will automatically eat meat that is stored in their inventories.
+config.wolfarmor.behavior.shouldWolvesEatWhenDamaged.comment=Damit fressen Wölfe von selbst Fleisch aus ihrem Inventar.
+
+# en: Enables or disables displaying a wolf's armor value in the wolf inventory screen.
+config.wolfarmor.client.enableWolfArmorDisplay.comment=Legt fest, ob im Inventar eines Wolfs sein Rüstungswert zu sehen ist.
+
+# en: Enables or disables displaying a wolf's health value in the wolf inventory screen.
+config.wolfarmor.client.enableWolfHealthDisplay.comment=Legt fest, ob im Inventar eines Wolfs seine Gesundheit zu sehen ist.

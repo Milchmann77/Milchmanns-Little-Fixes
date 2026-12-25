@@ -1,0 +1,346 @@
+# smoothfont (SmoothFont-mc1.12.2-2.1.4.jar)
+
+# en: OFF
+smoothfont.config.OFF=AV
+
+# en: ON
+smoothfont.config.ON=PÅ
+
+# en: Auto
+smoothfont.config.auto=Auto
+
+# en: Default
+smoothfont.config.default=Standard
+
+# en: Align Ascent-line
+smoothfont.config.font.alignBaseline2.off=Rett inn etter overlengde
+
+# en: Align Baseline
+smoothfont.config.font.alignBaseline2.on=Rett inn etter grunnlinje
+
+# en: AA
+smoothfont.config.font.antiAlias=AA
+
+# en: OFF
+smoothfont.config.font.antiAlias.0=AV
+
+# en: Normal
+smoothfont.config.font.antiAlias.1=Normal
+
+# en: High Precision
+smoothfont.config.font.antiAlias.2=Høy presisjon
+
+# en: Apply
+smoothfont.config.font.apply=Bruk
+
+# en: Autosizing
+smoothfont.config.font.autoSizing.auto=Automatisk størrelse
+
+# en: Fixed Size
+smoothfont.config.font.autoSizing.fixed=Fast størrelse
+
+# en: Emphasis
+smoothfont.config.font.doubleRendering=Uthevet
+
+# en: OFF
+smoothfont.config.font.doubleRendering.0=AV
+
+# en: ASCII Only
+smoothfont.config.font.doubleRendering.1=Bare ASCII
+
+# en: Non-ASCII
+smoothfont.config.font.doubleRendering.2=Ikke-ASCII
+
+# en: All
+smoothfont.config.font.doubleRendering.3=Alle
+
+# en: Done
+smoothfont.config.font.finish=Ferdig
+
+# en: Simple
+smoothfont.config.font.fontDetailList.off=Enkel
+
+# en: Detail
+smoothfont.config.font.fontDetailList.on=Detaljer
+
+# en: Search
+smoothfont.config.font.fontFilter=Søk
+
+# en: Gap
+smoothfont.config.font.fontGap=Mellomrom
+
+# en: Normal
+smoothfont.config.font.fontGap.normal=Normal
+
+# en: Resolution
+smoothfont.config.font.fontRes=Oppløsning
+
+# en: Size
+smoothfont.config.font.fontSize=Størrelse
+
+# en: Normal
+smoothfont.config.font.fontWidth.normal=Normal
+
+# en: D-width
+smoothfont.config.font.fontWidthDefault=D-bredde
+
+# en: U-width
+smoothfont.config.font.fontWidthUnicode=U-bredde
+
+# en: Memory Usage
+smoothfont.config.font.memUsage=Minnebruk
+
+# en: Normal
+smoothfont.config.font.size.normal=Normal
+
+# en: Autosizing Samples
+smoothfont.config.font.sizeAdjustField=Prøver for automatisk størrelse
+
+# en: SPC width
+smoothfont.config.font.spaceWidth=SPC-bredde
+
+# en: DEF
+smoothfont.config.font.spaceWidth.normal=STD
+
+# en: Style
+smoothfont.config.font.style=Stil
+
+# en: Regular
+smoothfont.config.font.style.0=Vanlig
+
+# en: Bold
+smoothfont.config.font.style.1=Fet
+
+# en: Italic
+smoothfont.config.font.style.2=Kursiv
+
+# en: Bold Italic
+smoothfont.config.font.style.3=Fet kursiv
+
+# en: Target
+smoothfont.config.font.targetToReplace=Mål
+
+# en: Standard
+smoothfont.config.font.targetToReplace.0=Standard
+
+# en: All
+smoothfont.config.font.targetToReplace.1=Alle
+
+# en: Font Selection
+smoothfont.config.font.title=Skriftvalg
+
+# en: Advanced Options...
+smoothfont.config.menu.advancedOptions=Avanserte valg ...
+
+# en: Use NPOT Texture
+smoothfont.config.menu.allowNPOTTexture=Bruk NPOT-tekstur
+
+# en: Force LERP
+smoothfont.config.menu.alternativeInterpolation=Tving LERP
+
+# en: Blur Reduction
+smoothfont.config.menu.blurReduction=Mindre uskarphet
+
+# en: Brightness
+smoothfont.config.menu.brightness=Lysstyrke
+
+# en: Set to Default
+smoothfont.config.menu.default=Sett til standard
+
+# en: The all settings of Global Config will be set to default values.
+smoothfont.config.menu.default.yesno.global=Alle innstillinger i det globale oppsettet settes til standardverdiene.
+
+# en: Done
+smoothfont.config.menu.done=Ferdig
+
+# en: Alpha Blend
+smoothfont.config.menu.enableAlphaBlend=Alfablanding
+
+# en: Anisotropic Filter
+smoothfont.config.menu.enableAnisotropicFilter=Anisotropisk filter
+
+# en: Interpolation
+smoothfont.config.menu.enableInterpolation=Interpolering
+
+# en: Mipmap
+smoothfont.config.menu.enableMipmap=Mipmap
+
+# en: Exclude INT Multiples
+smoothfont.config.menu.excludeIntMultiple=Utelat hele multipler
+
+# en: Back to Game
+smoothfont.config.menu.exit=Tilbake til spillet
+
+# en: Font...
+smoothfont.config.menu.font=Skrift ...
+
+# en: Force Unicode
+smoothfont.config.menu.forceUnicode=Tving Unicode
+
+# en: Global Config
+smoothfont.config.menu.globalConfig=Globalt oppsett
+
+# en: Effect Limit MAG
+smoothfont.config.menu.limitMagnification=Virkningsgrense MAG
+
+# en: Mipmap LOD Bias
+smoothfont.config.menu.mipmapLodBias=LOD-forskyvning for mipmap
+
+# en: Overlay LOD Bias
+smoothfont.config.menu.overlayLodBias=LOD-forskyvning for overlegg
+
+# en: Quality Setting
+smoothfont.config.menu.performanceMode=Kvalitetsinnstilling
+
+# en: Quality
+smoothfont.config.menu.performanceMode.0=Kvalitet
+
+# en: Performance
+smoothfont.config.menu.performanceMode.1=Ytelse
+
+# en: Player Config
+smoothfont.config.menu.playerConfig=Spillerens oppsett
+
+# en: Unlock L-GUI
+smoothfont.config.menu.removeScaleRestriction=Lås opp L-GUI
+
+# en: Mod Enabled
+smoothfont.config.menu.runMode.0=Modden er på
+
+# en: Mod Disabled
+smoothfont.config.menu.runMode.1=Modden er av
+
+# en: Optimize Only
+smoothfont.config.menu.runMode.2=Bare optimaliser
+
+# en: Shadow Length
+smoothfont.config.menu.shadowLength=Skyggelengde
+
+# en: Smooth Font [Advanced Options]
+smoothfont.config.menu.title.advanced=Smooth Font [avanserte valg]
+
+# en: Unlimited
+smoothfont.config.unlimited=Ubegrenset
+
+# en: Smooth Font
+smoothfont.key.categories=Smooth Font
+
+# en: Open Config GUI
+smoothfont.key.guiOpen=Åpne innstillingene
+
+# en: FastCraft was detected. Please set enableFontRendererTweaks=false in fastcraft.ini.
+smoothfont.msg.detectFastCraft=FastCraft ble oppdaget. Sett enableFontRendererTweaks=false i fastcraft.ini.
+
+# en: The MOD is not working properly. It may be in conflict.
+smoothfont.msg.notWorking=MODDEN virker ikke som den skal. Det kan være en konflikt.
+
+# en: Transforming was failed. It may be in conflict.
+smoothfont.msg.transformingFailed=Omformingen mislyktes. Det kan være en konflikt.
+
+# en: Blur Reduction\nApply a blur reduction to interpolated characters below specified resolution.
+smoothfont.tooltip.blurReduction=Mindre uskarphet\nGjør interpolerte tegn under den angitte oppløsningen mindre uskarpe.
+
+# en: Alpha Blending\nEnable alpha blending to smooth characters.
+smoothfont.tooltip.enableAlphaBlend=Alfablanding\nSlå på alfablanding for å glatte ut tegnene.
+
+# en: Linear Interpolation\nApply linear interpolation filter to characters.
+smoothfont.tooltip.enableInterpolation=Lineær interpolering\nBruk et lineært interpoleringsfilter på tegnene.
+
+# en: Mipmap\nEnable mipmap. Readability of small character improves.
+smoothfont.tooltip.enableMipmap=Mipmap\nSlå på mipmap. Små tegn blir lettere å lese.
+
+# en: Gap\nSpecify the character spacing.
+smoothfont.tooltip.font.fontGap=Mellomrom\nAngi avstanden mellom tegnene.
+
+# en: Font Name Filter
+smoothfont.tooltip.font.fontNameFilter=Filter for skriftnavn
+
+# en: Display Size\nAdjust the character display size.
+smoothfont.tooltip.font.fontSize=Visningsstørrelse\nJuster hvor store tegnene vises.
+
+# en: Default character width\nTransform fonts of MC default charset narrowly or widely.
+smoothfont.tooltip.font.widthFactorDefault=Standard tegnbredde\nGjør skriften for standardtegnene i MC smalere eller bredere.
+
+# en: Unicode character width\nTransform fonts of unicode charset narrowly or widely.
+smoothfont.tooltip.font.widthFactorUnicode=Unicode-tegnbredde\nGjør skriften for Unicode-tegnene smalere eller bredere.
+
+# en: The all settings of Player Config will be set to Global Config values.
+smoothfont.config.menu.default.yesno.player=Alle innstillingene i spillerens oppsett settes til verdiene fra det globale oppsettet.
+
+# en: Force Linear Interpolation\nThis is experimental. Force linear interpolation to Unicode glyph texture. MOD's original font renderer may be affected as well, but the font is not changed.
+smoothfont.tooltip.alternativeInterpolation=Tving lineær interpolering\nEksperimentelt. Tvinger lineær interpolering på Unicode-tegnene. Moddens egen skrifttegning kan også påvirkes, men skriften endres ikke.
+
+# en: Brightness\nAdjust a brightness of interpolated characters. "Auto" enables automatic brightness adjustment for the current font.
+smoothfont.tooltip.brightness=Lysstyrke\nJuster lysstyrken på interpolerte tegn. "Auto" justerer lysstyrken automatisk for den valgte skriften.
+
+# en: Anisotropic Filter\nEnable the anisotropic filter. Readability of characters at oblique viewing angles improves.
+smoothfont.tooltip.enableAnisotropicFilter=Anisotropisk filter\nSlå på det anisotropiske filteret. Tegn blir lettere å lese på skrå.
+
+# en: Exclude INT Multiples\nThe integral multiple of default size characters are not effected.
+smoothfont.tooltip.excludeIntMultiple=Utelat hele multipler\nTegn i hele multipler av standardstørrelsen påvirkes ikke.
+
+# en: Anti-Alias\nDraw font smoothly.\n§fNormal§7: Draws with rounding to pixels.\n§fHigh precision§7: Draws without rounding to pixels.
+smoothfont.tooltip.font.antiAlias=Kantutjevning\nTegn skriften jevnt.\n§fNormal§7: Tegner med avrunding til piksler.\n§fHøy presisjon§7: Tegner uten avrunding til piksler.
+
+# en: Emphasis\nEmphasize the characters.\n§fASCII only§7: Emphasize ASCII characters only.\n§fNon-ASCII§7: Emphasize non-ASCII characters.\n§fAll§7: Emphasize all characters.
+smoothfont.tooltip.font.doubleRendering=Uthevet\nUthev tegnene.\n§fBare ASCII§7: Uthev bare ASCII-tegn.\n§fIkke-ASCII§7: Uthev tegn utenfor ASCII.\n§fAlle§7: Uthev alle tegn.
+
+# en: Font List Mode\n§fSimple§7: List of font family name\n§fDetail§7: List of all font name
+smoothfont.tooltip.font.fontDetailList=Skriftliste\n§fEnkel§7: Liste over skriftfamilier\n§fDetaljer§7: Liste over alle skriftnavn
+
+# en: Glyph Resolution\nSelect glyph texture resolution. The higher the resolution, the more memory and VRAM will be consumed. An asterisk "*" indicates the recommendation value for the current GUI scale.
+smoothfont.tooltip.font.fontRes=Tegnoppløsning\nVelg oppløsningen på tegnteksturen. Jo høyere oppløsning, desto mer minne og VRAM brukes. En stjerne "*" viser den anbefalte verdien for den nåværende GUI-størrelsen.
+
+# en: Memory Usage\nTotal memory usage to hold the all glyph images of the platform fonts currently in use.
+smoothfont.tooltip.font.memUsage=Minnebruk\nSamlet minnebruk for alle tegnbildene til skriftene som er i bruk nå.
+
+# en: Space Width\nSelect the space width.\n§fAuto§7: Use a font-specific space width.\n"4" is a default space width of Minecraft.
+smoothfont.tooltip.font.spaceWidth=Bredde på mellomrom\nVelg bredden på mellomrom.\n§fAuto§7: Bruk skriftens egen bredde.\n"4" er standardbredden i Minecraft.
+
+# en: Style\nSet the font style to bold and/or italic. The font style can be set independently for each selected fonts.
+smoothfont.tooltip.font.style=Stil\nGjør skriften fet og/eller kursiv. Stilen kan settes for hver skrift du har valgt.
+
+# en: Force unicode font\nForces all characters to be displayed in unicode font. If you restore the original state completely, you must turn it off and restart Minecraft.
+smoothfont.tooltip.forceUnicode=Tving Unicode-skrift\nViser alle tegn med Unicode-skrift. For å få tilbake det opprinnelige utseendet helt må du slå det av og starte Minecraft på nytt.
+
+# en: Effect Limit Magnification\nThe effect will not be applied to characters above the specified magnification.
+smoothfont.tooltip.limitMagnification=Virkningsgrense for forstørrelse\nVirkningen brukes ikke på tegn over den angitte forstørrelsen.
+
+# en: Quality Setting\nA setting related to image quality and performance.\n§fQuality§7: Improve image quality by using all functions.\n§fPerformance§7: Give priority to performance by disabling some functions.
+smoothfont.tooltip.performanceMode=Kvalitetsinnstilling\nGjelder bildekvalitet og ytelse.\n§fKvalitet§7: Bedre bilde ved å bruke alle funksjoner.\n§fYtelse§7: Bedre ytelse ved å slå av noen funksjoner.
+
+# en: Unlock Large GUI\nWhen using Unicode font, enable "Large" GUI scale. (This enables all GUI scales other than integral multiples.)
+smoothfont.tooltip.removeScaleRestriction=Lås opp stor GUI\nGjør GUI-størrelsen "Stor" tilgjengelig med Unicode-skrift. (Slår på alle GUI-størrelser unntatt hele multipler.)
+
+# en: Use NPOT Texture\nMake it possible to use non power of two texture. VRAM usage may be reduced and texture loading may become faster. Some GPUs may have rendering problems using NPOT texture.
+smoothfont.tooltip.allowNPOTTexture=Bruk NPOT-tekstur\nGjør det mulig å bruke teksturer der størrelsen ikke er en toerpotens. Bruken av grafikkminne kan gå ned, og teksturene kan lastes raskere. Noen skjermkort kan få tegneproblemer med NPOT-teksturer.
+
+# en: Config Selection\nSwitch between Global Config and Player Config. Global Config is same as a normal cfg file of forge mods. Player Config saves some user preferences to the configuration file specific to the player.
+smoothfont.tooltip.configSelection=Valg av oppsett\nBytt mellom globalt oppsett og spillerens oppsett. Det globale oppsettet er det samme som en vanlig cfg-fil for Forge-modder. Spillerens oppsett lagrer noen brukervalg i en oppsettsfil som bare gjelder spilleren.
+
+# en: Align Baseline / Align Ascent-line\nSelect the reference position in the vertical alignment.\n§fBaseline§7: Align fonts with baseline.\n§fAscent-line§7: Align fonts with ascent-line(top of font).\nUsually "§fbaseline§7" is recommended. If the vertical position between fonts is misaligned when using small bitmap fonts(8px or 10px, etc), try "§fAscent-line§7".
+smoothfont.tooltip.font.fontAlignBaseline2=Rett inn etter grunnlinje / Rett inn etter overlengde\nVelg referansepunkt for den loddrette innrettingen.\n§fGrunnlinje§7: Rett inn skriftene etter grunnlinjen.\n§fOverlengde§7: Rett inn skriftene etter overlengden (toppen av skriften).\nVanligvis anbefales "§fgrunnlinje§7". Står skriftene i ulik høyde når du bruker små punktskrifter (8px eller 10px osv.), kan du prøve "§foverlengde§7".
+
+# en: Autosizing / Fixed Size\nHow to determine appropriate font size for the specified resolution.\n§fAuto§7: Auto-detects the appropriate font size.\n§fFixed§7: Resolution = Font size.\nUsually "§fAuto§7" is recommended. "§fFixed§7" is convenient when using bitmap fonts such as 8 or 12 dots at low resolution.
+smoothfont.tooltip.font.fontAutoSizing=Automatisk størrelse / Fast størrelse\nHvordan riktig skriftstørrelse for den angitte oppløsningen finnes.\n§fAuto§7: Finner riktig skriftstørrelse automatisk.\n§fFast§7: Oppløsning = skriftstørrelse.\nVanligvis anbefales "§fAuto§7". "§fFast§7" er praktisk når du bruker punktskrifter på for eksempel 8 eller 12 punkter med lav oppløsning.
+
+# en: Font List\nYou can select fonts. §eYellow§7 indicates the secondary font. The secondary font is used instead of the character that can not be displayed in the main font. You can select the secondary font by double-clicking or shift-clicking. Pressing [F5] rescan external font folders.
+smoothfont.tooltip.font.fontNameList=Skriftliste\nHer kan du velge skrifter. §eGul§7 viser reserveskriften. Reserveskriften brukes for tegn som ikke kan vises i hovedskriften. Du velger reserveskrift ved å dobbeltklikke eller Shift-klikke. Trykk [F5] for å lete gjennom de eksterne skriftmappene på nytt.
+
+# en: Autosizing Samples\nThis option is useful when certain characters are oversized and can not be drawn correctly. In autosizing, the font size is automatically adjusted so that the whole character entered here can be drawn. Multiple characters can be specified.
+smoothfont.tooltip.font.sizeAdjustField=Prøver for automatisk størrelse\nDette valget er nyttig når visse tegn er for store og ikke kan tegnes riktig. Med automatisk størrelse justeres skriftstørrelsen slik at tegnene du skriver her, kan tegnes i sin helhet. Du kan oppgi flere tegn.
+
+# en: Target to Replace\nSpecify a replace manner of fonts.\n§fStandard§7: Only a MC standard font and an unicode font are replaced.\n§fAll§7: All fonts including special fonts specified by other mods are replaced.
+smoothfont.tooltip.font.targetToReplace=Skrifter som skal erstattes\nAngi hvordan skrifter erstattes.\n§fStandard§7: Bare standardskriften i MC og Unicode-skriften erstattes.\n§fAlle§7: Alle skrifter erstattes, også spesielle skrifter fra andre modder.
+
+# en: Mipmap LOD Bias\nAdjust the effectiveness of the mipmap for the scaled down characters. Characters are displayed more clearly with a negative value, but they may be chipped or flickering. The closer to zero the higher the quality of scaling down, the less chipped and flickering, but it looks a bit blurry.
+smoothfont.tooltip.mipmapLodBias=LOD-forskyvning for mipmap\nJuster hvor sterkt mipmap virker på nedskalerte tegn. Med negative verdier vises tegnene klarere, men de kan bli hakkete eller flimre. Jo nærmere null, desto bedre blir nedskaleringen og desto mindre hakk og flimmer, men det ser litt uskarpt ut.
+
+# en: Overlay LOD Bias\nThis is the setting for overlay screen characters. Adjust the effectiveness of the mipmap for the scaled down characters. Characters are displayed more clearly with a negative value. The closer to zero the higher the quality of scaling down.
+smoothfont.tooltip.overlayLodBias=LOD-forskyvning for overlegg\nDette er innstillingen for tegn i skjermoverlegg. Juster hvor sterkt mipmap virker på nedskalerte tegn. Med negative verdier vises tegnene klarere. Jo nærmere null, desto bedre blir nedskaleringen.
+
+# en: Enable/Disable mod\nEnable or Disable the font rendering features by this mod.\n§fEnabled§7: Enable the font rendering features of this mod.\n§fDisabled§7: Disable the font rendering features of this mod and use the original font renderer.\n§fOptimize Only§7: Disable the font rendering features of this mod, but enable only optimization by this mod. This improves text rendering performance than the original font renderer.
+smoothfont.tooltip.runMode=Slå modden av/på\nSlå skriftfunksjonene i denne modden av eller på.\n§fPå§7: Slå på skriftfunksjonene i denne modden.\n§fAv§7: Slå av skriftfunksjonene i denne modden og bruk den opprinnelige skrifttegneren.\n§fBare optimaliser§7: Slå av skriftfunksjonene i denne modden, men behold optimaliseringen. Da tegnes tekst raskere enn med den opprinnelige skrifttegneren.
+
+# en: Set to Default\nThe settings will be set to default values except the settings that cannot be set in the GUI. In Player Config mode, the settings will be set to Global Config values.
+smoothfont.tooltip.setToDefault=Sett til standard\nInnstillingene settes til standardverdiene, unntatt dem som ikke kan endres i vinduet. Med spillerens oppsett settes innstillingene til verdiene fra det globale oppsettet.

@@ -1,0 +1,97 @@
+# reborncore (RebornCore-1.12.2-3.19.5-universal.jar)
+
+# en: Team Reborn Manual
+item.reborncore.manual.name=Team Reborn-håndbok
+
+# en: Heat
+reborncore.gui.heat=Varme
+
+# en: Incomplete Multiblock
+reborncore.gui.missingmultiblock=Uferdig flerblokkstruktur
+
+# en: Ctrl+C to copy slot config, Ctrl+V to paste slot config.
+reborncore.gui.slotconfigtip.side=Ctrl+C kopierer innstillingene til plassen, Ctrl+V limer dem inn.
+
+# en: Click on slot to configure.
+reborncore.gui.slotconfigtip.slot=Klikk på en plass for å stille den inn.
+
+# en: Configure Fluids
+reborncore.gui.tooltip.config_fluids=Still inn væsker
+
+# en: Configure slots
+reborncore.gui.tooltip.config_slots=Still inn plasser
+
+# en: Full
+reborncore.gui.tooltip.dsu_fullness=Full
+
+# en: Redstone Behavior: Nothing
+reborncore.gui.tooltip.energy_storage_redstone_mode_0=Redstone-signal: aldri
+
+# en: Redstone Behavior: Emit if full
+reborncore.gui.tooltip.energy_storage_redstone_mode_1=Redstone-signal: når den er full
+
+# en: Redstone Behavior: Emit if partially filled
+reborncore.gui.tooltip.energy_storage_redstone_mode_2=Redstone-signal: når den er delvis fylt
+
+# en: Redstone Behavior: Emit if partially filled or empty
+reborncore.gui.tooltip.energy_storage_redstone_mode_3=Redstone-signal: når den er delvis fylt eller tom
+
+# en: Redstone Behavior: Emit if empty
+reborncore.gui.tooltip.energy_storage_redstone_mode_4=Redstone-signal: når den er tom
+
+# en: Redstone Behavior: Do not output energy
+reborncore.gui.tooltip.energy_storage_redstone_mode_5=Redstone-signal: gir ikke fra seg energi
+
+# en: Redstone Behavior: Do not output energy unless full
+reborncore.gui.tooltip.energy_storage_redstone_mode_6=Redstone-signal: gir ikke fra seg energi før den er full
+
+# en: Toggle Multiblock Hologram
+reborncore.gui.tooltip.hologram=Slå hologrammet av flerblokkstrukturen av/på
+
+# en: Lock Items
+reborncore.gui.tooltip.lock_items=Lås gjenstander
+
+# en: Charged
+reborncore.gui.tooltip.power_charged=Ladet
+
+# en: Click to change display unit
+reborncore.gui.tooltip.power_click=Klikk for å bytte måleenhet
+
+# en: for more info
+reborncore.gui.tooltip.power_moreinfo=for mer informasjon
+
+# en: %smB/%smB
+reborncore.gui.tooltip.tank_amount=%smB/%smB
+
+# en: Empty Tank
+reborncore.gui.tooltip.tank_empty=Tom tank
+
+# en: Full
+reborncore.gui.tooltip.tank_fullness=Full
+
+# en: Unlock Items
+reborncore.gui.tooltip.unlock_items=Lås opp gjenstander
+
+# en: Machine upgrades
+reborncore.gui.tooltip.upgrades=Maskinoppgraderinger
+
+# en: Active
+reborncore.message.active=Aktiv
+
+# en: Inactive
+reborncore.message.inactive=Inaktiv
+
+# en: Energy Change
+reborncore.tooltip.energy.change=Energiendring
+
+# en: Input Rate
+reborncore.tooltip.energy.inputRate=Fart inn
+
+# en: Max Energy
+reborncore.tooltip.energy.maxEnergy=Maks energi
+
+# en: Output Rate
+reborncore.tooltip.energy.outputRate=Fart ut
+
+# en: Tier
+reborncore.tooltip.energy.tier=Nivå

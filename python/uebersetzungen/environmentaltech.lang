@@ -623,3 +623,54 @@ tile.environmentaltech.pladium_tiles.name=Pladium-Fliesen
 
 # en: Thermal Cell
 tile.environmentaltech.thermal_cell.name=Thermozelle
+
+# en:     The assembler is the primary tool for assembling multiblock machines from Environmental Tech. This will automatically assemble your multiblock machines provided you have the correct blocks in your inventory.
+guide.environmentaltech.assembler.page.text.description=    Der Assembler ist das wichtigste Werkzeug zum Zusammenbauen der Multiblock-Maschinen von Environmental Tech. Er baut sie von selbst zusammen, wenn du die richtigen Blöcke im Inventar hast.
+
+# en: 1. Hold or spam Right click on controllers to assemble multiblocks.
+guide.environmentaltech.assembler.page.use1=1. Halte auf einem Kontrollblock die rechte Maustaste (oder klicke mehrmals), um einen Multiblock zusammenzubauen.
+
+# en: 2. Shift + Right click breaks any multiblock block in survival.
+guide.environmentaltech.assembler.page.use2=2. Shift + Rechtsklick baut im Überlebensmodus jeden Block eines Multiblocks ab.
+
+# en: 3. Shift + Right click controller breaks full multiblock in creative.
+guide.environmentaltech.assembler.page.use3=3. Shift + Rechtsklick auf den Kontrollblock baut im Kreativmodus den ganzen Multiblock ab.
+
+# en: 4. Left click controller for list of required blocks for multiblock.
+guide.environmentaltech.assembler.page.use4=4. Linksklick auf den Kontrollblock zeigt, welche Blöcke der Multiblock braucht.
+
+# en:     Lightning Rods allow you to harness the power of lightning! When a lightning bolt hits the rod it generates a large burst of energy.
+guide.environmentaltech.lightning_rods.page.text.description=    Mit Blitzableitern machst du dir die Kraft der Blitze zunutze! Schlägt ein Blitz ein, entsteht auf einmal sehr viel Energie.
+
+# en: Allows solar panels to generate energy from vibrations caused by weather.
+guide.environmentaltech.modifier_piezo.effects=Damit gewinnen Solarmodule auch Energie aus den Erschütterungen durch das Wetter.
+
+# en:     Modifiers are blocks used to upgrade/modify a multiblock. By default every multiblock can support any modifier, but they won't nessesarily have an effect on that particular machine.
+guide.environmentaltech.modifiers.page.text.description=    Modifikatoren sind Blöcke, mit denen du einen Multiblock verbesserst oder veränderst. In jeden Multiblock passt jeder Modifikator, nur wirkt nicht jeder bei jeder Maschine.
+
+# en:     The Nanobot Beacon must be chunk loaded if you want the effects wherever you go.
+guide.environmentaltech.nanobot.page.chunkloaded=    Das Nanobot-Leuchtfeuer muss in einem geladenen Chunk stehen, wenn die Effekte überall wirken sollen.
+
+# en:     The Personal Nanobot Beacon provides the owner with various effects. Each effect you add to the beacon will increase the energy cost.
+guide.environmentaltech.nanobot_personal.page.text.description=    Das Persönliche Nanobot-Leuchtfeuer gibt seinem Besitzer verschiedene Effekte. Mit jedem weiteren Effekt steigen die Energiekosten.
+
+# en:     The Ranged Nanobot Beacon provides players within its range effects that are added with Modifiers. Each effect you add to the beacon will increase the energy cost.
+guide.environmentaltech.nanobot_ranged.page.text.description=    Das Nanobot-Leuchtfeuer mit Reichweite gibt allen Spielern im Umkreis Effekte, die du mit Modifikatoren hinzufügst. Mit jedem weiteren Effekt steigen die Energiekosten.
+
+# en:     Solar Arrays allow you to harness the power of the sun! They are great in the sun but are effected by weather and will not generate during the night. 
+guide.environmentaltech.solar_arrays.page.text.description=    Mit Solaranlagen machst du dir die Kraft der Sonne zunutze! Bei Sonne sind sie großartig, bei schlechtem Wetter liefern sie weniger und nachts gar nichts. 
+
+# en:     Structure blocks are the main blocks used in multiblock machines. Structure Frames are usually used as the frame of the machine and Structure Panels are usually used in the sides of machines.
+guide.environmentaltech.structure_blocks.page.text.description=    Aus Strukturblöcken bestehen Multiblock-Maschinen vor allem. Strukturrahmen bilden meist das Gerüst, Strukturpanele die Seiten der Maschine.
+
+# en:     Void Botanic Miners mine from the void. These items and blocks are usually from nature or can be grown. These miners only use a little energy even when using a lot of modifiers.
+guide.environmentaltech.void_botanic_miner.page.text.description=    Leeren-Botaniker fördern aus der Leere Gegenstände und Blöcke, die meist aus der Natur stammen oder sich anbauen lassen. Selbst mit vielen Modifikatoren brauchen sie nur wenig Energie.
+
+# en:     The Void Miners laser core must have sight to the void or bedrock.
+guide.environmentaltech.void_miner.page.text.void=    Der Laserkern dieser Maschinen braucht freie Sicht bis zur Leere oder zum Grundgestein.
+
+# en:     Void Ore Miners mine ore from the void. These miners can use large ammounts of energy when modifiers are installed so be sure to provide a decent amount of energy.
+guide.environmentaltech.void_ore_miner.page.text.description=    Leeren-Erzsteinbrüche fördern Erze aus der Leere. Mit Modifikatoren brauchen sie sehr viel Energie, sorge also für genug Nachschub.
+
+# en:     Void Resource Miners mine resources from the void. These resources are typically found in world gen or are used to create other decorative blocks. These miners can use large ammounts of energy when modifiers are installed so be sure to provide a decent amount of energy.
+guide.environmentaltech.void_res_miner.page.text.description=    Leeren-Ressourcensteinbrüche fördern Rohstoffe aus der Leere. Man findet sie sonst bei der Weltgenerierung oder braucht sie für andere Zierblöcke. Mit Modifikatoren brauchen diese Maschinen sehr viel Energie, sorge also für genug Nachschub.

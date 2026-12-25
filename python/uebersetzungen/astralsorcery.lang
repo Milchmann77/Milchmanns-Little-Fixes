@@ -2807,3 +2807,972 @@ tile.blockworldilluminator.name=Höhlenbeleuchter
 
 # en: Liquid Starlight
 tile.fluidblockliquidstarlight.name=Flüssiges Sternenlicht
+
+# en: Further modify the attunement of a crystal by adding a Faint trait.
+advancements.astralsorcery.attune_trait.desc=Verändere die Einstimmung eines Kristalls mit einer blassen Eigenschaft weiter.
+
+# en: Upgrade a Luminous Crafting Table into a Starlight Crafting Altar.
+advancements.astralsorcery.craft_t2_altar.desc=Werte eine Leuchtende Werkbank zu einem Sternenlicht-Herstellungsaltar auf.
+
+# en: Bathed in the power creation, you find your hunger recovers with an emanated aura of healing. Furthermore, plants twist to your essence when within close proximity, changing into others of their kind.
+astralsorcery.constellation.aevitas.capeeffect=In die Kraft der Schöpfung getaucht, stillt eine heilende Aura deinen Hunger. Außerdem verändern sich Pflanzen in deiner Nähe durch dein Wesen und werden zu anderen ihrer Art.
+
+# en: Being exposed to focused light of this Constellation will flowers and plants nearby to flourish and greatly increase their bounty.
+astralsorcery.constellation.aevitas.effect=Im gebündelten Licht dieses Sternbilds gedeihen Blumen und Pflanzen in der Nähe und tragen viel mehr.
+
+# en: The light of creation accelerates new growth from injury, mending equipment and greatly healing the living.
+astralsorcery.constellation.aevitas.enchantments=Das Licht der Schöpfung lässt Verletztes schneller nachwachsen, repariert Ausrüstung und heilt Lebende stark.
+
+# en: The ritual suffuses the area with an invigorated lifeforce - all nearby living entities experience regeneration, while nearby crops flourish and grow at an accelerated rate.
+astralsorcery.constellation.aevitas.ritual=Das Ritual erfüllt die Umgebung mit belebender Kraft: Alle Lebewesen in der Nähe regenerieren sich, und Pflanzen gedeihen und wachsen schneller.
+
+# en: All things in the universe have their own subtle harmony to them. The light of this Constellation corrupts those vibrations, twisting them to other ends.
+astralsorcery.constellation.alcara.effect=Alles im Universum hat seinen eigenen feinen Einklang. Das Licht dieses Sternbilds verdirbt diese Schwingungen und verdreht sie zu anderen Zwecken.
+
+# en: Resonant vibrations in tools cause blocks to more easily separate from their surroundings, and fish of the sea are drawn to them. Drinkers see themselves fade from view as their body vibrates against light itself.
+astralsorcery.constellation.alcara.enchantments=Resonanz in Werkzeugen löst Blöcke leichter aus ihrer Umgebung, und Fische des Meeres fühlen sich angezogen. Wer das Licht trinkt, verschwindet aus dem Blick, weil sein Körper gegen das Licht selbst schwingt.
+
+# en: Instilling symbiotic resonance can greatly increase the power of a note. The slightest discordant infection can corrupt even the most beautiful of sounds, however.
+astralsorcery.constellation.alcara.trait=Eine symbiotische Resonanz kann einen Ton gewaltig verstärken. Doch schon der kleinste Missklang verdirbt selbst den schönsten Klang.
+
+# en: A mantle infused with this Constellation's light will slowly collect it over time, manifesting into protective barriers which can completely deflect attacks for as long as the barrier remains.
+astralsorcery.constellation.armara.capeeffect=Ein Mantel mit dem Licht dieses Sternbilds sammelt es langsam und bildet daraus Schutzbarrieren, die Angriffe vollständig abwehren, solange sie bestehen.
+
+# en: A repulsive force pushes away from the light of this Constellation, much like a shield or protective barrier.
+astralsorcery.constellation.armara.effect=Vom Licht dieses Sternbilds geht eine abstoßende Kraft aus, ganz wie von einem Schild oder einer Schutzbarriere.
+
+# en: The protective nature of this Constellation imbues potions to allow the consumer to resist harm, or imbues equipment to protect the wielder.
+astralsorcery.constellation.armara.enchantments=Das schützende Wesen dieses Sternbilds lässt Tränke gegen Schaden wappnen und Ausrüstung ihren Träger schützen.
+
+# en: Channeling the repulsive forces that emit from this light into the near area creates a small force field, reflecting projectiles and pushing mobs outside its range.
+astralsorcery.constellation.armara.ritual=Lenkt man die abstoßende Kraft dieses Lichts in die Umgebung, entsteht ein kleines Kraftfeld, das Geschosse zurückwirft und Kreaturen hinausdrängt.
+
+# en: Wearing a mantle attuned to this Constellation causes Flares to flock to you, following you in your travels and aiding you in combat.
+astralsorcery.constellation.bootes.capeeffect=Trägst du einen auf dieses Sternbild eingestimmten Mantel, scharen sich Leuchtfeuer um dich, begleiten dich auf Reisen und stehen dir im Kampf bei.
+
+# en: Tools exposed to this light causes rage to temper while held, as blocks can be harvested with more care. Imbibing a potion instilled with this Constellation's light will have their hunger satiated for a while, preserving animal life.
+astralsorcery.constellation.bootes.enchantments=Werkzeuge in diesem Licht besänftigen die Wut dessen, der sie hält, sodass er Blöcke behutsamer abbaut. Ein Trank mit dem Licht dieses Sternbilds stillt den Hunger eine Weile und verschont so das Leben der Tiere.
+
+# en: When exposed to this spectrum of Starlight, animals close to it seem to relax and become fecund, but strangely ooze resources.
+astralsorcery.constellation.bootes.ritual=In diesem Sternenlicht werden Tiere ruhig und fruchtbar, sondern seltsamerweise aber auch Rohstoffe ab.
+
+# en: Once infused with this Constellation's light, a mantle will draw strength from your enemies' blows, empowering your own against them. Once hit, the wearer gains a portion of the damage taken as additional damage to be dealt with each hit.
+astralsorcery.constellation.discidia.capeeffect=Ein Mantel mit dem Licht dieses Sternbilds zieht Kraft aus den Schlägen deiner Feinde und stärkt deine eigenen. Wirst du getroffen, kommt ein Teil des erlittenen Schadens zu jedem deiner Treffer hinzu.
+
+# en: Light from this Constellation seems to be unstoppable, piercing both materials and creatures alike.
+astralsorcery.constellation.discidia.effect=Das Licht dieses Sternbilds scheint unaufhaltsam zu sein und durchdringt Material wie Wesen gleichermaßen.
+
+# en: The violent nature of this Constellation saturates potions to grant strength to the consumer, or sharpens tools and empowers bows.
+astralsorcery.constellation.discidia.enchantments=Das gewalttätige Wesen dieses Sternbilds lässt Tränke Stärke verleihen, schärft Werkzeuge und macht Bögen mächtiger.
+
+# en: Dispersing the strong light into small discordant energies in the area creates a damaging field, lashing out at all enemies nearby.
+astralsorcery.constellation.discidia.ritual=Verteilt man das starke Licht als kleine, unstete Energien in der Umgebung, entsteht ein zerstörerisches Feld, das alle Feinde in der Nähe trifft.
+
+# en: This infused cloak enhances your destructive potential, allowing you to break down walls with ease and severely damage hoards of enemies when one of them dies from your hand while in proximity to others.
+astralsorcery.constellation.evorsio.capeeffect=Dieser Mantel steigert deine Zerstörungskraft: Mit Leichtigkeit reißt du Mauern ein, und stirbt ein Gegner durch deine Hand, trifft es auch die Horde um ihn herum schwer.
+
+# en: Shattering and destructive; the piercing light of this Constellation forces its way even through most solid materials.
+astralsorcery.constellation.evorsio.effect=Zerschmetternd und zerstörerisch bahnt sich das durchdringende Licht dieses Sternbilds seinen Weg selbst durch die meisten festen Stoffe.
+
+# en: Tools bathed in the light of this Constellation more easily perform their intended tasks, and a drinker of this light gains a destructive efficiency to their actions.
+astralsorcery.constellation.evorsio.enchantments=Werkzeuge im Licht dieses Sternbilds erledigen ihre Arbeit leichter, und wer dieses Licht trinkt, wird bei allem zerstörerisch wirksam.
+
+# en: Dispersing the light of this Constellation in its focused essence with a ritual causes thorough destruction, and disintegrates any solid blocks nearby.
+astralsorcery.constellation.evorsio.ritual=Wird das gebündelte Licht dieses Sternbilds durch ein Ritual verteilt, richtet es gründliche Zerstörung an und zersetzt alle festen Blöcke in der Nähe.
+
+# en: While wearing the likeness of these stars, fire regenerates your flesh rather than scorching it. Furthermore, while also wearing flame itself, the heat is channeled into the ground you stand on: either burning or melting it down entirely.
+astralsorcery.constellation.fornax.capeeffect=Im Abbild dieser Sterne heilt Feuer dein Fleisch, statt es zu versengen. Stehst du dabei selbst in Flammen, fließt die Hitze in den Boden unter dir, der verbrennt oder ganz schmilzt.
+
+# en: A strong force and intense heat follow closely to this Constellation's light. Looking at it makes you feel uncomfortably warm.
+astralsorcery.constellation.fornax.effect=Eine starke Kraft und große Hitze begleiten das Licht dieses Sternbilds. Schon beim Hinsehen wird dir unangenehm warm.
+
+# en: Wielding tools that were directly exposed to these strong rays is very uncomfortable, and everything you strike or mine burns away before you. However, drinking potions imbued with this light seem to imbue you with fire instead.
+astralsorcery.constellation.fornax.enchantments=Werkzeuge, die diesen starken Strahlen ausgesetzt waren, sind unangenehm zu halten, und alles, was du schlägst oder abbaust, verbrennt vor dir. Trinkst du dagegen Tränke mit diesem Licht, erfüllen sie dich selbst mit Feuer.
+
+# en: Carefully distributing the energies of this Constellation over an area prevent it from setting fires, but the sustained heat will cause nearby blocks to become molten or burn.
+astralsorcery.constellation.fornax.ritual=Sorgsam über ein Gebiet verteilt, legt die Energie dieses Sternbilds keine Brände, doch die anhaltende Hitze lässt Blöcke in der Nähe schmelzen oder verbrennen.
+
+# en: The cold depths of the Astral seem a perfect match for this chilly Constellation's supernatural powers.
+astralsorcery.constellation.gelu.effect=Die kalten Tiefen des Alls passen vollkommen zu den übernatürlichen Kräften dieses frostigen Sternbilds.
+
+# en: The supernatural cold freezes water, condenses air to slow your fall, and makes tools harder to break. It provides protection from fire when consumed as a liquid.
+astralsorcery.constellation.gelu.enchantments=Die übernatürliche Kälte lässt Wasser gefrieren, verdichtet die Luft und bremst so deinen Fall, und Werkzeuge zerbrechen schwerer. Als Trank schützt sie vor Feuer.
+
+# en: As the insidious cold diminishes output with it's deep chill, so too does it spread wide its embrace.
+astralsorcery.constellation.gelu.trait=So wie die tückische Kälte mit ihrem Frost die Leistung mindert, breitet sie auch ihre Umarmung weit aus.
+
+# en: Wearers of a mantle attuned to time are able to freeze everything nearby when being attacked or in a dangerous situation. There is a delay before time can be so abruptly disturbed again, however. Due to Starlight interactions with Fornax, fire damage will not trigger this effect.
+astralsorcery.constellation.horologium.capeeffect=Wer einen auf die Zeit eingestimmten Mantel trägt, kann alles in der Nähe erstarren lassen, wenn er angegriffen wird oder in Gefahr ist. Danach dauert es eine Weile, bis sich die Zeit wieder so jäh stören lässt. Wegen der Wechselwirkung mit Fornax löst Feuerschaden das nicht aus.
+
+# en: This Constellation seems to shift in time. Not only is finding it difficult, but its rays seem to twist time, causing things they shine upon to act much faster than usual.
+astralsorcery.constellation.horologium.effect=Dieses Sternbild scheint sich durch die Zeit zu bewegen. Es ist nicht nur schwer zu finden, seine Strahlen verdrehen auch die Zeit und lassen alles, was sie treffen, viel schneller ablaufen.
+
+# en: Warped and twisted in time, harvesting things with tools that were even just briefly exposed to this Constellation's light yield far more resources than usual. Potions on the other hand grant the drinker increased speed in all things.
+astralsorcery.constellation.horologium.enchantments=Von der Zeit verdreht, liefern Werkzeuge, die dem Licht dieses Sternbilds auch nur kurz ausgesetzt waren, weit mehr Rohstoffe als sonst. Tränke dagegen machen einen in allem schneller.
+
+# en: This ritual materializes the Constellation's affinity for things mechanical and ticking, where machinery nearby works at an increased pace.
+astralsorcery.constellation.horologium.ritual=In diesem Ritual zeigt sich die Vorliebe des Sternbilds für alles Mechanische und Tickende: Maschinen in der Nähe arbeiten schneller.
+
+# en: Simply wearing a mantle infused with this Constellation's light will unsettle mobs around you, revealing their location. Areas where mobs may be summoned in great numbers by magical cages see exceptional reactions.
+astralsorcery.constellation.lucerna.capeeffect=Schon das Tragen eines Mantels mit dem Licht dieses Sternbilds macht Kreaturen um dich unruhig und verrät, wo sie sind. Besonders stark reagieren Orte, an denen magische Käfige sie in großer Zahl herbeirufen.
+
+# en: The light of this Constellation seems immensely bright despite it being far away. Bright enough that it may inhibit enemies from arising entirely in its area.
+astralsorcery.constellation.lucerna.effect=Das Licht dieses Sternbilds wirkt ungemein hell, obwohl es weit entfernt ist – hell genug, um Gegner in seinem Bereich gar nicht erst entstehen zu lassen.
+
+# en: Imbibing the light of this Constellation temporarily banishes the darkness from the drinker's eyes. Bathing a helmet in this light accomplishes the same effect, permanently.
+astralsorcery.constellation.lucerna.enchantments=Wer das Licht dieses Sternbilds trinkt, dem weicht die Dunkelheit eine Zeit lang aus den Augen. Badet man einen Helm darin, gilt das dauerhaft.
+
+# en: While only Starlight, the fundamental brightness contained within prevents hostile creatures from arising in the area.
+astralsorcery.constellation.lucerna.ritual=Es ist zwar nur Sternenlicht, doch die Helligkeit darin verhindert, dass in der Umgebung feindliche Wesen entstehen.
+
+# en: A mantle infused with this Constellation finds itself drawn to sought materials, allowing the wearer to determine the nearby locations of the currently held block.
+astralsorcery.constellation.mineralis.capeeffect=Ein Mantel mit dem Licht dieses Sternbilds fühlt sich zu gesuchten Stoffen hingezogen und zeigt seinem Träger, wo in der Nähe der Block vorkommt, den er gerade hält.
+
+# en: Standing in the light of this Constellation, the very stone of the world seems to glow strangely and its shape seems to change ever so slightly over time.
+astralsorcery.constellation.mineralis.effect=Im Licht dieses Sternbilds scheint das Gestein der Welt seltsam zu leuchten und mit der Zeit ganz leicht seine Form zu ändern.
+
+# en: Also known as the "Coal Miner's Cure", those who drink a potion exposed to Mineralis report greater fortune in their endeavors; the same result has been observed in tools equally exposed.
+astralsorcery.constellation.mineralis.enchantments=Man nennt es auch die „Kur des Kohlekumpels“: Wer einen Trank mit Mineralis trinkt, berichtet von mehr Glück bei seinen Vorhaben. Bei Werkzeugen wurde dasselbe beobachtet.
+
+# en: Igneous processes are accelerated within nearby stone, resulting in new mineral growth where previously there was none.
+astralsorcery.constellation.mineralis.ritual=Im Gestein ringsum laufen vulkanische Vorgänge schneller ab, sodass neue Mineralien wachsen, wo vorher keine waren.
+
+# en: A mantle infused with this Constellation makes the wearer as one with water; protecting from knockback attacks, granting underwater breathing, and allowing handling of tools like there was no water at all.
+astralsorcery.constellation.octans.capeeffect=Ein Mantel mit dem Licht dieses Sternbilds macht seinen Träger eins mit dem Wasser: Er schützt vor Rückstoß, lässt unter Wasser atmen und mit Werkzeugen arbeiten, als wäre gar kein Wasser da.
+
+# en: Reflecting this Constellation's light onto water makes it softly bubble, and sea life seems much more abundant under it's rays.
+astralsorcery.constellation.octans.effect=Fällt das Licht dieses Sternbilds auf Wasser, sprudelt es sanft, und unter seinen Strahlen scheint es viel mehr Meeresleben zu geben.
+
+# en: Helmets exposed to Octans provide oxygen from the water to the wearer, and drinking this Constellation's light causes gills to grow for a short time.
+astralsorcery.constellation.octans.enchantments=Helme im Licht von Octans versorgen ihren Träger mit Sauerstoff aus dem Wasser, und wer dieses Licht trinkt, dem wachsen für kurze Zeit Kiemen.
+
+# en: Powered by Starlight, this ritual attracts fish in nearby water blocks, allowing them to be easily harvested.
+astralsorcery.constellation.octans.ritual=Mit Sternenlicht lockt dieses Ritual Fische ins Wasser in der Nähe, wo sie sich leicht fangen lassen.
+
+# en: A mantle infused with this Constellation's light will often manifest Starlight into animated tools, mimicking the wearer's behavior when breaking blocks with a pickaxe, chopping down trees with an axe, or even striking enemies with weapons.
+astralsorcery.constellation.pelotrio.capeeffect=In einem Mantel mit dem Licht dieses Sternbilds wird Sternenlicht oft zu belebten Werkzeugen. Sie ahmen nach, was sein Träger tut: Blöcke mit der Spitzhacke abbauen, Bäume mit der Axt fällen oder gar Gegner mit Waffen schlagen.
+
+# en: The irresistible and unnaturally impulsive rays of this set of stars are only visible during the darkest or brightest nights.
+astralsorcery.constellation.pelotrio.effect=Die unwiderstehlichen, unnatürlich drängenden Strahlen dieser Sterne sind nur in den dunkelsten oder hellsten Nächten zu sehen.
+
+# en: Focusing these conjuring energies on a bow summons forth unlimited ammunition. The same energies summons vigor to anyone who drinks potions exposed to the Constellation's light.
+astralsorcery.constellation.pelotrio.enchantments=Auf einen Bogen gebündelt, beschwören diese Energien unbegrenzt Munition. Und jedem, der Tränke mit dem Licht dieses Sternbilds trinkt, geben sie neue Kraft.
+
+# en: Immersing the nearby area in the diffused light of this Constellation conjurs all kinds of beings to life.
+astralsorcery.constellation.pelotrio.ritual=Taucht man die Umgebung in das gestreute Licht dieses Sternbilds, erwachen allerlei Wesen zum Leben.
+
+# en: The light of this Constellation endures, even across the vast distances it travels, like an unstoppable otherworldly juggernaut.
+astralsorcery.constellation.ulteria.effect=Das Licht dieses Sternbilds hält allem stand, selbst den gewaltigen Entfernungen, die es zurücklegt, wie ein unaufhaltsamer Koloss aus einer anderen Welt.
+
+# en: Weapons and equipment bathed in the light of this constellation not only make the wearer more durable, but are themselves more durable. Drinking of this light can help you outlast the most devious of attacks.
+astralsorcery.constellation.ulteria.enchantments=Waffen und Ausrüstung im Licht dieses Sternbilds machen nicht nur ihren Träger zäher, sondern halten auch selbst länger. Trinkst du dieses Licht, überstehst du selbst die tückischsten Angriffe.
+
+# en: Drawing in your available resources can result in fueling increased focus.
+astralsorcery.constellation.ulteria.trait=Wer auf seine Reserven zurückgreift, kann damit seine Konzentration steigern.
+
+# en: This Attunement eases the burdens of travel by reducing your weight enough to ride the currents of the wind, allowing you to fly like one would with an elytra.
+astralsorcery.constellation.vicio.capeeffect=Diese Einstimmung erleichtert das Reisen: Sie macht dich so leicht, dass du auf dem Wind reitest und fliegen kannst wie mit Elytren.
+
+# en: Bathing in the rays of this Constellation make everything feel slower, while seeming to make you faster in whatever you do.
+astralsorcery.constellation.vicio.effect=In den Strahlen dieses Sternbilds fühlt sich alles langsamer an, während du bei allem, was du tust, schneller zu werden scheinst.
+
+# en: The essence of this Constellation's light increases speed of the drinker, whereas boots imbued with its light reduce the speed of impacts with the ground.
+astralsorcery.constellation.vicio.enchantments=Das Wesen dieses Lichts macht schneller, wer es trinkt; Stiefel mit diesem Licht dämpfen den Aufprall am Boden.
+
+# en: This ritual improves the mobility of all within, allowing movement in ways not normally possible for those without wings.
+astralsorcery.constellation.vicio.ritual=Dieses Ritual macht alle in seinem Bereich beweglicher und erlaubt ihnen Bewegungen, die ohne Flügel sonst nicht möglich sind.
+
+# en: Light from this Constellation invokes rage and aggression in those bathed in it, even from the far depths of the Astral.
+astralsorcery.constellation.vorux.effect=Das Licht dieses Sternbilds weckt selbst aus den fernen Tiefen des Alls Wut und Angriffslust in allen, die es trifft.
+
+# en: The best defense is an aggressive offense for wielders of equipment bathed in this light. Potions imbued with this Constellation are often nicknamed "Liquid Courage".
+astralsorcery.constellation.vorux.enchantments=Für Träger von Ausrüstung in diesem Licht ist Angriff die beste Verteidigung. Tränke mit diesem Sternbild nennt man gern „flüssigen Mut“.
+
+# en: Burning the candle at both ends may provide for more illumination, but it invites the following darkness all the faster.
+astralsorcery.constellation.vorux.trait=Wer die Kerze an beiden Enden anzündet, hat zwar mehr Licht, holt aber die folgende Dunkelheit umso schneller herbei.
+
+# en: Using a regular crafting table to interact with the Starlight emitted by the shrine crystal, which you have named "Collector Crystals" due to how they gather Starlight, seems to be inefficient. The table is only able to contain a small amount of Starlight from the crystal. Not only that, but the table must be very nearby the crystal or the collected Starlight rapidly bleeds out from it due to wood being inefficient for this purpose.
+astralsorcery.journal.ALTAR1.1.text=Mit einer gewöhnlichen Werkbank das Sternenlicht aus dem Schreinkristall zu nutzen – du nennst diese Kristalle „Sammelkristalle“, weil sie Sternenlicht sammeln –, ist wohl nicht sehr wirksam. Die Werkbank fasst nur wenig Sternenlicht aus dem Kristall. Außerdem muss sie ganz nah bei ihm stehen, sonst verliert sie das gesammelte Sternenlicht schnell wieder, weil Holz dafür schlecht geeignet ist.
+
+# en: The Luminous Crafting Table solves both issues perfectly by being made of the purest marble. It is able to absorb and retain a much larger amount of Starlight than the crafting table. Also, it does not require a connection to a Collector Crystal to collect Starlight at all, as it has its own receptacle built within.
+astralsorcery.journal.ALTAR1.2.text=Die Leuchtende Werkbank löst beide Probleme, denn sie besteht aus reinstem Marmor. Sie kann viel mehr Sternenlicht aufnehmen und halten als die gewöhnliche Werkbank. Auch braucht sie keinen Sammelkristall, um Sternenlicht zu sammeln, denn sie hat ein eigenes Gefäß eingebaut.
+
+# en: The Luminous Crafting Table is not without its drawbacks, though. First, it needs to be placed somewhere above the ground with an unobstructed view of the sky in order to collect Starlight. Its collection process also seems to be temperamental, even with the clearest of skies.<NL>Placing the table higher in the sky allows it to collect more Starlight, with the atmospheric interference of Starlight seeming to disappear entirely at around twice the height of sea level. It also collects considerably more Starlight during the nighttime. The table's current Starlight reservoir is visible beneath its crafting grid.
+astralsorcery.journal.ALTAR1.4.text=Nachteile hat die Leuchtende Werkbank aber auch. Um Sternenlicht zu sammeln, muss sie über dem Boden stehen und freie Sicht zum Himmel haben. Selbst bei klarstem Himmel sammelt sie recht launisch.<NL>Je höher sie steht, desto mehr Sternenlicht sammelt sie; etwa ab der doppelten Höhe des Meeresspiegels stört die Luft offenbar gar nicht mehr. Nachts sammelt sie deutlich mehr. Wie viel Sternenlicht sie gerade enthält, siehst du unter dem Fertigungsfeld.
+
+# en: In order to craft with the Luminous Crafting Table, the table must be right clicked with a Resonating Wand after the items for the recipe are placed in it. When the item is done crafting, the item will be ejected out of the table.<NL>The amount of Starlight collected by the table varies heavily from position to position within the world, ranging from almost no Starlight at all, to filling or even exceeding the reservoir.
+astralsorcery.journal.ALTAR1.5.text=Um etwas an der Leuchtenden Werkbank herzustellen, lege die Zutaten hinein und klicke sie dann mit dem Resonanzstab rechts an. Ist der Gegenstand fertig, wirft die Werkbank ihn aus.<NL>Wie viel Sternenlicht sie sammelt, hängt stark davon ab, wo in der Welt sie steht: von fast gar keinem bis zu randvoll oder noch mehr.
+
+# en: The Starlight focusing abilities of the Luminous Crafting Table and addition of a Starlight reservoir make it a significant upgrade to a normal crafting table. However, even that can be improved upon. The table can be engineered into a larger altar with reinforced extensions designed to capture and support increased Starlight flow.<NL>In order to focus enough Starlight to actually make use of the extensions however, a large Starlight collection structure made of various types of marble is required.
+astralsorcery.journal.ALTAR2.1.text=Weil die Leuchtende Werkbank Sternenlicht bündelt und speichert, ist sie viel besser als eine normale Werkbank. Doch auch sie lässt sich noch verbessern, nämlich zu einem größeren Altar mit verstärkten Erweiterungen, die mehr Sternenlicht aufnehmen und tragen.<NL>Um aber genug Sternenlicht für diese Erweiterungen zu bündeln, braucht es ein großes Sammelbauwerk aus verschiedenen Arten von Marmor.
+
+# en: The Starlight reservoir in the crafting altar is not only greater in size compared to the Luminous Crafting Table, it has special properties that cause it to turn red if the collection structure around the table is incorrect, or incomplete.<NL>The newly upgraded altar will need to be placed in the center of the marble collection structure with an unobstructed view of the night sky, and the crafting materials arranged in the table. The crafting can then be started by right-clicking with the Resonating Wand.
+astralsorcery.journal.ALTAR2.4.text=Der Sternenlichtspeicher des Altars ist nicht nur größer als der der Leuchtenden Werkbank. Er wird auch rot, wenn das Sammelbauwerk ringsum falsch oder unvollständig ist.<NL>Der neue Altar gehört in die Mitte des Bauwerks aus Marmor, mit freier Sicht zum Nachthimmel. Lege die Zutaten hinein und beginne mit einem Rechtsklick mit dem Resonanzstab.
+
+# en: Just as suspected, Stardust has more interesting properties than the ingot itself. Observing stationary objects, such as the ground, through a pile of Stardust is equivalent to staring through a barely transparent dark sky full of stars. Its properties to channel light are truly unique.
+astralsorcery.journal.ALTAR3.1.text=Wie vermutet hat Sternenstaub interessantere Eigenschaften als der Barren selbst. Betrachtet man unbewegte Dinge wie den Boden durch einen Haufen Sternenstaub, ist es, als blicke man durch einen kaum durchsichtigen dunklen Himmel voller Sterne. Wie er Licht leitet, ist wirklich einzigartig.
+
+# en: Because of these properties, enhancing the Starlight collection capabilities of a Starlight Crafting Altar. As before, additional reinforcements will also be needed using a combination of Aquamarine, marble, and a Rock Crystal to support the increased flow of Starlight.<NL>Unfortunately, the current marble Starlight collection structure is also too feeble to support the Celestial Altar. A larger structure with more sooty marble that is exposed to the sky should be enough to aid in collecting and focusing Starlight for further purposes.
+astralsorcery.journal.ALTAR3.4.text=Dank dieser Eigenschaften lässt sich verbessern, wie der Sternenlicht-Herstellungsaltar Sternenlicht sammelt. Wie zuvor braucht es dafür Verstärkungen, diesmal aus Aquamarin, Marmor und einem Bergkristall, die den stärkeren Strom tragen.<NL>Leider ist auch das bisherige Sammelbauwerk aus Marmor zu schwach für den Himmelsaltar. Ein größeres mit mehr rußigem Marmor unter freiem Himmel sollte genügen, um Sternenlicht für weitere Zwecke zu sammeln und zu bündeln.
+
+# en: While the Celestial Altar has certainly served its purpose, its flaws are now also plainly visible. Experience in the design of the Stellar Refraction Table has lead to the idea that focusing Starlight from specific Constellations may be more powerful than indiscriminate Starlight absorption.<NL>This is not possible to accomplish with the current design. Combining the shaping properties of sooty marble and Resonating Gems, along with the newfound strength of Celestial Crystals, this issue can be solved.
+astralsorcery.journal.ALTAR4.1.text=Der Himmelsaltar hat seinen Zweck gewiss erfüllt, doch nun zeigen sich auch seine Schwächen. Die Erfahrung mit dem Stellaren Brechungstisch legt nahe, dass gebündeltes Sternenlicht bestimmter Sternbilder mächtiger ist als wahllos gesammeltes.<NL>Mit der jetzigen Bauweise geht das nicht. Rußiger Marmor und Resonanz-Edelsteine, die Licht formen, lösen das Problem zusammen mit der neu entdeckten Kraft der Himmelskristalle.
+
+# en: Not only does the new design require a somewhat more delicate structure that looks disturbingly similar to the Ancients' shrines, additional items occasionally need to be added during the crafting process. Spectral Relays should be placed onto the sooty marble of the altar's structure to accommodate this.<NL>While crafting, the focusing crystal will project a beam of colored light to an empty Relay nearby, displaying an ethereal image of the item needed in order to continue. Testing shows these items should only be placed when requested, and not in advance.
+astralsorcery.journal.ALTAR4.4.text=Die neue Bauweise verlangt ein recht feines Bauwerk, das den Schreinen der Uralten beunruhigend ähnlich sieht. Außerdem müssen beim Herstellen manchmal noch Gegenstände hinzukommen. Setze dafür Spektralrelais auf den rußigen Marmor des Altars.<NL>Beim Herstellen schickt der Kristall einen farbigen Lichtstrahl zu einem leeren Relais in der Nähe und zeigt dort das Bild des Gegenstands, der jetzt gebraucht wird. Lege ihn erst hin, wenn er verlangt wird, nicht vorher.
+
+# en: Mundane armor like leather and iron certainly serve their purpose, but are neither particularly beautiful nor functional. Infusing a normal leather chest with the energetic properties of the Resonating Gem and the transmissive aspect of Stardust, allow for a more elegant and suitable piece of armor, rather than the crude attire of a brute.
+astralsorcery.journal.ATT_CAPE.1.text=Gewöhnliche Rüstung aus Leder oder Eisen erfüllt ihren Zweck, ist aber weder besonders schön noch besonders nützlich. Durchtränkt man eine normale Lederjacke mit der Energie des Resonanz-Edelsteins und der Leitfähigkeit von Sternenstaub, entsteht eine viel elegantere, passendere Rüstung statt der groben Tracht eines Raufbolds.
+
+# en: Besides showing greater affinity to enchantments, the mantle feels like it's being moved around by the energies surrounding an active Attunement altar, as if a strong current flows through it but can't find purchase.<NL>A stronger Attunement process will be needed to unleash the Mantle's full powers appropriately.
+astralsorcery.journal.ATT_CAPE.3.text=Der Mantel lässt sich nicht nur besser verzaubern. In der Nähe eines aktiven Einstimmungsaltars fühlt er sich an, als bewegten ihn die Energien, als flösse ein starker Strom durch ihn hindurch, der keinen Halt findet.<NL>Um seine volle Kraft zu entfesseln, braucht es eine stärkere Einstimmung.
+
+# en: The new options for more focused crafting should be enough to achieve this. However, the Mantle can only be aligned with one Constellation at a time. Using it in a different focusing-recipe will nullify the old alignment so the mantle switches to the new effect.<NL>Additional pages on the details of the effect of each Constellation on the Mantle have been added for each Constellation reference page.
+astralsorcery.journal.ATT_CAPE.4.text=Die neuen Möglichkeiten für fokussiertes Herstellen dürften dafür reichen. Der Mantel lässt sich aber immer nur auf ein Sternbild ausrichten. Ein anderes Fokus-Rezept hebt die alte Ausrichtung auf, und er wechselt zur neuen Wirkung.<NL>Auf den Seiten der Sternbilder steht jetzt zusätzlich, was jedes davon beim Mantel bewirkt.
+
+# en: Just as someone can Attune themselves to a Constellation and become more sensitive to a Constellation's Starlight, Rock Crystals can also be attuned and will react more strongly to that Constellation and channel its effects.<NL>The application may not be immediately self evident, but a construction that amplifies the crystal's channeling effect enough will have physical effects on the world around it. These focusing properties may even have uses for some other things as well...
+astralsorcery.journal.ATT_CRYSTAL.1.text=So wie man sich selbst auf ein Sternbild einstimmen und für dessen Sternenlicht empfänglicher werden kann, lassen sich auch Bergkristalle einstimmen. Sie reagieren dann stärker auf dieses Sternbild und leiten seine Wirkung.<NL>Wozu das gut ist, zeigt sich nicht sofort. Ein Bauwerk, das diese Wirkung genügend verstärkt, würde aber die Welt ringsum verändern. Vielleicht taugt das auch noch für anderes ...
+
+# en: Due to the similarity in property with the Collector Crystals floating inside some shrines, this is a step in the right direction to replicating the Ancients' craft, though these crystals are still far inferior to the ones found in shrines and will need to be developed further.
+astralsorcery.journal.ATT_CRYSTAL.2.text=Weil sie den Sammelkristallen ähneln, die in manchen Schreinen schweben, ist das ein Schritt in die richtige Richtung, um die Kunst der Uralten nachzubilden. Noch sind diese Kristalle denen in den Schreinen aber weit unterlegen und müssen weiterentwickelt werden.
+
+# en: By undergoing a self-attunement, some of the starlight energies that naturally imbue a body over time are forced into a specific frequency, granting magical abilities. While this initial starlight shaping provides a root for the magical benefits, it also provides a manner to stretch these magical "muscles" into additional magical perks. By exercising this, the remaining starlight in the body can be dragged into alignment, furthering the magical abilities granted. 
+astralsorcery.journal.ATT_PERKS.1.text=Bei der Selbsteinstimmung wird ein Teil des Sternenlichts, das sich mit der Zeit in jedem Körper ansammelt, auf eine bestimmte Frequenz gezwungen und verleiht so magische Fähigkeiten. Diese erste Formung ist die Wurzel; von ihr aus lassen sich die magischen „Muskeln“ zu weiteren Perks dehnen. Mit etwas Übung bringt man auch das übrige Sternenlicht im Körper in Einklang und stärkt die Fähigkeiten. 
+
+# en: By meditating on the resonating energies within, an individual can shape how this energy expands over time. Unfortunately, this isn't as simple a process as selecting enchantments to pound into a tool or weapon, or scribing runes onto paper or glove, and the magical power must be shaped in a more organic fashion. Much like sympathetic wavelengths of light or sound, these magical energies have natural resonance points where they interact.<NL>Scribing these points into the Astral Tome has resulted in a helpful "Perk Map" to aid in the meditations used to control the growth of these powers.
+astralsorcery.journal.ATT_PERKS.2.text=Wer über die schwingenden Energien in sich meditiert, kann lenken, wie sie sich ausbreiten. Leider ist das nicht so einfach, wie eine Verzauberung in ein Werkzeug zu hämmern oder Runen auf Papier zu schreiben: Die magische Kraft muss wachsen. Wie Licht- oder Schallwellen haben diese Energien natürliche Resonanzpunkte.<NL>Im Astralen Folianten verzeichnet, ergeben sie eine „Perk-Karte“, die beim Meditieren hilft, das Wachstum dieser Kräfte zu lenken.
+
+# en: Unfortunately, once set, this root cannot be easily changed and will require an external tool to forcibly de-attune this starlight energy, scrambling it into its normal chaotic state, ready to be attuned again.<NL>This unfortunately means any progress made towards reigning in additional starlight energies will be lost.
+astralsorcery.journal.ATT_PERKS.3.text=Leider lässt sich diese Wurzel, einmal gesetzt, nicht so leicht ändern. Es braucht ein Hilfsmittel, das die Einstimmung gewaltsam aufhebt und das Sternenlicht wieder in seinen normalen, chaotischen Zustand versetzt, bereit für eine neue Einstimmung.<NL>Dabei geht leider aller Fortschritt beim Bändigen weiterer Energien verloren.
+
+# en: While the Irradiant Star is a major improvement in allowing for redirection of the infused starlight within the body, sometimes it's not enough to simply route the limited starlight flows around certain resonations. To that end, a Sealing Sigil can be used to "mask" or otherwise retard certain effects, acting as a removable "off-switch" or bridge over an effect not desired at that moment.
+astralsorcery.journal.ATT_PERKS_SEAL.1.text=Der Strahlende Stern hilft sehr dabei, das Sternenlicht im Körper umzulenken, doch manchmal genügt es nicht, den begrenzten Strom um bestimmte Resonanzen herumzuführen. Dafür gibt es das Siegelzeichen: Es verdeckt oder dämpft einzelne Wirkungen, wie ein abnehmbarer Ausschalter oder eine Brücke über eine Wirkung, die man gerade nicht haben will.
+
+# en: The problem with trying to store starlight power in a crystal is that it rapidly drains away as light. By doping the crystal with the proper catalyst, storing starlight is possible after a fashion. Soaking Rock Crystals with glowstone powder in liquid starlight results in a crystal cluster that more easily contains the stored energies.<NL>For the same reason that the energy is able to be stored, it is equally difficult to directly access.
+astralsorcery.journal.ATT_PERK_GEMS.1.text=Will man die Kraft des Sternenlichts in einem Kristall speichern, entweicht sie schnell als Licht. Mit dem richtigen Katalysator im Kristall geht es aber halbwegs. Bergkristalle, die mit Glowstonestaub in flüssigem Sternenlicht liegen, werden zu einer Kristallgruppe, die die Energie leichter hält.<NL>Aus demselben Grund, aus dem sie sich speichern lässt, kommt man aber auch schlecht direkt an sie heran.
+
+# en: Instead of directly accessing the power, leveraging the internal starlight power anchored in an infused body provides the perfect sympathetic circuitry to gain power from the crystal's resonations.<NL>Placing a Dynamism Gem into a specially allocated "socket" of that network will enhance the body further. The gem is bound to the flesh while socketed, but can be removed or replaced with another with little effort.
+astralsorcery.journal.ATT_PERK_GEMS.2.text=Statt direkt auf die Kraft zuzugreifen, nutzt man das im Körper verankerte Sternenlicht: Es bildet den idealen Kreislauf, um aus den Resonanzen des Kristalls Kraft zu ziehen.<NL>Ein Dynamik-Edelstein in einer eigens dafür vorgesehenen „Fassung“ dieses Netzes stärkt den Körper weiter. Solange er gefasst ist, ist er mit dem Fleisch verbunden, lässt sich aber mühelos entfernen oder austauschen.
+
+# en: Crafting things with Starlight and Liquid Starlight is fine, but it seems to neglect important parts of the Starlight's spectrum. Along with the mundane Starlight of various individual stars, light given off by specific Constellations has a much more distinct effect on their environment and those in contact with it. One Constellation's light seems to push things in random directions, another one instead endows great strength.
+astralsorcery.journal.ATT_PLAYER.1.text=Mit Sternenlicht und flüssigem Sternenlicht etwas herzustellen ist schön und gut, lässt aber wichtige Teile seines Spektrums außer Acht. Neben dem gewöhnlichen Licht einzelner Sterne gibt es das Licht bestimmter Sternbilder, das viel deutlicher auf die Umgebung und alle wirkt, die es berührt. Eines scheint Dinge in zufällige Richtungen zu stoßen, ein anderes verleiht große Stärke.
+
+# en: It may be possible to filter the Starlight of a specific Constellation, or just collect enough in one location to amplify its strength...<NL>A structure designed for Attunement would need to deviate from traditional Starlight structures, such as the crafting altar. It would also need to be much larger in order to sufficiently gather enough collective Starlight emitted by a single Constellation.
+astralsorcery.journal.ATT_PLAYER.2.text=Vielleicht lässt sich das Sternenlicht eines bestimmten Sternbilds herausfiltern oder einfach genug davon an einem Ort sammeln, um es zu verstärken ...<NL>Ein Bauwerk zum Einstimmen müsste sich von den üblichen Bauwerken wie dem des Herstellungsaltars unterscheiden. Es müsste auch viel größer sein, um genug Sternenlicht eines einzigen Sternbilds zu sammeln.
+
+# en: Such a blanket collection method would require additional focuses for Starlight within the structure itself using Relays, channeling it to a central point. The placement of relays needs to be deliberate, as they will determine which Constellation the altar can Attune with. The Constellation Papers can serve as a visible guide to the placement of the relays if held in hand under the night sky.<NL>The final piece of this structure is a special altar that can serve as the focal point.
+astralsorcery.journal.ATT_PLAYER.4.text=So viel Licht müsste im Bauwerk selbst noch mit Relais gebündelt und zu einem Mittelpunkt geleitet werden. Ihre Plätze wollen gut gewählt sein, denn sie bestimmen, auf welches Sternbild der Altar einstimmt. Sternbildpapier zeigt dir unter dem Nachthimmel die richtigen Stellen, wenn du es in der Hand hältst.<NL>Das letzte Teil ist ein besonderer Altar, der als Brennpunkt dient.
+
+# en: Once everything is properly arranged, the central altar and the relays will start glowing as bright blue Starlight streams through them, but only at night. Calculations show that the focused rays should sufficiently strong enough to lift the golden ornaments of the altar from the ground when active.<NL>The only real questions that remain: what types of objects can readily accept Attunement? What about Rock Crystals and Crystal Tools? Can a body withstand the rays if it steps into the light?
+astralsorcery.journal.ATT_PLAYER.6.text=Ist alles richtig angeordnet, leuchten der Altar in der Mitte und die Relais auf, weil hellblaues Sternenlicht hindurchströmt, allerdings nur nachts. Berechnungen zeigen, dass die gebündelten Strahlen stark genug sind, um die goldenen Verzierungen des Altars vom Boden zu heben.<NL>Offen bleibt nur: Was lässt sich überhaupt einstimmen? Bergkristalle und Kristallwerkzeuge? Hält ein Körper den Strahlen stand, wenn er ins Licht tritt?
+
+# en: Your earlier suspicions concerning the Faint Constellations proved true, their light is too weak to fuel a ritual or even a full crystal Attunement. The spectrum of their light, however, leads you to believe that modification of existing Attunements may be possible.<NL>By ensuring the desired Faint Constellation is in the sky and setting the relays in the correct space, the Attunement Altar will react to their power.
+astralsorcery.journal.ATT_TRAIT.1.text=Dein Verdacht zu den blassen Sternbildern hat sich bestätigt: Ihr Licht ist zu schwach, um ein Ritual oder auch nur eine volle Kristalleinstimmung zu speisen. Ihr Spektrum lässt dich aber glauben, dass sich vorhandene Einstimmungen damit verändern lassen.<NL>Steht das gewünschte blasse Sternbild am Himmel und sitzen die Relais an den richtigen Stellen, reagiert der Einstimmungsaltar auf seine Kraft.
+
+# en: By placing an already Attuned crystal into the Attunement Altar, the Starlight of the Faint Constellation will alter the properties of the Attuned crystal, modifying the effects of rituals using that crystal.<NL>Additional information about the traits that can be applied have been added to the Faint Constellations in the Constellations tab.
+astralsorcery.journal.ATT_TRAIT.2.text=Legst du einen schon eingestimmten Kristall in den Einstimmungsaltar, verändert das Licht des blassen Sternbilds seine Eigenschaften und damit die Wirkung von Ritualen mit diesem Kristall.<NL>Welche Eigenschaften möglich sind, steht jetzt bei den blassen Sternbildern unter „Sternbilder“.
+
+# en: In the light of the new discoveries for crafting, maybe the divining wand that finds Rock Crystals can be slightly altered to serve an additional and better purpose.<NL>Infusing a wand with various materials under focused light might bring forth some more powerful effects.
+astralsorcery.journal.ATT_WANDS.1.text=Im Licht der neuen Entdeckungen lässt sich vielleicht der Stab, der Bergkristalle aufspürt, ein wenig umbauen, sodass er einem weiteren, besseren Zweck dient.<NL>Verschiedene Stoffe unter gebündeltem Licht könnten ihm mächtigere Wirkungen verleihen.
+
+# en: As this is a delicate process, and the wand is not as amenable to changing its internal Starlight flow, the result is not be reversible or able to be overwritten with a different infusing attempt on the same wand, unlike the Mantles.
+astralsorcery.journal.ATT_WANDS.2.text=Das ist ein heikler Vorgang, und der Stab lässt seinen inneren Sternenlichtstrom nicht so leicht ändern. Anders als beim Mantel lässt sich das Ergebnis weder rückgängig machen noch durch einen neuen Versuch am selben Stab ersetzen.
+
+# en: A wand imbued with the aspects of Growth and Creation grants you the convenience of walking through air as a solid starfield will manifest itself below your feet, stopping you from falling into a deep cavern by accident.
+astralsorcery.journal.ATT_WAND_AEVITAS.1.text=Ein Stab mit der Kraft von Wachstum und Schöpfung lässt dich bequem durch die Luft gehen: Unter deinen Füßen entsteht ein festes Sternenfeld, damit du nicht aus Versehen in eine tiefe Höhle stürzt.
+
+# en: Resilient and protective, this combination of materials along with the Constellation energies imbues the wand with shielding properties. While holding it, it can be used as a shield, without the heavy clunkiness of a normal shield. When hit while actively shielding, you are granted additional protection against the damage.
+astralsorcery.journal.ATT_WAND_ARMARA.1.text=Diese widerstandsfähige, schützende Verbindung von Stoffen und Sternbildenergie macht den Stab zum Schild, ohne dass er so schwer und klobig wäre wie ein normaler. Wirst du getroffen, während du dich damit schützt, bekommst du zusätzlichen Schutz gegen den Schaden.
+
+# en: As the dangers of the night grow fiercer, they also become more resilient to strong attacks themselves. While holding a wand that's imbued with the effects of Discidia, consecutive successful attacks against the same target will deal significantly more damage for each hit.
+astralsorcery.journal.ATT_WAND_DISCIDIA.1.text=Je gefährlicher die Nacht wird, desto besser halten ihre Gefahren auch starken Angriffen stand. Hältst du einen Stab mit der Kraft von Discidia, macht jeder weitere Treffer in Folge gegen dasselbe Ziel deutlich mehr Schaden.
+
+# en: While Evorsio is thankfully not strong enough to evaporate the world entirely by itself, the wand aligned with it brings forth parts of this power. When you break a block while holding it, blocks around the broken one with the same type could evaporate into their drops an instant afterwards.
+astralsorcery.journal.ATT_WAND_EVORSIO.1.text=Zum Glück ist Evorsio nicht stark genug, um die ganze Welt verdampfen zu lassen, der Stab bringt aber einen Teil dieser Kraft hervor. Baust du mit ihm in der Hand einen Block ab, können gleichartige Blöcke ringsum im nächsten Augenblick zu Gegenständen verdampfen.
+
+# en: While freely flying through the air and reaching for the stars might not be achievable with this wand, it being exposed to the effects of Vicio certainly helps mimic that a bit. While holding right-click will charge it up like a bow, upon releasing it does not shoot an arrow through the air, but instead yourself.
+astralsorcery.journal.ATT_WAND_VICIO.1.text=Frei durch die Luft zu fliegen und nach den Sternen zu greifen, schafft auch dieser Stab nicht, doch dank Vicio kommt er dem ein wenig näher. Mit gehaltener rechter Maustaste spannst du ihn wie einen Bogen. Lässt du los, fliegt aber kein Pfeil durch die Luft, sondern du selbst.
+
+# en: While Liquid Starlight is a much more manageable and condensed form of the chaotic Starlight energies, it's condensed form is also rather inert.<NL>Releasing the stored energy in a controlled manner may allow for some useful channeling.
+astralsorcery.journal.BORE_CORE.1.text=Flüssiges Sternenlicht ist eine viel handlichere, verdichtete Form der chaotischen Sternenlichtenergie, in dieser Form aber auch recht träge.<NL>Setzt man die gespeicherte Energie kontrolliert frei, ließe sich damit einiges anfangen.
+
+# en: Building a device to contain the stresses of such a release will require the new crafting altar. Even still, shaping the release of those energies without destroying the device will need a focus ring, building on the Starlight flow principles used for crafting altars.<NL>Anything placed within that ring is likely to see obliteration from the chaotic energies, though.
+astralsorcery.journal.BORE_CORE.2.text=Ein Gerät, das diese Belastung aushält, braucht den neuen Altar. Doch selbst dann muss ein Fokusring die Energie formen, damit sie das Gerät nicht zerstört, nach denselben Grundsätzen, nach denen Sternenlicht in den Herstellungsaltären fließt.<NL>Was innerhalb dieses Rings steht, dürften die chaotischen Energien allerdings auslöschen.
+
+# en: As this Starlight "Fountain" operates using Liquid Starlight, a view of the sky is not needed. As the process of converting Liquid Starlight back to pure Starlight energy requires sufficiently delicate handling to prevent disaster, only by providing the Liquid Starlight from a Chalice directly atop the Fountain itself will suffice.<NL>Now that the conversion is handled, a new focus to "prime" the channeling of that energy is needed. Careful placement due to the ring will be needed.
+astralsorcery.journal.BORE_CORE.4.text=Weil dieser „Brunnen“ mit flüssigem Sternenlicht läuft, braucht er keine Sicht zum Himmel. Flüssiges Sternenlicht wieder in reine Energie zu verwandeln, ist heikel; damit kein Unglück geschieht, darf es nur aus einem Kelch direkt auf dem Brunnen kommen.<NL>Nun braucht es noch einen neuen Fokus, ein „Prime“, der diese Energie lenkt. Wegen des Rings muss er sorgfältig gesetzt werden.
+
+# en: Essence states of fluids are odd things, frequently drifting down from above. It is likely that eons of this essence accumulation exist below Bedrock, ripe for the plunder if only you can get to them.<NL>The Neromantic Prime should prove capable of not only blasting away any blocks to bedrock, but will also ethereally penetrate the bedrock to draw the accumulated essence of these liquids up to the central Fountain-core for harvesting.
+astralsorcery.journal.BORE_HEAD_LIQUID.1.text=Mit dem Wesen von Flüssigkeiten ist es seltsam: Oft treibt es von oben herab. Unter dem Grundgestein hat sich davon wohl über Äonen etwas angesammelt, reif zum Plündern, wenn man nur herankäme.<NL>Das Neromantische Prime sprengt nicht nur alle Blöcke bis zum Grundgestein weg, sondern dringt auch geisterhaft durch dieses hindurch und zieht das angesammelte Wesen der Flüssigkeiten zum Kern des Brunnens herauf.
+
+# en: While interaction mechanically with the Fountain-core is not possible, the retrieved fluidic essence can be drawn from the core using another empty Chalice, where it can be mechanically extracted.<NL>It seems the majority of the fluidic essence is that of water, which is not surprising. What is surprising is that the essence of water flows to fill all areas around the small pockets of other fluid essences, including the void left by extracting all of another fluid's essence.
+astralsorcery.journal.BORE_HEAD_LIQUID.2.text=Mechanisch kommt man an den Kern des Brunnens nicht heran. Mit einem weiteren leeren Kelch lässt sich das geförderte Flüssigkeitswesen aber herausziehen und dort abpumpen.<NL>Das meiste davon ist Wasser, was nicht überrascht. Überraschend ist, dass das Wesen des Wassers alle Lücken rings um die kleinen Vorkommen anderer Flüssigkeiten füllt, auch die, die entstehen, wenn eine andere ganz abgepumpt ist.
+
+# en: With no method to determine which essence is below, moving the Fountain structure constantly is tiresome, and also expensive in Liquid Starlight. With some tinkering, the Fosic Resonator should be able to sample this information instead.<NL>This improved Ichosic Resonator, drawing on Resonating Gem resonance to fluid, still only works during the night. Shifting modes between the old Fosic, and the new Ichosic, can be accomplished by shift-right-clicking.
+astralsorcery.journal.BORE_HEAD_LIQUID.4.text=Weil man nicht weiß, was darunter liegt, ist das ständige Umsetzen des Brunnens mühsam und kostet viel flüssiges Sternenlicht. Mit etwas Tüftelei sollte stattdessen der Fosic-Resonator darüber Auskunft geben.<NL>Der verbesserte Ichosic-Resonator nutzt die Resonanz von Resonanz-Edelsteinen zu Flüssigkeiten, arbeitet aber weiterhin nur nachts. Zwischen dem alten Fosic- und dem neuen Ichosic-Modus wechselst du mit Shift + Rechtsklick.
+
+# en: The basic principle behind manipulating the energies from a Fountain focuses on shaping the natural tendency of Starlight energy to gather to itself.<NL>While the Neromantic Prime shapes the energies into a vertical stream that draws sympathetic liquid essences from below bedrock, you believe you've found another use in encouraging localized vortical currents.
+astralsorcery.journal.BORE_HEAD_VORTEX.1.text=Die Energien eines Brunnens zu lenken heißt im Grunde, die natürliche Neigung des Sternenlichts zu formen, sich zu sammeln.<NL>Das Neromantische Prime formt sie zu einem senkrechten Strom, der verwandtes Flüssigkeitswesen unter dem Grundgestein hervorzieht. Du glaubst, noch eine andere Verwendung gefunden zu haben, nämlich örtliche Wirbel.
+
+# en: When turned back upon themselves and accelerated, these currents react with creatures in an odd fashion: drawing them up into the center of the vortex and "locking" them in place for as long as the vortex is powered by converted Liquid Starlight.<NL>While trapped in this Starlight vortex, the creatures seem largely unable to defend themselves, though the cost in Starlight to maintain this vortex is influenced by the strength of the creatures to fight back against its effects.
+astralsorcery.journal.BORE_HEAD_VORTEX.3.text=In sich selbst zurückgelenkt und beschleunigt, wirken diese Ströme seltsam auf Wesen: Sie ziehen sie in die Mitte des Wirbels und halten sie dort fest, solange umgewandeltes flüssiges Sternenlicht ihn speist.<NL>In diesem Sternenlichtwirbel können sich die Wesen kaum wehren. Wie viel Sternenlicht er verbraucht, hängt aber davon ab, wie stark sie gegen ihn ankämpfen.
+
+# en: Even mythical creatures are capable of being held by this Prime, though it seems to require the full and focused power of this Prime to do so.<NL>Additionally, it seems that some creatures require more Starlight power than a Lightwell is able to consistently provide over a prolonged time, and so certain creatures may not be contained for long; only as long as the internal reservoir of the Fountain lasts.
+astralsorcery.journal.BORE_HEAD_VORTEX.4.text=Selbst mythische Wesen kann dieses Prime festhalten, braucht dafür aber offenbar seine ganze, gebündelte Kraft.<NL>Manche Wesen verlangen auch mehr Sternenlicht, als ein Lichtbrunnen auf Dauer liefern kann. Sie lassen sich darum nicht lange halten, nur so lange, wie der innere Vorrat des Brunnens reicht.
+
+# en: The endless stars above form intricate Constellations that guide all things. For eons the world has drawn upon them for references in navigation and direction, finding the morrow by the night's stars. It seems the stars acted as a guide for the Ancients long ago, but in a much more literal sense.<NL>By focusing illumination, and embedding Starlight into an encased Rock Crystal, a base can be built to connect distant locations, even to those in another world.
+astralsorcery.journal.CELESTIAL_GATEWAY.1.text=Die unzähligen Sterne über uns bilden kunstvolle Sternbilder, die alles leiten. Seit Äonen richtet sich die Welt nach ihnen, wenn sie ihren Weg sucht. Den Uralten dienten die Sterne wohl schon vor langer Zeit als Führer, aber viel wörtlicher.<NL>Bündelt man das Licht und bettet Sternenlicht in einen eingefassten Bergkristall, entsteht ein Sockel, der ferne Orte verbindet, sogar in einer anderen Welt.
+
+# en: After constructing a suitable structure to support the gateway and stepping into the center, the celestial alignment of all the other gateways across the worlds should become evident.<NL>Focusing on the desired destination alignment while crouching will result in the gateway carrying them away as Starlight to that target. Once traveling that pathway, remnant images of that place will remain for future observations while focusing.<NL>Anvil-naming a Gateway can ease ease navigation.
+astralsorcery.journal.CELESTIAL_GATEWAY.3.text=Steht ein passendes Bauwerk für das Tor und trittst du in die Mitte, siehst du die Ausrichtung aller anderen Tore in allen Welten.<NL>Schau beim Schleichen auf das gewünschte Ziel, und das Tor trägt dich als Sternenlicht dorthin. Danach bleibt ein Abbild dieses Ortes zurück, das du später beim Hinsehen betrachten kannst.<NL>Ein im Amboss benanntes Tor findest du leichter wieder.
+
+# en: The resulting fully-grown Crystal Cluster yielded a much larger crystal that was more robust, and deeply blue tinted from the Stardust.<NL>Study shows that while they resemble Rock Crystals in many ways, they exceed them in almost every capacity. Using them in place of a Rock Crystal for any endeavor should be very profitable.
+astralsorcery.journal.CEL_CRYSTALS.1.text=Die ausgewachsene Kristallgruppe brachte einen viel größeren, robusteren Kristall hervor, vom Sternenstaub tiefblau gefärbt.<NL>Untersuchungen zeigen: Himmelskristalle ähneln Bergkristallen in vielem, übertreffen sie aber in fast allem. Sie überall anstelle von Bergkristallen zu verwenden, dürfte sich sehr lohnen.
+
+# en: The Stardust appears to be far more useful to experiment with than the raw Starmetal Ore. The little grains occasionally flash with light and sparkle while flowing like sand against an ocean tide.<NL>As you've not found any direct uses from the Ancients, experimentation has revealed it readily bonds to the surface of Rock Crystals in a thin, but rough, coating.<NL>This is not helpful in itself, and refuses to be removed from the crystal without grinding.
+astralsorcery.journal.CEL_CRYSTAL_GROW.1.text=Mit Sternenstaub lässt sich offenbar viel besser experimentieren als mit rohem Sternenmetallerz. Die kleinen Körner blitzen manchmal auf und funkeln, während sie wie Sand in der Brandung rieseln.<NL>Von den Uralten ist keine Verwendung bekannt, doch Versuche zeigen, dass er sich als dünne, raue Schicht an Bergkristalle heftet.<NL>Das allein hilft nicht weiter, und ohne Schleifen geht sie nicht mehr ab.
+
+# en: Since removal of the rough coating would leave you at square one, changing how the dust collects on the crystal surface may be a better approach. Placing the Stardust into Liquid Starlight, and subsequently tossing in a crystal, seems to result in more even application of the dust, as well as a promoting growth of the crystal into a stable cluster that seems hungry for Starlight.<NL>Leaving this cluster to grow with Starlight shining on it may create something much more useful, and these clusters seem to interact symbiotically with Starmetal Ore itself.
+astralsorcery.journal.CEL_CRYSTAL_GROW.2.text=Die raue Schicht wieder zu entfernen, brächte nichts. Besser ändert man, wie sich der Staub am Kristall absetzt. Gibt man Sternenstaub in flüssiges Sternenlicht und wirft einen Kristall hinein, verteilt er sich gleichmäßiger, und der Kristall wächst zu einer stabilen Gruppe heran, die nach Sternenlicht hungert.<NL>Lässt man sie im Sternenlicht wachsen, könnte etwas viel Nützlicheres entstehen. Mit Sternenmetallerz scheint sie in einer Art Symbiose zu leben.
+
+# en: While regrowing lost size for Crystal Tools is helpful to increase how much they can be sharpened and shaped, you wonder how your newfound knowledge of how Aquamarines can become infused with raw Liquid Starlight would affect the tools. The altered structure of the crystals in the tool may make the process more uneven, but it should still work.<NL>Due to the altered structure of the crystals compared to the Aquamarines, though, it is likely to require a lot more Liquid Starlight.
+astralsorcery.journal.CHARGED_TOOLS.1.text=Kristallwerkzeuge nachwachsen zu lassen hilft, sie weiter zu schärfen und zu formen. Du fragst dich aber, was geschähe, wenn man sie wie Aquamarine mit flüssigem Sternenlicht durchtränkte. Durch die veränderte Struktur der Kristalle im Werkzeug verliefe das vielleicht ungleichmäßiger, sollte aber dennoch klappen.<NL>Aus demselben Grund dürfte es aber viel mehr flüssiges Sternenlicht brauchen als bei Aquamarinen.
+
+# en: Indeed, after infusing the previously inert tools with §la lot§r of Liquid Starlight, they seem to faintly glow and reflect the sky above.<NL>Having this Liquid Starlight vibrantly flowing through the tools, they see a vast expansion in their impact compared to their non-infused brethren.<NL>However, that also comes with the possibility that the liquid's power might be drained at some point, and the additional stresses caused by affecting a larger area of the world when used could see more side-effects...
+astralsorcery.journal.CHARGED_TOOLS.2.text=Tatsächlich: Mit §lsehr viel§r flüssigem Sternenlicht durchtränkt, leuchten die zuvor trägen Werkzeuge schwach und spiegeln den Himmel.<NL>Das flüssige Sternenlicht strömt lebhaft durch sie hindurch, und sie bewirken weit mehr als ihre gewöhnlichen Geschwister.<NL>Irgendwann könnte die Kraft der Flüssigkeit aber versiegen, und je größer das Stück Welt, auf das sie wirken, desto eher drohen Nebenwirkungen ...
+
+# en: Growing more familiar with handling attuned crystals and their properties, recreating what was found in those shrines may be possible. A simple Attuned crystal alone has proven to be too weak to properly channel the same amount of Starlight energies that those big floating crystals seem to contain.<NL>Enhancing the Attuned crystals however might lead to something similar to the collector crystals. By changing the base crystal, even further enhancement beyond the shrine crystals may be possible.
+astralsorcery.journal.COLL_CRYSTAL.1.text=Je vertrauter dir eingestimmte Kristalle werden, desto eher lässt sich vielleicht nachbauen, was in jenen Schreinen zu finden war. Ein einfacher eingestimmter Kristall ist zu schwach, um so viel Sternenlicht zu lenken wie die großen schwebenden Kristalle.<NL>Verbessert man die eingestimmten Kristalle, käme man den Sammelkristallen aber nahe. Mit einem anderen Grundkristall ließen sich die der Schreine vielleicht sogar übertreffen.
+
+# en: Inside chests found in the scattered shrines across the land, explorers occasionally find blank scrolls. Removing one of these scrolls from the chest causes a name to appear across the top, along with a strange drawing that resembles some of the stars seen in the night sky.<NL>After collecting a number of them, it appears that each scroll shows a different set of stars, but eventually they begin staying blank.
+astralsorcery.journal.CPAPER.1.text=In den Truhen der verstreuten Schreine finden Entdecker manchmal leere Schriftrollen. Nimmt man eine heraus, erscheint oben ein Name und dazu eine seltsame Zeichnung, die an Sterne des Nachthimmels erinnert.<NL>Sammelt man mehrere, zeigt jede offenbar eine andere Gruppe von Sternen, irgendwann bleiben sie aber leer.
+
+# en: On further inspection, it seems as though they are written and enchanted in such a way that they do not show charts that are already mapped, or in the reader's inventory. It would likely be prudent to leave the blank papers for other passing scholars, as there isn’t any other use you can find for them right now. <NL>Papers can be filed between the last few pages of the Astral Tome for easy access and organization. The filed papers can be retrieved by holding shift while opening the Astral Tome.
+astralsorcery.journal.CPAPER.3.text=Genauer betrachtet sind sie so geschrieben und verzaubert, dass sie keine Karten zeigen, die der Leser schon kennt oder bei sich hat. Lass die leeren also am besten für andere Gelehrte zurück, denn eine andere Verwendung hast du nicht gefunden. <NL>Papiere lassen sich zwischen die letzten Seiten des Astralen Folianten legen. Um sie wieder herauszuholen, halte beim Öffnen des Folianten Shift.
+
+# en: The new Iridescent Altar has some significant upgrades over its predecessors. Firstly, if crafting would be interrupted due to reduction of available Starlight during the day will no longer cancel the craft, but merely halt it until the available Starlight reaches the required level again.<NL>The second, and likely more important difference, is that the floating Celestial above the altar allows you to focus the light of a specific Constellation into the altar during crafting.
+astralsorcery.journal.CRAFTING_FOCUS_HINT.1.text=Der neue Schillernde Altar hat seinen Vorgängern einiges voraus. Erstens bricht das Herstellen nicht mehr ab, wenn tagsüber zu wenig Sternenlicht da ist; es hält nur an, bis wieder genug vorhanden ist.<NL>Zweitens, und das ist wohl wichtiger, lässt sich mit dem Himmelskristall, der über dem Altar schwebt, beim Herstellen das Licht eines bestimmten Sternbilds in den Altar bündeln.
+
+# en: The result is crafted items that are infused with a concentrated essence of the Constellation's light pattern that even the Attunement altar isn't able to achieve. Doing so requires a focus for that Constellation. By placing an attuned crystal into a special slot on the altar, it should be able to filter and direct the Starlight for the crafting process.<NL>This allows for both more complex and more powerful crafting recipes, where the essence of one particular Constellation is the key to unlocking greater strength in some items.
+astralsorcery.journal.CRAFTING_FOCUS_HINT.2.text=So entstehen Gegenstände, die vom Wesen eines Sternbilds so stark durchdrungen sind, wie es nicht einmal der Einstimmungsaltar schafft. Dafür braucht es einen Fokus für dieses Sternbild: Ein eingestimmter Kristall in einem besonderen Platz des Altars filtert und lenkt das Sternenlicht.<NL>Das ermöglicht aufwendigere und mächtigere Rezepte, bei denen das Wesen eines bestimmten Sternbilds mehr Kraft in manchen Gegenständen freisetzt.
+
+# en: Upon immersing single Rock Crystals into this strange, cold, and ethereal liquid, some of it clings onto the crystal.<NL>Upon closer inspection, it almost seems like the Liquid Starlight solidified on the surface though it quickly starts melting off again when removed, undoing the temporarily added mass. Leaving it in the liquid long enough might permanently increase its size? If a crystal were to be made larger, perhaps multiple of some items could be crafted from one crystal.
+astralsorcery.journal.CRYSTAL_GROWTH.1.text=Taucht man einzelne Bergkristalle in diese seltsame, kalte, ätherische Flüssigkeit, bleibt etwas davon an ihnen haften.<NL>Genauer betrachtet sieht es aus, als erstarrte das flüssige Sternenlicht auf der Oberfläche. Nimmt man den Kristall heraus, schmilzt es schnell wieder. Vielleicht wird er dauerhaft größer, wenn er lange genug darin liegt? Dann ließen sich aus einem Kristall womöglich mehrere Dinge machen.
+
+# en: Crystals seems to have a maximum size they will grow to. You do wonder what would happen if a fully-grown crystal was continuously submerged in Liquid Starlight, and what it would mean for its purity.
+astralsorcery.journal.CRYSTAL_GROWTH.2.text=Kristalle wachsen offenbar nur bis zu einer Höchstgröße. Was wohl geschieht, wenn ein ausgewachsener Kristall weiter in flüssigem Sternenlicht liegt, und was das für seine Reinheit bedeutet?
+
+# en: While the Lightwell is functional, the small size of its basin can be problematic, especially considering how much Liquid Starlight the Infuser works through. Some method of compressing stored liquids is needed.<NL>Owing to the nature of the celestial energies, an elegant method to contain and move Liquid Starlight and other liquids is needed. An idea to accomplish this that is inspired by the smaller shrines of the Ancients, may just work.
+astralsorcery.journal.C_CHALICE.1.text=Der Lichtbrunnen funktioniert, doch sein Becken ist recht klein, vor allem wenn man bedenkt, wie viel flüssiges Sternenlicht der Durchtränker verbraucht. Es braucht einen Weg, Flüssigkeiten verdichtet zu lagern.<NL>Bei diesen himmlischen Energien muss das elegant geschehen, für flüssiges Sternenlicht wie für andere Flüssigkeiten. Eine Idee nach dem Vorbild der kleineren Schreine der Uralten könnte genau das leisten.
+
+# en: As Liquid Starlight is highly energetic under compression, Resonating Gems were required to keep everything in check. Unfortunately, this also means that relocating a Chalice without first removing the stored fluid will result in the fluid being dispersed into the ether.<NL>Fortunately, the Chalice is able to draw Liquid Starlight from nearby Lightwells across the ethereal, though only the bottom seems safe to manually manipulate the contents of a Chalice.
+astralsorcery.journal.C_CHALICE.3.text=Weil flüssiges Sternenlicht unter Druck sehr energiereich ist, brauchte es Resonanz-Edelsteine, um alles im Zaum zu halten. Versetzt man einen Kelch, ohne ihn vorher zu leeren, verflüchtigt sich der Inhalt darum leider im Äther.<NL>Zum Glück zieht der Kelch flüssiges Sternenlicht durch den Äther aus Lichtbrunnen in der Nähe. Von Hand befüllen und leeren lässt er sich aber wohl nur von unten.
+
+# en: The containment does not prevent the fluid from seeking escape, and ethereal tendrils of the fluid's essence will continually explore near the Chalice. These essence tendrils may improve the Infuser's absorptive performance.<NL>The essences of other fluids contained nearby seem far more ready to interact, much like the Infuser. Fluid interactions will generate from nearby Chalices containing appropriate liquids, with slower loss than would be expected from the raw liquids themselves.
+astralsorcery.journal.C_CHALICE.4.text=Ganz einsperren lässt sich die Flüssigkeit nicht: Ätherische Ausläufer ihres Wesens tasten ständig die Umgebung des Kelchs ab. Der Durchtränker könnte dadurch besser aufnehmen.<NL>Andere Flüssigkeiten in der Nähe reagieren noch bereitwilliger. Stehen Kelche mit passenden Flüssigkeiten nah beieinander, wirken diese aufeinander ein und verbrauchen sich dabei langsamer, als man es von ihnen erwarten würde.
+
+# en: Adding more Resonating Gems to counteract the escaping essence destabilizes the entire Chalice, rendering it useless. A slight power boost in the form of a redstone signal to a containing Chalice suffices to prevent essence escape, however.
+astralsorcery.journal.C_CHALICE.5.text=Mehr Resonanz-Edelsteine gegen das entweichende Wesen machen den ganzen Kelch instabil und damit nutzlos. Ein leichter Energieschub durch ein Redstone-Signal am Kelch genügt aber, um es am Entweichen zu hindern.
+
+# en: Further research into the ritual properties of the Constellations has led to new design. A table can now be created that can accommodate all of the known Constellations, and through a series of refractive panes, focus that light into a central working area so that the Starlight can imbue enchantments. Due to the strength of this focus, it is likely it may potentially exceed all other known levels of enchanting.
+astralsorcery.journal.DRAWING_TABLE.1.text=Weitere Forschung zu den Ritualen der Sternbilder hat zu etwas Neuem geführt: einem Tisch, auf dem alle bekannten Sternbilder Platz finden. Brechende Scheiben bündeln ihr Licht in der Mitte, sodass das Sternenlicht Verzauberungen verleihen kann. So stark, wie es dort gebündelt ist, übertrifft es wohl alle bisher bekannten Verzauberungsstufen.
+
+# en: The table seems to be able to work with up to three different Constellations at once before the overlapping luminescence results in too much light pollution. The table seems to require the deep cover of night to work best, eliminating other sources of interfering light from the sky.<NL>The placement of the Constellations seems to have great a impact as to their dominance in the final pattern. The fewer overlapping points from each Constellation, the stronger their presence will be in the final drawing.
+astralsorcery.journal.DRAWING_TABLE.2.text=Offenbar arbeitet der Tisch mit bis zu drei Sternbildern zugleich, danach stört die Lichtverschmutzung. Am besten geht es im tiefen Dunkel der Nacht, wenn kein anderes Licht vom Himmel kommt.<NL>Wo die Sternbilder liegen, entscheidet stark darüber, wie sehr sie das Muster prägen: Je weniger Punkte eines Sternbilds sich mit anderen überschneiden, desto deutlicher tritt es am Ende hervor.
+
+# en: Reinforcing paper with Aquamarine's ability to absorb Starlight has allowed the creation of specialized parchment that should be able to contain the Constellation inscribed on the table.<NL>A specialized type of glass to hold the enchanting properties of the Constellation will be required. Building on the altered nature of colored lenses, and further joining Starmetal and Resonating Gems, a glass could be made that is both strong and receptive enough to transfer the Starlight enchantments.
+astralsorcery.journal.DRAWING_TABLE.4.text=Mit Aquamarin, der Sternenlicht aufnimmt, lässt sich Papier zu einem besonderen Pergament verstärken, das die auf dem Tisch gezeichneten Sternbilder festhält.<NL>Dazu braucht es ein besonderes Glas, das die verzaubernde Kraft der Sternbilder trägt. Aus farbigen Linsen, Sternenmetall und Resonanz-Edelsteinen entsteht eines, das fest und empfänglich genug ist, um die Verzauberungen des Sternenlichts zu übertragen.
+
+# en: By placing the paper and Infused Glass on the table, and directing the focus of the Constellations on the paper, a new interconnected master Constellation is created on the page.<NL>Too much light interference, such as dawn or dusk approaching, increases the chance the parchment will be unable to handle such raw energy and burn. Once all three Constellations have been placed onto the paper without burning the pattern will become etched into Infused Glass.
+astralsorcery.journal.DRAWING_TABLE.6.text=Lege Papier und durchtränktes Glas auf den Tisch und richte die Sternbilder auf das Papier, dann entsteht darauf ein neues, verbundenes Gesamtbild.<NL>Zu viel Störlicht, etwa in der Dämmerung, erhöht die Gefahr, dass das Pergament so viel rohe Energie nicht aushält und verbrennt. Sind alle drei Sternbilder unversehrt auf dem Papier, wird das Muster ins durchtränkte Glas geätzt.
+
+# en: The final enchantment step involves directing the new pattern of Constellations onto something enchantable. A book should certainly be able to retain the enchantments, as would most armors and weapons, as long as the enchantments are appropriate for them.
+astralsorcery.journal.DRAWING_TABLE.7.text=Beim letzten Schritt richtest du das neue Muster auf etwas, das sich verzaubern lässt. Ein Buch hält die Verzauberungen sicher fest, ebenso die meisten Rüstungen und Waffen, sofern die Verzauberungen zu ihnen passen.
+
+# en: Finally, it should also be possible to bottle these enchantments directly. By placing a bottle of water or a mundane, thick, or awkward potion into the table the Starlight can be coalesced into pure Stardew.<NL>It seems likely that creating potions and books in this manner will damage the Infused Glass due to the raw power involved, and enchanting directly is almost guaranteed to damage it as well.
+astralsorcery.journal.DRAWING_TABLE.8.text=Schließlich lassen sich die Verzauberungen auch direkt in Flaschen füllen. Lege eine Flasche Wasser oder einen gewöhnlichen, dickflüssigen oder seltsamen Trank auf den Tisch, dann verdichtet sich das Sternenlicht zu reinem Sternentau.<NL>Tränke und Bücher beschädigen dabei wegen der rohen Kraft wohl das durchtränkte Glas, und beim direkten Verzaubern geschieht das so gut wie sicher.
+
+# en: Experimentations with Starlight show that shifting stars seem to react in strange patterns, halting the shifting of their normally chaotic magical energies when exposed to filtered Starlight.<NL>With the emanating power no longer constantly in flux, a more focused benefit may be achieved.<NL>Directing these energies into an Eye of Ender causes them to softly radiate and diffuse outwards a short distance, rather than harshly piercing their surroundings.
+astralsorcery.journal.ENCHANTMENT_AMULET.1.text=Versuche mit Sternenlicht zeigen, dass wandelnde Sterne seltsame Muster bilden: In gefiltertem Sternenlicht hört das sonst so chaotische Wandeln ihrer magischen Energien auf.<NL>Schwankt die ausstrahlende Kraft nicht mehr ständig, lässt sie sich gezielter nutzen.<NL>Leitet man diese Energien in ein Enderauge, strahlen sie sanft ein kleines Stück nach außen, statt ihre Umgebung grell zu durchdringen.
+
+# en: While worn, such a prism adds or empowers magical effects applied to the rest of the wearer's equipment.<NL>The exact nature of this empowerment seems random and based entirely on the magical frequency to which the shifting star was locked.<NL>Re-exposing this prism to more filtered Starlight seems to release the frequency lock, and select a new one, with the uncontrollable chaos of the shifting star itself determining the magical results.
+astralsorcery.journal.ENCHANTMENT_AMULET.3.text=Trägt man ein solches Prisma, fügt es der übrigen Ausrüstung magische Wirkungen hinzu oder verstärkt sie.<NL>Welche genau, ist offenbar Zufall und hängt allein von der magischen Frequenz ab, auf der der wandelnde Stern steht.<NL>In weiterem gefilterten Sternenlicht löst sich die Frequenz und rastet neu ein; was dabei herauskommt, bestimmt das unbezähmbare Chaos des Sterns selbst.
+
+# en: The superior Celestial Crystals create superior Collector Crystals, but doesn't stop the wane of Starlight during the day, in the rain, or when the Constellation is itself waning. Creating a stabilizing platform to even out the flow of Starlight should resolve this problem, though it needs Liquid Starlight to maintain the crystal's resonance. An air gap is needed between structure and crystal to accomplish this.<NL>This won't prevent losses due to starlight cannibalization, however.
+astralsorcery.journal.ENHANCED_COLLECTOR.1.text=Aus den überlegenen Himmelskristallen werden überlegene Sammelkristalle. Tagsüber, bei Regen und wenn das Sternbild selbst schwindet, lässt das Sternenlicht aber weiterhin nach. Ein Podest, das den Strom ausgleicht, sollte das lösen. Es braucht flüssiges Sternenlicht für die Resonanz des Kristalls und einen Luftspalt zwischen Bauwerk und Kristall.<NL>Stehlen sich Kristalle gegenseitig das Sternenlicht, hilft das allerdings nicht.
+
+# en: The problem with the Shifting Star is that it purges all attuned starlight from the body.<NL>By focusing the energies of the Shifting Star into alignment with one of the Bright Constellations, this loss can be mitigated as the resonance is shifted to a new root to match the Star used. This allows gathered starlight to be directed via meditation into new perk resonances without having to start over from nothing.
+astralsorcery.journal.ENH_SHIFTING_STAR.1.text=Das Problem am Wandelnden Stern ist, dass er alles eingestimmte Sternenlicht aus dem Körper vertreibt.<NL>Richtet man seine Energien auf eines der hellen Sternbilder aus, geht weniger verloren, denn die Resonanz wandert zur neuen Wurzel, die zum verwendeten Stern passt. So lässt sich gesammeltes Sternenlicht beim Meditieren in neue Perks lenken, ohne ganz von vorn zu beginnen.
+
+# en: Enderpearls would be very useful if they weren't so hard to obtain, weren't so easily used up, and self-damaging upon use.<NL>Thanks to your knowledge about the strange patterns of Starlight energy, a wand can be created to channel these energies through Enderpearls to provide a safer means of transportation.<NL>In contrast to the pearls, though, the wand has only limited range and pulls its user towards whatever it finds rather than providing an instant teleportation.
+astralsorcery.journal.GRAPPLE_WAND.1.text=Enderperlen wären sehr nützlich, wären sie nicht so schwer zu bekommen, so schnell verbraucht und beim Benutzen so schmerzhaft.<NL>Dank deines Wissens über die seltsamen Muster des Sternenlichts lässt sich ein Stab bauen, der diese Energien durch Enderperlen leitet und dich sicherer ans Ziel bringt.<NL>Anders als die Perlen reicht er aber nicht sehr weit und zieht dich zu dem hin, was er trifft, statt dich sofort zu teleportieren.
+
+# en: A crafting table is useful and all, but to properly manipulate certain materials a more specialized tool is required. A Grindstone with a marble grinding wheel does exactly that. It allows for fine adjustments to the cut and polish of different types of crystals, as well as giving the ability to grind certain types of materials into dust.<NL>A material or object can be placed onto it and then ground by right-clicking. Right-clicking with Shift will remove the item if you have an empty hand to take the item.
+astralsorcery.journal.GRINDSTONE.1.text=Eine Werkbank ist ja nützlich, doch manche Stoffe verlangen ein besonderes Werkzeug. Genau das ist der Schleifstein mit seinem Rad aus Marmor. Mit ihm lassen sich Schliff und Politur verschiedener Kristalle fein abstimmen und manche Stoffe zu Staub mahlen.<NL>Lege etwas darauf und schleife es mit Rechtsklicks. Mit Shift + Rechtsklick und freier Hand nimmst du es wieder herunter.
+
+# en: Handling Rock Crystals properly when trying to properly shape them and polish them is a bit of a tedious process. Frequent inspection when doing so is recommended, as inattentive grinding can reduce a crystal to nothing. Mechanical hands are incapable of operating this device due to the precision needed in crystal shaping.<NL>Perhaps things besides crystals can be sharpened in the Grindstone, as well.
+astralsorcery.journal.GRINDSTONE.3.text=Bergkristalle richtig zu formen und zu polieren ist mühsam. Sieh dabei öfter nach, denn wer unachtsam schleift, behält am Ende nichts übrig. Mechanische Hände können dieses Gerät nicht bedienen, denn Kristalle verlangen Genauigkeit.<NL>Vielleicht lassen sich auf dem Schleifstein auch andere Dinge schärfen.
+
+# en: Despite the night sky constantly shifting all the time, certain recurring patterns and shapes appear on a regular basis. Many of these shapes bear a close resemblance to the patterns on the Constellation Papers found in ruined shrines.<NL> While no one is yet sure of their importance, the shapes of such Constellations were important enough for observers of old to carefully mark them in great detail. It might be prudent for a scholar to also mark and familiarize themselves with these patterns in the sky.
+astralsorcery.journal.HAND_TELESCOPE.1.text=Obwohl sich der Nachthimmel ständig wandelt, kehren bestimmte Muster und Formen regelmäßig wieder. Viele davon ähneln stark den Zeichnungen auf dem Sternbildpapier aus verfallenen Schreinen.<NL> Noch weiß niemand, was sie bedeuten, doch den Beobachtern früherer Zeiten waren diese Sternbilder wichtig genug, um sie sorgfältig festzuhalten. Ein Gelehrter tut wohl gut daran, sich diese Muster am Himmel ebenfalls einzuprägen.
+
+# en: The Looking Glass, despite being a rather rudimentary device, goes a long way towards the process of investigating the night sky.<NL>In order to locate and trace Constellations, a clear view of the night sky is absolutely necessary. Also, a proper Constellation must have been discovered from the Constellation Papers. <NL>Once a possible pattern is found, the view angle of the telescope can be fixed by holding Shift. The pattern of stars can then be traced by using left-click to carefully draw lines between the stars.
+astralsorcery.journal.HAND_TELESCOPE.4.text=Das Fernglas ist ein recht schlichtes Gerät, hilft beim Erforschen des Nachthimmels aber sehr.<NL>Um Sternbilder zu finden und nachzuzeichnen, brauchst du unbedingt freie Sicht zum Nachthimmel. Außerdem musst du das Sternbild schon von einem Sternbildpapier kennen. <NL>Hast du ein mögliches Muster gefunden, halte Shift, um den Blick festzustellen. Ziehe dann mit der linken Maustaste sorgfältig Linien zwischen den Sternen.
+
+# en: While trying to reach for the stars further out to empower Attunement perks, it has become evident that this internal power can also be used to illuminate the world.<NL>Channeling a bit of that luminescent charge into sufficiently solid blocks, or the air, can reinforce them to withstand almost any amount of damage, or simply coalesce a light source.
+astralsorcery.journal.ILLUMINATION_WAND.1.text=Beim Griff nach ferneren Sternen, die deine Perks stärken, wurde klar, dass diese innere Kraft auch die Welt erhellen kann.<NL>Leitest du etwas von dieser leuchtenden Ladung in feste Blöcke, halten sie beinahe jedem Schaden stand; in der Luft verdichtet sie sich einfach zu einer Lichtquelle.
+
+# en: Given sufficient charge, shift-right-clicking a block will try to convert it into its luminescent state, or revert it back into its normal form.<NL>Right-clicking will create a small flare, much like the ones created by the Illumination Powder. Right-clicking a second time on the same block will remove the flare.<NL>It should be possible to alter the light frequency by crafting a dye with the wand, with the resulting flare taking on the same color.
+astralsorcery.journal.ILLUMINATION_WAND.3.text=Bei genug Ladung versetzt ein Shift + Rechtsklick einen Block in den erleuchteten Zustand oder wieder in den normalen.<NL>Ein Rechtsklick erzeugt ein kleines Leuchtfeuer wie beim Leuchtpulver, ein zweiter auf denselben Block entfernt es wieder.<NL>Verarbeitest du den Stab mit einem Farbstoff, leuchten seine Lichter in dieser Farbe.
+
+# en: Using the illuminating properties of the powder made from Glowstone and Aquamarine, it was only a matter of time until a device that takes advantage of these properties on a massive scale could be created. It drastically amplifies and focuses the sparks emitted by the Glowstone and Aquamarine using Rock Crystals, shaping them into small yellow-colored flares that can remain lit indefinitely. These flares can pass through solid objects and repel each other, allowing them to space themselves evenly as they form.
+astralsorcery.journal.ILLUMINATOR.1.text=Mit dem leuchtenden Pulver aus Glowstone und Aquamarin war es nur eine Frage der Zeit, bis ein Gerät diese Eigenschaften im großen Stil nutzt. Mit Bergkristallen verstärkt und bündelt es die Funken von Glowstone und Aquamarin zu kleinen gelben Lichtern, die unbegrenzt brennen. Sie gelangen durch feste Stoffe und stoßen einander ab, sodass sie sich gleichmäßig verteilen.
+
+# en: The Cave Illuminator forms these flares in any lightless and open space located beneath the device itself. Meaning, that it can illuminate deeply buried tunnels while sitting on the surface. The process of formation is slow, but its radius extends an impressive distance from the main device. The Cave Illuminator also adapts to newly formed empty spaces made by mining and building, making it indispensable to avid spelunkers and miners.<NL>The Cave Illuminator requires a visible night sky to work.
+astralsorcery.journal.ILLUMINATOR.3.text=Der Höhlenbeleuchter lässt diese Lichter in jedem dunklen Hohlraum unter sich entstehen, erhellt also von der Oberfläche aus tief liegende Tunnel. Das geht langsam, reicht aber beeindruckend weit. Auch neue Hohlräume durch Bergbau und Bauen berücksichtigt er, was ihn für Höhlenforscher und Bergleute unverzichtbar macht.<NL>Der Höhlenbeleuchter braucht freie Sicht zum Nachthimmel.
+
+# en: Glowstone and Aquamarine exhibit a strange reaction when brought in close proximity of each other. Tiny flame-like sparks rapidly flicker between both of them. These sparks can scatter quite far from their source before going out. Shattering Aquamarine into dust and mixing it with Glowstone dust creates a small pile of radiant powder, illuminating the space around it. This is an improved alternative to more commonly used torches, as it is harder to accidentally remove them, requiring the light be smothered with another block.
+astralsorcery.journal.ILLUM_POWDER.1.text=Glowstone und Aquamarin reagieren seltsam, wenn man sie nah zusammenbringt: Winzige Funken wie Flämmchen springen zwischen ihnen hin und her und fliegen recht weit, bevor sie verlöschen. Zerstößt man Aquamarin und mischt ihn mit Glowstonestaub, entsteht ein Häufchen strahlendes Pulver, das seine Umgebung erhellt. Es ist besser als Fackeln, denn man entfernt es nicht so leicht aus Versehen: Das Licht muss mit einem anderen Block erstickt werden.
+
+# en: As infusing materials with Liquid Starlight empowers them, the versatility of strengthened wood would have great value in construction and crafting.<NL>Because it's an organic material, leaving it to soak in Liquid Starlight seems to have a different absorption pattern than the crystals, though the end result is the same: the starlight is drawn fully into the wood, though it may not be completely even in distribution. This could require some further investigation in the future, but for now functions sufficiently for your needs.
+astralsorcery.journal.INFUSED_WOOD.1.text=Weil flüssiges Sternenlicht Stoffe stärker macht, wäre verstärktes Holz beim Bauen und Herstellen von großem Wert.<NL>Als organischer Stoff nimmt es flüssiges Sternenlicht beim Einweichen anders auf als Kristalle, doch das Ergebnis ist dasselbe: Das Sternenlicht zieht ganz ins Holz ein, wenn auch vielleicht nicht völlig gleichmäßig. Das könnte man später noch genauer untersuchen, fürs Erste genügt es.
+
+# en: Liquid Starlight's unique properties cause it to interact with certain solid materials in several very useful ways. Aquamarine gems seem to react almost violently to Liquid Starlight when immersed, and almost immediately begin to absorb the liquid. These gems begin vibrating and shimmering quite energetically, resulting in a Resonating Gem that constantly pulses with energy.<NL>This process is not very stable, and the effect fades as soon as the gem leaves the liquid.
+astralsorcery.journal.INFUSER.1.text=Flüssiges Sternenlicht reagiert mit manchen festen Stoffen auf sehr nützliche Weise. Aquamarine reagieren beim Eintauchen beinahe heftig und saugen es sofort auf. Sie schwingen und schimmern dann voller Energie und werden zu Resonanz-Edelsteinen, in denen ständig Energie pulsiert.<NL>Sehr stabil ist das nicht: Sobald der Edelstein die Flüssigkeit verlässt, lässt die Wirkung nach.
+
+# en: A device specifically built to infuse Liquid Starlight into mundane materials should be enough to make this effect on the Aquamarine persistent. The structure will need to include the Liquid Starlight needed for the infusing, and the infusion process can be started the same way as the altars. Unfortunately, absorbing the energies of Liquid Starlight is rather slow in physical form, though it does use it slowly.<NL>The process of infusing something with Liquid Starlight is a very energetic one, so only one item at a time can be held by this delicate device.
+astralsorcery.journal.INFUSER.3.text=Ein Gerät, das gewöhnliche Stoffe gezielt mit flüssigem Sternenlicht durchtränkt, sollte diese Wirkung beim Aquamarin dauerhaft machen. Das flüssige Sternenlicht dafür gehört mit in das Bauwerk, gestartet wird wie bei den Altären. Leider dauert das Aufnehmen recht lange, dafür verbraucht es auch nur langsam.<NL>Beim Durchtränken wird sehr viel Energie frei, darum passt immer nur ein Gegenstand in dieses empfindliche Gerät.
+
+# en: Occasionally, shooting stars can be seen falling from above. Recovering whatever is left after impact might be of value to a scholar of the stars.
+astralsorcery.journal.KNOWLEDGE_FRAGMENT.1.text=Manchmal sieht man Sternschnuppen vom Himmel fallen. Was nach dem Aufschlag übrig bleibt, könnte für Sterngelehrte wertvoll sein.
+
+# en: While gaining new knowledge is certainly important, recording said knowledge to preserve it for others, or possibly another civilization uncovering your remains thousands of years later that want to follow your path, is equally important.<NL>Right-click or shift-right-click to write down your knowledge onto an empty scroll or one that already has your writing on it.<NL>If only the Ancients would have left behind something like this in their shrines...
+astralsorcery.journal.KNOWLEDGE_SHARE.1.text=Neues Wissen zu gewinnen ist wichtig, ebenso aber, es für andere festzuhalten – oder für ein anderes Volk, das in Tausenden von Jahren deine Überreste findet und deinem Weg folgen will.<NL>Mit Rechtsklick oder Shift + Rechtsklick schreibst du dein Wissen auf eine leere Schriftrolle oder eine, die schon deine Handschrift trägt.<NL>Hätten die Uralten doch nur so etwas in ihren Schreinen hinterlassen ...
+
+# en: Bending Starlight simply from a source to a location might not be enough. The source might be at an unfitting place, or the destination for the Starlight is just too far away.<NL>A brilliant, yet seemingly obvious, idea comes to mind: redirecting and refocusing the Starlight via a network of lenses to provide enough reach to direct it wherever needed.
+astralsorcery.journal.LENS.1.text=Sternenlicht einfach von einer Quelle zu einem Ort zu lenken, reicht vielleicht nicht. Die Quelle kann ungünstig liegen oder das Ziel einfach zu weit weg sein.<NL>Da kommt dir eine glänzende und doch naheliegende Idee: Ein Netz aus Linsen lenkt und bündelt das Sternenlicht immer wieder neu und bringt es so überallhin.
+
+# en: Constantly shifting the light into different directions over long distances takes its toll. The further the light travels, the weaker it will get as each lens takes its toll.<NL>Since the crystal used to construct a lens capable of redirecting this volatile light makes up most of the lens, the properties the crystal had will affect the transmission rate significantly. The bigger the crystal, the more lenses that can be crafted at once. A very impure crystal will most likely occlude Starlight passing through by the dust and other material it has embedded within.
+astralsorcery.journal.LENS.3.text=Licht über weite Strecken immer wieder umzulenken, fordert seinen Preis: Je weiter es reist, desto schwächer wird es, denn jede Linse kostet etwas.<NL>Weil eine Linse, die dieses flüchtige Licht umlenkt, fast ganz aus Kristall besteht, bestimmen dessen Eigenschaften, wie viel hindurchgeht. Je größer der Kristall, desto mehr Linsen ergibt er auf einmal. In einem sehr unreinen Kristall versperren Staub und andere Einschlüsse dem Sternenlicht den Weg.
+
+# en: The quality of the facets cut into the lens will determine how focused the beam of transmitted light is, further reducing losses.<NL>Bound by its basic physicality, a lens might accept Starlight from multiple directions, though it is only able to direct the light into one direction. Wherever the outgoing Starlight is aimed, the lens will rotate to direct it there.<NL>Obviously, a clear line-of-sight is required to successfully transmit, for now.
+astralsorcery.journal.LENS.4.text=Wie gut die Facetten der Linse geschliffen sind, bestimmt, wie stark der Strahl gebündelt ist, und verringert die Verluste weiter.<NL>Eine Linse kann Sternenlicht aus mehreren Richtungen aufnehmen, aber nur in eine weitergeben. Sie dreht sich dorthin, wohin das Sternenlicht gelenkt wird.<NL>Natürlich braucht es dafür freie Sicht, jedenfalls vorerst.
+
+# en: Starlight itself seems to have a vast spectrum of underlying effects beyond the specific energies of the Constellation that created it. Under normal circumstances, those balance each other and form almost neutral light.<NL>Filtering this light to discard parts of this spectrum, allowing only the light to pass that grants a desired aspect could have many uses.
+astralsorcery.journal.LENSES_EFFECTS.1.text=Sternenlicht hat wohl ein großes Spektrum an Wirkungen, die über die Energie des Sternbilds hinausgehen, aus dem es stammt. Normalerweise gleichen sie sich aus und ergeben fast neutrales Licht.<NL>Filtert man Teile dieses Spektrums heraus, sodass nur Licht mit der gewünschten Wirkung hindurchgeht, ließe sich damit vieles anfangen.
+
+# en: By fusing mundane Aquamarine gems and other materials together into a glass lens, it is possible to filter such effects into colored beams when putting the colored lens onto a placed Crystal Lens.<NL>This is not without a price, as an additional lens (which could be discarding parts of the Starlight itself) placed onto a Crystal Lens blocks more Starlight than the Crystal Lens alone.
+astralsorcery.journal.LENSES_EFFECTS.2.text=Verschmilzt man gewöhnliche Aquamarine und andere Stoffe zu einer Glaslinse, filtert sie solche Wirkungen als farbigen Strahl heraus, sobald sie auf einer gesetzten Kristalllinse sitzt.<NL>Das hat seinen Preis: Eine zusätzliche Linse, die selbst Teile des Sternenlichts verwirft, hält mehr davon zurück als die Kristalllinse allein.
+
+# en: Due to the attractive effect that Aquamarines have on Liquid Starlight, using multiple Aquamarines should allow you to control and tune the Starlight energies emanating from a Starlight collector.<NL>Fusing them with a Rock Crystal to build the proper resonant structure will be tedious without sufficient Starlight. Luckily, the recently upgraded altar should help on that end.
+astralsorcery.journal.LINKTOOL.1.text=Weil Aquamarine flüssiges Sternenlicht anziehen, solltest du mit mehreren davon das Sternenlicht steuern und abstimmen können, das von einem Sammler ausgeht.<NL>Sie mit einem Bergkristall zum richtigen Resonanzkörper zu verschmelzen, ist ohne genug Sternenlicht mühsam. Zum Glück hilft dabei der kürzlich aufgewertete Altar.
+
+# en: However, holding the fused crystal with bare hands runs the risk of clouding the crystal, and therefore diminishing the ability to manipulate Starlight. As such, the most practical form of a Linking Tool takes the shape of a wand.<NL>The crystal wand created by this fusion of gems seems to bend Starlight around it at will, persistently altering the flow of said light.<NL>Linking a crystal to multiple destinations will split the flow evenly across all of them, even if all links are not in use or are obstructed.
+astralsorcery.journal.LINKTOOL.3.text=Hält man den verschmolzenen Kristall in bloßen Händen, kann er sich trüben und Sternenlicht schlechter lenken. Am praktischsten hat das Verbindungswerkzeug darum die Form eines Stabs.<NL>Der Kristallstab aus diesen Edelsteinen biegt Sternenlicht nach Belieben um sich und ändert dessen Fluss dauerhaft.<NL>Verbindest du einen Kristall mit mehreren Zielen, verteilt sich der Strom gleichmäßig auf alle, auch wenn manche ungenutzt oder verdeckt sind.
+
+# en: To select the source of Starlight, simply right-click the Starlight producer, such as a Collector Crystal commonly found in a shrine. To direct it to a specific location, right-click the other location(s) afterward. To dissolve the link, right-click the destination location while holding Shift. To deselect the source and stop the linking process, change the active item to another item.
+astralsorcery.journal.LINKTOOL.4.text=Um die Quelle zu wählen, klicke den Erzeuger des Sternenlichts rechts an, etwa einen Sammelkristall, wie man ihn oft in Schreinen findet. Um es irgendwohin zu lenken, klicke danach das Ziel (oder mehrere) rechts an. Zum Lösen der Verbindung klicke das Ziel mit Shift + Rechtsklick an. Um die Quelle abzuwählen und das Verbinden zu beenden, nimm einen anderen Gegenstand in die Hand.
+
+# en: A pristine and light-reflecting variety of marble can be found from time to time while mining underground. The ancient shrines are also built entirely from this marble, and its reflective capabilities seem to interact with Starlight in a promising manner.<NL>If the ancient builders recognized this marble’s importance in Starlight sensitive structures, then it is unlikely that a less pure marble from other sources would see the same results. Carving channels into the marble seems to alter the way it directs Starlight energy.
+astralsorcery.journal.MARBLETYPES.1.text=Beim Bergbau stößt man manchmal auf makellosen Marmor, der das Licht zurückwirft. Auch die uralten Schreine bestehen ganz aus ihm, und seine spiegelnde Oberfläche wirkt vielversprechend auf Sternenlicht.<NL>Wussten die Baumeister von einst, wie wichtig er für solche Bauwerke ist, wird unreinerer Marmor anderer Herkunft kaum dasselbe leisten. Eingemeißelte Rillen ändern offenbar, wie er Sternenlicht lenkt.
+
+# en: The night harbors many dangers and brings forth endless creatures with malicious intent. While those monsters are not often interesting by themselves, the things they carry with them are usually much more desirable.<NL>Unfortunately, those creatures either avoid daytime completely, or act friendly when under the light of day. Illumination Powder, if darkened sufficiently with additives, could be used to encourage these hostile monsters to spawn.
+astralsorcery.journal.NOC_POWDER.1.text=Die Nacht birgt viele Gefahren und bringt endlos bösartige Wesen hervor. Die Monster selbst sind meist nicht sonderlich interessant, das, was sie bei sich tragen, aber oft umso mehr.<NL>Leider meiden sie den Tag ganz oder sind bei Tageslicht friedlich. Mit den richtigen Zutaten genug verdunkelt, könnte Leuchtpulver diese feindlichen Monster dazu bringen zu erscheinen.
+
+# en: While a block can be right-clicked to create this field of darkness for a few seconds, creating such an area in close proximity might not be a great idea. The powder can be thrown, much like the Illumination Powder, to create this darkness wherever it lands.<NL>Due to the concentrated effect the powder creates, placing them too close together minimizes their efficacy.
+astralsorcery.journal.NOC_POWDER.3.text=Ein Rechtsklick auf einen Block erzeugt für ein paar Sekunden ein Feld der Dunkelheit; ganz in der eigenen Nähe ist das aber vielleicht keine gute Idee. Wie Leuchtpulver lässt sich das Pulver auch werfen und verdunkelt dann die Stelle, an der es landet.<NL>Weil es so gebündelt wirkt, schwächen sich Felder, die zu nah beieinanderliegen, gegenseitig.
+
+# en: While the Telescope has served well for finding the more difficult Dim Constellations, you feel something beckoning to you from even further beyond.<NL>Your experience with manipulation of Starlight leads you to believe you can construct a device that can let you search across the worlds themselves, though it will take considerable usage of filtered lenses and reactive powders to do so.
+astralsorcery.journal.OBSERVATORY.1.text=Das Teleskop hat beim Finden der schwierigeren schwachen Sternbilder gute Dienste geleistet, doch du spürst, wie dich etwas aus noch größerer Ferne ruft.<NL>Mit deiner Erfahrung im Umgang mit Sternenlicht solltest du ein Gerät bauen können, das selbst zwischen den Welten sucht. Allerdings braucht es dafür sehr viele gefilterte Linsen und reaktive Pulver.
+
+# en: With a much broader field of view than the Telescope, the Observatory allows you to follow the path of Starlight back to its source, no matter the distance. From the depths of the Astral, you can see there are more Constellations shining forth, though their light is very Faint and almost indistinguishable from the background noise of existence at this range.
+astralsorcery.journal.OBSERVATORY.3.text=Mit einem viel größeren Blickfeld als das Teleskop lässt dich das Observatorium den Weg des Sternenlichts bis zu seinem Ursprung verfolgen, egal wie weit. Aus den Tiefen des Alls leuchten noch mehr Sternbilder, doch ihr Licht ist sehr blass und auf diese Entfernung kaum vom Hintergrundrauschen des Seins zu unterscheiden.
+
+# en: While it is unlikely the light finally filtering to you is sufficient to fuel a Ritual, you feel confident that it could be used to enchant items or potions. They may be too distant for crystal attunements, but there may be a way around that.
+astralsorcery.journal.OBSERVATORY.4.text=Das Licht, das dich endlich erreicht, wird kaum genügen, um ein Ritual zu speisen. Du bist aber zuversichtlich, dass sich damit Gegenstände oder Tränke verzaubern lassen. Zum Einstimmen von Kristallen sind sie vielleicht zu weit weg, doch womöglich gibt es einen Umweg.
+
+# en: §7§nRock Crystal Ore:§r In the deepest reaches of the world, the intense heat and pressure form incredibly rare and fragile crystals. These crystals each have their own unique properties, and they seem to take in Starlight with unusual ease. Mechanical hands are far too clumsy to properly harvest these fragile crystals from their exceptionally hard rock prisons, and even collecting them by hand requires tools capable of mining some of the hardest materials to not shatter the crystals inside through excessive impacts.
+astralsorcery.journal.ORES.1.text=§7§nBergkristallerz:§r In den tiefsten Tiefen der Welt lassen Hitze und Druck unglaublich seltene, zerbrechliche Kristalle entstehen. Jeder hat eigene Eigenschaften, und sie nehmen Sternenlicht ungewöhnlich leicht auf. Mechanische Hände sind viel zu grob, um sie aus dem extrem harten Gestein zu lösen. Selbst von Hand braucht es Werkzeug, das auch die härtesten Stoffe abbaut, damit die Kristalle darin nicht zersplittern.
+
+# en: Detecting these ores while underground seems to be a vain effort as they spawn in singular veins far and few in-between. The crystals have been noted to attract Starlight, despite being near bedrock. Maybe there is a tool that resonates with Starlight light to help prospect for ores?<NL>§1§nAquamarine Shale:§r Shaped by the continuous flow of water and Starlight over fragmented Rock Crystal, these small and fragile gems form in the sands of riverbeds and beaches. Usually they can be found close to the surface buried in patches of sand.
+astralsorcery.journal.ORES.2.text=Unter der Erde nach diesen Erzen zu suchen ist wohl vergebens, denn sie kommen nur einzeln und weit verstreut vor. Die Kristalle ziehen aber Sternenlicht an, selbst nahe am Grundgestein. Vielleicht gibt es ein Werkzeug, das auf Sternenlicht anspricht?<NL>§1§nAquamarinschiefer:§r Strömen Wasser und Sternenlicht lange über Bruchstücke von Bergkristall, entstehen in Flussbetten und an Stränden diese kleinen, zerbrechlichen Edelsteine, meist dicht unter der Oberfläche im Sand.
+
+# en: While a Ritual Pedestal accomplishes the goal of channeling Constellation energies, it's slow and needs a view of the sky to collect Starlight power, which is...clunky.<NL>Since it appears it's only the Starlight of the Constellation involved that's needed, feeding Starlight from that same Constellation via a network of lenses should boost the performance of the ritual.
+astralsorcery.journal.PED_ACCEL.1.text=Ein Ritualsockel lenkt zwar die Energie von Sternbildern, ist aber langsam und braucht freie Sicht zum Himmel, um Sternenlicht zu sammeln. Das ist ... umständlich.<NL>Weil offenbar nur das Sternenlicht des betreffenden Sternbilds nötig ist, sollte das Ritual stärker werden, wenn man ihm dieses über ein Netz aus Linsen zuführt.
+
+# en: Sending Starlight to the Ritual Pedestal is not a perfect process due to the nature of the crystal facets, resulting in beams of light shooting off from the ritual crystal. Using a Crystal Lens to focus that otherwise lost light back into the ritual will instead allow the full light to boost the ritual.<NL>While there are a limited number of such beams, the crystal can continue to receive additional starlight energy, though crystal stress is a risk.
+astralsorcery.journal.PED_ACCEL.2.text=Wegen der Facetten des Kristalls geht beim Ritualsockel Sternenlicht verloren: Lichtstrahlen schießen aus dem Ritualkristall heraus. Bündelt man dieses verlorene Licht mit einer Kristalllinse zurück in das Ritual, wird es vollständig genutzt.<NL>Die Zahl solcher Strahlen ist begrenzt, der Kristall kann aber weiter Sternenlicht aufnehmen, allerdings mit der Gefahr, dass er überlastet wird.
+
+# en: Additional starlight than what is needed to spill out for all five lenses will often result in Fracturing beyond what the pedestal can mitigate. No impact will be seen in the efficacy of the ritual, but over time these accruing Fractures will result in errant particles in the ritual display, as well as destroy the crystal once the fracturing spreads 100% through the crystal. The more starlight acting on a ritual, the faster these Fractures will accrue.
+astralsorcery.journal.PED_ACCEL.3.text=Mehr Sternenlicht, als für alle fünf Linsen nötig ist, führt oft zu Rissen, die der Sockel nicht mehr ausgleichen kann. Dem Ritual merkt man das nicht an, doch mit der Zeit zeigen sich in seinem Bild irrende Partikel, und ist der Kristall ganz von Rissen durchzogen, zerbricht er. Je mehr Sternenlicht auf ein Ritual wirkt, desto schneller entstehen Risse.
+
+# en: While crystal lenses are useful, sometimes it is desirable to direct the light onto multiple locations simultaneously.<NL>After some testing, you have concluded that having a crystal acting as a prism and splitting the outgoing Starlight evenly across the facets would be most effective. It would function like a Crystal Lens, but evenly split outgoing Starlight to all target locations.
+astralsorcery.journal.PRISM.1.text=Kristalllinsen sind nützlich, manchmal möchte man das Licht aber an mehrere Orte zugleich lenken.<NL>Nach einigen Versuchen weißt du, dass es am besten geht, wenn ein Kristall als Prisma dient und das Sternenlicht gleichmäßig auf seine Facetten verteilt. Er arbeitet wie eine Kristalllinse, gibt das Licht aber zu gleichen Teilen an alle Ziele weiter.
+
+# en: While learning more about the patterns and effects of Starlight, the ever-present waves of Starlight become more and more perceivable during the ebb and flow of day and night.<NL>While in its current form, the blue-white energy is potent enough to suffice for smaller rods and wands to tap for channeling, a larger focus will be required to enhance the effects of single Constellations while channeling this energy.
+astralsorcery.journal.QUICK_CHARGE.1.text=Je mehr du über die Muster und Wirkungen des Sternenlichts lernst, desto deutlicher spürst du seine allgegenwärtigen Wellen im Wechsel von Tag und Nacht.<NL>In ihrer jetzigen Form reicht die blauweiße Energie, um kleinere Stäbe zu speisen. Um mit ihr aber die Wirkung einzelner Sternbilder zu verstärken, braucht es einen größeren Fokus.
+
+# en: With further alterations, the Resonator can be altered to show starlight displacement. This manifests in an ethereal field becoming visible while holding this new Resonator, not entirely unlike light through a soap bubble, that shows how far the natural starlight distributions are disturbed by buildings or rituals that channel or alter starlight.<NL>Shift-right-clicking still cycles through the modes, as before.
+astralsorcery.journal.RESONATOR_AREA_SIZE.1.text=Weiter umgebaut zeigt der Resonator auch, wo Sternenlicht verdrängt wird. Hältst du ihn, siehst du ein ätherisches Feld, fast wie Licht in einer Seifenblase. Es zeigt, wie weit Bauwerke oder Rituale, die Sternenlicht lenken oder verändern, seine natürliche Verteilung stören.<NL>Den Modus wechselst du wie zuvor mit Shift + Rechtsklick.
+
+# en: Focusing Starlight into a Ritual Pedestal allowed the structure to manifest the Attunement of that constellation into the world. Unfortunately, the structure required to maintain the crystal's integrity can take up a lot of space, and needs sight of the sky to gather starlight. To this end, redirecting a ritual's effect using a specially constructed linking stone placed five blocks above the Ritual Pedestal, and then linking the anchor to a matching anchor any distance away, should solve this issue.
+astralsorcery.journal.RITUAL_LINK.1.text=Mit dem Ritualsockel lässt sich die Einstimmung eines Sternbilds in die Welt bringen. Leider braucht das Bauwerk, das den Kristall zusammenhält, viel Platz und freie Sicht zum Himmel. Ein besonderer Verbindungsstein fünf Blöcke über dem Ritualsockel löst das: Verbinde diesen Anker mit einem zweiten beliebig weit entfernt, und das Ritual wirkt dort.
+
+# en: While an Attuned crystal can almost manifest the power of a constellation directly, a specialized pedestal is needed to focus the collected Starlight.<NL>As manifesting received starlight power is stressful, and Fractures will occur over time. The pedestal having an internal Liquid Starlight reservoir helps dissipate the stressful energies, but even it has limits, and crystals will need to be manually soaked in Liquid Starlight to repair if Fracturing begins accruing.
+astralsorcery.journal.RIT_PEDESTAL.1.text=Ein eingestimmter Kristall könnte die Kraft eines Sternbilds beinahe direkt hervorbringen, um das Sternenlicht zu bündeln, braucht es aber einen besonderen Sockel.<NL>Das belastet den Kristall, und mit der Zeit entstehen Risse. Der Vorrat an flüssigem Sternenlicht im Sockel hilft, diese Belastung abzuleiten, hat aber Grenzen. Zeigen sich Risse, muss der Kristall von Hand in flüssigem Sternenlicht ausheilen.
+
+# en: Almost every newly mined Rock Crystal is unique. They vary in their size, crystal purity, and shape of their facets. There seems to be no way to determine what those will be during the mining process.<NL>While increasing the purity of Rock Crystals does not seem to be possible at the moment, grinding off small bits and shaping them with a Grindstone to seems easy enough.
+astralsorcery.journal.ROCK_CRYSTALS.1.text=Fast jeder frisch abgebaute Bergkristall ist einzigartig. Größe, Reinheit und Schliff der Facetten sind verschieden, und beim Abbauen lässt sich nicht vorhersagen, wie sie ausfallen.<NL>Reiner machen lässt sich ein Bergkristall zurzeit offenbar nicht, kleine Stücke abzuschleifen und ihn auf dem Schleifstein zu formen, ist aber recht leicht.
+
+# en: Due to the exacting nature of the structures required to manipulate Starlight energy flow, sometimes it can be maddening to constantly double-check the architecture of a structure when things aren't going right.<NL>By modifying a navigational sextant to be sympathetic to magical starlight energies, you end up with a tool that helps navigate the placement of structure blocks, even going as far as to indicate when materials have been misplaced.
+astralsorcery.journal.SEXTANT.1.text=Bauwerke für Sternenlicht müssen sehr genau sein. Geht etwas schief, kann es einen in den Wahnsinn treiben, alles immer wieder nachzuprüfen.<NL>Stimmt man einen gewöhnlichen Sextanten auf magisches Sternenlicht ab, hilft er beim Setzen der Blöcke und zeigt sogar an, wenn etwas falsch steht.
+
+# en: Because of the energy signatures involved, the Sextant is also able to pick up on the resonations of the Ancients, guiding you to various structures they left behind.<NL>You cannot help but feel the faint draw of something unknown and far beyond your perception when holding this Sextant...
+astralsorcery.journal.SEXTANT.3.text=Der Sextant nimmt auch die Resonanz der Uralten wahr und führt dich zu verschiedenen Bauwerken, die sie zurückgelassen haben.<NL>Hältst du ihn, spürst du unweigerlich einen leisen Sog von etwas Unbekanntem, weit jenseits deiner Wahrnehmung ...
+
+# en: While holding the sextant to your eye, you are able to see those energies coalesce as a star in the sky at night. Dragging and dropping the structure onto the star displayed will "lock" the sextant onto it's location if the color frequencies match, allowing you to easily navigate to it during the night. Selecting a different star and locking its frequency will change your navigational target for that sextant. Imagine holding one in each hand...
+astralsorcery.journal.SEXTANT.4.text=Hältst du den Sextanten ans Auge, siehst du diese Energien nachts als Stern am Himmel. Ziehst du das Bauwerk auf den angezeigten Stern, „rastet“ der Sextant auf dessen Ort ein, sofern die Farben übereinstimmen, und führt dich nachts dorthin. Wählst du einen anderen Stern, ändert sich das Ziel dieses Sextanten. Stell dir vor, du hättest in jeder Hand einen ...
+
+# en: Building on the resonant interactions with the energies of the Ancients, additional functionality of the Sextant could expand its value.<NL>By focusing in on the resonating energies of other civilizations and chunks of the world, the Sextant can be used to guide you to other structures, or even specific convergences of the natural world.<NL>The draw is worryingly stronger now, if only you could find a path...
+astralsorcery.journal.SEXTANT_UPGRADE.1.text=Weil der Sextant auf die Energien der Uralten anspricht, lässt sich noch mehr aus ihm machen.<NL>Richtet man ihn auf die Resonanz anderer Völker und Landstriche, führt er dich auch zu anderen Bauwerken oder gar zu bestimmten Orten der Natur.<NL>Der Sog ist jetzt beunruhigend stärker. Fändest du nur einen Weg ...
+
+# en: While being attuned to a constellation does provide significant benefits, the ultimately limited starlight energies within a body mean that sometimes one desires to alter their powers, or change how they expand them. Unfortunately, this means disrupting the attuned resonances, which require an outside focus.<NL>The catalyst used for this focus, having its own internal magical energies, will unfortunately be destroyed in the process, but will leave the users' innate powers returned to their natural disorganized and weakened state, ready to start all over.
+astralsorcery.journal.SHIFT_STAR.1.text=Auf ein Sternbild eingestimmt zu sein, bringt viele Vorteile. Weil das Sternenlicht im Körper aber begrenzt ist, möchte man seine Kräfte manchmal ändern oder anders ausbauen. Dazu muss die Resonanz gestört werden, und das geht nur mit einem äußeren Fokus.<NL>Der Katalysator dafür hat eigene magische Energie und wird leider zerstört. Deine angeborenen Kräfte kehren dabei in ihren natürlichen, ungeordneten und schwachen Zustand zurück, bereit für einen Neuanfang.
+
+# en: Scattered across the world are ancient shrines, built from marble by a civilization long past. Some of the most impressive shrines, featuring elaborate structures, have been located atop high hills and mountains, while smaller ones have been dug up from under the sands in deserts.<NL>While they don't seem to be very special at first, it's told that many of them harbor old and sacred treasures. Unlike the legends, however, only a few old chests and stories of strange floating crystals have ever been found.
+astralsorcery.journal.SHRINES.1.text=Überall in der Welt stehen uralte Schreine aus Marmor, erbaut von einem längst vergangenen Volk. Einige der eindrucksvollsten mit kunstvollem Bau fand man auf hohen Hügeln und Bergen, kleinere grub man in Wüsten aus dem Sand.<NL>Besonders wirken sie zunächst nicht, doch viele sollen alte, heilige Schätze bergen. Anders als in den Legenden fand man bisher nur ein paar alte Truhen und Geschichten über seltsame schwebende Kristalle.
+
+# en: The floating crystals are quite bizarre. They appear to emit a constant shimmering Starlight that flickers in an eerie and enchanting way.<NL>There is little doubt that these crystals are artificial. Their true age and origin is practically impossible to determine, but after some observation the crystal energies seem to be fixed in their alignment with the stars.
+astralsorcery.journal.SHRINES.2.text=Die schwebenden Kristalle sind recht sonderbar. Sie geben ständig schimmerndes Sternenlicht ab, das unheimlich und bezaubernd flackert.<NL>Zweifellos sind diese Kristalle künstlich. Alter und Herkunft lassen sich praktisch nicht bestimmen, doch nach einiger Beobachtung scheint ihre Energie fest auf die Sterne ausgerichtet zu sein.
+
+# en: Not even the tiniest sliver can be chipped from the crystals in these shrines, even with the most destructive methods.<NL>The behavior of these crystals also seems strange. The light they emit appears to ebb and flow, like water, in response to certain objects being nearby. §3Maybe placing a crafting §3table close by would yield §3something interesting?§r
+astralsorcery.journal.SHRINES.3.text=Aus den Kristallen dieser Schreine lässt sich nicht der kleinste Splitter schlagen, nicht einmal mit roher Gewalt.<NL>Auch sonst verhalten sie sich seltsam. Ihr Licht scheint wie Wasser zu- und abzunehmen, wenn bestimmte Dinge in der Nähe sind. §3Ob eine Werkbank in §3der Nähe wohl etwas §3Interessantes ergäbe?§r
+
+# en: Looking up in the sky with the naked eye, it is nearly impossible to discern the magnitude of Starlight emitted in a given area. However, there is empirical evidence based on the Luminous Crafting Table’s reservoir that the light sent by stars varies from position to position in the world; the light of one star can overlay with others causing it to either amplify in strength, or just vanish entirely.<NL>Altars and other structures that rely on Starlight can perform at a higher capacity in an amplified Starlight field.
+astralsorcery.journal.SKY_RESO.1.text=Mit bloßem Auge lässt sich am Himmel kaum erkennen, wie viel Sternenlicht irgendwo ankommt. Am Vorrat der Leuchtenden Werkbank zeigt sich aber, dass es von Ort zu Ort verschieden ist: Das Licht eines Sterns kann sich mit dem anderer überlagern und stärker werden oder ganz verschwinden.<NL>Altäre und andere Bauwerke, die Sternenlicht brauchen, leisten in einem verstärkten Sternenlichtfeld mehr.
+
+# en: Finding such positions by just plainly observing the sky or an altar’s reservoir at different positions seems tedious, time consuming, and ineffective.<NL>A better solution would be a device that resonates in the light spectrum visible to the naked eye while an amplified Starlight field is near. It does not replace the need for exploring to find a suitable place, but makes them easier to find by looking along the surface at night while holding the device. Early calculations show that areas of high Starlight are rare, and could be many hundreds of meters apart.
+astralsorcery.journal.SKY_RESO.3.text=Solche Orte nur durch Beobachten des Himmels oder durch Umstellen eines Altars zu finden, ist mühsam, langwierig und wenig wirksam.<NL>Besser wäre ein Gerät, das in der Nähe eines verstärkten Sternenlichtfelds sichtbar aufleuchtet. Suchen musst du weiterhin, findest aber leichter etwas, wenn du nachts mit dem Gerät in der Hand über die Oberfläche blickst. Erste Berechnungen zeigen, dass solche Orte selten sind und viele Hundert Meter auseinanderliegen können.
+
+# en: Coating the surface of marble with a very dark material, such as coal, will reverse its innate reflective properties into strong absorptive properties. Sooty marble collects sunlight during the day by heating up, and radiates it throughout the night. This marble may prove to be just as useful as white marble in the future, as the thermally radiated sun energies seem to improve the effects of starlight nearby.
+astralsorcery.journal.SOOTYMARBLE.1.text=Überzieht man Marmor mit etwas sehr Dunklem wie Kohle, wirft er das Licht nicht mehr zurück, sondern nimmt es stark auf. Rußiger Marmor erwärmt sich tagsüber in der Sonne und strahlt die Wärme nachts wieder ab. Er könnte einmal so nützlich werden wie weißer Marmor, denn diese abgestrahlte Sonnenenergie scheint Sternenlicht in der Nähe besser wirken zu lassen.
+
+# en: Proper Starlight transmission is paramount to properly powering all the rituals, devices, and effects emanating from the Starlight source. Working under an open sky affords freedom of movement and transmission, but becomes impractical in some situations where working behind closed doors or underground is more ideal. By infusing Illumination Powder with Stardust and Resonating Gems as a regulator, it is possible to create a Starlight transmission that ethereally phases through any solid matter in its path, at the cost of some of the light's potency.
+astralsorcery.journal.SPECTRAL_LENS.1.text=Damit Rituale, Geräte und Wirkungen genug Kraft bekommen, muss das Sternenlicht gut ankommen. Unter freiem Himmel geht das leicht, hinter verschlossenen Türen oder unter der Erde aber schlecht. Durchtränkt man Leuchtpulver mit Sternenstaub und regelt es mit Resonanz-Edelsteinen, durchdringt das Sternenlicht jeden festen Stoff auf seinem Weg, verliert dabei aber etwas Kraft.
+
+# en: The Fosic Resonator can find fields of intense Starlight, useful for harnessing Starlight energies. The problem is that moving infrastructure or traveling vast distances to harness the Starlight can be impractical. As delving further into the secrets of the Ancients will undoubtedly require increasing amounts of Starlight, an alternative is in order until you can craft something to directly collect the Starlight for yourself.
+astralsorcery.journal.SPEC_RELAY.1.text=Der Fosic-Resonator findet Felder mit starkem Sternenlicht. Nur ist es unpraktisch, dafür alles umzuziehen oder weit zu reisen. Weil die Geheimnisse der Uralten sicher immer mehr Sternenlicht verlangen, braucht es eine andere Lösung, bis du etwas herstellen kannst, das Sternenlicht direkt sammelt.
+
+# en: A small structure, dedicated to collecting Starlight for the nearby altar, should solve that problem. A clear view of the sky is certainly a necessity, with better results achieved at night.<NL>When the relay has been placed high up, but close to an altar, it will collect and focus Starlight once a glass lens is placed inside it. The Starlight is then redirected as small sparks to the nearest altar.<NL>Placing Relays too close to each other will result in cannibalization of gathered Starlight, and will create much more... §odisappointing§r results.
+astralsorcery.journal.SPEC_RELAY.4.text=Ein kleines Bauwerk, das nur Sternenlicht für den nahen Altar sammelt, sollte das lösen. Freie Sicht zum Himmel ist unerlässlich, nachts klappt es besser.<NL>Steht das Relais hoch oben, aber nah am Altar, sammelt und bündelt es Sternenlicht, sobald eine Glaslinse darin liegt, und schickt es als kleine Funken zum nächsten Altar.<NL>Stehen Relais zu dicht beieinander, nehmen sie sich das Sternenlicht gegenseitig weg, und das Ergebnis ist viel ... §oenttäuschender§r.
+
+# en: Having iron shimmer in a blue color is nice and all, but these focused beams of Starlight are more useful than that.<NL>More specifically, as these beams are a focused form of Starlight, the many devices, rituals, and altars that need to collect Starlight by themselves will benefit from a more steady and gathered amount of Starlight than they could gather on their own, improving their performance.
+astralsorcery.journal.STARLIGHT_NETWORK.1.text=Eisen blau schimmern zu lassen ist schön und gut, doch diese gebündelten Strahlen aus Sternenlicht können mehr.<NL>Viele Geräte, Rituale und Altäre müssen ihr Sternenlicht sonst selbst sammeln. Mit diesen Strahlen bekommen sie es gleichmäßiger und in größerer Menge, als sie es allein könnten, und leisten mehr.
+
+# en: Focused beams of Starlight likely have other uses besides looking pretty, and directly impact the world. Focusing the light directly onto an Iron Ore block with a Linking Tool from a strong source should suffice to test this. Clearing a path to the sky for one of the Collector Crystals the Ancients left in storage at a shrine should provide that source.<NL>The Iron Ore's reaction to the focused light should see a change in its basic makeup after sufficient time...
+astralsorcery.journal.STARMETAL_ORE.1.text=Gebündeltes Sternenlicht sieht wohl nicht nur hübsch aus, sondern verändert auch die Welt. Um das zu prüfen, lenke mit einem Verbindungswerkzeug Licht aus einer starken Quelle direkt auf einen Eisenerzblock. Als Quelle eignet sich ein Sammelkristall der Uralten in einem Schrein, wenn du ihm den Weg zum Himmel freiräumst.<NL>Nach genügend Zeit dürfte sich das Eisenerz im gebündelten Licht von Grund auf verändern ...
+
+# en: Shimmering blue, ice cold, and sparkling as the night sky above; The iron ore fused with the blue Starlight particles and formed a shimmering metal from the plain, gray iron.<NL>On most occasions, it seems to still behave almost like iron. Exposing an ingot of it to the night sky makes it sparkle and shine like a mirror of the stars.
+astralsorcery.journal.STARMETAL_RES.1.text=Blau schimmernd, eiskalt und funkelnd wie der Nachthimmel: Das Eisenerz ist mit den blauen Sternenlichtteilchen verschmolzen, und aus schlichtem grauem Eisen wurde ein schimmerndes Metall.<NL>Meist verhält es sich weiterhin fast wie Eisen. Unter dem Nachthimmel funkelt und glänzt ein Barren davon aber wie ein Spiegel der Sterne.
+
+# en: The ingot itself however seems to be rather mundane and not reactive to anything besides looking pretty. Maybe grinding the ingot down into its dust on a Grindstone will yield something more useful?
+astralsorcery.journal.STARMETAL_RES.2.text=Der Barren selbst wirkt allerdings recht gewöhnlich und kann außer hübsch auszusehen nichts. Vielleicht kommt mehr dabei heraus, wenn du ihn auf dem Schleifstein zu Staub mahlst?
+
+# en: The Looking Glass was all good and fine, but holding still all the time is exhausting and doesn't give a good view. It is also difficult to make out more than one Constellation at a time in one night, so discovering everything those Constellation Papers show would take forever.<NL>The telescope will need a fixture for this. That way, it should be possible to look deeper into the sky, finding stars and Constellations that are even further away in a much easier fashion.
+astralsorcery.journal.TELESCOPE.1.text=Das Fernglas ist ja gut und schön, aber ständig stillzuhalten ist anstrengend, und man sieht nicht viel. In einer Nacht mehr als ein Sternbild zu erkennen, ist schwierig; so dauert es ewig, alles zu entdecken, was das Sternbildpapier zeigt.<NL>Das Teleskop braucht dafür eine Halterung. Dann sollte man tiefer in den Himmel blicken und noch weiter entfernte Sterne und Sternbilder viel leichter finden können.
+
+# en: Discovering Constellations is nearly the same as with the Looking Glass, a clear view to the night sky without obstruction is required.<NL>It’s only possible to look at one section of the sky at a time, but rotating the telescope's facing with the arrows on the left and right shifts the field of view. Drawing outside the telescope frame or rotating the telescope erases all drawn lines.
+astralsorcery.journal.TELESCOPE.3.text=Sternbilder entdeckst du fast genauso wie mit dem Fernglas; du brauchst freie Sicht zum Nachthimmel.<NL>Man sieht immer nur einen Ausschnitt des Himmels, mit den Pfeilen links und rechts drehst du das Teleskop aber weiter. Zeichnest du über den Rand hinaus oder drehst das Teleskop, verschwinden alle gezogenen Linien.
+
+# en: Hints of new kinds of Constellations seen within the telescope now appear that are more Dim, and further away, than the major Bright Constellations. Attuning to them might not be possible, but there should still be enough Starlight to create crystals that focus that light.<NL>Attuning yourself should make it easier to track and trace these Dim Constellations.
+astralsorcery.journal.TELESCOPE.4.text=Im Teleskop zeigen sich Hinweise auf neue Sternbilder, die schwächer und weiter weg sind als die großen hellen. Darauf einstimmen kannst du dich vielleicht nicht, ihr Sternenlicht sollte aber genügen, um Kristalle herzustellen, die es bündeln.<NL>Bist du selbst eingestimmt, findest und zeichnest du diese schwachen Sternbilder leichter.
+
+# en: After some careful testing, it becomes apparent that pure Rock Crystals are nowhere near as fragile as they appear, but only if properly handled and prepared. Tools crafted with them have much more durability than normal tools. Specifically, they don't seem to break from normal use. Crystal tools have the collective attributes of the crystals used to craft them, and their properties such as damage and mining speed are determined by how well shaped the crystals are.
+astralsorcery.journal.TOOLS.1.text=Sorgfältige Versuche zeigen: Reine Bergkristalle sind längst nicht so zerbrechlich, wie sie aussehen, wenn man sie richtig behandelt. Werkzeuge daraus halten viel länger als normale, ja sie zerbrechen beim normalen Gebrauch offenbar gar nicht. Kristallwerkzeuge vereinen die Eigenschaften ihrer Kristalle; Schaden und Abbaugeschwindigkeit hängen davon ab, wie gut diese geformt sind.
+
+# en: Unfortunately, Crystal Tools are not perfect. Despite their apparent unbreakability they become dull or deform after constant use, causing them to deal less damage, mine blocks slower, etc. It is possible to sharpen and reshape them on a Grindstone to regain their lost attributes, but when ground they lose size similarly to individual Rock Crystals. To compensate for the lost mass, it is likely that Crystal Tools behave similar to Rock Crystals, with size being increased by submerging it in Liquid Starlight and letting it sit.
+astralsorcery.journal.TOOLS.2.text=Vollkommen sind Kristallwerkzeuge leider nicht. Sie zerbrechen zwar nicht, werden aber bei ständigem Gebrauch stumpf oder verformen sich und machen dann weniger Schaden, bauen langsamer ab und so weiter. Auf dem Schleifstein lassen sie sich wieder schärfen, verlieren dabei aber wie einzelne Bergkristalle an Größe. Vermutlich wachsen sie wie diese nach, wenn man sie in flüssiges Sternenlicht legt.
+
+# en: However, such artificial growth of Crystal Tools results in uncontrolled and deformed crystal growth, and sharpening of tools will again be necessary. It is not possible to increase the stats of a crystal tool above the baseline set when newly crafted, no matter how much it is ground or submerged in Liquid Starlight.
+astralsorcery.journal.TOOLS.3.text=So künstlich nachgewachsen, werden die Kristalle eines Werkzeugs aber unregelmäßig, und es muss erneut geschärft werden. Besser als beim Herstellen kann ein Kristallwerkzeug nicht werden, egal wie oft man es schleift oder in flüssiges Sternenlicht legt.
+
+# en: The attempt to channel Starlight energies with your bare hands failed, and brought forth nothing but maybe a small flash of light.<NL>With the properties of Stardust, constructing wands that can channel this energy to produce more orderly results should be possible. Placing blocks into a straight line, or replacing blocks with others, should be easy enough for a properly channeled wand.
+astralsorcery.journal.TOOL_WANDS.1.text=Der Versuch, Sternenlicht mit bloßen Händen zu lenken, ist gescheitert und brachte höchstens einen kleinen Lichtblitz.<NL>Dank der Eigenschaften von Sternenstaub sollten sich aber Stäbe bauen lassen, die diese Energie geordneter lenken. Blöcke in gerader Linie zu setzen oder gegen andere auszutauschen, dürfte mit einem solchen Stab leicht genug sein.
+
+# en: Pick the block to be used for placement or replacement by right-clicking a block of that type while holding Shift. Blocks needed will be drawn from the wielder’s inventory.<NL>Upon channeling some of this ethereal energy into the wand, it leaves the wielder a bit drained afterwards. Utilizing the alignment gauge when using those kinds of gadgets may be helpful to avoid an overload or short-circuit of some type...
+astralsorcery.journal.TOOL_WANDS.3.text=Welcher Block gesetzt oder eingetauscht wird, wählst du mit Shift + Rechtsklick auf so einen Block. Die nötigen Blöcke kommen aus deinem Inventar.<NL>Leitest du ätherische Energie in den Stab, fühlst du dich danach etwas ausgelaugt. Bei solchen Geräten hilft die Ladungsanzeige, um eine Überlastung oder eine Art Kurzschluss zu vermeiden ...
+
+# en: Based on the results of the Iron Ore, other blocks could also undergo transmutations as well. The Astral Tome itself seems to be providing hints to other possibilities all on its own, though you have no idea where the information is coming from.<NL>Whether all of these transmutations result in a favorable exchange is another story...
+astralsorcery.journal.TRANSMUTATION_ORES.1.text=Nach dem Ergebnis beim Eisenerz könnten sich auch andere Blöcke umwandeln lassen. Der Astrale Foliant selbst gibt offenbar Hinweise auf weitere Möglichkeiten, auch wenn du keine Ahnung hast, woher er das weiß.<NL>Ob bei all diesen Umwandlungen ein guter Tausch herauskommt, ist eine andere Frage ...
+
+# en:  The properties of the Resonant gem, specifically its draining effects on Liquid Starlight, begs the question of how that could be applied.<NL>A simplistic design, by which saplings are infused just before they grow with Liquid Starlight, would seem to allow the Resonant gem to drain bits and pieces from the tree when it grows. A specialized "tree" constructed of Starlight sensitive materials should act as a beacon for this effect.
+astralsorcery.journal.TREEBEACON.1.text= Resonanz-Edelsteine entziehen flüssiges Sternenlicht. Da stellt sich die Frage, wie sich das nutzen lässt.<NL>Eine einfache Idee: Durchtränkt man Setzlinge kurz vor dem Wachsen mit flüssigem Sternenlicht, könnte der Edelstein dem Baum beim Wachsen nach und nach Stückchen entziehen. Als Leuchtfeuer dafür sollte ein besonderer „Baum“ aus Stoffen dienen, die auf Sternenlicht ansprechen.
+
+# en: It also has its limits: Due to the nature of this harvesting process, the trees infused with Starlight will be slowly consumed overtime, ejecting their materials from the Beacon.<NL>There is also a limit to how many trees the Tree Beacon can support before it simply won't infuse them with Liquid Starlight, due to remaining Liquid Starlight in the internal reservoir.<NL>After breaking the artificial tree, all the previously infused saplings will turn back into normal trees.
+astralsorcery.journal.TREEBEACON.3.text=Das hat auch Grenzen: Die mit Sternenlicht durchtränkten Bäume werden dabei langsam aufgezehrt, ihr Material kommt aus dem Leuchtfeuer.<NL>Außerdem schafft das Baum-Leuchtfeuer nur eine bestimmte Zahl von Bäumen; ist sein Vorrat an flüssigem Sternenlicht erschöpft, durchtränkt es keine weiteren mehr.<NL>Zerstörst du den künstlichen Baum, werden alle durchtränkten Setzlinge wieder zu normalen Bäumen.
+
+# en: When using a crafting table near one of the strange crystals in the ancient ruins, the crystal focuses a single ray of Starlight onto the table. The light is dim, yet it seems to have an effect on the malleability and density of certain materials on the crafting table.<NL>This unlocks various crafting recipes that are not normally possible. The simplest of which is a basic wand that is capable of interacting with various types of Starlight sensitive devices.
+astralsorcery.journal.WAND.1.text=Benutzt du eine Werkbank nahe bei einem der seltsamen Kristalle in den uralten Ruinen, wirft er einen einzelnen Strahl Sternenlicht darauf. Das Licht ist schwach, verändert aber offenbar, wie formbar und dicht manche Stoffe auf der Werkbank sind.<NL>So werden Rezepte möglich, die sonst nicht gehen. Das einfachste ist ein Stab, der mit allerlei Geräten arbeiten kann, die auf Sternenlicht ansprechen.
+
+# en: The Resonating Wand also has some other curious properties. When it is held in either hand at night, it vibrates and emits energetic sparks of white light that gather in seemingly random locations around the surface of the land. Nothing seems out of place or special on the surface though... §3Maybe there's §3something deep underground?§r
+astralsorcery.journal.WAND.3.text=Der Resonanzstab hat noch weitere merkwürdige Eigenschaften. Nachts vibriert er in der Hand und versprüht weiße Funken, die sich an scheinbar zufälligen Stellen der Oberfläche sammeln. Dort wirkt aber nichts ungewöhnlich oder besonders ... §3Vielleicht liegt §3tief darunter etwas?§r
+
+# en: At night, a strange crystalline liquid seems to collect on Aquamarine gems and Rock Crystals. On closer examination, the liquid is a condensate of pure energy derived from Starlight.<NL>A carefully carved basin of marble makes the collection of this liquid quite easy. The liquid emits a bright and pure light, feels very cold, and a bucket full of it weighs almost nothing. Standing in Liquid Starlight results in nightvision being bestowed on you until it evaporates away.
+astralsorcery.journal.WELL.1.text=Nachts sammelt sich auf Aquamarinen und Bergkristallen eine seltsame kristalline Flüssigkeit. Genauer betrachtet ist sie ein Kondensat aus reiner Sternenlichtenergie.<NL>Mit einem sorgfältig gemeißelten Marmorbecken ist sie leicht zu sammeln. Sie leuchtet hell und rein, fühlt sich sehr kalt an, und ein Eimer davon wiegt fast nichts. Wer in flüssigem Sternenlicht steht, kann im Dunkeln sehen, bis es verdunstet ist.
+
+# en: In order to use the Lightwell, an Aquamarine gem or Rock Crystal needs to be placed on top to condense Starlight into liquid. Gems and crystals used to gather Starlight will constantly degrade until the point of completely shattering, and cannot be retrieved.<NL>This Liquid Starlight seems to have interesting interactions with Rock Crystals and other liquids. Perhaps this warrants some experimentation.<NL>You cannot help but wonder if other materials in a Lightwell would produce other liquids.
+astralsorcery.journal.WELL.3.text=Damit der Lichtbrunnen Sternenlicht verflüssigt, brauchst du obenauf einen Aquamarin oder Bergkristall. Er nutzt sich ständig ab, bis er zersplittert, und lässt sich nicht zurückholen.<NL>Flüssiges Sternenlicht reagiert offenbar auf interessante Weise mit Bergkristallen und anderen Flüssigkeiten. Vielleicht lohnen sich ein paar Versuche.<NL>Unweigerlich fragst du dich, ob andere Stoffe im Lichtbrunnen andere Flüssigkeiten ergeben.
+
+# en: §cThis recipe was removed in the current modpack! Check other sources of information to see how it is made!
+astralsorcery.journal.recipe.removalinfo=§cDieses Rezept wurde im aktuellen Modpack entfernt! Sieh anderswo nach, wie es hergestellt wird!
+
+# en: Defines which animals the Bootes ritual can't interact with.
+config.astralsorcery.category.herdable_animals_blacklist.tooltip=Legt fest, auf welche Tiere das Bootes-Ritual nicht wirkt.
+
+# en: Defines which oredict-items (including weights) are randomly given out when generating a valuable item with the 'Trash to Treasure' Perk.
+config.astralsorcery.category.perk_void_trash_replacement.tooltip=Legt fest, welche OreDict-Gegenstände (mit Gewichtung) der Perk „Müll zu Schatz“ zufällig als wertvolle Beute ausgibt.
+
+# en: Defines the OreDictionary-ores the treasure shrine can spawn.
+config.astralsorcery.category.treasure_shrine.tooltip=Legt die OreDictionary-Erze fest, die der Schatzschrein erzeugen kann.
+
+# en: Blocks mined with this enchantment will have their drops smelted, as though in a furnace.
+enchantment.astralsorcery.enchantment.as.smelting.desc=Was mit dieser Verzauberung abgebaut wird, kommt gleich geschmolzen heraus, wie aus einem Ofen.
+
+# en: The absorbed energy used by various focusing tools will recover slowly when left on its own. When under the open sky, or during the night, it will recover much more quickly.
+knowledge.astralsorcery.fragment.attunement.alignmentcharge.description=Die Energie, die verschiedene Geräte verbrauchen, erholt sich von selbst langsam. Unter freiem Himmel oder nachts geht es viel schneller.
+
+# en: While many objects can be attuned to Bright or Dim constellations, people can only be attuned to Brights.
+knowledge.astralsorcery.fragment.attunement.attunement.description=Viele Dinge lassen sich auf helle oder schwache Sternbilder einstimmen, Menschen nur auf helle.
+
+# en: Extensive testing has shown there is no limit to the amount of starlight that may be channeled into a ritual, which means there is no limit to how frequently a ritual will function. However, the faster a ritual is forced to operate, the more likely that stresses on the crystal in the ritual pedestal will begin to fracture apart, eventually leading to its destruction if not allowed to repair in liquid starlight.
+knowledge.astralsorcery.fragment.attunement.ritualpedestal.description=Umfangreiche Versuche zeigen: Ein Ritual kann unbegrenzt viel Sternenlicht aufnehmen und daher auch unbegrenzt oft wirken. Je schneller es aber arbeiten muss, desto eher bekommt der Kristall im Ritualsockel Risse und zerbricht schließlich, wenn er sich nicht in flüssigem Sternenlicht erholen darf.
+
+# en: The issue with all things, is that when not being watched, the world seems to stand still for them. Lenses, and other Starlight Network transmission pieces, are kept active by the starlight itself, and so do not stop working when not observed, no matter how far away the nearest person is. The same cannot be said for the blocks they are acting upon.
+knowledge.astralsorcery.fragment.attunement.starlightchunks.description=Mit allen Dingen ist es so: Sieht niemand zu, scheint die Welt für sie stillzustehen. Linsen und andere Teile des Sternenlichtnetzes hält das Sternenlicht selbst wach, sie arbeiten also unbeobachtet weiter, egal wie weit der nächste Mensch weg ist. Für die Blöcke, auf die sie wirken, gilt das nicht.
+
+# en: Provides for Mending of items. While the strength of the effect can exceed conventional enchantments, it does not appear anyone has yet discovered a method to improve the power of the mending effect to take advantage of this.
+knowledge.astralsorcery.fragment.constellation.aevitas.enchantments.description=Repariert Gegenstände. Die Verzauberung kann stärker sein als gewöhnliche, doch offenbar hat noch niemand einen Weg gefunden, die Reparatur dadurch wirklich zu verbessern.
+
+# en: There is no way to determine what a plant will change to when effected by the power of this mantle. Be wary of trees in enclosed spaces.
+knowledge.astralsorcery.fragment.constellation.aevitas.mantle.description=Was aus einer Pflanze wird, auf die dieser Mantel wirkt, lässt sich nicht vorhersagen. Vorsicht vor Bäumen in engen Räumen.
+
+# en: Grants accelerate life Regeneration, up to potentially double that of conventional potions.
+knowledge.astralsorcery.fragment.constellation.aevitas.potions.description=Gibt eine schnellere Regeneration, bis zu doppelt so stark wie bei gewöhnlichen Tränken.
+
+# en: The light of creation turns to decay, with nearby plants succumbing to the draining effects, and creatures find themselves sapped of both energy and life.
+knowledge.astralsorcery.fragment.constellation.aevitas.ritual.corrupted.description=Das Licht der Schöpfung wird zum Verfall: Pflanzen in der Nähe gehen ein, und Wesen verlieren Kraft und Leben.
+
+# en: Increasing the starlight fed to this ritual doesn't increase power of its effects, only how often it applies them. This makes boosting the ritual less important for the regeneration effect, and far more important for large fields of plants.
+knowledge.astralsorcery.fragment.constellation.aevitas.ritual.description=Mehr Sternenlicht macht dieses Ritual nicht stärker, lässt es aber häufiger wirken. Für die Regeneration ist das weniger wichtig, für große Felder dagegen sehr.
+
+# en: Fishing rods send out subtle vibrations, greatly increasing fishing yields, while those same vibrations improve harvesting delicate blocks. Swords enchanted have a destructive resonance, spreading their cuts to other nearby enemies.
+knowledge.astralsorcery.fragment.constellation.alcara.enchantments.description=Angeln senden feine Schwingungen aus und bringen viel mehr Fang; dieselben Schwingungen helfen, empfindliche Blöcke unversehrt abzubauen. Schwerter bekommen eine zerstörerische Resonanz, die ihre Hiebe auf andere Gegner in der Nähe überträgt.
+
+# en: Both harmonious and destructive resonance stem from the distillations of this constellation, increasing a drinker's Luck and removing them from view, while also increasing their hunger.
+knowledge.astralsorcery.fragment.constellation.alcara.potions.description=Aus diesem Sternbild gebraut, entstehen harmonische wie zerstörerische Resonanzen: Der Trank bringt Glück und macht unsichtbar, macht aber auch hungriger.
+
+# en: Rituals are corrupted, and the strain of that causes the ritual crystal to fracture like a house of cards in a strong breeze when any starlight is received by the crystal.
+knowledge.astralsorcery.fragment.constellation.alcara.trait.description=Rituale werden verdorben. Das belastet den Ritualkristall so sehr, dass er wie ein Kartenhaus im Wind zerfällt, sobald er Sternenlicht empfängt.
+
+# en: Grants increased Protection to armor. The strength will never be as weak as low-level conventional enchantments, and could potentially be stronger.
+knowledge.astralsorcery.fragment.constellation.armara.enchantments.description=Gibt Rüstung mehr Schutz. Er ist nie so schwach wie gewöhnliche Verzauberungen niedriger Stufe und kann sogar stärker sein.
+
+# en: The mantle can store up to 3 charges, each charge will completely negate one damaging attack against the wearer. A mantle can be fully charged from empty in under 1 minute.
+knowledge.astralsorcery.fragment.constellation.armara.mantle.description=Der Mantel speichert bis zu 3 Ladungen; jede wehrt einen Angriff auf den Träger vollständig ab. Ganz leer ist er in weniger als 1 Minute wieder voll.
+
+# en: Protection turns into assault, with previously repelled creatures instead greatly empowered by the ritual effect.
+knowledge.astralsorcery.fragment.constellation.armara.ritual.corrupted.description=Aus Schutz wird Angriff: Wesen, die das Ritual zuvor abwehrte, macht es nun viel stärker.
+
+# en: Rapid and constant application of force drives mobs and projectiles directly away from the ritual pedestal or anchor.
+knowledge.astralsorcery.fragment.constellation.armara.ritual.description=Schnelle, ständige Stöße drängen Kreaturen und Geschosse geradewegs vom Ritualsockel oder Ritualanker weg.
+
+# en: Delicate items can be picked up without breaking, as though touched by silk.
+knowledge.astralsorcery.fragment.constellation.bootes.enchantments.description=Empfindliche Dinge lassen sich aufheben, ohne zu zerbrechen, wie mit Behutsamkeit.
+
+# en: Flares will only attack those who have hit the player, and will attack the most recent attacker.
+knowledge.astralsorcery.fragment.constellation.bootes.mantle.description=Leuchtfeuer greifen nur an, wer den Spieler getroffen hat, und zwar den letzten Angreifer.
+
+# en: Damaged creatures of the field are slaughtered, though with an overabundance of resources from their corpses.
+knowledge.astralsorcery.fragment.constellation.bootes.ritual.corrupted.description=Verletzte Tiere werden geschlachtet, hinterlassen dafür aber übermäßig viele Rohstoffe.
+
+# en: Increasing starlight provided to this ritual will not increase the number of resources per animal, but it will increase how often these resources may be shed.
+knowledge.astralsorcery.fragment.constellation.bootes.ritual.description=Mehr Sternenlicht bringt nicht mehr Rohstoffe pro Tier, sie kommen aber häufiger.
+
+# en: Testing has confirmed that clusters not only grow more quickly, but have a chance to provide more than one usable crystal if grown and harvested while on top of starmetal ore. Preliminary testing has also shown that the crystals harvested tend to be of higher purity.
+knowledge.astralsorcery.fragment.constellation.clusterbonus.description=Versuche bestätigen: Auf Sternenmetallerz wachsen Kristallgruppen nicht nur schneller, sie geben bei der Ernte manchmal auch mehr als einen brauchbaren Kristall. Erste Versuche zeigen, dass diese Kristalle meist auch reiner sind.
+
+# en: If provided with starlight from a Starlight Network, or simply access to the night sky, crystal clusters will grow more quickly.
+knowledge.astralsorcery.fragment.constellation.clusterspeed.description=Mit Sternenlicht aus einem Sternenlichtnetz oder einfach unter dem Nachthimmel wachsen Kristallgruppen schneller.
+
+# en: Ignition: Sets things on fire, and can smelt items dropped into its beam or blocks placed in the beam like a furnace.<NL>Growth: Functions like bonemeal, unless the plant doesn't like bonemeal, in which case it just makes it grow quickly.<NL>Break: Has no harvest level, unlike a pick, it just breaks things that are breakable.<NL>Damage: Deals a set amount of damage, with frequency based on amount of starlight being channeled.
+knowledge.astralsorcery.fragment.constellation.colorlens.description=Zündung: Setzt Dinge in Brand und schmilzt wie ein Ofen Gegenstände, die in den Strahl fallen, und Blöcke, die darin stehen.<NL>Wachstum: Wirkt wie Knochenmehl. Mag eine Pflanze kein Knochenmehl, wächst sie einfach schneller.<NL>Abbauen: Hat anders als eine Spitzhacke keine Abbaustufe, sondern zerstört einfach alles, was sich zerstören lässt.<NL>Schaden: Macht festen Schaden, umso häufiger, je mehr Sternenlicht hindurchfließt.
+
+# en: Grants increased Power and Sharpness to weapons. The strength will never be as weak as low-level conventional enchantments, and could potentially be stronger.
+knowledge.astralsorcery.fragment.constellation.discidia.enchantments.description=Gibt Waffen mehr Stärke und Schärfe. Die Verzauberung ist nie so schwach wie gewöhnliche niedriger Stufe und kann sogar stärker sein.
+
+# en: Roughly 1/3 of the power of the last blow dealt against the wearer is channeled back into enemies by the wearer's attacks.
+knowledge.astralsorcery.fragment.constellation.discidia.mantle.description=Etwa 1/3 des letzten Schlags gegen den Träger fließt durch dessen Angriffe zurück in seine Gegner.
+
+# en: Grants increased Strength, potentially double that of conventional potions.
+knowledge.astralsorcery.fragment.constellation.discidia.potions.description=Gibt mehr Stärke, womöglich doppelt so viel wie gewöhnliche Tränke.
+
+# en: Corruption of the light turns it from an offensive weapon, into an empowerment of foes. Mobs find themselves rapidly healed of damage and highly resistance to additional damage, while those previously protected by the constellation find themselves under attack.
+knowledge.astralsorcery.fragment.constellation.discidia.ritual.corrupted.description=Verdorben wird das Licht von einer Waffe zu einer Stärkung der Feinde: Kreaturen heilen schnell und sind gegen weiteren Schaden sehr widerstandsfähig, während jene angegriffen werden, die das Sternbild vorher schützte.
+
+# en: All mobs within the area of this field suffer regularly occurring damage, with the intensity of that damage increasing as more starlight is channeled into the ritual.
+knowledge.astralsorcery.fragment.constellation.discidia.ritual.description=Alle Kreaturen in diesem Feld nehmen in regelmäßigen Abständen Schaden, umso mehr, je mehr Sternenlicht in das Ritual fließt.
+
+# en: In addition to preventing starlight losses due to daytime, or the constellation not being in the sky, the structure aids in gathering efficiency, with 10%% gains.
+knowledge.astralsorcery.fragment.constellation.ec3.description=Das Bauwerk verhindert nicht nur, dass tagsüber oder wenn das Sternbild nicht am Himmel steht Sternenlicht verloren geht, sondern sammelt auch 10%% mehr.
+
+# en: Increases the Efficiency of enchanted items. While the strength of this enchantment will not exceed conventional enchantment strength, it will never be as weak as low level conventional enchantments.
+knowledge.astralsorcery.fragment.constellation.evorsio.enchantments.description=Erhöht die Effizienz verzauberter Gegenstände. Stärker als gewöhnliche Verzauberungen wird sie nicht, aber auch nie so schwach wie solche niedriger Stufe.
+
+# en: Breaking blocks effects others within the same "plane", and applies 50%% of the life of a creature killed by the wearer as damage to other nearby mobs.
+knowledge.astralsorcery.fragment.constellation.evorsio.mantle.description=Beim Abbauen eines Blocks brechen auch andere in derselben „Ebene“. Tötet der Träger ein Wesen, erleiden Kreaturen in der Nähe 50%% von dessen Leben als Schaden.
+
+# en: Mining and Attack speed is increased by these potions. Attack speed could potentially be increased by nearly half, and mining speed by more than three-quarters.
+knowledge.astralsorcery.fragment.constellation.evorsio.potions.description=Diese Tränke beschleunigen Abbauen und Angreifen: Angriffe womöglich um fast die Hälfte, das Abbauen um mehr als drei Viertel.
+
+# en: Destruction turns to creation, as nearby stone and dirt become random valuable ores.
+knowledge.astralsorcery.fragment.constellation.evorsio.ritual.corrupted.description=Aus Zerstörung wird Schöpfung: Stein und Erde in der Nähe werden zu zufälligen wertvollen Erzen.
+
+# en: This will not destroy unbreakable blocks, lava, or water.
+knowledge.astralsorcery.fragment.constellation.evorsio.ritual.description=Unzerstörbare Blöcke, Lava und Wasser zerstört es nicht.
+
+# en: Enchantments deal fire damage, set enemies on fire, and automatically smelt harvested blocks.
+knowledge.astralsorcery.fragment.constellation.fornax.enchantments.description=Die Verzauberungen machen Feuerschaden, setzen Gegner in Brand und schmelzen Abgebautes sofort.
+
+# en: While the default healing won't result in a net gain of health, effects that boost the healing will result in a net gain.
+knowledge.astralsorcery.fragment.constellation.fornax.mantle.description=Mit der normalen Heilung gewinnst du unterm Strich kein Leben, mit Wirkungen, die sie verstärken, aber schon.
+
+# en: Liquids are chilled, fires drained of heat, and the very moisture in the air turned to ice.
+knowledge.astralsorcery.fragment.constellation.fornax.ritual.corrupted.description=Flüssigkeiten kühlen ab, Feuer verliert seine Hitze, und selbst die Feuchtigkeit der Luft wird zu Eis.
+
+# en: Due to the nature of the ritual, blocks with exceptionally high melting points such as ores will not be melted, only those that melt into lava or water.
+knowledge.astralsorcery.fragment.constellation.fornax.ritual.description=Blöcke mit besonders hohem Schmelzpunkt wie Erze schmelzen bei diesem Ritual nicht, sondern nur solche, die zu Lava oder Wasser werden.
+
+# en: Converting water that is walked on into a solid surface of ice, reducing damage from speedy falls, and solidifying tools and armor to reduce breakage are all within the realm of these enchants.
+knowledge.astralsorcery.fragment.constellation.gelu.enchantments.description=Wasser unter den Füßen zu festem Eis machen, Stürze dämpfen und Werkzeug und Rüstung härten, damit sie länger halten: All das können diese Verzauberungen.
+
+# en: The chill of these brewed potions extends fire resistance, resistance to damage, and causes slowness of speed.
+knowledge.astralsorcery.fragment.constellation.gelu.potions.description=Die Kälte dieser Tränke schützt vor Feuer und Schaden, macht aber langsam.
+
+# en: While expanding the reach of the ritual nearly 4 times over, it also decreases the power of the ritual to nearly 1/6th of the previous strength.
+knowledge.astralsorcery.fragment.constellation.gelu.trait.description=Vergrößert die Reichweite des Rituals fast auf das Vierfache, verringert seine Kraft aber auf fast ein Sechstel.
+
+# en: Good Fortune and Luck overflow for the wielder of these enchantments, with even the weakest versions being as strong or stronger than conventional enchanting, and the strongest being twice that of a conventional enchantment.
+knowledge.astralsorcery.fragment.constellation.horologium.enchantments.description=Wer diese Verzauberungen trägt, wird mit Glück überschüttet: Schon die schwächsten sind mindestens so stark wie gewöhnliche, die stärksten doppelt so stark.
+
+# en: Affects all mobs within 20 paces for roughly 9 seconds when triggered. Can be triggered roughly once per minute, though it is not guaranteed for any given hit against the wearer.
+knowledge.astralsorcery.fragment.constellation.horologium.mantle.description=Trifft beim Auslösen alle Kreaturen im Umkreis von 20 Schritten für etwa 9 Sekunden. Das geht ungefähr einmal pro Minute, aber nicht sicher bei jedem Treffer gegen den Träger.
+
+# en: The power of this constellation grants not only increased Speed, but faster movements by more than twice.
+knowledge.astralsorcery.fragment.constellation.horologium.potions.description=Die Kraft dieses Sternbilds macht nicht nur schneller, sondern beschleunigt auch alle Bewegungen auf mehr als das Doppelte.
+
+# en: Creatures are removed from the flow of time in the localized area.
+knowledge.astralsorcery.fragment.constellation.horologium.ritual.corrupted.description=Wesen in diesem Bereich werden aus dem Fluss der Zeit genommen.
+
+# en: While there is no maximum to the rate of acceleration of affected blocks, world instability could increase the faster this accelerates. Boosting this ritual should be done with care in highly populated worlds.
+knowledge.astralsorcery.fragment.constellation.horologium.ritual.description=Für die Beschleunigung der Blöcke gibt es keine Obergrenze, je schneller es geht, desto instabiler kann aber die Welt werden. In dicht bevölkerten Welten sollte man dieses Ritual nur mit Vorsicht verstärken.
+
+# en: Like a pendulum swinging between two extremes, the constellation is only visible when the moon is in the First Quarter or Third Quarter phases.
+knowledge.astralsorcery.fragment.constellation.horologium.showup.description=Wie ein Pendel zwischen zwei Extremen ist dieses Sternbild nur bei zunehmendem und abnehmendem Halbmond zu sehen.
+
+# en: Axe: Harvests the entire tree at once when used on a log.<NL>Sword: Deals a magical burst of damage around the target.<NL>Pickaxe: Indicates what ores are nearby, and their direction, when right-clicked.<NL>Shovel: Digs a large hole in a horizontal orientation.
+knowledge.astralsorcery.fragment.constellation.inftool.description=Axt: Fällt den ganzen Baum auf einmal, wenn du sie an einem Stamm benutzt.<NL>Schwert: Macht rund um das Ziel einen magischen Schadensausbruch.<NL>Spitzhacke: Zeigt bei Rechtsklick, welche Erze in der Nähe sind und in welcher Richtung.<NL>Schaufel: Gräbt waagrecht ein großes Loch.
+
+# en: Provides for the ability to see in the dark.
+knowledge.astralsorcery.fragment.constellation.lucerna.enchantments.description=Lässt im Dunkeln sehen.
+
+# en: The visibility range for mobs and spawners illuminated by this mantle is roughly three dozen paces.
+knowledge.astralsorcery.fragment.constellation.lucerna.mantle.description=Kreaturen und Monsterspawner, die dieser Mantel erhellt, sind etwa drei Dutzend Schritte weit zu sehen.
+
+# en: While the sun is down, starlight reigns while the rest of the world seems to slow.
+knowledge.astralsorcery.fragment.constellation.lucerna.ritual.corrupted.description=Ist die Sonne untergegangen, regiert das Sternenlicht, während die übrige Welt langsamer zu werden scheint.
+
+# en: Unlike most other rituals, there is a cap to the effectiveness of this ritual based on total lenses reflecting light back to the pedestal. Additional starlight beyond what is needed to fuel five lenses has no impact, as the ritual range will not increase beyond that point.
+knowledge.astralsorcery.fragment.constellation.lucerna.ritual.description=Anders als bei den meisten Ritualen gibt es hier eine Grenze, je nachdem, wie viele Linsen Licht zum Sockel zurückwerfen. Mehr Sternenlicht, als fünf Linsen brauchen, bringt nichts, denn darüber hinaus wächst die Reichweite des Rituals nicht mehr.
+
+# en: Increases the wielder's good Fortune when harvesting blocks.
+knowledge.astralsorcery.fragment.constellation.mineralis.enchantments.description=Bringt beim Abbauen von Blöcken mehr Glück.
+
+# en: The held block will be displayed if within roughly 20 paces, and even works if in the off-hand.
+knowledge.astralsorcery.fragment.constellation.mineralis.mantle.description=Der gehaltene Block wird im Umkreis von etwa 20 Schritten angezeigt, auch wenn du ihn in der Zweithand hältst.
+
+# en: Mining and Attack speed is increased by these potions. Attack speed could potentially be increased by nearly half, and mining speed by more than three-quarters.
+knowledge.astralsorcery.fragment.constellation.mineralis.potions.description=Diese Tränke beschleunigen Abbauen und Angreifen: Angriffe womöglich um fast die Hälfte, das Abbauen um mehr als drei Viertel.
+
+# en: Instead of converting stone to ores of value, the ritual now creates chunks of stone where there is none, but only beneath those within reach.
+knowledge.astralsorcery.fragment.constellation.mineralis.ritual.corrupted.description=Statt Stein in wertvolle Erze zu verwandeln, erschafft das Ritual nun Steinbrocken, wo keine sind, aber nur unter denen, die in Reichweite stehen.
+
+# en: Feeding additional starlight into this ritual affects how often it converts stone, the maximum reach stays the same.
+knowledge.astralsorcery.fragment.constellation.mineralis.ritual.description=Mit mehr Sternenlicht verwandelt dieses Ritual häufiger Stein, seine Reichweite bleibt gleich.
+
+# en: Extends the length of time breath can be held while underwater, and lengthens the amount of time needed to drown once out of breath.
+knowledge.astralsorcery.fragment.constellation.octans.enchantments.description=Unter Wasser reicht der Atem länger, und danach dauert es länger, bis man ertrinkt.
+
+# en: The normal penalties for moving and attempting to use tools underwater are negated, and other methods of underwater breathing aren't required.
+knowledge.astralsorcery.fragment.constellation.octans.mantle.description=Unter Wasser bewegst du dich normal und arbeitest normal mit Werkzeugen, und andere Hilfsmittel zum Atmen brauchst du nicht.
+
+# en: The oceans and the land invert, with water replacing air, fish spawning from nothing, and some liquids drying to sand.
+knowledge.astralsorcery.fragment.constellation.octans.ritual.corrupted.description=Meer und Land vertauschen sich: Wasser ersetzt Luft, Fische entstehen aus dem Nichts, und manche Flüssigkeiten trocknen zu Sand.
+
+# en: Any fishable item could be retrieved by this ritual into the nearby waters.
+knowledge.astralsorcery.fragment.constellation.octans.ritual.description=Alles, was sich angeln lässt, kann dieses Ritual ins nahe Wasser holen.
+
+# en: Superior fishing rods and bows that never run out of ammunition can be enchantable.
+knowledge.astralsorcery.fragment.constellation.pelotrio.enchantments.description=Damit gibt es bessere Angeln und Bögen, denen nie die Munition ausgeht.
+
+# en: Spectral tools or weapons will only spawn if the proper tool is held in the main hand.
+knowledge.astralsorcery.fragment.constellation.pelotrio.mantle.description=Spektralwerkzeuge und -waffen erscheinen nur, wenn du das passende Werkzeug in der Haupthand hältst.
+
+# en: These potions provide superior health recovery, potentially higher than conventional potions. They also can provide magical damage Absorption.
+knowledge.astralsorcery.fragment.constellation.pelotrio.potions.description=Diese Tränke heilen besser, womöglich stärker als gewöhnliche. Auch können sie Absorption gegen magischen Schaden geben.
+
+# en: The darkness inside creatures is called forth, irrevocably twisting them into a darker form. Creatures so changed are filled with valuable items that burst forth when they are slain.
+knowledge.astralsorcery.fragment.constellation.pelotrio.ritual.corrupted.description=Die Dunkelheit im Inneren der Wesen wird hervorgerufen und verwandelt sie unwiderruflich in eine finstere Form. So verändert, sind sie voller wertvoller Dinge, die bei ihrem Tod herausbrechen.
+
+# en: This ritual will continue to summon creatures irrelevant of presence of a Lucerna ritual.
+knowledge.astralsorcery.fragment.constellation.pelotrio.ritual.description=Dieses Ritual beschwört auch dann weiter Wesen, wenn ein Lucerna-Ritual aktiv ist.
+
+# en: This constellation only appears when the moon is in the Full or New phases.
+knowledge.astralsorcery.fragment.constellation.pelotrio.showup.description=Dieses Sternbild erscheint nur bei Vollmond und Neumond.
+
+# en: Each Resplendent Prism has three modifiers for changing enchantments, with each modifier providing up to a +3 bonus to one or more enchantments. Any combination of boosting existing enchantments or adding new enchantments is possible. However, any modifier that increases all existing enchantments will occupy two of these modifier slots.<NL>The color of the Prism is random, with white being far more rare than all the others.
+knowledge.astralsorcery.fragment.constellation.prism.description=Jedes Prächtige Prisma hat drei Modifikatoren für Verzauberungen; jeder gibt einer oder mehreren bis zu +3. Vorhandene zu verstärken und neue hinzuzufügen, ist beliebig kombinierbar. Ein Modifikator, der alle vorhandenen Verzauberungen erhöht, belegt aber zwei dieser Plätze.<NL>Die Farbe des Prismas ist zufällig, Weiß ist viel seltener als alle anderen.
+
+# en: While up to three constellations can be placed at a time, duplicates provide no bonus. Perfect placement involves minimizing overlap of the constellations drawn.<NL>Using this table as close to midnight as possible will minimize the risk of fire, and directly enchanting objects while using it can result in enchanted items with combinations conventional enchanting cannot match.
+knowledge.astralsorcery.fragment.constellation.refractiontable.description=Bis zu drei Sternbilder lassen sich zugleich setzen, doppelte bringen keinen Bonus. Am besten überschneiden sich die gezeichneten Sternbilder so wenig wie möglich.<NL>Je näher an Mitternacht du den Tisch benutzt, desto geringer ist die Brandgefahr. Verzauberst du damit direkt Gegenstände, sind Kombinationen möglich, die auf gewöhnlichem Weg nicht gehen.
+
+# en: While a Tree Beacon operates much more effectively during the night, it is possible to accelerate it to mind-boggling rates using channeled starlight, much like a ritual. Linking starlight to a Tree Beacon will increase the rate at which it fabricates tree parts, with the light of Aevitas providing the biggest increase.<NL>A Tree Beacon is less likely to fabricate foliage than logs.
+knowledge.astralsorcery.fragment.constellation.treebeaconboost.description=Nachts arbeitet ein Baum-Leuchtfeuer viel besser. Mit zugeführtem Sternenlicht lässt es sich aber wie ein Ritual auf atemberaubendes Tempo bringen: Es stellt dann viel schneller Baumteile her, am schnellsten mit dem Licht von Aevitas.<NL>Laub stellt ein Baum-Leuchtfeuer seltener her als Stämme.
+
+# en: Placing a sapling within reach and causing it to grow will generate the ghostly starlight version of the tree. Resonant echoes of this ghost will be used by the Beacon to fabricate far more items than harvesting the tree would normally provide on its own. It also has the benefit of performing this on multiple trees with reach, without the hassle of waiting for constant growth of more saplings, or diminished tool durability.
+knowledge.astralsorcery.fragment.constellation.treebeaconuse.description=Lässt du in seiner Reichweite einen Setzling wachsen, entsteht ein geisterhafter Baum aus Sternenlicht. Aus dessen Resonanz stellt das Leuchtfeuer viel mehr her, als das Fällen des Baums normalerweise brächte. Das geht mit mehreren Bäumen in Reichweite zugleich, ohne dass du ständig auf neue Setzlinge warten oder dein Werkzeug abnutzen musst.
+
+# en: Normal protective enchantments conflict with each other, preventing armor from channeling the energies of more than one. Enchantments from the light of this constellation have no such restriction.
+knowledge.astralsorcery.fragment.constellation.ulteria.enchantments.description=Normale Schutzverzauberungen schließen einander aus, sodass Rüstung nur eine davon tragen kann. Für Verzauberungen aus dem Licht dieses Sternbilds gilt das nicht.
+
+# en: While increasing natural health regeneration and instantly healing some damage as it is taken, these brewed potions also reduce the damage that can be dealt in return.
+knowledge.astralsorcery.fragment.constellation.ulteria.potions.description=Diese Tränke erhöhen die natürliche Regeneration und heilen einen Teil des Schadens sofort wieder, verringern dafür aber den Schaden, den man selbst austeilt.
+
+# en: Ritual power is increased to four times normal, but the area of the ritual is reduced to 1/5th normal.
+knowledge.astralsorcery.fragment.constellation.ulteria.trait.description=Das Ritual wirkt viermal so stark wie sonst, aber nur in einem Fünftel des Bereichs.
+
+# en: Reduces the damage received from Falling. The strength will never be as weak as low-level conventional enchantments, and could potentially be stronger.
+knowledge.astralsorcery.fragment.constellation.vicio.enchantments.description=Verringert den Sturzschaden. Die Verzauberung ist nie so schwach wie gewöhnliche niedriger Stufe und kann sogar stärker sein.
+
+# en: Unlike a normal elytra, this mantle does not decay from usage of the flight abilities, and it is faster.
+knowledge.astralsorcery.fragment.constellation.vicio.mantle.description=Anders als normale Elytren nutzt sich dieser Mantel beim Fliegen nicht ab, und er ist schneller.
+
+# en: Grants increased Speed, ranging from the strongest conventional potions of swiftness to double their strength.
+knowledge.astralsorcery.fragment.constellation.vicio.potions.description=Macht schneller, vom stärksten gewöhnlichen Trank der Schnelligkeit bis zum Doppelten davon.
+
+# en: The air turns against those within the ritual, disabling flight abilities and greatly slowing those sensitive to starlight.
+knowledge.astralsorcery.fragment.constellation.vicio.ritual.corrupted.description=Die Luft wendet sich gegen alle im Ritual: Fliegen ist nicht mehr möglich, und wer für Sternenlicht empfänglich ist, wird sehr langsam.
+
+# en: The amount of starlight received by this ritual has two effects, frequency of application of flight and total radius of the ritual. As radius is controlled by the maximum number of lenses providing starlight feedback on the ritual altar, that means that one effect of this ritual does, indeed, have a maximum cap at 5 lenses.
+knowledge.astralsorcery.fragment.constellation.vicio.ritual.description=Das Sternenlicht hat hier zwei Wirkungen: wie oft das Fliegen verliehen wird und wie weit das Ritual reicht. Die Reichweite hängt davon ab, wie viele Linsen Sternenlicht zum Ritualaltar zurückwerfen, und hat deshalb tatsächlich eine Obergrenze, nämlich bei 5 Linsen.
+
+# en: All foes will find themselves at the mercy of your weapons, which will strike far harder than normal.
+knowledge.astralsorcery.fragment.constellation.vorux.enchantments.description=Alle Gegner sind deinen Waffen ausgeliefert, die viel härter zuschlagen als sonst.
+
+# en: In exchange for instilling lethargy with tools this brew helps fight through lesser injuries and greatly increases damage from weapon swings.
+knowledge.astralsorcery.fragment.constellation.vorux.potions.description=Dieses Gebräu macht träge im Umgang mit Werkzeugen, hilft dafür aber über leichtere Verletzungen hinweg und erhöht den Schaden von Waffenhieben stark.
+
+# en: This constellation doubles ritual power and increases the reach of a ritual by three-quarters, but at the cost of increased fracturation of the ritual crystal.
+knowledge.astralsorcery.fragment.constellation.vorux.trait.description=Dieses Sternbild verdoppelt die Kraft eines Rituals und vergrößert seine Reichweite um drei Viertel, dafür bekommt der Ritualkristall schneller Risse.
+
+# en: Ancient temples containing Collector Crystals are normally located in very cold, very hot, or very mountainous areas, but only if enough level ground exists to build a temple upon. The crystals will always be attuned to one of the five Bright constellations.
+knowledge.astralsorcery.fragment.discovery.ancientshrine.description=Uralte Tempel mit Sammelkristallen stehen meist in sehr kalten, sehr heißen oder sehr gebirgigen Gegenden, aber nur, wo es genug ebenen Boden für einen Tempel gibt. Die Kristalle sind immer auf eines der fünf hellen Sternbilder eingestimmt.
+
+# en: While indicator plumes are only visible above ground, Rock Crystal Ore spawns at the lowest depths: at bedrock. While occassional groupings may be within several steps of each other, it is rare and often will have tens or hundreds of meters between rock crystal ores. If holding a Resonating Wand in either hand, sparkles will show through the stone surrounding the ore when within a few strides to aid in locating it.
+knowledge.astralsorcery.fragment.discovery.resowand.description=Die Lichtzeichen sieht man nur über der Erde, Bergkristallerz liegt aber ganz unten am Grundgestein. Manchmal liegen einige nur ein paar Schritte auseinander, meist aber zehn oder hundert Meter. Hältst du einen Resonanzstab in einer der Hände, siehst du in wenigen Schritten Entfernung Funken durch das Gestein um das Erz.
+
+# en: While only crystals generated with the world will automatically link to crafting tables placed near them, any collector crystal can be linked to a table using a Linking Tool to achieve the same effect. Collectors (or lenses carrying collector starlight) can also be linked into a network to provide starlight to any consumer of starlight, no matter if table, altar, or device.
+knowledge.astralsorcery.fragment.discovery.startable.description=Nur Kristalle, die mit der Welt entstanden sind, verbinden sich von selbst mit einer Werkbank in ihrer Nähe. Mit einem Verbindungswerkzeug lässt sich aber jeder Sammelkristall mit einer Werkbank verbinden. Sammler (oder Linsen, die ihr Sternenlicht weitergeben) lassen sich auch zu einem Netz verbinden, das Werkbänke, Altäre und Geräte versorgt.
+
+# en: When active, a Cave Illuminator attempts to fill in dark areas, placing lights in a spiralling pattern from a center marked by the Illuminator itself, out to its maximum range. It maintains a vertical distance approximately 8 meters apart for light "layers" when performing these placements.
+knowledge.astralsorcery.fragment.exploration.caveillumplace.description=Ein aktiver Höhlenbeleuchter füllt dunkle Bereiche auf und setzt seine Lichter spiralförmig von sich aus nach außen, bis zu seiner größten Reichweite. Die einzelnen „Schichten“ liegen dabei etwa 8 Meter übereinander.
+
+# en: When without sky access, or if it is not nighttime, a Cave Illuminator can be powered by an Illumination Wand for 10 seconds at a time when right-clicked.<NL>Additionally, the color of a Cave Illuminator's spawned lights will change to match the color the Illumination Wand has been dyed.
+knowledge.astralsorcery.fragment.exploration.caveillumwand.description=Ohne Sicht zum Himmel oder am Tag lässt sich ein Höhlenbeleuchter mit einem Leuchtstab betreiben: Jeder Rechtsklick reicht für 10 Sekunden.<NL>Außerdem nehmen die Lichter des Höhlenbeleuchters die Farbe an, in der der Leuchtstab gefärbt ist.
+
+# en: If a crystal with maximum size is continuously placed into Liquid Starlight, there is a 25%% chance that the crystal will destabilize from the starlight exposure, undergoing spontaneous division and "birthing" an additional crystal. While both crystals will see an impact to their size and facet cuts during this division, the emerging "child" crystal will often see fewer impurities over its parent, by an almost 10%% purity increase in some cases. This process can be continued with each new generation of crystal until no impurities remain.
+knowledge.astralsorcery.fragment.exploration.crystalgrowth.description=Liegt ein Kristall in Höchstgröße weiter in flüssigem Sternenlicht, wird er mit 25%% Wahrscheinlichkeit instabil, teilt sich und „gebiert“ einen weiteren Kristall. Größe und Schliff beider Kristalle leiden darunter, das „Kind“ ist aber oft reiner als sein Vorgänger, manchmal um fast 10%%. Das lässt sich mit jeder neuen Generation fortsetzen, bis keine Unreinheiten mehr übrig sind.
+
+# en: Crystal tools operate differently than most normal tools due to their construction, with three stats governing their performance.<NL>Purity - Higher purity tools lose less size when grinding.<NL>Size - Durability of the tool. Lost when sharpened, and recovered by soaking in Liquid Starlight. When the size of a tool is 0, the tool is destroyed.<NL>Cutting - Determines a tool's efficiency, and can be recovered via sharpening. Much like a knife, the tool will dull more quickly when very sharp than when already somewhat dulled. The "Unbreaking" enchantment slows cutting losses.
+knowledge.astralsorcery.fragment.exploration.crystaltools.description=Kristallwerkzeuge arbeiten anders als die meisten normalen Werkzeuge. Drei Werte bestimmen, was sie leisten.<NL>Reinheit - Reinere Werkzeuge verlieren beim Schleifen weniger Größe.<NL>Größe - Die Haltbarkeit. Sie sinkt beim Schärfen und erholt sich in flüssigem Sternenlicht. Bei Größe 0 ist das Werkzeug zerstört.<NL>Schneiden - Bestimmt die Effizienz und lässt sich durch Schärfen auffrischen. Wie ein Messer wird das Werkzeug schneller stumpf, wenn es sehr scharf ist. Die Verzauberung „Haltbarkeit“ bremst das.
+
+# en: In addition to shaping crystals, a Grindstone used to grind up an ore may sometimes generate more dust than is needed for a single ingot smelting.<NL>Swords can also be sharpened on a Grindstone, increasing the damage. The increase is higher for swords that are naturally more damaging, though some worlds may see the degree of improvement to be higher than others.
+knowledge.astralsorcery.fragment.exploration.grindstone.description=Auf dem Schleifstein lassen sich nicht nur Kristalle formen. Mahlst du Erz, bekommst du manchmal mehr Staub, als für einen Barren nötig ist.<NL>Auch Schwerter lassen sich darauf schärfen und machen dann mehr Schaden, umso mehr, je stärker sie ohnehin sind. In manchen Welten fällt das deutlicher aus als in anderen.
+
+# en: While catalyst duration is subject to the whims of the world, the distillation rate of Liquid Starlight can be vastly increased within that time. Placing a Lightwell in areas of high starlight concentration will increase efficiency, as will linking one to a starlight network.<NL>Durability of catalyst lifespan increases as follows: Aquamarine, Resonating Aquamarine, Rock Crystal, Celestial Crystal, Attuned Rock Crystal, Attuned Celestial Crystal.
+knowledge.astralsorcery.fragment.exploration.lightwellprod.description=Wie lange ein Katalysator hält, hängt von den Launen der Welt ab, in dieser Zeit lässt sich aber viel mehr flüssiges Sternenlicht gewinnen: Stelle den Lichtbrunnen an einen Ort mit viel Sternenlicht oder verbinde ihn mit einem Sternenlichtnetz.<NL>In dieser Reihenfolge halten Katalysatoren immer länger: Aquamarin, Resonanz-Edelstein, Bergkristall, Himmelskristall, Eingestimmter Bergkristall, Eingestimmter Himmelskristall.
+
+# en: Lightwells are not limited in creating only Liquid Starlight. By using snow or ice blocks, a Lightwell can distill water. Distillation of lava can also be achieved by using netherrack or magma blocks, as well. The same principles apply for production efficiency as for Liquid Starlight.
+knowledge.astralsorcery.fragment.exploration.lightwelluses.description=Lichtbrunnen können nicht nur flüssiges Sternenlicht gewinnen. Aus Schnee- oder Eisblöcken wird Wasser, aus Netherstein oder Magmablöcken Lava. Für die Ausbeute gilt dasselbe wie bei flüssigem Sternenlicht.
+
+# en: The powder draws from the monsters that innately spawn where it is located. Natural rarity of the monsters in that is ignored, so all possibilities have an equal spawning chance.
+knowledge.astralsorcery.fragment.exploration.nocturnal.description=Das Pulver ruft Monster herbei, die an diesem Ort von selbst entstehen können. Wie selten sie sonst sind, spielt keine Rolle: Alle sind gleich wahrscheinlich.
+
+# en: All altars have the ability to craft multiple copies of the same item, as long as all the ingredients are stacked up in the table at once, and it has sufficient starlight and time to complete the crafting operation. This is more valuable with higher tier altars, due to increased crafting speed and starlight reservoir size.
+knowledge.astralsorcery.fragment.misc.altar.description=Alle Altäre können denselben Gegenstand mehrfach herstellen, wenn alle Zutaten gestapelt darin liegen und genug Sternenlicht und Zeit da sind. Bei Altären höherer Stufe lohnt sich das mehr, denn sie arbeiten schneller und speichern mehr Sternenlicht.
+
+# en: Any device that collects starlight gathers it from within 8 blocks radius of the device itself. Much like rain-collecting barrels overlapping each other, devices sharing circular gathering areas will see diminished returns as each can only gather the same starlight once. Spreading out any devices that collect starlight, regardless of device type, so they are 16 paces apart will prevent them from cannibalising the starlight gathered from each other.
+knowledge.astralsorcery.fragment.misc.cannibalism.description=Jedes Gerät, das Sternenlicht sammelt, tut das im Umkreis von 8 Blöcken. Überschneiden sich die Bereiche, bekommt wie bei überlappenden Regentonnen jedes weniger, denn dasselbe Sternenlicht lässt sich nur einmal sammeln. Stehen alle Geräte, die Sternenlicht sammeln, egal welcher Art, 16 Schritte auseinander, nehmen sie sich nichts weg.
+
+# en: There are three magnitudes of bonuses provided by internal starlight.<NL>Added/Subtracted - Adds a flat value to the base amount.<NL>Increased/Decreased - All of thse are added together, then applied as a percentage change after all Added/Subtracted values are applied.<NL>More/Less - Applied individually as a percentage change following Increase/Decrease changes, not summed and then applied.
+knowledge.astralsorcery.fragment.misc.perks.description=Das innere Sternenlicht gibt Boni auf drei Arten.<NL>Zusätzlich/Abzüglich - Ein fester Wert zum Grundwert.<NL>Erhöht/Verringert - Alle werden zusammengezählt und dann nach den festen Werten als Prozentsatz angewandt.<NL>Mehr/Weniger - Werden danach einzeln nacheinander als Prozentsatz angewandt, nicht zusammengezählt.
+
+# en: The time of day the cluster is harvested impacts the power of the resulting Gem, whether during the Day, at Night, or during Dusk and Dawn.<NL>The less sunlight in the sky when harvested, the more powerful the enhancements, though fewer. More sunlight during harvest results in weaker, but more numerous, enhancements. Gem enhancements vary from 2 to 4 in number.
+knowledge.astralsorcery.fragment.perk_gems.description=Wie stark ein Edelstein wird, hängt davon ab, wann du die Kristallgruppe erntest: am Tag, in der Nacht oder in der Dämmerung.<NL>Je weniger Sonnenlicht beim Ernten am Himmel ist, desto stärker, aber auch weniger sind die Verbesserungen. Bei mehr Sonnenlicht sind sie schwächer, dafür zahlreicher. Ein Edelstein hat 2 bis 4 davon.
+
+# en: As the internal reservoir of an Evershifting Fountain is finite, the increased rate of Liquid Starlight consumption caused by more mythical creatures can result in early release. Endermen don't often trigger this unless left trapped for a bit, but something like a Wither or Ender Dragon can leave a much more short window wherein they are held trapped. Beings beyond even their power should be expected to be held for even less time, should they exist.
+knowledge.astralsorcery.fragment.radiance.fysallidic.description=Der Vorrat eines Ewig wandelnden Brunnens ist begrenzt. Mythischere Wesen verbrauchen mehr flüssiges Sternenlicht und kommen daher womöglich früher frei. Bei Endermen geschieht das selten, es sei denn, sie sind schon länger gefangen; ein Wither oder Enderdrache lässt sich dagegen nur viel kürzer festhalten. Noch mächtigere Wesen, sollte es sie geben, wohl noch kürzer.
+
+# en: Hover over one of the clusters and zoom in
+misc.journal.info.1=Fahre mit der Maus über eine der Gruppen und vergrößere
+
+# en: apply to Perk Effect instead at 50%% of their value.
+perk.astralsorcery.cst_alcara.desc.2=wirken stattdessen zu 50%% auf die Perk-Wirkung.
+
+# en: Adds a chance to poison, slow or ignite enemies on it.
+perk.astralsorcery.key_ailments.desc=Getroffene Gegner werden vielleicht vergiftet, verlangsamt oder angezündet.
+
+# en: Convert all increases and decreases of armor to life.
+perk.astralsorcery.key_armor_life_conversion.desc.1=Wandelt alle Erhöhungen und Verringerungen der Rüstung in Leben um.
+
+# en: Adds a chance that mobs bleed after being hit
+perk.astralsorcery.key_bleed.desc.1=Ein Treffer lässt Kreaturen vielleicht bluten
+
+# en: Breaking a block has a chance of breaking up to 4
+perk.astralsorcery.key_chain_mining.desc.1=Beim Abbauen eines Blocks brechen vielleicht bis zu 4
+
+# en: Enemies hit below 15%% of their maximum life are instantly killed.
+perk.astralsorcery.key_cull_attack.desc=Gegner, die nach einem Treffer weniger als 15%% ihres maximalen Lebens haben, sterben sofort.
+
+# en: The further away the enemy hit by a projectile is,
+perk.astralsorcery.key_projectile_distance.desc.1=Je weiter der vom Geschoss getroffene Gegner entfernt ist,
+
+# en: the more damage the projectile deals. If the enemy
+perk.astralsorcery.key_projectile_distance.desc.2=desto mehr Schaden macht das Geschoss. Wenn er aber
+
+# en: The closer the enemy hit by a projectile, the
+perk.astralsorcery.key_projectile_proximity.desc.1=Je näher der vom Geschoss getroffene Gegner ist, desto
+
+# en: Right-click to remove gem and add to your inventory.
+perk.info.gem.remove=Rechtsklick entfernt den Edelstein und legt ihn in dein Inventar.
+
+# en: You're unable to grasp the effects of this perk.
+perk.info.missing_progress=Die Wirkung dieses Perks kannst du noch nicht begreifen.
+
+# en: Drag and drop a seal onto the perk you want to seal.
+perk.info.sealed.usage=Ziehe ein Siegel auf den Perk, den du versiegeln möchtest.
+
+# en: Something seems to be here, but understanding of it is not yet revealed.
+progress.missing.knowledge=Hier scheint etwas zu sein, doch noch erschließt es sich dir nicht.
+
+# en: You add a tab to the Astral Tome to keep track of it.
+progress.seen.constellation.first.chat=Du fügst dem Astralen Folianten einen Reiter hinzu, um den Überblick zu behalten.

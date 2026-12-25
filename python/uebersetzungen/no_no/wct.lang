@@ -1,0 +1,121 @@
+# wct (WirelessCraftingTerminal-1.12.2-3.12.97.jar)
+
+# en: Magnet Card Activated
+chatmessages.magnet_activated.desc=Magnetkortet er slått på
+
+# en: Magnet Card Deactivated
+chatmessages.magnet_deactivated.desc=Magnetkortet er slått av
+
+# en: Magnet Mode
+gui.magnetmode=Magnetmodus
+
+# en: Open Magnet Filter GUI
+gui.openmagnetgui=Åpne magnetfiltervinduet
+
+# en: Opens the Magnet Card filter
+gui.openmagnetgui.desc=Åpner filteret til magnetkortet
+
+# en: GUI to configure filterable items
+gui.openmagnetgui.desc2=Vindu der du velger gjenstander til filteret
+
+# en: Magnet Filter
+gui.title.magnet_filter=Magnetfilter
+
+# en: Magnet Card
+item.wct:magnet_card.name=Magnetkort
+
+# en: Wireless Crafting Terminal
+item.wct:wct.name=Trådløs fremstillingsterminal
+
+# en: Creative Wireless Crafting Terminal
+item.wct:wct_creative.name=Kreativ trådløs fremstillingsterminal
+
+# en: Activate/Deactivate Magnet Card (nearest terminal)
+key.cycle_magnet_mode.desc=Slå magnetkortet av/på (nærmeste terminal)
+
+# en: Open Magnet Card Filter GUI
+key.open_magnet.desc=Åpne filtervinduet til magnetkortet
+
+# en: Open Wireless Crafting Terminal
+key.open_wct.desc=Åpne den trådløse fremstillingsterminalen
+
+# en: Advanced Charger (WIP)
+tile.advanced_charger.name=Avansert lader (UNDER ARBEID)
+
+# en: Active
+tooltip.active.desc=Aktiv
+
+# en: Filter Mode
+tooltip.filter_mode.desc=Filtermodus
+
+# en: Filtered Items
+tooltip.filtered_items.desc=Filtrerte gjenstander
+
+# en: Ignoring
+tooltip.ignoring.desc=Ignorerer
+
+# en: Inactive
+tooltip.inactive.desc=Inaktiv
+
+# en: A magnet that automagically inserts items into the AE network.
+tooltip.magnet.desc=En magnet som av seg selv legger gjenstander i AE-nettverket.
+
+# en: Extra items added to inventory
+tooltip.magnet_active_1.desc=Overflødige gjenstander legges i inventaret
+
+# en: Extra items left on ground
+tooltip.magnet_active_2.desc=Overflødige gjenstander blir liggende på bakken
+
+# en: Blacklisting
+tooltip.magnet_blacklisting.desc=Svarteliste
+
+# en: Magnet Mode Keybind
+tooltip.magnet_mode_keybind.desc=Tast for magnetmodus
+
+# en: Right-click to set filter
+tooltip.magnet_set_filter.desc=Høyreklikk for å sette opp filteret
+
+# en: Whitelisting
+tooltip.magnet_whitelisting.desc=Hviteliste
+
+# en: MetaData
+tooltip.meta.desc=Metadata
+
+# en: NBT
+tooltip.nbt.desc=NBT
+
+# en: Only works when in Wireless Crafting Terminal slot!
+tooltip.only_works.desc=Virker bare i plassen i den trådløse fremstillingsterminalen!
+
+# en: Ore Dictionary
+tooltip.oredict.desc=Malmordbok
+
+# en: Shift-Click Output
+tooltip.shiftcraft.title=Shift-klikk sender til
+
+# en: your inventory
+tooltip.shiftcraft.to_inventory=inventaret ditt
+
+# en: the linked ME network
+tooltip.shiftcraft.to_network=det tilkoblede ME-nettverket
+
+# en: Status
+tooltip.status.desc=Status
+
+# en: to switch mode
+tooltip.to_switch.desc=for å bytte modus
+
+# en: Using
+tooltip.using.desc=Bruker
+
+# en: You must first right-click with the Magnet Card in hand before using the keybind!
+chatmessages.magnet_init.desc=Du må først høyreklikke med magnetkortet i hånden før du kan bruke hurtigtasten!
+
+# en: Shift-clicking the output slot of the\ncrafting grid will send items to
+tooltip.shiftcraft.desc_pre=Shift-klikk på resultatet i\nfremstillingsrutenettet sender gjenstandene til
+
+# en: A magnet that can automatically insert items into the connected ME network. Crouch+right-click to change modes (modes can also be switched via keybind). Right-click to open filter GUI (this can also be keybound).
+jei.magnet_card.desc=En magnet som automatisk kan legge gjenstander inn i det tilkoblede ME-nettverket. Snik + høyreklikk for å bytte modus (modus kan også byttes med hurtigtast). Høyreklikk for å åpne filtervinduet (dette kan også få en hurtigtast).
+
+# en: A wireless version of the AE2 Crafting Terminal. To function, it needs to be linked to a ME network via a Security Terminal. A keybind can be set in Options->Controls to open the GUI.
+jei.wct.desc=En trådløs utgave av fremstillingsterminalen fra AE2. For at den skal virke, må den kobles til et ME-nettverk gjennom en sikkerhetsterminal. Du kan angi en hurtigtast under Innstillinger -> Kontroller for å åpne vinduet.

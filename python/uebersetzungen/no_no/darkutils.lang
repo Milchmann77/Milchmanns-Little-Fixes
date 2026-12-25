@@ -1,0 +1,757 @@
+# darkutils (DarkUtils-1.12.2-1.8.230.jar)
+
+# en: %sYou were saved by the focus sash!
+chat.darkutils.focussash=%sDu ble reddet av fokusskjerfet!
+
+# en: Lore Tag out of sync. Is the connection stable?
+chat.darkutils.loretag.error.sync=Beskrivelsesmerket er ikke synkronisert. Er forbindelsen stabil?
+
+# en: This monolith has spawned %d mobs.
+chat.darkutils.monolith.spawning=Denne monolitten har fremkalt %d skapninger.
+
+# en: Null Charm
+container.darkutils.charm.null=Tom amulett
+
+# en: Block of TNT
+entity.FakeTNT.name=TNT-blokk
+
+# en: Enter the lore text in the field above. 
+gui.darkutils.loretag.desc.1=Skriv inn beskrivelsen i feltet over. 
+
+# en: Combine with another item at the anvil to transfer!
+gui.darkutils.loretag.desc.4=Slå sammen med en annen gjenstand i ambolten for å overføre!
+
+# en: Lore Text
+gui.darkutils.loretag.field=Beskrivelse
+
+# en: Lore Tag
+gui.darkutils.loretag.title=Beskrivelsesmerke
+
+# en: Timer Delay
+gui.darkutils.timer.delay=Tid på tidsuret
+
+# en: Time is entered as ticks. There are 20 ticks in a second.
+gui.darkutils.timer.desc.1=Tiden oppgis i tikk. Det er 20 tikk i et sekund.
+
+# en: 10 seconds is 200 ticks. 30 seconds is 600 ticks. A minute is 1200.
+gui.darkutils.timer.desc.2=10 sekunder er 200 tikk. 30 sekunder er 600 tikk. Et minutt er 1200.
+
+# en: Press the Done button or Enter key to save the settings. 
+gui.darkutils.timer.desc.3=Trykk på Ferdig eller Enter for å lagre innstillingene. 
+
+# en: The minimum is 10 and the maximum is 12000. 
+gui.darkutils.timer.desc.4=Minst 10 og høyst 12000. 
+
+# en: Remaining Time
+gui.darkutils.timer.remaining=Tid igjen
+
+# en: Timer Settings
+gui.darkutils.timer.title=Innstillinger for tidsuret
+
+# en: Black Vector Pattern
+item.banner.du_vector_plate.black=Svart vektormønster
+
+# en: Blue Vector Pattern
+item.banner.du_vector_plate.blue=Blått vektormønster
+
+# en: Brown Vector Pattern
+item.banner.du_vector_plate.brown=Brunt vektormønster
+
+# en: Cyan Vector Pattern
+item.banner.du_vector_plate.cyan=Turkis vektormønster
+
+# en: Gray Vector Pattern
+item.banner.du_vector_plate.gray=Grått vektormønster
+
+# en: Green Vector Pattern
+item.banner.du_vector_plate.green=Grønt vektormønster
+
+# en: LightBlue Vector Pattern
+item.banner.du_vector_plate.lightBlue=Lyseblått vektormønster
+
+# en: Lime Vector Pattern
+item.banner.du_vector_plate.lime=Limegrønt vektormønster
+
+# en: Magenta Vector Pattern
+item.banner.du_vector_plate.magenta=Lyselilla vektormønster
+
+# en: Orange Vector Pattern
+item.banner.du_vector_plate.orange=Oransje vektormønster
+
+# en: Pink Vector Pattern
+item.banner.du_vector_plate.pink=Rosa vektormønster
+
+# en: Purple Vector Pattern
+item.banner.du_vector_plate.purple=Lilla vektormønster
+
+# en: Red Vector Pattern
+item.banner.du_vector_plate.red=Rødt vektormønster
+
+# en: Silver Vector Pattern
+item.banner.du_vector_plate.silver=Lysegrått vektormønster
+
+# en: White Vector Pattern
+item.banner.du_vector_plate.white=Hvitt vektormønster
+
+# en: Yellow Vector Pattern
+item.banner.du_vector_plate.yellow=Gult vektormønster
+
+# en: Aggression Charm
+item.darkutils.charm.agression.name=Aggresjonsamulett
+
+# en: Gluttony Charm
+item.darkutils.charm.gluttony.name=Fråtsingsamulett
+
+# en: Null Charm
+item.darkutils.charm.null.name=Tom amulett
+
+# en: Portal Charm
+item.darkutils.charm.portal.name=Portalamulett
+
+# en: Sleep Charm
+item.darkutils.charm.sleep.name=Søvnamulett
+
+# en: Disabled Item
+item.darkutils.disabled.name=Gjenstand slått av
+
+# en: Focus Sash
+item.darkutils.focus.sash.name=Fokusskjerf
+
+# en: Lore Tag
+item.darkutils.lore.tag.name=Beskrivelsesmerke
+
+# en: Dwindle Cream
+item.darkutils.material.cream.name=Svinnkrem
+
+# en: Dark Sugar
+item.darkutils.material.sugar.name=Mørkt sukker
+
+# en: Unstable Ender Pearl
+item.darkutils.material.unstable.name=Ustabil enderperle
+
+# en: Wither Dust
+item.darkutils.material.wither.name=Witherstøv
+
+# en: Mysterious Potion
+item.darkutils.mystery.potion.name=Mystisk eliksir
+
+# en: Angler's Ring
+item.darkutils.ring.angler.name=Fiskerens ring
+
+# en: Ring of the Deep
+item.darkutils.ring.depth.name=Dypets ring
+
+# en: Engineer's Ring
+item.darkutils.ring.engineer.name=Ingeniørens ring
+
+# en: Frosted Ring
+item.darkutils.ring.frost.name=Frostring
+
+# en: Ring of Protection
+item.darkutils.ring.protect.name=Beskyttelsens ring
+
+# en: Pyromancer's Ring
+item.darkutils.ring.pyro.name=Pyromanens ring
+
+# en: Titan Ring
+item.darkutils.ring.titan.name=Titanens ring
+
+# en: Shulker Pearl
+item.darkutils.shulker.pearl.name=Shulkerperle
+
+# en: Dark Utilities
+itemGroup.darkutils=Dark Utilities
+
+# en: Allows for instantaneous travel through portals while in the inventory.
+jei.item.darkutils.charm.portal=Lar deg gå gjennom portaler på et øyeblikk når den ligger i inventaret.
+
+# en: Makes sleeping easier while in the inventory.
+jei.item.darkutils.charm.sleep=Gjør det lettere å sove når den ligger i inventaret.
+
+# en: Prevents 1-hit K.Os while in the inventory.
+jei.item.darkutils.focus.sash=Hindrer at du dør av ett slag når den ligger i inventaret.
+
+# en: A special ingredient used in various crafting recipes.
+jei.item.darkutils.material=En spesiell ingrediens til ulike oppskrifter.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.cream=En ingrediens som ofte brukes i Dark Utils.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.sugar=En ingrediens som ofte brukes i Dark Utils.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.unstable=En ingrediens som ofte brukes i Dark Utils.
+
+# en: A crafting ingredient, commonly used by Dark Utils.
+jei.item.darkutils.material.wither=En ingrediens som ofte brukes i Dark Utils.
+
+# en: Prevents slimes from spawning near the block. 
+jei.tile.darkutils.anti.slime=Hindrer slim i å dukke opp nær blokken. 
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.glacial=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.glass=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.jungle=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.magic=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.nether=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.prismarine=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.royal=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: A decorative chest alternative. Behaves like a standard vanilla chest, including size.
+jei.tile.darkutils.chest.sandstone=Et pyntealternativ til kisten. Virker som en vanlig kiste, også i størrelse.
+
+# en: This block will only allow animals to pass through it.
+jei.tile.darkutils.filter.animal=Denne blokken slipper bare gjennom dyr.
+
+# en: This block will only allow arthropods to pass through it.
+jei.tile.darkutils.filter.arthropod=Denne blokken slipper bare gjennom leddyr.
+
+# en: This block will only allow child mobs to pass through it.
+jei.tile.darkutils.filter.baby=Denne blokken slipper bare gjennom unger.
+
+# en: This block will only allow boss mobs to pass through it.
+jei.tile.darkutils.filter.boss=Denne blokken slipper bare gjennom bosser.
+
+# en: This block will only allow fire immune mobs to pass through it.
+jei.tile.darkutils.filter.fireres=Denne blokken slipper bare gjennom skapninger som tåler ild.
+
+# en: This block will allow everything but animals to pass through it.
+jei.tile.darkutils.filter.inverted.animal=Denne blokken slipper gjennom alt unntatt dyr.
+
+# en: This block will allow everything but arthropods to pass through it.
+jei.tile.darkutils.filter.inverted.arthropod=Denne blokken slipper gjennom alt unntatt leddyr.
+
+# en: This block will allow everything but child mobs to pass through it.
+jei.tile.darkutils.filter.inverted.baby=Denne blokken slipper gjennom alt unntatt unger.
+
+# en: This block will allow everything but bosses to pass through it.
+jei.tile.darkutils.filter.inverted.boss=Denne blokken slipper gjennom alt unntatt bosser.
+
+# en: This block will allow everything but hostile mobs to pass through it.
+jei.tile.darkutils.filter.inverted.monster=Denne blokken slipper gjennom alt unntatt fiendtlige skapninger.
+
+# en: This block will allow everything but pets to pass through it.
+jei.tile.darkutils.filter.inverted.pet=Denne blokken slipper gjennom alt unntatt kjæledyr.
+
+# en: This block will allow everything but players to pass through it.
+jei.tile.darkutils.filter.inverted.player=Denne blokken slipper gjennom alt unntatt spillere.
+
+# en: This block will allow everything but slimes to pass through it.
+jei.tile.darkutils.filter.inverted.slime=Denne blokken slipper gjennom alt unntatt slim.
+
+# en: This block will allow everything but undead mobs to pass through it.
+jei.tile.darkutils.filter.inverted.undead=Denne blokken slipper gjennom alt unntatt vandøde.
+
+# en: This block will allow everything but aquatic mobs to pass through it.
+jei.tile.darkutils.filter.inverted.water=Denne blokken slipper gjennom alt unntatt vanndyr.
+
+# en: This block will only allow hostile mobs to pass through it.
+jei.tile.darkutils.filter.monster=Denne blokken slipper bare gjennom fiendtlige skapninger.
+
+# en: This block will only allow pets to pass through it.
+jei.tile.darkutils.filter.pet=Denne blokken slipper bare gjennom kjæledyr.
+
+# en: This block will only allow players to pass through it.
+jei.tile.darkutils.filter.player=Denne blokken slipper bare gjennom spillere.
+
+# en: This block will only allow slimes to pass through it.
+jei.tile.darkutils.filter.slime=Denne blokken slipper bare gjennom slim.
+
+# en: This block will only allow undead mobs to pass through it.
+jei.tile.darkutils.filter.undead=Denne blokken slipper bare gjennom vandøde.
+
+# en: This block will only allow aquatic mobs to pass through it.
+jei.tile.darkutils.filter.water=Denne blokken slipper bare gjennom vanndyr.
+
+# en: Allows items to move through it but prevents other entities.
+jei.tile.darkutils.grate=Slipper gjennom gjenstander, men stopper andre skapninger.
+
+# en: A decorative block crafted with pearls. Gives off a bright light. 
+jei.tile.darkutils.pearl.block=En pynteblokk av perler. Gir sterkt lys. 
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.brick=En perleblokk til pynt. Brukes av og til i oppskrifter.
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.carved=En perleblokk til pynt. Brukes av og til i oppskrifter.
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.chiseled=En perleblokk til pynt. Brukes av og til i oppskrifter.
+
+# en: A decorative pearl block. Sometimes used in crafting.
+jei.tile.darkutils.pearl.block.default=En perleblokk til pynt. Brukes av og til i oppskrifter.
+
+# en: A slime block, but black.
+jei.tile.darkutils.slime.dyed.black=En slimblokk, bare svart.
+
+# en: A slime block, but blue.
+jei.tile.darkutils.slime.dyed.blue=En slimblokk, bare blå.
+
+# en: A slime block, but brown.
+jei.tile.darkutils.slime.dyed.brown=En slimblokk, bare brun.
+
+# en: A slime block, but cyan.
+jei.tile.darkutils.slime.dyed.cyan=En slimblokk, bare turkis.
+
+# en: A slime block, but gray.
+jei.tile.darkutils.slime.dyed.gray=En slimblokk, bare grå.
+
+# en: A slime block, but green.
+jei.tile.darkutils.slime.dyed.green=En slimblokk, bare grønn.
+
+# en: A slime block, but light blue.
+jei.tile.darkutils.slime.dyed.light_blue=En slimblokk, bare lyseblå.
+
+# en: A slime block, but lime.
+jei.tile.darkutils.slime.dyed.lime=En slimblokk, bare limegrønn.
+
+# en: A slime block, but magenta.
+jei.tile.darkutils.slime.dyed.magenta=En slimblokk, bare lyselilla.
+
+# en: A slime block, but orange.
+jei.tile.darkutils.slime.dyed.orange=En slimblokk, bare oransje.
+
+# en: A slime block, but pink.
+jei.tile.darkutils.slime.dyed.pink=En slimblokk, bare rosa.
+
+# en: A slime block, but purple.
+jei.tile.darkutils.slime.dyed.purple=En slimblokk, bare lilla.
+
+# en: A slime block, but red.
+jei.tile.darkutils.slime.dyed.red=En slimblokk, bare rød.
+
+# en: A slime block, but silver.
+jei.tile.darkutils.slime.dyed.silver=En slimblokk, bare lysegrå.
+
+# en: A slime block, but white.
+jei.tile.darkutils.slime.dyed.white=En slimblokk, bare hvit.
+
+# en: A slime block, but yellow.
+jei.tile.darkutils.slime.dyed.yellow=En slimblokk, bare gul.
+
+# en: This tile will set mobs on fire when they step on it.
+jei.tile.darkutils.trap.tile.fire=Denne flisen setter fyr på skapninger som tråkker på den.
+
+# en: This tile will damage mobs when they step on it.
+jei.tile.darkutils.trap.tile.harming=Denne flisen skader skapninger som tråkker på den.
+
+# en: This tile will poison mobs when they step on it.
+jei.tile.darkutils.trap.tile.poison=Denne flisen forgifter skapninger som tråkker på den.
+
+# en: This tile will give mobs slowness when they step on it.
+jei.tile.darkutils.trap.tile.slowness=Denne flisen gir skapninger som tråkker på den, treghet.
+
+# en: This tile will give mobs withering when they step on it.
+jei.tile.darkutils.trap.tile.wither=Denne flisen gir skapninger som tråkker på den, visning.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.bricked=En pynteblokk som av og til brukes i oppskrifter.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.carved=En pynteblokk som av og til brukes i oppskrifter.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.chiseled=En pynteblokk som av og til brukes i oppskrifter.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.default=En pynteblokk som av og til brukes i oppskrifter.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.magma=En pynteblokk som av og til brukes i oppskrifter.
+
+# en: A decorative block, sometimes used in crafting.
+jei.tile.darkutils.wither.block.tiled=En pynteblokk som av og til brukes i oppskrifter.
+
+# en: Feeder info?
+option.darkutils.feeder.info=Informasjon om fôring?
+
+# en: Filter Type?
+option.darkutils.filter.type=Filtertype?
+
+# en: Sneaky for Owners?
+option.darkutils.sneaky.owner=Snik synlig for eiere?
+
+# en: Timer Time?
+option.darkutils.timer.time=Tid på tidsuret?
+
+# en: Anti-Slime Block
+tile.darkutils.anti.slime.name=Antislimblokk
+
+# en: Glacial Chest
+tile.darkutils.chest.glacial.name=Iskiste
+
+# en: Glass Chest
+tile.darkutils.chest.glass.name=Glasskiste
+
+# en: Jungle Chest
+tile.darkutils.chest.jungle.name=Jungelkiste
+
+# en: Mystic Chest
+tile.darkutils.chest.magic.name=Mystisk kiste
+
+# en: Nether Chest
+tile.darkutils.chest.nether.name=Netherkiste
+
+# en: Prismarine Chest
+tile.darkutils.chest.prismarine.name=Prismarinkiste
+
+# en: Royal Chest
+tile.darkutils.chest.royal.name=Kongelig kiste
+
+# en: Sandstone Chest
+tile.darkutils.chest.sandstone.name=Sandsteinskiste
+
+# en: Ender Hopper
+tile.darkutils.ender.hopper.name=Endertrakt
+
+# en: Pearled Ender Hopper
+tile.darkutils.ender.pearl.hopper.name=Perlebesatt endertrakt
+
+# en: Ender Tether
+tile.darkutils.ender.tether.name=Endertjor
+
+# en: Enchanted Plus Cake
+tile.darkutils.eplus.name=Ekstra fortryllet kake
+
+# en: TNT
+tile.darkutils.fake.tnt.name=TNT
+
+# en: Feeder
+tile.darkutils.feeder.name=Fôringsautomat
+
+# en: Inverted Mob Filter
+tile.darkutils.filter.inverted.name=Invertert skapningsfilter
+
+# en: Mob Filter
+tile.darkutils.filter.name=Skapningsfilter
+
+# en: Item Grate
+tile.darkutils.grate.name=Gjenstandsrist
+
+# en: Monolith of Experience
+tile.darkutils.monolith.exp.name=Erfaringens monolitt
+
+# en: Monolith of Spawning
+tile.darkutils.monolith.spawning.name=Fremkallingens monolitt
+
+# en: Pearl Brick
+tile.darkutils.pearl.block.brick.name=Perlemurstein
+
+# en: Carved Pearl Block
+tile.darkutils.pearl.block.carved.name=Utskåret perleblokk
+
+# en: Chiseled Pearl Block
+tile.darkutils.pearl.block.chiseled.name=Meislet perleblokk
+
+# en: Pearl Block
+tile.darkutils.pearl.block.default.name=Perleblokk
+
+# en: Black Slime Block
+tile.darkutils.slime.dyed.black.name=Svart slimblokk
+
+# en: Blue Slime Block
+tile.darkutils.slime.dyed.blue.name=Blå slimblokk
+
+# en: Brown Slime Block
+tile.darkutils.slime.dyed.brown.name=Brun slimblokk
+
+# en: Cyan Slime Block
+tile.darkutils.slime.dyed.cyan.name=Turkis slimblokk
+
+# en: Gray Slime Block
+tile.darkutils.slime.dyed.gray.name=Grå slimblokk
+
+# en: Green Slime Block
+tile.darkutils.slime.dyed.green.name=Grønn slimblokk
+
+# en: Light Blue Slime Block
+tile.darkutils.slime.dyed.light_blue.name=Lyseblå slimblokk
+
+# en: Lime Slime Block
+tile.darkutils.slime.dyed.lime.name=Limegrønn slimblokk
+
+# en: Magenta Slime Block
+tile.darkutils.slime.dyed.magenta.name=Lyselilla slimblokk
+
+# en: Orange Slime Block
+tile.darkutils.slime.dyed.orange.name=Oransje slimblokk
+
+# en: Pink Slime Block
+tile.darkutils.slime.dyed.pink.name=Rosa slimblokk
+
+# en: Purple Slime Block
+tile.darkutils.slime.dyed.purple.name=Lilla slimblokk
+
+# en: Red Slime Block
+tile.darkutils.slime.dyed.red.name=Rød slimblokk
+
+# en: Light Gray Slime Block
+tile.darkutils.slime.dyed.silver.name=Lysegrå slimblokk
+
+# en: White Slime Block
+tile.darkutils.slime.dyed.white.name=Hvit slimblokk
+
+# en: Yellow Slime Block
+tile.darkutils.slime.dyed.yellow.name=Gul slimblokk
+
+# en: Sneaky Bedrock
+tile.darkutils.sneaky.bedrock.name=Snikgrunnfjell
+
+# en: Sneaky Button
+tile.darkutils.sneaky.button.name=Snikknapp
+
+# en: Sneaky False Block
+tile.darkutils.sneaky.ghost.name=Falsk snikblokk
+
+# en: Sneaky Lever
+tile.darkutils.sneaky.lever.name=Snikspak
+
+# en: Sneaky Block
+tile.darkutils.sneaky.name=Snikblokk
+
+# en: Sneaky Obsidian
+tile.darkutils.sneaky.obsidian.name=Snikobsidian
+
+# en: Sneaky Pressure Plate
+tile.darkutils.sneaky.plate.name=Sniktrykkplate
+
+# en: Sneaky Torch
+tile.darkutils.sneaky.torch.name=Snikfakkel
+
+# en: Timer
+tile.darkutils.timer.name=Tidsur
+
+# en: Anchor Plate
+tile.darkutils.trap.anchor.name=Ankerplate
+
+# en: Fast Vector Plate
+tile.darkutils.trap.move.fast.name=Rask vektorplate
+
+# en: Extreme Vector Plate
+tile.darkutils.trap.move.hyper.name=Ekstrem vektorplate
+
+# en: Vector Plate
+tile.darkutils.trap.move.name=Vektorplate
+
+# en: Flame Trap
+tile.darkutils.trap.tile.fire.name=Flammefelle
+
+# en: Damage Trap
+tile.darkutils.trap.tile.harming.name=Skadefelle
+
+# en: Maim Trap
+tile.darkutils.trap.tile.maim.name=Lemlestelsesfelle
+
+# en: Player Trap
+tile.darkutils.trap.tile.player.name=Spillerfelle
+
+# en: Poison Trap
+tile.darkutils.trap.tile.poison.name=Giftfelle
+
+# en: Slowness Trap
+tile.darkutils.trap.tile.slowness.name=Treghetsfelle
+
+# en: Weakness Trap
+tile.darkutils.trap.tile.weakness.name=Svakhetsfelle
+
+# en: Wither Trap
+tile.darkutils.trap.tile.wither.name=Visnefelle
+
+# en: Block Update Detector
+tile.darkutils.update.detector.name=Detektor for blokkoppdateringer
+
+# en: Wither Dust Bricks
+tile.darkutils.wither.block.bricked.name=Witherstøvmur
+
+# en: Carved Wither Dust Block
+tile.darkutils.wither.block.carved.name=Utskåret witherstøvblokk
+
+# en: Chiseled Wither Dust Block
+tile.darkutils.wither.block.chiseled.name=Meislet witherstøvblokk
+
+# en: Wither Dust Block
+tile.darkutils.wither.block.default.name=Witherstøvblokk
+
+# en: Corrupted Wither Dust Block
+tile.darkutils.wither.block.magma.name=Fordervet witherstøvblokk
+
+# en: Wither Block
+tile.darkutils.wither.block.name=Witherblokk
+
+# en: Checkered Wither Dust Block
+tile.darkutils.wither.block.tiled.name=Rutete witherstøvblokk
+
+# en: This represents a crafting ingredient that has been disabled or removed!
+tooltip.darkutils.disabled=Dette står for en ingrediens som er slått av eller fjernet!
+
+# en: Amount
+tooltip.darkutils.feeder.amount=Mengde
+
+# en: Food Type
+tooltip.darkutils.feeder.type=Mattype
+
+# en: Type
+tooltip.darkutils.filter.type=Type
+
+# en: Animal
+tooltip.darkutils.filter.type.animal=Dyr
+
+# en: Arthropod
+tooltip.darkutils.filter.type.arthropod=Leddyr
+
+# en: Baby
+tooltip.darkutils.filter.type.baby=Unge
+
+# en: Boss
+tooltip.darkutils.filter.type.boss=Boss
+
+# en: Fire Resistant
+tooltip.darkutils.filter.type.fireres=Brannsikker
+
+# en: Hostile
+tooltip.darkutils.filter.type.monster=Fiendtlig
+
+# en: Pet
+tooltip.darkutils.filter.type.pet=Kjæledyr
+
+# en: Player
+tooltip.darkutils.filter.type.player=Spiller
+
+# en: Slime
+tooltip.darkutils.filter.type.slime=Slim
+
+# en: Undead
+tooltip.darkutils.filter.type.undead=Vandød
+
+# en: Water
+tooltip.darkutils.filter.type.water=Vanndyr
+
+# en: There is already a monolith in this chunk.
+tooltip.darkutils.monolith.invalid=Det er allerede en monolitt i denne verdensbiten.
+
+# en: Each tag can only add one new line, and has a 48 character limit.
+gui.darkutils.loretag.desc.2=Hvert merke kan bare legge til én ny linje og har en grense på 48 tegn.
+
+# en: When finished, hit the done button. A preview will be on the tag's tooltip.
+gui.darkutils.loretag.desc.3=Trykk på Ferdig når du er klar. En forhåndsvisning står i verktøytipset til merket.
+
+# en: Increases the agression range of the player. Normally only the mob being hit will agro to you, but this will make all mobs of a similar type agro.
+jei.item.darkutils.charm.agression=Øker aggresjonsrekkevidden til spilleren. Vanligvis angriper bare skapningen du slår, men med denne angriper alle skapninger av samme slag.
+
+# en: Allows the player to eat food at insanely fast speeds. If you're not careful you may eat more than you intend to!
+jei.item.darkutils.charm.gluttony=Lar deg spise mat vanvittig raskt. Er du ikke forsiktig, spiser du kanskje mer enn du hadde tenkt!
+
+# en: While in the inventory, certain items will be destroyed when picked up. The list of items destroyed can be configured by right clicking with the item in hand.
+jei.item.darkutils.charm.null=Så lenge den ligger i inventaret, blir enkelte gjenstander ødelagt når du plukker dem opp. Høyreklikk med den i hånden for å stille inn listen.
+
+# en: A suspicious potion that probably has unique properties. Who knows what will happen if you (or something else) were to drink it...
+jei.item.darkutils.mystery.potion=En mistenkelig eliksir som sikkert har unike egenskaper. Hvem vet hva som skjer hvis du (eller noe annet) drikker den ...
+
+# en: A shiny pearl harvested by right clicking on a Shulker. Mostly used for decoration.
+jei.item.darkutils.shulker.pearl=En skinnende perle du får ved å høyreklikke på en shulker. Brukes mest til pynt.
+
+# en: Teleports nearby items into the container it is attached to. Sneak + Right click on the hopper should display the reach of the hopper, unless disabled.
+jei.tile.darkutils.ender.hopper=Teleporterer gjenstander i nærheten til beholderen den er festet til. Snik + høyreklikk på trakten viser rekkevidden, hvis det ikke er slått av.
+
+# en: Instantly teleports nearby items to the attached container. This is an upgrade for the Ender Hopper. Unlike it's predecessor, this version will not create particles. 
+jei.tile.darkutils.ender.pearl.hopper=Teleporterer straks gjenstander i nærheten til beholderen. Dette er en oppgradering av endertrakten. I motsetning til forgjengeren lager den ikke partikler. 
+
+# en: Prevents enderman within a certain distance from teleporting away. Any teleportation attempt will warp them to the tether. Also prevents other forms of ender teleportation.
+jei.tile.darkutils.ender.tether=Hindrer endermenn innenfor en viss avstand i å teleportere bort. Hvert forsøk fører dem til tjoret. Stopper også annen enderteleportering.
+
+# en: A significantly weaker version of normal TNT. It is not strong enough to break blocks, making it perfect for harmless pranks.
+jei.tile.darkutils.fake.tnt=En mye svakere utgave av vanlig TNT. Den er ikke sterk nok til å ødelegge blokker, så den er perfekt til harmløse spøker.
+
+# en: Allows a certain type of mob to move through it. For example, the baby filter only allows baby mobs to move through it.
+jei.tile.darkutils.filter=Slipper bare gjennom en bestemt type skapning. Ungefilteret slipper for eksempel bare gjennom unger.
+
+# en: Prevents a certain type of mob from moving through it. For example, the baby filter allows anything but baby mobs to move through it.
+jei.tile.darkutils.filter.inverted=Hindrer en bestemt type skapning i å komme gjennom. Ungefilteret slipper for eksempel gjennom alt unntatt unger.
+
+# en: This block will allow everything but fire immune mobs to pass through it.
+jei.tile.darkutils.filter.inverted.fireres=Denne blokken slipper gjennom alt unntatt skapninger som tåler ild.
+
+# en: Increases the amount of natural mob spawns in the chunk it is placed in. Additional mobs will have more health and attack damage.
+jei.tile.darkutils.monolith.spawning=Øker antall skapninger som dukker opp naturlig i verdensbiten der den står. De ekstra skapningene har mer helse og gjør mer skade.
+
+# en: A dyed variation of the vanilla slime block. Unfortunately these do not work with pistons. #BlameMojang
+jei.tile.darkutils.slime.dyed=En farget variant av den vanlige slimblokken. Dessverre virker de ikke med stempler. #BlameMojang
+
+# en: Similar to stone, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky=Ligner på stein, men klikker du på den med en annen blokk, tar den utseendet til blokken. Blokken i hånden blir ikke brukt opp.
+
+# en: Similar to bedrock, however if you are in creative mode you can change it to look like any other block by right clicking with another block in hand.
+jei.tile.darkutils.sneaky.bedrock=Ligner på grunnfjell, men i kreativ modus kan du få den til å se ut som hvilken som helst annen blokk ved å høyreklikke med blokken i hånden.
+
+# en: Similar to a stone button, however you can click on it with another block and it will steal the model of that block. The held block is not consumed.
+jei.tile.darkutils.sneaky.button=Ligner på en steinknapp, men klikker du på den med en annen blokk, tar den utseendet til blokken. Blokken i hånden blir ikke brukt opp.
+
+# en: Similar to a normal lever, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.lever=Ligner på en vanlig spak, men klikker du på den med en annen blokk, tar den utseendet til blokken. Blokken i hånden blir ikke brukt opp.
+
+# en: Similar to Obsidian, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.obsidian=Ligner på obsidian, men klikker du på den med en annen blokk, tar den utseendet til blokken. Blokken i hånden blir ikke brukt opp.
+
+# en: Similar to a Wooden Pressure Plate, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.plate=Ligner på en trykkplate av tre, men klikker du på den med en annen blokk, tar den utseendet til blokken. Blokken i hånden blir ikke brukt opp.
+
+# en: Similar to a normal torch, however you can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.torch=Ligner på en vanlig fakkel, men klikker du på den med en annen blokk, tar den utseendet til blokken. Blokken i hånden blir ikke brukt opp.
+
+# en: A basic redstone timer. Causes a short redstone pulse every few ticks. The time can be adjusted through a GUI.
+jei.tile.darkutils.timer=Et enkelt redstone-tidsur. Gir en kort redstone-puls med noen tikks mellomrom. Tiden kan justeres i et vindu.
+
+# en: When a mob touches this plate it will be locked onto it. The anchored entity will face the direction of the plate. Sneaking mobs and boss mobs are not affected.
+jei.tile.darkutils.trap.anchor=Når en skapning berører platen, blir den låst fast. Den vender i platens retning. Snikende skapninger og bosser påvirkes ikke.
+
+# en: Slowly pushes mobs in the direction it points. Sneaking mobs are not affected.
+jei.tile.darkutils.trap.move=Skyver skapninger langsomt i retningen den peker. Snikende skapninger påvirkes ikke.
+
+# en: Fastly pushes mobs in the direction it points. Sneaking mobs are not affected.
+jei.tile.darkutils.trap.move.fast=Skyver skapninger raskt i retningen den peker. Snikende skapninger påvirkes ikke.
+
+# en: Pushes mobs extremely fast in the direction it points. Sneaking mobs are not affected.
+jei.tile.darkutils.trap.move.hyper=Skyver skapninger ekstremt raskt i retningen den peker. Snikende skapninger påvirkes ikke.
+
+# en: These traps will apply an effect to a mob when they stand on it. For example the Slowness trap will give a Slowness effect.
+jei.tile.darkutils.trap.tile=Fellene gir en virkning til skapninger som står på dem. Treghetsfellen gir for eksempel treghet.
+
+# en: This tile will do player damage to mobs when they step on it. Mobs killed with this trap will drop EXP and player only mob drops.
+jei.tile.darkutils.trap.tile.player=Gjør spillerskade på skapninger som går på den. Skapninger som drepes av fellen, gir erfaring og bytte som ellers bare spillere får.
+
+# en: This tile will give mobs the weakness debuff when they step on it.
+jei.tile.darkutils.trap.tile.weakness=Gir skapninger svakhet når de går på den.
+
+# en: Emits a short redstone pulse every time it is updated through a block update.
+jei.tile.darkutils.update.detector=Sender en kort redstone-puls hver gang den får en blokkoppdatering.
+
+# en: A compact block of Wither Dust. Will not be blown up by withers! Also decorative!
+jei.tile.darkutils.wither.block=En kompakt blokk av witherstøv. Kan ikke sprenges av withere! Også til pynt!
+
+# en: Allows for the lore of an item to be set. Right clicking will open a GUI to allow setting a lore field. Use an anvil to apply the tag. Can be dyed using dyes. 
+jei.item.darkutils.lore.tag=Med dette kan du gi en gjenstand en beskrivelse. Høyreklikk åpner et vindu der du skriver inn beskrivelsen. Bruk en ambolt for å feste merket. Kan farges med fargestoff. 
+
+# en: A ring with the power to increase a player's enchantment level while in the offhand slot, or a bauble ring slot. This effect stacks with existing enchantments, however they are not required. For example, if you have a sword with Fire Aspect II, the ring will raise it to Fire Aspect III.
+jei.item.darkutils.ring=En ring som kan øke fortryllelsesnivået til en spiller når den er i andre hånd eller i en ringplass for smykker. Virkningen legges sammen med fortryllelser du allerede har, men de er ikke nødvendige. Har du for eksempel et sverd med Flamme II, hever ringen det til Flamme III.
+
+# en: Will absorb all experience orbs in the same chunk. This experience can be retrieved by right clicking on the monolith. You may only have one monolith of any type in the same chunk! Right clicking the monolith will tell you how much EXP is stored. Right clicking with a glass bottle will consume 15 exp and create a bottle o' enchanting. Sneak right clicking with no item will give you 15 exp directly.
+jei.tile.darkutils.monolith.exp=Suger til seg alle erfaringskuler i samme verdensbit. Du får erfaringen tilbake ved å høyreklikke på monolitten. Du kan bare ha én monolitt av samme type i en verdensbit! Høyreklikk på monolitten for å se hvor mye EXP som er lagret. Høyreklikk med en glassflaske bruker 15 exp og lager en flaske med fortryllelse. Snik og høyreklikk uten gjenstand gir deg 15 exp direkte.
+
+# en: Does not have a collision box, allowing entities to move through it. You can click on it with another block and it will steal the model of the block. The held block is not consumed.
+jei.tile.darkutils.sneaky.ghost=Har ingen kollisjonsboks, så skapninger kan gå gjennom den. Klikker du på den med en annen blokk, stjeler den modellen til blokken. Blokken du holder, brukes ikke opp.
+
+# en: This tile will permanently lower the max health of a mob when they step on it. Max health will not drop below 1 heart. Players and boss mobs will recieve damage instead of losing max health.
+jei.tile.darkutils.trap.tile.maim=Denne flisen senker den høyeste helsen til en skapning for alltid når den tråkker på den. Den høyeste helsen kan ikke synke under 1 hjerte. Spillere og bosser tar skade i stedet for å miste høyeste helse.

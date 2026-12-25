@@ -1,0 +1,85 @@
+# ae2wtlib (AE2WTLib-1.12.2-1.0.34.jar)
+
+# en: AutoConsume Boosters
+gui.consumeboosters=Bruk forsterkere automatisk
+
+# en: Automatically consume Infinity Booster
+gui.consumeboosters.desc=Bruk uendelighetsforsterkerkort
+
+# en: Cards when picked up or in inventory
+gui.consumeboosters.desc2=automatisk når de plukkes opp eller ligger i inventaret
+
+# en: Not comsuming Infinity Booster Cards
+gui.dontconsumeboosters.desc=Bruker ikke uendelighetsforsterkerkort
+
+# en: Empty Trash
+gui.emptytrash=Tøm søppel
+
+# en: Delete contents of the Trash slot
+gui.emptytrash.desc=Slett innholdet i søppelplassen
+
+# en: Infinity Booster Card
+item.ae2wtlib:infinity_booster_card.name=Uendelighetsforsterkerkort
+
+# en: Wireless Ultimate Terminal
+item.ae2wtlib:wut.name=Trådløs ultimat terminal
+
+# en: Creative Wireless Ultimate Terminal
+item.ae2wtlib:wut_creative.name=Kreativ trådløs ultimat terminal
+
+# en: AE2 Wireless Terminals (AE2WTLib)
+itemGroup.ae2wtlib=AE2: Trådløse terminaler (AE2WTLib)
+
+# en: Can be worn as a Bauble
+jei.wt_bauble.desc=Kan bæres som Bauble
+
+# en: Creative
+tooltip.creative.desc=Kreativ
+
+# en: (In range of WAP)
+tooltip.in_wap_range.desc=(Innen rekkevidde av tilgangspunkt)
+
+# en: Infinite
+tooltip.infinite.desc=Uendelig
+
+# en: Infinite Range
+tooltip.infinite_range.desc=Uendelig rekkevidde
+
+# en: Infinity Energy
+tooltip.infinity_energy.desc=Uendelighetsenergi
+
+# en: Infinity Energy is low!
+tooltip.infinity_energy_low.desc=Lite uendelighetsenergi igjen!
+
+# en: Installed
+tooltip.installed.desc=Installert
+
+# en: Link Status
+tooltip.link_status=Tilkobling
+
+# en: Not
+tooltip.not.desc=Ikke
+
+# en: or press
+tooltip.or_press.desc=eller trykk
+
+# en: Out of
+tooltip.out_of.desc=Tom for
+
+# en: Press
+tooltip.press.desc=Trykk
+
+# en: <Press Shift>
+tooltip.press_shift.desc=<Trykk Shift>
+
+# en: Units
+tooltip.units.desc=enheter
+
+# en: Insert an Infinity Booster Card into the appropriate slot in the WCT GUI to give infinite range to the WCT.
+jei.wt_booster_old.desc=Legg et Infinity Booster-kort i den riktige plassen i vinduet til den trådløse fremstillingsterminalen for å gi den ubegrenset rekkevidde.
+
+# en: A terminal which is made by combining other terminals and then gains the functionality of the added terminals.
+jei.wut.desc=En terminal som lages av andre terminaler og får funksjonene til dem du legger til.
+
+# en: Insert up to 2.14 billion of these into the appropriate slot in the WCT to add the the internal Infinity Energy which allows the WCT to be used outside of the WAP range and across dimensions.
+jei.wt_booster.desc=Legg opptil 2,14 milliarder av disse i den tilhørende plassen i WCT-en for å gi den intern uendelig energi. Da kan WCT-en brukes utenfor rekkevidden til WAP og på tvers av dimensjoner.

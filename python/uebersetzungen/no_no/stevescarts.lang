@@ -1,0 +1,358 @@
+# stevescarts (StevesCarts-1.12.2-2.4.32.137.jar)
+
+# en: Cancel
+arcade.SC2:buttonCancel=Avbryt
+
+# en: Create Level
+arcade.SC2:buttonCreateLevel=Lag nivå
+
+# en: Edit Level
+arcade.SC2:buttonEditLevel=Rediger nivå
+
+# en: Menu
+arcade.SC2:buttonMenu=Meny
+
+# en: Next Level
+arcade.SC2:buttonNextLevel=Neste nivå
+
+# en: Refresh List
+arcade.SC2:buttonRefreshList=Oppdater listen
+
+# en: Save
+arcade.SC2:buttonSave=Lagre
+
+# en: Save as...
+arcade.SC2:buttonSaveAs=Lagre som …
+
+# en: Select Story
+arcade.SC2:buttonSelectStory=Velg historie
+
+# en: Select another Story
+arcade.SC2:buttonSelectStoryOther=Velg en annen historie
+
+# en: Start
+arcade.SC2:buttonStart=Start
+
+# en: Start Level
+arcade.SC2:buttonStartLevel=Start nivået
+
+# en: Stop
+arcade.SC2:buttonStop=Stopp
+
+# en: Current [%1]
+arcade.SC2:creeperCurrentMap=Nåværende [%1]
+
+# en: High Scores
+arcade.SC2:creeperHighScores=Rekorder
+
+# en: Tiny
+arcade.SC2:creeperMapName1=Ørliten
+
+# en: Medium
+arcade.SC2:creeperMapName2=Middels
+
+# en: Large
+arcade.SC2:creeperMapName3=Stor
+
+# en: Creeper Sweeper
+arcade.SC2:creeperSweeper=Creeper-sveiper
+
+# en: Time spent: [%1]s
+arcade.SC2:creeperTime=Brukt tid: [%1]s
+
+# en: Creepers left:  [%1]
+arcade.SC2:creepersLeft=Creepere igjen:  [%1]
+
+# en: Ghast Invaders
+arcade.SC2:ghastInvaders=Geistinvasjon
+
+# en: Extra lives
+arcade.SC2:ghastLives=Ekstraliv
+
+# en: High Score: [%1]
+arcade.SC2:highScore=Rekord: [%1]
+
+# en: Change map size
+arcade.SC2:instructionChangeMap=Endre kartstørrelsen
+
+# en: Copy track
+arcade.SC2:instructionCopyTrack=Kopier skinne
+
+# en: Change default direction
+arcade.SC2:instructionDefaultDirection=Endre standardretning
+
+# en: Delete track
+arcade.SC2:instructionDeleteTrack=Slett skinne
+
+# en: Deselect track
+arcade.SC2:instructionDeselectTrack=Fjern valget av skinne
+
+# en: Drop
+arcade.SC2:instructionDrop=Slipp
+
+# en: Flip track
+arcade.SC2:instructionFlipTrack=Snu skinne
+
+# en: Move left
+arcade.SC2:instructionLeft=Flytt mot venstre
+
+# en: Move map
+arcade.SC2:instructionMoveMap=Flytt kartet
+
+# en: Move or rotate Steve
+arcade.SC2:instructionMoveSteve=Flytt eller drei Steve
+
+# en: Place track
+arcade.SC2:instructionPlaceTrack=Plasser skinne
+
+# en: Restart
+arcade.SC2:instructionRestart=Start på nytt
+
+# en: Move right
+arcade.SC2:instructionRight=Flytt mot høyre
+
+# en: Rotate
+arcade.SC2:instructionRotate=Roter
+
+# en: Rotate track
+arcade.SC2:instructionRotateTrack=Drei skinne
+
+# en: Shoot
+arcade.SC2:instructionShoot=Skyt
+
+# en: Select track shape
+arcade.SC2:instructionTrackShape=Velg skinneform
+
+# en: Change track type
+arcade.SC2:instructionTrackType=Bytt skinnetype
+
+# en: LMouse
+arcade.SC2:leftMouseButton=Venstre museknapp
+
+# en: Mob Stacker
+arcade.SC2:mobStacker=Skapningsstabler
+
+# en: Save
+arcade.SC2:operatorSave=Lagre
+
+# en: Failed to save
+arcade.SC2:operatorSaveError=Kunne ikke lagre
+
+# en: Stories
+arcade.SC2:operatorStories=Historier
+
+# en: User created maps
+arcade.SC2:operatorUserCreatedMaps=Kart laget av brukere
+
+# en: RMouse
+arcade.SC2:rightMouseButton=Høyre museknapp
+
+# en: Score: [%1]
+arcade.SC2:score=Poeng: [%1]
+
+# en: Removed lines: [%1]
+arcade.SC2:stackerRemovedLines=Fjernede linjer: [%1]
+
+# en: Removed [%1->single|double|triple|quadruple] lines: [%2]
+arcade.SC2:stackerRemovedLinesCombo=Fjernede [%1->enkle|doble|triple|firedoble] linjer: [%2]
+
+# en: Track Operator
+arcade.SC2:trackOperator=Skinneoperatøren
+
+# en: Santa
+entity.Villager.sc_santa=Julenissen
+
+# en: The Assembler is busy!
+gui.SC2:busyAssemblerError=Montøren er opptatt!
+
+# en: There's a Cart in the Departure Bay.
+gui.SC2:departureBayError=Det står en vogn i avgangsfeltet.
+
+# en: The hull added is not a hull!
+gui.SC2:invalidHullErrorShort=Karosseriet du la inn, er ikke noe karosseri!
+
+# en: You have no hull
+gui.SC2:noHullError=Du har ikke noe karosseri
+
+# en: Reverse cart direction
+gui.SC2:returnButton=Snu vognens retning
+
+# en: Have cake supplies
+gui.SC2:stateCake=Har kakeforsyninger
+
+# en: Module complexity cap: [%1]
+info.SC2:complexityCap=Grense for modulkompleksitet: [%1]
+
+# en: Max Addon count: [%1]
+info.SC2:maxAddonCount=Maks. antall tillegg: [%1]
+
+# en: Max engines count: [%1]
+info.SC2:maxEngineCount=Maks. antall motorer: [%1]
+
+# en: Modular capacity: [%1]
+info.SC2:modularCapacity=Modulkapasitet: [%1]
+
+# en: This module will accumulate small amount of water when it rains
+info.SC2:openExtraMessage=Denne modulen samler litt vann når det regner
+
+# en: [%1] is not allowed to be added twice.
+info.SC2:presentDuplicateError=[%1] kan ikke legges til to ganger.
+
+# en: Press <[%1]> for more info
+info.SC2:shiftForMore=Trykk <[%1]> for mer info
+
+# en: Durability: [%1]%
+info.SC2:toolDurability=Holdbarhet: [%1]%
+
+# en: Unbreakable
+info.SC2:toolUnbreakable=Uknuselig
+
+# en: Advanced Tank
+item.SC2:advanced_sctank.name=Avansert tank
+
+# en: Color Randomizer
+item.SC2:color_randomizer.name=Fargetrekker
+
+# en: Creative Tank
+item.SC2:creative_sctank.name=Kreativ tank
+
+# en: Egg Basket
+item.SC2:egg_basket.name=Eggekurv
+
+# en: Front Tank
+item.SC2:front_sctank.name=Fronttank
+
+# en: Huge Tank Pane
+item.SC2:huge_sctank_pane.name=Enorm tankrute
+
+# en: Internal Tank
+item.SC2:internal_sctank.name=Innvendig tank
+
+# en: Large Tank Pane
+item.SC2:large_sctank_pane.name=Stor tankrute
+
+# en: Open Tank
+item.SC2:open_sctank.name=Åpen tank
+
+# en: Tank Pane
+item.SC2:sctank_pane.name=Tankrute
+
+# en: Tank Valve
+item.SC2:sctank_valve.name=Tankventil
+
+# en: Solar Panel
+item.SC2:solar_panel_component.name=Solcellepanel
+
+# en: Top Tank
+item.SC2:top_sctank.name=Topptank
+
+# en: Tree Tap Module
+item.SC2:treetap.name=Tretappemodul
+
+# en: Steve's Carts 2 Blocks
+itemGroup.SC2Blocks=Steve's Carts 2: blokker
+
+# en: Steve's Carts 2 Components
+itemGroup.SC2Items=Steve's Carts 2: komponenter
+
+# en: Steve's Carts 2 Modules
+itemGroup.SC2Modules=Steve's Carts 2: moduler
+
+# en: Randomize Color
+modules.addons.SC2:buttonRandomize=Tilfeldig farge
+
+# en: Mining this block is restricted by config
+modules.addons.SC2:intelligenceRestricted=Utvinning av denne blokken er begrenset i oppsettet
+
+# en: Reset trip-meter
+modules.attachments.SC2:controlSystemReset=Nullstill triptelleren
+
+# en: [%1->This cart is occupied|Mount cart|Dismount cart]
+modules.attachments.SC2:seatStateMessage=[%1->Denne vognen er opptatt|Stig om bord|Stig av]
+
+# en: Disabled
+modules.engines.SC2:engineDisabledMessage=Slått av
+
+# en: [%1->High|Medium|Low] priority
+modules.engines.SC2:enginePriorityMessage=[%1->Høy|Middels|Lav] prioritet
+
+# en: Good job. That's the way to do it.
+stories.beginning.SC2:goodJob=Bra jobbet. Det er slik det skal gjøres.
+
+# en: A new day
+stories.beginning.SC2:level1=En ny dag
+
+# en: The Operator
+stories.beginning.SC2:level2=Operatøren
+
+# en: Escape the loop
+stories.beginning.SC2:level3=Bryt ut av sløyfen
+
+# en: Hard as steel
+stories.beginning.SC2:level4=Hard som stål
+
+# en: Moving world
+stories.beginning.SC2:level5=Verden i bevegelse
+
+# en: The code lock
+stories.beginning.SC2:level6=Kodelåsen
+
+# en: So close
+stories.beginning.SC2:level7=Så nær
+
+# en: Madness
+stories.beginning.SC2:level8=Galskap
+
+# en: The cake
+stories.beginning.SC2:level9=Kaken
+
+# en: Steve now has the map, press the Next Level button to continue.
+stories.beginning.SC2:map=Steve har kartet nå, trykk på Neste nivå for å fortsette.
+
+# en: Map Editor
+stories.beginning.SC2:mapEditor=Kartredigerer
+
+# en: Just out of reach...
+stories.beginning.SC2:outOfReach=Like utenfor rekkevidde ...
+
+# en: ...but that doesn't stop you.
+stories.beginning.SC2:outOfReach2=... men det stopper ikke deg.
+
+# en: Press the Start button to the right.
+stories.beginning.SC2:start=Trykk på Start-knappen til høyre.
+
+# en: Thank you for playing! :)
+stories.beginning.SC2:thanks=Takk for at du spilte! :)
+
+# en: The beginning
+stories.beginning.SC2:title=Begynnelsen
+
+# en: Steve thinks it's a blast to ride his Minecart but sometimes it gets too much. For instance if he loops forever. Good luck.
+stories.beginning.SC2:blast=Steve synes det er kjempegøy å kjøre gruvevogn, men noen ganger blir det for mye. Som når han går i ring for alltid. Lykke til.
+
+# en: You can always press the Stop button and change how the junctions are set up.
+stories.beginning.SC2:changeJunctions=Du kan alltid trykke på Stopp-knappen og endre hvordan sporvekslene ligger.
+
+# en: After a long journey Steve can see the end of his long path...
+stories.beginning.SC2:longJourney=Etter en lang reise kan Steve se enden på den lange veien ...
+
+# en: Steve is on a mission, he needs to get the map to find the next level.
+stories.beginning.SC2:mission=Steve er på oppdrag: Han må få tak i kartet for å finne neste nivå.
+
+# en: There are always bumps in the road, for a Track Operator those are called Steel Rails. Steel Rail Junctions can't be changed, good luck.
+stories.beginning.SC2:steel=Det er alltid humper i veien, og for en skinneoperatør heter de stålskinner. Sporveksler av stålskinner kan ikke endres, lykke til.
+
+# en: If you want you can now press the Stop button to stop him.
+stories.beginning.SC2:stop=Hvis du vil, kan du nå trykke på Stopp-knappen for å stoppe ham.
+
+# en: For information on how to play just go into the Story mode and start 'The Beginning' story. To make your own map, go into the map editor and create a new map. Further instructions will be in there. Click on a detector rail and then on a junction if you want them to be connected. If you need more info, check the wiki.
+arcade.SC2:operatorHelp=Vil du vite hvordan du spiller, går du til historiemodus og starter historien 'Begynnelsen'. Vil du lage ditt eget kart, går du til kartredigereren og lager et nytt kart. Der finner du videre instruksjoner. Klikk på en detektorskinne og så på et sporkryss hvis du vil at de skal kobles sammen. Trenger du mer info, kan du se i wikien.
+
+# en: Detector rails can both be your friends and your enemies. When Steve moves over a detector rail a number of junctions may change, even steel junctions. To see which junctions will be affected, hover your mouse over a detector rail.
+stories.beginning.SC2:detector=Detektorskinner kan være både venner og fiender. Når Steve kjører over en detektorskinne, kan flere sporkryss skifte, også sporkryss av stål. Hold musepekeren over en detektorskinne for å se hvilke sporkryss som påvirkes.
+
+# en: ...but everything doesn't always go as planned. While you're waiting for more stories to play you can create and share your own maps. Go to the map editor tab in the menu to start making a map.
+stories.beginning.SC2:end=... men alt går ikke alltid som planlagt. Mens du venter på flere historier, kan du lage og dele dine egne kart. Gå til fanen for kartredigering i menyen for å begynne på et kart.
+
+# en: You are The Track Operator, your job is to make sure that the rails are set up properly. Click on the junctions to change their directions before pressing the Start button.
+stories.beginning.SC2:trackOperator=Du er skinneoperatøren, og jobben din er å sørge for at skinnene er riktig satt opp. Klikk på sporkryssene for å skifte retning på dem før du trykker på startknappen.

@@ -1,0 +1,778 @@
+# unucivil (UNU Civilian Pack [MTS] 1.12.2-22.5.0-BETA3.jar)
+
+# en: Make an UNU Baron
+advancements.unucivil.baron.description=Lag en UNU Baron
+
+# en: Moving on Up
+advancements.unucivil.baron.title=Oppover i verden
+
+# en: Make an UNU Broker
+advancements.unucivil.broker.description=Lag en UNU Broker
+
+# en: Middle Manager
+advancements.unucivil.broker.title=Mellomleder
+
+# en: Make an UNU Contractor SUV
+advancements.unucivil.contractor_suv.description=Lag en UNU Contractor SUV
+
+# en: Bring the Family!
+advancements.unucivil.contractor_suv.title=Ta med familien!
+
+# en: Make an UNU Contractor Explorer
+advancements.unucivil.contractor_suvshort.description=Lag en UNU Contractor Explorer
+
+# en: Off Road Adventure!
+advancements.unucivil.contractor_suvshort.title=Eventyr i terrenget!
+
+# en: Make an UNU Director
+advancements.unucivil.director.description=Lag en UNU Director
+
+# en: Branch Manager
+advancements.unucivil.director.title=Avdelingsleder
+
+# en: Make an UNU Vehicle from the 1920s
+advancements.unucivil.gen_0.description=Lag et UNU-kjøretøy fra 1920-årene
+
+# en: Birth of a Brand
+advancements.unucivil.gen_0.title=Et merke blir født
+
+# en: Make an UNU Vehicle from the 1930s
+advancements.unucivil.gen_1.description=Lag et UNU-kjøretøy fra 1930-årene
+
+# en: Birth of an Empire
+advancements.unucivil.gen_1.title=Et imperium blir født
+
+# en: Make an UNU Vehicle from the 1940s
+advancements.unucivil.gen_2.description=Lag et UNU-kjøretøy fra 1940-årene
+
+# en: WAR! HUH! What is it good for?
+advancements.unucivil.gen_2.title=KRIG! HØ! Hva er det godt for?
+
+# en: Make an UNU Vehicle from the early 1950s
+advancements.unucivil.gen_3.description=Lag et UNU-kjøretøy fra tidlig i 1950-årene
+
+# en: Establishing UNU Dominance
+advancements.unucivil.gen_3.title=UNU får overtaket
+
+# en: Make an UNU Vehicle from the late 1950s
+advancements.unucivil.gen_4.description=Lag et UNU-kjøretøy fra sent i 1950-årene
+
+# en: Asserting UNU Dominance!
+advancements.unucivil.gen_4.title=UNU hevder overtaket!
+
+# en: Fully Equip your Police Force
+advancements.unucivil.lawandorder.description=Gi politistyrken full utrustning
+
+# en: Law and Order!
+advancements.unucivil.lawandorder.title=Lov og orden!
+
+# en: Make an UNU Civilian Vehicle
+advancements.unucivil.quality_civilian_vehicles.description=Lag et sivilt UNU-kjøretøy
+
+# en: Quality Civilian Vehicles
+advancements.unucivil.quality_civilian_vehicles.title=Sivile kvalitetskjøretøy
+
+# en: Make an UNU Rabbit
+advancements.unucivil.rabbit.description=Lag en UNU Rabbit
+
+# en: Econobox
+advancements.unucivil.rabbit.title=Sparebøsse
+
+# en: Fuel The Public
+advancements.unucivil.time_to_drive.description=Drivstoff til folket
+
+# en: Time to Drive!
+advancements.unucivil.time_to_drive.title=På tide å kjøre!
+
+# en: Recommended parts:\nV12HA Engine\nHuge Propeller\nStandard Truck Seat
+description.unucivil.unucivil_airship_unu_aerwhale=Anbefalte deler:\nV12HA-motor\nEnorm propell\nStandard lastebilsete
+
+# en: Recommended parts:\nV12HA Engine\nHuge Propeller\nStandard Truck Seat\nContainers
+description.unucivil.unucivil_airship_unu_aerwhale_cargo=Anbefalte deler:\nV12HA-motor\nEnorm propell\nStandard lastebilsete\nContainere
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_baron_sedan=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_baron_sedan_police=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_baron_sedan_secretpolice=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_baron_wagon=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_corsair_police=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_corsair_secretpolice=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nCompact Wheel\nV8 Engine\nBudget Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_rabbit_sedan=Anbefalte deler:\nKompakthjul\nV8-motor\nBudsjettsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat
+description.unucivil.unucivil_emergencyvehicle_unu_squirrel=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete
+
+# en: Recommended parts:\nCompact Wheel\nI2 Engine\nBudget Seat\n\nAdditional Parts\nCrates
+description.unucivil.unucivil_emergencyvehicle_unu_trio=Anbefalte deler:\nKompakthjul\nI2-motor\nBudsjettsete\n\nEkstra deler\nKasser
+
+# en: Recommended parts:\nStandard Truck Wheel
+description.unucivil.unucivil_trailer_unu_log=Anbefalte deler:\nStandard lastebilhjul
+
+# en: Recommended parts:\nStandard Truck Wheel
+description.unucivil.unucivil_trailer_unu_short=Anbefalte deler:\nStandard lastebilhjul
+
+# en: Recommended parts:\nStandard Truck Wheel
+description.unucivil.unucivil_trailer_unu_squirrel=Anbefalte deler:\nStandard lastebilhjul
+
+# en: Recommended parts:\nStandard Truck Wheel
+description.unucivil.unucivil_trailer_unu_standard=Anbefalte deler:\nStandard lastebilhjul
+
+# en: Trailer Decoration
+description.unucivil.unucivil_trailer_unu_standard_decor=Tilhengerdekorasjon
+
+# en: Recommended parts:\nStandard Truck Wheel
+description.unucivil.unucivil_trailer_unu_tank=Anbefalte deler:\nStandard lastebilhjul
+
+# en: Recommended parts:\nScooter Wheel\nI1 Motorcycle Engine\nMotorcycle Seat
+description.unucivil.unucivil_vehicle_unu_barista=Anbefalte deler:\nScooterhjul\nI1-motorsykkelmotor\nMotorsykkelsete
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_baron_sedan=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_baron_wagon=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat
+description.unucivil.unucivil_vehicle_unu_burro=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat
+description.unucivil.unucivil_vehicle_unu_camel=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat
+description.unucivil.unucivil_vehicle_unu_camel2=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_chancellor_limo=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_chancellor_sedan=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_chancellor_sedanrhd=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nCrates
+description.unucivil.unucivil_vehicle_unu_contractor_pickup=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nKasser
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_corsair=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_corsair_rhd=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nCompact Wheel\nH6 Engine\nBudget Seat\n\nAdditional Parts\nCrates
+description.unucivil.unucivil_vehicle_unu_ferret_truck=Anbefalte deler:\nKompakthjul\nH6-motor\nBudsjettsete\n\nEkstra deler\nKasser
+
+# en: Recommended parts:\nCompact Wheel\nH6 Engine\nBudget Seat\n\nAdditional Parts\nCrates
+description.unucivil.unucivil_vehicle_unu_ferret_van=Anbefalte deler:\nKompakthjul\nH6-motor\nBudsjettsete\n\nEkstra deler\nKasser
+
+# en: Recommended parts:\nSmall Wheel\nI2 Engine\nStandard Truck Seat
+description.unucivil.unucivil_vehicle_unu_hamster=Anbefalte deler:\nLite hjul\nI2-motor\nStandard lastebilsete
+
+# en: Recommended parts:\nSmall Skid\nI1 Motorcycle Engine\nMotorcycle Seat\nProper Tread
+description.unucivil.unucivil_vehicle_unu_husky=Anbefalte deler:\nLiten meie\nI1-motorsykkelmotor\nMotorsykkelsete\nPassende belte
+
+# en: Recommended parts:\nVintage Wheel\nI4 Engine\nBudget Seat\n\nAdditional Parts\nCrates
+description.unucivil.unucivil_vehicle_unu_mastodon=Anbefalte deler:\nVeteranhjul\nI4-motor\nBudsjettsete\n\nEkstra deler\nKasser
+
+# en: Recommended parts:\nCompact Wheel\nH6 Engine\nBudget Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_rabbit_sedan=Anbefalte deler:\nKompakthjul\nH6-motor\nBudsjettsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nCompact Wheel\nH6 Engine\nBudget Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_rabbit_sedan_taxi=Anbefalte deler:\nKompakthjul\nH6-motor\nBudsjettsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nCompact Wheel\nH6 Engine\nBudget Seat\n\nAdditional Parts\nLuggage
+description.unucivil.unucivil_vehicle_unu_rabbit_sedanrhd=Anbefalte deler:\nKompakthjul\nH6-motor\nBudsjettsete\n\nEkstra deler\nBagasje
+
+# en: Recommended parts:\nCompact Wheel\nI2 Engine\nBudget Seat\n\nAdditional Parts\nCrates
+description.unucivil.unucivil_vehicle_unu_trio=Anbefalte deler:\nKompakthjul\nI2-motor\nBudsjettsete\n\nEkstra deler\nKasser
+
+# en: REQUIRES: UNU Seat-T1 UNU Engine-V8H ACCEPTS: UNU Wheel-4D17
+description.unucivil.unucivil_vehicle_unu_turtle=KREVER: UNU Seat-T1 UNU Engine-V8H GODTAR: UNU Wheel-4D17
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat
+description.unucivil.unucivil_vehicle_unu_turtle2=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat
+description.unucivil.unucivil_vehicle_unu_turtle_rail=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete
+
+# en: §3UNU Aerwhale (UNU Testing) §7[LZ-131-HTA]
+item.unucivil.unucivil_airship_unu_aerwhale.name=§3UNU Aerwhale (UNU-testing) §7[LZ-131-HTA]
+
+# en: §3UNU Aerwhale (Cargo) §7[LZ-131-HTA]
+item.unucivil.unucivil_airship_unu_aerwhale_cargo.name=§3UNU Aerwhale (frakt) §7[LZ-131-HTA]
+
+# en: §3UNU Baron Sedan (Police) §7[IM-510-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_baron_sedan_police.name=§3UNU Baron sedan (politi) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Secret Police) §7[IM-510-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_baron_sedan_secretpolice.name=§3UNU Baron sedan (hemmelig politi) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Medic) §7[IM-510-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_baron_wagon_medic.name=§3UNU Baron stasjonsvogn (ambulanse) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Police) §7[IM-510-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_baron_wagon_police.name=§3UNU Baron stasjonsvogn (politi) §7[IM-510-LTC]
+
+# en: §3UNU Camel MkII Firetruck (Apple) §7[TB-313-MCC]
+item.unucivil.unucivil_emergencyvehicle_unu_camel_firetruck_apple.name=§3UNU Camel MkII brannbil (Apple) §7[TB-313-MCC]
+
+# en: §3UNU Camel MkII Firetruck (Sunflower) §7[TB-313-MCC]
+item.unucivil.unucivil_emergencyvehicle_unu_camel_firetruck_sunflower.name=§3UNU Camel MkII brannbil (Sunflower) §7[TB-313-MCC]
+
+# en: §3UNU Corsair (Police) §7[RS-702-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_corsair_police.name=§3UNU Corsair (politi) §7[RS-702-LTC]
+
+# en: §3UNU Corsair (Secret Police) §7[RS-702-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_corsair_secretpolice.name=§3UNU Corsair (hemmelig politi) §7[RS-702-LTC]
+
+# en: §3UNU Rabbit Sedan (Police) §7[CP-497-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_rabbit_sedan_police.name=§3UNU Rabbit sedan (politi) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Wagon (Police) §7[CP-497-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_rabbit_wagon_police.name=§3UNU Rabbit stasjonsvogn (politi) §7[CP-497-LTC]
+
+# en: §3UNU Squirrel §7[LT-123-HCC]
+item.unucivil.unucivil_emergencyvehicle_unu_squirrel_apple.name=§3UNU Squirrel §7[LT-123-HCC]
+
+# en: §3UNU Squirrel §7[LT-123-HCC]
+item.unucivil.unucivil_emergencyvehicle_unu_squirrel_sunflower.name=§3UNU Squirrel §7[LT-123-HCC]
+
+# en: §3UNU Trio (Police) §7[SB-728-LTC]
+item.unucivil.unucivil_emergencyvehicle_unu_trio_police.name=§3UNU Trio (politi) §7[SB-728-LTC]
+
+# en: §3UNU Solenodon Stakeside Bed
+item.unucivil.unucivil_part_unu_stakeside_solenodon.name=§3UNU Solenodon-plan med lemmer
+
+# en: §3UNU Log Trailer
+item.unucivil.unucivil_trailer_unu_log.name=§3UNU-tømmertilhenger
+
+# en: §3UNU Short Trailer (Moonspire)
+item.unucivil.unucivil_trailer_unu_short_moonspire.name=§3UNU kort tilhenger (Moonspire)
+
+# en: §3UNU Short Trailer (UNU)
+item.unucivil.unucivil_trailer_unu_short_unu.name=§3UNU kort tilhenger (UNU)
+
+# en: §3UNU Squirrel Trailer §7[LT-123-HCC]
+item.unucivil.unucivil_trailer_unu_squirrel_apple.name=§3UNU Squirrel-tilhenger §7[LT-123-HCC]
+
+# en: §3UNU Squirrel Trailer §7[LT-123-HCC]
+item.unucivil.unucivil_trailer_unu_squirrel_sunflower.name=§3UNU Squirrel-tilhenger §7[LT-123-HCC]
+
+# en: §3UNU Standard Trailer Block (Moonspire)
+item.unucivil.unucivil_trailer_unu_standard_decor_moonspire.name=§3UNU standard tilhengerblokk (Moonspire)
+
+# en: §3UNU Standard Trailer Block (UNU)
+item.unucivil.unucivil_trailer_unu_standard_decor_unu.name=§3UNU standard tilhengerblokk (UNU)
+
+# en: §3UNU Standard Trailer (Moonspire)
+item.unucivil.unucivil_trailer_unu_standard_moonspire.name=§3UNU standard tilhenger (Moonspire)
+
+# en: §3UNU Standard Trailer (UNU)
+item.unucivil.unucivil_trailer_unu_standard_unu.name=§3UNU standard tilhenger (UNU)
+
+# en: §3UNU Tank Trailer (Moonspire)
+item.unucivil.unucivil_trailer_unu_tank_moonspire.name=§3UNU-tanktilhenger (Moonspire)
+
+# en: §3UNU Tank Trailer (UNU)
+item.unucivil.unucivil_trailer_unu_tank_unu.name=§3UNU-tanktilhenger (UNU)
+
+# en: §3UNU Barista (Apple) §7[VP-102-LTC]
+item.unucivil.unucivil_vehicle_unu_barista_apple.name=§3UNU Barista (Apple) §7[VP-102-LTC]
+
+# en: §3UNU Barista (Lemon) §7[VP-102-LTC]
+item.unucivil.unucivil_vehicle_unu_barista_lemon.name=§3UNU Barista (Lemon) §7[VP-102-LTC]
+
+# en: §3UNU Barista (Sea) §7[VP-102-LTC]
+item.unucivil.unucivil_vehicle_unu_barista_sea.name=§3UNU Barista (Sea) §7[VP-102-LTC]
+
+# en: §3UNU Barista (Seaweed) §7[VP-102-LTC]
+item.unucivil.unucivil_vehicle_unu_barista_seaweed.name=§3UNU Barista (Seaweed) §7[VP-102-LTC]
+
+# en: §3UNU Baron Sedan (Apple/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_apple_manilla.name=§3UNU Baron sedan (Apple/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Chocolate/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_chocolate_manilla.name=§3UNU Baron sedan (Chocolate/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Emerald/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_emerald_manilla.name=§3UNU Baron sedan (Emerald/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Ford/Apple) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_ford_apple.name=§3UNU Baron sedan (Ford/Apple) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Ford/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_ford_manilla.name=§3UNU Baron sedan (Ford/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Ivory/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_ivory_manilla.name=§3UNU Baron sedan (Ivory/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Navy/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_navy_manilla.name=§3UNU Baron sedan (Navy/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Sedan (Ocean/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_sedan_ocean_manilla.name=§3UNU Baron sedan (Ocean/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Apple/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagon_apple_manilla.name=§3UNU Baron stasjonsvogn (Apple/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Ocean/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagon_ocean_manilla.name=§3UNU Baron stasjonsvogn (Ocean/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Silver/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagon_silver_manilla.name=§3UNU Baron stasjonsvogn (Silver/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Lemon/Apple) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagonw_lemon_manilla.name=§3UNU Baron stasjonsvogn (Lemon/Apple) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Manilla/Saddle) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagonw_manilla_saddle.name=§3UNU Baron stasjonsvogn (Manilla/Saddle) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Olive/Saddle) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagonw_olive_saddle.name=§3UNU Baron stasjonsvogn (Olive/Saddle) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Saddle/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagonw_saddle_manilla.name=§3UNU Baron stasjonsvogn (Saddle/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Baron Wagon (Seaweed/Manilla) §7[IM-510-LTC]
+item.unucivil.unucivil_vehicle_unu_baron_wagonw_seaweed_manilla.name=§3UNU Baron stasjonsvogn (Seaweed/Manilla) §7[IM-510-LTC]
+
+# en: §3UNU Burro §7[AK-727-HCC]
+item.unucivil.unucivil_vehicle_unu_burro.name=§3UNU Burro §7[AK-727-HCC]
+
+# en: §3UNU Burro (Apple) §7[AK-727-HCC]
+item.unucivil.unucivil_vehicle_unu_burro_apple.name=§3UNU Burro (Apple) §7[AK-727-HCC]
+
+# en: §3UNU Burro (Ivory) §7[AK-727-HCC]
+item.unucivil.unucivil_vehicle_unu_burro_ivory.name=§3UNU Burro (Ivory) §7[AK-727-HCC]
+
+# en: §3UNU Burro §7[AK-727-HCC]
+item.unucivil.unucivil_vehicle_unu_burro_moonspire.name=§3UNU Burro §7[AK-727-HCC]
+
+# en: §3UNU Burro (Ocean) §7[AK-727-HCC]
+item.unucivil.unucivil_vehicle_unu_burro_ocean.name=§3UNU Burro (Ocean) §7[AK-727-HCC]
+
+# en: §3UNU Burro (Sea) §7[AK-727-HCC]
+item.unucivil.unucivil_vehicle_unu_burro_sea.name=§3UNU Burro (Sea) §7[AK-727-HCC]
+
+# en: §3UNU Camel §7[TB-313-MCC]
+item.unucivil.unucivil_vehicle_unu_camel.name=§3UNU Camel §7[TB-313-MCC]
+
+# en: §3UNU Camel (Ivory) §7[TB-313-MCC]
+item.unucivil.unucivil_vehicle_unu_camel_ivory.name=§3UNU Camel (Ivory) §7[TB-313-MCC]
+
+# en: §3UNU Camel §7[TB-313-MCC]
+item.unucivil.unucivil_vehicle_unu_camel_moonspire.name=§3UNU Camel §7[TB-313-MCC]
+
+# en: §3UNU Camel (Ocean) §7[TB-313-MCC]
+item.unucivil.unucivil_vehicle_unu_camel_ocean.name=§3UNU Camel (Ocean) §7[TB-313-MCC]
+
+# en: §3UNU Camel (Olive) §7[TB-313-MCC]
+item.unucivil.unucivil_vehicle_unu_camel_olive.name=§3UNU Camel (Olive) §7[TB-313-MCC]
+
+# en: §3UNU Camel (Sunflower) §7[TB-313-MCC]
+item.unucivil.unucivil_vehicle_unu_camel_sunflower.name=§3UNU Camel (Sunflower) §7[TB-313-MCC]
+
+# en: §3UNU Camel (UNU) §7[TB-313-MCC]
+item.unucivil.unucivil_vehicle_unu_camel_unu.name=§3UNU Camel (UNU) §7[TB-313-MCC]
+
+# en: §3UNU Chancellor Limousine (BlackThorne) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_limo_blackthorne.name=§3UNU Chancellor limousin (BlackThorne) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor Limousine (Ford) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_limo_ford.name=§3UNU Chancellor limousin (Ford) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor Limousine (Seaweed) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_limo_seaweed.name=§3UNU Chancellor limousin (Seaweed) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor (BlackThorne) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedan_blackthorne.name=§3UNU Chancellor (BlackThorne) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor (Chocolate) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedan_chocolate.name=§3UNU Chancellor (Chocolate) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor (Ford) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedan_ford.name=§3UNU Chancellor (Ford) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor (Moonspire) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedan_moonspire.name=§3UNU Chancellor (Moonspire) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor (Seaweed) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedan_seaweed.name=§3UNU Chancellor (Seaweed) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor (UNU) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedan_unu.name=§3UNU Chancellor (UNU) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor RHD (Chocolate) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedanrhd_chocolate.name=§3UNU Chancellor med høyreratt (Chocolate) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor RHD (Ford) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedanrhd_ford.name=§3UNU Chancellor med høyreratt (Ford) §7[GM-600-LTC]
+
+# en: §3UNU Chancellor RHD (Seaweed) §7[GM-600-LTC]
+item.unucivil.unucivil_vehicle_unu_chancellor_sedanrhd_seaweed.name=§3UNU Chancellor med høyreratt (Seaweed) §7[GM-600-LTC]
+
+# en: §3UNU Contractor (Apple) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_apple.name=§3UNU Contractor (Apple) §7[CT-112-LCC]
+
+# en: §3UNU Contractor (Ford) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_ford.name=§3UNU Contractor (Ford) §7[CT-112-LCC]
+
+# en: §3UNU Contractor (Ivory) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_ivory.name=§3UNU Contractor (Ivory) §7[CT-112-LCC]
+
+# en: §3UNU Contractor (Manilla) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_manilla.name=§3UNU Contractor (Manilla) §7[CT-112-LCC]
+
+# en: §3UNU Contractor (Ocean) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_ocean.name=§3UNU Contractor (Ocean) §7[CT-112-LCC]
+
+# en: §3UNU Contractor (Olive) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_olive.name=§3UNU Contractor (Olive) §7[CT-112-LCC]
+
+# en: §3UNU Contractor (Saddle) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_saddle.name=§3UNU Contractor (Saddle) §7[CT-112-LCC]
+
+# en: §3UNU Contractor (Sunflower) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_pickup_sunflower.name=§3UNU Contractor (Sunflower) §7[CT-112-LCC]
+
+# en: §3UNU Contractor Tow Truck (Ivory) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_towtruck_ivory.name=§3UNU Contractor bergingsbil (Ivory) §7[CT-112-LCC]
+
+# en: §3UNU Contractor Tow Truck (Manilla) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_towtruck_manilla.name=§3UNU Contractor bergingsbil (Manilla) §7[CT-112-LCC]
+
+# en: §3UNU Contractor Tow Truck (Ocean) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_towtruck_ocean.name=§3UNU Contractor bergingsbil (Ocean) §7[CT-112-LCC]
+
+# en: §3UNU Contractor Tow Truck (Sea) §7[CT-112-LCC]
+item.unucivil.unucivil_vehicle_unu_contractor_towtruck_sea.name=§3UNU Contractor bergingsbil (Sea) §7[CT-112-LCC]
+
+# en: §3UNU Corsair (Apple/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_apple_manilla.name=§3UNU Corsair (Apple/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair (Emerald/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_emerald_manilla.name=§3UNU Corsair (Emerald/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair (Emerald/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_emerald_manilla_stripe.name=§3UNU Corsair (Emerald/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair (Ford/Apple) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_ford_apple.name=§3UNU Corsair (Ford/Apple) §7[RS-702-LTC]
+
+# en: §3UNU Corsair (Ford/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_ford_manilla.name=§3UNU Corsair (Ford/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair (Ivory/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_ivory_manilla_stripe.name=§3UNU Corsair (Ivory/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair RHD (Apple/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_rhd_apple_manilla.name=§3UNU Corsair med høyreratt (Apple/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair RHD (Emerald/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_rhd_emerald_manilla.name=§3UNU Corsair med høyreratt (Emerald/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair RHD (Emerald/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_rhd_emerald_manilla_stripe.name=§3UNU Corsair med høyreratt (Emerald/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair RHD (Ford/Apple) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_rhd_ford_apple.name=§3UNU Corsair med høyreratt (Ford/Apple) §7[RS-702-LTC]
+
+# en: §3UNU Corsair RHD (Ford/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_rhd_ford_manilla.name=§3UNU Corsair med høyreratt (Ford/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair RHD (Ivory/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_rhd_ivory_manilla_stripe.name=§3UNU Corsair med høyreratt (Ivory/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair RHD (Seaweed/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_rhd_seaweed_manilla_stripe.name=§3UNU Corsair med høyreratt (Seaweed/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Corsair (Seaweed/Manilla) §7[RS-702-LTC]
+item.unucivil.unucivil_vehicle_unu_corsair_seaweed_manilla_stripe.name=§3UNU Corsair (Seaweed/Manilla) §7[RS-702-LTC]
+
+# en: §3UNU Ferret Truck (Apple) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_truck_apple.name=§3UNU Ferret planbil (Apple) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Truck (Olive) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_truck_olive.name=§3UNU Ferret planbil (Olive) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Truck (Silver) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_truck_silver.name=§3UNU Ferret planbil (Silver) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Truck (Tungsten) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_truck_tungsten.name=§3UNU Ferret planbil (Tungsten) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (DVC) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_dvc.name=§3UNU Ferret varebil (DVC) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Flowers) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_flowers.name=§3UNU Ferret varebil (blomster) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Ford) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_ford.name=§3UNU Ferret varebil (Ford) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Ivory) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_ivory.name=§3UNU Ferret varebil (Ivory) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Moonspire) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_mmm.name=§3UNU Ferret varebil (Moonspire) §7[RJ-618-LCC]
+
+# en: unuparts..name=§3UNU Ferret Van (UNU Parts) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_mts=unuparts..name=§3UNU Ferret varebil (UNU-deler) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Ocean) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_ocean.name=§3UNU Ferret varebil (Ocean) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Public Health) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_publichealth.name=§3UNU Ferret varebil (helsevesen) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Trin) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_trin.name=§3UNU Ferret varebil (Trin) §7[RJ-618-LCC]
+
+# en: §3UNU Ferret Van (Tungsten) §7[RJ-618-LCC]
+item.unucivil.unucivil_vehicle_unu_ferret_van_tungsten.name=§3UNU Ferret varebil (Tungsten) §7[RJ-618-LCC]
+
+# en: §3UNU Groundhog (Apple) §7[TR-119-MCC]
+item.unucivil.unucivil_vehicle_unu_groundhog_apple.name=§3UNU Groundhog (Apple) §7[TR-119-MCC]
+
+# en: §3UNU Groundhog (Ivory) §7[TR-119-MCC]
+item.unucivil.unucivil_vehicle_unu_groundhog_ivory.name=§3UNU Groundhog (Ivory) §7[TR-119-MCC]
+
+# en: §3UNU Groundhog (Ocean) §7[TR-119-MCC]
+item.unucivil.unucivil_vehicle_unu_groundhog_ocean.name=§3UNU Groundhog (Ocean) §7[TR-119-MCC]
+
+# en: §3UNU Groundhog (Seaweed) §7[TR-119-MCC]
+item.unucivil.unucivil_vehicle_unu_groundhog_seaweed.name=§3UNU Groundhog (Seaweed) §7[TR-119-MCC]
+
+# en: §3UNU Hamster (Orange) §7[FL-124-LCC]
+item.unucivil.unucivil_vehicle_unu_hamster_elementia.name=§3UNU Hamster (oransje) §7[FL-124-LCC]
+
+# en: §3UNU Hamster (Lemon) §7[FL-124-LCC]
+item.unucivil.unucivil_vehicle_unu_hamster_lemon.name=§3UNU Hamster (Lemon) §7[FL-124-LCC]
+
+# en: §3UNU Hamster (Ocean) §7[FL-124-LCC]
+item.unucivil.unucivil_vehicle_unu_hamster_ocean.name=§3UNU Hamster (Ocean) §7[FL-124-LCC]
+
+# en: §3UNU Hamster (Olive) §7[SS-120-LTC]
+item.unucivil.unucivil_vehicle_unu_hamster_olive.name=§3UNU Hamster (Olive) §7[SS-120-LTC]
+
+# en: §3UNU Husky (Apple) §7[SS-120-LTC]
+item.unucivil.unucivil_vehicle_unu_husky_apple.name=§3UNU Husky (Apple) §7[SS-120-LTC]
+
+# en: §3UNU Husky (Lemon) §7[SS-120-LTC]
+item.unucivil.unucivil_vehicle_unu_husky_lemon.name=§3UNU Husky (Lemon) §7[SS-120-LTC]
+
+# en: §3UNU Husky (Ocean) §7[SS-120-LTC]
+item.unucivil.unucivil_vehicle_unu_husky_ocean.name=§3UNU Husky (Ocean) §7[SS-120-LTC]
+
+# en: §3UNU Husky (Sea) §7[SS-120-LTC]
+item.unucivil.unucivil_vehicle_unu_husky_sea.name=§3UNU Husky (Sea) §7[SS-120-LTC]
+
+# en: §3UNU Mastodon (Crimson) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_crimson.name=§3UNU Mastodon (Crimson) §7[OM-114-LTC]
+
+# en: §3UNU Mastodon (Ford) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_ford.name=§3UNU Mastodon (Ford) §7[OM-114-LTC]
+
+# en: §3UNU Mastodon (Lemon) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_lemon.name=§3UNU Mastodon (Lemon) §7[OM-114-LTC]
+
+# en: §3UNU Mastodon (Manilla) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_manilla.name=§3UNU Mastodon (Manilla) §7[OM-114-LTC]
+
+# en: §3UNU Mastodon (Navy) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_navy.name=§3UNU Mastodon (Navy) §7[OM-114-LTC]
+
+# en: §3UNU Mastodon (Olive) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_olive.name=§3UNU Mastodon (Olive) §7[OM-114-LTC]
+
+# en: §3UNU Mastodon (Saddle) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_saddle.name=§3UNU Mastodon (Saddle) §7[OM-114-LTC]
+
+# en: §3UNU Mastodon (Seaweed) §7[OM-114-LTC]
+item.unucivil.unucivil_vehicle_unu_mastodon_seaweed.name=§3UNU Mastodon (Seaweed) §7[OM-114-LTC]
+
+# en: §3UNU Rabbit Sedan (Ford) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedan_ford.name=§3UNU Rabbit sedan (Ford) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Sedan (Ivory) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedan_ivory.name=§3UNU Rabbit sedan (Ivory) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Sedan (Mint) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedan_mint.name=§3UNU Rabbit sedan (Mint) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Sedan (Taxi) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedan_taxi.name=§3UNU Rabbit sedan (drosje) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Sedan (Tungsten) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedan_tungsten.name=§3UNU Rabbit sedan (Tungsten) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Sedan (Ford) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedanrhd_ford.name=§3UNU Rabbit sedan med høyreratt (Ford) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Sedan (Ivory) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedanrhd_ivory.name=§3UNU Rabbit sedan med høyreratt (Ivory) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Sedan (Mint) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedanrhd_mint.name=§3UNU Rabbit sedan med høyreratt (Mint) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Sedan (Tungsten) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_sedanrhd_tungsten.name=§3UNU Rabbit sedan med høyreratt (Tungsten) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Wagon (Apple) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagon_apple.name=§3UNU Rabbit stasjonsvogn med høyreratt (Apple) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Wagon (Ivory) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagon_ivory.name=§3UNU Rabbit stasjonsvogn (Ivory) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Wagon (Ocean) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagon_ocean.name=§3UNU Rabbit stasjonsvogn (Ocean) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit Wagon (Olive) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagon_olive.name=§3UNU Rabbit stasjonsvogn (Olive) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Wagon (Apple) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagonrhd_apple.name=§3UNU Rabbit stasjonsvogn med høyreratt (Apple) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Wagon (Ivory) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagonrhd_ivory.name=§3UNU Rabbit stasjonsvogn med høyreratt (Ivory) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Wagon (Ocean) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagonrhd_ocean.name=§3UNU Rabbit stasjonsvogn med høyreratt (Ocean) §7[CP-497-LTC]
+
+# en: §3UNU Rabbit RHD Wagon (Olive) §7[CP-497-LTC]
+item.unucivil.unucivil_vehicle_unu_rabbit_wagonrhd_olive.name=§3UNU Rabbit stasjonsvogn med høyreratt (Olive) §7[CP-497-LTC]
+
+# en: §3UNU Scarab (BlackThorne) §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_scarab_blackthorne.name=§3UNU Scarab (BlackThorne) §7[DD-228-HTC]
+
+# en: §3UNU Scarab (Moonspire) §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_scarab_moonspire.name=§3UNU Scarab (Moonspire) §7[DD-228-HTC]
+
+# en: §3UNU Scarab MkII §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_scarab_orange.name=§3UNU Scarab MkII §7[DD-228-HTC]
+
+# en: §3UNU Scarab MkII §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_scarab_red.name=§3UNU Scarab MkII §7[DD-228-HTC]
+
+# en: §3UNU Scarab MkII §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_scarab_redyellow.name=§3UNU Scarab MkII §7[DD-228-HTC]
+
+# en: §3UNU Scarab MkII §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_scarab_speed.name=§3UNU Scarab MkII §7[DD-228-HTC]
+
+# en: §3UNU Solenodon (Apple) §7[MT-210-LCC]
+item.unucivil.unucivil_vehicle_unu_solenodon_apple.name=§3UNU Solenodon (Apple) §7[MT-210-LCC]
+
+# en: §3UNU Solenodon (Ford) §7[MT-210-LCC]
+item.unucivil.unucivil_vehicle_unu_solenodon_ford.name=§3UNU Solenodon (Ford) §7[MT-210-LCC]
+
+# en: §3UNU Solenodon (Manilla) §7[MT-210-LCC]
+item.unucivil.unucivil_vehicle_unu_solenodon_manilla.name=§3UNU Solenodon (Manilla) §7[MT-210-LCC]
+
+# en: §3UNU Solenodon (Olive) §7[MT-210-LCC]
+item.unucivil.unucivil_vehicle_unu_solenodon_olive.name=§3UNU Solenodon (Olive) §7[MT-210-LCC]
+
+# en: §3UNU Stag §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_stag.name=§3UNU Stag §7[DD-228-HTC]
+
+# en: §3UNU Stag MkII §7[DD-228-HTC]
+item.unucivil.unucivil_vehicle_unu_stag2.name=§3UNU Stag MkII §7[DD-228-HTC]
+
+# en: §3UNU Swift (BlackThorne) §7[SS-514-HTA]
+item.unucivil.unucivil_vehicle_unu_swift_blackthorne.name=§3UNU Swift (BlackThorne) §7[SS-514-HTA]
+
+# en: §3UNU Swift (Moonspire) §7[SS-514-HTA]
+item.unucivil.unucivil_vehicle_unu_swift_moonspire.name=§3UNU Swift (Moonspire) §7[SS-514-HTA]
+
+# en: §3UNU Trio (Manilla) §7[SB-728-LTC]
+item.unucivil.unucivil_vehicle_unu_trio_manilla.name=§3UNU Trio (Manilla) §7[SB-728-LTC]
+
+# en: §3UNU Trio (Ocean) §7[SB-728-LTC]
+item.unucivil.unucivil_vehicle_unu_trio_ocean.name=§3UNU Trio (Ocean) §7[SB-728-LTC]
+
+# en: §3UNU Trio (Olive) §7[SB-728-LTC]
+item.unucivil.unucivil_vehicle_unu_trio_olive.name=§3UNU Trio (Olive) §7[SB-728-LTC]
+
+# en: §3UNU Trio (Sea) §7[SB-728-LTC]
+item.unucivil.unucivil_vehicle_unu_trio_sea.name=§3UNU Trio (Sea) §7[SB-728-LTC]
+
+# en: §3UNU Turtle () §7[SV-313-MCC]
+item.unucivil.unucivil_vehicle_unu_turtle.name=§3UNU Turtle () §7[SV-313-MCC]
+
+# en: §3UNU Turtle MkII (BT Utilities) §7[SV-313-MCC]
+item.unucivil.unucivil_vehicle_unu_turtle_btutilities.name=§3UNU Turtle MkII (BT Utilities) §7[SV-313-MCC]
+
+# en: §3UNU Turtle MkII (Gramados Bank) §7[SV-313-MCC]
+item.unucivil.unucivil_vehicle_unu_turtle_gramadosbank.name=§3UNU Turtle MkII (Gramados Bank) §7[SV-313-MCC]
+
+# en: §3UNU Turtle MkII (MTS Signalling Co) §7[SV-313-MCC]
+item.unucivil.unucivil_vehicle_unu_turtle_mtssignallingco.name=§3UNU Turtle MkII (MTS Signalling Co) §7[SV-313-MCC]
+
+# en: §3UNU Turtle (MTS Signalling Co) §7[SV-313-MCC]
+item.unucivil.unucivil_vehicle_unu_turtle_rail_mtssignallingco.name=§3UNU Turtle (MTS Signalling Co) §7[SV-313-MCC]
+
+# en: §3UNU Turtle MkII (UNU) §7[SV-313-MCC]
+item.unucivil.unucivil_vehicle_unu_turtle_unu.name=§3UNU Turtle MkII (UNU) §7[SV-313-MCC]
+
+# en: §3UNU Weevil MkII School Bus §7[SB-423-MTC]
+item.unucivil.unucivil_vehicle_unu_weevil_sunflower.name=§3UNU Weevil MkII skolebuss §7[SB-423-MTC]
+
+# en: §3UNU Prototype X-DPL-1007
+item.unucivil.unucivil_vehicle_unu_xdpl1007_sedan.name=§3UNU-prototype X-DPL-1007
+
+# en: §3UNU Civilian Pack
+itemGroup.unucivil=§3UNU sivil pakke
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat\n\nAdditional Parts\nSiren
+description.unucivil.unucivil_emergencyvehicle_unu_camel_firetruck=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete\n\nEkstra deler\nSirene
+
+# en: Recommended parts:\nCompact Wheel\nV8 Engine\nBudget Seat\n\nAdditional Parts\nCrates\nLuggage
+description.unucivil.unucivil_emergencyvehicle_unu_rabbit_wagon=Anbefalte deler:\nKompakthjul\nV8-motor\nBudsjettsete\n\nEkstra deler\nKasser\nBagasje
+
+# en: Recommended parts:\nStandard Wheel\nV8 Engine\nStandard Seat\n\nAdditional Parts\n\nCan Tow Vehicles!\nPress G
+description.unucivil.unucivil_vehicle_unu_contractor_towtruck=Anbefalte deler:\nStandardhjul\nV8-motor\nStandardsete\n\nEkstra deler\n\nKan slepe kjøretøy!\nTrykk G
+
+# en: Recommended parts:\nStandard Wheel\nHuge Truck Wheel\nI6H Engine\nStandard Truck Seat
+description.unucivil.unucivil_vehicle_unu_groundhog=Anbefalte deler:\nStandardhjul\nEnormt lastebilhjul\nI6H-motor\nStandard lastebilsete
+
+# en: Recommended parts:\nCompact Wheel\nH6 Engine\nBudget Seat\n\nAdditional Parts\nCrates\nLuggage
+description.unucivil.unucivil_vehicle_unu_rabbit_wagon=Anbefalte deler:\nKompakthjul\nH6-motor\nBudsjettsete\n\nEkstra deler\nKasser\nBagasje
+
+# en: Recommended parts:\nCompact Wheel\nH6 Engine\nBudget Seat\n\nAdditional Parts\nCrates\nLuggage
+description.unucivil.unucivil_vehicle_unu_rabbit_wagonrhd=Anbefalte deler:\nKompakthjul\nH6-motor\nBudsjettsete\n\nEkstra deler\nKasser\nBagasje
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat\nBus Seat
+description.unucivil.unucivil_vehicle_unu_scarab=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete\nBussete
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat\nBus Seat
+description.unucivil.unucivil_vehicle_unu_scarab2=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete\nBussete
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat\nBus Seat
+description.unucivil.unucivil_vehicle_unu_stag=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete\nBussete
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat\nBus Seat
+description.unucivil.unucivil_vehicle_unu_stag2=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete\nBussete
+
+# en: Recommended parts:\nLarge Aircraft Wheel\nHuge Aircraft Wheel\nSS-514-HTA Engine\nPilot Seat\nSeatbelt
+description.unucivil.unucivil_vehicle_unu_swift=Anbefalte deler:\nStort flyhjul\nEnormt flyhjul\nSS-514-HTA-motor\nPilotsete\nSikkerhetsbelte
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat\nBus Seat
+description.unucivil.unucivil_vehicle_unu_weevil=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete\nBussete
+
+# en: Recommended parts:\nStandard Truck Wheel\nV8H Engine\nStandard Truck Seat\nBus Seat
+description.unucivil.unucivil_vehicle_unu_weevil2=Anbefalte deler:\nStandard lastebilhjul\nV8H-motor\nStandard lastebilsete\nBussete
+
+# en: unuparts._part_unu_engine_j1018tjx2.name=§3UNU Small Turbojet Jet Engine (x2)
+item.unucivil.mts=unuparts._part_unu_engine_j1018tjx2.name=§3UNU liten turbojetmotor (x2)

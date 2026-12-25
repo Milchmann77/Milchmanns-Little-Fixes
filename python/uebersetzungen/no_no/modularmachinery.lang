@@ -1,0 +1,451 @@
+# modularmachinery (modularmachinery-1.12.2-1.11.1.jar)
+
+# en: /mm-hand
+command.modularmachinery.hand=/mm-hand
+
+# en: Please hold an item to get the data from.
+command.modularmachinery.hand.empty=Hold en gjenstand du vil hente data fra.
+
+# en: /mm-syntax
+command.modularmachinery.syntax=/mm-syntax
+
+# en: No Energy Input Hatch found!
+component.missing.modularmachinery.energy.input=Fant ingen energiinntaksluke!
+
+# en: No Energy Output Hatch found!
+component.missing.modularmachinery.energy.output=Fant ingen energiuttaksluke!
+
+# en: No Fluid Input Hatch found!
+component.missing.modularmachinery.fluid.input=Fant ingen væskeinntaksluke!
+
+# en: No Fluid Output Hatch found!
+component.missing.modularmachinery.fluid.output=Fant ingen væskeuttaksluke!
+
+# en: No Fluid Input Hatch found!
+component.missing.modularmachinery.gas.input=Fant ingen væskeinntaksluke!
+
+# en: No Fluid Output Hatch found!
+component.missing.modularmachinery.gas.output=Fant ingen væskeuttaksluke!
+
+# en: No Item Input found!
+component.missing.modularmachinery.item.input=Fant ikke noe gjenstandsinntak!
+
+# en: No Item Output found!
+component.missing.modularmachinery.item.output=Fant ikke noe gjenstandsuttak!
+
+# en: Not enough energy!
+craftcheck.failure.energy.input=Ikke nok energi!
+
+# en: Missing fluid input!
+craftcheck.failure.fluid.input=Mangler væske inn!
+
+# en: Not enough tank space for fluid output(s)!
+craftcheck.failure.fluid.output.space=Ikke nok plass i tanken til væsken(e) ut!
+
+# en: Missing gas input!
+craftcheck.failure.gas.input=Mangler gass inn!
+
+# en: Not enough space for gas output(s)!
+craftcheck.failure.gas.output.space=Ikke nok plass til gassen(e) ut!
+
+# en: Missing input item!
+craftcheck.failure.item.input=Mangler gjenstand inn!
+
+# en: Not enough inventory space for item output(s)!
+craftcheck.failure.item.output.space=Ikke nok plass til gjenstanden(e) ut!
+
+# en: Blueprint Found: %s
+gui.controller.blueprint=Fant byggetegningen: %s
+
+# en: None
+gui.controller.blueprint.none=Ingen
+
+# en: Status:
+gui.controller.status=Tilstand:
+
+# en: Processing...
+gui.controller.status.crafting=Arbeider …
+
+# en: Progress: %s
+gui.controller.status.crafting.progress=Fremdrift: %s
+
+# en: Missing structure
+gui.controller.status.missing_structure=Bygget mangler
+
+# en: No matching recipe found
+gui.controller.status.no_recipe=Fant ingen oppskrift som passer
+
+# en: Machine stopped by incoming redstone signal
+gui.controller.status.redstone_stopped=Maskinen er stoppet av et redstone-signal
+
+# en: Structure Found: %s
+gui.controller.structure=Fant bygget: %s
+
+# en: None
+gui.controller.structure.none=Ingen
+
+# en: Machine Blueprint
+item.modularmachinery.itemblueprint.name=Maskintegning
+
+# en: Construct Selection Tool
+item.modularmachinery.itemconstructtool.name=Utvalgsverktøy for bygg
+
+# en: Modularium
+item.modularmachinery.itemmodularium.name=Modularium
+
+# en: Modular Machinery
+itemGroup.modularmachinery=Modular Machinery
+
+# en: Structure Preview
+jei.category.preview=Forhåndsvisning av bygget
+
+# en: Controller is facing %s
+message.structurebuild.confirmrotation=Kontrolleren vender mot %s
+
+# en: Rotating structure for saving by %s degrees...
+message.structurebuild.confirmrotation.rotating=Dreier bygget %s grader før lagring …
+
+# en: You have nothing selected to save.
+message.structurebuild.empty=Du har ikke valgt noe å lagre.
+
+# en: Machine saved as %s in the machinery directory!
+message.structurebuild.save=Maskinen er lagret som %s i mappen for maskiner!
+
+# en: Machine Circuitry
+tile.modularmachinery.blockcasing.circuitry.name=Maskinkretser
+
+# en: Firebox Casing
+tile.modularmachinery.blockcasing.firebox.name=Fyrkassekabinett
+
+# en: Machine Gearbox
+tile.modularmachinery.blockcasing.gearbox.name=Maskingirkasse
+
+# en: Machine Casing
+tile.modularmachinery.blockcasing.plain.name=Maskinkabinett
+
+# en: Reinforced Machine Casing
+tile.modularmachinery.blockcasing.reinforced.name=Forsterket maskinkabinett
+
+# en: Machine Vent
+tile.modularmachinery.blockcasing.vent.name=Maskinventil
+
+# en: Machine Controller
+tile.modularmachinery.blockcontroller.name=Maskinkontroller
+
+# en: Big Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.big.name=Stor energiinntaksluke
+
+# en: Huge Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.huge.name=Enorm energiinntaksluke
+
+# en: Ludicrous Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.ludicrous.name=Latterlig stor energiinntaksluke
+
+# en: Normal Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.normal.name=Vanlig energiinntaksluke
+
+# en: Reinforced Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.reinforced.name=Forsterket energiinntaksluke
+
+# en: Small Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.small.name=Liten energiinntaksluke
+
+# en: Tiny Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.tiny.name=Ørliten energiinntaksluke
+
+# en: Ultimate Energy Input Hatch
+tile.modularmachinery.blockenergyinputhatch.ultimate.name=Ultimat energiinntaksluke
+
+# en: Big Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.big.name=Stor energiuttaksluke
+
+# en: Huge Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.huge.name=Enorm energiuttaksluke
+
+# en: Ludicrous Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.ludicrous.name=Latterlig stor energiuttaksluke
+
+# en: Normal Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.normal.name=Vanlig energiuttaksluke
+
+# en: Reinforced Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.reinforced.name=Forsterket energiuttaksluke
+
+# en: Small Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.small.name=Liten energiuttaksluke
+
+# en: Tiny Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.tiny.name=Ørliten energiuttaksluke
+
+# en: Ultimate Energy Output Hatch
+tile.modularmachinery.blockenergyoutputhatch.ultimate.name=Ultimat energiuttaksluke
+
+# en: Big Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.big.name=Stor væskeinntaksluke
+
+# en: Huge Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.huge.name=Enorm væskeinntaksluke
+
+# en: Ludicrous Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.ludicrous.name=Latterlig stor væskeinntaksluke
+
+# en: Normal Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.normal.name=Vanlig væskeinntaksluke
+
+# en: Reinforced Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.reinforced.name=Forsterket væskeinntaksluke
+
+# en: Small Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.small.name=Liten væskeinntaksluke
+
+# en: Tiny Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.tiny.name=Ørliten væskeinntaksluke
+
+# en: Vacuum Fluid Input Hatch
+tile.modularmachinery.blockfluidinputhatch.vacuum.name=Væskeinntaksluke med vakuum
+
+# en: Big Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.big.name=Stor væskeuttaksluke
+
+# en: Huge Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.huge.name=Enorm væskeuttaksluke
+
+# en: Ludicrous Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.ludicrous.name=Latterlig stor væskeuttaksluke
+
+# en: Normal Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.normal.name=Vanlig væskeuttaksluke
+
+# en: Reinforced Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.reinforced.name=Forsterket væskeuttaksluke
+
+# en: Small Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.small.name=Liten væskeuttaksluke
+
+# en: Tiny Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.tiny.name=Ørliten væskeuttaksluke
+
+# en: Vacuum Fluid Output Hatch
+tile.modularmachinery.blockfluidoutputhatch.vacuum.name=Væskeuttaksluke med vakuum
+
+# en: Big Item Input
+tile.modularmachinery.blockinputbus.big.name=Stort gjenstandsinntak
+
+# en: Huge Item Input
+tile.modularmachinery.blockinputbus.huge.name=Enormt gjenstandsinntak
+
+# en: Ludicrous Item Input
+tile.modularmachinery.blockinputbus.ludicrous.name=Latterlig stort gjenstandsinntak
+
+# en: Normal Item Input
+tile.modularmachinery.blockinputbus.normal.name=Vanlig gjenstandsinntak
+
+# en: Reinforced Item Input
+tile.modularmachinery.blockinputbus.reinforced.name=Forsterket gjenstandsinntak
+
+# en: Small Item Input
+tile.modularmachinery.blockinputbus.small.name=Lite gjenstandsinntak
+
+# en: Tiny Item Input
+tile.modularmachinery.blockinputbus.tiny.name=Ørlite gjenstandsinntak
+
+# en: Big Item Output
+tile.modularmachinery.blockoutputbus.big.name=Stort gjenstandsuttak
+
+# en: Huge Item Output
+tile.modularmachinery.blockoutputbus.huge.name=Enormt gjenstandsuttak
+
+# en: Ludicrous Item Output
+tile.modularmachinery.blockoutputbus.ludicrous.name=Latterlig stort gjenstandsuttak
+
+# en: Normal Item Output
+tile.modularmachinery.blockoutputbus.normal.name=Vanlig gjenstandsuttak
+
+# en: Reinforced Item Output
+tile.modularmachinery.blockoutputbus.reinforced.name=Forsterket gjenstandsuttak
+
+# en: Small Item Output
+tile.modularmachinery.blockoutputbus.small.name=Lite gjenstandsuttak
+
+# en: Tiny Item Output
+tile.modularmachinery.blockoutputbus.tiny.name=Ørlite gjenstandsuttak
+
+# en: Creative Structure-To-JSON Tool
+tooltip.constructtool.creative=Kreativt verktøy for bygg til JSON
+
+# en: FE
+tooltip.energy.type.fe=FE
+
+# en: EU
+tooltip.energy.type.gt_eu=EU
+
+# en: EU
+tooltip.energy.type.ic2_eu=EU
+
+# en: Amperage: §e%s
+tooltip.energyhatch.gregtech.amperage=Strømstyrke: §e%s
+
+# en: Internal Energy Capacity: §9%s
+tooltip.energyhatch.gregtech.storage=Intern energikapasitet: §9%s
+
+# en: Voltage IN: §a%s §7(§a%s§7)
+tooltip.energyhatch.gregtech.voltage.in=Spenning INN: §a%s §7(§a%s§7)
+
+# en: Voltage OUT: §a%s §7(§a%s§7)
+tooltip.energyhatch.gregtech.voltage.out=Spenning UT: §a%s §7(§a%s§7)
+
+# en: Any
+tooltip.energyhatch.ic2.any=Alle
+
+# en: EU Input Transfer: %s %s
+tooltip.energyhatch.ic2.in.transfer=EU inn: %s %s
+
+# en: EU Input Voltage: %s
+tooltip.energyhatch.ic2.in.voltage=EU-spenning inn: %s
+
+# en: EU Output Transfer: %s %s
+tooltip.energyhatch.ic2.out.transfer=EU ut: %s %s
+
+# en: EU Output Voltage: %s
+tooltip.energyhatch.ic2.out.voltage=EU-spenning ut: %s
+
+# en: EU/t
+tooltip.energyhatch.ic2.powerrate=EU/t
+
+# en: Accepts %s FE per tick
+tooltip.energyhatch.in.accept=Tar imot %s FE per tikk
+
+# en: Transfers %s FE per tick
+tooltip.energyhatch.out.transfer=Overfører %s FE per tikk
+
+# en: Stores %s FE
+tooltip.energyhatch.storage=Lagrer %s FE
+
+# en: Empty
+tooltip.fluidhatch.empty=Tom
+
+# en: [Fluid]
+tooltip.fluidhatch.fluid=[Væske]
+
+# en: [Gas]
+tooltip.fluidhatch.gas=[Gass]
+
+# en: %smb / %smb
+tooltip.fluidhatch.tank=%smb / %smb
+
+# en: Can hold %s mb
+tooltip.fluidhatch.tank.info=Rommer %s mB
+
+# en: Accepts Mekanism Gas
+tooltip.fluidhatch.tank.mek=Tar imot Mekanism-gass
+
+# en: ULV
+tooltip.ic2.powertier.0.name=ULV
+
+# en: LV
+tooltip.ic2.powertier.1.name=LV
+
+# en: UEV
+tooltip.ic2.powertier.10.name=UEV
+
+# en: UIV
+tooltip.ic2.powertier.11.name=UIV
+
+# en: UXV
+tooltip.ic2.powertier.12.name=UXV
+
+# en: MV
+tooltip.ic2.powertier.2.name=MV
+
+# en: HV
+tooltip.ic2.powertier.3.name=HV
+
+# en: EV
+tooltip.ic2.powertier.4.name=EV
+
+# en: IV
+tooltip.ic2.powertier.5.name=IV
+
+# en: LuV
+tooltip.ic2.powertier.6.name=LuV
+
+# en: ZPM
+tooltip.ic2.powertier.7.name=ZPM
+
+# en: UV
+tooltip.ic2.powertier.8.name=UV
+
+# en: UHV
+tooltip.ic2.powertier.9.name=UHV
+
+# en: 1 Slot
+tooltip.itembus.slot=1 plass
+
+# en: %s Slots
+tooltip.itembus.slots=%s plasser
+
+# en: Requires Blueprint
+tooltip.machinery.blueprint.required=Krever byggetegning
+
+# en: Upgrades
+tooltip.machinery.blueprint.upgrades=Oppgraderinger
+
+# en: Consumption Chance: %s
+tooltip.machinery.chance.in=Sjanse for forbruk: %s
+
+# en: Doesn't get consumed.
+tooltip.machinery.chance.in.never=Blir ikke brukt opp.
+
+# en: Production Chance: %s
+tooltip.machinery.chance.out=Sjanse for utbytte: %s
+
+# en: Is never produced.
+tooltip.machinery.chance.out.never=Blir aldri laget.
+
+# en: Processing Time: %s ticks
+tooltip.machinery.duration=Arbeidstid: %s tikk
+
+# en: Empty
+tooltip.machinery.empty=Tom
+
+# en: Required Energy:
+tooltip.machinery.energy.in=Nødvendig energi:
+
+# en: Per Tick: %s %s/t
+tooltip.machinery.energy.in.tick=Per tikk: %s %s/t
+
+# en: Total: %s %s
+tooltip.machinery.energy.in.total=I alt: %s %s
+
+# en: Produced Energy:
+tooltip.machinery.energy.out=Produsert energi:
+
+# en: Per Tick: %s %s/t
+tooltip.machinery.energy.out.tick=Per tikk: %s %s/t
+
+# en: Total: %s %s
+tooltip.machinery.energy.out.total=I alt: %s %s
+
+# en: Accepts any fuel.
+tooltip.machinery.fuel=Tar imot alt slags drivstoff.
+
+# en: Required total Fuel Burntime:
+tooltip.machinery.fuel.in=Nødvendig brenntid i alt:
+
+# en: %s ticks.
+tooltip.machinery.fuel.in.total=%s tikk.
+
+# en: BurnTime: %s
+tooltip.machinery.fuel.item=Brenntid: %s
+
+# en: Sneak to freeze the current preview to be able to preview it in world.
+gui.blueprint.popout.info=Snik for å fryse forhåndsvisningen, så du kan se den i verdenen.
+
+# en: Rightclick to place preview; move away from the placed one or open another structure preview (blueprint) to remove the one in-world.
+gui.blueprint.popout.place=Høyreklikk for å plassere forhåndsvisningen; gå bort fra den eller åpne en annen byggetegning for å fjerne den fra verdenen.
+
+# en: Failed to save the machine to a file! Check the log for more information!
+message.structurebuild.fail=Kunne ikke lagre maskinen i en fil! Se i loggen for mer informasjon!
+
+# en: You're saving the machine on a dedicated server! Be sure to download it from the server!
+message.structurebuild.warndedicated=Du lagrer maskinen på en dedikert tjener! Husk å laste den ned fra tjeneren!

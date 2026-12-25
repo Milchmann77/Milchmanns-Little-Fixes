@@ -1,0 +1,46 @@
+# terrarium (terrarium-1.1.12.jar)
+
+# en: Accept
+gui.terrarium.accept=Godta
+
+# en: Set Preset
+gui.terrarium.preset=Bruk forvalg
+
+# en: Warning: Terrarium downloads data from the Internet!
+gui.terrarium.remote_data_warning.1=Advarsel: Terrarium laster ned data fra internett!
+
+# en: Various data may be required for chunk generation.
+gui.terrarium.remote_data_warning.2=Ulike data kan trengs for å lage verdensbiter.
+
+# en: This can lead to large data usage, depending on the chunks generated.
+gui.terrarium.remote_data_warning.3=Dette kan bruke mye data, avhengig av hvilke verdensbiter som lages.
+
+# en: If you are on a limited connection, please watch your data usage!
+gui.terrarium.remote_data_warning.5=Følg med på databruken hvis du har en begrenset forbindelse!
+
+# en: Select World Preset
+gui.terrarium.select_preset.name=Velg verdensforvalg
+
+# en: Customize World Generation
+options.terrarium.customize_world_title.name=Tilpass verdensgenereringen
+
+# en: Preview World Generation
+options.terrarium.preview_world_title.name=Forhåndsvis verdensgenereringen
+
+# en: This feature is not currently available
+property.terrarium.locked.name=Denne funksjonen er ikke tilgjengelig akkurat nå
+
+# en: Hold SHIFT to fine tune
+property.terrarium.slider_fine.name=Hold SHIFT for å finjustere
+
+# en: Range: [%.2f-%.2f]
+property.terrarium.slider_range.name=Område: [%.2f-%.2f]
+
+# en: Failed to load %s data tiles
+toast.terrarium.data_failure.desc=Kunne ikke laste %s datafliser
+
+# en: Terrarium data failures
+toast.terrarium.data_failure.title=Datafeil i Terrarium
+
+# en: Data is only requested for chunks that players view, and is then cached.
+gui.terrarium.remote_data_warning.4=Data hentes bare for verdensbiter spillerne ser, og lagres deretter i hurtiglageret.

@@ -18,6 +18,8 @@ import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLiving;
 import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.item.EntityItem;
+import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.tileentity.TileEntity;
@@ -52,6 +54,13 @@ import net.minecraftforge.fml.common.gameevent.TickEvent;
  * Chunk-Abschnitt an radioaktiven Bloecken steht, wird einmal gesucht und fuer
  * 5 Sekunden gemerkt, was in den TileEntities eines Chunks liegt fuer 2
  * Sekunden - Mobs stehen meist in Gruppen.
+ *
+ * Was sich bewegt und strahlt (Gegenstaende am Boden, Spieler und Mobs mit
+ * Strahlendem dabei, Loren ...), sammelt die Welt einmal je Sekunde aus ihrer
+ * Entity-Liste (Cache.carriers) - frueher suchte jeder Mob dafuer zweimal die
+ * Entities um sich herum ab, und das kostete bei vielen Mobs am meisten
+ * (Spark-Profil vom 4.12.2026: 4,6 % der Server-Ticks). Wo eine solche Quelle
+ * ist, wird erst beim Mob nachgesehen, also immer, wo sie gerade steht.
  */
 public final class RadiationMobs {
 
@@ -190,8 +199,20 @@ public final class RadiationMobs {
             return Dose.NONE;
         }
         List<RadiationSources.Source> sources = new ArrayList<RadiationSources.Source>();
-        RadiationSources.items(world, x, y, z, range, sources);
-        RadiationSources.entities(world, x, y, z, range, mob, sources);
+        // Gegenstaende am Boden und Entities mit Strahlendem dabei - wie RadiationSources.items
+        // und entities, aber aus der Liste der Welt statt einer Suche um jeden Mob.
+        double carried2 = (double) range * range;
+        for (Carrier carrier : cache.carriers(world)) {
+            Entity entity = carrier.entity;
+            if (entity == mob || entity.isDead || entity.world != world
+                    || (entity instanceof EntityPlayer && ((EntityPlayer) entity).isSpectator())) {
+                continue;
+            }
+            RadiationSources.Source source = carrier.source();
+            if (source.distance2(x, y, z) <= carried2) {
+                sources.add(source);
+            }
+        }
         double r2 = (range + 0.5D) * (range + 0.5D);
         int bx = MathHelper.floor(x);
         int by = MathHelper.floor(y);
@@ -235,12 +256,66 @@ public final class RadiationMobs {
         return cache;
     }
 
+    /** Etwas, das sich bewegt und strahlt: ein Gegenstand am Boden oder eine Entity mit Strahlendem dabei. */
+    static final class Carrier {
+        final Entity entity;
+        final RadiationSources.Emission emission;
+        final boolean item;
+
+        Carrier(Entity entity, RadiationSources.Emission emission, boolean item) {
+            this.entity = entity;
+            this.emission = emission;
+            this.item = item;
+        }
+
+        /** Als Quelle, wo es gerade ist: Gegenstaende etwas ueber dem Boden, Entities in ihrer Mitte. */
+        RadiationSources.Source source() {
+            double y = this.item ? this.entity.posY + 0.25D : this.entity.posY + this.entity.height * 0.5D;
+            return new RadiationSources.Source(this.entity.posX, y, this.entity.posZ, null, this.emission);
+        }
+    }
+
     /** Was in Abschnitten und Chunks einer Welt gefunden wurde, mit Zeitstempel. */
     static final class Cache {
         long now;
         private long lastPrune = Long.MIN_VALUE;
         private final Map<Long, Found> blocks = new HashMap<Long, Found>();
         private final Map<Long, Found> tiles = new HashMap<Long, Found>();
+        private long carriersTime = Long.MIN_VALUE;
+        private List<Carrier> carriers = java.util.Collections.emptyList();
+
+        /**
+         * Was in der Welt strahlt und sich bewegt - einmal je Sekunde aus der
+         * Entity-Liste gesammelt. Was eine Entity dabeihat, merkt sich
+         * RadiationSources.carriedNow ohnehin je Sekunde.
+         */
+        List<Carrier> carriers(World world) {
+            if (carriersTime != Long.MIN_VALUE && now >= carriersTime && now - carriersTime < INTERVAL) {
+                return carriers;
+            }
+            carriersTime = now;
+            List<Carrier> found = new ArrayList<Carrier>();
+            List<Entity> entities = world.loadedEntityList;
+            for (int i = 0; i < entities.size(); i++) {
+                Entity entity = entities.get(i);
+                if (entity.isDead) {
+                    continue;
+                }
+                if (entity instanceof EntityItem) {
+                    Dose dose = RadioactiveItems.dose(((EntityItem) entity).getItem());
+                    if (dose.any()) {
+                        found.add(new Carrier(entity, RadiationSources.Emission.of(dose), true));
+                    }
+                } else if (!(entity instanceof EntityPlayer && ((EntityPlayer) entity).isSpectator())) {
+                    RadiationSources.Emission emission = RadiationSources.carriedNow(entity);
+                    if (emission.any()) {
+                        found.add(new Carrier(entity, emission, false));
+                    }
+                }
+            }
+            carriers = found;
+            return found;
+        }
 
         static final class Found {
             final long time;

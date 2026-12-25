@@ -857,3 +857,141 @@ tooltip.simplyjetpacks.tier=Stufe %d
 
 # en: Yes
 tooltip.simplyjetpacks.yes=Ja
+
+# en: When enabled, worn Jetpacks and Fluxpacks will have a 3D armor model. Otherwise, flat textures will be used.
+config.simplyjetpacks.aesthetics.enableArmor3DModels.tooltip=Wenn an, haben getragene Jetpacks und Fluxpacks ein 3D-Modell. Sonst werden flache Texturen benutzt.
+
+# en: When enabled, the key codes specified here will be used for the fly and descend keys. Otherwise, the vanilla jump and sneak keys will be used.
+config.simplyjetpacks.controls.customControls.tooltip=Wenn an, gelten zum Fliegen und Sinken die hier angegebenen Tasten. Sonst die normalen Tasten für Springen und Schleichen.
+
+# en: The name of the Descend key when Custom Controls are enabled.
+config.simplyjetpacks.controls.descendKey.tooltip=Der Name der Sinken-Taste, wenn die eigene Steuerung an ist.
+
+# en: When enabled, sprinting by double-tapping the forward key will work while flying with a Jetpack. Can be used as an easier way to activate a Jetpack's boost while airborne (the sprint key also works).
+config.simplyjetpacks.controls.doubleTapSprintInAir.tooltip=Wenn an, kann man beim Fliegen mit einem Jetpack durch doppeltes Tippen der Vorwärtstaste sprinten. So lässt sich der Schub in der Luft leichter einschalten (die Sprinttaste geht auch).
+
+# en: The name of the Fly key when Custom Controls are enabled.
+config.simplyjetpacks.controls.flyKey.tooltip=Der Name der Flugtaste, wenn die eigene Steuerung an ist.
+
+# en: The HUD display will be shifted horizontally by this value. This value may be negative.
+config.simplyjetpacks.gui.HUDOffsetX.tooltip=Um diesen Wert wird die Anzeige waagerecht verschoben. Er darf negativ sein.
+
+# en: The HUD display will be shifted vertically by this value. This value may be negative.
+config.simplyjetpacks.gui.HUDOffsetY.tooltip=Um diesen Wert wird die Anzeige senkrecht verschoben. Er darf negativ sein.
+
+# en: Change the text color in the HUD. (Note: Color is in Integer form)
+config.simplyjetpacks.gui.HUDTextColor.tooltip=Ändert die Textfarbe der Anzeige. (Hinweis: Die Farbe ist eine ganze Zahl)
+
+# en: When enabled, a HUD that displays the energy level of the currently worn Jetpack or Fluxpack will show.
+config.simplyjetpacks.gui.enableEnergyHUD.tooltip=Wenn an, zeigt eine Anzeige den Energiestand des getragenen Jetpacks oder Fluxpacks.
+
+# en: When enabled, the HUD that displays the states (engine/hover/charger) of the currently worn Jetpack or Fluxpack will show.
+config.simplyjetpacks.gui.enableStateHUD.tooltip=Wenn an, zeigt eine Anzeige, was am getragenen Jetpack oder Fluxpack eingeschaltet ist (Antrieb/Schweben/Laden).
+
+# en: When enabled, switching Jetpacks or Fluxpacks on or off, or changing their modes will display a status message above the inventory bar.
+config.simplyjetpacks.gui.enableStateMessages.tooltip=Wenn an, erscheint über der Schnellleiste eine Meldung, sobald man ein Jetpack oder Fluxpack ein- oder ausschaltet oder seinen Modus wechselt.
+
+# en: When enabled, item details are only shown in the tooltip when holding Shift.
+config.simplyjetpacks.gui.holdShiftForDetails.tooltip=Wenn an, stehen Einzelheiten nur im Tooltip, solange man die Umschalttaste hält.
+
+# en: When enabled, only the energy amounts themselves will be rendered on the energy HUD.
+config.simplyjetpacks.gui.minimalEnergyHUD.tooltip=Wenn an, stehen in der Energieanzeige nur die Energiemengen selbst.
+
+# en: When enabled, the energy HUD will display the exact amount of RF rather than just a percentage.
+config.simplyjetpacks.gui.showExactEnergyInHUD.tooltip=Wenn an, zeigt die Energieanzeige die genaue RF-Menge statt nur Prozent.
+
+# en: When enabled, the HUD will display even when the chat window is opened.
+config.simplyjetpacks.gui.showHUDWhileChatting.tooltip=Wenn an, bleibt die Anzeige auch bei offenem Chat zu sehen.
+
+# en: When enabled, Simply Jetpacks will register its EnderIO Jetpacks and Fluxpacks.
+config.simplyjetpacks.integration.enableIntegrationEIO.tooltip=Wenn an, fügt Simply Jetpacks seine EnderIO-Jetpacks und -Fluxpacks hinzu.
+
+# en: When enabled, Simply Jetpacks will register its Immersive Engineering Jetpacks.
+config.simplyjetpacks.integration.enableIntegrationIE.tooltip=Wenn an, fügt Simply Jetpacks seine Immersive-Engineering-Jetpacks hinzu.
+
+# en: When enabled, Simply Jetpacks will register its Mekanism Jetpacks.
+config.simplyjetpacks.integration.enableIntegrationMek.tooltip=Wenn an, fügt Simply Jetpacks seine Mekanism-Jetpacks hinzu.
+
+# en: When enabled, Simply Jetpacks will register its Redstone Arsenal Tier5 Jetpack recipes.
+config.simplyjetpacks.integration.enableIntegrationRA.tooltip=Wenn an, fügt Simply Jetpacks seine Rezepte für Jetpacks der Stufe 5 mit Redstone Arsenal hinzu.
+
+# en: When enabled, Simply Jetpacks will register its Redstone Repository Tier5 JetPlate recipes.
+config.simplyjetpacks.integration.enableIntegrationRR.tooltip=Wenn an, fügt Simply Jetpacks seine Rezepte für die Jetplatte der Stufe 5 mit Redstone Repository hinzu.
+
+# en: When enabled, Simply Jetpacks will register Thermal Dynamics items for thruster recipes.
+config.simplyjetpacks.integration.enableIntegrationTD.tooltip=Wenn an, benutzt Simply Jetpacks Gegenstände von Thermal Dynamics in den Rezepten für Triebwerke.
+
+# en: When enabled, Simply Jetpacks will register its Thermal Expansion Jetpacks and Fluxpacks.
+config.simplyjetpacks.integration.enableIntegrationTE.tooltip=Wenn an, fügt Simply Jetpacks seine Thermal-Expansion-Jetpacks und -Fluxpacks hinzu.
+
+# en: When enabled, Simply Jetpacks will register its Vanilla Jetpacks.
+config.simplyjetpacks.integration.enableIntegrationVanilla.tooltip=Wenn an, fügt Simply Jetpacks seine Vanilla-Jetpacks hinzu.
+
+# en: When set to a value between 0-100, changes the energy efficiency bonus of the Enderium Armored Jetplate (Example: 80 uses energy at 80% rate).
+config.simplyjetpacks.integration.gelidEnderiumEnergyUsageBonus.tooltip=Ein Wert von 0-100 ändert, wie sparsam die gepanzerte Enderium-Jetplatte ist (Beispiel: Bei 80 verbraucht sie 80% der Energie).
+
+# en: Turn Integration with other mods on or off. (Note: Integrations for different mods are not explicitly balanced around each other!)
+config.simplyjetpacks.integration.tooltip=Schaltet die Einbindung anderer Mods ein oder aus. (Hinweis: Die Einbindungen verschiedener Mods sind nicht aufeinander abgestimmt!)
+
+# en: When enabled, Simply Jetpacks will register some crafting components from Redstone Arsenal to make the Flux-Infused JetPlate craftable if Redstone Arsenal is not installed.
+config.simplyjetpacks.items.addRAItemsIfNotInstalled.tooltip=Wenn an, fügt Simply Jetpacks einige Bauteile von Redstone Arsenal hinzu, damit sich die Fluxdurchdrungene Jetplatte auch ohne Redstone Arsenal herstellen lässt.
+
+# en: When enabled, you will get several advancements when joining a world for the first time.
+config.simplyjetpacks.misc.joinAdvancements.tooltip=Wenn an, bekommst du beim ersten Betreten einer Welt mehrere Fortschritte.
+
+# en: The vertical acceleration of this Jetpack when flying, every tick, this amount of vertical speed will be added until maximum speed is reached.
+config.simplyjetpacks.tuning.accelVertical.tooltip=Die senkrechte Beschleunigung dieses Jetpacks beim Fliegen. So viel senkrechtes Tempo kommt in jedem Tick dazu, bis das Höchsttempo erreicht ist.
+
+# en: How much energy is lost from this Jetpack/Fluxpack when the user is hit, if armored.
+config.simplyjetpacks.tuning.armorEnergyPerHit.tooltip=Wie viel Energie dieses gepanzerte Jetpack oder Fluxpack verliert, wenn der Träger getroffen wird.
+
+# en: How well this Jetpack/Fluxpack can protect the user from damage, if armored. The higher the value, the stronger the armor will be.
+config.simplyjetpacks.tuning.armorReduction.tooltip=Wie gut dieses gepanzerte Jetpack oder Fluxpack vor Schaden schützt. Je höher der Wert, desto stärker die Rüstung.
+
+# en: When enabled, this Jetpack will be able to activate Charger Mode.
+config.simplyjetpacks.tuning.chargerMode.tooltip=Wenn an, hat dieses Jetpack einen Lademodus.
+
+# en: When enabled, this Jetpack will be able to activate Hover Mode automatically when the wearer is about to die from a fall.
+config.simplyjetpacks.tuning.emergencyHoverMode.tooltip=Wenn an, schaltet dieses Jetpack von selbst auf Schweben, wenn der Träger gleich an einem Sturz sterben würde.
+
+# en: The enchantability of this Jetpack/Fluxpack. If set to 0, no enchantments can be applied.
+config.simplyjetpacks.tuning.enchantability.tooltip=Wie gut sich dieses Jetpack oder Fluxpack verzaubern lässt. Bei 0 sind keine Verzauberungen möglich.
+
+# en: The maximum amount of energy that this pack can hold.
+config.simplyjetpacks.tuning.energyCapacity.tooltip=Wie viel Energie dieses Gerät höchstens speichert.
+
+# en: The amount of energy that can be inserted into this Jetpack/Fluxpack per tick from external sources.
+config.simplyjetpacks.tuning.energyPerTickIn.tooltip=Wie viel Energie je Tick von außen in dieses Jetpack oder Fluxpack fließen kann.
+
+# en: The amount of energy that can be extracted from this Jetpack/Fluxpack per tick by external sources. Also determines how quickly Jetpacks/Fluxpacks can charge other items.
+config.simplyjetpacks.tuning.energyPerTickOut.tooltip=Wie viel Energie je Tick aus diesem Jetpack oder Fluxpack nach außen fließen kann. Davon hängt auch ab, wie schnell es andere Gegenstände lädt.
+
+# en: The amount of energy that this Jetpack/Fluxpack uses every tick, when being used.
+config.simplyjetpacks.tuning.energyUsage.tooltip=Wie viel Energie dieses Jetpack oder Fluxpack beim Benutzen in jedem Tick verbraucht.
+
+# en: The speed of this Jetpack when flying sideways. This is mostly noticeable in Hover Mode.
+config.simplyjetpacks.tuning.speedSideways.tooltip=Wie schnell dieses Jetpack seitwärts fliegt. Das merkt man vor allem beim Schweben.
+
+# en: The maximum vertical speed of this Jetpack when flying.
+config.simplyjetpacks.tuning.speedVertical.tooltip=Wie schnell dieses Jetpack beim Fliegen höchstens steigt.
+
+# en: The maximum vertical speed of this Jetpack when flying in Hover Mode.
+config.simplyjetpacks.tuning.speedVerticalHover.tooltip=Wie schnell dieses Jetpack beim Schweben höchstens steigt.
+
+# en: The maximum vertical speed of this Jetpack when slowly descending in Hover Mode.
+config.simplyjetpacks.tuning.speedVerticalHoverSlow.tooltip=Wie schnell dieses Jetpack beim langsamen Sinken im Schwebemodus höchstens sinkt.
+
+# en: How much more energy this Jetpack will use when sprinting. Setting this to 1.0 will make sprinting have no effect on energy usage.
+config.simplyjetpacks.tuning.sprintEnergyModifier.tooltip=Wie viel mehr Energie dieses Jetpack beim Sprinten verbraucht. Bei 1.0 ändert Sprinten nichts am Verbrauch.
+
+# en: How much faster this Jetpack will fly forward when sprinting. Setting this to 1.0 will make sprinting have no effect apart from the added speed from vanilla.
+config.simplyjetpacks.tuning.sprintSpeedModifier.tooltip=Wie viel schneller dieses Jetpack beim Sprinten vorwärts fliegt. Bei 1.0 wirkt nur das normale Tempo des Sprintens.
+
+# en: %1$s ran out of energy and hit the ground to hard
+death.fall.jetpack_no_energy.player=%1$s ging die Energie aus und schlug zu hart auf
+
+# en: %1$s did not enable hover and hit the ground to hard
+death.fall.jetpack_no_hover.player=%1$s hatte das Schweben nicht eingeschaltet und schlug zu hart auf
+
+# en: Makes a Flux-Infused JetPlate look like an Enderium Flux armor piece.
+tooltip.simplyjetpacks.enderium_upgrade.description.1=Lässt eine Fluxdurchdrungene Jetplatte aussehen wie

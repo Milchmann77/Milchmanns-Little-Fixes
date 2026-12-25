@@ -1,0 +1,52 @@
+# bspkrscore ([1.12]bspkrsCore-universal-7.6.0.1.jar)
+
+# en: Allow Debug Output
+bspkrs.configgui.allowDebugOutput=Tillat feilsøkingsutskrift
+
+# en: No tooltip defined.
+bspkrs.configgui.allowDebugOutput.tooltip=Ikke noe verktøytips er definert.
+
+# en: Allow Update Check
+bspkrs.configgui.allowUpdateCheck=Tillat oppdateringssjekk
+
+# en: Apply globally
+bspkrs.configgui.applyGlobally=Bruk overalt
+
+# en: Apply Undo Changes or Reset to Default globally.
+bspkrs.configgui.applyGlobally.tooltip=Bruk angring eller tilbakestilling til standard overalt.
+
+# en: Generate UniqueNames.txt file
+bspkrs.configgui.generateUniqueNamesFile=Lag filen UniqueNames.txt
+
+# en: Show Mobs on Main Menu
+bspkrs.configgui.showMainMenuMobs=Vis skapninger i hovedmenyen
+
+# en: Update Check Timeout (ms)
+bspkrs.configgui.updateTimeoutMilliseconds=Tidsgrense for oppdateringssjekk (ms)
+
+# en: The timeout in milliseconds for the version update check.
+bspkrs.configgui.updateTimeoutMilliseconds.tooltip=Tidsgrensen i millisekunder for sjekken av nye versjoner.
+
+# en: An error occurred when the version check was performed for mod %s.
+bspkrs.modversionchecker.error=Det oppsto en feil under versjonssjekken for modden %s.
+
+# en: Invalid Mod ID specified for version check.
+bspkrs.modversionchecker.invalidmodid=Ugyldig mod-ID oppgitt for versjonssjekken.
+
+# en: Mod %s is up to date.
+bspkrs.modversionchecker.uptodate=Modden %s er oppdatert.
+
+# en: bs version <modid>
+commands.bs.usage=bs version <modid>
+
+# en: Set to true to allow checking for updates for ALL of my mods, false to disable.
+bspkrs.configgui.allowUpdateCheck.tooltip=Sett til true for å tillate oppdateringssjekk for ALLE modene mine, false for å slå av.
+
+# en: Set to true to show your logged-in player and a random mob on the main menu, false to disable.
+bspkrs.configgui.showMainMenuMobs.tooltip=Sett til true for å vise spilleren din og en tilfeldig skapning i hovedmenyen, false for å slå av.
+
+# en: Version checking is disabled in bspkrsCore.cfg. Set allowUpdateCheck=true to use this command.
+commands.bs.disabled=Versjonssjekken er slått av i bspkrsCore.cfg. Sett allowUpdateCheck=true for å bruke denne kommandoen.
+
+# en: When true a file called UniqueNames.txt will be generated in the config folder for convenience. The names found in the file are the string representation of blocks and items in Minecraft. Mods such as Treecapitator and StartingInventory use them in their config files since IDs are gone.
+bspkrs.configgui.generateUniqueNamesFile.tooltip=Når dette er på, lages en fil kalt UniqueNames.txt i oppsettsmappen for enkelhets skyld. Navnene i filen er tekstnavnene på blokker og gjenstander i Minecraft. Modder som Treecapitator og StartingInventory bruker dem i oppsettsfilene sine, siden ID-ene er borte.

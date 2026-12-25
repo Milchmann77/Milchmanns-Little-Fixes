@@ -1,0 +1,106 @@
+# eplus (EnchantingPlus-1.12.2-5.0.179.jar)
+
+# en: The boomerang will harvest crops.
+enchantment.extrautils2.xu.boomereaperang=Bumerangen høster avlinger.
+
+# en: Cost: %d
+eplus.info.costxp=Pris: %d
+
+# en: EXP: ∞
+eplus.info.infinity=EXP: ∞
+
+# en: EXP: %d
+eplus.info.playerxp=EXP: %d
+
+# en: Discount: %.2f
+eplus.info.power=Rabatt: %.2f
+
+# en: It may be your birthday.
+eplus.info.tip.birthday=Kanskje du har bursdag.
+
+# en: Bonus Tip: 
+eplus.info.tip.bonus=Bonustips: 
+
+# en: You can place bookshelves around to reduce the cost of enchantments.
+eplus.info.tip.books=Du kan sette bokhyller rundt for å gjøre fortryllelser billigere.
+
+# en: Hold %s over the enchantment slider for a description.
+eplus.info.tip.description=Hold %s over glidebryteren til fortryllelsen for en beskrivelse.
+
+# en: Tip: 
+eplus.info.tip.prefix=Tips: 
+
+# en: The advanced table will store it's inventory like a chest.
+eplus.info.tip.storage=Det avanserte bordet beholder innholdet sitt, akkurat som en kiste.
+
+# en: Treasure enchantments require a floor of prescious materials, and daylight.
+eplus.info.tip.treasure=Skattefortryllelser krever et gulv av edle materialer og dagslys.
+
+# en: No enchantments are available for this item.
+gui.eplus.info.noench=Det finnes ingen fortryllelser til denne gjenstanden.
+
+# en: Place an item in to see available enchantments.
+gui.eplus.info.noitem=Legg inn en gjenstand for å se fortryllelsene.
+
+# en: You need more EXP to do this enchantment.
+gui.eplus.info.tooexpensive=Du trenger mer EXP til denne fortryllelsen.
+
+# en: Click to enchant.
+gui.eplus.tooltip.enchant=Klikk for å fortrylle.
+
+# en: No changes have been made.
+gui.eplus.tooltip.nochange=Ingenting er endret.
+
+# en: Enchantments are too expensive!
+gui.eplus.tooltip.tooexpensive=Fortryllelsene er for dyre!
+
+# en: Table Upgrade
+item.eplus.table.upgrade.name=Bordoppgradering
+
+# en: Enchanting Plus
+itemGroup.eplus=Enchanting Plus
+
+# en: Advanced Enchantment Table
+tile.eplus.advanced.table.name=Avansert trolldomsbord
+
+# en: Enchanting Plus Book
+tile.eplus.decorative.book.eplus.name=Enchanting Plus-bok
+
+# en: Metal Book
+tile.eplus.decorative.book.metal.name=Metallbok
+
+# en: Nether Book
+tile.eplus.decorative.book.nether.name=Netherbok
+
+# en: Prismarine Book
+tile.eplus.decorative.book.prismarine.name=Prismarinbok
+
+# en: Tartarite Book
+tile.eplus.decorative.book.tartarite.name=Tartarittbok
+
+# en: Enchanting Book
+tile.eplus.decorative.book.vanilla.name=Fortryllelsesbok
+
+# en: Pale Book
+tile.eplus.decorative.book.white.name=Blek bok
+
+# en: The armor slots on the side are the same as your player inventory.
+eplus.info.tip.armor=Rustningsplassene på siden er de samme som i inventaret ditt.
+
+# en: Curses can only be modified near midnight on nights with a full moon.
+eplus.info.tip.curse=Forbannelser kan bare endres rundt midnatt når det er fullmåne.
+
+# en: Every player has their own inventory in the table. Breaking the table will cause the contents of all the inventories to drop.
+eplus.info.tip.inventory=Hver spiller har sitt eget inventar i bordet. Ødelegges bordet, faller innholdet i alle inventarene ut.
+
+# en: This table can be used to enchant items with specific enchantments that you want.
+jei.eplus.advancedtable=Med dette bordet kan du fortrylle gjenstander med akkurat de fortryllelsene du vil ha.
+
+# en: These books are primarily decorative. They count as bookshelves to enchanting tables. They can also interact with comparators under the right circumstances.
+jei.eplus.decorative=Disse bøkene er mest til pynt. De teller som bokhyller for trolldomsbord. Under de rette forholdene virker de også sammen med sammenlignere.
+
+# en: Upgrades an existing enchanting table to an advanced one. Requires a shift right click on the block.
+jei.eplus.upgrade=Oppgraderer et vanlig trolldomsbord til et avansert. Shift-høyreklikk på blokken.
+
+# en: No description found. Consider ask the author of %s to add one, or contributing one to the Enchanting Plus mod. Localization key is %s
+tooltip.eplus.missing=Fant ingen beskrivelse. Be den som laget %s, om å legge til en, eller bidra med en til Enchanting Plus. Språknøkkelen er %s

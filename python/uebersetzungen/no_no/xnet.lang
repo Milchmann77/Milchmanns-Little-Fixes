@@ -1,0 +1,127 @@
+# xnet (xnet-1.12-1.8.2.jar)
+
+# en: Connector Upgrade Kit
+item.xnet.connector_upgrade.name=Koblingsoppgraderingssett
+
+# en: XNet Manual
+item.xnet.xnet_manual.name=XNet-håndbok
+
+# en: XNet
+itemGroup.XNet=XNet
+
+# en: @fThe base block for automation\n@fin XNet
+message.xnet.controller=@fGrunnblokken for automatisering\n@fi XNet
+
+# en: @fWith this block you can connect\n@fmultiple channels (controllers)
+message.xnet.router=@fMed denne blokken kan du koble\n@fsammen flere kanaler (kontrollere)
+
+# en: <Press Shift>
+message.xnet.shiftmessage=<Trykk Shift>
+
+# en: Advanced Connector
+tile.xnet.advanced_connector.name=Avansert kobling
+
+# en: Advanced Blue Connector
+tile.xnet.advanced_connector_blue.name=Avansert blå kobling
+
+# en: Advanced Green Connector
+tile.xnet.advanced_connector_green.name=Avansert grønn kobling
+
+# en: Advanced Red Connector
+tile.xnet.advanced_connector_red.name=Avansert rød kobling
+
+# en: Advanced Routing Connector (NOT)
+tile.xnet.advanced_connector_routing.name=Avansert ruterkobling (IKKE)
+
+# en: Advanced Yellow Connector
+tile.xnet.advanced_connector_yellow.name=Avansert gul kobling
+
+# en: Antenna
+tile.xnet.antenna.name=Antenne
+
+# en: Antenna Base
+tile.xnet.antenna_base.name=Antennesokkel
+
+# en: Antenna Dish
+tile.xnet.antenna_dish.name=Antenneskål
+
+# en: Connector
+tile.xnet.connector.name=Kobling
+
+# en: Blue Connector
+tile.xnet.connector_blue.name=Blå kobling
+
+# en: Green Connector
+tile.xnet.connector_green.name=Grønn kobling
+
+# en: Red Connector
+tile.xnet.connector_red.name=Rød kobling
+
+# en: Routing Connector
+tile.xnet.connector_routing.name=Ruterkobling
+
+# en: Yellow Connector
+tile.xnet.connector_yellow.name=Gul kobling
+
+# en: Controller
+tile.xnet.controller.name=Kontroller
+
+# en: Facade
+tile.xnet.facade.name=Fasade
+
+# en: Blue Facade
+tile.xnet.facade_blue.name=Blå fasade
+
+# en: Green Facade
+tile.xnet.facade_green.name=Grønn fasade
+
+# en: Red Facade
+tile.xnet.facade_red.name=Rød fasade
+
+# en: Routing Facade
+tile.xnet.facade_routing.name=Ruterfasade
+
+# en: Yellow Facade
+tile.xnet.facade_yellow.name=Gul fasade
+
+# en: Network Cable
+tile.xnet.netcable.name=Nettverkskabel
+
+# en: Blue Network Cable
+tile.xnet.netcable_blue.name=Blå nettverkskabel
+
+# en: Green Network Cable
+tile.xnet.netcable_green.name=Grønn nettverkskabel
+
+# en: Red Network Cable
+tile.xnet.netcable_red.name=Rød nettverkskabel
+
+# en: Routing Network Cable
+tile.xnet.netcable_routing.name=Ruternettverkskabel
+
+# en: Yellow Network Cable
+tile.xnet.netcable_yellow.name=Gul nettverkskabel
+
+# en: Redstone Proxy
+tile.xnet.redstone_proxy.name=Redstone-mellomledd
+
+# en: Redstone Proxy (update)
+tile.xnet.redstone_proxy_upd.name=Redstone-mellomledd (med oppdatering)
+
+# en: Router
+tile.xnet.router.name=Ruter
+
+# en: Wireless Router
+tile.xnet.wireless_router.name=Trådløs ruter
+
+# en: @fPlace one or two antenna's on\n@ftop of an antenna base.\n@6One: range %s (%s rf/t/channel)\n@6Two: range %s (%s rf/t/channel)
+message.xnet.antenna=@fSett en eller to antenner oppå\n@fen antennesokkel.\n@6Én: rekkevidde %s (%s rf/t/kanal)\n@6To: rekkevidde %s (%s rf/t/kanal)
+
+# en: @fAn antenna base has to be placed\n@fon top of a wireless router
+message.xnet.antenna_base=@fEn antennesokkel må stå\n@foppå en trådløs ruter
+
+# en: @fAn antenna dish has to be placed\n@fon top of an antenna base and\n@fallows very extreme wireless range\n@6(%s rf/t/channel)
+message.xnet.antenna_dish=@fEn antenneskål må stå\n@foppå en antennesokkel og\n@fgir svært lang trådløs rekkevidde\n@6(%s rf/t/kanal)
+
+# en: @fWith this block you can connect\n@fmultiple channels remotely\n@fConnect this to a normal router\n@fusing a router cable\n@6This needs an antenna!
+message.xnet.wireless_router=@fMed denne blokken kan du koble sammen\n@fflere kanaler på avstand\n@fKoble den til en vanlig ruter\n@fmed en ruterkabel\n@6Den trenger en antenne!

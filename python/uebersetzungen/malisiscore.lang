@@ -14,3 +14,9 @@ malisiscore.config.sortTileEntities=Sortierung der Blockobjekte aktivieren
 
 # en: Configuration
 malisiscore.config.title=Konfiguration
+
+# en: Use /malisis <config|version> [modid] to display the current version or the configuration GUI for the mod.
+malisiscore.commands.usage=Verwendung: /malisis <config|version> [modid] zeigt die aktuelle Version oder öffnet die Einstellungen des Mods.
+
+# en: Enable this option to sort Tile Entities before rendering.\r\nThis will fix transparency issues where some Tile Entities are not displayed correctly when behind another one.\r\nCan affect performances.
+malisiscore.config.sortTileEntities.comment=Sortiert Block-Entities vor dem Darstellen.\r\nDas behebt Fehler mit der Durchsichtigkeit, wenn Block-Entities hinter anderen nicht richtig angezeigt werden.\r\nKann Leistung kosten.

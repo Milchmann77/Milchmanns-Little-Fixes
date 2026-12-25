@@ -92,3 +92,48 @@ sleepingoverhaul.config.TimelapseMode.rate=Max. TPS im Zeitraffer
 
 # en: Configure the Timelapse sleep function.
 sleepingoverhaul.config.TimelapseMode.tooltip=Zeitraffer beim Schlafen einstellen.
+
+# en: If false, the clock will not be displayed when a player lies in bed.
+sleepingoverhaul.config.ClientSettings.showClockInBed.tooltip=Bei „false“ ist keine Uhr zu sehen, wenn ein Spieler im Bett liegt.
+
+# en: If true, manual night start time will be used instead of vanilla skylight check.
+sleepingoverhaul.config.CustomNightDetection.customStartEnabled.tooltip=Bei „true“ zählt der eingestellte Nachtbeginn statt der Helligkeitsprüfung von Vanilla.
+
+# en: Specify the tick time that night starts and sleeping is allowed.\nDefault value of 13000 is about 7pm. Refer to 'Day-night_cycle' on Gamepedia wiki for more info and conversion rates/tables.
+sleepingoverhaul.config.CustomNightDetection.customStartValue.tooltip=Die Tageszeit in Ticks, zu der die Nacht beginnt und man schlafen darf.\nDer Standardwert 13000 entspricht etwa 19 Uhr. Mehr dazu und Umrechnungstabellen stehen im Gamepedia-Wiki unter „Day-night_cycle“.
+
+# en: If true, players can sleep during the day and will NOT be automatically woken-up either.
+sleepingoverhaul.config.Restrictions.allowSleepDuringDay.tooltip=Bei „true“ können Spieler auch am Tag schlafen und werden dann NICHT von selbst geweckt.
+
+# en: Horizontal radius to scan for hostile mobs. Set to 0 to disable safety check completely.
+sleepingoverhaul.config.Restrictions.safetyCheckXZ.tooltip=Waagrechter Umkreis, in dem nach feindlichen Kreaturen gesucht wird. 0 schaltet die Prüfung ganz ab.
+
+# en: Vertical distance to scan for hostile mobs (both up and down). Set to 0 to disable safety check completely.
+sleepingoverhaul.config.Restrictions.safetyCheckY.tooltip=Senkrechter Abstand (nach oben und unten), in dem nach feindlichen Kreaturen gesucht wird. 0 schaltet die Prüfung ganz ab.
+
+# en: REQUIRES CMC. If true, unlocks sleeping ability in any dimension (e.g. Nether).\nNote #1: Respawn point will not be reset, you always respawn in overworld.\nNote #2: Other dimensions have their own idea about night-time, e.g. Nether is always night.
+sleepingoverhaul.config.Restrictions.sleepAnywhere.tooltip=BENÖTIGT CMC. Bei „true“ kann man in jeder Dimension schlafen (zum Beispiel im Nether).\nHinweis 1: Der Einstiegspunkt ändert sich nicht, du kommst immer in der Oberwelt zurück.\nHinweis 2: Andere Dimensionen haben ihre eigene Vorstellung von Nacht, im Nether ist zum Beispiel immer Nacht.
+
+# en: The action to perform once actionTimeout has elapsed (assuming the sleeping player percentage has been maintained).\n    NONE: Take no action, just show the reminder.\n    TIMELAPSE_ANYWAY: Continue with Timelapse - awake players have to deal with the server tickrate being sped-up.\n    CMC_KICK_AWAKE: Requires CMC (otherwise skip-to-day will occur after kick). Kick awake players, then continue with Timelapse.\n    SKIP_TO_DAY: Skip to the next day (fallback to vanilla Minecraft behavior).
+sleepingoverhaul.config.SleepVote.action.tooltip=Was geschieht, sobald actionTimeout abgelaufen ist (sofern bis dahin genug Spieler schlafen).\n    NONE: Nichts, nur die Erinnerung anzeigen.\n    TIMELAPSE_ANYWAY: Mit dem Zeitraffer weitermachen – wer wach ist, muss mit der schnelleren Tickrate leben.\n    CMC_KICK_AWAKE: Benötigt CMC (sonst wird nach dem Rauswurf zum nächsten Tag gesprungen). Wache Spieler hinauswerfen, dann mit dem Zeitraffer weitermachen.\n    SKIP_TO_DAY: Zum nächsten Tag springen (wie in Vanilla).
+
+# en: Once the percentage of sleeping players is reached, wait this many seconds before performing the configured vote action.\nNote that if the sleeping player percentage drops below the configured minimum, the timeout action is cancelled.
+sleepingoverhaul.config.SleepVote.actionTimeout.tooltip=Schlafen genug Spieler, wird so viele Sekunden gewartet, bevor die eingestellte Aktion ausgeführt wird.\nSinkt der Anteil der Schlafenden vorher unter das eingestellte Minimum, wird sie abgebrochen.
+
+# en: Text to display to players when an active or pending vote action is cancelled for whatever reason.\n(COUNT) will be replaced with (e.g.) '2/3' to display currently-sleeping/total players.
+sleepingoverhaul.config.SleepVote.cancelledText.tooltip=Dieser Text erscheint, wenn eine laufende oder geplante Aktion aus irgendeinem Grund abgebrochen wird.\n(COUNT) wird durch (zum Beispiel) '2/3' ersetzt: schlafende Spieler/alle Spieler.
+
+# en: Text to display to players (The 'Reason' on the Disconnected screen) when they're kicked as the result of a vote. Note that due to a Minecraft bug, sometimes a generic reason may still show instead.
+sleepingoverhaul.config.SleepVote.kickedText.tooltip=Diesen Text (den Grund auf dem Bildschirm „Verbindung getrennt“) sehen Spieler, die durch eine Abstimmung hinausgeworfen werden. Wegen eines Fehlers in Minecraft erscheint manchmal trotzdem nur ein allgemeiner Grund.
+
+# en: Minimum percent of players required before sleep vote reminders (and actions, if any) can occur.
+sleepingoverhaul.config.SleepVote.percent.tooltip=So viel Prozent der Spieler müssen mindestens schlafen, damit Erinnerungen (und gegebenenfalls Aktionen) kommen.
+
+# en: Text that will be periodically displayed to other players when the configured percent has been reached.\n(COUNT) will be replaced with (e.g.) '2/3' to display currently-sleeping/total players.\n(COUNT) will be replaced with remaining time before sleep action is performed.
+sleepingoverhaul.config.SleepVote.reminderText.tooltip=Dieser Text erscheint in Abständen bei den übrigen Spielern, sobald genug Spieler schlafen.\n(COUNT) wird durch (zum Beispiel) '2/3' ersetzt: schlafende Spieler/alle Spieler.\n(COUNT) wird durch die Zeit ersetzt, die bis zur Aktion bleibt.
+
+# en: How many seconds at a time to display a reminder to players.
+sleepingoverhaul.config.SleepVote.reminderTextDisplayTime.tooltip=Wie viele Sekunden lang eine Erinnerung jeweils zu sehen ist.
+
+# en: Maximum tickrate for Timelapse.\nNote that Tickrate Changer will throttle back tickrate as necessary to avoid total CPU saturation.
+sleepingoverhaul.config.TimelapseMode.rate.tooltip=Höchste Tickrate beim Zeitraffer.\nTickrate Changer drosselt sie bei Bedarf, damit der Prozessor nicht völlig ausgelastet wird.

@@ -1,0 +1,1711 @@
+# galaxyspace (GalaxySpace-1.12.2-2.0.19.jar)
+
+# en: Back
+book.button.back.name=Tilbake
+
+# en: Blocks
+book.category.blocks.name=Blokker
+
+# en: Celestial bodies
+book.category.bodies.name=Himmellegemer
+
+# en: General
+book.category.general.name=Generelt
+
+# en: Items
+book.category.items.name=Gjenstander
+
+# en: Mechanics
+book.category.mechanics.name=Mekanikker
+
+# en: About Galaxy Space
+book.page.about_addon.name=Om Galaxy Space
+
+# en: Actual Update
+book.page.actual_update.name=Nåværende oppdatering
+
+# en: Atmosphere Pressure
+book.page.atmosphere_pressure.name=Atmosfærisk trykk
+
+# en: Solar Radiation
+book.page.solar_radiation.name=Solstråling
+
+# en: Planet's ring, consisting of many tiny stones.
+book.page.solarsystem.barnards.barnarda_b1=Planetens ring, som består av mange bitte små steiner.
+
+# en: Barnarda C1 - Frozen moon. It's too cold for humans.
+book.page.solarsystem.barnards.barnarda_c1=Barnarda C1 – Frossen måne. Det er for kaldt for mennesker.
+
+# en: Barnarda C2 - Undiscovered moon.
+book.page.solarsystem.barnards.barnarda_c2=Barnarda C2 – Uoppdaget måne.
+
+# en: Barnarda E - Distant gas giant.
+book.page.solarsystem.barnards.barnarda_e=Barnarda E – Fjern gasskjempe.
+
+# en: Callisto - The farthest moon of Jupiter.
+book.page.solarsystem.sol.callisto=Callisto – Den fjerneste månen til Jupiter.
+
+# en: Jupiter - Gas giant with many moons that can be explored.
+book.page.solarsystem.sol.jupiter=Jupiter – Gasskjempe med mange måner å utforske.
+
+# en: !c_yBarnarda A - Orange dwarf. !c_wA star close to the sun.
+book.page.star.barnarda_a.desc=!c_yBarnarda A – Oransje dverg. !c_wEn stjerne nær solen.
+
+# en: !c_ySol - Yellow dwarf. !c_wHumanity's home star.
+book.page.star.sol.desc=!c_ySol – Gul dverg. !c_wMenneskehetens hjemstjerne.
+
+# en: Temperature
+book.page.temp_on_planet.name=Temperatur
+
+# en: Astro Wolf
+entity.astro_wolf.name=Astroulv
+
+# en: Evolved Blaze Boss
+entity.evolved_boss_blaze.name=Utviklet flammeskrømtboss
+
+# en: Evolved Ghast Boss
+entity.evolved_boss_ghast.name=Utviklet geistboss
+
+# en: Evolved Ice Blaze
+entity.evolved_coldblaze.name=Utviklet isskrømt
+
+# en: Tier 4 Rocket
+entity.rocket_tier_4.name=Rakett nivå 4
+
+# en: Tier 5 Rocket
+entity.rocket_tier_5.name=Rakett nivå 5
+
+# en: Tier 6 Rocket
+entity.rocket_tier_6.name=Rakett nivå 6
+
+# en: Ethane
+fluid.ethane=Etan
+
+# en: Helium-3
+fluid.helium3=Helium-3
+
+# en: Liquid Helium-Hydrogen
+fluid.heliumhydrogen=Flytende helium-hydrogen
+
+# en: Liquid Ethane-Methane
+fluid.liquidethanemethane=Flytende etan-metan
+
+# en: Nature Gas
+fluid.naturegas=Naturgass
+
+# en: Available version:
+gs.success.name=Tilgjengelig versjon:
+
+# en: New version available!
+gs.update.available=Ny versjon tilgjengelig!
+
+# en: Changelog
+gs.update.changelog=Endringslogg
+
+# en: Download
+gs.update.download=Last ned
+
+# en: Stored Animal:
+gui.animal_cage_stored.desc=Oppbevart dyr:
+
+# en: Place the Atmospheric Value to make the mechanism work.
+gui.atmospheric_value_work.desc=Sett inn atmosfæreventilen for å få mekanismen til å virke.
+
+# en: Attached:
+gui.attached.desc=Festet:
+
+# en: Available modules:
+gui.available_modules.desc=Tilgjengelige moduler:
+
+# en: It seems that this item works similarly to bone meal.
+gui.bonemeal.desc=Denne gjenstanden ser ut til å virke omtrent som beinmel.
+
+# en: Charge:
+gui.charge=Ladning:
+
+# en: Enabled
+gui.enabled.desc=På
+
+# en: Collects gases in the canisters located in the inventory.
+gui.gas_extractor.desc=Samler gasser i beholderne som ligger i inventaret.
+
+# en: With module "Stabilization" installed
+gui.gravitation_module_stabilisation_1.desc=Med modulen «Stabilisering» installert
+
+# en: it will stabilize atmospheric pressure.
+gui.gravitation_module_stabilisation_2.desc=stabiliserer den det atmosfæriske trykket.
+
+# en: Working area:
+gui.gravity.radius.name=Arbeidsområde:
+
+# en: Atm. pressure shield is currently active.
+gui.message.active_pressure_shield.name=Skjoldet mot atmosfærisk trykk er aktivt.
+
+# en: Can be found in dungeons.
+gui.message.can_find_in_dungeon=Finnes i fangehull.
+
+# en: Can't place here.
+gui.message.cant_place=Kan ikke plasseres her.
+
+# en: Show border
+gui.message.effect_visible.name=Vis kant
+
+# en: Emergency teleport successfully used. Coordinates:
+gui.message.emergency_teleport=Nødteleporten virket. Koordinater:
+
+# en: Engine Type:
+gui.message.engine_type.name=Motortype:
+
+# en: Incompatible with:
+gui.message.forrbiden_modules.name=Passer ikke sammen med:
+
+# en: Helium-3
+gui.message.helium.name=Helium-3
+
+# en: Invalid teleport configuration or no energy.
+gui.message.invalid_teleport_conf=Ugyldig teleportoppsett eller ingen energi.
+
+# en: Lava
+gui.message.lava.name=Lava
+
+# en: Can only place on Advanced Landing Pad.
+gui.message.need_advanced_lp.desc=Kan bare plasseres på en avansert landingsplate.
+
+# en: Oxygen is required to perform this action.
+gui.message.needoxygen=Du trenger oksygen for å gjøre dette.
+
+# en: Thermal control are required to perform this action.
+gui.message.needthermal=Du trenger varmekontroll for å gjøre dette.
+
+# en: You don't have solar radiation! It's a good thing!
+gui.message.noradiation=Du har ingen solstråling! Det er bra!
+
+# en: Your shield controller broke!
+gui.message.now_noshield=Skjoldkontrollen din gikk i stykker!
+
+# en: Water
+gui.message.water.name=Vann
+
+# en: Active module
+gui.module.active=Aktiv modul
+
+# en: Available modules:
+gui.module.available_modules=Tilgjengelige moduler:
+
+# en: Can install modules in Modification Table.
+gui.module.caninstall=Moduler installeres i modifikasjonsbordet.
+
+# en: Rocket Module
+gui.module.desc=Rakettmodul
+
+# en: Empty slot. Place item in slot.
+gui.module.empty_slot=Tom plass. Legg en gjenstand her.
+
+# en: Advanced Battery
+gui.module.energy=Avansert batteri
+
+# en: Doubles the maximum energy supply limit.
+gui.module.energy.desc=Dobler hvor mye energi den rommer.
+
+# en: Gravity Force
+gui.module.gravity=Tyngdekraft
+
+# en: Electric Jetpack
+gui.module.jetpack=Elektrisk jetpack
+
+# en: High Jump
+gui.module.jump=Høyt hopp
+
+# en: List of modules:
+gui.module.list=Liste over moduler:
+
+# en: Night Vision
+gui.module.nightvision=Nattsyn
+
+# en: Passive module
+gui.module.passive=Passiv modul
+
+# en: Protection
+gui.module.protection=Beskyttelse
+
+# en: Cobalt inserts in the suit give you extra protection against damage.
+gui.module.protection.desc=Koboltinnleggene i drakten gir deg ekstra beskyttelse mot skade.
+
+# en: Sensor Glasses
+gui.module.sensor=Sensorbriller
+
+# en: Adds Sensor Glasses to helmet. Displays nearby ores and monsters.
+gui.module.sensor.desc=Gir hjelmen sensorbriller. Viser malmer og monstre i nærheten.
+
+# en: Speed Boosters
+gui.module.speed=Fartsforsterkere
+
+# en: Bigger Step
+gui.module.stepassist=Større skritt
+
+# en: Sublight Engine
+gui.module.sublight_engine=Underlysmotor
+
+# en: Next generation spacecraft engine. Allows space travel between Solar Systems.
+gui.module.sublight_engine.desc=Neste generasjons romskipsmotor. Gjør det mulig å reise mellom solsystemer.
+
+# en: Water Breathing
+gui.module.water_breathing=Vannpusting
+
+# en: Slot for the module "Expander". Increases the range of the magnetic field.
+gui.module_expander.desc=Plass for modulen «Utvider». Øker rekkevidden til magnetfeltet.
+
+# en: Not attached
+gui.not_attached.desc=Ikke festet
+
+# en: With module "Stabilization" the shield
+gui.planet_shield_stability_1.desc=Med modulen «Stabilisering» samler
+
+# en: will collect meteorite fragments in this slot.
+gui.planet_shield_stability_2.desc=skjoldet meteorittbiter i denne plassen.
+
+# en: Rotor slot, place rotor here.
+gui.rotor_slot_desc.0=Rotorplass, legg rotoren her.
+
+# en: The better the rotor, the more energy it generates.
+gui.rotor_slot_desc.1=Jo bedre rotor, desto mer energi lager den.
+
+# en: Contains basic rocket schematics. Use Right Click to open it.
+gui.schematic_box.desc=Inneholder grunnleggende byggetegninger for raketter. Høyreklikk for å åpne.
+
+# en: Oxygen EPP Tank
+gui.schematic_oxtanks.desc=Oksygentank (EPP)
+
+# en: Heavy spacesuit provides protection from solar radiation and stabilizes atmospheric pressure.
+gui.spacesuit.desc.heavy=En tung romdrakt beskytter mot solstråling og stabiliserer det atmosfæriske trykket.
+
+# en: Light spacesuit provides protection from solar radiation.
+gui.spacesuit.desc.light=En lett romdrakt beskytter mot solstråling.
+
+# en: Space suit type:
+gui.spacesuit.type=Type romdrakt:
+
+# en: Light
+gui.spacesuit.type.1=Lett
+
+# en: Heavy
+gui.spacesuit.type.2=Tung
+
+# en: Energy store is full!
+gui.status.energy_storage_is_full.name=Energilageret er fullt!
+
+# en: Heat
+gui.status.heat.name=Varme
+
+# en: No Fuel
+gui.status.nofuelgenerator.name=Ikke noe drivstoff
+
+# en: No Lava
+gui.status.nolava.name=Ingen lava
+
+# en: No Water
+gui.status.nowater.name=Ikke noe vann
+
+# en: No Wind
+gui.status.nowind.name=Ingen vind
+
+# en: Wind
+gui.status.wind.name=Vind
+
+# en: Passively generates oxygen
+gui.tank.passive_oxygen_regen.desc1=Lager oksygen passivt
+
+# en: if the player is in oxygen filled area (bubble, sealed room).
+gui.tank.passive_oxygen_regen.desc2=hvis spilleren er i et område fylt med oksygen (boble, forseglet rom).
+
+# en: Provides protection against atmospheric corrosion, but degrades over time.
+gui.temp_shield_control.desc=Beskytter mot atmosfærisk korrosjon, men slites over tid.
+
+# en: Tier 1
+gui.tier1.desc=Nivå 1
+
+# en: Tier 2
+gui.tier2.desc=Nivå 2
+
+# en: Tier 3
+gui.tier3.desc=Nivå 3
+
+# en: Tier 4
+gui.tier4.desc=Nivå 4
+
+# en: Tier 5
+gui.tier5.desc=Nivå 5
+
+# en: Tier 6
+gui.tier6.desc=Nivå 6
+
+# en: Advanced Battery
+item.advanced_battery.name=Avansert batteri
+
+# en: Advanced Emergency Kit
+item.advanced_emergency_kit.name=Avansert nødsett
+
+# en: Animal Cage
+item.animal_cage.name=Dyrebur
+
+# en: Antiradiation Tablets
+item.antiradiation_tablets.name=Tabletter mot stråling
+
+# en: [WIP] Black Hole Engine
+item.blackhole_engine.name=[UNDER ARBEID] Svart hull-motor
+
+# en: Blank Schematic
+item.blank_schematic.name=Tom byggetegning
+
+# en: Carbon Fan
+item.carbon_fan.name=Karbonvifte
+
+# en: Cobalt Axe
+item.cobalt_axe.name=Koboltøks
+
+# en: Cobalt Boots
+item.cobalt_boots.name=Koboltstøvler
+
+# en: Cobalt Chestplate
+item.cobalt_chest.name=Koboltbrystplate
+
+# en: Cobalt Helmet
+item.cobalt_helmet.name=Kobolthjelm
+
+# en: Cobalt Hoe
+item.cobalt_hoe.name=Koboltgrev
+
+# en: Cobalt Leggings
+item.cobalt_legs.name=Koboltbenplater
+
+# en: Cobalt Pickaxe
+item.cobalt_pickaxe.name=Kobolthakke
+
+# en: Cobalt Spade
+item.cobalt_spade.name=Koboltspade
+
+# en: Cobalt Sword
+item.cobalt_sword.name=Koboltsverd
+
+# en: Cobalt Ingot
+item.cobaltum_ingot.name=Koboltbarre
+
+# en: Cobalt Nugget
+item.cobaltum_nugget.name=Koboltklump
+
+# en: Colonist's Kit
+item.colonist_kit.name=Kolonistsett
+
+# en: Compressed Coal
+item.compressed_coal.name=Komprimert kull
+
+# en: Compressed Cobalt
+item.compressed_cobaltum.name=Komprimert kobolt
+
+# en: Compressed Magnesium
+item.compressed_magnesium.name=Komprimert magnesium
+
+# en: Compressed Nickel
+item.compressed_nickel.name=Komprimert nikkel
+
+# en: Compressed "SDHC-120" Alloy
+item.compressed_sdhd120.name=Komprimert «SDHC-120»-legering
+
+# en: Dolomite Crystal
+item.dolomite_crystal.name=Dolomittkrystall
+
+# en: Dolomite Meal
+item.dolomite_meal.name=Dolomittmel
+
+# en: Dry Ice Shard
+item.dry_ice_crystal.name=Tørrisskår
+
+# en: Dungeon Key
+item.dungeon_keys.name=Fangehullsnøkkel
+
+# en: Ethane-Methane Canister
+item.em_canister.name=Beholder med etan-metan
+
+# en: Portable Emergency Teleport
+item.emergency_portable_teleport.name=Bærbar nødteleport
+
+# en: Empty Plasma Cell
+item.empty_plasma_cell.name=Tom plasmacelle
+
+# en: Ethane Canister
+item.ethane_canister.name=Beholder med etan
+
+# en: Extra Battery
+item.extra_battery.name=Ekstra batteri
+
+# en: Filled Plasma Cell
+item.filled_plasma_cell.name=Fylt plasmacelle
+
+# en: Gas Extractor
+item.gas_extractor.name=Gassutvinner
+
+# en: Geological Scanner
+item.geo_scanner.name=Geologisk skanner
+
+# en: [WIP] Info-Pad
+item.guide_book.name=[UNDER ARBEID] Info-pad
+
+# en: Heavy Duty Plate
+item.hdp.name=Kraftig plate
+
+# en: Helium-3 Canister
+item.helium_canister.name=Beholder med helium-3
+
+# en: Hematite
+item.hematite.name=Hematitt
+
+# en: Helium-Hydrogen Canister
+item.hh_canister.name=Beholder med helium-hydrogen
+
+# en: Hydrogen Canister
+item.hydrogen_canister.name=Beholder med hydrogen
+
+# en: Hydrogen Ice Shard
+item.hydrogen_ice_crystal.name=Hydrogenisskår
+
+# en: Ice Bucket
+item.ice_bucket.name=Bøtte med is
+
+# en: Ion Engine
+item.ion_engine.name=Ionemotor
+
+# en: Iron Fan
+item.iron_fan.name=Jernvifte
+
+# en: Electric Jetpack
+item.jetpack.name=Elektrisk jetpack
+
+# en: Rocket License
+item.license_t4.name=Rakettsertifikat
+
+# en: Rocket License
+item.license_t5.name=Rakettsertifikat
+
+# en: Rocket License
+item.license_t6.name=Rakettsertifikat
+
+# en: Magnesium Ingot
+item.magnesium_ingot.name=Magnesiumsbarre
+
+# en: Magnesium Nugget
+item.magnesium_nugget.name=Magnesiumsklump
+
+# en: Meteoric Iron Fragments
+item.meteoric_iron_fragments.name=Meteorjernfragmenter
+
+# en: Methane Ice Shard
+item.methane_ice_crystal.name=Metanisskår
+
+# en: Modern Battery
+item.modern_battery.name=Moderne batteri
+
+# en: Blank Module
+item.module_base.name=Tom modul
+
+# en: Module "Electrolyser"
+item.module_electrolyse.name=Modulen «Elektrolysør»
+
+# en: Module "Energy"
+item.module_energy.name=Modulen «Energi»
+
+# en: Module "Expander"
+item.module_expander.name=Modulen «Utvider»
+
+# en: Tier 1 Lander
+item.module_lander_1.name=Landingsfartøy nivå 1
+
+# en: Tier 2 Lander
+item.module_lander_2.name=Landingsfartøy nivå 2
+
+# en: Tier 3 Lander
+item.module_lander_3.name=Landingsfartøy nivå 3
+
+# en: Small Fuel Canister
+item.module_small_fuelcanister.name=Liten drivstoffbeholder
+
+# en: Blank Fuel Tank
+item.module_smallcanister.name=Tom drivstofftank
+
+# en: Module "Speed"
+item.module_speed.name=Modulen «Fart»
+
+# en: Module "Stabilization"
+item.module_stabiliser.name=Modulen «Stabilisering»
+
+# en: Nature Gas Canister
+item.naturegas_canister.name=Beholder med naturgass
+
+# en: Nickel Ingot
+item.nickel_ingot.name=Nikkelbarre
+
+# en: Nickel Nugget
+item.nickel_nugget.name=Nikkelklump
+
+# en: Nitrogen Ice Shard
+item.nitrogen_ice_crystal.name=Nitrogenisskår
+
+# en: Oxygen Ice Shard
+item.oxygen_ice_crystal.name=Oksygenisskår
+
+# en: Very Heavy Oxygen Tank
+item.oxygen_tank_4.name=Svært tung oksygentank
+
+# en: Extremely Heavy Oxygen Tank
+item.oxygen_tank_5.name=Ekstremt tung oksygentank
+
+# en: Ultimate Oxygen Tank
+item.oxygen_tank_6.name=Ultimat oksygentank
+
+# en: Environmental Protection Oxygen Tank
+item.oxygen_tank_epp_1.name=Oksygentank for miljøbeskyttelse
+
+# en: Solar Flare Module
+item.part_solarflares.name=Solstormmodul
+
+# en: Plasma Axe
+item.plasma_axe.name=Plasmaøks
+
+# en: [WIP] Plasma Engine
+item.plasma_engine.name=[UNDER ARBEID] Plasmamotor
+
+# en: Plasma Pickaxe
+item.plasma_pickaxe.name=Plasmahakke
+
+# en: Plasma Sword
+item.plasma_sword.name=Plasmasverd
+
+# en: Plastic Fragment
+item.plastic.name=Plastfragment
+
+# en: Plastic Fan
+item.plastic_fan.name=Plastvifte
+
+# en: Raw Plastic
+item.raw_plastic.name=Rå plast
+
+# en: Durable Rocket Body
+item.rocket_body.name=Slitesterk rakettkropp
+
+# en: Heavy Booster
+item.rocket_booster.name=Tung booster
+
+# en: Durable Nose Cone
+item.rocket_cone.name=Slitesterk nesekjegle
+
+# en: Durable Rocket Engine
+item.rocket_engine.name=Slitesterk rakettmotor
+
+# en: Durable Rocket Vane
+item.rocket_stabiliser.name=Slitesterk rakettfinne
+
+# en: Tier 4 Rocket
+item.rocket_tier_4.name=Rakett nivå 4
+
+# en: Tier 5 Rocket
+item.rocket_tier_5.name=Rakett nivå 5
+
+# en: Tier 6 Rocket
+item.rocket_tier_6.name=Rakett nivå 6
+
+# en: Schematics Box
+item.schematic_box.name=Byggetegningsboks
+
+# en: NASA Workbench Schematic
+item.schematics.name=Byggetegning for NASA-arbeidsbenk
+
+# en: Solar Flare
+item.solarflares.name=Solstorm
+
+# en: SpaceSuit Chestplate
+item.space_suit_chest.name=Romdraktbrystplate
+
+# en: SpaceSuit Boots
+item.space_suit_feet.name=Romdraktstøvler
+
+# en: SpaceSuit Helmet
+item.space_suit_head.name=Romdrakthjelm
+
+# en: SpaceSuit Leggings
+item.space_suit_legs.name=Romdraktbenplater
+
+# en: Light SpaceSuit Chestplate
+item.space_suit_light_chest.name=Lett romdraktbrystplate
+
+# en: Light SpaceSuit Boots
+item.space_suit_light_feet.name=Lette romdraktstøvler
+
+# en: Light SpaceSuit Helmet
+item.space_suit_light_head.name=Lett romdrakthjelm
+
+# en: Light SpaceSuit Leggings
+item.space_suit_light_legs.name=Lette romdraktbenplater
+
+# en: Steel Fan
+item.steel_fan.name=Stålvifte
+
+# en: Sublight Engine
+item.sublight_engine.name=Underlysmotor
+
+# en: Sulfur
+item.sulfur.name=Svovel
+
+# en: Prototype Controller Shield
+item.temp_shield_control.name=Prototype av skjoldkontroll
+
+# en: Tree Juice
+item.tree_juice.name=Trejuice
+
+# en: Ultimate Battery
+item.ultimate_battery.name=Ultimat batteri
+
+# en: Unknown Crystal Shard
+item.unknow_crystal.name=Ukjent krystallskår
+
+# en: Uranium
+item.uranium_fragments.name=Uran
+
+# en: Uranium Ingot
+item.uranium_ingot.name=Uranbarre
+
+# en: Violet Reeds
+item.violet_reeds.name=Fiolett siv
+
+# en: Volcanic Shard
+item.volcanic_stone.name=Vulkanskår
+
+# en: Modern Wafer
+item.wafer_modern.name=Moderne skive
+
+# en: Lichen
+item.water_grass.name=Lav
+
+# en: Wolf Thermal Suit
+item.wolf_thermal_suit.name=Varmedrakt til ulv
+
+# en: Yellow Fruits
+item.yellow_fruits.name=Gule frukter
+
+# en: GalaxySpace: Armor
+item_group.galaxyspace_armor=GalaxySpace: rustning
+
+# en: GalaxySpace: Blocks
+item_group.galaxyspace_blocks=GalaxySpace: blokker
+
+# en: GalaxySpace: Items
+item_group.galaxyspace_items=GalaxySpace: gjenstander
+
+# en: GalaxySpace: Rockets
+item_group.galaxyspace_rocket=GalaxySpace: raketter
+
+# en: Update Galaxy Space!
+menu.update=Oppdater Galaxy Space!
+
+# en: Ariel
+moon.ariel=Ariel
+
+# en: Planet Ring
+moon.barnarda_b1=Planetring
+
+# en: Barnarda C1
+moon.barnarda_c1=Barnarda C1
+
+# en: Barnarda C2
+moon.barnarda_c2=Barnarda C2
+
+# en: Callisto
+moon.callisto=Callisto
+
+# en: Charon
+moon.charon=Charon
+
+# en: Deimos
+moon.deimos=Deimos
+
+# en: Dione
+moon.dione=Dione
+
+# en: Enceladus
+moon.enceladus=Enceladus
+
+# en: Europa
+moon.europa=Europa
+
+# en: Ganymede
+moon.ganymede=Ganymedes
+
+# en: Iapetus
+moon.iapetus=Iapetus
+
+# en: Io
+moon.io=Io
+
+# en: Mimas
+moon.mimas=Mimas
+
+# en: Miranda
+moon.miranda=Miranda
+
+# en: Oberon
+moon.oberon=Oberon
+
+# en: Phobos
+moon.phobos=Phobos
+
+# en: Proteus
+moon.proteus=Proteus
+
+# en: Rhea
+moon.rheya=Rhea
+
+# en: Tethys
+moon.tethys=Tethys
+
+# en: Titan
+moon.titan=Titan
+
+# en: Titania
+moon.titania=Titania
+
+# en: Triton
+moon.triton=Triton
+
+# en: Umbriel
+moon.umbriel=Umbriel
+
+# en: Barnarda B
+planet.barnarda_b=Barnarda B
+
+# en: Barnarda C
+planet.barnarda_c=Barnarda C
+
+# en: Asteroids Belt
+planet.barnarda_d=Asteroidebeltet
+
+# en: Barnarda E
+planet.barnarda_e=Barnarda E
+
+# en: α Centauri B
+planet.centauri_b=α Centauri B
+
+# en: Ceres
+planet.ceres=Ceres
+
+# en: Haumea
+planet.haumea=Haumea
+
+# en: Kuiper Belt
+planet.kuiperbelt=Kuiperbeltet
+
+# en: Pluto
+planet.pluto=Pluto
+
+# en: Proxima B
+planet.proxima_b=Proxima B
+
+# en: Proxima C
+planet.proxima_c=Proxima C
+
+# en: Proxima D
+planet.proxima_d=Proxima D
+
+# en: Tau Ceti E
+planet.tauceti_e=Tau Ceti E
+
+# en: Tau Ceti F
+planet.tauceti_f=Tau Ceti F
+
+# en: Tau Ceti G
+planet.tauceti_g=Tau Ceti G
+
+# en: Tau Ceti H
+planet.tauceti_h=Tau Ceti H
+
+# en: Antiradiation Effect
+potion.antiradiation=Virkning mot stråling
+
+# en: Mars Space Station
+satellite.spacestation.mars=Mars-romstasjon
+
+# en: Venus Atmospheric Space Station
+satellite.spacestation.venus=Atmosfærisk Venus-romstasjon
+
+# en: α Centauri
+solarsystem.acentauri=α Centauri
+
+# en: Barnard's System
+solarsystem.barnards=Barnards system
+
+# en: Proxima Centauri
+solarsystem.proxima=Proxima Centauri
+
+# en: Tau Ceti
+solarsystem.tauceti=Tau Ceti
+
+# en: Barnarda A
+star.barnarda_a=Barnarda A
+
+# en: α Centauri A
+star.centauri_a=α Centauri A
+
+# en: Proxima Centauri
+star.proxima=Proxima Centauri
+
+# en: Tau Ceti A
+star.tauceti=Tau Ceti A
+
+# en: Advanced Circuit Fabricator
+tile.adv_circuit_fabricator.name=Avansert kretsfabrikator
+
+# en: Advanced Electric Compressor
+tile.adv_electric_compressor.name=Avansert elektrisk kompressor
+
+# en: Advanced Machine Frame
+tile.advance_frame.name=Avansert maskinramme
+
+# en: Advanced Launch Pad
+tile.advanced_landing_pad.name=Avansert utskytningsrampe
+
+# en: Aluminum Ore
+tile.aluminum_ore.name=Aluminiummalm
+
+# en: Modified compressor. Welds materials together with a high-precision laser.
+tile.assembly_machine.desc=Ombygd kompressor. Sveiser materialer sammen med en presis laser.
+
+# en: Assembly Machine
+tile.assembly_machine.name=Monteringsmaskin
+
+# en: Barnarda C Cobblestone
+tile.barnarda_c_cobblestone.name=Barnarda C-brostein
+
+# en: Barnarda C Desert Flower
+tile.barnarda_c_desert_down.name=Barnarda C-ørkenblomst
+
+# en: Barnarda C Desert Flower
+tile.barnarda_c_desert_up.name=Barnarda C-ørkenblomst
+
+# en: Barnarda C Dirt
+tile.barnarda_c_dirt.name=Barnarda C-jord
+
+# en: [WIP] Barnarda C Dirt
+tile.barnarda_c_dirt_1.name=[UNDER ARBEID] Barnarda C-jord
+
+# en: Barnarda C Farmland
+tile.barnarda_c_farmland.name=Barnarda C-åkerland
+
+# en: Barnarda C Grass
+tile.barnarda_c_grass.name=Barnarda C-gress
+
+# en: Barnarda C Green Fern
+tile.barnarda_c_green_fern.name=Grønn Barnarda C-bregne
+
+# en: Barnarda C Hopper Flower
+tile.barnarda_c_hopper_flower.name=Barnarda C-traktblomst
+
+# en: Barnarda C Leaves
+tile.barnarda_c_leaves_1.name=Barnarda C-løv
+
+# en: Barnarda C Leaves Balls
+tile.barnarda_c_leaves_balls.name=Barnarda C-løvkuler
+
+# en: Barnarda C Light Balls
+tile.barnarda_c_light_balls.name=Barnarda C-lyskuler
+
+# en: Barnarda C Wood Planks
+tile.barnarda_c_oak_planks.name=Barnarda C-planker
+
+# en: Barnarda C Red Fern
+tile.barnarda_c_red_fern.name=Rød Barnarda C-bregne
+
+# en: Barnarda C Sand
+tile.barnarda_c_sand.name=Barnarda C-sand
+
+# en: [WIP] Barnarda C Sandstone
+tile.barnarda_c_sandstone.name=[UNDER ARBEID] Barnarda C-sandstein
+
+# en: Barnarda C Stone
+tile.barnarda_c_stone.name=Barnarda C-stein
+
+# en: Barnarda C Stone Bricks
+tile.barnarda_c_stone_bricks.name=Barnarda C-steinsmur
+
+# en: Barnarda C Grass
+tile.barnarda_c_tall_grass.name=Barnarda C-gress
+
+# en: Barnarda C Glowing Violet Log
+tile.barnarda_c_test_glow_log.name=Glødende fiolett Barnarda C-stokk
+
+# en: Barnarda C Violet Log
+tile.barnarda_c_test_log.name=Fiolett Barnarda C-stokk
+
+# en: Violet Tree Sapling
+tile.barnarda_c_violet_sapling.name=Fiolett trespire
+
+# en: Barnarda C Yellow Grass
+tile.barnarda_c_yellow_grass_down.name=Gult Barnarda C-gress
+
+# en: Barnarda C Yellow Grass
+tile.barnarda_c_yellow_grass_up.name=Gult Barnarda C-gress
+
+# en: Basic Machine Frame
+tile.basic_frame.name=Enkel maskinramme
+
+# en: Brain Coral
+tile.brain_coral.name=Hjernekorall
+
+# en: Brain Coral Fan
+tile.brain_coral_fan.name=Hjernekorallvifte
+
+# en: Bubble Coral
+tile.bubble_coral.name=Boblekorall
+
+# en: Bubble Coral Fan
+tile.bubble_coral_fan.name=Boblekorallvifte
+
+# en: Callisto Surface Rock
+tile.callisto_grunt.name=Callistooverflatestein
+
+# en: Callisto Stone
+tile.callisto_stone.name=Callistostein
+
+# en: Ceres Dungeon Brick
+tile.ceres_bricks.name=Ceresfangehullmur
+
+# en: Dolomite Ore
+tile.ceres_dolomite_ore.name=Dolomittmalm
+
+# en: Ceres Dungeon Floor
+tile.ceres_dungeon_floor.name=Ceresfangehullgulv
+
+# en: Ceres Dungeon Top
+tile.ceres_dungeon_top.name=Ceresfangehulltak
+
+# en: Ceres Surface Rock
+tile.ceres_grunt.name=Ceresoverflatestein
+
+# en: Meteoric Iron Ore
+tile.ceres_meteoriciron_ore.name=Meteorjernmalm
+
+# en: Ceres Subsurface Rock
+tile.ceres_subgrunt.name=Ceresundergrunnsstein
+
+# en: Coal Ore
+tile.coal_ore.name=Kullmalm
+
+# en: Cobalt Block
+tile.cobalt_block.name=Koboltblokk
+
+# en: Cobalt Ore
+tile.cobaltum_ore.name=Koboltmalm
+
+# en: Generation modifier
+tile.coefficient.desc=Faktor for produksjon
+
+# en: Crafting speed modifier
+tile.coefficientcraft.desc=Faktor for fremstillingsfart
+
+# en: Copper Ore
+tile.copper_ore.name=Kobbermalm
+
+# en: Cobalt Decoration Block
+tile.deco_cobaltum.name=Koboltdekorasjonsblokk
+
+# en: Copper Decoration Block
+tile.deco_copper.name=Kobberdekorasjonsblokk
+
+# en: Magnesium Decoration Block
+tile.deco_magnesium.name=Magnesiumsdekorasjonsblokk
+
+# en: Nickel Decoration Block
+tile.deco_nickel.name=Nikkeldekorasjonsblokk
+
+# en: Diamond Ore
+tile.diamond_ore.name=Diamantmalm
+
+# en: Dry Ice
+tile.dry_ice.name=Tørris
+
+# en: Dead Leaves
+tile.dry_leaves.name=Dødt løv
+
+# en: Coal Ore
+tile.enceladus_coal_ore.name=Kullmalm
+
+# en: Unknown Crystal Cluster
+tile.enceladus_crystal.name=Ukjent krystallklynge
+
+# en: Enceladus Subsurface Rock
+tile.enceladus_grunt.name=Enceladusundergrunnsstein
+
+# en: Enceladus Ice
+tile.enceladus_snow.name=Enceladusis
+
+# en: Charges all electrical items on player and in their inventory.
+tile.energy_pad.desc=Lader alle elektriske gjenstander på spilleren og i inventaret.
+
+# en: Energy Pad
+tile.energy_pad.name=Energiplate
+
+# en: Aluminum Ore
+tile.europa_aluminum_ore.name=Aluminiummalm
+
+# en: Brown Europa Ice
+tile.europa_brown_ice.name=Brun europais
+
+# en: Emerald Ore
+tile.europa_emerald_ore.name=Smaragdmalm
+
+# en: Europa Geyser
+tile.europa_geyser.name=Europageysir
+
+# en: Europa Surface Ice
+tile.europa_grunt.name=Europaoverflateis
+
+# en: Silicon Ore
+tile.europa_silicon_ore.name=Silisiummalm
+
+# en: Europa Stone
+tile.europa_stone.name=Europastein
+
+# en: Europa Geyser
+tile.europa_uwgeyser.name=Europageysir
+
+# en: Fire Coral
+tile.fire_coral.name=Ildkorall
+
+# en: Fire Coral Fan
+tile.fire_coral_fan.name=Ildkorallvifte
+
+# en: Fuel Generator
+tile.fuel_generator.name=Drivstoffgenerator
+
+# en: Black Futuristic Glass
+tile.futureglass_black.name=Svart futuristisk glass
+
+# en: Blue Futuristic Glass
+tile.futureglass_blue.name=Blått futuristisk glass
+
+# en: Brown Futuristic Glass
+tile.futureglass_brown.name=Brunt futuristisk glass
+
+# en: Cyan Futuristic Glass
+tile.futureglass_cyan.name=Turkis futuristisk glass
+
+# en: Gray Futuristic Glass
+tile.futureglass_gray.name=Grått futuristisk glass
+
+# en: Green Futuristic Glass
+tile.futureglass_green.name=Grønt futuristisk glass
+
+# en: Light Blue Futuristic Glass
+tile.futureglass_lightblue.name=Lyseblått futuristisk glass
+
+# en: Light Gray Futuristic Glass
+tile.futureglass_lightgray.name=Lysegrått futuristisk glass
+
+# en: Lime Futuristic Glass
+tile.futureglass_lime.name=Limegrønt futuristisk glass
+
+# en: Magneta Futuristic Glass
+tile.futureglass_magneta.name=Lyselilla futuristisk glass
+
+# en: Futuristic Glass
+tile.futureglass_none.name=Futuristisk glass
+
+# en: Orange Futuristic Glass
+tile.futureglass_orange.name=Oransje futuristisk glass
+
+# en: Pink Futuristic Glass
+tile.futureglass_pink.name=Rosa futuristisk glass
+
+# en: Purple Futuristic Glass
+tile.futureglass_purple.name=Lilla futuristisk glass
+
+# en: Red Futuristic Glass
+tile.futureglass_red.name=Rødt futuristisk glass
+
+# en: White Futuristic Glass
+tile.futureglass_white.name=Hvitt futuristisk glass
+
+# en: Yellow Futuristic Glass
+tile.futureglass_yellow.name=Gult futuristisk glass
+
+# en: Ganymede Surface Rock
+tile.ganymede_grunt.name=Ganymedesoverflatestein
+
+# en: Magnesium Ore
+tile.ganymede_magnesium_ore.name=Magnesiumsmalm
+
+# en: Ganymede Stone
+tile.ganymede_stone.name=Ganymedesstein
+
+# en: Ilmenite Ore
+tile.ganymede_titanium_ore.name=Ilmenittmalm
+
+# en: Burns supplied gases.
+tile.gas_burner.desc=Brenner gassene den får.
+
+# en: Gas Burner
+tile.gas_burner.name=Gassbrenner
+
+# en: Gas Collector
+tile.gas_collector.name=Gassamler
+
+# en: Generates energy by burning gases.
+tile.gas_generator.desc=Lager energi ved å brenne gasser.
+
+# en: Gas Generator
+tile.gas_generator.name=Gassgenerator
+
+# en: Gold Ore
+tile.gold_ore.name=Gullmalm
+
+# en: Creates Earth-like gravity within custom radius in all directions.
+tile.gravitation_module.desc=Lager jordlignende tyngdekraft i en valgfri radius i alle retninger.
+
+# en: Gravity Module
+tile.gravitation_module.name=Tyngdekraftmodul
+
+# en: Aluminum Ore
+tile.haumea_aluminum_ore.name=Aluminiummalm
+
+# en: Haumea Cobblestone
+tile.haumea_cobblestone.name=Haumeabrostein
+
+# en: Haumea Surface Rock
+tile.haumea_ground.name=Haumeaoverflatestein
+
+# en: Haumea Stone
+tile.haumea_stone.name=Haumeastein
+
+# en: Horn Coral
+tile.horn_coral.name=Hornkorall
+
+# en: Horn Coral Fan
+tile.horn_coral_fan.name=Hornkorallvifte
+
+# en: Hydrogen Ice
+tile.hydrogen_ice.name=Hydrogenis
+
+# en: Hydroponic Base
+tile.hydroponic_base.name=Hydroponisk base
+
+# en: Hydroponic Farm Block
+tile.hydroponic_farm.name=Hydroponisk dyrkingsblokk
+
+# en: Io Ash
+tile.io_ash.name=Io-aske
+
+# en: Io Dungeon Brick
+tile.io_bricks.name=Io-fangehullmur
+
+# en: Copper Ore
+tile.io_copper_ore.name=Kobbermalm
+
+# en: Io Dungeon Bricks
+tile.io_dungeon_bricks.name=Io-fangehullmur
+
+# en: Io Dungeon Floor
+tile.io_floor.name=Io-fangehullgulv
+
+# en: Io Surface Rock
+tile.io_grunt.name=Io-overflatestein
+
+# en: Io Lava Geyser
+tile.io_lava_geyser.name=Io-lavageysir
+
+# en: Io Stone
+tile.io_stone.name=Io-stein
+
+# en: Io Sulfur Geyser
+tile.io_sulfur_geyser.name=Io-svovelgeysir
+
+# en: Sulfur Ore
+tile.io_sulfur_ore.name=Svovelmalm
+
+# en: Io Dungeon Top
+tile.io_top.name=Io-fangehulltak
+
+# en: Volcanic Ore
+tile.io_volcanic_ore.name=Vulkanmalm
+
+# en: Iron Ore
+tile.iron_ore.name=Jernmalm
+
+# en: Small Kelp
+tile.kelp.name=Liten tare
+
+# en: Lapis Ore
+tile.lapis_ore.name=Lasurmalm
+
+# en: Gathers liquid below.
+tile.liquid_extractor.desc=Samler væske under seg.
+
+# en: Liquid Collector
+tile.liquid_extractor.name=Væskesamler
+
+# en: Separates liquids into elements or combines them.
+tile.liquid_separator.desc=Deler væsker i grunnstoffer eller slår dem sammen.
+
+# en: Liquid Separator
+tile.liquid_separator.name=Væskeseparator
+
+# en: Magnesium Block
+tile.magnesium_block.name=Magnesiumsblokk
+
+# en: Aluminum Ore
+tile.mars_aluminum.name=Aluminiummalm
+
+# en: Coal Ore
+tile.mars_coal.name=Kullmalm
+
+# en: Diamond Ore
+tile.mars_diamond.name=Diamantmalm
+
+# en: Gold Ore
+tile.mars_gold.name=Gullmalm
+
+# en: Redstone Ore
+tile.mars_redstone.name=Redstone-malm
+
+# en: Silicon Ore
+tile.mars_silicon.name=Silisiummalm
+
+# en: Iron Ore
+tile.mercury_iron_ore.name=Jernmalm
+
+# en: Magnesium Ore
+tile.mercury_magnesium_ore.name=Magnesiumsmalm
+
+# en: Nickel Ore
+tile.mercury_nickel_ore.name=Nikkelmalm
+
+# en: Mercury Stone
+tile.mercury_stone.name=Merkurstein
+
+# en: Mercury Subsurface Rock
+tile.mercury_subsurface.name=Merkurundergrunnsstein
+
+# en: Mercury Surface Rock
+tile.mercury_surface.name=Merkuroverflatestein
+
+# en: Methane Ice
+tile.methane_ice.name=Metanis
+
+# en: Cobalt Ore
+tile.miranda_cobalt_ore.name=Koboltmalm
+
+# en: Diamond Ore
+tile.miranda_diamond_ore.name=Diamantmalm
+
+# en: Dolomite Ore
+tile.miranda_dolomite_ore.name=Dolomittmalm
+
+# en: Miranda Surface Rock
+tile.miranda_grunt.name=Mirandaoverflatestein
+
+# en: Miranda Ice
+tile.miranda_ice.name=Mirandais
+
+# en: Iron Ore
+tile.miranda_iron_ore.name=Jernmalm
+
+# en: Nickel Ore
+tile.miranda_nickel_ore.name=Nikkelmalm
+
+# en: Quartz Ore
+tile.miranda_quartz_ore.name=Kvartsmalm
+
+# en: Miranda Stone
+tile.miranda_stone.name=Mirandastein
+
+# en: Miranda Subsurface Rock
+tile.miranda_subgrunt.name=Mirandaundergrunnsstein
+
+# en: Modern Machine Frame
+tile.modern_frame.name=Moderne maskinramme
+
+# en: More efficient panel than normal one. Requires Mini-Panels Controller.
+tile.modern_single_solarpanel.desc=Mer effektivt enn et vanlig panel. Krever kontroller for minipaneler.
+
+# en: Modern Solar Mini-Panel
+tile.modern_single_solarpanel.name=Moderne minisolcellepanel
+
+# en: Hybrid Solar Panel
+tile.modern_solarpanel.name=Hybridsolcellepanel
+
+# en: Modern Energy Cluster
+tile.modern_storage_module.name=Moderne energiklynge
+
+# en: Allows you to install modules into items that support them.
+tile.modification_table.desc=Lar deg installere moduler i gjenstander som støtter dem.
+
+# en: Modification Table
+tile.modification_table.name=Modifikasjonsbord
+
+# en: Nickel Block
+tile.nickel_block.name=Nikkelblokk
+
+# en: Nickel Ore
+tile.nickel_ore.name=Nikkelmalm
+
+# en: Nitrogen Ice
+tile.nitrogen_ice.name=Nitrogenis
+
+# en: Oxygen Ice
+tile.oxygen_ice.name=Oksygenis
+
+# en: Improved Oxygen Storage. It can store four times more oxygen.
+tile.oxygen_module_storage.desc=Forbedret oksygenlager. Rommer fire ganger så mye oksygen.
+
+# en: Oxygen Storage Cluster
+tile.oxygen_module_storage.name=Oksygenlagerklynge
+
+# en: Mini-Panels Controller
+tile.panel_controller.name=Kontroller for minipaneler
+
+# en: Desh Ore
+tile.phobos_desh_ore.name=Deshmalm
+
+# en: Iron Ore
+tile.phobos_iron_ore.name=Jernmalm
+
+# en: Meteoric Iron Ore
+tile.phobos_meteoriciron_ore.name=Meteorjernmalm
+
+# en: Nickel Ore
+tile.phobos_nickel_ore.name=Nikkelmalm
+
+# en: Phobos Regolite
+tile.phobos_regolite.name=Phobosregolitt
+
+# en: Phobos Stone
+tile.phobos_stone.name=Phobosstein
+
+# en: Protects the area from falling meteorites.
+tile.planet_shield.desc=Beskytter området mot fallende meteoritter.
+
+# en: Planetary Shield
+tile.planet_shield.name=Planetskjold
+
+# en: Pluto Surface Rock
+tile.pluto_grunt.name=Plutooverflatestein
+
+# en: Pluto Stone
+tile.pluto_stone.name=Plutostein
+
+# en: Pluto Subsurface Rock
+tile.pluto_subgrunt.name=Plutoundergrunnsstein
+
+# en: [WIP] Portable Nuclear Reactor
+tile.port_nuclear_reactor.name=[UNDER ARBEID] Bærbar atomreaktor
+
+# en: Ash Rock
+tile.proxima_b_ash_rock.name=Askestein
+
+# en: Coal Ore
+tile.proxima_b_coal_ore.name=Kullmalm
+
+# en: Copper Ore
+tile.proxima_b_copper_ore.name=Kobbermalm
+
+# en: Diamond Ore
+tile.proxima_b_diamond_ore.name=Diamantmalm
+
+# en: Gold Ore
+tile.proxima_b_gold_ore.name=Gullmalm
+
+# en: Grass
+tile.proxima_b_grasses.name=Gress
+
+# en: Ice Surface
+tile.proxima_b_ice_surface.name=Isoverflate
+
+# en: Burnt Wood
+tile.proxima_b_log_1.name=Brent tre
+
+# en: Frozen Wood
+tile.proxima_b_log_2.name=Frossent tre
+
+# en: Mud
+tile.proxima_b_mud.name=Gjørme
+
+# en: Mushroom Geyser
+tile.proxima_b_mushroom_geyser.name=Soppgeysir
+
+# en: Mushroom Stem
+tile.proxima_b_mushroom_log.name=Soppstilk
+
+# en: Mushroom Skin
+tile.proxima_b_mushroom_skin.name=Sopphud
+
+# en: Rocky Surface
+tile.proxima_b_rocky_surface.name=Steinete overflate
+
+# en: Silicon Ore
+tile.proxima_b_silicon_ore.name=Silisiummalm
+
+# en: Stone
+tile.proxima_b_stone.name=Stein
+
+# en: Subsurface
+tile.proxima_b_subsurface.name=Undergrunn
+
+# en: Surface
+tile.proxima_b_surface.name=Overflate
+
+# en: Red Tallgrass
+tile.proxima_b_tallgrass.name=Rødt høyt gress
+
+# en: Red Tallgrass
+tile.proxima_b_tallgrass_2.name=Rødt høyt gress
+
+# en: Tin Ore
+tile.proxima_b_tin_ore.name=Tinnmalm
+
+# en: Quartz Ore
+tile.quartz_ore.name=Kvartsmalm
+
+# en: Magnetic Field Generator
+tile.radiation_stabiliser.name=Magnetfeltgenerator
+
+# en: Redstone Ore
+tile.redstone_ore.name=Redstone-malm
+
+# en: Assembles rockets from components made in the NASA workbench.
+tile.rocket_assembler.desc=Setter sammen raketter av komponenter fra NASA-arbeidsbenken.
+
+# en: Rocket Assembly
+tile.rocket_assembler.name=Rakettmontering
+
+# en: Silicon Ore
+tile.silicon_ore.name=Silisiummalm
+
+# en: A single variant of a solar panel. Requires Mini-Panels Controller.
+tile.single_solarpanel.desc=Et enkelt solcellepanel. Krever kontroller for minipaneler.
+
+# en: Solar Mini-Panel
+tile.single_solarpanel.name=Minisolcellepanel
+
+# en: Solar Wind Panel
+tile.solarwind_panel.name=Solvindpanel
+
+# en: Sponge Coral
+tile.sponge_coral.name=Svampkorall
+
+# en: Tau Ceti F Dirt
+tile.tauceti_f_dirt.name=Tau Ceti F-jord
+
+# en: Tau Ceti F Grass
+tile.tauceti_f_grass.name=Tau Ceti F-gress
+
+# en: Tau Ceti F Stone
+tile.tauceti_f_stone.name=Tau Ceti F-stein
+
+# en: Tin Ore
+tile.tin_ore.name=Tinnmalm
+
+# en: Coal Ore
+tile.titan_coal_ore.name=Kullmalm
+
+# en: Diamond Ore
+tile.titan_diamond_ore.name=Diamantmalm
+
+# en: Emerald Ore
+tile.titan_emerald_ore.name=Smaragdmalm
+
+# en: Titan Surface Rock
+tile.titan_grunt.name=Titanoverflatestein
+
+# en: Lapis Ore
+tile.titan_lapis_ore.name=Lasurmalm
+
+# en: Redstone Ore
+tile.titan_redstone_ore.name=Redstone-malm
+
+# en: Sapphire Ore
+tile.titan_sapphire_ore.name=Safirmalm
+
+# en: Titan Stone
+tile.titan_stone.name=Titanstein
+
+# en: Titan Subsurface Rock
+tile.titan_subgrunt.name=Titanundergrunnsstein
+
+# en: Treasure Chest Tier 4
+tile.treasure_t4.name=Skattekiste nivå 4
+
+# en: Treasure Chest Tier 5
+tile.treasure_t5.name=Skattekiste nivå 5
+
+# en: Triton Geyser
+tile.triton_geyser.name=Tritongeysir
+
+# en: Triton Small Geyser
+tile.triton_geyser_2.name=Liten tritongeysir
+
+# en: Triton Surface Rock
+tile.triton_grunt.name=Tritonoverflatestein
+
+# en: Triton Stone
+tile.triton_stone.name=Tritonstein
+
+# en: Triton Subsurface Rock
+tile.triton_subgrunt.name=Tritonundergrunnsstein
+
+# en: Tube Coral
+tile.tube_coral.name=Rørkorall
+
+# en: Tube Coral Fan
+tile.tube_coral_fan.name=Rørkorallvifte
+
+# en: Recycles one resource into another. Sometimes resulting resource is liquid.
+tile.universal_recycler.desc=Gjenvinner én ressurs til en annen. Av og til blir resultatet flytende.
+
+# en: Universal Recycler
+tile.universal_recycler.name=Universalgjenvinner
+
+# en: Uranium Ore
+tile.uranium_ore.name=Uranmalm
+
+# en: Red Algae
+tile.watergrass_red.name=Røde alger
+
+# en: Slime Algae Base
+tile.watergrass_slime_bottom.name=Slimalger (nederst)
+
+# en: Slime Algae Top
+tile.watergrass_slime_top.name=Slimalger (øverst)
+
+# en: Algae Base
+tile.watergrass_standart_bottom.name=Alger (nederst)
+
+# en: Algae
+tile.watergrass_standart_middle.name=Alger
+
+# en: Algae Top
+tile.watergrass_standart_top.name=Alger (øverst)
+
+# en: Thick Algae 
+tile.watergrass_thick_green.name=Tykke alger 
+
+# en: Generates energy from wind streams, providing some energy on planets with atmosphere.
+tile.wind_generator.desc=Lager energi av vind, også på planeter med atmosfære.
+
+# en: Wind Turbine
+tile.wind_generator.name=Vindturbin
+
+# en: Barnarda B - Gas giant located close to its star. It has a ring made of tiny stones.
+book.page.solarsystem.barnards.barnarda_b=Barnarda B - gasskjempe nær stjernen sin. Den har en ring av bitte små steiner.
+
+# en: Barnarda C - Planet located in the !c_ghabitable zone !c_wof its star. It has suitable conditions for humans.
+book.page.solarsystem.barnards.barnarda_c=Barnarda C - planet i den !c_gbeboelige sonen !c_wtil stjernen sin. Forholdene passer for mennesker.
+
+# en: Asteroid belt is a massive cluster of asteroids orbiting the star. Many asteroids contain a large amount of minerals.
+book.page.solarsystem.barnards.barnarda_d=Asteroidebeltet er en enorm samling asteroider i bane rundt stjernen. Mange asteroider inneholder store mengder mineraler.
+
+# en: Asteroid belt is a massive cluster of asteroids orbiting the sun. Many asteroids contain a large amount of minerals.
+book.page.solarsystem.sol.asteroids=Asteroidebeltet er en enorm samling asteroider i bane rundt solen. Mange asteroider inneholder store mengder mineraler.
+
+# en: Ceres is a dwarf planet in the Asteroid Belt. It contains copious amounts of meteoric iron and dolomite crystals.
+book.page.solarsystem.sol.ceres=Ceres er en dvergplanet i asteroidebeltet. Den inneholder rikelig med meteorjern og dolomittkrystaller.
+
+# en: Allows you to transport animals. It is destroyed when the animal is released.
+gui.animal_cage.desc=Lar deg frakte dyr. Den blir ødelagt når dyret slippes ut.
+
+# en: Emergency teleport to anchor point. Triggers with HP below 6. Shift+Right Click to set destination point, Right Click to turn on/off.
+gui.emergency_portable_teleport.desc=Nødteleportering til ankerpunktet. Utløses når HP er under 6. Shift+høyreklikk for å velge målpunkt, høyreklikk for å slå av/på.
+
+# en: Allows you to determine the rock within the radius of work, scan the depth for the presence of oil, lava, gas.
+gui.geological_scanner.desc=Undersøker bergarten innenfor arbeidsradiusen og skanner dybden etter olje, lava og gass.
+
+# en: You can obtain it by Right Clicking on ice with an empty bucket.
+gui.ice_bucket.desc=Du får den ved å høyreklikke på is med en tom bøtte.
+
+# en: Oxygen is required to use traditional food. You can use canned food instead.
+gui.message.needoxygen.food=Du trenger oksygen for å spise vanlig mat. Bruk hermetikk i stedet.
+
+# en: The layer of magnesium plates, as it turns out, gives the effect of gravity. Adaptation on the planets is now much better!
+gui.module.gravity.desc=Laget av magnesiumplater gir faktisk en følelse av tyngdekraft. Nå er det mye lettere å tilpasse seg planetene!
+
+# en: Integrated jetpack. Allows you to flutter like a butterfly until the charge in chestplate runs out.
+gui.module.jetpack.desc=Innebygd jetpack. Lar deg flagre som en sommerfugl til ladningen i brystplaten er brukt opp.
+
+# en: Installing pistons was a good idea! Now you can jump 2 times higher than usual!
+gui.module.jump.desc=Det var en god idé å sette inn stempler! Nå hopper du dobbelt så høyt som vanlig!
+
+# en: Allows you to see in the darkness. Useful for studying dark places without torches.
+gui.module.nightvision.desc=Lar deg se i mørket. Nyttig når du utforsker mørke steder uten fakler.
+
+# en: Installing boosters slightly increases your running speed. Now you can run away from the enemy even faster!
+gui.module.speed.desc=Forsterkerne gjør at du løper litt raskere. Nå slipper du enda raskere unna fienden!
+
+# en: It would seem that the installing slimeball wouldn't do anything... But now you can run up blocks like a staircase!
+gui.module.stepassist.desc=Man skulle tro at en slimball ikke gjorde noe som helst ... Men nå kan du løpe opp blokker som en trapp!
+
+# en: This module will allow you to be underwater much longer, consuming oxygen from your tanks.
+gui.module.water_breathing.desc=Med denne modulen kan du være mye lenger under vann, med oksygen fra tankene dine.
+
+# en: High-tech instruments using plasma. When used, they consume a plasma charge and heat up. Automatically replenish the charge from the capsules in the inventory. Do not break.
+gui.plasma_tools.desc=Høyteknologiske verktøy som bruker plasma. De bruker av plasmaladningen og blir varme. Lades automatisk fra kapslene i inventaret. Går ikke i stykker.
+
+# en: Advanced version of the Circuit Fabricator that is two times more effective. Supports modules.
+tile.adv_circuit_fabricator.desc=Avansert utgave av kretsfabrikatoren som er dobbelt så effektiv. Støtter moduler.
+
+# en: Advanced version of the Electric Compressor that is two times more effective. Supports modules.
+tile.adv_electric_compressor.desc=Avansert utgave av den elektriske kompressoren som er dobbelt så effektiv. Støtter moduler.
+
+# en: Advanced launch pad for higher tier rockets. Should be placed as 5x5 square.
+tile.advanced_landing_pad.desc=Avansert utskytningsrampe for raketter på høyere nivå. Settes ut som et kvadrat på 5x5.
+
+# en: Fuel Generator uses fuel to produce a decent amount of energy. A good option for fuel magnates.
+tile.fuel_generator.desc=Drivstoffgeneratoren lager en god del energi av drivstoff. Et godt valg for drivstoffmagnater.
+
+# en: Collects gases in the radius of its work. The radius can be increased by a module.
+tile.gas_collector.desc=Samler gasser innenfor arbeidsradiusen. Radiusen kan økes med en modul.
+
+# en: Base block for Hydroponic Farm. Install the Hydroponic Farm Block on top of this machine.
+tile.hydroponic_base.desc=Grunnblokk til den hydroponiske gården. Sett den hydroponiske dyrkingsblokken oppå denne maskinen.
+
+# en: Install up to three of those above Hydroponic Base. Required for operation of Hydroponic Farm.
+tile.hydroponic_farm.desc=Sett opptil tre av disse oppå den hydroponiske basen. Trengs for at den hydroponiske gården skal virke.
+
+# en: A Hybrid Solar Panel using gold-platted panels, produces twice as much energy as the Advanced panel.
+tile.modern_solarpanel.desc=Et hybridsolcellepanel med gullbelagte paneler som gir dobbelt så mye energi som det avanserte panelet.
+
+# en: Modern version of the Energy Cluster. It can store a large amount of energy.
+tile.modern_storage_module.desc=Moderne utgave av energiklyngen. Den kan lagre en stor mengde energi.
+
+# en: Collects energy from the nearby Solar Mini-Panels. Press Shift + Right Click on it to see effective range.
+tile.panel_controller.desc=Samler energi fra minisolcellepaneler i nærheten. Shift + høyreklikk på den for å se rekkevidden.
+
+# en: Advanced energy generator that uses uranium as fuel. Water or nitrogen cooling is required.
+tile.port_nuclear_reactor.desc=Avansert energigenerator med uran som brensel. Må kjøles med vann eller nitrogen.
+
+# en: Creates a field that protects against solar radiation. Range can be extended by installing modules.
+tile.radiation_stabiliser.desc=Lager et felt som beskytter mot solstråling. Rekkevidden kan økes med moduler.
+
+# en: Converts solar wind into energy. Does not work on a planets with atmosphere.
+tile.solarwind_panel.desc=Gjør solvind om til energi. Virker ikke på planeter med atmosfære.
+
+# en: Treasure Chests 4th tier generate in Ceres Dungeons. Unlocked after killing the final boss.
+tile.treasure_t4.desc=Skattekister nivå 4 finnes i fangehull på Ceres. De kan låses opp når du har drept den siste bossen.
+
+# en: Treasure Chests 5th tier generate in Io Dungeons. Unlocked after killing the final boss.
+tile.treasure_t5.desc=Skattekister nivå 5 finnes i fangehull på Io. De kan låses opp når du har drept den siste bossen.
+
+# en: Galaxy Space in an addon for Galacticraft, adding an impressive amount of content. !n!nThe development of the addon has been going on for over 4 years, gradually introducing more and more game content. !n!nAll star systems are based on real data and are as close to reality as the Minecraft engine allows. This addon's tends to lay onto realistic side in other aspecs as well. 
+book.page.about_addon.text=Galaxy Space er en utvidelse til Galacticraft som legger til en imponerende mengde innhold. !n!nUtvidelsen har vært under utvikling i over 4 år og har litt etter litt fått mer og mer spillinnhold. !n!nAlle stjernesystemer er basert på virkelige data og er så nær virkeligheten som Minecraft-motoren tillater. Utvidelsen er også på andre områder heller realistisk. 
+
+# en: Atmospheric pressure is one of the main problems when colonizing planets with atmosphere. !nWith a !c_rhigh !c_watmospheric pressure you'll experience various negative effects, such as: nausea, blindness and slowness. !n!nWith !c_oeven higher !c_watmospheric pressure you'll start to loose health. !nIf the pressure scale is !c_ymaxed out !c_wyou'll die instantly. !nProtect yourself from radiation by wearing a !c_oSpacesuit !c_wor being inside a !c_oGravity Module's !c_wrange. 
+book.page.atmosphere_pressure.text=Atmosfærisk trykk er et av de største problemene når du koloniserer planeter med atmosfære. !nMed !c_rhøyt !c_watmosfærisk trykk får du ulike negative virkninger, som kvalme, blindhet og treghet. !n!nMed !c_oenda høyere !c_watmosfærisk trykk begynner du å miste helse. !nEr trykkskalaen !c_yhelt full, !c_wdør du øyeblikkelig. !nBeskytt deg mot stråling ved å bære en !c_oromdrakt !c_weller holde deg innenfor rekkevidden til en !c_otyngdekraftmodul!c_w. 
+
+# en: Solar Radiation - a negative effect that gradually kills the player. !nWhen the radiation scale crosses the !c_rred !c_wborder effect is activated. !nIf a player is in a shelter or underground the radiation does not accumulate and decreases if the scale is above the !c_rred !c_wborder. !n!nYou can get rid of the remaining radiation by using !c_gAntiradiation Tablets. !c_w!nProtect yourself from radiation by wearing a !c_oSpacesuit !c_wor being inside a bubble from a !c_oMagnetic Field Generator.
+book.page.solar_radiation.text=Solstråling - en negativ virkning som langsomt dreper spilleren. !nNår strålingsskalaen passerer den !c_rrøde !c_wgrensen, begynner virkningen. !nEr spilleren i et tilfluktsrom eller under jorden, øker ikke strålingen, og den synker hvis skalaen er over den !c_rrøde !c_wgrensen. !n!nDu kan bli kvitt strålingen som er igjen, med !c_gtabletter mot stråling. !c_w!nBeskytt deg mot stråling ved å bære en !c_oromdrakt !c_weller holde deg inne i boblen til en !c_omagnetfeltgenerator.
+
+# en: With GalaxySpace temperature place a much larger role. !nYou no longer can plant crops in space since they'll die instantly. Now you'll have to protect your farms by isolating them from environment. !n!n!nAdditionally, you can only take !c_gcanned food !c_wwhile in vacuum. !nLiquids in space will either freeze or varporize (depends on temperature of a planet).
+book.page.temp_on_planet.text=Med GalaxySpace spiller temperaturen en mye større rolle. !nDu kan ikke lenger dyrke avlinger i verdensrommet, for de dør med en gang. Nå må du beskytte gårdene dine ved å isolere dem fra omgivelsene. !n!n!nI tillegg kan du bare spise !c_ghermetisk mat !c_wi vakuum. !nVæsker i verdensrommet fryser eller fordamper (avhengig av temperaturen på planeten).

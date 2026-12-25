@@ -89,3 +89,12 @@ gui.entityFilter.customTip.txt=Spielernamen müssen als [player]:Benutzername an
 
 # en: Filter
 gui.entityFilter.filter.txt=Filter
+
+# en: Did not find a player or dimension matching %s
+bc.commands.tpx.player_or_dim_not_found=Kein Spieler und keine Dimension passt zu %s
+
+# en: Teleported %s to %s, %s, %s, in dimension %s
+bc.commands.tpx.success.coordinates=%s nach %s, %s, %s in Dimension %s teleportiert
+
+# en: /tpx [target player] <destination player> OR /tpx [target player] <destination dimension> OR /tpx [target player] <x> <y> <z> [dimension] [<yaw> <pitch>]
+bc.commands.tpx.usage=/tpx [target player] <destination player> ODER /tpx [target player] <destination dimension> ODER /tpx [target player] <x> <y> <z> [dimension] [<yaw> <pitch>]

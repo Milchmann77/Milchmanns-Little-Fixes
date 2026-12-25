@@ -1,0 +1,658 @@
+# cofh (CoFHCore-1.12.2-4.6.6.1-universal.jar)
+
+# en: Clears specified blocks from a specified area in the world.
+chat.cofh.command.clearblocks=Fjerner bestemte blokker fra et område i verdenen.
+
+# en: No blocks to clear.
+chat.cofh.command.clearblocks.failure=Ingen blokker å fjerne.
+
+# en: Clearing %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.clearblocks.start=Fjerner blokkene %s fra %s:%s:%s til %s:%s:%s.
+
+# en: Successfully cleared %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.clearblocks.success=Fjernet blokkene %s fra %s:%s:%s til %s:%s:%s.
+
+# en: Counts specified blocks from a specified area in the world.
+chat.cofh.command.countblocks=Teller bestemte blokker i et område i verdenen.
+
+# en: No blocks exist in the area.
+chat.cofh.command.countblocks.failure=Det er ingen blokker i området.
+
+# en: Counting %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.countblocks.start=Teller blokkene %s fra %s:%s:%s til %s:%s:%s.
+
+# en: Found %s blocks from %s:%s:%s to %s:%s:%s.
+chat.cofh.command.countblocks.success=Fant blokkene %s fra %s:%s:%s til %s:%s:%s.
+
+# en: Improved /enchant. Has no limits on level or applicability.
+chat.cofh.command.enchant=Forbedret /enchant. Har ingen grenser for nivå eller hva den passer til.
+
+# en: /cofh enchant [player] <enchantment ID> [level]
+chat.cofh.command.enchant.syntax=/cofh enchant [player] <enchantment ID> [level]
+
+# en: The command to add and remove friends from your friend list.
+chat.cofh.command.friend=Kommandoen som legger til og fjerner venner fra vennelisten din.
+
+# en: successfully added to your friends list.
+chat.cofh.command.friend.0=er lagt til i vennelisten din.
+
+# en: Sorry, there was a problem adding
+chat.cofh.command.friend.1=Beklager, det oppsto en feil da
+
+# en: to your list.
+chat.cofh.command.friend.2=skulle legges til i listen din.
+
+# en: Sorry, that is not a valid username.
+chat.cofh.command.friend.3=Beklager, dette er ikke et gyldig brukernavn.
+
+# en: successfully removed from your friends list.
+chat.cofh.command.friend.4=er fjernet fra vennelisten din.
+
+# en: was not your friend.
+chat.cofh.command.friend.5=var ikke vennen din.
+
+# en: /cofh friend {gui | add <username> | remove <username>}
+chat.cofh.command.friend.syntax=/cofh friend {gui | add <username> | remove <username>}
+
+# en: The command to help you out with other commands!
+chat.cofh.command.help=Kommandoen som hjelper deg med andre kommandoer!
+
+# en: Available commands are:
+chat.cofh.command.help.0=Tilgjengelige kommandoer:
+
+# en: /cofh help [command]
+chat.cofh.command.help.syntax=/cofh help [command]
+
+# en: No hostile mobs found!
+chat.cofh.command.killall.noHostile=Fant ingen fiendtlige skapninger!
+
+# en: No matching entities found!
+chat.cofh.command.killall.noMatch=Fant ingen entiteter som passer!
+
+# en: Removed %d entities. (%s)
+chat.cofh.command.killall.success=Fjernet %d entiteter. (%s)
+
+# en: Removed %d hostile mobs. (%s)
+chat.cofh.command.killall.successHostile=Fjernet %d fiendtlige skapninger. (%s)
+
+# en: /cofh killall [partial name]
+chat.cofh.command.killall.syntax=/cofh killall [partial name]
+
+# en: Unknown command. Try /cofh help for a list of commands
+chat.cofh.command.notFound=Ukjent kommando. Prøv /cofh help for en liste over kommandoer
+
+# en: Pre-generates chunks in a specified area in the world.
+chat.cofh.command.pregen=Lager verdensbiter på forhånd i et område i verdenen.
+
+# en: Pre-generating %s chunks from %s:%s to %s:%s.
+chat.cofh.command.pregen.start=Lager %s verdensbiter på forhånd fra %s:%s til %s:%s.
+
+# en: Reloads world generation from disk.
+chat.cofh.command.reloadworldgen=Laster verdensgenereringen på nytt fra disken.
+
+# en: Successfully reloaded World Generators.
+chat.cofh.command.reloadworldgen.success=Verdensgenereringen er lastet på nytt.
+
+# en: /cofh reloadworldgen
+chat.cofh.command.reloadworldgen.syntax=/cofh reloadworldgen
+
+# en: Replaces specified blocks from a specified area in the world.
+chat.cofh.command.replaceblocks=Erstatter bestemte blokker i et område i verdenen.
+
+# en: No blocks to replace.
+chat.cofh.command.replaceblocks.failure=Ingen blokker å erstatte.
+
+# en: The command to help you out with the syntax other commands!
+chat.cofh.command.syntax=Kommandoen som hjelper deg med syntaksen til andre kommandoer!
+
+# en: /cofh syntax [command]
+chat.cofh.command.syntax.syntax=/cofh syntax [command]
+
+# en: Invalid Syntax.
+chat.cofh.command.syntaxError=Ugyldig syntaks.
+
+# en: /cofh tps [{o | a | <dim ID>}]
+chat.cofh.command.tps.syntax=/cofh tps [{o | a | <dim ID>}]
+
+# en: A improved version of the /tp command that works in between dimensions.
+chat.cofh.command.tpx=En forbedret utgave av /tp som virker mellom dimensjoner.
+
+# en: Successfully teleported %s to The %2$s at %3$.2f %4$.2f %5$.2f
+chat.cofh.command.tpx.dimensionOther=Teleporterte %s til %2$s ved %3$.2f %4$.2f %5$.2f
+
+# en: Successfully teleported %s to %s in %3$s at %4$.2f %5$.2f %6$.2f
+chat.cofh.command.tpx.dimensionOtherTo=Teleporterte %s til %s i %3$s ved %4$.2f %5$.2f %6$.2f
+
+# en: Successfully teleported %s to themself in %2$s at %3$.2f %4$.2f %5$.2f
+chat.cofh.command.tpx.dimensionOtherToSelf=Teleporterte %s til seg selv i %2$s ved %3$.2f %4$.2f %5$.2f
+
+# en: Successfully teleported to The %1$s at %2$.2f %3$.2f %4$.2f
+chat.cofh.command.tpx.dimensionSelf=Teleporterte til %1$s ved %2$.2f %3$.2f %4$.2f
+
+# en: Successfully teleported %s to %.2f %.2f %.2f
+chat.cofh.command.tpx.other=Teleporterte %s til %.2f %.2f %.2f
+
+# en: Successfully teleported %s to %s at %.2f %.2f %.2f
+chat.cofh.command.tpx.otherTo=Teleporterte %s til %s ved %.2f %.2f %.2f
+
+# en: Successfully teleported %s to themself at %.2f %.2f %.2f
+chat.cofh.command.tpx.otherToSelf=Teleporterte %s til seg selv ved %.2f %.2f %.2f
+
+# en: Successfully teleported to %.2f %.2f %.2f
+chat.cofh.command.tpx.self=Teleporterte til %.2f %.2f %.2f
+
+# en: Successfully teleported you to yourself!
+chat.cofh.command.tpx.snark.0=Teleporterte deg til deg selv!
+
+# en: Successfully teleported %s to themself!
+chat.cofh.command.tpx.snark.1=Teleporterte %s til seg selv!
+
+# en: /cofh tpx [player] {(<player> | <dimension>) | <x> <y> <z> [dimension]}
+chat.cofh.command.tpx.syntax=/cofh tpx [player] {(<player> | <dimension>) | <x> <y> <z> [dimension]}
+
+# en: Unloads the chunk the player is looking at.
+chat.cofh.command.unloadchunk=Fjerner verdensbiten spilleren ser på, fra minnet.
+
+# en: Unloading Chunk at %s:%s
+chat.cofh.command.unloadchunk.success=Fjerner verdensbiten ved %s:%s fra minnet
+
+# en: /cofh unloadchunk
+chat.cofh.command.unloadchunk.syntax=/cofh unloadchunk
+
+# en: Gives you the version of this mod.
+chat.cofh.command.version=Viser versjonen av denne modden.
+
+# en: This mod is on version
+chat.cofh.command.version.0=Denne modden har versjon
+
+# en: /cofh version
+chat.cofh.command.version.syntax=/cofh version
+
+# en: World does not exist.
+chat.cofh.command.world.notFound=Verdenen finnes ikke.
+
+# en: This block now belongs to you.
+chat.cofh.secure.block.success=Denne blokken er nå din.
+
+# en: This item now belongs to you.
+chat.cofh.secure.item.success=Denne gjenstanden er nå din.
+
+# en: Holding
+enchantment.cofhcore.holding=Romslighet
+
+# en: Increases the storage capacity of certain items.
+enchantment.cofhcore.holding.desc=Øker lagerplassen i enkelte gjenstander.
+
+# en: Insight
+enchantment.cofhcore.insight=Innsikt
+
+# en: Increases experience gain when using the item.
+enchantment.cofhcore.insight.desc=Gir mer erfaring når gjenstanden brukes.
+
+# en: Leech
+enchantment.cofhcore.leech=Igle
+
+# en: Restores health when a mob is killed.
+enchantment.cofhcore.leech.desc=Gir helse når en skapning blir drept.
+
+# en: Multishot
+enchantment.cofhcore.multishot=Flerskudd
+
+# en: Smashing
+enchantment.cofhcore.smashing=Knusing
+
+# en: Harvested ores will be smashed to pieces, improving yield.
+enchantment.cofhcore.smashing.desc=Høstede malmer knuses i biter og gir mer utbytte.
+
+# en: Smelting
+enchantment.cofhcore.smelting=Smelting
+
+# en: Harvested blocks will automatically be smelted, as if by a Furnace.
+enchantment.cofhcore.smelting.desc=Høstede blokker smeltes automatisk, som i en smelteovn.
+
+# en: Soulbound
+enchantment.cofhcore.soulbound=Sjelebundet
+
+# en: The item will remain with the owner after an untimely demise.
+enchantment.cofhcore.soulbound.desc=Eieren beholder gjenstanden etter en ubeleilig død.
+
+# en: Vorpal
+enchantment.cofhcore.vorpal=Vorpal
+
+# en: Randomly performs powerful attacks and decapitations.
+enchantment.cofhcore.vorpal.desc=Gir av og til kraftige angrep og halshugginger.
+
+# en: Molten Aluminum Brass
+fluid.tconstruct.alubrass=Smeltet aluminiumsmessing
+
+# en: Molten Aluminum 
+fluid.tconstruct.aluminum=Smeltet aluminium 
+
+# en: Molten Ardite
+fluid.tconstruct.ardite=Smeltet arditt
+
+# en: Blood
+fluid.tconstruct.blood=Blod
+
+# en: Liquid Blue Slime
+fluid.tconstruct.blueslime=Flytende blått slim
+
+# en: Molten Brass
+fluid.tconstruct.brass=Smeltet messing
+
+# en: Molten Bronze
+fluid.tconstruct.bronze=Smeltet bronse
+
+# en: Molten Clay
+fluid.tconstruct.clay=Smeltet leire
+
+# en: Molten Cobalt
+fluid.tconstruct.cobalt=Smeltet kobolt
+
+# en: Molten Copper
+fluid.tconstruct.copper=Smeltet kobber
+
+# en: Liquid Dirt
+fluid.tconstruct.dirt=Flytende jord
+
+# en: Molten Electrum
+fluid.tconstruct.electrum=Smeltet elektrum
+
+# en: Molten Emerald
+fluid.tconstruct.emerald=Smeltet smaragd
+
+# en: Molten Glass
+fluid.tconstruct.glass=Smeltet glass
+
+# en: Molten Gold
+fluid.tconstruct.gold=Smeltet gull
+
+# en: Molten Iron
+fluid.tconstruct.iron=Smeltet jern
+
+# en: Molten Knightslime
+fluid.tconstruct.knightslime=Smeltet ridderslim
+
+# en: Molten Lead
+fluid.tconstruct.lead=Smeltet bly
+
+# en: Molten Manyullyn
+fluid.tconstruct.manyullyn=Smeltet manyullyn
+
+# en: Milk
+fluid.tconstruct.milk=Melk
+
+# en: Molten Nickel
+fluid.tconstruct.nickel=Smeltet nikkel
+
+# en: Molten Obsidian
+fluid.tconstruct.obsidian=Smeltet obsidian
+
+# en: Molten Pigiron
+fluid.tconstruct.pigiron=Smeltet grisejern
+
+# en: Liquid Purple Slime
+fluid.tconstruct.purpleslime=Flytende lilla slim
+
+# en: Molten Silver
+fluid.tconstruct.silver=Smeltet sølv
+
+# en: Molten Steel
+fluid.tconstruct.steel=Smeltet stål
+
+# en: Seared Stone
+fluid.tconstruct.stone=Svidd stein
+
+# en: Molten Tin
+fluid.tconstruct.tin=Smeltet tinn
+
+# en: Molten Zinc
+fluid.tconstruct.zinc=Smeltet sink
+
+# en: Friend List
+gui.cofh.friendList=Venneliste
+
+# en: Auto-Input Disabled
+gui.cofh.transferInDisabled=Automatisk inntak av
+
+# en: Auto-Input Enabled
+gui.cofh.transferInEnabled=Automatisk inntak på
+
+# en: Auto-Input Unavailable
+gui.cofh.transferInUnavailable=Automatisk inntak ikke tilgjengelig
+
+# en: Auto-Output Disabled
+gui.cofh.transferOutDisabled=Automatisk uttak av
+
+# en: Auto-Output Enabled
+gui.cofh.transferOutEnabled=Automatisk uttak på
+
+# en: Auto-Output Unavailable
+gui.cofh.transferOutUnavailable=Automatisk uttak ikke tilgjengelig
+
+# en: Access
+info.cofh.access=Tilgang
+
+# en: Owner Only
+info.cofh.accessPrivate=Bare eieren
+
+# en: Public Access
+info.cofh.accessPublic=Åpen for alle
+
+# en: Restricted
+info.cofh.accessRestricted=Begrenset
+
+# en: Team Only
+info.cofh.accessTeam=Bare laget
+
+# en: Amount
+info.cofh.amount=Mengde
+
+# en: Another Player
+info.cofh.anotherplayer=En annen spiller
+
+# en: Area
+info.cofh.area=Område
+
+# en: Arrows
+info.cofh.arrows=Piler
+
+# en: Augmentation
+info.cofh.augmentation=Utvidelse
+
+# en: Blank
+info.cofh.blank=Tom
+
+# en: Capacity
+info.cofh.capacity=Kapasitet
+
+# en: Chance
+info.cofh.chance=Sjanse
+
+# en: Charge
+info.cofh.charge=Ladning
+
+# en: Configuration
+info.cofh.configuration=Konfigurasjon
+
+# en: Contents
+info.cofh.contents=Innhold
+
+# en: Control Status
+info.cofh.controlStatus=Kontrollstatus
+
+# en: Attack Damage
+info.cofh.damageAttack=Angrepsskade
+
+# en: Flux Damage
+info.cofh.damageFlux=Fluxskade
+
+# en: Disabled
+info.cofh.disabled=Slått av
+
+# en: Duration
+info.cofh.duration=Varighet
+
+# en: Empty
+info.cofh.empty=Tom
+
+# en: Enabled
+info.cofh.enabled=På
+
+# en: Energy
+info.cofh.energy=Energi
+
+# en: Power Usage
+info.cofh.energyConsume=Strømbruk
+
+# en: Maximum Power
+info.cofh.energyMax=Maks. strøm
+
+# en: Power Output
+info.cofh.energyProduce=Strømproduksjon
+
+# en: Energy Stored
+info.cofh.energyStored=Lagret energi
+
+# en: Experience
+info.cofh.experience=Erfaring
+
+# en: Filter
+info.cofh.filter=Filter
+
+# en: Blacklist
+info.cofh.filter.list.off=Svarteliste
+
+# en: Whitelist
+info.cofh.filter.list.on=Hviteliste
+
+# en: Ignore Metadata
+info.cofh.filter.metadata.off=Ignorer metadata
+
+# en: Use Metadata
+info.cofh.filter.metadata.on=Bruk metadata
+
+# en: Ignore NBT
+info.cofh.filter.nbt.off=Ignorer NBT
+
+# en: Use NBT
+info.cofh.filter.nbt.on=Bruk NBT
+
+# en: Ignore Ore Dictionary
+info.cofh.filter.oreDict.off=Ignorer malmordboken
+
+# en: Use Ore Dictionary
+info.cofh.filter.oreDict.on=Bruk malmordboken
+
+# en: Fluid
+info.cofh.fluid=Væske
+
+# en: Fluids
+info.cofh.fluids=Væsker
+
+# en: High
+info.cofh.high=Høy
+
+# en: Hold §e§oShift§r§7 for Details§r
+info.cofh.holdShiftForDetails=Hold §e§oShift§r§7 for detaljer§r
+
+# en: Ignored
+info.cofh.ignored=Ignoreres
+
+# en: Infinite
+info.cofh.infinite=Uendelig
+
+# en: Infinite RF
+info.cofh.infiniteEnergy=Uendelig RF
+
+# en: Infinite Fluid
+info.cofh.infiniteFluid=Uendelig væske
+
+# en: Infinite Source
+info.cofh.infiniteSource=Uendelig kilde
+
+# en: Information
+info.cofh.information=Informasjon
+
+# en: Input
+info.cofh.input=Inn
+
+# en: Item
+info.cofh.item=Gjenstand
+
+# en: Items
+info.cofh.items=Gjenstander
+
+# en: Level
+info.cofh.level=Nivå
+
+# en: Locked
+info.cofh.locked=Låst
+
+# en: Low
+info.cofh.low=Lav
+
+# en: to Change Mode
+info.cofh.modeChange=for å bytte modus
+
+# en: None
+info.cofh.none=Ingen
+
+# en: Output
+info.cofh.output=Ut
+
+# en: Owner
+info.cofh.owner=Eier
+
+# en: Per Use
+info.cofh.perUse=Per bruk
+
+# en: Potency
+info.cofh.potency=Styrke
+
+# en: Radius
+info.cofh.radius=Radius
+
+# en: Receive
+info.cofh.receive=Motta
+
+# en: Redstone Control
+info.cofh.redstoneControl=Redstone-styring
+
+# en: Security
+info.cofh.security=Sikkerhet
+
+# en: Send
+info.cofh.send=Send
+
+# en: Signal: §4Disabled§r
+info.cofh.signalDisabled=Signal: §4Av§r
+
+# en: Signal: §aEnabled§7, High§r
+info.cofh.signalEnabledHigh=Signal: §aPå§7, høyt§r
+
+# en: Signal: §aEnabled§7, Low§r
+info.cofh.signalEnabledLow=Signal: §aPå§7, lavt§r
+
+# en: Signal Required
+info.cofh.signalRequired=Krever signal
+
+# en: Steam
+info.cofh.steam=Damp
+
+# en: Steam Usage
+info.cofh.steamConsume=Dampforbruk
+
+# en: Maximum Steam
+info.cofh.steamMax=Maks. damp
+
+# en: Steam Output
+info.cofh.steamProduce=Dampproduksjon
+
+# en: Steam Stored
+info.cofh.steamStored=Lagret damp
+
+# en: Stored
+info.cofh.stored=Lagret
+
+# en: Tutorial
+info.cofh.tutorial=Innføring
+
+# en: Requires Redstone Flux to operate.
+info.cofh.tutorial.fluxRequired=Krever Redstone Flux for å gå.
+
+# en: The Augmentation tab allows for modular additions.
+info.cofh.tutorial.tabAugment=I utvidelsesfanen kan du legge til moduler.
+
+# en: The Configuration tab determines input and output parameters for this block.
+info.cofh.tutorial.tabConfiguration=Oppsettfanen bestemmer inntak og uttak for denne blokken.
+
+# en: The Redstone Control tab configures how this block reacts to redstone signals.
+info.cofh.tutorial.tabRedstone=Fanen for redstone-styring bestemmer hvordan blokken reagerer på redstone-signaler.
+
+# en: Unlocked
+info.cofh.unlocked=Låst opp
+
+# en: Upgrade Required
+info.cofh.upgradeRequired=Krever oppgradering
+
+# en: Invalid Item (Destroy)
+item.invalid.name=Ugyldig gjenstand (ødelegg)
+
+# en: Open Player Augment GUI
+key.cofh.augments=Åpne spillerens utvidelsesmeny
+
+# en: CoFH Keys
+key.cofh.category=CoFH-taster
+
+# en: Cycle Item Mode
+key.cofh.multimode=Bytt gjenstandsmodus
+
+# en: Lingering Potion of Absorption
+lingering_potion.effect.absorption=Vedvarende absorpsjonsbrygg
+
+# en: Lingering Potion of Misfortune
+lingering_potion.effect.unluck=Vedvarende uhellsbrygg
+
+# en: Potion of Absorption
+potion.effect.absorption=Absorpsjonsbrygg
+
+# en: Potion of Misfortune
+potion.effect.unluck=Uhellsbrygg
+
+# en: Splash Potion of Absorption
+splash_potion.effect.absorption=Kastbart absorpsjonsbrygg
+
+# en: Splash Potion of Misfortune
+splash_potion.effect.unluck=Kastbart uhellsbrygg
+
+# en: Use this list to add and remove Friends!
+tab.cofh.friendList.0=Bruk denne listen til å legge til og fjerne venner!
+
+# en: Friends not provided.
+tab.cofh.friendList.2=Ingen venner er oppgitt.
+
+# en: Arrow of Absorption
+tipped_arrow.effect.absorption=Absorpsjonspil
+
+# en: Arrow of Misfortune
+tipped_arrow.effect.unluck=Uhellspil
+
+# en: /cofh clearblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+chat.cofh.command.clearblocks.syntax=/cofh clearblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+
+# en: /cofh countblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+chat.cofh.command.countblocks.syntax=/cofh countblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} [block#meta] [block#meta] ...
+
+# en: Kills all of the entities of the given name, and kills all hostile mobs by default.
+chat.cofh.command.killall=Dreper alle entiteter med det angitte navnet, som standard alle fiendtlige skapninger.
+
+# en: /cofh pregen {<user> <x chunk radius> <z chunk radius> | <x chunk start> <z chunk start> <x chunk end> <z chunk end>}
+chat.cofh.command.pregen.syntax=/cofh pregen {<user> <x chunk radius> <z chunk radius> | <x chunk start> <z chunk start> <x chunk end> <z chunk end>}
+
+# en: Replacing %s blocks from %s:%s:%s to %s:%s:%s with %s.
+chat.cofh.command.replaceblocks.start=Erstatter blokkene %s fra %s:%s:%s til %s:%s:%s med %s.
+
+# en: Successfully replaced %s blocks from %s:%s:%s to %s:%s:%s with %s.
+chat.cofh.command.replaceblocks.success=Erstattet blokkene %s fra %s:%s:%s til %s:%s:%s med %s.
+
+# en: /cofh replaceblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} <replaceBlock#meta> [block#meta] [block#meta] ...
+chat.cofh.command.replaceblocks.syntax=/cofh replaceblocks {<user> <x radius> <y radius> <z radius> | <x start> <y start> <z start> <x end> <y end> <z end>} <replaceBlock#meta> [block#meta] [block#meta] ...
+
+# en: Gets the Ticks Per Second on the server. On a perfect server this should be 20.
+chat.cofh.command.tps=Viser tikk per sekund på tjeneren. På en perfekt tjener er det 20.
+
+# en: Notice: Server Ops are able to freely access 'secure' blocks on this server.
+chat.cofh.secure.notice=Merk: Operatører har fri tilgang til «sikrede» blokker på denne tjeneren.
+
+# en: This is private and belongs to %s! You could have lost your hand!
+chat.cofh.secure.warning=Denne er privat og tilhører %s! Du kunne ha mistet hånden!
+
+# en: The bow will fire additional arrows with each shot. Only one arrow is consumed.
+enchantment.cofhcore.multishot.desc=Buen skyter flere piler for hvert skudd. Bare én pil brukes opp.
+
+# en: The Security tab allows the owner to control who can access this block.
+info.cofh.tutorial.tabSecurity=I sikkerhetsfanen bestemmer eieren hvem som har tilgang til denne blokken.
+
+# en: Friends are able to access your secure blocks and items, if you allow them to.
+tab.cofh.friendList.1=Venner har tilgang til de sikrede blokkene og gjenstandene dine hvis du tillater det.

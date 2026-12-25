@@ -155,3 +155,126 @@ tile.immersivepetroleum.metal_device.automatic_lubricator.name=Automatischer Sch
 
 # en: Portable Generator
 tile.immersivepetroleum.metal_device.gas_generator.name=Tragbarer Generator
+
+# en: §6Usage: /ip help <command> [sub-commands ...]§r<br> To get more info on the specified command or, optionally, its sub commands
+chat.immersivepetroleum.command.help.help=§6Benutzung: /ip help <command> [sub-commands ...]§r<br> Zeigt mehr zum genannten Befehl oder auf Wunsch zu seinen Unterbefehlen
+
+# en: Chunk contains: %1$s <br>Override: %2$s <br>Amount: %3$s
+chat.immersivepetroleum.command.reservoir.get=Der Chunk enthält: %1$s <br>Vorgabe: %2$s <br>Menge: %3$s
+
+# en: §6Usage: /ip reservoir get§r<br> Displays the reservoir for the chunk
+chat.immersivepetroleum.command.reservoir.get.help=§6Benutzung: /ip reservoir get§r<br> Zeigt das Vorkommen des Chunks
+
+# en: §6Usage: /ip reservoir <list|get|set|setAmount|setCapacity>§r
+chat.immersivepetroleum.command.reservoir.help=§6Benutzung: /ip reservoir <list|get|set|setAmount|setCapacity>§r
+
+# en: §6Usage: /ip reservoir list§r<br> Lists all registered reservoirs
+chat.immersivepetroleum.command.reservoir.list.help=§6Benutzung: /ip reservoir list§r<br> Listet alle eingetragenen Vorkommen auf
+
+# en: §6Usage: /ip reservoir set [reservoir]§r<br> Sets a reservoir override for the chunk. Specify no reservoir to clear the override.
+chat.immersivepetroleum.command.reservoir.set.help=§6Benutzung: /ip reservoir set [reservoir]§r<br> Gibt dem Chunk ein bestimmtes Vorkommen vor. Ohne Angabe wird die Vorgabe gelöscht.
+
+# en: §cInvalid reservoir, '%1$s' is not a valid identifier. Use '/ip reservoir list' for a list of all identifiers.§r
+chat.immersivepetroleum.command.reservoir.set.invalidReservoir=§cUngültiges Vorkommen, „%1$s“ ist keine gültige Kennung. „/ip reservoir list“ zeigt alle Kennungen.§r
+
+# en: §6Usage: /ip reservoir setAmount <number>§r<br> Set the amount of mB of fluid left inside the chunk.
+chat.immersivepetroleum.command.reservoir.setAmount.help=§6Benutzung: /ip reservoir setAmount <number>§r<br> Legt fest, wie viel mB Flüssigkeit im Chunk noch übrig sind.
+
+# en: §6Usage: /ip reservoir setCapacity <number>§r<br> Set the maximum amount of mB of fluid in the chunk.
+chat.immersivepetroleum.command.reservoir.setCapacity.help=§6Benutzung: /ip reservoir setCapacity <number>§r<br> Legt fest, wie viel mB Flüssigkeit der Chunk höchstens enthält.
+
+# en: Asphalt Concrete, held together by gooey Bitumen, is a darker colored alternative to regular Concrete. It may be produced using the byproducts of processing Crude Oil in the <link;distillationTower;§n§oDistillation §n§oTower§r>. 
+ie.manual.entry.asphalt0=Asphalt, zusammengehalten von klebrigem Bitumen, ist der dunklere Ersatz für normalen Beton. Er lässt sich aus den Nebenprodukten herstellen, die beim Verarbeiten von Rohöl in der <link;distillationTower;§n§oRektifikationskolonne§r> anfallen. 
+
+# en: Manually applying <link;distillationTower;§n§oLubricant§r> to machines can be tiring and often frustrating. The Automatic Lubricator will do this task for you once attached to a machine. The point where it must be attached is highlighted while holding a lubricator in your hand.
+ie.manual.entry.automaticLubricator0=Maschinen von Hand mit <link;distillationTower;§n§oSchmiermittel§r> zu versorgen, ist mühsam und oft lästig. Der Automatische Schmierer nimmt dir das ab, sobald er an einer Maschine sitzt. Wo er hingehört, wird hervorgehoben, solange du einen Schmierer in der Hand hältst.
+
+# en: When correctly placed, lubricating pipes will form around the machine. At this point, simply supply Petroleum Lubricant or <link;squeezer;§n§oPlant Oil§r>.
+ie.manual.entry.automaticLubricator1=Sitzt er richtig, legen sich Schmierleitungen um die Maschine. Jetzt braucht er nur noch Schmiermittel aus Erdöl oder <link;squeezer;§n§oPflanzenöl§r>.
+
+# en: The Distillation Tower is a large multiblock structure that separates crude oil into a number of byproducts. It is built as shown and formed by using the Engineering's Hammer on the Redstone Engineering Block.<br><br>Crude Oil can be input into the Distillation Tower at the back hatch marked with a blue dot, where it will be heated until it separates into a number of layers. This produces a variety of fluids and has a chance to produce Bitumen as a byproduct.
+ie.manual.entry.distillationTower0=Die Rektifikationskolonne ist ein großes Bauwerk aus vielen Blöcken, das Rohöl in eine Reihe von Nebenprodukten auftrennt. Sie wird wie gezeigt gebaut und mit dem Ingenieurshammer am Redstone-Maschinenblock fertiggestellt.<br><br>Rohöl wird an der hinteren, blau markierten Luke eingespeist und dort erhitzt, bis es sich in mehrere Schichten trennt. Dabei entstehen verschiedene Flüssigkeiten und manchmal als Nebenprodukt Bitumen.
+
+# en: The Distillation Tower uses <config;i;distillationTower_operationCost> Flux per operation, converting up to 25 mB of Crude Oil to Diesel, Lubricant, Gasoline, and Bitumen per tick. The produced fluid mix is output from the side hatch marked with an orange dot; the Bitumen through the front hatch.<br><br>Diesel can be used for <link;dieselgen;§o§npower §o§nproduction§r>, Lubricant for <link;lubricant;§o§noiling §o§nmachines§r>, and Gasoline for <link;portableGenerator;§o§npowering §o§nengines§r> <link;speedboat;§o§nvehicles§r>, or <link;napalm;§o§nNapalm§r>. Bitumen is used to make <link;asphalt;§o§nAsphalt§r>.
+ie.manual.entry.distillationTower1=Die Rektifikationskolonne braucht je Vorgang <config;i;distillationTower_operationCost> Flux und wandelt je Tick bis zu 25 mB Rohöl in Diesel, Schmiermittel, Benzin und Bitumen um. Das Flüssigkeitsgemisch kommt aus der orange markierten Luke an der Seite, das Bitumen aus der vorderen Luke.<br><br>Diesel eignet sich zur <link;dieselgen;§o§nEnergieerzeugung§r>, Schmiermittel zum <link;lubricant;§o§nSchmieren §o§nvon §o§nMaschinen§r> und Benzin zum <link;portableGenerator;§o§nAntreiben §o§nvon §o§nMotoren§r> und <link;speedboat;§o§nFahrzeugen§r> oder für <link;napalm;§o§nNapalm§r>. Aus Bitumen wird <link;asphalt;§o§nAsphalt§r>.
+
+# en: Below are the operations the Distillation Tower can perform:
+ie.manual.entry.distillationTower2=Diese Vorgänge beherrscht die Rektifikationskolonne:
+
+# en: Nobody's machines are perfect, not even your own. Inevitable friction between moving parts stops your devices from working to their maximum capacity - that's where Lubricant comes in. It will ensure a connected machine will run at full throttle, <config;d;autoLubricant_speedup>x its base speed. <link;pumpjack;§n§oPumpjacks§r>, <link;excavator;§n§oExcavators§r>, and <link;crusher;§n§oCrushers§r> can all be lubricated.
+ie.manual.entry.lubricant0=Niemandes Maschinen sind vollkommen, auch deine nicht. Unvermeidliche Reibung zwischen beweglichen Teilen hindert deine Geräte daran, alles zu geben – und hier kommt Schmiermittel ins Spiel. Damit läuft eine angeschlossene Maschine mit Vollgas, <config;d;autoLubricant_speedup>-mal so schnell wie sonst. Schmieren lassen sich <link;pumpjack;§n§oTiefpumpen§r>, <link;excavator;§n§oBagger§r> und <link;crusher;§n§oBrecher§r>.
+
+# en: The Lubricant Can can be used to manually apply a lubricating fluid to a machine. Petroleum Lubricant is the most effective, but <link;squeezer;§n§oPlant Oil§r> also works. Once the can is full, simply right click on a valid block to lubricate it. While sped up, the machine will visibly drip.
+ie.manual.entry.lubricant1=Mit der Schmiermitteldose trägst du Schmiermittel von Hand auf eine Maschine auf. Am besten wirkt Schmiermittel aus Erdöl, aber auch <link;squeezer;§n§oPflanzenöl§r> geht. Ist die Dose voll, klicke einfach einen passenden Block rechts an. Solange die Maschine schneller läuft, tropft sie sichtbar.
+
+# en: Iron Golems may also be lubricated, healing them and temporarily increasing their speed and strength.<br><br>A <link;chemthrower;§o§nChemical §o§nThrower§r> can also be used to apply a lubricant to blocks, albeit less efficiently. Simply spray a valid lubricant fluid onto a machine and it will begin to operate at full speed.
+ie.manual.entry.lubricant2=Auch Eisengolems lassen sich schmieren: Das heilt sie und macht sie eine Zeit lang schneller und stärker.<br><br>Auch mit einem <link;chemthrower;§o§nChemikalienwerfer§r> kann man Blöcke schmieren, allerdings weniger sparsam. Sprühe einfach ein geeignetes Schmiermittel auf eine Maschine, und sie läuft mit vollem Tempo.
+
+# en: Napalm is an extremely flammable substance that can be created in the <link;mixer;§n§oMixer§r> using <link;distillationTower;§n§oGasoline§r> and three measures of Aluminium Grit. It has little use other than wanton destruction; when Napalm is lit, fire will spread almost immediately over its surface, allowing for rapid deforestation. In addition, it can serve as a very effective fuel for the <link;chemthrower;§n§oChemthrower§r>.
+ie.manual.entry.napalm0=Napalm ist ein äußerst leicht entzündlicher Stoff. Du stellst ihn im <link;mixer;§n§oMixer§r> aus <link;distillationTower;§n§oBenzin§r> und drei Teilen Aluminiumpulver her. Er taugt zu kaum mehr als mutwilliger Zerstörung: Einmal entzündet, breitet sich das Feuer fast sofort über die ganze Oberfläche aus, und Wälder sind im Nu verschwunden. Außerdem ist er ein sehr wirksamer Brennstoff für den <link;chemthrower;§n§oChemikalienwerfer§r>.
+
+# en: While mining near bedrock, you've occasionally noticed a slick black flammable substance: oil. Oil is just one of many fluids that can be found underneath the impenetrable rock, but you won't be able to breach these reserves on your own.<br><br>With the help of a <link;pumpjack;§o§nspecially §o§ndesigned §o§nmachine§r> you may be able to get your hands on the contents of these reservoirs.
+ie.manual.entry.oil0=Beim Graben in der Nähe des Grundgesteins ist dir gelegentlich eine glatte, schwarze, brennbare Substanz aufgefallen: Öl. Öl ist nur eine von vielen Flüssigkeiten unter dem undurchdringlichen Gestein, aber allein kommst du an diese Vorräte nicht heran.<br><br>Mit Hilfe einer <link;pumpjack;§o§neigens §o§ndafür §o§ngebauten §o§nMaschine§r> gelangst du vielleicht doch an den Inhalt dieser Vorkommen.
+
+# en: The <link;minerals;§o§nCore §o§nSample §o§nDrill§r> will determine whether a reservoir can be found in a specific chunk and gives insight into the size of the fluid deposit.<br><br>Despite the finite volume of fluid in each chunk, certain types of reservoirs may have trace amounts of fluid that can still be harvested after the chunk is depleted. Using more than one Pumpjack in a depleted chunk does not provide any benefit.
+ie.manual.entry.oil1=Der <link;minerals;§o§nKernprobenbohrer§r> stellt fest, ob es in einem Chunk ein Vorkommen gibt und wie groß es ist.<br><br>Zwar enthält jeder Chunk nur eine begrenzte Menge Flüssigkeit, aus manchen Vorkommen lassen sich aber auch danach noch geringe Mengen gewinnen. Mehr als eine Tiefpumpe in einem erschöpften Chunk bringt nichts.
+
+# en: %1$s %6$s<br>It contains %3$s to %4$s mB of %2$s.%5$s
+ie.manual.entry.oil2=%1$s %6$s<br>Es enthält %3$s bis %4$s mB %2$s.%5$s
+
+# en: This reservoir will generate in any biome but %s Biomes.
+ie.manual.entry.oilBiomeInvalid=Dieses Vorkommen gibt es in jedem Biom außer in %s-Biomen.
+
+# en: %2$s §l%1$s§r is a type of fluid reservoir that can be found in any Dimension.
+ie.manual.entry.oilDimAny=%2$s §l%1$s§r ist eine Art von Flüssigkeitsvorkommen, die es in jeder Dimension gibt.
+
+# en: %3$s §l%1$s§r is a type of fluid reservoir that can be found anywhere but in %2$s.
+ie.manual.entry.oilDimInvalid=%3$s §l%1$s§r ist eine Art von Flüssigkeitsvorkommen, die es überall außer in %2$s gibt.
+
+# en: %3$s §l%1$s§r is a type of fluid reservoir that can be found in %2$s.
+ie.manual.entry.oilDimValid=%3$s §l%1$s§r ist eine Art von Flüssigkeitsvorkommen, die es in %2$s gibt.
+
+# en: <br>After the reservoir is depleted, %1$d mB/tick of trace %2$s can be extracted by a single Pumpjack.
+ie.manual.entry.oilReplenish=<br>Ist das Vorkommen erschöpft, kann eine einzelne Tiefpumpe noch %1$d mB/Tick Restmenge %2$s fördern.
+
+# en: The Portable Generator is a mobile all-in-one power solution. This <link;distillationTower;§n§oGasoline§r>-fueled engine-generator produces up to <config;i;portableGenerator_flux> Flux/t while running, and has an internal power buffer of 100,000 RF.
+ie.manual.entry.portableGenerator0=Der Tragbare Generator ist eine Energieversorgung zum Mitnehmen. Der mit <link;distillationTower;§n§oBenzin§r> betriebene Motorgenerator erzeugt im Betrieb bis zu <config;i;portableGenerator_flux> Flux/t und speichert 100,000 RF.
+
+# en: The Portable Generator can accept fuel by simply right clicking with a bucket. Gasoline or other fuel can also be piped in from above. Power is output directly through LV or MV wires, Connectors are not needed. Applying a redstone signal will halt generation.<br><br>Sneaking and right clicking on the generator will pick it up, preserving all stored power and fuel.
+ie.manual.entry.portableGenerator1=Betankt wird der Tragbare Generator einfach mit einem Rechtsklick mit einem Eimer. Benzin oder anderer Kraftstoff lässt sich auch von oben zuleiten. Die Energie geht direkt über LV- oder MV-Drähte ab, Verbinder sind nicht nötig. Ein Redstone-Signal hält ihn an.<br><br>Schleichen + Rechtsklick hebt den Generator auf, dabei behält er Energie und Kraftstoff.
+
+# en: The Pumpjack is a multiblock that extracts Crude Oil from deposits situated underneath bedrock. The structure is formed by using the Engineering's Hammer on the Heavy Engineering Block on the second layer.
+ie.manual.entry.pumpjack0=Die Tiefpumpe ist ein Bauwerk aus vielen Blöcken, das Rohöl aus Vorkommen unter dem Grundgestein fördert. Fertiggestellt wird sie mit dem Ingenieurshammer am Schweren Maschinenblock in der zweiten Schicht.
+
+# en: The Pumpjack Tower uses <config;i;pumpjack_consumption> Flux/t to pump Crude Oil at a rate of <config;i;pumpjack_speed> mB/t. The produced oil is automatically ejected through the two side ports with orange dots.<br><br>The average Oil deposit will take <config;i;pumpjack_days> days to deplete, though adding more Pumpjacks can speed the process.<br><br>Applying a redstone signal to the control panel will halt the machine's process, this behavior can be inverted by use of the Engineer's Hammer.
+ie.manual.entry.pumpjack1=Die Tiefpumpe braucht <config;i;pumpjack_consumption> Flux/t und fördert <config;i;pumpjack_speed> mB/t Rohöl. Das Öl kommt von selbst aus den beiden orange markierten Anschlüssen an den Seiten.<br><br>Ein durchschnittliches Ölvorkommen ist nach <config;i;pumpjack_days> Tagen erschöpft, mit mehreren Tiefpumpen geht es schneller.<br><br>Ein Redstone-Signal am Bedienfeld hält die Maschine an; mit dem Ingenieurshammer lässt sich das umkehren.
+
+# en: The Pumpjack Tower uses <config;i;pumpjack_consumption> Flux/t to pump Crude Oil at a rate of <config;i;pumpjack_speed> mB/t. The produced oil is automatically ejected through the two side ports.<br><br>The average Oil deposit will take <config;i;pumpjack_days> days to deplete, though adding more Pumpjacks can speed the process.<br><br>Applying a redstone signal to the control panel will halt the machine's process, this behavior can be inverted by use of the Engineer's Hammer. It requires pipes down to bedrock to function.
+ie.manual.entry.pumpjack1alt=Die Tiefpumpe braucht <config;i;pumpjack_consumption> Flux/t und fördert <config;i;pumpjack_speed> mB/t Rohöl. Das Öl kommt von selbst aus den beiden Anschlüssen an den Seiten.<br><br>Ein durchschnittliches Ölvorkommen ist nach <config;i;pumpjack_days> Tagen erschöpft, mit mehreren Tiefpumpen geht es schneller.<br><br>Ein Redstone-Signal am Bedienfeld hält die Maschine an; mit dem Ingenieurshammer lässt sich das umkehren. Sie braucht Rohre bis hinunter zum Grundgestein.
+
+# en: When it comes to building large multiblock structures, referring to your Engineer's Manual time and time again has grown tedious. By crafting a primitive projector device, you believe you can project schematics of these structures into the world to use as a template.
+ie.manual.entry.schematics0=Beim Bauen großer Bauwerke immer wieder ins Ingenieurshandbuch zu schauen, ist mühsam geworden. Mit einem einfachen Projektor, so glaubst du, kannst du Baupläne solcher Bauwerke als Vorlage in die Welt werfen.
+
+# en: If you turn your Engineer's Manual to the page of a multiblock structure and then place it in a crafting bench alongside a Projector, you can set the internal slide to match that multiblock. The Projector will then act as a three dimensional building guide.
+ie.manual.entry.schematics1=Schlag im Ingenieurshandbuch die Seite eines Bauwerks auf und lege es zusammen mit einem Projektor in die Werkbank: Dann zeigt sein Dia dieses Bauwerk. Der Projektor dient dir nun als dreidimensionale Bauanleitung.
+
+# en: Holding a Projector will display the structure. Pressing the pick block button will rotate the structure, and sneaking while doing so will mirror it. Right clicking will lock the image in place, where it will show as long as the Projector is in your hotbar.<br><br>Sneaking and right clicking with a projector that has a locked image will unlock the image.<br><br>In Creative mode, sneaking while locking the image will build the multiblock automatically.
+ie.manual.entry.schematics2=Ein Projektor in der Hand zeigt das Bauwerk an. Die Taste zum Auswählen von Blöcken dreht es, beim Schleichen spiegelt sie es. Ein Rechtsklick hält das Bild an Ort und Stelle fest, wo es zu sehen bleibt, solange der Projektor in deiner Schnellleiste ist.<br><br>Schleichen + Rechtsklick mit einem festgehaltenen Bild löst es wieder.<br><br>Im Kreativmodus baut Schleichen beim Festhalten das Bauwerk von selbst.
+
+# en: You can now travel the seas at high speed with the help of the Motorboat. The Motorboat runs off of <link;distillationTower;§n§oGasoline§r> which may be added with a bucket or <link;jerrycan;§n§oJerrycan§r>. Gasoline is consumed while driving the Motorboat forwards or backwards. Holding the jump key will increase the speed of the boat, albeit at the cost of higher fuel consumption and increased turn radius.
+ie.manual.entry.speedboat0=Mit dem Motorboot fährst du nun in hohem Tempo über die Meere. Es läuft mit <link;distillationTower;§n§oBenzin§r>, das du mit einem Eimer oder <link;jerrycan;§n§oKanister§r> nachfüllst. Benzin wird verbraucht, wenn du vorwärts oder rückwärts fährst. Hältst du die Sprungtaste, wird das Boot schneller, verbraucht aber mehr Kraftstoff und braucht zum Wenden mehr Platz.
+
+# en: Like other devices, the Motorboat can be modified in the <link;workbench;§o§nEngineer's §o§nWorkbench§r>.<br><br>The §6Expanded Fuel Tank§r allows the Motorboat to hold twice the amount of fuel.
+ie.manual.entry.speedboat1=Wie andere Geräte lässt sich auch das Motorboot in der <link;workbench;§o§nIngenieurswerkbank§r> umbauen.<br><br>Der §6Vergrößerte Kraftstofftank§r fasst doppelt so viel Kraftstoff.
+
+# en: A set of §6Maneuvering Rudders§r gives the Motorboat the ability to change direction much more quickly, drastically improving handling. With this upgrade, the boat's turning radius is impressively lowered.
+ie.manual.entry.speedboat2=Mit §6Manövrierrudern§r wechselt das Motorboot die Richtung viel schneller und lässt sich deutlich besser steuern. Der Wendekreis wird dadurch beeindruckend klein.
+
+# en: Navigation through colder climates becomes a trivial task with the §6Icebreaker Bow§r, which allows the Motorboat to ram through ice. In addition to its mobility benefits, the Bow allows the Motorboat to damage monsters that it runs into.
+ie.manual.entry.speedboat3=Mit dem §6Eisbrecherbug§r sind auch kalte Gegenden kein Problem mehr: Das Motorboot rammt sich durch das Eis. Außerdem verletzt es damit Monster, die es überfährt.
+
+# en: If you seek to explore beyond this realm, or simply wish to make your Motorboat more resistant to the elements, consider installing a §6Reinforced Hull§r. The steel hull grants both increased health and fire resistance to the boat, allowing for navigation of the Nether's vast lava lakes.
+ie.manual.entry.speedboat4=Willst du auch jenseits dieser Welt auf Entdeckungsfahrt gehen oder dein Motorboot einfach widerstandsfähiger machen, dann baue einen §6Verstärkten Rumpf§r ein. Der Stahlrumpf hält mehr aus und ist feuerfest, sodass du sogar die riesigen Lavaseen des Nethers befahren kannst.
+
+# en: Equipping your Motorboat with a pair of §6Emergency Paddles§r means that running out of fuel is no longer the disaster it once was. If the fuel tank on the boat is empty, you can paddle it like a traditional rowboat.
+ie.manual.entry.speedboat5=Mit §6Notpaddeln§r an Bord ist ein leerer Tank keine Katastrophe mehr. Ist der Kraftstoff alle, paddelst du das Motorboot wie ein ganz normales Ruderboot.

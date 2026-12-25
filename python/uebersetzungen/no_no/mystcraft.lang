@@ -1,0 +1,4969 @@
+# mystcraft (mystcraft-1.12.2-0.13.7.06.jar)
+
+# en: One Way Ticket
+achievement.myst.agebook=Enveisbillett
+
+# en: Craft a Descriptive Book. Don't forget it's a one way trip!
+achievement.myst.agebook.desc=Lag en beskrivelsesbok. Ikke glem at det bare er en vei!
+
+# en: Tie a String
+achievement.myst.linkbook=Knyt en livline
+
+# en: Craft a Linking Book. Good, now you can get back!
+achievement.myst.linkbook.desc=Lag en forbindelsesbok. Bra, nå kommer du deg tilbake!
+
+# en: Call Me Quinn
+achievement.myst.quinn=Kall meg Quinn
+
+# en: Travel to a dimension without a linking book. Better hope there's a way out!
+achievement.myst.quinn.desc=Reis til en dimensjon uten en forbindelsesbok. Håper det finnes en vei ut!
+
+# en: The Way Back
+achievement.myst.safe=Veien tilbake
+
+# en: Travel to a dimension while carrying a linking book.
+achievement.myst.safe.desc=Reis til en dimensjon med en forbindelsesbok på deg.
+
+# en: Small Step of the Journey
+achievement.myst.symbol=Et lite skritt på reisen
+
+# en: Find a Symbol
+achievement.myst.symbol.desc=Finn et symbol
+
+# en: The Art: A Primer
+achievement.myst.write=Kunsten: En innføring
+
+# en: Copy A Symbol
+achievement.myst.write.desc=Kopier et symbol
+
+# en: Mystcraft
+advancements.myst.root.title=Mystcraft
+
+# en: /myst-agebook [dim]
+commands.myst.agebook.usage=/myst-agebook [dim]
+
+# en: /myst-regenchunk [range] [dimId] [chunkX] [chunkZ]
+commands.myst.chunkregen.usage=/myst-regenchunk [range] [dimId] [chunkX] [chunkZ]
+
+# en: No dimension set.
+commands.myst.downfall.fail.nodim=Ingen dimensjon er valgt.
+
+# en: Toggled downfall in dimension %d
+commands.myst.downfall.success=Slo nedbør av eller på i dimensjon %d
+
+# en: Could not get Player by name: %s
+commands.myst.generic.player.notfound=Fant ingen spiller med navnet %s
+
+# en: /myst-spawnmeteor
+commands.myst.meteor.usage=/myst-spawnmeteor
+
+# en: /myst-permissions <player> <restrict|permit> <entry|depart> <all|dimid>
+commands.myst.permissions.usage=/myst-permissions <player> <restrict|permit> <entry|depart> <all|dimid>
+
+# en: Added %d to the time in dimension %d
+commands.myst.time.added=La til %d på tiden i dimensjon %d
+
+# en: Added %d to the time in all dimensions
+commands.myst.time.added.all=La til %d på tiden i alle dimensjoner
+
+# en: Target Dimension is not Loaded
+commands.myst.time.fail.noworld=Måldimensjonen er ikke lastet inn
+
+# en: Set the time to %d in dimension %d
+commands.myst.time.set=Satte tiden til %d i dimensjon %d
+
+# en: Set the time to %d in all dimensions
+commands.myst.time.set.all=Satte tiden til %d i alle dimensjoner
+
+# en: /time <set|add> <value> [dim]
+commands.myst.time.usage=/time <set|add> <value> [dim]
+
+# en: /toggledownfall [dim]
+commands.myst.toggledownfall.usage=/toggledownfall [dim]
+
+# en: Teleport subject invalid. No tp.
+commands.myst.tpx.fail.nosubject=Den som skulle teleporteres, er ugyldig. Ingen teleportering.
+
+# en: Could not get world for dimension %d. No tp.
+commands.myst.tpx.fail.noworld=Fant ingen verden for dimensjon %d. Ingen teleportering.
+
+# en: /tpx [subject:player] <target:player | target:dim [x y z]>
+commands.myst.tpx.usage=/tpx [subject:player] <target:player | target:dim [x y z]>
+
+# en: /myst-twi [dim] [true|false]
+commands.myst.twi.usage=/myst-twi [dim] [true|false]
+
+# en: Falling Block
+entity.Mystcraft.myst.block.name=Fallende blokk
+
+# en: Book
+entity.Mystcraft.myst.book.name=Bok
+
+# en: Meteor
+entity.Mystcraft.myst.meteor.name=Meteor
+
+# en: Black Ink
+fluid.myst.ink.black=Svart blekk
+
+# en: %s has been killed by %s, activating bonus stability!
+instability.bonus.death=%s ble drept av %s og gir ekstra stabilitet!
+
+# en: %s has entered the age.  Kill them in order to unlock a temporary stability bonus in this age!
+instability.bonus.death.alert=%s har kommet inn i tidsalderen. Drep spilleren for å få en midlertidig stabilitetsbonus her!
+
+# en: %s has died.  Unlocking part of the bonus stability.  Kill them personally to unlock all of it!
+instability.bonus.death.partial=%s er død og gir en del av stabilitetsbonusen. Drep spilleren selv for å få hele!
+
+# en: %s has entered the age.  The age will slowly become less stable!  Kill them to reset this!
+instability.bonus.troll.alert=%s har kommet inn i tidsalderen. Den blir sakte mindre stabil! Drep spilleren for å nullstille dette!
+
+# en: %s has been killed, resetting the instability penalty!
+instability.bonus.troll.death=%s er drept, og ustabilitetsstraffen nullstilles!
+
+# en: %s has left the age.  The stability penalty will slowly dissipate.
+instability.bonus.troll.left=%s har forlatt tidsalderen. Stabilitetsstraffen forsvinner sakte.
+
+# en: 0 in Black
+item.banner.mystcraft_0.black=0 i svart
+
+# en: 0 in Blue
+item.banner.mystcraft_0.blue=0 i blått
+
+# en: 0 in Brown
+item.banner.mystcraft_0.brown=0 i brunt
+
+# en: 0 in Cyan
+item.banner.mystcraft_0.cyan=0 i turkis
+
+# en: 0 in Gray
+item.banner.mystcraft_0.gray=0 i grått
+
+# en: 0 in Green
+item.banner.mystcraft_0.green=0 i grønt
+
+# en: 0 in Light Blue
+item.banner.mystcraft_0.lightBlue=0 i lyseblått
+
+# en: 0 in Lime
+item.banner.mystcraft_0.lime=0 i limegrønt
+
+# en: 0 in Magenta
+item.banner.mystcraft_0.magenta=0 i lyselilla
+
+# en: 0 in Orange
+item.banner.mystcraft_0.orange=0 i oransje
+
+# en: 0 in Pink
+item.banner.mystcraft_0.pink=0 i rosa
+
+# en: 0 in Purple
+item.banner.mystcraft_0.purple=0 i lilla
+
+# en: 0 in Red
+item.banner.mystcraft_0.red=0 i rødt
+
+# en: 0 in Silver
+item.banner.mystcraft_0.silver=0 i lysegrått
+
+# en: 0 in White
+item.banner.mystcraft_0.white=0 i hvitt
+
+# en: 0 in Yellow
+item.banner.mystcraft_0.yellow=0 i gult
+
+# en: 1 in Black
+item.banner.mystcraft_1.black=1 i svart
+
+# en: 1 in Blue
+item.banner.mystcraft_1.blue=1 i blått
+
+# en: 1 in Brown
+item.banner.mystcraft_1.brown=1 i brunt
+
+# en: 1 in Cyan
+item.banner.mystcraft_1.cyan=1 i turkis
+
+# en: 1 in Gray
+item.banner.mystcraft_1.gray=1 i grått
+
+# en: 1 in Green
+item.banner.mystcraft_1.green=1 i grønt
+
+# en: 1 in Light Blue
+item.banner.mystcraft_1.lightBlue=1 i lyseblått
+
+# en: 1 in Lime
+item.banner.mystcraft_1.lime=1 i limegrønt
+
+# en: 1 in Magenta
+item.banner.mystcraft_1.magenta=1 i lyselilla
+
+# en: 1 in Orange
+item.banner.mystcraft_1.orange=1 i oransje
+
+# en: 1 in Pink
+item.banner.mystcraft_1.pink=1 i rosa
+
+# en: 1 in Purple
+item.banner.mystcraft_1.purple=1 i lilla
+
+# en: 1 in Red
+item.banner.mystcraft_1.red=1 i rødt
+
+# en: 1 in Silver
+item.banner.mystcraft_1.silver=1 i lysegrått
+
+# en: 1 in White
+item.banner.mystcraft_1.white=1 i hvitt
+
+# en: 1 in Yellow
+item.banner.mystcraft_1.yellow=1 i gult
+
+# en: 10 in Black
+item.banner.mystcraft_10.black=10 i svart
+
+# en: 10 in Blue
+item.banner.mystcraft_10.blue=10 i blått
+
+# en: 10 in Brown
+item.banner.mystcraft_10.brown=10 i brunt
+
+# en: 10 in Cyan
+item.banner.mystcraft_10.cyan=10 i turkis
+
+# en: 10 in Gray
+item.banner.mystcraft_10.gray=10 i grått
+
+# en: 10 in Green
+item.banner.mystcraft_10.green=10 i grønt
+
+# en: 10 in Light Blue
+item.banner.mystcraft_10.lightBlue=10 i lyseblått
+
+# en: 10 in Lime
+item.banner.mystcraft_10.lime=10 i limegrønt
+
+# en: 10 in Magenta
+item.banner.mystcraft_10.magenta=10 i lyselilla
+
+# en: 10 in Orange
+item.banner.mystcraft_10.orange=10 i oransje
+
+# en: 10 in Pink
+item.banner.mystcraft_10.pink=10 i rosa
+
+# en: 10 in Purple
+item.banner.mystcraft_10.purple=10 i lilla
+
+# en: 10 in Red
+item.banner.mystcraft_10.red=10 i rødt
+
+# en: 10 in Silver
+item.banner.mystcraft_10.silver=10 i lysegrått
+
+# en: 10 in White
+item.banner.mystcraft_10.white=10 i hvitt
+
+# en: 10 in Yellow
+item.banner.mystcraft_10.yellow=10 i gult
+
+# en: 11 in Black
+item.banner.mystcraft_11.black=11 i svart
+
+# en: 11 in Blue
+item.banner.mystcraft_11.blue=11 i blått
+
+# en: 11 in Brown
+item.banner.mystcraft_11.brown=11 i brunt
+
+# en: 11 in Cyan
+item.banner.mystcraft_11.cyan=11 i turkis
+
+# en: 11 in Gray
+item.banner.mystcraft_11.gray=11 i grått
+
+# en: 11 in Green
+item.banner.mystcraft_11.green=11 i grønt
+
+# en: 11 in Light Blue
+item.banner.mystcraft_11.lightBlue=11 i lyseblått
+
+# en: 11 in Lime
+item.banner.mystcraft_11.lime=11 i limegrønt
+
+# en: 11 in Magenta
+item.banner.mystcraft_11.magenta=11 i lyselilla
+
+# en: 11 in Orange
+item.banner.mystcraft_11.orange=11 i oransje
+
+# en: 11 in Pink
+item.banner.mystcraft_11.pink=11 i rosa
+
+# en: 11 in Purple
+item.banner.mystcraft_11.purple=11 i lilla
+
+# en: 11 in Red
+item.banner.mystcraft_11.red=11 i rødt
+
+# en: 11 in Silver
+item.banner.mystcraft_11.silver=11 i lysegrått
+
+# en: 11 in White
+item.banner.mystcraft_11.white=11 i hvitt
+
+# en: 11 in Yellow
+item.banner.mystcraft_11.yellow=11 i gult
+
+# en: 12 in Black
+item.banner.mystcraft_12.black=12 i svart
+
+# en: 12 in Blue
+item.banner.mystcraft_12.blue=12 i blått
+
+# en: 12 in Brown
+item.banner.mystcraft_12.brown=12 i brunt
+
+# en: 12 in Cyan
+item.banner.mystcraft_12.cyan=12 i turkis
+
+# en: 12 in Gray
+item.banner.mystcraft_12.gray=12 i grått
+
+# en: 12 in Green
+item.banner.mystcraft_12.green=12 i grønt
+
+# en: 12 in Light Blue
+item.banner.mystcraft_12.lightBlue=12 i lyseblått
+
+# en: 12 in Lime
+item.banner.mystcraft_12.lime=12 i limegrønt
+
+# en: 12 in Magenta
+item.banner.mystcraft_12.magenta=12 i lyselilla
+
+# en: 12 in Orange
+item.banner.mystcraft_12.orange=12 i oransje
+
+# en: 12 in Pink
+item.banner.mystcraft_12.pink=12 i rosa
+
+# en: 12 in Purple
+item.banner.mystcraft_12.purple=12 i lilla
+
+# en: 12 in Red
+item.banner.mystcraft_12.red=12 i rødt
+
+# en: 12 in Silver
+item.banner.mystcraft_12.silver=12 i lysegrått
+
+# en: 12 in White
+item.banner.mystcraft_12.white=12 i hvitt
+
+# en: 12 in Yellow
+item.banner.mystcraft_12.yellow=12 i gult
+
+# en: 13 in Black
+item.banner.mystcraft_13.black=13 i svart
+
+# en: 13 in Blue
+item.banner.mystcraft_13.blue=13 i blått
+
+# en: 13 in Brown
+item.banner.mystcraft_13.brown=13 i brunt
+
+# en: 13 in Cyan
+item.banner.mystcraft_13.cyan=13 i turkis
+
+# en: 13 in Gray
+item.banner.mystcraft_13.gray=13 i grått
+
+# en: 13 in Green
+item.banner.mystcraft_13.green=13 i grønt
+
+# en: 13 in Light Blue
+item.banner.mystcraft_13.lightBlue=13 i lyseblått
+
+# en: 13 in Lime
+item.banner.mystcraft_13.lime=13 i limegrønt
+
+# en: 13 in Magenta
+item.banner.mystcraft_13.magenta=13 i lyselilla
+
+# en: 13 in Orange
+item.banner.mystcraft_13.orange=13 i oransje
+
+# en: 13 in Pink
+item.banner.mystcraft_13.pink=13 i rosa
+
+# en: 13 in Purple
+item.banner.mystcraft_13.purple=13 i lilla
+
+# en: 13 in Red
+item.banner.mystcraft_13.red=13 i rødt
+
+# en: 13 in Silver
+item.banner.mystcraft_13.silver=13 i lysegrått
+
+# en: 13 in White
+item.banner.mystcraft_13.white=13 i hvitt
+
+# en: 13 in Yellow
+item.banner.mystcraft_13.yellow=13 i gult
+
+# en: 14 in Black
+item.banner.mystcraft_14.black=14 i svart
+
+# en: 14 in Blue
+item.banner.mystcraft_14.blue=14 i blått
+
+# en: 14 in Brown
+item.banner.mystcraft_14.brown=14 i brunt
+
+# en: 14 in Cyan
+item.banner.mystcraft_14.cyan=14 i turkis
+
+# en: 14 in Gray
+item.banner.mystcraft_14.gray=14 i grått
+
+# en: 14 in Green
+item.banner.mystcraft_14.green=14 i grønt
+
+# en: 14 in Light Blue
+item.banner.mystcraft_14.lightBlue=14 i lyseblått
+
+# en: 14 in Lime
+item.banner.mystcraft_14.lime=14 i limegrønt
+
+# en: 14 in Magenta
+item.banner.mystcraft_14.magenta=14 i lyselilla
+
+# en: 14 in Orange
+item.banner.mystcraft_14.orange=14 i oransje
+
+# en: 14 in Pink
+item.banner.mystcraft_14.pink=14 i rosa
+
+# en: 14 in Purple
+item.banner.mystcraft_14.purple=14 i lilla
+
+# en: 14 in Red
+item.banner.mystcraft_14.red=14 i rødt
+
+# en: 14 in Silver
+item.banner.mystcraft_14.silver=14 i lysegrått
+
+# en: 14 in White
+item.banner.mystcraft_14.white=14 i hvitt
+
+# en: 14 in Yellow
+item.banner.mystcraft_14.yellow=14 i gult
+
+# en: 15 in Black
+item.banner.mystcraft_15.black=15 i svart
+
+# en: 15 in Blue
+item.banner.mystcraft_15.blue=15 i blått
+
+# en: 15 in Brown
+item.banner.mystcraft_15.brown=15 i brunt
+
+# en: 15 in Cyan
+item.banner.mystcraft_15.cyan=15 i turkis
+
+# en: 15 in Gray
+item.banner.mystcraft_15.gray=15 i grått
+
+# en: 15 in Green
+item.banner.mystcraft_15.green=15 i grønt
+
+# en: 15 in Light Blue
+item.banner.mystcraft_15.lightBlue=15 i lyseblått
+
+# en: 15 in Lime
+item.banner.mystcraft_15.lime=15 i limegrønt
+
+# en: 15 in Magenta
+item.banner.mystcraft_15.magenta=15 i lyselilla
+
+# en: 15 in Orange
+item.banner.mystcraft_15.orange=15 i oransje
+
+# en: 15 in Pink
+item.banner.mystcraft_15.pink=15 i rosa
+
+# en: 15 in Purple
+item.banner.mystcraft_15.purple=15 i lilla
+
+# en: 15 in Red
+item.banner.mystcraft_15.red=15 i rødt
+
+# en: 15 in Silver
+item.banner.mystcraft_15.silver=15 i lysegrått
+
+# en: 15 in White
+item.banner.mystcraft_15.white=15 i hvitt
+
+# en: 15 in Yellow
+item.banner.mystcraft_15.yellow=15 i gult
+
+# en: 16 in Black
+item.banner.mystcraft_16.black=16 i svart
+
+# en: 16 in Blue
+item.banner.mystcraft_16.blue=16 i blått
+
+# en: 16 in Brown
+item.banner.mystcraft_16.brown=16 i brunt
+
+# en: 16 in Cyan
+item.banner.mystcraft_16.cyan=16 i turkis
+
+# en: 16 in Gray
+item.banner.mystcraft_16.gray=16 i grått
+
+# en: 16 in Green
+item.banner.mystcraft_16.green=16 i grønt
+
+# en: 16 in Light Blue
+item.banner.mystcraft_16.lightBlue=16 i lyseblått
+
+# en: 16 in Lime
+item.banner.mystcraft_16.lime=16 i limegrønt
+
+# en: 16 in Magenta
+item.banner.mystcraft_16.magenta=16 i lyselilla
+
+# en: 16 in Orange
+item.banner.mystcraft_16.orange=16 i oransje
+
+# en: 16 in Pink
+item.banner.mystcraft_16.pink=16 i rosa
+
+# en: 16 in Purple
+item.banner.mystcraft_16.purple=16 i lilla
+
+# en: 16 in Red
+item.banner.mystcraft_16.red=16 i rødt
+
+# en: 16 in Silver
+item.banner.mystcraft_16.silver=16 i lysegrått
+
+# en: 16 in White
+item.banner.mystcraft_16.white=16 i hvitt
+
+# en: 16 in Yellow
+item.banner.mystcraft_16.yellow=16 i gult
+
+# en: 17 in Black
+item.banner.mystcraft_17.black=17 i svart
+
+# en: 17 in Blue
+item.banner.mystcraft_17.blue=17 i blått
+
+# en: 17 in Brown
+item.banner.mystcraft_17.brown=17 i brunt
+
+# en: 17 in Cyan
+item.banner.mystcraft_17.cyan=17 i turkis
+
+# en: 17 in Gray
+item.banner.mystcraft_17.gray=17 i grått
+
+# en: 17 in Green
+item.banner.mystcraft_17.green=17 i grønt
+
+# en: 17 in Light Blue
+item.banner.mystcraft_17.lightBlue=17 i lyseblått
+
+# en: 17 in Lime
+item.banner.mystcraft_17.lime=17 i limegrønt
+
+# en: 17 in Magenta
+item.banner.mystcraft_17.magenta=17 i lyselilla
+
+# en: 17 in Orange
+item.banner.mystcraft_17.orange=17 i oransje
+
+# en: 17 in Pink
+item.banner.mystcraft_17.pink=17 i rosa
+
+# en: 17 in Purple
+item.banner.mystcraft_17.purple=17 i lilla
+
+# en: 17 in Red
+item.banner.mystcraft_17.red=17 i rødt
+
+# en: 17 in Silver
+item.banner.mystcraft_17.silver=17 i lysegrått
+
+# en: 17 in White
+item.banner.mystcraft_17.white=17 i hvitt
+
+# en: 17 in Yellow
+item.banner.mystcraft_17.yellow=17 i gult
+
+# en: 18 in Black
+item.banner.mystcraft_18.black=18 i svart
+
+# en: 18 in Blue
+item.banner.mystcraft_18.blue=18 i blått
+
+# en: 18 in Brown
+item.banner.mystcraft_18.brown=18 i brunt
+
+# en: 18 in Cyan
+item.banner.mystcraft_18.cyan=18 i turkis
+
+# en: 18 in Gray
+item.banner.mystcraft_18.gray=18 i grått
+
+# en: 18 in Green
+item.banner.mystcraft_18.green=18 i grønt
+
+# en: 18 in Light Blue
+item.banner.mystcraft_18.lightBlue=18 i lyseblått
+
+# en: 18 in Lime
+item.banner.mystcraft_18.lime=18 i limegrønt
+
+# en: 18 in Magenta
+item.banner.mystcraft_18.magenta=18 i lyselilla
+
+# en: 18 in Orange
+item.banner.mystcraft_18.orange=18 i oransje
+
+# en: 18 in Pink
+item.banner.mystcraft_18.pink=18 i rosa
+
+# en: 18 in Purple
+item.banner.mystcraft_18.purple=18 i lilla
+
+# en: 18 in Red
+item.banner.mystcraft_18.red=18 i rødt
+
+# en: 18 in Silver
+item.banner.mystcraft_18.silver=18 i lysegrått
+
+# en: 18 in White
+item.banner.mystcraft_18.white=18 i hvitt
+
+# en: 18 in Yellow
+item.banner.mystcraft_18.yellow=18 i gult
+
+# en: 19 in Black
+item.banner.mystcraft_19.black=19 i svart
+
+# en: 19 in Blue
+item.banner.mystcraft_19.blue=19 i blått
+
+# en: 19 in Brown
+item.banner.mystcraft_19.brown=19 i brunt
+
+# en: 19 in Cyan
+item.banner.mystcraft_19.cyan=19 i turkis
+
+# en: 19 in Gray
+item.banner.mystcraft_19.gray=19 i grått
+
+# en: 19 in Green
+item.banner.mystcraft_19.green=19 i grønt
+
+# en: 19 in Light Blue
+item.banner.mystcraft_19.lightBlue=19 i lyseblått
+
+# en: 19 in Lime
+item.banner.mystcraft_19.lime=19 i limegrønt
+
+# en: 19 in Magenta
+item.banner.mystcraft_19.magenta=19 i lyselilla
+
+# en: 19 in Orange
+item.banner.mystcraft_19.orange=19 i oransje
+
+# en: 19 in Pink
+item.banner.mystcraft_19.pink=19 i rosa
+
+# en: 19 in Purple
+item.banner.mystcraft_19.purple=19 i lilla
+
+# en: 19 in Red
+item.banner.mystcraft_19.red=19 i rødt
+
+# en: 19 in Silver
+item.banner.mystcraft_19.silver=19 i lysegrått
+
+# en: 19 in White
+item.banner.mystcraft_19.white=19 i hvitt
+
+# en: 19 in Yellow
+item.banner.mystcraft_19.yellow=19 i gult
+
+# en: 2 in Black
+item.banner.mystcraft_2.black=2 i svart
+
+# en: 2 in Blue
+item.banner.mystcraft_2.blue=2 i blått
+
+# en: 2 in Brown
+item.banner.mystcraft_2.brown=2 i brunt
+
+# en: 2 in Cyan
+item.banner.mystcraft_2.cyan=2 i turkis
+
+# en: 2 in Gray
+item.banner.mystcraft_2.gray=2 i grått
+
+# en: 2 in Green
+item.banner.mystcraft_2.green=2 i grønt
+
+# en: 2 in Light Blue
+item.banner.mystcraft_2.lightBlue=2 i lyseblått
+
+# en: 2 in Lime
+item.banner.mystcraft_2.lime=2 i limegrønt
+
+# en: 2 in Magenta
+item.banner.mystcraft_2.magenta=2 i lyselilla
+
+# en: 2 in Orange
+item.banner.mystcraft_2.orange=2 i oransje
+
+# en: 2 in Pink
+item.banner.mystcraft_2.pink=2 i rosa
+
+# en: 2 in Purple
+item.banner.mystcraft_2.purple=2 i lilla
+
+# en: 2 in Red
+item.banner.mystcraft_2.red=2 i rødt
+
+# en: 2 in Silver
+item.banner.mystcraft_2.silver=2 i lysegrått
+
+# en: 2 in White
+item.banner.mystcraft_2.white=2 i hvitt
+
+# en: 2 in Yellow
+item.banner.mystcraft_2.yellow=2 i gult
+
+# en: 20 in Black
+item.banner.mystcraft_20.black=20 i svart
+
+# en: 20 in Blue
+item.banner.mystcraft_20.blue=20 i blått
+
+# en: 20 in Brown
+item.banner.mystcraft_20.brown=20 i brunt
+
+# en: 20 in Cyan
+item.banner.mystcraft_20.cyan=20 i turkis
+
+# en: 20 in Gray
+item.banner.mystcraft_20.gray=20 i grått
+
+# en: 20 in Green
+item.banner.mystcraft_20.green=20 i grønt
+
+# en: 20 in Light Blue
+item.banner.mystcraft_20.lightBlue=20 i lyseblått
+
+# en: 20 in Lime
+item.banner.mystcraft_20.lime=20 i limegrønt
+
+# en: 20 in Magenta
+item.banner.mystcraft_20.magenta=20 i lyselilla
+
+# en: 20 in Orange
+item.banner.mystcraft_20.orange=20 i oransje
+
+# en: 20 in Pink
+item.banner.mystcraft_20.pink=20 i rosa
+
+# en: 20 in Purple
+item.banner.mystcraft_20.purple=20 i lilla
+
+# en: 20 in Red
+item.banner.mystcraft_20.red=20 i rødt
+
+# en: 20 in Silver
+item.banner.mystcraft_20.silver=20 i lysegrått
+
+# en: 20 in White
+item.banner.mystcraft_20.white=20 i hvitt
+
+# en: 20 in Yellow
+item.banner.mystcraft_20.yellow=20 i gult
+
+# en: 21 in Black
+item.banner.mystcraft_21.black=21 i svart
+
+# en: 21 in Blue
+item.banner.mystcraft_21.blue=21 i blått
+
+# en: 21 in Brown
+item.banner.mystcraft_21.brown=21 i brunt
+
+# en: 21 in Cyan
+item.banner.mystcraft_21.cyan=21 i turkis
+
+# en: 21 in Gray
+item.banner.mystcraft_21.gray=21 i grått
+
+# en: 21 in Green
+item.banner.mystcraft_21.green=21 i grønt
+
+# en: 21 in Light Blue
+item.banner.mystcraft_21.lightBlue=21 i lyseblått
+
+# en: 21 in Lime
+item.banner.mystcraft_21.lime=21 i limegrønt
+
+# en: 21 in Magenta
+item.banner.mystcraft_21.magenta=21 i lyselilla
+
+# en: 21 in Orange
+item.banner.mystcraft_21.orange=21 i oransje
+
+# en: 21 in Pink
+item.banner.mystcraft_21.pink=21 i rosa
+
+# en: 21 in Purple
+item.banner.mystcraft_21.purple=21 i lilla
+
+# en: 21 in Red
+item.banner.mystcraft_21.red=21 i rødt
+
+# en: 21 in Silver
+item.banner.mystcraft_21.silver=21 i lysegrått
+
+# en: 21 in White
+item.banner.mystcraft_21.white=21 i hvitt
+
+# en: 21 in Yellow
+item.banner.mystcraft_21.yellow=21 i gult
+
+# en: 22 in Black
+item.banner.mystcraft_22.black=22 i svart
+
+# en: 22 in Blue
+item.banner.mystcraft_22.blue=22 i blått
+
+# en: 22 in Brown
+item.banner.mystcraft_22.brown=22 i brunt
+
+# en: 22 in Cyan
+item.banner.mystcraft_22.cyan=22 i turkis
+
+# en: 22 in Gray
+item.banner.mystcraft_22.gray=22 i grått
+
+# en: 22 in Green
+item.banner.mystcraft_22.green=22 i grønt
+
+# en: 22 in Light Blue
+item.banner.mystcraft_22.lightBlue=22 i lyseblått
+
+# en: 22 in Lime
+item.banner.mystcraft_22.lime=22 i limegrønt
+
+# en: 22 in Magenta
+item.banner.mystcraft_22.magenta=22 i lyselilla
+
+# en: 22 in Orange
+item.banner.mystcraft_22.orange=22 i oransje
+
+# en: 22 in Pink
+item.banner.mystcraft_22.pink=22 i rosa
+
+# en: 22 in Purple
+item.banner.mystcraft_22.purple=22 i lilla
+
+# en: 22 in Red
+item.banner.mystcraft_22.red=22 i rødt
+
+# en: 22 in Silver
+item.banner.mystcraft_22.silver=22 i lysegrått
+
+# en: 22 in White
+item.banner.mystcraft_22.white=22 i hvitt
+
+# en: 22 in Yellow
+item.banner.mystcraft_22.yellow=22 i gult
+
+# en: 23 in Black
+item.banner.mystcraft_23.black=23 i svart
+
+# en: 23 in Blue
+item.banner.mystcraft_23.blue=23 i blått
+
+# en: 23 in Brown
+item.banner.mystcraft_23.brown=23 i brunt
+
+# en: 23 in Cyan
+item.banner.mystcraft_23.cyan=23 i turkis
+
+# en: 23 in Gray
+item.banner.mystcraft_23.gray=23 i grått
+
+# en: 23 in Green
+item.banner.mystcraft_23.green=23 i grønt
+
+# en: 23 in Light Blue
+item.banner.mystcraft_23.lightBlue=23 i lyseblått
+
+# en: 23 in Lime
+item.banner.mystcraft_23.lime=23 i limegrønt
+
+# en: 23 in Magenta
+item.banner.mystcraft_23.magenta=23 i lyselilla
+
+# en: 23 in Orange
+item.banner.mystcraft_23.orange=23 i oransje
+
+# en: 23 in Pink
+item.banner.mystcraft_23.pink=23 i rosa
+
+# en: 23 in Purple
+item.banner.mystcraft_23.purple=23 i lilla
+
+# en: 23 in Red
+item.banner.mystcraft_23.red=23 i rødt
+
+# en: 23 in Silver
+item.banner.mystcraft_23.silver=23 i lysegrått
+
+# en: 23 in White
+item.banner.mystcraft_23.white=23 i hvitt
+
+# en: 23 in Yellow
+item.banner.mystcraft_23.yellow=23 i gult
+
+# en: 24 in Black
+item.banner.mystcraft_24.black=24 i svart
+
+# en: 24 in Blue
+item.banner.mystcraft_24.blue=24 i blått
+
+# en: 24 in Brown
+item.banner.mystcraft_24.brown=24 i brunt
+
+# en: 24 in Cyan
+item.banner.mystcraft_24.cyan=24 i turkis
+
+# en: 24 in Gray
+item.banner.mystcraft_24.gray=24 i grått
+
+# en: 24 in Green
+item.banner.mystcraft_24.green=24 i grønt
+
+# en: 24 in Light Blue
+item.banner.mystcraft_24.lightBlue=24 i lyseblått
+
+# en: 24 in Lime
+item.banner.mystcraft_24.lime=24 i limegrønt
+
+# en: 24 in Magenta
+item.banner.mystcraft_24.magenta=24 i lyselilla
+
+# en: 24 in Orange
+item.banner.mystcraft_24.orange=24 i oransje
+
+# en: 24 in Pink
+item.banner.mystcraft_24.pink=24 i rosa
+
+# en: 24 in Purple
+item.banner.mystcraft_24.purple=24 i lilla
+
+# en: 24 in Red
+item.banner.mystcraft_24.red=24 i rødt
+
+# en: 24 in Silver
+item.banner.mystcraft_24.silver=24 i lysegrått
+
+# en: 24 in White
+item.banner.mystcraft_24.white=24 i hvitt
+
+# en: 24 in Yellow
+item.banner.mystcraft_24.yellow=24 i gult
+
+# en: 25 in Black
+item.banner.mystcraft_25.black=25 i svart
+
+# en: 25 in Blue
+item.banner.mystcraft_25.blue=25 i blått
+
+# en: 25 in Brown
+item.banner.mystcraft_25.brown=25 i brunt
+
+# en: 25 in Cyan
+item.banner.mystcraft_25.cyan=25 i turkis
+
+# en: 25 in Gray
+item.banner.mystcraft_25.gray=25 i grått
+
+# en: 25 in Green
+item.banner.mystcraft_25.green=25 i grønt
+
+# en: 25 in Light Blue
+item.banner.mystcraft_25.lightBlue=25 i lyseblått
+
+# en: 25 in Lime
+item.banner.mystcraft_25.lime=25 i limegrønt
+
+# en: 25 in Magenta
+item.banner.mystcraft_25.magenta=25 i lyselilla
+
+# en: 25 in Orange
+item.banner.mystcraft_25.orange=25 i oransje
+
+# en: 25 in Pink
+item.banner.mystcraft_25.pink=25 i rosa
+
+# en: 25 in Purple
+item.banner.mystcraft_25.purple=25 i lilla
+
+# en: 25 in Red
+item.banner.mystcraft_25.red=25 i rødt
+
+# en: 25 in Silver
+item.banner.mystcraft_25.silver=25 i lysegrått
+
+# en: 25 in White
+item.banner.mystcraft_25.white=25 i hvitt
+
+# en: 25 in Yellow
+item.banner.mystcraft_25.yellow=25 i gult
+
+# en: 3 in Black
+item.banner.mystcraft_3.black=3 i svart
+
+# en: 3 in Blue
+item.banner.mystcraft_3.blue=3 i blått
+
+# en: 3 in Brown
+item.banner.mystcraft_3.brown=3 i brunt
+
+# en: 3 in Cyan
+item.banner.mystcraft_3.cyan=3 i turkis
+
+# en: 3 in Gray
+item.banner.mystcraft_3.gray=3 i grått
+
+# en: 3 in Green
+item.banner.mystcraft_3.green=3 i grønt
+
+# en: 3 in Light Blue
+item.banner.mystcraft_3.lightBlue=3 i lyseblått
+
+# en: 3 in Lime
+item.banner.mystcraft_3.lime=3 i limegrønt
+
+# en: 3 in Magenta
+item.banner.mystcraft_3.magenta=3 i lyselilla
+
+# en: 3 in Orange
+item.banner.mystcraft_3.orange=3 i oransje
+
+# en: 3 in Pink
+item.banner.mystcraft_3.pink=3 i rosa
+
+# en: 3 in Purple
+item.banner.mystcraft_3.purple=3 i lilla
+
+# en: 3 in Red
+item.banner.mystcraft_3.red=3 i rødt
+
+# en: 3 in Silver
+item.banner.mystcraft_3.silver=3 i lysegrått
+
+# en: 3 in White
+item.banner.mystcraft_3.white=3 i hvitt
+
+# en: 3 in Yellow
+item.banner.mystcraft_3.yellow=3 i gult
+
+# en: 4 in Black
+item.banner.mystcraft_4.black=4 i svart
+
+# en: 4 in Blue
+item.banner.mystcraft_4.blue=4 i blått
+
+# en: 4 in Brown
+item.banner.mystcraft_4.brown=4 i brunt
+
+# en: 4 in Cyan
+item.banner.mystcraft_4.cyan=4 i turkis
+
+# en: 4 in Gray
+item.banner.mystcraft_4.gray=4 i grått
+
+# en: 4 in Green
+item.banner.mystcraft_4.green=4 i grønt
+
+# en: 4 in Light Blue
+item.banner.mystcraft_4.lightBlue=4 i lyseblått
+
+# en: 4 in Lime
+item.banner.mystcraft_4.lime=4 i limegrønt
+
+# en: 4 in Magenta
+item.banner.mystcraft_4.magenta=4 i lyselilla
+
+# en: 4 in Orange
+item.banner.mystcraft_4.orange=4 i oransje
+
+# en: 4 in Pink
+item.banner.mystcraft_4.pink=4 i rosa
+
+# en: 4 in Purple
+item.banner.mystcraft_4.purple=4 i lilla
+
+# en: 4 in Red
+item.banner.mystcraft_4.red=4 i rødt
+
+# en: 4 in Silver
+item.banner.mystcraft_4.silver=4 i lysegrått
+
+# en: 4 in White
+item.banner.mystcraft_4.white=4 i hvitt
+
+# en: 4 in Yellow
+item.banner.mystcraft_4.yellow=4 i gult
+
+# en: 5 in Black
+item.banner.mystcraft_5.black=5 i svart
+
+# en: 5 in Blue
+item.banner.mystcraft_5.blue=5 i blått
+
+# en: 5 in Brown
+item.banner.mystcraft_5.brown=5 i brunt
+
+# en: 5 in Cyan
+item.banner.mystcraft_5.cyan=5 i turkis
+
+# en: 5 in Gray
+item.banner.mystcraft_5.gray=5 i grått
+
+# en: 5 in Green
+item.banner.mystcraft_5.green=5 i grønt
+
+# en: 5 in Light Blue
+item.banner.mystcraft_5.lightBlue=5 i lyseblått
+
+# en: 5 in Lime
+item.banner.mystcraft_5.lime=5 i limegrønt
+
+# en: 5 in Magenta
+item.banner.mystcraft_5.magenta=5 i lyselilla
+
+# en: 5 in Orange
+item.banner.mystcraft_5.orange=5 i oransje
+
+# en: 5 in Pink
+item.banner.mystcraft_5.pink=5 i rosa
+
+# en: 5 in Purple
+item.banner.mystcraft_5.purple=5 i lilla
+
+# en: 5 in Red
+item.banner.mystcraft_5.red=5 i rødt
+
+# en: 5 in Silver
+item.banner.mystcraft_5.silver=5 i lysegrått
+
+# en: 5 in White
+item.banner.mystcraft_5.white=5 i hvitt
+
+# en: 5 in Yellow
+item.banner.mystcraft_5.yellow=5 i gult
+
+# en: 6 in Black
+item.banner.mystcraft_6.black=6 i svart
+
+# en: 6 in Blue
+item.banner.mystcraft_6.blue=6 i blått
+
+# en: 6 in Brown
+item.banner.mystcraft_6.brown=6 i brunt
+
+# en: 6 in Cyan
+item.banner.mystcraft_6.cyan=6 i turkis
+
+# en: 6 in Gray
+item.banner.mystcraft_6.gray=6 i grått
+
+# en: 6 in Green
+item.banner.mystcraft_6.green=6 i grønt
+
+# en: 6 in Light Blue
+item.banner.mystcraft_6.lightBlue=6 i lyseblått
+
+# en: 6 in Lime
+item.banner.mystcraft_6.lime=6 i limegrønt
+
+# en: 6 in Magenta
+item.banner.mystcraft_6.magenta=6 i lyselilla
+
+# en: 6 in Orange
+item.banner.mystcraft_6.orange=6 i oransje
+
+# en: 6 in Pink
+item.banner.mystcraft_6.pink=6 i rosa
+
+# en: 6 in Purple
+item.banner.mystcraft_6.purple=6 i lilla
+
+# en: 6 in Red
+item.banner.mystcraft_6.red=6 i rødt
+
+# en: 6 in Silver
+item.banner.mystcraft_6.silver=6 i lysegrått
+
+# en: 6 in White
+item.banner.mystcraft_6.white=6 i hvitt
+
+# en: 6 in Yellow
+item.banner.mystcraft_6.yellow=6 i gult
+
+# en: 7 in Black
+item.banner.mystcraft_7.black=7 i svart
+
+# en: 7 in Blue
+item.banner.mystcraft_7.blue=7 i blått
+
+# en: 7 in Brown
+item.banner.mystcraft_7.brown=7 i brunt
+
+# en: 7 in Cyan
+item.banner.mystcraft_7.cyan=7 i turkis
+
+# en: 7 in Gray
+item.banner.mystcraft_7.gray=7 i grått
+
+# en: 7 in Green
+item.banner.mystcraft_7.green=7 i grønt
+
+# en: 7 in Light Blue
+item.banner.mystcraft_7.lightBlue=7 i lyseblått
+
+# en: 7 in Lime
+item.banner.mystcraft_7.lime=7 i limegrønt
+
+# en: 7 in Magenta
+item.banner.mystcraft_7.magenta=7 i lyselilla
+
+# en: 7 in Orange
+item.banner.mystcraft_7.orange=7 i oransje
+
+# en: 7 in Pink
+item.banner.mystcraft_7.pink=7 i rosa
+
+# en: 7 in Purple
+item.banner.mystcraft_7.purple=7 i lilla
+
+# en: 7 in Red
+item.banner.mystcraft_7.red=7 i rødt
+
+# en: 7 in Silver
+item.banner.mystcraft_7.silver=7 i lysegrått
+
+# en: 7 in White
+item.banner.mystcraft_7.white=7 i hvitt
+
+# en: 7 in Yellow
+item.banner.mystcraft_7.yellow=7 i gult
+
+# en: 8 in Black
+item.banner.mystcraft_8.black=8 i svart
+
+# en: 8 in Blue
+item.banner.mystcraft_8.blue=8 i blått
+
+# en: 8 in Brown
+item.banner.mystcraft_8.brown=8 i brunt
+
+# en: 8 in Cyan
+item.banner.mystcraft_8.cyan=8 i turkis
+
+# en: 8 in Gray
+item.banner.mystcraft_8.gray=8 i grått
+
+# en: 8 in Green
+item.banner.mystcraft_8.green=8 i grønt
+
+# en: 8 in Light Blue
+item.banner.mystcraft_8.lightBlue=8 i lyseblått
+
+# en: 8 in Lime
+item.banner.mystcraft_8.lime=8 i limegrønt
+
+# en: 8 in Magenta
+item.banner.mystcraft_8.magenta=8 i lyselilla
+
+# en: 8 in Orange
+item.banner.mystcraft_8.orange=8 i oransje
+
+# en: 8 in Pink
+item.banner.mystcraft_8.pink=8 i rosa
+
+# en: 8 in Purple
+item.banner.mystcraft_8.purple=8 i lilla
+
+# en: 8 in Red
+item.banner.mystcraft_8.red=8 i rødt
+
+# en: 8 in Silver
+item.banner.mystcraft_8.silver=8 i lysegrått
+
+# en: 8 in White
+item.banner.mystcraft_8.white=8 i hvitt
+
+# en: 8 in Yellow
+item.banner.mystcraft_8.yellow=8 i gult
+
+# en: 9 in Black
+item.banner.mystcraft_9.black=9 i svart
+
+# en: 9 in Blue
+item.banner.mystcraft_9.blue=9 i blått
+
+# en: 9 in Brown
+item.banner.mystcraft_9.brown=9 i brunt
+
+# en: 9 in Cyan
+item.banner.mystcraft_9.cyan=9 i turkis
+
+# en: 9 in Gray
+item.banner.mystcraft_9.gray=9 i grått
+
+# en: 9 in Green
+item.banner.mystcraft_9.green=9 i grønt
+
+# en: 9 in Light Blue
+item.banner.mystcraft_9.lightBlue=9 i lyseblått
+
+# en: 9 in Lime
+item.banner.mystcraft_9.lime=9 i limegrønt
+
+# en: 9 in Magenta
+item.banner.mystcraft_9.magenta=9 i lyselilla
+
+# en: 9 in Orange
+item.banner.mystcraft_9.orange=9 i oransje
+
+# en: 9 in Pink
+item.banner.mystcraft_9.pink=9 i rosa
+
+# en: 9 in Purple
+item.banner.mystcraft_9.purple=9 i lilla
+
+# en: 9 in Red
+item.banner.mystcraft_9.red=9 i rødt
+
+# en: 9 in Silver
+item.banner.mystcraft_9.silver=9 i lysegrått
+
+# en: 9 in White
+item.banner.mystcraft_9.white=9 i hvitt
+
+# en: 9 in Yellow
+item.banner.mystcraft_9.yellow=9 i gult
+
+# en: Balance in Black
+item.banner.mystcraft_balance.black=Balanse i svart
+
+# en: Balance in Blue
+item.banner.mystcraft_balance.blue=Balanse i blått
+
+# en: Balance in Brown
+item.banner.mystcraft_balance.brown=Balanse i brunt
+
+# en: Balance in Cyan
+item.banner.mystcraft_balance.cyan=Balanse i turkis
+
+# en: Balance in Gray
+item.banner.mystcraft_balance.gray=Balanse i grått
+
+# en: Balance in Green
+item.banner.mystcraft_balance.green=Balanse i grønt
+
+# en: Balance in Light Blue
+item.banner.mystcraft_balance.lightBlue=Balanse i lyseblått
+
+# en: Balance in Lime
+item.banner.mystcraft_balance.lime=Balanse i limegrønt
+
+# en: Balance in Magenta
+item.banner.mystcraft_balance.magenta=Balanse i lyselilla
+
+# en: Balance in Orange
+item.banner.mystcraft_balance.orange=Balanse i oransje
+
+# en: Balance in Pink
+item.banner.mystcraft_balance.pink=Balanse i rosa
+
+# en: Balance in Purple
+item.banner.mystcraft_balance.purple=Balanse i lilla
+
+# en: Balance in Red
+item.banner.mystcraft_balance.red=Balanse i rødt
+
+# en: Balance in Silver
+item.banner.mystcraft_balance.silver=Balanse i lysegrått
+
+# en: Balance in White
+item.banner.mystcraft_balance.white=Balanse i hvitt
+
+# en: Balance in Yellow
+item.banner.mystcraft_balance.yellow=Balanse i gult
+
+# en: Believe in Black
+item.banner.mystcraft_believe.black=Tro i svart
+
+# en: Believe in Blue
+item.banner.mystcraft_believe.blue=Tro i blått
+
+# en: Believe in Brown
+item.banner.mystcraft_believe.brown=Tro i brunt
+
+# en: Believe in Cyan
+item.banner.mystcraft_believe.cyan=Tro i turkis
+
+# en: Believe in Gray
+item.banner.mystcraft_believe.gray=Tro i grått
+
+# en: Believe in Green
+item.banner.mystcraft_believe.green=Tro i grønt
+
+# en: Believe in Light Blue
+item.banner.mystcraft_believe.lightBlue=Tro i lyseblått
+
+# en: Believe in Lime
+item.banner.mystcraft_believe.lime=Tro i limegrønt
+
+# en: Believe in Magenta
+item.banner.mystcraft_believe.magenta=Tro i lyselilla
+
+# en: Believe in Orange
+item.banner.mystcraft_believe.orange=Tro i oransje
+
+# en: Believe in Pink
+item.banner.mystcraft_believe.pink=Tro i rosa
+
+# en: Believe in Purple
+item.banner.mystcraft_believe.purple=Tro i lilla
+
+# en: Believe in Red
+item.banner.mystcraft_believe.red=Tro i rødt
+
+# en: Believe in Silver
+item.banner.mystcraft_believe.silver=Tro i lysegrått
+
+# en: Believe in White
+item.banner.mystcraft_believe.white=Tro i hvitt
+
+# en: Believe in Yellow
+item.banner.mystcraft_believe.yellow=Tro i gult
+
+# en: Celestial in Black
+item.banner.mystcraft_celestial.black=Himmel i svart
+
+# en: Celestial in Blue
+item.banner.mystcraft_celestial.blue=Himmel i blått
+
+# en: Celestial in Brown
+item.banner.mystcraft_celestial.brown=Himmel i brunt
+
+# en: Celestial in Cyan
+item.banner.mystcraft_celestial.cyan=Himmel i turkis
+
+# en: Celestial in Gray
+item.banner.mystcraft_celestial.gray=Himmel i grått
+
+# en: Celestial in Green
+item.banner.mystcraft_celestial.green=Himmel i grønt
+
+# en: Celestial in Light Blue
+item.banner.mystcraft_celestial.lightBlue=Himmel i lyseblått
+
+# en: Celestial in Lime
+item.banner.mystcraft_celestial.lime=Himmel i limegrønt
+
+# en: Celestial in Magenta
+item.banner.mystcraft_celestial.magenta=Himmel i lyselilla
+
+# en: Celestial in Orange
+item.banner.mystcraft_celestial.orange=Himmel i oransje
+
+# en: Celestial in Pink
+item.banner.mystcraft_celestial.pink=Himmel i rosa
+
+# en: Celestial in Purple
+item.banner.mystcraft_celestial.purple=Himmel i lilla
+
+# en: Celestial in Red
+item.banner.mystcraft_celestial.red=Himmel i rødt
+
+# en: Celestial in Silver
+item.banner.mystcraft_celestial.silver=Himmel i lysegrått
+
+# en: Celestial in White
+item.banner.mystcraft_celestial.white=Himmel i hvitt
+
+# en: Celestial in Yellow
+item.banner.mystcraft_celestial.yellow=Himmel i gult
+
+# en: Chain in Black
+item.banner.mystcraft_chain.black=Kjede i svart
+
+# en: Chain in Blue
+item.banner.mystcraft_chain.blue=Kjede i blått
+
+# en: Chain in Brown
+item.banner.mystcraft_chain.brown=Kjede i brunt
+
+# en: Chain in Cyan
+item.banner.mystcraft_chain.cyan=Kjede i turkis
+
+# en: Chain in Gray
+item.banner.mystcraft_chain.gray=Kjede i grått
+
+# en: Chain in Green
+item.banner.mystcraft_chain.green=Kjede i grønt
+
+# en: Chain in Light Blue
+item.banner.mystcraft_chain.lightBlue=Kjede i lyseblått
+
+# en: Chain in Lime
+item.banner.mystcraft_chain.lime=Kjede i limegrønt
+
+# en: Chain in Magenta
+item.banner.mystcraft_chain.magenta=Kjede i lyselilla
+
+# en: Chain in Orange
+item.banner.mystcraft_chain.orange=Kjede i oransje
+
+# en: Chain in Pink
+item.banner.mystcraft_chain.pink=Kjede i rosa
+
+# en: Chain in Purple
+item.banner.mystcraft_chain.purple=Kjede i lilla
+
+# en: Chain in Red
+item.banner.mystcraft_chain.red=Kjede i rødt
+
+# en: Chain in Silver
+item.banner.mystcraft_chain.silver=Kjede i lysegrått
+
+# en: Chain in White
+item.banner.mystcraft_chain.white=Kjede i hvitt
+
+# en: Chain in Yellow
+item.banner.mystcraft_chain.yellow=Kjede i gult
+
+# en: Change in Black
+item.banner.mystcraft_change.black=Forandring i svart
+
+# en: Change in Blue
+item.banner.mystcraft_change.blue=Forandring i blått
+
+# en: Change in Brown
+item.banner.mystcraft_change.brown=Forandring i brunt
+
+# en: Change in Cyan
+item.banner.mystcraft_change.cyan=Forandring i turkis
+
+# en: Change in Gray
+item.banner.mystcraft_change.gray=Forandring i grått
+
+# en: Change in Green
+item.banner.mystcraft_change.green=Forandring i grønt
+
+# en: Change in Light Blue
+item.banner.mystcraft_change.lightBlue=Forandring i lyseblått
+
+# en: Change in Lime
+item.banner.mystcraft_change.lime=Forandring i limegrønt
+
+# en: Change in Magenta
+item.banner.mystcraft_change.magenta=Forandring i lyselilla
+
+# en: Change in Orange
+item.banner.mystcraft_change.orange=Forandring i oransje
+
+# en: Change in Pink
+item.banner.mystcraft_change.pink=Forandring i rosa
+
+# en: Change in Purple
+item.banner.mystcraft_change.purple=Forandring i lilla
+
+# en: Change in Red
+item.banner.mystcraft_change.red=Forandring i rødt
+
+# en: Change in Silver
+item.banner.mystcraft_change.silver=Forandring i lysegrått
+
+# en: Change in White
+item.banner.mystcraft_change.white=Forandring i hvitt
+
+# en: Change in Yellow
+item.banner.mystcraft_change.yellow=Forandring i gult
+
+# en: Chaos in Black
+item.banner.mystcraft_chaos.black=Kaos i svart
+
+# en: Chaos in Blue
+item.banner.mystcraft_chaos.blue=Kaos i blått
+
+# en: Chaos in Brown
+item.banner.mystcraft_chaos.brown=Kaos i brunt
+
+# en: Chaos in Cyan
+item.banner.mystcraft_chaos.cyan=Kaos i turkis
+
+# en: Chaos in Gray
+item.banner.mystcraft_chaos.gray=Kaos i grått
+
+# en: Chaos in Green
+item.banner.mystcraft_chaos.green=Kaos i grønt
+
+# en: Chaos in Light Blue
+item.banner.mystcraft_chaos.lightBlue=Kaos i lyseblått
+
+# en: Chaos in Lime
+item.banner.mystcraft_chaos.lime=Kaos i limegrønt
+
+# en: Chaos in Magenta
+item.banner.mystcraft_chaos.magenta=Kaos i lyselilla
+
+# en: Chaos in Orange
+item.banner.mystcraft_chaos.orange=Kaos i oransje
+
+# en: Chaos in Pink
+item.banner.mystcraft_chaos.pink=Kaos i rosa
+
+# en: Chaos in Purple
+item.banner.mystcraft_chaos.purple=Kaos i lilla
+
+# en: Chaos in Red
+item.banner.mystcraft_chaos.red=Kaos i rødt
+
+# en: Chaos in Silver
+item.banner.mystcraft_chaos.silver=Kaos i lysegrått
+
+# en: Chaos in White
+item.banner.mystcraft_chaos.white=Kaos i hvitt
+
+# en: Chaos in Yellow
+item.banner.mystcraft_chaos.yellow=Kaos i gult
+
+# en: Civilization in Black
+item.banner.mystcraft_civilization.black=Sivilisasjon i svart
+
+# en: Civilization in Blue
+item.banner.mystcraft_civilization.blue=Sivilisasjon i blått
+
+# en: Civilization in Brown
+item.banner.mystcraft_civilization.brown=Sivilisasjon i brunt
+
+# en: Civilization in Cyan
+item.banner.mystcraft_civilization.cyan=Sivilisasjon i turkis
+
+# en: Civilization in Gray
+item.banner.mystcraft_civilization.gray=Sivilisasjon i grått
+
+# en: Civilization in Green
+item.banner.mystcraft_civilization.green=Sivilisasjon i grønt
+
+# en: Civilization in Light Blue
+item.banner.mystcraft_civilization.lightBlue=Sivilisasjon i lyseblått
+
+# en: Civilization in Lime
+item.banner.mystcraft_civilization.lime=Sivilisasjon i limegrønt
+
+# en: Civilization in Magenta
+item.banner.mystcraft_civilization.magenta=Sivilisasjon i lyselilla
+
+# en: Civilization in Orange
+item.banner.mystcraft_civilization.orange=Sivilisasjon i oransje
+
+# en: Civilization in Pink
+item.banner.mystcraft_civilization.pink=Sivilisasjon i rosa
+
+# en: Civilization in Purple
+item.banner.mystcraft_civilization.purple=Sivilisasjon i lilla
+
+# en: Civilization in Red
+item.banner.mystcraft_civilization.red=Sivilisasjon i rødt
+
+# en: Civilization in Silver
+item.banner.mystcraft_civilization.silver=Sivilisasjon i lysegrått
+
+# en: Civilization in White
+item.banner.mystcraft_civilization.white=Sivilisasjon i hvitt
+
+# en: Civilization in Yellow
+item.banner.mystcraft_civilization.yellow=Sivilisasjon i gult
+
+# en: Constraint in Black
+item.banner.mystcraft_constraint.black=Begrensning i svart
+
+# en: Constraint in Blue
+item.banner.mystcraft_constraint.blue=Begrensning i blått
+
+# en: Constraint in Brown
+item.banner.mystcraft_constraint.brown=Begrensning i brunt
+
+# en: Constraint in Cyan
+item.banner.mystcraft_constraint.cyan=Begrensning i turkis
+
+# en: Constraint in Gray
+item.banner.mystcraft_constraint.gray=Begrensning i grått
+
+# en: Constraint in Green
+item.banner.mystcraft_constraint.green=Begrensning i grønt
+
+# en: Constraint in Light Blue
+item.banner.mystcraft_constraint.lightBlue=Begrensning i lyseblått
+
+# en: Constraint in Lime
+item.banner.mystcraft_constraint.lime=Begrensning i limegrønt
+
+# en: Constraint in Magenta
+item.banner.mystcraft_constraint.magenta=Begrensning i lyselilla
+
+# en: Constraint in Orange
+item.banner.mystcraft_constraint.orange=Begrensning i oransje
+
+# en: Constraint in Pink
+item.banner.mystcraft_constraint.pink=Begrensning i rosa
+
+# en: Constraint in Purple
+item.banner.mystcraft_constraint.purple=Begrensning i lilla
+
+# en: Constraint in Red
+item.banner.mystcraft_constraint.red=Begrensning i rødt
+
+# en: Constraint in Silver
+item.banner.mystcraft_constraint.silver=Begrensning i lysegrått
+
+# en: Constraint in White
+item.banner.mystcraft_constraint.white=Begrensning i hvitt
+
+# en: Constraint in Yellow
+item.banner.mystcraft_constraint.yellow=Begrensning i gult
+
+# en: Contradict in Black
+item.banner.mystcraft_contradict.black=Motsigelse i svart
+
+# en: Contradict in Blue
+item.banner.mystcraft_contradict.blue=Motsigelse i blått
+
+# en: Contradict in Brown
+item.banner.mystcraft_contradict.brown=Motsigelse i brunt
+
+# en: Contradict in Cyan
+item.banner.mystcraft_contradict.cyan=Motsigelse i turkis
+
+# en: Contradict in Gray
+item.banner.mystcraft_contradict.gray=Motsigelse i grått
+
+# en: Contradict in Green
+item.banner.mystcraft_contradict.green=Motsigelse i grønt
+
+# en: Contradict in Light Blue
+item.banner.mystcraft_contradict.lightBlue=Motsigelse i lyseblått
+
+# en: Contradict in Lime
+item.banner.mystcraft_contradict.lime=Motsigelse i limegrønt
+
+# en: Contradict in Magenta
+item.banner.mystcraft_contradict.magenta=Motsigelse i lyselilla
+
+# en: Contradict in Orange
+item.banner.mystcraft_contradict.orange=Motsigelse i oransje
+
+# en: Contradict in Pink
+item.banner.mystcraft_contradict.pink=Motsigelse i rosa
+
+# en: Contradict in Purple
+item.banner.mystcraft_contradict.purple=Motsigelse i lilla
+
+# en: Contradict in Red
+item.banner.mystcraft_contradict.red=Motsigelse i rødt
+
+# en: Contradict in Silver
+item.banner.mystcraft_contradict.silver=Motsigelse i lysegrått
+
+# en: Contradict in White
+item.banner.mystcraft_contradict.white=Motsigelse i hvitt
+
+# en: Contradict in Yellow
+item.banner.mystcraft_contradict.yellow=Motsigelse i gult
+
+# en: Control in Black
+item.banner.mystcraft_control.black=Kontroll i svart
+
+# en: Control in Blue
+item.banner.mystcraft_control.blue=Kontroll i blått
+
+# en: Control in Brown
+item.banner.mystcraft_control.brown=Kontroll i brunt
+
+# en: Control in Cyan
+item.banner.mystcraft_control.cyan=Kontroll i turkis
+
+# en: Control in Gray
+item.banner.mystcraft_control.gray=Kontroll i grått
+
+# en: Control in Green
+item.banner.mystcraft_control.green=Kontroll i grønt
+
+# en: Control in Light Blue
+item.banner.mystcraft_control.lightBlue=Kontroll i lyseblått
+
+# en: Control in Lime
+item.banner.mystcraft_control.lime=Kontroll i limegrønt
+
+# en: Control in Magenta
+item.banner.mystcraft_control.magenta=Kontroll i lyselilla
+
+# en: Control in Orange
+item.banner.mystcraft_control.orange=Kontroll i oransje
+
+# en: Control in Pink
+item.banner.mystcraft_control.pink=Kontroll i rosa
+
+# en: Control in Purple
+item.banner.mystcraft_control.purple=Kontroll i lilla
+
+# en: Control in Red
+item.banner.mystcraft_control.red=Kontroll i rødt
+
+# en: Control in Silver
+item.banner.mystcraft_control.silver=Kontroll i lysegrått
+
+# en: Control in White
+item.banner.mystcraft_control.white=Kontroll i hvitt
+
+# en: Control in Yellow
+item.banner.mystcraft_control.yellow=Kontroll i gult
+
+# en: Convey in Black
+item.banner.mystcraft_convey.black=Formidling i svart
+
+# en: Convey in Blue
+item.banner.mystcraft_convey.blue=Formidling i blått
+
+# en: Convey in Brown
+item.banner.mystcraft_convey.brown=Formidling i brunt
+
+# en: Convey in Cyan
+item.banner.mystcraft_convey.cyan=Formidling i turkis
+
+# en: Convey in Gray
+item.banner.mystcraft_convey.gray=Formidling i grått
+
+# en: Convey in Green
+item.banner.mystcraft_convey.green=Formidling i grønt
+
+# en: Convey in Light Blue
+item.banner.mystcraft_convey.lightBlue=Formidling i lyseblått
+
+# en: Convey in Lime
+item.banner.mystcraft_convey.lime=Formidling i limegrønt
+
+# en: Convey in Magenta
+item.banner.mystcraft_convey.magenta=Formidling i lyselilla
+
+# en: Convey in Orange
+item.banner.mystcraft_convey.orange=Formidling i oransje
+
+# en: Convey in Pink
+item.banner.mystcraft_convey.pink=Formidling i rosa
+
+# en: Convey in Purple
+item.banner.mystcraft_convey.purple=Formidling i lilla
+
+# en: Convey in Red
+item.banner.mystcraft_convey.red=Formidling i rødt
+
+# en: Convey in Silver
+item.banner.mystcraft_convey.silver=Formidling i lysegrått
+
+# en: Convey in White
+item.banner.mystcraft_convey.white=Formidling i hvitt
+
+# en: Convey in Yellow
+item.banner.mystcraft_convey.yellow=Formidling i gult
+
+# en: Creativity in Black
+item.banner.mystcraft_creativity.black=Kreativitet i svart
+
+# en: Creativity in Blue
+item.banner.mystcraft_creativity.blue=Kreativitet i blått
+
+# en: Creativity in Brown
+item.banner.mystcraft_creativity.brown=Kreativitet i brunt
+
+# en: Creativity in Cyan
+item.banner.mystcraft_creativity.cyan=Kreativitet i turkis
+
+# en: Creativity in Gray
+item.banner.mystcraft_creativity.gray=Kreativitet i grått
+
+# en: Creativity in Green
+item.banner.mystcraft_creativity.green=Kreativitet i grønt
+
+# en: Creativity in Light Blue
+item.banner.mystcraft_creativity.lightBlue=Kreativitet i lyseblått
+
+# en: Creativity in Lime
+item.banner.mystcraft_creativity.lime=Kreativitet i limegrønt
+
+# en: Creativity in Magenta
+item.banner.mystcraft_creativity.magenta=Kreativitet i lyselilla
+
+# en: Creativity in Orange
+item.banner.mystcraft_creativity.orange=Kreativitet i oransje
+
+# en: Creativity in Pink
+item.banner.mystcraft_creativity.pink=Kreativitet i rosa
+
+# en: Creativity in Purple
+item.banner.mystcraft_creativity.purple=Kreativitet i lilla
+
+# en: Creativity in Red
+item.banner.mystcraft_creativity.red=Kreativitet i rødt
+
+# en: Creativity in Silver
+item.banner.mystcraft_creativity.silver=Kreativitet i lysegrått
+
+# en: Creativity in White
+item.banner.mystcraft_creativity.white=Kreativitet i hvitt
+
+# en: Creativity in Yellow
+item.banner.mystcraft_creativity.yellow=Kreativitet i gult
+
+# en: Cycle in Black
+item.banner.mystcraft_cycle.black=Kretsløp i svart
+
+# en: Cycle in Blue
+item.banner.mystcraft_cycle.blue=Kretsløp i blått
+
+# en: Cycle in Brown
+item.banner.mystcraft_cycle.brown=Kretsløp i brunt
+
+# en: Cycle in Cyan
+item.banner.mystcraft_cycle.cyan=Kretsløp i turkis
+
+# en: Cycle in Gray
+item.banner.mystcraft_cycle.gray=Kretsløp i grått
+
+# en: Cycle in Green
+item.banner.mystcraft_cycle.green=Kretsløp i grønt
+
+# en: Cycle in Light Blue
+item.banner.mystcraft_cycle.lightBlue=Kretsløp i lyseblått
+
+# en: Cycle in Lime
+item.banner.mystcraft_cycle.lime=Kretsløp i limegrønt
+
+# en: Cycle in Magenta
+item.banner.mystcraft_cycle.magenta=Kretsløp i lyselilla
+
+# en: Cycle in Orange
+item.banner.mystcraft_cycle.orange=Kretsløp i oransje
+
+# en: Cycle in Pink
+item.banner.mystcraft_cycle.pink=Kretsløp i rosa
+
+# en: Cycle in Purple
+item.banner.mystcraft_cycle.purple=Kretsløp i lilla
+
+# en: Cycle in Red
+item.banner.mystcraft_cycle.red=Kretsløp i rødt
+
+# en: Cycle in Silver
+item.banner.mystcraft_cycle.silver=Kretsløp i lysegrått
+
+# en: Cycle in White
+item.banner.mystcraft_cycle.white=Kretsløp i hvitt
+
+# en: Cycle in Yellow
+item.banner.mystcraft_cycle.yellow=Kretsløp i gult
+
+# en: Dependence in Black
+item.banner.mystcraft_dependence.black=Avhengighet i svart
+
+# en: Dependence in Blue
+item.banner.mystcraft_dependence.blue=Avhengighet i blått
+
+# en: Dependence in Brown
+item.banner.mystcraft_dependence.brown=Avhengighet i brunt
+
+# en: Dependence in Cyan
+item.banner.mystcraft_dependence.cyan=Avhengighet i turkis
+
+# en: Dependence in Gray
+item.banner.mystcraft_dependence.gray=Avhengighet i grått
+
+# en: Dependence in Green
+item.banner.mystcraft_dependence.green=Avhengighet i grønt
+
+# en: Dependence in Light Blue
+item.banner.mystcraft_dependence.lightBlue=Avhengighet i lyseblått
+
+# en: Dependence in Lime
+item.banner.mystcraft_dependence.lime=Avhengighet i limegrønt
+
+# en: Dependence in Magenta
+item.banner.mystcraft_dependence.magenta=Avhengighet i lyselilla
+
+# en: Dependence in Orange
+item.banner.mystcraft_dependence.orange=Avhengighet i oransje
+
+# en: Dependence in Pink
+item.banner.mystcraft_dependence.pink=Avhengighet i rosa
+
+# en: Dependence in Purple
+item.banner.mystcraft_dependence.purple=Avhengighet i lilla
+
+# en: Dependence in Red
+item.banner.mystcraft_dependence.red=Avhengighet i rødt
+
+# en: Dependence in Silver
+item.banner.mystcraft_dependence.silver=Avhengighet i lysegrått
+
+# en: Dependence in White
+item.banner.mystcraft_dependence.white=Avhengighet i hvitt
+
+# en: Dependence in Yellow
+item.banner.mystcraft_dependence.yellow=Avhengighet i gult
+
+# en: Discover in Black
+item.banner.mystcraft_discover.black=Oppdagelse i svart
+
+# en: Discover in Blue
+item.banner.mystcraft_discover.blue=Oppdagelse i blått
+
+# en: Discover in Brown
+item.banner.mystcraft_discover.brown=Oppdagelse i brunt
+
+# en: Discover in Cyan
+item.banner.mystcraft_discover.cyan=Oppdagelse i turkis
+
+# en: Discover in Gray
+item.banner.mystcraft_discover.gray=Oppdagelse i grått
+
+# en: Discover in Green
+item.banner.mystcraft_discover.green=Oppdagelse i grønt
+
+# en: Discover in Light Blue
+item.banner.mystcraft_discover.lightBlue=Oppdagelse i lyseblått
+
+# en: Discover in Lime
+item.banner.mystcraft_discover.lime=Oppdagelse i limegrønt
+
+# en: Discover in Magenta
+item.banner.mystcraft_discover.magenta=Oppdagelse i lyselilla
+
+# en: Discover in Orange
+item.banner.mystcraft_discover.orange=Oppdagelse i oransje
+
+# en: Discover in Pink
+item.banner.mystcraft_discover.pink=Oppdagelse i rosa
+
+# en: Discover in Purple
+item.banner.mystcraft_discover.purple=Oppdagelse i lilla
+
+# en: Discover in Red
+item.banner.mystcraft_discover.red=Oppdagelse i rødt
+
+# en: Discover in Silver
+item.banner.mystcraft_discover.silver=Oppdagelse i lysegrått
+
+# en: Discover in White
+item.banner.mystcraft_discover.white=Oppdagelse i hvitt
+
+# en: Discover in Yellow
+item.banner.mystcraft_discover.yellow=Oppdagelse i gult
+
+# en: Dynamic in Black
+item.banner.mystcraft_dynamic.black=Dynamikk i svart
+
+# en: Dynamic in Blue
+item.banner.mystcraft_dynamic.blue=Dynamikk i blått
+
+# en: Dynamic in Brown
+item.banner.mystcraft_dynamic.brown=Dynamikk i brunt
+
+# en: Dynamic in Cyan
+item.banner.mystcraft_dynamic.cyan=Dynamikk i turkis
+
+# en: Dynamic in Gray
+item.banner.mystcraft_dynamic.gray=Dynamikk i grått
+
+# en: Dynamic in Green
+item.banner.mystcraft_dynamic.green=Dynamikk i grønt
+
+# en: Dynamic in Light Blue
+item.banner.mystcraft_dynamic.lightBlue=Dynamikk i lyseblått
+
+# en: Dynamic in Lime
+item.banner.mystcraft_dynamic.lime=Dynamikk i limegrønt
+
+# en: Dynamic in Magenta
+item.banner.mystcraft_dynamic.magenta=Dynamikk i lyselilla
+
+# en: Dynamic in Orange
+item.banner.mystcraft_dynamic.orange=Dynamikk i oransje
+
+# en: Dynamic in Pink
+item.banner.mystcraft_dynamic.pink=Dynamikk i rosa
+
+# en: Dynamic in Purple
+item.banner.mystcraft_dynamic.purple=Dynamikk i lilla
+
+# en: Dynamic in Red
+item.banner.mystcraft_dynamic.red=Dynamikk i rødt
+
+# en: Dynamic in Silver
+item.banner.mystcraft_dynamic.silver=Dynamikk i lysegrått
+
+# en: Dynamic in White
+item.banner.mystcraft_dynamic.white=Dynamikk i hvitt
+
+# en: Dynamic in Yellow
+item.banner.mystcraft_dynamic.yellow=Dynamikk i gult
+
+# en: Elevate in Black
+item.banner.mystcraft_elevate.black=Opphøyelse i svart
+
+# en: Elevate in Blue
+item.banner.mystcraft_elevate.blue=Opphøyelse i blått
+
+# en: Elevate in Brown
+item.banner.mystcraft_elevate.brown=Opphøyelse i brunt
+
+# en: Elevate in Cyan
+item.banner.mystcraft_elevate.cyan=Opphøyelse i turkis
+
+# en: Elevate in Gray
+item.banner.mystcraft_elevate.gray=Opphøyelse i grått
+
+# en: Elevate in Green
+item.banner.mystcraft_elevate.green=Opphøyelse i grønt
+
+# en: Elevate in Light Blue
+item.banner.mystcraft_elevate.lightBlue=Opphøyelse i lyseblått
+
+# en: Elevate in Lime
+item.banner.mystcraft_elevate.lime=Opphøyelse i limegrønt
+
+# en: Elevate in Magenta
+item.banner.mystcraft_elevate.magenta=Opphøyelse i lyselilla
+
+# en: Elevate in Orange
+item.banner.mystcraft_elevate.orange=Opphøyelse i oransje
+
+# en: Elevate in Pink
+item.banner.mystcraft_elevate.pink=Opphøyelse i rosa
+
+# en: Elevate in Purple
+item.banner.mystcraft_elevate.purple=Opphøyelse i lilla
+
+# en: Elevate in Red
+item.banner.mystcraft_elevate.red=Opphøyelse i rødt
+
+# en: Elevate in Silver
+item.banner.mystcraft_elevate.silver=Opphøyelse i lysegrått
+
+# en: Elevate in White
+item.banner.mystcraft_elevate.white=Opphøyelse i hvitt
+
+# en: Elevate in Yellow
+item.banner.mystcraft_elevate.yellow=Opphøyelse i gult
+
+# en: Encourage in Black
+item.banner.mystcraft_encourage.black=Oppmuntring i svart
+
+# en: Encourage in Blue
+item.banner.mystcraft_encourage.blue=Oppmuntring i blått
+
+# en: Encourage in Brown
+item.banner.mystcraft_encourage.brown=Oppmuntring i brunt
+
+# en: Encourage in Cyan
+item.banner.mystcraft_encourage.cyan=Oppmuntring i turkis
+
+# en: Encourage in Gray
+item.banner.mystcraft_encourage.gray=Oppmuntring i grått
+
+# en: Encourage in Green
+item.banner.mystcraft_encourage.green=Oppmuntring i grønt
+
+# en: Encourage in Light Blue
+item.banner.mystcraft_encourage.lightBlue=Oppmuntring i lyseblått
+
+# en: Encourage in Lime
+item.banner.mystcraft_encourage.lime=Oppmuntring i limegrønt
+
+# en: Encourage in Magenta
+item.banner.mystcraft_encourage.magenta=Oppmuntring i lyselilla
+
+# en: Encourage in Orange
+item.banner.mystcraft_encourage.orange=Oppmuntring i oransje
+
+# en: Encourage in Pink
+item.banner.mystcraft_encourage.pink=Oppmuntring i rosa
+
+# en: Encourage in Purple
+item.banner.mystcraft_encourage.purple=Oppmuntring i lilla
+
+# en: Encourage in Red
+item.banner.mystcraft_encourage.red=Oppmuntring i rødt
+
+# en: Encourage in Silver
+item.banner.mystcraft_encourage.silver=Oppmuntring i lysegrått
+
+# en: Encourage in White
+item.banner.mystcraft_encourage.white=Oppmuntring i hvitt
+
+# en: Encourage in Yellow
+item.banner.mystcraft_encourage.yellow=Oppmuntring i gult
+
+# en: Energy in Black
+item.banner.mystcraft_energy.black=Energi i svart
+
+# en: Energy in Blue
+item.banner.mystcraft_energy.blue=Energi i blått
+
+# en: Energy in Brown
+item.banner.mystcraft_energy.brown=Energi i brunt
+
+# en: Energy in Cyan
+item.banner.mystcraft_energy.cyan=Energi i turkis
+
+# en: Energy in Gray
+item.banner.mystcraft_energy.gray=Energi i grått
+
+# en: Energy in Green
+item.banner.mystcraft_energy.green=Energi i grønt
+
+# en: Energy in Light Blue
+item.banner.mystcraft_energy.lightBlue=Energi i lyseblått
+
+# en: Energy in Lime
+item.banner.mystcraft_energy.lime=Energi i limegrønt
+
+# en: Energy in Magenta
+item.banner.mystcraft_energy.magenta=Energi i lyselilla
+
+# en: Energy in Orange
+item.banner.mystcraft_energy.orange=Energi i oransje
+
+# en: Energy in Pink
+item.banner.mystcraft_energy.pink=Energi i rosa
+
+# en: Energy in Purple
+item.banner.mystcraft_energy.purple=Energi i lilla
+
+# en: Energy in Red
+item.banner.mystcraft_energy.red=Energi i rødt
+
+# en: Energy in Silver
+item.banner.mystcraft_energy.silver=Energi i lysegrått
+
+# en: Energy in White
+item.banner.mystcraft_energy.white=Energi i hvitt
+
+# en: Energy in Yellow
+item.banner.mystcraft_energy.yellow=Energi i gult
+
+# en: Entropy in Black
+item.banner.mystcraft_entropy.black=Entropi i svart
+
+# en: Entropy in Blue
+item.banner.mystcraft_entropy.blue=Entropi i blått
+
+# en: Entropy in Brown
+item.banner.mystcraft_entropy.brown=Entropi i brunt
+
+# en: Entropy in Cyan
+item.banner.mystcraft_entropy.cyan=Entropi i turkis
+
+# en: Entropy in Gray
+item.banner.mystcraft_entropy.gray=Entropi i grått
+
+# en: Entropy in Green
+item.banner.mystcraft_entropy.green=Entropi i grønt
+
+# en: Entropy in Light Blue
+item.banner.mystcraft_entropy.lightBlue=Entropi i lyseblått
+
+# en: Entropy in Lime
+item.banner.mystcraft_entropy.lime=Entropi i limegrønt
+
+# en: Entropy in Magenta
+item.banner.mystcraft_entropy.magenta=Entropi i lyselilla
+
+# en: Entropy in Orange
+item.banner.mystcraft_entropy.orange=Entropi i oransje
+
+# en: Entropy in Pink
+item.banner.mystcraft_entropy.pink=Entropi i rosa
+
+# en: Entropy in Purple
+item.banner.mystcraft_entropy.purple=Entropi i lilla
+
+# en: Entropy in Red
+item.banner.mystcraft_entropy.red=Entropi i rødt
+
+# en: Entropy in Silver
+item.banner.mystcraft_entropy.silver=Entropi i lysegrått
+
+# en: Entropy in White
+item.banner.mystcraft_entropy.white=Entropi i hvitt
+
+# en: Entropy in Yellow
+item.banner.mystcraft_entropy.yellow=Entropi i gult
+
+# en: Ethereal in Black
+item.banner.mystcraft_ethereal.black=Eter i svart
+
+# en: Ethereal in Blue
+item.banner.mystcraft_ethereal.blue=Eter i blått
+
+# en: Ethereal in Brown
+item.banner.mystcraft_ethereal.brown=Eter i brunt
+
+# en: Ethereal in Cyan
+item.banner.mystcraft_ethereal.cyan=Eter i turkis
+
+# en: Ethereal in Gray
+item.banner.mystcraft_ethereal.gray=Eter i grått
+
+# en: Ethereal in Green
+item.banner.mystcraft_ethereal.green=Eter i grønt
+
+# en: Ethereal in Light Blue
+item.banner.mystcraft_ethereal.lightBlue=Eter i lyseblått
+
+# en: Ethereal in Lime
+item.banner.mystcraft_ethereal.lime=Eter i limegrønt
+
+# en: Ethereal in Magenta
+item.banner.mystcraft_ethereal.magenta=Eter i lyselilla
+
+# en: Ethereal in Orange
+item.banner.mystcraft_ethereal.orange=Eter i oransje
+
+# en: Ethereal in Pink
+item.banner.mystcraft_ethereal.pink=Eter i rosa
+
+# en: Ethereal in Purple
+item.banner.mystcraft_ethereal.purple=Eter i lilla
+
+# en: Ethereal in Red
+item.banner.mystcraft_ethereal.red=Eter i rødt
+
+# en: Ethereal in Silver
+item.banner.mystcraft_ethereal.silver=Eter i lysegrått
+
+# en: Ethereal in White
+item.banner.mystcraft_ethereal.white=Eter i hvitt
+
+# en: Ethereal in Yellow
+item.banner.mystcraft_ethereal.yellow=Eter i gult
+
+# en: Exist in Black
+item.banner.mystcraft_exist.black=Eksistens i svart
+
+# en: Exist in Blue
+item.banner.mystcraft_exist.blue=Eksistens i blått
+
+# en: Exist in Brown
+item.banner.mystcraft_exist.brown=Eksistens i brunt
+
+# en: Exist in Cyan
+item.banner.mystcraft_exist.cyan=Eksistens i turkis
+
+# en: Exist in Gray
+item.banner.mystcraft_exist.gray=Eksistens i grått
+
+# en: Exist in Green
+item.banner.mystcraft_exist.green=Eksistens i grønt
+
+# en: Exist in Light Blue
+item.banner.mystcraft_exist.lightBlue=Eksistens i lyseblått
+
+# en: Exist in Lime
+item.banner.mystcraft_exist.lime=Eksistens i limegrønt
+
+# en: Exist in Magenta
+item.banner.mystcraft_exist.magenta=Eksistens i lyselilla
+
+# en: Exist in Orange
+item.banner.mystcraft_exist.orange=Eksistens i oransje
+
+# en: Exist in Pink
+item.banner.mystcraft_exist.pink=Eksistens i rosa
+
+# en: Exist in Purple
+item.banner.mystcraft_exist.purple=Eksistens i lilla
+
+# en: Exist in Red
+item.banner.mystcraft_exist.red=Eksistens i rødt
+
+# en: Exist in Silver
+item.banner.mystcraft_exist.silver=Eksistens i lysegrått
+
+# en: Exist in White
+item.banner.mystcraft_exist.white=Eksistens i hvitt
+
+# en: Exist in Yellow
+item.banner.mystcraft_exist.yellow=Eksistens i gult
+
+# en: Explore in Black
+item.banner.mystcraft_explore.black=Utforsking i svart
+
+# en: Explore in Blue
+item.banner.mystcraft_explore.blue=Utforsking i blått
+
+# en: Explore in Brown
+item.banner.mystcraft_explore.brown=Utforsking i brunt
+
+# en: Explore in Cyan
+item.banner.mystcraft_explore.cyan=Utforsking i turkis
+
+# en: Explore in Gray
+item.banner.mystcraft_explore.gray=Utforsking i grått
+
+# en: Explore in Green
+item.banner.mystcraft_explore.green=Utforsking i grønt
+
+# en: Explore in Light Blue
+item.banner.mystcraft_explore.lightBlue=Utforsking i lyseblått
+
+# en: Explore in Lime
+item.banner.mystcraft_explore.lime=Utforsking i limegrønt
+
+# en: Explore in Magenta
+item.banner.mystcraft_explore.magenta=Utforsking i lyselilla
+
+# en: Explore in Orange
+item.banner.mystcraft_explore.orange=Utforsking i oransje
+
+# en: Explore in Pink
+item.banner.mystcraft_explore.pink=Utforsking i rosa
+
+# en: Explore in Purple
+item.banner.mystcraft_explore.purple=Utforsking i lilla
+
+# en: Explore in Red
+item.banner.mystcraft_explore.red=Utforsking i rødt
+
+# en: Explore in Silver
+item.banner.mystcraft_explore.silver=Utforsking i lysegrått
+
+# en: Explore in White
+item.banner.mystcraft_explore.white=Utforsking i hvitt
+
+# en: Explore in Yellow
+item.banner.mystcraft_explore.yellow=Utforsking i gult
+
+# en: Flow in Black
+item.banner.mystcraft_flow.black=Flyt i svart
+
+# en: Flow in Blue
+item.banner.mystcraft_flow.blue=Flyt i blått
+
+# en: Flow in Brown
+item.banner.mystcraft_flow.brown=Flyt i brunt
+
+# en: Flow in Cyan
+item.banner.mystcraft_flow.cyan=Flyt i turkis
+
+# en: Flow in Gray
+item.banner.mystcraft_flow.gray=Flyt i grått
+
+# en: Flow in Green
+item.banner.mystcraft_flow.green=Flyt i grønt
+
+# en: Flow in Light Blue
+item.banner.mystcraft_flow.lightBlue=Flyt i lyseblått
+
+# en: Flow in Lime
+item.banner.mystcraft_flow.lime=Flyt i limegrønt
+
+# en: Flow in Magenta
+item.banner.mystcraft_flow.magenta=Flyt i lyselilla
+
+# en: Flow in Orange
+item.banner.mystcraft_flow.orange=Flyt i oransje
+
+# en: Flow in Pink
+item.banner.mystcraft_flow.pink=Flyt i rosa
+
+# en: Flow in Purple
+item.banner.mystcraft_flow.purple=Flyt i lilla
+
+# en: Flow in Red
+item.banner.mystcraft_flow.red=Flyt i rødt
+
+# en: Flow in Silver
+item.banner.mystcraft_flow.silver=Flyt i lysegrått
+
+# en: Flow in White
+item.banner.mystcraft_flow.white=Flyt i hvitt
+
+# en: Flow in Yellow
+item.banner.mystcraft_flow.yellow=Flyt i gult
+
+# en: Force in Black
+item.banner.mystcraft_force.black=Kraft i svart
+
+# en: Force in Blue
+item.banner.mystcraft_force.blue=Kraft i blått
+
+# en: Force in Brown
+item.banner.mystcraft_force.brown=Kraft i brunt
+
+# en: Force in Cyan
+item.banner.mystcraft_force.cyan=Kraft i turkis
+
+# en: Force in Gray
+item.banner.mystcraft_force.gray=Kraft i grått
+
+# en: Force in Green
+item.banner.mystcraft_force.green=Kraft i grønt
+
+# en: Force in Light Blue
+item.banner.mystcraft_force.lightBlue=Kraft i lyseblått
+
+# en: Force in Lime
+item.banner.mystcraft_force.lime=Kraft i limegrønt
+
+# en: Force in Magenta
+item.banner.mystcraft_force.magenta=Kraft i lyselilla
+
+# en: Force in Orange
+item.banner.mystcraft_force.orange=Kraft i oransje
+
+# en: Force in Pink
+item.banner.mystcraft_force.pink=Kraft i rosa
+
+# en: Force in Purple
+item.banner.mystcraft_force.purple=Kraft i lilla
+
+# en: Force in Red
+item.banner.mystcraft_force.red=Kraft i rødt
+
+# en: Force in Silver
+item.banner.mystcraft_force.silver=Kraft i lysegrått
+
+# en: Force in White
+item.banner.mystcraft_force.white=Kraft i hvitt
+
+# en: Force in Yellow
+item.banner.mystcraft_force.yellow=Kraft i gult
+
+# en: Form in Black
+item.banner.mystcraft_form.black=Form i svart
+
+# en: Form in Blue
+item.banner.mystcraft_form.blue=Form i blått
+
+# en: Form in Brown
+item.banner.mystcraft_form.brown=Form i brunt
+
+# en: Form in Cyan
+item.banner.mystcraft_form.cyan=Form i turkis
+
+# en: Form in Gray
+item.banner.mystcraft_form.gray=Form i grått
+
+# en: Form in Green
+item.banner.mystcraft_form.green=Form i grønt
+
+# en: Form in Light Blue
+item.banner.mystcraft_form.lightBlue=Form i lyseblått
+
+# en: Form in Lime
+item.banner.mystcraft_form.lime=Form i limegrønt
+
+# en: Form in Magenta
+item.banner.mystcraft_form.magenta=Form i lyselilla
+
+# en: Form in Orange
+item.banner.mystcraft_form.orange=Form i oransje
+
+# en: Form in Pink
+item.banner.mystcraft_form.pink=Form i rosa
+
+# en: Form in Purple
+item.banner.mystcraft_form.purple=Form i lilla
+
+# en: Form in Red
+item.banner.mystcraft_form.red=Form i rødt
+
+# en: Form in Silver
+item.banner.mystcraft_form.silver=Form i lysegrått
+
+# en: Form in White
+item.banner.mystcraft_form.white=Form i hvitt
+
+# en: Form in Yellow
+item.banner.mystcraft_form.yellow=Form i gult
+
+# en: Future in Black
+item.banner.mystcraft_future.black=Framtid i svart
+
+# en: Future in Blue
+item.banner.mystcraft_future.blue=Framtid i blått
+
+# en: Future in Brown
+item.banner.mystcraft_future.brown=Framtid i brunt
+
+# en: Future in Cyan
+item.banner.mystcraft_future.cyan=Framtid i turkis
+
+# en: Future in Gray
+item.banner.mystcraft_future.gray=Framtid i grått
+
+# en: Future in Green
+item.banner.mystcraft_future.green=Framtid i grønt
+
+# en: Future in Light Blue
+item.banner.mystcraft_future.lightBlue=Framtid i lyseblått
+
+# en: Future in Lime
+item.banner.mystcraft_future.lime=Framtid i limegrønt
+
+# en: Future in Magenta
+item.banner.mystcraft_future.magenta=Framtid i lyselilla
+
+# en: Future in Orange
+item.banner.mystcraft_future.orange=Framtid i oransje
+
+# en: Future in Pink
+item.banner.mystcraft_future.pink=Framtid i rosa
+
+# en: Future in Purple
+item.banner.mystcraft_future.purple=Framtid i lilla
+
+# en: Future in Red
+item.banner.mystcraft_future.red=Framtid i rødt
+
+# en: Future in Silver
+item.banner.mystcraft_future.silver=Framtid i lysegrått
+
+# en: Future in White
+item.banner.mystcraft_future.white=Framtid i hvitt
+
+# en: Future in Yellow
+item.banner.mystcraft_future.yellow=Framtid i gult
+
+# en: Growth in Black
+item.banner.mystcraft_growth.black=Vekst i svart
+
+# en: Growth in Blue
+item.banner.mystcraft_growth.blue=Vekst i blått
+
+# en: Growth in Brown
+item.banner.mystcraft_growth.brown=Vekst i brunt
+
+# en: Growth in Cyan
+item.banner.mystcraft_growth.cyan=Vekst i turkis
+
+# en: Growth in Gray
+item.banner.mystcraft_growth.gray=Vekst i grått
+
+# en: Growth in Green
+item.banner.mystcraft_growth.green=Vekst i grønt
+
+# en: Growth in Light Blue
+item.banner.mystcraft_growth.lightBlue=Vekst i lyseblått
+
+# en: Growth in Lime
+item.banner.mystcraft_growth.lime=Vekst i limegrønt
+
+# en: Growth in Magenta
+item.banner.mystcraft_growth.magenta=Vekst i lyselilla
+
+# en: Growth in Orange
+item.banner.mystcraft_growth.orange=Vekst i oransje
+
+# en: Growth in Pink
+item.banner.mystcraft_growth.pink=Vekst i rosa
+
+# en: Growth in Purple
+item.banner.mystcraft_growth.purple=Vekst i lilla
+
+# en: Growth in Red
+item.banner.mystcraft_growth.red=Vekst i rødt
+
+# en: Growth in Silver
+item.banner.mystcraft_growth.silver=Vekst i lysegrått
+
+# en: Growth in White
+item.banner.mystcraft_growth.white=Vekst i hvitt
+
+# en: Growth in Yellow
+item.banner.mystcraft_growth.yellow=Vekst i gult
+
+# en: Harmony in Black
+item.banner.mystcraft_harmony.black=Harmoni i svart
+
+# en: Harmony in Blue
+item.banner.mystcraft_harmony.blue=Harmoni i blått
+
+# en: Harmony in Brown
+item.banner.mystcraft_harmony.brown=Harmoni i brunt
+
+# en: Harmony in Cyan
+item.banner.mystcraft_harmony.cyan=Harmoni i turkis
+
+# en: Harmony in Gray
+item.banner.mystcraft_harmony.gray=Harmoni i grått
+
+# en: Harmony in Green
+item.banner.mystcraft_harmony.green=Harmoni i grønt
+
+# en: Harmony in Light Blue
+item.banner.mystcraft_harmony.lightBlue=Harmoni i lyseblått
+
+# en: Harmony in Lime
+item.banner.mystcraft_harmony.lime=Harmoni i limegrønt
+
+# en: Harmony in Magenta
+item.banner.mystcraft_harmony.magenta=Harmoni i lyselilla
+
+# en: Harmony in Orange
+item.banner.mystcraft_harmony.orange=Harmoni i oransje
+
+# en: Harmony in Pink
+item.banner.mystcraft_harmony.pink=Harmoni i rosa
+
+# en: Harmony in Purple
+item.banner.mystcraft_harmony.purple=Harmoni i lilla
+
+# en: Harmony in Red
+item.banner.mystcraft_harmony.red=Harmoni i rødt
+
+# en: Harmony in Silver
+item.banner.mystcraft_harmony.silver=Harmoni i lysegrått
+
+# en: Harmony in White
+item.banner.mystcraft_harmony.white=Harmoni i hvitt
+
+# en: Harmony in Yellow
+item.banner.mystcraft_harmony.yellow=Harmoni i gult
+
+# en: Honor in Black
+item.banner.mystcraft_honor.black=Ære i svart
+
+# en: Honor in Blue
+item.banner.mystcraft_honor.blue=Ære i blått
+
+# en: Honor in Brown
+item.banner.mystcraft_honor.brown=Ære i brunt
+
+# en: Honor in Cyan
+item.banner.mystcraft_honor.cyan=Ære i turkis
+
+# en: Honor in Gray
+item.banner.mystcraft_honor.gray=Ære i grått
+
+# en: Honor in Green
+item.banner.mystcraft_honor.green=Ære i grønt
+
+# en: Honor in Light Blue
+item.banner.mystcraft_honor.lightBlue=Ære i lyseblått
+
+# en: Honor in Lime
+item.banner.mystcraft_honor.lime=Ære i limegrønt
+
+# en: Honor in Magenta
+item.banner.mystcraft_honor.magenta=Ære i lyselilla
+
+# en: Honor in Orange
+item.banner.mystcraft_honor.orange=Ære i oransje
+
+# en: Honor in Pink
+item.banner.mystcraft_honor.pink=Ære i rosa
+
+# en: Honor in Purple
+item.banner.mystcraft_honor.purple=Ære i lilla
+
+# en: Honor in Red
+item.banner.mystcraft_honor.red=Ære i rødt
+
+# en: Honor in Silver
+item.banner.mystcraft_honor.silver=Ære i lysegrått
+
+# en: Honor in White
+item.banner.mystcraft_honor.white=Ære i hvitt
+
+# en: Honor in Yellow
+item.banner.mystcraft_honor.yellow=Ære i gult
+
+# en: Image in Black
+item.banner.mystcraft_image.black=Bilde i svart
+
+# en: Image in Blue
+item.banner.mystcraft_image.blue=Bilde i blått
+
+# en: Image in Brown
+item.banner.mystcraft_image.brown=Bilde i brunt
+
+# en: Image in Cyan
+item.banner.mystcraft_image.cyan=Bilde i turkis
+
+# en: Image in Gray
+item.banner.mystcraft_image.gray=Bilde i grått
+
+# en: Image in Green
+item.banner.mystcraft_image.green=Bilde i grønt
+
+# en: Image in Light Blue
+item.banner.mystcraft_image.lightBlue=Bilde i lyseblått
+
+# en: Image in Lime
+item.banner.mystcraft_image.lime=Bilde i limegrønt
+
+# en: Image in Magenta
+item.banner.mystcraft_image.magenta=Bilde i lyselilla
+
+# en: Image in Orange
+item.banner.mystcraft_image.orange=Bilde i oransje
+
+# en: Image in Pink
+item.banner.mystcraft_image.pink=Bilde i rosa
+
+# en: Image in Purple
+item.banner.mystcraft_image.purple=Bilde i lilla
+
+# en: Image in Red
+item.banner.mystcraft_image.red=Bilde i rødt
+
+# en: Image in Silver
+item.banner.mystcraft_image.silver=Bilde i lysegrått
+
+# en: Image in White
+item.banner.mystcraft_image.white=Bilde i hvitt
+
+# en: Image in Yellow
+item.banner.mystcraft_image.yellow=Bilde i gult
+
+# en: Infinite in Black
+item.banner.mystcraft_infinite.black=Uendelighet i svart
+
+# en: Infinite in Blue
+item.banner.mystcraft_infinite.blue=Uendelighet i blått
+
+# en: Infinite in Brown
+item.banner.mystcraft_infinite.brown=Uendelighet i brunt
+
+# en: Infinite in Cyan
+item.banner.mystcraft_infinite.cyan=Uendelighet i turkis
+
+# en: Infinite in Gray
+item.banner.mystcraft_infinite.gray=Uendelighet i grått
+
+# en: Infinite in Green
+item.banner.mystcraft_infinite.green=Uendelighet i grønt
+
+# en: Infinite in Light Blue
+item.banner.mystcraft_infinite.lightBlue=Uendelighet i lyseblått
+
+# en: Infinite in Lime
+item.banner.mystcraft_infinite.lime=Uendelighet i limegrønt
+
+# en: Infinite in Magenta
+item.banner.mystcraft_infinite.magenta=Uendelighet i lyselilla
+
+# en: Infinite in Orange
+item.banner.mystcraft_infinite.orange=Uendelighet i oransje
+
+# en: Infinite in Pink
+item.banner.mystcraft_infinite.pink=Uendelighet i rosa
+
+# en: Infinite in Purple
+item.banner.mystcraft_infinite.purple=Uendelighet i lilla
+
+# en: Infinite in Red
+item.banner.mystcraft_infinite.red=Uendelighet i rødt
+
+# en: Infinite in Silver
+item.banner.mystcraft_infinite.silver=Uendelighet i lysegrått
+
+# en: Infinite in White
+item.banner.mystcraft_infinite.white=Uendelighet i hvitt
+
+# en: Infinite in Yellow
+item.banner.mystcraft_infinite.yellow=Uendelighet i gult
+
+# en: Inhibit in Black
+item.banner.mystcraft_inhibit.black=Hemming i svart
+
+# en: Inhibit in Blue
+item.banner.mystcraft_inhibit.blue=Hemming i blått
+
+# en: Inhibit in Brown
+item.banner.mystcraft_inhibit.brown=Hemming i brunt
+
+# en: Inhibit in Cyan
+item.banner.mystcraft_inhibit.cyan=Hemming i turkis
+
+# en: Inhibit in Gray
+item.banner.mystcraft_inhibit.gray=Hemming i grått
+
+# en: Inhibit in Green
+item.banner.mystcraft_inhibit.green=Hemming i grønt
+
+# en: Inhibit in Light Blue
+item.banner.mystcraft_inhibit.lightBlue=Hemming i lyseblått
+
+# en: Inhibit in Lime
+item.banner.mystcraft_inhibit.lime=Hemming i limegrønt
+
+# en: Inhibit in Magenta
+item.banner.mystcraft_inhibit.magenta=Hemming i lyselilla
+
+# en: Inhibit in Orange
+item.banner.mystcraft_inhibit.orange=Hemming i oransje
+
+# en: Inhibit in Pink
+item.banner.mystcraft_inhibit.pink=Hemming i rosa
+
+# en: Inhibit in Purple
+item.banner.mystcraft_inhibit.purple=Hemming i lilla
+
+# en: Inhibit in Red
+item.banner.mystcraft_inhibit.red=Hemming i rødt
+
+# en: Inhibit in Silver
+item.banner.mystcraft_inhibit.silver=Hemming i lysegrått
+
+# en: Inhibit in White
+item.banner.mystcraft_inhibit.white=Hemming i hvitt
+
+# en: Inhibit in Yellow
+item.banner.mystcraft_inhibit.yellow=Hemming i gult
+
+# en: Intelligence in Black
+item.banner.mystcraft_intelligence.black=Intelligens i svart
+
+# en: Intelligence in Blue
+item.banner.mystcraft_intelligence.blue=Intelligens i blått
+
+# en: Intelligence in Brown
+item.banner.mystcraft_intelligence.brown=Intelligens i brunt
+
+# en: Intelligence in Cyan
+item.banner.mystcraft_intelligence.cyan=Intelligens i turkis
+
+# en: Intelligence in Gray
+item.banner.mystcraft_intelligence.gray=Intelligens i grått
+
+# en: Intelligence in Green
+item.banner.mystcraft_intelligence.green=Intelligens i grønt
+
+# en: Intelligence in Light Blue
+item.banner.mystcraft_intelligence.lightBlue=Intelligens i lyseblått
+
+# en: Intelligence in Lime
+item.banner.mystcraft_intelligence.lime=Intelligens i limegrønt
+
+# en: Intelligence in Magenta
+item.banner.mystcraft_intelligence.magenta=Intelligens i lyselilla
+
+# en: Intelligence in Orange
+item.banner.mystcraft_intelligence.orange=Intelligens i oransje
+
+# en: Intelligence in Pink
+item.banner.mystcraft_intelligence.pink=Intelligens i rosa
+
+# en: Intelligence in Purple
+item.banner.mystcraft_intelligence.purple=Intelligens i lilla
+
+# en: Intelligence in Red
+item.banner.mystcraft_intelligence.red=Intelligens i rødt
+
+# en: Intelligence in Silver
+item.banner.mystcraft_intelligence.silver=Intelligens i lysegrått
+
+# en: Intelligence in White
+item.banner.mystcraft_intelligence.white=Intelligens i hvitt
+
+# en: Intelligence in Yellow
+item.banner.mystcraft_intelligence.yellow=Intelligens i gult
+
+# en: Love in Black
+item.banner.mystcraft_love.black=Kjærlighet i svart
+
+# en: Love in Blue
+item.banner.mystcraft_love.blue=Kjærlighet i blått
+
+# en: Love in Brown
+item.banner.mystcraft_love.brown=Kjærlighet i brunt
+
+# en: Love in Cyan
+item.banner.mystcraft_love.cyan=Kjærlighet i turkis
+
+# en: Love in Gray
+item.banner.mystcraft_love.gray=Kjærlighet i grått
+
+# en: Love in Green
+item.banner.mystcraft_love.green=Kjærlighet i grønt
+
+# en: Love in Light Blue
+item.banner.mystcraft_love.lightBlue=Kjærlighet i lyseblått
+
+# en: Love in Lime
+item.banner.mystcraft_love.lime=Kjærlighet i limegrønt
+
+# en: Love in Magenta
+item.banner.mystcraft_love.magenta=Kjærlighet i lyselilla
+
+# en: Love in Orange
+item.banner.mystcraft_love.orange=Kjærlighet i oransje
+
+# en: Love in Pink
+item.banner.mystcraft_love.pink=Kjærlighet i rosa
+
+# en: Love in Purple
+item.banner.mystcraft_love.purple=Kjærlighet i lilla
+
+# en: Love in Red
+item.banner.mystcraft_love.red=Kjærlighet i rødt
+
+# en: Love in Silver
+item.banner.mystcraft_love.silver=Kjærlighet i lysegrått
+
+# en: Love in White
+item.banner.mystcraft_love.white=Kjærlighet i hvitt
+
+# en: Love in Yellow
+item.banner.mystcraft_love.yellow=Kjærlighet i gult
+
+# en: Machine in Black
+item.banner.mystcraft_machine.black=Maskin i svart
+
+# en: Machine in Blue
+item.banner.mystcraft_machine.blue=Maskin i blått
+
+# en: Machine in Brown
+item.banner.mystcraft_machine.brown=Maskin i brunt
+
+# en: Machine in Cyan
+item.banner.mystcraft_machine.cyan=Maskin i turkis
+
+# en: Machine in Gray
+item.banner.mystcraft_machine.gray=Maskin i grått
+
+# en: Machine in Green
+item.banner.mystcraft_machine.green=Maskin i grønt
+
+# en: Machine in Light Blue
+item.banner.mystcraft_machine.lightBlue=Maskin i lyseblått
+
+# en: Machine in Lime
+item.banner.mystcraft_machine.lime=Maskin i limegrønt
+
+# en: Machine in Magenta
+item.banner.mystcraft_machine.magenta=Maskin i lyselilla
+
+# en: Machine in Orange
+item.banner.mystcraft_machine.orange=Maskin i oransje
+
+# en: Machine in Pink
+item.banner.mystcraft_machine.pink=Maskin i rosa
+
+# en: Machine in Purple
+item.banner.mystcraft_machine.purple=Maskin i lilla
+
+# en: Machine in Red
+item.banner.mystcraft_machine.red=Maskin i rødt
+
+# en: Machine in Silver
+item.banner.mystcraft_machine.silver=Maskin i lysegrått
+
+# en: Machine in White
+item.banner.mystcraft_machine.white=Maskin i hvitt
+
+# en: Machine in Yellow
+item.banner.mystcraft_machine.yellow=Maskin i gult
+
+# en: Merge in Black
+item.banner.mystcraft_merge.black=Sammensmelting i svart
+
+# en: Merge in Blue
+item.banner.mystcraft_merge.blue=Sammensmelting i blått
+
+# en: Merge in Brown
+item.banner.mystcraft_merge.brown=Sammensmelting i brunt
+
+# en: Merge in Cyan
+item.banner.mystcraft_merge.cyan=Sammensmelting i turkis
+
+# en: Merge in Gray
+item.banner.mystcraft_merge.gray=Sammensmelting i grått
+
+# en: Merge in Green
+item.banner.mystcraft_merge.green=Sammensmelting i grønt
+
+# en: Merge in Light Blue
+item.banner.mystcraft_merge.lightBlue=Sammensmelting i lyseblått
+
+# en: Merge in Lime
+item.banner.mystcraft_merge.lime=Sammensmelting i limegrønt
+
+# en: Merge in Magenta
+item.banner.mystcraft_merge.magenta=Sammensmelting i lyselilla
+
+# en: Merge in Orange
+item.banner.mystcraft_merge.orange=Sammensmelting i oransje
+
+# en: Merge in Pink
+item.banner.mystcraft_merge.pink=Sammensmelting i rosa
+
+# en: Merge in Purple
+item.banner.mystcraft_merge.purple=Sammensmelting i lilla
+
+# en: Merge in Red
+item.banner.mystcraft_merge.red=Sammensmelting i rødt
+
+# en: Merge in Silver
+item.banner.mystcraft_merge.silver=Sammensmelting i lysegrått
+
+# en: Merge in White
+item.banner.mystcraft_merge.white=Sammensmelting i hvitt
+
+# en: Merge in Yellow
+item.banner.mystcraft_merge.yellow=Sammensmelting i gult
+
+# en: Momentum in Black
+item.banner.mystcraft_momentum.black=Fart i svart
+
+# en: Momentum in Blue
+item.banner.mystcraft_momentum.blue=Fart i blått
+
+# en: Momentum in Brown
+item.banner.mystcraft_momentum.brown=Fart i brunt
+
+# en: Momentum in Cyan
+item.banner.mystcraft_momentum.cyan=Fart i turkis
+
+# en: Momentum in Gray
+item.banner.mystcraft_momentum.gray=Fart i grått
+
+# en: Momentum in Green
+item.banner.mystcraft_momentum.green=Fart i grønt
+
+# en: Momentum in Light Blue
+item.banner.mystcraft_momentum.lightBlue=Fart i lyseblått
+
+# en: Momentum in Lime
+item.banner.mystcraft_momentum.lime=Fart i limegrønt
+
+# en: Momentum in Magenta
+item.banner.mystcraft_momentum.magenta=Fart i lyselilla
+
+# en: Momentum in Orange
+item.banner.mystcraft_momentum.orange=Fart i oransje
+
+# en: Momentum in Pink
+item.banner.mystcraft_momentum.pink=Fart i rosa
+
+# en: Momentum in Purple
+item.banner.mystcraft_momentum.purple=Fart i lilla
+
+# en: Momentum in Red
+item.banner.mystcraft_momentum.red=Fart i rødt
+
+# en: Momentum in Silver
+item.banner.mystcraft_momentum.silver=Fart i lysegrått
+
+# en: Momentum in White
+item.banner.mystcraft_momentum.white=Fart i hvitt
+
+# en: Momentum in Yellow
+item.banner.mystcraft_momentum.yellow=Fart i gult
+
+# en: Motion in Black
+item.banner.mystcraft_motion.black=Bevegelse i svart
+
+# en: Motion in Blue
+item.banner.mystcraft_motion.blue=Bevegelse i blått
+
+# en: Motion in Brown
+item.banner.mystcraft_motion.brown=Bevegelse i brunt
+
+# en: Motion in Cyan
+item.banner.mystcraft_motion.cyan=Bevegelse i turkis
+
+# en: Motion in Gray
+item.banner.mystcraft_motion.gray=Bevegelse i grått
+
+# en: Motion in Green
+item.banner.mystcraft_motion.green=Bevegelse i grønt
+
+# en: Motion in Light Blue
+item.banner.mystcraft_motion.lightBlue=Bevegelse i lyseblått
+
+# en: Motion in Lime
+item.banner.mystcraft_motion.lime=Bevegelse i limegrønt
+
+# en: Motion in Magenta
+item.banner.mystcraft_motion.magenta=Bevegelse i lyselilla
+
+# en: Motion in Orange
+item.banner.mystcraft_motion.orange=Bevegelse i oransje
+
+# en: Motion in Pink
+item.banner.mystcraft_motion.pink=Bevegelse i rosa
+
+# en: Motion in Purple
+item.banner.mystcraft_motion.purple=Bevegelse i lilla
+
+# en: Motion in Red
+item.banner.mystcraft_motion.red=Bevegelse i rødt
+
+# en: Motion in Silver
+item.banner.mystcraft_motion.silver=Bevegelse i lysegrått
+
+# en: Motion in White
+item.banner.mystcraft_motion.white=Bevegelse i hvitt
+
+# en: Motion in Yellow
+item.banner.mystcraft_motion.yellow=Bevegelse i gult
+
+# en: Mutual in Black
+item.banner.mystcraft_mutual.black=Gjensidighet i svart
+
+# en: Mutual in Blue
+item.banner.mystcraft_mutual.blue=Gjensidighet i blått
+
+# en: Mutual in Brown
+item.banner.mystcraft_mutual.brown=Gjensidighet i brunt
+
+# en: Mutual in Cyan
+item.banner.mystcraft_mutual.cyan=Gjensidighet i turkis
+
+# en: Mutual in Gray
+item.banner.mystcraft_mutual.gray=Gjensidighet i grått
+
+# en: Mutual in Green
+item.banner.mystcraft_mutual.green=Gjensidighet i grønt
+
+# en: Mutual in Light Blue
+item.banner.mystcraft_mutual.lightBlue=Gjensidighet i lyseblått
+
+# en: Mutual in Lime
+item.banner.mystcraft_mutual.lime=Gjensidighet i limegrønt
+
+# en: Mutual in Magenta
+item.banner.mystcraft_mutual.magenta=Gjensidighet i lyselilla
+
+# en: Mutual in Orange
+item.banner.mystcraft_mutual.orange=Gjensidighet i oransje
+
+# en: Mutual in Pink
+item.banner.mystcraft_mutual.pink=Gjensidighet i rosa
+
+# en: Mutual in Purple
+item.banner.mystcraft_mutual.purple=Gjensidighet i lilla
+
+# en: Mutual in Red
+item.banner.mystcraft_mutual.red=Gjensidighet i rødt
+
+# en: Mutual in Silver
+item.banner.mystcraft_mutual.silver=Gjensidighet i lysegrått
+
+# en: Mutual in White
+item.banner.mystcraft_mutual.white=Gjensidighet i hvitt
+
+# en: Mutual in Yellow
+item.banner.mystcraft_mutual.yellow=Gjensidighet i gult
+
+# en: Nature in Black
+item.banner.mystcraft_nature.black=Natur i svart
+
+# en: Nature in Blue
+item.banner.mystcraft_nature.blue=Natur i blått
+
+# en: Nature in Brown
+item.banner.mystcraft_nature.brown=Natur i brunt
+
+# en: Nature in Cyan
+item.banner.mystcraft_nature.cyan=Natur i turkis
+
+# en: Nature in Gray
+item.banner.mystcraft_nature.gray=Natur i grått
+
+# en: Nature in Green
+item.banner.mystcraft_nature.green=Natur i grønt
+
+# en: Nature in Light Blue
+item.banner.mystcraft_nature.lightBlue=Natur i lyseblått
+
+# en: Nature in Lime
+item.banner.mystcraft_nature.lime=Natur i limegrønt
+
+# en: Nature in Magenta
+item.banner.mystcraft_nature.magenta=Natur i lyselilla
+
+# en: Nature in Orange
+item.banner.mystcraft_nature.orange=Natur i oransje
+
+# en: Nature in Pink
+item.banner.mystcraft_nature.pink=Natur i rosa
+
+# en: Nature in Purple
+item.banner.mystcraft_nature.purple=Natur i lilla
+
+# en: Nature in Red
+item.banner.mystcraft_nature.red=Natur i rødt
+
+# en: Nature in Silver
+item.banner.mystcraft_nature.silver=Natur i lysegrått
+
+# en: Nature in White
+item.banner.mystcraft_nature.white=Natur i hvitt
+
+# en: Nature in Yellow
+item.banner.mystcraft_nature.yellow=Natur i gult
+
+# en: Nurture in Black
+item.banner.mystcraft_nurture.black=Omsorg i svart
+
+# en: Nurture in Blue
+item.banner.mystcraft_nurture.blue=Omsorg i blått
+
+# en: Nurture in Brown
+item.banner.mystcraft_nurture.brown=Omsorg i brunt
+
+# en: Nurture in Cyan
+item.banner.mystcraft_nurture.cyan=Omsorg i turkis
+
+# en: Nurture in Gray
+item.banner.mystcraft_nurture.gray=Omsorg i grått
+
+# en: Nurture in Green
+item.banner.mystcraft_nurture.green=Omsorg i grønt
+
+# en: Nurture in Light Blue
+item.banner.mystcraft_nurture.lightBlue=Omsorg i lyseblått
+
+# en: Nurture in Lime
+item.banner.mystcraft_nurture.lime=Omsorg i limegrønt
+
+# en: Nurture in Magenta
+item.banner.mystcraft_nurture.magenta=Omsorg i lyselilla
+
+# en: Nurture in Orange
+item.banner.mystcraft_nurture.orange=Omsorg i oransje
+
+# en: Nurture in Pink
+item.banner.mystcraft_nurture.pink=Omsorg i rosa
+
+# en: Nurture in Purple
+item.banner.mystcraft_nurture.purple=Omsorg i lilla
+
+# en: Nurture in Red
+item.banner.mystcraft_nurture.red=Omsorg i rødt
+
+# en: Nurture in Silver
+item.banner.mystcraft_nurture.silver=Omsorg i lysegrått
+
+# en: Nurture in White
+item.banner.mystcraft_nurture.white=Omsorg i hvitt
+
+# en: Nurture in Yellow
+item.banner.mystcraft_nurture.yellow=Omsorg i gult
+
+# en: Order in Black
+item.banner.mystcraft_order.black=Orden i svart
+
+# en: Order in Blue
+item.banner.mystcraft_order.blue=Orden i blått
+
+# en: Order in Brown
+item.banner.mystcraft_order.brown=Orden i brunt
+
+# en: Order in Cyan
+item.banner.mystcraft_order.cyan=Orden i turkis
+
+# en: Order in Gray
+item.banner.mystcraft_order.gray=Orden i grått
+
+# en: Order in Green
+item.banner.mystcraft_order.green=Orden i grønt
+
+# en: Order in Light Blue
+item.banner.mystcraft_order.lightBlue=Orden i lyseblått
+
+# en: Order in Lime
+item.banner.mystcraft_order.lime=Orden i limegrønt
+
+# en: Order in Magenta
+item.banner.mystcraft_order.magenta=Orden i lyselilla
+
+# en: Order in Orange
+item.banner.mystcraft_order.orange=Orden i oransje
+
+# en: Order in Pink
+item.banner.mystcraft_order.pink=Orden i rosa
+
+# en: Order in Purple
+item.banner.mystcraft_order.purple=Orden i lilla
+
+# en: Order in Red
+item.banner.mystcraft_order.red=Orden i rødt
+
+# en: Order in Silver
+item.banner.mystcraft_order.silver=Orden i lysegrått
+
+# en: Order in White
+item.banner.mystcraft_order.white=Orden i hvitt
+
+# en: Order in Yellow
+item.banner.mystcraft_order.yellow=Orden i gult
+
+# en: Possibility in Black
+item.banner.mystcraft_possibility.black=Mulighet i svart
+
+# en: Possibility in Blue
+item.banner.mystcraft_possibility.blue=Mulighet i blått
+
+# en: Possibility in Brown
+item.banner.mystcraft_possibility.brown=Mulighet i brunt
+
+# en: Possibility in Cyan
+item.banner.mystcraft_possibility.cyan=Mulighet i turkis
+
+# en: Possibility in Gray
+item.banner.mystcraft_possibility.gray=Mulighet i grått
+
+# en: Possibility in Green
+item.banner.mystcraft_possibility.green=Mulighet i grønt
+
+# en: Possibility in Light Blue
+item.banner.mystcraft_possibility.lightBlue=Mulighet i lyseblått
+
+# en: Possibility in Lime
+item.banner.mystcraft_possibility.lime=Mulighet i limegrønt
+
+# en: Possibility in Magenta
+item.banner.mystcraft_possibility.magenta=Mulighet i lyselilla
+
+# en: Possibility in Orange
+item.banner.mystcraft_possibility.orange=Mulighet i oransje
+
+# en: Possibility in Pink
+item.banner.mystcraft_possibility.pink=Mulighet i rosa
+
+# en: Possibility in Purple
+item.banner.mystcraft_possibility.purple=Mulighet i lilla
+
+# en: Possibility in Red
+item.banner.mystcraft_possibility.red=Mulighet i rødt
+
+# en: Possibility in Silver
+item.banner.mystcraft_possibility.silver=Mulighet i lysegrått
+
+# en: Possibility in White
+item.banner.mystcraft_possibility.white=Mulighet i hvitt
+
+# en: Possibility in Yellow
+item.banner.mystcraft_possibility.yellow=Mulighet i gult
+
+# en: Power in Black
+item.banner.mystcraft_power.black=Makt i svart
+
+# en: Power in Blue
+item.banner.mystcraft_power.blue=Makt i blått
+
+# en: Power in Brown
+item.banner.mystcraft_power.brown=Makt i brunt
+
+# en: Power in Cyan
+item.banner.mystcraft_power.cyan=Makt i turkis
+
+# en: Power in Gray
+item.banner.mystcraft_power.gray=Makt i grått
+
+# en: Power in Green
+item.banner.mystcraft_power.green=Makt i grønt
+
+# en: Power in Light Blue
+item.banner.mystcraft_power.lightBlue=Makt i lyseblått
+
+# en: Power in Lime
+item.banner.mystcraft_power.lime=Makt i limegrønt
+
+# en: Power in Magenta
+item.banner.mystcraft_power.magenta=Makt i lyselilla
+
+# en: Power in Orange
+item.banner.mystcraft_power.orange=Makt i oransje
+
+# en: Power in Pink
+item.banner.mystcraft_power.pink=Makt i rosa
+
+# en: Power in Purple
+item.banner.mystcraft_power.purple=Makt i lilla
+
+# en: Power in Red
+item.banner.mystcraft_power.red=Makt i rødt
+
+# en: Power in Silver
+item.banner.mystcraft_power.silver=Makt i lysegrått
+
+# en: Power in White
+item.banner.mystcraft_power.white=Makt i hvitt
+
+# en: Power in Yellow
+item.banner.mystcraft_power.yellow=Makt i gult
+
+# en: Question in Black
+item.banner.mystcraft_question.black=Spørsmål i svart
+
+# en: Question in Blue
+item.banner.mystcraft_question.blue=Spørsmål i blått
+
+# en: Question in Brown
+item.banner.mystcraft_question.brown=Spørsmål i brunt
+
+# en: Question in Cyan
+item.banner.mystcraft_question.cyan=Spørsmål i turkis
+
+# en: Question in Gray
+item.banner.mystcraft_question.gray=Spørsmål i grått
+
+# en: Question in Green
+item.banner.mystcraft_question.green=Spørsmål i grønt
+
+# en: Question in Light Blue
+item.banner.mystcraft_question.lightBlue=Spørsmål i lyseblått
+
+# en: Question in Lime
+item.banner.mystcraft_question.lime=Spørsmål i limegrønt
+
+# en: Question in Magenta
+item.banner.mystcraft_question.magenta=Spørsmål i lyselilla
+
+# en: Question in Orange
+item.banner.mystcraft_question.orange=Spørsmål i oransje
+
+# en: Question in Pink
+item.banner.mystcraft_question.pink=Spørsmål i rosa
+
+# en: Question in Purple
+item.banner.mystcraft_question.purple=Spørsmål i lilla
+
+# en: Question in Red
+item.banner.mystcraft_question.red=Spørsmål i rødt
+
+# en: Question in Silver
+item.banner.mystcraft_question.silver=Spørsmål i lysegrått
+
+# en: Question in White
+item.banner.mystcraft_question.white=Spørsmål i hvitt
+
+# en: Question in Yellow
+item.banner.mystcraft_question.yellow=Spørsmål i gult
+
+# en: Rebirth in Black
+item.banner.mystcraft_rebirth.black=Gjenfødelse i svart
+
+# en: Rebirth in Blue
+item.banner.mystcraft_rebirth.blue=Gjenfødelse i blått
+
+# en: Rebirth in Brown
+item.banner.mystcraft_rebirth.brown=Gjenfødelse i brunt
+
+# en: Rebirth in Cyan
+item.banner.mystcraft_rebirth.cyan=Gjenfødelse i turkis
+
+# en: Rebirth in Gray
+item.banner.mystcraft_rebirth.gray=Gjenfødelse i grått
+
+# en: Rebirth in Green
+item.banner.mystcraft_rebirth.green=Gjenfødelse i grønt
+
+# en: Rebirth in Light Blue
+item.banner.mystcraft_rebirth.lightBlue=Gjenfødelse i lyseblått
+
+# en: Rebirth in Lime
+item.banner.mystcraft_rebirth.lime=Gjenfødelse i limegrønt
+
+# en: Rebirth in Magenta
+item.banner.mystcraft_rebirth.magenta=Gjenfødelse i lyselilla
+
+# en: Rebirth in Orange
+item.banner.mystcraft_rebirth.orange=Gjenfødelse i oransje
+
+# en: Rebirth in Pink
+item.banner.mystcraft_rebirth.pink=Gjenfødelse i rosa
+
+# en: Rebirth in Purple
+item.banner.mystcraft_rebirth.purple=Gjenfødelse i lilla
+
+# en: Rebirth in Red
+item.banner.mystcraft_rebirth.red=Gjenfødelse i rødt
+
+# en: Rebirth in Silver
+item.banner.mystcraft_rebirth.silver=Gjenfødelse i lysegrått
+
+# en: Rebirth in White
+item.banner.mystcraft_rebirth.white=Gjenfødelse i hvitt
+
+# en: Rebirth in Yellow
+item.banner.mystcraft_rebirth.yellow=Gjenfødelse i gult
+
+# en: Remember in Black
+item.banner.mystcraft_remember.black=Minne i svart
+
+# en: Remember in Blue
+item.banner.mystcraft_remember.blue=Minne i blått
+
+# en: Remember in Brown
+item.banner.mystcraft_remember.brown=Minne i brunt
+
+# en: Remember in Cyan
+item.banner.mystcraft_remember.cyan=Minne i turkis
+
+# en: Remember in Gray
+item.banner.mystcraft_remember.gray=Minne i grått
+
+# en: Remember in Green
+item.banner.mystcraft_remember.green=Minne i grønt
+
+# en: Remember in Light Blue
+item.banner.mystcraft_remember.lightBlue=Minne i lyseblått
+
+# en: Remember in Lime
+item.banner.mystcraft_remember.lime=Minne i limegrønt
+
+# en: Remember in Magenta
+item.banner.mystcraft_remember.magenta=Minne i lyselilla
+
+# en: Remember in Orange
+item.banner.mystcraft_remember.orange=Minne i oransje
+
+# en: Remember in Pink
+item.banner.mystcraft_remember.pink=Minne i rosa
+
+# en: Remember in Purple
+item.banner.mystcraft_remember.purple=Minne i lilla
+
+# en: Remember in Red
+item.banner.mystcraft_remember.red=Minne i rødt
+
+# en: Remember in Silver
+item.banner.mystcraft_remember.silver=Minne i lysegrått
+
+# en: Remember in White
+item.banner.mystcraft_remember.white=Minne i hvitt
+
+# en: Remember in Yellow
+item.banner.mystcraft_remember.yellow=Minne i gult
+
+# en: Resilience in Black
+item.banner.mystcraft_resilience.black=Motstandskraft i svart
+
+# en: Resilience in Blue
+item.banner.mystcraft_resilience.blue=Motstandskraft i blått
+
+# en: Resilience in Brown
+item.banner.mystcraft_resilience.brown=Motstandskraft i brunt
+
+# en: Resilience in Cyan
+item.banner.mystcraft_resilience.cyan=Motstandskraft i turkis
+
+# en: Resilience in Gray
+item.banner.mystcraft_resilience.gray=Motstandskraft i grått
+
+# en: Resilience in Green
+item.banner.mystcraft_resilience.green=Motstandskraft i grønt
+
+# en: Resilience in Light Blue
+item.banner.mystcraft_resilience.lightBlue=Motstandskraft i lyseblått
+
+# en: Resilience in Lime
+item.banner.mystcraft_resilience.lime=Motstandskraft i limegrønt
+
+# en: Resilience in Magenta
+item.banner.mystcraft_resilience.magenta=Motstandskraft i lyselilla
+
+# en: Resilience in Orange
+item.banner.mystcraft_resilience.orange=Motstandskraft i oransje
+
+# en: Resilience in Pink
+item.banner.mystcraft_resilience.pink=Motstandskraft i rosa
+
+# en: Resilience in Purple
+item.banner.mystcraft_resilience.purple=Motstandskraft i lilla
+
+# en: Resilience in Red
+item.banner.mystcraft_resilience.red=Motstandskraft i rødt
+
+# en: Resilience in Silver
+item.banner.mystcraft_resilience.silver=Motstandskraft i lysegrått
+
+# en: Resilience in White
+item.banner.mystcraft_resilience.white=Motstandskraft i hvitt
+
+# en: Resilience in Yellow
+item.banner.mystcraft_resilience.yellow=Motstandskraft i gult
+
+# en: Resurrect in Black
+item.banner.mystcraft_resurrect.black=Oppstandelse i svart
+
+# en: Resurrect in Blue
+item.banner.mystcraft_resurrect.blue=Oppstandelse i blått
+
+# en: Resurrect in Brown
+item.banner.mystcraft_resurrect.brown=Oppstandelse i brunt
+
+# en: Resurrect in Cyan
+item.banner.mystcraft_resurrect.cyan=Oppstandelse i turkis
+
+# en: Resurrect in Gray
+item.banner.mystcraft_resurrect.gray=Oppstandelse i grått
+
+# en: Resurrect in Green
+item.banner.mystcraft_resurrect.green=Oppstandelse i grønt
+
+# en: Resurrect in Light Blue
+item.banner.mystcraft_resurrect.lightBlue=Oppstandelse i lyseblått
+
+# en: Resurrect in Lime
+item.banner.mystcraft_resurrect.lime=Oppstandelse i limegrønt
+
+# en: Resurrect in Magenta
+item.banner.mystcraft_resurrect.magenta=Oppstandelse i lyselilla
+
+# en: Resurrect in Orange
+item.banner.mystcraft_resurrect.orange=Oppstandelse i oransje
+
+# en: Resurrect in Pink
+item.banner.mystcraft_resurrect.pink=Oppstandelse i rosa
+
+# en: Resurrect in Purple
+item.banner.mystcraft_resurrect.purple=Oppstandelse i lilla
+
+# en: Resurrect in Red
+item.banner.mystcraft_resurrect.red=Oppstandelse i rødt
+
+# en: Resurrect in Silver
+item.banner.mystcraft_resurrect.silver=Oppstandelse i lysegrått
+
+# en: Resurrect in White
+item.banner.mystcraft_resurrect.white=Oppstandelse i hvitt
+
+# en: Resurrect in Yellow
+item.banner.mystcraft_resurrect.yellow=Oppstandelse i gult
+
+# en: Sacrifice in Black
+item.banner.mystcraft_sacrifice.black=Offer i svart
+
+# en: Sacrifice in Blue
+item.banner.mystcraft_sacrifice.blue=Offer i blått
+
+# en: Sacrifice in Brown
+item.banner.mystcraft_sacrifice.brown=Offer i brunt
+
+# en: Sacrifice in Cyan
+item.banner.mystcraft_sacrifice.cyan=Offer i turkis
+
+# en: Sacrifice in Gray
+item.banner.mystcraft_sacrifice.gray=Offer i grått
+
+# en: Sacrifice in Green
+item.banner.mystcraft_sacrifice.green=Offer i grønt
+
+# en: Sacrifice in Light Blue
+item.banner.mystcraft_sacrifice.lightBlue=Offer i lyseblått
+
+# en: Sacrifice in Lime
+item.banner.mystcraft_sacrifice.lime=Offer i limegrønt
+
+# en: Sacrifice in Magenta
+item.banner.mystcraft_sacrifice.magenta=Offer i lyselilla
+
+# en: Sacrifice in Orange
+item.banner.mystcraft_sacrifice.orange=Offer i oransje
+
+# en: Sacrifice in Pink
+item.banner.mystcraft_sacrifice.pink=Offer i rosa
+
+# en: Sacrifice in Purple
+item.banner.mystcraft_sacrifice.purple=Offer i lilla
+
+# en: Sacrifice in Red
+item.banner.mystcraft_sacrifice.red=Offer i rødt
+
+# en: Sacrifice in Silver
+item.banner.mystcraft_sacrifice.silver=Offer i lysegrått
+
+# en: Sacrifice in White
+item.banner.mystcraft_sacrifice.white=Offer i hvitt
+
+# en: Sacrifice in Yellow
+item.banner.mystcraft_sacrifice.yellow=Offer i gult
+
+# en: Society in Black
+item.banner.mystcraft_society.black=Samfunn i svart
+
+# en: Society in Blue
+item.banner.mystcraft_society.blue=Samfunn i blått
+
+# en: Society in Brown
+item.banner.mystcraft_society.brown=Samfunn i brunt
+
+# en: Society in Cyan
+item.banner.mystcraft_society.cyan=Samfunn i turkis
+
+# en: Society in Gray
+item.banner.mystcraft_society.gray=Samfunn i grått
+
+# en: Society in Green
+item.banner.mystcraft_society.green=Samfunn i grønt
+
+# en: Society in Light Blue
+item.banner.mystcraft_society.lightBlue=Samfunn i lyseblått
+
+# en: Society in Lime
+item.banner.mystcraft_society.lime=Samfunn i limegrønt
+
+# en: Society in Magenta
+item.banner.mystcraft_society.magenta=Samfunn i lyselilla
+
+# en: Society in Orange
+item.banner.mystcraft_society.orange=Samfunn i oransje
+
+# en: Society in Pink
+item.banner.mystcraft_society.pink=Samfunn i rosa
+
+# en: Society in Purple
+item.banner.mystcraft_society.purple=Samfunn i lilla
+
+# en: Society in Red
+item.banner.mystcraft_society.red=Samfunn i rødt
+
+# en: Society in Silver
+item.banner.mystcraft_society.silver=Samfunn i lysegrått
+
+# en: Society in White
+item.banner.mystcraft_society.white=Samfunn i hvitt
+
+# en: Society in Yellow
+item.banner.mystcraft_society.yellow=Samfunn i gult
+
+# en: Spur in Black
+item.banner.mystcraft_spur.black=Ansporing i svart
+
+# en: Spur in Blue
+item.banner.mystcraft_spur.blue=Ansporing i blått
+
+# en: Spur in Brown
+item.banner.mystcraft_spur.brown=Ansporing i brunt
+
+# en: Spur in Cyan
+item.banner.mystcraft_spur.cyan=Ansporing i turkis
+
+# en: Spur in Gray
+item.banner.mystcraft_spur.gray=Ansporing i grått
+
+# en: Spur in Green
+item.banner.mystcraft_spur.green=Ansporing i grønt
+
+# en: Spur in Light Blue
+item.banner.mystcraft_spur.lightBlue=Ansporing i lyseblått
+
+# en: Spur in Lime
+item.banner.mystcraft_spur.lime=Ansporing i limegrønt
+
+# en: Spur in Magenta
+item.banner.mystcraft_spur.magenta=Ansporing i lyselilla
+
+# en: Spur in Orange
+item.banner.mystcraft_spur.orange=Ansporing i oransje
+
+# en: Spur in Pink
+item.banner.mystcraft_spur.pink=Ansporing i rosa
+
+# en: Spur in Purple
+item.banner.mystcraft_spur.purple=Ansporing i lilla
+
+# en: Spur in Red
+item.banner.mystcraft_spur.red=Ansporing i rødt
+
+# en: Spur in Silver
+item.banner.mystcraft_spur.silver=Ansporing i lysegrått
+
+# en: Spur in White
+item.banner.mystcraft_spur.white=Ansporing i hvitt
+
+# en: Spur in Yellow
+item.banner.mystcraft_spur.yellow=Ansporing i gult
+
+# en: Static in Black
+item.banner.mystcraft_static.black=Stillstand i svart
+
+# en: Static in Blue
+item.banner.mystcraft_static.blue=Stillstand i blått
+
+# en: Static in Brown
+item.banner.mystcraft_static.brown=Stillstand i brunt
+
+# en: Static in Cyan
+item.banner.mystcraft_static.cyan=Stillstand i turkis
+
+# en: Static in Gray
+item.banner.mystcraft_static.gray=Stillstand i grått
+
+# en: Static in Green
+item.banner.mystcraft_static.green=Stillstand i grønt
+
+# en: Static in Light Blue
+item.banner.mystcraft_static.lightBlue=Stillstand i lyseblått
+
+# en: Static in Lime
+item.banner.mystcraft_static.lime=Stillstand i limegrønt
+
+# en: Static in Magenta
+item.banner.mystcraft_static.magenta=Stillstand i lyselilla
+
+# en: Static in Orange
+item.banner.mystcraft_static.orange=Stillstand i oransje
+
+# en: Static in Pink
+item.banner.mystcraft_static.pink=Stillstand i rosa
+
+# en: Static in Purple
+item.banner.mystcraft_static.purple=Stillstand i lilla
+
+# en: Static in Red
+item.banner.mystcraft_static.red=Stillstand i rødt
+
+# en: Static in Silver
+item.banner.mystcraft_static.silver=Stillstand i lysegrått
+
+# en: Static in White
+item.banner.mystcraft_static.white=Stillstand i hvitt
+
+# en: Static in Yellow
+item.banner.mystcraft_static.yellow=Stillstand i gult
+
+# en: Stimulate in Black
+item.banner.mystcraft_stimulate.black=Stimulering i svart
+
+# en: Stimulate in Blue
+item.banner.mystcraft_stimulate.blue=Stimulering i blått
+
+# en: Stimulate in Brown
+item.banner.mystcraft_stimulate.brown=Stimulering i brunt
+
+# en: Stimulate in Cyan
+item.banner.mystcraft_stimulate.cyan=Stimulering i turkis
+
+# en: Stimulate in Gray
+item.banner.mystcraft_stimulate.gray=Stimulering i grått
+
+# en: Stimulate in Green
+item.banner.mystcraft_stimulate.green=Stimulering i grønt
+
+# en: Stimulate in Light Blue
+item.banner.mystcraft_stimulate.lightBlue=Stimulering i lyseblått
+
+# en: Stimulate in Lime
+item.banner.mystcraft_stimulate.lime=Stimulering i limegrønt
+
+# en: Stimulate in Magenta
+item.banner.mystcraft_stimulate.magenta=Stimulering i lyselilla
+
+# en: Stimulate in Orange
+item.banner.mystcraft_stimulate.orange=Stimulering i oransje
+
+# en: Stimulate in Pink
+item.banner.mystcraft_stimulate.pink=Stimulering i rosa
+
+# en: Stimulate in Purple
+item.banner.mystcraft_stimulate.purple=Stimulering i lilla
+
+# en: Stimulate in Red
+item.banner.mystcraft_stimulate.red=Stimulering i rødt
+
+# en: Stimulate in Silver
+item.banner.mystcraft_stimulate.silver=Stimulering i lysegrått
+
+# en: Stimulate in White
+item.banner.mystcraft_stimulate.white=Stimulering i hvitt
+
+# en: Stimulate in Yellow
+item.banner.mystcraft_stimulate.yellow=Stimulering i gult
+
+# en: Survival in Black
+item.banner.mystcraft_survival.black=Overlevelse i svart
+
+# en: Survival in Blue
+item.banner.mystcraft_survival.blue=Overlevelse i blått
+
+# en: Survival in Brown
+item.banner.mystcraft_survival.brown=Overlevelse i brunt
+
+# en: Survival in Cyan
+item.banner.mystcraft_survival.cyan=Overlevelse i turkis
+
+# en: Survival in Gray
+item.banner.mystcraft_survival.gray=Overlevelse i grått
+
+# en: Survival in Green
+item.banner.mystcraft_survival.green=Overlevelse i grønt
+
+# en: Survival in Light Blue
+item.banner.mystcraft_survival.lightBlue=Overlevelse i lyseblått
+
+# en: Survival in Lime
+item.banner.mystcraft_survival.lime=Overlevelse i limegrønt
+
+# en: Survival in Magenta
+item.banner.mystcraft_survival.magenta=Overlevelse i lyselilla
+
+# en: Survival in Orange
+item.banner.mystcraft_survival.orange=Overlevelse i oransje
+
+# en: Survival in Pink
+item.banner.mystcraft_survival.pink=Overlevelse i rosa
+
+# en: Survival in Purple
+item.banner.mystcraft_survival.purple=Overlevelse i lilla
+
+# en: Survival in Red
+item.banner.mystcraft_survival.red=Overlevelse i rødt
+
+# en: Survival in Silver
+item.banner.mystcraft_survival.silver=Overlevelse i lysegrått
+
+# en: Survival in White
+item.banner.mystcraft_survival.white=Overlevelse i hvitt
+
+# en: Survival in Yellow
+item.banner.mystcraft_survival.yellow=Overlevelse i gult
+
+# en: Sustain in Black
+item.banner.mystcraft_sustain.black=Opprettholdelse i svart
+
+# en: Sustain in Blue
+item.banner.mystcraft_sustain.blue=Opprettholdelse i blått
+
+# en: Sustain in Brown
+item.banner.mystcraft_sustain.brown=Opprettholdelse i brunt
+
+# en: Sustain in Cyan
+item.banner.mystcraft_sustain.cyan=Opprettholdelse i turkis
+
+# en: Sustain in Gray
+item.banner.mystcraft_sustain.gray=Opprettholdelse i grått
+
+# en: Sustain in Green
+item.banner.mystcraft_sustain.green=Opprettholdelse i grønt
+
+# en: Sustain in Light Blue
+item.banner.mystcraft_sustain.lightBlue=Opprettholdelse i lyseblått
+
+# en: Sustain in Lime
+item.banner.mystcraft_sustain.lime=Opprettholdelse i limegrønt
+
+# en: Sustain in Magenta
+item.banner.mystcraft_sustain.magenta=Opprettholdelse i lyselilla
+
+# en: Sustain in Orange
+item.banner.mystcraft_sustain.orange=Opprettholdelse i oransje
+
+# en: Sustain in Pink
+item.banner.mystcraft_sustain.pink=Opprettholdelse i rosa
+
+# en: Sustain in Purple
+item.banner.mystcraft_sustain.purple=Opprettholdelse i lilla
+
+# en: Sustain in Red
+item.banner.mystcraft_sustain.red=Opprettholdelse i rødt
+
+# en: Sustain in Silver
+item.banner.mystcraft_sustain.silver=Opprettholdelse i lysegrått
+
+# en: Sustain in White
+item.banner.mystcraft_sustain.white=Opprettholdelse i hvitt
+
+# en: Sustain in Yellow
+item.banner.mystcraft_sustain.yellow=Opprettholdelse i gult
+
+# en: System in Black
+item.banner.mystcraft_system.black=System i svart
+
+# en: System in Blue
+item.banner.mystcraft_system.blue=System i blått
+
+# en: System in Brown
+item.banner.mystcraft_system.brown=System i brunt
+
+# en: System in Cyan
+item.banner.mystcraft_system.cyan=System i turkis
+
+# en: System in Gray
+item.banner.mystcraft_system.gray=System i grått
+
+# en: System in Green
+item.banner.mystcraft_system.green=System i grønt
+
+# en: System in Light Blue
+item.banner.mystcraft_system.lightBlue=System i lyseblått
+
+# en: System in Lime
+item.banner.mystcraft_system.lime=System i limegrønt
+
+# en: System in Magenta
+item.banner.mystcraft_system.magenta=System i lyselilla
+
+# en: System in Orange
+item.banner.mystcraft_system.orange=System i oransje
+
+# en: System in Pink
+item.banner.mystcraft_system.pink=System i rosa
+
+# en: System in Purple
+item.banner.mystcraft_system.purple=System i lilla
+
+# en: System in Red
+item.banner.mystcraft_system.red=System i rødt
+
+# en: System in Silver
+item.banner.mystcraft_system.silver=System i lysegrått
+
+# en: System in White
+item.banner.mystcraft_system.white=System i hvitt
+
+# en: System in Yellow
+item.banner.mystcraft_system.yellow=System i gult
+
+# en: Terrain in Black
+item.banner.mystcraft_terrain.black=Landskap i svart
+
+# en: Terrain in Blue
+item.banner.mystcraft_terrain.blue=Landskap i blått
+
+# en: Terrain in Brown
+item.banner.mystcraft_terrain.brown=Landskap i brunt
+
+# en: Terrain in Cyan
+item.banner.mystcraft_terrain.cyan=Landskap i turkis
+
+# en: Terrain in Gray
+item.banner.mystcraft_terrain.gray=Landskap i grått
+
+# en: Terrain in Green
+item.banner.mystcraft_terrain.green=Landskap i grønt
+
+# en: Terrain in Light Blue
+item.banner.mystcraft_terrain.lightBlue=Landskap i lyseblått
+
+# en: Terrain in Lime
+item.banner.mystcraft_terrain.lime=Landskap i limegrønt
+
+# en: Terrain in Magenta
+item.banner.mystcraft_terrain.magenta=Landskap i lyselilla
+
+# en: Terrain in Orange
+item.banner.mystcraft_terrain.orange=Landskap i oransje
+
+# en: Terrain in Pink
+item.banner.mystcraft_terrain.pink=Landskap i rosa
+
+# en: Terrain in Purple
+item.banner.mystcraft_terrain.purple=Landskap i lilla
+
+# en: Terrain in Red
+item.banner.mystcraft_terrain.red=Landskap i rødt
+
+# en: Terrain in Silver
+item.banner.mystcraft_terrain.silver=Landskap i lysegrått
+
+# en: Terrain in White
+item.banner.mystcraft_terrain.white=Landskap i hvitt
+
+# en: Terrain in Yellow
+item.banner.mystcraft_terrain.yellow=Landskap i gult
+
+# en: Time in Black
+item.banner.mystcraft_time.black=Tid i svart
+
+# en: Time in Blue
+item.banner.mystcraft_time.blue=Tid i blått
+
+# en: Time in Brown
+item.banner.mystcraft_time.brown=Tid i brunt
+
+# en: Time in Cyan
+item.banner.mystcraft_time.cyan=Tid i turkis
+
+# en: Time in Gray
+item.banner.mystcraft_time.gray=Tid i grått
+
+# en: Time in Green
+item.banner.mystcraft_time.green=Tid i grønt
+
+# en: Time in Light Blue
+item.banner.mystcraft_time.lightBlue=Tid i lyseblått
+
+# en: Time in Lime
+item.banner.mystcraft_time.lime=Tid i limegrønt
+
+# en: Time in Magenta
+item.banner.mystcraft_time.magenta=Tid i lyselilla
+
+# en: Time in Orange
+item.banner.mystcraft_time.orange=Tid i oransje
+
+# en: Time in Pink
+item.banner.mystcraft_time.pink=Tid i rosa
+
+# en: Time in Purple
+item.banner.mystcraft_time.purple=Tid i lilla
+
+# en: Time in Red
+item.banner.mystcraft_time.red=Tid i rødt
+
+# en: Time in Silver
+item.banner.mystcraft_time.silver=Tid i lysegrått
+
+# en: Time in White
+item.banner.mystcraft_time.white=Tid i hvitt
+
+# en: Time in Yellow
+item.banner.mystcraft_time.yellow=Tid i gult
+
+# en: Tradition in Black
+item.banner.mystcraft_tradition.black=Tradisjon i svart
+
+# en: Tradition in Blue
+item.banner.mystcraft_tradition.blue=Tradisjon i blått
+
+# en: Tradition in Brown
+item.banner.mystcraft_tradition.brown=Tradisjon i brunt
+
+# en: Tradition in Cyan
+item.banner.mystcraft_tradition.cyan=Tradisjon i turkis
+
+# en: Tradition in Gray
+item.banner.mystcraft_tradition.gray=Tradisjon i grått
+
+# en: Tradition in Green
+item.banner.mystcraft_tradition.green=Tradisjon i grønt
+
+# en: Tradition in Light Blue
+item.banner.mystcraft_tradition.lightBlue=Tradisjon i lyseblått
+
+# en: Tradition in Lime
+item.banner.mystcraft_tradition.lime=Tradisjon i limegrønt
+
+# en: Tradition in Magenta
+item.banner.mystcraft_tradition.magenta=Tradisjon i lyselilla
+
+# en: Tradition in Orange
+item.banner.mystcraft_tradition.orange=Tradisjon i oransje
+
+# en: Tradition in Pink
+item.banner.mystcraft_tradition.pink=Tradisjon i rosa
+
+# en: Tradition in Purple
+item.banner.mystcraft_tradition.purple=Tradisjon i lilla
+
+# en: Tradition in Red
+item.banner.mystcraft_tradition.red=Tradisjon i rødt
+
+# en: Tradition in Silver
+item.banner.mystcraft_tradition.silver=Tradisjon i lysegrått
+
+# en: Tradition in White
+item.banner.mystcraft_tradition.white=Tradisjon i hvitt
+
+# en: Tradition in Yellow
+item.banner.mystcraft_tradition.yellow=Tradisjon i gult
+
+# en: Transform in Black
+item.banner.mystcraft_transform.black=Forvandling i svart
+
+# en: Transform in Blue
+item.banner.mystcraft_transform.blue=Forvandling i blått
+
+# en: Transform in Brown
+item.banner.mystcraft_transform.brown=Forvandling i brunt
+
+# en: Transform in Cyan
+item.banner.mystcraft_transform.cyan=Forvandling i turkis
+
+# en: Transform in Gray
+item.banner.mystcraft_transform.gray=Forvandling i grått
+
+# en: Transform in Green
+item.banner.mystcraft_transform.green=Forvandling i grønt
+
+# en: Transform in Light Blue
+item.banner.mystcraft_transform.lightBlue=Forvandling i lyseblått
+
+# en: Transform in Lime
+item.banner.mystcraft_transform.lime=Forvandling i limegrønt
+
+# en: Transform in Magenta
+item.banner.mystcraft_transform.magenta=Forvandling i lyselilla
+
+# en: Transform in Orange
+item.banner.mystcraft_transform.orange=Forvandling i oransje
+
+# en: Transform in Pink
+item.banner.mystcraft_transform.pink=Forvandling i rosa
+
+# en: Transform in Purple
+item.banner.mystcraft_transform.purple=Forvandling i lilla
+
+# en: Transform in Red
+item.banner.mystcraft_transform.red=Forvandling i rødt
+
+# en: Transform in Silver
+item.banner.mystcraft_transform.silver=Forvandling i lysegrått
+
+# en: Transform in White
+item.banner.mystcraft_transform.white=Forvandling i hvitt
+
+# en: Transform in Yellow
+item.banner.mystcraft_transform.yellow=Forvandling i gult
+
+# en: Void in Black
+item.banner.mystcraft_void.black=Tomrom i svart
+
+# en: Void in Blue
+item.banner.mystcraft_void.blue=Tomrom i blått
+
+# en: Void in Brown
+item.banner.mystcraft_void.brown=Tomrom i brunt
+
+# en: Void in Cyan
+item.banner.mystcraft_void.cyan=Tomrom i turkis
+
+# en: Void in Gray
+item.banner.mystcraft_void.gray=Tomrom i grått
+
+# en: Void in Green
+item.banner.mystcraft_void.green=Tomrom i grønt
+
+# en: Void in Light Blue
+item.banner.mystcraft_void.lightBlue=Tomrom i lyseblått
+
+# en: Void in Lime
+item.banner.mystcraft_void.lime=Tomrom i limegrønt
+
+# en: Void in Magenta
+item.banner.mystcraft_void.magenta=Tomrom i lyselilla
+
+# en: Void in Orange
+item.banner.mystcraft_void.orange=Tomrom i oransje
+
+# en: Void in Pink
+item.banner.mystcraft_void.pink=Tomrom i rosa
+
+# en: Void in Purple
+item.banner.mystcraft_void.purple=Tomrom i lilla
+
+# en: Void in Red
+item.banner.mystcraft_void.red=Tomrom i rødt
+
+# en: Void in Silver
+item.banner.mystcraft_void.silver=Tomrom i lysegrått
+
+# en: Void in White
+item.banner.mystcraft_void.white=Tomrom i hvitt
+
+# en: Void in Yellow
+item.banner.mystcraft_void.yellow=Tomrom i gult
+
+# en: Weave in Black
+item.banner.mystcraft_weave.black=Vev i svart
+
+# en: Weave in Blue
+item.banner.mystcraft_weave.blue=Vev i blått
+
+# en: Weave in Brown
+item.banner.mystcraft_weave.brown=Vev i brunt
+
+# en: Weave in Cyan
+item.banner.mystcraft_weave.cyan=Vev i turkis
+
+# en: Weave in Gray
+item.banner.mystcraft_weave.gray=Vev i grått
+
+# en: Weave in Green
+item.banner.mystcraft_weave.green=Vev i grønt
+
+# en: Weave in Light Blue
+item.banner.mystcraft_weave.lightBlue=Vev i lyseblått
+
+# en: Weave in Lime
+item.banner.mystcraft_weave.lime=Vev i limegrønt
+
+# en: Weave in Magenta
+item.banner.mystcraft_weave.magenta=Vev i lyselilla
+
+# en: Weave in Orange
+item.banner.mystcraft_weave.orange=Vev i oransje
+
+# en: Weave in Pink
+item.banner.mystcraft_weave.pink=Vev i rosa
+
+# en: Weave in Purple
+item.banner.mystcraft_weave.purple=Vev i lilla
+
+# en: Weave in Red
+item.banner.mystcraft_weave.red=Vev i rødt
+
+# en: Weave in Silver
+item.banner.mystcraft_weave.silver=Vev i lysegrått
+
+# en: Weave in White
+item.banner.mystcraft_weave.white=Vev i hvitt
+
+# en: Weave in Yellow
+item.banner.mystcraft_weave.yellow=Vev i gult
+
+# en: Wisdom in Black
+item.banner.mystcraft_wisdom.black=Visdom i svart
+
+# en: Wisdom in Blue
+item.banner.mystcraft_wisdom.blue=Visdom i blått
+
+# en: Wisdom in Brown
+item.banner.mystcraft_wisdom.brown=Visdom i brunt
+
+# en: Wisdom in Cyan
+item.banner.mystcraft_wisdom.cyan=Visdom i turkis
+
+# en: Wisdom in Gray
+item.banner.mystcraft_wisdom.gray=Visdom i grått
+
+# en: Wisdom in Green
+item.banner.mystcraft_wisdom.green=Visdom i grønt
+
+# en: Wisdom in Light Blue
+item.banner.mystcraft_wisdom.lightBlue=Visdom i lyseblått
+
+# en: Wisdom in Lime
+item.banner.mystcraft_wisdom.lime=Visdom i limegrønt
+
+# en: Wisdom in Magenta
+item.banner.mystcraft_wisdom.magenta=Visdom i lyselilla
+
+# en: Wisdom in Orange
+item.banner.mystcraft_wisdom.orange=Visdom i oransje
+
+# en: Wisdom in Pink
+item.banner.mystcraft_wisdom.pink=Visdom i rosa
+
+# en: Wisdom in Purple
+item.banner.mystcraft_wisdom.purple=Visdom i lilla
+
+# en: Wisdom in Red
+item.banner.mystcraft_wisdom.red=Visdom i rødt
+
+# en: Wisdom in Silver
+item.banner.mystcraft_wisdom.silver=Visdom i lysegrått
+
+# en: Wisdom in White
+item.banner.mystcraft_wisdom.white=Visdom i hvitt
+
+# en: Wisdom in Yellow
+item.banner.mystcraft_wisdom.yellow=Visdom i gult
+
+# en: Descriptive Book
+item.myst.agebook.name=Beskrivelsesbok
+
+# en: Sealed Notebook
+item.myst.booster.name=Forseglet notatbok
+
+# en: Collation Folder
+item.myst.folder.name=Sorteringsmappe
+
+# en: XComp's Glasses
+item.myst.glasses.name=XComps briller
+
+# en: Linking Book
+item.myst.linkbook.name=Forbindelsesbok
+
+# en: Blank Page
+item.myst.page.blank.name=Blank side
+
+# en: Link Panel Page
+item.myst.page.panel.name=Forbindelsesside
+
+# en: Page
+item.myst.page.symbol.name=Side
+
+# en: Symbol Portfolio
+item.myst.portfolio.name=Symbolmappe
+
+# en: Unlinked Link Book
+item.myst.unlinkedbook.name=Forbindelsesbok uten mål
+
+# en: Ink Vial
+item.myst.vial.name=Blekkflaske
+
+# en: Writing Desk
+item.myst.writingdesk.name=Skrivebord
+
+# en: Writing Desk Backboard
+item.myst.writingdesk.top.name=Ryggplate til skrivebord
+
+# en: Mystcraft Banners
+itemGroup.mystcraft.banners=Mystcraft-bannere
+
+# en: Mystcraft
+itemGroup.mystcraft.common=Mystcraft
+
+# en: Mystcraft Pages
+itemGroup.mystcraft.pages=Mystcraft-sider
+
+# en: Disarm
+linkeffect.disarm.name=Avvæpning
+
+# en: Generate Platform
+linkeffect.generateplatform.name=Lag plattform
+
+# en: Intra-Linking
+linkeffect.intralinking.name=Intern forbindelse
+
+# en: Intra-Linking Only
+linkeffect.intralinkingonly.name=Bare intern forbindelse
+
+# en: Maintain Momentum
+linkeffect.maintainmomentum.name=Behold farten
+
+# en: Relative Link
+linkeffect.relative.name=Relativ forbindelse
+
+# en: All Symbols
+myst.creative.notebook.all=Alle symboler
+
+# en: Biome Distributions
+myst.creative.notebook.biomedist=Biomfordelinger
+
+# en: Celestials
+myst.creative.notebook.celestials=Himmellegemer
+
+# en: Effects
+myst.creative.notebook.effects=Effekter
+
+# en: World Features
+myst.creative.notebook.features=Verdensinnslag
+
+# en: Lighting
+myst.creative.notebook.lighting=Belysning
+
+# en: Modifiers, Basic
+myst.creative.notebook.modbasic=Modifikatorer: grunnleggende
+
+# en: Modifiers, Biomes
+myst.creative.notebook.modbiome=Modifikatorer: biomer
+
+# en: Modifiers, Block
+myst.creative.notebook.modblock=Modifikatorer: blokker
+
+# en: Modifiers, Colors
+myst.creative.notebook.modcolor=Modifikatorer: farger
+
+# en: World Landscapes
+myst.creative.notebook.terrain=Verdenslandskap
+
+# en: Visuals
+myst.creative.notebook.visuals=Utseende
+
+# en: Weather
+myst.creative.notebook.weather=Vær
+
+# en: Spawned (%s)
+myst.creative.notebook.wrapper=Laget (%s)
+
+# en: Ding!
+myst.profiling.complete=Pling!
+
+# en: Mystcraft Profiling Complete
+myst.profiling.complete.message=Mystcraft-profileringen er ferdig
+
+# en: Expect Lag (Profiling)
+myst.profiling.running=Regn med hakking (profilering)
+
+# en: Mystcraft is baking a cake.
+myst.profiling.running.message=Mystcraft baker en kake.
+
+# en: Grid-form Biome Distribution
+myst.symbol.biocongrid.name=Biomfordeling i rutenett
+
+# en: Huge Biome Distribution
+myst.symbol.bioconhuge.name=Enorm biomfordeling
+
+# en: Large Biome Distribution
+myst.symbol.bioconlarge.name=Stor biomfordeling
+
+# en: Medium Biome Distribution
+myst.symbol.bioconmedium.name=Middels biomfordeling
+
+# en: Native Biome Distribution
+myst.symbol.bioconnative.name=Naturlig biomfordeling
+
+# en: Single Biome Distribution
+myst.symbol.bioconsingle.name=Bare ett biom
+
+# en: Small Biome Distribution
+myst.symbol.bioconsmall.name=Liten biomfordeling
+
+# en: Tiled Biome Distribution
+myst.symbol.biocontiled.name=Flislagt biomfordeling
+
+# en: Tiny Biome Distribution
+myst.symbol.biocontiny.name=Bitte liten biomfordeling
+
+# en: %s Biome
+myst.symbol.biome.wrapper=Biom: %s
+
+# en: %s Block
+myst.symbol.block.wrapper=Blokk: %s
+
+# en: Caves
+myst.symbol.caves.name=Huler
+
+# en: Cloud Color
+myst.symbol.colorcloud.name=Skyfarge
+
+# en: Natural Cloud Color
+myst.symbol.colorcloudnat.name=Naturlig skyfarge
+
+# en: Fog Color
+myst.symbol.colorfog.name=Tåkefarge
+
+# en: Natural Fog Color
+myst.symbol.colorfognat.name=Naturlig tåkefarge
+
+# en: Foliage Color
+myst.symbol.colorfoliage.name=Løvfarge
+
+# en: Natural Foliage Color
+myst.symbol.colorfoliagenat.name=Naturlig løvfarge
+
+# en: Grass Color
+myst.symbol.colorgrass.name=Gressfarge
+
+# en: Natural Grass Color
+myst.symbol.colorgrassnat.name=Naturlig gressfarge
+
+# en: Sunset Color
+myst.symbol.colorhorizon.name=Solnedgangsfarge
+
+# en: Sky Color
+myst.symbol.colorsky.name=Himmelfarge
+
+# en: Natural Sky Color
+myst.symbol.colorskynat.name=Naturlig himmelfarge
+
+# en: Night Sky Color
+myst.symbol.colorskynight.name=Nattehimmelfarge
+
+# en: Water Color
+myst.symbol.colorwater.name=Vannfarge
+
+# en: Natural Water Color
+myst.symbol.colorwaternat.name=Naturlig vannfarge
+
+# en: Crystalline Formations
+myst.symbol.cryform.name=Krystallformasjoner
+
+# en: Dense Ores
+myst.symbol.denseores.name=Tett malm
+
+# en: Dungeons
+myst.symbol.dungeons.name=Fangehull
+
+# en: Accelerated
+myst.symbol.envaccel.name=Akselerert
+
+# en: Spontaneous Explosions
+myst.symbol.envexplosions.name=Spontane eksplosjoner
+
+# en: Lightning
+myst.symbol.envlightning.name=Lyn
+
+# en: Meteors
+myst.symbol.envmeteor.name=Meteorer
+
+# en: Scorched Surface
+myst.symbol.envscorch.name=Svidd overflate
+
+# en: Lacking Large Features
+myst.symbol.featurelargedummy.name=Uten store innslag
+
+# en: Lacking Medium Features
+myst.symbol.featuremediumdummy.name=Uten middels innslag
+
+# en: Lacking Small Features
+myst.symbol.featuresmalldummy.name=Uten små innslag
+
+# en: Flat World
+myst.symbol.flat.name=Flat verden
+
+# en: Floating Islands
+myst.symbol.floatislands.name=Svevende øyer
+
+# en: Spikes
+myst.symbol.genspikes.name=Pigger
+
+# en: Huge Trees
+myst.symbol.hugetrees.name=Enorme trær
+
+# en: Deep Lakes
+myst.symbol.lakesdeep.name=Dype innsjøer
+
+# en: Surface Lakes
+myst.symbol.lakessurface.name=Innsjøer på overflaten
+
+# en: Bright Lighting
+myst.symbol.lightingbright.name=Lys belysning
+
+# en: Dark Lighting
+myst.symbol.lightingdark.name=Mørk belysning
+
+# en: Normal Lighting
+myst.symbol.lightingnormal.name=Normal belysning
+
+# en: Mineshafts
+myst.symbol.mineshafts.name=Gruvesjakter
+
+# en: Clear Modifiers
+myst.symbol.modclear.name=Fjern modifikatorer
+
+# en: Black Color
+myst.symbol.modcolorblack.name=Svart farge
+
+# en: Blue Color
+myst.symbol.modcolorblue.name=Blå farge
+
+# en: Cyan Color
+myst.symbol.modcolorcyan.name=Turkis farge
+
+# en: Dark Green Color
+myst.symbol.modcolordarkgreen.name=Mørkegrønn farge
+
+# en: Green Color
+myst.symbol.modcolorgreen.name=Grønn farge
+
+# en: Grey Color
+myst.symbol.modcolorgrey.name=Grå farge
+
+# en: Magenta Color
+myst.symbol.modcolormagenta.name=Lyselilla farge
+
+# en: Maroon Color
+myst.symbol.modcolormaroon.name=Rødbrun farge
+
+# en: Navy Color
+myst.symbol.modcolornavy.name=Marineblå farge
+
+# en: Olive Color
+myst.symbol.modcolorolive.name=Olivengrønn farge
+
+# en: Purple Color
+myst.symbol.modcolorpurple.name=Lilla farge
+
+# en: Red Color
+myst.symbol.modcolorred.name=Rød farge
+
+# en: Silver Color
+myst.symbol.modcolorsilver.name=Sølvfarge
+
+# en: Teal Color
+myst.symbol.modcolorteal.name=Blågrønn farge
+
+# en: White Color
+myst.symbol.modcolorwhite.name=Hvit farge
+
+# en: Yellow Color
+myst.symbol.modcoloryellow.name=Gul farge
+
+# en: Gradient
+myst.symbol.modgradient.name=Fargeovergang
+
+# en: Dark Moon
+myst.symbol.moondark.name=Mørk måne
+
+# en: Normal Moon
+myst.symbol.moonnormal.name=Normal måne
+
+# en: Nether Fortress
+myst.symbol.netherfort.name=Nether-festning
+
+# en: Boundless Sky
+myst.symbol.nohorizon.name=Grenseløs himmel
+
+# en: No Seas
+myst.symbol.nosea.name=Ingen hav
+
+# en: Obelisks
+myst.symbol.obelisks.name=Obelisker
+
+# en: Anti-PvP
+myst.symbol.pvpoff.name=Anti-PvP
+
+# en: Rainbow
+myst.symbol.rainbow.name=Regnbue
+
+# en: Ravines
+myst.symbol.ravines.name=Kløfter
+
+# en: Skylands
+myst.symbol.skylands.name=Himmeløyer
+
+# en: Star Fissure
+myst.symbol.starfissure.name=Stjernekløft
+
+# en: Dark Stars
+myst.symbol.starsdark.name=Mørke stjerner
+
+# en: Ender Starfield
+myst.symbol.starsendsky.name=Ender-stjernehimmel
+
+# en: Normal Stars
+myst.symbol.starsnormal.name=Normale stjerner
+
+# en: Twinkling Stars
+myst.symbol.starstwinkle.name=Blinkende stjerner
+
+# en: Strongholds
+myst.symbol.strongholds.name=Festninger
+
+# en: Dark Sun
+myst.symbol.sundark.name=Mørk sol
+
+# en: Normal Sun
+myst.symbol.sunnormal.name=Normal sol
+
+# en: Tendrils
+myst.symbol.tendrils.name=Ranker
+
+# en: Spheres
+myst.symbol.termodspheres.name=Kuler
+
+# en: Amplified Normal World
+myst.symbol.terrainamplified.name=Forsterket normal verden
+
+# en: Island World
+myst.symbol.terrainend.name=Øyverden
+
+# en: Flat World
+myst.symbol.terrainflat.name=Flat verden
+
+# en: Cave World
+myst.symbol.terrainnether.name=Huleverden
+
+# en: Standard World
+myst.symbol.terrainnormal.name=Standardverden
+
+# en: Void World
+myst.symbol.terrainvoid.name=Tom verden
+
+# en: Villages
+myst.symbol.villages.name=Landsbyer
+
+# en: Void World
+myst.symbol.void.name=Tom verden
+
+# en: Overcast
+myst.symbol.weathercloudy.name=Overskyet
+
+# en: Fast Weather
+myst.symbol.weatherfast.name=Raskt vær
+
+# en: Normal Weather
+myst.symbol.weathernorm.name=Normalt vær
+
+# en: No Weather
+myst.symbol.weatheroff.name=Uten vær
+
+# en: Eternal Weather
+myst.symbol.weatheron.name=Evig vær
+
+# en: Eternal Rain
+myst.symbol.weatherrain.name=Evig regn
+
+# en: Slow Weather
+myst.symbol.weatherslow.name=Langsomt vær
+
+# en: Eternal Snow
+myst.symbol.weathersnow.name=Evig snø
+
+# en: Eternal Storm
+myst.symbol.weatherstorm.name=Evig storm
+
+# en: Book Binder
+tile.myst.bookbinder.name=Bokbinder
+
+# en: Bookstand
+tile.myst.bookstand.name=Bokstativ
+
+# en: Crystal
+tile.myst.crystal.name=Krystall
+
+# en: Black Ink
+tile.myst.ink.black.name=Svart blekk
+
+# en: Ink Mixer
+tile.myst.inkmixer.name=Blekkblander
+
+# en: Lectern
+tile.myst.lectern.name=Lesepult
+
+# en: Link Modifier
+tile.myst.linkmodifier.name=Forbindelsesmodifikator
+
+# en: Link Portal
+tile.myst.linkportal.name=Forbindelsesportal
+
+# en: Book Receptacle
+tile.myst.receptacle.name=Bokholder
+
+# en: Star Fissure
+tile.myst.starfissure.name=Stjernekløft
+
+# en: Black Decay
+tile.myst.unstable.black.name=Svart forfall
+
+# en: Blue Decay
+tile.myst.unstable.blue.name=Blått forfall
+
+# en: Decay Effect
+tile.myst.unstable.name=Forfallseffekt
+
+# en: Purple Decay
+tile.myst.unstable.purple.name=Lilla forfall
+
+# en: Red Decay
+tile.myst.unstable.red.name=Rødt forfall
+
+# en: White Decay
+tile.myst.unstable.white.name=Hvitt forfall
+
+# en: Writing Desk
+tile.myst.writing_desk.name=Skrivebord

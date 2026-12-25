@@ -1,0 +1,2551 @@
+# mysticalagriculture (MysticalAgriculture-1.12.2-1.7.5.jar)
+
+# en: Inferium Furnace
+container.ma.inferium_furnace.name=Inferiumsmelteovn
+
+# en: Intermedium Furnace
+container.ma.intermedium_furnace.name=Intermediumsmelteovn
+
+# en: Prudentium Furnace
+container.ma.prudentium_furnace.name=Prudentiumsmelteovn
+
+# en: Seed Reprocessor
+container.ma.seed_reprocessor.name=Frøomarbeider
+
+# en: Superium Furnace
+container.ma.superium_furnace.name=Superiumsmelteovn
+
+# en: Supremium Furnace
+container.ma.supremium_furnace.name=Supremiumsmelteovn
+
+# en: Tinkering Table
+container.ma.tinkering_table.name=Mekkebord
+
+# en: Ultimate Furnace
+container.ma.ultimate_furnace.name=Ultimat smelteovn
+
+# en: Gives 10 Absorption hearts every 8 minutes.
+desc.ma.charm_absorption=Gir 10 absorpsjonshjerter hvert 8. minutt.
+
+# en: Prevents you from getting the Poison effect.
+desc.ma.charm_antivenom=Hindrer at du blir forgiftet.
+
+# en: Increases your sword's attack radius to 5x5.
+desc.ma.charm_attack_aoe=Øker sverdets angrepsområde til 5x5.
+
+# en: Prevents you from taking fire/lava damage.
+desc.ma.charm_fire=Hindrer at du tar skade av ild/lava.
+
+# en: Increases your jump height.
+desc.ma.charm_jump=Øker hopphøyden din.
+
+# en: Allows your tool to place unlimited light sources.
+desc.ma.charm_miners_vision=Lar verktøyet plassere ubegrenset med lyskilder.
+
+# en: Increases your tool's mining radius to 3x3.
+desc.ma.charm_mining_aoe=Øker verktøyets graveområde til 3x3.
+
+# en: Allows you to see in the dark.
+desc.ma.charm_nightvision=Lar deg se i mørket.
+
+# en: Increases your bow's draw speed.
+desc.ma.charm_quick_draw=Får deg til å spenne buen raskere.
+
+# en: Gives wool a random color.
+desc.ma.charm_rainbow=Gir ull en tilfeldig farge.
+
+# en: Increases your sickle's reaping radius to 7x7x7.
+desc.ma.charm_reaping_aoe=Øker sigdens høsteområde til 7x7x7.
+
+# en: Lowers damage taken by 20 percent.
+desc.ma.charm_resistance=Senker skaden du tar, med 20 prosent.
+
+# en: Increases your scythe's scything and attack radius to 5x5.
+desc.ma.charm_scything_aoe=Øker ljåens slåtte- og angrepsområde til 5x5.
+
+# en: Increases your movement speed.
+desc.ma.charm_speed=Øker farten din.
+
+# en: Increases your attack damage.
+desc.ma.charm_strength=Øker angrepsskaden din.
+
+# en: Increases your attack damage.
+desc.ma.charm_strength2=Øker angrepsskaden din.
+
+# en: Increases your hoe's tilling radius to 7x7.
+desc.ma.charm_tilling_aoe=Øker grevets pløyeområde til 7x7.
+
+# en: Makes your bow shoot 3 arrows.
+desc.ma.charm_triple_shot=Får buen til å skyte 3 piler.
+
+# en: Prevents you from getting the Wither effect.
+desc.ma.charm_wither=Hindrer at du får visning.
+
+# en: Abyssalnite Essence
+item.ma.abyssalnite_essence.name=Abyssalnittessens
+
+# en: Abyssalnite Seeds
+item.ma.abyssalnite_seeds.name=Abyssalnittfrø
+
+# en: Adamantine Essence
+item.ma.adamantine_essence.name=Adamantinessens
+
+# en: Adamantine Seeds
+item.ma.adamantine_seeds.name=Adamantinfrø
+
+# en: Aluminum Brass Essence
+item.ma.aluminum_brass_essence.name=Aluminiumsmessingessens
+
+# en: Aluminum Brass Seeds
+item.ma.aluminum_brass_seeds.name=Aluminiumsmessingfrø
+
+# en: Aluminum Essence
+item.ma.aluminum_essence.name=Aluminiumsessens
+
+# en: Aluminum Seeds
+item.ma.aluminum_seeds.name=Aluminiumsfrø
+
+# en: Alumite Essence
+item.ma.alumite_essence.name=Alumittessens
+
+# en: Alumite Seeds
+item.ma.alumite_seeds.name=Alumittfrø
+
+# en: Amber Essence
+item.ma.amber_essence.name=Ravessens
+
+# en: Amber Seeds
+item.ma.amber_seeds.name=Ravfrø
+
+# en: Apatite Essence
+item.ma.apatite_essence.name=Apatittessens
+
+# en: Apatite Seeds
+item.ma.apatite_seeds.name=Apatittfrø
+
+# en: Aquamarine Essence
+item.ma.aquamarine_essence.name=Akvamarinessens
+
+# en: Aquamarine Seeds
+item.ma.aquamarine_seeds.name=Akvamarinfrø
+
+# en: Aquarium Essence
+item.ma.aquarium_essence.name=Aquariumessens
+
+# en: Aquarium Seeds
+item.ma.aquarium_seeds.name=Aquariumfrø
+
+# en: Ardite Essence
+item.ma.ardite_essence.name=Ardittessens
+
+# en: Ardite Seeds
+item.ma.ardite_seeds.name=Ardittfrø
+
+# en: Basalt Essence
+item.ma.basalt_essence.name=Basaltessens
+
+# en: Basalt Seeds
+item.ma.basalt_seeds.name=Basaltfrø
+
+# en: Basalz Essence
+item.ma.basalz_essence.name=Basalzessens
+
+# en: Basalz Seeds
+item.ma.basalz_seeds.name=Basalzfrø
+
+# en: Black Quartz Essence
+item.ma.black_quartz_essence.name=Svart kvartsessens
+
+# en: Black Quartz Seeds
+item.ma.black_quartz_seeds.name=Svart kvartsfrø
+
+# en: Blaze Essence
+item.ma.blaze_essence.name=Flammeskrømtessens
+
+# en: Blaze Seeds
+item.ma.blaze_seeds.name=Flammeskrømtfrø
+
+# en: Blitz Essence
+item.ma.blitz_essence.name=Blitzessens
+
+# en: Blitz Seeds
+item.ma.blitz_seeds.name=Blitzfrø
+
+# en: Blizz Essence
+item.ma.blizz_essence.name=Blizzessens
+
+# en: Blizz Seeds
+item.ma.blizz_seeds.name=Blizzfrø
+
+# en: Blue Topaz Essence
+item.ma.blue_topaz_essence.name=Blå topasessens
+
+# en: Blue Topaz Seeds
+item.ma.blue_topaz_seeds.name=Blå topasfrø
+
+# en: Boron Essence
+item.ma.boron_essence.name=Boressens
+
+# en: Boron Seeds
+item.ma.boron_seeds.name=Borfrø
+
+# en: Brass Essence
+item.ma.brass_essence.name=Messingessens
+
+# en: Brass Seeds
+item.ma.brass_seeds.name=Messingfrø
+
+# en: Bronze Essence
+item.ma.bronze_essence.name=Bronseessens
+
+# en: Bronze Seeds
+item.ma.bronze_seeds.name=Bronsefrø
+
+# en: Certus Quartz Essence
+item.ma.certus_quartz_essence.name=Certuskvartsessens
+
+# en: Certus Quartz Seeds
+item.ma.certus_quartz_seeds.name=Certuskvartsfrø
+
+# en: Charm: Absorption
+item.ma.charm_absorption.name=Amulett: absorpsjon
+
+# en: Charm: Antivenom
+item.ma.charm_antivenom.name=Amulett: motgift
+
+# en: Charm: Attack AOE
+item.ma.charm_attack_aoe.name=Amulett: angrepsområde
+
+# en: Blank Charm
+item.ma.charm_blank.name=Tom amulett
+
+# en: Charm: Fire Resistance
+item.ma.charm_fire.name=Amulett: flammemotstand
+
+# en: Charm: Jump Boost
+item.ma.charm_jump.name=Amulett: hoppeøking
+
+# en: Charm: Miner's Vision
+item.ma.charm_miners_vision.name=Amulett: gruvearbeiderens syn
+
+# en: Charm: Mining AOE
+item.ma.charm_mining_aoe.name=Amulett: graveområde
+
+# en: Charm: Night Vision
+item.ma.charm_nightvision.name=Amulett: nattsyn
+
+# en: Charm: Quick Draw
+item.ma.charm_quick_draw.name=Amulett: rask buespenning
+
+# en: Charm: Rainbow
+item.ma.charm_rainbow.name=Amulett: regnbue
+
+# en: Charm: Reaping AOE
+item.ma.charm_reaping_aoe.name=Amulett: høsteområde
+
+# en: Charm: Resistance
+item.ma.charm_resistance.name=Amulett: motstand
+
+# en: Charm: Scything AOE
+item.ma.charm_scything_aoe.name=Amulett: slåtteområde
+
+# en: Charm: Shearing AOE
+item.ma.charm_shearing_aoe.name=Amulett: klippeområde
+
+# en: Charm: Speed
+item.ma.charm_speed.name=Amulett: fart
+
+# en: Charm: Strength
+item.ma.charm_strength.name=Amulett: styrke
+
+# en: Charm: Strength 2
+item.ma.charm_strength2.name=Amulett: styrke 2
+
+# en: Charm: Tilling AOE
+item.ma.charm_tilling_aoe.name=Amulett: pløyeområde
+
+# en: Charm: Triple Shot
+item.ma.charm_triple_shot.name=Amulett: trippelskudd
+
+# en: Charm: Wither Resistance
+item.ma.charm_wither.name=Amulett: motstand mot visning
+
+# en: Chicken Essence
+item.ma.chicken_essence.name=Hønseessens
+
+# en: Chicken Seeds
+item.ma.chicken_seeds.name=Hønsefrø
+
+# en: Chimerite Essence
+item.ma.chimerite_essence.name=Chimerittessens
+
+# en: Chimerite Seeds
+item.ma.chimerite_seeds.name=Chimerittfrø
+
+# en: Chrome Essence
+item.ma.chrome_essence.name=Kromessens
+
+# en: Chrome Seeds
+item.ma.chrome_seeds.name=Kromfrø
+
+# en: Basalz Chunk
+item.ma.chunk_basalz_chunk.name=Basalzbit
+
+# en: Blaze Chunk
+item.ma.chunk_blaze_chunk.name=Flammeskrømtbit
+
+# en: Blitz Chunk
+item.ma.chunk_blitz_chunk.name=Blitzbit
+
+# en: Blizz Chunk
+item.ma.chunk_blizz_chunk.name=Blizzbit
+
+# en: Chicken Chunk
+item.ma.chunk_chicken_chunk.name=Hønsebit
+
+# en: Cow Chunk
+item.ma.chunk_cow_chunk.name=Kubit
+
+# en: Creeper Chunk
+item.ma.chunk_creeper_chunk.name=Creeperbit
+
+# en: Enderman Chunk
+item.ma.chunk_enderman_chunk.name=Endermanbit
+
+# en: Experience Chunk
+item.ma.chunk_experience_chunk.name=Erfaringsbit
+
+# en: Ghast Chunk
+item.ma.chunk_ghast_chunk.name=Geistbit
+
+# en: Guardian Chunk
+item.ma.chunk_guardian_chunk.name=Vokterbit
+
+# en: Pig Chunk
+item.ma.chunk_pig_chunk.name=Grisebit
+
+# en: Rabbit Chunk
+item.ma.chunk_rabbit_chunk.name=Kaninbit
+
+# en: Sheep Chunk
+item.ma.chunk_sheep_chunk.name=Sauebit
+
+# en: Skeleton Chunk
+item.ma.chunk_skeleton_chunk.name=Skjelettbit
+
+# en: Slime Chunk
+item.ma.chunk_slime_chunk.name=Slimbit
+
+# en: Spider Chunk
+item.ma.chunk_spider_chunk.name=Edderkoppbit
+
+# en: Tier 1 Mob Chunk
+item.ma.chunk_tier1_mob_chunk.name=Skapningsbit nivå 1
+
+# en: Tier 2 Mob Chunk
+item.ma.chunk_tier2_mob_chunk.name=Skapningsbit nivå 2
+
+# en: Tier 3 Mob Chunk
+item.ma.chunk_tier3_mob_chunk.name=Skapningsbit nivå 3
+
+# en: Tier 4 Mob Chunk
+item.ma.chunk_tier4_mob_chunk.name=Skapningsbit nivå 4
+
+# en: Tier 5 Mob Chunk
+item.ma.chunk_tier5_mob_chunk.name=Skapningsbit nivå 5
+
+# en: Wither Skeleton Chunk
+item.ma.chunk_wither_skeleton_chunk.name=Witherskjelettbit
+
+# en: Zombie Chunk
+item.ma.chunk_zombie_chunk.name=Zombiebit
+
+# en: Coal Essence
+item.ma.coal_essence.name=Kullessens
+
+# en: §eInferium Coal
+item.ma.coal_inferium.name=§eInferiumkull
+
+# en: §6Intermedium Coal
+item.ma.coal_intermedium.name=§6Intermediumkull
+
+# en: §aPrudentium Coal
+item.ma.coal_prudentium.name=§aPrudentiumkull
+
+# en: Coal Seeds
+item.ma.coal_seeds.name=Kullfrø
+
+# en: §bSuperium Coal
+item.ma.coal_superium.name=§bSuperiumkull
+
+# en: §cSupremium Coal
+item.ma.coal_supremium.name=§cSupremiumkull
+
+# en: Cobalt Essence
+item.ma.cobalt_essence.name=Koboltessens
+
+# en: Cobalt Seeds
+item.ma.cobalt_seeds.name=Koboltfrø
+
+# en: Cold-Iron Essence
+item.ma.cold_iron_essence.name=Kaldjernsessens
+
+# en: Cold-Iron Seeds
+item.ma.cold_iron_seeds.name=Kaldjernsfrø
+
+# en: Compressed Iron Essence
+item.ma.compressed_iron_essence.name=Komprimert jern-essens
+
+# en: Compressed Iron Seeds
+item.ma.compressed_iron_seeds.name=Komprimert jern-frø
+
+# en: Conductive Iron Essence
+item.ma.conductive_iron_essence.name=Ledende jern-essens
+
+# en: Conductive Iron Seeds
+item.ma.conductive_iron_seeds.name=Ledende jern-frø
+
+# en: Constantan Essence
+item.ma.constantan_essence.name=Konstantanessens
+
+# en: Constantan Seeds
+item.ma.constantan_seeds.name=Konstantanfrø
+
+# en: Copper Essence
+item.ma.copper_essence.name=Kobberessens
+
+# en: Copper Seeds
+item.ma.copper_seeds.name=Kobberfrø
+
+# en: Coralium Essence
+item.ma.coralium_essence.name=Coraliumessens
+
+# en: Coralium Seeds
+item.ma.coralium_seeds.name=Coraliumfrø
+
+# en: §cCore Remover
+item.ma.core_remover.name=§cKjernefjerner
+
+# en: Cow Essence
+item.ma.cow_essence.name=Kuessens
+
+# en: Cow Seeds
+item.ma.cow_seeds.name=Kufrø
+
+# en: Base Crafting Seed
+item.ma.crafting_base_crafting_seed.name=Grunnfrø til fremstilling
+
+# en: Base Essence Ingot
+item.ma.crafting_base_essence_ingot.name=Grunnessensbarre
+
+# en: Base Essence Nugget
+item.ma.crafting_base_essence_nugget.name=Grunnessensklump
+
+# en: Blank Record
+item.ma.crafting_blank_record.name=Tom plate
+
+# en: Blank Skull
+item.ma.crafting_blank_skull.name=Tom hodeskalle
+
+# en: Dye Cluster
+item.ma.crafting_dye_cluster.name=Fargestoffklynge
+
+# en: End Cluster
+item.ma.crafting_end_cluster.name=End-klynge
+
+# en: §eInferium Essence
+item.ma.crafting_inferium_essence.name=§eInferiumessens
+
+# en: §eInferium Fertilization Core
+item.ma.crafting_inferium_fert_core.name=§eInferiumgjødslingskjerne
+
+# en: §eInferium Ingot
+item.ma.crafting_inferium_ingot.name=§eInferiumbarre
+
+# en: §eInferium Nugget
+item.ma.crafting_inferium_nugget.name=§eInferiumklump
+
+# en: §6Intermedium Essence
+item.ma.crafting_intermedium_essence.name=§6Intermediumessens
+
+# en: §6Intermedium Fertilization Core
+item.ma.crafting_intermedium_fert_core.name=§6Intermediumgjødslingskjerne
+
+# en: §6Intermedium Ingot
+item.ma.crafting_intermedium_ingot.name=§6Intermediumbarre
+
+# en: §6Intermedium Nugget
+item.ma.crafting_intermedium_nugget.name=§6Intermediumklump
+
+# en: Mystical Feather
+item.ma.crafting_mystical_feather.name=Mystisk fjær
+
+# en: Mystical Flower Cluster
+item.ma.crafting_mystical_flower_cluster.name=Klynge av mystiske blomster
+
+# en: Mystical Stick
+item.ma.crafting_mystical_stick.name=Mystisk pinne
+
+# en: Mystical String
+item.ma.crafting_mystical_string.name=Mystisk tråd
+
+# en: Nature Cluster
+item.ma.crafting_nature_cluster.name=Naturklynge
+
+# en: Nether Cluster
+item.ma.crafting_nether_cluster.name=Netherklynge
+
+# en: Prosperity Shard
+item.ma.crafting_prosperity_shard.name=Velstandsskår
+
+# en: §aPrudentium Essence
+item.ma.crafting_prudentium_essence.name=§aPrudentiumessens
+
+# en: §aPrudentium Fertilization Core
+item.ma.crafting_prudentium_fert_core.name=§aPrudentiumgjødslingskjerne
+
+# en: §aPrudentium Ingot
+item.ma.crafting_prudentium_ingot.name=§aPrudentiumbarre
+
+# en: §aPrudentium Nugget
+item.ma.crafting_prudentium_nugget.name=§aPrudentiumklump
+
+# en: Soul Dust
+item.ma.crafting_soul_dust.name=Sjelestøv
+
+# en: §dSoulium Dust
+item.ma.crafting_soulium_dust.name=§dSouliumstøv
+
+# en: §dSoulium Ingot
+item.ma.crafting_soulium_ingot.name=§dSouliumbarre
+
+# en: §dSoulium Nugget
+item.ma.crafting_soulium_nugget.name=§dSouliumklump
+
+# en: §bSuperium Essence
+item.ma.crafting_superium_essence.name=§bSuperiumessens
+
+# en: §bSuperium Fertilization Core
+item.ma.crafting_superium_fert_core.name=§bSuperiumgjødslingskjerne
+
+# en: §bSuperium Ingot
+item.ma.crafting_superium_ingot.name=§bSuperiumbarre
+
+# en: §bSuperium Nugget
+item.ma.crafting_superium_nugget.name=§bSuperiumklump
+
+# en: §cSupremium Essence
+item.ma.crafting_supremium_essence.name=§cSupremiumessens
+
+# en: §cSupremium Fertilization Core
+item.ma.crafting_supremium_fert_core.name=§cSupremiumgjødslingskjerne
+
+# en: §cSupremium Ingot
+item.ma.crafting_supremium_ingot.name=§cSupremiumbarre
+
+# en: §cSupremium Nugget
+item.ma.crafting_supremium_nugget.name=§cSupremiumklump
+
+# en: Theoretical Infinite Water Source
+item.ma.crafting_theoretical_water.name=Teoretisk uendelig vannkilde
+
+# en: Tier 1 Crafting Seed
+item.ma.crafting_tier1_crafting_seed.name=Frø til fremstilling nivå 1
+
+# en: Tier 2 Crafting Seed
+item.ma.crafting_tier2_crafting_seed.name=Frø til fremstilling nivå 2
+
+# en: Tier 3 Crafting Seed
+item.ma.crafting_tier3_crafting_seed.name=Frø til fremstilling nivå 3
+
+# en: Tier 4 Crafting Seed
+item.ma.crafting_tier4_crafting_seed.name=Frø til fremstilling nivå 4
+
+# en: Tier 5 Crafting Seed
+item.ma.crafting_tier5_crafting_seed.name=Frø til fremstilling nivå 5
+
+# en: Creeper Essence
+item.ma.creeper_essence.name=Creeperessens
+
+# en: Creeper Seeds
+item.ma.creeper_seeds.name=Creeperfrø
+
+# en: Dark Gem Essence
+item.ma.dark_gem_essence.name=Mørk edelsteinsessens
+
+# en: Dark Gem Seeds
+item.ma.dark_gem_seeds.name=Mørk edelsteinsfrø
+
+# en: Dark Steel Essence
+item.ma.dark_steel_essence.name=Mørkstålessens
+
+# en: Dark Steel Seeds
+item.ma.dark_steel_seeds.name=Mørkstålfrø
+
+# en: Dawnstone Essence
+item.ma.dawnstone_essence.name=Dawnstone-essens
+
+# en: Dawnstone Seeds
+item.ma.dawnstone_seeds.name=Dawnstone-frø
+
+# en: Desh Essence
+item.ma.desh_essence.name=Deshessens
+
+# en: Desh Seeds
+item.ma.desh_seeds.name=Deshfrø
+
+# en: Diamond Essence
+item.ma.diamond_essence.name=Diamantessens
+
+# en: Diamond Seeds
+item.ma.diamond_seeds.name=Diamantfrø
+
+# en: Dilithium Essence
+item.ma.dilithium_essence.name=Dilithiumessens
+
+# en: Dilithium Seeds
+item.ma.dilithium_seeds.name=Dilithiumfrø
+
+# en: Dirt Essence
+item.ma.dirt_essence.name=Jordessens
+
+# en: Dirt Seeds
+item.ma.dirt_seeds.name=Jordfrø
+
+# en: Draconium Essence
+item.ma.draconium_essence.name=Draconiumessens
+
+# en: Draconium Seeds
+item.ma.draconium_seeds.name=Draconiumfrø
+
+# en: Dreadium Essence
+item.ma.dreadium_essence.name=Dreadiumessens
+
+# en: Dreadium Seeds
+item.ma.dreadium_seeds.name=Dreadiumfrø
+
+# en: Dye Essence
+item.ma.dye_essence.name=Fargestoffessens
+
+# en: Dye Seeds
+item.ma.dye_seeds.name=Fargestoffrø
+
+# en: Electrical Steel Essence
+item.ma.electrical_steel_essence.name=Elektrostålessens
+
+# en: Electrical Steel Seeds
+item.ma.electrical_steel_seeds.name=Elektrostålfrø
+
+# en: Electrotine Essence
+item.ma.electrotine_essence.name=Elektrotinessens
+
+# en: Electrotine Seeds
+item.ma.electrotine_seeds.name=Elektrotinfrø
+
+# en: Electrum Essence
+item.ma.electrum_essence.name=Elektrumessens
+
+# en: Electrum Seeds
+item.ma.electrum_seeds.name=Elektrumfrø
+
+# en: Elementium Essence
+item.ma.elementium_essence.name=Elementiumessens
+
+# en: Elementium Seeds
+item.ma.elementium_seeds.name=Elementiumfrø
+
+# en: Emerald Essence
+item.ma.emerald_essence.name=Smaragdessens
+
+# en: Emerald Seeds
+item.ma.emerald_seeds.name=Smaragdfrø
+
+# en: End Essence
+item.ma.end_essence.name=End-essens
+
+# en: End Seeds
+item.ma.end_seeds.name=End-frø
+
+# en: End Steel Essence
+item.ma.end_steel_essence.name=End-stålessens
+
+# en: End Steel Seeds
+item.ma.end_steel_seeds.name=End-stålfrø
+
+# en: Ender Amethyst Essence
+item.ma.ender_amethyst_essence.name=Enderametystessens
+
+# en: Ender Amethyst Seeds
+item.ma.ender_amethyst_seeds.name=Enderametystfrø
+
+# en: Ender Biotite Essence
+item.ma.ender_biotite_essence.name=Enderbiotittessens
+
+# en: Ender Biotite Seeds
+item.ma.ender_biotite_seeds.name=Enderbiotittfrø
+
+# en: Enderium Essence
+item.ma.enderium_essence.name=Enderiumessens
+
+# en: Enderium Seeds
+item.ma.enderium_seeds.name=Enderiumfrø
+
+# en: Enderman Essence
+item.ma.enderman_essence.name=Endermanessens
+
+# en: Enderman Seeds
+item.ma.enderman_seeds.name=Endermanfrø
+
+# en: Energetic Alloy Essence
+item.ma.energetic_alloy_essence.name=Energilegeringsessens
+
+# en: Energetic Alloy Seeds
+item.ma.energetic_alloy_seeds.name=Energilegeringsfrø
+
+# en: Experience Essence
+item.ma.experience_essence.name=Erfaringsessens
+
+# en: Experience Seeds
+item.ma.experience_seeds.name=Erfaringsfrø
+
+# en: §dFertilized Essence
+item.ma.fertilized_essence.name=§dGjødslet essens
+
+# en: Fiery Ingot Essence
+item.ma.fiery_ingot_essence.name=Flammebarreessens
+
+# en: Fiery Ingot Seeds
+item.ma.fiery_ingot_seeds.name=Flammebarrefrø
+
+# en: Fire Essence
+item.ma.fire_essence.name=Ildessens
+
+# en: Fire Seeds
+item.ma.fire_seeds.name=Ildfrø
+
+# en: Fluix Essence
+item.ma.fluix_essence.name=Fluixessens
+
+# en: Fluix Seeds
+item.ma.fluix_seeds.name=Fluixfrø
+
+# en: Fluxed Electrum Essence
+item.ma.fluxed_electrum_essence.name=Fluxladd elektrum-essens
+
+# en: Fluxed Electrum Seeds
+item.ma.fluxed_electrum_seeds.name=Fluxladd elektrum-frø
+
+# en: §eInferium Armor Core
+item.ma.gear_inferium_armor_core.name=§eInferiumrustningskjerne
+
+# en: §eInferium Arrow Head
+item.ma.gear_inferium_arrow_head.name=§eInferiumpilspiss
+
+# en: §eInferium Tool Core
+item.ma.gear_inferium_tool_core.name=§eInferiumverktøykjerne
+
+# en: §6Intermedium Armor Core
+item.ma.gear_intermedium_armor_core.name=§6Intermediumrustningskjerne
+
+# en: §6Intermedium Arrow Head
+item.ma.gear_intermedium_arrow_head.name=§6Intermediumpilspiss
+
+# en: §6Intermedium Tool Core
+item.ma.gear_intermedium_tool_core.name=§6Intermediumverktøykjerne
+
+# en: §aPrudentium Armor Core
+item.ma.gear_prudentium_armor_core.name=§aPrudentiumrustningskjerne
+
+# en: §aPrudentium Arrow Head
+item.ma.gear_prudentium_arrow_head.name=§aPrudentiumpilspiss
+
+# en: §aPrudentium Tool Core
+item.ma.gear_prudentium_tool_core.name=§aPrudentiumverktøykjerne
+
+# en: §bSuperium Armor Core
+item.ma.gear_superium_armor_core.name=§bSuperiumrustningskjerne
+
+# en: §bSuperium Arrow Head
+item.ma.gear_superium_arrow_head.name=§bSuperiumpilspiss
+
+# en: §bSuperium Tool Core
+item.ma.gear_superium_tool_core.name=§bSuperiumverktøykjerne
+
+# en: §cSupremium Armor Core
+item.ma.gear_supremium_armor_core.name=§cSupremiumrustningskjerne
+
+# en: §cSupremium Arrow Head
+item.ma.gear_supremium_arrow_head.name=§cSupremiumpilspiss
+
+# en: §cSupremium Tool Core
+item.ma.gear_supremium_tool_core.name=§cSupremiumverktøykjerne
+
+# en: Ghast Essence
+item.ma.ghast_essence.name=Geistessens
+
+# en: Ghast Seeds
+item.ma.ghast_seeds.name=Geistfrø
+
+# en: Glowstone Essence
+item.ma.glowstone_essence.name=Glødesteinsessens
+
+# en: Glowstone Ingot Essence
+item.ma.glowstone_ingot_essence.name=Glødesteinsbarreessens
+
+# en: Glowstone Ingot Seeds
+item.ma.glowstone_ingot_seeds.name=Glødesteinsbarrefrø
+
+# en: Glowstone Seeds
+item.ma.glowstone_seeds.name=Glødesteinsfrø
+
+# en: Gold Essence
+item.ma.gold_essence.name=Gullessens
+
+# en: Gold Seeds
+item.ma.gold_seeds.name=Gullfrø
+
+# en: Grains of Infinity Essence
+item.ma.grains_of_infinity_essence.name=Uendelighetskornessens
+
+# en: Grains of Infinity Seeds
+item.ma.grains_of_infinity_seeds.name=Uendelighetskornfrø
+
+# en: Graphite Essence
+item.ma.graphite_essence.name=Grafittessens
+
+# en: Graphite Seeds
+item.ma.graphite_seeds.name=Grafittfrø
+
+# en: Guardian Essence
+item.ma.guardian_essence.name=Vokteressens
+
+# en: Guardian Seeds
+item.ma.guardian_seeds.name=Vokterfrø
+
+# en: HOP Graphite Essence
+item.ma.hop_graphite_essence.name=HOP-grafittessens
+
+# en: HOP Graphite Seeds
+item.ma.hop_graphite_seeds.name=HOP-grafittfrø
+
+# en: Ice Essence
+item.ma.ice_essence.name=Isessens
+
+# en: Ice Seeds
+item.ma.ice_seeds.name=Isfrø
+
+# en: §eInferium Apple
+item.ma.inferium_apple.name=§eInferiumeple
+
+# en: §eInferium Arrow
+item.ma.inferium_arrow.name=§eInferiumpil
+
+# en: §eInferium Axe
+item.ma.inferium_axe.name=§eInferiumøks
+
+# en: §eInferium Boots
+item.ma.inferium_boots.name=§eInferiumstøvler
+
+# en: §eInferium Bow
+item.ma.inferium_bow.name=§eInferiumbue
+
+# en: §eInferium Chestplate
+item.ma.inferium_chestplate.name=§eInferiumbrystplate
+
+# en: §eInferium Fishing Rod
+item.ma.inferium_fishing_rod.name=§eInferiumfiskestang
+
+# en: §eInferium Helmet
+item.ma.inferium_helmet.name=§eInferiumhjelm
+
+# en: §eInferium Hoe
+item.ma.inferium_hoe.name=§eInferiumgrev
+
+# en: §eInferium Leggings
+item.ma.inferium_leggings.name=§eInferiumbenplater
+
+# en: §eInferium Pickaxe
+item.ma.inferium_pickaxe.name=§eInferiumhakke
+
+# en: §eInferium Scythe
+item.ma.inferium_scythe.name=§eInferiumljå
+
+# en: §eInferium Shears
+item.ma.inferium_shears.name=§eInferiumsaks
+
+# en: §eInferium Shovel
+item.ma.inferium_shovel.name=§eInferiumspade
+
+# en: §eInferium Sickle
+item.ma.inferium_sickle.name=§eInferiumsigd
+
+# en: §eInferium Sword
+item.ma.inferium_sword.name=§eInferiumsverd
+
+# en: Infusion Crystal
+item.ma.infusion_crystal.name=Ladekrystall
+
+# en: §6Intermedium Apple
+item.ma.intermedium_apple.name=§6Intermediumeple
+
+# en: §6Intermedium Arrow
+item.ma.intermedium_arrow.name=§6Intermediumpil
+
+# en: §6Intermedium Axe
+item.ma.intermedium_axe.name=§6Intermediumøks
+
+# en: §6Intermedium Boots
+item.ma.intermedium_boots.name=§6Intermediumstøvler
+
+# en: §6Intermedium Bow
+item.ma.intermedium_bow.name=§6Intermediumbue
+
+# en: §6Intermedium Chestplate
+item.ma.intermedium_chestplate.name=§6Intermediumbrystplate
+
+# en: §6Intermedium Fishing Rod
+item.ma.intermedium_fishing_rod.name=§6Intermediumfiskestang
+
+# en: §6Intermedium Helmet
+item.ma.intermedium_helmet.name=§6Intermediumhjelm
+
+# en: §6Intermedium Hoe
+item.ma.intermedium_hoe.name=§6Intermediumgrev
+
+# en: §6Intermedium Leggings
+item.ma.intermedium_leggings.name=§6Intermediumbenplater
+
+# en: §6Intermedium Pickaxe
+item.ma.intermedium_pickaxe.name=§6Intermediumhakke
+
+# en: §6Intermedium Scythe
+item.ma.intermedium_scythe.name=§6Intermediumljå
+
+# en: §6Intermedium Shears
+item.ma.intermedium_shears.name=§6Intermediumsaks
+
+# en: §6Intermedium Shovel
+item.ma.intermedium_shovel.name=§6Intermediumspade
+
+# en: §6Intermedium Sickle
+item.ma.intermedium_sickle.name=§6Intermediumsigd
+
+# en: §6Intermedium Sword
+item.ma.intermedium_sword.name=§6Intermediumsverd
+
+# en: Invar Essence
+item.ma.invar_essence.name=Invaressens
+
+# en: Invar Seeds
+item.ma.invar_seeds.name=Invarfrø
+
+# en: Iridium Essence
+item.ma.iridium_essence.name=Iridiumessens
+
+# en: Iridium Ore Essence
+item.ma.iridium_ore_essence.name=Iridiummalmessens
+
+# en: Iridium Ore Seeds
+item.ma.iridium_ore_seeds.name=Iridiummalmfrø
+
+# en: Iridium Seeds
+item.ma.iridium_seeds.name=Iridiumfrø
+
+# en: Iron Essence
+item.ma.iron_essence.name=Jernessens
+
+# en: Iron Seeds
+item.ma.iron_seeds.name=Jernfrø
+
+# en: Ironwood Essence
+item.ma.ironwood_essence.name=Jerntreessens
+
+# en: Ironwood Seeds
+item.ma.ironwood_seeds.name=Jerntrefrø
+
+# en: Jade Essence
+item.ma.jade_essence.name=Jadeessens
+
+# en: Jade Seeds
+item.ma.jade_seeds.name=Jadefrø
+
+# en: Knightmetal Essence
+item.ma.knightmetal_essence.name=Riddermetallessens
+
+# en: Knightmetal Seeds
+item.ma.knightmetal_seeds.name=Riddermetallfrø
+
+# en: Knightslime Essence
+item.ma.knightslime_essence.name=Ridderslimessens
+
+# en: Knightslime Seeds
+item.ma.knightslime_seeds.name=Ridderslimfrø
+
+# en: Lapis Lazuli Essence
+item.ma.lapis_lazuli_essence.name=Lasuressens
+
+# en: Lapis Lazuli Seeds
+item.ma.lapis_lazuli_seeds.name=Lasurfrø
+
+# en: Lead Essence
+item.ma.lead_essence.name=Blyessens
+
+# en: Lead Seeds
+item.ma.lead_seeds.name=Blyfrø
+
+# en: Limestone Essence
+item.ma.limestone_essence.name=Kalksteinsessens
+
+# en: Limestone Seeds
+item.ma.limestone_seeds.name=Kalksteinsfrø
+
+# en: Lithium Essence
+item.ma.lithium_essence.name=Litiumessens
+
+# en: Lithium Seeds
+item.ma.lithium_seeds.name=Litiumfrø
+
+# en: Lumium Essence
+item.ma.lumium_essence.name=Lumiumessens
+
+# en: Lumium Seeds
+item.ma.lumium_seeds.name=Lumiumfrø
+
+# en: Magnesium Essence
+item.ma.magnesium_essence.name=Magnesiumsessens
+
+# en: Magnesium Seeds
+item.ma.magnesium_seeds.name=Magnesiumsfrø
+
+# en: Malachite Essence
+item.ma.malachite_essence.name=Malakittessens
+
+# en: Malachite Seeds
+item.ma.malachite_seeds.name=Malakittfrø
+
+# en: Manasteel Essence
+item.ma.manasteel_essence.name=Manastålessens
+
+# en: Manasteel Seeds
+item.ma.manasteel_seeds.name=Manastålfrø
+
+# en: Manyullyn Essence
+item.ma.manyullyn_essence.name=Manyullynessens
+
+# en: Manyullyn Seeds
+item.ma.manyullyn_seeds.name=Manyullynfrø
+
+# en: Marble Essence
+item.ma.marble_essence.name=Marmoressens
+
+# en: Marble Seeds
+item.ma.marble_seeds.name=Marmorfrø
+
+# en: §cMaster Infusion Crystal
+item.ma.master_infusion_crystal.name=§cMesterladekrystall
+
+# en: Menril Essence
+item.ma.menril_essence.name=Menrilessens
+
+# en: Menril Seeds
+item.ma.menril_seeds.name=Menrilfrø
+
+# en: Meteoric Iron Essence
+item.ma.meteoric_iron_essence.name=Meteorjernessens
+
+# en: Meteoric Iron Seeds
+item.ma.meteoric_iron_seeds.name=Meteorjernfrø
+
+# en: Mithril Essence
+item.ma.mithril_essence.name=Mithrilessens
+
+# en: Mithril Seeds
+item.ma.mithril_seeds.name=Mithrilfrø
+
+# en: Moonstone Essence
+item.ma.moonstone_essence.name=Månesteinsessens
+
+# en: Moonstone Seeds
+item.ma.moonstone_seeds.name=Månesteinsfrø
+
+# en: §dMystical Fertilizer
+item.ma.mystical_fertilizer.name=§dMystisk gjødsel
+
+# en: Mystical Flower Essence
+item.ma.mystical_flower_essence.name=Mystisk blomsteressens
+
+# en: Mystical Flower Seeds
+item.ma.mystical_flower_seeds.name=Mystisk blomsterfrø
+
+# en: Nature Essence
+item.ma.nature_essence.name=Naturessens
+
+# en: Nature Seeds
+item.ma.nature_seeds.name=Naturfrø
+
+# en: Nether Essence
+item.ma.nether_essence.name=Netheressens
+
+# en: Nether Quartz Essence
+item.ma.nether_quartz_essence.name=Netherkvartsessens
+
+# en: Nether Quartz Seeds
+item.ma.nether_quartz_seeds.name=Netherkvartsfrø
+
+# en: Nether Seeds
+item.ma.nether_seeds.name=Netherfrø
+
+# en: Nickel Essence
+item.ma.nickel_essence.name=Nikkelessens
+
+# en: Nickel Seeds
+item.ma.nickel_seeds.name=Nikkelfrø
+
+# en: Obsidian Essence
+item.ma.obsidian_essence.name=Obsidianessens
+
+# en: Obsidian Seeds
+item.ma.obsidian_seeds.name=Obsidianfrø
+
+# en: Octine Essence
+item.ma.octine_essence.name=Oktinessens
+
+# en: Octine Seeds
+item.ma.octine_seeds.name=Oktinfrø
+
+# en: Osmium Essence
+item.ma.osmium_essence.name=Osmiumessens
+
+# en: Osmium Seeds
+item.ma.osmium_seeds.name=Osmiumfrø
+
+# en: Peridot Essence
+item.ma.peridot_essence.name=Peridotessens
+
+# en: Peridot Seeds
+item.ma.peridot_seeds.name=Peridotfrø
+
+# en: Pig Essence
+item.ma.pig_essence.name=Griseessens
+
+# en: Pig Seeds
+item.ma.pig_seeds.name=Grisefrø
+
+# en: Platinum Essence
+item.ma.platinum_essence.name=Platinaessens
+
+# en: Platinum Seeds
+item.ma.platinum_seeds.name=Platinafrø
+
+# en: §aPrudentium Apple
+item.ma.prudentium_apple.name=§aPrudentiumeple
+
+# en: §aPrudentium Arrow
+item.ma.prudentium_arrow.name=§aPrudentiumpil
+
+# en: §aPrudentium Axe
+item.ma.prudentium_axe.name=§aPrudentiumøks
+
+# en: §aPrudentium Boots
+item.ma.prudentium_boots.name=§aPrudentiumstøvler
+
+# en: §aPrudentium Bow
+item.ma.prudentium_bow.name=§aPrudentiumbue
+
+# en: §aPrudentium Chestplate
+item.ma.prudentium_chestplate.name=§aPrudentiumbrystplate
+
+# en: §aPrudentium Fishing Rod
+item.ma.prudentium_fishing_rod.name=§aPrudentiumfiskestang
+
+# en: §aPrudentium Helmet
+item.ma.prudentium_helmet.name=§aPrudentiumhjelm
+
+# en: §aPrudentium Hoe
+item.ma.prudentium_hoe.name=§aPrudentiumgrev
+
+# en: §aPrudentium Leggings
+item.ma.prudentium_leggings.name=§aPrudentiumbenplater
+
+# en: §aPrudentium Pickaxe
+item.ma.prudentium_pickaxe.name=§aPrudentiumhakke
+
+# en: §aPrudentium Scythe
+item.ma.prudentium_scythe.name=§aPrudentiumljå
+
+# en: §aPrudentium Shears
+item.ma.prudentium_shears.name=§aPrudentiumsaks
+
+# en: §aPrudentium Shovel
+item.ma.prudentium_shovel.name=§aPrudentiumspade
+
+# en: §aPrudentium Sickle
+item.ma.prudentium_sickle.name=§aPrudentiumsigd
+
+# en: §aPrudentium Sword
+item.ma.prudentium_sword.name=§aPrudentiumsverd
+
+# en: Pulsating Iron Essence
+item.ma.pulsating_iron_essence.name=Pulserende jern-essens
+
+# en: Pulsating Iron Seeds
+item.ma.pulsating_iron_seeds.name=Pulserende jern-frø
+
+# en: Quartz Enriched Iron Essence
+item.ma.quartz_enriched_iron_essence.name=Kvartsanriket jern-essens
+
+# en: Quartz Enriched Iron Seeds
+item.ma.quartz_enriched_iron_seeds.name=Kvartsanriket jern-frø
+
+# en: Quicksilver Essence
+item.ma.quicksilver_essence.name=Kvikksølvessens
+
+# en: Quicksilver Seeds
+item.ma.quicksilver_seeds.name=Kvikksølvfrø
+
+# en: Rabbit Essence
+item.ma.rabbit_essence.name=Kaninessens
+
+# en: Rabbit Seeds
+item.ma.rabbit_seeds.name=Kaninfrø
+
+# en: Redstone Alloy Essence
+item.ma.redstone_alloy_essence.name=Redstone-legeringsessens
+
+# en: Redstone Alloy Seeds
+item.ma.redstone_alloy_seeds.name=Redstone-legeringsfrø
+
+# en: Redstone Essence
+item.ma.redstone_essence.name=Redstone-essens
+
+# en: Redstone Seeds
+item.ma.redstone_seeds.name=Redstone-frø
+
+# en: Refined Obsidian Essence
+item.ma.refined_obsidian_essence.name=Raffinert obsidianessens
+
+# en: Refined Obsidian Seeds
+item.ma.refined_obsidian_seeds.name=Raffinert obsidianfrø
+
+# en: Rock Crystal Essence
+item.ma.rock_crystal_essence.name=Bergkrystallessens
+
+# en: Rock Crystal Seeds
+item.ma.rock_crystal_seeds.name=Bergkrystallfrø
+
+# en: Rubber Essence
+item.ma.rubber_essence.name=Gummiessens
+
+# en: Rubber Seeds
+item.ma.rubber_seeds.name=Gummifrø
+
+# en: Ruby Essence
+item.ma.ruby_essence.name=Rubinessens
+
+# en: Ruby Seeds
+item.ma.ruby_seeds.name=Rubinfrø
+
+# en: Saltpeter Essence
+item.ma.saltpeter_essence.name=Salpeteressens
+
+# en: Saltpeter Seeds
+item.ma.saltpeter_seeds.name=Salpeterfrø
+
+# en: Sapphire Essence
+item.ma.sapphire_essence.name=Safiressens
+
+# en: Sapphire Seeds
+item.ma.sapphire_seeds.name=Safirfrø
+
+# en: Sheep Essence
+item.ma.sheep_essence.name=Saueessens
+
+# en: Sheep Seeds
+item.ma.sheep_seeds.name=Sauefrø
+
+# en: Signalum Essence
+item.ma.signalum_essence.name=Signalumessens
+
+# en: Signalum Seeds
+item.ma.signalum_seeds.name=Signalumfrø
+
+# en: Silicon Essence
+item.ma.silicon_essence.name=Silisiumessens
+
+# en: Silicon Seeds
+item.ma.silicon_seeds.name=Silisiumfrø
+
+# en: Silver Essence
+item.ma.silver_essence.name=Sølvessens
+
+# en: Silver Seeds
+item.ma.silver_seeds.name=Sølvfrø
+
+# en: Skeleton Essence
+item.ma.skeleton_essence.name=Skjelettessens
+
+# en: Skeleton Seeds
+item.ma.skeleton_seeds.name=Skjelettfrø
+
+# en: Sky Stone Essence
+item.ma.sky_stone_essence.name=Himmelsteinsessens
+
+# en: Sky Stone Seeds
+item.ma.sky_stone_seeds.name=Himmelsteinsfrø
+
+# en: Slate Essence
+item.ma.slate_essence.name=Skiferessens
+
+# en: Slate Seeds
+item.ma.slate_seeds.name=Skiferfrø
+
+# en: Slime Essence
+item.ma.slime_essence.name=Slimessens
+
+# en: Slime Seeds
+item.ma.slime_seeds.name=Slimfrø
+
+# en: Slimy Bone Essence
+item.ma.slimy_bone_essence.name=Slimete bein-essens
+
+# en: Slimy Bone Seeds
+item.ma.slimy_bone_seeds.name=Slimete bein-frø
+
+# en: Soularium Essence
+item.ma.soularium_essence.name=Soulariumessens
+
+# en: Soularium Seeds
+item.ma.soularium_seeds.name=Soulariumfrø
+
+# en: §dSoulium Dagger
+item.ma.soulium_dagger.name=§dSouliumdolk
+
+# en: Spider Essence
+item.ma.spider_essence.name=Edderkoppessens
+
+# en: Spider Seeds
+item.ma.spider_seeds.name=Edderkoppfrø
+
+# en: Star-Steel Essence
+item.ma.star_steel_essence.name=Stjernestålessens
+
+# en: Star-Steel Seeds
+item.ma.star_steel_seeds.name=Stjernestålfrø
+
+# en: Starmetal Essence
+item.ma.starmetal_essence.name=Stjernemetallessens
+
+# en: Starmetal Seeds
+item.ma.starmetal_seeds.name=Stjernemetallfrø
+
+# en: Steel Essence
+item.ma.steel_essence.name=Stålessens
+
+# en: Steel Seeds
+item.ma.steel_seeds.name=Stålfrø
+
+# en: Steeleaf Essence
+item.ma.steeleaf_essence.name=Stålløvessens
+
+# en: Steeleaf Seeds
+item.ma.steeleaf_seeds.name=Stålløvfrø
+
+# en: Stone Essence
+item.ma.stone_essence.name=Steinessens
+
+# en: Stone Seeds
+item.ma.stone_seeds.name=Steinfrø
+
+# en: Sulfur Essence
+item.ma.sulfur_essence.name=Svovelessens
+
+# en: Sulfur Seeds
+item.ma.sulfur_seeds.name=Svovelfrø
+
+# en: Sunstone Essence
+item.ma.sunstone_essence.name=Solsteinsessens
+
+# en: Sunstone Seeds
+item.ma.sunstone_seeds.name=Solsteinsfrø
+
+# en: §bSuperium Apple
+item.ma.superium_apple.name=§bSuperiumeple
+
+# en: §bSuperium Arrow
+item.ma.superium_arrow.name=§bSuperiumpil
+
+# en: §bSuperium Axe
+item.ma.superium_axe.name=§bSuperiumøks
+
+# en: §bSuperium Boots
+item.ma.superium_boots.name=§bSuperiumstøvler
+
+# en: §bSuperium Bow
+item.ma.superium_bow.name=§bSuperiumbue
+
+# en: §bSuperium Chestplate
+item.ma.superium_chestplate.name=§bSuperiumbrystplate
+
+# en: §bSuperium Fishing Rod
+item.ma.superium_fishing_rod.name=§bSuperiumfiskestang
+
+# en: §bSuperium Helmet
+item.ma.superium_helmet.name=§bSuperiumhjelm
+
+# en: §bSuperium Hoe
+item.ma.superium_hoe.name=§bSuperiumgrev
+
+# en: §bSuperium Leggings
+item.ma.superium_leggings.name=§bSuperiumbenplater
+
+# en: §bSuperium Pickaxe
+item.ma.superium_pickaxe.name=§bSuperiumhakke
+
+# en: §bSuperium Scythe
+item.ma.superium_scythe.name=§bSuperiumljå
+
+# en: §bSuperium Shears
+item.ma.superium_shears.name=§bSuperiumsaks
+
+# en: §bSuperium Shovel
+item.ma.superium_shovel.name=§bSuperiumspade
+
+# en: §bSuperium Sickle
+item.ma.superium_sickle.name=§bSuperiumsigd
+
+# en: §bSuperium Sword
+item.ma.superium_sword.name=§bSuperiumsverd
+
+# en: §cSupremium Apple
+item.ma.supremium_apple.name=§cSupremiumeple
+
+# en: §cSupremium Arrow
+item.ma.supremium_arrow.name=§cSupremiumpil
+
+# en: §cSupremium Axe
+item.ma.supremium_axe.name=§cSupremiumøks
+
+# en: §cSupremium Boots
+item.ma.supremium_boots.name=§cSupremiumstøvler
+
+# en: §cSupremium Bow
+item.ma.supremium_bow.name=§cSupremiumbue
+
+# en: §cSupremium Chestplate
+item.ma.supremium_chestplate.name=§cSupremiumbrystplate
+
+# en: §cSupremium Fishing Rod
+item.ma.supremium_fishing_rod.name=§cSupremiumfiskestang
+
+# en: §cSupremium Helmet
+item.ma.supremium_helmet.name=§cSupremiumhjelm
+
+# en: §cSupremium Hoe
+item.ma.supremium_hoe.name=§cSupremiumgrev
+
+# en: §cSupremium Leggings
+item.ma.supremium_leggings.name=§cSupremiumbenplater
+
+# en: §cSupremium Pickaxe
+item.ma.supremium_pickaxe.name=§cSupremiumhakke
+
+# en: §cSupremium Scythe
+item.ma.supremium_scythe.name=§cSupremiumljå
+
+# en: §cSupremium Shears
+item.ma.supremium_shears.name=§cSupremiumsaks
+
+# en: §cSupremium Shovel
+item.ma.supremium_shovel.name=§cSupremiumspade
+
+# en: §cSupremium Sickle
+item.ma.supremium_sickle.name=§cSupremiumsigd
+
+# en: §cSupremium Sword
+item.ma.supremium_sword.name=§cSupremiumsverd
+
+# en: Syrmorite Essence
+item.ma.syrmorite_essence.name=Syrmorittessens
+
+# en: Syrmorite Seeds
+item.ma.syrmorite_seeds.name=Syrmorittfrø
+
+# en: Tanzanite Essence
+item.ma.tanzanite_essence.name=Tanzanittessens
+
+# en: Tanzanite Seeds
+item.ma.tanzanite_seeds.name=Tanzanittfrø
+
+# en: Terrasteel Essence
+item.ma.terrasteel_essence.name=Terrastålessens
+
+# en: Terrasteel Seeds
+item.ma.terrasteel_seeds.name=Terrastålfrø
+
+# en: Thaumium Essence
+item.ma.thaumium_essence.name=Thaumiumessens
+
+# en: Thaumium Seeds
+item.ma.thaumium_seeds.name=Thaumiumfrø
+
+# en: Thorium Essence
+item.ma.thorium_essence.name=Thoriumessens
+
+# en: Thorium Seeds
+item.ma.thorium_seeds.name=Thoriumfrø
+
+# en: Inferium Seeds
+item.ma.tier1_inferium_seeds.name=Inferiumfrø
+
+# en: Inferium Seeds
+item.ma.tier2_inferium_seeds.name=Inferiumfrø
+
+# en: Inferium Seeds
+item.ma.tier3_inferium_seeds.name=Inferiumfrø
+
+# en: Inferium Seeds
+item.ma.tier4_inferium_seeds.name=Inferiumfrø
+
+# en: Inferium Seeds
+item.ma.tier5_inferium_seeds.name=Inferiumfrø
+
+# en: Tin Essence
+item.ma.tin_essence.name=Tinnessens
+
+# en: Tin Seeds
+item.ma.tin_seeds.name=Tinnfrø
+
+# en: Titanium Essence
+item.ma.titanium_essence.name=Titanessens
+
+# en: Titanium Seeds
+item.ma.titanium_seeds.name=Titanfrø
+
+# en: Topaz Essence
+item.ma.topaz_essence.name=Topasessens
+
+# en: Topaz Seeds
+item.ma.topaz_seeds.name=Topasfrø
+
+# en: Tritanium Essence
+item.ma.tritanium_essence.name=Tritaniumessens
+
+# en: Tritanium Seeds
+item.ma.tritanium_seeds.name=Tritaniumfrø
+
+# en: Tungsten Essence
+item.ma.tungsten_essence.name=Wolframessens
+
+# en: Tungsten Seeds
+item.ma.tungsten_seeds.name=Wolframfrø
+
+# en: Uranium 238 Essence
+item.ma.uranium_238_essence.name=Uran-238-essens
+
+# en: Uranium 238 Seeds
+item.ma.uranium_238_seeds.name=Uran-238-frø
+
+# en: Uranium Essence
+item.ma.uranium_essence.name=Uranessens
+
+# en: Uranium Seeds
+item.ma.uranium_seeds.name=Uranfrø
+
+# en: Valonite Essence
+item.ma.valonite_essence.name=Valonittessens
+
+# en: Valonite Seeds
+item.ma.valonite_seeds.name=Valonittfrø
+
+# en: Vibrant Alloy Essence
+item.ma.vibrant_alloy_essence.name=Vibrerende legeringsessens
+
+# en: Vibrant Alloy Seeds
+item.ma.vibrant_alloy_seeds.name=Vibrerende legeringsfrø
+
+# en: Vinteum Essence
+item.ma.vinteum_essence.name=Vinteumessens
+
+# en: Vinteum Seeds
+item.ma.vinteum_seeds.name=Vinteumfrø
+
+# en: Void Metal Essence
+item.ma.void_metal_essence.name=Tomromsmetallessens
+
+# en: Void Metal Seeds
+item.ma.void_metal_seeds.name=Tomromsmetallfrø
+
+# en: Water Essence
+item.ma.water_essence.name=Vannessens
+
+# en: Water Seeds
+item.ma.water_seeds.name=Vannfrø
+
+# en: §eInferium Watering Can
+item.ma.watering_can_inferium.name=§eInferiumvannkanne
+
+# en: §6Intermedium Watering Can
+item.ma.watering_can_intermedium.name=§6Intermediumvannkanne
+
+# en: §aPrudentium Watering Can
+item.ma.watering_can_prudentium.name=§aPrudentiumvannkanne
+
+# en: §bSuperium Watering Can
+item.ma.watering_can_superium.name=§bSuperiumvannkanne
+
+# en: §cSupremium Watering Can
+item.ma.watering_can_supremium.name=§cSupremiumvannkanne
+
+# en: Wither Skeleton Essence
+item.ma.wither_skeleton_essence.name=Witherskjelettessens
+
+# en: Wither Skeleton Seeds
+item.ma.wither_skeleton_seeds.name=Witherskjelettfrø
+
+# en: Wood Essence
+item.ma.wood_essence.name=Treessens
+
+# en: Wood Seeds
+item.ma.wood_seeds.name=Trefrø
+
+# en: Experience Droplet
+item.ma.xp_droplet.name=Erfaringsdråpe
+
+# en: Yellorium Essence
+item.ma.yellorium_essence.name=Yelloriumessens
+
+# en: Yellorium Seeds
+item.ma.yellorium_seeds.name=Yelloriumfrø
+
+# en: Zinc Essence
+item.ma.zinc_essence.name=Sinkessens
+
+# en: Zinc Seeds
+item.ma.zinc_seeds.name=Sinkfrø
+
+# en: Zombie Essence
+item.ma.zombie_essence.name=Zombieessens
+
+# en: Zombie Seeds
+item.ma.zombie_seeds.name=Zombiefrø
+
+# en: Mystical Agriculture
+itemGroup.mysticalagriculture=Mystical Agriculture
+
+# en: Seed Reprocessor
+jei.ma.seed_reprocessor=Frøomarbeider
+
+# en: Tinkering Table
+jei.ma.tinkering_table=Mekkebord
+
+# en: Abyssalnite Crop
+tile.ma.abyssalnite_crop.name=Abyssalnittplante
+
+# en: Adamantine Crop
+tile.ma.adamantine_crop.name=Adamantinplante
+
+# en: Aluminum Brass Crop
+tile.ma.aluminum_brass_crop.name=Aluminiumsmessingplante
+
+# en: Aluminum Crop
+tile.ma.aluminum_crop.name=Aluminiumsplante
+
+# en: Alumite Crop
+tile.ma.alumite_crop.name=Alumittplante
+
+# en: Amber Crop
+tile.ma.amber_crop.name=Ravplante
+
+# en: Apatite Crop
+tile.ma.apatite_crop.name=Apatittplante
+
+# en: Aquamarine Crop
+tile.ma.aquamarine_crop.name=Akvamarinplante
+
+# en: Aquarium Crop
+tile.ma.aquarium_crop.name=Aquariumplante
+
+# en: Ardite Crop
+tile.ma.ardite_crop.name=Ardittplante
+
+# en: Basalt Crop
+tile.ma.basalt_crop.name=Basaltplante
+
+# en: Basalz Crop
+tile.ma.basalz_crop.name=Basalzplante
+
+# en: Black Quartz Crop
+tile.ma.black_quartz_crop.name=Svart kvartsplante
+
+# en: Blaze Crop
+tile.ma.blaze_crop.name=Flammeskrømtplante
+
+# en: Blitz Crop
+tile.ma.blitz_crop.name=Blitzplante
+
+# en: Blizz Crop
+tile.ma.blizz_crop.name=Blizzplante
+
+# en: Blue Topaz Crop
+tile.ma.blue_topaz_crop.name=Blå topasplante
+
+# en: Boron Crop
+tile.ma.boron_crop.name=Borplante
+
+# en: Brass Crop
+tile.ma.brass_crop.name=Messingplante
+
+# en: Bronze Crop
+tile.ma.bronze_crop.name=Bronseplante
+
+# en: Certus Quartz Crop
+tile.ma.certus_quartz_crop.name=Certuskvartsplante
+
+# en: Chicken Crop
+tile.ma.chicken_crop.name=Hønseplante
+
+# en: Chimerite Crop
+tile.ma.chimerite_crop.name=Chimerittplante
+
+# en: Chrome Crop
+tile.ma.chrome_crop.name=Kromplante
+
+# en: §eBlock of Inferium Coal
+tile.ma.coal_block_inferium.name=§eInferiumkullblokk
+
+# en: §6Block of Intermedium Coal
+tile.ma.coal_block_intermedium.name=§6Intermediumkullblokk
+
+# en: §aBlock of Prudentium Coal
+tile.ma.coal_block_prudentium.name=§aPrudentiumkullblokk
+
+# en: §bBlock of Superium Coal
+tile.ma.coal_block_superium.name=§bSuperiumkullblokk
+
+# en: §cBlock of Supremium Coal
+tile.ma.coal_block_supremium.name=§cSupremiumkullblokk
+
+# en: Coal Crop
+tile.ma.coal_crop.name=Kullplante
+
+# en: Cobalt Crop
+tile.ma.cobalt_crop.name=Koboltplante
+
+# en: Cobbled Soulstone Slab
+tile.ma.cobbled_soulstone_slab.name=Brolagt sjelesteinshelle
+
+# en: Cobbled Soulstone Stairs
+tile.ma.cobbled_soulstone_stairs.name=Brolagt sjelesteinstrapp
+
+# en: Cobbled Soulstone Wall
+tile.ma.cobbled_soulstone_wall.name=Brolagt sjelesteinsvegg
+
+# en: Cold-Iron Crop
+tile.ma.cold_iron_crop.name=Kaldjernsplante
+
+# en: Compressed Iron Crop
+tile.ma.compressed_iron_crop.name=Komprimert jern-plante
+
+# en: Conductive Iron Crop
+tile.ma.conductive_iron_crop.name=Ledende jern-plante
+
+# en: Constantan Crop
+tile.ma.constantan_crop.name=Konstantanplante
+
+# en: Copper Crop
+tile.ma.copper_crop.name=Kobberplante
+
+# en: Coralium Crop
+tile.ma.coralium_crop.name=Coraliumplante
+
+# en: Cow Crop
+tile.ma.cow_crop.name=Kuplante
+
+# en: Creeper Crop
+tile.ma.creeper_crop.name=Creeperplante
+
+# en: Dark Gem Crop
+tile.ma.dark_gem_crop.name=Mørk edelsteinsplante
+
+# en: Dark Steel Crop
+tile.ma.dark_steel_crop.name=Mørkstålplante
+
+# en: Dawnstone Crop
+tile.ma.dawnstone_crop.name=Dawnstone-plante
+
+# en: Desh Crop
+tile.ma.desh_crop.name=Deshplante
+
+# en: Diamond Crop
+tile.ma.diamond_crop.name=Diamantplante
+
+# en: Dilithium Crop
+tile.ma.dilithium_crop.name=Dilithiumplante
+
+# en: Dirt Crop
+tile.ma.dirt_crop.name=Jordplante
+
+# en: Draconium Crop
+tile.ma.draconium_crop.name=Draconiumplante
+
+# en: Dreadium Crop
+tile.ma.dreadium_crop.name=Dreadiumplante
+
+# en: Dye Crop
+tile.ma.dye_crop.name=Fargestoffplante
+
+# en: Electrical Steel Crop
+tile.ma.electrical_steel_crop.name=Elektrostålplante
+
+# en: Electrotine Crop
+tile.ma.electrotine_crop.name=Elektrotinplante
+
+# en: Electrum Crop
+tile.ma.electrum_crop.name=Elektrumplante
+
+# en: Elementium Crop
+tile.ma.elementium_crop.name=Elementiumplante
+
+# en: Emerald Crop
+tile.ma.emerald_crop.name=Smaragdplante
+
+# en: End Crop
+tile.ma.end_crop.name=End-plante
+
+# en: §eEnd Inferium Ore
+tile.ma.end_inferium_ore.name=§eEndeinferiummalm
+
+# en: End Prosperity Ore
+tile.ma.end_prosperity_ore.name=End-velstandsmalm
+
+# en: End Steel Crop
+tile.ma.end_steel_crop.name=End-stålplante
+
+# en: Ender Amethyst Crop
+tile.ma.ender_amethyst_crop.name=Enderametystplante
+
+# en: Ender Biotite Crop
+tile.ma.ender_biotite_crop.name=Enderbiotittplante
+
+# en: Enderium Crop
+tile.ma.enderium_crop.name=Enderiumplante
+
+# en: Enderman Crop
+tile.ma.enderman_crop.name=Endermanplante
+
+# en: Energetic Alloy Crop
+tile.ma.energetic_alloy_crop.name=Energilegeringsplante
+
+# en: Experience Crop
+tile.ma.experience_crop.name=Erfaringsplante
+
+# en: Fiery Ingot Crop
+tile.ma.fiery_ingot_crop.name=Flammebarreplante
+
+# en: Fire Crop
+tile.ma.fire_crop.name=Ildplante
+
+# en: Fluix Crop
+tile.ma.fluix_crop.name=Fluixplante
+
+# en: Fluxed Electrum Crop
+tile.ma.fluxed_electrum_crop.name=Fluxladd elektrum-plante
+
+# en: Ghast Crop
+tile.ma.ghast_crop.name=Geistplante
+
+# en: Glowstone Crop
+tile.ma.glowstone_crop.name=Glødesteinsplante
+
+# en: Glowstone Ingot Crop
+tile.ma.glowstone_ingot_crop.name=Glødesteinsbarreplante
+
+# en: Glowstone Lamp
+tile.ma.glowstone_lamp.name=Glødesteinslampe
+
+# en: Gold Crop
+tile.ma.gold_crop.name=Gullplante
+
+# en: Grains of Infinity Crop
+tile.ma.grains_of_infinity_crop.name=Uendelighetskornplante
+
+# en: Graphite Crop
+tile.ma.graphite_crop.name=Grafittplante
+
+# en: §eGrowth Accelerator
+tile.ma.growth_accelerator.name=§eVekstakselerator
+
+# en: Guardian Crop
+tile.ma.guardian_crop.name=Vokterplante
+
+# en: HOP Graphite Crop
+tile.ma.hop_graphite_crop.name=HOP-grafittplante
+
+# en: Ice Crop
+tile.ma.ice_crop.name=Isplante
+
+# en: §eInferium Furnace
+tile.ma.inferium_furnace.name=§eInferiumsmelteovn
+
+# en: §eInferium Furnace
+tile.ma.inferium_furnace_active.name=§eInferiumsmelteovn
+
+# en: §eInferium Ore
+tile.ma.inferium_ore.name=§eInferiummalm
+
+# en: §eInferium Seed Reprocessor
+tile.ma.inferium_reprocessor.name=§eInferiumfrøomarbeider
+
+# en: Block of Base Essence
+tile.ma.ingot_storage_base_essence.name=Grunnessensblokk
+
+# en: §eBlock of Inferium
+tile.ma.ingot_storage_inferium.name=§eInferiumblokk
+
+# en: §6Block of Intermedium
+tile.ma.ingot_storage_intermedium.name=§6Intermediumblokk
+
+# en: §aBlock of Prudentium
+tile.ma.ingot_storage_prudentium.name=§aPrudentiumblokk
+
+# en: §dBlock of Soulium
+tile.ma.ingot_storage_soulium.name=§dSouliumblokk
+
+# en: §bBlock of Superium
+tile.ma.ingot_storage_superium.name=§bSuperiumblokk
+
+# en: §cBlock of Supremium
+tile.ma.ingot_storage_supremium.name=§cSupremiumblokk
+
+# en: §6Intermedium Furnace
+tile.ma.intermedium_furnace.name=§6Intermediumsmelteovn
+
+# en: §6Intermedium Furnace
+tile.ma.intermedium_furnace_active.name=§6Intermediumsmelteovn
+
+# en: §6Intermedium Seed Reprocessor
+tile.ma.intermedium_reprocessor.name=§6Intermediumfrøomarbeider
+
+# en: Invar Crop
+tile.ma.invar_crop.name=Invarplante
+
+# en: Iridium Crop
+tile.ma.iridium_crop.name=Iridiumplante
+
+# en: Iridium Ore Crop
+tile.ma.iridium_ore_crop.name=Iridiummalmplante
+
+# en: Iron Crop
+tile.ma.iron_crop.name=Jernplante
+
+# en: Ironwood Crop
+tile.ma.ironwood_crop.name=Jerntreplante
+
+# en: Jade Crop
+tile.ma.jade_crop.name=Jadeplante
+
+# en: Knightmetal Crop
+tile.ma.knightmetal_crop.name=Riddermetallplante
+
+# en: Knightslime Crop
+tile.ma.knightslime_crop.name=Ridderslimplante
+
+# en: Lapis Lazuli Crop
+tile.ma.lapis_lazuli_crop.name=Lasurplante
+
+# en: Lead Crop
+tile.ma.lead_crop.name=Blyplante
+
+# en: Limestone Crop
+tile.ma.limestone_crop.name=Kalksteinsplante
+
+# en: Lithium Crop
+tile.ma.lithium_crop.name=Litiumplante
+
+# en: Lumium Crop
+tile.ma.lumium_crop.name=Lumiumplante
+
+# en: Magnesium Crop
+tile.ma.magnesium_crop.name=Magnesiumsplante
+
+# en: Malachite Crop
+tile.ma.malachite_crop.name=Malakittplante
+
+# en: Manasteel Crop
+tile.ma.manasteel_crop.name=Manastålplante
+
+# en: Manyullyn Crop
+tile.ma.manyullyn_crop.name=Manyullynplante
+
+# en: Marble Crop
+tile.ma.marble_crop.name=Marmorplante
+
+# en: Menril Crop
+tile.ma.menril_crop.name=Menrilplante
+
+# en: Meteoric Iron Crop
+tile.ma.meteoric_iron_crop.name=Meteorjernplante
+
+# en: Miner's Torch
+tile.ma.miners_torch.name=Gruvearbeiderens fakkel
+
+# en: Mithril Crop
+tile.ma.mithril_crop.name=Mithrilplante
+
+# en: Moonstone Crop
+tile.ma.moonstone_crop.name=Månesteinsplante
+
+# en: Mystical Flower Crop
+tile.ma.mystical_flower_crop.name=Mystisk blomsterplante
+
+# en: Mystical Machine Frame
+tile.ma.mystical_machine_frame.name=Mystisk maskinramme
+
+# en: Nature Crop
+tile.ma.nature_crop.name=Naturplante
+
+# en: Nether Crop
+tile.ma.nether_crop.name=Netherplante
+
+# en: §eNether Inferium Ore
+tile.ma.nether_inferium_ore.name=§eNetherinferiummalm
+
+# en: Nether Prosperity Ore
+tile.ma.nether_prosperity_ore.name=Nethervelstandsmalm
+
+# en: Nether Quartz Crop
+tile.ma.nether_quartz_crop.name=Netherkvartsplante
+
+# en: Nickel Crop
+tile.ma.nickel_crop.name=Nikkelplante
+
+# en: Obsidian Crop
+tile.ma.obsidian_crop.name=Obsidianplante
+
+# en: Octine Crop
+tile.ma.octine_crop.name=Oktinplante
+
+# en: Osmium Crop
+tile.ma.osmium_crop.name=Osmiumplante
+
+# en: Peridot Crop
+tile.ma.peridot_crop.name=Peridotplante
+
+# en: Pig Crop
+tile.ma.pig_crop.name=Griseplante
+
+# en: Platinum Crop
+tile.ma.platinum_crop.name=Platinaplante
+
+# en: Prosperity Ore
+tile.ma.prosperity_ore.name=Velstandsmalm
+
+# en: §aPrudentium Furnace
+tile.ma.prudentium_furnace.name=§aPrudentiumsmelteovn
+
+# en: §aPrudentium Furnace
+tile.ma.prudentium_furnace_active.name=§aPrudentiumsmelteovn
+
+# en: §aPrudentium Seed Reprocessor
+tile.ma.prudentium_reprocessor.name=§aPrudentiumfrøomarbeider
+
+# en: Pulsating Iron Crop
+tile.ma.pulsating_iron_crop.name=Pulserende jern-plante
+
+# en: Quartz Enriched Iron Crop
+tile.ma.quartz_enriched_iron_crop.name=Kvartsanriket jern-plante
+
+# en: Quicksilver Crop
+tile.ma.quicksilver_crop.name=Kvikksølvplante
+
+# en: Rabbit Crop
+tile.ma.rabbit_crop.name=Kaninplante
+
+# en: Redstone Alloy Crop
+tile.ma.redstone_alloy_crop.name=Redstone-legeringsplante
+
+# en: Redstone Crop
+tile.ma.redstone_crop.name=Redstone-plante
+
+# en: Refined Obsidian Crop
+tile.ma.refined_obsidian_crop.name=Raffinert obsidianplante
+
+# en: Rock Crystal Crop
+tile.ma.rock_crystal_crop.name=Bergkrystallplante
+
+# en: Rubber Crop
+tile.ma.rubber_crop.name=Gummiplante
+
+# en: Ruby Crop
+tile.ma.ruby_crop.name=Rubinplante
+
+# en: Saltpeter Crop
+tile.ma.saltpeter_crop.name=Salpeterplante
+
+# en: Sapphire Crop
+tile.ma.sapphire_crop.name=Safirplante
+
+# en: Seed Reprocessor
+tile.ma.seed_reprocessor.name=Frøomarbeider
+
+# en: Sheep Crop
+tile.ma.sheep_crop.name=Saueplante
+
+# en: Signalum Crop
+tile.ma.signalum_crop.name=Signalumplante
+
+# en: Silicon Crop
+tile.ma.silicon_crop.name=Silisiumplante
+
+# en: Silver Crop
+tile.ma.silver_crop.name=Sølvplante
+
+# en: Skeleton Crop
+tile.ma.skeleton_crop.name=Skjelettplante
+
+# en: Sky Stone Crop
+tile.ma.sky_stone_crop.name=Himmelsteinsplante
+
+# en: Slate Crop
+tile.ma.slate_crop.name=Skiferplante
+
+# en: Slime Crop
+tile.ma.slime_crop.name=Slimplante
+
+# en: Slimy Bone Crop
+tile.ma.slimy_bone_crop.name=Slimete bein-plante
+
+# en: Soul Glass
+tile.ma.soul_glass.name=Sjeleglass
+
+# en: Soul Glass Pane
+tile.ma.soul_glass_pane.name=Sjeleglassrute
+
+# en: Soularium Crop
+tile.ma.soularium_crop.name=Soulariumplante
+
+# en: Soulstone Bricks
+tile.ma.soulstone_brick.name=Sjelesteinsmur
+
+# en: Soulstone Brick Slab
+tile.ma.soulstone_brick_slab.name=Sjelesteinsmurhelle
+
+# en: Soulstone Brick Stairs
+tile.ma.soulstone_brick_stairs.name=Sjelesteinsmurtrapp
+
+# en: Soulstone Brick Wall
+tile.ma.soulstone_brick_wall.name=Sjelesteinsmurvegg
+
+# en: Chiseled Soulstone
+tile.ma.soulstone_chiseled.name=Meislet sjelestein
+
+# en: Cobbled Soulstone
+tile.ma.soulstone_cobbled.name=Brolagt sjelestein
+
+# en: Cracked Soulstone Bricks
+tile.ma.soulstone_cracked.name=Sprukken sjelesteinsmur
+
+# en: Polished Soulstone
+tile.ma.soulstone_polished.name=Polert sjelestein
+
+# en: Soulstone Slab
+tile.ma.soulstone_slab.name=Sjelesteinshelle
+
+# en: Soulstone Slab Block
+tile.ma.soulstone_slab_block.name=Sjelesteinhelleblokk
+
+# en: Soulstone
+tile.ma.soulstone_smooth.name=Sjelestein
+
+# en: Spider Crop
+tile.ma.spider_crop.name=Edderkopplante
+
+# en: Star-Steel Crop
+tile.ma.star_steel_crop.name=Stjernestålplante
+
+# en: Starmetal Crop
+tile.ma.starmetal_crop.name=Stjernemetallplante
+
+# en: Steel Crop
+tile.ma.steel_crop.name=Stålplante
+
+# en: Steeleaf Crop
+tile.ma.steeleaf_crop.name=Stålløvplante
+
+# en: Stone Crop
+tile.ma.stone_crop.name=Steinplante
+
+# en: §eBlock of Inferium Essence
+tile.ma.storage_inferium.name=§eInferiumessensblokk
+
+# en: §6Block of Intermedium Essence
+tile.ma.storage_intermedium.name=§6Intermediumessensblokk
+
+# en: Block of Prosperity
+tile.ma.storage_prosperity.name=Velstandsblokk
+
+# en: §aBlock of Prudentium Essence
+tile.ma.storage_prudentium.name=§aPrudentiumessensblokk
+
+# en: §bBlock of Superium Essence
+tile.ma.storage_superium.name=§bSuperiumessensblokk
+
+# en: §cBlock of Supremium Essence
+tile.ma.storage_supremium.name=§cSupremiumessensblokk
+
+# en: Sulfur Crop
+tile.ma.sulfur_crop.name=Svovelplante
+
+# en: Sunstone Crop
+tile.ma.sunstone_crop.name=Solsteinsplante
+
+# en: §bSuperium Furnace
+tile.ma.superium_furnace.name=§bSuperiumsmelteovn
+
+# en: §bSuperium Furnace
+tile.ma.superium_furnace_active.name=§bSuperiumsmelteovn
+
+# en: §bSuperium Seed Reprocessor
+tile.ma.superium_reprocessor.name=§bSuperiumfrøomarbeider
+
+# en: §cSupremium Furnace
+tile.ma.supremium_furnace.name=§cSupremiumsmelteovn
+
+# en: §cSupremium Furnace
+tile.ma.supremium_furnace_active.name=§cSupremiumsmelteovn
+
+# en: §cSupremium Seed Reprocessor
+tile.ma.supremium_reprocessor.name=§cSupremiumfrøomarbeider
+
+# en: Syrmorite Crop
+tile.ma.syrmorite_crop.name=Syrmorittplante
+
+# en: Tanzanite Crop
+tile.ma.tanzanite_crop.name=Tanzanittplante
+
+# en: Terrasteel Crop
+tile.ma.terrasteel_crop.name=Terrastålplante
+
+# en: Thaumium Crop
+tile.ma.thaumium_crop.name=Thaumiumplante
+
+# en: Thorium Crop
+tile.ma.thorium_crop.name=Thoriumplante
+
+# en: Tier 1 Inferium Crop
+tile.ma.tier1_inferium_crop.name=Inferiumplante nivå 1
+
+# en: Tier 2 Inferium Crop
+tile.ma.tier2_inferium_crop.name=Inferiumplante nivå 2
+
+# en: Tier 3 Inferium Crop
+tile.ma.tier3_inferium_crop.name=Inferiumplante nivå 3
+
+# en: Tier 4 Inferium Crop
+tile.ma.tier4_inferium_crop.name=Inferiumplante nivå 4
+
+# en: Tier 5 Inferium Crop
+tile.ma.tier5_inferium_crop.name=Inferiumplante nivå 5
+
+# en: Tin Crop
+tile.ma.tin_crop.name=Tinnplante
+
+# en: Tinkering Table
+tile.ma.tinkering_table.name=Mekkebord
+
+# en: Titanium Crop
+tile.ma.titanium_crop.name=Titanplante
+
+# en: Topaz Crop
+tile.ma.topaz_crop.name=Topasplante
+
+# en: Tritanium Crop
+tile.ma.tritanium_crop.name=Tritaniumplante
+
+# en: Tungsten Crop
+tile.ma.tungsten_crop.name=Wolframplante
+
+# en: §8Ultimate Furnace
+tile.ma.ultimate_furnace.name=§8Ultimat smelteovn
+
+# en: §8Ultimate Furnace
+tile.ma.ultimate_furnace_active.name=§8Ultimat smelteovn
+
+# en: §8Ultimate Seed Reprocessor
+tile.ma.ultimate_reprocessor.name=§8Ultimat frøomarbeider
+
+# en: Uranium 238 Crop
+tile.ma.uranium_238_crop.name=Uran-238-plante
+
+# en: Uranium Crop
+tile.ma.uranium_crop.name=Uranplante
+
+# en: Valonite Crop
+tile.ma.valonite_crop.name=Valonittplante
+
+# en: Vibrant Alloy Crop
+tile.ma.vibrant_alloy_crop.name=Vibrerende legeringsplante
+
+# en: Vinteum Crop
+tile.ma.vinteum_crop.name=Vinteumplante
+
+# en: Void Metal Crop
+tile.ma.void_metal_crop.name=Tomromsmetallplante
+
+# en: Water Crop
+tile.ma.water_crop.name=Vannplante
+
+# en: Wither Skeleton Crop
+tile.ma.wither_skeleton_crop.name=Witherskjelettplante
+
+# en: Witherproof Block
+tile.ma.witherproof_block.name=Withersikker blokk
+
+# en: Witherproof Glass
+tile.ma.witherproof_glass.name=Withersikkert glass
+
+# en: Wood Crop
+tile.ma.wood_crop.name=Treplante
+
+# en: Yellorium Crop
+tile.ma.yellorium_crop.name=Yelloriumplante
+
+# en: Zinc Crop
+tile.ma.zinc_crop.name=Sinkplante
+
+# en: Zombie Crop
+tile.ma.zombie_crop.name=Zombieplante
+
+# en: Absorption
+tooltip.ma.absorption=Absorpsjon
+
+# en: Antivenom
+tooltip.ma.antivenom=Motgift
+
+# en: Applicable To
+tooltip.ma.applicable_to=Kan brukes på
+
+# en: Attack AOE
+tooltip.ma.attack_aoe=Angrepsområde
+
+# en: Axe
+tooltip.ma.axe=Øks
+
+# en: Blast Resistant
+tooltip.ma.blast_resistant=Eksplosjonssikker
+
+# en: Boots
+tooltip.ma.boots=Støvler
+
+# en: Bow
+tooltip.ma.bow=Bue
+
+# en: Burn Time
+tooltip.ma.burn_time=Brenntid
+
+# en: Charm Slot
+tooltip.ma.charm_slot=Amulettplass
+
+# en: Chestplate
+tooltip.ma.chestplate=Brystplate
+
+# en: Can be re-claimed using a §cCore Remover§7.
+tooltip.ma.core_removal=Kan tas ut igjen med en §ckjernefjerner§7.
+
+# en: Craftable
+tooltip.ma.craftable=Kan fremstilles
+
+# en: Used for crafting, not planting.
+tooltip.ma.crafting_seed=Til fremstilling, ikke til å plante.
+
+# en: Damage
+tooltip.ma.damage=Skade
+
+# en: Description
+tooltip.ma.description=Beskrivelse
+
+# en: Draw Speed
+tooltip.ma.draw_speed=Spennefart
+
+# en: Drop Chance
+tooltip.ma.drop_chance=Byttesjanse
+
+# en: Durability
+tooltip.ma.durability=Holdbarhet
+
+# en: Efficiency
+tooltip.ma.efficiency=Effektivitet
+
+# en: Empty
+tooltip.ma.empty=Tom
+
+# en: Bonemeal that works on Resource Crops.
+tooltip.ma.fertilized_essence=Beinmel som virker på ressursplanter.
+
+# en: Fire Resistance
+tooltip.ma.fire_resistance=Flammemotstand
+
+# en: Flight
+tooltip.ma.flight=Flyging
+
+# en: for
+tooltip.ma.for=for
+
+# en: Gives Buffs
+tooltip.ma.gives_buffs=Gir gode virkninger
+
+# en: Gives Debuffs
+tooltip.ma.gives_debuffs=Gir dårlige virkninger
+
+# en: Grows plants above it faster.
+tooltip.ma.growth_accelerator=Får planter over seg til å vokse raskere.
+
+# en: Helmet
+tooltip.ma.helmet=Hjelm
+
+# en: Hoe
+tooltip.ma.hoe=Grev
+
+# en: Hold
+tooltip.ma.hold=Hold
+
+# en: Hold §e§oSHIFT §r§7for info.
+tooltip.ma.hold_shift_for_info=Hold §e§oSHIFT §r§7for info.
+
+# en: Inferium
+tooltip.ma.inferium=Inferium
+
+# en: Intermedium
+tooltip.ma.intermedium=Intermedium
+
+# en: Jump Boost
+tooltip.ma.jump_boost=Hoppeøking
+
+# en: Leggings
+tooltip.ma.leggings=Benplater
+
+# en: Material
+tooltip.ma.material=Materiale
+
+# en: Miner's Vision
+tooltip.ma.miners_vision=Gruvearbeiderens syn
+
+# en: Mining AOE
+tooltip.ma.mining_aoe=Graveområde
+
+# en: Instantly grows a crop.
+tooltip.ma.mystical_fertilizer=Får en plante til å vokse med én gang.
+
+# en: Night Vision
+tooltip.ma.night_vision=Nattsyn
+
+# en: No Fall Damage
+tooltip.ma.no_fall_damage=Ingen fallskade
+
+# en: Pickaxe
+tooltip.ma.pickaxe=Hakke
+
+# en: Prudentium
+tooltip.ma.prudentium=Prudentium
+
+# en: Quick Draw
+tooltip.ma.quick_draw=Rask buespenning
+
+# en: Rainbow
+tooltip.ma.rainbow=Regnbue
+
+# en: Range
+tooltip.ma.range=Rekkevidde
+
+# en: Reaping AOE
+tooltip.ma.reaping_aoe=Høsteområde
+
+# en: Fuel Capacity: %s
+tooltip.ma.reprocessor_fuel_capacity=Drivstoffkapasitet: %s
+
+# en: Fuel Usage: %s/t
+tooltip.ma.reprocessor_fuel_rate=Drivstoffbruk: %s/t
+
+# en: Operation Speed: %st
+tooltip.ma.reprocessor_speed=Arbeidsfart: %st
+
+# en: Resistance
+tooltip.ma.resistance=Motstand
+
+# en: Scythe
+tooltip.ma.scythe=Ljå
+
+# en: Scything AOE
+tooltip.ma.scything_aoe=Slåtteområde
+
+# en: Set Bonus
+tooltip.ma.set_bonus=Settbonus
+
+# en: Shearing AOE
+tooltip.ma.shearing_aoe=Klippeområde
+
+# en: Shears
+tooltip.ma.shears=Saks
+
+# en: Shovel
+tooltip.ma.shovel=Spade
+
+# en: Sickle
+tooltip.ma.sickle=Sigd
+
+# en: Used to obtain §cMob Chunks§7.
+tooltip.ma.soulium_dagger=Brukes til å skaffe §cskapningsbiter§7.
+
+# en: Speed
+tooltip.ma.speed=Fart
+
+# en: Step Assist
+tooltip.ma.step_assist=Stighjelp
+
+# en: Strength
+tooltip.ma.strength=Styrke
+
+# en: Strength 2
+tooltip.ma.strength2=Styrke 2
+
+# en: Superium
+tooltip.ma.superium=Superium
+
+# en: Supremium
+tooltip.ma.supremium=Supremium
+
+# en: Sword
+tooltip.ma.sword=Sverd
+
+# en: Tier
+tooltip.ma.tier=Nivå
+
+# en: Tilling AOE
+tooltip.ma.tilling_aoe=Pløyeområde
+
+# en: Triple Shot
+tooltip.ma.triple_shot=Trippelskudd
+
+# en: Unlimited
+tooltip.ma.unlimited=Ubegrenset
+
+# en: Uses Left
+tooltip.ma.uses_left=Bruk igjen
+
+# en: Water Breathing
+tooltip.ma.water_breathing=Vannpusting
+
+# en: Wither Resistance
+tooltip.ma.wither_resistance=Motstand mot visning
+
+# en: Increases your shears' animal shearing radius to 5x5 and block shearing radius to 3x3x3.
+desc.ma.charm_shearing_aoe=Øker radiusen når saksen klipper dyr til 5x5, og når den klipper blokker til 3x3x3.
+
+# en: An un-collectable torch that can only be placed by a Supremium Pickaxe with a Miner's Vision charm.
+desc.tile.ma.miners_torch=En fakkel som ikke kan plukkes opp, og som bare kan settes ned med en supremiumhakke med amuletten Gruvesyn.
+
+# en: Converts seeds into their respective crop output. It runs on the power of theoretical energy, which means you don't need to give it any power.
+desc.tile.ma.seed_reprocessor=Gjør frø om til det avlingen gir. Den går på teoretisk energi, så du trenger ikke å gi den strøm.
+
+# en: To make a Glowstone Lamp, simply right-click on a §8Mystical Machine Frame §0with a block of Glowstone. \n\nYou can take out the Glowstone at any time by shift right-clicking the block with an empty hand.
+desc.tile.ma.glowstone_lamp=For å lage en glødesteinslampe høyreklikker du bare på en §8mystisk maskinramme §0med en glødesteinsblokk. \n\nDu kan når som helst ta ut glødesteinen ved å Shift-høyreklikke på blokken med tom hånd.

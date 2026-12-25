@@ -1,0 +1,70 @@
+# zerocore (zerocore-1.12.2-0.1.2.9.jar)
+
+# en: False
+debug.zerocore.false=Usant
+
+# en: True
+debug.zerocore.true=Sant
+
+# en: Debug Tool
+item.zerocore:debugtool.name=Feilsøkingsverktøy
+
+# en: Block at %1$d, %2$d, %3$d belong to another machine
+zerocore:api.multiblock.validation.invalid_foreign_part=Blokken på %1$d, %2$d, %3$d hører til en annen maskin
+
+# en: Part at %1$d, %2$d, %3$d is incompatible with this machine
+zerocore:api.multiblock.validation.invalid_part=Delen på %1$d, %2$d, %3$d passer ikke til denne maskinen
+
+# en: Machine validation was successful.
+zerocore:api.multiblock.validation.success=Maskinen er kontrollert og godkjent.
+
+# en: Machine is too small.
+zerocore:api.multiblock.validation.too_few_parts=Maskinen er for liten.
+
+# en: %1$s side debug analysis report of block at %2$d, %3$d, %4$d
+zerocore:debugTool.block.header=%1$s – feilsøkingsrapport for blokken på %2$d, %3$d, %4$d
+
+# en: Found %1$d name(s) in the Ore Dictionary for block %2$s
+zerocore:debugTool.block.intro=Fant %1$d navn i malmordboken for blokken %2$s
+
+# en: The block is not registered in the Ore Dictionary
+zerocore:debugTool.block.notfound=Blokken er ikke registrert i malmordboken
+
+# en: Right-click a block to show debug info
+zerocore:debugTool.block.tooltip1=Høyreklikk på en blokk for å vise feilsøkingsinformasjon
+
+# en: %1$sQueries are performed on the server side by default
+zerocore:debugTool.block.tooltip2=%1$sSpørringer utføres på tjenersiden som standard
+
+# en: %1$sSneak: %2$squery on the client side
+zerocore:debugTool.block.tooltip3=%1$sSnik: %2$sspør på klientsiden
+
+# en: %1$s side debug analysis report of Tile Entity at %2$d, %3$d, %4$d
+zerocore:debugTool.tile.header=%1$s – feilsøkingsrapport for blokkentiteten på %2$d, %3$d, %4$d
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's bottom layer
+zerocore:api.multiblock.validation.invalid_part_for_bottom=Blokken på %1$d, %2$d, %3$d kan ikke brukes i det nederste laget av maskinen
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's frame
+zerocore:api.multiblock.validation.invalid_part_for_frame=Blokken på %1$d, %2$d, %3$d kan ikke brukes i rammen til maskinen
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's interior
+zerocore:api.multiblock.validation.invalid_part_for_interior=Blokken på %1$d, %2$d, %3$d kan ikke brukes inne i maskinen
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's sides
+zerocore:api.multiblock.validation.invalid_part_for_sides=Blokken på %1$d, %2$d, %3$d kan ikke brukes i sidene på maskinen
+
+# en: Block at %1$d, %2$d, %3$d is not valid for use in the machine's top layer
+zerocore:api.multiblock.validation.invalid_part_for_top=Blokken på %1$d, %2$d, %3$d kan ikke brukes i det øverste laget av maskinen
+
+# en: Machine is too large, it may be at most %1$d blocks in the %2$s dimension.
+zerocore:api.multiblock.validation.machine_too_large=Maskinen er for stor, den kan være høyst %1$d blokker i retning %2$s.
+
+# en: Machine is too small, it must be at least %1$d blocks in the %2$s dimension.
+zerocore:api.multiblock.validation.machine_too_small=Maskinen er for liten, den må være minst %1$d blokker i retning %2$s.
+
+# en: §6A §lNEW§r§6 version of§f %2$s §6is available (§f%1$s§6):§f please update!!!
+zerocore:vercheck.update1=§6En §lNY§r§6 versjon av§f %2$s §6er tilgjengelig (§f%1$s§6):§f oppdater!!!
+
+# en: §6A §lNEW§r§6 version of§f %2$s §6is available (§f%1$s§6):§f %3$s
+zerocore:vercheck.update2=§6En §lNY§r§6 versjon av§f %2$s §6er tilgjengelig (§f%1$s§6):§f %3$s

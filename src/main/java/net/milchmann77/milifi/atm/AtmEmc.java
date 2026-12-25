@@ -37,4 +37,41 @@ final class AtmEmc {
         p.sync(player);
         return true;
     }
+
+    /**
+     * Zieht amount ab, aber nur, wenn so viel da ist - ohne den neuen Stand gleich
+     * zu schicken: sync() schickt das ganze Wissen des Spielers, das ist fuer jeden
+     * einzelnen Wuerfel zu viel (AtmPay sammelt). false: zu wenig oder keine Daten.
+     */
+    static boolean take(EntityPlayer player, long amount) {
+        IKnowledgeProvider p = provider(player);
+        if (p == null) {
+            return false;
+        }
+        long emc = Math.max(0L, p.getEmc());
+        if (amount < 0L || emc < amount) {
+            return false;
+        }
+        p.setEmc(emc - amount);
+        return true;
+    }
+
+    /** Schreibt amount gut (eine Rueckbuchung), ebenfalls ohne sync(). */
+    static boolean give(EntityPlayer player, long amount) {
+        IKnowledgeProvider p = provider(player);
+        if (p == null || amount < 0L) {
+            return false;
+        }
+        long emc = Math.max(0L, p.getEmc());
+        p.setEmc(emc > Long.MAX_VALUE - amount ? Long.MAX_VALUE : emc + amount);
+        return true;
+    }
+
+    /** Schickt dem Spieler seinen EMC-Stand. */
+    static void sync(EntityPlayerMP player) {
+        IKnowledgeProvider p = provider(player);
+        if (p != null) {
+            p.sync(player);
+        }
+    }
 }

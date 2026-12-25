@@ -1,0 +1,1000 @@
+# mekanism (Mekanism-1.12.2-9.8.3.390.jar)
+
+# en: Multiblock Formed
+chat.mek.multiblockformed=Flerblokkstruktur dannet
+
+# en: %d chunks removed from watch list
+cmd.mek.chunk.clear=%d verdensbiter fjernet fra overvåkingslisten
+
+# en: %d chunks unloaded
+cmd.mek.chunk.flush=%d verdensbiter lastet ut
+
+# en: Chunk %d,%d removed from watch list
+cmd.mek.chunk.unwatch=Verdensbit %d,%d fjernet fra overvåkingslisten
+
+# en: Chunk %d,%d added to watch list
+cmd.mek.chunk.watch=Verdensbit %d,%d lagt til i overvåkingslisten
+
+# en: Mob spawning, daylight cycle and weather disabled!
+cmd.mek.testrules=Skapninger, døgnrytme og vær slått av!
+
+# en: Teleporting requires three coordinates: x, y, z
+cmd.mek.tp.missing.args=Teleportering krever tre koordinater: x, y, z
+
+# en: No positions on stack
+cmd.mek.tpop.empty.stack=Ingen posisjoner i stabelen
+
+# en: Return to last position on stack
+cmd.mek.tpop.usage=Gå tilbake til siste posisjon i stabelen
+
+# en: Baby Skeleton
+entity.BabySkeleton.name=Skjelettunge
+
+# en: Robit
+entity.Robit.name=Robit
+
+# en: Abundancy
+gui.abundancy=Mengde
+
+# en: Allow Default
+gui.allowDefault=Tillat standard
+
+# en: Auto-Mode
+gui.autoModeToggle=Automodus
+
+# en: Blades
+gui.blades=Blader
+
+# en: Boil Capacity
+gui.boilCapacity=Kokekapasitet
+
+# en: Boil Rate
+gui.boilRate=Kokehastighet
+
+# en: Boiler Statistics
+gui.boilerStats=Kjelestatistikk
+
+# en: Burn Rate
+gui.burnRate=Brennhastighet
+
+# en: Capacity
+gui.capacity=Kapasitet
+
+# en: Chunk
+gui.chunk=Verdensbit
+
+# en: Coils
+gui.coils=Spoler
+
+# en: Condensentrating
+gui.condensentrating=Kondensentrerer
+
+# en: Conflict
+gui.conflict=Konflikt
+
+# en: Active cooling
+gui.coolingMeasurements=Aktiv kjøling
+
+# en: Craft Available Items
+gui.craftAvailable=Lag tilgjengelige gjenstander
+
+# en: Craft Single Item
+gui.craftSingle=Lag én gjenstand
+
+# en: Decondensentrating
+gui.decondensentrating=Dekondensentrerer
+
+# en: Dispersers
+gui.dispersers=Spredere
+
+# en: Dissipated
+gui.dissipated=Avgitt
+
+# en: Encode Formula
+gui.encodeFormula=Lagre formel
+
+# en: Energy Contents
+gui.energyContents=Energiinnhold
+
+# en: You don't have access to this Entangloporter.
+gui.entangloporter.noAccess=Du har ikke tilgang til denne entangloporteren.
+
+# en: Entity Detection
+gui.entityDetection=Entitetsoppdagelse
+
+# en: Combining
+gui.factory.Combining=Kombinerer
+
+# en: Compressing
+gui.factory.Compressing=Komprimerer
+
+# en: Crushing
+gui.factory.Crushing=Knuser
+
+# en: Enriching
+gui.factory.Enriching=Beriker
+
+# en: Infusing
+gui.factory.Infusing=Tilfører
+
+# en: Injecting
+gui.factory.Injecting=Injiserer
+
+# en: Purifying
+gui.factory.Purifying=Renser
+
+# en: Sawing
+gui.factory.Sawing=Sager
+
+# en: Smelting
+gui.factory.Smelting=Smelter
+
+# en: Fill/Empty Grid
+gui.fillEmpty=Fyll/tøm rutenett
+
+# en: Flow rate
+gui.flowRate=Strømningshastighet
+
+# en: Frequency
+gui.frequency=Frekvens
+
+# en: Heat Transfer
+gui.heatTransfer=Varmeoverføring
+
+# en: Height
+gui.height=Høyde
+
+# en: Industrial Turbine
+gui.industrialTurbine=Industriturbin
+
+# en: Last Item
+gui.lastItem=Forrige gjenstand
+
+# en: Limiting
+gui.limiting=Begrenser
+
+# en: Material Filter
+gui.materialFilter=Materialfilter
+
+# en: Using material of
+gui.materialFilter.details=Bruker materialet til
+
+# en: Max Boil
+gui.maxBoil=Maks koking
+
+# en: Max flow
+gui.maxFlow=Maks strømning
+
+# en: Max Output
+gui.maxOutput=Maks effekt
+
+# en: Max Production
+gui.maxProduction=Maks produksjon
+
+# en: Max Steam
+gui.maxSteam=Maks damp
+
+# en: Max Water
+gui.maxWater=Maks vann
+
+# en: Max Water Output
+gui.maxWaterOutput=Maks vannutløp
+
+# en: Mod ID Filter
+gui.modIDFilter=Mod-ID-filter
+
+# en: Mode
+gui.mode=Modus
+
+# en: Move Down
+gui.moveDown=Flytt ned
+
+# en: Move Up
+gui.moveUp=Flytt opp
+
+# en: Mult
+gui.mult=Mult
+
+# en: Next Item
+gui.nextItem=Neste gjenstand
+
+# en: You don't have access.
+gui.noAccessDesc=Du har ikke tilgang.
+
+# en: No Owner
+gui.noOwner=Ingen eier
+
+# en: No recipe
+gui.noRecipe=Ingen oppskrift
+
+# en: No wind
+gui.noWind=Ingen vind
+
+# en: You now own this item.
+gui.nowOwn=Du eier nå denne gjenstanden.
+
+# en: Compatible OreDict Key
+gui.oreDictCompat=Kompatibel malmordboknøkkel
+
+# en: OreDict Filter
+gui.oredictFilter=Malmordbokfilter
+
+# en: Oredictionificator Filter
+gui.oredictionificatorFilter=Oredictionificator-filter
+
+# en: Overridden
+gui.overridden=Overstyrt
+
+# en: Private Mode
+gui.privateMode=Privat modus
+
+# en: Producing
+gui.producing=Produserer
+
+# en: Production
+gui.production=Produksjon
+
+# en: Public Mode
+gui.publicMode=Offentlig modus
+
+# en: Receiving
+gui.receiving=Mottar
+
+# en: Redstone Output
+gui.redstoneOutput=Redstone-utgang
+
+# en: Redstone mode
+gui.redstoneOutputMode=Redstone-modus
+
+# en: Remove
+gui.remove=Fjern
+
+# en: Robit
+gui.robit=Robit
+
+# en: Robit Crafting
+gui.robit.crafting=Robit-fremstilling
+
+# en: Robit Smelting
+gui.robit.smelting=Robit-smelting
+
+# en: Security Offline
+gui.securityOffline=Sikkerhet frakoblet
+
+# en: Security Override
+gui.securityOverride=Overstyr sikkerhet
+
+# en: Size Mode
+gui.sizeMode=Størrelsesmodus
+
+# en: Sky blocked
+gui.skyBlocked=Himmelen er blokkert
+
+# en: Steam Flow
+gui.steamFlow=Dampstrøm
+
+# en: Steam Input
+gui.steamInput=Damp inn
+
+# en: Stock Control
+gui.stockControl=Lagerstyring
+
+# en: Storing
+gui.storing=Lagrer
+
+# en: Superheaters
+gui.superheaters=Overhetere
+
+# en: Tank Volume
+gui.tankVolume=Tankvolum
+
+# en: Temp
+gui.temp=Temp
+
+# en: Thermal E. Controller
+gui.thermalEvaporationController.short=Kontroll for term. fordampning
+
+# en: Thermoelectric Boiler
+gui.thermoelectricBoiler=Termoelektrisk kjele
+
+# en: Toggle Cooling Measurements
+gui.toggleCooling=Kjølemålinger av/på
+
+# en: Transferred
+gui.transferred=Overført
+
+# en: Trusted Mode
+gui.trustedMode=Betrodd modus
+
+# en: Trusted Players
+gui.trustedPlayers=Betrodde spillere
+
+# en: Turbine Statistics
+gui.turbineStats=Turbinstatistikk
+
+# en: Unit
+gui.unit=Enhet
+
+# en: Usage
+gui.usage=Forbruk
+
+# en: Using
+gui.using=Bruker
+
+# en: Vents
+gui.vents=Ventiler
+
+# en: Vibrating
+gui.vibrating=Vibrerer
+
+# en: Anchor Upgrade
+item.AnchorUpgrade.name=Ankeroppgradering
+
+# en: Configuration Card
+item.ConfigurationCard.name=Konfigurasjonskort
+
+# en: Crafting Formula
+item.CraftingFormula.name=Fremstillingsformel
+
+# en: Gas Upgrade
+item.GasUpgrade.name=Gassoppgradering
+
+# en: Heavy Water Bucket
+item.HeavyWaterBucket.name=Bøtte med tungtvann
+
+# en: Muffling Upgrade
+item.MufflingUpgrade.name=Dempeoppgradering
+
+# en: PlaStick
+item.PlaStick.name=Plastpinne
+
+# en: Robit
+item.Robit.name=Robit
+
+# en: Salt
+item.Salt.name=Salt
+
+# en: Turbine Blade
+item.TurbineBlade.name=Turbinblad
+
+# en: Advanced Tier Installer
+item.advancedTierInstaller.name=Nivåinstallerer (avansert)
+
+# en: Basic Tier Installer
+item.basicTierInstaller.name=Nivåinstallerer (enkel)
+
+# en: Bronze Nugget
+item.bronzeNugget.name=Bronseklump
+
+# en: Copper Nugget
+item.copperNugget.name=Kobberklump
+
+# en: Elite Tier Installer
+item.eliteTierInstaller.name=Nivåinstallerer (elite)
+
+# en: Glowstone Nugget
+item.glowstoneNugget.name=Glødesteinsklump
+
+# en: Refined Obsidian Nugget
+item.obsidianNugget.name=Raffinert obsidianklump
+
+# en: Osmium Nugget
+item.osmiumNugget.name=Osmiumklump
+
+# en: Steel Nugget
+item.steelNugget.name=Stålklump
+
+# en: Tin Nugget
+item.tinNugget.name=Tinnklump
+
+# en: Ultimate Tier Installer
+item.ultimateTierInstaller.name=Nivåinstallerer (ultimat)
+
+# en: General settings regarding Mekanism and all its modules
+mekanism.configgui.ctgy.general.tooltip=Generelle innstillinger for Mekanism og alle modulene
+
+# en: General Settings
+mekanism.configgui.ctgy.generators.general=Generelle innstillinger
+
+# en: Settings regarding MekanismGenerators' general configuration
+mekanism.configgui.ctgy.generators.general.tooltip=Generelle innstillinger for MekanismGenerators
+
+# en: Generation Settings
+mekanism.configgui.ctgy.generators.generation=Genereringsinnstillinger
+
+# en: Settings regarding the energy usage of generators
+mekanism.configgui.ctgy.generators.generation.tooltip=Innstillinger for generatorenes energibruk
+
+# en: Generator Settings
+mekanism.configgui.ctgy.generators.generators=Generatorinnstillinger
+
+# en: Settings regarding enabling and disabling of specific generators
+mekanism.configgui.ctgy.generators.generators.tooltip=Innstillinger for å slå enkelte generatorer av og på
+
+# en: Settings regarding enabling and disabling of specific machinery
+mekanism.configgui.ctgy.machines.tooltip=Innstillinger for å slå enkelte maskiner av og på
+
+# en: Energy Storage Settings
+mekanism.configgui.ctgy.storage=Innstillinger for energilagring
+
+# en: Settings regarding machinery and their energy storage maximum
+mekanism.configgui.ctgy.storage.tooltip=Innstillinger for maskinenes maksimale energilager
+
+# en: Tier Settings
+mekanism.configgui.ctgy.tier=Nivåinnstillinger
+
+# en: Settings regarding Mekanism tiers and their corresponding values
+mekanism.configgui.ctgy.tier.tooltip=Innstillinger for Mekanism-nivåene og verdiene deres
+
+# en: Settings regarding machinery and their energy usage
+mekanism.configgui.ctgy.usage.tooltip=Innstillinger for maskinenes energibruk
+
+# en: Free Buffer
+mekanism.gui.bufferfree=Ledig buffer
+
+# en: Energy Capacity
+mekanism.gui.digitalMiner.capacity=Energikapasitet
+
+# en: Low Power
+mekanism.gui.digitalMiner.lowPower=Lite strøm
+
+# en: Insufficient energy buffer!
+mekanism.gui.insufficientbuffer=For lite energibuffer!
+
+# en: Auto
+mekanism.gui.logisticalSorter.autoEject=Auto
+
+# en: Ejects items automatically to connected inventories.
+mekanism.gui.logisticalSorter.autoEject.tooltip=Sender gjenstander automatisk ut til tilkoblede inventarer.
+
+# en: Default
+mekanism.gui.logisticalSorter.default=Standard
+
+# en: RR
+mekanism.gui.logisticalSorter.roundRobin=RR
+
+# en: Cycles between all connected inventories when sending items.
+mekanism.gui.logisticalSorter.roundRobin.tooltip=Veksler mellom alle tilkoblede inventarer når gjenstander sendes.
+
+# en: Single
+mekanism.gui.logisticalSorter.singleItem=Enkel
+
+# en: Radius too big to display visuals
+mekanism.gui.visuals.toobig=Radiusen er for stor til å vises
+
+# en: Armor Mode Switch
+mekanism.key.armorMode=Bytt rustningsmodus
+
+# en: Feet Mode Switch
+mekanism.key.feetMode=Bytt fotmodus
+
+# en: None
+mekanism.pipe.connectiontype.none=Ingen
+
+# en: Normal
+mekanism.pipe.connectiontype.normal=Normal
+
+# en: Pull
+mekanism.pipe.connectiontype.pull=Trekk
+
+# en: Push
+mekanism.pipe.connectiontype.push=Skyv
+
+# en: extended vein mining
+mekanism.tooltip.disassembler.extended_vein=utvidet åregraving
+
+# en: Flamethrower mode bumped to %s
+mekanism.tooltip.flamethrower.modeBump=Flammekastermodus byttet til %s
+
+# en: Heat Capacity Met
+reactor.capacity=Varmekapasitet nådd
+
+# en: Insufficient Fuel
+reactor.depleted=For lite brensel
+
+# en: Disabled
+reactor.disabled=Slått av
+
+# en: Will not emit a redstone signal
+reactor.disabled.desc=Sender ikke redstone-signal
+
+# en: Ready for Ignition
+reactor.ready=Klar til tenning
+
+# en: Shapeless
+recipe.mekanismShapeless=Formløs
+
+# en: Private
+security.private=Privat
+
+# en: Public
+security.public=Offentlig
+
+# en: Trusted
+security.trusted=Betrodd
+
+# en: Charge
+sideData.Charge=Lad
+
+# en: Discharge
+sideData.Discharge=Utlad
+
+# en: Empty
+sideData.Empty=Tøm
+
+# en: Fill
+sideData.Fill=Fyll
+
+# en: Advanced
+tier.Advanced=Avansert
+
+# en: Basic
+tier.Basic=Enkel
+
+# en: Creative
+tier.Creative=Kreativ
+
+# en: Elite
+tier.Elite=Elite
+
+# en: Ultimate
+tier.Ultimate=Ultimat
+
+# en: Advanced Bin
+tile.BasicBlock.BinAdvanced.name=Avansert binge
+
+# en: Basic Bin
+tile.BasicBlock.BinBasic.name=Enkel binge
+
+# en: Creative Bin
+tile.BasicBlock.BinCreative.name=Kreativ binge
+
+# en: Elite Bin
+tile.BasicBlock.BinElite.name=Elite-binge
+
+# en: Ultimate Bin
+tile.BasicBlock.BinUltimate.name=Ultimat binge
+
+# en: Structural Glass
+tile.BasicBlock.StructuralGlass.name=Konstruksjonsglass
+
+# en: Thermal Evaporation Controller
+tile.BasicBlock.ThermalEvaporationController.name=Kontroll for termisk fordampning
+
+# en: Thermal Evaporation Valve
+tile.BasicBlock.ThermalEvaporationValve.name=Ventil for termisk fordampning
+
+# en: Boiler Casing
+tile.BasicBlock2.BoilerCasing.name=Kjelehus
+
+# en: Boiler Valve
+tile.BasicBlock2.BoilerValve.name=Kjeleventil
+
+# en: Pressure Disperser
+tile.BasicBlock2.PressureDisperser.name=Trykkfordeler
+
+# en: Security Desk
+tile.BasicBlock2.SecurityDesk.name=Sikkerhetspult
+
+# en: Superheating Element
+tile.BasicBlock2.SuperheatingElement.name=Overhetingselement
+
+# en: Thermal Evaporation Block
+tile.BasicBlock2.ThermalEvaporationBlock.name=Blokk for termisk fordampning
+
+# en: Advanced Fluid Tank
+tile.FluidTankAdvanced.name=Avansert væsketank
+
+# en: Basic Fluid Tank
+tile.FluidTankBasic.name=Enkel væsketank
+
+# en: Creative Fluid Tank
+tile.FluidTankCreative.name=Kreativ væsketank
+
+# en: Elite Fluid Tank
+tile.FluidTankElite.name=Elite-væsketank
+
+# en: Ultimate Fluid Tank
+tile.FluidTankUltimate.name=Ultimat væsketank
+
+# en: Advanced Gas Tank
+tile.GasTankAdvanced.name=Avansert gasstank
+
+# en: Basic Gas Tank
+tile.GasTankBasic.name=Enkel gasstank
+
+# en: Creative Gas Tank
+tile.GasTankCreative.name=Kreativ gasstank
+
+# en: Elite Gas Tank
+tile.GasTankElite.name=Elite-gasstank
+
+# en: Ultimate Gas Tank
+tile.GasTankUltimate.name=Ultimat gasstank
+
+# en: Bio-Generator
+tile.Generator.BioGenerator.name=Biogenerator
+
+# en: Electromagnetic Coil
+tile.Generator.ElectromagneticCoil.name=Elektromagnetisk spole
+
+# en: Rotational Complex
+tile.Generator.RotationalComplex.name=Rotasjonskompleks
+
+# en: Saturating Condenser
+tile.Generator.SaturatingCondenser.name=Mettende kondensator
+
+# en: Turbine Casing
+tile.Generator.TurbineCasing.name=Turbinhus
+
+# en: Turbine Rotor
+tile.Generator.TurbineRotor.name=Turbinrotor
+
+# en: Turbine Valve
+tile.Generator.TurbineValve.name=Turbinventil
+
+# en: Turbine Vent
+tile.Generator.TurbineVent.name=Turbinlufting
+
+# en: Energized Smelter
+tile.MachineBlock.EnergizedSmelter.name=Energisert smelteovn
+
+# en: Factory
+tile.MachineBlock.Factory.name=Fabrikk
+
+# en: Logistical Sorter
+tile.MachineBlock.LogisticalSorter.name=Logistisk sorterer
+
+# en: Metallurgic Infuser
+tile.MachineBlock.MetallurgicInfuser.name=Metallurgisk tilfører
+
+# en: Personal Chest
+tile.MachineBlock.PersonalChest.name=Personlig kiste
+
+# en: Purification Chamber
+tile.MachineBlock.PurificationChamber.name=Rensekammer
+
+# en: Chemical Combiner
+tile.MachineBlock2.ChemicalCombiner.name=Kjemisk kombinerer
+
+# en: Chemical Crystallizer
+tile.MachineBlock2.ChemicalCrystallizer.name=Kjemisk krystallisator
+
+# en: Chemical Dissolution Chamber
+tile.MachineBlock2.ChemicalDissolutionChamber.name=Kjemisk oppløsningskammer
+
+# en: Chemical Infuser
+tile.MachineBlock2.ChemicalInfuser.name=Kjemisk tilfører
+
+# en: Chemical Injection Chamber
+tile.MachineBlock2.ChemicalInjectionChamber.name=Kjemisk injeksjonskammer
+
+# en: Chemical Oxidizer
+tile.MachineBlock2.ChemicalOxidizer.name=Kjemisk oksidator
+
+# en: Chemical Washer
+tile.MachineBlock2.ChemicalWasher.name=Kjemisk vasker
+
+# en: Electrolytic Separator
+tile.MachineBlock2.ElectrolyticSeparator.name=Elektrolytisk separator
+
+# en: Fluidic Plenisher
+tile.MachineBlock2.FluidicPlenisher.name=Væskefyller
+
+# en: Laser
+tile.MachineBlock2.Laser.name=Laser
+
+# en: Laser Amplifier
+tile.MachineBlock2.LaserAmplifier.name=Laserforsterker
+
+# en: Laser Tractor Beam
+tile.MachineBlock2.LaserTractorBeam.name=Lasertraktorstråle
+
+# en: Precision Sawmill
+tile.MachineBlock2.PrecisionSawmill.name=Presisjonssag
+
+# en: Pressurized Reaction Chamber
+tile.MachineBlock2.PressurizedReactionChamber.name=Trykksatt reaksjonskammer
+
+# en: PRC
+tile.MachineBlock2.PressurizedReactionChamber.short.name=PRC
+
+# en: Rotary Condensentrator
+tile.MachineBlock2.RotaryCondensentrator.name=Roterende kondensentrator
+
+# en: Seismic Vibrator
+tile.MachineBlock2.SeismicVibrator.name=Seismisk vibrator
+
+# en: Formulaic Assemblicator
+tile.MachineBlock3.FormulaicAssemblicator.name=Formelmonterer
+
+# en: Fuelwood Heater
+tile.MachineBlock3.FuelwoodHeater.name=Vedovn
+
+# en: Oredictionificator
+tile.MachineBlock3.Oredictionificator.name=Oredictionificator
+
+# en: Quantum Entangloporter
+tile.MachineBlock3.QuantumEntangloporter.name=Kvanteentangloporter
+
+# en: Resistive Heater
+tile.MachineBlock3.ResistiveHeater.name=Motstandsvarmer
+
+# en: Solar Neutron Activator
+tile.MachineBlock3.SolarNeutronActivator.name=Solar nøytronaktivator
+
+# en: Reactor Logic Adapter
+tile.Reactor.ReactorLogicAdapter.name=Logikkadapter for reaktor
+
+# en: Reactor Port
+tile.Reactor.ReactorPort.name=Reaktorport
+
+# en: Slick Plastic Block
+tile.SlickPlasticBlock.name=Glatt plastblokk
+
+# en: Advanced Logistical Transporter
+tile.Transmitter.AdvancedLogisticalTransporter.name=Avansert logistisk transportør
+
+# en: Advanced Pressurized Tube
+tile.Transmitter.AdvancedPressurizedTube.name=Avansert trykkrør
+
+# en: Advanced Thermodynamic Conductor
+tile.Transmitter.AdvancedThermodynamicConductor.name=Avansert termodynamisk leder
+
+# en: Basic Logistical Transporter
+tile.Transmitter.BasicLogisticalTransporter.name=Enkel logistisk transportør
+
+# en: Basic Pressurized Tube
+tile.Transmitter.BasicPressurizedTube.name=Enkelt trykkrør
+
+# en: Basic Thermodynamic Conductor
+tile.Transmitter.BasicThermodynamicConductor.name=Enkel termodynamisk leder
+
+# en: Elite Logistical Transporter
+tile.Transmitter.EliteLogisticalTransporter.name=Elite logistisk transportør
+
+# en: Elite Pressurized Tube
+tile.Transmitter.ElitePressurizedTube.name=Elite trykkrør
+
+# en: Elite Thermodynamic Conductor
+tile.Transmitter.EliteThermodynamicConductor.name=Elite termodynamisk leder
+
+# en: Ultimate Logistical Transporter
+tile.Transmitter.UltimateLogisticalTransporter.name=Ultimat logistisk transportør
+
+# en: Ultimate Pressurized Tube
+tile.Transmitter.UltimatePressurizedTube.name=Ultimat trykkrør
+
+# en: Ultimate Thermodynamic Conductor
+tile.Transmitter.UltimateThermodynamicConductor.name=Ultimat termodynamisk leder
+
+# en: and
+tooltip.and=og
+
+# en: Conduction
+tooltip.conduction=Ledning
+
+# en: Retrieved configuration data from %s
+tooltip.configurationCard.got=Hentet konfigurasjonsdata fra %s
+
+# en: Injected configuration data of type %s
+tooltip.configurationCard.set=Satte inn konfigurasjonsdata av typen %s
+
+# en: Unequal configuration data formats
+tooltip.configurationCard.unequal=Ulike formater for konfigurasjonsdata
+
+# en: Connection type changed to
+tooltip.configurator.modeChange=Tilkoblingstype endret til
+
+# en: Toggled Reactor Port eject mode to
+tooltip.configurator.reactorPortEject=Utkastmodus for reaktorport satt til
+
+# en: Color bumped to
+tooltip.configurator.toggleColor=Farge byttet til
+
+# en: Current color
+tooltip.configurator.viewColor=Nåværende farge
+
+# en: Encoded
+tooltip.encoded=Lagret
+
+# en: Combat
+tooltip.flamethrower.combat=Kamp
+
+# en: Heat
+tooltip.flamethrower.heat=Varme
+
+# en: Inferno
+tooltip.flamethrower.inferno=Inferno
+
+# en: Disabled
+tooltip.freerunner.disabled=Slått av
+
+# en: Regular
+tooltip.freerunner.regular=Vanlig
+
+# en: Heat
+tooltip.heat=Varme
+
+# en: Heat Capacity
+tooltip.heatCapacity=Varmekapasitet
+
+# en: Ingredients
+tooltip.ingredients=Ingredienser
+
+# en: Insulation
+tooltip.insulation=Isolasjon
+
+# en: Invalid
+tooltip.invalid=Ugyldig
+
+# en: Item amount
+tooltip.itemAmount=Antall gjenstander
+
+# en: Speed
+tooltip.speed=Hastighet
+
+# en: Voice server disabled.
+tooltip.walkie_disabled=Taleserveren er slått av.
+
+# en: Anchor
+upgrade.anchor=Anker
+
+# en: Keeps a machine's chunk loaded.
+upgrade.anchor.desc=Holder maskinens verdensbit lastet.
+
+# en: Gas
+upgrade.gas=Gass
+
+# en: Increases the efficiency of gas-using machinery.
+upgrade.gas.desc=Øker effektiviteten til maskiner som bruker gass.
+
+# en: Muffling
+upgrade.muffling=Demping
+
+# en: Reduces noise generated by machinery.
+upgrade.muffling.desc=Reduserer støy fra maskiner.
+
+# en: Remove all chunks from watch list for chunk loading/unloading events
+cmd.mek.chunk.clear.usage=Fjern alle verdensbiter fra overvåkingslisten for inn- og utlasting
+
+# en: Remove caller's chunk from watch list for chunk loading/unloading events
+cmd.mek.chunk.unwatch.usage=Fjern din egen verdensbit fra overvåkingslisten for inn- og utlasting
+
+# en: Add caller's chunk to watch list for loading/unloading events
+cmd.mek.chunk.watch.usage=Legg din egen verdensbit til i overvåkingslisten for inn- og utlasting
+
+# en: Setup world rules for testing (no mob spawning, daylight cycle or weather)
+cmd.mek.testrules.usage=Sett verdensreglene for testing (ingen skapninger, døgnsyklus eller vær)
+
+# en: Teleported to %d,%d,%d - saved last position on stack
+cmd.mek.tp=Teleporterte til %d,%d,%d - lagret forrige posisjon i stabelen
+
+# en: Teleport to new coordinates, saving last position on a stack
+cmd.mek.tp.usage=Teleporter til nye koordinater og lagre forrige posisjon i en stabel
+
+# en: Returned to %d,%d,%d; %d positions on stack
+cmd.mek.tpop=Tilbake på %d,%d,%d; %d posisjoner i stabelen
+
+# en: Client-specific settings regarding Mekanism and all its modules
+mekanism.configgui.ctgy.client.tooltip=Klientinnstillinger for Mekanism og alle modulene
+
+# en: has no effect currently, because single item mode is turned on.
+mekanism.gui.sizeModeConflict=har ingen virkning nå, fordi enkeltgjenstandsmodus er på.
+
+# en: The reactor's core heat capacity has been met
+reactor.capacity.desc=Varmekapasiteten til reaktorkjernen er nådd
+
+# en: The reactor has insufficient fuel to sustain a reaction
+reactor.depleted.desc=Reaktoren har for lite brensel til å holde reaksjonen i gang
+
+# en: Reactor has reached the required heat level to ignite
+reactor.ready.desc=Reaktoren er varm nok til å tennes
+
+# en: A sturdy, steel-based casing used as a foundation for machinery.
+tooltip.SteelCasing=Et solid stålkabinett som brukes som grunnlag for maskiner.
+
+# en: Pressure-resistant casing used in the creation of an Industrial Turbine.
+tooltip.TurbineCasing=Trykkfast kabinett som brukes til å bygge en industriturbin.
+
+# en: Sends a single item instead of a whole stack each time (overrides min and max set in ItemStack filters).
+mekanism.gui.logisticalSorter.singleItem.tooltip=Sender én gjenstand om gangen i stedet for en hel stabel (går foran min. og maks. i gjenstandsfiltre).
+
+# en: A block used to store large quantities of a single type of item.
+tooltip.Bin=En blokk som lagrer store mengder av én type gjenstand.
+
+# en: A pressure-resistant, dense casing used in the creation of a Thermoelectric Boiler multiblock.
+tooltip.BoilerCasing=Et trykkfast, tett kabinett som brukes til å bygge en termoelektrisk kjele.
+
+# en: A valve that can be placed on a Thermoelectric Boiler multiblock, allowing for the insertion of energy and water along with the extraction of produced steam.
+tooltip.BoilerValve=En ventil på den termoelektriske kjelen som slipper inn energi og vann og slipper ut den ferdige dampen.
+
+# en: The casing used in the Dynamic Tank multiblock, a structure capable of storing great amounts of fluid.
+tooltip.DynamicTank=Kabinettet til den dynamiske tanken, en struktur som kan lagre store mengder væske.
+
+# en: A valve that can be placed on a Dynamic Tank multiblock, allowing for fluids to be inserted and extracted via external piping.
+tooltip.DynamicValve=En ventil på den dynamiske tanken der væske kan fylles og tappes med rør utenfra.
+
+# en: A machine that serves as an upgrade to regular machinery, allowing for multiple processing operations to occur at once.
+tooltip.Factory=En maskin som er en oppgradering av vanlige maskiner og kan gjøre flere arbeidsoperasjoner samtidig.
+
+# en: A handy, sturdy, portable tank that lets you carry multiple buckets of fluid wherever you please. Also doubles as a bucket!
+tooltip.FluidTank=En hendig, solid, bærbar tank som lar deg bære med deg flere bøtter væske dit du vil. Kan også brukes som bøtte!
+
+# en: A machine that uses energy to rapidly craft items and blocks from Crafting Formulas. Doubles as an advanced crafting bench.
+tooltip.FormulaicAssemblicator=En maskin som bruker energi til å lage gjenstander og blokker raskt etter fremstillingsformler. Virker også som en avansert arbeidsbenk.
+
+# en: A machine that is capable of producing large quantities of heat energy by burning combustible items.
+tooltip.FuelwoodHeater=En maskin som lager store mengder varmeenergi ved å brenne brennbare gjenstander.
+
+# en: A type of energy-resistant casing used in the creation of an Energized Induction Matrix multiblock.
+tooltip.InductionCasing=Et energibestandig kabinett som brukes til å bygge en energisert induksjonsmatrise.
+
+# en: A highly conductive energy capacitor capable of storing massive amounts of energy in a single block. Housed in an Energized Induction Matrix to expand the multiblock's energy storage.
+tooltip.InductionCell=En svært ledende energikondensator som kan lagre enorme mengder energi i én blokk. Settes i en energisert induksjonsmatrise for å øke lagerplassen.
+
+# en: A port that can be placed on an Energized Induction Matrix multiblock, allowing for energy to be inserted from and output to external cabling.
+tooltip.InductionPort=En port på den energiserte induksjonsmatrisen der energi kan føres inn og ut med kabler.
+
+# en: An advanced complex of coolant systems, conductors and transformers capable of expanding the Energized Induction Matrix's maximum rate of energy transfer.
+tooltip.InductionProvider=Et avansert system av kjøling, ledere og transformatorer som øker den største energioverføringen i den energiserte induksjonsmatrisen.
+
+# en: A 54-slot chest that can be opened anywhere- even from your own inventory.
+tooltip.PersonalChest=En kiste med 54 plasser som kan åpnes hvor som helst - til og med fra ditt eget inventar.
+
+# en: A block used disperse steam throughout a multiblock structure. These should form a gapless, horizontal plane in order to properly control steam flow.
+tooltip.PressureDisperser=En blokk som sprer damp i en flerblokkstruktur. Blokkene må danne et vannrett lag uten hull for å styre dampen riktig.
+
+# en: A highly-advanced block capable of transmitting any practical resource across long distances and dimensions.
+tooltip.QuantumEntangloporter=En svært avansert blokk som kan sende alle nyttige ressurser over lange avstander og mellom dimensjoner.
+
+# en: A block that can be used to allow basic monitoring of a reactor using redstone.
+tooltip.ReactorLogicAdapter=En blokk som gjør det mulig å overvåke en reaktor enkelt med redstone.
+
+# en: A condensed, coiled resistor capable of converting electrical energy directly into heat energy.
+tooltip.ResistiveHeater=En kompakt, spiralformet motstand som gjør elektrisk energi direkte om til varme.
+
+# en: A connector that is placed on the highest Turbine Rotor of an Industrial Turbine to carry kinetic energy into its Electromagnetic Coils.
+tooltip.RotationalComplex=En kobling som settes på den øverste turbinrotoren i en industriturbin og fører bevegelsesenergien til de elektromagnetiske spolene.
+
+# en: A block that condenses steam processed by an Industrial Turbine into reusable water. These can be placed in any arrangement above your rotational complex.
+tooltip.SaturatingCondenser=En blokk som kondenserer dampen fra en industriturbin til vann som kan brukes igjen. Kan settes hvor som helst over rotasjonskomplekset.
+
+# en: A central control hub for managing the security of all your owned machinery.
+tooltip.SecurityDesk=En sentral der du styrer sikkerheten til alle maskinene dine.
+
+# en: An advanced, reinforced material of glass that drops when broken and can be used in the structure of any applicable multiblock.
+tooltip.StructuralGlass=Et avansert, forsterket glass som du får tilbake når det brytes, og som kan brukes i alle flerblokkstrukturer det passer til.
+
+# en: A modular, somewhat dangerous radiator that is capable of emitting massive amounts of heat to its surroundings.
+tooltip.SuperheatingElement=En modulær og litt farlig radiator som kan avgi enorme mengder varme til omgivelsene.
+
+# en: The frame used to construct the Teleporter multiblock, allowing a portal to be generated within the structure.
+tooltip.TeleporterFrame=Rammen som teleporteren bygges av, slik at det kan lages en portal inne i strukturen.
+
+# en: A copper-alloyed casing used in the structure of a Thermal Evaporation Plant, using its advanced material to conduct the great amounts of heat necessary for processing.
+tooltip.ThermalEvaporationBlock=Et kabinett av kobberlegering som brukes i det termiske fordampningsanlegget. Det avanserte materialet leder den store varmen som trengs.
+
+# en: The controller for a Thermal Evaporation Plant, acting as the master block of the structure. Only one of these should be placed on a multiblock.
+tooltip.ThermalEvaporationController=Kontrolleren til det termiske fordampningsanlegget, strukturens hovedblokk. Det skal bare være én av denne i hver struktur.
+
+# en: A valve that can be placed on a Thermal Evaporation Plant multiblock, allowing for fluids to be inserted and extracted via external piping.
+tooltip.ThermalEvaporationValve=En ventil på det termiske fordampningsanlegget der væske kan fylles og tappes med rør utenfra.
+
+# en: The steel rod that is used to house Turbine Blades within an Industrial Turbine.
+tooltip.TurbineRotor=Stålstangen som turbinbladene sitter på i en industriturbin.
+
+# en: A type of Turbine Casing that includes a port for the transfer of energy and steam.
+tooltip.TurbineValve=Et turbinhus med en port som overfører energi og damp.
+
+# en: A type of Turbine Casing with an integrated vent for the release of steam. These should be placed on the level of or above the turbine's Rotational Complex.
+tooltip.TurbineVent=Et turbinhus med innebygd ventil som slipper ut damp. Må stå på høyde med turbinens rotasjonskompleks eller over det.
+
+# en: A generator that uses the strength of the wind to produce energy, with greater efficiency at higher levels.
+tooltip.WindGenerator=En generator som lager energi av vinden, mer effektivt jo høyere den står.
+
+# en: A portable machine that uses seismic vibrations to provide information on differing layers of the world.
+tooltip.mekanism.SeismicReader=En bærbar maskin som bruker seismiske vibrasjoner til å gi informasjon om de ulike lagene i verdenen.
+
+# en: A block that converts kinetic energy from a Rotational Complex into usable electricity. These can be placed in any arrangement above your Rotational Complex, as long as they are all touching each other and the complex itself.
+tooltip.ElectromagneticCoil=En blokk som gjør bevegelsesenergi fra et rotasjonskompleks om til brukbar strøm. Slike blokker kan plasseres hvordan du vil over rotasjonskomplekset, så lenge alle berører hverandre og selve komplekset.

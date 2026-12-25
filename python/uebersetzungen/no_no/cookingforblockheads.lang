@@ -1,0 +1,265 @@
+# cookingforblockheads (CookingForBlockheads_1.12.2-6.5.0.jar)
+
+# en: Kitchen Cabinet
+container.cookingforblockheads:cabinet=Kjøkkenskap
+
+# en: Kitchen Counter
+container.cookingforblockheads:counter=Kjøkkenbenk
+
+# en: Fridge
+container.cookingforblockheads:fridge=Kjøleskap
+
+# en: Fruit Basket
+container.cookingforblockheads:fruit_basket=Fruktkurv
+
+# en: Cooking Oven
+container.cookingforblockheads:oven=Stekeovn
+
+# en: Spice Rack
+container.cookingforblockheads:spice_rack=Krydderhylle
+
+# en: Fridge closes
+cookingforblockheads:subtitle.fridge_close=Kjøleskap lukkes
+
+# en: Fridge opens
+cookingforblockheads:subtitle.fridge_open=Kjøleskap åpnes
+
+# en: Oven closes
+cookingforblockheads:subtitle.oven_close=Ovn lukkes
+
+# en: Oven opens
+cookingforblockheads:subtitle.oven_open=Ovn åpnes
+
+# en: Toaster starts toasting
+cookingforblockheads:subtitle.toaster_start=Brødrister begynner å riste
+
+# en: Toaster finished toasting
+cookingforblockheads:subtitle.toaster_stop=Brødrister er ferdig
+
+# en: Not\nenough\ningredients
+gui.cookingforblockheads:no_ingredients=Ikke\nnok\ningredienser
+
+# en: Heating Unit
+item.cookingforblockheads:heating_unit.name=Varmeelement
+
+# en: Ice Unit
+item.cookingforblockheads:ice_unit.name=Isenhet
+
+# en: Preservation Chamber
+item.cookingforblockheads:preservation_chamber.name=Konserveringskammer
+
+# en: Cooking for Blockheads
+item.cookingforblockheads:recipe_book_tier0.name=Cooking for Blockheads
+
+# en: Cooking for Blockheads I
+item.cookingforblockheads:recipe_book_tier1.name=Cooking for Blockheads I
+
+# en: Cooking for Blockheads II
+item.cookingforblockheads:recipe_book_tier2.name=Cooking for Blockheads II
+
+# en: Cooking for Blockheads
+itemGroup.cookingforblockheads=Cooking for Blockheads
+
+# en: Cow in a Jar
+jei.cookingforblockheads:cow_jar=Ku i en krukke
+
+# en: Kitchen Cabinet
+tile.cookingforblockheads:cabinet.name=Kjøkkenskap
+
+# en: Cooking Table
+tile.cookingforblockheads:cooking_table.name=Kokebord
+
+# en: Kitchen Corner
+tile.cookingforblockheads:corner.name=Kjøkkenhjørne
+
+# en: Kitchen Counter
+tile.cookingforblockheads:counter.name=Kjøkkenbenk
+
+# en: Cow in a Jar
+tile.cookingforblockheads:cow_jar.name=Ku i en krukke
+
+# en: Cutting Board
+tile.cookingforblockheads:cutting_board.name=Skjærefjøl
+
+# en: Fridge
+tile.cookingforblockheads:fridge.name=Kjøleskap
+
+# en: Fruit Basket
+tile.cookingforblockheads:fruit_basket.name=Fruktkurv
+
+# en: Kitchen Floor
+tile.cookingforblockheads:kitchen_floor.name=Kjøkkengulv
+
+# en: Milk Jar
+tile.cookingforblockheads:milk_jar.name=Melkekrukke
+
+# en: Oven
+tile.cookingforblockheads:oven.name=Ovn
+
+# en: Sink
+tile.cookingforblockheads:sink.name=Kjøkkenvask
+
+# en: Spice Rack
+tile.cookingforblockheads:spice_rack.name=Krydderhylle
+
+# en: Toaster
+tile.cookingforblockheads:toaster.name=Brødrister
+
+# en: Tool Rack
+tile.cookingforblockheads:tool_rack.name=Verktøyhylle
+
+# en: Can be placed in the world.
+tooltip.cookingforblockheads:can_be_placed_in_world=Kan plasseres i verdenen.
+
+# en: Click again to craft
+tooltip.cookingforblockheads:click_to_craft_one=Klikk igjen for å lage
+
+# en: Shift-Click to craft a stack
+tooltip.cookingforblockheads:click_to_craft_stack=Shift-klikk for å lage en stabel
+
+# en: Right-Click to lock item
+tooltip.cookingforblockheads:click_to_lock=Høyreklikk for å låse gjenstanden
+
+# en: Click to see recipe
+tooltip.cookingforblockheads:click_to_see_recipe=Klikk for å se oppskriften
+
+# en: Click again to cook
+tooltip.cookingforblockheads:click_to_smelt_one=Klikk igjen for å tilberede
+
+# en: Shift-Click to cook a stack
+tooltip.cookingforblockheads:click_to_smelt_stack=Shift-klikk for å tilberede en stabel
+
+# en: Right-Click to unlock item
+tooltip.cookingforblockheads:click_to_unlock=Høyreklikk for å låse opp gjenstanden
+
+# en: Enables crafting abilities.
+tooltip.cookingforblockheads:cooking_table.description=Gjør det mulig å lage ting.
+
+# en: No use in particular.
+tooltip.cookingforblockheads:corner.description=Har ingen spesiell nytte.
+
+# en: Stores ingredients for recipes.
+tooltip.cookingforblockheads:counter.description=Lagrer ingredienser til oppskrifter.
+
+# en: Slowly produces milk for recipes.
+tooltip.cookingforblockheads:cow_jar.description=Lager sakte melk til oppskrifter.
+
+# en: Provides a cutting board for recipes.
+tooltip.cookingforblockheads:cutting_board.description=Gir en skjærefjøl til oppskrifter.
+
+# en: Dyeable
+tooltip.cookingforblockheads:dyeable=Kan farges
+
+# en: Energy stored: %d/%d
+tooltip.cookingforblockheads:energy_stored=Lagret energi: %d/%d
+
+# en: Stores ingredients for recipes.
+tooltip.cookingforblockheads:fridge.description=Lagrer ingredienser til oppskrifter.
+
+# en: Fridge Upgrade
+tooltip.cookingforblockheads:fridge_upgrade=Kjøleskapsoppgradering
+
+# en: Stores fruits for recipes.
+tooltip.cookingforblockheads:fruit_basket.description=Lagrer frukt til oppskrifter.
+
+# en: Allows to heat an oven using energy.
+tooltip.cookingforblockheads:heating_unit.description=Lar deg varme opp en ovn med energi.
+
+# en: Provides snow and ice to recipes.
+tooltip.cookingforblockheads:ice_unit.description=Gir snø og is til oppskrifter.
+
+# en: No use in particular.
+tooltip.cookingforblockheads:kitchen_floor.description=Har ingen spesiell nytte.
+
+# en: Provides milk to recipes.
+tooltip.cookingforblockheads:milk_jar.description=Gir melk til oppskrifter.
+
+# en: Missing ingredients to craft
+tooltip.cookingforblockheads:missing_ingredients=Mangler ingredienser
+
+# en: Missing oven to cook
+tooltip.cookingforblockheads:missing_oven=Mangler ovn
+
+# en: Missing tools to craft
+tooltip.cookingforblockheads:missing_tools=Mangler verktøy
+
+# en: Multiblock Kitchen
+tooltip.cookingforblockheads:multiblock_kitchen=Flerblokk-kjøkken
+
+# en: Enables smelting abilities.
+tooltip.cookingforblockheads:oven.description=Gjør det mulig å steke og smelte.
+
+# en: Oven Upgrade
+tooltip.cookingforblockheads:oven_upgrade=Ovnsoppgradering
+
+# en: #NoFilter Edition
+tooltip.cookingforblockheads:recipe_book_tier0=#NoFilter Edition
+
+# en: Shows all food recipes.
+tooltip.cookingforblockheads:recipe_book_tier0.description=Viser alle matoppskrifter.
+
+# en: Recipe Book
+tooltip.cookingforblockheads:recipe_book_tier1=Oppskriftsbok
+
+# en: Crafting Book
+tooltip.cookingforblockheads:recipe_book_tier2=Fremstillingsbok
+
+# en: Requires Pam's Harvestcraft
+tooltip.cookingforblockheads:requires_pams=Krever Pam's HarvestCraft
+
+# en: Scroll to select item
+tooltip.cookingforblockheads:scroll_to_switch=Rull for å velge gjenstand
+
+# en: Provides water to recipes.
+tooltip.cookingforblockheads:sink.description=Gir vann til oppskrifter.
+
+# en: Sort by Hunger Restored
+tooltip.cookingforblockheads:sort_by_hunger=Sorter etter gjenopprettet sult
+
+# en: Sort by Name
+tooltip.cookingforblockheads:sort_by_name=Sorter etter navn
+
+# en: Sort by Saturation
+tooltip.cookingforblockheads:sort_by_saturation=Sorter etter metthet
+
+# en: Stores spices and ingredients.
+tooltip.cookingforblockheads:spice_rack.description=Lagrer krydder og ingredienser.
+
+# en: Magically turns bread into toast.
+tooltip.cookingforblockheads:toaster.description=Gjør brød om til ristet brød som ved magi.
+
+# en: Provides tools to recipes.
+tooltip.cookingforblockheads:tool_rack.description=Gir verktøy til oppskrifter.
+
+# en: Upgrade: Heating Unit
+waila.cookingforblockheads:heating_unit=Oppgradering: varmeelement
+
+# en: Upgrade: Ice Unit
+waila.cookingforblockheads:ice_unit=Oppgradering: isenhet
+
+# en: Milk Stored: %d/%d
+waila.cookingforblockheads:milk_stored=Lagret melk: %d/%d
+
+# en: Upgrade: Preservation Chamber
+waila.cookingforblockheads:preservation_chamber=Oppgradering: konserveringskammer
+
+# en: Toasting... (%s)
+waila.cookingforblockheads:toast_progress=Rister ... (%s)
+
+# en: Select an item\non the right to\nsee its recipe.
+gui.cookingforblockheads:no_selection=Velg en gjenstand\ntil høyre for å\nse oppskriften.
+
+# en: Can be placed on the wall above kitchen blocks.
+tooltip.cookingforblockheads:cabinet.description=Kan settes på veggen over kjøkkenblokker.
+
+# en: Prevents the last item of a slot from being used up.
+tooltip.cookingforblockheads:preservation_chamber.description=Hindrer at den siste gjenstanden i en plass blir brukt opp.
+
+# en: Can craft food using the things\nyou have in your inventory.
+tooltip.cookingforblockheads:recipe_book_tier2.description=Kan lage mat av det\ndu har i inventaret.
+
+# en: This item is deprecated.\nPam's Cutting board can be placed directly now.
+tooltip.cookingforblockheads:cutting_board_deprecated=Denne gjenstanden er foreldet.\nSkjærefjølen fra Pam's kan nå settes ned direkte.
+
+# en: Shows food you can make with the\nthings you have in your inventory.
+tooltip.cookingforblockheads:recipe_book_tier1.description=Viser mat du kan lage av\ndet du har i inventaret.

@@ -86,3 +86,18 @@ tooltip.jeiintegration.registryName=ID:
 
 # en: Unloc. Name:
 tooltip.jeiintegration.unlocalizedName=Unlok. Name:
+
+# en: Enable or disable some of the recipe handlers this mod adds.
+config.jeiintegration.handlers.comment=Schaltet einzelne Rezeptansichten ein oder aus, die dieser Mod hinzufügt.
+
+# en: It's Miscellaneous... How do you expect me to know what's in here?
+config.jeiintegration.miscellaneous.comment=Verschiedenes eben ... Woher soll ich wissen, was hier drin ist?
+
+# en: Configure the state of the fluid registry information tooltip.
+config.jeiintegration.tooltips.fluidRegInfoTooltipMode.comment=Legt fest, wann der Tooltip mit Registrierungsdaten zu Flüssigkeiten erscheint.
+
+# en: Configure the state of the max stack size tooltip.
+config.jeiintegration.tooltips.maxStackSizeTooltipMode.comment=Legt fest, wann der Tooltip mit der maximalen Stapelgröße erscheint.
+
+# en: Configure the state of the ore dictionary entries tooltip.
+config.jeiintegration.tooltips.oreDictEntriesTooltipMode.comment=Legt fest, wann der Tooltip mit den Erzwörterbuch-Einträgen erscheint.

@@ -1,0 +1,70 @@
+# bdlib (bdlib-1.14.3.12-mc1.12.2.jar)
+
+# en: Disabled
+bdlib.multiblock.disabled=Slått av
+
+# en: Bottom
+bdlib.multiblock.face.down=Bunn
+
+# en: East
+bdlib.multiblock.face.east=Øst
+
+# en: North
+bdlib.multiblock.face.north=Nord
+
+# en: South
+bdlib.multiblock.face.south=Sør
+
+# en: Top
+bdlib.multiblock.face.up=Topp
+
+# en: West
+bdlib.multiblock.face.west=Vest
+
+# en: This machine is incomplete, it requires at least:
+bdlib.multiblock.incomplete=Denne maskinen er ikke ferdig, den trenger minst:
+
+# en: Not connected to a valid machine
+bdlib.multiblock.notconnected=Ikke koblet til en gyldig maskin
+
+# en: Possible modules:
+bdlib.multiblock.tip.controller=Mulige moduler:
+
+# en: Can be installed in:
+bdlib.multiblock.tip.module=Kan installeres i:
+
+# en:  * %s (up to %s)
+bdlib.multiblock.tip.module.max= * %s (opptil %s)
+
+# en: Too many outputs connected, unable to attach new connection
+bdlib.multiblock.toomanyoutputs=For mange uttak er tilkoblet, kan ikke koble til flere
+
+# en: Failed to save ore distribution dump: %s
+bdlib.oredistribution.error=Kunne ikke lagre malmfordelingen: %s
+
+# en: Ore distribution dumped to %s
+bdlib.oredistribution.saved=Malmfordelingen er skrevet til %s
+
+# en: Server may lag for a while
+bdlib.oredistribution.start2=Tjeneren kan henge en stund
+
+# en: /oredistribution <radius> [<min height>] [<max height>] [--file]
+bdlib.oredistribution.usage=/oredistribution <radius> [<min height>] [<max height>] [--file]
+
+# en: %s Warning: %s has multiple variants generated:
+bdlib.oredistribution.warn=%s Advarsel: %s finnes i flere varianter:
+
+# en: Always ON
+bdlib.rsmode.always=Alltid PÅ
+
+# en: Disabled
+bdlib.rsmode.never=Slått av
+
+# en: Disable on redstone
+bdlib.rsmode.rs_off=Slå av med redstone
+
+# en: Enable on redstone
+bdlib.rsmode.rs_on=Slå på med redstone
+
+# en: Checking ore distribution in (%s,%s,%s) to (%s,%s,%s) dim %s
+bdlib.oredistribution.start1=Sjekker malmfordelingen fra (%s,%s,%s) til (%s,%s,%s) i dimensjon %s

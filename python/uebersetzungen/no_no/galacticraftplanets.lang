@@ -1,0 +1,1201 @@
+# galacticraftplanets (Galacticraft-1.12.2-4.0.6.jar)
+
+# en: To The Asteroid Belt
+achievement.asteroids=Til asteroidebeltet
+
+# en: Take a Tier 3 Rocket to The Asteroid Belt!
+achievement.asteroids.desc=Ta en rakett nivå 3 til asteroidebeltet!
+
+# en: To Mars!
+achievement.mars=Til Mars!
+
+# en: Take a Tier 2 Rocket to Mars!
+achievement.mars.desc=Ta en rakett nivå 2 til Mars!
+
+# en: To Venus!
+achievement.venus=Til Venus!
+
+# en: Take a Tier 3 Rocket to Venus!
+achievement.venus.desc=Ta en rakett nivå 3 til Venus!
+
+# en: Craft Grapple Hook
+checklist.craft_grapple_hook.key=Lag en entrehake
+
+# en: Equip Shield Controller
+checklist.equip_shield_controller.key=Ta på skjoldkontroll
+
+# en: Equip Thermal Suit
+checklist.thermal_padding.key=Ta på varmedrakt
+
+# en: Equip Tier 2 Thermal Suit
+checklist.thermal_padding_t2.key=Ta på varmedrakt nivå 2
+
+# en: Crashed Probe
+container.crashed_probe.name=Krasjet sonde
+
+# en: Entry Pod
+container.entry_pod.name=Landingskapsel
+
+# en: Geothermal Generator
+container.geothermal_generator.name=Geotermisk generator
+
+# en: Launch Controller
+container.launchcontroller.name=Oppskytningskontroll
+
+# en: Landing Balloons
+container.mars_lander.name=Landingsballonger
+
+# en: Short Range Telepad
+container.short_range_telepad.name=Teleplate med kort rekkevidde
+
+# en: Slimeling Inventory
+container.slimeling_inventory.name=Slimlingens inventar
+
+# en: Solar Array Controller
+container.solar_array_controller.name=Kontroll for solcellepark
+
+# en: Terraformer
+container.tile_terraformer.name=Terraformer
+
+# en: Mars
+dimension.mars.name=Mars
+
+# en: Astro Miner
+entity.astro_miner.name=Astrogruvemaskin
+
+# en: Evolved Creeper Boss
+entity.creeper_boss.name=Utviklet creeperboss
+
+# en: Entry Pod
+entity.entry_pod.name=Landingskapsel
+
+# en: Venus Entry Pod
+entity.entry_pod_venus.name=Landingskapsel for Venus
+
+# en: Grapple Hook
+entity.grapple_hook.name=Entrehake
+
+# en: Juicer
+entity.juicer.name=Juicer
+
+# en: Landing Balloons
+entity.landing_balloons.name=Landingsballonger
+
+# en: Projectile TNT
+entity.projectile_tnt.name=TNT-prosjektil
+
+# en: Cargo Rocket
+entity.rocket_cargo.name=Lasterakett
+
+# en: Tier 2 Rocket
+entity.rocket_t2.name=Rakett nivå 2
+
+# en: Tier 3 Rocket
+entity.rocket_t3.name=Rakett nivå 3
+
+# en: Slimeling
+entity.slimeling.name=Slimling
+
+# en: Sludgeling
+entity.sludgeling.name=Slamling
+
+# en: Small Asteroid
+entity.small_asteroid.name=Liten asteroide
+
+# en: Spider Queen
+entity.spider_queen.name=Edderkoppdronning
+
+# en: Web Shot
+entity.web_shot.name=Spindelvevskudd
+
+# en: Argon Gas
+fluid.argon=Argongass
+
+# en: Atmospheric Gases
+fluid.atmosphericgases=Atmosfæregasser
+
+# en: Bacterial Sludge
+fluid.bacterialsludge=Bakterieslam
+
+# en: CO2 Gas
+fluid.carbondioxide=CO2-gass
+
+# en: Helium Gas
+fluid.helium=Heliumgass
+
+# en: Hydrogen Gas
+fluid.hydrogen=Hydrogengass
+
+# en: Liquid Argon
+fluid.liquidargon=Flytende argon
+
+# en: Liquid Methane
+fluid.liquidmethane=Flytende metan
+
+# en: Liquid Nitrogen
+fluid.liquidnitrogen=Flytende nitrogen
+
+# en: Methane Gas
+fluid.methane=Metangass
+
+# en: Nitrogen Gas
+fluid.nitrogen=Nitrogengass
+
+# en: Oxygen Gas
+fluid.oxygen=Oksygengass
+
+# en: Sulphuric Acid
+fluid.sulphuricacid=Svovelsyre
+
+# en: Carbon Dioxide
+gas.carbondioxide.name=Karbondioksid
+
+# en: Nitrogen
+gas.nitrogen.name=Nitrogen
+
+# en: Oxygen
+gas.oxygen.name=Oksygen
+
+# en: Maximum number of Astro Miners per player
+gc.configgui.astro_miners_max=Høyeste antall astrogruvemaskiner per spiller
+
+# en: Asteroids Dimension ID
+gc.configgui.dimension_id_asteroids=Dimensjons-ID for asteroidene
+
+# en: Mars Dimension ID
+gc.configgui.dimension_id_mars=Dimensjons-ID for Mars
+
+# en: Venus Dimension ID
+gc.configgui.dimension_id_venus=Dimensjons-ID for Venus
+
+# en: Disable Aluminum Ore Gen (Asteroids)
+gc.configgui.disable_aluminum_gen_asteroids=Slå av aluminiummalm (asteroider)
+
+# en: Disable Lightning (Venus)
+gc.configgui.disable_ambient_lightning=Slå av lyn (Venus)
+
+# en: Disable Copper Ore Gen (Mars)
+gc.configgui.disable_copper_gen_mars=Slå av kobbermalm (Mars)
+
+# en: Disable Desh Ore Gen (Mars)
+gc.configgui.disable_desh_gen_mars=Slå av deshmalm (Mars)
+
+# en: Disable Helium gas registration
+gc.configgui.disable_galacticraft_helium=Slå av registrering av heliumgass
+
+# en: Disable Ilmenite Ore Gen (Asteroids)
+gc.configgui.disable_ilmenite_gen_asteroids=Slå av ilmenittmalm (asteroider)
+
+# en: Disable Iron Ore Gen (Asteroids)
+gc.configgui.disable_iron_gen_asteroids=Slå av jernmalm (asteroider)
+
+# en: Disable Iron Ore Gen (Mars)
+gc.configgui.disable_iron_gen_mars=Slå av jernmalm (Mars)
+
+# en: Disable Small Asteroid spawning (Asteroids)
+gc.configgui.disable_small_asteroids=Slå av små asteroider (asteroider)
+
+# en: Disable Tin Ore Gen (Mars)
+gc.configgui.disable_tin_gen_mars=Slå av tinnmalm (Mars)
+
+# en: Disable Aluminum Ore Gen (Venus)
+gc.configgui.disable_venus_aluminum_gen=Slå av aluminiummalm (Venus)
+
+# en: Disable Copper Ore Gen (Venus)
+gc.configgui.disable_venus_copper_gen=Slå av kobbermalm (Venus)
+
+# en: Disable Galena Ore Gen (Venus)
+gc.configgui.disable_venus_galena_gen=Slå av blyglansmalm (Venus)
+
+# en: Disable Quartz Ore Gen (Venus)
+gc.configgui.disable_venus_quartz_gen=Slå av kvartsmalm (Venus)
+
+# en: Disable Silicon Ore Gen (Venus)
+gc.configgui.disable_venus_silicon_gen=Slå av silisiummalm (Venus)
+
+# en: Disable Solar Ore Gen (Venus)
+gc.configgui.disable_venus_solar_gen=Slå av solmalm (Venus)
+
+# en: Disable Tin Ore Gen (Venus)
+gc.configgui.disable_venus_tin_gen=Slå av tinnmalm (Venus)
+
+# en: Cargo Rocket Schematic ID
+gc.configgui.id_schematic_cargo_rocket=Byggetegning-ID for lasterakett
+
+# en: Tier 2 Rocket Schematic ID
+gc.configgui.id_schematic_rocket_t2=Byggetegning-ID for rakett nivå 2
+
+# en: Tier 3 Rocket Schematic ID
+gc.configgui.id_schematic_rocket_t3=Byggetegning-ID for rakett nivå 3
+
+# en: Launch Controller All Dimensions
+gc.configgui.launch_controller_all_dims=Oppskytningskontroll i alle dimensjoner
+
+# en: Launch Controller Chunkloading
+gc.configgui.launch_controller_chunk_load=Oppskytningskontroll holder verdensbiter lastet
+
+# en: Galacticraft Planets Config
+gc.configgui.planets.title=Galacticraft Planets-oppsett
+
+# en: Blacklist
+gui.button.add_blacklist.name=Svarteliste
+
+# en: Add Entity
+gui.button.add_entity.name=Legg til entitet
+
+# en: Add Player
+gui.button.add_player.name=Legg til spiller
+
+# en: Whitelist
+gui.button.add_whitelist.name=Hviteliste
+
+# en: Edit Blacklist
+gui.button.edit_blacklist.name=Rediger svartelisten
+
+# en: Edit Priority
+gui.button.edit_priority.name=Rediger prioritet
+
+# en: Edit Whitelist
+gui.button.edit_whitelist.name=Rediger hvitelisten
+
+# en: Process
+gui.button.liquefy.name=Behandle
+
+# en: Stop
+gui.button.liquefy_stop.name=Stopp
+
+# en: Never fire at space race team
+gui.button.never_fire_team.name=Skyt aldri på romkappløpslaget
+
+# en: Recall
+gui.button.recall.name=Kall tilbake
+
+# en: Remove Selected
+gui.button.remove_selected.name=Fjern valgte
+
+# en: Fragmented Carbon can go here
+gui.carbon_slot.desc.0=Fragmentert karbon kan legges her
+
+# en: Already
+gui.cargorocket.status.launched.0=Allerede
+
+# en: Launched
+gui.cargorocket.status.launched.1=skutt opp
+
+# en: Waiting for
+gui.cargorocket.status.waiting.0=Venter på
+
+# en: ignition
+gui.cargorocket.status.waiting.1=tenning
+
+# en: Habitable#No Oxygen#Gravity: 38%
+gui.choose_planet.desc.mars=Beboelig#Ingen oksygen#Tyngdekraft: 38%
+
+# en: Try placing a Methane$Gas Canister here
+gui.gas_input.desc.0=Prøv å legge en$metangassbeholder her
+
+# en: (Perhaps alternatively,$an Atmospheric Valve)
+gui.gas_input.desc.1=(Eller kanskje$en atmosfæreventil)
+
+# en: Gas Storage
+gui.gas_tank.desc.0=Gasslager
+
+# en: Gas Storage (Compressed)
+gui.gas_tank_compressed.desc.0=Gasslager (komprimert)
+
+# en: This takes a hydrogen tank
+gui.hydrogen_input.desc.0=Her passer en hydrogentank
+
+# en: or an Atmospheric Valve
+gui.hydrogen_input.desc.1=eller en atmosfæreventil
+
+# en: Advanced
+gui.launch_controller.advanced=Avansert
+
+# en: This is the Launch Controller's$unique frequency
+gui.launch_controller.desc.0=Dette er oppskytnings-$kontrollens unike frekvens
+
+# en: Frequency to launch rockets towards
+gui.launch_controller.desc.1=Frekvens som raketter skytes opp mot
+
+# en: When this criteria is met,$rocket will launch
+gui.launch_controller.desc.3=Når dette kravet er oppfylt,$skytes raketten opp
+
+# en: Hide destination frequency$from other players
+gui.launch_controller.desc.4=Skjul målfrekvensen$for andre spillere
+
+# en: Owner
+gui.launch_controller.owner=Eier
+
+# en: liquefied gas tank
+gui.liquid_output.desc.2=tank for flytendegjort gass
+
+# en: Liquid Tank
+gui.liquid_tank.desc.0=Væsketank
+
+# en: Address
+gui.message.address.name=Adresse
+
+# en: This base already has an Astro Miner!
+gui.message.astro_miner.fail=Denne basen har allerede en astrogruvemaskin!
+
+# en: The docking area is blocked by:
+gui.message.astro_miner1.fail=Dokkingområdet er blokkert av:
+
+# en: The Astro Miner's route is blocked by:
+gui.message.astro_miner1_a.fail=Astrogruvemaskinens rute er blokkert av:
+
+# en: Protected Area!
+gui.message.astro_miner1_b.fail=Beskyttet område!
+
+# en: That would be one Astro Miner too many!
+gui.message.astro_miner2.fail=Det blir én astrogruvemaskin for mye!
+
+# en: The Astro Miner's base was removed!
+gui.message.astro_miner3.fail=Astrogruvemaskinens base ble fjernet!
+
+# en: Blacklist Mode
+gui.message.blacklist_mode.name=Svartelistemodus
+
+# en: Bubble Expanding
+gui.message.bubble_exp.name=Boblen utvider seg
+
+# en: Cargo is Full
+gui.message.cargo_full.name=Lasten er full
+
+# en: Cargo is Unloaded
+gui.message.cargo_unloaded.name=Lasten er losset
+
+# en: %d attached (16 block range)
+gui.message.connected_solar_controller.name=%d tilkoblet (16 blokkers rekkevidde)
+
+# en: Target Address
+gui.message.dest_address.name=Måladresse
+
+# en: Target
+gui.message.dest_frequency.name=Mål
+
+# en: Enable Grass
+gui.message.enable_grass.name=Slå på gress
+
+# en: Enable Trees
+gui.message.enable_trees.name=Slå på trær
+
+# en: Enter entity name/id
+gui.message.enter_entity.name=Skriv inn entitetsnavn/-ID
+
+# en: Enter player name
+gui.message.enter_player.name=Skriv inn spillernavn
+
+# en: Frequency
+gui.message.frequency.name=Frekvens
+
+# en: Fully Fueled
+gui.message.fully_fueled.name=Full tank
+
+# en: Grass
+gui.message.grass.name=Gress
+
+# en: Instantly
+gui.message.instant.name=Umiddelbart
+
+# en: Invalid Unique Address
+gui.message.invalid_address.name=Ugyldig unik adresse
+
+# en: Invalid Frequency
+gui.message.invalid_freq.name=Ugyldig frekvens
+
+# en: Invalid Target Address
+gui.message.invalid_target_address.name=Ugyldig måladresse
+
+# en: Auto Launch When
+gui.message.launch_when.name=Automatisk oppskyting når
+
+# en: Low energy
+gui.message.low_energy.name=Lite energi
+
+# en: Low Energy Output
+gui.message.low_energy_output.name=Lav energieffekt
+
+# en: Not Enough Bonemeal
+gui.message.no_bonemeal.name=For lite beinmel
+
+# en: No Energy!
+gui.message.no_energy.name=Ingen energi!
+
+# en: Not Enough Saplings
+gui.message.no_saplings.name=For få spirer
+
+# en: Not Enough Seeds
+gui.message.no_seeds.name=For få frø
+
+# en: No Valid Blocks in Bubble
+gui.message.no_valid_blocks.name=Ingen gyldige blokker i boblen
+
+# en: Not Enough Water
+gui.message.no_water.name=For lite vann
+
+# en: Not Enough
+gui.message.not_enough.name=Ikke nok
+
+# en: Not Enough Energy!
+gui.message.not_enough_energy.name=For lite energi!
+
+# en: Not Set
+gui.message.not_set.name=Ikke satt
+
+# en: 1 Minute
+gui.message.one_min.name=1 minutt
+
+# en: Player
+gui.message.player.name=Spiller
+
+# en: Closest
+gui.message.priority_closest.name=Nærmeste
+
+# en: Highest Health
+gui.message.priority_health_high.name=Mest helse
+
+# en: Lowest Health
+gui.message.priority_health_low.name=Minst helse
+
+# en: Priority (Lowest first)
+gui.message.priority_low.name=Prioritet (laveste først)
+
+# en: Receiving Active
+gui.message.receiving_active.name=Mottak aktivt
+
+# en: Redstone Signal
+gui.message.redstone_sig.name=Redstone-signal
+
+# en: Remove Pad On Launch
+gui.message.remove_pad.name=Fjern rampen ved oppskyting
+
+# en: Sending Active
+gui.message.sending_active.name=Sending aktiv
+
+# en: Success
+gui.message.success.name=Vellykket
+
+# en: Target Meteors
+gui.message.target_meteors.name=Sikt på meteorer
+
+# en: Target doesn't have enough Energy!
+gui.message.target_no_energy.name=Målet har ikke nok energi!
+
+# en: Telepad Not Found!
+gui.message.telepad_not_found.name=Fant ikke teleplaten!
+
+# en: Target is disabled
+gui.message.telepad_target_disabled.name=Målet er slått av
+
+# en: Target too far! (Max %d)
+gui.message.telepad_too_far.name=Målet er for langt unna! (maks %d)
+
+# en: Target is in wrong dimension!
+gui.message.telepad_wrong_dim.name=Målet er i feil dimensjon!
+
+# en: 10 Seconds
+gui.message.ten_sec.name=10 sekunder
+
+# en: Terraforming
+gui.message.terraforming.name=Terraformering
+
+# en: 30 Seconds
+gui.message.thirty_sec.name=30 sekunder
+
+# en: Trees
+gui.message.trees.name=Trær
+
+# en: on a planet with plenty of
+gui.message.with_atmosphere0.name=på en planet med mye
+
+# en: in the atmosphere
+gui.message.with_atmosphere1.name=i atmosfæren
+
+# en: No water!
+gui.message.zero_water.name=Ikke noe vann!
+
+# en: methane tank
+gui.methane_output.desc.2=metantank
+
+# en: Docked
+gui.miner.docked=Dokket
+
+# en: Docking
+gui.miner.docking=Dokker
+
+# en: Mined
+gui.miner.mined=Utvunnet
+
+# en: Mining
+gui.miner.mining=Utvinner
+
+# en: Offline
+gui.miner.offline=Frakoblet
+
+# en: Out of range
+gui.miner.out_of_range=Utenfor rekkevidde
+
+# en: Returning
+gui.miner.returning=Vender tilbake
+
+# en: Stuck at:
+gui.miner.stuck=Sitter fast ved:
+
+# en: Traveling
+gui.miner.travelling=Reiser
+
+# en: Follow
+gui.slimeling.button.follow=Følg
+
+# en: Sit
+gui.slimeling.button.sit=Sitt
+
+# en: This isn't my Slimeling!
+gui.slimeling.chat.wrong_player=Dette er ikke min slimling!
+
+# en: Attack Damage
+gui.slimeling.damage=Angrepsskade
+
+# en: Following
+gui.slimeling.following=Følger
+
+# en: Favorite food
+gui.slimeling.food=Yndlingsmat
+
+# en: Kills
+gui.slimeling.kills=Drap
+
+# en: Name
+gui.slimeling.name=Navn
+
+# en: Owner
+gui.slimeling.owner=Eier
+
+# en: Scale
+gui.slimeling.scale=Størrelse
+
+# en: Sitting
+gui.slimeling.sitting=Sitter
+
+# en: Must be placed on
+gui.status.invalid_spout_1.name=Må plasseres på
+
+# en: valid sulfur spout
+gui.status.invalid_spout_2.name=et gyldig svovelutløp
+
+# en: Liquefying
+gui.status.liquefying.name=Gjør flytende
+
+# en: Needs carbon
+gui.status.needs_carbon.name=Trenger karbon
+
+# en: No gas
+gui.status.nogas.name=Ingen gass
+
+# en: Synthesizing
+gui.status.processing.name=Syntetiserer
+
+# en: Tank full
+gui.status.tankfull.name=Tanken er full
+
+# en: Tanks full
+gui.status.tanksfull.name=Tankene er fulle
+
+# en: This is the Telepad's$unique address
+gui.telepad.desc.0=Dette er teleplatens$unike adresse
+
+# en: Water Tank
+gui.terraformer.desc.0=Vanntank
+
+# en: Place water buckets here
+gui.water_bucket_slot.desc=Legg vannbøtter her
+
+# en: Astro Miner
+item.astro_miner.name=Astrogruvemaskin
+
+# en: Atmospheric Valve
+item.atmospheric_valve.name=Atmosfæreventil
+
+# en: Atomic Battery
+item.atomic_battery.name=Atombatteri
+
+# en: Beam Core
+item.beam_core.name=Strålekjerne
+
+# en: Bacterial Sludge Bucket
+item.bucket_sludge.name=Bøtte med bakterieslam
+
+# en: Sulfuric Acid Bucket
+item.bucket_sulphuric_acid.name=Bøtte med svovelsyre
+
+# en: Gas                  #short name for Methane Gas contents level
+item.canister.gas.name=Gas                  #short name for Methane Gas contents level
+
+# en: Filled Canister of Liquid Argon
+item.canister.liquid_argon.full.name=Fylt beholder med flytende argon
+
+# en: Liquid       #short name for Liquid Argon contents level
+item.canister.liquid_argon.name=Liquid       #short name for Liquid Argon contents level
+
+# en: Canister of Liquid Argon
+item.canister.liquid_argon.partial.name=Beholder med flytende argon
+
+# en: Filled Canister of Liquid Nitrogen
+item.canister.liquid_nitrogen.full.name=Fylt beholder med flytende nitrogen
+
+# en: Liquid    #short name for Liquid Nitrogen contents level
+item.canister.liquid_nitrogen.name=Liquid    #short name for Liquid Nitrogen contents level
+
+# en: Canister of Liquid Nitrogen
+item.canister.liquid_nitrogen.partial.name=Beholder med flytende nitrogen
+
+# en: Filled Canister of Liquid Oxygen
+item.canister.lox.full.name=Fylt beholder med flytende oksygen
+
+# en: LOX                  #short name for Liquid Oxygen contents level
+item.canister.lox.name=LOX                  #short name for Liquid Oxygen contents level
+
+# en: Canister of Liquid Oxygen
+item.canister.lox.partial.name=Beholder med flytende oksygen
+
+# en: Fragmented Carbon
+item.carbon_fragments.name=Fragmentert karbon
+
+# en: Compressed Desh
+item.compressed_desh.name=Komprimert desh
+
+# en: Compressed Titanium
+item.compressed_titanium.name=Komprimert titan
+
+# en: Desh Axe
+item.desh_axe.name=Deshøks
+
+# en: Desh Boots
+item.desh_boots.name=Deshstøvler
+
+# en: Desh Chestplate
+item.desh_chestplate.name=Deshbrystplate
+
+# en: Desh Helmet
+item.desh_helmet.name=Deshhjelm
+
+# en: Desh Hoe
+item.desh_hoe.name=Deshgrev
+
+# en: Desh Leggings
+item.desh_leggings.name=Deshbenplater
+
+# en: Desh Pickaxe
+item.desh_pick.name=Deshhakke
+
+# en: Can harvest Creeper eggs
+item.desh_pick_slime.description.name=Kan høste creeperegg
+
+# en: Sticky Desh Pickaxe
+item.desh_pick_slime.name=Klebrig deshhakke
+
+# en: Desh Shovel
+item.desh_spade.name=Deshspade
+
+# en: Desh Stick
+item.desh_stick.name=Deshpinne
+
+# en: Desh Sword
+item.desh_sword.name=Deshsverd
+
+# en: Titanium Dust
+item.dust_titanium.name=Titanstøv
+
+# en: Empty Gas Canister
+item.empty_gas_canister.name=Tom gassbeholder
+
+# en: Heavy Rocket Engine
+item.engine_t2.name=Tung rakettmotor
+
+# en: Fluid Manipulator
+item.fluid_manip.name=Væskemanipulator
+
+# en: Grapple
+item.grapple.name=Entrehake
+
+# en: Heavy Nose Cone
+item.heavy_nose_cone.name=Tung nesekjegle
+
+# en: Desh Ingot
+item.ingot_desh.name=Deshbarre
+
+# en: Lead Ingot
+item.ingot_lead.name=Blybarre
+
+# en: Titanium Ingot
+item.ingot_titanium.name=Titanbarre
+
+# en: Tier 2 Dungeon Key
+item.key.t2.name=Fangehullsnøkkel nivå 2
+
+# en: Tier 3 Dungeon Key
+item.key.t3.name=Fangehullsnøkkel nivå 3
+
+# en: Filled Methane Gas Canister
+item.methane_canister.name=Fylt metangassbeholder
+
+# en: Methane Gas Canister
+item.methane_canister_partial.name=Metangassbeholder
+
+# en: Orion Drive
+item.orion_drive.name=Orion-drift
+
+# en: Pre-Launch Checklist
+item.prelaunch_checklist.name=Sjekkliste før oppskyting
+
+# en: Radioisotope Core
+item.radioisotope_core.name=Radioisotopkjerne
+
+# en: Unrefined Desh
+item.raw_desh.name=Uraffinert desh
+
+# en: Heavy-Duty Plate
+item.reinforced_plate_t2.name=Kraftig plate
+
+# en: Heavy-Duty Plate
+item.reinforced_plate_t3.name=Kraftig plate
+
+# en: Heavy Rocket Fins
+item.rocket_fins_t2.name=Tunge rakettfinner
+
+# en: Cargo Rocket
+item.rocket_t2.cargo_rocket.name=Lasterakett
+
+# en: Tier 2 Rocket
+item.rocket_t2.t2Rocket.name=Rakett nivå 2
+
+# en: Tier 3 Rocket
+item.rocket_t3.t3Rocket.name=Rakett nivå 3
+
+# en: Iron Shard
+item.shard_iron.name=Jernskår
+
+# en: Titanium Shard
+item.shard_titanium.name=Titanskår
+
+# en: Shield Controller
+item.shield_controller.name=Skjoldkontroll
+
+# en: Slimeling Inventory Bag
+item.slimeling_cargo.name=Inventarpose for slimling
+
+# en: Solar Dust
+item.solar_dust.name=Solstøv
+
+# en: Solar Array Panel
+item.solar_module_2.name=Solcelleparkpanel
+
+# en: Strange Seed
+item.strange_seed.name=Merkelig frø
+
+# en: Thermal Padding Boots
+item.thermal_boots.name=Varmeforede støvler
+
+# en: Isothermal Boots
+item.thermal_boots_t2.name=Isotermiske støvler
+
+# en: Thermal Padding Chestpiece
+item.thermal_chestplate.name=Varmeforet brystplate
+
+# en: Isothermal Chestpiece
+item.thermal_chestplate_t2.name=Isotermisk brystplate
+
+# en: Thermal Cloth
+item.thermal_cloth.name=Varmestoff
+
+# en: Isothermal Fabric
+item.thermal_fabric.name=Isotermisk stoff
+
+# en: Thermal Padding Helm
+item.thermal_helm.name=Varmeforet hjelm
+
+# en: Isothermal Helm
+item.thermal_helm_t2.name=Isotermisk hjelm
+
+# en: Thermal Padding Leggings
+item.thermal_leggings.name=Varmeforede benplater
+
+# en: Isothermal Leggings
+item.thermal_leggings_t2.name=Isotermiske benplater
+
+# en: Solar Array Wafer
+item.thin_solar_wafer.name=Solcelleparkskive
+
+# en: Tier 2
+item.tier2.desc=Nivå 2
+
+# en: Tier 3
+item.tier3.desc=Nivå 3
+
+# en: Titanium Axe
+item.titanium_axe.name=Titanøks
+
+# en: Titanium Boots
+item.titanium_boots.name=Titanstøvler
+
+# en: Titanium Chestplate
+item.titanium_chestplate.name=Titanbrystplate
+
+# en: Titanium Helmet
+item.titanium_helmet.name=Titanhjelm
+
+# en: Titanium Hoe
+item.titanium_hoe.name=Titangrev
+
+# en: Titanium Leggings
+item.titanium_leggings.name=Titanbenplater
+
+# en: Titanium Pickaxe
+item.titanium_pickaxe.name=Titanhakke
+
+# en: Titanium Shovel
+item.titanium_shovel.name=Titanspade
+
+# en: Titanium Sword
+item.titanium_sword.name=Titansverd
+
+# en: Volcanic Pickaxe
+item.volcanic_pickaxe.name=Vulkansk hakke
+
+# en: Asteroids
+planet.asteroids=Asteroidene
+
+# en: Mars
+planet.mars=Mars
+
+# en: Astro Miner
+schematic.astro_miner.name=Astrogruvemaskin
+
+# en: Automatic Cargo Rocket
+schematic.cargo_rocket.name=Automatisk lasterakett
+
+# en: Tier 3 Rocket
+schematic.rocket_t3.name=Rakett nivå 3
+
+# en: Dark Decoration Block
+tile.asteroids_block.asteroid_deco.name=Mørk dekorasjonsblokk
+
+# en: Asteroid Rock
+tile.asteroids_block.asteroid_rock_0.name=Asteroidestein
+
+# en: Asteroid Rock
+tile.asteroids_block.asteroid_rock_1.name=Asteroidestein
+
+# en: Asteroid Rock
+tile.asteroids_block.asteroid_rock_2.name=Asteroidestein
+
+# en: Aluminum Ore
+tile.asteroids_block.ore_aluminum_asteroids.name=Aluminiummalm
+
+# en: Ilmenite Ore
+tile.asteroids_block.ore_ilmenite_asteroids.name=Ilmenittmalm
+
+# en: Iron Ore
+tile.asteroids_block.ore_iron_asteroids.name=Jernmalm
+
+# en: Titanium Block
+tile.asteroids_block.titanium_block.name=Titanblokk
+
+# en: Energy Beam Receiver
+tile.beam_receiver.name=Energistrålemottaker
+
+# en: Energy Beam Reflector
+tile.beam_reflector.name=Energistrålereflektor
+
+# en: Cavernous Vines
+tile.cavern_vines.name=Hulelianer
+
+# en: Crashed Probe
+tile.crashed_probe.name=Krasjet sonde
+
+# en: Creeper Egg
+tile.creeper_egg.name=Creeperegg
+
+# en: Dense Ice
+tile.dense_ice.name=Tett is
+
+# en: Geothermal Generator
+tile.geothermal_generator.name=Geotermisk generator
+
+# en: Hydrogen Pipe
+tile.hydrogen_pipe.name=Hydrogenrør
+
+# en: Can target meteors, players, and mobs
+tile.laser_turret.description=Kan sikte på meteorer, spillere og skapninger
+
+# en: Laser Turret
+tile.laser_turret.name=Lasertårn
+
+# en: Copper Ore
+tile.mars.coppermars.name=Kobbermalm
+
+# en: Desh Ore
+tile.mars.deshmars.name=Deshmalm
+
+# en: Iron Ore
+tile.mars.ironmars.name=Jernmalm
+
+# en: Mars Cobblestone
+tile.mars.marscobblestone.name=Marsbrostein
+
+# en: Block of Desh
+tile.mars.marsdeco.name=Deshblokk
+
+# en: Mars Regolith
+tile.mars.marsdirt.name=Marsregolitt
+
+# en: Mars Dungeon Brick
+tile.mars.marsdungeon.name=Marsfangehullmur
+
+# en: Mars Fine Regolith
+tile.mars.marsgrass.name=Fin marsregolitt
+
+# en: Mars Stone
+tile.mars.marsstone.name=Marsstein
+
+# en: Tin Ore
+tile.mars.tinmars.name=Tinnmalm
+
+# en: Terraformer
+tile.mars_machine.0.name=Terraformer
+
+# en: Cryogenic Chamber
+tile.mars_machine.1.name=Kryokammer
+
+# en: Launch Controller
+tile.mars_machine.2.name=Oppskytningskontroll
+
+# en: Gas Liquefier
+tile.mars_machine.4.name=Gassforvæsker
+
+# en: Methane Synthesizer
+tile.mars_machine.5.name=Metansyntetisator
+
+# en: Water Electrolyzer
+tile.mars_machine.6.name=Vannelektrolysør
+
+# en: Mars Dungeon Brick Stairs
+tile.mars_stairs_brick.name=Marsfangehullmurtrapp
+
+# en: Mars Cobblestone Stairs
+tile.mars_stairs_cobblestone.name=Marsbrosteinstrapp
+
+# en: Astro Miner Base
+tile.miner_base.name=Base for astrogruvemaskin
+
+# en: Astro Miner Base
+tile.miner_base_full.name=Base for astrogruvemaskin
+
+# en: Dark Decoration Slab
+tile.slab_gc_half.asteroids_slab.name=Mørk dekorasjonshelle
+
+# en: Mars Dungeon Brick Slab
+tile.slab_gc_half.mars_bricks_slab.name=Marsfangehullmurhelle
+
+# en: Mars Cobblestone Slab
+tile.slab_gc_half.mars_slab.name=Marsbrosteinshelle
+
+# en: Blue Slimeling Egg
+tile.slimeling_egg.blue.name=Blått slimlingegg
+
+# en: Red Slimeling Egg
+tile.slimeling_egg.red.name=Rødt slimlingegg
+
+# en: Yellow Slimeling Egg
+tile.slimeling_egg.yellow.name=Gult slimlingegg
+
+# en: Solar Array Controller
+tile.solar_array_controller.name=Kontroll for solcellepark
+
+# en: Solar Array Module
+tile.solar_array_module.name=Solcelleparkmodul
+
+# en: Vapor Spout
+tile.spout.name=Dampkilde
+
+# en: Sulfuric Acid
+tile.sulphuric_acid.name=Svovelsyre
+
+# en: Short Range Telepad
+tile.telepad_short.name=Teleplate med kort rekkevidde
+
+# en: Tier 2 Treasure Chest
+tile.treasure_t2.name=Skattekiste nivå 2
+
+# en: Tier 3 Treasure Chest
+tile.treasure_t3.name=Skattekiste nivå 3
+
+# en: Venus Dungeon Brick I
+tile.venus.dungeon_brick_venus_1.name=Venusfangehullmur I
+
+# en: Venus Dungeon Brick II
+tile.venus.dungeon_brick_venus_2.name=Venusfangehullmur II
+
+# en: Lead Block
+tile.venus.lead_block.name=Blyblokk
+
+# en: Aluminum Ore
+tile.venus.venus_ore_aluminum.name=Aluminiummalm
+
+# en: Copper Ore
+tile.venus.venus_ore_copper.name=Kobbermalm
+
+# en: Galena Ore
+tile.venus.venus_ore_galena.name=Blyglansmalm
+
+# en: Quartz Ore
+tile.venus.venus_ore_quartz.name=Kvartsmalm
+
+# en: Silicon Ore
+tile.venus.venus_ore_silicon.name=Silisiummalm
+
+# en: Solar Ore
+tile.venus.venus_ore_solar.name=Solmalm
+
+# en: Tin Ore
+tile.venus.venus_ore_tin.name=Tinnmalm
+
+# en: Venus Soft Rock
+tile.venus.venus_rock_0.name=Myk venusstein
+
+# en: Venus Hard Rock
+tile.venus.venus_rock_1.name=Hard venusstein
+
+# en: Venus Volcanic Rock
+tile.venus.venus_rock_2.name=Vulkansk venusstein
+
+# en: Pumice
+tile.venus.venus_rock_3.name=Pimpstein
+
+# en: Scorched Venus Rock
+tile.venus_rock_scorched.name=Svidd venusstein
+
+# en: Walkway
+tile.walkway.walkway.name=Gangvei
+
+# en: Walkway
+tile.walkway.walkway_pipe.name=Gangvei
+
+# en: Walkway
+tile.walkway.walkway_wire.name=Gangvei
+
+# en: Mars Cobblestone Wall
+tile.wall_gc.mars.name=Marsbrosteinsvegg
+
+# en: Mars Dungeon Brick Wall
+tile.wall_gc.mars_bricks.name=Marsfangehullmurvegg
+
+# en: Web String
+tile.web_torch.web_torch_0.name=Spindelvevstråd
+
+# en: Glowstone Torch
+tile.web_torch.web_torch_1.description=Glødesteinsfakkel
+
+# en: Web String
+tile.web_torch.web_torch_1.name=Spindelvevstråd
+
+# en: I can't use this for another %d seconds
+gui.cryogenic.chat.cant_use=Jeg kan ikke bruke denne før om %d sekunder
+
+# en: Whether the launch pad should$be removed on launch
+gui.launch_controller.desc.2=Om utskytningsrampen skal$fjernes ved oppskyting
+
+# en: The Astro Miner's route into its base seems to be blocked!
+gui.message.astro_miner5.fail=Veien til astrogruvemaskinens base ser ut til å være sperret!
+
+# en: The Astro Miner has finished mining the area, and will now stop!
+gui.message.astro_miner6.fail=Astrogruvemaskinen er ferdig med området og stopper nå!
+
+# en: Address of another Telepad.$Entities will be sent there.
+gui.telepad.desc.1=Adressen til en annen teleplate.$Entiteter sendes dit.
+
+# en: Shield Controller protects armor from ALL forms of damage - including atmospheric corrosion!
+item.shield_controller.description=Skjoldkontrollen beskytter rustning mot ALLE former for skade – også atmosfærisk korrosjon!
+
+# en: Mines a 3x3 area depending on which direction you are facing
+item.volcanic_pickaxe.description=Graver et område på 3x3 etter hvilken vei du ser
+
+# en: Transforms water into hydrogen (useful for the Methane Synthesizer) and oxygen.
+tile.electrolyzer.description=Gjør vann om til hydrogen (nyttig til metansyntetisatoren) og oksygen.
+
+# en: The Astro Miner is low on energy and cannot get back to base!
+gui.message.astro_miner4.fail=Astrogruvemaskinen har lite energi igjen og kommer seg ikke tilbake til basen!
+
+# en: There's nothing for an Astro Miner to mine on a space station!
+gui.message.astro_miner7.fail=Det er ingenting for en astrogruvemaskin å grave på en romstasjon!
+
+# en: A second Astro Miner was detected at the same base, the first will now freeze.
+gui.message.astro_miner8.fail=En ekstra astrogruvemaskin ble oppdaget på samme base, den første stopper nå.
+
+# en: I'll need some string if I want to throw that Grapple hook!
+gui.message.grapple.fail=Jeg trenger litt snor hvis jeg skal kaste den entrehaken!
+
+# en: Beam Receivers are connected to energy machine input and output, to transfer energy using beams.
+tile.beam_receiver.description=Strålemottakere kobles til inntak og uttak på energimaskiner for å overføre energi med stråler.
+
+# en: Beam Reflectors are used to redirect energy beams from source to destination. Can be right-clicked to cycle through targets.
+tile.beam_reflector.description=Strålereflektorer sender energistråler videre fra kilden til målet. Høyreklikk for å bla gjennom målene.
+
+# en: Cavernous Vines are dangerous to living creatures, entangling them and dragging them upwards.
+tile.cavern_vines.description=Hulelianer er farlige for levende skapninger: De vikler seg rundt dem og drar dem oppover.
+
+# en: Creeper Eggs will spawn in Mars dungeons, spawning a sneaky predator upon exploding.
+tile.creeper_egg.description=Creeperegg finnes i fangehull på Mars og slipper løs et lurt rovdyr når de eksploderer.
+
+# en: Cryogenic Chambers will allow a player to sleep during the day, healing a small amount of health, but has a cooldown.
+tile.cryo_chamber.description=I kryokamre kan du sove om dagen og få tilbake litt helse, men de har en ventetid.
+
+# en: Liquefies gases, either from the atmosphere or from canisters. Liquefied methane makes a good rocket fuel!
+tile.gas_liquefier.description=Gjør gasser flytende, enten fra atmosfæren eller fra beholdere. Flytende metan er et godt rakettdrivstoff!
+
+# en: When placed on a valid sulfur vapor spout, generates energy at an oscillating rate
+tile.geothermal_generator.description=Lager energi med svingende styrke når den står på en gyldig svoveldampkilde
+
+# en: Hydrogen Pipe will transfer hydrogen from one machine's internal gas tank to another.
+tile.hydrogen_pipe.description=Hydrogenrøret fører hydrogen fra gasstanken i én maskin til en annen.
+
+# en: Launch Controllers are used to customize launch behavior, including launch criteria and destination launch pad for auto launches.
+tile.launch_controller.description=Med oppskytningskontroller bestemmer du når raketten skytes opp, og hvilken utskytningsrampe som er målet ved automatisk oppskytning.
+
+# en: With a source of hydrogen and a source of carbon, this manufactures Methane for further processing in a Gas Liquefier.
+tile.methane_synthesizer.description=Lager metan av en hydrogenkilde og en karbonkilde, klar til videre behandling i en gassforvæsker.
+
+# en: The Astro Miner Base is the docking point for an Astro Miner.  It's big ... try making a 2 x 2 x 2 cube with these.
+tile.miner_base.description=Basen er dokkingpunktet for en astrogruvemaskin. Den er stor ... prøv å bygge en kube på 2 x 2 x 2 av disse.
+
+# en: Slimeling Eggs, once cracked with a player's bare hands, will soon hatch into a pet.
+tile.slimeling_egg.description=Slimlingegg som knekkes med bare hendene, klekkes snart til et kjæledyr.
+
+# en: Connect Solar Array Modules to this block to provide power. Most effective on space stations.
+tile.solar_array_controller.description=Koble solcelleparkmoduler til denne blokken for å få strøm. Mest effektivt på romstasjoner.
+
+# en: Connect several of these blocks to a Solar Array Controller to provide power. Most effective on space stations.
+tile.solar_array_module.description=Koble flere av disse blokkene til en kontroll for solcellepark for å få strøm. Mest effektivt på romstasjoner.
+
+# en: Short Range Telepads are used to transfer players and other living creatures short distances (250 Blocks) when linked to other telepads.
+tile.telepad_short.description=Teleplater med kort rekkevidde flytter spillere og andre levende skapninger over korte avstander (250 blokker) når de er koblet til andre teleplater.
+
+# en: Terraformers are used to add some greenery to distant planets, adding grass, trees and water when given the correct materials.
+tile.terraformer.description=Terraformere gjør fjerne planeter litt grønnere med gress, trær og vann når de får de riktige materialene.
+
+# en: Tier 2 Treasure Chests will generate in Mars Dungeons. They are unlockable after defeating the final boss.
+tile.treasure_t2.description=Skattekister nivå 2 finnes i fangehull på Mars. De kan låses opp når du har beseiret den siste bossen.
+
+# en: Tier 3 Treasure Chests will generate in Venus Dungeons. They are unlockable after defeating the final boss.
+tile.treasure_t3.description=Skattekister nivå 3 finnes i fangehull på Venus. De kan låses opp når du har beseiret den siste bossen.
+
+# en: Walkways are used for decorative purposes, used for connecting blocks while maintaining a space theme.
+tile.walkway.walkway.description=Gangveier er til pynt og kobler sammen blokker i romstil.
+
+# en: Fluid Pipe Walkways are used for running pipes underneath a fully walkable surface.
+tile.walkway.walkway_pipe.description=Gangveier med væskerør fører rør under en flate du kan gå på.
+
+# en: Aluminum Wire Walkways are used for running wire underneath a fully walkable surface.
+tile.walkway.walkway_wire.description=Gangveier med aluminiumsledning fører ledninger under en flate du kan gå på.

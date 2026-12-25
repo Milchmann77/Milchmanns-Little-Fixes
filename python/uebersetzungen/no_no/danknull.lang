@@ -1,0 +1,193 @@
+# danknull (DankNull-1.12.2-1.7.101.jar)
+
+# en: Alt+Click to set as selected item
+dn.alt_click_set.desc=Alt+klikk for å velge gjenstanden
+
+# en: Variant
+dn.chisel_varient.desc=Variant
+
+# en: Count
+dn.count.desc=Antall
+
+# en: Ctrl+Click to change extraction mode
+dn.ctrl_click_change.desc=Ctrl+klikk for å endre uttaksmodus
+
+# en: Disabled
+dn.disabled.desc=Slått av
+
+# en: Do
+dn.do.desc=Skal
+
+# en: Docked
+dn.docked.desc=Dokket
+
+# en: empty hand to open GUI
+dn.empty_hand_open.desc=tom hånd for å åpne vinduet
+
+# en: Enabled
+dn.enabled.desc=På
+
+# en: Extract
+dn.extract.desc=Ta ut
+
+# en: extract all
+dn.extract_all.desc=ta ut alt
+
+# en: extract all but
+dn.extract_all_but.desc=ta ut alt unntatt
+
+# en: Extraction Mode
+dn.extract_mode.desc=Uttaksmodus
+
+# en: from this slot
+dn.from_slot.desc=fra denne plassen
+
+# en: Infinite
+dn.infinite.desc=Uendelig
+
+# en: items per slot
+dn.items_per_slot.desc=gjenstander per plass
+
+# en: Lock
+dn.lock.desc=Lås
+
+# en: No open keybind set
+dn.no_open_keybind.desc=Ingen tast er satt til å åpne
+
+# en: not extract
+dn.not_extract.desc=ikke ta ut
+
+# en: Item not OreDicted
+dn.not_oredicted.desc=Gjenstanden står ikke i malmordboken
+
+# en: not place
+dn.not_place.desc=ikke plassere
+
+# en: Number of slots
+dn.number_of_slots.desc=Antall plasser
+
+# en: O+Click to toggle OreDict mode
+dn.o_click_toggle.desc=O+klikk for å slå malmordbokmodus av/på
+
+# en: Open with
+dn.open_with.desc=Åpnes med
+
+# en: Ore Dictionary
+dn.ore_dictionary.desc=Malmordbok
+
+# en: P+Click to toggle Placement mode
+dn.p_click_toggle.desc=P+klikk for å endre plasseringsmodus
+
+# en: Place
+dn.place.desc=Plasser
+
+# en: place all
+dn.place_all.desc=plasser alt
+
+# en: place all but
+dn.place_all_but.desc=plasser alt unntatt
+
+# en: Placement Mode
+dn.placement_mode.desc=Plasseringsmodus
+
+# en: Right-click with
+dn.right_click_with.desc=Høyreklikk med
+
+# en: Selected
+dn.selected.desc=Valgt
+
+# en: Selected Item
+dn.selected_item.desc=Valgt gjenstand
+
+# en: Unlock
+dn.unlock.desc=Lås opp
+
+# en: Will
+dn.will.desc=Vil
+
+# en: /dank/null/
+item.dank_null_0.name=/dank/null/
+
+# en: /dank/null/MK II
+item.dank_null_1.name=/dank/null/MK II
+
+# en: /dank/null/MK III
+item.dank_null_2.name=/dank/null/MK III
+
+# en: /dank/null/MK IV
+item.dank_null_3.name=/dank/null/MK IV
+
+# en: /dank/null/MK V
+item.dank_null_4.name=/dank/null/MK V
+
+# en: /dank/null/MK VI
+item.dank_null_5.name=/dank/null/MK VI
+
+# en: /dank/null/Creative
+item.dank_null_6.name=/dank/null/Kreativ
+
+# en: RedStone /dank/null Panel
+item.dank_null_panel.name=/dank/null-panel av redstone
+
+# en: RedStone /dank/null Panel
+item.dank_null_panel_0.name=/dank/null-panel av redstone
+
+# en: Lapis /dank/null Panel
+item.dank_null_panel_1.name=/dank/null-panel av lasurstein
+
+# en: Iron /dank/null Panel
+item.dank_null_panel_2.name=/dank/null-panel av jern
+
+# en: Gold /dank/null Panel
+item.dank_null_panel_3.name=/dank/null-panel av gull
+
+# en: Diamond /dank/null Panel
+item.dank_null_panel_4.name=/dank/null-panel av diamant
+
+# en: Emerald /dank/null Panel
+item.dank_null_panel_5.name=/dank/null-panel av smaragd
+
+# en: /dank/null
+itemGroup.danknull=/dank/null
+
+# en: /dank/null
+key.categories.danknull=/dank/null
+
+# en: Cycle to next item in /dank/null
+key.next_item.desc=Bla til neste gjenstand i /dank/null
+
+# en: Open nearest /dank/null
+key.open_danknull.desc=Åpne nærmeste /dank/null
+
+# en: Cycle to previous item in /dank/null
+key.previous_item.desc=Bla til forrige gjenstand i /dank/null
+
+# en: Toggle HUD visibility
+key.togglehud.desc=Vis/skjul HUD-en
+
+# en: /dank/null Docking Station
+tile.danknull_dock.name=Dokkingstasjon for /dank/null
+
+# en: The /dank/null is a spiritual successor and upgraded version of the OpenBlocks /dev/null/.
+jei.danknull.desc=/dank/null er en åndelig etterfølger og oppgradert utgave av /dev/null/ fra OpenBlocks.
+
+# en: \nThe §4§lRedstone§r /dank/null (MK I) is the lowest tier with 9 slots and up to 2 stacks in each slot.
+jei.danknull.desc0=\nDen §4§lredstone§r-baserte /dank/null (MK I) er laveste nivå med 9 plasser og opptil 2 stabler per plass.
+
+# en: \nThe §9§lLapis§r /dank/null (MK II) is the 2nd tier with 18 slots and up to 4 stacks in each slot.
+jei.danknull.desc1=\nDen §9§llasurstein§r-baserte /dank/null (MK II) er nivå 2 med 18 plasser og opptil 4 stabler per plass.
+
+# en: \nThe §8§lIron§r /dank/null (MK III) is the 3rd tier with 27 slots and up to 8 stacks in each slot.
+jei.danknull.desc2=\nDen §8§ljern§r-baserte /dank/null (MK III) er nivå 3 med 27 plasser og opptil 8 stabler per plass.
+
+# en: \nThe §6§lGold§r /dank/null (MK IV) is the 4th tier with 36 slots and up to 16 stacks in each slot.
+jei.danknull.desc3=\nDen §6§lgull§r-baserte /dank/null (MK IV) er nivå 4 med 36 plasser og opptil 16 stabler per plass.
+
+# en: \nThe §b§lDiamond§r /dank/null (MK IV) is the 5th tier with 45 slots and up to 32 stacks in each slot.
+jei.danknull.desc4=\nDen §b§ldiamant§r-baserte /dank/null (MK IV) er nivå 5 med 45 plasser og opptil 32 stabler per plass.
+
+# en: The §2§lEmerald§r /dank/null (MK VI) is the top tier with 54 slots and up to 2.14 billion of an item per slot.
+jei.danknull.desc5=Den §2§lsmaragd§r-baserte /dank/null (MK VI) er øverste nivå med 54 plasser og opptil 2,14 milliarder gjenstander per plass.
+
+# en: -Right-click with /dank/null in-hand to place /dank/null in docking station\n-Items can only be extracted from the /dank/null, not inserted-from bottom.\n-Speed is determined by block that is pulling from the dock.
+jei.danknull_dock.desc=-Høyreklikk med /dank/null i hånden for å sette /dank/null i dokkingstasjonen\n-Gjenstander kan bare tas ut av /dank/null, ikke legges inn - fra undersiden.\n-Farten bestemmes av blokken som trekker fra dokkingstasjonen.

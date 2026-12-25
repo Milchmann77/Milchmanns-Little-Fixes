@@ -179,3 +179,15 @@ reauth.status.unknown=Online: §l§7?
 
 # en: Online: §l§a✔
 reauth.status.valid=Online: §l§a✔
+
+# en: No Minecraft Account found\nPlease verify you used the correct Account\n\nInformation for Xbox Game Pass users:\nSetup your Account on the official Launcher
+reauth.error.minecraft=Kein Minecraft-Konto gefunden\nBitte prüfe, ob du das richtige Konto benutzt hast\n\nHinweis für den Xbox Game Pass:\nRichte dein Konto im offiziellen Launcher ein
+
+# en: Unable to reach authentication servers\nCheck your connection and try again
+reauth.error.network=Die Anmeldeserver sind nicht erreichbar\nPrüfe deine Verbindung und versuche es noch einmal
+
+# en: No Xbox Account found\nPlease verify you used the correct Account
+reauth.error.xbox=Kein Xbox-Konto gefunden\nBitte prüfe, ob du das richtige Konto benutzt hast
+
+# en: WARNING: Anyone with access to your config file may be able to extract and decrypt the stored profile.
+reauth.gui.button.save.tooltip=WARNUNG: Wer Zugriff auf deine Konfigurationsdatei hat, kann das gespeicherte Profil vielleicht auslesen und entschlüsseln.

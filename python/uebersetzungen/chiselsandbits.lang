@@ -80,3 +80,21 @@ mod.chiselsandbits.other.roll_x=X im Uhrzeigersinn drehen
 
 # en: Rotate Z Clockwise
 mod.chiselsandbits.other.roll_z=Z im Uhrzeigersinn drehen
+
+# en: Prevents Subdividing of dynamically rendered chunks into single blocks. This increases performance for most common cases ( chunks with a handful of complicated blocks ), but decreases performance for the worst cases ( chunks full of super complicated designs ).
+mod.chiselsandbits.config.dynamicRenderFullChunksOnly.tooltip=Verhindert, dass dynamisch dargestellte Chunks in einzelne Blöcke zerlegt werden. Das läuft in den meisten Fällen schneller ( Chunks mit einer Handvoll aufwendiger Blöcke ), in den schlimmsten Fällen aber langsamer ( Chunks voller extrem aufwendiger Entwürfe ).
+
+# en: Requires there to be an empty slot in a bag or in the player's inventory before allowing them to use the chisel.
+mod.chiselsandbits.config.requireBagSpace.tooltip=Der Meißel lässt sich nur benutzen, wenn in einem Beutel oder im Inventar des Spielers ein Platz frei ist.
+
+# en: Use Get Light Value to get light value of blocks.
+mod.chiselsandbits.config.useGetLightValue=Die Helligkeit von Blöcken mit getLightValue ermitteln.
+
+# en: Voids any bits that couldn't be fit into a bag or your inventory. Improves server performance. The undo action could have issues as some bits are voided.
+mod.chiselsandbits.config.voidExcessBits.tooltip=Vernichtet Bits, die in keinen Beutel und nicht ins Inventar passen. Entlastet den Server. Beim Rückgängigmachen kann es Probleme geben, weil Bits fehlen.
+
+# en: You need empty slots in your inventory or a bag before you can use this item!
+mod.chiselsandbits.result.require_bag=Für diesen Gegenstand brauchst du freie Plätze im Inventar oder einen Beutel!
+
+# en: Your inventory has filled up, any excess bits have been voided!
+mod.chiselsandbits.result.void_excess=Dein Inventar ist voll, überzählige Bits wurden vernichtet!

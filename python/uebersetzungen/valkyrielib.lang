@@ -197,3 +197,15 @@ valkyrielib.requirements=Voraussetzungen
 
 # en: Strings
 valkyrielib.strings=Texte
+
+# en: Search "@ValkyrieLib Digital Guide" in JEI for the in game guide
+info.valkyrielib.useguide=Suche in JEI nach „@ValkyrieLib Digital Guide“, um die Anleitung im Spiel zu finden
+
+# en: Enable generation of documentation files for information about configs?
+valkyrielib.documentation.enabled=Textdateien mit Beschreibungen der Einstellungen erzeugen?
+
+# en: Editing this field will only result in the regeneration of the documentation text files.
+valkyrielib.documentation.version.noedit=Änderst du dieses Feld, werden nur die Beschreibungsdateien neu erzeugt.
+
+# en: The documentation is only regenerated when a new version of the mod is out
+valkyrielib.documentation.version.regen=Die Beschreibungen werden nur neu erzeugt, wenn es eine neue Version des Mods gibt

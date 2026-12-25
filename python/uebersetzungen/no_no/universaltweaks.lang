@@ -1,0 +1,496 @@
+# universaltweaks (UniversalTweaks-1.12.2-1.16.0.1.jar)
+
+# en: Cheats: OFF
+btn.universaltweaks.cheats.disabled=Juks: AV
+
+# en: Cheats: ON
+btn.universaltweaks.cheats.enabled=Juks: PÅ
+
+# en: Allow Flight
+btn.universaltweaks.lanserverproperties.allow_flight=Tillat flyging
+
+# en: Allow PVP
+btn.universaltweaks.lanserverproperties.allow_pvp=Tillat PVP
+
+# en: Max Players
+btn.universaltweaks.lanserverproperties.max_players=Maks. antall spillere
+
+# en: Online Mode
+btn.universaltweaks.lanserverproperties.online_mode=Online-modus
+
+# en: Disabling this will allow unauthenticated connections
+btn.universaltweaks.lanserverproperties.online_mode_desc=Når dette er av, kan også uautentiserte spillere koble til
+
+# en: Listening Port
+btn.universaltweaks.lanserverproperties.port=Port
+
+# en: Spawn Animals
+btn.universaltweaks.lanserverproperties.spawn_animals=Dyr dukker opp
+
+# en: Spawn NPCs
+btn.universaltweaks.lanserverproperties.spawn_npcs=NPC-er dukker opp
+
+# en: Block Overlay
+cfg.universaltweaks.bugfixes.blocks.blockoverlay=Blokkoverlegg
+
+# en: Entity Desync
+cfg.universaltweaks.bugfixes.entities.desync=Avvik i entiteters posisjon
+
+# en: Entity Lists
+cfg.universaltweaks.bugfixes.entities.entitylists=Entitetslister
+
+# en: Blocks
+cfg.universaltweaks.config.blocks=Blokker
+
+# en: Debug
+cfg.universaltweaks.config.debug=Feilsøking
+
+# en: Entities
+cfg.universaltweaks.config.entities=Entiteter
+
+# en: Items
+cfg.universaltweaks.config.items=Gjenstander
+
+# en: Master Switches
+cfg.universaltweaks.config.masterswitches=Hovedbrytere
+
+# en: Misc
+cfg.universaltweaks.config.misc=Diverse
+
+# en: Performance
+cfg.universaltweaks.config.performance=Ytelse
+
+# en: World
+cfg.universaltweaks.config.world=Verden
+
+# en: Mod Integration
+cfg.universaltweaks.modintegration=Støtte for mods
+
+# en: AbyssalCraft
+cfg.universaltweaks.modintegration.abyssalcraft=AbyssalCraft
+
+# en: Actually Additions
+cfg.universaltweaks.modintegration.actuallyadditions=Actually Additions
+
+# en: Agricraft
+cfg.universaltweaks.modintegration.agricraft=Agricraft
+
+# en: Advent of Ascension
+cfg.universaltweaks.modintegration.aoa=Advent of Ascension
+
+# en: Arcane Archives
+cfg.universaltweaks.modintegration.arcanearchives=Arcane Archives
+
+# en: Astral Sorcery
+cfg.universaltweaks.modintegration.astralsorcery=Astral Sorcery
+
+# en: Backpacks
+cfg.universaltweaks.modintegration.backpack=Backpacks
+
+# en: Bewitchment
+cfg.universaltweaks.modintegration.bewitchment=Bewitchment
+
+# en: BiblioCraft
+cfg.universaltweaks.modintegration.bibliocraft=BiblioCraft
+
+# en: Blood Magic
+cfg.universaltweaks.modintegration.bm=Blood Magic
+
+# en: Biomes O' Plenty
+cfg.universaltweaks.modintegration.bop=Biomes O' Plenty
+
+# en: Botania
+cfg.universaltweaks.modintegration.botania=Botania
+
+# en: Better with Mods
+cfg.universaltweaks.modintegration.bwm=Better with Mods
+
+# en: CB Multipart/Forge Multipart CBE
+cfg.universaltweaks.modintegration.cbmultipart=CB Multipart/Forge Multipart CBE
+
+# en: CodeChicken Lib
+cfg.universaltweaks.modintegration.ccl=CodeChicken Lib
+
+# en: Chisel
+cfg.universaltweaks.modintegration.chisel=Chisel
+
+# en: CoFH Core
+cfg.universaltweaks.modintegration.cofhcore=CoFH Core
+
+# en: CoFH World
+cfg.universaltweaks.modintegration.cofhworld=CoFH World
+
+# en: Collective
+cfg.universaltweaks.modintegration.collective=Collective
+
+# en: Compact Machines
+cfg.universaltweaks.modintegration.compactmachines=Compact Machines
+
+# en: Cooking For Blockheads
+cfg.universaltweaks.modintegration.cookingforblockheads=Cooking For Blockheads
+
+# en: Corpse
+cfg.universaltweaks.modintegration.corpse=Corpse
+
+# en: Chocolate Quest Repoured
+cfg.universaltweaks.modintegration.cqrepoured=Chocolate Quest Repoured
+
+# en: Effortless Building
+cfg.universaltweaks.modintegration.effortlessbuilding=Effortless Building
+
+# en: Electroblob's Wizardry
+cfg.universaltweaks.modintegration.electroblobswizardry=Electroblob's Wizardry
+
+# en: Elementary Staffs
+cfg.universaltweaks.modintegration.elementarystaffs=Elementary Staffs
+
+# en: Elenai Dodge 2
+cfg.universaltweaks.modintegration.elenaidodge2=Elenai Dodge 2
+
+# en: Ender IO
+cfg.universaltweaks.modintegration.enderio=Ender IO
+
+# en: Ender Storage
+cfg.universaltweaks.modintegration.enderstorage=Ender Storage
+
+# en: The Erebus
+cfg.universaltweaks.modintegration.erebus=The Erebus
+
+# en: Epic Siege Mod
+cfg.universaltweaks.modintegration.esm=Epic Siege Mod
+
+# en: EvilCraft
+cfg.universaltweaks.modintegration.evilcraft=EvilCraft
+
+# en: Extra Utilities 2
+cfg.universaltweaks.modintegration.extrautilities=Extra Utilities 2
+
+# en: Forestry
+cfg.universaltweaks.modintegration.forestry=Forestry
+
+# en: FPS Reducer
+cfg.universaltweaks.modintegration.fpsreducer=FPS Reducer
+
+# en: Gaia Dimension
+cfg.universaltweaks.modintegration.gaia_dimension=Gaia Dimension
+
+# en: In Control!
+cfg.universaltweaks.modintegration.incontrol=In Control!
+
+# en: IndustrialCraft 2
+cfg.universaltweaks.modintegration.industrialcraft=IndustrialCraft 2
+
+# en: Industrial Foregoing
+cfg.universaltweaks.modintegration.industrialforegoing=Industrial Foregoing
+
+# en: Infernal Mobs
+cfg.universaltweaks.modintegration.infernalmobs=Infernal Mobs
+
+# en: Iron Backpacks
+cfg.universaltweaks.modintegration.ironbackpacks=Iron Backpacks
+
+# en: Iron Chests
+cfg.universaltweaks.modintegration.ironchests=Iron Chests
+
+# en: Item Stages
+cfg.universaltweaks.modintegration.itemstages=Item Stages
+
+# en: Jurassic Reborn
+cfg.universaltweaks.modintegration.jurassicreborn=Jurassic Reborn
+
+# en: Mekanism
+cfg.universaltweaks.modintegration.mekanism=Mekanism
+
+# en: Moar Tinkers
+cfg.universaltweaks.modintegration.moartinkers=Moar Tinkers
+
+# en: Mob Stages
+cfg.universaltweaks.modintegration.mobstages=Mob Stages
+
+# en: Modular Magic
+cfg.universaltweaks.modintegration.modularmagic=Modular Magic
+
+# en: Modular Routers
+cfg.universaltweaks.modintegration.modularrouters=Modular Routers
+
+# en: MrTJPCore
+cfg.universaltweaks.modintegration.mrtjpcore=MrTJPCore
+
+# en: Nether Chest
+cfg.universaltweaks.modintegration.netherchest=Nether Chest
+
+# en: Netherrocks
+cfg.universaltweaks.modintegration.netherrocks=Netherrocks
+
+# en: NuclearCraft
+cfg.universaltweaks.modintegration.nuclearcraft=NuclearCraft
+
+# en: OpenBlocks
+cfg.universaltweaks.modintegration.openblocks=OpenBlocks
+
+# en: ProjectRed
+cfg.universaltweaks.modintegration.projectred=ProjectRed
+
+# en: Proper Pumpkin Mod
+cfg.universaltweaks.modintegration.proper_pumpkin=Proper Pumpkin Mod
+
+# en: Quark
+cfg.universaltweaks.modintegration.quark=Quark
+
+# en: Railcraft
+cfg.universaltweaks.modintegration.railcraft=Railcraft
+
+# en: Random Things
+cfg.universaltweaks.modintegration.randomthings=Random Things
+
+# en: Requious Frakto
+cfg.universaltweaks.modintegration.requiousfrakto=Requious Frakto
+
+# en: RFTools Dimensions
+cfg.universaltweaks.modintegration.rftoolsdimensions=RFTools Dimensions
+
+# en: Roost
+cfg.universaltweaks.modintegration.roost=Roost
+
+# en: Storage Drawers
+cfg.universaltweaks.modintegration.sd=Storage Drawers
+
+# en: Simple Difficulty
+cfg.universaltweaks.modintegration.simpledifficulty=Simple Difficulty
+
+# en: Simply Jetpacks
+cfg.universaltweaks.modintegration.simplyjetpacks=Simply Jetpacks
+
+# en: Spice Of Life
+cfg.universaltweaks.modintegration.spiceoflife=Spice Of Life
+
+# en: SteamWorld
+cfg.universaltweaks.modintegration.steamworld=SteamWorld
+
+# en: Tardis Mod
+cfg.universaltweaks.modintegration.tardis=Tardis Mod
+
+# en: Thaumcraft
+cfg.universaltweaks.modintegration.tc=Thaumcraft
+
+# en: Thaumcraft: Entities
+cfg.universaltweaks.modintegration.tc.entities=Thaumcraft: Entiteter
+
+# en: Thaumcraft: Foci
+cfg.universaltweaks.modintegration.tc.foci=Thaumcraft: foki
+
+# en: Focus Effects
+cfg.universaltweaks.modintegration.tc.foci.focuseffects=Fokuseffekter
+
+# en: Focus Mediums
+cfg.universaltweaks.modintegration.tc.foci.focusmediums=Fokusmedier
+
+# en: Tinkers' Construct
+cfg.universaltweaks.modintegration.tcon=Tinkers' Construct
+
+# en: Tool Customization
+cfg.universaltweaks.modintegration.tcon.toolcustomization=Verktøytilpasning
+
+# en: Thermal Expansion
+cfg.universaltweaks.modintegration.te=Thermal Expansion
+
+# en: MmmMmmMmmMmm
+cfg.universaltweaks.modintegration.test_dummy=MmmMmmMmmMmm
+
+# en: The Farlanders
+cfg.universaltweaks.modintegration.thefarlanders=The Farlanders
+
+# en: Tiny Progressions
+cfg.universaltweaks.modintegration.tinyprogressions=Tiny Progressions
+
+# en: Tech Reborn
+cfg.universaltweaks.modintegration.tr=Tech Reborn
+
+# en: Woot
+cfg.universaltweaks.modintegration.woot=Woot
+
+# en: Anvil
+cfg.universaltweaks.tweaks.blocks.anvil=Ambolt
+
+# en: Better Placement
+cfg.universaltweaks.tweaks.blocks.betterplacement=Bedre plassering
+
+# en: Block Dispenser
+cfg.universaltweaks.tweaks.blocks.blockdispenser=Blokkdispenser
+
+# en: Breakable Bedrock
+cfg.universaltweaks.tweaks.blocks.breakablebedrock=Knuselig grunnfjell
+
+# en: End Crystal Placement
+cfg.universaltweaks.tweaks.blocks.endcrystalplacement=Plassering av End-krystaller
+
+# en: Finite Water
+cfg.universaltweaks.tweaks.blocks.finitewater=Endelig vann
+
+# en: Mining Glitch
+cfg.universaltweaks.tweaks.blocks.miningglitch=Gravefeil
+
+# en: Overhaul Beacon
+cfg.universaltweaks.tweaks.blocks.overhaulbeacon=Fornyet varde
+
+# en: Piston
+cfg.universaltweaks.tweaks.blocks.piston=Stempel
+
+# en: Sapling Behavior
+cfg.universaltweaks.tweaks.blocks.sapling=Spirers oppførsel
+
+# en: Attributes
+cfg.universaltweaks.tweaks.entities.attributes=Attributter
+
+# en: Better Burning
+cfg.universaltweaks.tweaks.entities.betterburning=Bedre brann
+
+# en: Chicken Shedding
+cfg.universaltweaks.tweaks.entities.chickenshedding=Høner mister fjær
+
+# en: Cobweb Slowness
+cfg.universaltweaks.tweaks.entities.cobwebslowness=Sakte i spindelvev
+
+# en: Creeper Confetti
+cfg.universaltweaks.tweaks.entities.creeperconfetti=Creeper-konfetti
+
+# en: Damage Velocity
+cfg.universaltweaks.tweaks.entities.damagevelocity=Fart ved skade
+
+# en: Easy Breeding
+cfg.universaltweaks.tweaks.entities.easybreeding=Enkel avl
+
+# en: No Golems
+cfg.universaltweaks.tweaks.entities.nogolems=Ingen golemer
+
+# en: Player Speed
+cfg.universaltweaks.tweaks.entities.playerspeed=Spillerhastighet
+
+# en: Rally Health
+cfg.universaltweaks.tweaks.entities.rallyhealth=Gjenvinnbar helse
+
+# en: Sleeping
+cfg.universaltweaks.tweaks.entities.sleeping=Søvn
+
+# en: Spawn Caps
+cfg.universaltweaks.tweaks.entities.spawncaps=Grenser for skapninger
+
+# en: Undead Horses
+cfg.universaltweaks.tweaks.entities.undeadhorses=Udøde hester
+
+# en: Void Teleport
+cfg.universaltweaks.tweaks.entities.voidteleport=Teleportering i tomrommet
+
+# en: Water Fall Damage
+cfg.universaltweaks.tweaks.entities.waterfalldamage=Fallskade i vann
+
+# en: Attack Cooldown
+cfg.universaltweaks.tweaks.items.attackcooldown=Ventetid mellom angrep
+
+# en: Infinity
+cfg.universaltweaks.tweaks.items.infinity=Uendelighet
+
+# en: Item Entities
+cfg.universaltweaks.tweaks.items.itementities=Gjenstander på bakken
+
+# en: Mending
+cfg.universaltweaks.tweaks.items.mending=Reparasjon
+
+# en: Shield Parry
+cfg.universaltweaks.tweaks.items.parry=Parering med skjold
+
+# en: Advancements
+cfg.universaltweaks.tweaks.misc.advancements=Fremskritt
+
+# en: Advancement Screenshot
+cfg.universaltweaks.tweaks.misc.advancementscreenshot=Skjermbilde ved fremskritt
+
+# en: Armor Curve
+cfg.universaltweaks.tweaks.misc.armorcurve=Rustningskurve
+
+# en: Chat
+cfg.universaltweaks.tweaks.misc.chat=Nettprat
+
+# en: Game Window
+cfg.universaltweaks.tweaks.misc.gamewindow=Spillvindu
+
+# en: Incurable Potions
+cfg.universaltweaks.tweaks.misc.incurablepotions=Uhelbredelige eliksirer
+
+# en: Lightning
+cfg.universaltweaks.tweaks.misc.lightning=Lyn
+
+# en: Load Sounds
+cfg.universaltweaks.tweaks.misc.loadsounds=Lyder ved lasting
+
+# en: Pickup Notification
+cfg.universaltweaks.tweaks.misc.pickupnotification=Varsel når du plukker opp
+
+# en: Smooth Scrolling
+cfg.universaltweaks.tweaks.misc.smoothscrolling=Myk rulling
+
+# en: Broadcast Sounds
+cfg.universaltweaks.tweaks.misc.sound.broadcast=Lyder for alle
+
+# en: Swing Through Grass
+cfg.universaltweaks.tweaks.misc.stg=Slå gjennom gress
+
+# en: Connection Timeouts
+cfg.universaltweaks.tweaks.misc.timeouts=Tidsavbrudd for tilkoblinger
+
+# en: Toast Control
+cfg.universaltweaks.tweaks.misc.toastcontrol=Varselkontroll
+
+# en: Entity Radius Check
+cfg.universaltweaks.tweaks.performance.entityradiuscheck=Radiussjekk for entiteter
+
+# en: Cave Generation
+cfg.universaltweaks.tweaks.world.cavegen=Hulegenerering
+
+# en: Chunk Gen Limit
+cfg.universaltweaks.tweaks.world.chunkgenlimit=Grense for generering av verdensbiter
+
+# en: Dimension Unload
+cfg.universaltweaks.tweaks.world.dimensionunload=Utlasting av dimensjoner
+
+# en: Void Fog
+cfg.universaltweaks.tweaks.world.voidfog=Tomromståke
+
+# en: Rebound
+enchantment.parry=Tilbakeslag
+
+# en: End Crystal
+entity.EnderCrystal.name=End-krystall
+
+# en: Clear Toasts
+keybind.universaltweaks.clear_toasts=Fjern varsler
+
+# en: Dismount
+keybind.universaltweaks.dismount=Stig av
+
+# en: Toggle Narrator
+keybind.universaltweaks.narrator=Slå forteller av/på
+
+# en: Cheats are now §cdisabled
+msg.universaltweaks.cheats.disabled=Juks er nå §cslått av
+
+# en: Cheats are now §aenabled
+msg.universaltweaks.cheats.enabled=Juks er nå §aslått på
+
+# en: This message has been repeated %s times
+msg.universaltweaks.compactmessages.count=Denne meldingen er gjentatt %s ganger
+
+# en: Universal Tweaks has replaced and improved upon functionalities from other mods.
+msg.universaltweaks.obsoletemods.warning1=Universal Tweaks har erstattet og forbedret funksjoner fra andre mods.
+
+# en: Therefore, the following mods are now incompatible with Universal Tweaks:
+msg.universaltweaks.obsoletemods.warning2=Derfor passer disse modene ikke lenger sammen med Universal Tweaks:
+
+# en: Consider removing them from your game or disabling the respective features.
+msg.universaltweaks.obsoletemods.warning3=Vurder å fjerne dem fra spillet eller å slå av de tilsvarende funksjonene.
+
+# en: Spawn point set
+msg.universaltweaks.sleep.spawnpoint=Startstedet er satt
+
+# en: Experience
+msg.universaltweaks.tweaks.pickupnotification.xp=Erfaring

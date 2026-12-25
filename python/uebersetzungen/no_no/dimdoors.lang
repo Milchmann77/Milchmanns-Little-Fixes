@@ -1,0 +1,532 @@
+# dimdoors (DimensionalDoors-3.0.9-288.jar)
+
+# en: /dimteleport <dimension> <x> <y> <z> [yaw] [pitch]
+commands.dimteleport.usage=/dimteleport <dimension> <x> <y> <z> [yaw] [pitch]
+
+# en: All fabric of reality has been converted to black.
+commands.fabricconvert.success=Alt virkelighetens stoff er gjort om til svart.
+
+# en: /fabricconvert
+commands.fabricconvert.usage=/fabricconvert
+
+# en: You must be in a pocket to use this command.
+commands.generic.dimdoors.not_in_pocket=Du må være i en lomme for å bruke denne kommandoen.
+
+# en: You must be in a pocket dimension to use this command.
+commands.generic.dimdoors.not_in_pocket_dim=Du må være i en lommedimensjon for å bruke denne kommandoen.
+
+# en: Group %s not found
+commands.pocket.group_not_found=Fant ikke gruppen %s
+
+# en: Template %s not found
+commands.pocket.template_not_found=Fant ikke malen %s
+
+# en: /pocket <group> <name> [setup]
+commands.pocket.usage=/pocket <group> <name> [setup]
+
+# en: Pocket %s has been successfully saved
+commands.saveschem.success=Lommen %s er lagret
+
+# en: /saveschem <name>
+commands.saveschem.usage=/saveschem <name>
+
+# en: Dungeon Settings
+dimdoors.dungeons=Fangehullsinnstillinger
+
+# en: Maximum Dungeon Depth
+dimdoors.dungeons.maxDungeonDepth=Største fangehullsdybde
+
+# en: Settings that affect the generation of pocket dungeons
+dimdoors.dungeons.tooltip=Innstillinger for generering av lommefangehull
+
+# en: General Settings
+dimdoors.general=Generelle innstillinger
+
+# en: Base Dimension ID
+dimdoors.general.baseDimensionID=Grunn-ID for dimensjoner
+
+# en: Close Door Behind
+dimdoors.general.closeDoorBehind=Lukk døren etter deg
+
+# en: Depth Spread Factor
+dimdoors.general.depthSpreadFactor=Faktor for dybdespredning
+
+# en: Rift Bounding Box in Creative
+dimdoors.general.riftBoundingBoxInCreative=Vis riftens ramme i kreativ
+
+# en: Rift Close Speed
+dimdoors.general.riftCloseSpeed=Hvor raskt rifter lukkes
+
+# en: Teleport Offset
+dimdoors.general.teleportOffset=Teleportforskyvning
+
+# en: General configuration settings for the mod
+dimdoors.general.tooltip=Generelle innstillinger for modden
+
+# en: Status Bar Messages
+dimdoors.general.useStatusBar=Meldinger på statuslinjen
+
+# en: Graphics Settings
+dimdoors.graphics=Grafikkinnstillinger
+
+# en: Time to Highlight Rift Core
+dimdoors.graphics.highlightRiftCoreFor=Hvor lenge riftkjernen fremheves
+
+# en: Rift Jitter
+dimdoors.graphics.riftJitter=Riftskjelving
+
+# en: Multiplier affecting how much rifts should jitter, 1 being the default size.
+dimdoors.graphics.riftJitter.tooltip=Faktor for hvor mye rifter skjelver, 1 er standard.
+
+# en: Rift Size
+dimdoors.graphics.riftSize=Riftstørrelse
+
+# en: Multiplier affecting how large rifts should be rendered, 1 being the default size.
+dimdoors.graphics.riftSize.tooltip=Faktor for hvor store rifter tegnes, 1 er standard.
+
+# en: Always Show Rift Cores
+dimdoors.graphics.showRiftCore=Vis alltid riftkjerner
+
+# en: Set this to true to always show rifts' cores (tesseract animation).
+dimdoors.graphics.showRiftCore.tooltip=Når dette er på, vises alltid kjernen i rifter (tesseraktanimasjon).
+
+# en: Settings that control the appearance of dimdoors, such as the rift animation.
+dimdoors.graphics.tooltip=Innstillinger for hvordan dimensjonsdører ser ut, f.eks. riftanimasjonen.
+
+# en: Limbo Settings
+dimdoors.limbo=Innstillinger for Limbo
+
+# en: Hardcore Limbo
+dimdoors.limbo.hardcoreLimbo=Hardcore-Limbo
+
+# en: Settings that control various aspects of the Limbo dimension
+dimdoors.limbo.tooltip=Innstillinger for ulike sider ved Limbo-dimensjonen
+
+# en: Universal Limbo
+dimdoors.limbo.universalLimbo=Universelt Limbo
+
+# en: Monolith Settings
+dimdoors.monoliths=Innstillinger for monolitter
+
+# en: Dangerous Limbo Monoliths
+dimdoors.monoliths.dangerousLimboMonoliths=Farlige Limbo-monolitter
+
+# en: When true, Monoliths in Limbo attack the player and deal damage.
+dimdoors.monoliths.dangerousLimboMonoliths.tooltip=Når dette er på, angriper monolittene i Limbo spilleren og gjør skade.
+
+# en: Monolith Teleportation
+dimdoors.monoliths.monolithTeleportation=Teleportering ved monolitter
+
+# en: Settings that determine how dangerous monoliths are
+dimdoors.monoliths.tooltip=Innstillinger for hvor farlige monolitter er
+
+# en: Pocket Dimension Settings
+dimdoors.pockets=Innstillinger for lommedimensjoner
+
+# en: Maximum number of cached schematics
+dimdoors.pockets.cachedSchematics=Største antall byggetegninger i hurtiglageret
+
+# en: Load All Schematics
+dimdoors.pockets.loadAllSchematics=Last inn alle byggetegninger
+
+# en: Maximum Pocket Size
+dimdoors.pockets.maxPocketSize=Største lommestørrelse
+
+# en: Pocket Grid Size
+dimdoors.pockets.pocketGridSize=Størrelse på lommerutenettet
+
+# en: Private Pocket Size
+dimdoors.pockets.privatePocketSize=Størrelse på private lommer
+
+# en: Public Pocket Size
+dimdoors.pockets.publicPocketSize=Størrelse på offentlige lommer
+
+# en: World Generation Settings
+dimdoors.world=Innstillinger for verdensgenerering
+
+# en: Cluster Dimension Blacklist
+dimdoors.world.clusterDimBlacklist=Svarteliste for dimensjoner med klynger
+
+# en: Cluster Generation Chance
+dimdoors.world.clusterGenChance=Sjanse for klynger
+
+# en: Gateway Dimension Blacklist
+dimdoors.world.gatewayDimBlacklist=Svarteliste for dimensjoner med porter
+
+# en: Gateway Generation Chance
+dimdoors.world.gatewayGenChance=Sjanse for porter
+
+# en: Monolith
+entity.dimdoors.monolith.name=Monolitt
+
+# en: Gold Dimensional Door
+item.gold_dimensional_door.name=Dimensjonsdør av gull
+
+# en: Gold Door
+item.gold_door.name=Gulldør
+
+# en: Iron Dimensional Door
+item.iron_dimensional_door.name=Dimensjonsdør av jern
+
+# en: Wood Dimensional Door
+item.oak_dimensional_door.name=Dimensjonsdør av tre
+
+# en: Creates a pathway to your personal pocket.
+item.quartz_dimensional_door.info=Åpner en vei til din personlige lomme.
+
+# en: Quartz Dimensional Door
+item.quartz_dimensional_door.name=Dimensjonsdør av kvarts
+
+# en: Quartz Door
+item.quartz_door.name=Kvartsdør
+
+# en: Creepy - The sound of Limbo
+item.record.creepy.desc=Creepy - The sound of Limbo
+
+# en: Opens temporary doors on rifts \nand has a teleport attack.
+item.rift_blade.info=Åpner midlertidige dører på rifter \nog har et teleportangrep.
+
+# en: Rift Blade
+item.rift_blade.name=Riftblad
+
+# en: You can only use this item on a rift's core
+item.rift_blade.rift_miss=Du kan bare bruke denne gjenstanden på kjernen i en rift
+
+# en: Rift Configuration Tool
+item.rift_configuration_tool.name=Riftkonfigurator
+
+# en: Rift Key
+item.rift_key=Riftnøkkel
+
+# en: Bound
+item.rift_key.bound.info=Bundet
+
+# en: Unbound
+item.rift_key.unbound.info=Ubundet
+
+# en: This rift is already closing
+item.rift_remover.already_closing=Denne riften lukkes allerede
+
+# en: The rift will close soon
+item.rift_remover.closing=Riften lukkes snart
+
+# en: Use near exposed rift \nto remove it and \nany nearby rifts.
+item.rift_remover.info=Bruk den nær en åpen rift \nfor å fjerne den og \nalle rifter i nærheten.
+
+# en: Rift Remover
+item.rift_remover.name=Riftfjerner
+
+# en: Leads to (%d, %d, %d) at dimension #%d
+item.rift_signature.bound.info=Fører til (%d, %d, %d) i dimensjon nr. %d
+
+# en: Rift created
+item.rift_signature.created=Riften er laget
+
+# en: Rift Signature
+item.rift_signature.name=Riftsignatur
+
+# en: Location stored
+item.rift_signature.stored=Stedet er lagret
+
+# en: This rift is already stable
+item.rift_stabilizer.already_stabilized=Denne riften er allerede stabil
+
+# en: Use on a rift's core to stop its growth.
+item.rift_stabilizer.info=Bruk den på kjernen i en rift for å stoppe veksten.
+
+# en: Rift Stabilizer
+item.rift_stabilizer.name=Riftstabilisator
+
+# en: The rift has been stabilized and will stop growing
+item.rift_stabilizer.stabilized=Riften er stabilisert og slutter å vokse
+
+# en: Leads to (%d, %d, %d) at dimension #%d
+item.stabilized_rift_signature.bound.info=Fører til (%d, %d, %d) i dimensjon nr. %d
+
+# en: Rift created
+item.stabilized_rift_signature.created=Riften er laget
+
+# en: Stabilized Rift Signature
+item.stabilized_rift_signature.name=Stabilisert riftsignatur
+
+# en: Location stored
+item.stabilized_rift_signature.stored=Stedet er lagret
+
+# en: Stable Fabric
+item.stable_fabric.name=Stabilt stoff
+
+# en: Caution: Leads to random destination
+item.unstable_dimensional_door.info=Forsiktig: Fører til et tilfeldig sted
+
+# en: Unstable Dimensional Door
+item.unstable_dimensional_door.name=Ustabil dimensjonsdør
+
+# en: World Thread
+item.world_thread.name=Verdenstråd
+
+# en: Woven World Thread Boots
+item.woven_world_thread_boots.name=Vevde støvler av verdenstråd
+
+# en: Woven World Thread Chestplate
+item.woven_world_thread_chestplate.name=Vevd brystplate av verdenstråd
+
+# en: Woven World Thread Helmet
+item.woven_world_thread_helmet.name=Vevd hjelm av verdenstråd
+
+# en: Woven World Thread Leggings
+item.woven_world_thread_leggings.name=Vevde benplater av verdenstråd
+
+# en: Dimensional Doors Items
+itemGroup.dimensional_doors_creative_tab=Dimensional Doors: gjenstander
+
+# en: You can only use this to escape from a pocket dimension!
+rifts.destinations.escape.not_in_pocket_dim=Du kan bare bruke denne til å rømme fra en lommedimensjon!
+
+# en: This type of door can't be placed on a rift.
+rifts.entrances.cannot_be_placed_on_rift=Denne typen dør kan ikke plasseres på en rift.
+
+# en: This rift doesn't lead anywhere
+rifts.unlinked=Denne riften fører ingen steder
+
+# en: Ancient Fabric
+tile.ancient_fabric.black.name=Eldgammelt stoff
+
+# en: Blue Altered Ancient Fabric
+tile.ancient_fabric.blue.name=Blått endret eldgammelt stoff
+
+# en: Brown Altered Ancient Fabric
+tile.ancient_fabric.brown.name=Brunt endret eldgammelt stoff
+
+# en: Cyan Altered Ancient Fabric
+tile.ancient_fabric.cyan.name=Turkis endret eldgammelt stoff
+
+# en: Gray Altered Ancient Fabric
+tile.ancient_fabric.gray.name=Grått endret eldgammelt stoff
+
+# en: Green Altered Ancient Fabric
+tile.ancient_fabric.green.name=Grønt endret eldgammelt stoff
+
+# en: Light Blue Altered Ancient Fabric
+tile.ancient_fabric.lightBlue.name=Lyseblått endret eldgammelt stoff
+
+# en: Lime Altered Ancient Fabric
+tile.ancient_fabric.lime.name=Limegrønt endret eldgammelt stoff
+
+# en: Magenta Altered Ancient Fabric
+tile.ancient_fabric.magenta.name=Lyselilla endret eldgammelt stoff
+
+# en: Orange Altered Ancient Fabric
+tile.ancient_fabric.orange.name=Oransje endret eldgammelt stoff
+
+# en: Pink Altered Ancient Fabric
+tile.ancient_fabric.pink.name=Rosa endret eldgammelt stoff
+
+# en: Purple Altered Ancient Fabric
+tile.ancient_fabric.purple.name=Lilla endret eldgammelt stoff
+
+# en: Red Altered Ancient Fabric
+tile.ancient_fabric.red.name=Rødt endret eldgammelt stoff
+
+# en: Light Gray Altered Ancient Fabric
+tile.ancient_fabric.silver.name=Lysegrått endret eldgammelt stoff
+
+# en: Altered Ancient Fabric
+tile.ancient_fabric.white.name=Endret eldgammelt stoff
+
+# en: Yellow Altered Ancient Fabric
+tile.ancient_fabric.yellow.name=Gult endret eldgammelt stoff
+
+# en: Dimensional Portal
+tile.dimensional_portal.name=Dimensjonsportal
+
+# en: Oak Dimensional Trapdoor
+tile.dimensional_trapdoor.name=Dimensjonsfallem av eik
+
+# en: Eternal Fabric
+tile.eternal_fabric.name=Evig stoff
+
+# en: Fabric of Reality
+tile.fabric.black.name=Virkelighetens stoff
+
+# en: Blue Altered Fabric
+tile.fabric.blue.name=Blått endret stoff
+
+# en: Brown Altered Fabric
+tile.fabric.brown.name=Brunt endret stoff
+
+# en: Cyan Altered Fabric
+tile.fabric.cyan.name=Turkis endret stoff
+
+# en: Gray Altered Fabric
+tile.fabric.gray.name=Grått endret stoff
+
+# en: Green Altered Fabric
+tile.fabric.green.name=Grønt endret stoff
+
+# en: Light Blue Altered Fabric
+tile.fabric.lightBlue.name=Lyseblått endret stoff
+
+# en: Lime Altered Fabric
+tile.fabric.lime.name=Limegrønt endret stoff
+
+# en: Magenta Altered Fabric
+tile.fabric.magenta.name=Lyselilla endret stoff
+
+# en: Orange Altered Fabric
+tile.fabric.orange.name=Oransje endret stoff
+
+# en: Pink Altered Fabric
+tile.fabric.pink.name=Rosa endret stoff
+
+# en: Purple Altered Fabric
+tile.fabric.purple.name=Lilla endret stoff
+
+# en: Red Altered Fabric
+tile.fabric.red.name=Rødt endret stoff
+
+# en: Light Gray Altered Fabric
+tile.fabric.silver.name=Lysegrått endret stoff
+
+# en: Altered Fabric
+tile.fabric.white.name=Endret stoff
+
+# en: Yellow Altered Fabric
+tile.fabric.yellow.name=Gult endret stoff
+
+# en: Gold Dimensional Door
+tile.gold_dimensional_door.name=Dimensjonsdør av gull
+
+# en: Gold Door
+tile.gold_door.name=Gulldør
+
+# en: Iron Dimensional Door
+tile.iron_dimensional_door.name=Dimensjonsdør av jern
+
+# en: Oak Dimensional Door
+tile.oak_dimensional_door.name=Dimensjonsdør av eik
+
+# en: Quartz Dimensional Door
+tile.quartz_dimensional_door.name=Dimensjonsdør av kvarts
+
+# en: Quartz Door
+tile.quartz_door.name=Kvartsdør
+
+# en: Rift Scar
+tile.rift.name=Riftarr
+
+# en: Unraveled Fabric
+tile.unravelled_fabric.name=Oppløst stoff
+
+# en: Unstable Dimensional Door
+tile.unstable_dimensional_door.name=Ustabil dimensjonsdør
+
+# en: You can only use this item on a rift's core
+tools.rift_miss=Du kan bare bruke denne gjenstanden på kjernen i en rift
+
+# en: Failed, there is now a block at the stored location
+tools.target_became_block=Mislyktes, det er nå en blokk på det lagrede stedet
+
+# en: Dimension ID of the first Dimensional Doors dimension. Other dimensions will use consecutive IDs. It is strongly recommended to leave this to the default value.
+dimdoors.general.baseDimensionID.tooltip=Dimensjons-ID for den første dimensjonen fra Dimensional Doors. De andre får ID-ene etter den. Det anbefales sterkt å beholde standardverdien.
+
+# en: When true, Dimensional Doors will automatically close when the player enters their portal.
+dimdoors.general.closeDoorBehind.tooltip=Når dette er på, lukkes dimensjonsdører automatisk når spilleren går inn i portalen.
+
+# en: The scale of the dispersion when escaping from a pocket or limbo, in blocks/depth. It is important to remember that by default, limbo is treated as depth 50.
+dimdoors.general.depthSpreadFactor.tooltip=Hvor mye du spres når du rømmer fra en lomme eller Limbo, i blokker/dybde. Husk at Limbo som standard regnes som dybde 50.
+
+# en: When true, shows the bounding boxes of floating rifts when the player is in creative.
+dimdoors.general.riftBoundingBoxInCreative.tooltip=Når dette er på, vises rammene rundt svevende rifter når spilleren er i kreativ modus.
+
+# en: The speed at which rifts close when using the rift remover, in units of rift size per tick.
+dimdoors.general.riftCloseSpeed.tooltip=Hvor raskt rifter lukkes med riftfjerneren, i riftstørrelse per tikk.
+
+# en: Distance in blocks to teleport the player in front of the dimensional door.
+dimdoors.general.teleportOffset.tooltip=Hvor mange blokker foran dimensjonsdøren spilleren teleporteres.
+
+# en: Whether to use the status bar to send messages rather than the chat.
+dimdoors.general.useStatusBar.tooltip=Om meldinger vises på statuslinjen i stedet for i chatten.
+
+# en: When true, a player dying in Limbo will respawn in Limbo, making Eternal Fluid or Golden Dimensional Doors the only way to escape Limbo.
+dimdoors.limbo.hardcoreLimbo.tooltip=Når dette er på, gjenoppstår en spiller som dør i Limbo, i Limbo. Da er evig væske eller dimensjonsdører av gull eneste vei ut.
+
+# en: When true, being exposed to the gaze of Monoliths for too long, will cause the player to be teleported to the void above Limbo.
+dimdoors.monoliths.monolithTeleportation.tooltip=Når dette er på, blir spilleren teleportert til tomrommet over Limbo etter for lang tid under blikket til monolittene.
+
+# en: Sets how many chunks apart all pockets in any pocket dimensions should be placed.
+dimdoors.pockets.pocketGridSize.tooltip=Hvor mange verdensbiter det er mellom lommene i lommedimensjonene.
+
+# en: Sets the minimum size of a newly created Private Pocket. If this is set to any value bigger than maxPocketSize, the value of maxPocketSize will be used instead.
+dimdoors.pockets.privatePocketSize.tooltip=Minste størrelse på en nylaget privat lomme. Er verdien større enn maxPocketSize, brukes maxPocketSize i stedet.
+
+# en: Sets the minimum size of a newly created Public Pocket. If this is set to any value bigger than privatePocketSize, the value of privatePocketSize will be used instead.
+dimdoors.pockets.publicPocketSize.tooltip=Minste størrelse på en nylaget offentlig lomme. Er verdien større enn privatePocketSize, brukes privatePocketSize i stedet.
+
+# en: Settings that determine the spacing and maximum size of pockets in the pocket world
+dimdoors.pockets.tooltip=Innstillinger for avstand mellom og største størrelse på lommene i lommeverdenen
+
+# en: Dimension Blacklist for the generation of Rift Scar clusters. Add a dimension ID here to prevent generation in certain dimensions.
+dimdoors.world.clusterDimBlacklist.tooltip=Svarteliste over dimensjoner uten klynger av riftarr. Legg til en dimensjons-ID her for å hindre generering i den dimensjonen.
+
+# en: Sets the chance (out of 1) that a cluster of rifts will generate in a given chunk.
+dimdoors.world.clusterGenChance.tooltip=Sjansen (av 1) for at en klynge av rifter genereres i en verdensbit.
+
+# en: Dimension Blacklist for the generation of Dimensional Portal gateways. Add a dimension ID here to prevent generation in certain dimensions.
+dimdoors.world.gatewayDimBlacklist.tooltip=Svarteliste over dimensjoner uten dimensjonsporter. Legg til en dimensjons-ID her for å hindre generering i den dimensjonen.
+
+# en: Sets the chance (out of 1) that a dimensional gateway will generate in a given chunk.
+dimdoors.world.gatewayGenChance.tooltip=Sjansen (av 1) for at en dimensjonsport genereres i en verdensbit.
+
+# en: Settings that determine where dimensional gateways and rift clusters can be generated and at what frequency
+dimdoors.world.tooltip=Innstillinger for hvor og hvor ofte dimensjonsporter og riftklynger genereres
+
+# en: Similar to a Dimensional Door \nbut keeps a pocket dimension \nloaded if placed on the inside.
+item.gold_dimensional_door.info=Ligner på en dimensjonsdør, \nmen holder en lommedimensjon \nlastet når den står på innsiden.
+
+# en: Place on the block under a rift \nto activate that rift or place \nanywhere else to create a \npocket dimension.
+item.iron_dimensional_door.info=Sett den på blokken under en rift \nfor å åpne riften, eller et \nannet sted for å lage en \nlommedimensjon.
+
+# en: Place on the block under a rift \nto create a portal, or place anywhere \nin a pocket dimension to exit.
+item.oak_dimensional_door.info=Sett den på blokken under en rift \nfor å lage en portal, eller hvor som helst \ni en lommedimensjon for å komme ut.
+
+# en: First click stores a location; \nsecond click creates a pair of \nrifts linking the two locations.
+item.rift_signature.unbound.info=Første klikk lagrer et sted; \nandre klikk lager et par \nrifter som kobler de to stedene sammen.
+
+# en: First click stores a location, \nother clicks create rifts linking \nthe first and last locations together.
+item.stabilized_rift_signature.unbound.info=Første klikk lagrer et sted, \nneste klikk lager rifter som kobler \ndet første og det siste stedet sammen.
+
+# en: Nice try, but you'll need to either die or find some eternal fabric to get out of Limbo.
+rifts.destinations.escape.cannot_escape_limbo=Godt forsøk, men du må enten dø eller finne evig stoff for å komme ut av Limbo.
+
+# en: You didn't use a rift to enter the pocket dimension, so you ended up in Limbo!
+rifts.destinations.escape.did_not_use_rift=Du brukte ikke en rift for å komme inn i lommedimensjonen, så du havnet i Limbo!
+
+# en: The rift you used to enter the pocket dimension has closed and you ended up in Limbo!
+rifts.destinations.escape.rift_has_closed=Riften du brukte for å komme inn i lommedimensjonen, er lukket, og du havnet i Limbo!
+
+# en: You didn't use a rift to enter the pocket dimension and you ended up in Limbo!
+rifts.destinations.private_pocket_exit.did_not_use_rift=Du brukte ikke en rift for å komme inn i lommedimensjonen, og du havnet i Limbo!
+
+# en: The rift you used to enter the pocket dimension has closed and you ended up in Limbo!
+rifts.destinations.private_pocket_exit.rift_has_closed=Riften du brukte for å komme inn i lommedimensjonen, er lukket, og du havnet i Limbo!
+
+# en: The depth at which limbo is located. If a Rift reaches any deeper than this while searching for a new destination, the player trying to enter the Rift will be sent straight to Limbo.
+dimdoors.dungeons.maxDungeonDepth.tooltip=Dybden der Limbo ligger. Hvis en rift når dypere enn dette mens den leter etter et nytt mål, sendes spilleren som prøver å gå inn i riften, rett til Limbo.
+
+# en: How long, in milliseconds, the rift's core (tesseract animation) should be shown for when attempting to place a door near a large rift but not directly on it. Set to -1 to disable.
+dimdoors.graphics.highlightRiftCoreFor.tooltip=Hvor lenge, i millisekunder, riftkjernen (tesseraktanimasjonen) vises når du prøver å plassere en dør nær en stor rift, men ikke rett på den. Sett til -1 for å slå det av.
+
+# en: When true, players are also teleported to Limbo when they die in any non-Pocket Dimension (except Limbo itself). Otherwise, players only go to Limbo if they die in a Pocket Dimension.
+dimdoors.limbo.universalLimbo.tooltip=Når dette er på, teleporteres spillere til Limbo også når de dør i en dimensjon som ikke er en lommedimensjon (unntatt selve Limbo). Ellers kommer spillere bare til Limbo hvis de dør i en lommedimensjon.
+
+# en: The maximum number of schematics cached as NBT instead of bytes. If a schematic is cached, it will be faster to place, but takes up more RAM. Schematics that are used more are more likely to be cached. The cache resets on restart.
+dimdoors.pockets.cachedSchematics.tooltip=Største antall byggetegninger som mellomlagres som NBT i stedet for byte. En mellomlagret byggetegning plasseres raskere, men bruker mer RAM. Byggetegninger som brukes ofte, mellomlagres oftere. Mellomlageret tømmes ved omstart.
+
+# en: When true, all available Pocket Schematics will be loaded on game-start, even if the gridSize and pocketSize configuration fields would exclude these schematics from being used in 'naturally generated' pockets. The /pocket command can be used to force-generate these pockets for dungeon building or testing purposes.
+dimdoors.pockets.loadAllSchematics.tooltip=Når dette er på, lastes alle tilgjengelige byggetegninger for lommer når spillet starter, selv om oppsettsfeltene gridSize og pocketSize ville hindre at de ble brukt i 'naturlig genererte' lommer. Med kommandoen /pocket kan du tvinge frem disse lommene for å bygge fangehull eller teste.
+
+# en: Sets the maximum size of any pocket. A size of x will allow for pockets up to (x + 1) * (x + 1) chunks. If this is set to any value bigger than pocketGridSize / 2, the value of pocketGridSize / 2 will be used instead.
+dimdoors.pockets.maxPocketSize.tooltip=Angir den største størrelsen på en lomme. Størrelsen x tillater lommer på opptil (x + 1) * (x + 1) verdensbiter. Settes dette til en verdi som er større enn pocketGridSize / 2, brukes pocketGridSize / 2 i stedet.
+
+# en: Placing a door this close to a tear in the world would be dangerous. Shift-right-click to place anyway, or place it on the rift's core (tesseract) to bind it to the rift.
+rifts.entrances.rift_too_close=Det ville være farlig å plassere en dør så nær en rift i verdenen. Shift-høyreklikk for å plassere den likevel, eller plasser den på riftkjernen (tesserakten) for å binde den til riften.

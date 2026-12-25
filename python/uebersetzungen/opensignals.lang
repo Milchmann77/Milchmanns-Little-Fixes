@@ -2,3 +2,9 @@
 
 # en: Pass
 serror.pass=Bestanden
+
+# en: Here you can enter a train number for the respective train in the path, which then moves through the signal box.
+info.usage.trainnumber.desc=Hier gibst du dem Zug auf der Fahrstraße eine Zugnummer, die dann durch das Stellwerk wandert.
+
+# en: This option can be used to increase the 'costs' for certain path elements so that the path algorithm avoids this path if possible. This is particularly helpful if you want to influence the pathway manually.
+property.pathway_costs.desc=Damit erhöhst du die „Kosten“ bestimmter Fahrstraßenelemente, sodass die Wegsuche diesen Weg möglichst meidet. Das ist vor allem dann praktisch, wenn du die Fahrstraße von Hand beeinflussen willst.

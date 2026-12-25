@@ -1,0 +1,1822 @@
+# magicbees (MagicBees-1.12.2-3.2.25.jar)
+
+# en: %s Magic Capsule
+capsule.magic=Magisk kapsel med %s
+
+# en: %s Void Capsule
+capsule.void=Tomromskapsel med %s
+
+# en: Extrinsic
+classification.Extrinsic=Ytre
+
+# en: Abominable
+classification.abominable=Avskyelig
+
+# en: Alchemical
+classification.alchemical=Alkymisk
+
+# en: These bees have a changeable nature.|Apinomicon
+classification.alchemical.description=Disse biene har en foranderlig natur.|Apinomicon
+
+# en: Arcane
+classification.arcane=Arkan
+
+# en: These bees have inexplicable affinity for magic.|Apinomicon
+classification.arcane.description=Disse biene har en uforklarlig hang til magi.|Apinomicon
+
+# en: Botanical
+classification.botanical=Botanisk
+
+# en: Essential
+classification.essential=Essensiell
+
+# en: These bees have an increased affinity for aspected magic.|Apinomicon
+classification.essential.description=Disse biene har en økt hang til aspektmagi.|Apinomicon
+
+# en: Fleshy
+classification.fleshy=Kjøttfull
+
+# en: Gem
+classification.gem=Edelstein
+
+# en: They collect fragments of precious gems in their combs.|Apinomicon
+classification.gem.description=De samler biter av edelsteiner i kakene sine.|Apinomicon
+
+# en: Aware
+classification.magic=Bevisst
+
+# en: Metallic
+classification.metallic=Metallisk
+
+# en: They collect fragments of metal and combine them into larger portions.|Apinomicon
+classification.metallic.description=De samler metallbiter og setter dem sammen til større stykker.|Apinomicon
+
+# en: Scholarly
+classification.scholarly=Lærd
+
+# en: The caste of bees which have great intellect and deductive ability.|Apinomicon
+classification.scholarly.description=Bikasten med stort intellekt og skarp slutningsevne.|Apinomicon
+
+# en: Skulking
+classification.skulking=Snikende
+
+# en: Unpleasant and malicious. Treat this group with caution.|Apinomicon
+classification.skulking.description=Ubehagelige og ondsinnede. Vær forsiktig med denne gruppen.|Apinomicon
+
+# en: Soulful
+classification.soul=Sjelfull
+
+# en: Supernatural
+classification.supernatural=Overnaturlig
+
+# en: Thaumic
+classification.thaumic=Thaumisk
+
+# en: These bees have an increased affinity to magic and aura.|Apinomicon
+classification.thaumic.description=Disse biene har en økt hang til magi og aura.|Apinomicon
+
+# en: Time
+classification.time=Tid
+
+# en: Polymorphic
+classification.transmuting=Polymorf
+
+# en: Reality seems to be somewhat volatile around bees of this family.|Apinomicon
+classification.transmuting.description=Virkeligheten virker noe ustabil rundt bier av denne familien.|Apinomicon
+
+# en: Veiled
+classification.veiled=Tilslørt
+
+# en: Exotic Flowers
+flowerprovider.flowersArsmagica=Eksotiske blomster
+
+# en: Books
+flowerprovider.flowersBookshelf=Bøker
+
+# en: Mystical Flowers
+flowerprovider.flowersBotania=Mystiske blomster
+
+# en: Thaumic Flowers
+flowerprovider.flowersThaumcraft=Thaumiske blomster
+
+# en: Node
+flowerprovider.flowersThaumcraftAura=Node
+
+# en: Thaumaturge's Backpack
+item.backpack.thaumaturgeT1.name=Thaumaturgens ryggsekk
+
+# en: Woven Thaumaturge's Backpack
+item.backpack.thaumaturgeT2.name=Thaumaturgens vevde ryggsekk
+
+# en: Windy Comb
+item.magicbees.beecomb.airy.name=Vindfull bikake
+
+# en: Earthy Comb
+item.magicbees.beecomb.earthy.name=Jordaktig bikake
+
+# en: Essence Comb
+item.magicbees.beecomb.essence.name=Essensbikake
+
+# en: Firey Comb
+item.magicbees.beecomb.firey.name=Ildfull bikake
+
+# en: Forgotten Comb
+item.magicbees.beecomb.forgotten.name=Glemt bikake
+
+# en: Furtive Comb
+item.magicbees.beecomb.furtive.name=Snikende bikake
+
+# en: Memory Comb
+item.magicbees.beecomb.intellect.name=Minnebikake
+
+# en: Molten Comb
+item.magicbees.beecomb.molten.name=Smeltet bikake
+
+# en: Mundane Comb
+item.magicbees.beecomb.mundane.name=Hverdagslig bikake
+
+# en: Occult Comb
+item.magicbees.beecomb.occult.name=Okkult bikake
+
+# en: Otherworldy Comb
+item.magicbees.beecomb.otherworldly.name=Overjordisk bikake
+
+# en: Papery Comb
+item.magicbees.beecomb.papery.name=Papiraktig bikake
+
+# en: Potent Comb
+item.magicbees.beecomb.potent.name=Potent bikake
+
+# en: Soul Comb
+item.magicbees.beecomb.soul.name=Sjelebikake
+
+# en: Glittering Windy Comb
+item.magicbees.beecomb.tc_air.name=Glitrende vindfull bikake
+
+# en: Glittering Earthy Comb
+item.magicbees.beecomb.tc_earth.name=Glitrende jordaktig bikake
+
+# en: Glittering Entropic Comb
+item.magicbees.beecomb.tc_entropy.name=Glitrende entropisk bikake
+
+# en: Glittering Firey Comb
+item.magicbees.beecomb.tc_fire.name=Glitrende ildfull bikake
+
+# en: Glittering Ordered Comb
+item.magicbees.beecomb.tc_order.name=Glitrende ordnet bikake
+
+# en: Glittering Watery Comb
+item.magicbees.beecomb.tc_water.name=Glitrende vannfull bikake
+
+# en: Carbon Comb
+item.magicbees.beecomb.te_carbon.name=Karbonbikake
+
+# en: Destabilized Comb
+item.magicbees.beecomb.te_destabilized.name=Destabilisert bikake
+
+# en: Endearing Comb
+item.magicbees.beecomb.te_endearing.name=Elskelig bikake
+
+# en: Lux Comb
+item.magicbees.beecomb.te_lux.name=Luxbikake
+
+# en: Temporal Comb
+item.magicbees.beecomb.temporal.name=Tidsbikake
+
+# en: Transmuting Comb
+item.magicbees.beecomb.transmuted.name=Forvandlende bikake
+
+# en: Watery Comb
+item.magicbees.beecomb.watery.name=Vannfull bikake
+
+# en: Carbon Drop
+item.magicbees.drop.carbon.name=Karbondråpe
+
+# en: Destabilized Drop
+item.magicbees.drop.destabilized.name=Destabilisert dråpe
+
+# en: Enchanting Drop
+item.magicbees.drop.enchanted.name=Fortryllende dråpe
+
+# en: Endearing Drop
+item.magicbees.drop.endearing.name=Elskelig dråpe
+
+# en: Intellect Drop
+item.magicbees.drop.intellect.name=Intellektdråpe
+
+# en: Lux Drop
+item.magicbees.drop.lux.name=Luxdråpe
+
+# en: Gentle Frame
+item.magicbees.frames.gentle.name=Mild ramme
+
+# en: Magic Frame
+item.magicbees.frames.magic.name=Magiramme
+
+# en: Metabolic Frame
+item.magicbees.frames.metabolic.name=Metabolsk ramme
+
+# en: Necrotic Frame
+item.magicbees.frames.necrotic.name=Nekrotisk ramme
+
+# en: Oblivion Frame
+item.magicbees.frames.oblivion.name=Glemselens ramme
+
+# en: Resilient Frame
+item.magicbees.frames.resilient.name=Motstandsdyktig ramme
+
+# en: Temporal Frame
+item.magicbees.frames.temporal.name=Tidsramme
+
+# en: Handful of Jelly Babies
+item.magicbees.jelly_babies.name=En håndfull gelébabyer
+
+# en: Manasteel Grafter
+item.magicbees.manasteelgrafter.name=Manastålpodekniv
+
+# en: Manasteel Scoop
+item.magicbees.manasteelscoop.name=Manaståløse
+
+# en: Jade Moon Dial
+item.magicbees.moondial.name=Måneskive av jade
+
+# en: Mysterious Magnet
+item.magicbees.mysteriousmagnet.name=Mystisk magnet
+
+# en: Apatite Shard
+item.magicbees.orepart.apatite.name=Apatittskår
+
+# en: Bronze Nugget
+item.magicbees.orepart.bronze.name=Bronseklump
+
+# en: Copper Nugget
+item.magicbees.orepart.copper.name=Kobberklump
+
+# en: Diamond Shard
+item.magicbees.orepart.diamond.name=Diamantskår
+
+# en: Emerald Shard
+item.magicbees.orepart.emerald.name=Smaragdskår
+
+# en: Iron Nugget
+item.magicbees.orepart.iron.name=Jernklump
+
+# en: Tin Nugget
+item.magicbees.orepart.tin.name=Tinnklump
+
+# en: Phased Pollen
+item.magicbees.pollen.phased.name=Faseforskjøvet pollen
+
+# en: Unusual Pollen
+item.magicbees.pollen.unusual.name=Uvanlig pollen
+
+# en: Breezey Propolis
+item.magicbees.propolis.air.name=Luftig propolis
+
+# en: Stony Propolis
+item.magicbees.propolis.earth.name=Steinete propolis
+
+# en: Entropic Propolis
+item.magicbees.propolis.entropy.name=Entropisk propolis
+
+# en: Burning Propolis
+item.magicbees.propolis.fire.name=Brennende propolis
+
+# en: Ordered Propolis
+item.magicbees.propolis.order.name=Ordnet propolis
+
+# en: Unstable Propolis
+item.magicbees.propolis.unstable.name=Ustabil propolis
+
+# en: Flowing Propolis
+item.magicbees.propolis.water.name=Flytende propolis
+
+# en: Air Infused Dust
+item.magicbees.resource.TCairDust.name=Luftladet støv
+
+# en: Chaos Infused Dust
+item.magicbees.resource.TCchaosDust.name=Kaosladet støv
+
+# en: Earth Infused Dust
+item.magicbees.resource.TCearthDust.name=Jordladet støv
+
+# en: Fire Infused Dust
+item.magicbees.resource.TCfireDust.name=Ildladet støv
+
+# en: Order Infused Dust
+item.magicbees.resource.TCorderDust.name=Ordensladet støv
+
+# en: Water Infused Dust
+item.magicbees.resource.TCwaterDust.name=Vannladet støv
+
+# en: Crystalized %s Aspect
+item.magicbees.resource.crysrtalAspect.name=Krystallisert %s-aspekt
+
+# en: Dimensional Singularity
+item.magicbees.resource.dimensionalSingularity.name=Dimensjonssingularitet
+
+# en: Draconic Chunk
+item.magicbees.resource.dragonChunk.name=Drakonisk klump
+
+# en: Draconic Dust
+item.magicbees.resource.dragonDust.name=Drakonisk støv
+
+# en: Essence of a Shallow Grave
+item.magicbees.resource.essenceDeath.name=En grunn gravs essens
+
+# en: Essence of Everlasting Durability
+item.magicbees.resource.essenceDurability.name=Evigvarende holdbarhets essens
+
+# en: Essence of False Life
+item.magicbees.resource.essenceLife.name=Falskt livs essens
+
+# en: Essence of Fickle Permanence
+item.magicbees.resource.essenceMutable.name=Lunefull varighets essens
+
+# en: Essence of Scornful Oblivion
+item.magicbees.resource.essenceOblivion.name=Hånlig glemsels essens
+
+# en: Essence of Lost Time
+item.magicbees.resource.essenceTime.name=Tapt tids essens
+
+# en: Concentrated Compound
+item.magicbees.resource.fertilizer.name=Konsentrert blanding
+
+# en: Lore Fragment
+item.magicbees.resource.fragment.name=Kunnskapsfragment
+
+# en: Aromatic Lump
+item.magicbees.resource.lump.name=Aromatisk klump
+
+# en: Wither Skeleton Bone Chip
+item.magicbees.resource.skullChip.name=Beinflis fra witherskjelett
+
+# en: Wither Skeleton Skull Fragment
+item.magicbees.resource.skullFragment.name=Hodeskallefragment fra witherskjelett
+
+# en: Bees and Magic
+item.magicbees.resource.startNode.name=Bier og magi
+
+# en: Thaumium Grafter
+item.magicbees.thaumiumgrafter.name=Thaumiumpodekniv
+
+# en: Thaumium Scoop
+item.magicbees.thaumiumscoop.name=Thaumiumøse
+
+# en: Amnesic Wax
+item.magicbees.wax.amnesic.name=Glemselsvoks
+
+# en: Magic Wax
+item.magicbees.wax.magic.name=Magivoks
+
+# en: Soulful Wax
+item.magicbees.wax.soul.name=Sjelfull voks
+
+# en: Magic Bees
+itemGroup.magicbees=Magic Bees
+
+# en: Empty
+liquid.=Tom
+
+# en: Acid
+liquid.acid=Syre
+
+# en: Bioethanol
+liquid.bioethanol=Bioetanol
+
+# en: Biomass
+liquid.biomass=Biomasse
+
+# en: Liquifacted Coal
+liquid.coal=Flytende kull
+
+# en: Creosote Oil
+liquid.creosote=Kreosotolje
+
+# en: Gelid Cryotheum
+liquid.cryotheum=Iskald cryotheum
+
+# en: Resonant Ender
+liquid.ender=Resonant Ender
+
+# en: Fuel
+liquid.fuel=Drivstoff
+
+# en: Energized Glowstone
+liquid.glowstone=Energisert glødestein
+
+# en: Honey
+liquid.honey=Honning
+
+# en: Ice
+liquid.ice=Is
+
+# en: Juice
+liquid.juice=Juice
+
+# en: Lava
+liquid.lava=Lava
+
+# en: Liquid DNA
+liquid.liquiddna=Flytende DNA
+
+# en: Liquid Nitrogen
+liquid.liquidnitrogen=Flytende nitrogen
+
+# en: Primal Mana
+liquid.mana=Opprinnelig mana
+
+# en: Milk
+liquid.milk=Melk
+
+# en: Oil
+liquid.oil=Olje
+
+# en: Poison
+liquid.poison=Gift
+
+# en: Blazing Pyrotheum
+liquid.pyrotheum=Flammende pyrotheum
+
+# en: Destabilized Redstone
+liquid.redstone=Destabilisert redstone
+
+# en: Seed Oil
+liquid.seedoil=Frøolje
+
+# en: Steam
+liquid.steam=Damp
+
+# en: Water
+liquid.water=Vann
+
+# en: Ablaze
+magicbees.allele.ablaze=I flammer
+
+# en: Randomly spawns blazes
+magicbees.allele.ablaze.desc=Fremkaller flammeskrømt av og til
+
+# en: Batty
+magicbees.allele.batty=Flaggermusgal
+
+# en: Randomly spawns Bats
+magicbees.allele.batty.desc=Fremkaller flaggermus av og til
+
+# en: Bovine
+magicbees.allele.bovine=Kuaktig
+
+# en: Attracts cows.
+magicbees.allele.bovine.desc=Trekker til seg kuer.
+
+# en: Brainy
+magicbees.allele.brainy=Hjernesterk
+
+# en: Randomly spawns strong zombies
+magicbees.allele.brainy.desc=Fremkaller sterke zombier av og til
+
+# en: Howling
+magicbees.allele.canine=Ulende
+
+# en: Randomly spawns wolves
+magicbees.allele.canine.desc=Fremkaller ulver av og til
+
+# en: Catty
+magicbees.allele.catty=Katteaktig
+
+# en: Causes cats to gather.
+magicbees.allele.catty.desc=Får katter til å samle seg.
+
+# en: Plucky
+magicbees.allele.chicken=Kyllingmodig
+
+# en: Crumbling
+magicbees.allele.crumbling=Smuldrende
+
+# en: Causes hard materials to become softer ones
+magicbees.allele.crumbling.desc=Gjør harde materialer om til mykere
+
+# en: Cleansing
+magicbees.allele.effectcleansing=Rensing
+
+# en: Removes negative effects from players
+magicbees.allele.effectcleansing.desc=Fjerner negative virkninger fra spillere
+
+# en: Mining
+magicbees.allele.effectdigspeed=Graving
+
+# en: Causes players to dig faster
+magicbees.allele.effectdigspeed.desc=Får spillere til å grave raskere
+
+# en: Dreaming
+magicbees.allele.effectdreaming=Drømmende
+
+# en: Transforms mundane materials into Botannical ones
+magicbees.allele.effectdreaming.desc=Gjør hverdagslige materialer om til botaniske
+
+# en: desc=Turns players invisible
+magicbees.allele.effectinvisibility=desc=Gjør spillere usynlige
+
+# en: Swiftness
+magicbees.allele.effectmovespeed=Hurtighet
+
+# en: Causes players to move faster
+magicbees.allele.effectmovespeed.desc=Får spillere til å bevege seg raskere
+
+# en: Time Warp
+magicbees.allele.effectslowspeed=Tidsforvrengning
+
+# en: May cause nausea as players travel through time distortions
+magicbees.allele.effectslowspeed.desc=Kan gi kvalme når spillere reiser gjennom tidsforvrengninger
+
+# en: Transmuting
+magicbees.allele.effecttransmuting=Forvandlende
+
+# en: Transforms materials depending on many factors
+magicbees.allele.effecttransmuting.desc=Forvandler materialer ut fra mange forhold
+
+# en: Withering
+magicbees.allele.effectwithering=Visning
+
+# en: Curses nearby players with wasting sickness
+magicbees.allele.effectwithering.desc=Forbanner spillere i nærheten med tærende sykdom
+
+# en: Exotic Flowers
+magicbees.allele.flowersarsmagica=Eksotiske blomster
+
+# en: Books
+magicbees.allele.flowersbookshelf=Bøker
+
+# en: Mystical Flowers
+magicbees.allele.flowersbotania=Mystiske blomster
+
+# en: Thaumic Flowers
+magicbees.allele.flowersthaumcraft=Thaumiske blomster
+
+# en: Node
+magicbees.allele.flowersthaumcraftauranode=Node
+
+# en: Ghastly
+magicbees.allele.ghastly=Geistaktig
+
+# en: Randomly spawns ghasts
+magicbees.allele.ghastly.desc=Fremkaller geister av og til
+
+# en: Neighsayer
+magicbees.allele.horse=Vrinsker
+
+# en: Causes horses to appear.
+magicbees.allele.horse.desc=Får hester til å dukke opp.
+
+# en: Ravening
+magicbees.allele.nodeconversionhungry=Glupsk
+
+# en: Starves Aura Nodes, changing their nature in an unusual way
+magicbees.allele.nodeconversionhungry.desc=Sulter ut auranoder og endrer dem på en uvanlig måte
+
+# en: Purifying
+magicbees.allele.nodeconversionpure=Rensende
+
+# en: Purifies Aura Nodes
+magicbees.allele.nodeconversionpure.desc=Renser auranoder
+
+# en: Tainting
+magicbees.allele.nodeconversiontaint=Besmittende
+
+# en: Pollutes Aura Nodes
+magicbees.allele.nodeconversiontaint.desc=Forurenser auranoder
+
+# en: Empowering
+magicbees.allele.nodeempower=Styrkende
+
+# en: Overcharges nearby Aura Nodes permanently
+magicbees.allele.nodeempower.desc=Overlader auranoder i nærheten for godt
+
+# en: Magnification
+magicbees.allele.noderepair=Forstørrelse
+
+# en: Makes Aura Nodes more vibrant
+magicbees.allele.noderepair.desc=Gjør auranoder livligere
+
+# en: Porcine
+magicbees.allele.porcine=Griseaktig
+
+# en: Causes pigs to appear.
+magicbees.allele.porcine.desc=Får griser til å dukke opp.
+
+# en: Wooly
+magicbees.allele.sheep=Ullen
+
+# en: Manufactures wool farms.
+magicbees.allele.sheep.desc=Lager ullfarmer.
+
+# en: Basalzy
+magicbees.allele.spawnbasalz=Basalzaktig
+
+# en: Randomly spawns Basalzes
+magicbees.allele.spawnbasalz.desc=Fremkaller basalzer av og til
+
+# en: Blitzy
+magicbees.allele.spawnblitz=Blitzaktig
+
+# en: Randomly spawns Blitzes
+magicbees.allele.spawnblitz.desc=Fremkaller blitzer av og til
+
+# en: Blizzy
+magicbees.allele.spawnblizz=Blizzaktig
+
+# en: Randomly spawns Blizzes
+magicbees.allele.spawnblizz.desc=Fremkaller blizzer av og til
+
+# en: Spidery
+magicbees.allele.spidery=Edderkoppaktig
+
+# en: Randomly spawns spiders
+magicbees.allele.spidery.desc=Fremkaller edderkopper av og til
+
+# en: Recharging
+magicbees.allele.visrecharge=Opplading
+
+# en: Recharges nearby Aura Nodes
+magicbees.allele.visrecharge.desc=Lader opp auranoder i nærheten
+
+# en: Wispy
+magicbees.allele.wispy=Lyktemannaktig
+
+# en: Randomly spawns Wisps
+magicbees.allele.wispy.desc=Fremkaller lyktemenn av og til
+
+# en: Alfheim Apimancy
+magicbees.botania.lexicon.beeAlfheim.title=Alfheim-apimanti
+
+# en: Trading for &bAlfheim Drones&0
+magicbees.botania.lexicon.beeAlfheim.trade=Bytte til seg &bAlfheim-droner&0
+
+# en: Syncrostrike's Elegant Solution
+magicbees.botania.lexicon.beegonia.crafting=Syncrostrikes elegante løsning
+
+# en: halt the genetic cleansing operation once it has begun.
+magicbees.botania.lexicon.hibeescus.2=stopp den genetiske renselsen når den først er begynt.
+
+# en: Only for use by Spiteful people.
+magicbees.botania.lexicon.hibeescus.crafting=Bare for ondskapsfulle folk.
+
+# en: > beesbeesbees.com
+magicbees.botania.lexicon.hiveacynth.crafting=> beesbeesbees.com
+
+# en: Abuzz with mana!
+magicbees.botania.lexicon.manaBooster.crafting=Summer av mana!
+
+# en: The &1Manasteel Grafter&0
+magicbees.botania.lexicon.manasteelGrafter=&1Manastålpodekniven&0
+
+# en: The &1Manasteel Scoop&0
+magicbees.botania.lexicon.manasteelScoop=&1Manaståløsen&0
+
+# en: Manasteel Naturalist's Tools
+magicbees.botania.lexicon.manasteelTools.title=Naturforskerens manastålverktøy
+
+# en: [Magic Bees]
+magicbees.botania.lexicon.subtitle=[Magic Bees]
+
+# en: Botania
+magicbees.config.category.botania=Botania
+
+# en: Botania integration options
+magicbees.config.category.botania.tooltip=Valg for samspill med Botania
+
+# en: Debug
+magicbees.config.category.debug=Feilsøking
+
+# en: Options to enable debugging and/or informational messages
+magicbees.config.category.debug.tooltip=Valg for feilsøkings- og informasjonsmeldinger
+
+# en: General
+magicbees.config.category.general=Generelt
+
+# en: General mod configs
+magicbees.config.category.general.tooltip=Generelt modoppsett
+
+# en: Modules
+magicbees.config.category.modules=Moduler
+
+# en: Options to enable or disable integration
+magicbees.config.category.modules.tooltip=Valg for å slå samspill av eller på
+
+# en: Spiritual
+magicbees.effectAMWisp=Åndelig
+
+# en: Randomly spawns spirits
+magicbees.effectAMWisp.desc=Fremkaller ånder av og til
+
+# en: Vortex
+magicbees.effectManaDrainer=Virvel
+
+# en: Randomly spawns mana creepers
+magicbees.effectManaDrainer.desc=Fremkaller manacreepere av og til
+
+# en: Flowering
+magicbees.frame.modifier.flowering=Blomstring
+
+# en: Genetic decay
+magicbees.frame.modifier.genetic_decay=Genetisk svekkelse
+
+# en: Lifespan
+magicbees.frame.modifier.lifespan=Levetid
+
+# en: Mutation
+magicbees.frame.modifier.mutation=Mutasjon
+
+# en: Production
+magicbees.frame.modifier.production=Produksjon
+
+# en: Territory
+magicbees.frame.modifier.territory=Territorium
+
+# en: Can be used in the Swarmer, 9 times as effective as Royal Jelly.
+magicbees.jei.description.aromatic_lump=Kan brukes i svermeren og virker 9 ganger så godt som dronninggelé.
+
+# en: Skystone
+magicbees.speciesAESkystone=Himmelstein
+
+# en: Aiolic
+magicbees.speciesAMAir=Aiolisk
+
+# en: Swift as the wind, and lighter than air.|Apinomicon
+magicbees.speciesAMAir.description=Rask som vinden og lettere enn luft.|Apinomicon
+
+# en: Arcane
+magicbees.speciesAMArcane=Arkan
+
+# en: "Curious creatures, though their produce is quite useful."|Mithion, Adept
+magicbees.speciesAMArcane.description="Merkelige skapninger, men det de lager, er ganske nyttig."|Mithion, adept
+
+# en: Terrestric
+magicbees.speciesAMEarth=Terrestrisk
+
+# en: Empowered by the Earth, their produce is infused with its essence.|Apinomicon
+magicbees.speciesAMEarth.description=Styrket av jorden, og det de lager, er fylt med dens essens.|Apinomicon
+
+# en: Essence
+magicbees.speciesAMEssence=Essens
+
+# en: Igneous
+magicbees.speciesAMFire=Vulkansk
+
+# en: Their colony can reach temperatures that boil water and melt metals.|Apinomicon
+magicbees.speciesAMFire.description=Kolonien kan bli så varm at vann koker og metaller smelter.|Apinomicon
+
+# en: Glacic
+magicbees.speciesAMIce=Glasisk
+
+# en: Fulguric
+magicbees.speciesAMLightning=Fulgurisk
+
+# en: Magmatic
+magicbees.speciesAMMagma=Magmatisk
+
+# en: Fruticic
+magicbees.speciesAMPlant=Frutisk
+
+# en: They have an affinity for all that is green and grows.|Apinomicon
+magicbees.speciesAMPlant.description=De har en hang til alt som er grønt og gror.|Apinomicon
+
+# en: Quintessential
+magicbees.speciesAMQuintessence=Kvintessensiell
+
+# en: The heart of magic lies dormant in all things.|Apinomicon, preface
+magicbees.speciesAMQuintessence.description=Magiens hjerte ligger i dvale i alle ting.|Apinomicon, forord
+
+# en: Vortex
+magicbees.speciesAMVortex=Virvel
+
+# en: Ravenous for mana, they may be dangerous for any caster.|Apinomicon
+magicbees.speciesAMVortex.description=Glupske på mana, og de kan være farlige for alle trollmenn.|Apinomicon
+
+# en: Aqueous
+magicbees.speciesAMWater=Akvatisk
+
+# en: Wight
+magicbees.speciesAMWight=Vette
+
+# en: "They attract magical spirits; not always docile."|Mithion, Adept
+magicbees.speciesAMWight.description="De tiltrekker seg magiske ånder; ikke alltid fredelige."|Mithion, adept
+
+# en: Abandoned
+magicbees.speciesAbandoned=Forlatt
+
+# en: Aluminum
+magicbees.speciesAluminium=Aluminium
+
+# en: Crinkly, shiny, and extremely malleable.|Apinomicon
+magicbees.speciesAluminium.description=Krøllete, skinnende og svært føyelig.|Apinomicon
+
+# en: Apatine
+magicbees.speciesApatite=Apatittisk
+
+# en: Arcane
+magicbees.speciesArcane=Arkan
+
+# en: "Their produce is charged with magic."|Azanor, Master Thaumaturge
+magicbees.speciesArcane.description="Det de lager, er ladet med magi."|Azanor, mesterthaumaturg
+
+# en: Ardite
+magicbees.speciesArdite=Arditt
+
+# en: Fond of yellowish-orange material found in hellish areas.|Apinomicon
+magicbees.speciesArdite.description=Glad i gul-oransje materiale fra helvetesaktige områder.|Apinomicon
+
+# en: Attuned
+magicbees.speciesAttuned=Avstemt
+
+# en: They fly as though guided by unseen threads through the air.|Apinomicon
+magicbees.speciesAttuned.description=De flyr som om usynlige tråder leder dem gjennom luften.|Apinomicon
+
+# en: Aware
+magicbees.speciesAware=Bevisst
+
+# en: "They can see into your soul!"|Florastar, Expert Beekeeper
+magicbees.speciesAware.description="De kan se rett inn i sjelen din!"|Florastar, erfaren birøkter
+
+# en: Alfheim
+magicbees.speciesBOTAlfheim=Alfheim
+
+# en: Blossom
+magicbees.speciesBOTBlossom=Blomst
+
+# en: The mere presence of these bees encourages buds to flower faster.|Apinomicon
+magicbees.speciesBOTBlossom.description=Bare nærværet av disse biene får knopper til å blomstre raskere.|Apinomicon
+
+# en: Botanic
+magicbees.speciesBOTBotanic=Botanisk
+
+# en: Infused with mystical life, they propogate mystical flowers.|Apinomicon
+magicbees.speciesBOTBotanic.description=Fylt med mystisk liv, og de sprer mystiske blomster.|Apinomicon
+
+# en: Dreaming
+magicbees.speciesBOTDreaming=Drømmende
+
+# en: Floral
+magicbees.speciesBOTFloral=Blomstrende
+
+# en: Rooted
+magicbees.speciesBOTRooted=Rotfestet
+
+# en: Somnolent
+magicbees.speciesBOTSomnolent=Søvnig
+
+# en: Slow and sluggish, they work slowly compared to most other species.|Apinomicon
+magicbees.speciesBOTSomnolent.description=Trege og sløve, og de arbeider langsommere enn de fleste arter.|Apinomicon
+
+# en: Vazbee
+magicbees.speciesBOTVazbee=Vazbee
+
+# en: This isn't a cosplay bee!|Lexica Botania
+magicbees.speciesBOTVazbee.description=Dette er ikke en cosplaybie!|Lexica Botania
+
+# en: Batty
+magicbees.speciesBatty=Flaggermusgal
+
+# en: They tend to attract bats to their hives through means unknown.|Apinomicon
+magicbees.speciesBatty.description=De trekker flaggermus til kubene sine på ukjent vis.|Apinomicon
+
+# en: Beefy
+magicbees.speciesBeef=Biffaktig
+
+# en: "Moo, moo, moo. Wait, what?"|Confused bee
+magicbees.speciesBeef.description="Mø, mø, mø. Vent, hva?"|Forvirret bie
+
+# en: Big Bad
+magicbees.speciesBigbad=Stor og stygg
+
+# en: "Who is afraid of the Big Bad Chris?"|Pahimar, last words
+magicbees.speciesBigbad.description="Hvem er redd for den store, stygge Chris?"|Pahimar, siste ord
+
+# en: Brainy
+magicbees.speciesBrainy=Hjernesterk
+
+# en: Bronzed
+magicbees.speciesBronze=Bronsert
+
+# en: Catty
+magicbees.speciesCatty=Katteaktig
+
+# en: "Purr purr meowwwzzzzz"|Confused bee
+magicbees.speciesCatty.description="Purr purr mjaauuzzzzz"|Forvirret bie
+
+# en: Certus
+magicbees.speciesCertus=Certus
+
+# en: The OTHER kind of Quartz, slightly bluer, but no less valuable.|Apinomicon
+magicbees.speciesCertus.description=Den ANDRE kvartsen, litt blåere, men ikke mindre verdifull.|Apinomicon
+
+# en: Charmed
+magicbees.speciesCharmed=Sjarmert
+
+# en: Your first experiments in Thaumaturgical Apiculture have yielded fruit. Buzzing fruit.|Apinomicon
+magicbees.speciesCharmed.description=Dine første forsøk i thaumaturgisk birøkt har båret frukt. Summende frukt.|Apinomicon
+
+# en: Poultry
+magicbees.speciesChicken=Fjærkre
+
+# en: "Cluck. Cluck cluck! ... You heard me."|Confused bee
+magicbees.speciesChicken.description="Klukk. Klukk klukk! … Du hørte meg."|Forvirret bie
+
+# en: Cobalt
+magicbees.speciesCobalt=Kobolt
+
+# en: Cuprum
+magicbees.speciesCopper=Cuprum
+
+# en: Crumbling
+magicbees.speciesCrumbling=Smuldrende
+
+# en: They have a corrosive effect on their surroundings, rapidly aging them.|Apinomicon
+magicbees.speciesCrumbling.description=De virker etsende på omgivelsene og får dem til å eldes raskt.|Apinomicon
+
+# en: Diamandi
+magicbees.speciesDiamond=Diamandi
+
+# en: Doctoral
+magicbees.speciesDoctoral=Doktoral
+
+# en: Draconic
+magicbees.speciesDraconic=Drakonisk
+
+# en: Minium
+magicbees.speciesEEMinium=Minium
+
+# en: It may be possible to exploit their mercurial and changeable nature.|Apinomicon
+magicbees.speciesEEMinium.description=Det kan være mulig å utnytte den lunefulle og foranderlige naturen deres.|Apinomicon
+
+# en: Earthen
+magicbees.speciesEarthy=Jordisk
+
+# en: They have an iron-strong connection with stone and dirt.|Apinomicon
+magicbees.speciesEarthy.description=De har en jernsterk forbindelse til stein og jord.|Apinomicon
+
+# en: Eldritch
+magicbees.speciesEldritch=Uhyggelig
+
+# en: Electrum
+magicbees.speciesElectrum=Elektrum
+
+# en: The best of both precious metals, but somehow greater than both.|Apinomicon
+magicbees.speciesElectrum.description=Det beste fra begge edle metaller, og på et vis bedre enn begge.|Apinomicon
+
+# en: Esmeraldi
+magicbees.speciesEmerald=Esmeraldi
+
+# en: Enchanted
+magicbees.speciesEnchanted=Fortryllet
+
+# en: Esoteric
+magicbees.speciesEsoteric=Esoterisk
+
+# en: An unusual crossbreed which seems to have magical properties.|Apinomicon
+magicbees.speciesEsoteric.description=En uvanlig krysning som ser ut til å ha magiske egenskaper.|Apinomicon
+
+# en: Ethereal
+magicbees.speciesEthereal=Eterisk
+
+# en: Ghostly, and charged with energy from beyond.|Apinomicon
+magicbees.speciesEthereal.description=Spøkelsesaktig og ladet med energi fra det hinsidige.|Apinomicon
+
+# en: Firey
+magicbees.speciesFirey=Ildfull
+
+# en: Fluix
+magicbees.speciesFluix=Fluix
+
+# en: Forlorn
+magicbees.speciesForlorn=Forlatt
+
+# en: Ghastly
+magicbees.speciesGhastly=Geistaktig
+
+# en: "*sigh*... Really, Myst?"|Taveria, irritated Apiarist
+magicbees.speciesGhastly.description="*sukk* … Seriøst, Myst?"|Taveria, irritert birøkter
+
+# en: Auric
+magicbees.speciesGold=Aurisk
+
+# en: Not all that glitters is gold.|Ancient Aphorism
+magicbees.speciesGold.description=Ikke alt som glitrer, er gull.|Gammelt ordtak
+
+# en: Hateful
+magicbees.speciesHateful=Hatefull
+
+# en: Neighsayer
+magicbees.speciesHorse=Vrinsker
+
+# en: "Nay! I mean Neigh."|Confused bee
+magicbees.speciesHorse.description="Nei! Jeg mener vrinsk."|Forvirret bie
+
+# en: Infernal
+magicbees.speciesInfernal=Infernalsk
+
+# en: Invar
+magicbees.speciesInvar=Invar
+
+# en: Invisible
+magicbees.speciesInvisible=Usynlig
+
+# en: Ferrous
+magicbees.speciesIron=Ferrum
+
+# en: Plumbum
+magicbees.speciesLead=Plumbum
+
+# en: Lordly
+magicbees.speciesLordly=Herskapelig
+
+# en: Manyullyn
+magicbees.speciesManyullyn=Manyullyn
+
+# en: "Doot doo-dee-doot doot!"
+magicbees.speciesManyullyn.description="Dut du-di-dut dut!"
+
+# en: Mutable
+magicbees.speciesMutable=Foranderlig
+
+# en: Changeable in nature, mercurial in personality.|Apinomicon
+magicbees.speciesMutable.description=Foranderlig av natur, lunefull av lynne.|Apinomicon
+
+# en: Mysterious
+magicbees.speciesMysterious=Mystisk
+
+# en: Mystical
+magicbees.speciesMystical=Mystisk
+
+# en: Nameless
+magicbees.speciesNameless=Navnløs
+
+# en: Nickel
+magicbees.speciesNickel=Nikkel
+
+# en: Oblivion
+magicbees.speciesOblivion=Glemsel
+
+# en: Osmium
+magicbees.speciesOsmium=Osmium
+
+# en: Platinum
+magicbees.speciesPlatinum=Platina
+
+# en: Precious, malleable, and unbelieveably shiny.|Apinomicon
+magicbees.speciesPlatinum.description=Verdifull, føyelig og utrolig skinnende.|Apinomicon
+
+# en: Porcine
+magicbees.speciesPork=Griseaktig
+
+# en: "Oink, oink. Er.... bzzz?"|Confused bee
+magicbees.speciesPork.description="Nøff, nøff. Øh … bzzz?"|Forvirret bie
+
+# en: Pupil
+magicbees.speciesPupil=Elev
+
+# en: "What does that bee want with my paper?!"|Yorae, Librarian
+magicbees.speciesPupil.description="Hva vil den bien med papiret mitt?!"|Yorae, bibliotekar
+
+# en: Fluxed
+magicbees.speciesRSAFluxed=Fluxladd
+
+# en: "What? Bees are OP."|Marquis Muskrat
+magicbees.speciesRSAFluxed.description="Hva? Bier er OP."|Marquis Muskrat
+
+# en: Savant
+magicbees.speciesSavant=Vismann
+
+# en: Scholarly
+magicbees.speciesScholarly=Lærd
+
+# en: Sheepish
+magicbees.speciesSheepish=Saueaktig
+
+# en: "Baa baaaazzzzz bzzz"|Confused bee
+magicbees.speciesSheepish.description="Bæ bææzzzzz bzzz"|Forvirret bie
+
+# en: Silicon
+magicbees.speciesSilicon=Silisium
+
+# en: Argentum
+magicbees.speciesSilver=Argentum
+
+# en: Skulking
+magicbees.speciesSkulking=Snikende
+
+# en: These bees have become xenophobic and bad-tempered. Use caution.|Apinomicon
+magicbees.speciesSkulking.description=Disse biene er blitt fremmedredde og hissige. Vær forsiktig.|Apinomicon
+
+# en: Smouldering
+magicbees.speciesSmouldering=Ulmende
+
+# en: Sorcerous
+magicbees.speciesSorcerous=Trollmannsaktig
+
+# en: Soul
+magicbees.speciesSoul=Sjel
+
+# en: "The Dread Pirate Roberts has come for your SOOOOOOULS!"|Dread Pirate Roberts
+magicbees.speciesSoul.description="Den fryktelige piraten Roberts er kommet for SJEEEELENE deres!"|Den fryktelige piraten Roberts
+
+# en: Spidery
+magicbees.speciesSpidery=Edderkoppaktig
+
+# en: Spiderbee; n. Does whatever a spider-bee does.|Unknown
+magicbees.speciesSpidery.description=Edderkoppbie; s. Gjør det en edderkoppbie kan.|Ukjent
+
+# en: Spirit
+magicbees.speciesSpirit=Ånd
+
+# en: It is said these bees are able to contact the dead.|Apinomicon
+magicbees.speciesSpirit.description=Det sies at disse biene kan få kontakt med de døde.|Apinomicon
+
+# en: Spiteful
+magicbees.speciesSpiteful=Ondskapsfull
+
+# en: Supernatural
+magicbees.speciesSupernatural=Overnaturlig
+
+# en: These bees walk the line between this world and the unseen.|Apinomicon
+magicbees.speciesSupernatural.description=Disse biene går på grensen mellom denne verdenen og den usette.|Apinomicon
+
+# en: Aer
+magicbees.speciesTCAir=Aer
+
+# en: "They work so fast it's breathtaking."|Sengir, Mad Apiarist
+magicbees.speciesTCAir.description="De arbeider så raskt at man mister pusten."|Sengir, gal birøkter
+
+# en: Solum
+magicbees.speciesTCEarth=Solum
+
+# en: Empowering
+magicbees.speciesTCEmpowering=Styrkende
+
+# en: Chaotic
+magicbees.speciesTCEntropy=Kaotisk
+
+# en: Ignis
+magicbees.speciesTCFire=Ignis
+
+# en: Caution: Contents of hive extremely hot.|Warning label on Azanor's apiary
+magicbees.speciesTCFire.description=Advarsel: Innholdet i kuben er ekstremt varmt.|Merkelapp på Azanors bigård
+
+# en: Ravening
+magicbees.speciesTCHungry=Glupsk
+
+# en: Nexus
+magicbees.speciesTCNexus=Neksus
+
+# en: Ordered
+magicbees.speciesTCOrder=Ordnet
+
+# en: Pure
+magicbees.speciesTCPure=Ren
+
+# en: "It's like a bee janitor!"|MysteriousAges, Thaumaturge
+magicbees.speciesTCPure.description="Den er som en vaktmesterbie!"|MysteriousAges, thaumaturg
+
+# en: Rejuvenating
+magicbees.speciesTCRejuvenating=Foryngende
+
+# en: Flux
+magicbees.speciesTCTaint=Flux
+
+# en: Vis
+magicbees.speciesTCVis=Vis
+
+# en: Void
+magicbees.speciesTCVoid=Tomrom
+
+# en: Aqua
+magicbees.speciesTCWater=Aqua
+
+# en: Wispy
+magicbees.speciesTCWispy=Lyktemannaktig
+
+# en: Amped
+magicbees.speciesTEAmped=Oppladet
+
+# en: Blizzy
+magicbees.speciesTEBlizzy=Blizzaktig
+
+# en: Frigid and cold, like miniature snowmen.|Apinomicon
+magicbees.speciesTEBlizzy.description=Frossen og kald, som små snømenn.|Apinomicon
+
+# en: Carbon
+magicbees.speciesTECoal=Karbon
+
+# en: Dante
+magicbees.speciesTEDante=Dante
+
+# en: Mixing bees in an inferno produces surprising results.|Apinomicon
+magicbees.speciesTEDante.description=Å blande bier i et inferno gir overraskende resultater.|Apinomicon
+
+# en: Destabilized
+magicbees.speciesTEDestabilized=Destabilisert
+
+# en: Endearing
+magicbees.speciesTEEndearing=Elskelig
+
+# en: Gelid
+magicbees.speciesTEGelid=Iskald
+
+# en: Liquid coolant producers.|Apinomicon
+magicbees.speciesTEGelid.description=Produsenter av flytende kjølevæske.|Apinomicon
+
+# en: Grounded
+magicbees.speciesTEGrounded=Jordnær
+
+# en: Lux
+magicbees.speciesTELux=Lux
+
+# en: "Let there be light!"|Marquis Muskrat
+magicbees.speciesTELux.description="Det bli lys!"|Marquis Muskrat
+
+# en: Pyro
+magicbees.speciesTEPyro=Pyro
+
+# en: You Monster.|Everyone, to you.
+magicbees.speciesTEPyro.description=Ditt monster.|Alle, til deg.
+
+# en: Rockin'
+magicbees.speciesTERocking=Rockete
+
+# en: [guitar solo]
+magicbees.speciesTERocking.description=[gitarsolo]
+
+# en: Shocking
+magicbees.speciesTEShocking=Elektriserende
+
+# en: Winsome
+magicbees.speciesTEWinsome=Vinnende
+
+# en: "I like these ones, they're so adorable!"|Jadedcat, maker of packs
+magicbees.speciesTEWinsome.description="Jeg liker disse, de er så søte!"|Jadedcat, modpakkelager
+
+# en: Timely
+magicbees.speciesTimely=Betimelig
+
+# en: Stannum
+magicbees.speciesTin=Stannum
+
+# en: While metalic, these bees are suprisingly fragile.|Apinomicon
+magicbees.speciesTin.description=Selv om de er av metall, er disse biene overraskende skjøre.|Apinomicon
+
+# en: Transmuting
+magicbees.speciesTransmuting=Forvandlende
+
+# en: Unusual
+magicbees.speciesUnusual=Uvanlig
+
+# en: "A curious specimen for my collection!"|Junior Apiarist
+magicbees.speciesUnusual.description="Et merkelig eksemplar til samlingen min!"|Birøkterlærling
+
+# en: Watery
+magicbees.speciesWatery=Vannfull
+
+# en: Fond of damp spots and flowing water.|Apinomicon
+magicbees.speciesWatery.description=Glad i fuktige steder og rennende vann.|Apinomicon
+
+# en: Windy
+magicbees.speciesWindy=Vindfull
+
+# en: Rarely seen in flat, wide open spaces. Their territories are vast.|Apinomicon
+magicbees.speciesWindy.description=Sjelden å se på flate, åpne steder. Territoriene deres er enorme.|Apinomicon
+
+# en: Withering
+magicbees.speciesWithering=Visning
+
+# en: Blinding
+magicbees.speedBlinding=Blendende
+
+# en: Click to open the Download page. Hover for update info.
+magicbees.versioning.clickDownload=Klikk for å åpne nedlastingssiden. Hold over for info om oppdateringen.
+
+# en: Magic Bees has a critical update ready: %s - Please update!
+magicbees.versioning.critical=Magic Bees har en viktig oppdatering klar: %s – oppdater, er du snill!
+
+# en: A new version of Magic Bees is available: %s
+magicbees.versioning.newVersion=En ny versjon av Magic Bees er tilgjengelig: %s
+
+# en: Level %s
+misc.level=Nivå %s
+
+# en: %s - Active
+misc.magnetActive=%s – på
+
+# en: %s - Inactive
+misc.magnetInactive=%s – av
+
+# en: Waning Crescent
+moon.crescentWaning=Minkende månesigd
+
+# en: Waxing Crescent
+moon.crescentWaxing=Voksende månesigd
+
+# en: Full Moon
+moon.full=Fullmåne
+
+# en: Waning Gibbous
+moon.gibbousWaning=Minkende måne
+
+# en: Waxing Gibbous
+moon.gibbousWaxing=Voksende måne
+
+# en: Waning Half
+moon.halfWaning=Siste kvarter
+
+# en: Waxing Half
+moon.halfWaxing=Første kvarter
+
+# en: New Moon
+moon.new=Nymåne
+
+# en: Crystal Cluster
+research.block.crystals=Krystallklynge
+
+# en: Better success between the %s and %s.
+research.bonusPhase=Bedre sjanse mellom %s og %s.
+
+# en: Better success during the %s.
+research.bonusPhaseSingle=Bedre sjanse i løpet av %s.
+
+# en: Chaotic
+research.node.chaotic=Kaotisk
+
+# en: Dark
+research.node.dark=Mørk
+
+# en: Pure
+research.node.pure=Ren
+
+# en: Occurs within a %s biome
+research.requiresBiome=Finnes i biomet %s
+
+# en: Requires a foundation of %s
+research.requiresBlock=Krever %s som underlag
+
+# en: Only occurs after sundown
+research.requiresNight=Finnes bare etter solnedgang
+
+# en: Only occurs when a node is near
+research.requiresNode=Finnes bare når det er en node i nærheten
+
+# en: Only occurs within influence of a %s node
+research.requiresNodeSpecific=Finnes bare innenfor rekkevidden til en %s-node
+
+# en: Occurs between the %s and %s
+research.requiresPhase=Finnes mellom %s og %s
+
+# en: During the %s
+research.requiresPhaseSingle=I løpet av %s
+
+# en: Time, Moment, Eternity
+tc.aspect.tempus=Tid, øyeblikk, evighet
+
+# en: Apimancy
+tc.research_category.MAGICBEES=Apimanti
+
+# en: Dimensional Singularity
+tc.research_name.MB_DimensionalSingularity=Dimensjonssingularitet
+
+# en: Essence of Everlasting Durability
+tc.research_name.MB_EssenceArmor=Evigvarende holdbarhets essens
+
+# en: Essence of a Shallow Grave
+tc.research_name.MB_EssenceDeath=En grunn gravs essens
+
+# en: Essence of False Life
+tc.research_name.MB_EssenceLife=Falskt livs essens
+
+# en: Essence of Scornful Oblivion
+tc.research_name.MB_EssenceOblivion=Hånlig glemsels essens
+
+# en: Essence of Lost Time
+tc.research_name.MB_EssenceTime=Tapt tids essens
+
+# en: Essence of Fickle Permanence
+tc.research_name.MB_EssenceUnstable=Lunefull varighets essens
+
+# en: Magic Frame
+tc.research_name.MB_FrameMagic=Magiramme
+
+# en: Thaumium Grafter
+tc.research_name.MB_Grafter=Thaumiumpodekniv
+
+# en: Lore Fragments
+tc.research_name.MB_LoreFragment=Kunnskapsfragmenter
+
+# en: Apimancy
+tc.research_name.MB_Root=Apimanti
+
+# en: Thaumium Scoop
+tc.research_name.MB_Scoop=Thaumiumøse
+
+# en: Vis Apiary Booster
+tc.research_name.MB_VisAuraProvider=Vis-forsterker for bigård
+
+# en: [MB] Quantum flux for them, unlimited storage for you
+tc.research_text.MB_DimensionalSingularity=[MB] Kvantefluks til dem, ubegrenset lager til deg
+
+# en: [MB] The rubber to your glue
+tc.research_text.MB_EssenceArmor=[MB] Gummien til limet ditt
+
+# en: [MB] Not quite six feet under.
+tc.research_text.MB_EssenceDeath=[MB] Ikke helt to meter under jorden.
+
+# en: [MB] A rose by any other name. . .
+tc.research_text.MB_EssenceLife=[MB] En rose under et annet navn …
+
+# en: [MB] Cast aside with malice
+tc.research_text.MB_EssenceOblivion=[MB] Kastet til side i ondskap
+
+# en: [MB] No time like the unmoment
+tc.research_text.MB_EssenceTime=[MB] Ingen tid som uøyeblikket
+
+# en: [MB] Assured in unsurity
+tc.research_text.MB_EssenceUnstable=[MB] Sikker på usikkerheten
+
+# en: [MB] Putting magic into beekeeping contexts
+tc.research_text.MB_FrameMagic=[MB] Magi satt i birøktsammenheng
+
+# en: [MB] Saplings for every occasion.
+tc.research_text.MB_Grafter=[MB] Spirer til enhver anledning.
+
+# en: [MB] Research? More like BEEsearch!
+tc.research_text.MB_LoreFragment=[MB] Forskning? Mer som BIE-skning!
+
+# en: [MB] Adding some sparkle to your buzz.
+tc.research_text.MB_Root=[MB] Litt glitter til summingen din.
+
+# en: [MB] Handled with care.
+tc.research_text.MB_Scoop=[MB] Behandles forsiktig.
+
+# en: [MB] Vis? What about Bis?
+tc.research_text.MB_VisAuraProvider=[MB] Vis? Hva med Bis?
+
+# en: We won't bee seeing you any more...
+tile.botania:flower.beegonia.lore=Nå bier vi farvel …
+
+# en: Beegonia
+tile.botania:flower.beegonia.name=Biegonia
+
+# en: The puns may sting a bit
+tile.botania:flower.hibeescus.lore=Ordspillene kan svi litt
+
+# en: Hibeescus
+tile.botania:flower.hibeescus.name=Hibiskus
+
+# en: In a Morvelaira's Garden
+tile.botania:flower.hiveacynth.lore=I hagen til en Morvelaira
+
+# en: Hiveacynth
+tile.botania:flower.hiveacynth.name=Hyasintkube
+
+# en: Magic Apiary
+tile.magicApiary.name=Magisk bigård
+
+# en: Bee Collector's Jar
+tile.magicbees.effectjar.name=Bisamlerens glass
+
+# en: Enchanted Earth
+tile.magicbees.enchanted_earth.name=Fortryllet jord
+
+# en: Curious Hive
+tile.magicbees.hiveblock.curious.name=Merkelig kube
+
+# en: Deep Hive
+tile.magicbees.hiveblock.deep.name=Dyp kube
+
+# en: Infernal Hive
+tile.magicbees.hiveblock.infernal.name=Infernalsk kube
+
+# en: Oblivion Hive
+tile.magicbees.hiveblock.oblivion.name=Glemselens kube
+
+# en: Resonating Hive
+tile.magicbees.hiveblock.resonant.name=Resonerende kube
+
+# en: Unusual Hive
+tile.magicbees.hiveblock.unusual.name=Uvanlig kube
+
+# en: Mana Apiary Booster
+tile.manaAuraProvider.name=Manaforsterker for bigård
+
+# en: Vis Apiary Booster
+tile.visAuraProvider.name=Vis-forsterker for bigård
+
+# en: It is unknown whether these creatures gave rise to the family Apidae in this universe, or if these evolved seperately.|Apinomicon
+classification.Extrinsic.description=Det er ukjent om disse skapningene ga opphav til familien Apidae i dette universet, eller om den utviklet seg for seg selv.|Apinomicon
+
+# en: Spawned in the firey depths of the Nether, there is nothing pleasant about these creatures.|Apinomicon
+classification.abominable.description=Disse skapningene kommer fra Nethers flammende dyp, og det er ingenting hyggelig ved dem.|Apinomicon
+
+# en: A peculiar variant of mundane bees, they seem to have a hightened affinity for flowers.|Apinomicon
+classification.botanical.description=En merkelig variant av vanlige bier som ser ut til å være ekstra glad i blomster.|Apinomicon
+
+# en: Through an unknown mechanism, these bees accrue chunks of animal flesh. Somehow, it's still edible.|Apinomicon
+classification.fleshy.description=På en ukjent måte samler disse biene klumper av dyrekjøtt. På et eller annet vis er det fortsatt spiselig.|Apinomicon
+
+# en: It is unclear whether they are sentient, but they have suprising awareness of their surroundings.|Apinomicon
+classification.magic.description=Det er uklart om de har bevissthet, men de er overraskende oppmerksomme på omgivelsene.|Apinomicon
+
+# en: It would be eerie to think that they collected the souls of the deceased.|Apinomicon
+classification.soul.description=Det ville vært nifst å tenke at de samlet sjelene til de døde.|Apinomicon
+
+# en: No longer ordinary bees, they have been associated with many odd occurances.|Apinomicon
+classification.supernatural.description=De er ikke lenger vanlige bier og har vært knyttet til mange merkelige hendelser.|Apinomicon
+
+# en: Though clever use of time travel, these bees accomplish twice as much in one day.|Apinomicon
+classification.time.description=Ved smart bruk av tidsreiser får disse biene gjort dobbelt så mye på én dag.|Apinomicon
+
+# en: The curious species found scattered through the world may have abilities beyond one's reasoning.|Apinomicon
+classification.veiled.description=De underlige artene som finnes spredt rundt i verden, kan ha evner som går over ens forstand.|Apinomicon
+
+# en: produce a constant amount of mana while they work, though it does seem more "complex" bees provide more mana than mundane bees, whatever that means.
+magicbees.botania.lexicon.beegonia.1=lager jevnt med mana mens de arbeider, men det ser ut til at mer «komplekse» bier gir mer mana enn vanlige bier, hva nå det betyr.
+
+# en: Well. It was this or &2Beenus Fly Trap&0, but that one has its own issues.
+magicbees.botania.lexicon.beegonia.2=Vel. Det var dette eller &2Bienus fluefanger&0, men den har sine egne problemer.
+
+# en: Curious hives spawn in Forest, Plains or Hill type biomes. Don't forget to look in trees!
+magicbees.jei.description.hive.curious=Underlige kuber finnes i biomer med skog, sletter eller åser. Ikke glem å se i trærne!
+
+# en: You can find Unusual hives almost anywhere on the ground. They can be found in Plains, Mountain, Hills or River type biomes.
+magicbees.jei.description.hive.unusual=Du kan finne uvanlige kuber nesten hvor som helst på bakken: i biomer med sletter, fjell, åser eller elver.
+
+# en: Born of the union of the Earth and the Sky, falling to the ground, wreathed in flame.|Apinomicon
+magicbees.speciesAESkystone.description=Født av foreningen mellom jord og himmel, på vei mot bakken, innhyllet i flammer.|Apinomicon
+
+# en: Drawing from motes of dust in the air and ground, they concentrate the energy
+magicbees.speciesAMEssence.description=De henter støvkorn fra luften og bakken og konsentrerer energien
+
+# en: "They keep stealing stuff from me, and I never see them. They're far too slippery."|MysteriousAges, incorrigible punster
+magicbees.speciesAMIce.description="De stjeler stadig ting fra meg, og jeg ser dem aldri. De er altfor glatte."|MysteriousAges, uforbederlig ordspiller
+
+# en: They can travel vast distances in a blink, and are known for starting many wildfires.|Apinomicon
+magicbees.speciesAMLightning.description=De kan reise enorme avstander på et øyeblikk og er kjent for å starte mange skogbranner.|Apinomicon
+
+# en: As they fly by, they sear the surface of the landscape, eventually scouring all plants and fragile minerals away.|Apinomicon
+magicbees.speciesAMMagma.description=Når de flyr forbi, svir de overflaten av landskapet, til alle planter og skjøre mineraler til slutt er borte.|Apinomicon
+
+# en: Through prolonged exposure to liquids, their combs are quite wet and heavy.|Apinomicon
+magicbees.speciesAMWater.description=Fordi de så lenge har vært utsatt for væsker, er kakene deres ganske våte og tunge.|Apinomicon
+
+# en: "The more I study these bees, the more I feel they do not belong here, or anywhere else."|Tattered Research Notes
+magicbees.speciesAbandoned.description="Jo mer jeg studerer disse biene, desto mer føler jeg at de ikke hører til her, eller noe annet sted."|Fillete forskningsnotater
+
+# en: They recall their time in Alfheim, and yearn for a world infused with mana, and seek to make it so.|Apinomicon
+magicbees.speciesBOTAlfheim.description=De husker tiden i Alvheim, lengter etter en verden full av mana og prøver å skape den.|Apinomicon
+
+# en: These bees spend an inordinate time inactive and asleep; there is no way to know what they dream of.|Apinomicon
+magicbees.speciesBOTDreaming.description=Disse biene er uvanlig lenge i ro og sover; ingen kan vite hva de drømmer om.|Apinomicon
+
+# en: They love flowers so much, they pratically bring the blossoms back to the hive.|Apinomicon
+magicbees.speciesBOTFloral.description=De er så glade i blomster at de nærmest tar med seg blomstringen hjem til kuben.|Apinomicon
+
+# en: "If you square these bees, they won't be rooted anymore."|MysteriousAges, bad at math jokes
+magicbees.speciesBOTRooted.description="Hvis du kvadrerer disse biene, er de ikke lenger rotfestet."|MysteriousAges, dårlig på mattevitser
+
+# en: Their combs may be fetid and foul-smelling, but their intelligence is well-developed.|Apinomicon
+magicbees.speciesBrainy.description=Kakene deres er kanskje stinkende og illeluktende, men intelligensen er godt utviklet.|Apinomicon
+
+# en: "I love these bees so much, I had them preserved for later."|Marquis Muskrat
+magicbees.speciesBronze.description="Jeg er så glad i disse biene at jeg fikk dem hermetisert til senere."|Marquis Muskrat
+
+# en: The unstable properties of this material seem to not affect the bees in the slightest.|Apinomicon
+magicbees.speciesCobalt.description=De ustabile egenskapene til dette materialet ser ikke ut til å påvirke biene det minste.|Apinomicon
+
+# en: A base metal common in many applications; these bees are helpful for resource-starved magicians.|Apinomicon
+magicbees.speciesCopper.description=Et uedelt metall med mange bruksområder; disse biene er til hjelp for magikere som mangler ressurser.|Apinomicon
+
+# en: Crystalline, glittering, and harder than dragon's teeth. These bees are none of those.|Apinomicon
+magicbees.speciesDiamond.description=Krystallinsk, glitrende og hardere enn dragetenner. Disse biene er ingen av delene.|Apinomicon
+
+# en: "Would you like a Jelly Baby?"|Passing stranger with a great scarf and a blue box
+magicbees.speciesDoctoral.description="Vil du ha en Jelly Baby?"|En forbipasserende med et stort skjerf og en blå boks
+
+# en: "With a fel sound, they erupted from their hive. That was the last we ever saw of Gerald."|Tattered Research Notes
+magicbees.speciesDraconic.description="Med en ond lyd brøt de ut av kuben. Det var det siste vi noen gang så til Gerald."|Fillete forskningsnotater
+
+# en: The potential that was locked within this bee's ancestors has now come to the fore.|Apinomicon
+magicbees.speciesEldritch.description=Mulighetene som lå gjemt i forfedrene til denne bien, har nå kommet frem.|Apinomicon
+
+# en: It is said they have been to a land ruled by a Great Wizard, and have taken the aspect of his city.|Apinomicon
+magicbees.speciesEmerald.description=Det sies at de har vært i et land som styres av en stor trollmann, og at de har tatt preg av byen hans.|Apinomicon
+
+# en: Successive generations of Charmed bees have reinforced their connection to the unknown.|Apinomicon
+magicbees.speciesEnchanted.description=Generasjon etter generasjon av fortryllede bier har styrket forbindelsen deres til det ukjente.|Apinomicon
+
+# en: As close as you can get to living flame without involving candescence.|Apinomicon
+magicbees.speciesFirey.description=Så nær en levende flamme som du kommer uten at noe gløder.|Apinomicon
+
+# en: Fusing properties of Redstone, Nether Quartz and Certus Quartz, the Fluix crystal itself is unusual, unstable, and volatile if struck with TNT.|Apinomicon
+magicbees.speciesFluix.description=Fluix-krystallen forener egenskapene til redstone, netherkvarts og certuskvarts og er i seg selv uvanlig, ustabil og eksplosiv hvis den treffes av TNT.|Apinomicon
+
+# en: "I am now convinced they were left in our universe on purpose by some unknowable beings."|Tattered Research Notes
+magicbees.speciesForlorn.description="Jeg er nå overbevist om at de ble etterlatt i universet vårt med hensikt av noen uutgrunnelige vesener."|Fillete forskningsnotater
+
+# en: Continued exposure to the Nether has not improved their temperament in the least. Use caution.|Apinomicon
+magicbees.speciesHateful.description=Det lange oppholdet i Nether har ikke gjort dem det minste blidere. Vær forsiktig.|Apinomicon
+
+# en: Spawned deep within the hellish realm, none have survived long enough to determine their abilities.|Apinomicon
+magicbees.speciesInfernal.description=De kommer dypt inne fra det helvetiske riket, og ingen har levd lenge nok til å vise hva de kan.|Apinomicon
+
+# en: "The coefficient of thermal expansion is quite low. Also, it's a pun!"|Marquis Muskrat
+magicbees.speciesInvar.description="Varmeutvidelseskoeffisienten er ganske lav. Dessuten er det et ordspill!"|Marquis Muskrat
+
+# en: Easy to miss, their glassy body is difficult to spot in the countryside.|Apinomicon
+magicbees.speciesInvisible.description=Lett å overse; den glassaktige kroppen er vanskelig å få øye på ute i naturen.|Apinomicon
+
+# en: Having absorbed some of the base metal, these bees can concentrate the essence of iron from the region.|Apinomicon
+magicbees.speciesIron.description=Disse biene har tatt opp litt av det uedle metallet og kan konsentrere jernets essens fra området.|Apinomicon
+
+# en: A favourite of amateur alchemists, they believe they can transform these bees into gold.|Apinomicon
+magicbees.speciesLead.description=En favoritt blant amatøralkymister, som tror de kan forvandle disse biene til gull.|Apinomicon
+
+# en: They live in peace, within the sight of the Eye of Harmony|Tattered Remains of ancient Apinomicon
+magicbees.speciesLordly.description=De lever i fred innenfor synsvidden til Harmoniens øye|Fillete rester av det eldgamle Apinomicon
+
+# en: These bees have been to the end of the world and back, and their power has grown.|Apinomicon
+magicbees.speciesMysterious.description=Disse biene har vært ved verdens ende og tilbake, og kraften deres har vokst.|Apinomicon
+
+# en: Common in many parts of the world, these bees have a little extra whimsy about them.|Apinomicon
+magicbees.speciesMystical.description=Disse biene er vanlige i mange deler av verden og har noe ekstra lunefullt ved seg.|Apinomicon
+
+# en: "Other naturalists have refused to study these bees. I must know why."|Tattered Research Notes
+magicbees.speciesNameless.description="Andre naturforskere har nektet å studere disse biene. Jeg må vite hvorfor."|Fillete forskningsnotater
+
+# en: "If I had a Nickel every time I've heard that... I'd have a hive!"|Marquis Muskrat
+magicbees.speciesNickel.description="Hadde jeg fått en nikkel for hver gang jeg har hørt det ... da hadde jeg hatt en kube!"|Marquis Muskrat
+
+# en: It is unclear whether these bees are native to this world, or some other.|Apinomicon
+magicbees.speciesOblivion.description=Det er uklart om disse biene kommer fra denne verdenen eller en annen.|Apinomicon
+
+# en: Occasionally confused for Iridium bees, despite their lack of goopy texture and pink colouration as described in older books.|Apinomicon
+magicbees.speciesOsmium.description=Forveksles av og til med iridiumbier, selv om de mangler den klissete overflaten og den rosa fargen som eldre bøker beskriver.|Apinomicon
+
+# en: lim(x^(i / pi)/ log(e * 7 - ln(32/x^-pi))). Solve for honey.|Note found on Yorae's desk
+magicbees.speciesSavant.description=lim(x^(i / pi)/ log(e * 7 - ln(32/x^-pi))). Løs med hensyn på honning.|Lapp funnet på Yoraes skrivebord
+
+# en: "I can't be sure, but I think they might be smarter than me..."|Yorae, Librarian
+magicbees.speciesScholarly.description="Jeg kan ikke være sikker, men jeg tror kanskje de er smartere enn meg ..."|Yorae, bibliotekar
+
+# en: "Not to be confused with Silicone bees, AKA the Boo Bees!"|Myrathi, Wearer of Headpants
+magicbees.speciesSilicon.description="Må ikke forveksles med silikonbier, også kjent som Boo Bees!"|Myrathi, bærer av hodebukser
+
+# en: While they do not recieve as much attention as Golden bees, they are nonetheless valuable.|Apinomicon
+magicbees.speciesSilver.description=De får ikke like mye oppmerksomhet som gullbiene, men er likevel verdifulle.|Apinomicon
+
+# en: The Skulking bees have become alight with the fire of the ever-burning Blazes.|Apinomicon
+magicbees.speciesSmouldering.description=De lurende biene er blitt antent av ilden fra de evig brennende flammeskrømtene.|Apinomicon
+
+# en: Fond of warm, dry environments, they seem to have the ability to conjure water from thin air.|Apinomicon
+magicbees.speciesSorcerous.description=De er glade i varme, tørre omgivelser og ser ut til å kunne trylle frem vann fra løse luften.|Apinomicon
+
+# en: They guard their territory fiercely, with the zeal of fiends, and welts of fire.|Apinomicon
+magicbees.speciesSpiteful.description=De vokter området sitt voldsomt, med iveren til onde ånder og svidende stikk.|Apinomicon
+
+# en: "You're really gonna dig these bees, but watch out - they bore quite easily."|MysteriousAges, Apprentice Comedian
+magicbees.speciesTCEarth.description="Du kommer virkelig til å grave disse biene, men pass på - de borer seg lett."|MysteriousAges, komikerlærling
+
+# en: So charged with aura are they, that nodes seem to wax in their presence.|Apinomicon
+magicbees.speciesTCEmpowering.description=De er så ladet med aura at noder ser ut til å vokse når de er i nærheten.|Apinomicon
+
+# en: The social structure of their hives seems to vary day by day, making it more flexible and resillient than others, but significantly more unpredictable.|Apinomicon
+magicbees.speciesTCEntropy.description=Den sosiale strukturen i kubene ser ut til å endre seg fra dag til dag. Det gjør dem mer fleksible og robuste enn andre, men langt mer uforutsigbare.|Apinomicon
+
+# en: It is unknown how the bees take raw essence from the surroundings and what they do with it, but the Crimson Cult seems to be interested...|Apinomicon
+magicbees.speciesTCHungry.description=Det er ukjent hvordan biene henter rå essens fra omgivelsene, og hva de gjør med den, men karmosinkulten virker interessert ...|Apinomicon
+
+# en: Spoken only of in hushed whispers, their abilities to pass through nodes into the other side is scoffed at as imagined and fantasy.|Apinomicon
+magicbees.speciesTCNexus.description=De omtales bare hviskende, og evnen deres til å gå gjennom noder til den andre siden blir latterliggjort som innbilning og fantasi.|Apinomicon
+
+# en: Their combs are nearly perfect, each part mirroring the pattern of the whole.|Apinomicon
+magicbees.speciesTCOrder.description=Kakene deres er nesten perfekte, og hver del speiler mønsteret i helheten.|Apinomicon
+
+# en: The hum of the hive is magical, and over time is absorbed by nearby nodes.|Apinomicon
+magicbees.speciesTCRejuvenating.description=Summingen fra kuben er magisk og tas med tiden opp av noder i nærheten.|Apinomicon
+
+# en: "I thought they would help clean up, but it only makes things worse!"|Kreicus, Apprentice Thaumaturge
+magicbees.speciesTCTaint.description="Jeg trodde de skulle hjelpe til med å rydde opp, men de gjør det bare verre!"|Kreicus, thaumaturglærling
+
+# en: "They can feel changes in the aura, but are not yet able to affect it."|Azanor, research notes
+magicbees.speciesTCVis.description="De kan føle endringer i auraen, men kan ikke påvirke den ennå."|Azanor, forskningsnotater
+
+# en: §kNeque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit|?????
+magicbees.speciesTCVoid.description=§kNeque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit|?????
+
+# en: "I tried to breed them once, but that was a wash."|MysteriousAges, Apprentice Thaumaturge
+magicbees.speciesTCWater.description="Jeg prøvde å avle dem en gang, men det rant ut i sanden."|MysteriousAges, thaumaturglærling
+
+# en: Their language is garbled and unintelligible. It is probable they are speaking to unnatural beings.|Apinomicon
+magicbees.speciesTCWispy.description=Språket deres er forvrengt og uforståelig. Trolig snakker de til unaturlige vesener.|Apinomicon
+
+# en: "They're really excited. Like, CRAZY excited. You'd have to measure it in terms of electric current, that's how excited they are."|Marquis Muskrat
+magicbees.speciesTEAmped.description="De er virkelig spente. Altså, HELT ELLEVILT spente. Du må måle det i elektrisk strøm, så spente er de."|Marquis Muskrat
+
+# en: "Geeze, these ones are a CARBON copy of the ones in Extra Bees!"|Marquis Muskrat
+magicbees.speciesTECoal.description="Jøss, disse er jo en KARBONKOPI av dem i Extra Bees!"|Marquis Muskrat
+
+# en: These bees started out unstable; they didn't get better with time.|Apinomicon
+magicbees.speciesTEDestabilized.description=Disse biene var ustabile fra begynnelsen; det ble ikke bedre med tiden.|Apinomicon
+
+# en: "Hypnotic powers and vicious temperment aside, these bees are the cutest!"|Jadedcat, maker of packs
+magicbees.speciesTEEndearing.description="Bortsett fra de hypnotiske kreftene og det onde lynnet er disse biene de søteste!"|Jadedcat, modpakkelager
+
+# en: They have an affinity for music, especially of the variety with electric guitars and screamed vocals.|Apinomiconl
+magicbees.speciesTEGrounded.description=De er svært glade i musikk, særlig av det slaget med elgitarer og skrikende vokal.|Apinomiconl
+
+# en: Their hives attract static charge through an unknown mechanism. Use caution when collecting item.magicbees.beecomb..|Apinomicon
+magicbees.speciesTEShocking.description=Kubene deres tiltrekker seg statisk ladning på en ukjent måte. Vær forsiktig når du samler inn item.magicbees.beecomb..|Apinomicon
+
+# en: "An apiarist is never late. He arrives precisely when he means to!"|Sengir, Mad Apiarist
+magicbees.speciesTimely.description="En birøkter kommer aldri for sent. Han kommer nøyaktig når han har tenkt det!"|Sengir, gal birøkter
+
+# en: "I could've sworn this was made out of stone yesterday!"|Sengir, Mad Apiarist
+magicbees.speciesTransmuting.description="Jeg kunne sverget på at denne var laget av stein i går!"|Sengir, gal birøkter
+
+# en: Their mere passing causes life to fail, slowly drawing all energy from their territory.|Apinomicon
+magicbees.speciesWithering.description=Bare de flyr forbi, svikter livet, og langsomt tømmer de området sitt for all energi.|Apinomicon
+
+# en: &1Elven Beekeepers&0 are anxious to discover the delights of your world's bees, and are particularly interested in the &1Dreaming Drones&0 that you can provide. In return, they will trade &bAlfheim Drones&0, the only bees that exist in Alfheim.
+magicbees.botania.lexicon.beeAlfheim.0=&1Birøktende alver&0 er ivrige etter å oppdage gledene ved biene i din verden, og de er særlig interessert i &1drømmedronene&0 du kan skaffe. Til gjengjeld bytter de bort &bAlfheim-droner&0, de eneste biene som finnes i Alfheim.
+
+# en: Drones are the foundation of a healthy colony's future, but really, they can start just piling up to the point where you don't know what to do with them anymore. <br>The &1Beegonia&0 is a solution to the problem of overcrowding! Simply toss your spare drones in their vicinity, and they will reclaim the life force within the drone and convert it into mana! They aren't terribly picky, and will
+magicbees.botania.lexicon.beegonia.0=Droner er grunnlaget for fremtiden til en sunn koloni, men de kan rett og slett hope seg opp til du ikke lenger vet hva du skal gjøre med dem. <br>&1Biegonia&0 er løsningen på problemet med overbefolkning! Bare kast de overflødige dronene i nærheten av den, så tar den tilbake livskraften i dronen og gjør den om til mana! De er ikke særlig kresne og
+
+# en: &5Ignoble&0 bees, while exactly as useful as their &2Pristine&0 kin, have but only one flaw - after 100 generations or so, they begin to become diseased, weak, and may die off on you, right before you get that coveted mutation that'll drive your fellow Apiarists mad with envy. It seems that there is a solution to this after all, though! With enough mana, time, and the help of the very special
+magicbees.botania.lexicon.hibeescus.0=&5Uedle&0 bier er akkurat like nyttige som sine &2uberørte&0 slektninger, men har én eneste feil: Etter omtrent 100 generasjoner blir de syke og svake og kan dø fra deg, akkurat før du får den ettertraktede mutasjonen som skulle gjort de andre birøkterne grønne av misunnelse. Men det ser ut til at det finnes en løsning likevel! Med nok mana, tid og hjelp fra den helt spesielle
+
+# en: &1Hibeescus&0 at your side, you can expunge the multitude of genetic weeknesses in the &5Ignoble&0 wild bees. Patience is a must, since the &1Hibeescus&0 performs its magic very slowly, up to 2 full days!<br>It is also recommended that you use its power sparingly, as it is incredibly mana-hungry. Applying a redstone signal to its roots will prevent it from absorbing new Princesses or Queens, but not
+magicbees.botania.lexicon.hibeescus.1=&1Hibiskusen&0 ved din side kan du fjerne de mange genetiske svakhetene hos de &5uedle&0 villbiene. Du må ha tålmodighet, for &1Hibiskusen&0 utfører magien sin svært langsomt, opptil 2 hele dager!<br>Det anbefales også å bruke kraften med måte, for den er utrolig manahungrig. Et redstone-signal til røttene hindrer den i å ta til seg nye prinsesser eller dronninger, men ikke
+
+# en: Finding new bees for your stock can be a bit of a pain. Thankfully, we can tap into the memories of flowers to reproduce bees with up to 74% accuracy! Maybe.<br>The &1Hiveacynth&0 absorbs mana from a nearby mana pool, and once it has collected enough, it begins converting it into life essence and produces a bee! It seems the species is somewhat random, though only 'mundane' bees
+magicbees.botania.lexicon.hiveacynth.0=Det kan være litt av et strev å finne nye bier til samlingen. Heldigvis kan vi bruke blomstenes minner til å gjenskape bier med opptil 74% nøyaktighet! Kanskje.<br>&1Hyasintkuben&0 suger til seg mana fra et manabasseng i nærheten, og når den har samlet nok, begynner den å gjøre den om til livsessens og lager en bie! Arten ser ut til å være nokså tilfeldig, men det lages bare 'vanlige' bier,
+
+# en: will ever be produced, and roughly in proportion to how they are found in the wild.<br>Occasionally, the flower will give itself airs, and produce a vaunted heiress rather than a vulgar drone. A redstone signal will prevent the &1Hiveacynth&0 from converting mana into life essence.
+magicbees.botania.lexicon.hiveacynth.1=og omtrent i samme forhold som de finnes i naturen.<br>Av og til gjør blomsten seg fin og lager en høyt verdsatt arving i stedet for en simpel drone. Et redstone-signal hindrer &1Hyasintkuben&0 i å gjøre mana om til livsessens.
+
+# en: The Magic Apiary is a natural way to keep bees working quickly, but its a bit... limited. Thankfully, the properties of living stone and petals have a way of apparently energizing bees, making them produce more. Simply provide the &1Mana Apiary Booster&0 with a constant supply of mana, and it will keep the apiaries working efficiently.
+magicbees.botania.lexicon.manaBooster.0=Den magiske bigården er en naturlig måte å holde biene raskt i arbeid på, men den er litt ... begrenset. Heldigvis ser egenskapene til levestein og kronblader ut til å gi biene ny energi, så de lager mer. Bare gi &1manaforsterkeren for bigård&0 en jevn tilførsel av mana, så holder den bigårdene effektivt i gang.
+
+# en: Manasteel's unusual properties lends itself well to Naturalist's tools. The &1Manasteel Scoop&0 can be used to effectively harvest hives, and the &1Manasteel Grafter&0 is a durable subsitute for the generic bronze grafters. Of course, both tools have the ability to regenerate with mana. For best results, combine the tool with Living Wood.
+magicbees.botania.lexicon.manasteelTools.0=De uvanlige egenskapene til manastål egner seg godt til naturforskerens verktøy. &1Manaståløsen&0 kan brukes til å høste kuber effektivt, og &1manastålpodekniven&0 er en slitesterk erstatning for vanlige bronsepodekniver. Begge verktøyene kan selvsagt reparere seg med mana. For best mulig resultat setter du verktøyet sammen med levetre.
+
+# en: Deep hives can be hard to find, but if you look where their name suggests, and do so in Hill, Mountain or Magical biomes, you might just get lucky near some redstone...
+magicbees.jei.description.hive.deep=Dype kuber kan være vanskelige å finne, men leter du der navnet tilsier, i ås-, fjell- eller magiske biomer, kan du være heldig nær litt redstone ...
+
+# en: As their name suggests, these bees only live in extremely hot environments, and can be found protecting valuable ores in the nether. They do seem to like their privacy though, so you are unlikely to find them on the surface...
+magicbees.jei.description.hive.infernal=Som navnet tilsier, lever disse biene bare i ekstremt varme omgivelser og vokter verdifulle malmer i Nether. De ser riktignok ut til å like privatlivet sitt, så du finner dem neppe på overflaten ...
+
+# en: These bees can only be found in extremely cold, almost inhabitable environments, and The End seems to check these boxes. This species likes to hang around near obsidian pikes and seem to hate windows, as they only wish to live being surrounded by 6 end blocks...
+magicbees.jei.description.hive.oblivion=Disse biene finnes bare i ekstremt kalde, nesten ubeboelige omgivelser, og Enden ser ut til å oppfylle kravene. Arten liker å holde til nær obsidianspir og ser ut til å hate vinduer, for de vil bare leve omgitt av 6 End-blokker ...
+
+# en: These bees can be found on the ground, in very hot or sandy biomes, but we've had reports of these bees showing up in biomes with a magical feeling aswell...
+magicbees.jei.description.hive.resonant=Disse biene finnes på bakken i svært varme eller sandete biomer, men vi har også fått meldinger om at de dukker opp i biomer med en magisk stemning ...
+
+# en: Day and night the whining droned on. I barricaded the windows and hid in the cellar, but everywhere the high-pitched noise of the apatine bees penetrated the walls and drove me to distraction.|Beekeeping 101
+magicbees.speciesApatite.description=Dag og natt fortsatte summingen. Jeg barrikaderte vinduene og gjemte meg i kjelleren, men overalt trengte den skingrende lyden fra apatittbiene gjennom veggene og drev meg til vanvidd.|Birøkt for nybegynnere
+
+# en: The Essence of a Shallow Grave channels the death of many of the ... "natural" creatures that wander the world: Zombies, Skeletons, those sorts of things. Exposing bees to this energy has the effect of making them slow and sluggish, and curtails the extent of their lifespan. Some Apimancers consider using frames imbued with these Essences to be cruel, however, others view it as a natrual part of normal beekeeping, with an eye to creating their perfect strain of bees sometime within THEIR lifetime. <BR> The Apimancer's Guild of Safety recommends handling them with telekenisis or very long tongs.
+tc.reseacrh_page.MB_EssenceDeath.1=En grunn gravs essens kanaliserer døden til mange av de ... "naturlige" skapningene som vandrer rundt i verdenen: zombier, skjeletter og den slags. Utsettes bier for denne energien, blir de langsomme og sløve, og levetiden deres blir kortere. Noen apimantikere synes det er grusomt å bruke rammer ladet med slike essenser, mens andre ser det som en naturlig del av vanlig birøkt, med tanke på å skape den perfekte biestammen en gang i løpet av DERES EGET liv. <BR> Apimantikernes sikkerhetslaug anbefaler å håndtere dem med telekinese eller en svært lang tang.
+
+# en: While it may appear similar to the Portable Hole, it serves as a two-way link with another place, which is... probably uninhabited. It should be possible to utilize these singularities to store materials outside of your dimensional understanding - which of course means that they won't clutter up your inventory. As they are now, they are not particularly useful, but there should be ways to unlock their potential.
+tc.research_page.MB_DimensionalSingularity.1=Selv om den ligner på det bærbare hullet, er den en toveis forbindelse til et annet sted, som er ... sannsynligvis ubebodd. Det burde være mulig å bruke disse singularitetene til å lagre materialer utenfor det dimensjonene dine rommer - noe som selvsagt betyr at de ikke roter til inventaret ditt. Slik de er nå, er de ikke særlig nyttige, men det burde finnes måter å låse opp potensialet deres på.
+
+# en: This is the distilled essence of protection, bound to last forever, or until the magics stored within it weaken and eventually break. But until then, it's invincible. Mostly. <BR> While Magic Frames are useful, they are a tad fragile. This essence takes the enchantments you weave into Magic frames to an entirely new level. Combine the essence with a magic frame, and it should have a vastly extended lifespan.
+tc.research_page.MB_EssenceArmor.1=Dette er den destillerte essensen av beskyttelse, bundet til å vare evig, eller til magien som er lagret i den, svekkes og til slutt brister. Men til da er den uovervinnelig. Stort sett. <BR> Magirammer er nyttige, men en anelse skjøre. Denne essensen løfter fortryllelsene du vever inn i magirammene, til et helt nytt nivå. Setter du essensen sammen med en magiramme, skal den få mye lengre levetid.
+
+# en: Simple to create by means of magic, this essence has unusual properties when exposed to bees. When combined with an everyday apiary frame, it has the effect of greatly extending the lifespan of a working hive.
+tc.research_page.MB_EssenceLife.1=Denne essensen er enkel å lage med magi og har uvanlige egenskaper når bier utsettes for den. Settes den sammen med en vanlig bigårdsramme, forlenger den levetiden til en arbeidende kube kraftig.
+
+# en: Breeding bees for mutations can be aggrivating, especially whith long-lived species. With a little cleverness and only the slightest hint of smugness, you have found a way to utilize the Dimensional Singularity in a manner that only sucks away the life force of your tiny flying friends, bit by bit. Well, maybe significant amounts all at once. It's probably not going to affect them too badly. <BR> It may be somewhat tricky to obtain more than one of the §5Dragon Eggs§0 nessecary to obtain more than one of these. Perhaps there is a bee species that can assist with the limitation.
+tc.research_page.MB_EssenceOblivion.1=Å avle bier for å få mutasjoner kan være irriterende, særlig med arter som lever lenge. Med litt kløkt og bare en ørliten anelse selvtilfredshet har du funnet en måte å bruke dimensjonssingulariteten på som bare suger ut livskraften til de bitte små flygende vennene dine, litt etter litt. Eller kanskje ganske mye på en gang. Det påvirker dem nok ikke så hardt. <BR> Det kan være litt vrient å få tak i mer enn ett av de §5drageeggene§0 som trengs for å få mer enn én av disse. Kanskje finnes det en bieart som kan hjelpe med den begrensningen.
+
+# en: Time is a fickle thing. It comes and it goes, but where exactly does it go to? As a respectable thaumaturge, it has become possible to trap these wasted moments and save them in a magical form. So, now that it is possible to collect extra time from the world, it seems only appropriate that they are used in a place that would be useful. It would be too dangerous to attempt to access these moments yourself for the moment, but perhaps it would be simple to allow your bees access to this untapped lump of time. <BR> By combining the essence with a Magic Frame as usual will suffice to extend the lifespan of bees in your keeping by several times.
+tc.research_page.MB_EssenceTime.1=Tiden er en lunefull ting. Den kommer og går, men hvor går den egentlig? Som en respektabel thaumaturg kan du nå fange disse bortkastede øyeblikkene og lagre dem i magisk form. Og når det nå er mulig å samle ekstra tid fra verdenen, virker det bare rimelig at den brukes der den kommer til nytte. Foreløpig ville det være for farlig å prøve å bruke disse øyeblikkene selv, men kanskje det er enkelt å la biene dine få tilgang til denne ubrukte klumpen av tid. <BR> Setter du essensen sammen med en magiramme som vanlig, blir levetiden til biene dine flere ganger så lang.
+
+# en: Unstable by nature, the Essence of Fickle Permanence has the side effect of causing normally stable objects and systems to become somewhat unreliable. While this may mostly be a bad thing, Apimancers have discovered that exposing a hive to the essence has the duel effects of both causing the bees to work faster, and the offspring to have higher mutation rates.
+tc.research_page.MB_EssenceUnstable.1=Lunefull varighets essens er ustabil av natur og har den bivirkningen at ellers stabile gjenstander og systemer blir litt upålitelige. Det er stort sett en dårlig ting, men apimantikere har oppdaget at det har to virkninger å utsette en kube for essensen: Biene arbeider raskere, og avkommet får flere mutasjoner.
+
+# en: The Magic Frame is a simple improvement over your regular, run-of-the-mill Untreated Frames. Still fairly simple to produce, it is capable of lasting three times longer in an apiary than Untreated Frames before becoming unuseable. The enchantable properties of the Magic Frame enable it to be used with several of the special essences involved in Apimancy where other frames would reject the infusion of magics.
+tc.research_page.MB_FrameMagic.1=Magirammen er en enkel forbedring av de helt vanlige ubehandlede rammene. Den er fortsatt ganske enkel å lage og varer tre ganger så lenge i en bigård som ubehandlede rammer før den blir ubrukelig. Siden magirammen kan fortrylles, kan den brukes med flere av de spesielle essensene i apimantien, der andre rammer ville avvist magien.
+
+# en: Simple grafters are almost uselessly fragile, and while Proven Grafters are useful, the rarity of emeralds makes them annoying to procure. The solution? Make it yourself! <BR> The Thaumium Grafter, like the Thaumium Scoop, is a tougher, enchantable version of the most basic of the Arborimancer's tools. Use caution though, for although the Repair enchantment can be applied to the grafter, its unusual properties make it exhausting to use.
+tc.research_page.MB_Grafter.1=Enkle podekniver er nesten ubrukelig skjøre, og velprøvde podekniver er nyttige, men smaragder er så sjeldne at de er et strev å skaffe. Løsningen? Lag den selv! <BR> Thaumiumpodekniven er, som thaumiumøsen, en seigere utgave av trekspertens aller enkleste verktøy, og den kan fortrylles. Men vær forsiktig: Fortryllelsen Reparasjon kan legges på podekniven, men de uvanlige egenskapene gjør den utmattende å bruke.
+
+# en: While experimenting with bee breeds, you may run accross a strain whose intellectual capabilities are a match for your own. Well, maybe, however unlikely that is. It's possible that they may unearth some obscure reference or a snippet of information that your great intellect may have missed while exploiting the greater mysteries of the universe. <BR> Should your helpful buzzing friends happen to locate this sort of item for you, it may be possible to combine the scraps together into something a little more cohesive.
+tc.research_page.MB_LoreFragment.1=Når du eksperimenterer med biestammer, kan du komme over en stamme med intellektuelle evner på høyde med dine egne. Vel, kanskje, hvor usannsynlig det enn er. Det er mulig at de graver frem en obskur henvisning eller et stykke informasjon som det store intellektet ditt har oversett mens du utnyttet universets større mysterier. <BR> Skulle de hjelpsomme, summende vennene dine finne en slik gjenstand til deg, kan bitene kanskje settes sammen til noe som henger litt bedre sammen.
+
+# en: Welcome to Apimancy! As a budding keeper of magical bees, there are a few things you should know before diving in. As your acceptance letter to the Academy of Austere Apimancers has mentioned, there are several new tools available to discover. These include some improved versions of Forestry tools, each with their own particular quirks and new frames for your apiaries. <LINE> You may also discover that there are new bee strains available to discover, if you can coax them to live in certain conditions. The Forestry Escritoire will help you discover them and become the envy
+tc.research_page.MB_Root.1=Velkommen til apimantien! Som fersk røkter av magiske bier er det et par ting du bør vite før du hopper uti det. Som opptaksbrevet fra De strenge apimantikeres akademi har nevnt, er det flere nye verktøy å oppdage. Blant dem er noen forbedrede utgaver av Forestry-verktøy, hver med sine egne særheter, og nye rammer til bigårdene dine. <LINE> Du vil kanskje også oppdage at det finnes nye biestammer, hvis du klarer å lokke dem til å leve under visse forhold. Skrivepulten fra Forestry hjelper deg å oppdage dem og gjør deg til den alle
+
+# en: of your former, nonmagical colleagues. Also take note of the several new strains of wild bees that have appeared: these are the key to progressing into the magical lineages of your small winged charges.
+tc.research_page.MB_Root.2=dine tidligere, ikke-magiske kolleger misunner. Legg også merke til de nye stammene av ville bier som har dukket opp: De er nøkkelen til å komme inn i de magiske slektslinjene til dine små bevingede skjøtebarn.
+
+# en: Normal scoops are fragile, and prone to breakage. As an authority in Apimancy, you can do better. By adding some Thaumium to the handle, and lacing it with a measure of order, your new scoop will last up to three times longer! <BR> In addition, the Thaumium in the device will accept the Repair enchantment.
+tc.research_page.MB_Scoop.1=Vanlige øser er skjøre og går lett i stykker. Som en autoritet innen apimanti kan du gjøre det bedre. Tilsetter du litt thaumium i håndtaket og blander inn et mål orden, varer den nye øsen din opptil tre ganger så lenge! <BR> I tillegg tar thaumiumet i øsen imot fortryllelsen Reparasjon.
+
+# en: Infusing Unusual Pollen with vis and combining it with gold creates an unusual crystal that, when fed vis from an aura node, creates an energizing aura that bees are naturally attracted to when attuned to the environment within a Magic Apiary.
+tc.research_page.MB_VisAuraProvider.1=Lades uvanlig pollen med vis og settes sammen med gull, får du en uvanlig krystall som lager en oppkvikkende aura når den mates med vis fra en auranode. Biene trekkes naturlig mot auraen når de er i takt med omgivelsene i en magisk bigård.

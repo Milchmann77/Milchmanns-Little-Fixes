@@ -27,6 +27,7 @@ import net.minecraft.inventory.Container;
 import net.minecraft.inventory.InventoryCrafting;
 import net.minecraft.inventory.Slot;
 import net.minecraft.inventory.SlotCrafting;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.crafting.CraftingManager;
 import net.minecraft.item.crafting.IRecipe;
@@ -56,6 +57,14 @@ import net.minecraftforge.fml.relauncher.ReflectionHelper;
  * anderes gewaehlt hat, das ebenfalls passt, kommt das heraus. So rechnet
  * alles mit dem gewaehlten Rezept: das Ergebnisfeld, jedes weitere Item,
  * Shift-Klick und was im Feld zurueckbleibt (Eimer ...).
+ *
+ * Universal Tweaks' Crafting-Cache ersetzt findMatchingRecipe ganz (Mixin
+ * @Overwrite - das laeuft nach den Transformern von milifi, der Haken dort ist
+ * dann weg) und sucht in UTCraftingCache.findMatchingRecipe. Dort steht der
+ * Haken deshalb auch (adjustAny). Der Cache gibt nicht immer das erste passende
+ * Rezept zurueck, sondern zuerst das zuletzt gefundene, wenn es auch hier passt
+ * - egal von welchem Feld. Fuer Felder eines Spielers sucht milifi deshalb
+ * selbst das erste (firstMatching), einmal je Inhalt.
  *
  * Gemerkt wird je Spieler "erstes Rezept -> gewaehlte" (neueste zuerst) im
  * Spieler-NBT unter PlayerPersisted - das bleibt auch nach dem Tod.
@@ -91,6 +100,10 @@ public final class RecipeChoice {
     /** Je Fensterklasse ihr Feld lastRecipe, falls sie eins hat. */
     private static final Map<Class<?>, Optional<Field>> LAST_RECIPE = new ConcurrentHashMap<Class<?>, Optional<Field>>();
 
+    /** Je Craftingfeld eines Spielers das erste passende Rezept - und zu welchem Inhalt (fingerprint). */
+    private static final Map<InventoryCrafting, First> FIRSTS =
+            Collections.synchronizedMap(new WeakHashMap<InventoryCrafting, First>());
+
     private static Field craftMatrixField;
     private static boolean craftMatrixMissing;
 
@@ -121,13 +134,94 @@ public final class RecipeChoice {
         if (chosen == null) {
             return found;
         }
+        IRecipe recipe = chosen(chosen, found, inv, world);
+        return recipe != null ? recipe : found;
+    }
+
+    /**
+     * Aus UTCraftingCache.findMatchingRecipe (Universal Tweaks, siehe oben):
+     * found ist irgendein passendes Rezept, nicht unbedingt das erste. Felder
+     * eines Spielers bekommen seine Wahl oder sonst das erste passende Rezept -
+     * immer dasselbe, wie ohne den Cache. Alle anderen bleiben beim Cache.
+     */
+    @Nullable
+    public static IRecipe adjustAny(@Nullable IRecipe found, InventoryCrafting inv, World world) {
+        if (found == null || inv == null || !Milchmann77ConfigHandler.craftingRecipeChoice) {
+            return found;
+        }
+        UUID owner = OWNERS.get(inv);
+        if (owner == null) {
+            return found;
+        }
+        IRecipe first = firstMatching(found, inv, world);
+        Map<ResourceLocation, List<ResourceLocation>> choices = CHOICES.get(owner);
+        ResourceLocation key = first.getRegistryName();
+        List<ResourceLocation> chosen = choices == null || key == null ? null : choices.get(key);
+        IRecipe recipe = chosen == null ? null : chosen(chosen, first, inv, world);
+        return recipe != null ? recipe : first;
+    }
+
+    /** Das erste gewaehlte Rezept, das auf das Feld passt (nicht first selbst) - oder null. */
+    @Nullable
+    private static IRecipe chosen(List<ResourceLocation> chosen, IRecipe first, InventoryCrafting inv, World world) {
         for (ResourceLocation id : chosen) {
             IRecipe recipe = CraftingManager.getRecipe(id);
-            if (recipe != null && recipe != found && matches(recipe, inv, world)) {
+            if (recipe != null && recipe != first && matches(recipe, inv, world)) {
                 return recipe;
             }
         }
-        return found;
+        return null;
+    }
+
+    /**
+     * Das erste passende Rezept in Minecrafts Reihenfolge; found passt schon,
+     * also kommt nur ein frueheres in Frage. Gemerkt je Feld und Inhalt: Beim
+     * Herausnehmen (auch Shift-Klick) und fuer die Reste wird nicht neu gesucht.
+     */
+    static IRecipe firstMatching(IRecipe found, InventoryCrafting inv, World world) {
+        long print = fingerprint(inv);
+        First known = FIRSTS.get(inv);
+        if (known != null && known.print == print && matches(known.recipe, inv, world)) {
+            return known.recipe;
+        }
+        IRecipe first = found;
+        for (IRecipe recipe : CraftingManager.REGISTRY) {
+            if (recipe == found) {
+                break;
+            }
+            if (matches(recipe, inv, world)) {
+                first = recipe;
+                break;
+            }
+        }
+        FIRSTS.put(inv, new First(print, first));
+        return first;
+    }
+
+    /** Was im Feld liegt, als Zahl - ohne die Mengen: die aendern an den passenden Rezepten nichts. */
+    public static long fingerprint(InventoryCrafting inv) {
+        long hash = 17;
+        for (int i = 0; i < inv.getSizeInventory(); i++) {
+            ItemStack stack = inv.getStackInSlot(i);
+            hash = hash * 31 + i;
+            if (!stack.isEmpty()) {
+                hash = hash * 31 + Item.getIdFromItem(stack.getItem());
+                hash = hash * 31 + stack.getMetadata();
+                hash = hash * 31 + (stack.getTagCompound() == null ? 0 : stack.getTagCompound().hashCode());
+            }
+        }
+        return hash;
+    }
+
+    /** Das erste passende Rezept zu einem Inhalt des Feldes. */
+    private static final class First {
+        final long print;
+        final IRecipe recipe;
+
+        First(long print, IRecipe recipe) {
+            this.print = print;
+            this.recipe = recipe;
+        }
     }
 
     // ------------------------------------------------------------------

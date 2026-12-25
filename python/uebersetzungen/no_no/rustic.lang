@@ -1,0 +1,949 @@
+# rustic (rustic-1.1.7.jar)
+
+# en: Agriculture
+book.rustic.category.agriculture=Landbruk
+
+# en: Decoration
+book.rustic.category.decoration=Pynt
+
+# en: Production
+book.rustic.category.production=Produksjon
+
+# en: Alchemy
+book.rustic.entry.alchemy=Alkymi
+
+# en: Alcoholic Beverages
+book.rustic.entry.alcoholic_beverages=Alkoholholdige drikker
+
+# en: Apple Trees
+book.rustic.entry.apple_trees=Epletrær
+
+# en: Barrels
+book.rustic.entry.barrels=Tønner
+
+# en: Bees
+book.rustic.entry.bees=Bier
+
+# en: Brewing
+book.rustic.entry.brewing=Brygging
+
+# en: Cabinets
+book.rustic.entry.cabinets=Skap
+
+# en: Candles
+book.rustic.entry.candles=Stearinlys
+
+# en: Almanac Index
+book.rustic.entry.categories=Innhold i almanakken
+
+# en: Chain
+book.rustic.entry.chain=Kjetting
+
+# en: Chairs
+book.rustic.entry.chairs=Stoler
+
+# en: Chandeliers
+book.rustic.entry.chandeliers=Lysekroner
+
+# en: Chili Peppers
+book.rustic.entry.chili_peppers=Chilipepper
+
+# en: Clay Walls
+book.rustic.entry.clay_walls=Leirvegger
+
+# en: Crop Stakes
+book.rustic.entry.crop_stakes=Plantestokker
+
+# en: Crushing
+book.rustic.entry.crushing=Knusing
+
+# en: Drying
+book.rustic.entry.drying=Tørking
+
+# en: Elixirs
+book.rustic.entry.elixirs=Eliksirer
+
+# en: Fertile Soil
+book.rustic.entry.fertile_soil=Fruktbar jord
+
+# en: Gargoyles
+book.rustic.entry.gargoyles=Gargoyler
+
+# en: Grapes
+book.rustic.entry.grapes=Druer
+
+# en: Herbs
+book.rustic.entry.herbs=Urter
+
+# en: Ironwood Trees
+book.rustic.entry.ironwood_trees=Jerntrær
+
+# en: Lanterns
+book.rustic.entry.lanterns=Lykter
+
+# en: Lattice
+book.rustic.entry.lattice=Gitter
+
+# en: Olive Trees
+book.rustic.entry.olive_trees=Oliventrær
+
+# en: Painted Wood
+book.rustic.entry.painted_wood=Malt tre
+
+# en: Pillars
+book.rustic.entry.pillars=Søyler
+
+# en: Pots
+book.rustic.entry.pots=Krukker
+
+# en: Rope
+book.rustic.entry.rope=Tau
+
+# en: Slate
+book.rustic.entry.slate=Skifer
+
+# en: Tables
+book.rustic.entry.tables=Bord
+
+# en: Tomatoes
+book.rustic.entry.tomatoes=Tomater
+
+# en: Wildberries
+book.rustic.entry.wildberries=Villbær
+
+# en: Related Entries:
+book.rustic.label.related_entries=Lignende oppslag:
+
+# en: Aloe vera spawns in sandy biomes, savanna biomes, and mesa biomes.
+book.rustic.text.aloe=Aloe vera finnes i sand-, savanne- og mesabiomer.
+
+# en: Blood orchid spawns in jungle biomes.
+book.rustic.text.blood_orchid=Blodorkideen finnes i jungelbiomer.
+
+# en: The tank on the left is for starter culture fluids.
+book.rustic.text.brewing_2=Tanken til venstre er til starterkulturen.
+
+# en: Chamomile spawns in plains biomes, forest biomes and swamp biomes.
+book.rustic.text.chamomile=Kamille finnes på sletter, i skoger og i sumper.
+
+# en: Cohosh spawns in forest biomes.
+book.rustic.text.cohosh=Klaseormedruen finnes i skogbiomer.
+
+# en: Core root spawns in caves and is edible.
+book.rustic.text.core_root=Kjerneroten finnes i huler og kan spises.
+
+# en: Deathstalk mushrooms spawn in the nether.
+book.rustic.text.deathstalk=Dødsstilksoppen finnes i Nether.
+
+# en: Ginseng spawns in plains and forest biomes. It is edible.
+book.rustic.text.ginseng=Ginseng finnes på sletter og i skoger. Den kan spises.
+
+# en: Horsetail spawns in jungle, swamp, plains and forest biomes.
+book.rustic.text.horsetail=Kjerringrokk finnes i jungel, sump, på sletter og i skoger.
+
+# en: Marsh mallow spawns in jungle and swamp biomes. It is edible.
+book.rustic.text.marsh_mallow=Altea finnes i jungel og sump. Den kan spises.
+
+# en: Mooncap mushroom spawns in jungle biomes and caves.
+book.rustic.text.mooncap=Månehattsoppen finnes i jungelbiomer og huler.
+
+# en: Wind thistle spawns in mountain and plains biomes.
+book.rustic.text.wind_thistle=Vindtistelen finnes i fjell- og slettebiomer.
+
+# en: Apiary
+container.rustic.apiary=Bigård
+
+# en: Barrel
+container.rustic.barrel=Tønne
+
+# en: Brewing Barrel
+container.rustic.brewing_barrel=Bryggetønne
+
+# en: Cabinet
+container.rustic.cabinet=Skap
+
+# en: Condenser
+container.rustic.condenser=Kondensator
+
+# en: Advanced Condenser
+container.rustic.condenser_advanced=Avansert kondensator
+
+# en: Pot
+container.rustic.vase=Krukke
+
+# en: Blazing Trail
+effect.blazing_trail=Flammende spor
+
+# en: Feather
+effect.feather=Fjær
+
+# en: Full Stomach
+effect.full=Mett mage
+
+# en: Iron Skin
+effect.ironskin=Jernhud
+
+# en: Magic Resistance
+effect.magic_resistance=Magimotstand
+
+# en: Shame
+effect.shame=Skam
+
+# en: Inebriated
+effect.tipsy=Beruset
+
+# en: Wither Ward
+effect.wither_ward=Vern mot visning
+
+# en: Ale
+fluid.ale=Øl
+
+# en: Ale Wort
+fluid.alewort=Ølvørter
+
+# en: Apple Juice
+fluid.applejuice=Eplejuice
+
+# en: Cider
+fluid.cider=Sider
+
+# en: Grape Juice
+fluid.grapejuice=Druejuice
+
+# en: Honey
+fluid.honey=Honning
+
+# en: Ironberry Juice
+fluid.ironberryjuice=Jernbærjuice
+
+# en: Iron Wine
+fluid.ironwine=Jernvin
+
+# en: Mead
+fluid.mead=Mjød
+
+# en: Olive Oil
+fluid.oliveoil=Olivenolje
+
+# en: Wildberry Juice
+fluid.wildberryjuice=Villbærjuice
+
+# en: Wildberry Wine
+fluid.wildberrywine=Villbærvin
+
+# en: Wine
+fluid.wine=Vin
+
+# en: Bee
+item.rustic.bee.name=Bie
+
+# en: Beeswax
+item.rustic.beeswax.name=Bivoks
+
+# en: Almanac
+item.rustic.book.name=Almanakk
+
+# en: Chili Pepper
+item.rustic.chili_pepper.name=Chilipepper
+
+# en: Chili Pepper Seeds
+item.rustic.chili_pepper_seeds.name=Chilipepperfrø
+
+# en: Tiny Pile of Iron Dust
+item.rustic.dust_tiny_iron.name=Liten haug jernstøv
+
+# en: Bottle of %s
+item.rustic.fluid_bottle.name=Flaske med %s
+
+# en: Grapes
+item.rustic.grapes.name=Druer
+
+# en: Honeycomb
+item.rustic.honeycomb.name=Bikake
+
+# en: Ironberries
+item.rustic.ironberries.name=Jernbær
+
+# en: Olives
+item.rustic.olives.name=Oliven
+
+# en: Tallow
+item.rustic.tallow.name=Talg
+
+# en: Tomato
+item.rustic.tomato.name=Tomat
+
+# en: Tomato Seeds
+item.rustic.tomato_seeds.name=Tomatfrø
+
+# en: Wildberries
+item.rustic.wildberries.name=Villbær
+
+# en: Ironberry Seeds
+item.rustic:ironwoodseed.name=Jernbærfrø
+
+# en: Olive Pit
+item.rustic:oliveseed.name=Olivenstein
+
+# en: Cloudsbluff
+item.tile.rustic.cloudsbluff.name=Skyfjellgress
+
+# en: Core Root
+item.tile.rustic.core_root.name=Kjernerot
+
+# en: Ginseng Root
+item.tile.rustic.ginseng.name=Ginsengrot
+
+# en: Ironwood Door
+item.tile.rustic.ironwood_door.name=Jerntredør
+
+# en: Marsh Mallow Root
+item.tile.rustic.marsh_mallow.name=Altearot
+
+# en: Olive Door
+item.tile.rustic.olive_door.name=Oliventredør
+
+# en: Rustic Alchemy
+itemGroup.rustic.alchemy=Rustic: Alkymi
+
+# en: Rustic Decorations
+itemGroup.rustic.decor=Rustic: Pynt
+
+# en: Rustic Agriculture
+itemGroup.rustic.farming=Rustic: Landbruk
+
+# en: Elixir of 
+rustic.elixir.prefix=Eliksir: 
+
+# en: Advanced Alchemy
+rustic.jei.recipe.advanced_alchemy=Avansert alkymi
+
+# en: Brewing Barrel
+rustic.jei.recipe.brewing=Bryggetønne
+
+# en: Crushing Tub
+rustic.jei.recipe.crushing_tub=Trampekar
+
+# en: Drying Basin
+rustic.jei.recipe.evaporating=Tørkefat
+
+# en: Simple Alchemy
+rustic.jei.recipe.simple_alchemy=Enkel alkymi
+
+# en: Ale Wort
+tile.rustic.ale_wort.name=Ølvørter
+
+# en: Aloe Vera
+tile.rustic.aloe_vera.name=Aloe vera
+
+# en: Andesite Pillar
+tile.rustic.andesite_pillar.name=Andesittsøyle
+
+# en: Apiary
+tile.rustic.apiary.name=Bigård
+
+# en: Apple Juice
+tile.rustic.apple_juice.name=Eplejuice
+
+# en: Apple Seeds
+tile.rustic.apple_seeds.name=Eplefrø
+
+# en: Barrel
+tile.rustic.barrel.name=Tønne
+
+# en: Beehive
+tile.rustic.beehive.name=Bikube
+
+# en: Blood Orchid
+tile.rustic.blood_orchid.name=Blodorkidé
+
+# en: Brewing Barrel
+tile.rustic.brewing_barrel.name=Bryggetønne
+
+# en: Cabinet
+tile.rustic.cabinet.name=Skap
+
+# en: Iron Candle
+tile.rustic.candle.name=Jernlysestake
+
+# en: Golden Candle
+tile.rustic.candle_gold.name=Gullysestake
+
+# en: Iron Candle Lever
+tile.rustic.candle_lever.name=Jernlysestakespak
+
+# en: Golden Candle Lever
+tile.rustic.candle_lever_gold.name=Gullysestakespak
+
+# en: Silver Candle Lever
+tile.rustic.candle_lever_silver.name=Sølvlysestakespak
+
+# en: Silver Candle
+tile.rustic.candle_silver.name=Sølvlysestake
+
+# en: Iron Chain
+tile.rustic.chain.name=Jernkjetting
+
+# en: Golden Chain
+tile.rustic.chain_gold.name=Gullkjetting
+
+# en: Silver Chain
+tile.rustic.chain_silver.name=Sølvkjetting
+
+# en: Acacia Chair
+tile.rustic.chair_acacia.name=Akasiestol
+
+# en: Dark Oak Chair
+tile.rustic.chair_big_oak.name=Mørk eikestol
+
+# en: Birch Chair
+tile.rustic.chair_birch.name=Bjørkestol
+
+# en: Ironwood Chair
+tile.rustic.chair_ironwood.name=Jerntrestol
+
+# en: Jungle Chair
+tile.rustic.chair_jungle.name=Jungeltrestol
+
+# en: Oak Chair
+tile.rustic.chair_oak.name=Eikestol
+
+# en: Olive Wood Chair
+tile.rustic.chair_olive.name=Oliventrestol
+
+# en: Spruce Chair
+tile.rustic.chair_spruce.name=Granstol
+
+# en: Chamomile
+tile.rustic.chamomile.name=Kamille
+
+# en: Iron Chandelier Ring
+tile.rustic.chandelier.name=Lysekronering av jern
+
+# en: Golden Chandelier Ring
+tile.rustic.chandelier_gold.name=Lysekronering av gull
+
+# en: Silver Chandelier Ring
+tile.rustic.chandelier_silver.name=Lysekronering av sølv
+
+# en: Chili Crop
+tile.rustic.chili_crop.name=Chiliplante
+
+# en: Clay Wall
+tile.rustic.clay_wall.name=Leirvegg
+
+# en: Crossed Clay Wall
+tile.rustic.clay_wall_cross.name=Kryssende leirvegg
+
+# en: Diagonal Clay Wall
+tile.rustic.clay_wall_diag.name=Skrå leirvegg
+
+# en: Cloudsbluff
+tile.rustic.cloudsbluff.name=Skyfjellgress
+
+# en: Cohosh
+tile.rustic.cohosh.name=Klaseormedrue
+
+# en: Alchemic Condenser
+tile.rustic.condenser.name=Alkymistisk kondensator
+
+# en: Advanced Alchemic Condenser
+tile.rustic.condenser_advanced.name=Avansert alkymistisk kondensator
+
+# en: Core Root
+tile.rustic.core_root.name=Kjernerot
+
+# en: Wooden Stake
+tile.rustic.crop_stake.name=Trestokk til planter
+
+# en: Crushing Tub
+tile.rustic.crushing_tub.name=Trampekar
+
+# en: Deathstalk Mushroom
+tile.rustic.deathstalk_mushroom.name=Dødsstilksopp
+
+# en: Diorite Pillar
+tile.rustic.diorite_pillar.name=Diorittsøyle
+
+# en: Drying Basin
+tile.rustic.evaporating_basin.name=Tørkefat
+
+# en: Ironwood Fence Gate
+tile.rustic.fence_gate_ironwood.name=Jerntregrind
+
+# en: Olive Wood Fence Gate
+tile.rustic.fence_gate_olive.name=Oliventregrind
+
+# en: Ironwood Fence
+tile.rustic.fence_ironwood.name=Jerntregjerde
+
+# en: Olive Wood Fence
+tile.rustic.fence_olive.name=Oliventregjerde
+
+# en: Fertile Soil
+tile.rustic.fertile_soil.name=Fruktbar jord
+
+# en: Gargoyle
+tile.rustic.gargoyle.name=Gargoyle
+
+# en: Ginseng
+tile.rustic.ginseng.name=Ginseng
+
+# en: Golden Lantern
+tile.rustic.golden_lantern.name=Gullykt
+
+# en: Granite Pillar
+tile.rustic.granite_pillar.name=Granittsøyle
+
+# en: Grape Juice
+tile.rustic.grape_juice.name=Druejuice
+
+# en: Grape Leaves
+tile.rustic.grape_leaves.name=Drueløv
+
+# en: Grape Seeds
+tile.rustic.grape_stem.name=Druefrø
+
+# en: Honey
+tile.rustic.honey.name=Honning
+
+# en: Horsetail
+tile.rustic.horsetail.name=Kjerringrokk
+
+# en: Iron Lantern
+tile.rustic.iron_lantern.name=Jernlykt
+
+# en: Iron Lattice
+tile.rustic.iron_lattice.name=Jerngitter
+
+# en: Ironberry Juice
+tile.rustic.ironberry_juice.name=Jernbærjuice
+
+# en: Ironwood Slab
+tile.rustic.ironwood_slab.name=Jerntrehelle
+
+# en: Wooden Lantern
+tile.rustic.lantern_wood.name=Trelykt
+
+# en: Apple Leaves
+tile.rustic.leaves_apple.name=Epleløv
+
+# en: Ironwood Leaves
+tile.rustic.leaves_ironwood.name=Jerntreløv
+
+# en: Olive Leaves
+tile.rustic.leaves_olive.name=Olivenløv
+
+# en: Liquid Barrel
+tile.rustic.liquid_barrel.name=Væsketønne
+
+# en: Ironwood
+tile.rustic.log_ironwood.name=Jerntre
+
+# en: Olive Wood
+tile.rustic.log_olive.name=Oliventre
+
+# en: Marsh Mallow
+tile.rustic.marsh_mallow.name=Altea
+
+# en: Mooncap Mushroom
+tile.rustic.mooncap_mushroom.name=Månehattsopp
+
+# en: Olive Oil
+tile.rustic.olive_oil.name=Olivenolje
+
+# en: Olive Wood Slab
+tile.rustic.olive_slab.name=Oliventrehelle
+
+# en: Black Painted Wood
+tile.rustic.painted_wood_black.name=Svart malt tre
+
+# en: Blue Painted Wood
+tile.rustic.painted_wood_blue.name=Blått malt tre
+
+# en: Brown Painted Wood
+tile.rustic.painted_wood_brown.name=Brunt malt tre
+
+# en: Cyan Painted Wood
+tile.rustic.painted_wood_cyan.name=Turkis malt tre
+
+# en: Gray Painted Wood
+tile.rustic.painted_wood_gray.name=Grått malt tre
+
+# en: Green Painted Wood
+tile.rustic.painted_wood_green.name=Grønt malt tre
+
+# en: Light Blue Painted Wood
+tile.rustic.painted_wood_light_blue.name=Lyseblått malt tre
+
+# en: Lime Painted Wood
+tile.rustic.painted_wood_lime.name=Limegrønt malt tre
+
+# en: Magenta Painted Wood
+tile.rustic.painted_wood_magenta.name=Lyselilla malt tre
+
+# en: Orange Painted Wood
+tile.rustic.painted_wood_orange.name=Oransje malt tre
+
+# en: Pink Painted Wood
+tile.rustic.painted_wood_pink.name=Rosa malt tre
+
+# en: Purple Painted Wood
+tile.rustic.painted_wood_purple.name=Lilla malt tre
+
+# en: Red Painted Wood
+tile.rustic.painted_wood_red.name=Rødt malt tre
+
+# en: Light Gray Painted Wood
+tile.rustic.painted_wood_silver.name=Lysegrått malt tre
+
+# en: White Painted Wood
+tile.rustic.painted_wood_white.name=Hvitt malt tre
+
+# en: Yellow Painted Wood
+tile.rustic.painted_wood_yellow.name=Gult malt tre
+
+# en: Ironwood Planks
+tile.rustic.planks_ironwood.name=Jerntreplanker
+
+# en: Olive Wood Planks
+tile.rustic.planks_olive.name=Oliventreplanker
+
+# en: Alchemic Retort
+tile.rustic.retort.name=Alkymistisk retorte
+
+# en: Advanced Alchemic Retort
+tile.rustic.retort_advanced.name=Avansert alkymistisk retorte
+
+# en: Rope
+tile.rustic.rope.name=Tau
+
+# en: Apple Sapling
+tile.rustic.sapling_apple.name=Eplespire
+
+# en: Ironwood Sapling
+tile.rustic.sapling_ironwood.name=Jerntrespire
+
+# en: Olive Sapling
+tile.rustic.sapling_olive.name=Olivenspire
+
+# en: Silver Lantern
+tile.rustic.silver_lantern.name=Sølvlykt
+
+# en: Slate
+tile.rustic.slate.name=Skifer
+
+# en: Slate Brick
+tile.rustic.slate_brick.name=Skifermurstein
+
+# en: Slate Brick Slab
+tile.rustic.slate_brick_slab.name=Skifermurhelle
+
+# en: Chiseled Slate
+tile.rustic.slate_chiseled.name=Meislet skifer
+
+# en: Slate Pillar
+tile.rustic.slate_pillar.name=Skifersøyle
+
+# en: Slate Roof
+tile.rustic.slate_roof.name=Skifertak
+
+# en: Slate Roof Slab
+tile.rustic.slate_roof_slab.name=Skifertakhelle
+
+# en: Slate Tile
+tile.rustic.slate_tile.name=Skiferflis
+
+# en: Ironwood Stairs
+tile.rustic.stairs_ironwood.name=Jerntretrapp
+
+# en: Olive Wood Stairs
+tile.rustic.stairs_olive.name=Oliventretrapp
+
+# en: Slate Brick Stairs
+tile.rustic.stairs_slate_brick.name=Skifermurtrapp
+
+# en: Slate Roof Stairs
+tile.rustic.stairs_slate_roof.name=Skifertaktrapp
+
+# en: Stake With Rope
+tile.rustic.stake_tied.name=Plantestokk med tau
+
+# en: Stone Pillar
+tile.rustic.stone_pillar.name=Steinsøyle
+
+# en: Acacia Table
+tile.rustic.table_acacia.name=Akasiebord
+
+# en: Dark Oak Table
+tile.rustic.table_big_oak.name=Mørkt eikebord
+
+# en: Birch Table
+tile.rustic.table_birch.name=Bjørkebord
+
+# en: Ironwood Table
+tile.rustic.table_ironwood.name=Jerntrebord
+
+# en: Jungle Table
+tile.rustic.table_jungle.name=Jungeltrebord
+
+# en: Oak Table
+tile.rustic.table_oak.name=Eikebord
+
+# en: Olive Wood Table
+tile.rustic.table_olive.name=Oliventrebord
+
+# en: Spruce Table
+tile.rustic.table_spruce.name=Granbord
+
+# en: Tomato Crop
+tile.rustic.tomato_crop.name=Tomatplante
+
+# en: Pot
+tile.rustic.vase.name=Krukke
+
+# en: Wildberry Bush
+tile.rustic.wildberry_bush.name=Villbærbusk
+
+# en: Wildberry Juice
+tile.rustic.wildberry_juice.name=Villbærjuice
+
+# en: Wind Thistle
+tile.rustic.wind_thistle.name=Vindtistel
+
+# en: Dynamic Ironwood Tree
+tile.rustic:ironwoodbranch.name=Dynamisk jerntre
+
+# en: Dynamic Leaves
+tile.rustic:leaves0.name=Dynamisk løv
+
+# en: Dynamic Olive Tree
+tile.rustic:olivebranch.name=Dynamisk oliventre
+
+# en: Empty
+tooltip.rustic.empty=Tom
+
+# en: Olive Oiled
+tooltip.rustic.olive_oil=Oljet med olivenolje
+
+# en: Quality: 
+tooltip.rustic.quality=Kvalitet: 
+
+# en: Finally, advanced condensers are moderatley faster than basic ones. Any elixir that can be made in a basic condenser can also be made in an advanced condenser.
+book.rustic.text.alchemy_advanced_2=Avanserte kondensatorer er dessuten litt raskere enn de enkle. Alle eliksirer som kan lages i en enkel kondensator, kan også lages i en avansert.
+
+# en: Ale is a very saturating drink, and it applies the Full Stomach effect, which decreases damage taken from starvation.
+book.rustic.text.ale=Øl metter godt og gir virkningen Mett mage, som gjør at du tar mindre skade av sult.
+
+# en: Ale is brewed with ale wort, which is made by combining a water bucket, bread, and sugar in a crafting table.
+book.rustic.text.ale_wort=Øl brygges av ølvørter, som lages av en vannbøtte, brød og sukker på en arbeidsbenk.
+
+# en: Apple juice is produced along with apple seeds from crushing apples in a crushing tub. It can be drank from a bottle, or brewed into cider.
+book.rustic.text.apple_juice=Du får eplejuice og eplefrø når du knuser epler i et trampekar. Juicen kan drikkes fra flaske eller brygges til sider.
+
+# en: Barrels are a decorative storage option. They can hold 27 items, the same amount as a single chest.
+book.rustic.text.barrel_item=Tønner er pynt og lager på én gang. De rommer 27 gjenstander, like mye som en enkel kiste.
+
+# en: Fluid in the starter culture tank is not consumed in the brewing process.
+book.rustic.text.brewing_5=Væsken i tanken for starterkulturen blir ikke brukt opp når du brygger.
+
+# en: Cider applies magic resistance effect, which reduces damage taken from magical sources, including poison.
+book.rustic.text.cider=Sider gir magimotstand, som gjør at du tar mindre skade av magi, også av gift.
+
+# en: Clay walls make for an attractive building material. There are three different clay wall blocks, each with a different support beam pattern.
+book.rustic.text.clay_walls=Leirvegger er et vakkert byggemateriale. Det finnes tre ulike leirvegger, hver med sitt eget bjelkemønster.
+
+# en: Cloudsbluff spawns in mountain biomes. It is edible and gives the levitation effect on consumption.
+book.rustic.text.cloudsbluff=Skyfjellgress finnes i fjellbiomer. Det kan spises og får deg til å sveve.
+
+# en: Crop Stakes are wooden poles used to support the growth of tall crops, like chili peppers and tomatoes. Crop stakes can also have ropes tied to them.
+book.rustic.text.crop_stakes=Plantestokker er trestokker som støtter høye avlinger som chilipepper og tomater. Du kan også knytte tau i dem.
+
+# en: Gargoyles are statues of monstrous creatures. They can be oriented in an of the four cardinal directions.
+book.rustic.text.gargoyles=Gargoyler er statuer av uhyrer. De kan vendes mot alle fire himmelretninger.
+
+# en: Grape juice can be made by crushing grapes in a crushing tub. It can be drank from a bottle, or brewed into wine.
+book.rustic.text.grape_juice=Druejuice lages ved å knuse druer i et trampekar. Den kan drikkes fra flaske eller brygges til vin.
+
+# en: Leaving ironberry juice in a drying basin will slowly produce tiny piles of iron dust. These piles can be smelted into iron nuggets.
+book.rustic.text.iron_dust=Jernbærjuice som står i et tørkefat, blir langsomt til små hauger jernstøv. Haugene kan smeltes til jernklumper.
+
+# en: Iron wine grants the drinker absorption hearts with no time limit, up to ten extra hearts.
+book.rustic.text.iron_wine=Jernvin gir absorpsjonshjerter uten tidsgrense, opptil ti ekstra hjerter.
+
+# en: Lanterns emit light, making them a more stylish alternative to torches. They can be placed on any face of a block.
+book.rustic.text.lanterns=Lykter gir lys og er et stiligere alternativ til fakler. De kan settes på alle sider av en blokk.
+
+# en: Lattice is a decorative block. It will connect to adjacent lattice blocks, solid blocks, and chains. Using leaves on a lattice block will give the lattice a leafy covering.
+book.rustic.text.lattice=Gitter er en dekorativ blokk. Det kobler seg til gitter, faste blokker og kjettinger ved siden av. Bruk løv på gitteret for å få det til å gro til.
+
+# en: Mead applies the wither ward effect, which reduces damage taken from the wither effect.
+book.rustic.text.mead=Mjød gir vern mot visning, som gjør at du tar mindre skade av visning.
+
+# en: Wood planks can be painted sixteen different colors to give your constructions more visual flavor.
+book.rustic.text.painted_wood=Planker kan males i seksten ulike farger, så byggene dine blir mer varierte.
+
+# en: Stone pillars can be crafted from a variety of stone types, and can be placed along any of the three axes.
+book.rustic.text.pillars=Steinsøyler kan lages av mange steinslag og settes langs alle tre akser.
+
+# en: Ropes can also be tied to crop stakes. Tied crop stakes count as solid blocks for supporting rope. Shooting a rope with an arrow will break the rope.
+book.rustic.text.rope_1=Tau kan også knyttes i plantestokker. Stokker med tau holder tauet som en fast blokk. Skyter du på et tau med en pil, ryker det.
+
+# en: Wildberry wine increases the level of all positive effects, up to level III.
+book.rustic.text.wildberry_wine=Villbærvin øker nivået på alle positive virkninger, opptil nivå III.
+
+# en: Wine increases the duration of all positive effects by up to ten minutes.
+book.rustic.text.wine=Vin forlenger alle positive virkninger med opptil ti minutter.
+
+# en: Alchemy is the process of brewing elixirs in condensers. Alchemy is done in condensers, which are require retorts to be attached to them. Creating elixirs requires water, a glass bottle, ingredients (and optionally modifiers), as well as fuel to operate the condenser. Any furnace fuel should work.
+book.rustic.text.alchemy=Alkymi er kunsten å brygge eliksirer i kondensatorer. Kondensatorene må ha retorter festet til seg. For å lage eliksirer trenger du vann, en glassflaske, ingredienser (og eventuelt modifikatorer) og brensel til å drive kondensatoren. Alt brensel til smelteovner skal virke.
+
+# en: Advanced condensers are very similar to their more basic counterpart, but they have a few key differences. First, instead of regular retorts, they require advanced retorts, and they need three advanced retorts attached to them in order to operate. The advanced retorts must be attached on the bottom half of the advanced condenser, on the left, right, and back sides, relative to the direction the advanced condenser is facing.
+book.rustic.text.alchemy_advanced=Avanserte kondensatorer ligner mye på de enkle, men det er noen viktige forskjeller. For det første trenger de avanserte retorter i stedet for vanlige, og det må være tre avanserte retorter festet til dem for at de skal virke. De må festes på den nederste halvdelen av den avanserte kondensatoren, på venstre side, høyre side og baksiden, sett i forhold til retningen kondensatoren vender.
+
+# en: Advanced condensers can also be used to create elixirs with up to three ingredients, as well as another ingredient called a modifier. Modifiers can optionally be added to most recipes, and they can change certain aspects of the resulting elixir. In the advanced condenser's GUI, modifiers can be added in the slot located in the top-middle of the interface, directly above the fuel slot. The GUI also has a third ingredient slot, over the basic condenser's two.
+book.rustic.text.alchemy_advanced_1=Avanserte kondensatorer kan også lage eliksirer med opptil tre ingredienser og i tillegg en ingrediens som kalles modifikator. Modifikatorer kan tilsettes i de fleste oppskrifter og endrer visse egenskaper ved den ferdige eliksiren. I vinduet til den avanserte kondensatoren legges modifikatorer i plassen øverst i midten, rett over brenselplassen. Vinduet har også en tredje ingrediensplass i tillegg til de to i den enkle kondensatoren.
+
+# en: A basic condenser can be used to make elixirs with two ingredients or fewer. In order to operate, basic condensers must have two retorts attached to them, one on the left, and one on the right, relative to the direction the condenser is facing. The retorts themselves must be facing the condenser, so that their tubes are connected to it. Condensers have an internal tank, which can be filled or emptied by interacting with the condenser with a bucket.
+book.rustic.text.alchemy_basic=En enkel kondensator lager eliksirer med to ingredienser eller færre. For å virke må enkle kondensatorer ha to retorter festet til seg, én til venstre og én til høyre, sett i forhold til retningen kondensatoren vender. Selve retortene må vende mot kondensatoren, så rørene deres er koblet til den. Kondensatorer har en innebygd tank som fylles eller tømmes ved å bruke en bøtte på kondensatoren.
+
+# en: Interacting with the condenser with an empty hand while sneaking will totally empty the internal tank, destroying any fluid stored inside. The fluid in the tank can be seen in the condenser's GUI. The two slots on the left of the GUI are for ingredients, and the exact configuration of ingredients in these slots is meaningless. The slot on the top-right of the condenser's GUI is for glass bottles, and the large slot beneath that is the condenser's output slot.
+book.rustic.text.alchemy_basic_1=Bruker du tom hånd på kondensatoren mens du sniker, tømmes den innebygde tanken helt, og væsken i den går tapt. Væsken i tanken vises i vinduet til kondensatoren. De to plassene til venstre er for ingredienser, og rekkefølgen i dem har ingen betydning. Plassen øverst til høyre er for glassflasker, og den store plassen under er der resultatet kommer ut.
+
+# en: The slot in the bottom-middle of the gui is for fuel. If you are using a basic condenser, it is recommended that you upgrade to an advanced condenser as soon as possible.
+book.rustic.text.alchemy_basic_2=Plassen nederst i midten er for brensel. Bruker du en enkel kondensator, anbefales det å oppgradere til en avansert kondensator så snart som mulig.
+
+# en: Alcoholic beverages, or booze, can be created by brewing certain fluids in a brewing barrel. Such beverages can provide unique and poweful effects if used correctly, but can otherwise lead to disastrous consequences. All booze has a quality between 0 and 1. Drinking booze with a quality of at least 0.5 will have a positive effect, and drinking booze with a quality below 0.5 will have negative effects.
+book.rustic.text.alcoholic_beverages=Alkoholholdige drikker lages ved å brygge visse væsker i en bryggetønne. Slike drikker kan gi unike og kraftige virkninger hvis de brukes riktig, men kan ellers få katastrofale følger. All alkohol har en kvalitet mellom 0 og 1. Drikker du alkohol med en kvalitet på minst 0.5, får du en god virkning, og er kvaliteten under 0.5, får du dårlige virkninger.
+
+# en: The strength or duration of either sort of effect is relative to the quality of the booze, with the strength/duration increasing as the quality approaches 0 or 1. If you aquire booze with a quality below 0.5, it is best so simply dispose of it. For convenience, simply placing a bottle of booze in a crafting table will return an empty glass bottle.
+book.rustic.text.alcoholic_beverages_1=Styrken eller varigheten av begge typer virkninger avhenger av kvaliteten på alkoholen og øker når kvaliteten nærmer seg 0 eller 1. Får du alkohol med en kvalitet under 0.5, er det best å bare kvitte seg med den. For enkelhets skyld får du en tom glassflaske tilbake hvis du legger en flaske alkohol på en arbeidsbenk.
+
+# en: Regardless of the quality of your drink, there is always a chance that drinking alcohol beverages will inebriate you. Inebriation is a debuff, but it cannot be cured with milk. Continuing to drink while inebriated can increase the duration and severity of the effect. An inebriation debuff of level I or II, will do nothing. At level III, the debuff will continuously inflict slowness I and blindness I on it's victim. At level IV, it inflicts slowness II, blindess I, and nausea II.
+book.rustic.text.alcoholic_beverages_2=Uansett kvaliteten på drikken er det alltid en sjanse for at alkoholholdige drikker gjør deg beruset. Beruselse er en negativ virkning, men den kan ikke kureres med melk. Fortsetter du å drikke når du er beruset, kan virkningen vare lenger og bli sterkere. Beruselse på nivå I eller II gjør ingenting. På nivå III gir den hele tiden treghet I og blindhet I. På nivå IV gir den treghet II, blindhet I og kvalme II.
+
+# en: In order to use any bees you find, you must make them a new home. When bees are housed in the apiary, they will reproduce, create honeycomb, and also fertilize nearby crops, speeding up their growth. Bees will fertilize crops within four blocks of their apiary horizontally, and one block vertically. The rate at which bees create honeycomb, reproduce, and fertilize crops is dependent on the number of bees in the apiary.
+book.rustic.text.apiaries=For å ha nytte av biene du finner, må du gi dem et nytt hjem. Når bier bor i bigården, formerer de seg, lager bikake og gjødsler avlinger i nærheten, så de vokser raskere. Biene gjødsler avlinger innenfor fire blokker vannrett og én blokk loddrett fra bigården. Hvor raskt biene lager bikake, formerer seg og gjødsler avlinger, avhenger av hvor mange bier det er i bigården.
+
+# en: Apple trees can be grown from apple saplings, which grow from apple seeds. Apple seeds can be obtained by crushing apples in a crushing tub. Apple trees produce oak wood, but apple trees are much better at producing apples than normal oak trees. Apple leaves slowly grow apples inside of themselves if they are exposed to air (unless they are only exposed to air from the top).
+book.rustic.text.apple_trees=Epletrær dyrkes av eplespirer, som vokser frem av eplefrø. Eplefrø får du ved å knuse epler i et trampekar. Epletrær gir eiketre, men gir mye mer epler enn vanlige eiketrær. Epleløv lar langsomt epler vokse inni seg hvis det har kontakt med luft (med mindre luften bare er over det).
+
+# en: Fully grown apples can be harvested from apple leaves by either interacting with or breaking the leaf block. It is better not to break leaves, as leaves will not regrow. Apple leaves drop apple saplings, as well as any apples they contained when destroyed.
+book.rustic.text.apple_trees_1=Ferdigvokste epler høstes fra epleløv ved å bruke eller bryte løvblokken. Det er bedre å ikke bryte løvet, for det vokser ikke ut igjen. Når epleløv ødelegges, slipper det eplespirer og eplene det inneholdt.
+
+# en: Liquid barrels hold up to 16 buckets of liquid, and will retain their contents when destroyed. Liquid Barrels can only hold liquids that are not gaseous, and are below a certain temperature. When left out in the rain, they will slowly collect water.
+book.rustic.text.barrel_fluid=Væsketønner rommer opptil 16 bøtter væske og beholder innholdet når de ødelegges. De kan bare romme væsker som ikke er gassformige, og som er under en viss temperatur. Står de ute i regnet, samler de langsomt vann.
+
+# en: Bees can be found in beehives throughout the world, and can be used to produce honeycomb. Beehives can be found in trees, underneath leaves. To get bees from the hive, just break the hive block.
+book.rustic.text.bees=Bier finnes i bikuber rundt om i verdenen og kan brukes til å lage bikake. Bikuber finnes i trær, under løvet. Bryt kubeblokken for å få biene ut av kuben.
+
+# en: Brewing is the process of fermenting fluids to get alcohol, and it is done with a brewing barrel. The brewing process involves up to three fluids: the input, the output, and optionally the starter culture fluid. Starter culture fluid can only be added to a recipe if it is the same type of fluid as the recipe's output. A brewing barrel's interface has three tanks for holding these fluids, as well as a slot above and below each tank.
+book.rustic.text.brewing=Brygging er å gjære væsker så de blir til alkohol, og det gjøres i en bryggetønne. Bryggingen bruker opptil tre væsker: den som går inn, den som kommer ut, og eventuelt en startkultur. Startkultur kan bare tilsettes hvis den er samme type væske som resultatet av oppskriften. Vinduet til bryggetønnen har tre tanker for disse væskene og en plass over og under hver tank.
+
+# en: The slots above the tanks are used for inputing and/or outputing from each tank by placing either full or empty fluid containers, like buckets or bottles, inside of them. The barrel will attempt to fill tanks from full fluid containers, and empty tanks into empty containers. The result of either interaction appears in the slot beneath the relevant tank. The tank in the middle of the interface is for inputs, the tank on the right is for outputs.
+book.rustic.text.brewing_1=Plassene over tankene brukes til å fylle og/eller tømme hver tank ved å legge fulle eller tomme væskebeholdere, som bøtter eller flasker, i dem. Tønnen prøver å fylle tankene fra fulle beholdere og tømme tankene i tomme beholdere. Resultatet dukker opp i plassen under tanken. Tanken i midten av vinduet er for det som skal inn, tanken til høyre for det som kommer ut.
+
+# en: The brewing process takes half of a day (10 minutes), and will commence as soon as any amount of valid fluid is in the input tank, as long as either the starter culture tank is empty, or the fluid in the starter culture tank is valid for the input's recipe. Brewing without any fluid in the starter culture tank will produce an output with a random quality between 0.05 and 0.75.
+book.rustic.text.brewing_3=Bryggingen tar en halv dag (10 minutter) og begynner så snart det er noe gyldig væske i inngangstanken, så lenge tanken for startkultur enten er tom eller inneholder en væske som passer til oppskriften. Brygger du uten væske i tanken for startkultur, får resultatet en tilfeldig kvalitet mellom 0.05 og 0.75.
+
+# en: Brewing with some pre-brewed booze in the starter culture tank can negate most of the randomness, and will insure that the quality of the output is no less than the quality of the starter culture booze minus 0.01, and no greater than the quality of the starter culture booze plus 0.04. For example, putting honey in the input tank and mead with a quality of 0.7 in the starter culture tank will produce mead with a quality between 0.69 and 0.74.
+book.rustic.text.brewing_4=Brygger du med litt ferdig alkohol i tanken for startkultur, forsvinner det meste av tilfeldigheten. Kvaliteten på resultatet blir da aldri lavere enn kvaliteten på startkulturen minus 0.01 og aldri høyere enn kvaliteten på startkulturen pluss 0.04. Har du for eksempel honning i inngangstanken og mjød med kvalitet 0.7 i tanken for startkultur, får du mjød med en kvalitet mellom 0.69 og 0.74.
+
+# en: The best way to go about brewing is to continue making booze with random qualities until you get something with a quality around 0.5, although higher is better. Then, use that as a starter culture for the next batch, and if the product of that is of a greater quality than the preivious batch, use the new stuff as a starter culture for another batch, and so forth, until a satisfactory quality has been achieved.
+book.rustic.text.brewing_6=Det beste er å fortsette å brygge alkohol med tilfeldig kvalitet til du får noe med en kvalitet rundt 0.5, men høyere er bedre. Bruk det så som startkultur for neste brygg. Blir kvaliteten bedre enn i det forrige brygget, bruker du det nye som startkultur for et nytt brygg, og så videre til du er fornøyd med kvaliteten.
+
+# en: Cabinets are a nicer-looking alternative to chests. They can be oriented in any of the four cardinal directions, and can also be mirrored, allowing for many different placement configurations. Placing a cabinet on top of an existing single cabinet will connect the two to form a double cabinet, as long as they are oriented the same way. Cabinets as many items as a single chest, and double cabinets can as many items as a double chest. Cabinets can only be opened from the front.
+book.rustic.text.cabinets=Skap er et penere alternativ til kister. De kan vende i alle fire himmelretninger og kan også speiles, så de kan plasseres på mange ulike måter. Setter du et skap oppå et enkelt skap, kobles de sammen til et dobbelt skap, så lenge de vender samme vei. Et skap rommer like mye som en enkel kiste, et dobbelt skap like mye som en dobbel kiste. Skap kan bare åpnes forfra.
+
+# en: Candles are decorative light sources. They can be placed on the sides or top of solid blocks, just like torches. They look especially nice when placed on the sides of a chandelier ring.
+book.rustic.text.candles=Stearinlys er dekorative lyskilder. De kan settes på sidene eller oppå faste blokker, akkurat som fakler. De ser særlig fine ut på sidene av en lysekronering.
+
+# en: Chain can be used as a replacement for ladders, or for decoration. Chains can be placed horizontally off of solid blocks, or vertically, hanging from a solid block or more chain. Using chain on an existing chain block will attempt to place the chain in your hand underneath the chain block. This allows you to easily create long lines of vertical chain.
+book.rustic.text.chain=Kjetting kan brukes i stedet for stiger eller til pynt. Den kan henges vannrett fra faste blokker eller loddrett fra en fast blokk eller mer kjetting. Bruker du kjetting på en kjettingblokk, prøver du å henge kjettingen i hånden under den. Slik lager du lett lange loddrette kjettinger.
+
+# en: Chairs are decorative blocks. The planks used in crafting affect the type of chair you get. Right-clicking a chair will allow you to sit in it, and sneaking will allow you to dismount.
+book.rustic.text.chairs=Stoler er pynteblokker. Plankene du bruker, bestemmer hva slags stol du får. Høyreklikk på en stol for å sette deg, og snik for å reise deg igjen.
+
+# en: Chandeliers are blocks that are useful for decoration, as torches and candles can be placed on the sides of the block. Chandeliers will fall unless connected to a rope, chain, or solid block above them, and a falling chandelier will do massive damage to anything unfortunate enough to be underneath it.
+book.rustic.text.chandeliers=Lysekroner er nyttige pynteblokker, for du kan sette fakler og stearinlys på sidene av dem. Lysekroner faller ned hvis de ikke er festet til et tau, en kjetting eller en fast blokk over seg, og en fallende lysekrone gjør enorm skade på alt som har uflaksen å være under den.
+
+# en: Chili peppers are the fruit of chili pepper plants, which can be grown on crop stakes. Chili Pepper seeds can be found by breaking tall grass, and can be planted by interacting with a crop stake with the seeds in hand. The seeds can only be planted on crop stakes that are above farmland or fertile soil. When mature, chili pepper plants produce chili peppers. When the plant has chili peppers, it can also grow upward onto crop stakes, but only up to a height of 2 blocks tall.
+book.rustic.text.chili_peppers=Chilipepper er frukten til chiliplanten, som dyrkes på plantestokker. Chilipepperfrø finner du ved å bryte høyt gress, og du planter dem ved å bruke frøene på en plantestokk. Frøene kan bare plantes på plantestokker over åkerland eller fruktbar jord. Når chiliplanten er moden, gir den chilipepper. Når planten har chilipepper, kan den også vokse oppover plantestokker, men bare opptil 2 blokker høyt.
+
+# en: Chili peppers can be harvested from mature plants by interacting with or breaking the plant. It is better not to break the plant, as broken plants will need to regrow before bearing more chili peppers. Chili peppers can be eaten, but doing so will cause some fire damage due to the spiciness of the crop. However, eating them also gives a short buff to the consumer's speed. Chili peppers can also be used as an alchemy ingredient.
+book.rustic.text.chili_peppers_1=Chilipepper høstes fra modne planter ved å bruke eller bryte planten. Det er bedre å ikke bryte planten, for ødelagte planter må vokse ut igjen før de gir mer chilipepper. Chilipepper kan spises, men gir litt ildskade fordi den er så sterk. Til gjengjeld får du litt mer fart en kort stund. Chilipepper kan også brukes som ingrediens i alkymi.
+
+# en: Crushing tubs are used to crush solids into liquids. They can hold up to one stack of items, and up to eight buckets of liquid. To use a crushing tub, place it in the world an insert items into it by interacting with the block with items in hand. Remove items by interacting with the tub with an empty hand. Once a tub has items inside, if the items are a valid recipe, jumping on the tub will crush the items into their corresponding fluid, one at a time.
+book.rustic.text.crushing=Trampekar brukes til å knuse faste ting til væske. De rommer opptil én stabel gjenstander og opptil åtte bøtter væske. For å bruke et trampekar setter du det i verdenen og legger inn gjenstander ved å bruke dem på blokken. Ta gjenstander ut ved å bruke tom hånd på karet. Er det gjenstander i karet som passer til en oppskrift, knuses de til den tilhørende væsken, én om gangen, når du hopper i karet.
+
+# en: If the tub is too full of fluid, crushing will not occur. If necessary, you can void all fluid contained in the tub by interacting with the block with an empty hand while sneaking. Some crushing recipes produce both fluid and items. If a recipe has an item byproduct, then the item will appear in the world above the tub when crushing occurs.
+book.rustic.text.crushing_1=Er karet for fullt av væske, blir ingenting knust. Du kan om nødvendig tømme all væsken i karet ved å bruke tom hånd på blokken mens du sniker. Noen oppskrifter gir både væske og gjenstander. Da dukker gjenstanden opp i verdenen over karet når noe knuses.
+
+# en: Drying basins are used to extract items from fluids through evaporation. They can hold up to one stack of items, and up to six buckets of liquid. To use an evaporation basin, place it in the world. Then, insert fluid into it by interacting with the block with a filled bucket in hand. Remove fluid by interacting with the block with an empty bucket in hand, or by interacting with the basin with an empty hand while sneaking, which destroys any fluid in the basin.
+book.rustic.text.drying=Tørkefat brukes til å få gjenstander ut av væsker ved fordamping. De rommer opptil én stabel gjenstander og opptil seks bøtter væske. For å bruke et tørkefat setter du det i verdenen og fyller i væske ved å bruke en full bøtte på blokken. Ta væske ut ved å bruke en tom bøtte på blokken, eller ved å bruke tom hånd på fatet mens du sniker, men da går all væsken i fatet tapt.
+
+# en: Evaporating will occur automatically over time. Fluid in the basin evaporates at a rate of 1/50 of a bucket every second. Once enough fluid has evaporated to form a valid recipe, the output will appear in the basin, assuming there is space in the basin's inventory. Items can be extracted by interacting with the basin with an empty hand.
+book.rustic.text.drying_1=Fordampingen skjer av seg selv over tid. Væsken i fatet fordamper med 1/50 bøtte i sekundet. Når det har fordampet nok væske til en gyldig oppskrift, dukker resultatet opp i fatet, så sant det er plass. Gjenstandene tas ut ved å bruke tom hånd på fatet.
+
+# en: Elixirs are magical concoctions created through alchemy in condensers. They are very similar in nature to potions, however they can be stacked up to sixteen, and they cannot be crafted with arrows, or made into splash or lingering variants.
+book.rustic.text.elixirs=Eliksirer er magiske blandinger laget med alkymi i kondensatorer. De ligner mye på vanlige eliksirer fra bryggeapparatet, men kan stables opptil seksten og kan ikke settes sammen med piler eller lages som kastbare eller vedvarende utgaver.
+
+# en: Fertile soil acts like vanilla farmland, but it doesn't require water to stay hydrated, it can't be trampled, and sugar cane can grow on it without an adjacent water block.
+book.rustic.text.fertile_soil=Fruktbar jord virker som vanlig åkerland, men trenger ikke vann for å holde seg fuktig, kan ikke trampes ned, og sukkerrør kan vokse på den uten vann ved siden av.
+
+# en: Grapes come from grape vines, which are grown with grape seeds on farmland or fertile soil. Grape seeds can be found by breaking vines. Grape seeds grow into grape stems, which, if they have horizontal ropes above them, grow onto the ropes, forming vines. The vines then spread one block outward along the rope, so long as there is rope to grow onto. The outer vines will grow grapes so long as there isn't a block directly underneath them.
+book.rustic.text.grapes=Druer kommer fra vinranker, som dyrkes med druefrø på åkerland eller fruktbar jord. Druefrø finner du ved å bryte lianer. Druefrø vokser til drueranker, som klatrer opp på vannrette tau over seg og danner ranker. Rankene brer seg så én blokk utover langs tauet, så lenge det er tau å vokse på. De ytterste rankene gir druer så lenge det ikke er en blokk rett under dem.
+
+# en: Grapes can be harvested from grape vines by interacting with or breaking fully grown vines. It is better not to break the vine, as broken vines must regrow before producing more grapes. Grapes can be eaten, taking half as long to eat as normal foods.
+book.rustic.text.grapes_1=Druer høstes fra ferdigvokste vinranker ved å bruke eller bryte dem. Det er bedre å ikke bryte ranken, for ødelagte ranker må vokse ut igjen før de gir flere druer. Druer kan spises, og det tar bare halvparten så lang tid som med vanlig mat.
+
+# en: Herbs spawn naturally throughout the overworld and nether in a variety of different climates. Some Herbs are edible, and all herbs can be used as ingredients or modifiers in alchemy. Once gathered, all herbs can be planted as crops and regrown.
+book.rustic.text.herbs=Urter vokser naturlig i oververdenen og Nether i mange ulike klimaer. Noen urter kan spises, og alle urter kan brukes som ingredienser eller modifikatorer i alkymi. Når de er samlet, kan alle urter plantes som avlinger og dyrkes på nytt.
+
+# en: Honey comes from crushing honeycomb. It can be drank from a bottle, or brewed into mead. When placed in the world, it slows down anything that tries to move through it.
+book.rustic.text.honey=Honning får du ved å knuse bikake. Den kan drikkes fra en flaske eller brygges til mjød. Helles den ut i verdenen, bremser den alt som prøver å bevege seg gjennom den.
+
+# en: The honeycomb produced by bees has a number of uses. It can be smelted into beeswax, for use in candles, it can be used as an ingredient in alchemy, or it can be crushed in a crushing tub to get liquid honey.
+book.rustic.text.honeycomb=Bikaken som biene lager, har flere bruksområder. Den kan smeltes til bivoks til stearinlys, brukes som ingrediens i alkymi eller knuses i et trampekar til flytende honning.
+
+# en: Ironberry Juice come from crushing ironberries in a crushing tub. It can be drank, if stored in a bottle, but doing so paralyzes the consumer. Ironberry juice is better used for brewing iron wine, or for getting iron dust.
+book.rustic.text.ironberry_juice=Jernbærjuice får du ved å knuse jernbær i et trampekar. Den kan drikkes hvis den er på flaske, men da blir du lammet. Jernbærjuice egner seg bedre til å brygge jernvin eller få jernstøv.
+
+# en: Ironwood Trees grow naturally in the overworld in forests, plains, mountains, swamps, and jungles. They do not grow naturally in dry biomes. The logs can be crafted into ironwood planks, which can be used to make ironwood variants of many wood blocks. Ironwood leaves drop ironwood saplings and ironberries.
+book.rustic.text.ironwood_trees=Jerntrær vokser naturlig i oververdenen i skoger, på sletter, i fjell, i sumper og i jungler. De vokser ikke naturlig i tørre biomer. Stokkene kan lages om til jerntreplanker, som kan brukes til jerntreutgaver av mange treblokker. Jerntreløv slipper jerntrespirer og jernbær.
+
+# en: Crushing olives in a crushing tub yields olive oil. Olive oil is much to flavorful to be consumed by itself, it is much better to combine it with food items in a crafting table. Doing so will add the olive oil to the food, which makes the food more filling and more saturating. Olive oil can be applied to virtually any food.
+book.rustic.text.olive_oil=Knuser du oliven i et trampekar, får du olivenolje. Olivenolje smaker altfor sterkt til å drikkes alene, det er mye bedre å sette den sammen med mat på en arbeidsbenk. Da tilsettes olivenoljen i maten, som blir mer mettende. Olivenolje kan brukes på så godt som all mat.
+
+# en: Olive trees grow naturally in the overworld in forests, plains, and mountains, but not in places where it can snow. The logs can be crafted into olive wood planks, which can be used to make olive wood variants of many wood blocks. Olive leaves drop olive saplings and olives. Raw, unprocessed olives should not be consumed, as they contain some harmful toxins.
+book.rustic.text.olive_trees=Oliventrær vokser naturlig i oververdenen i skoger, på sletter og i fjell, men ikke der det kan snø. Stokkene kan lages om til oliventreplanker, som kan brukes til oliventreutgaver av mange treblokker. Olivenløv slipper olivenspirer og oliven. Rå oliven bør ikke spises, for de inneholder noen skadelige giftstoffer.
+
+# en: Pots are a decorative storage option. They can hold 27 items, the same amount as a single chest. Pots can have a variety of different designs. You can select the design of a pot by holding one in your main hand and scrolling the mouse wheel while sneaking.
+book.rustic.text.pots=Krukker er dekorativ lagringsplass. De rommer 27 gjenstander, like mye som en enkel kiste. Krukker kan ha mange ulike mønstre. Velg mønsteret ved å holde en krukke i hovedhånden og rulle musehjulet mens du sniker.
+
+# en: Rope can be used as a replacement for ladders, for decoration, or for growing grapes. Ropes can be placed horizontally off of solid blocks, or vertically, hanging from a solid block or more rope. Using rope on an existing rope block will attempt to place the rope in your hand underneath the rope block. This allows you to easily create long lines of vertical rope. Dispensers with rope inside can mimic this behavior if pointed at a rope block.
+book.rustic.text.rope=Tau kan brukes i stedet for stiger, til pynt eller til å dyrke druer. Det kan henges vannrett fra faste blokker eller loddrett fra en fast blokk eller mer tau. Bruker du tau på en taublokk, prøver du å henge tauet i hånden under den. Slik lager du lett lange loddrette tau. Utskytere med tau i kan gjøre det samme hvis de peker mot en taublokk.
+
+# en: Slate is a stone variant that spawns throughout the overworld. It can be crafted into a variety of decorative building blocks, but is most known as a material to make rooves out of.
+book.rustic.text.slate=Skifer er en steinvariant som finnes i hele oververdenen. Den kan lages om til mange dekorative byggeblokker, men er mest kjent som materiale til tak.
+
+# en: Slate is a stone variant that spawns throughout the nether. It can be crafted into a variety of decorative building blocks, but is most known as a material to make rooves out of.
+book.rustic.text.slate_alt_nether=Skifer er en steinvariant som finnes i hele Nether. Den kan lages om til mange dekorative byggeblokker, men er mest kjent som materiale til tak.
+
+# en: Tables are decorative blocks. The planks used in crafting affect the type of table you get. Tables connect to adjacent tables so that only the corners of connected tables have legs.
+book.rustic.text.tables=Bord er pynteblokker. Plankene du bruker, bestemmer hva slags bord du får. Bord kobles sammen med bord ved siden av, så bare hjørnene av de sammenkoblede bordene har bein.
+
+# en: Tomatoes are the fruit of tomato plants, which can be grown on crop stakes. Tomato seeds can be found by breaking tall grass, and can be planted by interacting with a crop stake with the seeds in hand. The seeds can only be planted on crop stakes that are above farmland or fertile soil. Tomato seeds will then grow into vines, which will eventually grow tomatoes.
+book.rustic.text.tomatoes=Tomater er frukten til tomatplanten, som dyrkes på plantestokker. Tomatfrø finner du ved å bryte høyt gress, og du planter dem ved å bruke frøene på en plantestokk. Frøene kan bare plantes på plantestokker over åkerland eller fruktbar jord. Tomatfrøene vokser så til ranker, som etter hvert gir tomater.
+
+# en: Tomato vines can grow upwards onto crop stakes, but only up to a height of three blocks tall. Tomatoes can be harvested from fully grown tomato vines by interacting with a fully grown vine, or by breaking the vine. It is better not to break the vine, however, because broken vines will have to grow back before producing more tomatoes. Tomatoes can be eaten, but they can also be thrown (sneak while using), which has been known to induce shame in victims.
+book.rustic.text.tomatoes_1=Tomatranker kan vokse oppover plantestokker, men bare opptil tre blokker høyt. Tomater høstes fra ferdigvokste tomatranker ved å bruke eller bryte ranken. Men det er bedre å ikke bryte ranken, for ødelagte ranker må vokse ut igjen før de gir flere tomater. Tomater kan spises, men de kan også kastes (snik mens du bruker dem), noe som er kjent for å fylle ofrene med skam.
+
+# en: Wildberries come from wildberry bushes. Wildberry bushes spawn naturally throughout the overworld in warm, but not dry climates. Wildberries can be harvested from fully grown bushes by interacting with the bush. Breaking the bush also works, but then the bush must be replaced.
+book.rustic.text.wildberries=Villbær kommer fra villbærbusker. Villbærbusker vokser naturlig i oververdenen i varme, men ikke tørre klimaer. Villbær høstes fra ferdigvokste busker ved å bruke busken. Det går også an å bryte busken, men da må den plantes på nytt.
+
+# en: Wildberry bushes will not reproduce naturally, but bonemeal can be applied to make them spread. Wildberries can be eaten, but they are not very filling. However, they can be eaten faster than normal foods, and they grow very quickly.
+book.rustic.text.wildberries_1=Villbærbusker formerer seg ikke naturlig, men med beinmel kan du få dem til å spre seg. Villbær kan spises, men metter ikke særlig. Til gjengjeld går det raskere å spise dem enn vanlig mat, og de vokser svært fort.
+
+# en: Crushing wildberries in a crushing tub yields the berries' juice. When drank from a bottle, wildberry juice fills some hunger and saturation, with a chance of providing a regeneration buff, and a smaller chance of poisoning the consumer. Wildberry juice can also be brewed into wildberry wine.
+book.rustic.text.wildberry_juice=Knuser du villbær i et trampekar, får du saften fra bærene. Drikker du villbærjuice fra en flaske, metter den litt og gir av og til regenerasjon, og det er en mindre sjanse for at du blir forgiftet. Villbærjuice kan også brygges til villbærvin.

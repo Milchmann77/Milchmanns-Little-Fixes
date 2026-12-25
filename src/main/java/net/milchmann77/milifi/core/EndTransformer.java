@@ -37,8 +37,17 @@ import net.minecraft.launchwrapper.Launch;
  *     (func_186149_d).
  *   WorldGenSpikes.generate (func_180709_b): jedes EndSpike.getHeight, die Untergrenze 0 und die 65, ueber der die Saeule
  *     freiraeumt.
+ *   BiomeEndDecorator.genDecorations (func_150513_a): hinter EndSpike.doesStartInChunk (func_186154_a) kommt
+ *     EndShift.decorate - auf dem Planeten stellt EndPlanetGenerator die Saeulen auf, nicht das Bevoelkern von Y=0 bis 255.
  *   PhaseTakeoff, PhaseLandingApproach: die 105.0, nach der der Drache seinen Wegpunkt waehlt.
- *   TileEntityEndGateway.findHighestBlock (func_184308_a): die 255, ab der abwaerts gesucht wird.
+ *   TileEntityEndGateway.findHighestBlock (func_184308_a): die 255, ab der abwaerts gesucht wird; findExitPortal
+ *     (func_184311_k): die 1024, so weit draussen der Austritt liegt (EndShift.exitDistance).
+ *   DragonFightManager.findExitPortal: BlockPattern.match (func_177681_a) wird EndShift.match.
+ *   DragonFightManager, EntityDragon, PhaseHoldingPattern, PhaseLanding, PhaseLandingApproach, PhaseTakeoff, PhaseDying:
+ *     hinter jedes World.getTopSolidOrLiquidBlock (func_175672_r) und World.getHeight(BlockPos) (func_175645_m) kommt
+ *     EndShift.top - auch hinter den Ersatz, den Cubic Chunks dafuer einsetzt (MixinCubicEndWorkaround).
+ *   Cubic Chunks' CommonEventHandler.onWorldAttachCapabilities: jedes Lesen von minHeight und maxHeight aus
+ *     WorldSavedCubicChunksData laeuft durch EndShift.minHeight/maxHeight - die Hoehe, die das Ende bekommt.
  *
  * Jede Klasse wird ganz oder gar nicht angepasst: Sieht sie anders aus als erwartet, bleibt sie, wie sie ist.
  */
@@ -62,9 +71,14 @@ public class EndTransformer implements IClassTransformer {
     static final String FIGHT = "net.minecraft.world.end.DragonFightManager";
     static final String RESPAWN = "net.minecraft.world.end.DragonSpawnManager$";
     static final String SPIKES = "net.minecraft.world.gen.feature.WorldGenSpikes";
+    static final String DECORATOR = "net.minecraft.world.biome.BiomeEndDecorator";
     static final String TAKEOFF = "net.minecraft.entity.boss.dragon.phase.PhaseTakeoff";
     static final String APPROACH = "net.minecraft.entity.boss.dragon.phase.PhaseLandingApproach";
     static final String GATEWAY = "net.minecraft.tileentity.TileEntityEndGateway";
+    static final String DRAGON = "net.minecraft.entity.boss.EntityDragon";
+    static final String PHASES = "net.minecraft.entity.boss.dragon.phase.";
+    static final String CUBIC_EVENTS = "io.github.opencubicchunks.cubicchunks.core.CommonEventHandler";
+    static final String SAVED_DATA = "io/github/opencubicchunks/cubicchunks/core/world/WorldSavedCubicChunksData";
 
     static final String SHIFT = "net/milchmann77/milifi/util/EndShift";
     static final String WORLD = "Lnet/minecraft/world/World;";
@@ -81,7 +95,18 @@ public class EndTransformer implements IClassTransformer {
     static final String PROCESS_DESC = "(Lnet/minecraft/world/WorldServer;Lnet/minecraft/world/end/DragonFightManager;"
             + "Ljava/util/List;IL" + POS + ";)V";
     static final String GENERATE_DESC = "(" + WORLD + "Ljava/util/Random;L" + POS + ";)Z";
+    static final String DECORATE_DESC = "(Lnet/minecraft/world/biome/Biome;" + WORLD + "Ljava/util/Random;)V";
+    static final String STARTS_DESC = "(L" + POS + ";)Z";
     static final String HIGHEST_DESC = "(" + WORLD + "L" + POS + ";IZ)L" + POS + ";";
+    static final String LOOKUP_DESC = "(L" + POS + ";)L" + POS + ";";
+    static final String TOP_WORLD = "(L" + POS + ";" + WORLD + ")L" + POS + ";";
+    static final String TOP_ENTITY = "(L" + POS + ";Lnet/minecraft/entity/Entity;)L" + POS + ";";
+    static final String EVENT = "Lnet/minecraftforge/event/AttachCapabilitiesEvent;";
+    static final String HEIGHT_DESC = "(I" + EVENT + ")I";
+    static final String PATTERN = "net/minecraft/block/state/pattern/BlockPattern";
+    static final String HELPER = "L" + PATTERN + "$PatternHelper;";
+    static final String MATCH_DESC = "(" + WORLD + "L" + POS + ";)" + HELPER;
+    static final String MATCH_HOOK = "(L" + PATTERN + ";" + WORLD + "L" + POS + ";)" + HELPER;
 
     private Boolean cubic;
 
@@ -97,8 +122,13 @@ public class EndTransformer implements IClassTransformer {
                 : FIGHT.equals(transformedName) ? Patch.FIGHT
                 : transformedName.startsWith(RESPAWN) ? Patch.RESPAWN
                 : SPIKES.equals(transformedName) ? Patch.SPIKES
+                : DECORATOR.equals(transformedName) ? Patch.DECORATOR
                 : TAKEOFF.equals(transformedName) || APPROACH.equals(transformedName) ? Patch.FLIGHT
-                : GATEWAY.equals(transformedName) ? Patch.GATEWAY : null;
+                : GATEWAY.equals(transformedName) ? Patch.GATEWAY
+                : DRAGON.equals(transformedName) ? Patch.DRAGON
+                : (PHASES + "PhaseHoldingPattern").equals(transformedName) || (PHASES + "PhaseLanding").equals(transformedName)
+                        || (PHASES + "PhaseDying").equals(transformedName) ? Patch.PHASE
+                : CUBIC_EVENTS.equals(transformedName) ? Patch.HEIGHT : null;
         if (patch == null) {
             return basicClass;
         }
@@ -109,7 +139,7 @@ public class EndTransformer implements IClassTransformer {
     }
 
     private enum Patch {
-        RINGS, PROVIDER, FIGHT, RESPAWN, SPIKES, FLIGHT, GATEWAY
+        RINGS, PROVIDER, FIGHT, RESPAWN, SPIKES, DECORATOR, FLIGHT, GATEWAY, DRAGON, PHASE, HEIGHT
     }
 
     private byte[] patch(String transformedName, byte[] basicClass, Patch patch) {
@@ -120,10 +150,13 @@ public class EndTransformer implements IClassTransformer {
             switch (patch) {
                 case RINGS: done = rings(node); break;
                 case PROVIDER: done = planet(node) && spawn(node); break;
-                case FIGHT: done = fight(node); break;
+                case FIGHT: done = fight(node) && tops(node, transformedName); break;
                 case RESPAWN: done = respawn(node, transformedName); break;
                 case SPIKES: done = spikes(node); break;
-                case FLIGHT: done = flight(node); break;
+                case DECORATOR: done = decorator(node); break;
+                case FLIGHT: done = flight(node) && tops(node, transformedName); break;
+                case DRAGON: case PHASE: done = tops(node, transformedName); break;
+                case HEIGHT: done = height(node); break;
                 default: done = gateway(node); break;
             }
             if (done) {
@@ -217,6 +250,7 @@ public class EndTransformer implements IClassTransformer {
         int dragon = 0;
         int gateway = 0;
         int boxes = 0;
+        int matches = 0;
         for (MethodNode method : node.methods) {
             boolean create = named(method, "createNewDragon", "func_192445_m");
             boolean gateways = named(method, "spawnNewGateway", "func_186097_l");
@@ -240,13 +274,27 @@ public class EndTransformer implements IClassTransformer {
                 } else if (call(insn, Opcodes.INVOKEVIRTUAL, SPIKE, "getTopBoundingBox", "func_186153_f", "()" + BOX)) {
                     method.instructions.insert(insn, shift(self(world), "box", BOX_DESC));
                     boxes++;
+                } else if (call(insn, Opcodes.INVOKEVIRTUAL, PATTERN, "match", "func_177681_a", MATCH_DESC)) {
+                    MethodInsnNode call = (MethodInsnNode) insn;
+                    call.setOpcode(Opcodes.INVOKESTATIC);
+                    call.owner = SHIFT;
+                    call.name = "match";
+                    call.desc = MATCH_HOOK;
+                    call.itf = false;
+                    matches++;
                 }
             }
         }
-        return range == 1 && dragon == 2 && gateway == 1 && boxes == 2;
+        return range == 1 && dragon == 2 && gateway == 1 && boxes == 2 && matches == 2;
     }
 
-    /** DragonSpawnManager$1 bis $5 (die Schritte beim Wiederbeleben): BlockPos(0, 128, 0) und die Saeulenhoehen. */
+    /**
+     * DragonSpawnManager$1 bis $5 (die Schritte beim Wiederbeleben): BlockPos(0, 128, 0) und die Saeulenhoehen.
+     * Die Welt kommt hier nicht aus Local 1: Vanilla ist mit ProGuard vorverifiziert, dessen Stackmap-Frames fuehren
+     * nur lebende Locals - in den Schleifen von $3 und $4 ist die Welt tot, ALOAD 1 dort warf einen VerifyError, sobald
+     * das Wiederbeleben begann (gefunden 17.12.2026). Am Anfang von process (alle Parameter leben) merkt sich
+     * EndShift.respawnWorld die Welt, an den Stellen rechnet EndShift.respawnY mit ihr - nur der Stapel.
+     */
     static boolean respawn(ClassNode node, String transformedName) {
         int expected;
         switch (transformedName.substring(RESPAWN.length())) {
@@ -263,9 +311,12 @@ public class EndTransformer implements IClassTransformer {
             int found = 0;
             for (AbstractInsnNode insn : method.instructions.toArray()) {
                 if (centre(insn) || call(insn, Opcodes.INVOKEVIRTUAL, SPIKE, "getHeight", "func_186149_d", "()I")) {
-                    method.instructions.insert(insn, shift(argument(1), "y", Y_INT));
+                    method.instructions.insert(insn, shift(new InsnList(), "respawnY", "(I)I"));
                     found++;
                 }
+            }
+            if (found > 0) {
+                method.instructions.insert(shift(argument(1), "respawnWorld", "(" + WORLD + ")V"));
             }
             return found == expected;
         }
@@ -298,6 +349,24 @@ public class EndTransformer implements IClassTransformer {
         return false;
     }
 
+    /** BiomeEndDecorator.genDecorations: hinter EndSpike.doesStartInChunk EndShift.decorate(..., Welt). */
+    static boolean decorator(ClassNode node) {
+        for (MethodNode method : node.methods) {
+            if (!DECORATE_DESC.equals(method.desc) || !named(method, "genDecorations", "func_150513_a")) {
+                continue;
+            }
+            int found = 0;
+            for (AbstractInsnNode insn : method.instructions.toArray()) {
+                if (call(insn, Opcodes.INVOKEVIRTUAL, SPIKE, "doesStartInChunk", "func_186154_a", STARTS_DESC)) {
+                    method.instructions.insert(insn, shift(argument(2), "decorate", "(Z" + WORLD + ")Z"));
+                    found++;
+                }
+            }
+            return found == 1;
+        }
+        return false;
+    }
+
     /** PhaseTakeoff, PhaseLandingApproach: die Hoehe 105, nach der der Drache seinen naechsten Wegpunkt waehlt. */
     static boolean flight(ClassNode node) {
         FieldInsnNode dragon = field(node, "Lnet/minecraft/entity/boss/EntityDragon;");
@@ -316,25 +385,103 @@ public class EndTransformer implements IClassTransformer {
         return found == 1;
     }
 
-    /** TileEntityEndGateway.findHighestBlock(World, BlockPos, int, boolean): ab welcher Hoehe abwaerts gesucht wird. */
+    /**
+     * TileEntityEndGateway: in findHighestBlock(World, BlockPos, int, boolean) die 255, ab der abwaerts gesucht wird, und
+     * in findExitPortal (func_184311_k) die 1024, so weit draussen der Austritt gesucht wird.
+     */
     static boolean gateway(ClassNode node) {
+        FieldInsnNode world = field(node, WORLD);
+        if (world == null) {
+            return false;
+        }
+        int scans = 0;
+        int distances = 0;
         for (MethodNode method : node.methods) {
-            if (!HIGHEST_DESC.equals(method.desc) || (method.access & Opcodes.ACC_STATIC) == 0
-                    || !named(method, "findHighestBlock", "func_184308_a")) {
-                continue;
-            }
-            int found = 0;
+            boolean highest = HIGHEST_DESC.equals(method.desc) && (method.access & Opcodes.ACC_STATIC) != 0
+                    && named(method, "findHighestBlock", "func_184308_a");
+            boolean exit = "()V".equals(method.desc) && named(method, "findExitPortal", "func_184311_k");
             for (AbstractInsnNode insn : method.instructions.toArray()) {
-                if (integer(insn, 255)) {
+                if (highest && integer(insn, 255)) {
                     InsnList shift = new InsnList();
                     shift.add(new VarInsnNode(Opcodes.ALOAD, 0));
                     shift.add(new VarInsnNode(Opcodes.ALOAD, 1));
                     shift.add(new MethodInsnNode(Opcodes.INVOKESTATIC, SHIFT, "scanTop", SCAN_DESC, false));
                     method.instructions.insert(insn, shift);
+                    scans++;
+                } else if (exit && number(insn, 1024.0D)) {
+                    method.instructions.insert(insn, shift(self(world), "exitDistance", Y_DOUBLE));
+                    distances++;
+                }
+            }
+        }
+        return scans == 1 && distances == 1;
+    }
+
+    /**
+     * Hinter jede Abfrage des hoechsten Blocks EndShift.top: im Drachenkampf (DragonFightManager, mit seiner Welt), im
+     * Drachen (EntityDragon, mit sich selbst) und in seinen Phasen (mit ihrem Drachen).
+     */
+    static boolean tops(ClassNode node, String transformedName) {
+        boolean fight = FIGHT.equals(transformedName);
+        boolean dragon = DRAGON.equals(transformedName);
+        // DragonFightManager: seine Welt; Phasen: ihr Drache; EntityDragon: er selbst
+        FieldInsnNode field = dragon ? null
+                : field(node, fight ? "Lnet/minecraft/world/WorldServer;" : "Lnet/minecraft/entity/boss/EntityDragon;");
+        if (!dragon && field == null) {
+            return false;
+        }
+        int expected = fight || dragon ? 3 : 1;
+        String desc = fight ? TOP_WORLD : TOP_ENTITY;
+        int found = 0;
+        for (MethodNode method : node.methods) {
+            for (AbstractInsnNode insn : method.instructions.toArray()) {
+                if (lookup(insn)) {
+                    method.instructions.insert(insn, shift(dragon ? argument(0) : self(field), "top", desc));
                     found++;
                 }
             }
-            return found == 1;
+        }
+        return found == expected;
+    }
+
+    /** Eine Abfrage des hoechsten Blocks: Vanilla oder der Ersatz, den Cubic Chunks per Mixin dafuer einsetzt. */
+    private static boolean lookup(AbstractInsnNode insn) {
+        if (!(insn instanceof MethodInsnNode)) {
+            return false;
+        }
+        MethodInsnNode call = (MethodInsnNode) insn;
+        if (insn.getOpcode() == Opcodes.INVOKEVIRTUAL && LOOKUP_DESC.equals(call.desc)
+                && ("net/minecraft/world/World".equals(call.owner) || "net/minecraft/world/WorldServer".equals(call.owner))) {
+            return "getTopSolidOrLiquidBlock".equals(call.name) || "func_175672_r".equals(call.name)
+                    || "getHeight".equals(call.name) || "func_175645_m".equals(call.name);
+        }
+        return call.name.endsWith("getTopSolidOrLiquidBlockRedirect") && call.desc.endsWith(")L" + POS + ";");
+    }
+
+    /** Cubic Chunks: minHeight und maxHeight, so wie sie beim Laden einer Welt aus den gespeicherten Daten kommen. */
+    static boolean height(ClassNode node) {
+        for (MethodNode method : node.methods) {
+            if (!"onWorldAttachCapabilities".equals(method.name) || !("(" + EVENT + ")V").equals(method.desc)) {
+                continue;
+            }
+            int min = 0;
+            int max = 0;
+            for (AbstractInsnNode insn : method.instructions.toArray()) {
+                if (insn.getOpcode() != Opcodes.GETFIELD || !SAVED_DATA.equals(((FieldInsnNode) insn).owner)
+                        || !"I".equals(((FieldInsnNode) insn).desc)) {
+                    continue;
+                }
+                String name = ((FieldInsnNode) insn).name;
+                if ("minHeight".equals(name) || "maxHeight".equals(name)) {
+                    method.instructions.insert(insn, shift(argument(1), name, HEIGHT_DESC));
+                    if ("minHeight".equals(name)) {
+                        min++;
+                    } else {
+                        max++;
+                    }
+                }
+            }
+            return min == 2 && max == 2;
         }
         return false;
     }

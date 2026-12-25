@@ -1,0 +1,22 @@
+# malisiscore (malisiscore-1.12.2-6.5.1.jar)
+
+# en: No mod registered with id %s.
+malisiscore.commands.modnotfound=Ingen mod er registrert med ID-en %s.
+
+# en: Current version for %s : %s.
+malisiscore.commands.modversion=Nåværende versjon av %s : %s.
+
+# en: No configuration available for %s.
+malisiscore.commands.noconfiguration=Ikke noe oppsett tilgjengelig for %s.
+
+# en: Enable Tile Entity sorting
+malisiscore.config.sortTileEntities=Slå på sortering av blokkentiteter
+
+# en: Configuration
+malisiscore.config.title=Konfigurasjon
+
+# en: Use /malisis <config|version> [modid] to display the current version or the configuration GUI for the mod.
+malisiscore.commands.usage=Bruk /malisis <config|version> [modid] for å vise nåværende versjon eller oppsettsvinduet til modden.
+
+# en: Enable this option to sort Tile Entities before rendering.\r\nThis will fix transparency issues where some Tile Entities are not displayed correctly when behind another one.\r\nCan affect performances.
+malisiscore.config.sortTileEntities.comment=Slå på dette valget for å sortere blokkentiteter før de tegnes.\r\nDet retter gjennomsiktighetsproblemer der noen blokkentiteter ikke vises riktig når de er bak en annen.\r\nKan påvirke ytelsen.

@@ -107,3 +107,60 @@ loliasm.warnscreen.summary=Minecraft hatte ein Problem.
 
 # en: Potential problem found!
 loliasm.warnscreen.title=Mögliches Problem gefunden!
+
+# en: Disables the "Return to Main Menu" button on the crash screen, forcing the user to close the game after a crash. The crash screen will still show the suspected mods and offer to upload the crash report.
+loliasm.crashes.disableReturnToMainMenu.tooltip=Schaltet auf dem Absturzbildschirm den Knopf „Zurück zum Hauptmenü“ ab, sodass man das Spiel nach einem Absturz schließen muss. Die verdächtigen Mods und das Hochladen des Absturzberichts gibt es dort weiterhin.
+
+# en: The time in milliseconds to display error notifications for
+loliasm.crashes.errorNotificationDuration.tooltip=Wie lange (in Millisekunden) Fehlermeldungen angezeigt werden
+
+# en: The URL to the root of the haste instance to upload crash reports to, without a trailing slash.
+loliasm.crashes.hasteURL.tooltip=Die Adresse der Haste-Instanz, zu der Absturzberichte hochgeladen werden, ohne Schrägstrich am Ende.
+
+# en: When several errors occur in a row, replace the notification rather than queuing more notifications
+loliasm.crashes.replaceErrorNotifications.tooltip=Treten mehrere Fehler hintereinander auf, wird die Meldung ersetzt, statt weitere in die Warteschlange zu stellen
+
+# en: What should happen when a scheduled task throws an exception
+loliasm.crashes.scheduledTaskproblemAction.tooltip=Was geschehen soll, wenn eine geplante Aufgabe einen Fehler auslöst
+
+# en: Enable or disable small optimizations and vanilla bug fixes
+loliasm.fixes.bugFixes.tooltip=Schaltet kleine Optimierungen und Vanilla-Fehlerkorrekturen ein oder aus
+
+# en: Enable or disable crash improvements (crash screen, mod identification, crash report formatting). Note that you can disable only the "Return to Main Menu" button from the "Crash Options config section".
+loliasm.fixes.crashFixes.tooltip=Schaltet die Verbesserungen bei Abstürzen ein oder aus (Absturzbildschirm, Erkennung der Mods, Aufbereitung des Berichts). Nur den Knopf „Zurück zum Hauptmenü“ schaltest du unter „Absturz-Optionen“ ab.
+
+# en: Enable or disable support for other mods. Important: This will break some mods' animated textures. Don't disable this unless mod support is causing crashes.
+loliasm.fixes.modSupport.tooltip=Schaltet die Unterstützung für andere Mods ein oder aus. Wichtig: Ausgeschaltet gehen animierte Texturen mancher Mods kaputt. Schalte das nur ab, wenn die Mod-Unterstützung Abstürze verursacht.
+
+# en: Enable or disable improvements to the profiler (Alt + F3 pie chart): Split entities and tile entities by mod, add F3 + S for server profiler pie chart
+loliasm.fixes.profiler.tooltip=Schaltet Verbesserungen am Profiler (Kreisdiagramm mit Alt + F3) ein oder aus: trennt Wesen und Block-Entities nach Mods, dazu F3 + S für das Kreisdiagramm des Servers
+
+# en: Enable or disable texture optimizations. This is the feature that increases the game's FPS, so it's not recommended to disable this.
+loliasm.fixes.textureFixes.tooltip=Schaltet die Textur-Optimierungen ein oder aus. Sie erhöhen die FPS, darum sollte man sie nicht abschalten.
+
+# en: Click the "Get link" button to open it in your browser. You're
+loliasm.initerrorscreen.paragraph3.line1=Klicke auf „Link erhalten“, um ihn im Browser zu öffnen. Am besten
+
+# en: encouraged to send this report to the mod's author to help
+loliasm.initerrorscreen.paragraph3.line2=schickst du diesen Bericht an den Autor des Mods, damit er den
+
+# en: them fix the issue. Unfortunately, it is not possible to keep
+loliasm.initerrorscreen.paragraph3.line3=Fehler beheben kann. Leider ist es nicht möglich,
+
+# en: This did not cause a crash, but there will likely still be
+loliasm.warnscreen.paragraph1.line1=Das hat keinen Absturz verursacht, wahrscheinlich gibt es aber dennoch
+
+# en: The following mod(s) have been identified as potential causes:
+loliasm.warnscreen.paragraph1.line3=Diese Mods kommen als Ursache infrage:
+
+# en: Click the "Get link" button to open it in your browser. You're
+loliasm.warnscreen.paragraph3.line1=Klicke auf „Link erhalten“, um ihn im Browser zu öffnen. Am besten
+
+# en: encouraged to send this report to the mod's author to help
+loliasm.warnscreen.paragraph3.line2=schickst du diesen Bericht an den Autor des Mods, damit er den
+
+# en: them fix the issue. You can keep playing, but be aware that
+loliasm.warnscreen.paragraph3.line3=Fehler beheben kann. Du kannst weiterspielen, wirst später aber
+
+# en: you will likely encounter some problems later on. This warning
+loliasm.warnscreen.paragraph3.line4=wahrscheinlich noch auf Probleme stoßen. Diese Warnung

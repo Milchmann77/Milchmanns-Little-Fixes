@@ -1229,3 +1229,78 @@ tipped_arrow.effect.mining_fatigue=Pfeil der Trägheit
 
 # en: Arrow of Stability
 tipped_arrow.effect.resilience=Pfeil der Stabilität
+
+# en: Can't Import a Config if a world is loaded
+quark.config.cantimport=Solange eine Welt geladen ist, lässt sich keine Konfiguration importieren
+
+# en: Welcome to Quark! Quark has a lot of features, so check the Quark Website
+quark.config.firstloadinfo0=Willkommen bei Quark! Quark hat sehr viele Funktionen, einen schnellen
+
+# en: for a quick primer. Every feature can be turned off, so feel free to
+quark.config.firstloadinfo1=Überblick gibt die Quark-Webseite. Jede Funktion lässt sich abschalten:
+
+# en: hit the Configure Quark button to disable features you don't like.
+quark.config.firstloadinfo2=Klicke auf „Quark einstellen“ und schalte ab, was dir nicht gefällt.
+
+# en: In the Configuration menu you can use the Import Config button to
+quark.config.firstloadinfo3=Im Einstellungsmenü lädst du mit „Konfiguration importieren“
+
+# en: import a list of disabled features from the quark website.
+quark.config.firstloadinfo4=eine Liste abgeschalteter Funktionen von der Quark-Webseite.
+
+# en: If you are going to play on a Vanilla server, or a modded server that
+quark.config.firstloadinfo6=Willst du auf einem Vanilla-Server spielen oder auf einem Mod-Server
+
+# en: doesn't have Quark installed. You NEED to disable every module except
+quark.config.firstloadinfo7=ohne Quark, MUSST du alle Module außer Client abschalten,
+
+# en: for Client, or you will find incompatibilities and/or crashes. If you're 
+quark.config.firstloadinfo8=sonst verträgt sich manches nicht oder das Spiel stürzt ab. Spielst du 
+
+# en: playing on a server with Quark, don't disable anything outside Client.
+quark.config.firstloadinfo9=auf einem Server mit Quark, schalte nur im Modul Client etwas ab.
+
+# en: You can import a list of disabled features from the Quark Website
+quark.config.importinfo0=Hier lädst du eine Liste abgeschalteter Funktionen von der Quark-Webseite.
+
+# en: using this menu. In the website, click the checkmark on any feature
+quark.config.importinfo1=Klicke auf der Webseite auf das Häkchen jeder Funktion, die du
+
+# en: you wish to disable. When you're done, click the Copy button.
+quark.config.importinfo2=abschalten willst. Bist du fertig, klicke auf „Copy“.
+
+# en: You can import it by pasting (press Ctrl+V) to the text field. 
+quark.config.importinfo3=Füge die Liste dann hier ins Textfeld ein (Strg+V). 
+
+# en: You can import it by pasting (press Cmd+V) to the text field. 
+quark.config.importinfo3m=Füge die Liste dann hier ins Textfeld ein (Cmd+V). 
+
+# en: (Some settings you changed will require you to restart your game)
+quark.config.needrestart=(Manche geänderten Einstellungen wirken erst nach einem Neustart des Spiels)
+
+# en: (If you disable the q button, you can access this menu from the Mods list)
+quark.config.qdisabled=(Schaltest du den q-Knopf ab, erreichst du dieses Menü über die Modliste)
+
+# en: Don't talk to me or my son ever again.
+quarkmisc.me_or_my_son=Sprich mich oder meinen Sohn nie wieder an.
+
+# en: Quark is possible thanks to the support of %s and others!
+quarkmisc.patronPlug=Quark gibt es dank der Unterstützung von %s und anderen!
+
+# en: Quark is possible thanks to the support of all my patrons!
+quarkmisc.patronPlugNone=Quark gibt es dank der Unterstützung aller meiner Patrons!
+
+# en: ] to change or reset it. This message won't appear again.
+quarkmisc.rotationLockAfter=] änderst du sie oder setzt sie zurück. Diese Nachricht erscheint nicht noch einmal.
+
+# en: You have enabled Rotation Lock. Any blocks you place will be oriented in the direction you were looking. Press [
+quarkmisc.rotationLockBefore=Du hast die Drehsperre eingeschaltet. Blöcke, die du setzt, zeigen jetzt alle in die Richtung, in die du geschaut hast. Mit [
+
+# en: It's a intricacy and I'm coding on my mod and I,
+quarkmisc.you_came_to_the_wrong_neighborhood.1=It's a intricacy and I'm coding on my mod and I,
+
+# en: Listen to me, oh no, I don't break anything at all
+quarkmisc.you_came_to_the_wrong_neighborhood.6=Listen to me, oh no, I don't break anything at all
+
+# en: But with nothing to consider they forget my name
+quarkmisc.you_came_to_the_wrong_neighborhood.7=But with nothing to consider they forget my name

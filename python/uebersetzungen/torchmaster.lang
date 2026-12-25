@@ -50,3 +50,27 @@ tile.torchmaster.mega_torch.unlit.name=Unangezündete Megafackel
 
 # en: Terrain Lighter
 tile.torchmaster.terrain_lighter.name=Geländebeleuchter
+
+# en: The lantern will only place lights $n at locations it can directly see
+gui.torchmaster.feral_flare_lantern.state.los_on.description=Die Laterne setzt Lichter $n nur an Stellen, die sie direkt sehen kann
+
+# en: Prevents natural spawning of passive animals like squids, bats or ocelots in a big radius around the lamp.
+tile.torchmaster.dread_lamp.tooltip=Verhindert in einem großen Umkreis, dass friedliche Tiere wie Tintenfische, Fledermäuse oder Ozelote von selbst entstehen.
+
+# en: Slowly illuminates a large area. Removing the lantern causes the lights to slowly decay.
+tile.torchmaster.feral_flare_lantern.tooltip=Beleuchtet nach und nach ein großes Gebiet. Nimmst du die Laterne weg, vergehen die Lichter langsam.
+
+# en: §CYou dont have enough items to light the torch§r
+tile.torchmaster.mega_torch.light_failed_itemcount=§CDu hast nicht genug Gegenstände, um die Fackel anzuzünden§r
+
+# en: §CYour item was too damaged to light the torch§r
+tile.torchmaster.mega_torch.light_failed_itemtoodamaged=§CDein Gegenstand war zu beschädigt, um die Fackel anzuzünden§r
+
+# en: Prevents natural spawning of hostile monsters in a decent radius around the torch.
+tile.torchmaster.mega_torch.lit.tooltip=Verhindert in einem ordentlichen Umkreis, dass feindliche Monster von selbst entstehen.
+
+# en: Prevents natural spawning of hostile monsters in a decent radius around the torch.
+tile.torchmaster.mega_torch.unlit.tooltip=Verhindert in einem ordentlichen Umkreis, dass feindliche Monster von selbst entstehen.
+
+# en: Automatically places torches. Needs torches, fuel and a redstone signal.
+tile.torchmaster.terrain_lighter.tooltip=Setzt von selbst Fackeln. Braucht Fackeln, Brennstoff und ein Redstone-Signal.

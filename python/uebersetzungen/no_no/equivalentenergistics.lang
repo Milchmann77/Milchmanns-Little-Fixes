@@ -1,0 +1,157 @@
+# equivalentenergistics (EquivalentEnergistics-1.12.2-PE_1.4.1-0.8.4.jar)
+
+# en: Alchemical Tome
+item.equivalentenergistics:emc_book.name=Alkymistisk bok
+
+# en: Tier 1 EMC Storage Cell
+item.equivalentenergistics:emc_cell_0.name=EMC-lagringscelle nivå 1
+
+# en: Tier 2 EMC Storage Cell
+item.equivalentenergistics:emc_cell_1.name=EMC-lagringscelle nivå 2
+
+# en: Tier 3 EMC Storage Cell
+item.equivalentenergistics:emc_cell_2.name=EMC-lagringscelle nivå 3
+
+# en: Tier 4 EMC Storage Cell
+item.equivalentenergistics:emc_cell_3.name=EMC-lagringscelle nivå 4
+
+# en: Tier 5 EMC Storage Cell
+item.equivalentenergistics:emc_cell_4.name=EMC-lagringscelle nivå 5
+
+# en: Tier 6 EMC Storage Cell
+item.equivalentenergistics:emc_cell_5.name=EMC-lagringscelle nivå 6
+
+# en: Tier 7 EMC Storage Cell
+item.equivalentenergistics:emc_cell_6.name=EMC-lagringscelle nivå 7
+
+# en: Tier 8 EMC Storage Cell
+item.equivalentenergistics:emc_cell_7.name=EMC-lagringscelle nivå 8
+
+# en: Creative EMC Storage Cell
+item.equivalentenergistics:emc_cell_creative_0.name=Kreativ EMC-lagringscelle
+
+# en: EMC Crystal Splinter
+item.equivalentenergistics:emc_crystal_0.name=EMC-krystallsplint
+
+# en: EMC Crystal Shard
+item.equivalentenergistics:emc_crystal_1.name=EMC-krystallskår
+
+# en: EMC Crystal
+item.equivalentenergistics:emc_crystal_2.name=EMC-krystall
+
+# en: Dense EMC Crystal
+item.equivalentenergistics:emc_crystal_3.name=Tett EMC-krystall
+
+# en: Super Dense EMC Crystal
+item.equivalentenergistics:emc_crystal_4.name=Supertett EMC-krystall
+
+# en: Tier 1 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_0.name=EMC-lagringskomponent nivå 1
+
+# en: Tier 2 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_1.name=EMC-lagringskomponent nivå 2
+
+# en: Tier 3 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_2.name=EMC-lagringskomponent nivå 3
+
+# en: Tier 4 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_3.name=EMC-lagringskomponent nivå 4
+
+# en: Tier 5 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_4.name=EMC-lagringskomponent nivå 5
+
+# en: Tier 6 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_5.name=EMC-lagringskomponent nivå 6
+
+# en: Tier 7 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_6.name=EMC-lagringskomponent nivå 7
+
+# en: Tier 8 EMC Storage Component
+item.equivalentenergistics:emc_storage_component_7.name=EMC-lagringskomponent nivå 8
+
+# en: Empty EMC Cell Housing
+item.equivalentenergistics:item_misc_0.name=Tomt EMC-cellehus
+
+# en: EMC Total
+item.equivalentenergistics:item_misc_1.name=EMC i alt
+
+# en: Equivalent Energistics
+itemGroup.equivalentenergistics=Equivalent Energistics
+
+# en: Owner Cleared!
+message.book.clear=Eieren er fjernet!
+
+# en: Tome linked!
+message.book.link=Boken er koblet til!
+
+# en: No owner set.
+message.book.no_owner=Ingen eier er satt.
+
+# en: Owner:
+message.book.owner=Eier:
+
+# en: You are not the owner of this Tome.
+message.book.wrongowner=Du er ikke eieren av denne boken.
+
+# en: Capacity:
+message.cell.capacity=Kapasitet:
+
+# en: EMC Storage Cells can not be viewed in an ME Chest.
+message.cell.chestwarning=EMC-lagringsceller kan ikke vises i en ME-kiste.
+
+# en: Active
+message.condenser.statename.active=Aktiv
+
+# en: Idle
+message.condenser.statename.idle=Inaktiv
+
+# en: No EMC Storage
+message.condenser.statename.noemcstorage=Ikke noe EMC-lager
+
+# en: No Item Storage
+message.condenser.statename.noitemstorage=Ikke noe gjenstandslager
+
+# en: Not enough power
+message.condenser.statename.nopower=Ikke nok strøm
+
+# en: EMC Condenser
+tile.equivalentenergistics:emc_condenser_0.name=EMC-kondensator
+
+# en: Advanced EMC Condenser
+tile.equivalentenergistics:emc_condenser_1.name=Avansert EMC-kondensator
+
+# en: Improved EMC Condenser
+tile.equivalentenergistics:emc_condenser_2.name=Forbedret EMC-kondensator
+
+# en: Ultimate EMC Condenser
+tile.equivalentenergistics:emc_condenser_3.name=Ultimat EMC-kondensator
+
+# en: EMC Assembler
+tile.equivalentenergistics:emc_crafter_0.name=EMC-montør
+
+# en: Advanced EMC Assembler
+tile.equivalentenergistics:emc_crafter_1.name=Avansert EMC-montør
+
+# en: Improved EMC Assembler
+tile.equivalentenergistics:emc_crafter_2.name=Forbedret EMC-montør
+
+# en: Ultimate EMC Assembler
+tile.equivalentenergistics:emc_crafter_3.name=Ultimat EMC-montør
+
+# en: Device Missing Channel
+tooltip.devicemissingchannel=Enheten mangler kanal
+
+# en: Device Offline
+tooltip.deviceoffline=Enheten er frakoblet
+
+# en: Device Online
+tooltip.deviceonline=Enheten er tilkoblet
+
+# en: Stored EMC:
+tooltip.emc.name=Lagret EMC:
+
+# en: Owner:
+tooltip.owner.name=Eier:
+
+# en: Status:
+tooltip.status.name=Tilstand:

@@ -434,3 +434,69 @@ tipped_arrow.effect.railcraft.creosote=Pfeil des Teeröls
 
 # en: Delayed Locking
 track_kit.railcraft.railcraft_delayed.name=Verzögerungs-Sperrgleis
+
+# en: Tweak with a seasons crowbar the season of a cart
+advancements.railcraft.carts.seasons.desc=Stelle mit einem Festlichen Brecheisen die Jahreszeit eines Wagens ein
+
+# en: Read a coke oven brick's tooltip and build a complete one
+advancements.railcraft.tracks.coke_oven.desc=Lies den Tooltip eines Kokereiziegels und baue eine vollständige Kokerei
+
+# en: Find a firestone ore on the floor of nether lava ocean and crush it with a rock crusher
+advancements.railcraft.tracks.firestone.desc=Finde ein Flammsteinerz am Grund eines Lavameers im Nether und zerkleinere es mit einem Steinbrecher
+
+# en: Get some high speed tracks and ride your carts on them
+advancements.railcraft.tracks.high_speed_track.desc=Besorge dir Hochgeschwindigkeitsgleise und fahre mit deinen Wagen darauf
+
+# en: Turn a regular track into turnouts, wyes, and intersections with a spike maul
+advancements.railcraft.tracks.junctions.desc=Mache mit einem Schienennagelhammer aus einem normalen Gleis Weichen, Gleisdreiecke und Kreuzungen
+
+# en: Make and place track kits on your flex tracks to empower them like this buffer stop one
+advancements.railcraft.tracks.track_kit.desc=Stelle Gleiszubehör her und setze es auf deine Gleise, um sie zu erweitern, etwa zu einem Prellbockgleis
+
+# en: Get some strap iron tracks that require very few iron
+advancements.railcraft.tracks.wooden_track.desc=Besorge dir Flacheisengleise, für die man nur sehr wenig Eisen braucht
+
+# en: Tests a blast furnace fuel's value. The fuel is the item held in main hand.
+command.railcraft.railcraft.crafting.blast.furnace.fuel.help=Prüft den Heizwert eines Brennstoffs im Hochofen. Es zählt der Gegenstand in der Haupthand.
+
+# en: In a blast furnace, burn time for input item stack %s is %s.
+command.railcraft.railcraft.crafting.blast.furnace.fuel.message=Im Hochofen beträgt die Brenndauer des Stapels %s: %s.
+
+# en: Tests a blast furnace recipe's output. The input is the item held in main hand.
+command.railcraft.railcraft.crafting.blast.furnace.help=Prüft das Ergebnis eines Hochofenrezepts. Zutat ist der Gegenstand in der Haupthand.
+
+# en: In a blast furnace, output for input item stack %s is %s.
+command.railcraft.railcraft.crafting.blast.furnace.message=Im Hochofen ergibt der Stapel %s: %s.
+
+# en: Tests a coke oven recipe's output. The input is the item held in main hand.
+command.railcraft.railcraft.crafting.coke.oven.help=Prüft das Ergebnis eines Kokereirezepts. Zutat ist der Gegenstand in der Haupthand.
+
+# en: In a coke oven, output for input item stack %s is %s.
+command.railcraft.railcraft.crafting.coke.oven.message=In der Kokerei ergibt der Stapel %s: %s.
+
+# en: Format: /%s [<x> <y> <z>] <json message or "string">
+command.railcraft.railcraft.track.message.actionbar.format=Format: /%s [<x> <y> <z>] <JSON-Nachricht oder "Text">
+
+# en: Sets the Messenger Track actionbar message. See vanilla '/title' command.
+command.railcraft.railcraft.track.message.actionbar.help=Bestimmt die Nachricht des Botengleises über der Schnellleiste. Siehe den Vanilla-Befehl „/title“.
+
+# en: Format: /%s [<x> <y> <z>] <json message or "string">
+command.railcraft.railcraft.track.message.title.format=Format: /%s [<x> <y> <z>] <JSON-Nachricht oder "Text">
+
+# en: Sets the Messenger Track title. See vanilla '/title' command.
+command.railcraft.railcraft.track.message.title.help=Bestimmt den Titel des Botengleises. Siehe den Vanilla-Befehl „/title“.
+
+# en: Press %1$s to dismount - Press %2$s to sleep at night
+gui.railcraft.cart.bed.key=%1$s zum Aussteigen - %2$s, um nachts zu schlafen
+
+# en: This furnace cart has fuel left for %d ticks
+gui.railcraft.mag.glass.cart.furnace=Der Brennstoff dieses Triebwagens reicht noch für %d Ticks
+
+# en: A battery designed to work with the charge network. Good for cheap, single use storage. Can be recycled in the Rock Crusher.
+tile.railcraft.battery.zinc.carbon.desc=Eine Batterie für das Ladungsnetz. Gut als billiger Speicher zum einmaligen Gebrauch. Im Steinbrecher wiederverwertbar.
+
+# en: A battery designed to work with the charge network. Good for large, single use storage. Can be recycled in the Rock Crusher.
+tile.railcraft.battery.zinc.silver.desc=Eine Batterie für das Ladungsnetz. Gut als großer Speicher zum einmaligen Gebrauch. Im Steinbrecher wiederverwertbar.
+
+# en: Locks a train for a few ticks before releasing it\n§o§9- Hit with Crowbar to change delay time -\n§o§c- Apply Redstone to enable -
+track_kit.railcraft.railcraft_delayed.tips=Hält einen Zug einige Ticks lang fest und lässt ihn dann los\n§o§9- Verzögerung mit dem Brecheisen ändern -\n§o§c- Wirkt nur mit Redstone-Signal -

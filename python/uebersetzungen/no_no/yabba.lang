@@ -1,0 +1,223 @@
+# yabba (YABBA-1.1.2.54.jar)
+
+# en: Collect
+barrel_config.hopper.collect=Samle
+
+# en: Down
+barrel_config.hopper.down=Ned
+
+# en: Up
+barrel_config.hopper.up=Opp
+
+# en: Locked
+barrel_config.locked=Låst
+
+# en: Count
+barrel_config.redstone.count=Antall
+
+# en: Mode
+barrel_config.redstone.mode=Modus
+
+# en: Barrel Hammer
+item.yabba.hammer.name=Tønnehammer
+
+# en: Barrel Painter
+item.yabba.painter.name=Tønnemaler
+
+# en: Barrel Upgrade
+item.yabba.upgrade.desc=Tønneoppgradering
+
+# en: Blank Barrel Upgrade
+item.yabba.upgrade_blank.name=Tom tønneoppgradering
+
+# en: Creative Barrel
+item.yabba.upgrade_creative.name=Kreativ tønne
+
+# en: Diamond Tier
+item.yabba.upgrade_diamond_tier.name=Diamantnivå
+
+# en: Gold Tier
+item.yabba.upgrade_gold_tier.name=Gullnivå
+
+# en: Hopper
+item.yabba.upgrade_hopper.name=Trakt
+
+# en: Iron Tier
+item.yabba.upgrade_iron_tier.name=Jernnivå
+
+# en: Obsidian Shell
+item.yabba.upgrade_obsidian_shell.name=Obsidianskall
+
+# en: Collect Pickups
+item.yabba.upgrade_pickup.name=Samle opp
+
+# en: Redstone Output
+item.yabba.upgrade_redstone_out.name=Redstone-utgang
+
+# en: Item Smelting
+item.yabba.upgrade_smelting.name=Smelting av gjenstander
+
+# en: Infinite Capacity
+item.yabba.upgrade_star_tier.name=Uendelig kapasitet
+
+# en: Void Items
+item.yabba.upgrade_void.name=Slett gjenstander
+
+# en: Barrel Wrench
+item.yabba.wrench.name=Tønneskiftenøkkel
+
+# en: YABBA
+itemGroup.yabba=YABBA
+
+# en: Flowing %s
+lang.fluid.flowing=Rennende %s
+
+# en: Still %s
+lang.fluid.still=Stillestående %s
+
+# en: Item: %s
+lang.yabba.item=Gjenstand: %s
+
+# en: %d / %d items
+lang.yabba.item_count=%d / %d gjenstander
+
+# en: %d items
+lang.yabba.item_count_inf=%d gjenstander
+
+# en: Max %d stacks
+lang.yabba.item_count_max=Maks. %d stabler
+
+# en: Model: %s
+lang.yabba.model=Modell: %s
+
+# en: Skin: %s
+lang.yabba.skin=Utseende: %s
+
+# en: Upgrades:
+lang.yabba.upgrades=Oppgraderinger:
+
+# en: %d items, %d/%d types
+tile.yabba.antibarrel.items=%d gjenstander, %d/%d typer
+
+# en: %d Items
+tile.yabba.antibarrel.items_only=%d gjenstander
+
+# en: AntiBarrel
+tile.yabba.antibarrel.name=Antitønne
+
+# en: Pick Up
+tile.yabba.antibarrel.pick_up=Ta opp
+
+# en: Stores a lot of non-stackable items.
+tile.yabba.antibarrel.tooltip=Lagrer mange gjenstander som ikke kan stables.
+
+# en: %d Types
+tile.yabba.antibarrel.types=%d typer
+
+# en: Decorative Block
+tile.yabba.decorative_block.name=Dekorativ blokk
+
+# en: Energy Barrel
+tile.yabba.energy_barrel.name=Energitønne
+
+# en: Fluid Barrel
+tile.yabba.fluid_barrel.name=Væsketønne
+
+# en: Item Barrel
+tile.yabba.item_barrel.name=Gjenstandstønne
+
+# en: Connected barrels: %d
+tile.yabba.item_barrel_connector.connected=Tilkoblede tønner: %d
+
+# en: Item Barrel Connector
+tile.yabba.item_barrel_connector.name=Tønnekobling for gjenstander
+
+# en: Machine
+tile.yabba.machine.name=Maskin
+
+# en: Quartz Chest
+tile.yabba.quartz_chest.name=Kvartskiste
+
+# en: AntiBarrel Capacity
+yabba.general.antibarrel_capacity=Antitønnens kapasitet
+
+# en: AntiBarrel Items per Type
+yabba.general.antibarrel_items_per_type=Antitønne: gjenstander per type
+
+# en: Barrel Creative Upgrade Blacklist
+yabba.general.barrel_creative_blacklist=Svarteliste for kreativ oppgradering
+
+# en: Barrel Input Blacklist
+yabba.general.barrel_input_blacklist=Svarteliste for innhold i tønner
+
+# en: Sneak-Left-Click Extracts a Stack
+yabba.general.sneak_left_click_extracts_stack=Snik og venstreklikk tar ut en stabel
+
+# en: Full Infinite Cap Barrel to Creative
+yabba.general.transform_star_to_creative=Full tønne med uendelig plass blir kreativ
+
+# en: Tier
+yabba.tier=Nivå
+
+# en: Diamond
+yabba.tier.diamond=Diamant
+
+# en: Gold
+yabba.tier.gold=Gull
+
+# en: Iron
+yabba.tier.iron=Jern
+
+# en: Max Item Stacks
+yabba.tier.max_item_stacks=Maks. antall stabler
+
+# en: Star
+yabba.tier.star=Stjerne
+
+# en: Wood
+yabba.tier.wood=Tre
+
+# en: Barrel
+yabba.yabba_model.barrel=Tønne
+
+# en: Block
+yabba.yabba_model.block=Blokk
+
+# en: Bordered Block with Window
+yabba.yabba_model.block_borders=Rammet blokk med vindu
+
+# en: Block with Window
+yabba.yabba_model.block_window=Blokk med vindu
+
+# en: Cover
+yabba.yabba_model.cover=Deksel
+
+# en: Crate
+yabba.yabba_model.crate=Kasse
+
+# en: Panel
+yabba.yabba_model.panel=Panel
+
+# en: Slab
+yabba.yabba_model.slab=Helle
+
+# en: Bar Color
+yabba_client.bar_color=Søylefarge
+
+# en: Alpha
+yabba_client.bar_color.alpha=Alfa
+
+# en: Border
+yabba_client.bar_color.border=Kant
+
+# en: Filled Space
+yabba_client.bar_color.filled=Fylt plass
+
+# en: Free Space
+yabba_client.bar_color.free=Ledig plass
+
+# en: Always Display Data
+yabba_client.general.always_display_data=Vis alltid data
+
+# en: Display Bar
+yabba_client.general.display_bar=Vis søyle

@@ -1,0 +1,1777 @@
+# psi (Psi-r1.1-78.2.jar)
+
+# en: '%s' is not a valid Psi piece group
+command.psi.learn.not_a_group='%s' er ikke en gyldig gruppe med Psi-deler
+
+# en: %s isn't a player, only players can have Psi knowledge
+command.psi.learn.players=%s er ikke en spiller, og bare spillere kan ha Psi-kunnskap
+
+# en: %s already knows %s
+command.psi.learn.should_not=%s kan allerede %s
+
+# en: Successfully taught %s %s
+command.psi.learn.success=Lærte %s %s
+
+# en: Successfully taught %s all of Psi
+command.psi.learn.success.all=Lærte %s hele Psi
+
+# en: This player has no Psi data. Report this to the mod author.
+command.psi.learn.unknown=Denne spilleren har ingen Psi-data. Meld fra til den som laget modden.
+
+# en: /psi-learn <group> [player]
+command.psi.learn.usage=/psi-learn <group> [player]
+
+# en: '%s' is not a valid Psi piece group
+command.psi.unlearn.not_a_group='%s' er ikke en gyldig gruppe med Psi-deler
+
+# en: %s isn't a player, only players can have Psi knowledge
+command.psi.unlearn.players=%s er ikke en spiller, og bare spillere kan ha Psi-kunnskap
+
+# en: %s doesn't know %s
+command.psi.unlearn.should_not=%s kan ikke %s
+
+# en: Successfully made %s forget %s
+command.psi.unlearn.success=Fikk %s til å glemme %s
+
+# en: Successfully made %s forget all of Psi
+command.psi.unlearn.success.all=Fikk %s til å glemme hele Psi
+
+# en: This player has no Psi data. Report this to the mod author.
+command.psi.unlearn.unknown=Denne spilleren har ingen Psi-data. Meld fra til den som laget modden.
+
+# en: /psi-unlearn <group> [player]
+command.psi.unlearn.usage=/psi-unlearn <group> [player]
+
+# en: %s overflowed their Psionic Energy
+death.attack.psi-overload=%s overbelastet den psioniske energien sin
+
+# en: Casting Assistant Device
+item.psi:cad.name=Kasteassistent (CAD)
+
+# en: Creative CAD Assembly
+item.psi:cad_assembly_creative.name=Kreativ CAD-ramme
+
+# en: Ebony Psimetal CAD Assembly
+item.psi:cad_assembly_ebony_psimetal.name=CAD-ramme av ibenholt-psimetall
+
+# en: Gold CAD Assembly
+item.psi:cad_assembly_gold.name=CAD-ramme av gull
+
+# en: Iron CAD Assembly
+item.psi:cad_assembly_iron.name=CAD-ramme av jern
+
+# en: Ivory Psimetal CAD Assembly
+item.psi:cad_assembly_ivory_psimetal.name=CAD-ramme av elfenben-psimetall
+
+# en: Psimetal CAD Assembly
+item.psi:cad_assembly_psimetal.name=CAD-ramme av psimetall
+
+# en: Basic CAD Battery
+item.psi:cad_battery_basic.name=Enkelt CAD-batteri
+
+# en: Extended CAD Battery
+item.psi:cad_battery_extended.name=Utvidet CAD-batteri
+
+# en: Ultradense CAD Battery
+item.psi:cad_battery_ultradense.name=Ultratett CAD-batteri
+
+# en: Black CAD Colorizer
+item.psi:cad_colorizer_black.name=Svart CAD-farger
+
+# en: Blue CAD Colorizer
+item.psi:cad_colorizer_blue.name=Blå CAD-farger
+
+# en: Brown CAD Colorizer
+item.psi:cad_colorizer_brown.name=Brun CAD-farger
+
+# en: Cyan CAD Colorizer
+item.psi:cad_colorizer_cyan.name=Turkis CAD-farger
+
+# en: Gray CAD Colorizer
+item.psi:cad_colorizer_gray.name=Grå CAD-farger
+
+# en: Green CAD Colorizer
+item.psi:cad_colorizer_green.name=Grønn CAD-farger
+
+# en: Light Blue CAD Colorizer
+item.psi:cad_colorizer_light_blue.name=Lyseblå CAD-farger
+
+# en: Lime CAD Colorizer
+item.psi:cad_colorizer_lime.name=Limegrønn CAD-farger
+
+# en: Magenta CAD Colorizer
+item.psi:cad_colorizer_magenta.name=Lyselilla CAD-farger
+
+# en: Orange CAD Colorizer
+item.psi:cad_colorizer_orange.name=Oransje CAD-farger
+
+# en: Pink CAD Colorizer
+item.psi:cad_colorizer_pink.name=Rosa CAD-farger
+
+# en: Psi CAD Colorizer
+item.psi:cad_colorizer_psi.name=Psi-CAD-farger
+
+# en: Purple CAD Colorizer
+item.psi:cad_colorizer_purple.name=Lilla CAD-farger
+
+# en: Full-Spectrum CAD Colorizer
+item.psi:cad_colorizer_rainbow.name=CAD-farger med fullt spektrum
+
+# en: Red CAD Colorizer
+item.psi:cad_colorizer_red.name=Rød CAD-farger
+
+# en: Light Gray CAD Colorizer
+item.psi:cad_colorizer_silver.name=Lysegrå CAD-farger
+
+# en: White CAD Colorizer
+item.psi:cad_colorizer_white.name=Hvit CAD-farger
+
+# en: Yellow CAD Colorizer
+item.psi:cad_colorizer_yellow.name=Gul CAD-farger
+
+# en: Basic CAD Core
+item.psi:cad_core_basic.name=Enkel CAD-kjerne
+
+# en: Conductive CAD Core
+item.psi:cad_core_conductive.name=Ledende CAD-kjerne
+
+# en: Hyperclocked CAD Core
+item.psi:cad_core_hyperclocked.name=Hyperklokket CAD-kjerne
+
+# en: Overclocked CAD Core
+item.psi:cad_core_overclocked.name=Overklokket CAD-kjerne
+
+# en: Radiative CAD Core
+item.psi:cad_core_radiative.name=Strålende CAD-kjerne
+
+# en: Basic CAD Socket
+item.psi:cad_socket_basic.name=Enkel CAD-sokkel
+
+# en: Huge CAD Socket
+item.psi:cad_socket_huge.name=Enorm CAD-sokkel
+
+# en: Large CAD Socket
+item.psi:cad_socket_large.name=Stor CAD-sokkel
+
+# en: Signaling CAD Socket
+item.psi:cad_socket_signaling.name=Signalerende CAD-sokkel
+
+# en: Transmissive CAD Socket
+item.psi:cad_socket_transmissive.name=Overførende CAD-sokkel
+
+# en: Spell Detonator
+item.psi:detonator.name=Formelutløser
+
+# en: Ebony Psimetal Ingot
+item.psi:ebony_psimetal.name=Barre av ibenholt-psimetall
+
+# en: Ebony Substance
+item.psi:ebony_substance.name=Ibenholtstoff
+
+# en: Exosuit Controller
+item.psi:exosuit_controller.name=Exodraktkontroller
+
+# en: Exosuit Heat Sensor
+item.psi:exosuit_sensor_heat.name=Exodraktens varmesensor
+
+# en: Exosuit Light Sensor
+item.psi:exosuit_sensor_light.name=Exodraktens lyssensor
+
+# en: Exosuit Stress Sensor
+item.psi:exosuit_sensor_stress.name=Exodraktens stressensor
+
+# en: Exosuit Water Sensor
+item.psi:exosuit_sensor_water.name=Exodraktens vannsensor
+
+# en: Ivory Psimetal Ingot
+item.psi:ivory_psimetal.name=Barre av elfenben-psimetall
+
+# en: Ivory Substance
+item.psi:ivory_substance.name=Elfenbenstoff
+
+# en: Psidust
+item.psi:psidust.name=Psistøv
+
+# en: Psigem
+item.psi:psigem.name=Psiedelstein
+
+# en: Psimetal Ingot
+item.psi:psimetal.name=Psimetallbarre
+
+# en: Damaged Psimetal Axe
+item.psi:psimetal_axe.broken.name=Skadet psimetalløks
+
+# en: Psimetal Axe
+item.psi:psimetal_axe.name=Psimetalløks
+
+# en: Damaged Psimetal Exosuit Boots
+item.psi:psimetal_exosuit_boots.broken.name=Skadde exodraktstøvler av psimetall
+
+# en: Psimetal Exosuit Boots
+item.psi:psimetal_exosuit_boots.name=Exodraktstøvler av psimetall
+
+# en: Damaged Psimetal Exosuit Chestplate
+item.psi:psimetal_exosuit_chestplate.broken.name=Skadet exodraktbrystplate av psimetall
+
+# en: Psimetal Exosuit Chestplate
+item.psi:psimetal_exosuit_chestplate.name=Exodraktbrystplate av psimetall
+
+# en: Damaged Psimetal Exosuit Helmet
+item.psi:psimetal_exosuit_helmet.broken.name=Skadet exodrakthjelm av psimetall
+
+# en: Psimetal Exosuit Helmet
+item.psi:psimetal_exosuit_helmet.name=Exodrakthjelm av psimetall
+
+# en: Damaged Psimetal Exosuit Leggings
+item.psi:psimetal_exosuit_leggings.broken.name=Skadde exodraktbenplater av psimetall
+
+# en: Psimetal Exosuit Leggings
+item.psi:psimetal_exosuit_leggings.name=Exodraktbenplater av psimetall
+
+# en: Damaged Psimetal Pickaxe
+item.psi:psimetal_pickaxe.broken.name=Skadet psimetallhakke
+
+# en: Psimetal Pickaxe
+item.psi:psimetal_pickaxe.name=Psimetallhakke
+
+# en: Damaged Psimetal Shovel
+item.psi:psimetal_shovel.broken.name=Skadet psimetallspade
+
+# en: Psimetal Shovel
+item.psi:psimetal_shovel.name=Psimetallspade
+
+# en: Damaged Psimetal Sword
+item.psi:psimetal_sword.broken.name=Skadet psimetallsverd
+
+# en: Psimetal Sword
+item.psi:psimetal_sword.name=Psimetallsverd
+
+# en: Spell Bullet
+item.psi:spell_bullet.name=Formelkule
+
+# en: Programmed Spell Bullet
+item.psi:spell_bullet_active.name=Programmert formelkule
+
+# en: Charge Spell Bullet
+item.psi:spell_bullet_charge.name=Formelkule (ladning)
+
+# en: Programmed Charge Spell Bullet
+item.psi:spell_bullet_charge_active.name=Programmert formelkule (ladning)
+
+# en: Circle Spell Bullet
+item.psi:spell_bullet_circle.name=Formelkule (sirkel)
+
+# en: Programmed Circle Spell Bullet
+item.psi:spell_bullet_circle_active.name=Programmert formelkule (sirkel)
+
+# en: Grenade Spell Bullet
+item.psi:spell_bullet_grenade.name=Formelkule (granat)
+
+# en: Programmed Grenade Spell Bullet
+item.psi:spell_bullet_grenade_active.name=Programmert formelkule (granat)
+
+# en: Loopcast Spell Bullet
+item.psi:spell_bullet_loop.name=Formelkule (løkke)
+
+# en: Programmed Loopcast Spell Bullet
+item.psi:spell_bullet_loop_active.name=Programmert formelkule (løkke)
+
+# en: Mine Spell Bullet
+item.psi:spell_bullet_mine.name=Formelkule (mine)
+
+# en: Programmed Mine Spell Bullet
+item.psi:spell_bullet_mine_active.name=Programmert formelkule (mine)
+
+# en: Projectile Spell Bullet
+item.psi:spell_bullet_projectile.name=Formelkule (prosjektil)
+
+# en: Programmed Projectile Spell Bullet
+item.psi:spell_bullet_projectile_active.name=Programmert formelkule (prosjektil)
+
+# en: Spell Drive
+item.psi:spell_drive.name=Formeldisk
+
+# en: Vector Ruler
+item.psi:vector_ruler.name=Vektorlinjal
+
+# en: Psi
+itemGroup.psi=Psi
+
+# en: Spell Infusion
+jei.psi.category.trick=Formelladning
+
+# en: Normal
+psi.bulletType0=Normal
+
+# en: Projectile
+psi.bulletType1=Prosjektil
+
+# en: Loopcast
+psi.bulletType2=Løkkekasting
+
+# en: Spell Circle
+psi.bulletType3=Formelsirkel
+
+# en: Grenade
+psi.bulletType4=Granat
+
+# en: Charge
+psi.bulletType5=Ladning
+
+# en: Mine
+psi.bulletType6=Mine
+
+# en: Bandwidth
+psi.cadstat.bandwidth=Båndbredde
+
+# en: Complexity
+psi.cadstat.complexity=Kompleksitet
+
+# en: Efficiency
+psi.cadstat.efficiency=Effektivitet
+
+# en: Overflow
+psi.cadstat.overflow=Overbelastning
+
+# en: Potency
+psi.cadstat.potency=Styrke
+
+# en: Projection
+psi.cadstat.projection=Projeksjon
+
+# en: Sockets
+psi.cadstat.sockets=Sokler
+
+# en: Assembly
+psi.component.assembly=Ramme
+
+# en: Battery
+psi.component.battery=Batteri
+
+# en: Core
+psi.component.core=Kjerne
+
+# en: Colorizer
+psi.component.dye=Farger
+
+# en: Socket
+psi.component.socket=Sokkel
+
+# en: Sockets
+psi.container.socketable=Sokler
+
+# en: Any
+psi.datatype.Any=Alle
+
+# en: Number
+psi.datatype.Double=Tall
+
+# en: Entity
+psi.datatype.Entity=Entitet
+
+# en: Entity List
+psi.datatype.EntityListWrapper=Liste over entiteter
+
+# en: Entity (Living)
+psi.datatype.EntityLiving=Entitet (levende)
+
+# en: Entity (Living)
+psi.datatype.EntityLivingBase=Entitet (levende)
+
+# en: Entity (Player, Living)
+psi.datatype.EntityPlayer=Entitet (spiller, levende)
+
+# en: Number
+psi.datatype.Integer=Tall
+
+# en: None
+psi.datatype.Null=Ingen
+
+# en: Number
+psi.datatype.Number=Tall
+
+# en: Vector
+psi.datatype.Vector3=Vektor
+
+# en: &bEvent&7: Damage
+psi.event.damage=&bHendelse&7: skade
+
+# en: &bEvent&7: Jump
+psi.event.jump=&bHendelse&7: hopp
+
+# en: &bEvent&7: Low Health
+psi.event.lowHp=&bHendelse&7: lite helse
+
+# en: &bEvent&7: Low Light
+psi.event.lowLight=&bHendelse&7: lite lys
+
+# en: (No Event Handler)
+psi.event.none=(Ingen hendelsesbehandler)
+
+# en: &bEvent&7: On Fire
+psi.event.onFire=&bHendelse&7: brenner
+
+# en: &bEvent&7: Tick
+psi.event.tick=&bHendelse&7: tikk
+
+# en: &bEvent&7: Underwater
+psi.event.underwater=&bHendelse&7: under vann
+
+# en: Block Conjuration
+psi.piecegroup.blockConjuration=Blokkfremmaning
+
+# en: Block Movement
+psi.piecegroup.blockMovement=Blokkflytting
+
+# en: Blockworks
+psi.piecegroup.blockWorks=Blokkarbeid
+
+# en: Detection & Focus
+psi.piecegroup.detectionDynamics=Oppdagelse og fokus
+
+# en: Eidos Manipulation
+psi.piecegroup.eidosReversal=Eidosmanipulasjon
+
+# en: Elemental Arts
+psi.piecegroup.elementalArts=Elementkunst
+
+# en: Entities 101
+psi.piecegroup.entitiesIntro=Entiteter 101
+
+# en: Exosuit Casting
+psi.piecegroup.exosuitCasting=Exodraktkasting
+
+# en: Flow Control
+psi.piecegroup.flowControl=Flytkontroll
+
+# en: Greater Infusion
+psi.piecegroup.greaterInfusion=Større ladning
+
+# en: Psimetal Infusion
+psi.piecegroup.infusion=Psimetalladning
+
+# en: Loopcasting
+psi.piecegroup.loopcasting=Løkkekasting
+
+# en: Memory Management
+psi.piecegroup.memoryManagement=Minnebehandling
+
+# en: Movement Advances
+psi.piecegroup.movement=Bevegelse for viderekomne
+
+# en: Negative Effects
+psi.piecegroup.negativeEffects=Negative virkninger
+
+# en: Numbers 101
+psi.piecegroup.numbersIntro=Tall for nybegynnere
+
+# en: Positive Effects
+psi.piecegroup.positiveEffects=Positive virkninger
+
+# en: Alternative Casting
+psi.piecegroup.projectiles=Alternativ kasting
+
+# en: Secondary Operators
+psi.piecegroup.secondaryOperators=Sekundære operatorer
+
+# en: Smeltery
+psi.piecegroup.smeltery=Smelting
+
+# en: Tool Casting
+psi.piecegroup.toolCasting=Verktøykasting
+
+# en: Trigonometry
+psi.piecegroup.trignometry=Trigonometri
+
+# en: Tutorial 1
+psi.piecegroup.tutorial1=Innføring 1
+
+# en: Tutorial 2
+psi.piecegroup.tutorial2=Innføring 2
+
+# en: Tutorial 3
+psi.piecegroup.tutorial3=Innføring 3
+
+# en: Tutorial 4
+psi.piecegroup.tutorial4=Innføring 4
+
+# en: Vectors 101
+psi.piecegroup.vectorsIntro=Vektorer for nybegynnere
+
+# en:  &bKeybinds
+psi.programmerReference0= &bTaster
+
+# en:   Delete Piece: &bDelete
+psi.programmerReference1=  Slett del: &bDelete
+
+# en:   Set Comment: &b%1$s-D
+psi.programmerReference10=  Skriv kommentar: &b%1$s-D
+
+# en:   Switch Focus: &bTab
+psi.programmerReference11=  Bytt fokus: &bTab
+
+# en:   Show Tooltip: &bAlt
+psi.programmerReference12=  Vis verktøytips: &bAlt
+
+# en:   Move Cursor: &bArrow Keys
+psi.programmerReference13=  Flytt markøren: &bpiltaster
+
+# en:   Upload To Imgur: &b%1$s-Shift-Alt-G
+psi.programmerReference14=  Last opp til Imgur: &b%1$s-Shift-Alt-G
+
+# en:   Share To Reddit: &b%1$s-Shift-Alt-R
+psi.programmerReference15=  Del på Reddit: &b%1$s-Shift-Alt-R
+
+# en:  &bSearch Terms
+psi.programmerReference17= &bSøkeord
+
+# en:   Accepting Type: &bin:(type)
+psi.programmerReference18=  Tar imot typen: &bin:(type)
+
+# en:   Outputting Type: &bout:(type)
+psi.programmerReference19=  Gir ut typen: &bout:(type)
+
+# en:   Clear Grid: &b%1$s-Shift-Delete
+psi.programmerReference2=  Tøm rutenettet: &b%1$s-Shift-Delete
+
+# en:   Name Begins With: &b(name)_
+psi.programmerReference20=  Navnet begynner med: &b(name)_
+
+# en:   Name Ends With: &b_(name)
+psi.programmerReference21=  Navnet slutter med: &b_(name)
+
+# en:   From Mod: &b@(name)
+psi.programmerReference22=  Fra mod: &b@(name)
+
+# en:   Shift Grid: &b%1$s + Arrow Keys
+psi.programmerReference3=  Flytt rutenettet: &b%1$s + piltaster
+
+# en:   Rotate Grid: &b%1$s-Shift-Left/Right
+psi.programmerReference4=  Roter rutenettet: &b%1$s-Shift-venstre/høyre
+
+# en:   Mirror Grid Vertically: &b%1$s-Shift-Down
+psi.programmerReference5=  Speilvend rutenettet loddrett: &b%1$s-Shift-ned
+
+# en:   Copy/Cut/Paste: &b%1$s-C/%1$s-X/%1$s-V
+psi.programmerReference6=  Kopier/klipp ut/lim inn: &b%1$s-C/%1$s-X/%1$s-V
+
+# en:   Undo/Redo: &b%1$s-Z/%1$s-Y
+psi.programmerReference7=  Angre/gjør om: &b%1$s-Z/%1$s-Y
+
+# en:   Open Panel/Select Piece: &bEnter
+psi.programmerReference8=  Åpne panelet/velg del: &bEnter
+
+# en:   Set Parameter: &bNumber Keys + Arrow Keys
+psi.programmerReference9=  Angi parameter: &btalltaster + piltaster
+
+# en: ERROR: Divide by zero.
+psi.spellerror.dividebyzero=FEIL: Deling på null.
+
+# en: Two mutually exclusive parameters are set
+psi.spellerror.exclusiveparams=To parametere som utelukker hverandre, er satt
+
+# en: ERROR: Target entity is immune or a boss.
+psi.spellerror.immunetarget=FEIL: Målet er immunt eller en boss.
+
+# en: A Parameter is facing an invalid piece
+psi.spellerror.invalidparam=En parameter peker mot en ugyldig del
+
+# en: ERROR: Memory slot is locked.
+psi.spellerror.lockedmemory=FEIL: Minneplassen er låst.
+
+# en: Can't resolve due to endless loop
+psi.spellerror.loop=Kan ikke løses på grunn av en endeløs løkke
+
+# en: ERROR: Memory access out of bounds.
+psi.spellerror.memoryoutofbounds=FEIL: Minnetilgang utenfor grensene.
+
+# en: ERROR: Caster has no CAD.
+psi.spellerror.nocad=FEIL: Kasteren har ingen CAD.
+
+# en: Spell is Unnamed
+psi.spellerror.noname=Formelen har ikke noe navn
+
+# en: A Number Parameter that needs to an integer isn't
+psi.spellerror.noninteger=En tallparameter som må være et heltall, er ikke det
+
+# en: A Number Parameter that needs to be a positive integer isn't
+psi.spellerror.nonpositiveinteger=En tallparameter som må være et positivt heltall, er ikke det
+
+# en: A Number Parameter that needs to be positive isn't
+psi.spellerror.nonpositivevalue=En tallparameter som må være positiv, er ikke det
+
+# en: No Spell to compile
+psi.spellerror.nospell=Ingen formel å kompilere
+
+# en: Spell has no Tricks
+psi.spellerror.notricks=Formelen har ingen triks
+
+# en: A Parameter is facing an empty cell
+psi.spellerror.nullparam=En parameter peker mot en tom celle
+
+# en: ERROR: Spell Entity target is non existent.
+psi.spellerror.nulltarget=FEIL: Målentiteten finnes ikke.
+
+# en: ERROR: Spell Operation Vector is non existent or null.
+psi.spellerror.nullvector=FEIL: Vektoren til formeloperasjonen finnes ikke eller er null.
+
+# en: ERROR: Spell target is outside maximum 32 block radius.
+psi.spellerror.outsideradius=FEIL: Målet er utenfor maksimal radius på 32 blokker.
+
+# en: ERROR: Value is outside inverse trignometric function's domain.
+psi.spellerror.outsidetrigdomain=FEIL: Verdien er utenfor området til den inverse trigonometriske funksjonen.
+
+# en: Error Position: [%d, %d].
+psi.spellerror.position=Feilposisjon: [%d, %d].
+
+# en: Two or more Parameters are sharing a side
+psi.spellerror.samesideparams=To eller flere parametere deler en side
+
+# en: Spell Stats overflow past maximum possible integer
+psi.spellerror.statoverflow=Formelverdiene går over det største mulige heltallet
+
+# en: A required Parameter is not set
+psi.spellerror.unsetparam=En nødvendig parameter er ikke satt
+
+# en: Base
+psi.spellparam.base=Grunntall
+
+# en: Constant
+psi.spellparam.constant=Konstant
+
+# en: Direction
+psi.spellparam.direction=Retning
+
+# en: Distance
+psi.spellparam.distance=Avstand
+
+# en: List
+psi.spellparam.list=Liste
+
+# en: Max
+psi.spellparam.max=Maks.
+
+# en: Min
+psi.spellparam.min=Min.
+
+# en: Number
+psi.spellparam.number=Tall
+
+# en: Number A
+psi.spellparam.number1=Tall A
+
+# en: Number B
+psi.spellparam.number2=Tall B
+
+# en: Number C
+psi.spellparam.number3=Tall C
+
+# en: Number D
+psi.spellparam.number4=Tall D
+
+# en: Position
+psi.spellparam.position=Posisjon
+
+# en: Power
+psi.spellparam.power=Styrke
+
+# en: Radius
+psi.spellparam.radius=Radius
+
+# en: Ray
+psi.spellparam.ray=Stråle
+
+# en: Shift
+psi.spellparam.shift=Shift
+
+# en: Slot
+psi.spellparam.slot=Plass
+
+# en: Speed
+psi.spellparam.speed=Fart
+
+# en: Target
+psi.spellparam.target=Mål
+
+# en: Time
+psi.spellparam.time=Tid
+
+# en: Vector A
+psi.spellparam.vector1=Vektor A
+
+# en: Vector B
+psi.spellparam.vector2=Vektor B
+
+# en: Vector C
+psi.spellparam.vector3=Vektor C
+
+# en: Vector D
+psi.spellparam.vector4=Vektor D
+
+# en: Connector
+psi.spellpiece.connector=Kobling
+
+# en: Connects stuff and things
+psi.spellpiece.connector.desc=Kobler ting sammen
+
+# en: Constant: e
+psi.spellpiece.constantE=Konstant: e
+
+# en: Returns the value of e
+psi.spellpiece.constantE.desc=Gir verdien av e
+
+# en: Constant: Number
+psi.spellpiece.constantNumber=Konstant: tall
+
+# en: Select and type to set value
+psi.spellpiece.constantNumber.desc=Velg og skriv for å angi verdien
+
+# en: Constant: Pi
+psi.spellpiece.constantPi=Konstant: pi
+
+# en: Returns the value of Pi
+psi.spellpiece.constantPi.desc=Gir verdien av pi
+
+# en: Constant: Wrapper
+psi.spellpiece.constantWrapper=Konstant: omslag
+
+# en: A wrapper for a constant for stat calculation
+psi.spellpiece.constantWrapper.desc=Et omslag rundt en konstant for beregning av verdier
+
+# en: Error Suppressor
+psi.spellpiece.errorSuppressor=Feildemper
+
+# en: Suppresses errors thrown by the spell
+psi.spellpiece.errorSuppressor.desc=Demper feil fra formelen
+
+# en: Operator: Absolute
+psi.spellpiece.operatorAbsolute=Operator: absoluttverdi
+
+# en: Calculates the absolute value of a number
+psi.spellpiece.operatorAbsolute.desc=Regner ut absoluttverdien av et tall
+
+# en: Operator: Arc Cosine
+psi.spellpiece.operatorAcos=Operator: arccosinus
+
+# en: acos(A)
+psi.spellpiece.operatorAcos.desc=acos(A)
+
+# en: Operator: Arc Sine
+psi.spellpiece.operatorAsin=Operator: arcsinus
+
+# en: asin(A)
+psi.spellpiece.operatorAsin.desc=asin(A)
+
+# en: Operator: Ceiling
+psi.spellpiece.operatorCeiling=Operator: rund opp
+
+# en: Rounds up a number to an integer
+psi.spellpiece.operatorCeiling.desc=Runder et tall opp til et heltall
+
+# en: Operator: Closest to Point
+psi.spellpiece.operatorClosestToPoint=Operator: nærmest punkt
+
+# en: Gets the closest entity in a list to a point 
+psi.spellpiece.operatorClosestToPoint.desc=Henter entiteten i listen som er nærmest et punkt 
+
+# en: Operator: Cosine
+psi.spellpiece.operatorCos=Operator: cosinus
+
+# en: cos(A)
+psi.spellpiece.operatorCos.desc=cos(A)
+
+# en: Operator: Cube
+psi.spellpiece.operatorCube=Operator: kubikk
+
+# en: Operator: Divide
+psi.spellpiece.operatorDivide=Operator: divider
+
+# en: Operator: Entity Axial Look
+psi.spellpiece.operatorEntityAxialLook=Operator: entitetens akseblikk
+
+# en: Gets an Entity's look vector, aligned to an axis
+psi.spellpiece.operatorEntityAxialLook.desc=Henter blikkvektoren til en entitet, rettet inn etter en akse
+
+# en: Operator: Entity Look
+psi.spellpiece.operatorEntityLook=Operator: entitetens blikk
+
+# en: Gets an Entity's look vector
+psi.spellpiece.operatorEntityLook.desc=Henter blikkvektoren til en entitet
+
+# en: Operator: Entity Motion
+psi.spellpiece.operatorEntityMotion=Operator: entitetens bevegelse
+
+# en: Gets an Entity's motion vector
+psi.spellpiece.operatorEntityMotion.desc=Henter bevegelsesvektoren til en entitet
+
+# en: Operator: Entity Position
+psi.spellpiece.operatorEntityPosition=Operator: entitetens posisjon
+
+# en: Gets an Entity's position
+psi.spellpiece.operatorEntityPosition.desc=Henter posisjonen til en entitet
+
+# en: Operator: Floor
+psi.spellpiece.operatorFloor=Operator: rund ned
+
+# en: Rounds down a number to an integer
+psi.spellpiece.operatorFloor.desc=Runder et tall ned til et heltall
+
+# en: Operator: Focused Entity
+psi.spellpiece.operatorFocusedEntity=Operator: entitet i fokus
+
+# en: Gets the entity the target entity is looking at
+psi.spellpiece.operatorFocusedEntity.desc=Henter entiteten som målentiteten ser på
+
+# en: Operator: Integer Divide
+psi.spellpiece.operatorIntegerDivide=Operator: heltallsdivisjon
+
+# en: A / B (Integer)
+psi.spellpiece.operatorIntegerDivide.desc=A / B (heltall)
+
+# en: Operator: Inverse
+psi.spellpiece.operatorInverse=Operator: invers
+
+# en: Calculates a number's inverse
+psi.spellpiece.operatorInverse.desc=Regner ut det inverse av et tall
+
+# en: Operator: Add To List
+psi.spellpiece.operatorListAdd=Operator: legg til i liste
+
+# en: Adds target entity to a list
+psi.spellpiece.operatorListAdd.desc=Legger målentiteten til i en liste
+
+# en: Operator: Remove From List
+psi.spellpiece.operatorListRemove=Operator: fjern fra liste
+
+# en: Removes target entity from a list
+psi.spellpiece.operatorListRemove.desc=Fjerner målentiteten fra en liste
+
+# en: Operator: Logarithm
+psi.spellpiece.operatorLog=Operator: logaritme
+
+# en: log(A) or logB(A)
+psi.spellpiece.operatorLog.desc=log(A) eller logB(A)
+
+# en: Operator: Max
+psi.spellpiece.operatorMax=Operator: maksimum
+
+# en: Gets the largest value of those passed in
+psi.spellpiece.operatorMax.desc=Henter den største av verdiene
+
+# en: Operator: Min
+psi.spellpiece.operatorMin=Operator: minimum
+
+# en: Gets the smallest value of those passed in
+psi.spellpiece.operatorMin.desc=Henter den minste av verdiene
+
+# en: Operator: Modulus
+psi.spellpiece.operatorModulus=Operator: modulo
+
+# en: A %% B (Integer)
+psi.spellpiece.operatorModulus.desc=A %% B (heltall)
+
+# en: Operator: Multiply
+psi.spellpiece.operatorMultiply=Operator: multipliser
+
+# en: Operator: Power
+psi.spellpiece.operatorPower=Operator: potens
+
+# en: Operator: Random
+psi.spellpiece.operatorRandom=Operator: tilfeldig
+
+# en: Random between 0 and the given number (exclusive)
+psi.spellpiece.operatorRandom.desc=Tilfeldig mellom 0 og tallet (ikke medregnet)
+
+# en: Operator: Random Entity
+psi.spellpiece.operatorRandomEntity=Operator: tilfeldig entitet
+
+# en: Gets a random entity from a list
+psi.spellpiece.operatorRandomEntity.desc=Henter en tilfeldig entitet fra en liste
+
+# en: Operator: Round
+psi.spellpiece.operatorRound=Operator: avrund
+
+# en: Rounds a number to an integer
+psi.spellpiece.operatorRound.desc=Runder av et tall til et heltall
+
+# en: Operator: Sine
+psi.spellpiece.operatorSin=Operator: sinus
+
+# en: sin(A)
+psi.spellpiece.operatorSin.desc=sin(A)
+
+# en: Operator: Square
+psi.spellpiece.operatorSquare=Operator: kvadrat
+
+# en: Operator: Square Root
+psi.spellpiece.operatorSquareRoot=Operator: kvadratrot
+
+# en: sqrt(A)
+psi.spellpiece.operatorSquareRoot.desc=sqrt(A)
+
+# en: Operator: Subtract
+psi.spellpiece.operatorSubtract=Operator: subtraher
+
+# en: Operator: Sum
+psi.spellpiece.operatorSum=Operator: sum
+
+# en: Operator: Vector Construct
+psi.spellpiece.operatorVectorConstruct=Operator: lag vektor
+
+# en: Constructs a Vector from XYZ parameters
+psi.spellpiece.operatorVectorConstruct.desc=Lager en vektor av parameterne X, Y og Z
+
+# en: Operator: Vector Cross Product
+psi.spellpiece.operatorVectorCrossProduct=Operator: kryssprodukt av vektorer
+
+# en: Operator: Vector Divide
+psi.spellpiece.operatorVectorDivide=Operator: divider vektor
+
+# en: Operator: Vector Dot Product
+psi.spellpiece.operatorVectorDotProduct=Operator: skalarprodukt av vektorer
+
+# en: Operator: Vector Extract X
+psi.spellpiece.operatorVectorExtractX=Operator: hent X fra vektor
+
+# en: Extracts the X coordinate from a Vector
+psi.spellpiece.operatorVectorExtractX.desc=Henter X-koordinaten fra en vektor
+
+# en: Operator: Vector Extract Y
+psi.spellpiece.operatorVectorExtractY=Operator: hent Y fra vektor
+
+# en: Extracts the Y coordinate from a Vector
+psi.spellpiece.operatorVectorExtractY.desc=Henter Y-koordinaten fra en vektor
+
+# en: Operator: Vector Extract Z
+psi.spellpiece.operatorVectorExtractZ=Operator: hent Z fra vektor
+
+# en: Extracts the Z coordinate from a Vector
+psi.spellpiece.operatorVectorExtractZ.desc=Henter Z-koordinaten fra en vektor
+
+# en: Operator: Vector Magnitude
+psi.spellpiece.operatorVectorMagnitude=Operator: vektorens lengde
+
+# en: Gets a vector's Magnitude
+psi.spellpiece.operatorVectorMagnitude.desc=Henter lengden på en vektor
+
+# en: Operator: Vector Multiply
+psi.spellpiece.operatorVectorMultiply=Operator: multipliser vektor
+
+# en: Operator: Vector Negate
+psi.spellpiece.operatorVectorNegate=Operator: snu vektor
+
+# en: Negates a vector
+psi.spellpiece.operatorVectorNegate.desc=Snur en vektor
+
+# en: Operator: Vector Normalize
+psi.spellpiece.operatorVectorNormalize=Operator: normaliser vektor
+
+# en: Normalizes a Vector so its magnitude is 1
+psi.spellpiece.operatorVectorNormalize.desc=Normaliserer en vektor slik at lengden blir 1
+
+# en: Operator: Vector Project
+psi.spellpiece.operatorVectorProject=Operator: projiser vektor
+
+# en: Projects Vector A onto Vector B
+psi.spellpiece.operatorVectorProject.desc=Projiserer vektor A på vektor B
+
+# en: Operator: Vector Raycast
+psi.spellpiece.operatorVectorRaycast=Operator: vektorstråle
+
+# en: Gets a localized raycast's result (max 32)
+psi.spellpiece.operatorVectorRaycast.desc=Henter treffet til en stråle (maks. 32)
+
+# en: Operator: Vector Axis Raycast
+psi.spellpiece.operatorVectorRaycastAxis=Operator: strålens akse
+
+# en: Gets a localized raycast's side axis (max 32)
+psi.spellpiece.operatorVectorRaycastAxis.desc=Henter sideaksen for treffet til en stråle (maks. 32)
+
+# en: Operator: Vector Subtract
+psi.spellpiece.operatorVectorSubtract=Operator: subtraher vektor
+
+# en: Operator: Vector Sum
+psi.spellpiece.operatorVectorSum=Operator: vektorsum
+
+# en: Selector: Attack Target
+psi.spellpiece.selectorAttackTarget=Velger: angrepsmål
+
+# en: Selects the entity attacked by a caster
+psi.spellpiece.selectorAttackTarget.desc=Velger entiteten kasteren angrep
+
+# en: Selector: Attacker
+psi.spellpiece.selectorAttacker=Velger: angriper
+
+# en: Selects the entity that attacked the caster
+psi.spellpiece.selectorAttacker.desc=Velger entiteten som angrep kasteren
+
+# en: Selector: Block Broken
+psi.spellpiece.selectorBlockBroken=Velger: ødelagt blokk
+
+# en: Selects the Block Broken (for Tools)
+psi.spellpiece.selectorBlockBroken.desc=Velger blokken som ble brutt (for verktøy)
+
+# en: Selector: Block Presence
+psi.spellpiece.selectorBlockPresence=Velger: blokk til stede
+
+# en: Selects a block's presence and solidity
+psi.spellpiece.selectorBlockPresence.desc=Velger om en blokk er til stede og er massiv
+
+# en: Selector: Block Broken Side
+psi.spellpiece.selectorBlockSideBroken=Velger: side på ødelagt blokk
+
+# en: Selects the side in which a Block was broken (for Tools)
+psi.spellpiece.selectorBlockSideBroken.desc=Velger siden en blokk ble brutt på (for verktøy)
+
+# en: Selector: Caster
+psi.spellpiece.selectorCaster=Velger: kaster
+
+# en: Selects the person casting the spell
+psi.spellpiece.selectorCaster.desc=Velger den som kaster formelen
+
+# en: Selector: Damage Taken 
+psi.spellpiece.selectorDamageTaken=Velger: skade tatt 
+
+# en: Selects the amount of damage the caster took
+psi.spellpiece.selectorDamageTaken.desc=Velger hvor mye skade kasteren tok
+
+# en: Selector: Eidos Changelog
+psi.spellpiece.selectorEidosChangelog=Velger: eidoslogg
+
+# en: Selects a position from the Eidos Changelog
+psi.spellpiece.selectorEidosChangelog.desc=Velger en posisjon fra eidosloggen
+
+# en: Selector: Focal Point
+psi.spellpiece.selectorFocalPoint=Velger: fokuspunkt
+
+# en: Selects the Focal Point Entity of this spell
+psi.spellpiece.selectorFocalPoint.desc=Velger entiteten i fokuspunktet til formelen
+
+# en: Selector: Item Presence
+psi.spellpiece.selectorItemPresence=Velger: gjenstand til stede
+
+# en: Selects the size of an inventory item stack
+psi.spellpiece.selectorItemPresence.desc=Velger størrelsen på en stabel i inventaret
+
+# en: Selector: Loopcast Index
+psi.spellpiece.selectorLoopcastIndex=Velger: løkkeindeks
+
+# en: Selects the amount of loopcast executions done
+psi.spellpiece.selectorLoopcastIndex.desc=Velger hvor mange løkker som er kastet
+
+# en: Selector: Nearby Animals
+psi.spellpiece.selectorNearbyAnimals=Velger: dyr i nærheten
+
+# en: Selects animals near the given position
+psi.spellpiece.selectorNearbyAnimals.desc=Velger dyr nær posisjonen
+
+# en: Selector: Nearby Enemies
+psi.spellpiece.selectorNearbyEnemies=Velger: fiender i nærheten
+
+# en: Selects enemies near the given position
+psi.spellpiece.selectorNearbyEnemies.desc=Velger fiender nær posisjonen
+
+# en: Selector: Nearby Items
+psi.spellpiece.selectorNearbyItems=Velger: gjenstander i nærheten
+
+# en: Selects items near the given position
+psi.spellpiece.selectorNearbyItems.desc=Velger gjenstander nær posisjonen
+
+# en: Selector: Nearby Living
+psi.spellpiece.selectorNearbyLiving=Velger: levende i nærheten
+
+# en: Selects living beings near the given position
+psi.spellpiece.selectorNearbyLiving.desc=Velger levende vesener nær posisjonen
+
+# en: Selector: Nearby Projectiles
+psi.spellpiece.selectorNearbyProjectiles=Velger: prosjektiler i nærheten
+
+# en: Selects projectiles near the given position
+psi.spellpiece.selectorNearbyProjectiles.desc=Velger prosjektiler nær posisjonen
+
+# en: Selector: Nearby Smeltables
+psi.spellpiece.selectorNearbySmeltables=Velger: smeltbart i nærheten
+
+# en: Selects smeltable items near the given position
+psi.spellpiece.selectorNearbySmeltables.desc=Velger gjenstander nær posisjonen som kan smeltes
+
+# en: Selector: Ruler Vector 
+psi.spellpiece.selectorRulerVector=Velger: linjalvektor 
+
+# en: Selects the vector defined by a Vector Ruler
+psi.spellpiece.selectorRulerVector.desc=Velger vektoren fra en vektorlinjal
+
+# en: Selector: Saved Vector
+psi.spellpiece.selectorSavedVector=Velger: lagret vektor
+
+# en: Selects a saved vector from CAD Memory
+psi.spellpiece.selectorSavedVector.desc=Velger en lagret vektor fra CAD-minnet
+
+# en: Selector: Sneak Status
+psi.spellpiece.selectorSneakStatus=Velger: snikstatus
+
+# en: Selects if the caster is sneaking (1 if no, 0 if yes)
+psi.spellpiece.selectorSneakStatus.desc=Velger om kasteren sniker (1 hvis nei, 0 hvis ja)
+
+# en: Selector: Time
+psi.spellpiece.selectorTime=Velger: tid
+
+# en: Selects the CAD's internal time (in ticks)
+psi.spellpiece.selectorTime.desc=Velger den interne tiden i CAD-en (i tikk)
+
+# en: Trick: Add Motion
+psi.spellpiece.trickAddMotion=Triks: legg til bevegelse
+
+# en: Adds motion to target Entity
+psi.spellpiece.trickAddMotion.desc=Gir målentiteten bevegelse
+
+# en: Trick: Blaze
+psi.spellpiece.trickBlaze=Triks: flamme
+
+# en: Creates fire at the given point
+psi.spellpiece.trickBlaze.desc=Lager ild i punktet
+
+# en: Trick: Blink
+psi.spellpiece.trickBlink=Triks: blunk
+
+# en: Blinks forward
+psi.spellpiece.trickBlink.desc=Blunker fremover
+
+# en: Trick: Break Block
+psi.spellpiece.trickBreakBlock=Triks: bryt blokk
+
+# en: Breaks a block
+psi.spellpiece.trickBreakBlock.desc=Bryter en blokk
+
+# en: Trick: Break Block Sequence
+psi.spellpiece.trickBreakInSequence=Triks: bryt blokkrekke
+
+# en: Breaks a sequence of blocks each the given Vector apart
+psi.spellpiece.trickBreakInSequence.desc=Bryter en rekke blokker med vektoren som avstand
+
+# en: Trick: Collapse Block
+psi.spellpiece.trickCollapseBlock=Triks: la blokk falle
+
+# en: Collapses a block, as if it were sand
+psi.spellpiece.trickCollapseBlock.desc=Får en blokk til å falle som om den var sand
+
+# en: Trick: Conjure Block
+psi.spellpiece.trickConjureBlock=Triks: man frem blokk
+
+# en: Conjures a block in the given position
+psi.spellpiece.trickConjureBlock.desc=Maner frem en blokk på posisjonen
+
+# en: Trick: Conjure Block Sequence
+psi.spellpiece.trickConjureBlockSequence=Triks: man frem blokkrekke
+
+# en: Conjures a block sequence
+psi.spellpiece.trickConjureBlockSequence.desc=Maner frem en rekke blokker
+
+# en: Trick: Conjure Light
+psi.spellpiece.trickConjureLight=Triks: man frem lys
+
+# en: Conjures a light in the given position
+psi.spellpiece.trickConjureLight.desc=Maner frem et lys på posisjonen
+
+# en: Trick: Debug
+psi.spellpiece.trickDebug=Triks: feilsøking
+
+# en: For testing. Prints out the target
+psi.spellpiece.trickDebug.desc=Til testing. Skriver ut målet
+
+# en: Trick: Sleep
+psi.spellpiece.trickDelay=Triks: sov
+
+# en: Delays the spell for the amount of ticks passed in
+psi.spellpiece.trickDelay.desc=Forsinker formelen med antall tikk
+
+# en: Trick: Die
+psi.spellpiece.trickDie=Triks: dø
+
+# en: Stops spell execution if target is within ]-1, 1[
+psi.spellpiece.trickDie.desc=Stopper formelen hvis målet er innenfor ]-1, 1[
+
+# en: Trick: Ebony And Ivory
+psi.spellpiece.trickEbonyIvory=Triks: ibenholt og elfenben
+
+# en: Trick: Eidos Anchor
+psi.spellpiece.trickEidosAnchor=Triks: eidosanker
+
+# en: Returns the caster to current position after target Time
+psi.spellpiece.trickEidosAnchor.desc=Tar kasteren tilbake til denne posisjonen etter den angitte tiden
+
+# en: Trick: Eidos Reversal
+psi.spellpiece.trickEidosReversal=Triks: eidosreversering
+
+# en: Takes the caster back in time
+psi.spellpiece.trickEidosReversal.desc=Tar kasteren tilbake i tid
+
+# en: Trick: Evaluate
+psi.spellpiece.trickEvaluate=Triks: evaluer
+
+# en: Evaluates a value. Does nothing with it
+psi.spellpiece.trickEvaluate.desc=Regner ut en verdi. Gjør ingenting med den
+
+# en: Trick: Explode
+psi.spellpiece.trickExplode=Triks: eksploder
+
+# en: Goes boom
+psi.spellpiece.trickExplode.desc=Sier pang
+
+# en: Trick: Fire Resistance
+psi.spellpiece.trickFireResistance=Triks: flammemotstand
+
+# en: Applies a Fire Resistance effect
+psi.spellpiece.trickFireResistance.desc=Gir flammemotstand
+
+# en: Trick: Greater Infusion
+psi.spellpiece.trickGreaterInfusion=Triks: større ladning
+
+# en: Infuses Diamonds into Psigems, as well as infusing Redstone and Gold
+psi.spellpiece.trickGreaterInfusion.desc=Lader diamanter til psiedelsteiner, og også redstone og gull
+
+# en: Trick: Haste
+psi.spellpiece.trickHaste=Triks: hast
+
+# en: Applies a Haste effect
+psi.spellpiece.trickHaste.desc=Gir hast
+
+# en: Trick: Ignite
+psi.spellpiece.trickIgnite=Triks: antenn
+
+# en: Sets an entity on fire
+psi.spellpiece.trickIgnite.desc=Setter fyr på en entitet
+
+# en: Trick: Infusion
+psi.spellpiece.trickInfusion=Triks: ladning
+
+# en: Infuses Gold into Psimetal, as well as Redstone into Psidust
+psi.spellpiece.trickInfusion.desc=Lader gull til psimetall og redstone til psistøv
+
+# en: Trick: Invisibility
+psi.spellpiece.trickInvisibility=Triks: usynlighet
+
+# en: Applies an Invisibility effect
+psi.spellpiece.trickInvisibility.desc=Gir usynlighet
+
+# en: Trick: Jump Boost
+psi.spellpiece.trickJumpBoost=Triks: hoppeøking
+
+# en: Applies a Jump Boost effect
+psi.spellpiece.trickJumpBoost.desc=Gir hoppeøking
+
+# en: Trick: Mass Add Motion
+psi.spellpiece.trickMassAddMotion=Triks: legg til bevegelse for alle
+
+# en: Adds motion to all entities in target Entity List
+psi.spellpiece.trickMassAddMotion.desc=Gir alle entitetene i listen bevegelse
+
+# en: Trick: Mass Blink
+psi.spellpiece.trickMassBlink=Triks: blunk for alle
+
+# en: Blinks everybody forward
+psi.spellpiece.trickMassBlink.desc=Blunker alle fremover
+
+# en: Trick: Mass Exodus
+psi.spellpiece.trickMassExodus=Triks: masseutvandring
+
+# en: Moves all entities in target Entity List to target position
+psi.spellpiece.trickMassExodus.desc=Flytter alle entitetene i listen til målposisjonen
+
+# en: Trick: Move Block
+psi.spellpiece.trickMoveBlock=Triks: flytt blokk
+
+# en: Moves a block by target (normalized) axial vector
+psi.spellpiece.trickMoveBlock.desc=Flytter en blokk langs den (normaliserte) aksevektoren
+
+# en: Trick: Overgrow
+psi.spellpiece.trickOvergrow=Triks: overgrodd
+
+# en: Fertilizes a block at the given point
+psi.spellpiece.trickOvergrow.desc=Gjødsler en blokk i punktet
+
+# en: Trick: Place Block
+psi.spellpiece.trickPlaceBlock=Triks: plasser blokk
+
+# en: Places a block (the one to the right of the CAD)
+psi.spellpiece.trickPlaceBlock.desc=Plasserer en blokk (den til høyre for CAD-en)
+
+# en: Trick: Place Block Sequence
+psi.spellpiece.trickPlaceInSequence=Triks: plasser blokkrekke
+
+# en: Places a sequence of blocks, placing each the given Vector apart
+psi.spellpiece.trickPlaceInSequence.desc=Plasserer en rekke blokker med vektoren som avstand
+
+# en: Trick: Regeneration
+psi.spellpiece.trickRegeneration=Triks: regenerasjon
+
+# en: Applies a Regeneration effect
+psi.spellpiece.trickRegeneration.desc=Gir regenerasjon
+
+# en: Trick: Resistance
+psi.spellpiece.trickResistance=Triks: motstand
+
+# en: Applies a Resistance effect
+psi.spellpiece.trickResistance.desc=Gir motstand
+
+# en: Trick: Save Vector
+psi.spellpiece.trickSaveVector=Triks: lagre vektor
+
+# en: Saves a vector to CAD Memory
+psi.spellpiece.trickSaveVector.desc=Lagrer en vektor i CAD-minnet
+
+# en: Trick: Slowness
+psi.spellpiece.trickSlowness=Triks: treghet
+
+# en: Applies a Slowness effect
+psi.spellpiece.trickSlowness.desc=Gir treghet
+
+# en: Trick: Smelt Block
+psi.spellpiece.trickSmeltBlock=Triks: smelt blokk
+
+# en: Smelts a block into its smelted counterpart
+psi.spellpiece.trickSmeltBlock.desc=Smelter en blokk til det den blir i smelteovnen
+
+# en: Trick: Smelt Item
+psi.spellpiece.trickSmeltItem=Triks: smelt gjenstand
+
+# en: Smelts an item entity into its smelted counterpart
+psi.spellpiece.trickSmeltItem.desc=Smelter en gjenstand til det den blir i smelteovnen
+
+# en: Trick: Smite
+psi.spellpiece.trickSmite=Triks: lynnedslag
+
+# en: Calls down lightning at the given point
+psi.spellpiece.trickSmite.desc=Kaller ned lyn i punktet
+
+# en: Trick: Speed
+psi.spellpiece.trickSpeed=Triks: fart
+
+# en: Applies a Speed effect
+psi.spellpiece.trickSpeed.desc=Gir fart
+
+# en: Trick: Strength
+psi.spellpiece.trickStrength=Triks: styrke
+
+# en: Applies a Strength effect
+psi.spellpiece.trickStrength.desc=Gir styrke
+
+# en: Trick: Switch Focus Slot
+psi.spellpiece.trickSwitchTargetSlot=Triks: bytt fokusplass
+
+# en: Changes the focused slot of this spell
+psi.spellpiece.trickSwitchTargetSlot.desc=Endrer fokusplassen til formelen
+
+# en: Trick: Torrent
+psi.spellpiece.trickTorrent=Triks: flom
+
+# en: Creates water at the given point
+psi.spellpiece.trickTorrent.desc=Lager vann i punktet
+
+# en: Trick: Water Breathing
+psi.spellpiece.trickWaterBreathing=Triks: vannpusting
+
+# en: Applies a Water Breathing effect
+psi.spellpiece.trickWaterBreathing.desc=Gir vannpusting
+
+# en: Trick: Weakness
+psi.spellpiece.trickWeakness=Triks: svakhet
+
+# en: Applies a Weakness effect
+psi.spellpiece.trickWeakness.desc=Gir svakhet
+
+# en: Trick: Wither
+psi.spellpiece.trickWither=Triks: visning
+
+# en: Applies a Wither effect
+psi.spellpiece.trickWither.desc=Gir visning
+
+# en: Bandwidth
+psi.spellstat.bandwidth=Båndbredde
+
+# en: Spell width or height (largest)
+psi.spellstat.bandwidth.desc=Bredden eller høyden på formelen (den største)
+
+# en: Complexity
+psi.spellstat.complexity=Kompleksitet
+
+# en: Amount of actions
+psi.spellstat.complexity.desc=Antall handlinger
+
+# en: Cost
+psi.spellstat.cost=Pris
+
+# en: Psi cost on casting
+psi.spellstat.cost.desc=Psi-pris ved kasting
+
+# en: Potency
+psi.spellstat.potency=Styrke
+
+# en: Power of the spell
+psi.spellstat.potency.desc=Kraften til formelen
+
+# en: Projection
+psi.spellstat.projection=Projeksjon
+
+# en: Amount of tricks
+psi.spellstat.projection.desc=Antall triks
+
+# en: Spell stored
+psi.subtitle.bulletCreate=Formel lagret
+
+# en: CAD assembled
+psi.subtitle.cadCreate=CAD satt sammen
+
+# en: CAD loopcasts
+psi.subtitle.loopcast=CAD kaster i løkke
+
+# en: CAD casts
+psi.subtitle.spellCast=CAD kaster
+
+# en: The update is already downloading, give it some time, will you?
+psi.versioning.downloadingAlready=Oppdateringen lastes allerede ned, gi den litt tid, er du snill
+
+# en: Seems like Psi is outdated. What a shame.
+psi.versioning.flavour0=Psi ser ut til å være utdatert. Så synd.
+
+# en: Are you Psiched to update Psi?
+psi.versioning.flavour1=Er du Psikt på å oppdatere Psi?
+
+# en: Psi is outdated. On the flip pside, you can update it.
+psi.versioning.flavour4=Psi er utdatert. På den andre psiden kan du oppdatere den.
+
+# en: Only Weeds leave Psi outdated.
+psi.versioning.flavour5=Bare ugress lar Psi være utdatert.
+
+# en: Don't be a Psicho, update Psi.
+psi.versioning.flavour6=Ikke vær en Psiko, oppdater Psi.
+
+# en: Psi is up to date. Psiche! I fooled you.
+psi.versioning.flavour7=Psi er oppdatert. Psyk! Jeg lurte deg.
+
+# en: You should update Psi, get it from the webpsite.
+psi.versioning.flavour8=Du bør oppdatere Psi, hent den fra psettstedet.
+
+# en: Don't confuse yourself like a Psiduck, update Psi.
+psi.versioning.flavour9=Ikke bli forvirret som en Psiduck, oppdater Psi.
+
+# en: You are running Psi build %s, the latest is build %s.
+psi.versioning.outdated=Du kjører Psi bygg %s, det nyeste er bygg %s.
+
+# en: &bCost Multiplier&7: %s%%
+psimisc.bulletCost=&bPrisfaktor&7: %s%%
+
+# en: &bType&7: %s
+psimisc.bulletType=&bType&7: %s
+
+# en: Something prevented you from casting that Spell.
+psimisc.canceledSpell=Noe hindret deg i å kaste den formelen.
+
+# en: Something prevented you from crafting the CAD.
+psimisc.cancelledCADTake=Noe hindret deg i å lage CAD-en.
+
+# en: You have no idea how to operate this.
+psimisc.cantUseProgrammer=Du aner ikke hvordan du bruker dette.
+
+# en: Compilation Successful
+psimisc.compiled=Kompileringen er vellykket
+
+# en: &aComponent Type&7: %s
+psimisc.componentType=&aKomponenttype&7: %s
+
+# en: Config
+psimisc.config=Oppsett
+
+# en: Constant
+psimisc.constant=Konstant
+
+# en: Cmd
+psimisc.ctrlMac=Cmd
+
+# en: Ctrl
+psimisc.ctrlWindows=Ctrl
+
+# en: Press Enter to commit
+psimisc.enterCommit=Trykk Enter for å bekrefte
+
+# en: Compilation Errored
+psimisc.errored=Kompileringen mislyktes
+
+# en: Export to Clipboard
+psimisc.exportToClipboard=Eksporter til utklippstavlen
+
+# en: Psidust Infusion
+psimisc.fakeLevel.psidust=Psistøvladning
+
+# en: Import from Clipboard
+psimisc.importFromClipboard=Importer fra utklippstavlen
+
+# en: Psi Master Keybind
+psimisc.keybind=Hovedtast for Psi
+
+# en: Learn
+psimisc.learn=Lær
+
+# en: Level %d
+psimisc.levelDisplay=Nivå %d
+
+# en: Level %d - Level Points: %d
+psimisc.levelInfo=Nivå %d - nivåpoeng: %d
+
+# en: Level %d (Creative) - Level Points: %d
+psimisc.levelInfoCreative=Nivå %d (kreativ) - nivåpoeng: %d
+
+# en: You got 1 Level Point
+psimisc.levelUpInfo1=Du fikk 1 nivåpoeng
+
+# en: Unequip your CAD and press [%s] to use it!
+psimisc.levelUpInfo2=Legg bort CAD-en og trykk [%s] for å bruke den!
+
+# en: Level Up
+psimisc.levelup=Nytt nivå
+
+# en: Load?
+psimisc.loadPrompt=Laste inn?
+
+# en: Locked
+psimisc.locked=Låst
+
+# en: Import error: Malformed String: %s
+psimisc.malformedJson=Importfeil: ugyldig tekst: %s
+
+# en: Import error: Missing spell pieces used for import.
+psimisc.missingPieces=Importfeil: noen av formeldelene mangler.
+
+# en: (Must be holding SHIFT)
+psimisc.mustHoldShift=(Du må holde SHIFT)
+
+# en: Name:
+psimisc.name=Navn:
+
+# en: Next Page
+psimisc.nextPage=Neste side
+
+# en: (none)
+psimisc.none=(ingen)
+
+# en: Previous Page
+psimisc.prevPage=Forrige side
+
+# en: Selected: [%d, %d] | Cursor: [%d, %d]
+psimisc.programmerCoords=Valgt: [%d, %d] | Markør: [%d, %d]
+
+# en: Selected: [%d, %d]
+psimisc.programmerCoordsNoCursor=Valgt: [%d, %d]
+
+# en: &aProgrammer Help
+psimisc.programmerHelp=&aProgrammeringshjelp
+
+# en: &7Addon: &9%s
+psimisc.providerMod=&7Tillegg: &9%s
+
+# en: Requirements
+psimisc.requirements=Krav
+
+# en: Use ; to change line
+psimisc.semicolonLine=Bruk ; for å bytte linje
+
+# en: &7Hold &bSHIFT&7 for more info
+psimisc.shiftForInfo=&7Hold &bSHIFT&7 for mer info
+
+# en: Socketing
+psimisc.socketing=Sokler
+
+# en: [Spectator Mode]
+psimisc.spectator=[Tilskuermodus]
+
+# en: &dSpell Selected&7: %s
+psimisc.spellSelected=&dValgt formel&7: %s
+
+# en: Stats
+psimisc.stats=Egenskaper
+
+# en: ^Trick: (.+)$
+psimisc.trickPattern=^Triks: (.+)$
+
+# en: Your CAD's Stats are too weak to cast this Spell.
+psimisc.weakCad=Verdiene til CAD-en din er for svake til å kaste denne formelen.
+
+# en: Psi Beta | Not final!
+psimisc.wip=Psi beta | Ikke ferdig!
+
+# en: CAD Assembler
+tile.psi:cad_assembler.name=CAD-montør
+
+# en: Conjured Block
+tile.psi:conjured.name=Fremmanet blokk
+
+# en: Ebony Psimetal Block
+tile.psi:ebony_psimetal_block.name=Blokk av ibenholt-psimetall
+
+# en: Ivory Psimetal Block
+tile.psi:ivory_psimetal_block.name=Blokk av elfenben-psimetall
+
+# en: Spell Programmer
+tile.psi:programmer.name=Formelprogrammerer
+
+# en: Psidust Block
+tile.psi:psidust_block.name=Psistøvblokk
+
+# en: Psigem Block
+tile.psi:psigem_block.name=Psiedelsteinsblokk
+
+# en: Psimetal Block
+tile.psi:psimetal_block.name=Psimetallblokk
+
+# en: Dark Psimetal Plate
+tile.psi:psimetal_plate_black.name=Mørk psimetallplate
+
+# en: Dark Psimetal Flow Plate
+tile.psi:psimetal_plate_black_light.name=Mørk psimetallflytplate
+
+# en: Bright Psimetal Plate
+tile.psi:psimetal_plate_cyan.name=Lys psimetallplate
+
+# en: Bright Psimetal Flow Plate 
+tile.psi:psimetal_plate_cyan_light.name=Lys psimetallflytplate 
+
+# en: Bright Psimetal Plate
+tile.psi:psimetal_plate_white.name=Lys psimetallplate
+
+# en: Bright Psimetal Flow Plate
+tile.psi:psimetal_plate_white_light.name=Lys psimetallflytplate
+
+# en: The console can't learn Psi. Try specifying a player! /psi-learn <group> [player]
+command.psi.learn.console=Konsollen kan ikke lære Psi. Prøv å oppgi en spiller! /psi-learn <group> [player]
+
+# en: The console can't learn Psi. Try specifying a player! /psi-unlearn <group> [player]
+command.psi.unlearn.console=Konsollen kan ikke lære Psi. Prøv å oppgi en spiller! /psi-unlearn <group> [player]
+
+# en: As to be expected, after Positive Effects come Negative Effects.<br><br>There isn't much to say here, really. Everything in this group works exactly as expected. Have fun.
+psi.piecegroup.negativeEffects.desc=Som ventet kommer de negative virkningene etter de positive.<br><br>Det er egentlig ikke så mye å si her. Alt i denne gruppen virker akkurat som ventet. Kos deg.
+
+# en: ERROR: Attempted to cast a spell on an immune entity or a boss.
+psi.spellerror.bossimmune=FEIL: Prøvde å kaste en formel på en immun skapning eller en boss.
+
+# en: ERROR: Target number is negative in a piece where it can't be.
+psi.spellerror.negativenumber=FEIL: Måltallet er negativt i en del der det ikke kan være det.
+
+# en: Infuses Coal and Quartz while in the End, while still infusing Redstone, Gold, and Diamonds
+psi.spellpiece.trickEbonyIvory.desc=Lader kull og kvarts i Enden, og lader fortsatt redstone, gull og diamanter
+
+# en: Sorry. This feature is currently disabled due to server host problems, it should be back soon.
+psi.versioning.disabled=Beklager. Denne funksjonen er slått av for tiden på grunn av problemer med tjenerverten, den er snart tilbake.
+
+# en: Finished downloading %s. Delete your old Psi .jar and reload your game to update.
+psi.versioning.doneDownloading=%s er lastet ned. Slett den gamle Psi-.jar-filen og start spillet på nytt for å oppdatere.
+
+# en: You already downloaded the latest version. Close your game, delete the old version from your mods folder and load it again to update!
+psi.versioning.downloadedAlready=Du har allerede lastet ned den nyeste versjonen. Lukk spillet, slett den gamle versjonen fra mods-mappen og start det på nytt for å oppdatere!
+
+# en: Woah! It seems like something went wrong while trying to download the Psi update. Is psi.vazkii.us down?
+psi.versioning.error=Oi! Noe gikk visst galt under nedlastingen av Psi-oppdateringen. Er psi.vazkii.us nede?
+
+# en: Psi is outdated. You expected a funny message but it's just outdated, sorry :(
+psi.versioning.flavour2=Psi er utdatert. Du ventet en morsom melding, men det er bare utdatert, beklager :(
+
+# en: You can download the new Psi update from the servers at Magic High School.
+psi.versioning.flavour3=Du kan laste ned den nye Psi-oppdateringen fra tjenerne på Magic High School.
+
+# en: The other CAD in your inventory is interfering with your cast. You can only have one CAD on you at a time.
+psimisc.multipleCads=Den andre CAD-en i inventaret ditt forstyrrer formelen. Du kan bare ha én CAD på deg om gangen.
+
+# en: It seems like someone else is using this. Probably better not to mess with it. 
+psimisc.notYourProgrammer=Det ser ut til at noen andre bruker denne. Best å ikke tukle med den. 
+
+# en: This spell was made on a newer version of Psi, it may or may not work as intended.
+psimisc.spellOnNewerVersion=Denne formelen ble laget med en nyere versjon av Psi, så det er ikke sikkert den virker som den skal.
+
+# en: Welcome to Psi, the best spell programming magic tech mod in this side of the universe. Please keep in mind that having Just Enough Items (JEI) or some other method of looking up recipes is essential for playing with Psi, as recipes are not included in this guide. In order to get started spellslinging, you'll need some Psidust. To get Psidust, you need to start by crafting a CAD Assembler and an Iron CAD Assembly. Place down the CAD Assembler and put the Iron CAD Assembly in it to construct a very barebones Casting Assistance Device (CAD). From there, drop some Redstone Dust in the world. Equip your CAD, point at the dropped items and right-click to make your Psidust.
+psi.introduction=Velkommen til Psi, den beste magiteknologimodden for formelprogrammering på denne siden av universet. Husk at du må ha Just Enough Items (JEI) eller en annen måte å slå opp oppskrifter på for å spille med Psi, for oppskriftene står ikke i denne guiden. For å komme i gang med formlene trenger du litt psistøv. For å få psistøv må du først lage en CAD-montør og en CAD-ramme av jern. Sett ned CAD-montøren og legg CAD-rammen av jern i den for å lage en svært enkel kasteassistent (CAD). Slipp så litt redstone-støv i verdenen. Ta CAD-en i hånden, pek på gjenstandene på bakken og høyreklikk for å lage psistøvet ditt.
+
+# en: Psi has found save data from a previous world.<br>Would you like to load it?<br><br>If you choose to load it, you'll be taken instantly to Level %d. Otherwise, this message won't show up again this session.
+psi.levelskip=Psi har funnet lagrede data fra en tidligere verden.<br>Vil du laste dem inn?<br><br>Velger du å laste dem inn, kommer du rett til nivå %d. Ellers vises ikke denne meldingen igjen i denne økten.
+
+# en: This group includes pieces that do exactly as advertised, they conjure blocks.<br><br>The red piece of the group, "Trick: Conjure Block" creates a Conjured Block at the given position. A Conjured Block is a semi-transparent, physical block that can, optionally, if the "Time" parameter is specified, disappear from the world after a bit. If the "Time" parameter is used, it's specified in Ticks. For those unaware, a Tick is equivalent to 1/20th of a second, so if you want to make a block that disappears after half a second, set "Time" to 10 ticks.<br><br>"Trick: Conjure Light" conjures a light source instead, one that can't be collided against. "Trick: Conjure Block Sequence" functions much like "Trick: Place Block Sequence", but creates Conjured Blocks instead. Both these pieces also include the very same "Time" parameter.<br><br>The color of the Conjured Blocks created is equal to that of the Colorizer used in the CAD (or the default light blue in case none is present). Colorizers whose color changes, such as the Full-Spectrum colorizer will also reflect in the visuals of the Conjured Blocks.
+psi.piecegroup.blockConjuration.desc=Denne gruppen inneholder deler som gjør akkurat det de lover: De maner frem blokker.<br><br>Den røde delen i gruppen, "Triks: man frem blokk", lager en fremmanet blokk på den angitte posisjonen. En fremmanet blokk er en halvt gjennomsiktig, fysisk blokk som kan forsvinne fra verdenen etter en stund hvis parameteren "Tid" er angitt. "Tid" angis i tikk. Til dem som ikke vet det: Ett tikk er 1/20 sekund, så vil du lage en blokk som forsvinner etter et halvt sekund, setter du "Tid" til 10 tikk.<br><br>"Triks: man frem lys" maner i stedet frem en lyskilde som man ikke kan støte mot. "Triks: man frem blokkrekke" virker omtrent som "Triks: plasser blokkrekke", men lager fremmanede blokker. Begge disse delene har også den samme parameteren "Tid".<br><br>De fremmanede blokkene får samme farge som fargeren i CAD-en (eller standardfargen lyseblå hvis det ikke er noen). Fargere som skifter farge, som den med fullt spektrum, vises også på de fremmanede blokkene.
+
+# en: The ability to move blocks isn't as important as the ability to break and place them, but under some cases can come in handy.<br><br>The red piece of this group, "Trick: Move Block" takes a position for a block in the world and moves it given the target vector. The target vector must be axial, if it isn't, the trick will fail.<br><br>The other piece, "Trick: Collapse Block", simply collapses a block as if it were sand or gravel.<br><br>Both these tricks will fail on complex blocks (also known as Tile Entities) or blocks that can't be harvested with Silk Touch.
+psi.piecegroup.blockMovement.desc=Å kunne flytte blokker er ikke like viktig som å kunne bryte og plassere dem, men kan av og til komme godt med.<br><br>Den røde delen i gruppen, "Triks: flytt blokk", tar posisjonen til en blokk i verdenen og flytter den etter målvektoren. Målvektoren må følge en akse, ellers mislykkes trikset.<br><br>Den andre delen, "Triks: la blokk falle", får rett og slett en blokk til å falle som om den var sand eller grus.<br><br>Begge triksene mislykkes med kompliserte blokker (også kalt blokkentiteter) og blokker som ikke kan høstes med Silkeberøring.
+
+# en: Working with blocks is an essential skill. As blocks are aligned to a grid in the world, you can refer to a block's position via a vector, so knowledge of the vector concepts is rather important for understanding the contents of Blockworks.<br><br>Two of the most basic pieces in this group are the "Place Block" and "Break Block" tricks. They take a vector and either place or break a block in the position specified. For the case of "Trick: Place Block", the block placed is the one to the right of the player's CAD, on the hotbar. Of course, one of those blocks is taken from the player's inventory. Knowing where to place or break a block is easy, as it can be done through "Operator: Vector Raycast".<br><br>There is something we have to keep in mind, however. A standard implementation of "Operator: Vector Raycast" gives us the block the player is looking at, and we can't place a block there, as one already exists! To remedy that, we can combine our "Operator: Vector Raycast" with the new "Operator: Vector Axis Raycast" piece, which gives us a vector equivalent to the side of the block we're looking at, so if we're looking at the top of the block, it'll give us an axial vector (0, 1, 0). We can then sum that, using "Operator: Vector Sum" to the result of our raycast to get where to place our block!<br><br>In a similar fashion, "Operator: Entity Axial Look" gets an axial vector equivalent to the axis the player is looking at. Think of the "Facing" value in your F3 menu. "Operator: Entity Axial Look" does something similar. Say "Facing" would say "east", then "Operator: Entity Axial Look" would get you a vector (1, 0, 0). This, unlike the "Facing" value also detects when you're looking up and down.<br><br>The other two tricks available here are "Trick: Place Block Sequence" and "Trick: Break Block Sequence", the latter being the red piece for this group. These tricks break or place a line of blocks. Similarly to the standard break and place tricks, they require a position to start off, but they also require another Vector, "Target", that defines the line in which it should interact. So if "Target" is (0, 4, 0), it'll place or break 4 blocks up, starting from the value of "Position". The last component to these tricks is "Max", this is a number constant for the maximum amount of blocks the trick is allowed to break or place. Since the vector requirements aren't constant, this works as means of calculating the Potency and Cost of the trick. The higher you set it, the more the spell will cost.<br><br>The last piece in this group is "Operator: Vector Project". Vector Projection is a somewhat complex topic, so this will only explain one of the potential uses for it, that being projecting a vector onto an axis. Imagine you want to make a spell that places blocks from your position in the world to the position you're looking at, but in a straight line aligned to the side of the block you're looking at (using "Operator: Vector Axis Raycast"). You start off by getting the vector that you want to place blocks on, for using "Trick: Place Block Sequence", but if you're diagonal to the block, you may get something like (3, 2, 4). That's not a straight line! We can use "Operator: Vector Project" to project that into the axis of the side you're looking at, say, (0, 0, 1). So our "Vector A" is (3, 2, 4) and our "Vector B" is (0, 0, 1). Applying the projection leaves us with (0, 0, 4). If our "Vector B", was, for example, (1, 0, 0), we'd get (3, 0, 0). For the case where an axial vector is used in B, Vector Projection strips any parts of A that are 0 in B. We can then do our straight line.<br><br>As the red piece in this group is "Trick: Break Block Sequence", you won't need anything too crazy for the most part. Try making a spell that brings down an 8 block high column, so you can "treecapitate".
+psi.piecegroup.blockWorks.desc=Å arbeide med blokker er en viktig ferdighet. Siden blokker ligger i et rutenett i verdenen, kan posisjonen til en blokk angis med en vektor, så det er ganske viktig å kjenne til vektorer for å forstå innholdet i Blokkarbeid.<br><br>To av de enkleste delene i gruppen er triksene "plasser blokk" og "bryt blokk". De tar en vektor og plasserer eller bryter en blokk på den angitte posisjonen. Med "Triks: plasser blokk" plasseres blokken til høyre for CAD-en på verktøylinjen. Selvsagt tas en slik blokk fra spillerens inventar. Det er enkelt å finne ut hvor en blokk skal plasseres eller brytes, for det kan gjøres med "Operator: vektorstråle".<br><br>Men det er noe vi må huske på. Vanlig bruk av "Operator: vektorstråle" gir oss blokken spilleren ser på, og der kan vi ikke plassere noen blokk, for der er det jo allerede en! For å løse det kan vi kombinere "Operator: vektorstråle" med den nye delen "Operator: strålens akse". Den gir oss en vektor som tilsvarer siden av blokken vi ser på. Ser vi på toppen av blokken, får vi altså aksevektoren (0, 1, 0). Den kan vi så legge til resultatet av strålen med "Operator: vektorsum" for å finne ut hvor blokken skal plasseres!<br><br>På lignende måte henter "Operator: entitetens akseblikk" en aksevektor som tilsvarer aksen spilleren ser langs. Tenk på verdien "Facing" i F3-menyen. "Operator: entitetens akseblikk" gjør noe lignende. Står det "east" der, gir "Operator: entitetens akseblikk" vektoren (1, 0, 0). I motsetning til "Facing" oppdager den også når du ser opp og ned.<br><br>De to andre triksene her er "Triks: plasser blokkrekke" og "Triks: bryt blokkrekke", og det siste er den røde delen i gruppen. Disse triksene bryter eller plasserer en rekke blokker. Som de vanlige triksene for å bryte og plassere krever de en startposisjon, men de krever også en vektor til, "Mål", som angir linjen de skal virke langs. Er "Mål" (0, 4, 0), plasseres eller brytes 4 blokker oppover fra verdien i "Posisjon". Det siste disse triksene trenger, er "Maks.", en tallkonstant for det største antallet blokker trikset får bryte eller plassere. Siden vektorene ikke er konstante, brukes dette til å beregne styrken og prisen til trikset. Jo høyere du setter det, desto mer koster formelen.<br><br>Den siste delen i gruppen er "Operator: projiser vektor". Vektorprojeksjon er et ganske komplisert emne, så her forklares bare én mulig bruk, nemlig å projisere en vektor på en akse. Tenk deg at du vil lage en formel som plasserer blokker fra posisjonen din til posisjonen du ser på, men i en rett linje langs siden av blokken du ser på (med "Operator: strålens akse"). Du begynner med å finne vektoren du vil plassere blokker langs med "Triks: plasser blokkrekke", men står du på skrå for blokken, får du kanskje noe som (3, 2, 4). Det er ingen rett linje! Med "Operator: projiser vektor" kan vi projisere den på aksen til siden du ser på, for eksempel (0, 0, 1). "Vektor A" er altså (3, 2, 4) og "Vektor B" (0, 0, 1). Etter projeksjonen sitter vi igjen med (0, 0, 4). Var "Vektor B" for eksempel (1, 0, 0), ville vi fått (3, 0, 0). Når B er en aksevektor, fjerner vektorprojeksjonen alle deler av A som er 0 i B. Så kan vi lage den rette linjen.<br><br>Siden den røde delen i gruppen er "Triks: bryt blokkrekke", trenger du stort sett ikke noe altfor avansert. Prøv å lage en formel som feller en søyle på 8 blokker, så du kan "hogge trær".
+
+# en: This group includes two types of pieces, as the title says: detection, and focus. The red piece of the group falls under the "focus" area, however, in order to understand it, the concept of Slot Focus must be introduced.<br><br>An already known example of Slot Focus is the family of Place Block style tricks. These make use of the block directly to the right of your CAD. Slot Focus is the slot which tricks like these will use. It can be relative (to the position of your CAD) or absolute, can only be in the hotbar and goes from 1 to 9. By default, whenever a spell is cast, its value is "Relative 1", so it's 1 slot to the right of your CAD. If it was "Relative -1" it would be 1 slot to the left of your CAD. "Absolute 3" would be the third slot in your hotbar. It also loops around, so if you have your CAD on your last slot and the value is "Relative 1", it'll be your first slot.<br><br>To set the focused slot, you can use "Trick: Switch Focus Slot", the red piece of this group. This takes one of 2 parameters. Both are optional and mutually exclusive, and if you don't define any, it'll set the focus to the default of "Relative 1". If you choose to set the "Position" parameter, it'll set an Absolute value, whereas the "Shift" parameter will set a Relative value. This allows you to, for example, build things with different blocks based on the circumstance. This trick only works for the current spell cast, and the focus will reset the next time a spell is cast (even if it's the same spell).<br><br>The other two pieces in the group are set in the "detection" area. First, "Selector: Item Presence" takes an optional slot number (if not set it'll default to your Focused Slot), and returns the amount of items in that slot, 0 if it's empty, of course. Lastly, "Selector: Block Presence" takes a vector, to be used as coordinates in the world, and finds the block there, the value returned is 0 if there's no block or a replaceable block (like tall grass), 1 if it's a non-solid block and 2 if it's a solid block.
+psi.piecegroup.detectionDynamics.desc=Denne gruppen inneholder to typer deler, som tittelen sier: oppdagelse og fokus. Den røde delen i gruppen hører til "fokus", men for å forstå den må vi først forklare begrepet fokusplass.<br><br>Et eksempel på fokusplass som du allerede kjenner, er triksene som plasserer blokker. De bruker blokken rett til høyre for CAD-en din. Fokusplassen er plassen slike triks bruker. Den kan være relativ (i forhold til plassen til CAD-en) eller absolutt, kan bare være på verktøylinjen og går fra 1 til 9. Som standard er verdien "relativ 1" hver gang en formel kastes, altså 1 plass til høyre for CAD-en. Var den "relativ -1", ville det være 1 plass til venstre for CAD-en. "Absolutt 3" ville være den tredje plassen på verktøylinjen. Den går også rundt: Har du CAD-en i siste plass og verdien er "relativ 1", blir det den første plassen.<br><br>For å angi fokusplassen kan du bruke "Triks: bytt fokusplass", den røde delen i gruppen. Den tar én av 2 parametere. Begge er valgfrie og utelukker hverandre, og angir du ingen av dem, settes fokus til standardverdien "relativ 1". Bruker du parameteren "Posisjon", angis en absolutt verdi, mens parameteren "Shift" angir en relativ verdi. Slik kan du for eksempel bygge med ulike blokker etter omstendighetene. Trikset virker bare for den formelen som kastes nå, og fokus nullstilles neste gang en formel kastes (også om det er den samme formelen).<br><br>De to andre delene i gruppen hører til "oppdagelse". Først har vi "Velger: gjenstand til stede", som tar et valgfritt plassnummer (angis det ikke, brukes fokusplassen) og gir antall gjenstander i den plassen, selvsagt 0 hvis den er tom. Til slutt har vi "Velger: blokk til stede", som tar en vektor som koordinater i verdenen og finner blokken der. Verdien er 0 hvis det ikke er noen blokk eller en blokk som kan erstattes (som høyt gress), 1 hvis det er en blokk som ikke er fast, og 2 hvis det er en fast blokk.
+
+# en: Eidos Spells allow for the caster to manipulate the space-time continuum in their favor.<br><br>The red piece of this group, "Trick: Eidos Reversal" retraces the caster's steps, at double speed, for the amount of time (in seconds) specified. Only one Reversal may be active at a time, and after a Reversal is cast, the effect of any subsequent cast is only available until the point where the last one ended. Sneaking will stop an ongoing Reversal.<br><br>The other trick piece of the group, "Trick: Eidos Anchor" creates an "anchor" effect on the caster. After the target amount of time (in seconds), the caster will be taken back to where their anchor was. Multiple casts of "Trick: Eidos Anchor" can be done, but only the last one will take effect.<br><br>Lastly "Selector: Eidos Changelog" takes a single number parameter (let's call it n), and gives you the position in the n'th index of the Eidos Changelog starting from the end. In simpler terms, it gives you a vector equal to the position that the caster was n ticks ago. Remember that "Trick: Eidos Reversal" takes the caster back in the changelog, wiping out any info that would come after. "Trick: Eidos Anchor" does not modify the changelog.
+psi.piecegroup.eidosReversal.desc=Med eidosformler kan kasteren manipulere tid og rom til sin fordel.<br><br>Den røde delen i gruppen, "Triks: eidosreversering", går tilbake i kasterens egne spor med dobbel fart i så lang tid (i sekunder) som er angitt. Bare én reversering kan være aktiv om gangen, og etter at en reversering er kastet, virker de neste bare tilbake til punktet der den forrige sluttet. Sniker du, stopper en pågående reversering.<br><br>Den andre triksdelen i gruppen, "Triks: eidosanker", setter et "anker" på kasteren. Etter den angitte tiden (i sekunder) tas kasteren tilbake til stedet der ankeret var. "Triks: eidosanker" kan kastes flere ganger, men bare det siste virker.<br><br>Til slutt tar "Velger: eidoslogg" én tallparameter (la oss kalle den n) og gir posisjonen i den n-te plassen i eidosloggen, regnet fra slutten. Enklere sagt gir den en vektor for posisjonen kasteren hadde for n tikk siden. Husk at "Triks: eidosreversering" tar kasteren tilbake i loggen og sletter all informasjon som kom etterpå. "Triks: eidosanker" endrer ikke loggen.
+
+# en: What is a system that allows for manipulation of the world's properties if it didn't include some good old fashioned elemental themed magic?<br><br>This group contains Tricks for the four elements. The red piece of this group is "Trick: Smite", which creates a lightning bolt at the position passed in. The other tricks also do things of the sort.<br><br>The group also contains "Operator: Random", a piece that will generate a random number between 0 (inclusive) and the number passed in (exclusive). This can be used alongside Loopcast or Spell Circle spells in many ways. For example, one can create a spell that would use "Trick: Overgrow" to mass bone meal a plantation.
+psi.piecegroup.elementalArts.desc=Hva er vel et system som lar deg manipulere verdenens egenskaper, uten litt god, gammeldags elementmagi?<br><br>Denne gruppen inneholder triks for de fire elementene. Den røde delen i gruppen er "Triks: lynnedslag", som lager et lyn på den angitte posisjonen. De andre triksene gjør lignende ting.<br><br>Gruppen inneholder også "Operator: tilfeldig", en del som lager et tilfeldig tall fra og med 0 opp til, men ikke med, det angitte tallet. Den kan brukes på mange måter sammen med løkkekasting eller formelsirkler. Man kan for eksempel lage en formel som bruker "Triks: overgrodd" til å gjødsle en hel åker med beinmel.
+
+# en: Entities are an essential component to Spell Programming. While using components like "Selector: Caster" it's possible to get the person casting the spell, the pieces included here allow for targeting other entities in the world.<br><br>You can make use of the pieces here to create spells that affect other entities. Try using it with "Trick: Add Motion" on them instead of yourself.
+psi.piecegroup.entitiesIntro.desc=Entiteter er en viktig del av formelprogrammering. Med deler som "Velger: kaster" får du tak i personen som kaster formelen, mens delene her lar deg sikte på andre entiteter i verdenen.<br><br>Du kan bruke delene her til å lage formler som påvirker andre entiteter. Prøv å bruke dem med "Triks: legg til bevegelse" på dem i stedet for på deg selv.
+
+# en: Naturally, the method of casting following a tool set would be an armor set. You can create the Psimetal Exosuit using... you guessed it, Psimetal, as well as some Psigems. All the armor pieces of the set can be socketed with bullets, similarly to the Psimetal tools. Each piece handles a given "event", such as taking damage, or jumping. Whenever that event happens, the spell in the selected bullet will be cast.<br><br>The events are as follows:<br>&nHelmet&r: Sensor Based (read on).<br>&nChestplate&r: Player taking damage.<br>&nLeggings&r: Every tick.<br>&nBoots&r: Player jumping.<br><br>The Helmet can have Exosuit Sensors attached to it, by combining the two items in a crafting grid. Only one sensor can be attached at a time. The sensor can be removed by placing the helmet back on the crafting grid. There's a few sensors, such as the Light sensor, that triggers when the player enters the darkness, or the Stress sensor, that triggers when the player reaches low HP. Check them out at your leisure.<br><br>To control the exosuit, you need to create an Exosuit Controller. This item allows you to modify the selected bullets in each piece directly from your hand. Simply use your typical bullet selection hotkey with it equipped to bring up a menu with the ability to change multiple slots. Use the left and right mouse buttons to select which item is being changed, it works as usual after that. You can also hold shift and right-click the Exosuit Controller to instantly disable all the effects of your armor.<br><br>Moving on to the pieces. The group contains various selectors you can use to help your Exosuit casting. The red piece of the group is "Selector: Time". This returns the CAD's time, kind of like its "system clock", in ticks. It constantly increments. It can be useful if you want to make something that works differently depending on the time. You don't need an exosuit to use it.<br><br>The other two pieces in the group, "Selector: Attacker" and "Selector: Damage Taken" are to be used with the Exosuit Chestplate. The first selects the entity that attacked you, and the second the amount of damage you took.
+psi.piecegroup.exosuitCasting.desc=Etter et verktøysett er det naturlig nok en rustning som er neste måte å kaste på. Du lager exodrakten av psimetall av ... du gjettet det, psimetall og noen psiedelsteiner. Alle rustningsdelene i settet kan få kuler i soklene, akkurat som psimetallverktøyet. Hver del reagerer på en bestemt "hendelse", som å ta skade eller hoppe. Hver gang hendelsen inntreffer, kastes formelen i den valgte kulen.<br><br>Hendelsene er disse:<br>&nHjelm&r: avhenger av sensoren (les videre).<br>&nBrystplate&r: spilleren tar skade.<br>&nBenplater&r: hvert tikk.<br>&nStøvler&r: spilleren hopper.<br><br>Hjelmen kan få exodraktsensorer ved å sette de to gjenstandene sammen i et fremstillingsrutenett. Bare én sensor kan være festet om gangen. Sensoren tas av ved å legge hjelmen tilbake i rutenettet. Det finnes flere sensorer, for eksempel lyssensoren, som utløses når spilleren kommer inn i mørket, eller stressensoren, som utløses når spilleren har lite HP. Se nærmere på dem når du har lyst.<br><br>For å styre exodrakten må du lage en exodraktkontroller. Med den kan du endre de valgte kulene i hver del direkte fra hånden. Bare bruk den vanlige tasten for kulevalg med den i hånden for å få opp en meny der du kan endre flere plasser. Velg hvilken gjenstand som endres med venstre og høyre museknapp, resten virker som vanlig. Du kan også holde Shift og høyreklikke med exodraktkontrolleren for å slå av alle virkningene av rustningen med en gang.<br><br>Så til delene. Gruppen inneholder ulike velgere som hjelper deg med exodraktkasting. Den røde delen i gruppen er "Velger: tid". Den gir tiden til CAD-en, litt som en "systemklokke", i tikk. Den øker hele tiden. Den kan være nyttig hvis du vil lage noe som virker ulikt avhengig av tiden. Du trenger ikke en exodrakt for å bruke den.<br><br>De to andre delene i gruppen, "Velger: angriper" og "Velger: skade tatt", brukes med brystplaten i exodrakten. Den første velger entiteten som angrep deg, den andre hvor mye skade du tok.
+
+# en: Flow Control is a somewhat complex subject. All the pieces here included allow for a spell to function in wildly different manners from what was available in your arsenal before. However, understanding how to properly use these pieces requires knowledge of the very internals of the spellcasting system. There are a few basic rules to be taken in mind to properly understand these concepts:<br>1. Spells execute in the order that the arrows drawn in the Spell Programmer point towards.<br>2. Any given piece's value will only be evaulated once. Any further pieces that require its value will just get the value evaluated the first time. For example, 3 instances of "Trick: Debug" pointing to the same "Operator: Random" will all print out the same value, as the random output will only be evaluted once.<br>3. A piece will only be evaluated when another piece requires its value. These chains are triggered by the Trick pieces.<br>4. Tricks are always executed from left to right and top to bottom. Therefore, a Trick in the second row will always be executed after a trick in the first.<br><br>With that in mind, let's start off with the red piece of this group, "Trick: Sleep". This piece causes the spell to delay any further execution for the amount of ticks passed in. Knowing the order in which tricks execute, thanks to rule 4, putting this in the right place shouldn't be too hard. For those unaware, a Tick is a 1/20 fraction of a second. So if you wish to delay further processing of a spell by half a second, you would use 10 as the "Time" parameter. "Trick: Sleep" does not add any Projection to your spell, but does add Potency.<br><br>"Trick: Evaluate" is a trick that does absolutely nothing. Yes, you heard that right. This trick does nothing. It doesn't increment any stats on your spell either. Its only application is to make use of rule 2, and evaluate a value before a Sleep is executed, allowing you to, for example, get the position where an entity was, with "Selector: Entity Position", before the Sleep is applied, for a trick used after said Sleep.<br><br>"Trick: Die" is a Flow Control piece in the proper sense of the term. It takes a simple Number parameter, and if that number lies between -1 (exclusive) and 1 (also exclusive) it'll stop the spell's execution right then and there. Any other values will have the spell continue as usual. This piece doesn't add Projection. A very simple way to put it to use is to utilize "Selector: Sneak Status", which convinentely gives you 0 if the caster is sneaking and 1 if they're not. Almost as if they were made to go together!<br><br>"Constant: Wrapper" allows you to make use of Number type pieces for tricks that would otherwise require a Number Constant. As you should know by now, the constant value given to a trick allows for calculation of the various stats of the spell before you even cast it, this being the normal reason variable numbers can't be fed into a trick. "Constant: Wrapper" requires two numbers, a constant one and a normal one. The constant value given to the piece will be the one used for any statistical calculation, whereas the normal number will be the one used for when the spell is actually put into use. The normal number's value will be capped out at the value of the constant one during spell execution, to prevent any sort of tomfoolery. The normal number is also always converted to a positive or negative number, depending on the sign of the constant number, so that the signs of both numbers match. If the constant number is 0, the result of this evaluation is always 0, regardless of the value of the normal number.
+psi.piecegroup.flowControl.desc=Flytkontroll er et ganske komplisert emne. Med delene her kan en formel virke på helt andre måter enn det du har hatt i arsenalet til nå. Men for å bruke dem riktig må du kjenne det aller innerste i formelsystemet. Noen grunnregler må du ha i bakhodet for å forstå dette:<br>1. Formler utføres i den rekkefølgen pilene i formelprogrammereren peker.<br>2. Verdien til en del regnes bare ut én gang. Alle andre deler som trenger verdien, får bare den som ble regnet ut første gang. 3 "Triks: feilsøking" som peker på samme "Operator: tilfeldig", skriver for eksempel alle ut samme verdi, for det tilfeldige tallet regnes bare ut én gang.<br>3. En del regnes bare ut når en annen del trenger verdien. Slike kjeder settes i gang av triksdelene.<br>4. Triks utføres alltid fra venstre til høyre og ovenfra og ned. Et triks i andre rad utføres altså alltid etter et triks i den første.<br><br>Med det i bakhodet begynner vi med den røde delen i gruppen, "Triks: sov". Den får formelen til å vente med resten i så mange tikk som er angitt. Takket være regel 4 vet du i hvilken rekkefølge triks utføres, så det burde ikke være så vanskelig å plassere den riktig. Til dem som ikke vet det: Ett tikk er 1/20 sekund. Vil du altså utsette resten av formelen et halvt sekund, bruker du 10 som parameteren "Tid". "Triks: sov" gir ikke formelen mer projeksjon, men mer styrke.<br><br>"Triks: evaluer" er et triks som gjør absolutt ingenting. Ja, du hørte riktig. Trikset gjør ingenting. Det øker heller ingen av verdiene til formelen. Det brukes bare til å utnytte regel 2 og regne ut en verdi før en pause. Slik kan du for eksempel hente posisjonen en entitet hadde før pausen, med "Operator: entitetens posisjon", og bruke den i et triks etter pausen.<br><br>"Triks: dø" er flytkontroll i ordets rette forstand. Det tar en enkel tallparameter, og ligger tallet mellom -1 og 1 (uten -1 og 1), stopper formelen der og da. Med alle andre verdier fortsetter formelen som vanlig. Denne delen gir ikke mer projeksjon. En svært enkel måte å bruke det på er sammen med "Velger: snikstatus", som praktisk nok gir 0 hvis kasteren sniker, og 1 hvis han ikke gjør det. Nesten som om de var laget for hverandre!<br><br>Med "Konstant: omslag" kan du bruke vanlige tall til triks som ellers krever en tallkonstant. Som du bør vite nå, gjør konstanten i et triks det mulig å beregne verdiene til formelen før du kaster den, og det er derfor variable tall vanligvis ikke kan brukes. "Konstant: omslag" krever to tall, et konstant og et vanlig. Konstanten brukes til alle beregninger av verdiene, mens det vanlige tallet brukes når formelen faktisk kastes. Når formelen utføres, begrenses det vanlige tallet til verdien av konstanten for å hindre all slags tull. Det vanlige tallet gjøres også alltid positivt eller negativt etter fortegnet til konstanten, så fortegnene til de to tallene er like. Er konstanten 0, blir resultatet alltid 0, uansett verdien av det vanlige tallet.
+
+# en: The ability to infuse Diamonds into Psigems is very important in the progress of spellslinging. Using Psigems, stronger CAD components can be created. Similarly to "Trick: Infusion", "Trick: Greater Infusion" will infuse nearby Diamonds, turning them into Psigems.<br><br>Furthermore, "Trick: Ebony And Ivory" will infuse Coal into an Ebony Substance and Nether Quartz into an Ivory Substance, both of which can be combined with a Psimetal Ingot to create the respective alloy. These alloys can later be used to create stronger CAD Assemblies. "Trick: Ebony And Ivory" can only be used while in the End. 
+psi.piecegroup.greaterInfusion.desc=Å kunne lade diamanter til psiedelsteiner er svært viktig for å komme videre med formlene. Med psiedelsteiner kan du lage sterkere CAD-komponenter. Som "Triks: ladning" lader "Triks: større ladning" diamanter i nærheten og gjør dem til psiedelsteiner.<br><br>I tillegg lader "Triks: ibenholt og elfenben" kull til ibenholtstoff og netherkvarts til elfenbenstoff. Begge kan settes sammen med en psimetallbarre for å lage den tilhørende legeringen. Legeringene kan senere brukes til å lage sterkere CAD-rammer. "Triks: ibenholt og elfenben" kan bare brukes i Enden. 
+
+# en: Psimetal is an important component to creating Casting Assistance Devices with better Psi conduction. The "Trick: Infusion" piece executes a release of psionic energy similar to that of a cast with no bullets, except more concentrated and focused.<br><br>The piece takes no parameters, and functions the exact same manner as infusing Redstone to create Psidust does. To infuse Psimetal, drop Gold Ingots around, and cast a spell with "Trick: Infuse".<br><br>Psimetal can not only be used to create more powerful CAD components, but also to create Spell Drives. Spell Drives function as a method of storing and transporting spells between various Programmer blocks. To write a Spell onto a Spell Drive, simply hold shift and right-click it on the Spell Programmer. After the drive has a spell, doing the same thing will set the spell on the programmer instead. To remove the spell from the drive, hold shift and right-click into the air.<br><br>Lastly, Spell Drives can be copied by placing an empty one and a written one together in a crafting grid.  
+psi.piecegroup.infusion.desc=Psimetall er en viktig komponent for å lage kasteassistenter med bedre Psi-ledning. Delen "Triks: ladning" slipper løs psionisk energi omtrent som et kast uten kuler, bare mer konsentrert og fokusert.<br><br>Delen har ingen parametere og virker på nøyaktig samme måte som når du lader redstone for å lage psistøv. For å lade psimetall slipper du gullbarrer rundt deg og kaster en formel med "Triks: ladning".<br><br>Psimetall kan brukes ikke bare til kraftigere CAD-komponenter, men også til formeldisker. Med formeldisker kan du lagre og flytte formler mellom formelprogrammerere. For å skrive en formel til en formeldisk holder du Shift og høyreklikker med den på formelprogrammereren. Når det ligger en formel på disken, overfører du den til programmereren på samme måte. For å fjerne formelen fra disken holder du Shift og høyreklikker i luften.<br><br>Til slutt kan formeldisker kopieres ved å legge en tom og en skrevet sammen i et fremstillingsrutenett.  
+
+# en: Loopcasting is a style of magic defined by the usage of Loopcast Spell Bullets. When a spell is cast from a Loopcast Spell Bullet, it executes as if it were cast from a normal one, but also puts the player into a "loopcasting" state, where, until they unequip their CAD, will continuously cast the same spell at a rate of 4 times a second. The advantage of loopcasting is the fact that the initial cooldown to psi regeneration is only applied on the first spell in full. For each subsequent cast, the cooldown will be much shorter than usual, so, given a caster with a high enough level to sustain psi regeneration to cover the cost of a spell, said spell can be endlessly loopcasted.<br><br>The red piece of this group is "Selector: Loopcast Index". This piece selects the amount of times a spell has been loopcasted. For the initial cast this will be 0, and will be incremented once for every subsequent loopcast. This can be used alongside "Operator: Modulus" and "Operator: Integer Division" to alter how the spell functions every time it's cast.<br><br>"Operator: Integer Division" does exactly as it says on the tin, and executes division of the integer parts of the two numbers. "Operator: Modulus" calculates the remainder of the division of the integer parts of the two numbers. Using these pieces, it's possible to do things such as digging undergound bunkers in any given size.<br><br>"Selector: Loopcast Index" also works with Circle Spell Bullets, returning the amount of times the spell has been cast by the spell circle, up to 20. 
+psi.piecegroup.loopcasting.desc=Løkkekasting er en magistil som bygger på formelkuler for løkke. Når en formel kastes fra en slik kule, utføres den som om den ble kastet fra en vanlig, men den setter også spilleren i "løkkekasting": Til spilleren legger bort CAD-en, kastes den samme formelen om og om igjen 4 ganger i sekundet. Fordelen med løkkekasting er at den første ventetiden for Psi-regenerasjonen bare gjelder fullt ut for den første formelen. For hvert neste kast er ventetiden mye kortere enn vanlig. Har kasteren høyt nok nivå til at Psi-regenerasjonen dekker prisen på formelen, kan formelen altså kastes i løkke i det uendelige.<br><br>Den røde delen i gruppen er "Velger: løkkeindeks". Den gir antall ganger en formel er kastet i løkken. For det første kastet er den 0, og den øker med én for hvert nytt kast i løkken. Den kan brukes sammen med "Operator: modulo" og "Operator: heltallsdivisjon" for å endre hvordan formelen virker for hvert kast.<br><br>"Operator: heltallsdivisjon" gjør akkurat det den heter, og deler heltallsdelene av de to tallene på hverandre. "Operator: modulo" regner ut resten når heltallsdelene av de to tallene deles på hverandre. Med disse delene kan du for eksempel grave ut underjordiske bunkere i hvilken størrelse du vil.<br><br>"Velger: løkkeindeks" virker også med formelkuler for sirkel og gir da antall ganger formelsirkelen har kastet formelen, opptil 20. 
+
+# en: This group introduces the ability for spells to harness Persistent Memory in one's CAD. A CAD can store Vector type values for use in future spellcasts. The amount of Vectors that can be stored is equal to the CAD's "Sockets" stat divided by 3, rounded down. This is refered to the amount of Memory Slots present in the CAD.<br><br>The group includes two pieces, simple IO style pieces to read and write vectors to and from the memory. The red piece, "Trick: Save Vector" saves a vector to the target Memory Slot, whereas "Selector: Saved Vector" gets the vector saved in the Memory Slot defined by its only parameter. Memory Slots for these pieces start in 1, so a CAD with 3 memory slots would accept values 1, 2, and 3. Both pieces add Potency to the spell equivalent to the number of the slot used.<br><br>One imperfection with these pieces is the fact that "Trick: Save Vector" "locks" the target Memory Slot when used, preventing any of the two pieces from interacting with that same Memory Slot in the current spell cast after it goes through, be that read or write. So if you need to read the value in the slot before you write something, make sure to keep the fundamental rules of Flow Control in mind, to make sure the read goes through before the write.
+psi.piecegroup.memoryManagement.desc=Med denne gruppen kan formler bruke varig minne i CAD-en. En CAD kan lagre vektorer til bruk i senere kast. Antall vektorer som kan lagres, er verdien "Sokler" til CAD-en delt på 3, rundet ned. Dette kalles antall minneplasser i CAD-en.<br><br>Gruppen inneholder to deler, enkle deler for å skrive vektorer til minnet og lese dem fra det. Den røde delen, "Triks: lagre vektor", lagrer en vektor i den angitte minneplassen, mens "Velger: lagret vektor" henter vektoren i minneplassen som den eneste parameteren angir. Minneplassene begynner på 1, så en CAD med 3 minneplasser godtar verdiene 1, 2 og 3. Begge delene gir formelen like mye mer styrke som nummeret på plassen.<br><br>En svakhet ved disse delene er at "Triks: lagre vektor" "låser" minneplassen når det brukes, så ingen av de to delene kan bruke samme minneplass i resten av kastet, verken til å lese eller skrive. Må du lese verdien i plassen før du skriver noe, må du altså huske grunnreglene for flytkontroll og sørge for at lesingen skjer før skrivingen.
+
+# en: Movement and transport is a topic already addressed via the usage of "Trick: Add Motion". This group includes pieces that improve on that concept.<br><br>"Trick: Blink" is the red piece of this group, and all it does is simply teleport the target entity forwards in the direction they're looking with a set maximum distance. A negative value will teleport the entity backwards. "Trick: Mass Blink" does the same as "Trick: Blink", but focused on an Entity List, having all of them be affected by the trick.<br><br>"Trick: Mass Add Motion" is self-explanatory; it's an Entity List version of "Trick: Add Motion", adding the same motion to every entity in the list.<br><br>Lastly, "Trick: Mass Exodus" moves every entity in an Entity List to a given position, with the given speed. Negative speed will move them away.
+psi.piecegroup.movement.desc=Bevegelse og transport har vi allerede vært inne på med "Triks: legg til bevegelse". Denne gruppen inneholder deler som bygger videre på det.<br><br>"Triks: blunk" er den røde delen i gruppen, og alt det gjør, er å teleportere entiteten fremover i retningen den ser, opptil en angitt avstand. En negativ verdi teleporterer entiteten bakover. "Triks: blunk for alle" gjør det samme som "Triks: blunk", men for en liste over entiteter, der alle blir påvirket.<br><br>"Triks: legg til bevegelse for alle" sier seg selv; det er en listeutgave av "Triks: legg til bevegelse" som gir alle entitetene i listen samme bevegelse.<br><br>Til slutt flytter "Triks: masseutvandring" alle entitetene i en liste til en angitt posisjon med den angitte farten. Negativ fart flytter dem bort.
+
+# en: Numbers are an essential component to Spell Programming. These are basic arithmetic operators that can be used for math in spells.<br><br>If you don't have anything that uses numbers yet, try adding up two constants for a Debug trick.<br><br>Make sure to take note the difference between "Number" and "Number Constant" when holding shift on any spell piece. A parameter that requires a "Number Constant" can't take a "Number", but a parameter that requires a "Number" can take a "Number" or a "Number Constant". 
+psi.piecegroup.numbersIntro.desc=Tall er en viktig del av formelprogrammering. Dette er enkle regneoperatorer som kan brukes til matematikk i formler.<br><br>Har du ikke noe som bruker tall ennå, kan du prøve å legge sammen to konstanter for et feilsøkingstriks.<br><br>Legg merke til forskjellen mellom "Tall" og "Tallkonstant" når du holder Shift over en formeldel. En parameter som krever en "Tallkonstant", kan ikke ta et "Tall", men en parameter som krever et "Tall", kan ta både et "Tall" og en "Tallkonstant". 
+
+# en: The ability to apply effects to entities is a must of any magical spellbook worth its weight. Luckily, you are not making spells with a spellbook, but you can still apply effects anyway.<br><br>All of the pieces in this group will apply the respective potion effect to the target entity, for the target time (in seconds). If the piece also has a Power parameter, that defines the level of the effect to apply.<br><br>So, for example, "Trick: Speed" with Time 20 and Power 2 would apply a Speed II effect for 20 seconds to the target entity.
+psi.piecegroup.positiveEffects.desc=Å kunne gi entiteter virkninger er et must i enhver formelbok med respekt for seg selv. Heldigvis lager du ikke formler med en formelbok, men du kan gi virkninger likevel.<br><br>Alle delene i denne gruppen gir entiteten den tilhørende eliksirvirkningen i den angitte tiden (i sekunder). Har delen også parameteren Styrke, angir den nivået på virkningen.<br><br>"Triks: fart" med Tid 20 og Styrke 2 ville for eksempel gitt entiteten Fart II i 20 sekunder.
+
+# en: Aside from the standard Spell Bullets, alternate spell bullets can be created, that allow for spells to be casted in different ways.<br><br>Projectile Spell Bullets, instead of casting the spell straight away, emit a projectile, that casts the spell upon colliding with something. Grenade Spell Bullets function similarly to the Projectile ones, but create a "grenade" style projectile that is affected by gravity and explodes (casting the spell) after 3 seconds of being fired. Charge Spell Bullets work like the Grenade ones, but will only cast the spell when ignited by a Spell Detonator item. Mine Spell Bullets also work like the Grenade ones, and will cast the spell once an entity walks into them and walks out. Circle Spell Bullets create a Spell Circle where the caster is looking, the spell is cast on the position of the spell circle 20 times over the course of 5 seconds.<br><br>The usage of alternative bullets like these requires the introduction of the "Selector: Focal Point" piece, which selects the Focal Point of the spell. For normal Spell Bullets, the Focal Point is the player itself, whereas for Projectile (or any of the derivate) Spell Bullets, the Focal Point is the projectile entity. Naturally, for Circle Spell Bullets, the Focal Point will be the spell circle. "Selector: Caster" always remains unchanged.<br><br>The 32 block limit on spells exists around the Focal Point, so these alternate spell bullets allow for spell effects to happen farther away. Furthermore, a spell can always affect its Caster, even if the Caster is outside the 32 block radius of the Focal Point. The Spell Detonator item can only detonate charges in a 32 block radius.<br><br>The other piece of the group, "Selector: Ruler Vector" is to be used with a Vector Ruler. This item allows you to define a vector in world. Hold shift and right-click a block to set the source and right-click another normally to set the destination. When you use the selector, it gets the vector you selected. In the case that you have multiple Vector Rulers on you, the first one is used, hotbar taking priority.
+psi.piecegroup.projectiles.desc=Ved siden av de vanlige formelkulene kan du lage andre formelkuler som kaster formler på andre måter.<br><br>Formelkuler for prosjektil kaster ikke formelen med en gang, men sender ut et prosjektil som kaster formelen når det treffer noe. Formelkuler for granat virker på lignende måte, men lager en "granat" som påvirkes av tyngdekraften og eksploderer (kaster formelen) 3 sekunder etter at den er skutt ut. Formelkuler for ladning virker som granatene, men kaster bare formelen når de tennes av en formelutløser. Formelkuler for mine virker også som granatene og kaster formelen når en entitet går inn i dem og ut igjen. Formelkuler for sirkel lager en formelsirkel der kasteren ser, og formelen kastes på stedet der sirkelen er, 20 ganger i løpet av 5 sekunder.<br><br>For å bruke slike kuler trenger vi delen "Velger: fokuspunkt", som velger fokuspunktet til formelen. For vanlige formelkuler er fokuspunktet spilleren selv, for prosjektiler (og alle utgaver av dem) er det selve prosjektilet. For formelkuler for sirkel er fokuspunktet naturlig nok formelsirkelen. "Velger: kaster" er alltid uendret.<br><br>Grensen på 32 blokker for formler gjelder rundt fokuspunktet, så med disse kulene kan formler virke lenger unna. Dessuten kan en formel alltid påvirke kasteren, også når kasteren er utenfor radiusen på 32 blokker fra fokuspunktet. Formelutløseren kan bare utløse ladninger innenfor en radius på 32 blokker.<br><br>Den andre delen i gruppen, "Velger: linjalvektor", brukes med en vektorlinjal. Med den kan du angi en vektor i verdenen. Hold Shift og høyreklikk på en blokk for å angi startpunktet, og høyreklikk på en annen på vanlig måte for å angi målet. Når du bruker velgeren, får du vektoren du har valgt. Har du flere vektorlinjaler på deg, brukes den første, og verktøylinjen går foran.
+
+# en: As the name implies, this group includes mathematical operators that aren't quite as important as the "primary" ones, such as sum or subtract. This group is, really, just a mixed bag of all sorts of math or logic relates pieces that can be used to help with spell creation. We'll separate the pieces in two sets to make them easier to explain.<br><br>The first set is related to powers. Including pieces like "Operator: Square", "Operator: Power", "Operator: Square Root" and even "Operator: Logarithm". Most of these operate in a pretty standard fashion, with not much to talk about, except "Operator: Logarithm". This piece, as the name implies, executes the logarithm of the number passed in. The piece takes an optional Base paramter, and will calculate the logarithm for that base. If no base is passed in, it'll default to base 10. There's also "Constant: e", if you feel like using that, for whatever reason.<br><br>The second set is related to logic. It includes pieces that do rounding (to an integer), "Operator: Ceiling", "Operator: Floor" and "Operator Round", which respectively round up, round down and round depending on the fractional part of the number. It also includes "Operator: Min" and "Operator: Max". These are pretty simple. They, respectively, get the smallest number and the largest number between the various numbers passed in.
+psi.piecegroup.secondaryOperators.desc=Som navnet sier, inneholder denne gruppen regneoperatorer som ikke er fullt så viktige som de "primære", som sum og subtraksjon. Gruppen er egentlig bare en blanding av all slags deler for matematikk og logikk som kan hjelpe deg med å lage formler. Vi deler dem i to sett for å gjøre dem lettere å forklare.<br><br>Det første settet handler om potenser. Her finner du deler som "Operator: kvadrat", "Operator: potens", "Operator: kvadratrot" og til og med "Operator: logaritme". De fleste virker som ventet, og det er ikke så mye å si om dem, unntatt "Operator: logaritme". Som navnet sier, regner den ut logaritmen til det angitte tallet. Den har en valgfri parameter Grunntall og regner da ut logaritmen med det grunntallet. Angis det ikke, brukes grunntallet 10. Det finnes også "Konstant: e", hvis du av en eller annen grunn har lyst til å bruke den.<br><br>Det andre settet handler om logikk. Det inneholder deler som runder av (til et heltall): "Operator: rund opp", "Operator: rund ned" og "Operator: avrund", som runder opp, runder ned og runder av etter desimaldelen av tallet. Her finnes også "Operator: minimum" og "Operator: maksimum". De er ganske enkle: De gir det minste og det største av tallene du angir.
+
+# en: The pieces included in this group are very simplistic in the way they function, as both revolve around the concept of smelting things into other things as if they were put in a furnace.<br>"Trick: Smelt Item" will smelt a dropped item (Entity) in the world into its smelted counterpart, one item at a time.<br><br>"Trick: Smelt Block" will smelt a block in the world into its smelted version, provided it's also a block. So while Cobblestone may be turned into Stone, Wood can't be turned into Charcoal. 
+psi.piecegroup.smeltery.desc=Delene i denne gruppen virker svært enkelt, for begge handler om å smelte ting til andre ting som om de ble lagt i en smelteovn.<br>"Triks: smelt gjenstand" smelter en gjenstand (entitet) som ligger i verdenen, til det den blir i smelteovnen, én gjenstand om gangen.<br><br>"Triks: smelt blokk" smelter en blokk i verdenen til det den blir i smelteovnen, så sant det også er en blokk. Brostein kan altså bli til stein, men tre kan ikke bli til trekull. 
+
+# en: Psimetal and Psigems can be crafted into a Toolset: Shovel, Pickaxe, Axe and Sword.<br><br>These tools can be socketed with up to 3 Spell Bullets. When their relative action is executed, that being breaking a block for tools or attacking a mob for the sword, the selected spell is activated. The spell in a Psimetal tool is selected the same way as a CAD. A fourth slot is also shown in the radial menu in case one wants to disable the spells of the tool entirely. Psimetal tools will slowly regenerate and restore their damage using the player's Psi energy, in bursts, as long as the tool isn't the item currently in the player's hand.<br><br>Spells in a tool aren't casted by the tool, but rather by the CAD, therefore, the limitations imposed by the CAD's stats still stand.<br><br>This group introduces a few pieces that can be used in conjunction with the tools. The red piece of this group, "Selector: Block Broken" is meant to be used with tools, and gets you a vector respective to where you broke the block in the world. "Selector: Block Broken Side" gets the side in which you broke that block.<br><br>Lastly "Selector: Attack Target" does exactly as it sounds, it gets you the entity you attacked with a sword when the spell is casted. It can also be used with Projectile Spell Bullets, to get the entity that the projectile collided against, if any.
+psi.piecegroup.toolCasting.desc=Av psimetall og psiedelsteiner kan du lage et verktøysett: spade, hakke, øks og sverd.<br><br>Disse verktøyene kan få opptil 3 formelkuler i soklene. Når verktøyet gjør jobben sin, altså bryter en blokk eller, for sverdet, angriper en skapning, utløses den valgte formelen. Formelen i et psimetallverktøy velges på samme måte som i en CAD. I hjulmenyen vises også en fjerde plass i tilfelle du vil slå av formlene i verktøyet helt. Psimetallverktøy reparerer seg langsomt og i rykk med spillerens Psi-energi, så lenge spilleren ikke har verktøyet i hånden.<br><br>Formlene i et verktøy kastes ikke av verktøyet, men av CAD-en, så grensene fra verdiene til CAD-en gjelder fortsatt.<br><br>Denne gruppen har noen deler som kan brukes sammen med verktøyet. Den røde delen i gruppen, "Velger: ødelagt blokk", er ment for verktøy og gir en vektor til stedet der du brøt blokken i verdenen. "Velger: side på ødelagt blokk" gir siden du brøt blokken fra.<br><br>Til slutt gjør "Velger: angrepsmål" akkurat det den heter: Den gir entiteten du angrep med sverdet da formelen ble kastet. Den kan også brukes med formelkuler for prosjektil og gir da entiteten prosjektilet traff, hvis det traff noen.
+
+# en: This group includes operators relevant to trigonometric functions. The red piece of this group: "Constant: Pi" is exactly what it says on the tin, a constant that gives you the value of Pi.<br><br>The group includes elementary trigonometric operations: sin, cos, asin and acos. The latter two being the inverse operators of sin and cos, also known as "sin^-1" or "cos^-1".<br><br>Lastly, "Operator: Vector Dot Product" gives you the Dot Product of two vectors, the product of the two vectors' magnitudes and the cosine of the angle between them. Using "Operator: Arc Cosine" on the result will allow you to get the angle between two vectors.
+psi.piecegroup.trignometry.desc=Denne gruppen inneholder operatorer for trigonometriske funksjoner. Den røde delen i gruppen, "Konstant: pi", er akkurat det den heter, en konstant med verdien til pi.<br><br>Gruppen inneholder de grunnleggende trigonometriske operasjonene: sin, cos, asin og acos. De to siste er de inverse operatorene til sin og cos, også kjent som "sin^-1" og "cos^-1".<br><br>Til slutt gir "Operator: skalarprodukt av vektorer" skalarproduktet av to vektorer, altså produktet av lengdene til de to vektorene og cosinus til vinkelen mellom dem. Bruker du "Operator: arccosinus" på resultatet, får du vinkelen mellom de to vektorene.
+
+# en: Welcome to the leveling menu, it looks like you've gotten acquainted with your brand new CAD. This menu serves as your school for the mod, and this is your first tutorial! Don't worry, this is the longest one, as it has to teach you the basics. To get started programming spells you'll need a Spell Programmer. To run your spells, you'll also need a better CAD than the one you have right now, one with all the components. Look up all the various CAD components (Assembly, Core, Socket, Battery, and optionally, Colorizer) and create one. You don't have to make another Assembly, you can put your current CAD (that is effectively just an Assembly) in your crafting grid to revert it to an Assembly.<br><br>Lastly, Spells also need to be put into Spell Bullets, so make yourself all of that stuff and let's get rolling.<br><br>After you're set with all you need, open up your Spell Programmer by right-clicking it. You'll see a large grid. This is where the magic happens. The programming system is less of a traditionally complex programming system, and more of a simple sequence of actions. To add a piece to the grid, right-click any part of it, and select from the pieces that come up.<br><br>As you can see at the bottom, you have two available pieces. Once you have more, you'll be able to assemble them to create spells in a myriad of different ways, but for now, let's just focus on these two. The pieces you have available are the "Selector: Caster" and the "Trick: Debug". Tricks are the most important part of a spell, they are the means through which the spell interacts with the world. In our case, the Debug trick is an exception, as it just writes a value to the player's chat.<br><br>Start off by placing them in your grid adjacent to eachother. When you left-click on your "Selector: Caster", you'll find that nothing special happens. However, when you do the same for your "Trick: Debug", a panel appears on the left where you can configure the inputs of this piece, the piece's "parameters". Parameters are info that goes to the piece, in order to allow it to do its thing. Our Debug trick sends out something to chat, so we need to know what that thing is. Take the Target parameter, and click one of the arrows, so that your "Selector: Caster" looks like it's pointing towards the "Trick: Debug". If you hold shift while looking at a piece, you can see what types of parameters it needs or what type it sends out. This is useful, so you can pair the right pieces together. Ignore the Number parameter for now; we'll cover it later.<br><br>If you've done this correctly, you should see the X on the top turns into a checkmark, and some values appear on the right. Don't worry about those for now. If you're still seeing the red X, hover over it to see what the error is and try to correct it.<br><br>Now we need to take the program you've made and send it over to your CAD. Grab your Spell Bullet and right-click your Spell Programmer with it. You'll hear a beep boop, and are now ready to load the bullet. Place your new CAD into your Assembler, into the big slot on the top-left, and you'll see some slots below it open up. Place your bullet in there, then you can take your CAD out. To pick a spell, hold your CAD and hold the same key you use to access this menu. NOTE: You may only have a single CAD on you. If you have more than one in your inventory, spells will not work.<br><br>In order to level up, you need to create and cast a spell that contains the piece highlighted in red on the last thing you've learned. In our case, we need a spell with a "Trick: Debug" to be able to level up. Right-click your CAD with your bullet loaded and you should be ready to move on. If you want to create more Psidust, simply pick a slot that has no bullet in it.
+psi.piecegroup.tutorial1.desc=Velkommen til nivåmenyen. Det ser ut til at du er blitt kjent med den splitter nye CAD-en din. Denne menyen er skolen din for modden, og dette er den første leksjonen! Ikke vær redd, dette er den lengste, for den må lære deg det grunnleggende. For å komme i gang med å programmere formler trenger du en formelprogrammerer. For å kjøre formlene trenger du også en bedre CAD enn den du har nå, en med alle komponentene. Slå opp alle CAD-komponentene (ramme, kjerne, sokkel, batteri og eventuelt farger) og lag en. Du trenger ikke lage en ny ramme: Legg CAD-en du har (som egentlig bare er en ramme), i fremstillingsrutenettet for å gjøre den om til en ramme igjen.<br><br>Til slutt må formler legges i formelkuler, så lag deg alt dette, og la oss sette i gang.<br><br>Når du har alt du trenger, åpner du formelprogrammereren ved å høyreklikke på den. Du ser et stort rutenett. Det er her magien skjer. Programmeringen er mindre som et vanlig komplisert programmeringssystem og mer som en enkel rekke handlinger. For å legge til en del høyreklikker du hvor som helst i rutenettet og velger blant delene som dukker opp.<br><br>Som du ser nederst, har du to deler tilgjengelig. Når du får flere, kan du sette dem sammen til formler på utallige måter, men foreløpig holder vi oss til disse to. Delene du har, er "Velger: kaster" og "Triks: feilsøking". Triks er den viktigste delen av en formel, det er gjennom dem formelen påvirker verdenen. Her er feilsøkingstrikset et unntak, for det skriver bare en verdi i chatten til spilleren.<br><br>Begynn med å plassere dem ved siden av hverandre i rutenettet. Når du venstreklikker på "Velger: kaster", skjer det ikke noe spesielt. Gjør du det samme med "Triks: feilsøking", dukker det opp et panel til venstre der du stiller inn det delen skal få, "parameterne" til delen. Parametere er informasjon som går til delen så den kan gjøre jobben sin. Feilsøkingstrikset sender noe til chatten, så vi må vite hva det er. Ta parameteren Mål og klikk på en av pilene, så det ser ut som "Velger: kaster" peker mot "Triks: feilsøking". Holder du Shift mens du ser på en del, vises hvilke typer parametere den trenger, eller hvilken type den gir ut. Det er nyttig for å sette sammen de rette delene. Se bort fra parameteren Tall foreløpig, den kommer vi til senere.<br><br>Har du gjort dette riktig, ser du at krysset øverst blir til en hake, og at det dukker opp noen verdier til høyre. Ikke tenk på dem ennå. Ser du fortsatt det røde krysset, kan du holde musen over det for å se hva som er feil, og prøve å rette det.<br><br>Nå må vi få programmet du har laget, over i CAD-en. Ta formelkulen og høyreklikk med den på formelprogrammereren. Du hører et lite pip, og så er du klar til å lade kulen. Legg den nye CAD-en i montøren, i den store plassen øverst til venstre, så åpner det seg noen plasser under. Legg kulen der, og ta så ut CAD-en. For å velge en formel holder du CAD-en i hånden og holder inne den samme tasten som åpner denne menyen. MERK: Du kan bare ha én CAD på deg. Har du flere enn én i inventaret, virker ikke formlene.<br><br>For å gå opp i nivå må du lage og kaste en formel som inneholder delen som er markert med rødt i det siste du lærte. Her trenger vi en formel med "Triks: feilsøking" for å gå opp i nivå. Høyreklikk med CAD-en når kulen er lagt i, så er du klar til å gå videre. Vil du lage mer psistøv, velger du bare en plass uten kule.
+
+# en: Let's talk about the "Number" parameter we saw last time. You'll notice that parameter has an extra option in the center. That means the parameter is optional. By selecting the center, you can disable it.<br><br>In our case, the "Number" parameter is simply a label of sorts, it can be useful if we have a more complex spell where we have multiple things being sent out to chat. It requires a Number, so let's give it one. We now have access to a "Constant: Number" piece. Add the "Number" parameter to your Debug piece and add a "Constant: Number" piece to your grid and connect it to your Debug piece. You can set the number by clicking on the piece and just typing the number with your keyboard.<br><br>Now that we're dealing with multiple parameters, you can assume that in a more complex grid, not everything will be adjacent just as it currently is. That's where Connectors, another piece introduced here, come in. Connectors do exactly as the name says, and allow a piece to connect to another, they're like a wire. You can put a connector adjacent to a piece, and it'll transfer whatever that piece contains to whatever is on the end of the connector. You can make connectors line up with other connectors if what you need is far away. A single connector line can send the object that points to it to any other pieces that are oriented to tap on to it.<br><br>Remember, to level up, you need to make a spell using the piece highlighted in red, so you need to use your "Constant: Number" piece, preferably alongside the Debug trick from Tutorial 1, but give Connectors a try as well, they'll be very important later!<br>Since this is your second tutorial, it's worth noting that should you wish to re-read older tutorials, they're available at the end of the left list, so just scroll down to find them.
+psi.piecegroup.tutorial2.desc=La oss snakke om parameteren "Tall" fra forrige gang. Du ser at den har et ekstra valg i midten. Det betyr at parameteren er valgfri. Velger du midten, slås den av.<br><br>Her er parameteren "Tall" bare en slags etikett. Den kan være nyttig i en mer komplisert formel som sender flere ting til chatten. Den krever et tall, så la oss gi den et. Nå har vi fått delen "Konstant: tall". Legg parameteren "Tall" til feilsøkingsdelen, legg en "Konstant: tall" i rutenettet og koble den til feilsøkingsdelen. Tallet angir du ved å klikke på delen og skrive tallet på tastaturet.<br><br>Når vi har flere parametere, skjønner du at ikke alt kan ligge ved siden av hverandre i et mer komplisert rutenett, slik det gjør nå. Det er her koblinger, en annen del som er ny her, kommer inn. Koblinger gjør akkurat det navnet sier, og kobler en del til en annen, som en ledning. Du kan legge en kobling ved siden av en del, så overfører den det delen inneholder, til det som er i den andre enden. Koblinger kan legges på rekke hvis det du trenger, er langt unna. Én enkelt rekke kan sende det som peker på den, til alle delene som er rettet inn mot den.<br><br>Husk at for å gå opp i nivå må du lage en formel med delen som er markert med rødt. Du må altså bruke "Konstant: tall", helst sammen med feilsøkingstrikset fra leksjon 1, men prøv koblinger også, de blir svært viktige senere!<br>Siden dette er den andre leksjonen din, er det verdt å nevne at du finner gamle leksjoner nederst i listen til venstre hvis du vil lese dem igjen. Bare rull ned.
+
+# en: Ok, ok. I know what you're thinking. "This is boring, when do we start doing cool stuff?" Well... now!<br><br>It's time we introduce a Trick that actually does some sort of interaction with the world. Bring in "Trick: Add Motion". This trick, as you'd expect, adds movement to an entity. It takes an Entity, a Vector and a Number Constant. As you should've figured out already, "Selector: Caster" returns an Entity (Player), which, if used with your new "Trick: Add Motion", could add movement to your player character. The Vector is the direction in which you want the movement to be added, and the Number Constant is the speed you want to apply. Obviously, you can get this number using "Constant: Number".<br><br>We don't have any great tricks up our sleeve to get a vector for the trick, but we do have "Operator: Entity Look", which gets us a vector corresponding to the direction the player is looking. If we pass that into our "Trick: Add Motion", the player character will move in the direction they're looking. As for the number, go with 3 for now. You can change it of course, but 3 is a good one. You'll notice that when you modify the value of the constant, the numbers on the right change. These numbers are relevant now. They are the stats of your spell. The stats of your spell match up to those of your CAD, and if any of your spell's stats are below the stats of your CAD, you won't be able to cast the spell.<br><br>From the top to bottom, the stats are as follows:<br>&nComplexity&r: The amount of actions your spell has. Constants, connectors and Debug Tricks aren't counted.<br>&nPotency&r: The power of your spell. As you increase the power of your tricks, this goes up.<br>&nCost&r: The amount of Psi (the energy bar on the right of your screen) your spell is going to consume. This doesn't match up to any CAD stat, but is affected by the CAD's Efficiency. The actual value that is consumed is the one inside parenthesis. The higher the Efficiency of your CAD, the less extra you'll have to pay.<br>&nProjection&r: The amount of Tricks in your spell. Debug Tricks aren't counted.<br>&nBandwidth&r: The width or height of your spell, whichever is the highest. If you find you're going over this, try making your spell more compact.
+psi.piecegroup.tutorial3.desc=Ok, ok. Jeg vet hva du tenker. "Dette er kjedelig, når begynner vi med kule ting?" Vel ... nå!<br><br>Det er på tide med et triks som faktisk gjør noe med verdenen. Inn med "Triks: legg til bevegelse". Som du kanskje gjetter, gir trikset en entitet bevegelse. Det tar en entitet, en vektor og en tallkonstant. Som du sikkert har funnet ut, gir "Velger: kaster" en entitet (spiller), og brukt med det nye "Triks: legg til bevegelse" kan den gi spillerfiguren din bevegelse. Vektoren er retningen bevegelsen skal ha, og tallkonstanten er farten. Tallet kan du selvsagt få fra "Konstant: tall".<br><br>Vi har ingen store triks i ermet for å skaffe en vektor til trikset, men vi har "Operator: entitetens blikk", som gir en vektor i retningen spilleren ser. Sender vi den til "Triks: legg til bevegelse", beveger spillerfiguren seg i retningen den ser. Som tall bruker vi 3 foreløpig. Du kan selvsagt endre det, men 3 er greit. Når du endrer verdien til konstanten, ser du at tallene til høyre endrer seg. Nå er de tallene viktige. De er verdiene til formelen din. Verdiene til formelen svarer til verdiene til CAD-en, og er noen av verdiene til CAD-en lavere enn dem formelen krever, kan du ikke kaste formelen.<br><br>Ovenfra og ned er verdiene disse:<br>&nKompleksitet&r: antall handlinger i formelen. Konstanter, koblinger og feilsøkingstriks teller ikke.<br>&nStyrke&r: kraften til formelen. Den øker når du gjør triksene kraftigere.<br>&nPris&r: hvor mye Psi (energilinjen til høyre på skjermen) formelen bruker. Den svarer ikke til noen CAD-verdi, men påvirkes av effektiviteten til CAD-en. Det som virkelig brukes, står i parentes. Jo høyere effektivitet CAD-en har, desto mindre må du betale ekstra.<br>&nProjeksjon&r: antall triks i formelen. Feilsøkingstriks teller ikke.<br>&nBåndbredde&r: bredden eller høyden til formelen, den som er størst. Går du over grensen, kan du prøve å gjøre formelen mer kompakt.
+
+# en: Do you like explosions? Of course you do. Let's make a spell that explodes the block the player is looking at.<br><br>For this, we are going to need "Trick: Explode". This takes a Vector and a Number Constant. Similarly to our "Trick: Add Motion", this constant is the power of the trick. The vector is where you want the explosion to happen. We already used "Operator: Entity Look", but that gives us a vector that's very short. If we used that, the explosion would happen in our face! Instead, we want to use an "Operator: Vector Raytrace".<br><br>This operator takes a position and a ray, both vectors. From the position, which will be the player's position, obtainable through "Operator: Entity Position", the operator extends the "Ray" parameter vector until it collides with a block in the world. (Note: "Operator: Entity Position" returns a vector whose Y value is 1.6 higher than usual if used on a player.)<br>Therefore, if we use it alongside "Operator: Entity Look", we can find out where the player is looking at and create our explosion there. One thing we have to keep in mind is the fact that spells are effective to a range of 32 blocks from their focal point, in our case, the player casting the spell. Our explosion can't be farther than 32 blocks away from the player.<br><br>Lastly, the "Error Suppressor" piece does exactly as it describes. If something goes wrong while casting your spell, you'll get an error in your chat telling you what went wrong. Sometimes that can get annoying, when you know a spell has a possible failiure state. In that case, throw in an "Error Suppressor" anywhere in your spell's grid and all the errors will be gone.<br><br>This will be your last basic tutorial, from here you'll be able to pick between various things to pick as you level up. Have fun!
+psi.piecegroup.tutorial4.desc=Liker du eksplosjoner? Selvsagt gjør du det. La oss lage en formel som sprenger blokken spilleren ser på.<br><br>Til det trenger vi "Triks: eksploder". Det tar en vektor og en tallkonstant. Som i "Triks: legg til bevegelse" er konstanten kraften til trikset. Vektoren er stedet der eksplosjonen skal skje. Vi har allerede brukt "Operator: entitetens blikk", men den gir en svært kort vektor. Brukte vi den, ville eksplosjonen skje midt i ansiktet på oss! I stedet vil vi bruke "Operator: vektorstråle".<br><br>Denne operatoren tar en posisjon og en stråle, begge vektorer. Fra posisjonen, som er spillerens posisjon og fås med "Operator: entitetens posisjon", forlenger operatoren vektoren i parameteren "Stråle" til den treffer en blokk i verdenen. (Merk: "Operator: entitetens posisjon" gir en vektor der Y er 1.6 høyere enn vanlig når den brukes på en spiller.)<br>Bruker vi den sammen med "Operator: entitetens blikk", finner vi altså ut hvor spilleren ser, og kan lage eksplosjonen der. Vi må huske på at formler virker innenfor 32 blokker fra fokuspunktet, som her er spilleren som kaster formelen. Eksplosjonen kan ikke være mer enn 32 blokker unna spilleren.<br><br>Til slutt gjør delen "Feildemper" akkurat det den heter. Går noe galt når du kaster en formel, får du en feilmelding i chatten som sier hva som gikk galt. Det kan av og til være irriterende, når du vet at en formel kan mislykkes. Da legger du bare en "Feildemper" hvor som helst i rutenettet til formelen, så forsvinner alle feilmeldingene.<br><br>Dette er den siste grunnleggende leksjonen. Herfra kan du velge mellom ulike ting når du går opp i nivå. Ha det gøy!
+
+# en: Vectors are an essential component to Spell Programming. Many vectorial operations here included are very elementary, such as sum or subtraction. The red piece of this set, "Operator: Vector Construct" creates a Vector given the X, Y and Z coordinates. Try using it with "Trick: Add Motion" to make a spell that makes you jump up.<br><br>Regarding another complicated piece in this group: A Cross Product of two vectors is a vector that is perpendicular to both. You can make use of this to get a vector that goes to the player's side, by executing the Cross Product of the player's look vector and (0, 1, 0), which you can get with "Operator: Vector Construct". 
+psi.piecegroup.vectorsIntro.desc=Vektorer er en viktig del av formelprogrammering. Mange av vektoroperasjonene her er svært grunnleggende, som sum og subtraksjon. Den røde delen i settet, "Operator: lag vektor", lager en vektor av X-, Y- og Z-koordinatene. Prøv den med "Triks: legg til bevegelse" for å lage en formel som får deg til å hoppe opp.<br><br>Så til en annen komplisert del i gruppen: Kryssproduktet av to vektorer er en vektor som står vinkelrett på begge. Det kan du bruke til å få en vektor som peker til siden for spilleren, ved å ta kryssproduktet av blikkvektoren til spilleren og (0, 1, 0), som du får med "Operator: lag vektor". 
+
+# en: [{"text":"Starting download of %s. Please do not remove your hard disk. Enjoying ","color":"yellow"},{"text":"Psi","color":"aqua"},{"text":"? Consider supporting ","color":"yellow"},{"text":"Vazkii","color":"light_purple"},{"text":" on ","color":"yellow"},{"text":"[Patreon]","color":"gold","hoverEvent":{"action":"show_text","value":{"text":"Click this to go to Vazkii's Patreon","color":"light_purple"}},"clickEvent":{"action":"open_url","value":"http://www.patreon.com/Vazkii"}},{"text":"!","color":"yellow"}]
+psi.versioning.startingDownload=[{"text":"Starter nedlastingen av %s. Ikke fjern harddisken din. Liker du ","color":"yellow"},{"text":"Psi","color":"aqua"},{"text":"? Vurder å støtte ","color":"yellow"},{"text":"Vazkii","color":"light_purple"},{"text":" på ","color":"yellow"},{"text":"[Patreon]","color":"gold","hoverEvent":{"action":"show_text","value":{"text":"Klikk her for å gå til Patreon-siden til Vazkii","color":"light_purple"}},"clickEvent":{"action":"open_url","value":"http://www.patreon.com/Vazkii"}},{"text":"!","color":"yellow"}]
+
+# en: ["Click for... [",{"text":"Download","color":"aqua","hoverEvent":{"action":"show_text","value":{"text":"Click this to automatically download the latest version","color":"aqua"}},"clickEvent":{"action":"run_command","value":"/psi-download-latest %%version%%"}},"] [",{"text":"Website","color":"aqua","hoverEvent":{"action":"show_text","value":{"text":"Click this to go to the mod's website","color":"aqua"}},"clickEvent":{"action":"open_url","value":"http://psi.vazkii.us/downloads.php"}},"] [",{"text":"Changelog","color":"aqua","hoverEvent":{"action":"show_text","value":{"text":"Click this to go to the version's Changelog","color":"aqua"}},"clickEvent":{"action":"open_url","value":"http://psi.vazkii.us/changelog.php#%version%"}},"]"]
+psi.versioning.updateMessage=["Klikk for ... [",{"text":"Last ned","color":"aqua","hoverEvent":{"action":"show_text","value":{"text":"Klikk her for å laste ned den nyeste versjonen automatisk","color":"aqua"}},"clickEvent":{"action":"run_command","value":"/psi-download-latest %%version%%"}},"] [",{"text":"Nettsted","color":"aqua","hoverEvent":{"action":"show_text","value":{"text":"Klikk her for å gå til nettstedet til modden","color":"aqua"}},"clickEvent":{"action":"open_url","value":"http://psi.vazkii.us/downloads.php"}},"] [",{"text":"Endringslogg","color":"aqua","hoverEvent":{"action":"show_text","value":{"text":"Klikk her for å gå til endringsloggen for versjonen","color":"aqua"}},"clickEvent":{"action":"open_url","value":"http://psi.vazkii.us/changelog.php#%version%"}},"]"]

@@ -13,7 +13,7 @@ apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'eclipse'
 apply plugin: 'maven-publish'
 
-version = '26w49'
+version = '26w52'
 group = 'com.milchmann77.milifi' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 archivesBaseName = 'milifi'
 
@@ -81,11 +81,22 @@ repositories {
     }
 }
 
+// Bibliotheken, die mit in die milifi-Jar kommen (siehe jar unten). "embed" gilt
+// auch beim Uebersetzen und im Entwicklungs-Client (runClient).
+configurations {
+    embed
+    implementation.extendsFrom embed
+}
+
 dependencies {
     // Specify the version of Minecraft to use, If this is any group other then 'net.minecraft' it is assumed
     // that the dep is a ForgeGradle 'patcher' dependency. And it's patches will be applied.
     // The userdev artifact is a special name and will get all sorts of transformations applied to it.
     minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859'
+
+    // SVG statt PNG fuer Texturen (client/SvgRenderer): svgSalamander von FormDev,
+    // BSD-Lizenz, Java 8. Liegt in Maven Central und kommt in die Jar.
+    embed 'com.formdev:svgSalamander:1.1.4'
 
     // ComputerCraft / CC:Tweaked - nur zum Uebersetzen, zur Laufzeit optional.
     //
@@ -172,6 +183,24 @@ dependencies {
     // die Ringe von 1.14 bis 26.2, compat/cubic bleibt ungenutzt.
     compileOnly files('libs/CubicChunks-1.12.2-0.0.1301.0-SNAPSHOT-all.jar')
 
+    // Immersive Railroading, Universal Mod Core, TrackAPI und BetterPortals - Zuege von
+    // Immersive Railroading fahren in einem Stueck durch BetterPortals-Portale (compat/ir,
+    // core/ImmersiveRailroadingTransformer). Wie oben nur zum Uebersetzen, die Jars liegen
+    // in libs. Von Immersive Railroading liegt dort nur der Code (knapp 1 MB statt 106 MB
+    // mit Modellen und Texturen) - zum Uebersetzen reicht das. Ohne IR oder BetterPortals
+    // im Modordner bleibt compat/ir ungenutzt.
+    compileOnly files('libs/ImmersiveRailroading-1.12.2-forge-1.10.0-classes.jar')
+    compileOnly files('libs/UniversalModCore-1.12.2-forge-1.2.1.jar')
+    compileOnly files('libs/TrackAPI-1.2.jar')
+    compileOnly files('libs/betterportals-0.3.7.7.jar')
+
+    // FarPlaneTwo - seine Fernsicht zeigt Planet und Ringe des Endes auch dort, wo noch
+    // keine Wuerfel erzeugt sind (compat/cubic/EndFarGenerator). Wie oben nur zum
+    // Uebersetzen, die Jar liegt in libs - wie bei Immersive Railroading nur der Code
+    // (7,6 MB statt 16 MB mit den DLLs fuer Windows). Ohne FarPlaneTwo oder Cubic Chunks
+    // im Modordner bleibt die Fernsicht ungenutzt.
+    compileOnly files('libs/fp2-0.0.1.739-1.12.2-classes.jar')
+
     // You may put jars on which you depend on in ./libs or you may define them like so..
     // compile "some.group:artifact:version:classifier"
     // compile "some.group:artifact:version"
@@ -203,6 +232,14 @@ jar {
     // dem Netz (Config "Biome music downloads", client/MusicPack). Im Ordner
     // duerfen sie liegen bleiben, etwa als Vorlage zum Hochladen.
     exclude 'assets/milifi/sounds/music/**'
+
+    // svgSalamander mit in die Jar - ohne dessen Manifest und Signaturen, und ohne
+    // module-info (Java 9): Forge liest beim Start jede Klasse der Jar mit einem
+    // ASM, das nur Java 8 kennt.
+    from({ configurations.embed.collect { it.isDirectory() ? it : zipTree(it) } }) {
+        exclude 'META-INF/MANIFEST.MF', 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA'
+        exclude 'META-INF/versions/**', 'module-info.class', '**/module-info.class'
+    }
 
     manifest {
         attributes([

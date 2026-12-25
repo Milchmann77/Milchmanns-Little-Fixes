@@ -1,0 +1,3634 @@
+# aether (aether_ii-1.12.2-0.3.1-universal.jar)
+
+# en: §5Only Active:
+ability.active=§5Bare aktiv:
+
+# en: %s Attack Speed
+ability.attackSpeedMod.desc=%s angrepsfart
+
+# en: Attack Speed Modifier
+ability.attackSpeedMod.name=Angrepsfartsendring
+
+# en: §9Water Breathing
+ability.breatheUnderwater.desc=§9Puster under vann
+
+# en: Underwater Breathing
+ability.breatheUnderwater.name=Pust under vann
+
+# en: §9All Attacks Become:
+ability.changeAttackElement.desc=§9Alle angrep blir:
+
+# en: Change Attack Element
+ability.changeAttackElement.name=Bytt angrepselement
+
+# en: For Companion
+ability.companion.desc=For følgesvenn
+
+# en: Companion Max Health Modifier
+ability.companionMaxHealthMod.name=Endring av følgesvennens maks. helse
+
+# en: §eCosmetic
+ability.cosmetic=§ePynt
+
+# en: §9Snowballs Cause Damage
+ability.daggerfrost.desc=§9Snøballer gjør skade
+
+# en: Daggerfrost
+ability.daggerfrost.name=Frostdolk
+
+# en: Defense
+ability.defenseMod.desc1=Forsvar
+
+# en: Resistance
+ability.defenseMod.desc2=Motstand
+
+# en: §9Double Mob Drops
+ability.doubleDrops.desc1=§9Dobbelt utbytte fra skapninger
+
+# en: %s%% Chance
+ability.doubleDrops.desc2=%s%% sjanse
+
+# en: Double Drops
+ability.doubleDrops.name=Dobbelt utbytte
+
+# en: §9Double Jump
+ability.doubleJump.desc=§9Dobbelthopp
+
+# en: Attack
+ability.extraDamage.attack=Angrep
+
+# en: %s %s Damage
+ability.extraDamage.desc=%s %s skade
+
+# en: Increased Damage
+ability.extraDamage.name=Økt skade
+
+# en: §9Fire Immunity
+ability.fireImmunity.desc=§9Tåler ild
+
+# en: Fire Immunity
+ability.fireImmunity.name=Tåler ild
+
+# en: §9Freezes Nearby Blocks
+ability.freezeBlocks.desc=§9Fryser blokker i nærheten
+
+# en: Freezing Aura
+ability.freezeBlocks.name=Frostaura
+
+# en: §9Invisibility
+ability.invisibility.desc=§9Usynlighet
+
+# en: Invisibility
+ability.invisibility.name=Usynlighet
+
+# en: §9Life Leech
+ability.leechLife.desc1=§9Suger liv
+
+# en: %s%% Chance
+ability.leechLife.desc2=%s%% sjanse
+
+# en: §9Levitate Attackers
+ability.levitateAttackers.desc1=§9Løfter angripere
+
+# en: %s%% Chance
+ability.levitateAttackers.desc2=%s%% sjanse
+
+# en: %s Max Health
+ability.maxHealthMod.desc=%s maks. helse
+
+# en: Max Health Modifier
+ability.maxHealthMod.name=Endring av maks. helse
+
+# en: Defense Modifier
+ability.modifyDefense.name=Forsvarsendring
+
+# en: %s XP Collected
+ability.modifyXPCollection.desc=%s XP samlet
+
+# en: XP Collection Modifier
+ability.modifyXPCollection.name=Endring av samlet XP
+
+# en: %s Movement Speed
+ability.movementSpeedMod.desc=%s fart
+
+# en: Movement Speed Modifier
+ability.movementSpeedMod.name=Fartsendring
+
+# en: §9Stops Hunger
+ability.pauseHunger.desc=§9Stopper sult
+
+# en: Food Heaven
+ability.pauseHunger.name=Mathimmel
+
+# en: %s Punching Damage
+ability.punchingDamage.desc1=%s slagskade
+
+# en: %s %s Punching
+ability.punchingDamage.desc2=%s %s slag
+
+# en: Increased Punch
+ability.punchingDamage.name=Kraftigere slag
+
+# en: §9Reduces Hunger
+ability.reduceHunger.desc=§9Mindre sult
+
+# en: Well Fed
+ability.reduceHunger.name=God og mett
+
+# en: §9Regenerates Health
+ability.regenerateHealth.desc=§9Gir helse tilbake
+
+# en: Health Regeneration
+ability.regenerateHealth.name=Helsen kommer tilbake
+
+# en: §9Burns Attackers
+ability.setAttackersOnFire.desc1=§9Brenner angripere
+
+# en: %s%% Chance
+ability.setAttackersOnFire.desc2=%s%% sjanse
+
+# en: §9Sets Enemies On Fire
+ability.setEnemiesOnFire.desc=§9Setter fyr på fiender
+
+# en: Sparking Touch
+ability.setEnemiesOnFire.name=Gnistrende berøring
+
+# en: §9Slowfall
+ability.slowfall.desc=§9Sakte fall
+
+# en: Slowfall
+ability.slowfall.name=Sakte fall
+
+# en: %skg Weight
+ability.weight.desc1=%skg vekt
+
+# en: %skg Weight Tolerance
+ability.weight.desc2=%skg vekttoleranse
+
+# en: Weight Tolerance
+ability.weightTolerance.name=Vekttoleranse
+
+# en: None
+aether.reward.none.name=Ingen
+
+# en: Slider
+aether.reward.slider.name=Glider
+
+# en: Sun Spirit
+aether.reward.sun_spirit.name=Solånd
+
+# en: Valkyrie Queen
+aether.reward.valkyrie_queen.name=Valkyriedronning
+
+# en: Back
+aether.shop.back=Tilbake
+
+# en: Buy %s
+aether.shop.buy=Kjøp %s
+
+# en: Sell
+aether.shop.sell=Selg
+
+# en: Your trade with %s has been canceled!
+aether.trade.chat.cancel=Handelen med %s er avbrutt!
+
+# en: Your trade request for %s has expired!
+aether.trade.chat.failexpired=Handelsforespørselen til %s har gått ut!
+
+# en: You have already sent a trade invitation to %s.
+aether.trade.chat.failsent=Du har allerede sendt en handelsforespørsel til %s.
+
+# en: %s is currently trading.
+aether.trade.chat.failtrade=%s handler nå.
+
+# en: %s wants to trade with you! Interact with them to begin trading!
+aether.trade.chat.request=%s vil handle med deg! Klikk på vedkommende for å begynne!
+
+# en: Your trade with %s has been completed!
+aether.trade.chat.success=Handelen med %s er fullført!
+
+# en: Confirm Trade
+aether.trade.gui.confirm=Bekreft handel
+
+# en: Your Trade
+aether.trade.gui.firsttrade=Ditt bytte
+
+# en: Lock-in Trade
+aether.trade.gui.lock=Lås bytte
+
+# en: %s's Trade
+aether.trade.gui.thirdtrade=Byttet til %s
+
+# en: Unlock Trade
+aether.trade.gui.unlock=Lås opp bytte
+
+# en: %s confirmed their trade!
+aether.trade.message.targetconfirm=%s bekreftet byttet!
+
+# en: %s locked in their trade!
+aether.trade.message.targetlock=%s låste byttet!
+
+# en: %s unlocked their trade!
+aether.trade.message.unlocksafe=%s låste opp byttet!
+
+# en: %s unlocked their trade! Check their trade before locking in again!
+aether.trade.message.unlockwarn=%s låste opp byttet! Se over byttet før du låser igjen!
+
+# en: Waiting on both parties to confirm
+aether.trade.status.confirmboth=Venter på at begge skal bekrefte
+
+# en: Waiting on other party to confirm
+aether.trade.status.confirmthem=Venter på at den andre skal bekrefte
+
+# en: Waiting on you to confirm
+aether.trade.status.confirmyou=Venter på at du skal bekrefte
+
+# en: Trade cannot safely be made
+aether.trade.status.sizeerror=Byttet kan ikke gjennomføres trygt
+
+# en: Waiting on both parties to lock-in
+aether.trade.status.waitingboth=Venter på at begge skal låse
+
+# en: Waiting on other party to lock-in
+aether.trade.status.waitingthem=Venter på at den andre skal låse
+
+# en: Waiting on you to lock-in
+aether.trade.status.waitingyou=Venter på at du skal låse
+
+# en: §cDeprecated! Will be removed!
+aether.warning.deprecated_item=§cForeldet! Blir fjernet!
+
+# en: Requires Operator privileges
+aether.warning.operator_item=Krever operatørrettigheter
+
+# en: Immune To
+attribute.name.aether.complete_resistance=Tåler
+
+# en: Damage
+attribute.name.aether.damageLevel=Skade
+
+# en: Impact
+attribute.name.aether.impact=Støt
+
+# en: Pierce
+attribute.name.aether.pierce=Stikk
+
+# en: Resistance
+attribute.name.aether.resistance=Motstand
+
+# en: Slash
+attribute.name.aether.slash=Hugg
+
+# en: Weakness
+attribute.name.aether.weakness=Svakhet
+
+# en: Open Issue Tracker
+bug_report.button=Åpne feillisten
+
+# en: Hello, again!
+bug_report.line1=Hei igjen!
+
+# en: %s was resurrected by their Nex Spirit
+chat.aether.resurrected=%s ble gjenopplivet av nexånden sin
+
+# en: §9Ability:
+cloudParachute.ability=§9Evne:
+
+# en: Fast Elevation
+cloudParachute.ability.blue=Rask oppstigning
+
+# en: Slow Descent
+cloudParachute.ability.cold=Langsom nedstigning
+
+# en: Directional Descent
+cloudParachute.ability.purple=Styrt nedstigning
+
+# en: §3Use:§r Right-Click
+cloudParachute.ability.rightClick=§3Bruk:§r Høyreklikk
+
+# en: Rideable Aerwhales
+config.aether.aerwhale_riding.name=Rid på aerhvaler
+
+# en: Aether Dimension ID
+config.aether.aether_dimension_id.name=Dimensjons-ID for Aether
+
+# en: Enable Analytics (client-side only)
+config.aether.analytics_enabled.name=Slå på analyse (bare hos klienten)
+
+# en: Transparent Helmets
+config.aether.cutout_helmets.name=Gjennomsiktige hjelmer
+
+# en: Display Inventory Pattern
+config.aether.display_inventory_pattern.name=Vis inventarmønster
+
+# en: Display Performance Indicator
+config.aether.display_performance_indicator.name=Vis ytelsesindikator
+
+# en: Display Aether Skybox
+config.aether.enable_skybox.name=Vis Aether-himmelen
+
+# en: Acknowledge Fingerprint Violation
+config.aether.fingerprint_violation.name=Bekreft brudd på fingeravtrykk
+
+# en: Transparent Helmet Shadows
+config.aether.helmet_shadow.name=Gjennomsiktige hjelmskygger
+
+# en: Necromancer's Tower Dimension ID
+config.aether.necromancer_dimension_id.name=Dimensjons-ID for åndemanerens tårn
+
+# en: Skip Intro
+config.aether.skip_intro.name=Hopp over introen
+
+# en: Recipes (%s/%s)
+container.aether_workbench.recipes=Oppskrifter (%s/%s)
+
+# en: Holystone Furnace
+container.holystone_furnace=Helligsteinsovn
+
+# en: Icestone Cooler
+container.icestone_cooler=Issteinskjøler
+
+# en: Incubator
+container.incubator=Rugemaskin
+
+# en: Labyrinth Chest
+container.labyrinth_chest=Labyrintkiste
+
+# en: Masonry Bench
+container.masonry_bench=Steinhuggerbenk
+
+# en: Skyroot Chest
+container.skyroot_chest=Himmelrotkiste
+
+# en: Large Skyroot Chest
+container.skyroot_double_chest=Stor himmelrotkiste
+
+# en: %1$s bled to death
+death.attack.aether.effect.bleed=%1$s blødde i hjel
+
+# en: Oof owie %1$s's bones
+death.attack.aether.effect.fracture=Au au, stakkars beina til %1$s
+
+# en: %1$s succumbed to fungal rot
+death.attack.aether.effect.fungalRot=%1$s bukket under for soppråte
+
+# en: %1$s became irradiated
+death.attack.aether.effect.irradiation=%1$s ble bestrålt
+
+# en: Wait, did he not explain our little arrangement? Typical...
+edison.greet.expecting2=Vent, forklarte han ikke den lille avtalen vår? Typisk …
+
+# en: Well then... What do I need to explain to you?
+edison.greet.expecting3=Ja vel … Hva må jeg forklare deg?
+
+# en: You need anything before you head off?
+edison.greet.fine2=Trenger du noe før du drar?
+
+# en: That’s right! International entrepreneur, salesman and master of persuasion!
+edison.greet.no_we_talked1=Det stemmer! Internasjonal gründer, selger og mester i overtalelse!
+
+# en: Basically that means I’ve got to look after you.
+edison.greet.no_we_talked3=Det betyr rett og slett at jeg må passe på deg.
+
+# en: Do you have any more questions?
+edison.greet.no_we_talked5=Har du flere spørsmål?
+
+# en: This building.
+edison.greet.option.building=Denne bygningen.
+
+# en: I thought I was done for...
+edison.greet.option.died=Jeg trodde det var ute med meg …
+
+# en: You were expecting me?
+edison.greet.option.expecting=Ventet du på meg?
+
+# en: I'm fine.
+edison.greet.option.fine=Jeg har det fint.
+
+# en: Do you have special stock for this holiday season?
+edison.greet.option.holiday_sale=Har du noe spesielt på lager til høytiden?
+
+# en: I didn't exactly have a map.
+edison.greet.option.map=Jeg hadde ikke akkurat noe kart.
+
+# en: I'll keep that in mind. Goodbye.
+edison.greet.option.mind_goodbye=Det skal jeg huske på. Ha det.
+
+# en: No we talked. You’re... Eddy, right?
+edison.greet.option.no_we_talked=Nei, vi har snakket sammen. Du er … Eddy, ikke sant?
+
+# en: I think I'm okay. Goodbye.
+edison.greet.option.okay_goodbye=Jeg tror det går bra. Ha det.
+
+# en: I'll be okay, you got anything for sale?
+edison.greet.option.okay_sale=Det går bra med meg, har du noe til salgs?
+
+# en: I think I'm ready. Bye, Eddy.
+edison.greet.option.ready_goodbye=Jeg tror jeg er klar. Ha det, Eddy.
+
+# en: You got anything for sale?
+edison.greet.option.sale=Har du noe til salgs?
+
+# en: Thanks, Eddy.
+edison.greet.option.thanks=Takk, Eddy.
+
+# en: Valkyries?
+edison.greet.option.valkyries=Valkyrier?
+
+# en: What is this place?
+edison.greet.option.what=Hva er dette stedet?
+
+# en: What about this building?
+edison.greet.option.what_building=Hva med denne bygningen?
+
+# en: What about this world?
+edison.greet.option.what_world=Hva med denne verdenen?
+
+# en: Who are you?
+edison.greet.option.who=Hvem er du?
+
+# en: This world.
+edison.greet.option.world=Denne verdenen.
+
+# en: "You know who?"
+edison.greet.option.you_know_who="Du-vet-hvem?"
+
+# en: You okay? You were found pretty beat up back there.
+edison.greet.respawn=Går det bra? Du var ganske mørbanket da du ble funnet.
+
+# en: Sure thing, let’s take a look at my stock.
+edison.greet.sale=Klart det, la oss se på varene mine.
+
+# en: Hey there friend, how's it going? You need anything?
+edison.greet.start=Hei der, venn, hvordan går det? Trenger du noe?
+
+# en: You’re late, newby. Been waiting here for a couple hours now.
+edison.greet.start_not_introduced=Du er sen, nykommer. Jeg har ventet her i et par timer nå.
+
+# en: You need anything or are you good to set off?
+edison.greet.thanks2=Trenger du noe, eller er du klar til å dra?
+
+# en: Have anything else you want to know?
+edison.greet.valkyries4=Er det noe annet du vil vite?
+
+# en: "This place?" King of vague questions aren’t you?
+edison.greet.what1="Dette stedet?" Du er visst kongen av vage spørsmål?
+
+# en: I’m Eddy! International entrepreneur, salesman and master of persuasion!
+edison.greet.who1=Jeg er Eddy! Internasjonal gründer, selger og mester i overtalelse!
+
+# en: Basically, that means I’ve got to look after you.
+edison.greet.who3=Det betyr rett og slett at jeg må passe på deg.
+
+# en: Do you have any more questions?
+edison.greet.who5=Har du flere spørsmål?
+
+# en: The Necromancer. You know - Mr. Tall, Dark and Creepy?
+edison.greet.you_know_who1=Åndemaneren. Du vet – herr høy, mørk og nifs?
+
+# en: Eddy
+edison.name=Eddy
+
+# en: Fair prices I assure you, but err... no refunds. Company policy.
+edison.shop.greetings2=Rettferdige priser, det lover jeg, men øh … ingen refusjon. Firmaets regler.
+
+# en: 50%% Off Stock!\nHoliday Special
+edison.shop.holiday_notice=50%% avslag på alt!\nHøytidstilbud
+
+# en: Ambrosium Poisoning
+effect.aether.ambrosium_poisoning=Ambrosiumforgiftning
+
+# en: Bleed
+effect.aether.bleed=Blødning
+
+# en: Cockatrice Venom
+effect.aether.cockatrice_venom=Basiliskhanegift
+
+# en: Fracture
+effect.aether.fracture=Brudd
+
+# en: Freeze
+effect.aether.freeze=Frysing
+
+# en: Fungal Rot
+effect.aether.fungal_rot=Soppråte
+
+# en: Guard Break
+effect.aether.guard_break=Forsvarsbrudd
+
+# en: Irradiation
+effect.aether.irradiation=Bestråling
+
+# en: Saturation Boost
+effect.aether.saturation_boost=Metningsløft
+
+# en: Stun
+effect.aether.stun=Lammelse
+
+# en: Toxin
+effect.aether.toxin=Giftstoff
+
+# en: Webbing
+effect.aether.webbing=Innspinning
+
+# en: Air
+elementalState.air=Luft
+
+# en: Biological
+elementalState.biological=Biologisk
+
+# en: Blight
+elementalState.blight=Pest
+
+# en: Earth
+elementalState.earth=Jord
+
+# en: Fire
+elementalState.fire=Ild
+
+# en: Frost
+elementalState.frost=Frost
+
+# en: Lightning
+elementalState.lightning=Lyn
+
+# en: Water
+elementalState.water=Vann
+
+# en: Aechor Plant
+entity.aether.aechor_plant.name=Aechorplante
+
+# en: Aerbunny
+entity.aether.aerbunny.name=Aerkanin
+
+# en: Aerwhale
+entity.aether.aerwhale.name=Aerhval
+
+# en: Arkenium Golem
+entity.aether.arkenium_golem.name=Arkeniumgolem
+
+# en: Battle Golem
+entity.aether.battle_golem.name=Kampgolem
+
+# en: Battle Sentry
+entity.aether.battle_sentry.name=Kampvokter
+
+# en: Burrukai
+entity.aether.burrukai.name=Burrukai
+
+# en: Carrion Sprout
+entity.aether.carrion_sprout.name=Åtselspire
+
+# en: Chest Mimic
+entity.aether.chest_mimic.name=Kistemimic
+
+# en: Cockatrice
+entity.aether.cockatrice.name=Basiliskhane
+
+# en: Detonation Sentry
+entity.aether.detonation_sentry.name=Sprengvokter
+
+# en: Eddy
+entity.aether.edison.name=Eddy
+
+# en: Ethereal Wisp
+entity.aether.ethereal_wisp.name=Eterisk lyktemann
+
+# en: Fangrin
+entity.aether.fangrin.name=Fangrin
+
+# en: Fleeting Wisp
+entity.aether.fleeting_wisp.name=Flyktig lyktemann
+
+# en: Frostpine Totem
+entity.aether.frostpine_totem.name=Frostfurutotem
+
+# en: Entity Generator
+entity.aether.generator.name=Skapningsgenerator
+
+# en: Glactrix
+entity.aether.glactrix.name=Glactrix
+
+# en: Glitterwing
+entity.aether.glitterwing.name=Glittervinge
+
+# en: Icehog
+entity.aether.icehog.name=Ispinnsvin
+
+# en: Josediya
+entity.aether.josediya.name=Josediya
+
+# en: Kirrid
+entity.aether.kirrid.name=Kirrid
+
+# en: Kraisith
+entity.aether.kraisith.name=Kraisith
+
+# en: Moa
+entity.aether.moa.name=Moa
+
+# en: Mysterious Figure
+entity.aether.mysterious_figure.name=Mystisk skikkelse
+
+# en: Necromancer
+entity.aether.necromancer.name=Åndemaner
+
+# en: Nex Spirit
+entity.aether.nex_spirit.name=Nexånd
+
+# en: Pink Baby Swet
+entity.aether.pink_baby_swet.name=Rosa babyswet
+
+# en: Production Line
+entity.aether.production_line.name=Produksjonslinje
+
+# en: Repair Sentry
+entity.aether.repair_sentry.name=Reparasjonsvokter
+
+# en: Sentry Guardian
+entity.aether.sentry_guardian.name=Voktervokter
+
+# en: Shade of Arkenzus
+entity.aether.shade_of_arkenzus.name=Skyggen av Arkenzus
+
+# en: Sheepuff
+entity.aether.sheepuff.name=Pustesau
+
+# en: Skyroot Lizard
+entity.aether.skyroot_lizard.name=Himmelrotøgle
+
+# en: Slider
+entity.aether.slider.name=Glider
+
+# en: Soaring Wisp
+entity.aether.soaring_wisp=Svevende lyktemann
+
+# en: Swet
+entity.aether.swet.name=Swet
+
+# en: Taegore
+entity.aether.taegore.name=Taegore
+
+# en: Tempest
+entity.aether.tempest.name=Storm
+
+# en: Tivalier
+entity.aether.tivalier.name=Tivalier
+
+# en: Tracking Sentry
+entity.aether.tracking_sentry.name=Sporingsvokter
+
+# en: Varanys
+entity.aether.varanys.name=Varanys
+
+# en: Zephyr
+entity.aether.zephyr.name=Sefyr
+
+# en: Back
+generic.back=Tilbake
+
+# en: Goodbye
+generic.goodbye=Ha det
+
+# en: Okay
+generic.okay=Greit
+
+# en: Baby Moa
+gui.aether.baby_moa=Moaunge
+
+# en: Respawn at Outpost
+gui.aether.campfire.bed=Gjenoppstå ved utposten
+
+# en: Coolant
+gui.aether.coolant=Kjølevæske
+
+# en: Cools Into:
+gui.aether.cools_into=Kjøles til:
+
+# en: Return to Overworld
+gui.aether.hover.campfire=Tilbake til oververdenen
+
+# en: Talk to %s
+gui.aether.hover.npc=Snakk med %s
+
+# en: Enter the Aether
+gui.aether.hover.teleporter=Gå inn i Aether
+
+# en: FAILING!
+gui.aether.incubator.label.fail=SVIKTER!
+
+# en: Heating
+gui.aether.incubator.label.heating=Oppvarming
+
+# en: Incubation
+gui.aether.incubator.label.incubation=Ruging
+
+# en: MAX
+gui.aether.incubator.label.max=MAKS
+
+# en: More Heat!
+gui.aether.incubator.label.more_heat=Mer varme!
+
+# en: Ready!
+gui.aether.incubator.label.ready=Klar!
+
+# en: Incubator Fuel
+gui.aether.incubator_fuel=Brensel til rugemaskinen
+
+# en: Loading...
+gui.aether.loading.indeterminate=Laster …
+
+# en: Loading... %s%%
+gui.aether.loading.progress=Laster … %s%%
+
+# en: Recipes
+gui.aether.masonry.label.recipes=Oppskrifter
+
+# en: Locked
+gui.aether.patreon.rewards.button.locked=Låst
+
+# en: Use
+gui.aether.patreon.rewards.button.use=Bruk
+
+# en: Random Armor
+gui.aether.random_armor=Tilfeldig rustning
+
+# en: Random Charm
+gui.aether.random_charm=Tilfeldig amulett
+
+# en: Random Item
+gui.aether.random_item=Tilfeldig gjenstand
+
+# en: Random Neckwear
+gui.aether.random_neckwear=Tilfeldig halspynt
+
+# en: Random Ring
+gui.aether.random_ring=Tilfeldig ring
+
+# en: Random Sword
+gui.aether.random_sword=Tilfeldig sverd
+
+# en: Random Tool
+gui.aether.random_tool=Tilfeldig verktøy
+
+# en: Respawn in Bed
+gui.aether.respawn.bed=Gjenoppstå i sengen
+
+# en: Artifact
+gui.aether.slot.artifact=Artefakt
+
+# en: Boots
+gui.aether.slot.boots=Støvler
+
+# en: Charm
+gui.aether.slot.charm=Amulett
+
+# en: Chestplate
+gui.aether.slot.chestplate=Brystplate
+
+# en: Companion
+gui.aether.slot.companion=Ledsager
+
+# en: Handwear
+gui.aether.slot.handwear=Hansker
+
+# en: Helmet
+gui.aether.slot.helmet=Hjelm
+
+# en: Leggings
+gui.aether.slot.leggings=Benplater
+
+# en: Neckwear
+gui.aether.slot.neckwear=Halspynt
+
+# en: Not Equippable
+gui.aether.slot.none=Kan ikke tas på
+
+# en: Off-Hand
+gui.aether.slot.offhand=Venstre hånd
+
+# en: Relic
+gui.aether.slot.relic=Relikvie
+
+# en: Ring
+gui.aether.slot.ring=Ring
+
+# en: Shield
+gui.aether.slot.shield=Skjold
+
+# en: Curatives
+gui.guidebook.discovery.curatives=Legemidler
+
+# en: Stats
+gui.guidebook.discovery.stats=Egenskaper
+
+# en: Active Effects
+gui.guidebook.status.effects=Aktive virkninger
+
+# en: FULL
+gui.guidebook.status.full=FULL
+
+# en: RES
+gui.guidebook.status.res=RES
+
+# en: WEAK
+gui.guidebook.status.weak=SVAK
+
+# en: Bring it on!
+indev.button=Kom igjen!
+
+# en: Hello, eager player!
+indev.line1=Hei, ivrige spiller!
+
+# en: World corruption and crashes
+indev.line3=Ødelagte verdener og krasj
+
+# en: Mobs without models or textures
+indev.line4=Skapninger uten modeller eller teksturer
+
+# en: Broken game mechanics
+indev.line5=Spillmekanikk som ikke virker
+
+# en: And most importantly, lots of bugs!
+indev.line6=Og ikke minst: mange feil!
+
+# en: Hold To Skip
+intro.holdToSkip=Hold for å hoppe over
+
+# en: No
+intro.no=Nei
+
+# en: Proudly Presents...
+intro.proudlyPresents=Presenterer med stolthet …
+
+# en: Begin your journey?
+intro.tip4=Vil du begynne reisen?
+
+# en: Yes
+intro.yes=Ja
+
+# en: Aechor Petal
+item.aether.aechor_petal.name=Aechorkronblad
+
+# en: AetherAudio - Aerwhale
+item.aether.aerwhale_music_disc.desc=AetherAudio - Aerwhale
+
+# en: Aerwhale Music Disc
+item.aether.aerwhale_music_disc.name=Aerhval-musikkdisk
+
+# en: Moa Saddle
+item.aether.aether_saddle.name=Moasal
+
+# en: Spawn
+item.aether.aether_spawn_egg.name=Fremkall
+
+# en: Ambrosium Chunk
+item.aether.ambrosium_chunk.name=Ambrosiumklump
+
+# en: Ambrosium Shard
+item.aether.ambrosium_shard.name=Ambrosiumskår
+
+# en: Antidote Vial
+item.aether.antitoxin_vial.name=Motgiftampulle
+
+# en: Antivenom Vial
+item.aether.antivenom_vial.name=Antiveneneampulle
+
+# en: Arkenium Plate
+item.aether.arkenium.name=Arkeniumplate
+
+# en: Arkenium Axe
+item.aether.arkenium_axe.name=Arkeniumøks
+
+# en: Arkenium Boots
+item.aether.arkenium_boots.name=Arkeniumstøvler
+
+# en: Arkenium Chestplate
+item.aether.arkenium_chestplate.name=Arkeniumbrystplate
+
+# en: Long shot
+item.aether.arkenium_crossbow.ability=Langt skudd
+
+# en: Arkenium Crossbow
+item.aether.arkenium_crossbow.name=Arkeniumarmbrøst
+
+# en: Arkenium Door
+item.aether.arkenium_door_item.name=Arkeniumdør
+
+# en: Arkenium Gauntlets
+item.aether.arkenium_gloves.name=Arkeniumhansker
+
+# en: Arkenium Helmet
+item.aether.arkenium_helmet.name=Arkeniumhjelm
+
+# en: Arkenium Leggings
+item.aether.arkenium_leggings.name=Arkeniumbenplater
+
+# en: Arkenium Ore
+item.aether.arkenium_ore_item.name=Arkeniummalm
+
+# en: Arkenium Pickaxe
+item.aether.arkenium_pickaxe.name=Arkeniumhakke
+
+# en: Arkenium Shears
+item.aether.arkenium_shears.name=Arkeniumsaks
+
+# en: Arkenium Shield
+item.aether.arkenium_shield.name=Arkeniumskjold
+
+# en: Arkenium Shovel
+item.aether.arkenium_shovel.name=Arkeniumspade
+
+# en: Arkenium Strip
+item.aether.arkenium_strip.name=Arkeniumstrimmel
+
+# en: Durable but heavy
+item.aether.arkenium_sword.ability.desc=Holdbar, men tung
+
+# en: Arkenium Sword
+item.aether.arkenium_sword.name=Arkeniumsverd
+
+# en: Becomes Stronger with Wear
+item.aether.armor.zanite.ability.desc=Blir sterkere med slitasje
+
+# en: Bandage
+item.aether.bandage.name=Bandasje
+
+# en: Blue Cloud Parachute
+item.aether.blue_cloud_parachute.name=Blå skyfallskjerm
+
+# en: Blueberries
+item.aether.blueberries.name=Blåbær
+
+# en: Blueberry Lollipop
+item.aether.blueberry_lollipop.name=Blåbærkjærlighet på pinne
+
+# en: Crossbow Ammo
+item.aether.bolt.desc=Ammunisjon til armbrøst
+
+# en: Scatterglass Bolt
+item.aether.bolt.name=Spredeglassbolt
+
+# en: Brettl Cane
+item.aether.brettl_cane.name=Brettlrør
+
+# en: Brettl Grass
+item.aether.brettl_grass.name=Brettlgress
+
+# en: Brettl Rope
+item.aether.brettl_rope.name=Brettltau
+
+# en: Burrukai Pelt
+item.aether.burrukai_pelt.name=Burrukaipels
+
+# en: Burrukai Pelt Boots
+item.aether.burrukai_pelt_boots.name=Burrukaipelsstøvler
+
+# en: Burrukai Pelt Jacket
+item.aether.burrukai_pelt_chestplate.name=Burrukaipelsjakke
+
+# en: Burrukai Pelt Gloves
+item.aether.burrukai_pelt_gloves.name=Burrukaipelshansker
+
+# en: Burrukai Pelt Hood
+item.aether.burrukai_pelt_helmet.name=Burrukaipelshette
+
+# en: Burrukai Pelt Leggings
+item.aether.burrukai_pelt_leggings.name=Burrukaipelsbenplater
+
+# en: Burrukai Rib Joint
+item.aether.burrukai_rib_cut.name=Burrukairibbestykke
+
+# en: Burrukai Ribs
+item.aether.burrukai_ribs.name=Burrukairibbe
+
+# en: Candy Cane
+item.aether.candy_cane.name=Sukkerstang
+
+# en: Drops Candy Canes
+item.aether.candy_cane_sword.ability.desc=Slipper sukkerstenger
+
+# en: Candy Corn
+item.aether.candy_corn.name=Godterimais
+
+# en: Armor Charm
+item.aether.charm_arm_01.name=Rustningsamulett
+
+# en: Greater Armor Charm
+item.aether.charm_arm_02.name=Større rustningsamulett
+
+# en: Toughness Charm
+item.aether.charm_arm_tgh_01.name=Seighetsamulett
+
+# en: Greater Toughness Charm
+item.aether.charm_arm_tgh_02.name=Større seighetsamulett
+
+# en: Attack Speed Charm
+item.aether.charm_atk_spd_01.name=Angrepsfartsamulett
+
+# en: Greater Attack Speed Charm
+item.aether.charm_atk_spd_02.name=Større angrepsfartsamulett
+
+# en: Impact Charm
+item.aether.charm_imp_dmg_01.name=Støtamulett
+
+# en: Greater Impact Charm
+item.aether.charm_imp_dmg_02.name=Større støtamulett
+
+# en: Knockback Resist Charm
+item.aether.charm_kbk_res_01.name=Amulett mot tilbakeslag
+
+# en: Greater Knockback Resist Charm
+item.aether.charm_kbk_res_02.name=Større amulett mot tilbakeslag
+
+# en: Luck Charm
+item.aether.charm_lck_01.name=Lykkeamulett
+
+# en: Greater Luck Charm
+item.aether.charm_lck_02.name=Større lykkeamulett
+
+# en: Health Charm
+item.aether.charm_max_hlt_01.name=Helseamulett
+
+# en: Greater Health Charm
+item.aether.charm_max_hlt_02.name=Større helseamulett
+
+# en: Speed Charm
+item.aether.charm_mve_spd_01.name=Fartsamulett
+
+# en: Greater Speed Charm
+item.aether.charm_mve_spd_02.name=Større fartsamulett
+
+# en: Pierce Charm
+item.aether.charm_prc_dmg_01.name=Stikkamulett
+
+# en: Greater Pierce Charm
+item.aether.charm_prc_dmg_02.name=Større stikkamulett
+
+# en: Ambrosium Poison Resist Charm
+item.aether.charm_res_amb_01.name=Amulett mot ambrosiumforgiftning
+
+# en: Greater Ambrosium Poison Resist Charm
+item.aether.charm_res_amb_02.name=Større amulett mot ambrosiumforgiftning
+
+# en: Bleed Resist Charm
+item.aether.charm_res_bld_01.name=Amulett mot blødning
+
+# en: Greater Bleed Resist Charm
+item.aether.charm_res_bld_02.name=Større amulett mot blødning
+
+# en: Fracture Resist Charm
+item.aether.charm_res_fra_01.name=Amulett mot brudd
+
+# en: Greater Fracture Resist Charm
+item.aether.charm_res_fra_02.name=Større amulett mot brudd
+
+# en: Freeze Resist Charm
+item.aether.charm_res_frz_01.name=Amulett mot frysing
+
+# en: Greater Freeze Resist Charm
+item.aether.charm_res_frz_02.name=Større amulett mot frysing
+
+# en: Guard Break Resist Charm
+item.aether.charm_res_grd_brk_01.name=Amulett mot forsvarsbrudd
+
+# en: Greater Guard Break Resist Charm
+item.aether.charm_res_grd_brk_02.name=Større amulett mot forsvarsbrudd
+
+# en: Irradiation Resist Charm
+item.aether.charm_res_irr_01.name=Amulett mot bestråling
+
+# en: Greater Irradiation Resist Charm
+item.aether.charm_res_irr_02.name=Større amulett mot bestråling
+
+# en: Stun Resist Charm
+item.aether.charm_res_stn_01.name=Amulett mot lammelse
+
+# en: Greater Stun Resist Charm
+item.aether.charm_res_stn_02.name=Større amulett mot lammelse
+
+# en: Toxin Resist Charm
+item.aether.charm_res_tox_01.name=Amulett mot giftstoff
+
+# en: Greater Toxin Resist Charm
+item.aether.charm_res_tox_02.name=Større amulett mot giftstoff
+
+# en: Cockatrice Venom Resist Charm
+item.aether.charm_res_ven_01.name=Amulett mot basiliskhanegift
+
+# en: Greater Cockatrice Venom Resist Charm
+item.aether.charm_res_ven_02.name=Større amulett mot basiliskhanegift
+
+# en: Webbing Resist Charm
+item.aether.charm_res_web_01.name=Amulett mot innspinning
+
+# en: Greater Webbing Resist Charm
+item.aether.charm_res_web_02.name=Større amulett mot innspinning
+
+# en: Slash Charm
+item.aether.charm_slsh_dmg_01.name=Huggamulett
+
+# en: Greater Slash Charm
+item.aether.charm_slsh_dmg_02.name=Større huggamulett
+
+# en: Blue Cloud Parachute
+item.aether.cloud_parachute.blue.name=Blå skyfallskjerm
+
+# en: Cold Cloud Parachute
+item.aether.cloud_parachute.cold.name=Kald skyfallskjerm
+
+# en: Purple Cloud Parachute
+item.aether.cloud_parachute.purple.name=Lilla skyfallskjerm
+
+# en: Cloudtwine
+item.aether.cloudtwine.name=Skytråd
+
+# en: Cockatrice Feather
+item.aether.cockatrice_feather.name=Basiliskhanefjær
+
+# en: Cocoatrice
+item.aether.cocoatrice.name=Kakaobasilisk
+
+# en: Cold Cloud Parachute
+item.aether.cold_cloud_parachute.name=Kald skyfallskjerm
+
+# en: Continuum Orb
+item.aether.continuum_orb.name=Kontinuumskule
+
+# en:  Reload Speed
+item.aether.crossbow.desc1= ladefart
+
+# en: Seconds
+item.aether.crossbow.desc2=sekunder
+
+# en: Second
+item.aether.crossbow.desc3=sekund
+
+# en: Ability
+item.aether.crossbow.desc4=Evne
+
+# en: Sneak & Reload
+item.aether.crossbow.use.desc=Snik og lad om
+
+# en: Scatterglass Shard
+item.aether.crude_scatterglass_shard.name=Spredeglasskår
+
+# en: Cures effect
+item.aether.curative.desc1=Kurerer virkningen
+
+# en: Reduces buildup
+item.aether.curative.desc2=Mindre oppbygging
+
+# en: Reduces healing time
+item.aether.curative.fracture.desc1=Kortere helbredelsestid
+
+# en: Dart Shooter Ammo
+item.aether.dart.desc=Ammunisjon til pilkaster
+
+# en: Enchanted Dart
+item.aether.dart.enchanted.name=Fortryllet pil
+
+# en: Golden Dart
+item.aether.dart.golden.name=Gullpil
+
+# en: Poison Dart
+item.aether.dart.poison.name=Giftpil
+
+# en: Enchanted Dart Shooter
+item.aether.dart_shooter.enchanted.name=Fortryllet pilkaster
+
+# en: Golden Dart Shooter
+item.aether.dart_shooter.golden.name=Gullpilkaster
+
+# en: Poison Dart Shooter
+item.aether.dart_shooter.poison.name=Giftpilkaster
+
+# en: Eggnog
+item.aether.eggnog.name=Eggedosis
+
+# en: Enchanted Blueberry
+item.aether.enchanted_blueberry.name=Fortryllet blåbær
+
+# en: Enchanted Wyndberry
+item.aether.enchanted_wyndberry.name=Fortryllet vindbær
+
+# en: Ignites Mobs
+item.aether.flaming_sword.ability.desc=Setter fyr på skapninger
+
+# en: Fried Moa Egg
+item.aether.fried_moa_egg.name=Stekt moaegg
+
+# en: Gingerbread Man
+item.aether.ginger_bread_man.name=Pepperkakemann
+
+# en: Golden Amber
+item.aether.golden_amber.name=Gyllent rav
+
+# en: Gravitite Axe
+item.aether.gravitite_axe.name=Gravitittøks
+
+# en: Gravitite Boots
+item.aether.gravitite_boots.name=Gravitittstøvler
+
+# en: Gravitite Chestplate
+item.aether.gravitite_chestplate.name=Gravitittbrystplate
+
+# en: Straight shot
+item.aether.gravitite_crossbow.ability=Rett skudd
+
+# en: Gravitite Crossbow
+item.aether.gravitite_crossbow.name=Gravitittarmbrøst
+
+# en: Gravitite Gauntlets
+item.aether.gravitite_gloves.name=Gravititthansker
+
+# en: Gravitite Helmet
+item.aether.gravitite_helmet.name=Gravititthjelm
+
+# en: Gravitite Leggings
+item.aether.gravitite_leggings.name=Gravitittbenplater
+
+# en: Gravitite Ore
+item.aether.gravitite_ore_item.name=Gravitittmalm
+
+# en: Gravitite Pickaxe
+item.aether.gravitite_pickaxe.name=Gravititthakke
+
+# en: Gravitite Plate
+item.aether.gravitite_plate.name=Gravitittplate
+
+# en: Gravitite Shield
+item.aether.gravitite_shield.name=Gravitittskjold
+
+# en: Gravitite Shovel
+item.aether.gravitite_shovel.name=Gravitittspade
+
+# en: Shifts gravity
+item.aether.gravitite_sword.ability.desc=Endrer tyngdekraften
+
+# en: Gravitite Sword
+item.aether.gravitite_sword.name=Gravitittsverd
+
+# en: Sneak & Attack
+item.aether.gravitite_sword.use.desc=Snik og angrip
+
+# en: Healing Stone
+item.aether.healing_stone.name=Helbredende stein
+
+# en: Depleted Healing Stone
+item.aether.healing_stone_depleted.name=Tømt helbredende stein
+
+# en: Obliterates Undead
+item.aether.holy_sword.ability.desc=Utsletter vandøde
+
+# en: Holystone Axe
+item.aether.holystone_axe.name=Helligsteinsøks
+
+# en: Spread shot
+item.aether.holystone_crossbow.ability=Spredt skudd
+
+# en: Holystone Crossbow
+item.aether.holystone_crossbow.name=Helligsteinsarmbrøst
+
+# en: Holystone Pickaxe
+item.aether.holystone_pickaxe.name=Helligsteinshakke
+
+# en: Holystone Shield
+item.aether.holystone_shield.name=Helligsteinsskjold
+
+# en: Holystone Shovel
+item.aether.holystone_shovel.name=Helligsteinsspade
+
+# en: Drops Ambrosium
+item.aether.holystone_sword.ability.desc=Slipper ambrosium
+
+# en: Holystone Sword
+item.aether.holystone_sword.name=Helligsteinssverd
+
+# en: Icestone
+item.aether.icestone.name=Isstein
+
+# en: Icestone Poprocks
+item.aether.icestone_poprocks.name=Issteinsknitregodteri
+
+# en: Irradiated Armor
+item.aether.irradiated_armor.name=Bestrålt rustning
+
+# en: Irradiated Charm
+item.aether.irradiated_charm.name=Bestrålt amulett
+
+# en: Irradiated Chunk
+item.aether.irradiated_chunk.name=Bestrålt klump
+
+# en: Irradiated Dust
+item.aether.irradiated_dust.name=Bestrålt støv
+
+# en: Irradiated Neckwear
+item.aether.irradiated_neckwear.name=Bestrålt halspynt
+
+# en: Irradiated Ring
+item.aether.irradiated_ring.name=Bestrålt ring
+
+# en: Irradiated Sword
+item.aether.irradiated_sword.name=Bestrålt sverd
+
+# en: Irradiated Tool
+item.aether.irradiated_tool.name=Bestrålt verktøy
+
+# en: Jelly Plumproot
+item.aether.jelly_plumproot.name=Plommerotgelé
+
+# en: Kirrid Cutlet
+item.aether.kirrid_cutlet.name=Kirridkotelett
+
+# en: Kirrid Loin
+item.aether.kirrid_loin.name=Kirridlend
+
+# en: Moorziey - Demise
+item.aether.labyrinth_music_disc.desc=Moorziey - Demise
+
+# en: Labyrinth Music Disc
+item.aether.labyrinth_music_disc.name=Labyrintmusikkdisk
+
+# en: Smites With Lightning
+item.aether.lightning_sword.ability.desc=Slår med lyn
+
+# en: Moa Egg
+item.aether.moa_egg_item.name=Moaegg
+
+# en: Moa Feather
+item.aether.moa_feather.name=Moafjær
+
+# en: Moa Feed
+item.aether.moa_feed.name=Moafôr
+
+# en: Blueberry Moa Feed
+item.aether.moa_feed_blueberries.name=Moafôr med blåbær
+
+# en: Enchanted Moa Feed
+item.aether.moa_feed_enchanted_blueberries.name=Fortryllet moafôr
+
+# en: Emile van Krieken - Approaches
+item.aether.moa_music_disc.desc=Emile van Krieken - Approaches
+
+# en: Moa Music Disc
+item.aether.moa_music_disc.name=Moamusikkdisk
+
+# en: Orange
+item.aether.orange.name=Appelsin
+
+# en: Orange Lollipop
+item.aether.orange_lollipop.name=Appelsinkjærlighet på pinne
+
+# en: Plumproot Mash
+item.aether.plumproot_mash.name=Plommerotmos
+
+# en: Plumproot Pie
+item.aether.plumproot_pie.name=Plommerotpai
+
+# en: Empty
+item.aether.present.tooltip.empty=Tom
+
+# en: Contains an item inside!
+item.aether.present.tooltip.hasitem=Det er noe inni!
+
+# en: Purple Cloud Parachute
+item.aether.purple_cloud_parachute.name=Lilla skyfallskjerm
+
+# en: Rainbow Moa Egg
+item.aether.rainbow_moa_egg.name=Regnbuemoaegg
+
+# en: Taegore Leg
+item.aether.raw_taegore_meat.name=Taegorelår
+
+# en: Emile van Krieken - ???
+item.aether.recording_892.desc=Emile van Krieken - ???
+
+# en: Recording #892
+item.aether.recording_892.name=Opptak nr. 892
+
+# en: Scatterglass Vial
+item.aether.scatterglass_vial.name=Spredeglassampulle
+
+# en: Secret Skyroot Door
+item.aether.secret_skyroot_door_item.name=Hemmelig himmelrotdør
+
+# en: §dOutputs: §rRandom Items
+item.aether.sentry_vaultbox.ability.desc1=§dGir: §rTilfeldige gjenstander
+
+# en: §3Throw: §rRight-Click
+item.aether.sentry_vaultbox.ability.desc2=§3Kast: §rHøyreklikk
+
+# en: Shard of Life
+item.aether.shard_of_life.name=Livets skår
+
+# en: Skyroot Axe
+item.aether.skyroot_axe.name=Himmelrotøks
+
+# en: Skyroot Bed
+item.aether.skyroot_bed_item.name=Himmelrotseng
+
+# en: Skyroot Bucket
+item.aether.skyroot_bucket.name=Himmelrotbøtte
+
+# en: Double shot
+item.aether.skyroot_crossbow.ability=Dobbelt skudd
+
+# en: Skyroot Crossbow
+item.aether.skyroot_crossbow.name=Himmelrotarmbrøst
+
+# en: Skyroot Door
+item.aether.skyroot_door_item.name=Himmelrotdør
+
+# en: Skyroot Lizard on a Stick
+item.aether.skyroot_lizard_stick.name=Himmelrotøgle på pinne
+
+# en: Roasted Skyroot Lizard on a Stick
+item.aether.skyroot_lizard_stick_roasted.name=Stekt himmelrotøgle på pinne
+
+# en: Skyroot Milk Bucket
+item.aether.skyroot_milk_bucket.name=Himmelrotbøtte med melk
+
+# en: Skyroot Pickaxe
+item.aether.skyroot_pickaxe.name=Himmelrothakke
+
+# en: Skyroot Pinecone
+item.aether.skyroot_pinecone.name=Himmelrotkongle
+
+# en: Skyroot Poison Bucket
+item.aether.skyroot_poison_bucket.name=Himmelrotbøtte med gift
+
+# en: Skyroot Shield
+item.aether.skyroot_shield.name=Himmelrotskjold
+
+# en: Skyroot Shovel
+item.aether.skyroot_shovel.name=Himmelrotspade
+
+# en: Skyroot Sign
+item.aether.skyroot_sign.name=Himmelrotskilt
+
+# en: Skyroot Stick
+item.aether.skyroot_stick.name=Himmelrotpinne
+
+# en: Doubles drops
+item.aether.skyroot_sword.ability.desc=Dobler utbyttet
+
+# en: Skyroot Sword
+item.aether.skyroot_sword.name=Himmelrotsverd
+
+# en: Skyroot Water Bucket
+item.aether.skyroot_water_bucket.name=Himmelrotbøtte med vann
+
+# en: Splint
+item.aether.splint.name=Spjelk
+
+# en: Stomper Pop
+item.aether.stomper_pop.name=Trampesmell
+
+# en: Blue Swet Gel
+item.aether.swet_gel.blue.name=Blå swetgel
+
+# en: Green Swet Gel
+item.aether.swet_gel.green.name=Grønn swetgel
+
+# en: Purple Swet Gel
+item.aether.swet_gel.purple.name=Lilla swetgel
+
+# en: Blue Swet Jelly
+item.aether.swet_jelly.blue.name=Blå swetgelé
+
+# en: Green Swet Jelly
+item.aether.swet_jelly.green.name=Grønn swetgelé
+
+# en: Purple Swet Jelly
+item.aether.swet_jelly.purple.name=Lilla swetgelé
+
+# en: Swet Sugar
+item.aether.swet_sugar.name=Swetsukker
+
+# en: Taegore Hide
+item.aether.taegore_hide.name=Taegoreskinn
+
+# en: Taegore Hide Boots
+item.aether.taegore_hide_boots.name=Taegoreskinnstøvler
+
+# en: Taegore Hide Jacket
+item.aether.taegore_hide_chestplate.name=Taegoreskinnjakke
+
+# en: Taegore Hide Gloves
+item.aether.taegore_hide_gloves.name=Taegoreskinnhansker
+
+# en: Taegore Hide Hood
+item.aether.taegore_hide_helmet.name=Taegoreskinnhette
+
+# en: Taegore Hide Leggings
+item.aether.taegore_hide_leggings.name=Taegoreskinnbenplater
+
+# en: Roast Taegore
+item.aether.taegore_steak.name=Taegorestek
+
+# en: When Used:
+item.aether.tea.applied.desc=Når den brukes:
+
+# en: Durable but heavy
+item.aether.tool.arkenium.ability.desc=Holdbar, men tung
+
+# en: Shifts block gravity
+item.aether.tool.gravitite.ability.desc=Endrer tyngdekraften for blokker
+
+# en: Sneak & Use
+item.aether.tool.gravitite.use.desc=Snik og bruk
+
+# en: Drops Ambrosium
+item.aether.tool.holystone.ability.desc=Slipper ambrosium
+
+# en: Doubles block drops
+item.aether.tool.skyroot.ability.desc=Dobler utbyttet av blokker
+
+# en: Extended Reach
+item.aether.tool.valkyrie.ability.desc=Lengre rekkevidde
+
+# en: Faster with more use
+item.aether.tool.zanite.ability.desc=Raskere jo mer den brukes
+
+# en: Ability
+item.aether.tooltip.ability=Evne
+
+# en: Cures
+item.aether.tooltip.cures=Kurerer
+
+# en: Heals
+item.aether.tooltip.heals=Helbreder
+
+# en: When on hands:
+item.aether.tooltip.modifiers.gloves=På hendene:
+
+# en: Use
+item.aether.tooltip.use=Bruk
+
+# en: Extended Reach
+item.aether.valkyrie_lance.ability.desc=Lengre rekkevidde
+
+# en: Emile van Krieken - Ascending Dawn
+item.aether.valkyrie_music_disc.desc=Emile van Krieken - Ascending Dawn
+
+# en: Valkyrie Music Disc
+item.aether.valkyrie_music_disc.name=Valkyriemusikkdisk
+
+# en: Double Saturation
+item.aether.valkyrie_tea.desc=Dobbel metning
+
+# en: Valkyrie Tea
+item.aether.valkyrie_tea.name=Valkyriete
+
+# en: Valkyrie Wings
+item.aether.valkyrie_wings.name=Valkyrievinger
+
+# en: Leeches Life
+item.aether.vampire_blade.ability.desc=Suger liv
+
+# en: Water Vial
+item.aether.water_vial.name=Vannampulle
+
+# en: Winter Hat
+item.aether.winter_hat.name=Vinterhatt
+
+# en: Wrapped Chocolates
+item.aether.wrapped_chocolates.name=Innpakket sjokolade
+
+# en: Black Bow
+item.aether.wrapping_paper.bow.black.name=Svart sløyfe
+
+# en: Blue Bow
+item.aether.wrapping_paper.bow.blue.name=Blå sløyfe
+
+# en: Brown Bow
+item.aether.wrapping_paper.bow.brown.name=Brun sløyfe
+
+# en: Cyan Bow
+item.aether.wrapping_paper.bow.cyan.name=Turkis sløyfe
+
+# en: Green Bow
+item.aether.wrapping_paper.bow.green.name=Grønn sløyfe
+
+# en: Light Blue Bow
+item.aether.wrapping_paper.bow.light_blue.name=Lyseblå sløyfe
+
+# en: Lime Bow
+item.aether.wrapping_paper.bow.lime.name=Limegrønn sløyfe
+
+# en: Magenta Bow
+item.aether.wrapping_paper.bow.magenta.name=Lyselilla sløyfe
+
+# en: Orange Bow
+item.aether.wrapping_paper.bow.orange.name=Oransje sløyfe
+
+# en: Pink Bow
+item.aether.wrapping_paper.bow.pink.name=Rosa sløyfe
+
+# en: Purple Bow
+item.aether.wrapping_paper.bow.purple.name=Lilla sløyfe
+
+# en: Red Bow
+item.aether.wrapping_paper.bow.red.name=Rød sløyfe
+
+# en: White Bow
+item.aether.wrapping_paper.bow.white.name=Hvit sløyfe
+
+# en: Yellow Bow
+item.aether.wrapping_paper.bow.yellow.name=Gul sløyfe
+
+# en: Black Box
+item.aether.wrapping_paper.box.black.name=Svart eske
+
+# en: Blue Box
+item.aether.wrapping_paper.box.blue.name=Blå eske
+
+# en: Brown Box
+item.aether.wrapping_paper.box.brown.name=Brun eske
+
+# en: Cyan Box
+item.aether.wrapping_paper.box.cyan.name=Turkis eske
+
+# en: Green Box
+item.aether.wrapping_paper.box.green.name=Grønn eske
+
+# en: Light Blue Box
+item.aether.wrapping_paper.box.light_blue.name=Lyseblå eske
+
+# en: Lime Box
+item.aether.wrapping_paper.box.lime.name=Limegrønn eske
+
+# en: Magenta Box
+item.aether.wrapping_paper.box.magenta.name=Lyselilla eske
+
+# en: Orange Box
+item.aether.wrapping_paper.box.orange.name=Oransje eske
+
+# en: Pink Box
+item.aether.wrapping_paper.box.pink.name=Rosa eske
+
+# en: Purple Box
+item.aether.wrapping_paper.box.purple.name=Lilla eske
+
+# en: Red Box
+item.aether.wrapping_paper.box.red.name=Rød eske
+
+# en: White Box
+item.aether.wrapping_paper.box.white.name=Hvit eske
+
+# en: Yellow Box
+item.aether.wrapping_paper.box.yellow.name=Gul eske
+
+# en: Wrapping Paper
+item.aether.wrapping_paper.name=Gavepapir
+
+# en: Craft with items!
+item.aether.wrapping_paper.tooltip.craft=Slå sammen med gjenstander!
+
+# en: Wyndberry
+item.aether.wyndberry.name=Vindbær
+
+# en: Yule Log
+item.aether.yule_log.name=Julekubbe
+
+# en: Zanite Axe
+item.aether.zanite_axe.name=Zanittøks
+
+# en: Zanite Boots
+item.aether.zanite_boots.name=Zanittstøvler
+
+# en: Zanite Chestplate
+item.aether.zanite_chestplate.name=Zanittbrystplate
+
+# en: Stronger with more use
+item.aether.zanite_crossbow.ability=Sterkere jo mer den brukes
+
+# en: Zanite Crossbow
+item.aether.zanite_crossbow.name=Zanittarmbrøst
+
+# en: Zanite Gemstone
+item.aether.zanite_gemstone.name=Zanittedelstein
+
+# en: Zanite Arm Guards
+item.aether.zanite_gloves.name=Zanittarmskinner
+
+# en: Zanite Helmet
+item.aether.zanite_helmet.name=Zanitthjelm
+
+# en: Zanite Leggings
+item.aether.zanite_leggings.name=Zanittbenplater
+
+# en: Zanite Pickaxe
+item.aether.zanite_pickaxe.name=Zanitthakke
+
+# en: Zanite Shield
+item.aether.zanite_shield.name=Zanittskjold
+
+# en: Zanite Shovel
+item.aether.zanite_shovel.name=Zanittspade
+
+# en: Stronger with more use
+item.aether.zanite_sword.ability.desc=Sterkere jo mer den brukes
+
+# en: Zanite Sword
+item.aether.zanite_sword.name=Zanittsverd
+
+# en: §7§oCommon
+item.rarity.common.name=§7§oVanlig
+
+# en: §5§oEpic
+item.rarity.epic.name=§5§oEpisk
+
+# en: §o§aG§bo§6d§dl§ey
+item.rarity.godly.name=§o§aG§bo§6d§dt§et
+
+# en: §6§oMythic
+item.rarity.mythic.name=§6§oMytisk
+
+# en: §7§oBasic
+item.rarity.none.name=§7§oEnkel
+
+# en: §b§oRare
+item.rarity.rare.name=§b§oSjelden
+
+# en: Aether II Armor
+itemGroup.aether.armor=Aether II: Rustning
+
+# en: Aether II Artifacts
+itemGroup.aether.artifacts=Aether II: Artefakter
+
+# en: Aether II Blocks
+itemGroup.aether.blocks=Aether II: Blokker
+
+# en: Aether II Charms
+itemGroup.aether.charms=Aether II: Amuletter
+
+# en: Aether II Companions
+itemGroup.aether.companions=Aether II: Følgesvenner
+
+# en: Aether II Construction Blocks
+itemGroup.aether.construction=Aether II: Byggeblokker
+
+# en: Aether II Consumables
+itemGroup.aether.consumables=Aether II: Forbruksvarer
+
+# en: Aether II Dungeon Blocks
+itemGroup.aether.dungeon_blocks=Aether II: Fangehullsblokker
+
+# en: Aether II Food
+itemGroup.aether.food=Aether II: Mat
+
+# en: Aether II Materials
+itemGroup.aether.materials=Aether II: Materialer
+
+# en: Aether II Miscellaneous
+itemGroup.aether.miscellaneous=Aether II: Diverse
+
+# en: Aether II Natural Blocks
+itemGroup.aether.natural_blocks=Aether II: Naturblokker
+
+# en: Aether II Neckwear
+itemGroup.aether.neckwear=Aether II: Halspynt
+
+# en: Aether II Relics
+itemGroup.aether.relics=Aether II: Relikvier
+
+# en: Aether II Rings
+itemGroup.aether.rings=Aether II: Ringer
+
+# en: Aether II Theran Blocks
+itemGroup.aether.thera=Aether II: Thera-blokker
+
+# en: Aether II Tools
+itemGroup.aether.tools=Aether II: Verktøy
+
+# en: Aether II Utility Blocks
+itemGroup.aether.utility_blocks=Aether II: Nytteblokker
+
+# en: Aether II Decorative Blocks
+itemGroup.aether.visual_variants=Aether II: Pynteblokker
+
+# en: Aether II Weapons
+itemGroup.aether.weapons=Aether II: Våpen
+
+# en: You fly on him?
+josediya.greet.option.fly=Flyr du på ham?
+
+# en: Are you not friends with "Baldy"?
+josediya.greet.option.friends=Er du ikke venner med "Skallen"?
+
+# en: How do you know where my home is?
+josediya.greet.option.home=Hvordan vet du hvor hjemmet mitt er?
+
+# en: Can I get a Moa?
+josediya.greet.option.moa=Kan jeg få en moa?
+
+# en: Is he paying you to help me?
+josediya.greet.option.paying=Betaler han deg for å hjelpe meg?
+
+# en: What services do you provide?
+josediya.greet.option.services=Hvilke tjenester tilbyr du?
+
+# en: Can you take me there?
+josediya.greet.option.take_me=Kan du ta meg med dit?
+
+# en: Travel
+josediya.greet.option.travel=Reise
+
+# en: Travel Back To Last Outpost
+josediya.greet.option.travel_from=Reis tilbake til siste utpost
+
+# en: Travel To Bed
+josediya.greet.option.travel_to=Reis til sengen
+
+# en: Why can't I just walk home?
+josediya.greet.option.walk_home=Hvorfor kan jeg ikke bare gå hjem?
+
+# en: What are you?
+josediya.greet.option.what=Hva er du?
+
+# en: Where do you come from?
+josediya.greet.option.where=Hvor kommer du fra?
+
+# en: I don't have any Gilt. What now?
+josediya.greet.option.white_gold=Jeg har ingen gylden. Hva nå?
+
+# en: Who are you?
+josediya.greet.option.who=Hvem er du?
+
+# en: What is that winged beast?
+josediya.greet.option.winged_beast=Hva er det bevingede beistet?
+
+# en: Is there anything else you need?
+josediya.greet.start=Er det noe annet du trenger?
+
+# en: Okay. Where to?
+josediya.greet.travel=Greit. Hvor skal vi?
+
+# en: Josediya
+josediya.name=Josediya
+
+# en: Eyes: %s
+moa.eyes=Øyne: %s
+
+# en: Alto
+moa.eyes.alto=Alto
+
+# en: Gossip
+moa.eyes.gossip=Gossip
+
+# en: Ice
+moa.eyes.ice=Is
+
+# en: Illusion
+moa.eyes.illusion=Illusjon
+
+# en: Mint
+moa.eyes.mint=Mintgrønn
+
+# en: Perano
+moa.eyes.perano=Perano
+
+# en: Perfume
+moa.eyes.perfume=Parfyme
+
+# en: Portage
+moa.eyes.portage=Portage
+
+# en: Straw
+moa.eyes.straw=Halm
+
+# en: Wewak
+moa.eyes.wewak=Wewak
+
+# en: Winter Hazel
+moa.eyes.winter_hazel=Vinterhassel
+
+# en: Feather Shape: %s
+moa.feather_type=Fjærform: %s
+
+# en: Feathers: %s
+moa.feathers=Fjær: %s
+
+# en: Black
+moa.feathers.black=Svart
+
+# en: Blue
+moa.feathers.blue=Blå
+
+# en: Bossanova
+moa.feathers.bossanova=Bossanova
+
+# en: Cloud Burst
+moa.feathers.cloud_burst=Skybrudd
+
+# en: Deep Red
+moa.feathers.deep_red=Dyprød
+
+# en: Everglade
+moa.feathers.everglade=Everglade
+
+# en: Green
+moa.feathers.green=Grønn
+
+# en: Grey
+moa.feathers.grey=Grå
+
+# en: Iroko
+moa.feathers.iroko=Iroko
+
+# en: Lime Green
+moa.feathers.lime_green=Limegrønn
+
+# en: Lisbon Brown
+moa.feathers.lisbon_brown=Lisboabrun
+
+# en: Livid Brown
+moa.feathers.livid_brown=Blybrun
+
+# en: Mallard
+moa.feathers.mallard=Stokkand
+
+# en: Orange
+moa.feathers.orange=Appelsin
+
+# en: Pink
+moa.feathers.pink=Rosa
+
+# en: Plantation
+moa.feathers.plantation=Plantasje
+
+# en: Port Gore
+moa.feathers.port_gore=Port Gore
+
+# en: Purple
+moa.feathers.purple=Lilla
+
+# en: Puse
+moa.feathers.puse=Puse
+
+# en: Red
+moa.feathers.red=Rød
+
+# en: Sky Blue
+moa.feathers.sky_blue=Himmelblå
+
+# en: White
+moa.feathers.white=Hvit
+
+# en: Yellow
+moa.feathers.yellow=Gul
+
+# en: Keratin: %s
+moa.keratin=Keratin: %s
+
+# en: Deep Sky
+moa.keratin.deep_sky=Dyp himmel
+
+# en: Midnight Sky
+moa.keratin.midnight_sky=Midnattshimmel
+
+# en: Royal
+moa.keratin.royal=Kongelig
+
+# en: Sand
+moa.keratin.sand=Sand
+
+# en: Sky Blue
+moa.keratin.sky_blue=Himmelblå
+
+# en: Swamp
+moa.keratin.swamp=Sump
+
+# en: Tempest
+moa.keratin.tempest=Storm
+
+# en: Curved
+moa.marks.curved=Buet
+
+# en: Flat
+moa.marks.flat=Flat
+
+# en: Pointed
+moa.marks.pointed=Spiss
+
+# en: Wing Strength: %s
+moa.wing_strength=Vingestyrke: %s
+
+# en: Excellent
+moa.wing_strength.excellent=Utmerket
+
+# en: Normal
+moa.wing_strength.normal=Normal
+
+# en: Strong
+moa.wing_strength.strong=Sterk
+
+# en: Weak
+moa.wing_strength.weak=Svak
+
+# en: Can I take a look at your wares?
+mysterious_figure.greet.option.sale=Kan jeg få se på varene dine?
+
+# en: Who are you?
+mysterious_figure.greet.option.who_are_you=Hvem er du?
+
+# en: Why are you holding a plumproot over your shoulder?
+mysterious_figure.greet.option.why_plumproots=Hvorfor har du en plommerot over skulderen?
+
+# en: Good, good! Plumproots you shall give, candies I shall weave.
+mysterious_figure.greet.sale=Bra, bra! Plommerøtter skal du gi, godteri skal jeg spinne.
+
+# en: Try using this as walking cane. Go on, I dare you.
+mysterious_figure.shop.candy_cane=Prøv å bruke denne som spaserstokk. Kom igjen, hvis du tør.
+
+# en: No Cockatrices were harmed in the making of this product.
+mysterious_figure.shop.cocoatrice=Ingen basiliskhaner ble skadet da dette produktet ble laget.
+
+# en: Not actually made with Icestone.
+mysterious_figure.shop.icestone_poprocks=Ikke laget av isstein på ordentlig.
+
+# en: Tastes like oranges! P.S: This candy contains zero traces of oranges.
+mysterious_figure.shop.orange_lollipop=Smaker av appelsin! PS: Dette godteriet inneholder ikke spor av appelsin.
+
+# en: Necromancer
+necromancer.name=Åndemaner
+
+# en: We're in the company of strangers here, aren't we?
+necromancer.them.start4=Vi er blant fremmede her, ikke sant?
+
+# en: Safe travels, a new world awaits you.
+necromancer.them.start5=God tur, en ny verden venter på deg.
+
+# en: Thank you. Goodbye.
+necromancer.us.leadtheway=Takk. Ha det.
+
+# en: Gotcha!
+notice.gotcha=Skjønner!
+
+# en: Woah! Hold up
+notice.holdUp=Oi! Vent litt
+
+# en: Aercloud recoils
+subtitles.aether.block.aercloud.bounce=Aersky fjærer
+
+# en: Rain pours
+subtitles.aether.environment.rain.heavy=Regnet høljer
+
+# en: Rain drizzles
+subtitles.aether.environment.rain.light=Regnet duskregner
+
+# en: Wind blows
+subtitles.aether.environment.snow.wind=Vinden blåser
+
+# en: Aerbunny squeaks
+subtitles.aether.mob.aerbunny.ambient=Aerkanin piper
+
+# en: Aerbunny dies
+subtitles.aether.mob.aerbunny.death=Aerkanin dør
+
+# en: Aerbunny hurts
+subtitles.aether.mob.aerbunny.hurt=Aerkanin skades
+
+# en: Aerbunny lifted
+subtitles.aether.mob.aerbunny.lift=Aerkanin løftes
+
+# en: Aerwhale whistles
+subtitles.aether.mob.aerwhale.ambient=Aerhval plystrer
+
+# en: Aerwhale dies
+subtitles.aether.mob.aerwhale.death=Aerhval dør
+
+# en: Battle Sentry pounces
+subtitles.aether.mob.battle_sentry.pounce=Kampvokter kaster seg fram
+
+# en: Burrukai huffs
+subtitles.aether.mob.burrukai.ambient=Burrukai puster tungt
+
+# en: Burrukai attacks
+subtitles.aether.mob.burrukai.attack=Burrukai angriper
+
+# en: Burrukai dies
+subtitles.aether.mob.burrukai.death=Burrukai dør
+
+# en: Burrukai hurts
+subtitles.aether.mob.burrukai.hurt=Burrukai skades
+
+# en: Chest Mimic awakens
+subtitles.aether.mob.chest_mimic.awake=Kistemimic våkner
+
+# en: Cockatrice hisses
+subtitles.aether.mob.cockatrice.ambient=Basiliskhane hveser
+
+# en: Cockatrice dies
+subtitles.aether.mob.cockatrice.death=Basiliskhane dør
+
+# en: Cockatrice hurts
+subtitles.aether.mob.cockatrice.hurt=Basiliskhane skades
+
+# en: Wings flap
+subtitles.aether.mob.generic.wings.flap=Vinger flakser
+
+# en: Kirrid baahs
+subtitles.aether.mob.kirrid.ambient=Kirrid breker
+
+# en: Kirrid dies
+subtitles.aether.mob.kirrid.death=Kirrid dør
+
+# en: Kirrid hurts
+subtitles.aether.mob.kirrid.hurt=Kirrid skades
+
+# en: Moa calls
+subtitles.aether.mob.moa.ambient=Moa roper
+
+# en: Moa hurts
+subtitles.aether.mob.moa.hurt=Moa skades
+
+# en: Sentry growls
+subtitles.aether.mob.sentry.ambient=Vokter knurrer
+
+# en: Sentry dies
+subtitles.aether.mob.sentry.death=Vokter dør
+
+# en: Sentry hurts
+subtitles.aether.mob.sentry.hurt=Vokter skades
+
+# en: Slider awakens
+subtitles.aether.mob.slider.awake=Glider våkner
+
+# en: Slider collides
+subtitles.aether.mob.slider.collide=Glider krasjer
+
+# en: Slider cracks
+subtitles.aether.mob.slider.die=Glider sprekker
+
+# en: Slider moves
+subtitles.aether.mob.slider.move=Glider beveger seg
+
+# en: Slider signals
+subtitles.aether.mob.slider.signal=Glider gir signal
+
+# en: Taegore snorts
+subtitles.aether.mob.taegore.ambient=Taegore fnyser
+
+# en: Taegore attacks
+subtitles.aether.mob.taegore.attack=Taegore angriper
+
+# en: Taegore dies
+subtitles.aether.mob.taegore.death=Taegore dør
+
+# en: Taegore hurts
+subtitles.aether.mob.taegore.hurt=Taegore skades
+
+# en: Tempest drones
+subtitles.aether.mob.tempest.ambient=Storm durer
+
+# en: Tempest charges
+subtitles.aether.mob.tempest.angry=Storm lader opp
+
+# en: Tempest dies
+subtitles.aether.mob.tempest.death=Storm dør
+
+# en: Tempest fires shock
+subtitles.aether.mob.tempest.electric_shock=Storm skyter støt
+
+# en: Tempest hurts
+subtitles.aether.mob.tempest.hurt=Storm skades
+
+# en: Tracking Sentry alert
+subtitles.aether.mob.tracking_sentry.alarm=Sporingsvokter slår alarm
+
+# en: Zephyr wooshes
+subtitles.aether.mob.zephyr.ambient=Sefyr suser
+
+# en: Zephyr puffs
+subtitles.aether.mob.zephyr.puff=Sefyr puster
+
+# en: Portal hums
+subtitles.aether.portal.glowstone.hum=Portal summer
+
+# en: Portal teleports
+subtitles.aether.portal.glowstone.travel=Portal teleporterer
+
+# en: Portal activates
+subtitles.aether.portal.glowstone.trigger=Portal aktiveres
+
+# en: Totem drones
+subtitles.aether.portal.labyrinth_totem.drone=Totem durer
+
+# en: Totem wooshes
+subtitles.aether.portal.labyrinth_totem.woosh=Totem suser
+
+# en: Dart Shooter fired
+subtitles.aether.random.dart_shooter.fire=Pilkaster skyter
+
+# en: Explosive detonated
+subtitles.aether.random.detonate=Sprengladning går av
+
+# en: Explosive detonating
+subtitles.aether.random.detonating=Sprengladning tennes
+
+# en: Container smashed
+subtitles.aether.random.dungeon.container.smash=Beholder knuses
+
+# en: Present rips
+subtitles.aether.random.present_unwrap=Gave rives opp
+
+# en: Stone thud
+subtitles.aether.random.stone.thud=Stein dunker
+
+# en: Backpack
+tab.backpack.name=Ryggsekk
+
+# en: Report Bugs
+tab.bug_report=Meld feil
+
+# en: Aether II
+tab.guidebook=Aether II
+
+# en: Discovery
+tab.guidebook.discovery=Oppdagelser
+
+# en: Bestiary
+tab.guidebook.discovery.bestiary=Bestiarium
+
+# en: Characters
+tab.guidebook.discovery.characters=Personer
+
+# en: Effects
+tab.guidebook.discovery.effects=Effekter
+
+# en: Landmarks
+tab.guidebook.discovery.landmarks=Landemerker
+
+# en: Equipment
+tab.guidebook.equipment=Utstyr
+
+# en: Lore Tome
+tab.guidebook.loretome=Kunnskapsbok
+
+# en: Mount
+tab.guidebook.mount=Ridedyr
+
+# en: Status
+tab.guidebook.status=Status
+
+# en: Patron Rewards
+tab.patron_rewards=Belønninger til støttespillere
+
+# en: Blue Aercloud
+tile.aether.aercloud.blue.name=Blå aersky
+
+# en: Cold Aercloud
+tile.aether.aercloud.cold.name=Kald aersky
+
+# en: Golden Aercloud
+tile.aether.aercloud.golden.name=Gyllen aersky
+
+# en: Green Aercloud
+tile.aether.aercloud.green.name=Grønn aersky
+
+# en: Purple Aercloud
+tile.aether.aercloud.purple.name=Lilla aersky
+
+# en: Storm Aercloud
+tile.aether.aercloud.storm.name=Stormaersky
+
+# en: Skyroot Crafting Table
+tile.aether.aether_crafting_table.name=Himmelrotarbeidsbenk
+
+# en: Coarse Aether Dirt
+tile.aether.aether_dirt.coarse_dirt.name=Grov aetherjord
+
+# en: Aether Dirt
+tile.aether.aether_dirt.dirt.name=Aetherjord
+
+# en: Aechor Sprout
+tile.aether.aether_flower.aechor_sprout.name=Aechorspire
+
+# en: Burstblossom
+tile.aether.aether_flower.burstblossom.name=Smellblomst
+
+# en: Purple Flower
+tile.aether.aether_flower.purple_flower.name=Lilla blomst
+
+# en: White Rose
+tile.aether.aether_flower.white_rose.name=Hvit rose
+
+# en: Arctic Grass
+tile.aether.aether_grass.arctic.name=Arktisk gress
+
+# en: Enchanted Grass
+tile.aether.aether_grass.enchanted.name=Fortryllet gress
+
+# en: Irradiated Grass
+tile.aether.aether_grass.irradiated.name=Bestrålt gress
+
+# en: Magnetic Grass
+tile.aether.aether_grass.magnetic.name=Magnetisk gress
+
+# en: Highlands Grass
+tile.aether.aether_grass.normal.name=Høylandsgress
+
+# en: Aether Portal
+tile.aether.aether_portal.name=Aetherportal
+
+# en: Aether Portal
+tile.aether.aether_teleporter.name=Aetherportal
+
+# en: Agiosite
+tile.aether.agiosite.name=Agiositt
+
+# en: Agiosite Bricks
+tile.aether.agiosite_brick.name=Agiosittmur
+
+# en: Base Bricks
+tile.aether.agiosite_brick_decorative.base_bricks.name=Sokkelmur
+
+# en: Base Pillar
+tile.aether.agiosite_brick_decorative.base_pillar.name=Sokkelsøyle
+
+# en: Capstone Bricks
+tile.aether.agiosite_brick_decorative.capstone_bricks.name=Dekksteinsmur
+
+# en: Capstone Pillar
+tile.aether.agiosite_brick_decorative.capstone_pillar.name=Dekksteinssøyle
+
+# en: Flagstones
+tile.aether.agiosite_brick_decorative.flagstones.name=Steinheller
+
+# en: Keystone
+tile.aether.agiosite_brick_decorative.keystone.name=Sluttstein
+
+# en: Decorative Agiosite Bricks
+tile.aether.agiosite_brick_decorative.name=Dekorativ agiosittmur
+
+# en: Agiosite Brick Slab
+tile.aether.agiosite_brick_slab.name=Agiosittmurhelle
+
+# en: Agiosite Brick Stairs
+tile.aether.agiosite_brick_stairs.name=Agiosittmurtrapp
+
+# en: Agiosite Brick Wall
+tile.aether.agiosite_brick_wall.name=Agiosittmurvegg
+
+# en: Agiosite Brick Pillar
+tile.aether.agiosite_pillar.name=Agiosittmursøyle
+
+# en: Agiosite Slab
+tile.aether.agiosite_slab.name=Agiositthelle
+
+# en: Agiosite Stairs
+tile.aether.agiosite_stairs.name=Agiosittrapp
+
+# en: Agiosite Wall
+tile.aether.agiosite_wall.name=Agiosittvegg
+
+# en: Altar
+tile.aether.altar.name=Alter
+
+# en: Amberoot Leaves
+tile.aether.amberoot_leaves.name=Ravrotløv
+
+# en: Ambrosium Ore
+tile.aether.ambrosium_ore.name=Ambrosiummalm
+
+# en: Ambrosium Torch
+tile.aether.ambrosium_torch.name=Ambrosiumfakkel
+
+# en: Arctic Spikespring
+tile.aether.arctic_spikespring.name=Arktisk piggspire
+
+# en: Arkenium Frame
+tile.aether.arkenium_frame.name=Arkeniumramme
+
+# en: Arkenium Ore
+tile.aether.arkenium_ore.name=Arkeniummalm
+
+# en: Barkshroom
+tile.aether.barkshroom.name=Barksopp
+
+# en: Blue Greatroot Leaves
+tile.aether.blue_dark_skyroot_leaves.name=Blått storrotløv
+
+# en: Blue Wisproot Leaves
+tile.aether.blue_light_skyroot_leaves.name=Blått lyktrotløv
+
+# en: Blue Skyroot Leaves
+tile.aether.blue_skyroot_leaves.name=Blått himmelrotløv
+
+# en: Blue Swingtip
+tile.aether.blue_swingtip.name=Blå svingtupp
+
+# en: Blueberry Bush
+tile.aether.blueberry_bush.ripe.name=Blåbærbusk
+
+# en: Blueberry Bush Stem
+tile.aether.blueberry_bush.stem.name=Stilk av blåbærbusk
+
+# en: Burstblossom
+tile.aether.burstblossom.name=Smellblomst
+
+# en: You can't bring mobs with you outside of the Aether.
+tile.aether.campfire.mobNotification=Du kan ikke ta med skapninger ut av Aether.
+
+# en: Candy Cane Block
+tile.aether.candy_cane_block.name=Sukkerstangblokk
+
+# en: Candy Cane Wall
+tile.aether.candy_cane_wall.name=Sukkerstangvegg
+
+# en: Divine Carved Stone
+tile.aether.carved_stone.divine.name=Guddommelig utskåret stein
+
+# en: Carved Stone
+tile.aether.carved_stone.normal.name=Utskåret stein
+
+# en: Carved Stone Slab
+tile.aether.carved_stone_slab.name=Helle av utskåret stein
+
+# en: Carved Stone Stairs
+tile.aether.carved_stone_stairs.name=Trapp av utskåret stein
+
+# en: Carved Stone Wall
+tile.aether.carved_stone_wall.name=Vegg av utskåret stein
+
+# en: Cloudwool
+tile.aether.cloudwool_block.name=Skyull
+
+# en: Cloudwool Carpet
+tile.aether.cloudwool_carpet.name=Skyullteppe
+
+# en: Continuum Ore
+tile.aether.continuum_ore.name=Kontinuumsmalm
+
+# en: Crude Scatterglass
+tile.aether.crude_scatterglass.name=Rått spredeglass
+
+# en: Arkenium Frame
+tile.aether.crude_scatterglass_decorative.arkenium_frame.name=Arkeniumramme
+
+# en: Decorative Crude Scatterglass
+tile.aether.crude_scatterglass_decorative.name=Dekorativt rått spredeglass
+
+# en: Skyroot Frame
+tile.aether.crude_scatterglass_decorative.skyroot_frame.name=Himmelrotramme
+
+# en: Crude Scatterglass Pane
+tile.aether.crude_scatterglass_pane.name=Rå spredeglassrute
+
+# en: Arkenium Frame
+tile.aether.crude_scatterglass_pane_decorative.arkenium_frame.name=Arkeniumramme
+
+# en: Decorative Crude Scatterglass Pane
+tile.aether.crude_scatterglass_pane_decorative.name=Dekorativ rå spredeglassrute
+
+# en: Skyroot Frame
+tile.aether.crude_scatterglass_pane_decorative.skyroot_frame.name=Himmelrotramme
+
+# en: Dark Blue Greatroot Leaves
+tile.aether.dark_blue_dark_skyroot_leaves.name=Mørkeblått storrotløv
+
+# en: Dark Blue Wisproot Leaves
+tile.aether.dark_blue_light_skyroot_leaves.name=Mørkeblått lyktrotløv
+
+# en: Dark Blue Skyroot Leaves
+tile.aether.dark_blue_skyroot_leaves.name=Mørkeblått himmelrotløv
+
+# en: Greatroot Beam
+tile.aether.dark_skyroot_beam.name=Storrotbjelke
+
+# en: Base Beam
+tile.aether.dark_skyroot_decorative.base_beam.name=Sokkelbjelke
+
+# en: Base Planks
+tile.aether.dark_skyroot_decorative.base_planks.name=Sokkelplanker
+
+# en: Floorboards
+tile.aether.dark_skyroot_decorative.floorboards.name=Gulvbord
+
+# en: Highlight
+tile.aether.dark_skyroot_decorative.highlight.name=Fremhevet
+
+# en: Decorative Greatroot Planks
+tile.aether.dark_skyroot_decorative.name=Dekorative storrotplanker
+
+# en: Tiles
+tile.aether.dark_skyroot_decorative.tiles.name=Fliser
+
+# en: Small Tiles
+tile.aether.dark_skyroot_decorative.tiles_small.name=Små fliser
+
+# en: Top Beam
+tile.aether.dark_skyroot_decorative.top_beam.name=Toppbjelke
+
+# en: Top Planks
+tile.aether.dark_skyroot_decorative.top_planks.name=Topplanker
+
+# en: Greatroot Wood
+tile.aether.dark_skyroot_log.name=Storrotstamme
+
+# en: Greatroot Planks
+tile.aether.dark_skyroot_planks.name=Storrotplanker
+
+# en: Divine Carved Stone Slab
+tile.aether.divine_carved_stone_slab.name=Helle av guddommelig utskåret stein
+
+# en: Divine Carved Stone Stairs
+tile.aether.divine_carved_stone_stairs.name=Trapp av guddommelig utskåret stein
+
+# en: Divine Sentry Stone Slab
+tile.aether.divine_sentry_stone_slab.name=Guddommelig vaktsteinshelle
+
+# en: Divine Sentry Stone Stairs
+tile.aether.divine_sentry_stone_stairs.name=Guddommelig vaktsteinstrapp
+
+# en: Divine Sentry Stone Wall
+tile.aether.divine_sentry_wall.name=Guddommelig vaktsteinsvegg
+
+# en: Divine Stone Wall
+tile.aether.divine_stone_wall.name=Guddommelig steinvegg
+
+# en: Enchanted Blueberry Bush
+tile.aether.enchanted_blueberry_bush.ripe.name=Fortryllet blåbærbusk
+
+# en: Enchanted Blueberry Bush Stem
+tile.aether.enchanted_blueberry_bush.stem.name=Stilk av fortryllet blåbærbusk
+
+# en: Faded Holystone Bricks
+tile.aether.faded_holystone_brick.name=Falmet helligsteinsmur
+
+# en: Base Bricks
+tile.aether.faded_holystone_brick_decorative.base_bricks.name=Sokkelmur
+
+# en: Base Pillar
+tile.aether.faded_holystone_brick_decorative.base_pillar.name=Sokkelsøyle
+
+# en: Capstone Bricks
+tile.aether.faded_holystone_brick_decorative.capstone_bricks.name=Dekksteinsmur
+
+# en: Capstone Pillar
+tile.aether.faded_holystone_brick_decorative.capstone_pillar.name=Dekksteinssøyle
+
+# en: Flagstones
+tile.aether.faded_holystone_brick_decorative.flagstones.name=Steinheller
+
+# en: Headstone
+tile.aether.faded_holystone_brick_decorative.headstone.name=Gravstein
+
+# en: Keystone
+tile.aether.faded_holystone_brick_decorative.keystone.name=Sluttstein
+
+# en: Decorative Faded Holystone Bricks
+tile.aether.faded_holystone_brick_decorative.name=Dekorativ falmet helligsteinsmur
+
+# en: Faded Holystone Brick Slab
+tile.aether.faded_holystone_brick_slab.name=Falmet helligsteinsmurhelle
+
+# en: Faded Holystone Brick Stairs
+tile.aether.faded_holystone_brick_stairs.name=Falmet helligsteinsmurtrapp
+
+# en: Faded Holystone Brick Wall
+tile.aether.faded_holystone_brick_wall.name=Falmet helligsteinsmurvegg
+
+# en: Faded Holystone Brick Pillar
+tile.aether.faded_holystone_pillar.name=Falmet helligsteinsmursøyle
+
+# en: Ferrosite
+tile.aether.ferrosite.name=Ferrositt
+
+# en: Ferrosite Sand
+tile.aether.ferrosite_sand.name=Ferrosittsand
+
+# en: Forgotten Rose
+tile.aether.forgotten_rose.name=Glemt rose
+
+# en: Amberoot Wood
+tile.aether.golden_oak_log.name=Ravrotstamme
+
+# en: Block of Gravitite
+tile.aether.gravitite_block.name=Gravitittblokk
+
+# en: Gravitite Ore
+tile.aether.gravitite_ore.name=Gravitittmalm
+
+# en: Greatroot Button
+tile.aether.greatroot_button.name=Storrotknapp
+
+# en: Greatroot Fence
+tile.aether.greatroot_fence.name=Storrotgjerde
+
+# en: Greatroot Fence Gate
+tile.aether.greatroot_fence_gate.name=Storrotgrind
+
+# en: Greatroot Wood Wall
+tile.aether.greatroot_log_wall.name=Storrotstammevegg
+
+# en: Greatroot Pressure Plate
+tile.aether.greatroot_pressure_plate.name=Storrottrykkplate
+
+# en: Blue Greatroot Sapling
+tile.aether.greatroot_sapling.blue_greatroot.name=Blå storrotspire
+
+# en: Dark Blue Greatroot Sapling
+tile.aether.greatroot_sapling.dark_blue_greatroot.name=Mørkeblå storrotspire
+
+# en: Green Greatroot Sapling
+tile.aether.greatroot_sapling.green_greatroot.name=Grønn storrotspire
+
+# en: Greatroot Slab
+tile.aether.greatroot_slab.name=Storrothelle
+
+# en: Greatroot Stairs
+tile.aether.greatroot_stairs.name=Storrottrapp
+
+# en: Green Greatroot Leaves
+tile.aether.green_dark_skyroot_leaves.name=Grønt storrotløv
+
+# en: Green Wisproot Leaves
+tile.aether.green_light_skyroot_leaves.name=Grønt lyktrotløv
+
+# en: Green Skyroot Leaves
+tile.aether.green_skyroot_leaves.name=Grønt himmelrotløv
+
+# en: Green Swingtip
+tile.aether.green_swingtip.name=Grønn svingtupp
+
+# en: Hellfirestone Bricks
+tile.aether.hellfirestone_brick.name=Helvetesildsteinsmur
+
+# en: Base Bricks
+tile.aether.hellfirestone_brick_decorative.base_bricks.name=Sokkelmur
+
+# en: Base Pillar
+tile.aether.hellfirestone_brick_decorative.base_pillar.name=Sokkelsøyle
+
+# en: Capstone Bricks
+tile.aether.hellfirestone_brick_decorative.capstone_bricks.name=Dekksteinsmur
+
+# en: Capstone Pillar
+tile.aether.hellfirestone_brick_decorative.capstone_pillar.name=Dekksteinssøyle
+
+# en: Flagstones
+tile.aether.hellfirestone_brick_decorative.flagstones.name=Steinheller
+
+# en: Keystone
+tile.aether.hellfirestone_brick_decorative.keystone.name=Sluttstein
+
+# en: Decorative Hellfirestone Bricks
+tile.aether.hellfirestone_brick_decorative.name=Dekorativ helvetesildsteinsmur
+
+# en: Hellfirestone Brick Slab
+tile.aether.hellfirestone_brick_slab.name=Helvetesildsteinsmurhelle
+
+# en: Hellfirestone Brick Stairs
+tile.aether.hellfirestone_brick_stairs.name=Helvetesildsteinsmurtrapp
+
+# en: Hellfirestone Brick Wall
+tile.aether.hellfirestone_brick_wall.name=Helvetesildsteinsmurvegg
+
+# en: Hellfirestone Lantern
+tile.aether.hellfirestone_lantern.name=Helvetesildsteinslykt
+
+# en: Hellfirestone Brick Pillar
+tile.aether.hellfirestone_pillar.name=Helvetesildsteinsmursøyle
+
+# en: Highlands Bush
+tile.aether.highlands_bush.name=Høylandsbusk
+
+# en: Highlands Ice
+tile.aether.highlands_ice.name=Høylandsis
+
+# en: Ice Crystal
+tile.aether.highlands_ice_crystal.stalagmite.name=Iskrystall
+
+# en: Highlands Packed Ice
+tile.aether.highlands_packed_ice.name=Pakket høylandsis
+
+# en: Highlands Snow
+tile.aether.highlands_snow.name=Høylandssnø
+
+# en: Highlands Snow
+tile.aether.highlands_snow_layer.name=Høylandssnø
+
+# en: Highlands Tulips
+tile.aether.highlands_tulips.name=Høylandstulipaner
+
+# en: Blood Moss Holystone
+tile.aether.holystone.blood_moss.name=Helligstein med blodmose
+
+# en: Irradiated Holystone
+tile.aether.holystone.irradiated.name=Bestrålt helligstein
+
+# en: Mossy Holystone
+tile.aether.holystone.mossy.name=Mosegrodd helligstein
+
+# en: Holystone
+tile.aether.holystone.normal.name=Helligstein
+
+# en: Holystone Bookshelf
+tile.aether.holystone_bookshelf.name=Helligsteinsbokhylle
+
+# en: Holystone Bricks
+tile.aether.holystone_brick.name=Helligsteinsmur
+
+# en: Base Bricks
+tile.aether.holystone_brick_decorative.base_bricks.name=Sokkelmur
+
+# en: Base Pillar
+tile.aether.holystone_brick_decorative.base_pillar.name=Sokkelsøyle
+
+# en: Capstone Bricks
+tile.aether.holystone_brick_decorative.capstone_bricks.name=Dekksteinsmur
+
+# en: Capstone Pillar
+tile.aether.holystone_brick_decorative.capstone_pillar.name=Dekksteinssøyle
+
+# en: Flagstones
+tile.aether.holystone_brick_decorative.flagstones.name=Steinheller
+
+# en: Headstone
+tile.aether.holystone_brick_decorative.headstone.name=Gravstein
+
+# en: Keystone
+tile.aether.holystone_brick_decorative.keystone.name=Sluttstein
+
+# en: Decorative Holystone Bricks
+tile.aether.holystone_brick_decorative.name=Dekorativ helligsteinsmur
+
+# en: Holystone Brick Slab
+tile.aether.holystone_brick_slab.name=Helligsteinsmurhelle
+
+# en: Holystone Brick Stairs
+tile.aether.holystone_brick_stairs.name=Helligsteinsmurtrapp
+
+# en: Holystone Brick Wall
+tile.aether.holystone_brick_wall.name=Helligsteinsmurvegg
+
+# en: Holystone Button
+tile.aether.holystone_button.name=Helligsteinsknapp
+
+# en: Holystone Furnace
+tile.aether.holystone_furnace.name=Helligsteinsovn
+
+# en: Holystone Brick Pillar
+tile.aether.holystone_pillar.name=Helligsteinsmursøyle
+
+# en: Holystone Pressure Plate
+tile.aether.holystone_pressure_plate.name=Helligsteinstrykkplate
+
+# en: Holystone Quartz Ore
+tile.aether.holystone_quartz_ore.name=Helligsteinskvartsmalm
+
+# en: Holystone Rock
+tile.aether.holystone_rock.name=Helligsteinssteinblokk
+
+# en: Holystone Slab
+tile.aether.holystone_slab.name=Helligsteinshelle
+
+# en: Holystone Stairs
+tile.aether.holystone_stairs.name=Helligsteinstrapp
+
+# en: Holystone Wall
+tile.aether.holystone_wall.name=Helligsteinsvegg
+
+# en: Icestone Brick Stairs
+tile.aether.icestone_brick_stairs.name=Issteinsmurtrapp
+
+# en: Icestone Bricks
+tile.aether.icestone_bricks.name=Issteinsmur
+
+# en: Base
+tile.aether.icestone_bricks_decorative.base_bricks.name=Sokkel
+
+# en: Base Pillar
+tile.aether.icestone_bricks_decorative.base_pillar.name=Sokkelsøyle
+
+# en: Capstone
+tile.aether.icestone_bricks_decorative.capstone_bricks.name=Dekkstein
+
+# en: Capstone Pillar
+tile.aether.icestone_bricks_decorative.capstone_pillar.name=Dekksteinssøyle
+
+# en: Flagstones
+tile.aether.icestone_bricks_decorative.flagstones.name=Steinheller
+
+# en: Headstone
+tile.aether.icestone_bricks_decorative.headstone.name=Gravstein
+
+# en: Keystone
+tile.aether.icestone_bricks_decorative.keystone.name=Sluttstein
+
+# en: Decorative Icestone Bricks
+tile.aether.icestone_bricks_decorative.name=Dekorativ issteinsmur
+
+# en: Icestone Cooler
+tile.aether.icestone_cooler.name=Issteinskjøler
+
+# en: Icestone Ore
+tile.aether.icestone_ore.name=Issteinsmalm
+
+# en: Icestone Brick Pillar
+tile.aether.icestone_pillar.name=Issteinsmursøyle
+
+# en: Icestone Brick Slab
+tile.aether.icestone_slab.name=Issteinsmurhelle
+
+# en: Icestone Brick Wall
+tile.aether.icestone_wall.name=Issteinsmurvegg
+
+# en: Incubator
+tile.aether.incubator.name=Rugemaskin
+
+# en: Irradiated Dust Block
+tile.aether.irradiated_dust_block.name=Blokk av bestrålt støv
+
+# en: Irradiated Flower
+tile.aether.irradiated_flower.name=Bestrålt blomst
+
+# en: Labyrinth Base
+tile.aether.labyrinth_base.name=Labyrintsokkel
+
+# en: Labyrinth Capstone
+tile.aether.labyrinth_capstone.name=Labyrintdekkstein
+
+# en: Labyrinth Capstone Slab
+tile.aether.labyrinth_capstone_slab.name=Labyrintdekksteinshelle
+
+# en: Labyrinth Chest
+tile.aether.labyrinth_chest.name=Labyrintkiste
+
+# en: Large Labyrinth Container
+tile.aether.labyrinth_container.large.name=Stor labyrintbeholder
+
+# en: Small Labyrinth Container
+tile.aether.labyrinth_container.small.name=Liten labyrintbeholder
+
+# en: Labyrinth Eye
+tile.aether.labyrinth_eye.name=Labyrintøye
+
+# en: Glowing Labyrinth Pillar
+tile.aether.labyrinth_glowing_pillar.name=Glødende labyrintsøyle
+
+# en: Labyrinth Headstone
+tile.aether.labyrinth_headstone.name=Labyrintgravstein
+
+# en: Labyrinth Lightstone
+tile.aether.labyrinth_lightstone.name=Labyrintlysstein
+
+# en: Labyrinth Pillar
+tile.aether.labyrinth_pillar.name=Labyrintsøyle
+
+# en: Labyrinth Strongblock
+tile.aether.labyrinth_strongblock.name=Labyrintsterkblokk
+
+# en: Labyrinth Totem
+tile.aether.labyrinth_totem.name=Labyrinttotem
+
+# en: Labyrinth Wall
+tile.aether.labyrinth_wall.name=Labyrintvegg
+
+# en: Labyrinth Wall Slab
+tile.aether.labyrinth_wall_slab.name=Labyrintvegghelle
+
+# en: Wisproot Beam
+tile.aether.light_skyroot_beam.name=Lyktrotbjelke
+
+# en: Base Beam
+tile.aether.light_skyroot_decorative.base_beam.name=Sokkelbjelke
+
+# en: Base Planks
+tile.aether.light_skyroot_decorative.base_planks.name=Sokkelplanker
+
+# en: Floorboards
+tile.aether.light_skyroot_decorative.floorboards.name=Gulvbord
+
+# en: Highlight
+tile.aether.light_skyroot_decorative.highlight.name=Fremhevet
+
+# en: Decorative Wisproot Planks
+tile.aether.light_skyroot_decorative.name=Dekorative lyktrotplanker
+
+# en: Tiles
+tile.aether.light_skyroot_decorative.tiles.name=Fliser
+
+# en: Small Tiles
+tile.aether.light_skyroot_decorative.tiles_small.name=Små fliser
+
+# en: Top Beam
+tile.aether.light_skyroot_decorative.top_beam.name=Toppbjelke
+
+# en: Top Planks
+tile.aether.light_skyroot_decorative.top_planks.name=Topplanker
+
+# en: Wisproot Wood
+tile.aether.light_skyroot_log.name=Lyktrotstamme
+
+# en: Wisproot Planks
+tile.aether.light_skyroot_planks.name=Lyktrotplanker
+
+# en: Magnetic Shroom
+tile.aether.magnetic_shroom.name=Magnetisk sopp
+
+# en: Masonry Bench
+tile.aether.masonry_bench.name=Steinhuggerbenk
+
+# en: Moa Egg
+tile.aether.moa_egg.name=Moaegg
+
+# en: Moonlit Bloom
+tile.aether.moonlit_bloom.name=Måneskinnsblomst
+
+# en: Mossy Holystone Slab
+tile.aether.mossy_holystone_slab.name=Mosegrodd helligsteinshelle
+
+# en: Mossy Holystone Stairs
+tile.aether.mossy_holystone_stairs.name=Mosegrodd helligsteinstrapp
+
+# en: Mossy Holystone Wall
+tile.aether.mossy_holystone_wall.name=Mosegrodd helligsteinsvegg
+
+# en: Mutated Leaves
+tile.aether.mutant_leaves.name=Mutert løv
+
+# en: Decorated Mutated Leaves
+tile.aether.mutant_leaves_decorated.name=Pyntet mutert løv
+
+# en: Neverbloom
+tile.aether.neverbloom.name=Aldriblomst
+
+# en: Orange Tree
+tile.aether.orange_tree.name=Appelsintre
+
+# en: Outpost Campfire
+tile.aether.outpost_campfire.name=Leirbål ved utpost
+
+# en: Pink Swingtip
+tile.aether.pink_swingtip.name=Rosa svingtupp
+
+# en: Plumproot
+tile.aether.plumproot.name=Plommerot
+
+# en: Present
+tile.aether.present.name=Gave
+
+# en: Quickshoot
+tile.aether.quickshoot.name=Kvikkskudd
+
+# en: Quicksoil
+tile.aether.quicksoil.name=Kvikkjord
+
+# en: Quicksoil Glass
+tile.aether.quicksoil_glass.name=Kvikkjordglass
+
+# en: Arkenium Frame
+tile.aether.quicksoil_glass_decorative.arkenium_frame.name=Arkeniumramme
+
+# en: Decorative Quicksoil Glass
+tile.aether.quicksoil_glass_decorative.name=Dekorativt kvikkjordglass
+
+# en: Skyroot Frame
+tile.aether.quicksoil_glass_decorative.skyroot_frame.name=Himmelrotramme
+
+# en: Quicksoil Glass Pane
+tile.aether.quicksoil_glass_pane.name=Kvikkjordglassrute
+
+# en: Arkenium Frame
+tile.aether.quicksoil_glass_pane_decorative.arkenium_frame.name=Arkeniumramme
+
+# en: Decorative Quicksoil Glass Pane
+tile.aether.quicksoil_glass_pane_decorative.name=Dekorativ kvikkjordglassrute
+
+# en: Skyroot Frame
+tile.aether.quicksoil_glass_pane_decorative.skyroot_frame.name=Himmelrotramme
+
+# en: Rusted Ferrosite
+tile.aether.rusted_ferrosite.name=Rusten ferrositt
+
+# en: Scatterglass
+tile.aether.scatterglass.name=Spredeglass
+
+# en: Arkenium Frame
+tile.aether.scatterglass_decorative.arkenium_frame.name=Arkeniumramme
+
+# en: Decorative Scatterglass
+tile.aether.scatterglass_decorative.name=Dekorativt spredeglass
+
+# en: Skyroot Frame
+tile.aether.scatterglass_decorative.skyroot_frame.name=Himmelrotramme
+
+# en: Scatterglass Pane
+tile.aether.scatterglass_pane.name=Spredeglassrute
+
+# en: Arkenium Frame
+tile.aether.scatterglass_pane_decorative.arkenium_frame.name=Arkeniumramme
+
+# en: Decorative Scatterglass Pane
+tile.aether.scatterglass_pane_decorative.name=Dekorativ spredeglassrute
+
+# en: Skyroot Frame
+tile.aether.scatterglass_pane_decorative.skyroot_frame.name=Himmelrotramme
+
+# en: Scatterglass Slab
+tile.aether.scatterglass_slab.name=Spredeglasshelle
+
+# en: Scatterglass Stairs
+tile.aether.scatterglass_stairs.name=Spredeglasstrapp
+
+# en: Scatterglass Wall
+tile.aether.scatterglass_wall.name=Spredeglassvegg
+
+# en: Secret Skyroot Trapdoor
+tile.aether.secret_skyroot_trapdoor.name=Hemmelig himmelrotfallem
+
+# en: Divine Sentry Stone
+tile.aether.sentry_stone.divine.name=Guddommelig vaktstein
+
+# en: Sentry Stone
+tile.aether.sentry_stone.normal.name=Vaktstein
+
+# en: Sentry Stone Slab
+tile.aether.sentry_stone_slab.name=Vaktsteinshelle
+
+# en: Sentry Stone Stairs
+tile.aether.sentry_stone_stairs.name=Vaktsteinstrapp
+
+# en: Sentry Stone Wall
+tile.aether.sentry_stone_wall.name=Vaktsteinsvegg
+
+# en: Sentrystone Bricks
+tile.aether.sentrystone_brick.name=Vaktsteinsmur
+
+# en: Base Bricks
+tile.aether.sentrystone_brick_decorative.base_bricks.name=Sokkelmur
+
+# en: Base Pillar
+tile.aether.sentrystone_brick_decorative.base_pillar.name=Sokkelsøyle
+
+# en: Capstone Bricks
+tile.aether.sentrystone_brick_decorative.capstone_bricks.name=Dekksteinsmur
+
+# en: Capstone Pillar
+tile.aether.sentrystone_brick_decorative.capstone_pillar.name=Dekksteinssøyle
+
+# en: Flagstones
+tile.aether.sentrystone_brick_decorative.flagstones.name=Steinheller
+
+# en: Keystone
+tile.aether.sentrystone_brick_decorative.keystone.name=Sluttstein
+
+# en: Lightstone
+tile.aether.sentrystone_brick_decorative.lightstone.name=Lysstein
+
+# en: Decorative Sentrystone Bricks
+tile.aether.sentrystone_brick_decorative.name=Dekorativ vaktsteinsmur
+
+# en: Base Bricks Lit
+tile.aether.sentrystone_brick_decorative_lit.base_bricks.name=Sokkelmur (tent)
+
+# en: Base Pillar Lit
+tile.aether.sentrystone_brick_decorative_lit.base_pillar.name=Sokkelsøyle (tent)
+
+# en: Capstone Bricks Lit
+tile.aether.sentrystone_brick_decorative_lit.capstone_bricks.name=Dekksteinsmur (tent)
+
+# en: Capstone Pillar Lit
+tile.aether.sentrystone_brick_decorative_lit.capstone_pillar.name=Dekksteinssøyle (tent)
+
+# en: Keystone Lit
+tile.aether.sentrystone_brick_decorative_lit.keystone.name=Sluttstein (tent)
+
+# en: Lightstone Lit
+tile.aether.sentrystone_brick_decorative_lit.lightstone.name=Lysstein (tent)
+
+# en: Decorative Sentrystone Bricks Lit
+tile.aether.sentrystone_brick_decorative_lit.name=Dekorativ vaktsteinsmur (tent)
+
+# en: Sentrystone Brick Slab
+tile.aether.sentrystone_brick_slab.name=Vaktsteinsmurhelle
+
+# en: Sentrystone Brick Stairs
+tile.aether.sentrystone_brick_stairs.name=Vaktsteinsmurtrapp
+
+# en: Sentrystone Brick Wall
+tile.aether.sentrystone_brick_wall.name=Vaktsteinsmurvegg
+
+# en: Sentrystone Brick Pillar
+tile.aether.sentrystone_pillar.name=Vaktsteinsmursøyle
+
+# en: Sentrystone Brick Pillar Lit
+tile.aether.sentrystone_pillar_lit.name=Vaktsteinsmursøyle (tent)
+
+# en: Skyroot Beam
+tile.aether.skyroot_beam.name=Himmelrotbjelke
+
+# en: Skyroot Bookshelf
+tile.aether.skyroot_bookshelf.name=Himmelrotbokhylle
+
+# en: Skyroot Button
+tile.aether.skyroot_button.name=Himmelrotknapp
+
+# en: Skyroot Chest
+tile.aether.skyroot_chest.name=Himmelrotkiste
+
+# en: Base Beam
+tile.aether.skyroot_decorative.base_beam.name=Sokkelbjelke
+
+# en: Base Planks
+tile.aether.skyroot_decorative.base_planks.name=Sokkelplanker
+
+# en: Floorboards
+tile.aether.skyroot_decorative.floorboards.name=Gulvbord
+
+# en: Highlight
+tile.aether.skyroot_decorative.highlight.name=Fremhevet
+
+# en: Decorative Skyroot Planks
+tile.aether.skyroot_decorative.name=Dekorative himmelrotplanker
+
+# en: Tiles
+tile.aether.skyroot_decorative.tiles.name=Fliser
+
+# en: Small Tiles
+tile.aether.skyroot_decorative.tiles_small.name=Små fliser
+
+# en: Top Beam
+tile.aether.skyroot_decorative.top_beam.name=Toppbjelke
+
+# en: Top Planks
+tile.aether.skyroot_decorative.top_planks.name=Topplanker
+
+# en: Skyroot Fence
+tile.aether.skyroot_fence.name=Himmelrotgjerde
+
+# en: Skyroot Fence Gate
+tile.aether.skyroot_fence_gate.name=Himmelrotgrind
+
+# en: Skyroot Frame
+tile.aether.skyroot_frame.name=Himmelrotramme
+
+# en: Skyroot Ladder
+tile.aether.skyroot_ladder.name=Himmelrotstige
+
+# en: Skyroot Wood
+tile.aether.skyroot_log.name=Himmelrotstamme
+
+# en: Skyroot Wood Wall
+tile.aether.skyroot_log_wall.name=Himmelrotstammevegg
+
+# en: Skyroot Planks
+tile.aether.skyroot_planks.name=Himmelrotplanker
+
+# en: Skyroot Pressure Plate
+tile.aether.skyroot_pressure_plate.name=Himmelrottrykkplate
+
+# en: Blue Skyroot Sapling
+tile.aether.skyroot_sapling.blue_skyroot.name=Blå himmelrotspire
+
+# en: Dark Blue Skyroot Sapling
+tile.aether.skyroot_sapling.dark_blue_skyroot.name=Mørkeblå himmelrotspire
+
+# en: Green Skyroot Sapling
+tile.aether.skyroot_sapling.green_skyroot.name=Grønn himmelrotspire
+
+# en: Skyroot Slab
+tile.aether.skyroot_slab.name=Himmelrothelle
+
+# en: Skyroot Stairs
+tile.aether.skyroot_stairs.name=Himmelrottrapp
+
+# en: Skyroot Trapdoor
+tile.aether.skyroot_trapdoor.name=Himmelrotfallem
+
+# en: Skyroot Twigs
+tile.aether.skyroot_twigs.name=Himmelrotkvister
+
+# en: Stoneshroom
+tile.aether.stoneshroom.name=Steinsopp
+
+# en: Long Highlands Grass
+tile.aether.tall_aether_grass.long.name=Langt høylandsgress
+
+# en: Highlands Grass
+tile.aether.tall_aether_grass.normal.name=Høylandsgress
+
+# en: Short Highlands Grass
+tile.aether.tall_aether_grass.short.name=Kort høylandsgress
+
+# en: Thera Dirt
+tile.aether.thera_dirt.dirt.name=Therajord
+
+# en: Thera Grass
+tile.aether.thera_grass.normal.name=Theragress
+
+# en: Therastone Bricks
+tile.aether.therastone_brick.name=Therasteinsmur
+
+# en: Base Bricks
+tile.aether.therastone_brick_decorative.base_bricks.name=Sokkelmur
+
+# en: Base Pillar
+tile.aether.therastone_brick_decorative.base_pillar.name=Sokkelsøyle
+
+# en: Capstone Bricks
+tile.aether.therastone_brick_decorative.capstone_bricks.name=Dekksteinsmur
+
+# en: Capstone Pillar
+tile.aether.therastone_brick_decorative.capstone_pillar.name=Dekksteinssøyle
+
+# en: Flagstones
+tile.aether.therastone_brick_decorative.flagstones.name=Steinheller
+
+# en: Headstone
+tile.aether.therastone_brick_decorative.headstone.name=Gravstein
+
+# en: Keystone
+tile.aether.therastone_brick_decorative.keystone.name=Sluttstein
+
+# en: Decorative Therastone Bricks
+tile.aether.therastone_brick_decorative.name=Dekorativ therasteinsmur
+
+# en: Therastone Brick Slab
+tile.aether.therastone_brick_slab.name=Therasteinsmurhelle
+
+# en: Therastone Brick Stairs
+tile.aether.therastone_brick_stairs.name=Therasteinsmurtrapp
+
+# en: Therastone Brick Wall
+tile.aether.therastone_brick_wall.name=Therasteinsmurvegg
+
+# en: Therastone Pillar
+tile.aether.therastone_pillar.name=Therasteinssøyle
+
+# en: Therawood Beam
+tile.aether.therawood_beam.name=Theratrebjelke
+
+# en: Therawood Button
+tile.aether.therawood_button.name=Theratreknapp
+
+# en: Base Beam
+tile.aether.therawood_decorative.base_beam.name=Sokkelbjelke
+
+# en: Base Planks
+tile.aether.therawood_decorative.base_planks.name=Sokkelplanker
+
+# en: Floorboards
+tile.aether.therawood_decorative.floorboards.name=Gulvbord
+
+# en: Highlight
+tile.aether.therawood_decorative.highlight.name=Fremhevet
+
+# en: Decorative Therawood
+tile.aether.therawood_decorative.name=Dekorativt theratre
+
+# en: Top Beam
+tile.aether.therawood_decorative.top_beam.name=Toppbjelke
+
+# en: Top Planks
+tile.aether.therawood_decorative.top_planks.name=Topplanker
+
+# en: Therawood Fence
+tile.aether.therawood_fence.name=Theratregjerde
+
+# en: Therawood Fence Gate
+tile.aether.therawood_fence_gate.name=Theratregrind
+
+# en: Therawood Leaves
+tile.aether.therawood_leaves.name=Theratreløv
+
+# en: Therawood Log
+tile.aether.therawood_log.name=Theratrestokk
+
+# en: Therawood Log Wall
+tile.aether.therawood_log_wall.name=Theratrestokkvegg
+
+# en: Therawood Planks
+tile.aether.therawood_planks.name=Theratreplanker
+
+# en: Therawood Pressure Plate
+tile.aether.therawood_pressure_plate.name=Theratretrykkplate
+
+# en: Therawood Slab
+tile.aether.therawood_slab.name=Theratrehelle
+
+# en: Therawood Stairs
+tile.aether.therawood_stairs.name=Theratretrapp
+
+# en: Amberoot Sapling
+tile.aether.unique_sapling.amberoot.name=Ravrotspire
+
+# en: Eddy's Crazy Mutant Tree Sapling
+tile.aether.unique_sapling.mutant_tree.name=Eddys gale muterte trespire
+
+# en: Unstable Labyrinth Capstone
+tile.aether.unstable_labyrinth_capstone.name=Ustabil labyrintdekkstein
+
+# en: Valkyrie Grass
+tile.aether.valkyrie_grass.full.name=Valkyriegress
+
+# en: Valkyrie Grass Sprout
+tile.aether.valkyrie_grass.sprout.name=Valkyriegresspire
+
+# en: Wildcard
+tile.aether.wildcard.name=Jokerkort
+
+# en: Wisproot Button
+tile.aether.wisproot_button.name=Lyktrotknapp
+
+# en: Wisproot Fence
+tile.aether.wisproot_fence.name=Lyktrotgjerde
+
+# en: Wisproot Fence Gate
+tile.aether.wisproot_fence_gate.name=Lyktrotgrind
+
+# en: Wisproot Wood Wall
+tile.aether.wisproot_log_wall.name=Lyktrotstammevegg
+
+# en: Wisproot Pressure Plate
+tile.aether.wisproot_pressure_plate.name=Lyktrottrykkplate
+
+# en: Blue Wisproot Sapling
+tile.aether.wisproot_sapling.wisproot_blue.name=Blå lyktrotspire
+
+# en: Dark Blue Wisproot Sapling
+tile.aether.wisproot_sapling.wisproot_dark_blue.name=Mørkeblå lyktrotspire
+
+# en: Green Wisproot Sapling
+tile.aether.wisproot_sapling.wisproot_green.name=Grønn lyktrotspire
+
+# en: Wisproot Slab
+tile.aether.wisproot_slab.name=Lyktrothelle
+
+# en: Wisproot Stairs
+tile.aether.wisproot_stairs.name=Lyktrottrapp
+
+# en: Woven Skyroot Sticks
+tile.aether.woven_sticks.skyroot.name=Vevde himmelrotpinner
+
+# en: Block of Zanite
+tile.aether.zanite_block.name=Zanittblokk
+
+# en: Zanite Ore
+tile.aether.zanite_ore.name=Zanittmalm
+
+# en: If unlocked, each time you click on a new stock item, the amount you're trying to buy will reset to 1.
+aether.shop.lockTooltip=Når dette er låst opp, nullstilles antallet du vil kjøpe, til 1 hver gang du klikker på en ny vare.
+
+# en: You do not have enough space in your inventory to accept this trade!
+aether.trade.message.inventorywarn=Du har ikke nok plass i inventaret til å godta byttet!
+
+# en: They do not have enough space in their inventory to accept your trade!
+aether.trade.message.tradewarn=Den andre har ikke nok plass i inventaret til å godta byttet ditt!
+
+# en: Did you run into an issue? If you'd like, you can help contribute to the Aether by visiting our issue tracker.
+bug_report.line2=Støtte du på et problem? Du kan gjerne hjelpe Aether videre ved å gå til problemlisten vår.
+
+# en: Issues are an easy way to report bugs and other problems with the mod, giving you direct access to developer help and our amazing community of volunteers.
+bug_report.line3=Der kan du enkelt melde fra om feil og andre problemer med modden og få direkte hjelp fra utviklerne og det fantastiske fellesskapet av frivillige.
+
+# en: Ah well this here is an old traveller's outpost! One built many years ago by the Valkyries as a burial ground.
+edison.greet.building1=Vel, dette her er en gammel utpost for reisende! Valkyriene bygde den for mange år siden som gravplass.
+
+# en: Since then many people have taken it upon themselves to maintain these areas, making them a truly safe place for anyone wandering the Aether's landscape to rest.
+edison.greet.building2=Siden da har mange folk tatt på seg å holde disse stedene i stand, så de er blitt et virkelig trygt hvilested for alle som vandrer i Aether.
+
+# en: So did I! When my employee dragged you in here I wasn’t sure you were gonna wake up.
+edison.greet.died1=Det trodde jeg også! Da den ansatte min slepte deg inn hit, var jeg ikke sikker på om du kom til å våkne.
+
+# en: Of course! I’m being paid good money by our "mutual friend” to watch your back.
+edison.greet.expecting1=Selvsagt! Vår «felles venn» betaler meg godt for å passe på deg.
+
+# en: Well that was passive aggressive considering me and my men just saved your skin.
+edison.greet.fine1=Vel, det var ganske surt sagt, når jeg og mennene mine nettopp har reddet skinnet ditt.
+
+# en: Hope you're feeling festive, friend! Take a peek at our exclusive stock for this holiday season.
+edison.greet.holiday_sale=Håper du er i feststemning, venn! Ta en titt på det spesielle utvalget vårt i høytiden.
+
+# en: Haha! Snarky one aren’t ya? Maybe I should’ve expected a bit of a wait.
+edison.greet.map1=Haha! Frekk i kjeften, du? Kanskje jeg burde ha ventet at det tok litt tid.
+
+# en: Not exactly hard to find these places though. Would’ve thought you’d be dropped off nearby anyway.
+edison.greet.map2=Det er jo ikke akkurat vanskelig å finne disse stedene. Jeg trodde du ville bli sluppet av i nærheten uansett.
+
+# en: But to you, due to our little agreement with The Necromancer, I am also your contact in these strange lands.
+edison.greet.no_we_talked2=Men for deg er jeg, takket være den lille avtalen vår med åndemaneren, også kontakten din i disse merkelige landene.
+
+# en: Now I’m a strong believer in knowledge being the best tool in this world. So in the interest of keeping you from, well, dying...
+edison.greet.no_we_talked4=Jeg har stor tro på at kunnskap er det beste verktøyet i denne verden. Så for at du ikke skal, vel, dø ...
+
+# en: I'm good. Do you have a special stock for this holiday season?
+edison.greet.option.okay_holiday_sale=Det går bra. Har du noe spesielt utvalg i høytiden?
+
+# en: You should really take better care of yourself, friend. You’re lucky you were found in one piece.
+edison.greet.respawn_not_introduced=Du burde virkelig passe bedre på deg selv, venn. Du er heldig som ble funnet i ett stykke.
+
+# en: Don’t mention it. We’ve all got a role to play here, mine’s to keep you safe.
+edison.greet.thanks1=Ingen årsak. Vi har alle en rolle å spille her, og min er å passe på deg.
+
+# en: They're kinda like the city guards of this world but err... Heh... Much more powerful. A solo legionnaire could rip you to shreds if you gave it reason to.
+edison.greet.valkyries1=De er liksom byvaktene i denne verdenen, men øh ... heh ... mye mektigere. Én eneste legionær kunne revet deg i filler hvis du ga ham grunn til det.
+
+# en: Honestly I'm not entirely sure what they are, you're better off asking one of the natives. Or a Valkyrie in person! They're kinda hard to miss.
+edison.greet.valkyries3=Ærlig talt er jeg ikke helt sikker på hva de er; spør heller en av de innfødte. Eller en valkyrie selv! De er ganske vanskelige å overse.
+
+# en: I would assume you knew at least a little about what you were getting into coming here, but I’ll need you to be a bit more specific than that.
+edison.greet.what2=Jeg antar at du visste i det minste litt om hva du gikk til da du kom hit, men du må være litt mer konkret.
+
+# en: Do you mean this building we’re standing in? Or the actual world around us?
+edison.greet.what3=Mener du bygningen vi står i? Eller selve verdenen rundt oss?
+
+# en: But to you, due to our little agreement with "you know who”, I am also your contact in these strange lands.
+edison.greet.who2=Men for deg er jeg, takket være den lille avtalen vår med «du vet hvem», også kontakten din i disse merkelige landene.
+
+# en: Now I’m a strong believer in knowledge being the best tool in this world. So in the interest of keeping you from, well, dying...
+edison.greet.who4=Jeg har stor tro på at kunnskap er det beste verktøyet i denne verden. Så for at du ikke skal, vel, dø ...
+
+# en: Okay then, not been told much? This here is The Aether! It's a world that exists high above our own, so high it has its own flora and fauna.
+edison.greet.world1=Ja vel, har du ikke fått vite så mye? Dette her er Aether! Det er en verden høyt over vår egen, så høyt at den har sine egne planter og dyr.
+
+# en: Thinking about it though, he usually leaves a note in with his little "gifts” he hands out. Maybe take a look through your Guidebook for one.
+edison.greet.you_know_who3=Når jeg tenker over det, pleier han å legge en lapp i de små «gavene» han deler ut. Kanskje du skal se etter en i guideboken din.
+
+# en: Now this stuff is truly special, truly multipurpose material. It can repair equipment, enhance food, fuel fire. It's even known to treat diseases with the right application.
+edison.shop.ambrosium_shard=Dette er virkelig spesielle saker, et materiale til alt mulig. Det kan reparere utstyr, forbedre mat og holde liv i ilden. Riktig brukt skal det til og med kurere sykdommer.
+
+# en: Blueberries are pretty easily found but these ones are enchanted with Ambrosium, good stuff if you're feeling a little under the weather.
+edison.shop.enchanted_blueberry=Blåbær er lette å finne, men disse er fortryllet med ambrosium. Gode saker hvis du føler deg litt uvel.
+
+# en: I have a guy who picks these from the Carrion plants, dangerous little things they are. He also enriches them with Ambrosium for an extra kick!
+edison.shop.enchanted_wyndberry=Jeg har en kar som plukker disse fra åtselsplantene, farlige små greier. Han beriker dem også med ambrosium for et ekstra kick!
+
+# en: Here we are, great stock today. Got some real unique treasures mixed in, take a look.
+edison.shop.greetings1=Her er vi, flott utvalg i dag. Det er noen virkelig unike skatter innimellom, ta en titt.
+
+# en: Feels a bit wrong, chopping down trees with trees. Ah well. It's a good axe to get you off your feet with woodwork.
+edison.shop.skyroot_axe=Det føles litt galt å hogge trær med trær. Å vel. Det er en god øks å begynne med når du skal jobbe med tre.
+
+# en: If the offensive route fails, why not dig yourself a little hidey-hole! Shovel will come in handy for sure.
+edison.shop.skyroot_shovel=Hvis angrep ikke fører frem, hvorfor ikke grave deg et lite skjulested! Spaden kommer helt sikkert til nytte.
+
+# en: I'm going to be straight with you, these aren't really part of my stock. But you're free to buy them if you like.
+edison.shop.skyroot_stick=Jeg skal være ærlig med deg: Disse hører egentlig ikke til varene mine. Men du kan gjerne kjøpe dem om du vil.
+
+# en: Looking to protect yourself? Wildlife around these parts can be a bit feisty. Carrying a sword would be a smart investment.
+edison.shop.skyroot_sword=Vil du beskytte deg? Dyrelivet her omkring kan være litt hissig. Å ha med seg et sverd er en god investering.
+
+# en: Managed to grow something resembling Thera's grass. Always did think the grass was greener down there.
+edison.shop.thera_grass=Jeg har klart å dyrke noe som ligner Theras gress. Jeg har alltid syntes gresset var grønnere der nede.
+
+# en: I actually had a fella make these from Brettl cane, painted them up nicely to resemble the leaves from Grinstol's forests.
+edison.shop.therawood_leaves=Jeg fikk faktisk en kar til å lage disse av brettlrør og male dem pent, så de ligner løvet fra skogene i Grinstol.
+
+# en: Ever wanted to eat a log? Well you're in luck. This is your one chance to eat a log and not feel bad about it!
+edison.shop.yule_log=Har du noen gang hatt lyst til å spise en stokk? Da er du heldig. Dette er sjansen din til å spise en kubbe uten dårlig samvittighet!
+
+# en: We're very happy to let you play an early glimpse of the Aether, but we ask kindly for your patience and support in return as we continue development.
+indev.line7=Vi er veldig glade for å la deg få en tidlig smakebit på Aether, men ber om tålmodighet og støtte mens vi utvikler videre.
+
+# en: 200 years after a lone adventurer defeated the tyrannical Sun Spirit, Karthuul, a new traveller is about to enter the Aether...
+intro.prologue=200 år etter at en ensom eventyrer beseiret den tyranniske solånden Karthuul, er en ny reisende på vei inn i Aether ...
+
+# en: The world you're about to enter is completely separate from Minecraft, in both lore, time and space...
+intro.tip3=Verdenen du er på vei inn i, er helt atskilt fra Minecraft, både i historie, tid og rom ...
+
+# en: Of course! That’s what he’s been trained for. I raise Moas as part of my work. They’re very friendly creatures if you treat them right.
+josediya.greet.fly=Selvsagt! Det er det han er trent til. Jeg aler opp moaer som en del av arbeidet. De er svært vennlige hvis du behandler dem riktig.
+
+# en: I’m not taking you back to Thera, if that’s what you mean. You’ll have to find a new place to rest here in the Aether first.
+josediya.greet.home=Jeg tar deg ikke med tilbake til Thera, hvis det er det du mener. Du må finne deg et nytt hvilested her i Aether først.
+
+# en: No this is me repaying a favour. You’re the one who’s gonna pay me. And I don’t take coin from your world, Gilt only.
+josediya.greet.paying=Nei, dette er meg som gjengjelder en tjeneste. Det er du som skal betale meg. Og jeg tar ikke mynter fra verdenen din, bare gylden.
+
+# en: If you ever find yourself setting up shop somewhere, I can take you back to your home from any outpost. I will expect payment though.
+josediya.greet.services=Hvis du en gang slår deg ned et sted, kan jeg ta deg med hjem fra en hvilken som helst utpost. Men jeg regner med å få betalt.
+
+# en: So you’re finally here. I don’t see what’s so important about you, let’s get this over with.
+josediya.greet.start_not_introduced=Så her er du endelig. Jeg skjønner ikke hva som er så viktig med deg, la oss få dette overstått.
+
+# en: I don’t think you have the coin, human. Veradex is about 3 weeks of swift travel away from here, dangerous route too. I can’t take you there.
+josediya.greet.take_me=Jeg tror ikke du har råd til det, menneske. Veradex ligger omtrent 3 ukers rask reise herfra, og veien er farlig. Jeg kan ikke ta deg med dit.
+
+# en: Wow not very smart are you? I’m a person, like you or that bald idiot over there. Never seen an Angel before? Valkyries save us all.
+josediya.greet.what=Oi, ikke så smart, du? Jeg er en person, som du eller den skallete idioten der borte. Har du aldri sett en engel før? Valkyriene hjelpe oss alle.
+
+# en: I come from a nation far south from here called Veradex. It’s where I get most of my work from.
+josediya.greet.where=Jeg kommer fra en nasjon langt sør for her som heter Veradex. Det er derfra jeg får det meste av arbeidet mitt.
+
+# en: That’s your problem. I don’t care how you get it, but I need to be paid for my work. Go help some farmers or something.
+josediya.greet.white_gold=Det er ditt problem. Jeg bryr meg ikke om hvordan du skaffer det, men jeg må ha betalt for arbeidet. Hjelp noen bønder eller noe.
+
+# en: The girl who’s going to be taking you places. My name is Josediya, I run a carriage business and baldy over there has brought me in to help you.
+josediya.greet.who=Jenta som skal ta deg med rundt. Jeg heter Josediya, driver med vognkjøring, og skalletassen der borte har hentet meg inn for å hjelpe deg.
+
+# en: That is my friend Tivalier, actually. He’s a Moa, a strong one too; he could fly both of us on his back and not break a sweat.
+josediya.greet.winged_beast=Det er faktisk vennen min, Tivalier. Han er en moa, og en sterk en; han kunne flydd oss begge på ryggen uten å bli svett.
+
+# en: A new traveller I see! Welcome, welcome... Behold my wondrous wares from a realm beyond - an assortment of sweets shall correspond!
+mysterious_figure.greet.start=En ny reisende, ser jeg! Velkommen, velkommen ... Se mine undre fra et rike langt av lei - et utvalg av søtt som passer for deg!
+
+# en: You want a name, ‘tis but a mystery! All forgotten, even through history!
+mysterious_figure.greet.who_are_you=Navnet mitt, spør du? Et mysterium det er! Glemt gjennom tiden, og finnes ei mer!
+
+# en: Children from far and wide love these little suckers. May or may not turn you into a giant blueberry.
+mysterious_figure.shop.blueberry_lollipop=Barn fra fjern og nær elsker disse små kjærlighetene. Kan muligens gjøre deg om til et kjempestort blåbær.
+
+# en: You know what goes good with corn? Plumproots! ...and candy too, I guess.
+mysterious_figure.shop.candy_corn=Vet du hva som er godt til mais? Plommerøtter! ... og godteri også, antar jeg.
+
+# en: Plumproots, plumproots, plumproots! My candies I will trade for plumproots - anything else as good as gumboots!
+mysterious_figure.shop.greetings=Plommerøtter, plommerøtter, plommerøtter! Godteriet mitt bytter jeg mot plommerøtter - alt annet kan jeg være foruten!
+
+# en: I’m not sure if you could tell, but these are by far my favourite supplies.
+mysterious_figure.shop.jelly_plumproot=Jeg vet ikke om du har merket det, men dette er de absolutte favorittvarene mine.
+
+# en: I hand wrap these chocolates myself! Don’t be surprised if you find trace amounts of bones.
+mysterious_figure.shop.wrapped_chocolates=Jeg pakker inn disse sjokoladene for hånd! Ikke bli overrasket om du finner spor av bein.
+
+# en: I'm glad to see you here safe, traveller. I'm sure you have many questions but time is of the essence.
+necromancer.them.start1=Jeg er glad for å se deg trygt her, reisende. Du har sikkert mange spørsmål, men tiden er knapp.
+
+# en: Through this Rift in space you will find a man with a scar over his eye, his name is Eddy. He is a friend of sorts.
+necromancer.them.start2=Gjennom denne riften i rommet finner du en mann med et arr over øyet. Han heter Eddy og er en slags venn.
+
+# en: He will answer any questions you have, he has been contracted to assist you in your quest. He may seem strange but... well...
+necromancer.them.start3=Han svarer på alle spørsmål du har; han er leid inn for å hjelpe deg på ferden. Han kan virke rar, men ... vel ...
+
+# en: You must be a returning player.\n\nIn Aether II, travelling to the Aether is no longer done with a Glowstone Portal.\n\nInstead, craft an Aether Portal block.
+notice.body=Du har nok spilt før.\n\nI Aether II reiser du ikke lenger til Aether med en glødesteinsportal.\n\nLag en aetherportalblokk i stedet.
+
+# en: The Highlands Taegore are very sociable creatures, they roam in small packs usually lead by the eldest parents.\n\nWhile the Taegore can be friendly, they're equipped with robust armor and sharp tusks which can make them difficult to overpower in a fight.\n\nTheir fur is a sturdy material used in clothing
+aether.taegore.discovery.description=Høylandstaegoren er et svært sosialt dyr som streifer rundt i små flokker, vanligvis ledet av de eldste foreldrene.\n\nTaegoren kan være vennlig, men har solid panser og skarpe støttenner, så den kan være vanskelig å overmanne i kamp.\n\nPelsen er et slitesterkt materiale som brukes til klær
+
+# en: Clicking the button below will take you to an external website in your browser where our issue tracker is located. Register an account today, and help us squash bugs faster than ever!
+bug_report.line4=Klikker du på knappen under, åpnes en ekstern nettside i nettleseren der du finner feilsporeren vår. Registrer en konto i dag, og hjelp oss å knuse feil raskere enn noen gang!
+
+# en: Luckily they're rather friendly, not big talkers though. You should find them wandering around most towns and villages. They have some sort of holy pact to protect people or something.
+edison.greet.valkyries2=Heldigvis er de ganske vennlige, men ikke særlig pratsomme. Du finner dem vandrende rundt i de fleste byer og landsbyer. De har en slags hellig pakt om å beskytte folk eller noe.
+
+# en: What you stand in now is one of many ancient Valkyrie outposts, they were set up originally as sacred burial grounds if I recall correctly, but since have served as a place of resting for many travellers.
+edison.greet.world2=Det du står i nå, er en av mange gamle valkyrieposter. Husker jeg rett, ble de opprinnelig bygget som hellige gravplasser, men siden har de vært hvilested for mange reisende.
+
+# en: Him and I have been in contact quite regularly, and he’s paying me quite a lot of coin to ensure if you’re ever in a pinch you’ll be taken to a safe place.
+edison.greet.you_know_who2=Han og jeg har hatt ganske jevnlig kontakt, og han betaler meg ganske mange mynter for å sørge for at du blir tatt med til et trygt sted hvis du havner i knipe.
+
+# en: Festive treats, those ones. Not to be confused with actual canes, people from far and wide tend to decorate them on my Mutant Trees - and lucky for you, those saplings are on sale!
+edison.shop.candy_cane=Festlig snop, det der. Må ikke forveksles med ekte stokker. Folk fra fjern og nær pleier å pynte de muterte trærne mine med dem - og heldigvis for deg er de spirene på salg!
+
+# en: Have you ever just thought "Wow, I really need to crush up a bunch of candy and make a monstrous slab out of it"? Me neither. Regardless, it's on sale - why not give it a shot while stocks last?
+edison.shop.candy_cane_block=Har du noen gang tenkt: "Oi, jeg må virkelig knuse en haug godteri og lage en monstrøs blokk av det"? Ikke jeg heller. Uansett er den på salg - hvorfor ikke prøve mens vi har den på lager?
+
+# en: I guess you could... fend off the non-sweet-tooths of the world? I'm stumped, but these things are all the rage these days. I don't get it, and frankly I don't want to because they sell like crazy.
+edison.shop.candy_cane_wall=Du kunne vel ... holde alle i verden som ikke liker søtt, på avstand? Jeg aner ikke, men disse tingene er visst det helt store for tiden. Jeg skjønner det ikke, og ærlig talt vil jeg ikke skjønne det, for de selger som bare det.
+
+# en: Here's the thing: I like Eggnog, it tastes great - but once I've had a few, those Aerbunnies simply refuse to leave me alone! It's crazy. Am I the only one?
+edison.shop.eggnog=Saken er denne: Jeg liker eggedosis, den smaker kjempegodt - men når jeg har tatt noen glass, nekter de aerkaninene rett og slett å la meg være i fred! Det er helt sprøtt. Er jeg den eneste?
+
+# en: Welcome to my holiday wares! This stock is only here for a limited time, so catch it while you can. Don't be the fool who didn't take the chance!
+edison.shop.greetings_holiday=Velkommen til høytidsvarene mine! De er her bare en begrenset tid, så slå til mens du kan. Ikke vær tosken som lot sjansen gå fra seg!
+
+# en: This brings back memories. Too bad I can't tell you how these wonderous trees were made. Let's just say they're a holiday treat, ones which have a tendency to grow "lightbulbs".
+edison.shop.mutant_sapling=Denne vekker minner. Synd at jeg ikke kan fortelle deg hvordan disse vidunderlige trærne ble til. La oss bare si at de hører høytiden til, og at de har en tendens til å få "lyspærer".
+
+# en: Great for whacking away at some stone, locals revere Skyroot as a material for its supposed "unparalleled accuracy". Load of bunk if you ask me but it's a good starter if you plan on mining.
+edison.shop.skyroot_pickaxe=Ypperlig til å hakke løs på litt stein. Folk her verdsetter himmelrot som materiale for den påståtte "uovertrufne presisjonen". Bare tull, spør du meg, men den er grei å begynne med hvis du har tenkt å drive gruvedrift.
+
+# en: My little pet project, I wanted to see how the geology of this world is compared to back home so I cultivated some dirt of similar composition to Thera's. Utter waste of time but it looks nostalgic!
+edison.shop.thera_dirt=Det lille kjæleprosjektet mitt. Jeg ville se hvordan geologien i denne verdenen er sammenlignet med den hjemme, så jeg dyrket frem litt jord med lignende sammensetning som den på Thera. Helt bortkastet tid, men den ser nostalgisk ut!
+
+# en: Now these I made to replicate old tall dark and scary's Tower. They're just simple Agretite but with enough wear and tear I got them looking just about right.
+edison.shop.therastone_brick=Disse laget jeg for å etterligne tårnet til gamle høye, mørke og skumle. Det er bare vanlig agretitt, men med nok slitasje fikk jeg dem til å se omtrent riktige ut.
+
+# en: Our friend let me take a few saplings with me for growing trees, little experiment of his. The leaves came out bleached from the gasses in the air but the logs are just fine.
+edison.shop.therawood_log=Vennen vår lot meg ta med noen spirer så jeg kunne dyrke trær, et lite eksperiment av hans. Bladene ble bleket av gassene i luften, men stokkene er helt fine.
+
+# en: Townsfolk downstairs love these. Come to think of it, there's not been a festive night where I haven't seen at least one person wearing it. It doesn't do much, but I've heard it's a stylish addition to your wardrobe.
+edison.shop.winter_hat=Folkene nede i byen elsker disse. Når jeg tenker etter, har det ikke vært en eneste festkveld uten at jeg har sett minst én med en slik på hodet. Den gjør ikke så mye, men jeg har hørt at den er et stilig tillegg til garderoben.
+
+# en: Thank you for your interest in the mod! Before we proceed, we'd like to clarify a few things. The version of the Aether you're playing is an in-development preview. This means you may encounter serious problems, such as:
+indev.line2=Takk for interessen for modden! Før vi går videre, vil vi gjøre noen ting klart. Utgaven av Aether du spiller, er en forhåndsvisning under utvikling. Det betyr at du kan støte på alvorlige problemer, for eksempel:
+
+# en: By pressing the button below, you're acknowledging that you understand the terms above, and that you will not hold us responsible if your game grows legs and runs off with your coffee.
+indev.line8=Ved å trykke på knappen under bekrefter du at du forstår vilkårene over, og at du ikke holder oss ansvarlige hvis spillet får bein å gå på og stikker av med kaffen din.
+
+# en: DISCLAIMER:\n\nThis indev build is an UNFINISHED, BUGGY,\n\nPOOR PERFORMANCE iteration of the official Highlands release (date not decided yet).\n\nIF YOU DO NOT WANT TO SPOIL YOUR EXPERIENCE, we HIGHLY RECOMMEND you DO NOT PLAY THIS until the official release.\n\nMany features are missing, some are experimental, etc. We have released these indev builds for those who want to help test and who cannot wait to get their Aether fix.
+intro.tip1=ANSVARSFRASKRIVELSE:\n\nDenne utviklingsversjonen er en UFERDIG utgave av den offisielle Highlands-utgivelsen, FULL AV FEIL\n\nog MED DÅRLIG YTELSE (datoen er ikke bestemt ennå).\n\nHVIS DU IKKE VIL ØDELEGGE OPPLEVELSEN, ANBEFALER VI STERKT at du IKKE SPILLER DETTE før den offisielle utgivelsen.\n\nMange funksjoner mangler, noen er eksperimentelle osv. Vi har gitt ut disse utviklingsversjonene for dem som vil hjelpe til med testingen, og for dem som ikke kan vente med å få Aether-dosen sin.
+
+# en: DUNGEONS ARE NOT IN THE MOD YET. We're still designing and developing the technology for them through our other tech/tool mod called Orbis. It will take some time for this content to get into the mod. The prime experience you can mess around with right now is exploring the new biomes and terrain generation, as well as the new art assets and models we've developed.
+intro.tip2=FANGEHULL ER IKKE I MODDEN ENNÅ. Vi utformer og utvikler fortsatt teknologien til dem i den andre teknologi- og verktøymodden vår, som heter Orbis. Det tar litt tid før dette innholdet kommer inn i modden. Det viktigste du kan prøve akkurat nå, er å utforske de nye biomene og den nye terrenggenereringen, og de nye tegningene og modellene vi har laget.
+
+# en: Eddy and I get along fine, he’s proved helpful over the years I’ve known him, but I still don’t trust him much. It’s just mutually beneficial for us to work together.
+josediya.greet.friends=Eddy og jeg kommer greit overens. Han har vært til hjelp i de årene jeg har kjent ham, men jeg stoler fortsatt ikke særlig på ham. Vi har bare begge fordel av å samarbeide.
+
+# en: You’d need to raise one yourself for it to trust you enough to ride it, getting an egg isn’t an easy task though; Moas are very defensive of their nests.
+josediya.greet.moa=Du må ale opp en selv for at den skal stole nok på deg til at du kan ri på den, men det er ikke lett å få tak i et egg. Moaer forsvarer reirene sine med nebb og klør.
+
+# en: I won’t stop you but the Aether’s islands can be pretty far apart. Travelling in my carriage is going to be a lot faster and a lot smoother for you. The cloud bed is sturdy enough to walk between islands on foot, but it can be pretty dangerous without proper protection.
+josediya.greet.walk_home=Jeg skal ikke stoppe deg, men øyene i Aether kan ligge ganske langt fra hverandre. Reiser du med vognen min, går det mye raskere og mye mykere. Skydekket er solid nok til å gå på fra øy til øy, men det kan være ganske farlig uten skikkelig beskyttelse.
+
+# en: Do you not know the marvelous things you can do with such beautiful plumproots? You can broth it, you can stew it, for my wares you must pursue it! Has your mouth graced the taste of plumproot pie? It’s something you must have before you die!
+mysterious_figure.greet.why_plumproots=Vet du ikke hvilke vidunderlige ting du kan gjøre med så vakre plommerøtter? Du kan koke dem til kraft og ha dem i en gryte, for å smake på varene mine må du yte! Har munnen din noen gang smakt plommerotpai? Det må du ha gjort før din siste dag er forbi!
+
+# en: I once heard a story of a man made gingerbread. Legend says, on the eve of this sacred month, they ate gingerbread in the shape of a man and turned into the very thing they consumed. Feeling lucky?
+mysterious_figure.shop.ginger_bread_man=Jeg hørte en gang en historie om en mann som laget pepperkaker. Legenden sier at de på kvelden før denne hellige måneden spiste pepperkaker formet som en mann og ble til akkurat det de hadde spist. Føler du deg heldig?

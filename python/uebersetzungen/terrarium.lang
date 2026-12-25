@@ -35,3 +35,12 @@ toast.terrarium.data_failure.desc=%s-Datenkacheln konnten nicht geladen werden
 
 # en: Terrarium data failures
 toast.terrarium.data_failure.title=Fehler bei Terrarium-Daten
+
+# en: This can lead to large data usage, depending on the chunks generated.
+gui.terrarium.remote_data_warning.3=Je nach erzeugten Chunks kann das viel Datenvolumen verbrauchen.
+
+# en: Data is only requested for chunks that players view, and is then cached.
+gui.terrarium.remote_data_warning.4=Daten werden nur für Chunks abgerufen, die Spieler sehen, und dann zwischengespeichert.
+
+# en: If you are on a limited connection, please watch your data usage!
+gui.terrarium.remote_data_warning.5=Ist dein Datenvolumen begrenzt, behalte den Verbrauch im Auge!

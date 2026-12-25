@@ -1,0 +1,214 @@
+# cyclopscore (CyclopsCore-1.12.2-1.6.7.jar)
+
+# en: The player '%s' was lit on fire for %s seconds
+chat.cyclopscore.command.ignitedPlayer=Spilleren '%s' ble satt i brann i %s sekunder
+
+# en: Invalid Arguments
+chat.cyclopscore.command.invalidArguments=Ugyldige argumenter
+
+# en: Invalid new value
+chat.cyclopscore.command.invalidNewValue=Ugyldig ny verdi
+
+# en: The player '%s' was not found
+chat.cyclopscore.command.invalidPlayer=Fant ikke spilleren '%s'
+
+# en: Invalid Subcommand
+chat.cyclopscore.command.invalidSubcommand=Ugyldig underkommando
+
+# en: There were no config values found that can be set
+chat.cyclopscore.command.noConfigsFound=Fant ingen oppsettsverdier som kan settes
+
+# en: Please define one new value
+chat.cyclopscore.command.onlyOneValue=Angi én ny verdi
+
+# en: Updated %s to: %s
+chat.cyclopscore.command.updatedValue=Oppdaterte %s til: %s
+
+# en: %s configuration
+config.cyclopscore=Oppsett for %s
+
+# en: Waila
+config.cyclopscore.Waila=Waila
+
+# en: Biome generation settings
+config.cyclopscore.biome=Innstillinger for biomgenerering
+
+# en: Biome generation settings
+config.cyclopscore.biome.tooltip=Innstillinger for biomgenerering
+
+# en: Block settings
+config.cyclopscore.block=Blokkinnstillinger
+
+# en: Block settings
+config.cyclopscore.block.tooltip=Blokkinnstillinger
+
+# en: Core settings
+config.cyclopscore.core=Kjerneinnstillinger
+
+# en: Core settings
+config.cyclopscore.core.tooltip=Kjerneinnstillinger
+
+# en: Enchantment settings
+config.cyclopscore.enchantment=Innstillinger for fortryllelser
+
+# en: Enchantment settings
+config.cyclopscore.enchantment.tooltip=Innstillinger for fortryllelser
+
+# en: Entity settings
+config.cyclopscore.entity=Innstillinger for entiteter
+
+# en: Entity settings
+config.cyclopscore.entity.tooltip=Innstillinger for entiteter
+
+# en: Fluid settings
+config.cyclopscore.fluid=Innstillinger for væsker
+
+# en: Fluid settings
+config.cyclopscore.fluid.tooltip=Innstillinger for væsker
+
+# en: General settings
+config.cyclopscore.general=Generelle innstillinger
+
+# en: Send anonymous analytics
+config.cyclopscore.general.analytics=Send anonyme bruksdata
+
+# en: Anonymous id
+config.cyclopscore.general.anonymousAnalyticsID=Anonym ID
+
+# en: Crash on invalid Recipe
+config.cyclopscore.general.crashOnInvalidRecipe=Krasj ved ugyldig oppskrift
+
+# en: Crash on Compatibility issue
+config.cyclopscore.general.crashOnModCompatCrash=Krasj ved kompatibilitetsproblemer
+
+# en: Develop mode
+config.cyclopscore.general.debug=Utviklermodus
+
+# en: Dev World Button
+config.cyclopscore.general.devWorldButton=Knapp for utviklerverden
+
+# en: Minimal size of potion array
+config.cyclopscore.general.minimumPotionTypesArraySize=Minste størrelse på eliksirlisten
+
+# en: General settings
+config.cyclopscore.general.tooltip=Generelle innstillinger
+
+# en: Version
+config.cyclopscore.general.version=Versjon
+
+# en: Version check
+config.cyclopscore.general.versionChecker=Versjonssjekk
+
+# en: Item settings
+config.cyclopscore.item=Gjenstandsinnstillinger
+
+# en: Item settings
+config.cyclopscore.item.tooltip=Gjenstandsinnstillinger
+
+# en: Machine settings
+config.cyclopscore.machine=Maskininnstillinger
+
+# en: Machine settings
+config.cyclopscore.machine.tooltip=Maskininnstillinger
+
+# en: Mob settings
+config.cyclopscore.mob=Innstillinger for skapninger
+
+# en: Mob settings
+config.cyclopscore.mob.tooltip=Innstillinger for skapninger
+
+# en: Mod compatibility settings
+config.cyclopscore.modcompat=Innstillinger for modkompatibilitet
+
+# en: Mod compatibility settings
+config.cyclopscore.modcompat.tooltip=Innstillinger for modkompatibilitet
+
+# en: Potion settings
+config.cyclopscore.potion=Innstillinger for eliksirer
+
+# en: Potion settings
+config.cyclopscore.potion.tooltip=Innstillinger for eliksirer
+
+# en: World generation settings
+config.cyclopscore.worldgeneration=Innstillinger for verdensgenerering
+
+# en: World generation settings
+config.cyclopscore.worldgeneration.tooltip=Innstillinger for verdensgenerering
+
+# en: Dev World
+general.cyclopscore.dev_world=Utviklerverden
+
+# en: Disabled
+general.cyclopscore.info.disabled=Slått av
+
+# en: §aEnabled
+general.cyclopscore.info.enabled=§aPå
+
+# en: <Shift for info>
+general.cyclopscore.tooltip.info=<Shift for info>
+
+# en: Click to download
+general.cyclopscore.version.clickToDownload=Klikk for å laste ned
+
+# en: Download
+general.cyclopscore.version.download=Last ned
+
+# en: Update available
+general.cyclopscore.version.updateAvailable=En oppdatering er tilgjengelig
+
+# en: Rewards
+gui.cyclopscore.rewards=Belønninger
+
+# en: Logs
+gui.waila.cyclopscore.logConfig=Logger
+
+# en: Web version
+infobook.cyclopscore.external=Nettversjon
+
+# en: Key Binding
+infobook.cyclopscore.keybinding=Hurtigtast
+
+# en: Key Bindings
+infobook.cyclopscore.keybindings=Hurtigtaster
+
+# en: Last visited page
+infobook.cyclopscore.last_page=Sist besøkte side
+
+# en: Next page
+infobook.cyclopscore.next_page=Neste side
+
+# en: Parent section
+infobook.cyclopscore.parent_section=Overordnet del
+
+# en: Previous page
+infobook.cyclopscore.previous_page=Forrige side
+
+# en: Cyclops Core
+itemGroup.cyclopscore=Cyclops Core
+
+# en: Expected exactly %s of %s, while %s were found.
+multiblock.cyclopscore.error.blockCount.exact=Ventet nøyaktig %s av %s, men fant %s.
+
+# en: Expected at most %s of %s, while %s were found.
+multiblock.cyclopscore.error.blockCount.max=Ventet høyst %s av %s, men fant %s.
+
+# en: Expected at least %s of %s, while %s were found.
+multiblock.cyclopscore.error.blockCount.min=Ventet minst %s av %s, men fant %s.
+
+# en: Position %s must be hollow.
+multiblock.cyclopscore.error.hollow.air=Posisjonen %s må være hul.
+
+# en: %s contains an invalid block %s.
+multiblock.cyclopscore.error.invalidBlock=%s inneholder en ugyldig blokk %s.
+
+# en: Dimensions %s forms no cube, dimensions are not equal.
+multiblock.cyclopscore.error.size.cube=Målene %s danner ikke en kube, målene er ikke like.
+
+# en: Found dimensions %s, while exactly %s was expected.
+multiblock.cyclopscore.error.size.exact=Fant målene %s, men nøyaktig %s var ventet.
+
+# en: Found dimensions %s, while a maximum of %s was expected.
+multiblock.cyclopscore.error.size.max=Fant målene %s, men høyst %s var ventet.
+
+# en: Found dimensions %s, while a minimum of %s was expected.
+multiblock.cyclopscore.error.size.min=Fant målene %s, men minst %s var ventet.

@@ -1290,3 +1290,486 @@ item.weatherEgg_sun.name=Weather Egg <Sun>
 
 # en: §8<Empty>
 tooltip.general.empty=§8<Empty>
+
+# en: Failed to schedule a Festival for the nearby Village
+command.festival.failed=Für das Dorf in der Nähe konnte kein Fest angesetzt werden
+
+# en: The drops from blocks you mine with a tool that has the magnetic enchantment go directly into your inventory instead of dropping on the ground.
+enchantment.randomthings.magnetic.desc=Baust du Blöcke mit einem magnetisch verzauberten Werkzeug ab, landet die Beute direkt in deinem Inventar statt auf dem Boden.
+
+# en: Beans can be found in the wild and can also be re-planted on dirt / grass.
+item.bean.info=Bohnen wachsen in der freien Natur und lassen sich auf Erde und Gras wieder einpflanzen.
+
+# en: You find Biome Crystals in dungeon chests, they can be used to find the biome they represent using a Biome Radar.
+item.biomeCrystal.info=Biomkristalle liegen in Verliestruhen. Mit einem Biomradar findest du damit das Biom, für das sie stehen.
+
+# en: The Fire created by Blaze and Steel burns and spreads significantly faster than Vanilla Fire.
+item.blazeAndSteel.info=Feuer aus Lohe und Stahl brennt und breitet sich deutlich schneller aus als normales Feuer.
+
+# en: The Bottle of Air is found in Ocean Monuments. "Drinking" it will reset your breath meter.
+item.bottleOfAir.info=Die Flasche Luft gibt es in Ozeanmonumenten. Wer daraus „trinkt“, hat wieder volle Atemluft.
+
+# en: The Chunk Analyzer allows you to check what blocks a chunk contains. Open its gui and press Scan. After a few seconds you will get the results for the chunk you are in.
+item.chunkAnalyzer.info=Der Chunk-Analysator zeigt dir, welche Blöcke ein Chunk enthält. Öffne sein Fenster und drücke „Scannen“. Nach ein paar Sekunden siehst du das Ergebnis für den Chunk, in dem du stehst.
+
+# en: Holding this in your main or off hand will highlight every coal ore in a 11x11 cube centered on you.
+item.diviningRod.coal.info=In der Haupt- oder Zweithand gehalten, hebt sie alle Kohleerze in einem 11x11-Würfel um dich herum hervor.
+
+# en: Holding this in your main or off hand will highlight any diamond ore in a 11x11 cube centered on you.
+item.diviningRod.diamond.info=In der Haupt- oder Zweithand gehalten, hebt sie alle Diamanterze in einem 11x11-Würfel um dich herum hervor.
+
+# en: Holding this in your main or off hand will highlight any emerald ore in a 11x11 cube centered on you.
+item.diviningRod.emerald.info=In der Haupt- oder Zweithand gehalten, hebt sie alle Smaragderze in einem 11x11-Würfel um dich herum hervor.
+
+# en: Holding this in your main or off hand will highlight the corresponding ore in a 11x11 cube centered on you.
+item.diviningRod.general.info=In der Haupt- oder Zweithand gehalten, hebt sie das passende Erz in einem 11x11-Würfel um dich herum hervor.
+
+# en: Holding this in your main or off hand will highlight any gold ore in a 11x11 cube centered on you.
+item.diviningRod.gold.info=In der Haupt- oder Zweithand gehalten, hebt sie alle Golderze in einem 11x11-Würfel um dich herum hervor.
+
+# en: Holding this in your main or off hand will highlight every iron ore in a 11x11 cube centered on you.
+item.diviningRod.iron.info=In der Haupt- oder Zweithand gehalten, hebt sie alle Eisenerze in einem 11x11-Würfel um dich herum hervor.
+
+# en: Holding this in your main or off hand will highlight any lapis ore in a 11x11 cube centered on you.
+item.diviningRod.lapis.info=In der Haupt- oder Zweithand gehalten, hebt sie alle Lapislazulierze in einem 11x11-Würfel um dich herum hervor.
+
+# en: Holding this in your main or off hand will highlight any vanilla ore in a 11x11 cube centered on you.
+item.diviningRod.universal.info=In der Haupt- oder Zweithand gehalten, hebt sie alle normalen Minecraft-Erze in einem 11x11-Würfel um dich herum hervor.
+
+# en: A creative / debug item that generates dungeon chests with a configurable loot table.
+item.dungeonChestGenerator.info=Ein Gegenstand für den Kreativmodus und zur Fehlersuche: Er erzeugt Verliestruhen mit einstellbarer Beute.
+
+# en: An eclipsed clock allows you to change the time of day. After you hang it on a wall you can (shift) right click it to decrease and increase its target time. Hovering over it with a Time in a Bottle in your hand will display the time necessary to fast forward to the set time. Right clicking it with the Time in a Bottle will consume that amount of time from the bottle and set the time of day to that of the clock.
+item.eclipsedClock.info=Mit einer Verfinsterten Uhr änderst du die Tageszeit. Hängt sie an der Wand, stellst du ihre Zielzeit mit (Umschalt +) Rechtsklick vor oder zurück. Schaust du sie mit einer Zeit in der Flasche in der Hand an, siehst du, wie viel Zeit das Vorspulen kostet. Ein Rechtsklick mit der Zeit in der Flasche verbraucht diese Zeit aus der Flasche und stellt die Tageszeit auf die der Uhr.
+
+# en: Combined with an ID Card in a crafting table this compass will point at the owner of the id card as long as that player is online.
+item.emeraldcompass.info=Zusammen mit einem Ausweis auf der Werkbank zeigt dieser Kompass auf den Besitzer des Ausweises, solange er online ist.
+
+# en: An Ender Bucket works mostly like a normal Iron Bucket. However when you right click a non source block it will try to find the closest connected source block and pick that up instead of doing nothing.
+item.enderBucket.info=Ein Endereimer funktioniert fast wie ein normaler Eiseneimer. Klickst du damit aber auf einen Block, der keine Quelle ist, sucht er den nächsten damit verbundenen Quellblock und nimmt ihn auf, statt nichts zu tun.
+
+# en: Ender Letters can be used to send other people on a server items and messages.
+item.enderLetter.info=Mit Enderbriefen schickst du anderen Leuten auf dem Server Gegenstände und Nachrichten.
+
+# en: %s does not seem to reside in this world
+item.enderLetter.noPlayer=%s scheint sich nicht in dieser Welt aufzuhalten
+
+# en: This filter represents a entity type, you set it by right clicking an entity.
+item.entityFilter.info=Dieser Filter steht für eine Art von Wesen. Du stellst ihn mit einem Rechtsklick auf ein Wesen ein.
+
+# en: Holding right click with an Escape Rope in your hand while in a cave will make it search for a way to the surface. Once it finds one you will be teleported there and the rope takes some damage. Depending on the size of the cave the search might take up to a minute. You have to keep holding right click while it searches. You can use it 21 times before it breaks.
+item.escapeRope.info=Halte in einer Höhle mit einem Fluchtseil in der Hand die rechte Maustaste, und es sucht einen Weg an die Oberfläche. Hat es einen gefunden, wirst du dorthin teleportiert, und das Seil nimmt etwas Schaden. Je nach Größe der Höhle dauert die Suche bis zu einer Minute; so lange musst du die Taste halten. Es hält 21 Einsätze aus.
+
+# en: The Floo Pouch can store 128 Floo Powder. Instead of having Floo Powder in your hand you can also have a Floo Pouch anywhere in your inventory when using a Floo Fireplace. Shift-Right click to fill it up with Floo Powder from your inventory.
+item.flooPouch.info=Der Flohpulverbeutel fasst 128 Flohpulver. Statt Flohpulver in der Hand zu halten, genügt für einen Flohkamin auch ein Beutel irgendwo im Inventar. Mit Umschalt + Rechtsklick füllst du ihn aus deinem Inventar auf.
+
+# en: Right clicking a connected line of bricks with a Floo Sign will turn them into Floo Bricks and create a Floo Fireplace. When you are holding Floo Dust while standing on top of Floo Bricks & type a message in chat you will be teleported to the fireplace which name is closest to the message you typed. The name of a fireplace is defined by the name of the Floo Sign used to create it (Rename it in an Anvil). Fireplaces without a name can still be used to teleport but can't be teleported to. Players will arrrive facing the opposite direction you were facing while creating the fireplace.
+item.flooSign.info=Ein Rechtsklick mit einem Flohschild auf eine zusammenhängende Reihe Ziegel macht daraus Flohziegel und erschafft einen Flohkamin. Stehst du mit Flohpulver in der Hand auf Flohziegeln und schreibst etwas in den Chat, kommst du zu dem Kamin, dessen Name dem Geschriebenen am ähnlichsten ist. Der Kamin heißt so wie das Flohschild, mit dem er erschaffen wurde (benenne es im Amboss um). Von Kaminen ohne Namen kann man abreisen, aber nicht dort ankommen. Spieler schauen bei der Ankunft in die Gegenrichtung dessen, wohin du beim Erschaffen des Kamins geschaut hast.
+
+# en: When thrown on the ground the floo token will create a temporary "fireplace" you can use to teleport through the floo network. Stand on the green flames and type your destination in chat to use it.
+item.flootoken.info=Auf den Boden geworfen, erzeugt die Flohmarke einen vorübergehenden „Kamin“, mit dem du durch das Flohnetzwerk reisen kannst. Stell dich in die grünen Flammen und schreib dein Ziel in den Chat.
+
+# en: A Golden Compass can be combined with a position filter to make it point to the position of the Filter.
+item.goldenCompass.info=Verbinde einen Goldenen Kompass mit einem Positionsfilter, und er zeigt auf die Position des Filters.
+
+# en: Right clicking a block of dirt with these turns it into the corresponding colored grass variant.
+item.grassSeeds.info=Ein Rechtsklick damit auf Erde macht daraus Gras in der passenden Farbe.
+
+# en: Can be used wherever an entity filter can be used and matches only the Player it's set to. You set it by right clicking it.
+item.idcard.info=Geht überall, wo auch ein Lebewesenfilter geht, und passt nur auf den eingestellten Spieler. Du stellst ihn mit einem Rechtsklick ein.
+
+# en: The Collapse Imbue inflicts a Collapse debuff on enemy players you hit (20% chance) for 10 seconds that inverts their camera
+item.imbue.collapse.info=Die Einsturz-Infusion belegt getroffene gegnerische Spieler (20% Chance) 10 Sekunden lang mit „Einsturz“, was ihre Sicht auf den Kopf stellt
+
+# en: The Experience Imbue increases the experience monsters drop by 50%.
+item.imbue.experience.info=Mit der Erfahrungs-Infusion geben Monster 50% mehr Erfahrung.
+
+# en: The Fire Imbue will set enemies you hit on fire for a duration of 10 seconds.
+item.imbue.fire.info=Die Feuer-Infusion setzt getroffene Gegner 10 Sekunden lang in Brand.
+
+# en: The Poison Imbue will inflict Poison II for 10 seconds on any enemy you hit.
+item.imbue.poison.info=Die Gift-Infusion vergiftet jeden getroffenen Gegner 10 Sekunden lang mit Gift II.
+
+# en: The Wither Imbue inflicts a Wither II debuff on enemies you hit that lasts for 5 seconds.
+item.imbue.wither.info=Die Wither-Infusion lässt getroffene Gegner 5 Sekunden lang mit Ausdörrung II verdorren.
+
+# en: Right clicking a block in a chunk illuminated by a Spectre Illuminator will drop the spectre illuminator at the position you clicked and make the chunk dark again.
+item.ingredient.blackoutPowder.info=Ein Rechtsklick auf einen Block in einem Chunk mit Spektralbeleuchter lässt den Beleuchter an dieser Stelle fallen, und der Chunk wird wieder dunkel.
+
+# en: Whenever an entity dies there's a small chance a Spirit will spawn, killing that Spirit using Magic (For Example Potions) yields 1-2 Ectoplasm.
+item.ingredient.ectoPlasm.info=Stirbt ein Wesen, spawnt mit geringer Chance ein Geist. Tötest du ihn mit Magie (zum Beispiel mit Tränken), bekommst du 1-2 Ektoplasma.
+
+# en: When thrown a Chicken with a Golden Wattle will hatch that lays gold ingots instead of eggs.
+item.ingredient.goldenEgg.info=Wirft man es, schlüpft ein Huhn mit goldenen Kehllappen, das Goldbarren statt Eier legt.
+
+# en: Besides being a crafting ingredient you can also combine luminous powder and enchanted items in a crafting table to make the enchantment glint glow in the dark.
+item.ingredient.luminousPowder.info=Leuchtpulver ist nicht nur eine Zutat: Verbindest du es auf der Werkbank mit verzauberten Gegenständen, leuchtet deren Verzauberungsglanz im Dunkeln.
+
+# en: Sakande Spores can be found on the bottom of huge brown mushrooms.
+item.ingredient.sakanadeSpores.info=Sakanade-Sporen wachsen an der Unterseite brauner Riesenpilze.
+
+# en: This filter represents a list of items. You configure it by right clicking with it in your hand.
+item.itemFilter.info=Dieser Filter steht für eine Liste von Gegenständen. Du stellst ihn mit einem Rechtsklick in der Hand ein.
+
+# en: Found in Nether Fortresses the Lava Charm allows you to stand in lava for 10 seconds without taking lava damage (Indicated by a bar appearing above your armor). If you have Baubles installed it can also be worn as a ring. Note that the Lava Charm does not prevent fire damage so if you want to take NO damage in lava you also need an Obsidian Skull.
+item.lavaCharm.info=Mit dem Lavatalisman aus Netherfestungen kannst du 10 Sekunden lang in Lava stehen, ohne Lavaschaden zu nehmen (das zeigt ein Balken über deiner Rüstung). Mit Baubles lässt er sich auch als Ring tragen. Vor Feuerschaden schützt er nicht; wenn du in Lava GAR KEINEN Schaden nehmen willst, brauchst du zusätzlich einen Obsidianschädel.
+
+# en: The Lava Waders combine the effects of the Obsidian Water Walking Boots and the Lava Charm. In addition they allow you to walk on lava, as long as you don't enter the lava this does not reduce your lava protection bar.
+item.lavaWader.info=Die Lavawatstiefel vereinen Obsidian-Wasserlaufstiefel und Lavatalisman. Außerdem kannst du damit auf Lava gehen; solange du nicht eintauchst, verbraucht das keinen Lavaschutz.
+
+# en: If planted a lesser magic bean creates a bean stalk that grows until it hits a block. Climbing that Bean Stalk is faster than a Vanilla ladder.
+item.lesserMagicBean.info=Aus einer eingepflanzten kleinen Zauberbohne wächst eine Bohnenranke, bis sie an einen Block stößt. An ihr kletterst du schneller als an einer normalen Leiter.
+
+# en: Dropped from Lotus plants which you can find in snowy biomes. You can also get Lotus Blossoms from fully grown lotuses which give you some experience when eaten.
+item.lotusseeds.info=Stammen von Lotuspflanzen, die in verschneiten Biomen wachsen. Ausgewachsener Lotus gibt außerdem Lotusblüten, die beim Essen etwas Erfahrung bringen.
+
+# en: If planted a magic bean creates a bean stalk that grows until it hits the top of the world. On top of it you will find a bean pod which contains valuables.
+item.magicBean.info=Aus einer eingepflanzten Zauberbohne wächst eine Bohnenranke bis an die Obergrenze der Welt. Ganz oben findest du eine Bohnenhülse voller Schätze.
+
+# en: Found in Dungeon Chests it makes your name plate invisible for other players whether you are sneaking or not. It also removes Potion Particles.
+item.magicHood.info=Liegt in Verliestruhen und macht dein Namensschild für andere Spieler unsichtbar, ob du schleichst oder nicht. Auch Trankpartikel verschwinden.
+
+# en: The Obsidian Skull basically grants you immunity to low fire damage. As long as its in your inventory whenever you are hit by fire damage there is a chance that it will be negated. That chance is higher the lower the damage is. If you have Baubles installed you can craft a Obsidian Skull Ring that has the same effect but can be worn as a ring.
+item.obsidianSkull.info=Der Obsidianschädel macht dich so gut wie immun gegen leichten Feuerschaden. Solange er in deinem Inventar ist, wird Feuerschaden mit einer gewissen Chance aufgehoben, und zwar umso eher, je geringer er ist. Mit Baubles kannst du daraus einen Obsidianschädelring machen, der genauso wirkt, aber als Ring getragen wird.
+
+# en: An Obsidian Skull Ring that can be worn as a Baubles Ring.
+item.obsidianSkullRing.info=Ein Obsidianschädelring, der sich als Ring von Baubles tragen lässt.
+
+# en: The Obsidian Water Walking Boots combine the effects of the Obsidian Skull and the Water Walking Boots. They grant you a chance to negate fire damage and allow you to walk on water.
+item.obsidianWaterWalkingBoots.info=Die Obsidian-Wasserlaufstiefel vereinen Obsidianschädel und Wasserlaufstiefel. Mit ihnen gehst du auf dem Wasser, und Feuerschaden wird mit einer gewissen Chance aufgehoben.
+
+# en: You set the target of a portkey by right clicking with it. When thrown on the ground the enchantment glint will vanish after 5 seconds, the portkey is now primed and won't despawn anymore. When picked up by a player that player will be teleported to the target of the portkey. Combining the portkey with any other item in a crafting table will allow you to change the appereance of the key.
+item.portKey.info=Das Ziel eines Portschlüssels legst du mit einem Rechtsklick fest. Auf den Boden geworfen, verliert er nach 5 Sekunden seinen Verzauberungsglanz; dann ist er scharf und verschwindet nicht mehr. Hebt ihn ein Spieler auf, wird er ans Ziel des Portschlüssels teleportiert. Verbindest du ihn auf der Werkbank mit einem anderen Gegenstand, sieht er aus wie dieser.
+
+# en: Portable Sound Dampeners will prevent the sounds from the sound patterns inside of it from being played for the player that has it in their inventory.
+item.portableSoundDampener.info=Tragbare Schalldämpfer verhindern, dass der Spieler, der sie im Inventar hat, die Geräusche der darin liegenden Klangmuster hört.
+
+# en: This filter represents a block position (x/y/z), you set it by right clicking a block with it in your hand.
+item.positionFilter.info=Dieser Filter steht für die Position eines Blocks (x/y/z). Du stellst ihn mit einem Rechtsklick auf einen Block ein.
+
+# en: Right clicking a block with the Redstone Activator applies a redstone signal to it.
+item.redstoneActivator.info=Ein Rechtsklick mit dem Redstone-Aktivator gibt einem Block ein Redstone-Signal.
+
+# en: Using the Redstone Remote you can specify 9 different locations that you can redstone power from anywhere with a simple button press.
+item.redstoneRemote.info=In der Redstone-Fernbedienung legst du 9 verschiedene Stellen fest, denen du von überall mit einem einfachen Knopfdruck ein Redstone-Signal gibst.
+
+# en: Mainly used to bind Redstone Interfaces to blocks. Looking at Redstone Dust with it in your hand also displays the strength of the redstone dust.
+item.redstoneTool.info=Dient vor allem dazu, Redstone-Schnittstellen an Blöcke zu binden. Schaust du damit Redstone an, siehst du auch die Signalstärke.
+
+# en: A Reinforced Ender Bucket works like an Ender Bucket but it can hold 10 Buckets of Fluid instead of just one. Also when you hold shift while picking up fluids it won't stop after it finds one source block but will keep going until it is either full or there is no fluid left.
+item.reinforcedEnderBucket.info=Ein Verstärkter Endereimer funktioniert wie ein Endereimer, fasst aber 10 Eimer Flüssigkeit statt nur einem. Hältst du beim Aufnehmen Umschalt, hört er nicht nach einem Quellblock auf, sondern macht weiter, bis er voll ist oder nichts mehr da ist.
+
+# en: Decorative Colored dust that can be placed on top of other blocks.
+item.runeDust.info=Farbiger Staub zur Zierde, der auf andere Blöcke gestreut wird.
+
+# en: Right clicking runic dust with a piece of paper will give you a runic pattern. You can then create copies of the dust by right clicking the top of a block with the pattern. This will still use up runic dust from your inventory if you aren't in creative mode.
+item.runePattern.info=Ein Rechtsklick mit Papier auf Runenstaub ergibt ein Runenmuster. Mit einem Rechtsklick auf die Oberseite eines Blocks überträgst du dieses Muster dann beliebig oft. Dabei wird Runenstaub aus deinem Inventar verbraucht, außer im Kreativmodus.
+
+# en: Represents a specific sound effect. Used for the Sound Box / Sound Recorder / (Portable) Sound Dampener.
+item.soundPattern.info=Steht für ein bestimmtes Geräusch. Für Klangkiste, Klangrekorder und (tragbaren) Schalldämpfer.
+
+# en: A Sound Recorder allows you to record and save sounds in sound patterns that can then be used in the Sound Box and (Portable) Sound Dampener. Shift-Right click with it in your hand to start recording, shift-right click again to stop recording. It will also stop recording by itself after it has recorded 10 unique sounds. After recording some sounds right click to open up its gui, put sound patterns in the left slot and select a recorded sound from the list to save it inside the pattern.
+item.soundRecorder.info=Mit einem Klangrekorder nimmst du Geräusche auf und speicherst sie in Klangmustern für die Klangkiste und den (tragbaren) Schalldämpfer. Umschalt + Rechtsklick mit ihm in der Hand startet die Aufnahme, noch einmal Umschalt + Rechtsklick beendet sie. Nach 10 verschiedenen Geräuschen hört er auch von selbst auf. Öffne danach mit einem Rechtsklick das Fenster, lege Klangmuster in den linken Platz und wähle ein Geräusch aus der Liste, um es im Muster zu speichern.
+
+# en: Items combined with a Spectre Anchor in a Crafting Table don't leave your inventory when you die.
+item.spectreAnchor.info=Gegenstände, die auf der Werkbank mit einem Spektralanker verbunden wurden, bleiben beim Tod in deinem Inventar.
+
+# en: A Spectre Axe has more durability & enchantibility than a diamond axe and also increases the block range of the player holding it by 3 blocks.
+item.spectreAxe.info=Eine Spektralaxt hält länger und lässt sich besser verzaubern als eine Diamantaxt. Außerdem erhöht sie die Reichweite ihres Trägers um 3 Blöcke.
+
+# en: When toggled on by right clicking this item will transfer 20480 RF/t from your spectre energy buffer into any item in your inventory that can accept energy.
+item.spectreCharger.ender.info=Mit einem Rechtsklick eingeschaltet, überträgt er 20480 RF/t aus deinem Spektral-Energiespeicher in alle Gegenstände deines Inventars, die Energie aufnehmen.
+
+# en: When toggled on by right clicking this item will transfer as much RF/t as possible into any item in your inventory that can accept energy.
+item.spectreCharger.genesis.info=Mit einem Rechtsklick eingeschaltet, überträgt er so viel RF/t wie möglich in alle Gegenstände deines Inventars, die Energie aufnehmen.
+
+# en: When toggled on by right clicking this item will transfer 1024 RF/t from your spectre energy buffer into any item in your inventory that can accept energy.
+item.spectreCharger.normal.info=Mit einem Rechtsklick eingeschaltet, überträgt er 1024 RF/t aus deinem Spektral-Energiespeicher in alle Gegenstände deines Inventars, die Energie aufnehmen.
+
+# en: When toggled on by right clicking this item will transfer 4096 RF/t from your spectre energy buffer into any item in your inventory that can accept energy.
+item.spectreCharger.redstone.info=Mit einem Rechtsklick eingeschaltet, überträgt er 4096 RF/t aus deinem Spektral-Energiespeicher in alle Gegenstände deines Inventars, die Energie aufnehmen.
+
+# en: Right clicking on the ground with this item will spawn a Spectre Illuminator that will light up the whole chunk it has been spawned in. Right click the Illuminator to get back the item and make the chunk dark again.
+item.spectreIlluminator.info=Ein Rechtsklick damit auf den Boden lässt einen Spektralbeleuchter erscheinen, der den ganzen Chunk erhellt. Mit einem Rechtsklick auf den Beleuchter bekommst du ihn zurück, und der Chunk wird wieder dunkel.
+
+# en: The Spectre Key grants you access to your own private room in the Spectre Dimension. Holding right click for 5 seconds will teleport you there, doing the same thing in your room teleports you back.
+item.spectreKey.info=Der Spektralschlüssel bringt dich in dein eigenes Zimmer in der Spektraldimension. Halte 5 Sekunden lang die rechte Maustaste, um dorthin zu kommen, und dort genauso, um zurückzukehren.
+
+# en: A Spectre Pickaxe has more durability & enchantibility than a diamond pickaxe and also increases the block range of the player holding it by 3 blocks.
+item.spectrePickaxe.info=Eine Spektralspitzhacke hält länger und lässt sich besser verzaubern als eine Diamantspitzhacke. Außerdem erhöht sie die Reichweite ihres Trägers um 3 Blöcke.
+
+# en: A Spectre Shovel has more durability & enchantibility than a diamond shovel and also increases the block range of the player holding it by 3 blocks.
+item.spectreShovel.info=Eine Spektralschaufel hält länger und lässt sich besser verzaubern als eine Diamantschaufel. Außerdem erhöht sie die Reichweite ihres Trägers um 3 Blöcke.
+
+# en: A Spectre Sword has more durability & enchantibility than a diamond sword and can also hurt spirits.
+item.spectreSword.info=Ein Spektralschwert hält länger und lässt sich besser verzaubern als ein Diamantschwert. Außerdem kann es Geister verletzen.
+
+# en: Right clicking it will bind it to your player, when it's dropped it will teleport you to its position after a 7 second delay. If it is not bound to anyone it will teleport a random entity in a 10 block radius around it instead.
+item.stableEnderpearl.info=Ein Rechtsklick bindet sie an dich; wirfst du sie weg, teleportiert sie dich nach 7 Sekunden zu sich. Ist sie an niemanden gebunden, teleportiert sie stattdessen ein zufälliges Wesen im Umkreis von 10 Blöcken.
+
+# en: Found in Dungeon Chests the Summoning Pendulum can be used to pickup and move entities.
+item.summoningPendulum.info=Mit dem Beschwörungspendel aus Verliestruhen nimmst du Wesen auf und bringst sie woandershin.
+
+# en: Wearing Super Lubricent Boots makes you glide over blocks without friction as if you were walking on Super Lubricent Ice.
+item.superLubricentBoots.info=Mit Superschmierstiefeln gleitest du reibungslos über alle Blöcke, als wäre es Superschmiereis.
+
+# en: This item allows you to accelerate the rate at which blocks tick. It passively collects time while in your inventory which you can consume by right clicking a block with it. The first click requires 30 Seconds, the second 60, the third 120 the fourth 240 and the fifth 480. The speed at which the block ticks doubles with each click. The effect lasts 30 seconds. You can only have one in your inventory at a time.
+item.timeInABottle.info=Damit lässt du Blöcke schneller arbeiten. Solange die Flasche in deinem Inventar liegt, sammelt sie Zeit, die du mit einem Rechtsklick auf einen Block verbrauchst. Der erste Klick kostet 30 Sekunden, der zweite 60, der dritte 120, der vierte 240 und der fünfte 480. Jeder Klick verdoppelt das Tempo. Die Wirkung hält 30 Sekunden. Du kannst nur eine davon im Inventar haben.
+
+# en: Found in Ocean Monuments these Boots allow you to walk on water (Hold shift if you want to enter water)
+item.waterWalkingBoots.info=Mit diesen Stiefeln aus Ozeanmonumenten gehst du auf dem Wasser (halte Umschalt, wenn du hineinwillst)
+
+# en: When thrown it will spawn a small cloud that will start to slowly go upwards. Once it reaches the sky it will change the weather to rain.
+item.weatherEgg_rain.info=Geworfen lässt es eine kleine Wolke entstehen, die langsam aufsteigt. Erreicht sie den Himmel, beginnt es zu regnen.
+
+# en: When thrown it will spawn a small cloud that will start to slowly go upwards. Once it reaches the sky it will change the weather to a thunderstorm.
+item.weatherEgg_storm.info=Geworfen lässt es eine kleine Wolke entstehen, die langsam aufsteigt. Erreicht sie den Himmel, zieht ein Gewitter auf.
+
+# en: When thrown it will spawn a small cloud that will start to slowly go upwards. Once it reaches the sky it will change the weather to sunny.
+item.weatherEgg_sun.info=Geworfen lässt es eine kleine Wolke entstehen, die langsam aufsteigt. Erreicht sie den Himmel, wird es sonnig.
+
+# en: Toggled OP Status to %s for the target block
+rt.command.op.feedback=OP-Status des Zielblocks auf %s gesetzt
+
+# en: The Advanced Item Collector is a Item Collector with configurable range & filter capabilites.
+tile.advancedItemCollector.info=Der Fortgeschrittene Gegenstandssammler ist ein Gegenstandssammler mit einstellbarer Reichweite und Filter.
+
+# en: A Redstone Interface which can be bound to multiple blocks using Position Filters.
+tile.advancedRedstoneInterface.info=Eine Redstone-Schnittstelle, die sich mit Positionsfiltern an mehrere Blöcke binden lässt.
+
+# en: A Redstone Repeater with configurable turn on / off delay.
+tile.advancedRedstoneRepeater.info=Ein Redstone-Verstärker mit einstellbarer Ein- und Ausschaltverzögerung.
+
+# en: Unlike a normal redstone torch which just emits either a redstone signal of 15 or 0 with an advanced one you can configure the signal strength for the two states freely. It's green while powered and red while unpowered.
+tile.advancedRedstoneTorch_on.info=Eine normale Redstone-Fackel gibt nur die Signalstärke 15 oder 0 ab, bei der fortgeschrittenen stellst du die Stärke für beide Zustände frei ein. Mit Signal leuchtet sie grün, ohne rot.
+
+# en: The Analog Emitter is a block that allows you to easily produce analog redstone signals with the strength you want. 
+tile.analogEmitter.info=Mit dem Analogsender erzeugst du ganz einfach analoge Redstone-Signale in der Stärke, die du brauchst. 
+
+# en: You can bind the Redstone Interface to a Block. Whenever the Redstone Interface receives a redstone signal the block bound to it also does. (Wirelessly)
+tile.basicRedstoneInterface.info=Die Redstone-Schnittstelle bindest du an einen Block. Bekommt sie ein Redstone-Signal, bekommt es auch der gebundene Block. (Kabellos)
+
+# en: The Bean Pod found on top of a grown Magic Bean. It contains beans, iron, gold, diamonds and emeralds.
+tile.beanPod.info=Die Bohnenhülse ganz oben auf einer ausgewachsenen Zauberbohne. Sie enthält Bohnen, Eisen, Gold, Diamanten und Smaragde.
+
+# en: Biome Glass changes its color depending on the biome it is in.
+tile.biomeGlass.info=Biomglas ändert seine Farbe je nach Biom, in dem es steht.
+
+# en: The Biome Radar uses Biome Crystals to find biomes in your world.
+tile.biomeRadar.info=Das Biomradar findet mit Biomkristallen Biome in deiner Welt.
+
+# en: The color of these stone variants changes depending on the biome they are in.
+tile.biomeStone.info=Diese Steinsorten ändern ihre Farbe je nach Biom, in dem sie liegen.
+
+# en: The Block Breaker breaks blocks in front of it and puts the drops in inventories behind it. It can be controlled using a redstone signal.
+tile.blockBreaker.info=Der Blockbrecher baut Blöcke vor sich ab und legt die Beute in Inventare hinter sich. Er lässt sich mit einem Redstone-Signal steuern.
+
+# en: The Block Destabilizer will make blocks connected to its front fall down when powered by redstone. It can destabilize a total of 50 blocks at once though they all have to be connected to each other and of the same type. In its GUI you can toggle lazy mode, in lazy mode the block destabilizer will remember the "shape" it dropped last time so it will run faster. However it will be "locked" to that shape and won't drop any blocks outside of it. Use lazy mode if you want a block destabilizer to keep dropping the same shape of blocks. You can reset the remembered shape with the "arrow" button.
+tile.blockDestabilizer.info=Der Block-Destabilisator lässt mit einem Redstone-Signal die Blöcke an seiner Vorderseite herunterfallen, insgesamt bis zu 50 auf einmal; sie müssen aber alle zusammenhängen und von derselben Art sein. In seinem Fenster schaltest du den Faulmodus ein: Dann merkt er sich die zuletzt gefallene „Form“ und arbeitet schneller, ist aber auf diese Form festgelegt und lässt außerhalb nichts mehr fallen. Das ist praktisch, wenn immer dieselbe Form fallen soll. Der Knopf mit dem Pfeil löscht die gemerkte Form.
+
+# en: Block of Sticks are a cheap building material that breaks 10 seconds after being placed.
+tile.blockOfSticks.normal.info=Stockblöcke sind ein billiges Baumaterial, das 10 Sekunden nach dem Setzen zerbricht.
+
+# en: Returning Block of Sticks work like normal Block of Sticks except they return to the nearest players inventory instead of vanishing when broken.
+tile.blockOfSticks.returning.info=Zurückkehrende Stockblöcke funktionieren wie normale Stockblöcke, nur kehren sie beim Zerbrechen ins Inventar des nächsten Spielers zurück, statt zu verschwinden.
+
+# en: The Chat Detector is a Block that outputs a redstone signal when the player it was placed by sends a specified chat message.
+tile.chatDetector.info=Der Chat-Detektor gibt ein Redstone-Signal aus, wenn der Spieler, der ihn gesetzt hat, eine bestimmte Nachricht in den Chat schreibt.
+
+# en: Right clicking a vanilla slime block with a shovel will make a compressed slime block which propels entities that touch it upwards. It can be further compressed 2 more times which increases its bounciness.
+tile.compressedSlimeBlock.info=Ein Rechtsklick mit einer Schaufel auf einen normalen Schleimblock macht daraus einen Verdichteten Schleimblock, der alles, was ihn berührt, nach oben schleudert. Er lässt sich noch 2-mal verdichten und federt dann noch stärker.
+
+# en: Contact Buttons & Contact Levers act like normal buttons / levers except that they are full blocks and they don't react to themselves but the block in front of them being right clicked.
+tile.contactButton.info=Kontaktknöpfe und Kontakthebel funktionieren wie normale Knöpfe und Hebel, sind aber volle Blöcke und reagieren nicht auf sich selbst, sondern auf Rechtsklicks auf den Block vor ihnen.
+
+# en: The Creative Player Interface acts as a component for Open Computers through which you can configure which player it is connected to.
+tile.creativePlayerInterface.info=Die Kreativ-Spielerschnittstelle ist eine Komponente für OpenComputers, über die du einstellst, mit welchem Spieler sie verbunden ist.
+
+# en: Random Things allows you to craft Crafting Tables out of any wood planks in the ore dictionary.
+tile.customWorkbench.info=Mit Random Things stellst du Werkbänke aus allen Holzbrettern her, die im OreDict stehen.
+
+# en: Diaphanous Blocks change their opacity depending on the distance to the player. By combining them with any block in a crafting table you can change their appearance to any block that doesn’t have a tileentity. By default they don’t have a collision box and vanish when you get close to them. The inverted version you get by putting them in a crafting table on their own has a collision box and appears when you get close.
+tile.diaphanousBlock.info=Durchscheinende Blöcke werden je nach Entfernung des Spielers durchsichtiger. Verbindest du sie auf der Werkbank mit einem beliebigen Block ohne eigenes Innenleben, sehen sie aus wie dieser. Normalerweise haben sie keine Kollision und verschwinden, wenn du dich näherst. Allein auf die Werkbank gelegt, werden sie umgekehrt: Dann haben sie eine Kollision und erscheinen, wenn du dich näherst.
+
+# en: The Dyeing Machine can be used to change the color of items or the color of the enchantment glint of an item.
+tile.dyeingMachine.info=Die Färbemaschine ändert die Farbe von Gegenständen oder die ihres Verzauberungsglanzes.
+
+# en: An Ender Anchor is used as a target for an Ender Bridge & also keeps the chunk it's in loaded for that purpose.
+tile.enderAnchor.info=Ein Enderanker ist das Ziel einer Enderbrücke und hält dafür auch seinen Chunk geladen.
+
+# en: Ender Bridges teleport entities close to them to Ender Anchors in front of them (There is no range limitation but ignoring the block directly in front of the Ender Bridge there can only be air blocks between the Ender Bridge and the Ender Anchor)
+tile.enderBridge.info=Enderbrücken teleportieren Wesen in ihrer Nähe zu Enderankern vor ihnen (die Entfernung ist egal, aber zwischen Enderbrücke und Enderanker darf, vom Block direkt vor der Brücke abgesehen, nur Luft sein)
+
+# en: The Ender Mailbox is used to send / receive Ender Letters to / from other players.
+tile.enderMailbox.info=Über den Ender-Briefkasten verschickst und empfängst du Enderbriefe.
+
+# en: The Entity Detector is a block that emits a redstone signal if it detects a certain type of entity in a configurable radius around it.
+tile.entityDetector.info=Der Lebewesen-Detektor gibt ein Redstone-Signal aus, wenn er in einem einstellbaren Umkreis eine bestimmte Art von Wesen erkennt.
+
+# en: Compared to Vanilla Farmland Fertilized Dirt does not require any nearby water blocks, increases the growth of plants by a factor of 3 and crops aren't destroyed when entities walk / jump on top of it. If you want to plant crops on it you need to till it with a hoe.
+tile.fertilizedDirt.info=Anders als normaler Ackerboden braucht Gedüngte Erde kein Wasser in der Nähe, lässt Pflanzen 3-mal so schnell wachsen, und niemand kann die Pflanzen darauf zertrampeln. Zum Anpflanzen musst du sie mit einer Hacke bearbeiten.
+
+# en: The Fluid Display is a decorative block that can take on the textures of fluids. Right click it with a fluid container to make it take on the texture of the fluid contained in the container. Right clicking it will switch it between flowing and stationary and shift-right clicking it with an empty hand makes it rotate.
+tile.fluidDisplay.info=Die Flüssigkeitsanzeige ist ein Zierblock, der das Aussehen von Flüssigkeiten annimmt. Ein Rechtsklick mit einem Flüssigkeitsbehälter gibt ihr das Aussehen seines Inhalts. Ein Rechtsklick wechselt zwischen fließend und stehend, Umschalt + Rechtsklick mit leerer Hand dreht sie.
+
+# en: Unlike the normal Chat Detector the Global one isn't limited to the player who placed it. It will instead react to chat messages from all players. However to "consume" messages there has to be an id card for the player who wrote the message in the global chat detector.
+tile.globalChatDetector.info=Anders als der normale Chat-Detektor hört der globale nicht nur auf den Spieler, der ihn gesetzt hat, sondern auf Nachrichten aller Spieler. Soll er Nachrichten „schlucken“, muss der Ausweis des Schreibers in ihm liegen.
+
+# en: Can be found in caves & used as a replacement for glowstone in all potion recipes.
+tile.glowingMushroom.info=Wächst in Höhlen und ersetzt in allen Trankrezepten Glowstone.
+
+# en: The Igniter is a block version of flint and steel, if it receives a redstone signal it ignites the block in front of it. Once the signal ends it will extinguish the fire again.
+tile.igniter.info=Der Zünder ist ein Feuerzeug als Block: Mit einem Redstone-Signal entzündet er den Block vor sich. Endet das Signal, löscht er das Feuer wieder.
+
+# en: The Imbuing Station is primarily used to make Imbues.
+tile.imbuingStation.info=In der Infusionsstation werden vor allem Infusionen hergestellt.
+
+# en: Each side of the Inventory Rerouter can be configured to "point" to one side of the block in front of it (Green Side). Items going into the inventory rerouter will go into the side set of the block in front.
+tile.inventoryRerouter.info=Jede Seite des Inventar-Umleiters lässt sich auf eine Seite des Blocks vor ihm (grüne Seite) einstellen. Was in den Umleiter kommt, geht in die eingestellte Seite dieses Blocks.
+
+# en: Attempts to insert the itemstack specified in its gui into the inventory it's attached to. Emits Redstone if successful (Redstone behavior can be inverted)
+tile.inventoryTester.info=Versucht, den in seinem Fenster eingestellten Stapel in das angeschlossene Inventar zu legen. Gibt ein Redstone-Signal aus, wenn das klappt (lässt sich umkehren)
+
+# en: An upgraded version of the vanilla dropper the Iron Dropper has redstone control and configurable pickup delay / effects / item entity velocity.
+tile.ironDropper.info=Der Eiserne Spender ist ein besserer Spender: Er hat eine Redstone-Steuerung, und du stellst ein, wann die Gegenstände aufgehoben werden können, welche Effekte es gibt und wie schnell sie fliegen.
+
+# en: The Item Collector is placed on inventories and will collect any items in a 3 block radius around it into that inventory.
+tile.itemCollector.info=Der Gegenstandssammler sitzt an einem Inventar und sammelt alle Gegenstände im Umkreis von 3 Blöcken darin ein.
+
+# en: Lapis Glass is a block that is solid for players and not solid for every other entity.
+tile.lapisGlass.info=Lapisglas ist für Spieler fest, für alle anderen Wesen nicht.
+
+# en: The Lapis Lamp acts like a normal redstone lamp in that it emits a light level of 15. However the light of this lamp does not prevent anything that requires darkness (e.g. Mob Spawning).
+tile.lapisLamp.info=Die Lapislampe leuchtet wie eine normale Redstone-Lampe mit Lichtstärke 15. Ihr Licht verhindert aber nichts, was Dunkelheit braucht (zum Beispiel spawnende Kreaturen).
+
+# en: The Light Redirector swaps the appearance of blocks placed next to it. You can disable single sides of it with a right click. Blocks on a disabled side won't change appearance.
+tile.lightRedirector.info=Der Lichtumlenker vertauscht das Aussehen der Blöcke neben ihm. Mit einem Rechtsklick schaltest du einzelne Seiten ab; Blöcke dort behalten ihr Aussehen.
+
+# en: This block sends configurable toast notifications to you when powered by redstone.
+tile.notificationInterface.info=Dieser Block schickt dir einstellbare Benachrichtigungen, wenn er ein Redstone-Signal bekommt.
+
+# en: When receiving a redstone pulse the notification interface will send the player who placed it a notification in the top right corner of their screen. The Icon, Title & Description of the Notification can be configured in the blocks gui.
+tile.notificationinterface=Bekommt die Benachrichtigungsschnittstelle einen Redstone-Impuls, sieht der Spieler, der sie gesetzt hat, oben rechts auf dem Bildschirm eine Benachrichtigung. Symbol, Titel und Text stellst du im Fenster des Blocks ein.
+
+# en: The Online Detector emits a redstone signal when a specified player is online.
+tile.onlineDetector.info=Der Online-Detektor gibt ein Redstone-Signal aus, solange ein bestimmter Spieler online ist.
+
+# en: A Peace Candle will prevent natural mob spawning in a 3 Chunk Radius around it. There is a peace candle in 1/3 of all Villager Churches.
+tile.peaceCandle.info=Eine Friedenskerze verhindert im Umkreis von 3 Chunks, dass Kreaturen von selbst spawnen. In einem Drittel aller Dorfkirchen steht eine.
+
+# en: The Pitcher Plant is a plant that acts like a infinite water source. Right click it with a fluid container to fill it with water. It also slowly fills cauldrons or other fluid tanks next to it with water.
+tile.pitcherPlant.info=Die Kannenpflanze ist eine unendliche Wasserquelle. Klicke sie mit einem Flüssigkeitsbehälter rechts an, um ihn mit Wasser zu füllen. Kessel und andere Tanks neben ihr füllt sie langsam von selbst.
+
+# en: Entities moving over this plate are accelerated up to a certain limit.
+tile.plate_accelerator.info=Wesen, die über diese Platte laufen, werden bis zu einer bestimmten Grenze beschleunigt.
+
+# en: Entities moving over this plate are accelerated in the direction of the plate.
+tile.plate_accelerator_directional.info=Wesen, die über diese Platte laufen, werden in Richtung der Platte beschleunigt.
+
+# en: Entities that move over this plate are propelled upwards.
+tile.plate_bouncy.info=Wesen, die über diese Platte laufen, werden nach oben geschleudert.
+
+# en: Item entities moving over this plate are collected into adjacent inventories.
+tile.plate_collection.info=Gegenstände, die über diese Platte gleiten, landen in angrenzenden Inventaren.
+
+# en: The movement of entities moving over this plate will be "straightened" out.
+tile.plate_corrector.info=Wesen, die über diese Platte laufen, bewegen sich danach geradeaus.
+
+# en: Extracts Items and pushes them towards the output side. It extracts from the Inventory below and the Inventory on the opposite side of the output. You can change the output side by shift right clicking with an empty hand. You can change the side it extracts from in the gui.
+tile.plate_extraction.info=Holt Gegenstände heraus und schiebt sie zur Ausgabeseite. Sie holt sie aus dem Inventar darunter und aus dem gegenüber der Ausgabeseite. Die Ausgabeseite änderst du mit Umschalt + Rechtsklick mit leerer Hand, die Seite zum Herausholen im Fenster.
+
+# en: Entities moving over this plate are redirected towards a different direction depending on which filter they match.
+tile.plate_filteredredirector.info=Wesen, die über diese Platte laufen, werden je nach passendem Filter in eine andere Richtung gelenkt.
+
+# en: The despawn timer of item entities moving over this plate is set to 4 minutes.
+tile.plate_itemrejuvenator.info=Gegenstände, die über diese Platte gleiten, verschwinden erst wieder nach 4 Minuten.
+
+# en: Item entities that move over this plate can't be picked up for 30 seconds.
+tile.plate_itemsealer.info=Gegenstände, die über diese Platte gleiten, lassen sich 30 Sekunden lang nicht aufheben.
+
+# en: Combines an Extraction and Collection Plate. It will attempt to insert items going over it into the inventory below it. It will also extract items and push them towards the output (White) side. You can change the output side by shift right clicking it with an empty hand. The Sides it extracts from / inserts into can be changed in the gui.
+tile.plate_processing.info=Entnahme- und Sammelplatte in einem: Legt Gegenstände, die darüber gleiten, in das Inventar darunter, holt aber auch Gegenstände heraus und schiebt sie zur (weißen) Ausgabeseite. Die Ausgabeseite änderst du mit Umschalt + Rechtsklick mit leerer Hand. Aus welchen Seiten sie holt und in welche sie legt, stellst du im Fenster ein.
+
+# en: Entities moving over this plate are redirected towards a different direction. Right clicking the plate allows you to change that direction.
+tile.plate_redirector.info=Wesen, die über diese Platte laufen, werden in eine andere Richtung gelenkt. Ein Rechtsklick auf die Platte ändert diese Richtung.
+
+# en: Entities moving over this plate are redirected towards a different direction. Powered by redstone they will keep going straight instead.
+tile.plate_redstone.info=Wesen, die über diese Platte laufen, werden in eine andere Richtung gelenkt. Mit einem Redstone-Signal gehen sie stattdessen geradeaus weiter.
+
+# en: Pressing shift while standing on these platforms will make you fall through them.
+tile.platform.info=Drückst du auf diesen Plattformen Umschalt, fällst du hindurch.
+
+# en: The Player Interface is a block that allows you to wirelessly access your players inventory as if it was a normal block inventory.
+tile.playerInterface.info=Über die Spielerschnittstelle greifst du kabellos auf das Inventar eines Spielers zu, als wäre es ein ganz normaler Block.
+
+# en: The Potion Vaporizer is a block that fills rooms with potion vapor, applying potion effects to any entity that comes in contact with it.
+tile.potionVaporizer.info=Der Trankverdampfer füllt Räume mit Trankdampf und gibt jedem Wesen, das damit in Berührung kommt, die Trankeffekte.
+
+# en: Quartz Glass is a block that is not solid for players and solid for every other entity.
+tile.quartzGlass.info=Quarzglas ist für Spieler durchlässig und für alle anderen Wesen fest.
+
+# en: The Quartz Lamp acts like a normal redstone lamp in that it emits a light level of 15. However the light of this lamp is not actually visible. It still prevents stuff like mob spawning though.
+tile.quartzLamp.info=Die Quarzlampe leuchtet wie eine normale Redstone-Lampe mit Lichtstärke 15, ihr Licht ist aber nicht zu sehen. Spawnende Kreaturen und Ähnliches verhindert es trotzdem.
+
+# en: The Rain Shield prevents rain in a 5 chunk radius around it.
+tile.rainShield.info=Das Regenschild hält im Umkreis von 5 Chunks den Regen ab.
+
+# en: The Rainbow Lamp is a Redstone Lamp which has a different color depending on the strength of the redstone signal it receives.
+tile.rainbowLamp.info=Die Regenbogenlampe ist eine Redstone-Lampe, deren Farbe sich nach der Stärke des Redstone-Signals richtet.
+
+# en: Bound to a block that emits a redstone signal this block will emit a redstone signal if its target does.
+tile.redstoneObserver.info=An einen Block gebunden, der ein Redstone-Signal ausgibt, gibt dieser Block ebenfalls ein Signal aus, sobald sein Ziel es tut.
+
+# en: A Redstone Block that only emits power on one side.
+tile.sidedRedstone.info=Ein Redstone-Block, der nur auf einer Seite Strom abgibt.
+
+# en: This block allows Slimes to spawn in the Chunk it's in. Unlike Vanilla Slime Chunks Slimes can spawn at any height & do so at a significantly increased rate. Powered by Redstone this block instead prevents slimes from spawning through vanilla spawning mechanics (Slime Chunk / Swampland)
+tile.slimeCube.info=Mit diesem Block können in seinem Chunk Schleime spawnen. Anders als in normalen Schleim-Chunks geht das auf jeder Höhe und deutlich häufiger. Mit einem Redstone-Signal verhindert er stattdessen, dass Schleime auf die normale Weise spawnen (Schleim-Chunk / Sumpf)
+
+# en: A Sound Box will play the sound represented by the Sound Pattern inside of it when powered by redstone. Simply right click a sound pattern on the box to put it inside and right click it again to take it out again.
+tile.soundBox.info=Eine Klangkiste spielt mit einem Redstone-Signal das Geräusch des Klangmusters in ihr. Klicke mit einem Klangmuster rechts auf die Kiste, um es hineinzulegen, und noch einmal rechts, um es herauszunehmen.
+
+# en: Sound Dampeners will prevent the sounds from the sound patterns inside of it from being played in a 10 block radius around it.
+tile.soundDampener.info=Schalldämpfer unterdrücken im Umkreis von 10 Blöcken die Geräusche der darin liegenden Klangmuster.
+
+# en: A indestructible block which makes up the spectre cubes in the spectre dimension.
+tile.spectreBlock.info=Ein unzerstörbarer Block, aus dem die Spektralwürfel in der Spektraldimension bestehen.
+
+# en: Transfers 20480 RF/t out of the spectre energy buffer of whoever placed it into the block it's attached to. You get energy into your spectre energy buffer using a Spectre Energy Injector.
+tile.spectreCoil_ender.info=Überträgt 20480 RF/t aus dem Spektral-Energiespeicher dessen, der sie gesetzt hat, in den angeschlossenen Block. Energie kommt mit einem Spektral-Energieinjektor in den Speicher.
+
+# en: Generates 10000000 RF/t and outputs it into the block it's attached to. (Creative only)
+tile.spectreCoil_genesis.info=Erzeugt 10000000 RF/t und gibt sie an den angeschlossenen Block ab. (Nur im Kreativmodus)
+
+# en: Transfers 1024 RF/t out of the spectre energy buffer of whoever placed it into the block it's attached to. You get energy into your spectre energy buffer using a Spectre Energy Injector.
+tile.spectreCoil_normal.info=Überträgt 1024 RF/t aus dem Spektral-Energiespeicher dessen, der sie gesetzt hat, in den angeschlossenen Block. Energie kommt mit einem Spektral-Energieinjektor in den Speicher.
+
+# en: Generates 128 RF/t and outputs it into the block it's attached to. They can be found in dungeon chests.
+tile.spectreCoil_number.info=Erzeugt 128 RF/t und gibt sie an den angeschlossenen Block ab. Liegt in Verliestruhen.
+
+# en: Transfers 4096 RF/t out of the spectre energy buffer of whoever placed it into the block it's attached to. You get energy into your spectre energy buffer using a Spectre Energy Injector.
+tile.spectreCoil_redstone.info=Überträgt 4096 RF/t aus dem Spektral-Energiespeicher dessen, der sie gesetzt hat, in den angeschlossenen Block. Energie kommt mit einem Spektral-Energieinjektor in den Speicher.
+
+# en: There is a Spectre Core at the center of every Spectre Cube, right clicking it with ectoplasm expands your spectre cube upwards. Right clicking it with an empty hand makes you leave the Spectre Dimension.
+tile.spectreCore.info=In der Mitte jedes Spektralwürfels sitzt ein Spektralkern. Ein Rechtsklick mit Ektoplasma erweitert deinen Würfel nach oben, ein Rechtsklick mit leerer Hand bringt dich aus der Spektraldimension zurück.
+
+# en: Energy put into this block goes into the spectre energy buffer of whoever placed it. The buffer can hold up to 1000000 RF. The energy inside of it can be transferred elsewhere using Spectre Coils.
+tile.spectreEnergyInjector.info=Energie, die in diesen Block fließt, landet im Spektral-Energiespeicher dessen, der ihn gesetzt hat. Der Speicher fasst bis zu 1000000 RF. Mit Spektralspulen lässt sich die Energie anderswohin übertragen.
+
+# en: Putting a Spectre Lens on top of a beacon will apply the effects of that beacon to your player no matter where you are in the dimension of the beacon. You can only have one spectre lens active per dimension.
+tile.spectreLens.info=Eine Spektrallinse oben auf einem Leuchtfeuer gibt dir dessen Wirkungen, egal wo in der Dimension des Leuchtfeuers du bist. Je Dimension kann nur eine deiner Spektrallinsen wirken.
+
+# en: Created by right clicking a vanilla sapling with ectoplasm this sapling grows into a spectre tree whose leaves might drop some ectoplasm when broken. While you should come out with a surplus of ectoplasm chance wise you might need a bunch of these to really get started farming Ectoplasm.
+tile.spectreSapling.info=Entsteht mit einem Rechtsklick mit Ektoplasma auf einen normalen Setzling und wächst zu einem Spektralbaum heran, dessen Laub beim Abbauen manchmal Ektoplasma gibt. Im Schnitt bekommst du mehr Ektoplasma heraus, als du hineinsteckst, für den Einstieg brauchst du aber vielleicht mehrere davon.
+
+# en: Entities moving over this block don't loose momentum due to friction.
+tile.superLubricentIce.info=Wesen, die über diesen Block gleiten, werden nicht durch Reibung gebremst.
+
+# en: Entities moving over this block don't loose momentum due to friction.
+tile.superlubricentstone.info=Wesen, die über diesen Block gleiten, werden nicht durch Reibung gebremst.
+
+# en: Trigger Glass is a block that looses its collision box for 3 seconds when powered by redstone. Any trigger glass connected to one receiving the redstone glass will also trigger.
+tile.triggerGlass.info=Auslöseglas verliert mit einem Redstone-Signal für 3 Sekunden seine Kollision. Auch jedes Auslöseglas, das mit dem ausgelösten verbunden ist, wird durchlässig.
+
+# en: The Voxel Projectors allow you to display Magicavoxel Models in your world.
+tile.voxelProjector.info=Mit dem Voxelprojektor zeigst du MagicaVoxel-Modelle in deiner Welt.

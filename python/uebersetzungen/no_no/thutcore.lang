@@ -1,0 +1,241 @@
+# thutcore (thutcore-1.12.2-5.21.0.jar)
+
+# en: Meteor Melt
+fluid._lava.name=Meteorsmelte
+
+# en: Liquid Asphalt
+fluid.asphalt.name=Flytende asfalt
+
+# en: Asphalt
+fluid.asphalthard.name=Asfalt
+
+# en: Liquid Concrete
+fluid.concreteliquid.name=Flytende betong
+
+# en: Felsic Lava
+fluid.felsic_lava.name=Felsisk lava
+
+# en: Intermediate Lava
+fluid.intermediate_lava.name=Intermediær lava
+
+# en: Mafic Lava
+fluid.mafic_lava.name=Mafisk lava
+
+# en: Bucket of Concrete
+item.bucketOconcrete.name=Bøtte med betong
+
+# en: Dust
+item.dust.name=Støv
+
+# en: Calcium Carbonate
+item.dustCaCO3.name=Kalsiumkarbonat
+
+# en: Lime
+item.dustCaO.name=Kalk
+
+# en: Cement
+item.dustCement.name=Sement
+
+# en: Sulfur
+item.dustSulfur.name=Svovel
+
+# en: Trass dust
+item.dustTrass.name=Trasstøv
+
+# en: Black Brush
+item.paintBrush0.name=Svart pensel
+
+# en: Red Brush
+item.paintBrush1.name=Rød pensel
+
+# en: Lime Brush
+item.paintBrush10.name=Limegrønn pensel
+
+# en: Yellow Brush
+item.paintBrush11.name=Gul pensel
+
+# en: Light Blue Brush
+item.paintBrush12.name=Lyseblå pensel
+
+# en: Magenta Brush
+item.paintBrush13.name=Lyselilla pensel
+
+# en: Orange Brush
+item.paintBrush14.name=Oransje pensel
+
+# en: White Brush
+item.paintBrush15.name=Hvit pensel
+
+# en: Brush
+item.paintBrush16.name=Pensel
+
+# en: Green Brush
+item.paintBrush2.name=Grønn pensel
+
+# en: Brown Brush
+item.paintBrush3.name=Brun pensel
+
+# en: Blue Brush
+item.paintBrush4.name=Blå pensel
+
+# en: Purple Brush
+item.paintBrush5.name=Lilla pensel
+
+# en: Cyan Brush
+item.paintBrush6.name=Turkis pensel
+
+# en: Light Grey Brush
+item.paintBrush7.name=Lysegrå pensel
+
+# en: Grey Brush
+item.paintBrush8.name=Grå pensel
+
+# en: Pink Brush
+item.paintBrush9.name=Rosa pensel
+
+# en: Smoother
+item.smoother.name=Glatteverktøy
+
+# en: Spout [WIP]
+item.spout.name=Tut [UNDER ARBEID]
+
+# en: Tank [WIP]
+item.tank.name=Tank [UNDER ARBEID]
+
+# en: Stamper
+item.wallstamper.name=Stempelverktøy
+
+# en: Thut's Mods
+itemGroup.tabThut=Thut's Mods
+
+# en: Particles Remaining
+msg.particlesLeft.name=Partikler igjen
+
+# en: %1$s §ais currently set to: %2$s
+thutcore.command.settings.check=%1$s §aer satt til: %2$s
+
+# en: %1$s §aset to: %2$s
+thutcore.command.settings.set=%1$s §aer satt til: %2$s
+
+# en: AI Settings
+thutcore.config.ai=KI-innstillinger
+
+# en: AI Settings
+thutcore.config.ai.tooltip=KI-innstillinger
+
+# en: Biome and Subbiome Settings
+thutcore.config.biomes=Innstillinger for biomer og underbiomer
+
+# en: Biome and Subbiome Settings
+thutcore.config.biomes.tooltip=Innstillinger for biomer og underbiomer
+
+# en: Block Entity Settings
+thutcore.config.blockentity=Innstillinger for blokkentiteter
+
+# en: Block Entity Settings
+thutcore.config.blockentity.tooltip=Innstillinger for blokkentiteter
+
+# en: Explosion Settings
+thutcore.config.explosions=Eksplosjonsinnstillinger
+
+# en: Explosion Settings
+thutcore.config.explosions.tooltip=Eksplosjonsinnstillinger
+
+# en: Explosions will terminate once their strength drops below this.
+thutcore.config.minBlastEffect.tooltip=Eksplosjoner stopper når styrken faller under denne verdien.
+
+# en: If true, will not load subbbiomes from nbt, thereby resetting them.
+thutcore.config.resetAllTerrain.tooltip=Når dette er på, lastes ikke underbiomer fra NBT, slik at de nullstilles.
+
+# en: Tile Entity ids which are confirmed to work with block entities.
+thutcore.config.whitelist.tooltip=ID-er på blokkentiteter som er bekreftet å virke med blokkentiteter i bevegelse.
+
+# en: Reinforced Concrete
+tile.REconcrete.name=Armert betong
+
+# en: Liquid Reinforced Concrete
+tile.REconcreteLiquid.name=Flytende armert betong
+
+# en: Meteor Melt
+tile._lava.name=Meteorsmelte
+
+# en: Solidified Melt
+tile._rock.name=Størknet smelte
+
+# en: Liquid Asphalt
+tile.asphalt.name=Flytende asfalt
+
+# en: Asphalt
+tile.asphalthard.name=Asfalt
+
+# en: Chalk
+tile.chalk.name=Kritt
+
+# en: Concrete
+tile.concrete.name=Betong
+
+# en: Liquid Concrete
+tile.concreteliquid.name=Flytende betong
+
+# en: Display [WIP]
+tile.display.name=Skjerm [UNDER ARBEID]
+
+# en: Volcanic Ash
+tile.dust.name=Vulkansk aske
+
+# en: Felsic Lava
+tile.felsic_lava.name=Felsisk lava
+
+# en: Rhyolite
+tile.felsic_rock.name=Ryolitt
+
+# en: Intermediate Lava
+tile.intermediate_lava.name=Intermediær lava
+
+# en: Andesite
+tile.intermediate_rock.name=Andesitt
+
+# en: Lime Kiln [WIP]
+tile.kiln.name=Kalkovn [UNDER ARBEID]
+
+# en: Limestone
+tile.limestone.name=Kalkstein
+
+# en: Mafic Lava
+tile.mafic_lava.name=Mafisk lava
+
+# en: Basalt
+tile.mafic_rock.name=Basalt
+
+# en: Meteorite
+tile.meteorite.name=Meteoritt
+
+# en: Mixer [WIP]
+tile.mixer.name=Blandemaskin [UNDER ARBEID]
+
+# en: Rebar
+tile.rebar.name=Armeringsjern
+
+# en: Remote Sensor [WIP]
+tile.seismicSensor.name=Fjernsensor [UNDER ARBEID]
+
+# en: Trass
+tile.trass.name=Trass
+
+# en: Volcano Spawner
+tile.volcano.name=Vulkanspawner
+
+# en: are air blocks affected by blasts, if this is false, mobs in air might not take damage.
+thutcore.config.affectAir.tooltip=Påvirkes luftblokker av eksplosjoner? Er dette av, tar skapninger i luften kanskje ikke skade.
+
+# en: Custom block definitions for subbiomes, format is <subbiome>-><blockinfo>, Example: crystalcave->quark:crystal would result in areas with quark crystal blocks being crystalcave subbiomes.
+thutcore.config.customBiomeMappings.tooltip=Egne blokkdefinisjoner for underbiomer på formen <subbiome>-><blockinfo>. Eksempel: crystalcave->quark:crystal gjør områder med krystallblokker fra Quark til underbiomet crystalcave.
+
+# en: Maximum radius of effect of explosions, lower this to reduce RAM use of blasts.
+thutcore.config.explosionRadius.tooltip=Største radius for eksplosjoner. Senk den for å bruke mindre RAM.
+
+# en: Rate at which explosions are calculated, Lower values result in explosions taking longer, but less lag.
+thutcore.config.explosionRate.tooltip=Hvor raskt eksplosjoner beregnes. Lavere verdier gjør at eksplosjoner tar lengre tid, men gir mindre lagg.
+
+# en: Number of AI threads to make at startup, custom mob AI is distrobuted to these threads.
+thutcore.config.threadCount.tooltip=Antall KI-tråder som startes. Egen KI for skapninger fordeles på disse trådene.

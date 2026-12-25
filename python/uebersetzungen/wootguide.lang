@@ -29,3 +29,24 @@ guide.woot.entry.evilcraft.tank=Bluttank-Upgrades
 
 # en: The Intern
 guide.woot.entry.factory.intern=Der Praktikant
+
+# en: Using the Altar Upgrades and this ritual will generate Life Essence directly into an altar. The different tiers change the sacrifice amount per mob. This ritual uses the standard altar mechanics for determining the amount of Life Essence (eg. altar rune setup)\n\nThe ritual will look for the Factory Heart in a 10 block radius, both horizontally and vertically.\n\nThe ritual will look for an altar in a 5 block radius and 10 blocks vertically.
+guide.woot.entry.bloodmagic.altar.info=Mit den Altar-Upgrades und diesem Ritual entsteht Lebensessenz direkt in einem Altar. Die Stufen ändern, wie viel jede Kreatur bringt. Wie viel Lebensessenz es gibt, bestimmt das Ritual wie ein normaler Altar (also zum Beispiel nach den Altarrunen)\n\nDas Ritual sucht das Fabrikherz im Umkreis von 10 Blöcken, waagrecht wie senkrecht.\n\nEinen Altar sucht das Ritual im Umkreis von 5 Blöcken und 10 Blöcken senkrecht.
+
+# en: Using the Crystal Upgrades and this ritual will accelerate the growth of crystal in a 7x7 area and 5 high.\n\nThe ritual will search for the Factory Heart in a 21x21x21 area. As theses are cloned mobs, there is no uniqueness boost unlike the Blood Magic crystal growth ritual.
+guide.woot.entry.bloodmagic.crystal.info=Mit den Kristall-Upgrades und diesem Ritual wachsen Kristalle in einem Bereich von 7x7 Blöcken und 5 Blöcken Höhe schneller.\n\nDas Ritual sucht das Fabrikherz in einem Bereich von 21x21x21 Blöcken. Weil es geklonte Kreaturen sind, gibt es anders als beim Kristallwachstums-Ritual von Blood Magic keinen Bonus für Einzigartigkeit.
+
+# en: The factory can support upgrades to assist with Blood Magic. Primarily these are for generating Life Essence. They are available at the same time as the traditional Well Of Suffering ritual.
+guide.woot.entry.bloodmagic.intro.info=Für die Fabrik gibt es Upgrades, die bei Blood Magic helfen. Vor allem erzeugen sie Lebensessenz. Es gibt sie ab demselben Zeitpunkt wie das bekannte Ritual „Quelle des Leidens“.
+
+# en: Using the Tank Upgrades and this ritual will generate Life Essence into export tanks. The different tiers change the number of sacrifice runes used when killing the mobs.\n\nThe ritual will look for the Factory Heart in a 10 block radius, both horizontally and vertically.
+guide.woot.entry.bloodmagic.tank.info=Mit den Tank-Upgrades und diesem Ritual entsteht Lebensessenz in Exporttanks. Die Stufen ändern, wie viele Opferrunen beim Töten der Kreaturen zählen.\n\nDas Ritual sucht das Fabrikherz im Umkreis von 10 Blöcken, waagrecht wie senkrecht.
+
+# en: The factory can support upgrades to assist with Evil Craft.\n\nTo produce blood for this mod you create a mob farm, therefore Woot provides an alternative method.
+guide.woot.entry.evilcraft.intro.info=Für die Fabrik gibt es Upgrades, die bei Evil Craft helfen.\n\nBlut gewinnt man in diesem Mod mit einer Mobfarm; Woot bietet dafür einen anderen Weg.
+
+# en: Using the Blood Tank upgrades you can generate EvilCraft blood in directory attached export tanks. The higher the level of upgrade, then the more mB per mob HP that is generated.
+guide.woot.entry.evilcraft.tank.info=Mit den Bluttank-Upgrades erzeugst du EvilCraft-Blut in direkt angeschlossenen Exporttanks. Je höher die Stufe des Upgrades, desto mehr mB gibt es pro Lebenspunkt der Kreatur.
+
+# en: The Intern is a tool that will place all the factory blocks for you, taking them from your inventory in the process.\n\nPlace the Factory Heart in the world then hold right-click with The Intern tool and the blocks will be placed for that particular tier.\n\nThe tier that The Intern will build can be changed by shift-clicking in the air with the tool.\n\nThis can also be used to upgrade existing factories.\n\nNote that the remote I/O structure will not be placed by The Intern.
+guide.woot.entry.factory.intern.info=Der Praktikant ist ein Werkzeug, das alle Fabrikblöcke für dich setzt und dafür aus deinem Inventar nimmt.\n\nSetze das Fabrikherz in die Welt und halte mit dem Praktikanten die rechte Maustaste gedrückt; er setzt dann die Blöcke der gewählten Stufe.\n\nWelche Stufe der Praktikant baut, änderst du mit Shift-Klick in die Luft.\n\nDamit lassen sich auch vorhandene Fabriken aufrüsten.\n\nDie Remote-I/O-Struktur setzt der Praktikant nicht.

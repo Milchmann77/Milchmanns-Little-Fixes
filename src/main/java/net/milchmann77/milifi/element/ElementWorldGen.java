@@ -196,8 +196,8 @@ public final class ElementWorldGen {
 
     /**
      * Gleich viele Adern, nur legt jede factor-mal so viele Bloecke - so nah, wie
-     * es mit ganzen Groessen geht (bei 9 auf 10 % genau). Fuer mindere Erze
-     * (OreBalance): Sie sind 1/9 wert und bekommen Adern mit 9-mal so vielen Bloecken.
+     * es mit ganzen Groessen geht. Bis 14.12.2026 fuer mindere Erze (OreBalance.poorVein:
+     * Adern mit 1 / POOR_VALUE-mal so vielen Bloecken), heute nur noch zum Vergleich.
      */
     public static Vein richer(Vein vein, double factor, Placer placer) {
         double target = placer.yield(vein.size) * factor;

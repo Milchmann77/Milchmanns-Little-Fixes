@@ -1,0 +1,349 @@
+# fluxnetworks (FluxNetworks-1.12.2-4.1.1.34.jar)
+
+# en: Admin
+info.fluxnetworks.access.admin=Administrator
+
+# en: Blocked
+info.fluxnetworks.access.blocked=Blokkert
+
+# en: Owner
+info.fluxnetworks.access.owner=Eier
+
+# en: Super Admin
+info.fluxnetworks.access.superadmin=Superadministrator
+
+# en: User
+info.fluxnetworks.access.user=Bruker
+
+# en: Apply
+info.fluxnetworks.button.apply=Bruk
+
+# en: Clear Selected
+info.fluxnetworks.button.batchclear=Fjern valget
+
+# en: Disconnect Selected
+info.fluxnetworks.button.batchdisconnect=Koble fra valgte
+
+# en: Edit Selected
+info.fluxnetworks.button.batchedit=Rediger valgte
+
+# en: Cancel
+info.fluxnetworks.button.cancel=Avbryt
+
+# en: Connect
+info.fluxnetworks.button.connect=Koble til
+
+# en: Create
+info.fluxnetworks.button.create=Lag
+
+# en: Delete
+info.fluxnetworks.button.delete=Slett
+
+# en: Click %s Above
+info.fluxnetworks.clickabove=Klikk på %s over
+
+# en: Access denied: No permission
+info.fluxnetworks.denied.access=Ingen tilgang: mangler rettigheter
+
+# en: Access denied: Another player is using
+info.fluxnetworks.denied.occupy=Ingen tilgang: en annen spiller bruker den
+
+# en: Removal denied: No permission
+info.fluxnetworks.denied.removal=Kan ikke fjernes: mangler rettigheter
+
+# en: No network available
+info.fluxnetworks.error.nonetwork=Ingen nettverk tilgjengelig
+
+# en: No network selected
+info.fluxnetworks.error.noselected=Ikke valgt noe nettverk
+
+# en: Chunk loading was banned from the server
+info.fluxnetworks.feedback.bannedloading=Tjeneren tillater ikke lasting av verdensbiter
+
+# en: The network has already a controller
+info.fluxnetworks.feedback.hascontroller=Nettverket har allerede en kontroller
+
+# en: This chunk has already a chunk loader
+info.fluxnetworks.feedback.hasloader=Denne verdensbiten har allerede en verdensbitlaster
+
+# en: Wrong password format, must be digit or letter
+info.fluxnetworks.feedback.illegalpassword=Ugyldig passord, bare tall og bokstaver er tillatt
+
+# en: Invalid user selected
+info.fluxnetworks.feedback.invaliduser=Ugyldig bruker valgt
+
+# en: You aren't the admin of the network
+info.fluxnetworks.feedback.noadmin=Du er ikke administrator for nettverket
+
+# en: You aren't the owner of the network
+info.fluxnetworks.feedback.noowner=Du er ikke eier av nettverket
+
+# en: You can't create more networks
+info.fluxnetworks.feedback.nospace=Du kan ikke lage flere nettverk
+
+# en: The server rejected your request
+info.fluxnetworks.feedback.reject=Tjeneren avviste forespørselen
+
+# en: The server rejected some changes
+info.fluxnetworks.feedback.rejectsome=Tjeneren avviste noen av endringene
+
+# en: Average Tick
+info.fluxnetworks.flux.averagetick=Snitt per tikk
+
+# en: Buffer
+info.fluxnetworks.flux.buffer=Buffer
+
+# en: Change
+info.fluxnetworks.flux.change=Endre
+
+# en: Chunk Loading
+info.fluxnetworks.flux.chunkloading=Lasting av verdensbit
+
+# en: Chunk Unloaded
+info.fluxnetworks.flux.chunkunloaded=Verdensbiten er ikke lastet
+
+# en: Disable Limit
+info.fluxnetworks.flux.disablelimit=Slå av grensen
+
+# en: Energy
+info.fluxnetworks.flux.energy=Energi
+
+# en: Energy Stored
+info.fluxnetworks.flux.energystored=Lagret energi
+
+# en: Forced Loading
+info.fluxnetworks.flux.forcedloading=Tvungen lasting
+
+# en: Input
+info.fluxnetworks.flux.input=Inn
+
+# en: Internal Buffer
+info.fluxnetworks.flux.internalbuffer=Intern buffer
+
+# en: Name
+info.fluxnetworks.flux.name=Navn
+
+# en: Output
+info.fluxnetworks.flux.output=Ut
+
+# en: Priority
+info.fluxnetworks.flux.priority=Prioritet
+
+# en: Surge
+info.fluxnetworks.flux.surge=Topprioritet
+
+# en: Surge Mode
+info.fluxnetworks.flux.surgemode=Topprioritetsmodus
+
+# en: Transfer Limit
+info.fluxnetworks.flux.transferlimit=Overføringsgrense
+
+# en: Unlimited
+info.fluxnetworks.flux.unlimited=Ubegrenset
+
+# en: Enable Wireless
+info.fluxnetworks.flux.wireless=Slå på trådløst
+
+# en: Batch Editing Mode
+info.fluxnetworks.gui.batchedit=Rediger flere
+
+# en: Cancel Membership
+info.fluxnetworks.gui.cancelmembership=Avslutt medlemskap
+
+# en: Connecting to
+info.fluxnetworks.gui.connectingto=Kobler til
+
+# en: Connections
+info.fluxnetworks.gui.connections=Forbindelser
+
+# en: Custom Color
+info.fluxnetworks.gui.customcolor=Egen farge
+
+# en: Delete Network
+info.fluxnetworks.gui.deletenetwork=Slett nettverk
+
+# en: Double LShift
+info.fluxnetworks.gui.doubleshift=Dobbelttrykk på venstre Shift
+
+# en: Editing
+info.fluxnetworks.gui.editing=Redigering
+
+# en: Access
+info.fluxnetworks.gui.playeraccess=Tilgang
+
+# en: Username
+info.fluxnetworks.gui.playername=Brukernavn
+
+# en: Selected
+info.fluxnetworks.gui.selected=Valgt
+
+# en: Set to Admin
+info.fluxnetworks.gui.setadmin=Gjør til administrator
+
+# en: Set to User
+info.fluxnetworks.gui.setuser=Gjør til bruker
+
+# en: Single Editing Mode
+info.fluxnetworks.gui.singleedit=Rediger én
+
+# en: ID
+info.fluxnetworks.gui.sort.id=ID
+
+# en: Name
+info.fluxnetworks.gui.sort.name=Navn
+
+# en: Smart
+info.fluxnetworks.gui.sort.smart=Smart
+
+# en: Sort by
+info.fluxnetworks.gui.sortby=Sorter etter
+
+# en: Total
+info.fluxnetworks.gui.total=I alt
+
+# en: Transfer Ownership
+info.fluxnetworks.gui.transferownership=Overfør eierskapet
+
+# en: Youself
+info.fluxnetworks.gui.you=Deg selv
+
+# en: Creating Flux
+info.fluxnetworks.jei.creatingfluxrecipe=Lage flux
+
+# en: Left click the %s
+info.fluxnetworks.jei.leftclickhelp=Venstreklikk på %s
+
+# en: Color
+info.fluxnetworks.network.color=Farge
+
+# en: Energy Type
+info.fluxnetworks.network.energy=Energitype
+
+# en: Network Name
+info.fluxnetworks.network.fullname=Nettverksnavn
+
+# en: Name
+info.fluxnetworks.network.name=Navn
+
+# en: Password
+info.fluxnetworks.network.password=Passord
+
+# en: Security Setting
+info.fluxnetworks.network.security=Sikkerhet
+
+# en: Encrypted
+info.fluxnetworks.security.encrypted=Kryptert
+
+# en: Public
+info.fluxnetworks.security.public=Offentlig
+
+# en: Armor Slots
+info.fluxnetworks.slot.armor=Rustningsplasser
+
+# en: Baubles Slots
+info.fluxnetworks.slot.baubles=Baubles-plasser
+
+# en: Hotbar Slots
+info.fluxnetworks.slot.hotbar=Verktøylinje
+
+# en: Off Hand
+info.fluxnetworks.slot.lefthand=Andre hånd
+
+# en: Main Inventory (Disabled)
+info.fluxnetworks.slot.main=Hovedinventar (slått av)
+
+# en: Main Hand
+info.fluxnetworks.slot.righthand=Hovedhånd
+
+# en: Controllers
+info.fluxnetworks.stat.controller=Kontrollere
+
+# en: Plugs
+info.fluxnetworks.stat.plug=Plugger
+
+# en: Points
+info.fluxnetworks.stat.point=Poeng
+
+# en: Storages
+info.fluxnetworks.stat.storage=Lagre
+
+# en: You are no longer a network super admin
+info.fluxnetworks.superadmin.off=Du er ikke lenger superadministrator for nettverk
+
+# en: You are now a network super admin
+info.fluxnetworks.superadmin.on=Du er nå superadministrator for nettverk
+
+# en: Network Connections
+info.fluxnetworks.tab.connection=Nettverksforbindelser
+
+# en: Create New Network
+info.fluxnetworks.tab.create=Lag nytt nettverk
+
+# en: Home
+info.fluxnetworks.tab.home=Hjem
+
+# en: Network Members
+info.fluxnetworks.tab.member=Nettverksmedlemmer
+
+# en: Network Selection
+info.fluxnetworks.tab.selection=Valg av nettverk
+
+# en: Network Settings
+info.fluxnetworks.tab.setting=Nettverksinnstillinger
+
+# en: Network Statistics
+info.fluxnetworks.tab.statistics=Nettverksstatistikk
+
+# en: Wireless Charging
+info.fluxnetworks.tab.wireless=Trådløs lading
+
+# en: Admin Configurator
+item.fluxnetworks.adminconfigurator.name=Administratorkonfigurator
+
+# en: Flux
+item.fluxnetworks.flux.name=Flux
+
+# en: Flux Configurator
+item.fluxnetworks.fluxconfigurator.name=Fluxkonfigurator
+
+# en: Flux Core
+item.fluxnetworks.fluxcore.name=Fluxkjerne
+
+# en: Flux Networks
+itemGroup.fluxnetworks=Flux Networks
+
+# en: Flux Block
+tile.fluxnetworks.fluxblock.name=Fluxblokk
+
+# en: Flux Controller
+tile.fluxnetworks.fluxcontroller.name=Fluxkontroller
+
+# en: Flux Plug
+tile.fluxnetworks.fluxplug.name=Fluxplugg
+
+# en: Flux Point
+tile.fluxnetworks.fluxpoint.name=Fluxpunkt
+
+# en: Basic Flux Storage
+tile.fluxnetworks.fluxstorage.name=Enkelt fluxlager
+
+# en: Gargantuan Flux Storage
+tile.fluxnetworks.gargantuanfluxstorage.name=Gargantuansk fluxlager
+
+# en: Herculean Flux Storage
+tile.fluxnetworks.herculeanfluxstorage.name=Herkulisk fluxlager
+
+# en: Obtained by compressing redstone with bedrock and obisidian
+tooltip.fluxnetworks.flux=Lages ved å presse redstone mellom grunnfjell og obsidian
+
+# en: Enables Wireless Charging on your Flux Network
+tooltip.fluxnetworks.fluxcontroller=Gir fluxnettverket ditt trådløs lading
+
+# en: Receives energy from adjacent blocks passively, adding energy to your Flux Network
+tooltip.fluxnetworks.fluxplug=Tar passivt imot energi fra blokkene ved siden av og gir den til fluxnettverket
+
+# en: Provides energy to adjacent blocks actively, removing energy from your Flux Network
+tooltip.fluxnetworks.fluxpoint=Gir aktivt energi fra fluxnettverket til blokkene ved siden av
+
+# en: Stores energy for your Flux Network
+tooltip.fluxnetworks.fluxstorage=Lagrer energi for fluxnettverket ditt

@@ -1,0 +1,169 @@
+# randompatches (randompatches-1.12.2-1.22.1.10.jar)
+
+# en: RandomPatches client-sided configuration reloaded!
+commands.rpreloadclient.success=Klientoppsettet til RandomPatches er lastet på nytt!
+
+# en: /rpreloadclient
+commands.rpreloadclient.usage=/rpreloadclient
+
+# en: Dismount
+key.dismount=Stig av
+
+# en: Toggle Narrator
+key.narrator=Slå forteller av/på
+
+# en: Boats
+randompatches.config.boats=Båter
+
+# en: Patch EntityBoat
+randompatches.config.boats.patchEntityBoat=Endre EntityBoat
+
+# en: Prevent underwater boat passenger ejection
+randompatches.config.boats.preventUnderwaterBoatPassengerEjection=Hindre at passasjerer kastes ut av båter under vann
+
+# en: Underwater boat buoyancy
+randompatches.config.boats.underwaterBoatBuoyancy=Oppdrift for båter under vann
+
+# en: Client-sided
+randompatches.config.client=Klientsiden
+
+# en: Dismount keybind
+randompatches.config.client.dismountKeybind=Tast for å stige av
+
+# en: Fast language switch
+randompatches.config.client.fastLanguageSwitch=Raskt språkbytte
+
+# en: Force title screen on disconnect
+randompatches.config.client.forceTitleScreenOnDisconnect=Gå alltid til startskjermen ved frakobling
+
+# en: Framerate limit slider step size
+randompatches.config.client.framerateLimitSliderStepSize=Trinn på glidebryteren for bildefrekvens
+
+# en: Invisible player model fix
+randompatches.config.client.invisiblePlayerModelFix=Retting av usynlig spillermodell
+
+# en: Toggle Narrator keybind
+randompatches.config.client.narratorKeybind=Tast for å slå forteller av/på
+
+# en: Patch Minecraft class
+randompatches.config.client.patchMinecraftClass=Endre Minecraft-klassen
+
+# en: Patch potion glint
+randompatches.config.client.patchPotionGlint=Endre glansen på eliksirer
+
+# en: Patch smooth eye level changes
+randompatches.config.client.patchSmoothEyeLevelChanges=Endre myke øyehøydeskift
+
+# en: Patch title screen on disconnect
+randompatches.config.client.patchTitleScreenOnDisconnect=Endre startskjermen ved frakobling
+
+# en: Remove potion glint
+randompatches.config.client.removePotionGlint=Fjern glansen på eliksirer
+
+# en: /rpreloadclient
+randompatches.config.client.rpreloadclient=/rpreloadclient
+
+# en: Smooth eye level changes
+randompatches.config.client.smoothEyeLevelChanges=Myke øyehøydeskift
+
+# en: Window
+randompatches.config.client.window=Vindu
+
+# en: Window icon (16x16)
+randompatches.config.client.window.icon16=Vindusikon (16x16)
+
+# en: Window icon (256x256)
+randompatches.config.client.window.icon256=Vindusikon (256x256)
+
+# en: Window icon (32x32)
+randompatches.config.client.window.icon32=Vindusikon (32x32)
+
+# en: Window title
+randompatches.config.client.window.title=Vindustittel
+
+# en: Miscellaneous
+randompatches.config.misc=Diverse
+
+# en: Disable observer signal on place
+randompatches.config.misc.disableObserverSignalOnPlace=Slå av observatørens signal når den settes ned
+
+# en: Dismount position fix
+randompatches.config.misc.dismountPositionFix=Retting av posisjonen når du stiger av
+
+# en: End portal tweaks
+randompatches.config.misc.endPortalTweaks=Justering av End-portaler
+
+# en: Attempt to fix "TickNextTick list out of synch" IllegalStateException
+randompatches.config.misc.fixTickNextTickListOutOfSynch=Prøv å rette IllegalStateException "TickNextTick list out of synch"
+
+# en: MC-2025 fix
+randompatches.config.misc.mc2025Fix=Retting av MC-2025
+
+# en: Minecart AI fix
+randompatches.config.misc.minecartAIFix=Retting av KI i gruvevogner
+
+# en: Mining ghost blocks fix
+randompatches.config.misc.miningGhostBlocksFix=Retting av spøkelsesblokker ved graving
+
+# en: Packet size limit
+randompatches.config.misc.packetSizeLimit=Grense for pakkestørrelse
+
+# en: Particle fixes
+randompatches.config.misc.particleFixes=Retting av partikler
+
+# en: Patch NetHandlerPlayServer
+randompatches.config.misc.patchNetHandlerPlayServer=Endre NetHandlerPlayServer
+
+# en: Patch packet size limit
+randompatches.config.misc.patchPacketSizeLimit=Endre grensen for pakkestørrelse
+
+# en: Piston ghost blocks fix
+randompatches.config.misc.pistonGhostBlocksFix=Retting av spøkelsesblokker ved stempler
+
+# en: Portal bucket replacement fix
+randompatches.config.misc.portalBucketReplacementFix=Retting av bøtter i portaler
+
+# en: Portal bucket replacement fix for Nether portals
+randompatches.config.misc.portalBucketReplacementFixForNetherPortals=Retting av bøtter i netherportaler
+
+# en: Recipe book NBT fix
+randompatches.config.misc.recipeBookNBTFix=Retting av NBT i oppskriftsboken
+
+# en: /rpreload
+randompatches.config.misc.rpreload=/rpreload
+
+# en: Skull stacking fix
+randompatches.config.misc.skullStackingFix=Retting av stabling av hodeskaller
+
+# en: Skull stacking requires same textures
+randompatches.config.misc.skullStackingRequiresSameTextures=Stabling av hodeskaller krever like teksturer
+
+# en: Speed Limits
+randompatches.config.speedLimits=Fartsgrenser
+
+# en: Maximum player elytra speed
+randompatches.config.speedLimits.maxPlayerElytraSpeed=Spillerens største fart med dekkvinger
+
+# en: Maximum player speed
+randompatches.config.speedLimits.maxPlayerSpeed=Spillerens største fart
+
+# en: Maximum player vehicle speed
+randompatches.config.speedLimits.maxPlayerVehicleSpeed=Spillerens største fart i kjøretøy
+
+# en: Disconnect timeouts
+randompatches.config.timeouts=Tidsavbrudd ved frakobling
+
+# en: KeepAlive packet interval
+randompatches.config.timeouts.keepAlivePacketInterval=Tid mellom KeepAlive-pakker
+
+# en: Login timeout
+randompatches.config.timeouts.loginTimeout=Tidsavbrudd ved innlogging
+
+# en: Patch login timeout
+randompatches.config.timeouts.patchLoginTimeout=Endre tidsavbruddet ved innlogging
+
+# en: Patch NetworkManager
+randompatches.config.timeouts.patchNetworkManager=Endre NetworkManager
+
+# en: Read timeout
+randompatches.config.timeouts.readTimeout=Tidsavbrudd ved lesing

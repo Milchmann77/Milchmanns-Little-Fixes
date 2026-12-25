@@ -167,3 +167,27 @@ key.togglehud.desc=HUD ein-/ausblenden
 
 # en: /dank/null Docking Station
 tile.danknull_dock.name=/dank/null-Dockingstation
+
+# en: The /dank/null is a spiritual successor and upgraded version of the OpenBlocks /dev/null/.
+jei.danknull.desc=Das /dank/null ist der geistige Nachfolger und eine verbesserte Fassung des /dev/null/ von OpenBlocks.
+
+# en: \nThe §4§lRedstone§r /dank/null (MK I) is the lowest tier with 9 slots and up to 2 stacks in each slot.
+jei.danknull.desc0=\nDas §4§lRedstone§r-/dank/null (MK I) ist die unterste Stufe mit 9 Plätzen und bis zu 2 Stapeln je Platz.
+
+# en: \nThe §9§lLapis§r /dank/null (MK II) is the 2nd tier with 18 slots and up to 4 stacks in each slot.
+jei.danknull.desc1=\nDas §9§lLapis§r-/dank/null (MK II) ist die 2. Stufe mit 18 Plätzen und bis zu 4 Stapeln je Platz.
+
+# en: \nThe §8§lIron§r /dank/null (MK III) is the 3rd tier with 27 slots and up to 8 stacks in each slot.
+jei.danknull.desc2=\nDas §8§lEisen§r-/dank/null (MK III) ist die 3. Stufe mit 27 Plätzen und bis zu 8 Stapeln je Platz.
+
+# en: \nThe §6§lGold§r /dank/null (MK IV) is the 4th tier with 36 slots and up to 16 stacks in each slot.
+jei.danknull.desc3=\nDas §6§lGold§r-/dank/null (MK IV) ist die 4. Stufe mit 36 Plätzen und bis zu 16 Stapeln je Platz.
+
+# en: \nThe §b§lDiamond§r /dank/null (MK IV) is the 5th tier with 45 slots and up to 32 stacks in each slot.
+jei.danknull.desc4=\nDas §b§lDiamant§r-/dank/null (MK V) ist die 5. Stufe mit 45 Plätzen und bis zu 32 Stapeln je Platz.
+
+# en: The §2§lEmerald§r /dank/null (MK VI) is the top tier with 54 slots and up to 2.14 billion of an item per slot.
+jei.danknull.desc5=Das §2§lSmaragd§r-/dank/null (MK VI) ist die höchste Stufe mit 54 Plätzen und bis zu 2,14 Milliarden Stück je Platz.
+
+# en: -Right-click with /dank/null in-hand to place /dank/null in docking station\n-Items can only be extracted from the /dank/null, not inserted-from bottom.\n-Speed is determined by block that is pulling from the dock.
+jei.danknull_dock.desc=-Rechtsklick mit dem /dank/null in der Hand setzt es in die Dockingstation\n-Gegenstände lassen sich unten nur aus dem /dank/null entnehmen, nicht einlegen.\n-Die Geschwindigkeit bestimmt der Block, der aus der Station zieht.

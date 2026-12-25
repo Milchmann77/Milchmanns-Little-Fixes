@@ -125,3 +125,27 @@ mat.title.expansions=MAtmos-Erweiterungen
 
 # en: ON
 mat.true=AN
+
+# en: Changes will be applied next time Resource Packs are reloaded.
+mat.generator.plswait=Die Änderungen wirken, sobald die Ressourcenpakete neu geladen werden.
+
+# en: If you're using a mod that changes the base world height\n(e.g. TFC), you can make soundpacks compatible this way:\n\n1. Enable §6Dev/Editor mode§r\n2. Click the §6+§r next to the relevant soundpack\n3. Click §oOverrides...§r on the bottom of the screen\n4. Change the values referring to Y position to be higher
+mat.options.hint.overrides=Benutzt du einen Mod, der die Grundhöhe der Welt ändert\n(zum Beispiel TFC), machst du Soundpacks so passend:\n\n1. Schalte den §6Entwickler-/Bearbeitungsmodus§r ein\n2. Klicke auf das §6+§r neben dem gewünschten Soundpack\n3. Klicke unten auf §oÜberschreibungen …§r\n4. Erhöhe die Werte, die sich auf die Y-Position beziehen
+
+# en: You don't have any MAtmos Resource Pack installed!
+mat.resources.none.1=Du hast kein Ressourcenpaket für MAtmos installiert!
+
+# en: Activate it in the Minecraft Options menu for it to run.
+mat.resources.off.2=Aktiviere es in den Minecraft-Optionen, damit es läuft.
+
+# en: §eDev mode is enabled. This may cause Minecraft to run slower.
+mat.title.devmode=§eDer Entwicklermodus ist an. Minecraft kann dadurch langsamer laufen.
+
+# en: Tip: Sounds broken? Restart MAtmos, or reload resource packs! (F3+T)
+mat.title.reloadhint=Tipp: Klang kaputt? Starte MAtmos neu oder lade die Ressourcenpakete neu! (F3+T)
+
+# en: Expansions inside ZIP files are not supported in this version.
+mat.zip.unsupported=Erweiterungen in ZIP-Dateien werden in dieser Version nicht unterstützt.
+
+# en: Please unzip the resource packs to be able to view them.
+mat.zip.unzip=Bitte entpacke die Ressourcenpakete, um sie ansehen zu können.

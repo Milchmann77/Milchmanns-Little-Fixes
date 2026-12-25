@@ -1,5 +1,6 @@
 package net.milchmann77.milifi.atm;
 
+import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.UUID;
 
@@ -31,6 +32,10 @@ final class AtmFe {
     private static final Logger LOG = LogManager.getLogger("milifi");
 
     private static boolean broken;
+    /** ForgeEssentials ist gar nicht da - nicht bei jedem Aufruf erneut suchen. */
+    private static boolean missing;
+    /** APIRegistry.economy, einmal gesucht: Die Abrechnung neuer Wuerfel fragt das sehr oft. */
+    private static Field economyField;
     private static Method walletOfPlayer;
     private static Method walletOfIdent;
     private static Method identOf;
@@ -49,10 +54,16 @@ final class AtmFe {
 
     @Nullable
     private static Object economy() {
+        if (missing) {
+            return null;
+        }
         try {
-            Class<?> registry = Class.forName("com.forgeessentials.api.APIRegistry");
-            return registry.getField("economy").get(null);
+            if (economyField == null) {
+                economyField = Class.forName("com.forgeessentials.api.APIRegistry").getField("economy");
+            }
+            return economyField.get(null);
         } catch (ClassNotFoundException e) {
+            missing = true;
             return null;
         } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
             fail(e);
@@ -127,6 +138,41 @@ final class AtmFe {
             }
             methods(wallet);
             set.invoke(wallet, Math.max(0L, value));
+            return true;
+        } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
+            fail(e);
+            return false;
+        }
+    }
+
+    /**
+     * Bucht units ab, aber nur, wenn so viel da ist - Stand lesen und schreiben an
+     * derselben Geldboerse. false: zu wenig, kein Konto oder ging nicht.
+     */
+    static boolean take(UUID id, @Nullable EntityPlayerMP online, long units) {
+        return change(id, online, -units);
+    }
+
+    /** Schreibt units gut (eine Rueckbuchung). false: kein Konto oder ging nicht. */
+    static boolean give(UUID id, @Nullable EntityPlayerMP online, long units) {
+        return change(id, online, units);
+    }
+
+    private static boolean change(UUID id, @Nullable EntityPlayerMP online, long delta) {
+        if (!available()) {
+            return false;
+        }
+        try {
+            Object wallet = wallet(id, online);
+            if (wallet == null) {
+                return false;
+            }
+            methods(wallet);
+            long balance = Math.max(0L, ((Number) get.invoke(wallet)).longValue());
+            if (delta < 0L ? balance < -delta : balance > Long.MAX_VALUE - delta) {
+                return false;
+            }
+            set.invoke(wallet, balance + delta);
             return true;
         } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
             fail(e);

@@ -374,3 +374,12 @@ tile.oc.powerdistributor.name=Stromverteiler
 
 # en: Robot
 tile.oc.robotafterimage.name=Roboter
+
+# en: Note: If facing the front[nl]of the Rack, the right[nl]side of the Rack is to[nl]your left.
+oc:gui.Rack.OrientationTooltip=Hinweis: Wenn du auf die Vorderseite[nl]des Serverschranks schaust, liegt[nl]seine rechte Seite von dir[nl]aus links.
+
+# en: A hybrid of Screwdriver and Wrench, this tool is easy to learn, but hard to master.
+oc:tooltip.Wrench=Halb Schraubendreher, halb Schraubenschlüssel: Dieses Werkzeug ist leicht zu erlernen, aber schwer zu meistern.
+
+# en: This upgrade can push and pull. It allows moving blocks, similar to a sticky piston. It does §lnot§7 pull entities, however.
+oc:tooltip.upgradestickypiston=Dieses Upgrade kann schieben und ziehen. Es bewegt Blöcke ähnlich wie ein klebriger Kolben. Wesen zieht es aber §lnicht§7.

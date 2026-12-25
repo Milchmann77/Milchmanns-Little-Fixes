@@ -2,3 +2,6 @@
 
 # en: Enable Machine Interaction
 config.wearablebackpacks.general.enableMachineInteraction=Maschinen-Interaktion aktivieren
+
+# en: Controls whether machines (such as hoppers) can interact with placed backpacks.
+config.wearablebackpacks.general.enableMachineInteraction.tooltip=Legt fest, ob Maschinen (etwa Trichter) mit abgestellten Rucksäcken arbeiten können.

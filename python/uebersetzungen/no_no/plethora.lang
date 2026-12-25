@@ -1,0 +1,388 @@
+# plethora (plethora-1.12.2-1.2.3.jar)
+
+# en: Chronal
+adjective.plethora.clock=Tidsbasert
+
+# en: Photosensitive
+adjective.plethora.daylight_detector=Lysfølsom
+
+# en: Acoustic
+adjective.plethora.note_block=Akustisk
+
+# en: %1$s was vapourised by %2$s
+death.attack.laser=%1$s ble fordampet av %2$s
+
+# en: %1$s was vapourised by %2$s using %3$s
+death.attack.laser.item=%1$s ble fordampet av %2$s med %3$s
+
+# en: A Frickin' laser
+entity.plethora.plethora:laser.name=En fordømt laser
+
+# en: Minecart computer
+entity.plethora.plethora:minecartComputer.name=Gruvevogndatamaskin
+
+# en: A Frickin' laser
+entity.plethora:laser.name=En fordømt laser
+
+# en: Base method cost
+gui.config.plethora.basecosts=Grunnkostnad for metoder
+
+# en: Blacklist
+gui.config.plethora.blacklist=Svarteliste
+
+# en: Blacklisted mods
+gui.config.plethora.blacklist.blacklistMods=Svartelistede mods
+
+# en: Blacklisted modules
+gui.config.plethora.blacklist.blacklistModules=Svartelistede moduler
+
+# en: Blacklisted pocket modules
+gui.config.plethora.blacklist.blacklistModulesPocket=Svartelistede lommemoduler
+
+# en: Blacklisted tile modules
+gui.config.plethora.blacklist.blacklistModulesTile=Svartelistede blokkmoduler
+
+# en: Blacklisted turtle modules
+gui.config.plethora.blacklist.blacklistModulesTurtle=Svartelistede skilpaddemoduler
+
+# en: Blacklisted vehicle modules
+gui.config.plethora.blacklist.blacklistModulesVehicle=Svartelistede kjøretøymoduler
+
+# en: Blacklisted providers
+gui.config.plethora.blacklist.blacklistProviders=Svartelistede leverandører
+
+# en: Blacklisted TileEntities
+gui.config.plethora.blacklist.blacklistTileEntities=Svartelistede blokkentiteter
+
+# en: Chat recorder
+gui.config.plethora.chat=Chatopptaker
+
+# en: Allow binding
+gui.config.plethora.chat.allowBinding=Tillat binding
+
+# en: Allow format codes
+gui.config.plethora.chat.allowFormatting=Tillat formatkoder
+
+# en: Allow mobs in chat
+gui.config.plethora.chat.allowMobs=Tillat skapninger i chatten
+
+# en: Allow offline players in chat
+gui.config.plethora.chat.allowOffline=Tillat frakoblede spillere i chatten
+
+# en: Maximum length
+gui.config.plethora.chat.maxLength=Største lengde
+
+# en: Cost system
+gui.config.plethora.costsystem=Kostnadssystem
+
+# en: Allow negative buffer
+gui.config.plethora.costsystem.allowNegative=Tillat negativ buffer
+
+# en: Wait for regeneration
+gui.config.plethora.costsystem.awaitRegen=Vent på gjenoppbygging
+
+# en: Initial level
+gui.config.plethora.costsystem.initial=Startnivå
+
+# en: Limit
+gui.config.plethora.costsystem.limit=Grense
+
+# en: Regen
+gui.config.plethora.costsystem.regen=Regenerering
+
+# en: Overlay glasses
+gui.config.plethora.glasses=Overleggsbriller
+
+# en: Framebuffer scale
+gui.config.plethora.glasses.framebufferScale=Skala for bildebuffer
+
+# en: Kinetic augment
+gui.config.plethora.kinetic=Kinetisk forbedring
+
+# en: Launch cost
+gui.config.plethora.kinetic.launchCost=Kostnad for oppskyting
+
+# en: Launch elytra scale
+gui.config.plethora.kinetic.launchElytraScale=Oppskytingsskala med dekkvinger
+
+# en: Launch fall-distance reset
+gui.config.plethora.kinetic.launchFallReset=Nullstill fallhøyden ved oppskyting
+
+# en: Launch floating reset
+gui.config.plethora.kinetic.launchFloatReset=Nullstill sveving ved oppskyting
+
+# en: Maximum launch factor
+gui.config.plethora.kinetic.launchMax=Største oppskytingsfaktor
+
+# en: Launch Y scale
+gui.config.plethora.kinetic.launchYScale=Y-skala for oppskyting
+
+# en: Minecart propulsion cost
+gui.config.plethora.kinetic.propelCost=Kostnad for fremdrift av gruvevogn
+
+# en: Maximum minecart propulsion
+gui.config.plethora.kinetic.propelMax=Største fremdrift av gruvevogn
+
+# en: Arrow shoot cost
+gui.config.plethora.kinetic.shootCost=Kostnad for pilskudd
+
+# en: Teleport cost
+gui.config.plethora.kinetic.teleportCost=Kostnad for teleportering
+
+# en: Maximum teleport range
+gui.config.plethora.kinetic.teleportRange=Største teleportavstand
+
+# en: Walk cost
+gui.config.plethora.kinetic.walkCost=Kostnad for å gå
+
+# en: Maximum walk range
+gui.config.plethora.kinetic.walkRange=Største gåavstand
+
+# en: Maximum walk speed
+gui.config.plethora.kinetic.walkSpeed=Største gåfart
+
+# en: Frickin' laser beam
+gui.config.plethora.laser=Fordømt laserstråle
+
+# en: Cost
+gui.config.plethora.laser.cost=Kostnad
+
+# en: Damage
+gui.config.plethora.laser.damage=Skade
+
+# en: Lifetime
+gui.config.plethora.laser.lifetime=Levetid
+
+# en: Maximum potency
+gui.config.plethora.laser.maximumPotency=Største styrke
+
+# en: Minimum potency
+gui.config.plethora.laser.minimumPotency=Minste styrke
+
+# en: Miscellaneous
+gui.config.plethora.miscellaneous=Diverse
+
+# en: Fun rendering
+gui.config.plethora.miscellaneous.funRender=Morsom tegning
+
+# en: Block scanner
+gui.config.plethora.scanner=Blokkskanner
+
+# en: Maximum scan radius
+gui.config.plethora.scanner.maxRadius=Største skanneradius
+
+# en: Scan radius
+gui.config.plethora.scanner.radius=Skanneradius
+
+# en: Additional scan() level cost
+gui.config.plethora.scanner.scanLevelCost=Ekstra kostnad per nivå for scan()
+
+# en: Entity sensor
+gui.config.plethora.sensor=Skapningssensor
+
+# en: Maximum sense radius
+gui.config.plethora.sensor.maxRadius=Største sanseradius
+
+# en: Sense radius
+gui.config.plethora.sensor.radius=Sanseradius
+
+# en: Additional sense() level cost
+gui.config.plethora.sensor.senseLevelCost=Ekstra kostnad per nivå for sense()
+
+# en: Testing
+gui.config.plethora.testing=Testing
+
+# en: Verify bytecode
+gui.config.plethora.testing.bytecodeVerify=Kontroller bytekode
+
+# en: Debug
+gui.config.plethora.testing.debug=Feilsøking
+
+# en: Require documentation
+gui.config.plethora.testing.likeDocs=Krev dokumentasjon
+
+# en: Strict validation
+gui.config.plethora.testing.strict=Streng kontroll
+
+# en: Turtle
+gui.config.plethora.turtle=Skilpadde
+
+# en: FE to fuel ratio
+gui.config.plethora.turtle.feFuelRatio=Forhold mellom FE og drivstoff
+
+# en: Modules
+gui.jei.plethora.modules=Moduler
+
+# en: Usable as a module in:
+gui.jei.plethora.modules.usable=Kan brukes som modul i:
+
+# en: Peripherals
+gui.jei.plethora.peripherals=Tilleggsenheter
+
+# en: Usable as a peripheral in:
+gui.jei.plethora.peripherals.usable=Kan brukes som tilleggsenhet i:
+
+# en: View modules
+gui.plethora.neuralInterface.modules=Vis moduler
+
+# en: View peripherals
+gui.plethora.neuralInterface.peripherals=Vis tilleggsenheter
+
+# en: Accepts any item
+ingredient.plethora.enchanted.desc=Godtar alle gjenstander
+
+# en: Interactive
+item.plethora.keyboard.adjective=Interaktiv
+
+# en: Bound to %s
+item.plethora.keyboard.binding=Bundet til %s
+
+# en: Bound to block
+item.plethora.keyboard.bound=Bundet til blokk
+
+# en: Broken binding to %s
+item.plethora.keyboard.broken=Bindingen til %s er brutt
+
+# en: Binding cleared
+item.plethora.keyboard.cleared=Bindingen er fjernet
+
+# en: Keyboard open. Press ESC to close.
+item.plethora.keyboard.close=Tastaturet er åpent. Trykk ESC for å lukke.
+
+# en: Type into computers remotely. Shift+Right-click to bind to a computer,
+item.plethora.keyboard.desc=Skriv på datamaskiner på avstand. Shift+høyreklikk for å binde til en datamaskin,
+
+# en: Keyboard
+item.plethora.keyboard.name=Tastatur
+
+# en: Level %s (%s blocks)
+item.plethora.module.level=Nivå %s (%s blokker)
+
+# en: Listening
+item.plethora.module.module_chat.adjective=Lyttende
+
+# en: Bound to %s
+item.plethora.module.module_chat.binding=Bundet til %s
+
+# en: Bound to %s
+item.plethora.module.module_chat.bound=Bundet til %s
+
+# en: Binding cleared
+item.plethora.module.module_chat.cleared=Bindingen er fjernet
+
+# en: Allows listening and intercepting chat events
+item.plethora.module.module_chat.desc=Kan lytte til og fange opp chathendelser
+
+# en: Chat recorder
+item.plethora.module.module_chat.name=Chatopptaker
+
+# en: Snooping
+item.plethora.module.module_chat_creative.adjective=Snokende
+
+# en: Allows listening and intercepting to all chat events
+item.plethora.module.module_chat_creative.desc=Kan lytte til og fange opp alle chathendelser
+
+# en: Creative chat recorder
+item.plethora.module.module_chat_creative.name=Kreativ chatopptaker
+
+# en: Renders an overlay over the world.
+item.plethora.module.module_glasses.desc=Tegner et overlegg over verdenen.
+
+# en: Overlay glasses
+item.plethora.module.module_glasses.name=Overleggsbriller
+
+# en: Introspective
+item.plethora.module.module_introspection.adjective=Introspektiv
+
+# en: Bound to %s
+item.plethora.module.module_introspection.binding=Bundet til %s
+
+# en: Bound to %s
+item.plethora.module.module_introspection.bound=Bundet til %s
+
+# en: Binding cleared
+item.plethora.module.module_introspection.cleared=Bindingen er fjernet
+
+# en: Wraps your inventory as a peripheral. Shift+Use to bind to player.
+item.plethora.module.module_introspection.desc=Gjør inventaret ditt til en tilleggsenhet. Shift+bruk for å binde til en spiller.
+
+# en: Introspection module
+item.plethora.module.module_introspection.name=Introspeksjonsmodul
+
+# en: Kinetic
+item.plethora.module.module_kinetic.adjective=Kinetisk
+
+# en: Allows controlling your body via the neural interface
+item.plethora.module.module_kinetic.desc=Lar deg styre kroppen din via nevralgrensesnittet
+
+# en: Kinetic augment
+item.plethora.module.module_kinetic.name=Kinetisk forbedring
+
+# en: Firing
+item.plethora.module.module_laser.adjective=Skytende
+
+# en: It fires lasers. 'nough said
+item.plethora.module.module_laser.desc=Den skyter lasere. Mer er det ikke å si
+
+# en: Frickin' laser beam
+item.plethora.module.module_laser.name=Fordømt laserstråle
+
+# en: Scanner
+item.plethora.module.module_scanner.adjective=Skanner
+
+# en: Allows scanning blocks in the vicinity
+item.plethora.module.module_scanner.desc=Kan skanne blokker i nærheten
+
+# en: Block scanner
+item.plethora.module.module_scanner.name=Blokkskanner
+
+# en: Entity Sensor
+item.plethora.module.module_sensor.adjective=Skapningssensor
+
+# en: Detects nearby entities, gathering data about them
+item.plethora.module.module_sensor.desc=Oppdager entiteter i nærheten og samler data om dem
+
+# en: Entity sensor
+item.plethora.module.module_sensor.name=Skapningssensor
+
+# en: What did you break this time?
+item.plethora.module.module_unknown.desc=Hva ødela du denne gangen?
+
+# en: Unknown module
+item.plethora.module.module_unknown.name=Ukjent modul
+
+# en: Used to connect to Neural Interfaces
+item.plethora.neuralConnector.desc=Kobler til nevralgrensesnitt
+
+# en: Neural connector
+item.plethora.neuralConnector.name=Nevralkobling
+
+# en: Goes in your helmet slot. Connect with the neural connector.
+item.plethora.neuralInterface.desc=Settes i hjelmplassen. Koble til med nevralkoblingen.
+
+# en: Neural interface
+item.plethora.neuralInterface.name=Nevralgrensesnitt
+
+# en: Plethora
+itemGroup.plethora=Plethora
+
+# en: Used to interface with a module from a computer
+tile.plethora.manipulator.mark_1.desc=Brukes til å styre en modul fra en datamaskin
+
+# en: Manipulator Mk I
+tile.plethora.manipulator.mark_1.name=Manipulator Mk I
+
+# en: Used to interface with multiple modules from a computer
+tile.plethora.manipulator.mark_2.desc=Brukes til å styre flere moduler fra en datamaskin
+
+# en: Manipulator Mk II
+tile.plethora.manipulator.mark_2.name=Manipulator Mk II
+
+# en: Manipulator
+tile.plethora.manipulator.name=Manipulator
+
+# en: Get and set redstone levels for this block
+tile.plethora.redstone_integrator.desc=Henter og setter redstone-nivåer for denne blokken
+
+# en: Redstone integrator
+tile.plethora.redstone_integrator.name=Redstone-integrator

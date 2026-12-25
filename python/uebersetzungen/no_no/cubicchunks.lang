@@ -1,0 +1,40 @@
+# cubicchunks (CubicChunks-1.12.2-0.0.1301.0-SNAPSHOT-all.jar)
+
+# en: Cubic Chunks config has been reloaded
+cubicchunks.command.config.reload.done=Oppsettet til Cubic Chunks er lastet på nytt
+
+# en: Config option %s has been set to "%s"
+cubicchunks.command.config.set.done=Oppsettsvalget %s er satt til "%s"
+
+# en: Setting config option %s failed!
+cubicchunks.command.config.set.failed=Kunne ikke sette oppsettsvalget %s!
+
+# en: Changing config option %s requires world restart!
+cubicchunks.command.config.set.requires_restart=Endring av oppsettsvalget %s krever at verdenen startes på nytt!
+
+# en: /cubicchunks config subcommand
+cubicchunks.command.usage.config=/cubicchunks config subcommand
+
+# en: /cubicchunks config reload
+cubicchunks.command.usage.config.reload=/cubicchunks config reload
+
+# en: /cubicchunks config set configOption value
+cubicchunks.command.usage.config.set=/cubicchunks config set configOption value
+
+# en: Config option %s has type %s and requires 1 parameter
+cubicchunks.command.usage.config.set.primitive=Oppsettsvalget %s har typen %s og krever 1 parameter
+
+# en: /cubicchunks config set %s value
+cubicchunks.command.usage.config.set_option=/cubicchunks config set %s value
+
+# en: /cubicchunks subcommand
+cubicchunks.command.usage.cubicchunks=/cubicchunks subcommand
+
+# en: Vertical Distance: %d cubes
+cubicchunks.gui.vertical_cube_load_distance=Loddrett avstand: %d kuber
+
+# en: CubicChunks: Default
+cubicchunks.gui.worldmenu.cc_default=CubicChunks: Standard
+
+# en: CubicChunks: No
+cubicchunks.gui.worldmenu.cc_disable=CubicChunks: Nei

@@ -1,0 +1,205 @@
+# gravisuite (Gravitation Suite-3.1.1.jar)
+
+# en: RelocatorPortal
+block.relocatorPortal.name=Relokatorportal
+
+# en: Advanced Chainsaw
+gravisuite.advancedChainsaw=Avansert motorsag
+
+# en: Shearing %s
+gravisuite.advancedChainsaw.shear=Klipper %s
+
+# en: Advanced Diamond Drill
+gravisuite.advancedDrill=Avansert diamantbor
+
+# en: Big holes
+gravisuite.advancedDrill.bigHoles=Store hull
+
+# en: Fine
+gravisuite.advancedDrill.fine=Fin
+
+# en: Low power
+gravisuite.advancedDrill.lowPower=Lite strøm
+
+# en: Mode: %s
+gravisuite.advancedDrill.mode=Modus: %s
+
+# en: Normal
+gravisuite.advancedDrill.normal=Normal
+
+# en: Not enough energy to complete this operation!
+gravisuite.advancedDrill.ranOut=Ikke nok energi til å utføre dette!
+
+# en: Advanced Electric Jetpack
+gravisuite.advancedJetpack=Avansert elektrisk jetpack
+
+# en: Advanced Lappack
+gravisuite.advancedLappack=Avansert lappack
+
+# en: Advanced NanoChestplate
+gravisuite.advancedNanoChestplate=Avansert nanobrystplate
+
+# en: Cooling Core
+gravisuite.crafting.cooling_core=Kjølekjerne
+
+# en: Engine Booster
+gravisuite.crafting.engine_booster=Motorforsterker
+
+# en: Gravitation Engine
+gravisuite.crafting.gravitation_engine=Gravitasjonsmotor
+
+# en: Magnetron
+gravisuite.crafting.magnetron=Magnetron
+
+# en: Superconductor
+gravisuite.crafting.superconductor=Superleder
+
+# en: Superconductor Cover
+gravisuite.crafting.superconductor_cover=Superlederdeksel
+
+# en: Vajra Core
+gravisuite.crafting.vajra_core=Vajrakjerne
+
+# en: GraviChestPlate
+gravisuite.graviChestplate=Gravibrystplate
+
+# en: GraviTool
+gravisuite.graviTool=Graviverktøy
+
+# en: %s activated
+gravisuite.graviTool.changeTool=%s er slått på
+
+# en: Hoe
+gravisuite.graviTool.hoe=Grev
+
+# en: Not enough energy to complete this operation!
+gravisuite.graviTool.noEnergy=Ikke nok energi til å utføre dette!
+
+# en: Screwdriver
+gravisuite.graviTool.screwdriver=Skrujern
+
+# en: TreeTap
+gravisuite.graviTool.treetap=Tretapper
+
+# en: Wrench
+gravisuite.graviTool.wrench=Skiftenøkkel
+
+# en: Energy level: %s
+gravisuite.message.energy=Energinivå: %s
+
+# en: (Hover mode)
+gravisuite.message.hover=(svevemodus)
+
+# en: Jetpack engine ON %s
+gravisuite.message.jetpackEngine=Jetpackmotor PÅ %s
+
+# en: Jetpack engine switched %s
+gravisuite.message.jetpackSwitch=Jetpackmotoren er slått %s
+
+# en: Off
+gravisuite.message.off=Av
+
+# en: On
+gravisuite.message.on=På
+
+# en: Ultimate Lappack
+gravisuite.ultimateLappack=Ultimat lappack
+
+# en: Vajra
+gravisuite.vajra=Vajra
+
+# en: Silk touch mode %s
+gravisuite.vajra.silkTouch=Silkeberøring %s
+
+# en: Can't change tool mode - accurate mode disabled in config file!
+gravisuite.vajra.silkTouchDisabled=Kan ikke bytte verktøymodus - nøyaktig modus er slått av i oppsettsfilen!
+
+# en: ADD NEW POINT
+item.relocator.gui.addPoint=LEGG TIL NYTT PUNKT
+
+# en: Relocator
+item.relocator.name=Relokator
+
+# en: Gravitation engine
+message.graviChestPlate.gravitationEngine=Gravitasjonsmotor
+
+# en: Levitation mode
+message.graviChestPlate.levitationMode=Svevemodus
+
+# en: Not enough energy to run Gravitation engine !
+message.graviChestPlate.lowEnergy=Ikke nok energi til gravitasjonsmotoren !
+
+# en: Not enough energy to boost !
+message.graviChestPlate.noEnergyToBoost=Ikke nok energi til ekstra fart !
+
+# en: Warning ! Your's energy cell is depleted ! Gravitation engine off
+message.graviChestPlate.shutdown=Advarsel ! Energicellen din er tom ! Gravitasjonsmotoren er slått av
+
+# en: Display HUD
+message.hud.displayHud=Vis HUD
+
+# en: HUD location
+message.hud.location=Plassering av HUD
+
+# en: BottomLeft
+message.hud.location.bottomLeft=Nederst til venstre
+
+# en: BottomRight
+message.hud.location.bottomRight=Nederst til høyre
+
+# en: TopLeft
+message.hud.location.topLeft=Øverst til venstre
+
+# en: TopRight
+message.hud.location.topRight=Øverst til høyre
+
+# en: Default
+message.relocator.defPoint=Standard
+
+# en: Personal
+message.relocator.mode.personal=Personlig
+
+# en: Portal
+message.relocator.mode.portal=Portal
+
+# en: Translocator
+message.relocator.mode.translocator=Translokator
+
+# en: Can't set default teleport point. Teleport point not found.
+message.relocator.text.cantSetPointPoint=Kan ikke sette standardpunkt for teleportering. Fant ikke punktet.
+
+# en: Default teleport point set to
+message.relocator.text.defaultPointSet=Standardpunkt for teleportering er satt til
+
+# en: Can't add point. Memory is full.
+message.relocator.text.memoryFull=Kan ikke legge til punktet. Minnet er fullt.
+
+# en: tried to teleport you !
+message.relocator.text.messageToTarget=prøvde å teleportere deg !
+
+# en: Portal mode disabled at server !
+message.relocator.text.modePortalDisabled=Portalmodus er slått av på tjeneren !
+
+# en: Translocator mode disabled at server !
+message.relocator.text.modeTranslocatorDisabled=Translokatormodus er slått av på tjeneren !
+
+# en: Default teleport point not set
+message.relocator.text.noDefaultPoint=Standardpunkt for teleportering er ikke satt
+
+# en: added to teleport list !
+message.relocator.text.poindAdded=er lagt til i teleportlisten !
+
+# en: already exists in teleport list !
+message.relocator.text.pointExists=finnes allerede i teleportlisten !
+
+# en: disabled
+message.text.disabled=av
+
+# en: enabled
+message.text.enabled=på
+
+# en: Energy level
+message.text.energyLevel=Energinivå
+
+# en: Power supply
+message.text.powerSupply=Strømforsyning

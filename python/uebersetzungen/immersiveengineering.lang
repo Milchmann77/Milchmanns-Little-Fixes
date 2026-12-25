@@ -95,3 +95,18 @@ tile.immersiveengineering.conveyor.immersiveengineering:chute_iron.name=Blechrut
 
 # en: Sheetmetal Chute
 tile.immersiveengineering.conveyor.immersiveengineering:chute_steel.name=Blechrutsche
+
+# en: §lArmor-Piercing §lCartridges§r are created with the same blueprint. They do the same amount of damage but penetrate armor by sheer kinetic force.
+ie.manual.entry.bullets_armor_piercing=§lPanzerbrechende §lPatronen§r entstehen mit demselben Bauplan. Sie machen gleich viel Schaden, durchschlagen Rüstung aber mit reiner Wucht.
+
+# en: §lHigh-Explosive §lCartridges§r are created with a "Common Projectiles" blueprint. They fire a projectile that explodes on impact, causing damage to living creatures and terrain.
+ie.manual.entry.bullets_he=§lHochexplosive §lPatronen§r entstehen mit dem Bauplan „Gewöhnliche Projektile“. Ihr Geschoss explodiert beim Aufprall und schadet Lebewesen und Gelände.
+
+# en: Chutes are simple constructions made from sheetmetal that allow entities to drop down straight. They can insert into inventories below them and be inserted into by conveyors or similar devices. Items within them won't be picked up by players and should be immune to most forms of attraction, magnetic or magical.
+ie.manual.entry.conveyor8=Rutschen sind einfache Bauteile aus Blech, durch die Wesen gerade nach unten fallen. Sie können in Inventare darunter einfüllen und von Fließbändern und Ähnlichem beschickt werden. Gegenstände darin können Spieler nicht aufheben, und auch die meisten Arten von Anziehung, magnetisch oder magisch, sollten ihnen nichts anhaben.
+
+# en: Sneak + rightclick with an Engineer's Hammer to turn the chute into a corner piece that directs an entity to the side.
+ie.manual.entry.conveyor9=Mit Schleichen + Rechtsklick mit einem Ingenieurshammer wird aus der Rutsche ein Eckstück, das Wesen zur Seite lenkt.
+
+# en: Rarely, when exploring villages and trading with the local engineers, you may find special crafting components for the revolver. These components come with certain intrinsic perks and when used to craft a revolver, they will imbue those perks into it, affecting the §ofirerate§r, the amount of §onoise§r it makes and augmenting the wielder's §oluck§r.
+ie.manual.entry.revolver5=Beim Erkunden von Dörfern und beim Handel mit den Ingenieuren dort findest du ganz selten besondere Bauteile für den Revolver. Sie haben eigene Vorzüge, die beim Herstellen auf den Revolver übergehen: Sie beeinflussen §oFeuerrate§r und §oLautstärke§r und verstärken das §oGlück§r des Trägers.

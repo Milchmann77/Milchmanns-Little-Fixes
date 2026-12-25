@@ -35,3 +35,6 @@ cubicchunks.gui.worldmenu.cc_default=CubicChunks: Standard
 
 # en: CubicChunks: No
 cubicchunks.gui.worldmenu.cc_disable=CubicChunks: Nein
+
+# en: Config option %s has type %s and requires 1 parameter
+cubicchunks.command.usage.config.set.primitive=Die Einstellung %s hat den Typ %s und braucht 1 Wert

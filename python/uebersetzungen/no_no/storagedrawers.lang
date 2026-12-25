@@ -1,0 +1,556 @@
+# storagedrawers (StorageDrawers-1.12.2-5.4.2.jar)
+
+# en: Drawer Key
+item.storagedrawers.drawerKey.name=Skuffenøkkel
+
+# en: Protect access from other players
+item.storagedrawers.personalKey.description=Beskytter mot tilgang fra andre spillere
+
+# en: Personal Key
+item.storagedrawers.personalKey.name=Personlig nøkkel
+
+# en: Show or hide stored quantity labels
+item.storagedrawers.quantifyKey.description=Vis eller skjul etiketter med lagret antall
+
+# en: Quantify Key
+item.storagedrawers.quantifyKey.name=Antallsnøkkel
+
+# en: Show or hide item labels
+item.storagedrawers.shroudKey.description=Vis eller skjul gjenstandsetiketter
+
+# en: Concealment Key
+item.storagedrawers.shroudKey.name=Skjulenøkkel
+
+# en: Seals drawers for moving
+item.storagedrawers.tape.description=Forsegler skuffer for flytting
+
+# en: Packing Tape
+item.storagedrawers.tape.name=Pakketape
+
+# en: Auto-converts compatible items
+item.storagedrawers.upgradeConversion.description=Konverterer kompatible gjenstander automatisk
+
+# en: Conversion Upgrade
+item.storagedrawers.upgradeConversion.name=Konverteringsoppgradering
+
+# en: Near-infinite storage
+item.storagedrawers.upgradeCreative.store.description=Nesten uendelig lagring
+
+# en: Creative Storage Upgrade
+item.storagedrawers.upgradeCreative.store.name=Kreativ lagringsoppgradering
+
+# en: Unlimited item withdrawal
+item.storagedrawers.upgradeCreative.vend.description=Ubegrenset uttak av gjenstander
+
+# en: Creative Vending Upgrade
+item.storagedrawers.upgradeCreative.vend.name=Kreativ uttaksoppgradering
+
+# en: Reduces base storage to a single stack
+item.storagedrawers.upgradeOneStack.description=Reduserer grunnlagringen til én stabel
+
+# en: Storage Downgrade
+item.storagedrawers.upgradeOneStack.name=Lagringsnedgradering
+
+# en: Emits signal for total storage.
+item.storagedrawers.upgradeRedstone.combined.description=Sender signal for samlet lagring.
+
+# en: Redstone Upgrade
+item.storagedrawers.upgradeRedstone.combined.name=Redstone-oppgradering
+
+# en: Emits signal for most full slot.
+item.storagedrawers.upgradeRedstone.max.description=Sender signal for den fulleste plassen.
+
+# en: Redstone Max Upgrade
+item.storagedrawers.upgradeRedstone.max.name=Redstone-oppgradering (maks)
+
+# en: Emits signal for least full slot.
+item.storagedrawers.upgradeRedstone.min.description=Sender signal for den minst fulle plassen.
+
+# en: Redstone Min Upgrade
+item.storagedrawers.upgradeRedstone.min.name=Redstone-oppgradering (min)
+
+# en: Shows full storage
+item.storagedrawers.upgradeStatus.level1.description=Viser full lagring
+
+# en: Status Upgrade (I)
+item.storagedrawers.upgradeStatus.level1.name=Statusoppgradering (I)
+
+# en: Shows fill level
+item.storagedrawers.upgradeStatus.level2.description=Viser fyllingsgrad
+
+# en: Status Upgrade (II)
+item.storagedrawers.upgradeStatus.level2.name=Statusoppgradering (II)
+
+# en: Storage Upgrade (IV)
+item.storagedrawers.upgradeStorage.diamond.name=Lagringsoppgradering (IV)
+
+# en: Storage Upgrade (V)
+item.storagedrawers.upgradeStorage.emerald.name=Lagringsoppgradering (V)
+
+# en: Storage Upgrade (III)
+item.storagedrawers.upgradeStorage.gold.name=Lagringsoppgradering (III)
+
+# en: Storage Upgrade (II)
+item.storagedrawers.upgradeStorage.iron.name=Lagringsoppgradering (II)
+
+# en: Storage Upgrade (I)
+item.storagedrawers.upgradeStorage.obsidian.name=Lagringsoppgradering (I)
+
+# en: Upgrade Template
+item.storagedrawers.upgradeTemplate.name=Oppgraderingsmal
+
+# en: Destroys excess items
+item.storagedrawers.upgradeVoid.description=Ødelegger overskuddsgjenstander
+
+# en: Void Upgrade
+item.storagedrawers.upgradeVoid.name=Tomromsoppgradering
+
+# en: Storage Drawers
+itemGroup.storagedrawers=Storage Drawers
+
+# en: Storage Drawers - Sorting
+itemGroup.storagedrawersSorting=Storage Drawers - sortering
+
+# en: Enable Quantity Display
+storageDrawers.config.prop.enableQuantifiableUpgrades=Slå på antallsvisning
+
+# en: Addons
+storagedrawers.config.addons=Tillegg
+
+# en: Separate Creative Tabs
+storagedrawers.config.addons.separateTabs=Egne kreativfaner
+
+# en: Show Blocks in Creative Tabs
+storagedrawers.config.addons.showCreative=Vis blokker i kreativfaner
+
+# en: Show Blocks in NEI
+storagedrawers.config.addons.showNEI=Vis blokker i NEI
+
+# en: Block Settings
+storagedrawers.config.blocks=Blokkinnstillinger
+
+# en: Compacting Drawer
+storagedrawers.config.blocks.compDrawers=Komprimeringsskuff
+
+# en: Drawer Controller
+storagedrawers.config.blocks.controller=Skuffekontroller
+
+# en: Controller Slave
+storagedrawers.config.blocks.controllerSlave=Kontrollertilkobling
+
+# en: Drawers 1x1
+storagedrawers.config.blocks.fullDrawers1=Skuffer 1x1
+
+# en: Drawers 1x2
+storagedrawers.config.blocks.fullDrawers2=Skuffer 1x2
+
+# en: Drawers 2x2
+storagedrawers.config.blocks.fullDrawers4=Skuffer 2x2
+
+# en: Compact Drawers 1x2
+storagedrawers.config.blocks.halfDrawers2=Kompakte skuffer 1x2
+
+# en: Compact Drawers 2x2
+storagedrawers.config.blocks.halfDrawers4=Kompakte skuffer 2x2
+
+# en: Configure individual storage blocks.
+storagedrawers.config.blocks.tooltip=Still inn de enkelte lagringsblokkene.
+
+# en: Trim
+storagedrawers.config.blocks.trim=Kantlist
+
+# en: General Settings
+storagedrawers.config.general=Generelle innstillinger
+
+# en: This and that.
+storagedrawers.config.general.tooltip=Litt av hvert.
+
+# en: Integration
+storagedrawers.config.integration=Integrasjon
+
+# en: Enable Applied Energistics 2 Integration
+storagedrawers.config.integration.enableAE2=Slå på integrasjon med Applied Energistics 2
+
+# en: Enable MineTweaker Integration
+storagedrawers.config.integration.enableMineTweaker=Slå på integrasjon med MineTweaker
+
+# en: Enable Thaumcraft Integration
+storagedrawers.config.integration.enableThaumcraft=Slå på integrasjon med Thaumcraft
+
+# en: Enable WAILA Integration
+storagedrawers.config.integration.enableWaila=Slå på integrasjon med WAILA
+
+# en: Configure integration with other mods.
+storagedrawers.config.integration.tooltip=Still inn integrasjon med andre mods.
+
+# en: Base Storage
+storagedrawers.config.prop.baseStorage=Grunnlagring
+
+# en: Number of stacks held per drawer.
+storagedrawers.config.prop.baseStorage.tooltip=Antall stabler per skuff.
+
+# en: Controller Range
+storagedrawers.config.prop.controllerRange=Kontrollerens rekkevidde
+
+# en: Range for detecting networked blocks.
+storagedrawers.config.prop.controllerRange.tooltip=Rekkevidde for å finne tilkoblede blokker.
+
+# en: Creative Tab Vanilla Woods
+storagedrawers.config.prop.creativeTabVanillaWoods=Vanlige tresorter i kreativfanen
+
+# en: Enable all vanilla wood styles on creative tab.
+storagedrawers.config.prop.creativeTabVanillaWoods.tooltip=Vis alle vanlige tresorter i kreativfanen.
+
+# en: Quantity Visible by Default
+storagedrawers.config.prop.defaultQuantify=Antall synlig som standard
+
+# en: Drawers display quantity numbers when placed.
+storagedrawers.config.prop.defaultQuantify.tooltip=Skuffer viser antallet når de plasseres.
+
+# en: Enable Creative Upgrade
+storagedrawers.config.prop.enableCreativeUpgrades=Slå på kreativ oppgradering
+
+# en: Enable Debug Logging
+storagedrawers.config.prop.enableDebugLogging=Slå på feilsøkingslogg
+
+# en: Prints extra information to the logs.
+storagedrawers.config.prop.enableDebugLogging.tooltip=Skriver ekstra informasjon til loggene.
+
+# en: Enable Drawer UI
+storagedrawers.config.prop.enableDrawerUI=Slå på skuffegrensesnitt
+
+# en: Shows item counts and provides upgrade management.
+storagedrawers.config.prop.enableDrawerUI.tooltip=Viser antall gjenstander og håndterer oppgraderinger.
+
+# en: Enable Fallback Recipes
+storagedrawers.config.prop.enableFallbackRecipes=Slå på reserveoppskrifter
+
+# en: Any valid plank wood can craft oak drawers.
+storagedrawers.config.prop.enableFallbackRecipes.tooltip=Alle gyldige planker kan lage eikeskuffer.
+
+# en: Enable Framed Drawers
+storagedrawers.config.prop.enableFramedDrawers=Slå på innrammede skuffer
+
+# en: Drawers with custom materials.
+storagedrawers.config.prop.enableFramedDrawers.tooltip=Skuffer med egne materialer.
+
+# en: Enable Indicator Upgrades
+storagedrawers.config.prop.enableIndicatorUpgrades=Slå på indikatoroppgraderinger
+
+# en: Enable Item Conversion
+storagedrawers.config.prop.enableItemConversion=Slå på gjenstandskonvertering
+
+# en: Drawers auto-convert ore dictionary compatible items.
+storagedrawers.config.prop.enableItemConversion.tooltip=Skuffer konverterer gjenstander som passer sammen i malmordboken, automatisk.
+
+# en: Enable Drawer Locking
+storagedrawers.config.prop.enableLockUpgrades=Slå på låsing av skuffer
+
+# en: Enable Access Protection
+storagedrawers.config.prop.enablePersonalUpgrades=Slå på tilgangsbeskyttelse
+
+# en: Enable Redstone Upgrade
+storagedrawers.config.prop.enableRedstoneUpgrades=Slå på redstone-oppgradering
+
+# en: Enable Item Concealing
+storagedrawers.config.prop.enableShroudUpgrades=Slå på skjuling av gjenstander
+
+# en: Enable Sided Input
+storagedrawers.config.prop.enableSidedInput=Slå på inndata fra sidene
+
+# en: Other blocks can insert items into drawers.
+storagedrawers.config.prop.enableSidedInput.tooltip=Andre blokker kan legge gjenstander i skuffer.
+
+# en: Enable Sided Output
+storagedrawers.config.prop.enableSidedOutput=Slå på utdata til sidene
+
+# en: Other blocks can extract items from drawers.
+storagedrawers.config.prop.enableSidedOutput.tooltip=Andre blokker kan ta gjenstander ut av skuffer.
+
+# en: Enable Sorting Upgrade
+storagedrawers.config.prop.enableSortingUpgrades=Slå på sorteringsoppgradering
+
+# en: Refined Relocation must be loaded.
+storagedrawers.config.prop.enableSortingUpgrades.tooltip=Refined Relocation må være lastet inn.
+
+# en: Enable Storage Upgrades
+storagedrawers.config.prop.enableStorageUpgrades=Slå på lagringsoppgraderinger
+
+# en: Enable Tape
+storagedrawers.config.prop.enableTape=Slå på tape
+
+# en: For moving drawers with contents.
+storagedrawers.config.prop.enableTape.tooltip=For å flytte skuffer med innhold.
+
+# en: Enable Void Upgrade
+storagedrawers.config.prop.enableVoidUpgrades=Slå på tomromsoppgradering
+
+# en: Enabled
+storagedrawers.config.prop.enabled=Slått på
+
+# en: Enable block in game.
+storagedrawers.config.prop.enabled.tooltip=Slå på blokken i spillet.
+
+# en: Invert Hand
+storagedrawers.config.prop.invertClick=Bytt om hender
+
+# en: Inverts left and right click behavior.
+storagedrawers.config.prop.invertClick.tooltip=Bytter om virkningen av venstre- og høyreklikk.
+
+# en: Invert Sneak
+storagedrawers.config.prop.invertShift=Bytt om sniking
+
+# en: Inverts click and sneak+click behavior.
+storagedrawers.config.prop.invertShift.tooltip=Bytter om virkningen av klikk og snik+klikk.
+
+# en: Keep Contents on Break
+storagedrawers.config.prop.keepContentsOnBreak=Behold innholdet når den knuses
+
+# en: Recipe Output
+storagedrawers.config.prop.recipeOutput=Oppskriftsutbytte
+
+# en: Number of items from single crafting.
+storagedrawers.config.prop.recipeOutput.tooltip=Antall gjenstander per fremstilling.
+
+# en: Render Storage Upgrades
+storagedrawers.config.prop.renderStorageUpgrades=Vis lagringsoppgraderinger
+
+# en: WAILA amount presentation
+storagedrawers.config.prop.wailaStackRemainder=Visning av antall i WAILA
+
+# en: How item amounts are displayed by WAILA.
+storagedrawers.config.prop.wailaStackRemainder.tooltip=Hvordan WAILA viser antall gjenstander.
+
+# en: Registries
+storagedrawers.config.registries=Registre
+
+# en: Compacting Rules
+storagedrawers.config.registries.compRules=Komprimeringsregler
+
+# en: Ore Dictionary Blacklist
+storagedrawers.config.registries.oreBlacklist=Svarteliste for malmordboken
+
+# en: Ore Dictionary Whitelist
+storagedrawers.config.registries.oreWhitelist=Hviteliste for malmordboken
+
+# en: Register Extra Compacting Rules
+storagedrawers.config.registries.registerExtraCompRules=Registrer ekstra komprimeringsregler
+
+# en: Configure compacting rules and ore dictionary substitution.
+storagedrawers.config.registries.tooltip=Still inn komprimeringsregler og erstatning via malmordboken.
+
+# en: Storage Drawers Configuration
+storagedrawers.config.title=Oppsett for Storage Drawers
+
+# en: Upgrade Settings
+storagedrawers.config.upgrades=Oppgraderingsinnstillinger
+
+# en: Storage Multiplier (II)
+storagedrawers.config.upgrades.level2Mult=Lagringsmultiplikator (II)
+
+# en: Storage Multiplier (III)
+storagedrawers.config.upgrades.level3Mult=Lagringsmultiplikator (III)
+
+# en: Storage Multiplier (IV)
+storagedrawers.config.upgrades.level4Mult=Lagringsmultiplikator (IV)
+
+# en: Storage Multiplier (V)
+storagedrawers.config.upgrades.level5Mult=Lagringsmultiplikator (V)
+
+# en: Storage Multiplier (VI)
+storagedrawers.config.upgrades.level6Mult=Lagringsmultiplikator (VI)
+
+# en: Configure individual storage upgrades.
+storagedrawers.config.upgrades.tooltip=Still inn de enkelte lagringsoppgraderingene.
+
+# en: Compacting Drawers
+storagedrawers.container.compDrawers=Komprimeringsskuffer
+
+# en: Drawer Controller
+storagedrawers.container.drawer_controller=Skuffekontroller
+
+# en: Drawers
+storagedrawers.container.drawers=Skuffer
+
+# en: Framing Table
+storagedrawers.container.framingTable=Innrammingsbord
+
+# en: Unbound Slave
+storagedrawers.container.unboundSlave=Ubundet kontrollertilkobling
+
+# en: Upgrades
+storagedrawers.container.upgrades=Oppgraderinger
+
+# en: Interact with a bank of connected drawers
+storagedrawers.controller.description=Styr en rekke sammenkoblede skuffer
+
+# en: Extra attach points for controllers
+storagedrawers.controllerSlave.description=Ekstra koblingspunkter for kontrollere
+
+# en: Holds %d stacks per drawer
+storagedrawers.drawers.description=Rommer %d stabler per skuff
+
+# en: Contents sealed within
+storagedrawers.drawers.sealed=Innholdet er forseglet
+
+# en: Material: %s
+storagedrawers.material=Materiale: %s
+
+# en: Acacia
+storagedrawers.material.acacia=Akasie
+
+# en: Birch
+storagedrawers.material.birch=Bjørk
+
+# en: Dark Oak
+storagedrawers.material.dark_oak=Mørk eik
+
+# en: Jungle
+storagedrawers.material.jungle=Jungeltre
+
+# en: Oak
+storagedrawers.material.oak=Eik
+
+# en: Spruce
+storagedrawers.material.spruce=Gran
+
+# en: That upgrade cannot be installed in this drawer.
+storagedrawers.msg.cannotAddUpgrade=Denne oppgraderingen kan ikke settes inn i denne skuffen.
+
+# en: This drawer cannot accept any more upgrades.
+storagedrawers.msg.maxUpgrades=Denne skuffen kan ikke ta imot flere oppgraderinger.
+
+# en: Increases storage to %d times base value
+storagedrawers.upgrade.description=Øker lagringen til %d ganger grunnverdien
+
+# en: Slot Contents
+storagedrawers.waila.config.displayContents=Innhold i plassene
+
+# en: Stack Limit
+storagedrawers.waila.config.displayStackLimit=Stabelgrense
+
+# en: Upgrade Status
+storagedrawers.waila.config.displayStatus=Oppgraderingsstatus
+
+# en: <Empty>
+storagedrawers.waila.empty=<Tom>
+
+# en: Upgrade Level: %s
+storagedrawers.waila.level=Oppgraderingsnivå: %s
+
+# en: Stack Limit: %s (x%s)
+storagedrawers.waila.limit=Stabelgrense: %s (x%s)
+
+# en: Locked
+storagedrawers.waila.locked=Låst
+
+# en: Stack Limit: ∞
+storagedrawers.waila.nolimit=Stabelgrense: ∞
+
+# en: Protected
+storagedrawers.waila.protected=Beskyttet
+
+# en: Sorting
+storagedrawers.waila.sorting=Sortering
+
+# en: Void
+storagedrawers.waila.void=Tomrom
+
+# en: Basic Drawer
+tile.storagedrawers.basicDrawers.fulldrawers1.name=Enkel skuff
+
+# en: Basic Drawers 1x2
+tile.storagedrawers.basicDrawers.fulldrawers2.name=Enkle skuffer 1x2
+
+# en: Basic Drawers 2x2
+tile.storagedrawers.basicDrawers.fulldrawers4.name=Enkle skuffer 2x2
+
+# en: Half Drawers 1x2
+tile.storagedrawers.basicDrawers.halfdrawers2.name=Halve skuffer 1x2
+
+# en: Half Drawers 2x2
+tile.storagedrawers.basicDrawers.halfdrawers4.name=Halve skuffer 2x2
+
+# en: Compacting Drawer
+tile.storagedrawers.compDrawers.name=Komprimeringsskuff
+
+# en: Drawer Controller
+tile.storagedrawers.controller.name=Skuffekontroller
+
+# en: Controller Slave
+tile.storagedrawers.controllerSlave.name=Kontrollertilkobling
+
+# en: Framed Drawer
+tile.storagedrawers.customDrawers.fulldrawers1.name=Innrammet skuff
+
+# en: Framed Drawers 1x2
+tile.storagedrawers.customDrawers.fulldrawers2.name=Innrammede skuffer 1x2
+
+# en: Framed Drawers 2x2
+tile.storagedrawers.customDrawers.fulldrawers4.name=Innrammede skuffer 2x2
+
+# en: Framed Half Drawers 1x2
+tile.storagedrawers.customDrawers.halfdrawers2.name=Innrammede halve skuffer 1x2
+
+# en: Framed Half Drawers 2x2
+tile.storagedrawers.customDrawers.halfdrawers4.name=Innrammede halve skuffer 2x2
+
+# en: Framed Trim
+tile.storagedrawers.customTrim.name=Innrammet kantlist
+
+# en: Framing Table
+tile.storagedrawers.framingTable.name=Innrammingsbord
+
+# en: Framed Drawer
+tile.storagedrawers.fullCustom1.name=Innrammet skuff
+
+# en: Framed Drawers 1x2
+tile.storagedrawers.fullCustom2.name=Innrammede skuffer 1x2
+
+# en: Framed Drawers 2x2
+tile.storagedrawers.fullCustom4.name=Innrammede skuffer 2x2
+
+# en: Framed Drawers 1x2
+tile.storagedrawers.halfCustom2.name=Innrammede skuffer 1x2
+
+# en: Framed Drawers 2x2
+tile.storagedrawers.halfCustom4.name=Innrammede skuffer 2x2
+
+# en: Concealment Key Button
+tile.storagedrawers.keyButton.concealment.name=Knapp for skjulenøkkel
+
+# en: Drawer Key Button
+tile.storagedrawers.keyButton.drawer.name=Knapp for skuffenøkkel
+
+# en: Personal Key Button
+tile.storagedrawers.keyButton.personal.name=Knapp for personlig nøkkel
+
+# en: Quantify Key Button
+tile.storagedrawers.keyButton.quantify.name=Knapp for antallsnøkkel
+
+# en: Acacia Trim
+tile.storagedrawers.trim.acacia.name=Kantlist av akasie
+
+# en: Dark Oak Trim
+tile.storagedrawers.trim.big_oak.name=Kantlist av mørk eik
+
+# en: Birch Trim
+tile.storagedrawers.trim.birch.name=Kantlist av bjørk
+
+# en: Jungle Trim
+tile.storagedrawers.trim.jungle.name=Kantlist av jungeltre
+
+# en: Oak Trim
+tile.storagedrawers.trim.oak.name=Kantlist av eik
+
+# en: Spruce Trim
+tile.storagedrawers.trim.spruce.name=Kantlist av gran
+
+# en: Each pack uses its own tab instead of the Storage Drawers tab.
+storagedrawers.config.addons.tooltip=Hver pakke har sin egen fane i stedet for fanen til Storage Drawers.
+
+# en: Drawers always keep their items and upgrades when broken.
+storagedrawers.config.prop.keepContentsOnBreak.tooltip=Skuffer beholder alltid innhold og oppgraderinger når de blir ødelagt.
+
+# en: Locks and unlocks drawers\nHold in off-hand to lock newly-placed drawers
+item.storagedrawers.drawerKey.description=Låser og låser opp skuffer\nHold den i andre hånd for å låse skuffer du setter ned
